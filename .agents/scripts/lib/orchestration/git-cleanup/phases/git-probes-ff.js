@@ -1,0 +1,104 @@
+import { gitSpawn } from '../../../git-utils.js';
+import { isWorktreeLockFailure } from '../../../worktree/lifecycle/shared.js';
+
+/**
+ * @param {(cwd: string, ...args: string[]) => { status: number, stdout: string, stderr: string }} [spawn]
+ * @returns {{
+ *   isClean: (cwd: string) => boolean,
+ *   currentBranch: (cwd: string) => string|null,
+ *   fetch: (cwd: string, remoteName: string, ref: string) => { ok: boolean, stderr?: string },
+ *   canFastForward: (cwd: string, baseBranch: string, remoteName: string) => { ok: boolean, behind: number, reason?: string },
+ *   checkout: (cwd: string, branch: string) => { ok: boolean, stderr?: string },
+ *   merge: (cwd: string, ref: string) => { ok: boolean, stderr?: string },
+ * }}
+ */
+export function makeFfProbes(spawn = gitSpawn) {
+  return {
+    isClean: (cwd) => {
+      const res = spawn(cwd, 'status', '--porcelain');
+      return res.status === 0 && String(res.stdout ?? '').trim() === '';
+    },
+    currentBranch: (cwd) => {
+      const res = spawn(cwd, 'symbolic-ref', '--quiet', '--short', 'HEAD');
+      return res.status !== 0 ? null : String(res.stdout ?? '').trim() || null;
+    },
+    fetch: (cwd, remoteName, ref) => {
+      const res = spawn(cwd, 'fetch', '--quiet', remoteName, ref);
+      return res.status === 0
+        ? { ok: true }
+        : { ok: false, stderr: res.stderr };
+    },
+    canFastForward: (cwd, baseBranch, remoteName) => {
+      const ref = `${remoteName}/${baseBranch}`;
+      const ahead = spawn(
+        cwd,
+        'rev-list',
+        '--left-right',
+        '--count',
+        `${baseBranch}...${ref}`,
+      );
+      if (ahead.status !== 0) {
+        return { ok: false, behind: 0, reason: 'rev-list-failed' };
+      }
+      const parts = String(ahead.stdout ?? '')
+        .trim()
+        .split(/\s+/);
+      const localAhead = Number(parts[0]) || 0;
+      const remoteAhead = Number(parts[1]) || 0;
+      if (localAhead > 0) {
+        return { ok: false, behind: remoteAhead, reason: 'not-fast-forward' };
+      }
+      return { ok: true, behind: remoteAhead };
+    },
+    checkout: (cwd, branch) => {
+      const res = spawn(cwd, 'checkout', branch);
+      return res.status === 0
+        ? { ok: true }
+        : { ok: false, stderr: res.stderr };
+    },
+    merge: (cwd, ref) => {
+      const res = spawn(cwd, 'merge', '--ff-only', ref);
+      return res.status === 0
+        ? { ok: true }
+        : { ok: false, stderr: res.stderr };
+    },
+  };
+}
+
+export const defaultFfProbes = makeFfProbes(gitSpawn);
+
+/**
+ * @param {(cwd: string, ...args: string[]) => { status: number, stdout: string, stderr: string }} [spawn]
+ */
+export function makeWorktreeOps(spawn = gitSpawn) {
+  return {
+    removeWorktree: (worktreePath, cwd) => {
+      const plain = spawn(cwd, 'worktree', 'remove', worktreePath);
+      if (plain.status === 0) return { ok: true, dirty: false };
+      const forced = spawn(cwd, 'worktree', 'remove', '--force', worktreePath);
+      if (forced.status === 0) {
+        return { ok: true, dirty: true, stderr: plain.stderr };
+      }
+      const stderr = forced.stderr || plain.stderr;
+      return {
+        ok: false,
+        dirty: true,
+        lockClass: isWorktreeLockFailure(stderr),
+        stderr,
+      };
+    },
+    // Never `--quiet`: it hides the `[deleted]` lines the parser reads.
+    pruneRemoteTracking: (cwd, remoteName, parsePruneFn) => {
+      const res = spawn(cwd, 'fetch', '--prune', remoteName);
+      if (res.status !== 0) {
+        return { ok: false, pruned: [], stderr: res.stderr };
+      }
+      return { ok: true, pruned: parsePruneFn(res.stderr, remoteName) };
+    },
+    dropStash: (ref, cwd) => {
+      const res = spawn(cwd, 'stash', 'drop', ref);
+      if (res.status !== 0) return { ok: false, stderr: res.stderr };
+      return { ok: true };
+    },
+  };
+}

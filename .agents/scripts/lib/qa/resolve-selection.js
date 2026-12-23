@@ -1,0 +1,286 @@
+/**
+ * resolve-selection.js — turns a QA harness selector into a concrete,
+ * deterministic scenario set under `featureRoot`:
+ *
+ *   - `{ kind: 'feature', id }` — one file whose stem or root-relative path
+ *     equals `id` (case-insensitive; ambiguity throws);
+ *   - `{ kind: 'tag', expression }` — scenarios satisfying a cucumber-style
+ *     `@tag` / and / or / not / parens expression;
+ *   - `{ kind: 'domain', name }` — every scenario at or below `<root>/<name>/`.
+ *
+ * Output is sorted by `(file, line)` so re-runs scope the identical set.
+ */
+
+import path from 'node:path';
+
+import { listFeatureFiles, scanBddScenarios } from '../bdd-scenario-scanner.js';
+import { toPosix } from '../util/paths.js';
+
+function relFromRoot(featureRoot, file) {
+  return toPosix(path.relative(featureRoot, file));
+}
+
+function stripFeatureExt(relPath) {
+  return relPath.replace(/\.feature$/i, '');
+}
+
+/**
+ * @returns {{ type: string, value?: string }}
+ */
+function classifyToken(raw) {
+  if (raw === '(' || raw === ')') {
+    return { type: raw };
+  }
+  if (raw.startsWith('@')) {
+    return { type: 'tag', value: raw };
+  }
+  const lower = raw.toLowerCase();
+  if (lower === 'and' || lower === 'or' || lower === 'not') {
+    return { type: lower };
+  }
+  throw new Error(
+    `[resolve-selection] unknown operator "${raw}" in tag expression`,
+  );
+}
+
+/**
+ * @returns {Array<{ type: string, value?: string }>}
+ */
+function tokenizeTagExpression(expression) {
+  const tokens = [];
+  const re = /\s*(\(|\)|@[\w-]+|[A-Za-z]+)/g;
+  let lastIndex = 0;
+  for (
+    let match = re.exec(expression);
+    match !== null;
+    match = re.exec(expression)
+  ) {
+    const between = expression.slice(lastIndex, match.index).trim();
+    if (between.length > 0) {
+      throw new Error(
+        `[resolve-selection] unexpected token "${between}" in tag expression`,
+      );
+    }
+    lastIndex = re.lastIndex;
+    tokens.push(classifyToken(match[1]));
+  }
+  const tail = expression.slice(lastIndex).trim();
+  if (tail.length > 0) {
+    throw new Error(
+      `[resolve-selection] unexpected token "${tail}" in tag expression`,
+    );
+  }
+  return tokens;
+}
+
+/**
+ * Recursive descent:
+ *
+ *   expr   := term  ( 'or'  term  )*
+ *   term   := factor( 'and' factor)*
+ *   factor := 'not' factor | '(' expr ')' | tag
+ *
+ * Tag atoms match case-insensitively (with the leading `@`).
+ *
+ * @returns {(tags: Set<string>) => boolean}
+ */
+export function parseTagExpression(expression) {
+  if (typeof expression !== 'string' || expression.trim().length === 0) {
+    throw new Error(
+      '[resolve-selection] tag expression must be a non-empty string',
+    );
+  }
+  const tokens = tokenizeTagExpression(expression);
+  let pos = 0;
+
+  const peek = () => tokens[pos];
+  const next = () => tokens[pos++];
+
+  function parseExpr() {
+    let left = parseTerm();
+    while (peek() && peek().type === 'or') {
+      next();
+      const right = parseTerm();
+      const l = left;
+      left = (tags) => l(tags) || right(tags);
+    }
+    return left;
+  }
+
+  function parseTerm() {
+    let left = parseFactor();
+    while (peek() && peek().type === 'and') {
+      next();
+      const right = parseFactor();
+      const l = left;
+      left = (tags) => l(tags) && right(tags);
+    }
+    return left;
+  }
+
+  function parseFactor() {
+    const tok = peek();
+    if (!tok) {
+      throw new Error('[resolve-selection] unexpected end of tag expression');
+    }
+    if (tok.type === 'not') {
+      next();
+      const operand = parseFactor();
+      return (tags) => !operand(tags);
+    }
+    if (tok.type === '(') {
+      next();
+      const inner = parseExpr();
+      const close = next();
+      if (!close || close.type !== ')') {
+        throw new Error('[resolve-selection] missing closing parenthesis');
+      }
+      return inner;
+    }
+    if (tok.type === 'tag') {
+      next();
+      const wanted = tok.value.toLowerCase();
+      return (tags) => tags.has(wanted);
+    }
+    throw new Error(
+      `[resolve-selection] unexpected token "${tok.type}" in tag expression`,
+    );
+  }
+
+  const predicate = parseExpr();
+  if (pos !== tokens.length) {
+    throw new Error('[resolve-selection] trailing tokens in tag expression');
+  }
+  return predicate;
+}
+
+/**
+ * @param {{ tags?: string[] }} scenario
+ * @returns {Set<string>}
+ */
+function tagSetOf(scenario) {
+  return new Set((scenario.tags ?? []).map((t) => t.toLowerCase()));
+}
+
+/**
+ * @param {Array<{ file: string, line: number }>} scenarios
+ * @returns {Array<object>}
+ */
+function sortScenarios(scenarios) {
+  return scenarios
+    .slice()
+    .sort((a, b) =>
+      a.file === b.file ? a.line - b.line : a.file < b.file ? -1 : 1,
+    );
+}
+
+/**
+ * @param {object} args
+ * @param {string} args.featureRoot - Absolute path to the contract's
+ *   `.feature` root.
+ * @param {object} args.selector - `{ kind: 'feature', id }`,
+ *   `{ kind: 'tag', expression }`, or `{ kind: 'domain', name }`.
+ * @param {{ logger?: object }} [opts]
+ * @returns {{ kind: string, featureRoot: string, files: string[], scenarios: Array<object> }}
+ *   `scenarios` is the satisfying subset for tags, every scenario in the
+ *   matched files otherwise.
+ */
+export function resolveSelection(args = {}, opts = {}) {
+  const { featureRoot, selector } = args;
+  if (typeof featureRoot !== 'string' || featureRoot.length === 0) {
+    throw new Error('[resolve-selection] featureRoot is required');
+  }
+  if (!selector || typeof selector !== 'object') {
+    throw new Error('[resolve-selection] selector is required');
+  }
+
+  switch (selector.kind) {
+    case 'feature':
+      return resolveFeature(featureRoot, selector, opts);
+    case 'tag':
+      return resolveTag(featureRoot, selector, opts);
+    case 'domain':
+      return resolveDomain(featureRoot, selector, opts);
+    default:
+      throw new Error(
+        `[resolve-selection] unknown selector kind "${selector.kind}"`,
+      );
+  }
+}
+
+function resolveFeature(featureRoot, selector, opts) {
+  const id = selector.id;
+  if (typeof id !== 'string' || id.trim().length === 0) {
+    throw new Error(
+      '[resolve-selection] feature selector requires a non-empty id',
+    );
+  }
+  const want = stripFeatureExt(toPosix(id.trim())).toLowerCase();
+  const files = listFeatureFiles([featureRoot], opts);
+  const matched = files.filter((file) => {
+    const rel = relFromRoot(featureRoot, file);
+    const relStem = stripFeatureExt(rel).toLowerCase();
+    const baseStem = stripFeatureExt(path.basename(rel)).toLowerCase();
+    return relStem === want || baseStem === want;
+  });
+  if (matched.length === 0) {
+    throw new Error(
+      `[resolve-selection] no .feature file matched feature id "${id}" under ${featureRoot}`,
+    );
+  }
+  if (matched.length > 1) {
+    throw new Error(
+      `[resolve-selection] feature id "${id}" is ambiguous; matched ${matched.length} files: ${matched
+        .map((f) => relFromRoot(featureRoot, f))
+        .join(', ')}. Qualify with a featureRoot-relative path.`,
+    );
+  }
+  const all = scanBddScenarios({ featureRoots: [featureRoot], ...opts });
+  const scenarios = sortScenarios(all.filter((s) => s.file === matched[0]));
+  return {
+    kind: 'feature',
+    featureRoot,
+    files: matched,
+    scenarios,
+  };
+}
+
+function resolveTag(featureRoot, selector, opts) {
+  const predicate = parseTagExpression(selector.expression);
+  const all = scanBddScenarios({ featureRoots: [featureRoot], ...opts });
+  const scenarios = sortScenarios(all.filter((s) => predicate(tagSetOf(s))));
+  const files = Array.from(new Set(scenarios.map((s) => s.file))).sort();
+  return {
+    kind: 'tag',
+    featureRoot,
+    files,
+    scenarios,
+  };
+}
+
+function resolveDomain(featureRoot, selector, opts) {
+  const name = selector.name;
+  if (typeof name !== 'string' || name.trim().length === 0) {
+    throw new Error(
+      '[resolve-selection] domain selector requires a non-empty name',
+    );
+  }
+  // Trailing slash so "billing" never matches "billing-archive/".
+  const prefix = `${toPosix(name.trim()).replace(/\/+$/, '')}/`;
+  const all = scanBddScenarios({ featureRoots: [featureRoot], ...opts });
+  const scenarios = sortScenarios(
+    all.filter((s) => relFromRoot(featureRoot, s.file).startsWith(prefix)),
+  );
+  if (scenarios.length === 0) {
+    throw new Error(
+      `[resolve-selection] no scenarios found under domain "${name}" in ${featureRoot}`,
+    );
+  }
+  const files = Array.from(new Set(scenarios.map((s) => s.file))).sort();
+  return {
+    kind: 'domain',
+    featureRoot,
+    files,
+    scenarios,
+  };
+}

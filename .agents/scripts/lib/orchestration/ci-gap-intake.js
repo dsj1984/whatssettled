@@ -1,0 +1,440 @@
+/**
+ * ci-gap-intake.js — `rules/ci-remediation.md` Option 2: file an intake issue
+ * in the repo that owns the fault; `/mandrel-plan <id>` graduates it later
+ * (never called from here — this runs unattended). A repeat signature lands
+ * on the existing ticket: the occurrence count is the evidence. Ports are
+ * injected.
+ */
+
+import {
+  fingerprintFinding,
+  fingerprintFooter,
+  routeFinding,
+} from '../findings/route-finding.js';
+import { OWNERSHIP_BUCKETS, routeOwnership } from '../github/framework-repo.js';
+import { META_LABELS } from '../label-constants.js';
+
+/** Contract with `/mandrel-plan` Phase 0; bump only alongside its reader. */
+export const CI_GAP_INTAKE_MARKER = '<!-- ci-gap-intake: v1 -->';
+
+/** Each becomes a `friction::<verdict>` label counted by Phase 0. */
+export const INTAKE_VERDICTS = Object.freeze([
+  'pre-existing',
+  'capacity',
+  'unreproducible-tier',
+]);
+
+/** Option 1: a defect in the diff is fixed on the branch, never filed. */
+export const REFUSED_VERDICT = 'defect-in-diff';
+
+const BUCKET_META_LABEL = Object.freeze({
+  consumer: META_LABELS.CONSUMER_IMPROVEMENT,
+  framework: META_LABELS.FRAMEWORK_GAP,
+  platform: META_LABELS.PLATFORM_GAP,
+});
+
+function assertIntakeVerdict(verdict) {
+  if (verdict === REFUSED_VERDICT) {
+    throw new Error(
+      `verdict "${REFUSED_VERDICT}" routes to Option 1 (fix at source on the branch), not to an intake filing — see .agents/rules/ci-remediation.md`,
+    );
+  }
+  if (!INTAKE_VERDICTS.includes(verdict)) {
+    throw new Error(
+      `unknown verdict "${verdict}" — expected one of ${INTAKE_VERDICTS.join(', ')}`,
+    );
+  }
+  return verdict;
+}
+
+function assertOwnershipBucket(bucket) {
+  if (!OWNERSHIP_BUCKETS.includes(bucket)) {
+    throw new Error(
+      `unknown ownership bucket "${bucket}" — expected one of ${OWNERSHIP_BUCKETS.join(', ')}`,
+    );
+  }
+  return bucket;
+}
+
+function failureSignature(digest) {
+  const line = String(digest?.logTail ?? '')
+    .split('\n')
+    .map((l) => l.trim())
+    .find((l) => l.length > 0);
+  return line ?? '(no failed-log output captured)';
+}
+
+/**
+ * Strip run-specific noise so repeat occurrences fingerprint identically.
+ */
+function normaliseSignature(line) {
+  return String(line ?? '')
+    .replace(/\b\d{4}-\d{2}-\d{2}[T ][\d:.]+Z?\b/g, '<ts>')
+    .replace(/\b[0-9a-f]{7,40}\b/gi, '<sha>')
+    .replace(/:\d{2,5}\b/g, ':<port>')
+    .replace(/\b\d+(\.\d+)?(ms|s)\b/g, '<duration>')
+    .replace(/\b\d+\b/g, '<n>')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 200);
+}
+
+/**
+ * `area` folds in the verdict: the same signature under two verdicts is two
+ * different owners' work.
+ */
+function buildIntakeFinding({ digest, verdict, bucket }) {
+  return {
+    title: normaliseSignature(failureSignature(digest)),
+    area: `ci:${verdict}`,
+    primaryFile: String(digest?.failingCheck ?? 'unknown-check'),
+    severity: 'high',
+    labels: [BUCKET_META_LABEL[bucket], `friction::${verdict}`],
+  };
+}
+
+function renderOccurrenceRow({ at, runUrl, headSha, prNumber }) {
+  const cells = [
+    at ?? new Date().toISOString(),
+    runUrl ? `[run](${runUrl})` : '_(no run link)_',
+    headSha ? `\`${String(headSha).slice(0, 12)}\`` : '_(unresolved)_',
+    prNumber ? `#${prNumber}` : '_(n/a)_',
+  ];
+  return `| ${cells.join(' | ')} |`;
+}
+
+const OCCURRENCES_HEADER = [
+  '## Occurrences',
+  '',
+  '| When | Run | Head SHA | PR |',
+  '| --- | --- | --- | --- |',
+].join('\n');
+
+/**
+ * Makes a mis-route visible: names the destination or the missing key.
+ */
+function renderRouting(routing) {
+  const lines = ['## Routing', '', `- **Owner:** \`${routing.bucket}\``];
+  if (!routing.routable) {
+    lines.push(
+      `- **Status:** \`unroutable\` — \`${routing.missingKey}\` is unset in \`.agentrc.json\`, so this was filed in the repository that surfaced it instead of the repository that owns it.`,
+      '- **To fix the routing:** set that key and re-file, or move this issue by hand.',
+    );
+  } else if (routing.deferredFrom) {
+    lines.push(
+      `- **Status:** \`deferred to ${routing.deferredFrom}\` — the write to that repository was refused, so this was filed locally.`,
+      `- **Refusal:** \`${routing.deferralReason}\``,
+      '- **To fix the routing:** grant a token with write scope on the target repository and re-file, or move this issue by hand.',
+    );
+  } else {
+    lines.push(
+      `- **Status:** \`routed\` — filed in \`${routing.routedRepo.owner}/${routing.routedRepo.repo}\`.`,
+    );
+  }
+  return lines.join('\n');
+}
+
+function renderIntakeBody({
+  digest,
+  verdict,
+  evidence,
+  routing,
+  fingerprint,
+  occurrence,
+}) {
+  const runRef =
+    digest?.runUrl ??
+    (digest?.runId ? `run id ${digest.runId}` : '_(run link unresolved)_');
+  return [
+    CI_GAP_INTAKE_MARKER,
+    '',
+    '> Intake issue filed by the CI-remediation path. It is **not** an',
+    "> executable Story: run `/mandrel-plan <this issue's number>` to graduate",
+    '> it into one.',
+    '',
+    '## Signature',
+    '',
+    `- **Failing check:** \`${digest?.failingCheck ?? 'unknown'}\``,
+    `- **Run:** ${runRef}`,
+    `- **Classification:** ${digest?.classification ?? 'unknown'}`,
+    '',
+    '```text',
+    failureSignature(digest),
+    '```',
+    '',
+    '## Verdict',
+    '',
+    `- **Verdict:** \`${verdict}\` (see \`.agents/rules/ci-remediation.md\`)`,
+    `- **Proof reading:** ${evidence?.trim() ? evidence.trim() : '_(none supplied — this verdict is unproven and should be re-triaged)_'}`,
+    '',
+    renderRouting(routing),
+    '',
+    OCCURRENCES_HEADER,
+    renderOccurrenceRow(occurrence),
+    '',
+    fingerprintFooter([fingerprint]),
+  ].join('\n');
+}
+
+/**
+ * Grafts a fresh table when a hand-edited body lost it.
+ */
+function appendOccurrence(body, occurrence) {
+  const row = renderOccurrenceRow(occurrence);
+  const existing = String(body ?? '');
+  if (!existing.includes('## Occurrences')) {
+    return [existing.trimEnd(), '', OCCURRENCES_HEADER, row].join('\n');
+  }
+  const lines = existing.split('\n');
+  // Insert at the table's end, not the body's, so the footer stays intact.
+  const headerIdx = lines.findIndex((l) => l.trim() === '## Occurrences');
+  let insertAt = lines.length;
+  for (let i = headerIdx + 1; i < lines.length; i += 1) {
+    const isRow = lines[i].trimStart().startsWith('|');
+    if (isRow) insertAt = i + 1;
+    else if (insertAt !== lines.length) break;
+  }
+  lines.splice(insertAt, 0, row);
+  return lines.join('\n');
+}
+
+function buildIntakeTitle({ digest, verdict }) {
+  const signature = failureSignature(digest).slice(0, 110);
+  return `CI gap (${verdict}): \`${digest?.failingCheck ?? 'unknown check'}\` — ${signature}`;
+}
+
+async function recordRecurrence({
+  matchedIssue,
+  occurrence,
+  routing,
+  labels,
+  title,
+  fingerprint,
+  ports,
+  errors,
+}) {
+  const updatedBody = appendOccurrence(matchedIssue.body, occurrence);
+  const res = await ports.updateIssue({
+    owner: routing.routedRepo.owner,
+    repo: routing.routedRepo.repo,
+    number: matchedIssue.number,
+    body: updatedBody,
+  });
+  if (res?.error) errors.push(`issue update failed: ${res.error}`);
+  return {
+    decision: 'update-existing',
+    issue: {
+      number: matchedIssue.number,
+      url: res?.url ?? matchedIssue.url ?? null,
+    },
+    routing,
+    labels,
+    title,
+    body: updatedBody,
+    fingerprint,
+    dryRun: false,
+    errors,
+  };
+}
+
+/**
+ * A refused cross-repo write degrades to a local filing naming the owning
+ * repo; `routing` is mutated so envelope and body agree.
+ *
+ * @returns {Promise<{ created: object, body: string }>}
+ */
+async function createWithDegrade({
+  routing,
+  currentRepo,
+  title,
+  body,
+  labels,
+  ports,
+  logger,
+  render,
+}) {
+  const created = await ports.createIssue({
+    owner: routing.routedRepo.owner,
+    repo: routing.routedRepo.repo,
+    title,
+    body,
+    labels,
+  });
+  if (!created?.error || !routing.crossRepo) return { created, body };
+
+  const target = `${routing.routedRepo.owner}/${routing.routedRepo.repo}`;
+  logger?.warn?.(
+    `[ci-gap-intake] cross-repo write to ${target} refused (${created.error}) — filing in ${currentRepo.owner}/${currentRepo.repo} and recording the deferral.`,
+  );
+  routing.deferredFrom = target;
+  routing.deferralReason = created.error;
+  routing.routedRepo = currentRepo;
+  routing.crossRepo = false;
+  const localBody = render(routing);
+  const retried = await ports.createIssue({
+    owner: currentRepo.owner,
+    repo: currentRepo.repo,
+    title,
+    body: localBody,
+    labels,
+  });
+  return { created: retried, body: localBody };
+}
+
+/**
+ * Port failures land in `errors[]`; only an invalid verdict or bucket throws,
+ * before any side effect.
+ *
+ * @param {{owner: string, repo: string}} opts.currentRepo
+ */
+export async function fileCiGapIntake({
+  digest,
+  verdict,
+  bucket,
+  evidence = '',
+  repos,
+  currentRepo,
+  prNumber = null,
+  dryRun = false,
+  ports = {},
+  logger,
+  now,
+}) {
+  assertIntakeVerdict(verdict);
+  assertOwnershipBucket(bucket);
+
+  const errors = [];
+  const occurrence = {
+    at: now ?? new Date().toISOString(),
+    runUrl: digest?.runUrl ?? null,
+    headSha: digest?.headSha ?? null,
+    prNumber,
+  };
+
+  const routed = routeOwnership({ bucket, repos, currentRepo });
+  // Unroutable → file locally and say so; never look routed.
+  const routing = {
+    bucket,
+    routable: routed.routable,
+    missingKey: routed.missingKey,
+    crossRepo: routed.crossRepo,
+    routedRepo: routed.routable ? routed.routedRepo : currentRepo,
+    deferredFrom: null,
+    deferralReason: null,
+  };
+  if (!routed.routable) {
+    logger?.warn?.(
+      `[ci-gap-intake] ${bucket} bucket is unroutable: ${routed.missingKey} is unset — filing in ${currentRepo.owner}/${currentRepo.repo} and saying so in the body.`,
+    );
+  }
+
+  const finding = buildIntakeFinding({ digest, verdict, bucket });
+  const labels = finding.labels;
+  const title = buildIntakeTitle({ digest, verdict });
+
+  let decision = 'new';
+  let matchedIssue = null;
+  let fingerprint = fingerprintFinding(finding).full;
+  try {
+    const routedDecision = await routeFinding(finding, {
+      searchIssues: ports.searchIssues,
+    });
+    decision = routedDecision.decision;
+    matchedIssue = routedDecision.matchedIssue;
+    fingerprint = routedDecision.fingerprint;
+  } catch (err) {
+    // A degraded lookup stops rather than guessing `new` and duplicating.
+    errors.push(`dedup lookup failed: ${err?.message ?? err}`);
+    return {
+      decision: 'lookup-failed',
+      issue: null,
+      routing,
+      labels,
+      title,
+      body: null,
+      fingerprint,
+      dryRun,
+      errors,
+    };
+  }
+
+  const body = renderIntakeBody({
+    digest,
+    verdict,
+    evidence,
+    routing,
+    fingerprint,
+    occurrence,
+  });
+
+  // Only `new` or a closed-ticket regression earns a fresh ticket.
+  const isRecurrence =
+    (decision === 'update-existing' || decision === 'duplicate') &&
+    matchedIssue?.number;
+
+  if (dryRun) {
+    return {
+      decision,
+      issue: matchedIssue ? { number: matchedIssue.number } : null,
+      routing,
+      labels,
+      title,
+      body: isRecurrence
+        ? appendOccurrence(matchedIssue.body, occurrence)
+        : body,
+      fingerprint,
+      dryRun: true,
+      errors,
+    };
+  }
+
+  if (isRecurrence) {
+    return recordRecurrence({
+      matchedIssue,
+      occurrence,
+      routing,
+      labels,
+      title,
+      fingerprint,
+      ports,
+      errors,
+    });
+  }
+
+  const { created, body: finalBody } = await createWithDegrade({
+    routing,
+    currentRepo,
+    title,
+    body,
+    labels,
+    ports,
+    logger,
+    render: (r) =>
+      renderIntakeBody({
+        digest,
+        verdict,
+        evidence,
+        routing: r,
+        fingerprint,
+        occurrence,
+      }),
+  });
+
+  if (created?.error) {
+    errors.push(`issue create failed: ${created.error}`);
+  }
+
+  return {
+    decision: created?.error ? 'create-failed' : 'new',
+    issue: created?.error
+      ? null
+      : { number: created?.number ?? null, url: created?.url ?? null },
+    routing,
+    labels,
+    title,
+    body: finalBody,
+    fingerprint,
+    dryRun: false,
+    errors,
+  };
+}

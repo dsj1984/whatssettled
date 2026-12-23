@@ -1,0 +1,28 @@
+# Dependencies.
+node_modules/
+
+# Mandrel scratch output, Story worktrees and per-machine config overrides.
+temp/
+.worktrees/
+.agentrc.local.json
+
+# Claude Code command projection is generated from .agents/workflows/ — do not commit.
+.claude/commands/
+
+# Claude Code agent projection is generated from .agents/agents/ by `prepare` — do not commit.
+.claude/agents/
+
+# Codex skill projection is generated from .agents/workflows/ — do not commit.
+.agents/skills/workflows/
+
+# Codex agent projection is generated from .agents/agents/ — do not commit.
+.codex/agents/mandrel-*.toml
+
+# Project-scoped MCP config carries secrets — keep out of git.
+.mcp.json
+
+# Secrets live in .env (e.g. GITHUB_TOKEN) — never commit it. Only .env.example (placeholders) is checked in.
+.env
+
+# Per-clone install record written by bootstrap — not a source artifact.
+.agents/.install-manifest.json
