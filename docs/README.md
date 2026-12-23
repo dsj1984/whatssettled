@@ -28,6 +28,7 @@ At the repository root:
 | Document | Owns | State |
 | --- | --- | --- |
 | [`AGENTS.md`](../AGENTS.md) | Instructions for AI agents | Ready |
+| [`CONTRIBUTING.md`](../CONTRIBUTING.md) | Setup, commands and CI | Ready |
 | [`PLANNING.md`](../PLANNING.md) | Rules for planning a Story | Ready |
 | [`REVIEW.md`](../REVIEW.md) | What a review should look for | Ready |
 | [`SECURITY.md`](../SECURITY.md) | How to report a vulnerability | Ready |

@@ -4,7 +4,7 @@
 > `docs/design/SPEC.md`.
 
 This document owns what is tested at which level and why. The commands to run
-are in `CONTRIBUTING.md`.
+are in [`CONTRIBUTING.md`](../CONTRIBUTING.md).
 
 ## Test levels
 

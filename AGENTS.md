@@ -14,13 +14,11 @@ against it. Nothing is scaffolded until the spec is approved.
 
 ## Working rules
 
-1. Never edit `.agents/`. It is materialized from the `mandrel` package: bump
-   the package and run `npx mandrel update`.
-2. This repository is public. Keep secrets, private repository names and
+1. This repository is public. Keep secrets, private repository names and
    private business details out of code, docs, commits and pull requests.
-3. Every external claim links to its source, in docs and mockups as well as in
+2. Every external claim links to its source, in docs and mockups as well as in
    the product. Label anything unverified as unverified.
-4. Avoid work that needs ongoing manual curation. If a change creates some, say
+3. Avoid work that needs ongoing manual curation. If a change creates some, say
    so in the pull request.
 
 ## Documentation
@@ -34,16 +32,19 @@ whether it is filled in yet.
   pull request, remove the placeholder note and update its row in the index.
 - Each fact has one home. Link to it from elsewhere instead of repeating it.
 
-## Mandrel settings to finish with the app scaffold
+## Commands and checks
 
-The Story that scaffolds the app must also:
+`pnpm run check` runs everything CI runs on code: lint, typecheck and tests.
+Run it before you push. `pnpm run lint:fix` fixes most lint and format errors.
+[CONTRIBUTING.md](CONTRIBUTING.md) has setup, the other commands and the CI
+rules.
 
-- Add `test`, `lint` and `typecheck` scripts to `package.json`. Mandrel's close
-  gates call them by those names and fail while they are missing.
-- Pick the formatter. The `formatCheck` gate defaults to Biome; set
-  `project.commands.formatCheck` and `formatWrite` in `.agentrc.json` if the
-  project uses something else.
-- Add a CI workflow, list its check names in
-  `github.branchProtection.requiredChecks`, and remove
-  `github.branchProtection.enforce: false`. Protection stays off until then,
-  because required checks that nothing reports would block every merge.
+- Pull requests are squashed, so the title must be a Conventional Commit
+  (`feat: …`, `fix: …`, `docs: …`). CI checks it.
+- Pin dependencies to exact versions. pnpm refuses versions published less than
+  7 days ago; pick an older one instead of adding an exception.
+- `.agents/` is generated. Change it only with `mandrel update`.
+
+The Story that scaffolds the app must also extend these to cover it:
+`tsconfig.json` `include` (and `astro check` for `.astro` files), a build step
+in the `checks` job, and browser and accessibility tests with Playwright.

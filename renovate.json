@@ -1,0 +1,45 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", ":semanticCommits", "helpers:pinGitHubActionDigests"],
+  "timezone": "America/New_York",
+  "schedule": ["* * * * 1"],
+  "minimumReleaseAge": "7 days",
+  "rangeStrategy": "pin",
+  "platformAutomerge": true,
+  "prConcurrentLimit": 3,
+  "prHourlyLimit": 0,
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "description": "Security fixes skip the Monday schedule but still wait for a person. They keep the 7-day wait because pnpm refuses to install anything newer.",
+    "automerge": false,
+    "minimumReleaseAge": "7 days"
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["* * * * 4"],
+    "automerge": true
+  },
+  "packageRules": [
+    {
+      "description": "One weekly pull request for minor and patch updates, merged by itself once CI passes.",
+      "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
+      "groupName": "routine updates",
+      "automerge": true
+    },
+    {
+      "description": "Major updates wait for a tick on the Dependency Dashboard issue.",
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
+      "description": "Mandrel is upgraded with `mandrel update`, which also regenerates .agents/. A version bump alone would leave the two out of step.",
+      "matchPackageNames": ["mandrel"],
+      "enabled": false
+    },
+    {
+      "description": "`astro check` and Mandrel need the compiler API that TypeScript 7 removed.",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7"
+    }
+  ]
+}

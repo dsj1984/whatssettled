@@ -30,6 +30,7 @@ under `docs/design/`, and building starts once it is approved.
 ## Documentation
 
 - [`docs/README.md`](docs/README.md) is the index of project documents.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) covers setup, commands and CI.
 - [`AGENTS.md`](AGENTS.md) holds the instructions for AI agents working here.
 - [`SECURITY.md`](SECURITY.md) explains how to report a vulnerability.
 
