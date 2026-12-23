@@ -1,0 +1,17 @@
+# Architecture decision records
+
+Each record is short: context, options, decision, consequences. All were accepted as proposals on 2026-12-23 and become binding when the owner approves the spec. A later change gets a new record that supersedes the old one.
+
+| ADR | Decision |
+| --- | --- |
+| [0001](0001-data-store.md) | Text files in a public data repository are the record. SQLite is built from them |
+| [0002](0002-rendering.md) | Pre-rendered pages with one small Worker |
+| [0003](0003-identity-resolution.md) | Match on identifiers and links. Text similarity only suggests |
+| [0004](0004-status-model.md) | Append-only assertions on nine dimensions. The headline is derived |
+| [0005](0005-api.md) | Read-only `/api/v1`, plus bulk downloads |
+| [0006](0006-layman-content.md) | Generated, machine-checked against sources, labeled, budget-capped |
+| [0007](0007-hosting.md) | Cloudflare Workers static assets, deployed from GitHub Actions |
+| [0008](0008-ingestion-runtime.md) | TypeScript scripts on scheduled GitHub Actions |
+| [0009](0009-search.md) | Pagefind for people, exact lookup for agents |
+| [0010](0010-licensing.md) | MIT code, CC BY 4.0 data, facts and links from sources |
+| [0011](0011-source-lineage.md) | Record who copies whom, and count copies once |

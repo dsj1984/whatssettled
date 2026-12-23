@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works | What’s Settled</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside class="note" aria-label="About this mockup"><div class="wrap">Design mockup. Real facts, Dec 23, 2026. Example IDs.</div></aside>
+<header class="top"><div class="wrap"><a class="brand" href="home.html">What’s Settled</a><form class="find" role="search" action="search.html"><label class="vh" for="q">Search problems</label><input id="q" name="q" type="search" placeholder="Problem, number or Lean name"><button>Search</button></form><nav aria-label="Main"><ul><li><a href="browse.html">Browse</a></li><li><a href="disagreements.html">Disagreements</a></li><li><a href="how-it-works.html" aria-current=page>How it works</a></li></ul></nav></div></header>
+<main id="main">
+<div class="wrap"><section><h1>How it works</h1><p class="ask">We record who said what, when, and where. We do not decide what is true.</p>
+<div class="two"><div><h2>What a page here tells you</h2><ul><li>A named person or group said this, on this date, at this link.</li><li>We matched it to this exact statement, using a rule we name.</li></ul></div><div><h2>What it does not tell you</h2><ul><li>That a proof is correct.</li><li>That a problem is open because we found nothing.</li><li>Who was first.</li></ul></div></div></section>
+<section class="prose"><h2>Why “solved” is not one thing</h2><p>A computer can check every step of a proof and still be checking the wrong statement. Left to Solve’s own review has <a href="https://github.com/lefttosolve2/open-math-agents/blob/main/content/open_review.json" target="_blank" rel="noopener">flagged 5,147 entries</a> as mis-stated. An expert can read a proof and miss a gap. So we keep nine separate records for each claim, and show you which are empty.</p>
+<h3>The marks</h3><ul class="key" aria-label="What the marks mean"><li><svg class="mk" viewBox="0 0 20 20" aria-hidden="true"><circle class="f" cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="8"/></svg>Yes, by someone other than the claimant</li><li><svg class="mk" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path class="f" d="M10 2a8 8 0 0 0 0 16z"/></svg>Yes, by the claimant only</li><li><svg class="mk" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke-dasharray="2.5 2.5"/></svg>No record found</li><li><svg class="mk" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M6.5 6.5l7 7m0-7l-7 7"/></svg>A problem was reported</li></ul></section>
+<section><h2>The sentence at the top of each problem</h2><p>It comes from this table. The first row that fits is used. People do not edit it.</p>
+<table class="stack"><caption>Headline rules, version 1</caption><thead><tr><th scope="col">We say</th><th scope="col">When</th></tr></thead><tbody><tr><th scope="row">Conflicting claims. Both have passed computer checks.</th><td>Two live claims, opposite results</td></tr><tr><th scope="row">A proof is claimed, and the claim is disputed.</th><td>A problem was raised and not resolved</td></tr><tr><th scope="row">Proved, and accepted by (name).</th><td>A journal, academy or prize body accepted it</td></tr><tr><th scope="row">A proof is claimed. Computer-checked independently and read by a named expert.</th><td>Both kinds of check on record</td></tr><tr><th scope="row">A proof is claimed and has been read by a named expert.</th><td>Expert reading, no independent computer check</td></tr><tr><th scope="row">A proof is claimed and independently computer-checked. No named expert review yet.</th><td>Someone other than the authors ran the check</td></tr><tr><th scope="row">A proof is claimed. Only the authors’ own computer check is on record.</th><td>No outside check found</td></tr><tr><th scope="row">A proof is claimed. No check is on record yet.</th><td>The proof is public</td></tr><tr><th scope="row">A proof is claimed, but it is not public.</th><td>Nothing to check</td></tr><tr><th scope="row">Listed as settled by (source). We hold no proof record.</th><td>A registry says so, and we have no claim on file</td></tr><tr><th scope="row">Open. An earlier claim was withdrawn or refuted.</th><td>No live claim</td></tr><tr><th scope="row">Open. Partial results are claimed.</th><td>A claim covers only part of the statement</td></tr><tr><th scope="row">Open. We know of no claimed proof.</th><td>Nothing found</td></tr></tbody></table><p class="small dim">If a claim is a disproof, the sentence says so.</p></section>
+<section class="prose"><h2>How we match problems across sites</h2><p>Only exact identifiers and direct links can join two records automatically. Similar titles are never enough, because “the BSD conjecture” can mean at least four different statements. Possible matches wait for a person.</p></section>
+<section class="prose"><h2>How explanations are written</h2><p>An AI model drafts each one from a fixed set of sources. A second pass tries to find mistakes. The label on the page says whether a person has read it. Explanations never state whether a problem is settled. That part comes from the records.</p></section>
+<section id="sources"><h2>Sources</h2><table class="stack"><caption>Checked on Dec 23, 2026</caption><thead><tr><th scope="col">Source</th><th scope="col">What we take</th><th scope="col">Size</th><th scope="col">License</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://github.com/google-deepmind/formal-conjectures" target="_blank" rel="noopener">Formal Conjectures</a></th><td data-l="We take">Exact statements, status</td><td data-l="Size">6,333 research statements</td><td data-l="License">Apache-2.0, CC BY 4.0</td></tr>
+<tr><th scope="row"><a href="https://lefttosolve.com" target="_blank" rel="noopener">Left to Solve</a></th><td data-l="We take">Status. Copies Formal Conjectures</td><td data-l="Size">62,850 problems</td><td data-l="License">Mixed. We store facts only</td></tr>
+<tr><th scope="row"><a href="https://github.com/teorth/erdosproblems" target="_blank" rel="noopener">Erdős problems database</a></th><td data-l="We take">Status, prizes</td><td data-l="Size">1,221 problems</td><td data-l="License">Apache-2.0</td></tr>
+<tr><th scope="row"><a href="https://github.com/openai/math" target="_blank" rel="noopener">openai/math</a></th><td data-l="We take">Claims</td><td data-l="Size">756 manuscripts</td><td data-l="License">Apache-2.0</td></tr>
+<tr><th scope="row"><a href="https://palomar-registry.org" target="_blank" rel="noopener">Palomar Registry</a></th><td data-l="We take">Computer checks</td><td data-l="Size">4,099 results</td><td data-l="License">CC0</td></tr>
+<tr><th scope="row"><a href="https://crescentmath.org" target="_blank" rel="noopener">Crescent Claim Index</a></th><td data-l="We take">Evidence events</td><td data-l="Size">33 claims</td><td data-l="License">CC BY 4.0</td></tr></tbody></table></section>
+<section class="prose" id="errors"><h2>Errors and corrections</h2><p>Every page has a “Report an error” link. We aim to fix or hide a wrong status within two days. Each correction stays visible, with what was wrong and what changed.</p><p>If you run a source and want something fixed, described differently or removed, the same link works.</p></section>
+<section id="data"><h2>API and data</h2><p>Everything here can be downloaded and reused under CC BY 4.0. Before starting work on a problem, an agent can ask:</p>
+<pre tabindex="0" role="region" aria-label="API example"><code>GET /api/v1/status?ref=WeierstrassCurve.Affine.Rat.weakBSD
+
+{
+  "headline": { "rule": "H6", "text": "A proof is claimed and independently computer-checked. …" },
+  "positions": [
+    { "source": "formal-conjectures", "value": "open", "independent": true },
+    { "source": "left-to-solve", "value": "open", "independent": false }
+  ],
+  "discrepancies": ["evidence_ahead"],
+  "advice": "Do not treat as untouched. A checked proof claim exists."
+}</code></pre></section></div>
+</main>
+<footer><div class="wrap"><ul><li><a href="how-it-works.html#sources">Sources</a></li><li><a href="how-it-works.html#data">API and data</a></li><li><a href="how-it-works.html#errors">Corrections</a></li><li><a href="states.html">Other page states</a></li></ul>
+<p class="small">Data as of Dec 23, 2026, 20:30 UTC. Data and explanations: CC BY 4.0. Code: MIT. An Area Code Technologies project.</p></div></footer>
+</body>
+</html>

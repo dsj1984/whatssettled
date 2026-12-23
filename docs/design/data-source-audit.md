@@ -1,0 +1,229 @@
+# Data source audit
+
+Checked on **2026-12-23** (UTC times are given where they matter). This file records what was read, how, and what could not be checked. Counts move daily, so treat every number as a dated observation.
+
+How each fact was obtained is marked like this:
+
+- **[live]**: read directly from the source's API or site during the audit.
+- **[repo]**: read from a clone of the source's git repository at the commit named.
+- **[copy]**: read from a stored copy of a page, at the retrieval time given.
+- **[measured]**: computed by this audit from the above. The method is stated.
+- **[unverified]**: not confirmed. What was tried is stated.
+
+## Summary
+
+| Source | Role in MVP | Access | License of what we would store | Independent of the others? |
+| --- | --- | --- | --- | --- |
+| [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) | Anchor for formal statements | Git, index JSON | Apache-2.0 (code), CC BY 4.0 (other), some CC BY-SA 4.0 | Yes |
+| [Left to Solve](https://lefttosolve.com) | Catalogue and status positions | JSON API, git | Apache-2.0 (Lean), mixed descriptions | **No**, copies Formal Conjectures statements and starting status |
+| [Erdős problems database](https://github.com/teorth/erdosproblems) | Anchor for Erdős problems | Git (YAML) | Apache-2.0 | Yes |
+| [openai/math](https://github.com/openai/math) | Claims from one lab | Git | Apache-2.0 | Yes, but it is the claimant |
+| [Palomar Registry](https://palomar-registry.org) | Machine-check evidence | JSON API | CC0 | Yes, as a checker |
+| [Crescent Claim Index](https://crescentmath.org) | Prior art, evidence events | JSON API, CSV | CC BY 4.0 | Yes |
+| [OEIS](https://oeis.org) | Reference links only | URL scheme | None stored | Not a status source |
+
+Three findings shape the design:
+
+1. **Registries copy each other.** Left to Solve pins a Formal Conjectures commit. Two sites saying "open" can be one opinion counted twice, so lineage has to be data.
+2. **Disagreement is common and measurable.** 165 of the 1,941 problems open in Left to Solve's repository catalog were already marked solved in current Formal Conjectures [measured].
+3. **Other people now track AI claims.** The brief says nobody maintains a master list. That is now only partly true. See [Additional sources](#additional-sources-found).
+
+## Left to Solve
+
+- **Site:** <https://lefttosolve.com>. **Repository:** <https://github.com/lefttosolve2/open-math-agents>, read at `0824946` (2026-12-23T20:16Z).
+
+| Item | Finding |
+| --- | --- |
+| Access | `/api/stats`, `/api/problems`, `/api/problems/<id>`, `/api/solved`, `/p/<id>/agent.txt`, `/status`, and a read-only `/mcp` [live] |
+| List endpoint | Parameters `q, kind, source, field, sort, limit, offset`. `limit` is capped at 200 (500 was requested, 200 returned). Items carry `id, title, kind, solved, claimed, pending, difficulty, level, source, fields, prize, liveAgents, excerpt` [live] |
+| Detail endpoint | Adds `category, fame, claim, solution, upstreamCommit, lean, module, file, line, ref`. Can reach about 480 KB because proof steps are inlined, 500 at a time [live] |
+| Settled problems | Return **HTTP 410** with `{error:"settled", summary, sources, hint}`. A connector must treat 410 as data, not as a failure [live] |
+| Counts, 20:24Z | 62,850 total: 46,605 open, 9,643 known, 6,520 unformalized, 82 warm-up. `/api/stats` is 5.4 MB and lists 79,622 solved items, which are mostly steps rather than whole problems [live] |
+| Counts, home page | 62,827 total, 53,240 open, 3,921 "open problems solved here", 76,996 Lean proofs [copy, 03:13Z]. The two "open" figures use different definitions |
+| Rate limits | No published number and no rate-limit headers. The guidance is one request every few seconds and not to overload the site [live] |
+| Caching | `s-maxage=15` on items and stats, `max-age=60` on lists. No ETag or Last-Modified, so change detection needs our own content hash [live] |
+| robots.txt | Allows `/`. Disallows `/api/desk/`, `/api/verdict`, `/a/*?` [live] |
+| Cadence | Continuous for proofs. The Formal Conjectures copy is pinned at [`9097e2f`](https://github.com/google-deepmind/formal-conjectures/commit/9097e2f90e66d2f6244209cb1c07f7120d17ec53), dated 2026-11-24, 29 days old at the check [repo] |
+| Identifiers | Formal Conjectures declaration names, or slugs prefixed `wp-`, `mo-`, `mse-`, `oeis-a`, `arxiv-`, `opg-`. Steps are `<id>.R<n>.H<k>` |
+| Status | `kind` (`open`, `known`, `warmup`, `unformalized`) with `solved`, `claimed` and `pending`. **No timestamp on a status** |
+| License | Apache-2.0 for code, Lean and statement files. OEIS, MathOverflow and MSE text is CC BY-SA 4.0. Other descriptions stay their authors' property, per the repository NOTICE [repo] |
+
+**Data quality.**
+
+- `content/open_review.json` (reviewed 2026-12-15) flags **5,147** entries as mis-stated and 4,905 as already in the literature, and confirms 3,945 [repo]. The brief's figure of 4,911 is older.
+- `data/status_overrides.json` holds 172 hand-made overrides: 134 claimed, 23 solved, 15 open [repo].
+- The agent brief for [weak BSD over ℚ](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD/agent.txt), generated 20:23Z, says about one in five problems listed as open turned out to be solved elsewhere, and still lists the problem as open [live].
+
+**Use:** full list sweep once a day (315 requests at one every three seconds, about 16 minutes). Fetch detail only for rows that changed and belong to a problem we publish. Store identifiers, titles, statuses and hashes. Do not republish descriptions.
+
+## Formal Conjectures
+
+- **Repository:** <https://github.com/google-deepmind/formal-conjectures>, read at `064100a` (2026-12-23T15:24Z).
+
+| Item | Finding |
+| --- | --- |
+| Access | Git, plus an [index JSON](https://google-deepmind.github.io/formal-conjectures/data/conjectures.json) rebuilt on each push [live] |
+| Index fields | `theorem, module, displayTheorem, githubPath, githubUrl, sourceUrl, collection, category, categoryLabel, subjects[], hasFormalProof, formalProofs[{link, kind, conditions}]` |
+| Counts | 11,815 declarations in 2,403 files. **2,419 research open, 3,914 research solved** [measured with a namespace-aware parser]. A plain text search gives 2,424 and 3,918 |
+| Problems, not lemmas | 6,333 research declarations, of which 2,851 are named variants or parts. They sit in 2,383 files [measured] |
+| Formal proofs | 2,345 solved declarations link a formal proof. The files hold 1,369 Palomar links (568 distinct IDs) and 106 openai/math links [measured] |
+| Cadence | 45 to 65 commits on many days in December [repo] |
+| Identifiers | Lean declaration names. Good but not permanent, since files are renamed |
+| Status | `@[category research open]` or `research solved` on the declaration. **"Solved" does not say proved or disproved.** That must be read from the statement (`answer(False)`, a negation, or prose) |
+| License | Apache-2.0 for software, CC BY 4.0 for other material. Text from Wikipedia, MathOverflow and OEIS is CC BY-SA 4.0 [repo] |
+| Rate limits | None of its own. Ordinary GitHub git access |
+
+**Data quality.** A solved mark lags the claim. Weak BSD, abc and Beal were still `research open` at the check despite public Lean proofs. That is caution as much as lag, because [`PROOFS.md`](https://github.com/google-deepmind/formal-conjectures/blob/main/PROOFS.md) normally asks for a Palomar entry first.
+
+**Use:** the anchor for formal statements. Every research declaration becomes a statement with its source text, commit and hash.
+
+## Palomar Registry
+
+- **Site:** <https://palomar-registry.org>. **Data host:** `data.palomar-registry.org`.
+
+| Item | Finding |
+| --- | --- |
+| Access | `/api/v1/results` with `q, arxiv, msc, trust, order, from, to, id, repo, cursor`, 25 per page. Also `/entries/{id}-vN.json`, `/feed.xml`, `/recent.json`, `/schema-v3.json` [live] |
+| Paging rule | HTTP 409 means the result set changed and the walk must restart [live] |
+| Counts, 20:24Z | 4,099 results from 3,113 projects [live] |
+| Identifiers | `PALOMAR-YYYY-MM-DD-NNNNNN` with an integer version. Stable and versioned |
+| Fields | Includes `formalization{theorem_names, permitted_axioms, lean_toolchain}`, `provenance`, `verification`, `review`, `trust`, `status`, `version` |
+| Status | Registration means Comparator, the Lean kernel and a second kernel passed, plus an AI editorial review. It explicitly does not certify novelty or human expert review |
+| Rate limits | None published. `cache-control: no-store` on results, 60 seconds on entries |
+| License | CC0, with open CORS [live] |
+
+**Data quality.** Coverage is by submission. A search for the repository `openai/math` returned **0** entries, so absence from Palomar means "not registered" and nothing more. Beal's conjecture is present as [PALOMAR-2026-12-19-000279](https://data.palomar-registry.org/entries/PALOMAR-2026-12-19-000279-v1.json), a third-party port of OpenAI's proof.
+
+**Use:** the main source of machine-check assertions. About 164 requests for a full walk, then incremental by `from`.
+
+## Erdős Problems
+
+- **Site:** <https://www.erdosproblems.com>. **Database:** <https://github.com/teorth/erdosproblems>, file `data/problems.yaml`, read at `8c7e3d5` (2026-12-23T15:57Z).
+
+| Item | Finding |
+| --- | --- |
+| Access | YAML in git. The site itself refuses automated fetches, so it is not a data source for us |
+| Counts | **1,221 problems**, 114 with prizes [measured] |
+| Status, informal | open 568, proved 340, disproved 145, solved 104, falsifiable 29, verifiable 9, not disprovable 9, decidable 8, not provable 5, independent 4 [measured] |
+| Status, formal | Lean 544, unformalized 677. Statements formalized: 1,109 [measured] |
+| Other links | 429 problems link to 573 OEIS sequences. 213 carry a forum proof claim [measured] |
+| Identifiers | The problem number. Stable |
+| Cadence | Several commits on most days [repo] |
+| License | Apache-2.0 for the database [repo]. No license text was found for the website's own prose |
+| Rate limits | Not applicable to git |
+
+**Important policy signal.** The repository README says erdosproblems.com stopped displaying statuses and solved tallies on 2026-10-06. The discussion behind that decision could not be read: the forum refuses automated access, and that was respected. A stored copy of [problem 1](https://www.erdosproblems.com/1), of unknown date, showed "open" where the YAML says disproved with a Lean proof.
+
+**Use:** YAML only. Link to the site, never fetch it, never quote its prose. Credit "Erdős problems database contributors". Follow its lead and publish no solved-count leaderboards.
+
+## openai/math
+
+- **Repository:** <https://github.com/openai/math>, read at [`25d68c0`](https://github.com/openai/math/commit/25d68c0) (2026-12-19).
+
+| Item | Finding |
+| --- | --- |
+| Access | Git only, no index JSON. The parse targets are `CONTENTS.md`, `history.md`, `lean/formalization.yaml`, `lean/docs/NNN.md` and `lean/ComparatorChallenges/*.json` |
+| Counts | The README says 756 manuscripts in 381 families with about 42% of top-line results formalized. The audit counted 755 PDF links, family numbers up to 386, 254 Lean scope documents and 463 comparator challenges with 637 theorem names [measured] |
+| Releases | Dated in `history.md`: Oct 7, 26, 29, Nov 23, 24, Dec 4, 12, 14, 19 [repo] |
+| Identifiers | Family number, manuscript directory name, comparator theorem name. Directory names include dates, so revisions move paths |
+| Status | None. It is a claimant. Withdrawals are recorded: 3 manuscripts withdrawn and 14 revised on 2026-10-07 [repo] |
+| License | Apache-2.0 [repo] |
+| Rate limits | Not applicable. 235,902 `.lean` files, so use a blobless partial clone |
+
+**Data quality.** The README describes the contents as "raw research data, rather than polished academic papers". The Lean scope documents are unusually candid about what is and is not formalized, and are the best input for claim scope. Only **2 of 637** comparator theorem names equal a Formal Conjectures name: weak BSD and Beal [measured]. Name matching alone will not connect lab claims to problems.
+
+**Use:** claims at family level, evidence at comparator level.
+
+## OEIS
+
+| Item | Finding |
+| --- | --- |
+| Role | Reference only. No OEIS content is stored |
+| Reference format | `A` plus six digits, for example `A000045` |
+| Resolves to | `https://oeis.org/A000045`. JSON is at `https://oeis.org/search?q=id:A000045&fmt=json` |
+| Bulk | [oeis/oeisdata](https://github.com/oeis/oeisdata) mirrors every sequence as `seq/A000/A000045.seq` |
+| License | CC BY-SA 4.0. Any future display of names or terms needs credit, a link and share-alike |
+| Rate limits | No published number found [unverified, the site was searched] |
+| Status | OEIS has no status field. Openness appears only in comments |
+| References in our sources | 573 sequences from the Erdős YAML, 581 links in Formal Conjectures [measured] |
+
+A nightly link check on OEIS is not needed. The A-number format is validated by pattern, and the site is not called.
+
+## Crescent Claim Index
+
+- **Site:** <https://crescentmath.org>. Version 0.1.2, released 2026-12-15.
+
+| Item | Finding |
+| --- | --- |
+| What it is | A hand-curated index of claims, mostly from AI systems, where each claim carries dated evidence events |
+| Counts, 20:25Z | 33 claims, 190 events [live] |
+| Access | `/api/v1/claim-index.json`, CSV files, `CITATION.cff`. Sends an ETag [live] |
+| Identifiers | `ci-0001` onward, never reused |
+| Status | Phases: Claimed, Artifact public, Machine-checked, Read by a person, Reproduced or reviewed. A phase measures how far a claim has been checked, not whether it is true |
+| License | CC BY 4.0 [live] |
+
+**What to learn from it.**
+
+- Events are append-only, and a claim's phase follows from its events.
+- "Read by a person" needs a named reader who is not a claimant.
+- Each claim says what has *not* been shown and what would change the assessment. This is the best idea in the field and is adopted in our claim model.
+
+**What it does not do.** It has no problem identity, no comparison between registries, no plain-language page, and it grows only by hand. It had no entry for BSD, the Jacobian conjecture or the smooth Poincaré conjecture at the check. Hand curation has a visible cost: the Beal entry said no outside check existed as of 12-15, while [Sutherland's page](https://math.mit.edu/~drew/beal/) reports completed checks updated the same day.
+
+**Use:** ingest as evidence events with credit. Propose cooperation after launch.
+
+## Additional sources found
+
+None of these is added to MVP scope except where stated.
+
+| Source | What it is | Consequence |
+| --- | --- | --- |
+| [Andrew Sutherland's verification pages](https://math.mit.edu/~drew/) | Independent re-runs of OpenAI's Lean proofs, covering [BSD](https://math.mit.edu/~drew/openai-bsd/), [abc](https://math.mit.edu/~drew/abc/), [Beal](https://math.mit.edu/~drew/beal/), [exotic 4-sphere](https://math.mit.edu/~drew/exotic4sphere/) and [extended RH](https://math.mit.edu/~drew/erh/) | The strongest replication evidence available. **Included in MVP** as curated evidence records, since it is a handful of pages |
+| [Clay Mathematics Institute](https://www.claymath.org/millennium-problems/) | Prize status for the Millennium Problems | **Included in MVP** as curated positions, since there are seven problems |
+| [Mathfell](https://mathfell.com) | A ledger of 1,555 AI-related results with `claims.json` | Overlaps with claim tracking. Candidate connector after MVP |
+| [ProofSearch](https://proofsearch.org) | A catalog of all openai/math results with review states | Same |
+| [aimath.robertj1.com](https://aimath.robertj1.com) | 833 records of AI maths results | Same |
+| Wikidata | A possible hub of external identifiers | **[unverified]** The API could not be reached. Not relied on |
+
+**Effect on positioning.** The remaining gap is narrower than the brief assumes, and still real: one page per *problem*, showing where registries disagree and why, in words a layperson can follow. The spec is scoped to that gap.
+
+## How well records match across sources
+
+All figures [measured] on 2026-12-23 from the repository snapshots above.
+
+| Pair | Signal | Result |
+| --- | --- | --- |
+| Left to Solve to Formal Conjectures | Exact declaration name | 3,907 of 3,925 repository catalog entries (99.5%) |
+| Left to Solve open vs Formal Conjectures | Status | 1,941 open matches. **165 are solved upstream. 0 the other way** |
+| Erdős YAML to Formal Conjectures | Number to `erdos_N` | 819 agree. 77 open in YAML but solved in Formal Conjectures, 5 the reverse (81, 96, 212, 321, 623). 203 files have no single main theorem |
+| openai/math to Formal Conjectures | Exact theorem name | 2 of 637 |
+| Formal Conjectures to Palomar | Proof link | 568 distinct Palomar IDs |
+
+Limits: the 165 figure compares the two repositories, and Left to Solve's live site applies overrides on top, so some of these are already corrected there. The 77 figure includes problems where the formal main theorem covers only part of the question.
+
+## Seed cases
+
+Positions as of 2026-12-23.
+
+| Problem | Position A | Position B | What kind of disagreement |
+| --- | --- | --- | --- |
+| **BSD, rank part over ℚ** | "Open" in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/BSD.lean) and [Left to Solve](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) | Proof [claimed by OpenAI on Dec 19](https://github.com/openai/math/blob/main/history.md), with Lean, and [re-checked at MIT](https://math.mit.edu/~drew/openai-bsd/) | Evidence ahead of the registries |
+| **BSD, full formula over ℚ** | "Open" in both | OpenAI says the leading coefficient is left ["undetermined in general"](https://github.com/openai/math/blob/main/history.md) | **None. "Open" is right** |
+| **Riemann hypothesis** | Solved in Formal Conjectures and Left to Solve, [certified by the Lean project](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) | [Clay](https://www.claymath.org/millennium-problems/) lists it as active, prize undecided | Prize process lag |
+| **abc** | "Open" in Formal Conjectures | OpenAI Lean proof of Dec 12, [re-checked](https://math.mit.edu/~drew/abc/). Left to Solve records an earlier claim with no public proof | Evidence ahead, plus two separate claims |
+| **Beal** | "Open" in Formal Conjectures and Left to Solve | OpenAI Lean proof of Dec 14, [re-checked](https://math.mit.edu/~drew/beal/), and in Palomar | Evidence ahead |
+| **Navier-Stokes** | Formal Conjectures: forced breakdown solved, unforced open | Left to Solve attaches the forced claim to the unforced statements. A [preprint disputes](https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question) that the Lean matches the paper | Variant mismatch, plus a disputed claim |
+| **Jacobian** | False in general, two variables still open, in Formal Conjectures | Left to Solve says the same | **None. Sources agree** once the variants are separated |
+| **Smooth 4D Poincaré** | Disproved in Formal Conjectures, with [two independent Lean proofs](https://math.mit.edu/~drew/exotic4sphere/) | "Open" in Left to Solve, in two records | Stale copy, plus a duplicate |
+
+Two corrections to the brief follow. "Weak/strong BSD" is not one stale case: only the rank part is stale, and showing the full formula as solved would be our error. The Jacobian conjecture tests variant handling and is not a disagreement.
+
+## What was tried and could not be verified
+
+| Question | Tried | Outcome |
+| --- | --- | --- |
+| Why erdosproblems.com dropped statuses | Its forum thread | Automated access refused. Relied on the repository README |
+| Wikidata as an identifier hub | API request | Failed. Not used |
+| A named human expert who has read the BSD paper | Web search, Clay's update, press coverage | None found. The page says so |
+| OEIS request limits | Site documentation | None found |
+| Whether commits to a non-default branch keep GitHub schedules alive | GitHub documentation | Not stated. The design avoids depending on it |

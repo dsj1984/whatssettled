@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What's Settled design</title>
+<meta name="claude:search" content="Design review for What's Settled, a public registry of mathematics problems, claims and verification status. Shows live clickable mockups in a frame with desktop and phone sizes, then audit findings, scope, status model, stack, running cost, build plan and open decisions. Also known as a design spec, product design document or prototype gallery.">
+<link rel="stylesheet" href="style.css">
+<style>
+.lead{font-size:1.25rem;line-height:1.5;max-width:60ch}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:1.5rem .75rem}
+.tabs button{font:inherit;font-size:1rem;min-height:2.75rem;padding:.25rem .875rem;border:1px solid var(--ink-2);border-radius:4px;background:none;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.stage{background:var(--panel);border-radius:8px;padding:clamp(.5rem,2vw,1.25rem)}
+.stage iframe{display:block;width:100%;height:46rem;max-height:85vh;border:1px solid var(--ink-2);border-radius:6px;background:var(--paper);margin-inline:auto}
+.stage.phone iframe{width:390px;max-width:100%;height:52.75rem;max-height:none}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;margin-block:1.25rem}
+.figs b{display:block;font:600 2.75rem/1.1 var(--math)}
+.figs span{font-size:1rem;line-height:1.4;display:block}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.5rem;counter-reset:s}
+.flow li{border-top:3px solid var(--ink);padding-top:.625rem;font-size:1rem;line-height:1.45}
+.flow b{display:block;font-size:1.125rem}
+.plan li{display:grid;grid-template-columns:15rem minmax(0,1fr) 6rem;gap:.25rem 1.5rem;padding-block:.625rem;border-bottom:1px solid var(--line);font-size:1rem}
+.plan .n{text-align:right}
+.dec>li{padding-block:1.25rem;border-bottom:1px solid var(--line)}
+.dec p{margin:.25rem 0 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem 3rem}
+.pair ul{list-style:disc;padding-left:1.25rem}.pair li{margin-bottom:.375rem}
+@media(max-width:760px){.figs,.flow{grid-template-columns:1fr 1fr;gap:1.25rem}.pair,.plan li{grid-template-columns:minmax(0,1fr)}.plan .n{text-align:left;color:var(--ink-2)}.lead{font-size:1.125rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="wrap">
+<section>
+<h1>What’s Settled: the design</h1>
+<p class="lead" style="margin-top:1rem">One page per mathematics problem that says, in plain words, what is claimed, who checked it, what is still open, and where registries disagree. It runs for $0 to $2 a month and takes about 25 working sessions to build.</p>
+<p><a href="#decisions">You settled the five open decisions</a> on Dec 23. What remains is your approval of the design.</p>
+<div class="tabs" role="group" aria-label="Choose a page">
+<button data-p="problem-bsd.html" aria-pressed="true">Problem page</button><button data-p="problem-bsd-expert.html#expert" aria-pressed="false">Expert detail</button><button data-p="home.html" aria-pressed="false">Home</button><button data-p="disagreements.html" aria-pressed="false">Disagreements</button><button data-p="search.html" aria-pressed="false">Search</button><button data-p="browse.html" aria-pressed="false">Browse</button><button data-p="how-it-works.html" aria-pressed="false">How it works</button><button data-p="states.html" aria-pressed="false">Other states</button>
+</div>
+<div class="stage" id="stage"><iframe id="view" src="problem-bsd.html" title="Mockup preview"></iframe></div>
+<div class="tabs" role="group" aria-label="Choose a size" style="margin-top:.75rem"><button data-s="" aria-pressed="true">Full width</button><button data-s="phone" aria-pressed="false">Phone</button></div>
+<p class="small dim">The mockups are clickable and use real facts with links, as of Dec 23, 2026. Without this frame: <a href="home.html">home</a>, <a href="problem-bsd.html">problem page</a>, <a href="problem-bsd-expert.html">expert detail</a>, <a href="mobile.html">phone view</a>.</p>
+</section>
+
+<section><h2>What the audit found</h2>
+<div class="figs">
+<div><b>165</b><span>problems still open in Left to Solve’s catalog and already solved in the source it copies. None the other way.</span></div>
+<div><b>99.5%</b><span>of Left to Solve’s copied records match Formal Conjectures by exact name.</span></div>
+<div><b>2 of 637</b><span>OpenAI theorem names match a known problem. Lab claims need links and review.</span></div>
+<div><b>3</b><span>AI claim trackers already exist. None is organized by problem or compares registries.</span></div>
+</div>
+<h3>Where the evidence differs from the brief</h3>
+<div class="prose"><ul>
+<li><b>Only half of the BSD example is out of date.</b> OpenAI’s proof covers the rank part over ℚ. The full formula is still open, and OpenAI says so. Showing it as solved would have been our error.</li>
+<li><b>Formal Conjectures also lists the rank part as open.</b> Left to Solve copies it, so the two are one opinion.</li>
+<li><b>The Jacobian conjecture is not a disagreement.</b> Sources agree once the versions are separated.</li>
+<li><b>Mis-stated entries on Left to Solve are now 5,147</b>, up from 4,911.</li>
+<li><b>“Nobody maintains a master list” is only partly true now.</b> Crescent, Mathfell and ProofSearch track claims.</li>
+</ul></div></section>
+
+<section><h2>What gets built first</h2>
+<div class="pair"><div><h3>In</h3><ul><li>About 2,500 problem pages</li><li>Disagreements, with the reason for each</li><li>Plain-language explanations: 25 at launch, then 200</li><li>Search, browse, methodology page</li><li>Public API: “has this been solved, claimed or attempted?”</li><li>Full data download</li></ul></div>
+<div><h3>Out, with room left for it</h3><ul><li>Accounts, submissions, reviews, reputation</li><li>Fields other than mathematics</li><li>Pages for all 62,850 Left to Solve records. They answer in the API only</li><li>Solved totals or rankings of labs</li></ul></div></div>
+<p style="margin-top:1rem"><b>Built-in stop point:</b> if fewer than 25 disagreements survive a manual check after the third milestone, the premise is wrong and the build stops.</p></section>
+
+<section><h2>How it works</h2>
+<ol class="flow">
+<li><b>Fetch</b>Six sources, twice a day, with raw copies kept.</li>
+<li><b>Match</b>Exact names and links join records. Similar titles only suggest.</li>
+<li><b>Record</b>Who said what, when, where, about which wording. Never overwritten.</li>
+<li><b>Compare</b>Fixed rules write the headline and find disagreements.</li>
+<li><b>Publish</b>Plain static pages, an API and a download.</li>
+</ol>
+<div class="prose" style="margin-top:1.5rem"><h3>Three ideas that carry the design</h3><ul>
+<li><b>Status belongs to a statement, not a problem.</b> BSD has parts with different answers, on one page.</li>
+<li><b>Nine separate records replace “solved”.</b> The page shows which exist and which are empty. No scores, no green or red.</li>
+<li><b>Copies are not votes.</b> When one site copies another, the data says so.</li>
+</ul></div></section>
+
+<section><h2>Stack</h2>
+<p>Your usual stack, minus the parts that would sit idle.</p>
+<table class="stack"><caption>Choices</caption><thead><tr><th scope="col">Part</th><th scope="col">Choice</th><th scope="col">Compared with your usual stack</th></tr></thead><tbody>
+<tr><th scope="row">Site and API</th><td data-l="Choice">Astro 7, Tailwind 4, Hono, TypeScript</td><td data-l="Compared">Same, without React</td></tr>
+<tr><th scope="row">Hosting</th><td data-l="Choice">Cloudflare Workers, R2</td><td data-l="Compared">Same. Workers, not Pages</td></tr>
+<tr><th scope="row">Data</th><td data-l="Choice">Text files in a public repository, built into SQLite with Drizzle</td><td data-l="Compared">Different. No hosted database until users can write. Then D1</td></tr>
+<tr><th scope="row">Search</th><td data-l="Choice">Pagefind, in the browser</td><td data-l="Compared">Different. Free and nothing to run</td></tr>
+<tr><th scope="row">Scheduled updates</th><td data-l="Choice">GitHub Actions</td><td data-l="Compared">Different. Free, with public logs</td></tr>
+<tr><th scope="row">Checks</th><td data-l="Choice">Biome, Vitest, Playwright, axe-core, pnpm</td><td data-l="Compared">Same</td></tr>
+</tbody></table></section>
+
+<section><h2>Cost</h2>
+<table class="stack"><caption>Estimated monthly cost</caption><thead><tr><th scope="col">Scale</th><th scope="col">Page views</th><th scope="col">API calls</th><th scope="col">Problems</th><th scope="col">Cost</th></tr></thead><tbody>
+<tr><th scope="row">Launch</th><td data-l="Page views">50,000</td><td data-l="API calls">100,000</td><td data-l="Problems">2,500</td><td data-l="Cost">$0 to $2</td></tr>
+<tr><th scope="row">10 times</th><td data-l="Page views">500,000</td><td data-l="API calls">1 million</td><td data-l="Problems">25,000</td><td data-l="Cost">$6 to $16</td></tr>
+<tr><th scope="row">100 times</th><td data-l="Page views">5 million</td><td data-l="API calls">10 million</td><td data-l="Problems">250,000</td><td data-l="Cost">$15 to $85</td></tr>
+</tbody></table>
+<p>The first 200 explanations cost about $34 once. The first cliff is 20,000 files, at about 9,000 problems, and the fix is Cloudflare’s $5 plan.</p></section>
+
+<section><h2>Build plan</h2>
+<p>About 25 sessions. A session is one focused block of agent-assisted work that you review at the end. These are estimates.</p>
+<ol class="plan">
+<li><b>Skeleton live</b><span>Repositories, checks, preview site, redirects</span><span class="n">3 sessions</span></li>
+<li><b>Three sources in</b><span>Formal Conjectures, Erdős problems, Left to Solve</span><span class="n">4 sessions</span></li>
+<li><b>Matching and disagreements</b><span>200 test pairs with no false match. Stop-or-go check</span><span class="n">4 sessions</span></li>
+<li><b>Problem pages</b><span>Four of five people pass the ten-second test</span><span class="n">4 sessions</span></li>
+<li><b>Evidence sources</b><span>OpenAI, Palomar, Crescent, independent checks</span><span class="n">3 sessions</span></li>
+<li><b>API and downloads</b><span>An agent answers all seven seed cases correctly</span><span class="n">2 sessions</span></li>
+<li><b>First 25 explanations</b><span>Real cost measured, featured ones read by you</span><span class="n">3 sessions</span></li>
+<li><b>Launch</b><span>Facts re-checked, rollback rehearsed. Messages to sources follow</span><span class="n">2 sessions</span></li>
+</ol>
+<p style="margin-top:1rem"><b>Afterwards:</b> about 3 hours of your time a month. The review queue is capped at 25 items and hand-entered facts at 100, so upkeep cannot grow without limit.</p></section>
+
+<section id="decisions"><h2>Decisions you made</h2>
+<ol class="dec">
+<li><h3>Go ahead, now that claim trackers exist?</h3><p><b>Decided on Dec 23: yes, limited to problems, disagreements and plain language.</b> A full tracker would compete with three sites and need constant hand work. Offering the disagreement index to Crescent is less work but gives up the brand.</p></li>
+<li><h3>Data license</h3><p><b>Decided on Dec 23: CC BY 4.0.</b> Reuse with credit. CC0 loses the credit. CC BY-SA allows Wikipedia text but may put off labs.</p></li>
+<li><h3>Publish explanations no person has read?</h3><p><b>Decided on Dec 23: yes, clearly labeled, with the top 10 read by you.</b> Waiting for you to read them all means about 10 at launch.</p></li>
+<li><h3>Whose name is on it?</h3><p><b>Decided on Dec 23: Area Code Technologies, with you named as maintainer.</b> Trust needs a person.</p></li>
+<li><h3>Contact the sources before launch?</h3><p><b>Decided on Dec 23: no. Launch first, then you send the messages.</b> Launch does not wait on replies, so featured facts are re-checked on launch day.</p></li>
+</ol></section>
+
+<section><h2>Full detail</h2>
+<div class="prose"><p>This page is the design to review. The files below are the builder’s contract: table definitions, exact rules, API and tests. They follow this page, so you do not need to read them to decide.</p><ul>
+<li><a href="../SPEC.md">Build specification</a></li><li><a href="../data-source-audit.md">Data source audit</a>, with what was checked, when, and what could not be verified</li><li><a href="../decisions/README.md">Decision records</a>, with the options weighed for each choice</li></ul></div></section>
+</main>
+<script>
+{
+const view=document.getElementById('view'),stage=document.getElementById('stage');
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  if(b.dataset.p)view.src=b.dataset.p;else{stage.className='stage '+b.dataset.s;view.src=view.src;stage.scrollIntoView({block:'start'})}
+}));
+}
+</script>
+</body>
+</html>
