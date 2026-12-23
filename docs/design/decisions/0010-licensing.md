@@ -1,6 +1,6 @@
 # ADR 0010: Licensing
 
-**Status:** proposed, 2026-12-23. The owner chose CC BY 4.0 for data on the same day.
+**Status:** accepted, 2026-12-23. The owner chose CC BY 4.0 for data on the same day.
 
 ## Context
 

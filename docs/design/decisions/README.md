@@ -1,6 +1,6 @@
 # Architecture decision records
 
-Each record is short: context, options, decision, consequences. All were accepted as proposals on 2026-12-23 and become binding when the owner approves the spec. A later change gets a new record that supersedes the old one.
+Each record is short: context, options, decision, consequences. The owner approved them all on 2026-12-23. A later change gets a new record that supersedes the old one.
 
 | ADR | Decision |
 | --- | --- |

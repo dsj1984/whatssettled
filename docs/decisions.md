@@ -8,23 +8,23 @@ That is the only place for them.
 
 ## Index
 
-Newest first. All are proposed until the owner approves the design.
+Newest first. The owner approved the design on 2026-12-23.
 
 | ADR | Decision | Status | Date |
 | --- | --- | --- | --- |
-| [0013](design/decisions/0013-beyond-mathematics.md) | One model for all fields, with its own words and rules for each tier | Proposed | 2026-12-23 |
-| [0012](design/decisions/0012-adapter-platform.md) | One adapter kit. New sources are a manifest and two functions, and start in shadow | Proposed | 2026-12-23 |
-| [0011](design/decisions/0011-source-lineage.md) | Record who copies whom, and count copies once | Proposed | 2026-12-23 |
-| [0010](design/decisions/0010-licensing.md) | MIT code, CC BY 4.0 data, facts and links from sources | Proposed | 2026-12-23 |
-| [0009](design/decisions/0009-search.md) | Pagefind for people, exact lookup for agents | Proposed | 2026-12-23 |
-| [0008](design/decisions/0008-ingestion-runtime.md) | TypeScript scripts on scheduled GitHub Actions | Proposed | 2026-12-23 |
-| [0007](design/decisions/0007-hosting.md) | Cloudflare Workers static assets, deployed from GitHub Actions | Proposed | 2026-12-23 |
-| [0006](design/decisions/0006-layman-content.md) | Generated, machine-checked against sources, labeled, budget-capped | Proposed | 2026-12-23 |
-| [0005](design/decisions/0005-api.md) | Read-only `/api/v1`, plus bulk downloads | Proposed | 2026-12-23 |
-| [0004](design/decisions/0004-status-model.md) | Append-only assertions on nine dimensions. The headline is derived | Proposed | 2026-12-23 |
-| [0003](design/decisions/0003-identity-resolution.md) | Match on identifiers and links. Text similarity only suggests | Proposed | 2026-12-23 |
-| [0002](design/decisions/0002-rendering.md) | Pre-rendered pages with one small Worker | Proposed | 2026-12-23 |
-| [0001](design/decisions/0001-data-store.md) | Text files in a public data repository are the record. SQLite is built from them | Proposed | 2026-12-23 |
+| [0013](design/decisions/0013-beyond-mathematics.md) | One model for all fields, with its own words and rules for each tier | Accepted | 2026-12-23 |
+| [0012](design/decisions/0012-adapter-platform.md) | One adapter kit. New sources are a manifest and two functions, and start in shadow | Accepted | 2026-12-23 |
+| [0011](design/decisions/0011-source-lineage.md) | Record who copies whom, and count copies once | Accepted | 2026-12-23 |
+| [0010](design/decisions/0010-licensing.md) | MIT code, CC BY 4.0 data, facts and links from sources | Accepted | 2026-12-23 |
+| [0009](design/decisions/0009-search.md) | Pagefind for people, exact lookup for agents | Accepted | 2026-12-23 |
+| [0008](design/decisions/0008-ingestion-runtime.md) | TypeScript scripts on scheduled GitHub Actions | Accepted | 2026-12-23 |
+| [0007](design/decisions/0007-hosting.md) | Cloudflare Workers static assets, deployed from GitHub Actions | Accepted | 2026-12-23 |
+| [0006](design/decisions/0006-layman-content.md) | Generated, machine-checked against sources, labeled, budget-capped | Accepted | 2026-12-23 |
+| [0005](design/decisions/0005-api.md) | Read-only `/api/v1`, plus bulk downloads | Accepted | 2026-12-23 |
+| [0004](design/decisions/0004-status-model.md) | Append-only assertions on nine dimensions. The headline is derived | Accepted | 2026-12-23 |
+| [0003](design/decisions/0003-identity-resolution.md) | Match on identifiers and links. Text similarity only suggests | Accepted | 2026-12-23 |
+| [0002](design/decisions/0002-rendering.md) | Pre-rendered pages with one small Worker | Accepted | 2026-12-23 |
+| [0001](design/decisions/0001-data-store.md) | Text files in a public data repository are the record. SQLite is built from them | Accepted | 2026-12-23 |
 
 ## Adding a decision
 
