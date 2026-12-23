@@ -1,6 +1,6 @@
 # What's Settled: build specification
 
-**Version 1.1, 2026-12-23. Status: proposed, awaiting owner approval.**
+**Version 1.2, 2026-12-23. Status: approved by the owner on 2026-12-23.**
 
 This document is what a builder executes against. The [design overview](mockups/index.html) is what the owner reviews. If they differ, fix this file to match the approved overview. It covers the product, data model, architecture, stack, interface, governance and build plan. Companion files:
 
@@ -276,7 +276,7 @@ Then take the first matching rule, using the claim with the highest level:
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
 | H13 | Otherwise | Open. We know of no claimed proof. |
 
-If a discrepancy is open, append: "{N} source(s) still say {value}." The table lives in one file, `packages/core/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
+If a discrepancy is open, append: "{N} source(s) still say {value}." The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
 
 The problem page headline is the list of its main statements' headlines. It is not combined into one.
 
@@ -448,7 +448,7 @@ CREATE TABLE source_records (
   UNIQUE (source_id, native_id)
 );
 CREATE TABLE source_record_versions (
-  id              INTEGER PRIMARY KEY,
+  id              TEXT PRIMARY KEY,               -- '{source_record_id}@{first 16 hex of content_hash}'
   source_record_id TEXT NOT NULL REFERENCES source_records(id),
   content_hash    TEXT NOT NULL,
   snapshot_sha256 TEXT REFERENCES snapshots(sha256),
@@ -510,7 +510,7 @@ CREATE TABLE statement_versions (
   lean_name       TEXT,
   context_json    TEXT NOT NULL DEFAULT '{}',     -- toolchain, commit, file, line. Other tiers: population, measure, dataset
   translates_id   TEXT REFERENCES statement_versions(id),
-  source_record_version_id INTEGER REFERENCES source_record_versions(id),
+  source_record_version_id TEXT REFERENCES source_record_versions(id),
   license_spdx    TEXT,
   created_at      TEXT NOT NULL,
   UNIQUE (statement_id, kind, language, norm_hash)
@@ -573,14 +573,14 @@ CREATE TABLE assertions (
   id              TEXT PRIMARY KEY,               -- content hash
   claim_id        TEXT REFERENCES claims(id),
   statement_version_id TEXT REFERENCES statement_versions(id),
-  dimension       TEXT NOT NULL,                  -- validated against dimensions.json
+  dimension       TEXT NOT NULL,                  -- validated against dimensions.ts
   value           TEXT NOT NULL,
   actor_id        TEXT NOT NULL REFERENCES actors(id),
   method          TEXT NOT NULL CHECK (method IN ('reported','ran_checker','read','extracted_by_model','curated','derived')),
   method_detail   TEXT,
   evidence_id     TEXT REFERENCES evidence(id),
   review_id       TEXT REFERENCES reviews(id),
-  source_record_version_id INTEGER REFERENCES source_record_versions(id),
+  source_record_version_id TEXT REFERENCES source_record_versions(id),
   source_url      TEXT NOT NULL,
   asserted_at     TEXT,
   observed_at     TEXT NOT NULL,
@@ -594,7 +594,7 @@ CREATE TABLE positions (
   original_word   TEXT NOT NULL,
   match_rule      TEXT NOT NULL,
   derived_from_position TEXT REFERENCES positions(id),
-  source_record_version_id INTEGER REFERENCES source_record_versions(id),
+  source_record_version_id TEXT REFERENCES source_record_versions(id),
   source_url      TEXT NOT NULL,
   asserted_at     TEXT,
   observed_at     TEXT NOT NULL
@@ -698,9 +698,9 @@ CREATE INDEX ix_dis_open      ON discrepancies(closed_at, type);
 CREATE INDEX ix_chg_at        ON changes(at);
 ```
 
-`dimension`, `positions.value` and `claim_statements.effect` have no CHECK constraint, so that a new field needs no migration. Positions and effects are validated against `packages/core/vocab/<tier>.json`. In `vocab/empirical.json` and `vocab/computational.json` the effects are `reports`, `repeats` and `reruns`. Dimensions are validated against `packages/core/dimensions.json`, which lists each dimension's values, order, labels and the tiers it applies to.
+`dimension`, `positions.value` and `claim_statements.effect` have no CHECK constraint, so that a new field needs no migration. Positions and effects are validated against `packages/core/src/vocab/<tier>.ts`. In `vocab/empirical.ts` and `vocab/computational.ts` the effects are `reports`, `repeats` and `reruns`. Dimensions are validated against `packages/core/src/dimensions.ts`, which lists each dimension's values, order, labels and the tiers it applies to.
 
-**Assertion ID.** `sha256(claim_id | statement_version_id | dimension | value | actor_id | source_url | asserted_at)`, first 16 hex digits. `observed_at` is left out, so seeing the same fact twice changes nothing. That is what makes a run idempotent. Position IDs hash `statement_id | source_id | value | asserted_at | derived_version`, plus a counter that goes up when a source returns to an earlier value.
+**Assertion ID.** SHA-256 of the JSON array `[claim_id, statement_version_id, dimension, value, actor_id, source_url, asserted_at]`, first 16 hex digits. `observed_at` is left out, so seeing the same fact twice changes nothing. That is what makes a run idempotent. Position IDs hash `[statement_id, source_id, value, asserted_at, derived_version]` in the same way, plus a counter that goes up when a source returns to an earlier value.
 
 ## 4. Architecture
 
@@ -1051,16 +1051,16 @@ interface ReviewRequest {
 | Adding | What changes | What does not |
 | --- | --- | --- |
 | **A field** in a tier we already have | Rows in `fields`, at least one adapter, a golden set, the entry gate in 4.11 | Schema, rules, API shape, page types |
-| **The first field of a tier** | Also `vocab/<tier>.json` and a headline rule table | Schema, API shape, page types |
+| **The first field of a tier** | Also `packages/core/src/vocab/<tier>.ts` and a headline rule table | Schema, API shape, page types |
 | **A source** | One adapter folder made with `pnpm adapter:new`, and a paragraph in the audit | Resolution rules, status model, UI |
 | **A verification method** | An actor of kind `tool`, a `method_detail` value, maybe a `Verifier` | Dimensions, headline rules, unless it is a new *kind* of evidence |
-| **A status dimension** | An entry in `dimensions.json`, an icon label, a headline rule if it should affect wording | Tables, old assertions, API version (additive) |
+| **A status dimension** | An entry in `dimensions.ts`, an icon label, a headline rule if it should affect wording | Tables, old assertions, API version (additive) |
 | **A language** | Explanation rows, a UI string file, `/xx/` routes | Statements, status, IDs |
 
 **Walk-through 1, a field: computational biology benchmarks.**
 
 1. Add `fields` row `biology/protein-structure`, tier `computational`.
-2. In `dimensions.json`, `formalized` and `machine_checked` have `applies_to: ["formal"]`, so they disappear for this field. `replicated` applies to all tiers and is labeled "Re-run by someone else".
+2. In `dimensions.ts`, `formalized` and `machine_checked` have `tiers: ["formal"]`, so they disappear for this field. `replicated` applies to all tiers and is labeled "Re-run by someone else".
 3. A statement version has `kind = natural` and `language = en`. Its context holds the dataset version and metric in place of a toolchain.
 4. The headline rules for the tier are a second table in `headline.ts`. Levels 3 and 4 become "code public" and "re-run by others".
 5. Pages, API and disagreement rules run unchanged.
@@ -1136,7 +1136,7 @@ Mathematics has lists of open problems. Other sciences mostly do not. [OpenFront
 
 #### Status words by tier
 
-Allowed values live in `packages/core/vocab/<tier>.json`.
+Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 
 | Tier | Positions a source can take | Dimensions that apply |
 | --- | --- | --- |
@@ -1298,7 +1298,7 @@ Code repository `whatssettled` (MIT):
 
 ```text
 apps/site/            Astro pages, Worker entry, API routes
-packages/core/        dimensions.json, vocab/, headline.ts, discrepancy.ts, ids.ts, Zod types
+packages/core/        dimensions.ts, vocab/, headline.ts, discrepancy.ts, ids.ts, Zod types, record store
 packages/adapter-kit/ fetchers by kind, manifest schema, contract tests, drift, adapter:new
 packages/db/          Drizzle schema, build-db, queries, Repository interface
 packages/adapters/    one folder per source, each with a manifest and fixtures/

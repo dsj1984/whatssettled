@@ -1,5 +1,7 @@
-# pnpm settings. Nothing here decides the app's folder layout: add `packages:`
-# when the scaffold creates workspaces.
+packages:
+  - apps/*
+  - packages/*
+  - packages/adapters/*
 
 # Supply-chain hardening: no git or tarball dependencies hidden in
 # sub-dependencies, no silent downgrades, and a 7-day (10080-minute) wait

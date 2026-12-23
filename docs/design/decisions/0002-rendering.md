@@ -1,6 +1,6 @@
 # ADR 0002: Site rendering strategy
 
-**Status:** proposed, 2026-12-23
+**Status:** accepted, 2026-12-23
 
 ## Context
 

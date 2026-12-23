@@ -9,8 +9,9 @@ Hosts that do not expand `@` imports (Codex): before any task, read `.agents/ins
 ## Project
 
 What's Settled is a public registry of problems, claims and verification
-status. The design specification lives in `docs/design/`; build work executes
-against it. Nothing is scaffolded until the spec is approved.
+status. The approved design specification lives in `docs/design/`; build work
+executes against it. If the build has to differ, change the spec in the same
+pull request.
 
 ## Working rules
 
@@ -45,6 +46,12 @@ rules.
   7 days ago; pick an older one instead of adding an exception.
 - `.agents/` is generated. Change it only with `mandrel update`.
 
-The Story that scaffolds the app must also extend these to cover it:
-`tsconfig.json` `include` (and `astro check` for `.astro` files), a build step
-in the `checks` job, and browser and accessibility tests with Playwright.
+## Code layout
+
+A pnpm workspace; SPEC 5.2 says what each folder holds.
+
+- Packages are named `@whatssettled/<folder>` and export TypeScript source. Node
+  runs it directly, so there is no build step: relative imports end in `.ts`,
+  and syntax that needs compiling, such as `enum`, is a type error.
+- Rows use `snake_case` everywhere: SQL columns, NDJSON keys, API and
+  TypeScript. `packages/core/src/records.ts` defines them.

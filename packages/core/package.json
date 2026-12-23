@@ -1,0 +1,14 @@
+{
+  "name": "@whatssettled/core",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./record-store": "./src/record-store.ts"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

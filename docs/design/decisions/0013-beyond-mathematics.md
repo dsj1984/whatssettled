@@ -1,6 +1,6 @@
 # ADR 0013: One model for every field
 
-**Status:** proposed, 2026-12-23. Extends [ADR 0004](0004-status-model.md)
+**Status:** accepted, 2026-12-23. Extends [ADR 0004](0004-status-model.md)
 
 ## Context
 
@@ -14,7 +14,7 @@ The owner wants the site to cover all scientific fields, in phases. Mathematics 
 
 ## Decision
 
-Option 3. A page outside mathematics is still a question, such as "Does using willpower make you worse at the next task?". Its statements are findings, and its claims are papers and repeat studies. Allowed words live in `packages/core/vocab/<tier>.json` and are checked in code, so adding a field needs no database migration.
+Option 3. A page outside mathematics is still a question, such as "Does using willpower make you worse at the next task?". Its statements are findings, and its claims are papers and repeat studies. Allowed words live in `packages/core/src/vocab/<tier>.ts` and are checked in code, so adding a field needs no database migration.
 
 Two dimensions are added after launch. `reproduced` means the same data gave the same result. `retracted` records what a publisher did to a paper. `replicated` keeps its meaning of an independent repeat, which outside mathematics requires new data.
 

@@ -1,6 +1,6 @@
 # ADR 0007: Hosting and deployment
 
-**Status:** proposed, 2026-12-23
+**Status:** accepted, 2026-12-23
 
 ## Context
 

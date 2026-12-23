@@ -1,0 +1,427 @@
+import { z } from 'zod';
+import { DIMENSION_NAMES, isDimensionValue } from './dimensions.ts';
+import { ID_PATTERNS } from './ids.ts';
+import { jsonObject } from './json.ts';
+import { TIERS } from './vocab/index.ts';
+
+// Row schemas for every table in SPEC 3.8. Field names are the SQL column
+// names, and also the keys in the NDJSON files and the API.
+
+const text = z.string().min(1);
+const slug = z.string().regex(ID_PATTERNS.slug);
+const problemId = z.string().regex(ID_PATTERNS.problem);
+const statementId = z.string().regex(ID_PATTERNS.statement);
+const statementVersionId = z.string().regex(ID_PATTERNS.statementVersion);
+const claimId = z.string().regex(ID_PATTERNS.claim);
+const evidenceId = z.string().regex(ID_PATTERNS.evidence);
+const reviewId = z.string().regex(ID_PATTERNS.review);
+const positionIdText = z.string().regex(ID_PATTERNS.position);
+const sourceRecordIdText = z.string().regex(ID_PATTERNS.sourceRecord);
+const sourceRecordVersionIdText = z.string().regex(ID_PATTERNS.sourceRecordVersion);
+const sha256 = z.string().regex(/^[0-9a-f]{64}$/);
+
+/** Links are shown to readers, so schemes such as `javascript:` must never get in. */
+const webUrl = z.url({ protocol: /^https?$/ });
+/** When we did something. Always known, always UTC. */
+const timestamp = z.iso.datetime();
+/** When a source says something happened. Often only a day. */
+const sourceDate = z.union([z.iso.date(), z.iso.datetime()]);
+
+export const SOURCE_STATES = [
+  'candidate',
+  'shadow',
+  'live',
+  'degraded',
+  'retired',
+  'hidden',
+] as const;
+
+export const source = z.strictObject({
+  id: slug,
+  name: text,
+  home_url: webUrl,
+  license_spdx: text.nullable(),
+  license_note: text.nullable(),
+  attribution: text,
+  kind: z.enum(['registry', 'claimant', 'checker', 'prize_body', 'index', 'curated', 'reference']),
+  upstream_id: slug.nullable(),
+  stale_after_h: z.int().positive(),
+  adapter_kind: z.enum(['git', 'json-api', 'file', 'tap', 'feed', 'html', 'none']),
+  mode: z.enum(['sweep', 'lookup']),
+  state: z.enum(SOURCE_STATES),
+});
+
+export const run = z.strictObject({
+  id: z.ulid(),
+  source_id: slug,
+  started_at: timestamp,
+  finished_at: timestamp.nullable(),
+  outcome: z.enum(['ok', 'partial', 'failed', 'unchanged', 'held']),
+  upstream_version: text.nullable(),
+  parser_version: text,
+  counts_json: z.record(z.string(), z.number()),
+  error: text.nullable(),
+});
+
+export const snapshot = z.strictObject({
+  sha256,
+  run_id: z.ulid(),
+  source_id: slug,
+  r2_key: text,
+  url: webUrl,
+  bytes: z.int().nonnegative(),
+  fetched_at: timestamp,
+});
+
+export const sourceRecord = z.strictObject({
+  id: sourceRecordIdText,
+  source_id: slug,
+  native_id: text,
+  url: webUrl,
+  first_seen: timestamp,
+  last_seen: timestamp,
+  gone_at: timestamp.nullable(),
+});
+
+export const sourceRecordVersion = z.strictObject({
+  id: sourceRecordVersionIdText,
+  source_record_id: sourceRecordIdText,
+  content_hash: sha256,
+  snapshot_sha256: sha256.nullable(),
+  run_id: z.ulid(),
+  title: text.nullable(),
+  fields_json: jsonObject,
+  derived_from: sourceRecordIdText.nullable(),
+  derived_version: text.nullable(),
+  observed_at: timestamp,
+});
+
+export const field = z.strictObject({
+  id: z.string().regex(/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/),
+  parent_id: text.nullable(),
+  name: text,
+  scheme_code: text.nullable(),
+  openalex_id: text.nullable(),
+  tier: z.enum(TIERS),
+});
+
+export const problem = z.strictObject({
+  id: problemId,
+  slug,
+  title: text,
+  lifecycle: z.enum(['active', 'merged', 'split', 'removed']),
+  successor_id: problemId.nullable(),
+  featured_rank: z.int().positive().nullable(),
+  created_at: timestamp,
+});
+
+export const problemField = z.strictObject({ problem_id: problemId, field_id: text });
+
+export const alias = z.strictObject({
+  problem_id: problemId,
+  alias: text,
+  norm: text,
+  kind: z.enum(['name', 'abbreviation', 'lean_name', 'source_id', 'external_id']),
+});
+
+export const statement = z.strictObject({
+  id: statementId,
+  problem_id: problemId,
+  role: z.enum(['main', 'part', 'variant', 'special_case', 'generalization']),
+  label: text,
+  sort: z.int(),
+  lifecycle: z.enum(['active', 'merged', 'removed']),
+  successor_id: statementId.nullable(),
+});
+
+export const statementVersion = z.strictObject({
+  id: statementVersionId,
+  statement_id: statementId,
+  kind: z.enum(['formal', 'natural']),
+  language: text,
+  /** Null when the license forbids showing the text. */
+  body: text.nullable(),
+  norm_hash: sha256,
+  lean_name: text.nullable(),
+  context_json: jsonObject,
+  translates_id: statementVersionId.nullable(),
+  source_record_version_id: sourceRecordVersionIdText.nullable(),
+  license_spdx: text.nullable(),
+  created_at: timestamp,
+});
+
+export const actor = z.strictObject({
+  id: slug,
+  name: text,
+  kind: z.enum(['person', 'organization', 'ai_system', 'tool', 'site']),
+  url: webUrl.nullable(),
+  operator_id: slug.nullable(),
+});
+
+export const claim = z.strictObject({
+  id: claimId,
+  kind: z.enum(['result', 'fidelity', 'relation']),
+  title: text,
+  claimed_at: sourceDate.nullable(),
+  not_shown: text.nullable(),
+  source_url: webUrl,
+  source_record_id: sourceRecordIdText.nullable(),
+  supersedes_id: claimId.nullable(),
+});
+
+export const claimActor = z.strictObject({
+  claim_id: claimId,
+  actor_id: slug,
+  role: z.enum(['claimant', 'formalizer', 'submitter']),
+});
+
+export const claimStatement = z.strictObject({
+  claim_id: claimId,
+  statement_version_id: statementVersionId,
+  /** Checked by tier when the database is built, because the tier is on the field. */
+  effect: text,
+  match_rule: text,
+});
+
+export const evidence = z.strictObject({
+  id: evidenceId,
+  claim_id: claimId,
+  kind: z.enum(['paper', 'lean_proof', 'checker_log', 'computation', 'dataset', 'web_page']),
+  url: webUrl,
+  version_ref: text.nullable(),
+  external_id: text.nullable(),
+  details_json: jsonObject,
+  stance: z.enum(['supports', 'attacks']),
+});
+
+export const review = z.strictObject({
+  id: reviewId,
+  claim_id: claimId,
+  reviewer_id: slug,
+  scope: text,
+  url: webUrl,
+  reviewed_at: sourceDate.nullable(),
+});
+
+export const METHODS = [
+  'reported',
+  'ran_checker',
+  'read',
+  'extracted_by_model',
+  'curated',
+  'derived',
+] as const;
+
+export const assertion = z
+  .strictObject({
+    id: z.string().regex(ID_PATTERNS.assertion),
+    claim_id: claimId.nullable(),
+    statement_version_id: statementVersionId.nullable(),
+    dimension: z.enum(DIMENSION_NAMES),
+    value: text,
+    actor_id: slug,
+    method: z.enum(METHODS),
+    method_detail: text.nullable(),
+    evidence_id: evidenceId.nullable(),
+    review_id: reviewId.nullable(),
+    source_record_version_id: sourceRecordVersionIdText.nullable(),
+    source_url: webUrl,
+    asserted_at: sourceDate.nullable(),
+    observed_at: timestamp,
+  })
+  .refine((row) => row.claim_id !== null || row.statement_version_id !== null, {
+    error: 'An assertion needs a claim or a statement version',
+  })
+  .refine((row) => isDimensionValue(row.dimension, row.value), {
+    error: 'The value is not one this dimension allows',
+    path: ['value'],
+  });
+
+export const position = z.strictObject({
+  id: positionIdText,
+  statement_id: statementId,
+  source_id: slug,
+  /** Checked by tier when the database is built, because the tier is on the field. */
+  value: text,
+  original_word: text,
+  match_rule: text,
+  derived_from_position: positionIdText.nullable(),
+  source_record_version_id: sourceRecordVersionIdText.nullable(),
+  source_url: webUrl,
+  asserted_at: sourceDate.nullable(),
+  observed_at: timestamp,
+});
+
+export const relation = z.strictObject({
+  from_statement: statementId,
+  to_statement: statementId,
+  kind: z.enum([
+    'equivalent',
+    'implies',
+    'special_case_of',
+    'generalizes',
+    'variant_of',
+    'negation_of',
+    'split_from',
+  ]),
+  evidence_url: webUrl.nullable(),
+  decided_by: text,
+  decided_at: timestamp,
+});
+
+export const matchDecision = z.strictObject({
+  id: text,
+  left_ref: text,
+  right_ref: text,
+  score: z.number().min(0).max(1),
+  signals_json: jsonObject,
+  state: z.enum(['queued', 'same', 'variant', 'different', 'expired']),
+  decided_by: slug.nullable(),
+  decided_at: timestamp.nullable(),
+});
+
+export const prize = z.strictObject({
+  id: slug,
+  statement_id: statementId,
+  name: text,
+  amount: z.int().positive().nullable(),
+  currency: z
+    .string()
+    .regex(/^[A-Z]{3}$/)
+    .nullable(),
+  body_id: slug.nullable(),
+  source_url: webUrl,
+});
+
+const cited = z.strictObject({ text, cites: z.array(text) });
+
+/** There is deliberately no field for status: pages render it from data. See SPEC 4.6. */
+export const explanationBody = z.strictObject({
+  one_line: cited,
+  what_is_asked: z.array(cited).min(1),
+  why_it_matters: z.array(cited).min(1),
+  real_world: z.strictObject({
+    kind: z.enum(['direct', 'indirect', 'none_known']),
+    text: z.array(cited).min(1),
+  }),
+  parts: z.array(z.strictObject({ statement_id: statementId, plain: cited })),
+  terms: z.array(z.strictObject({ term: text, meaning: text })).max(6),
+});
+
+/** A source an explanation cites. `id` is what `cites` refers to. */
+export const citation = z.strictObject({ id: text, title: text, url: webUrl });
+
+export const explanation = z.strictObject({
+  id: z.string().regex(ID_PATTERNS.explanation),
+  problem_id: problemId,
+  language: z.string().regex(/^[a-z]{2}$/),
+  version: z.int().positive(),
+  body_json: explanationBody,
+  citations_json: z.array(citation),
+  based_on_json: z.array(statementVersionId),
+  state: z.enum(['draft', 'ai_checked', 'human_reviewed', 'out_of_date', 'withdrawn']),
+  model: text.nullable(),
+  prompt_version: text.nullable(),
+  reviewer_id: slug.nullable(),
+  created_at: timestamp,
+});
+
+export const correction = z.strictObject({
+  id: text,
+  subject_ref: text,
+  what_was_wrong: text,
+  what_changed: text,
+  reported_url: webUrl.nullable(),
+  corrected_at: timestamp,
+});
+
+export const DISCREPANCY_TYPES = [
+  'stale_copy',
+  'variant_mismatch',
+  'prize_lag',
+  'position_conflict',
+  'evidence_ahead',
+  'internal_conflict',
+  'claim_disputed',
+] as const;
+
+export const discrepancy = z.strictObject({
+  id: text,
+  statement_id: statementId,
+  type: z.enum(DISCREPANCY_TYPES),
+  left_position: positionIdText.nullable(),
+  right_ref: text,
+  first_seen: timestamp,
+  closed_at: timestamp.nullable(),
+  rule_version: z.int().positive(),
+});
+
+/** One actor's current value on one dimension, with where it came from. */
+export const vectorEntry = z.strictObject({
+  assertion_id: z.string().regex(ID_PATTERNS.assertion),
+  value: text,
+  actor_id: slug,
+  by_claimant: z.boolean(),
+  method: z.enum(METHODS),
+  method_detail: text.nullable(),
+  source_url: webUrl,
+  asserted_at: sourceDate.nullable(),
+  observed_at: timestamp,
+});
+
+/** The combined value to show, and everyone behind it. Null means no record. */
+export const vectorCell = z.strictObject({ value: text, entries: z.array(vectorEntry).min(1) });
+
+export const statusVector = z.record(z.enum(DIMENSION_NAMES), vectorCell.nullable());
+
+export const statementStatus = z.strictObject({
+  statement_id: statementId,
+  headline_rule: text,
+  headline_text: text,
+  best_claim_id: claimId.nullable(),
+  vector_json: statusVector,
+  rule_version: z.int().positive(),
+});
+
+export const change = z.strictObject({
+  id: text,
+  statement_id: statementId,
+  at: timestamp,
+  kind: z.enum(['headline', 'assertion', 'position', 'discrepancy', 'correction']),
+  before_text: text.nullable(),
+  after_text: text,
+  source_url: webUrl,
+});
+
+export type Source = z.infer<typeof source>;
+export type Run = z.infer<typeof run>;
+export type Snapshot = z.infer<typeof snapshot>;
+export type SourceRecord = z.infer<typeof sourceRecord>;
+export type SourceRecordVersion = z.infer<typeof sourceRecordVersion>;
+export type Field = z.infer<typeof field>;
+export type Problem = z.infer<typeof problem>;
+export type ProblemField = z.infer<typeof problemField>;
+export type Alias = z.infer<typeof alias>;
+export type Statement = z.infer<typeof statement>;
+export type StatementVersion = z.infer<typeof statementVersion>;
+export type Actor = z.infer<typeof actor>;
+export type Claim = z.infer<typeof claim>;
+export type ClaimActor = z.infer<typeof claimActor>;
+export type ClaimStatement = z.infer<typeof claimStatement>;
+export type Evidence = z.infer<typeof evidence>;
+export type Review = z.infer<typeof review>;
+export type Assertion = z.infer<typeof assertion>;
+export type Position = z.infer<typeof position>;
+export type Relation = z.infer<typeof relation>;
+export type MatchDecision = z.infer<typeof matchDecision>;
+export type Prize = z.infer<typeof prize>;
+export type ExplanationBody = z.infer<typeof explanationBody>;
+export type Citation = z.infer<typeof citation>;
+export type Explanation = z.infer<typeof explanation>;
+export type Correction = z.infer<typeof correction>;
+export type Discrepancy = z.infer<typeof discrepancy>;
+export type VectorEntry = z.infer<typeof vectorEntry>;
+export type VectorCell = z.infer<typeof vectorCell>;
+export type StatusVector = z.infer<typeof statusVector>;
+export type StatementStatus = z.infer<typeof statementStatus>;
+export type Change = z.infer<typeof change>;

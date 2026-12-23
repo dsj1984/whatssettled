@@ -6,7 +6,7 @@ most are placeholders for now.
 
 | Document | Owns | State |
 | --- | --- | --- |
-| [`design/`](design/SPEC.md) | The specification, decision records, source audit and mockups | Awaiting approval |
+| [`design/`](design/SPEC.md) | The specification, decision records, source audit and mockups | Approved |
 | [`architecture.md`](architecture.md) | How the system is structured | Placeholder |
 | [`tech-stack.md`](tech-stack.md) | What it is built with | Placeholder, constraints listed |
 | [`decisions.md`](decisions.md) | The index of decision records | Ready |

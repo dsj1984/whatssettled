@@ -1,6 +1,6 @@
 # ADR 0009: Search
 
-**Status:** proposed, 2026-12-23
+**Status:** accepted, 2026-12-23
 
 ## Context
 
