@@ -1051,7 +1051,7 @@ interface ReviewRequest {
 | Adding | What changes | What does not |
 | --- | --- | --- |
 | **A field** in a tier we already have | Rows in `fields`, at least one adapter, a golden set, the entry gate in 4.11 | Schema, rules, API shape, page types |
-| **The first field of a tier** | Also `vocab/<tier>.json` and a headline rule table | Schema, API shape, page types |
+| **The first field of a tier** | Also `packages/core/src/vocab/<tier>.ts` and a headline rule table | Schema, API shape, page types |
 | **A source** | One adapter folder made with `pnpm adapter:new`, and a paragraph in the audit | Resolution rules, status model, UI |
 | **A verification method** | An actor of kind `tool`, a `method_detail` value, maybe a `Verifier` | Dimensions, headline rules, unless it is a new *kind* of evidence |
 | **A status dimension** | An entry in `dimensions.ts`, an icon label, a headline rule if it should affect wording | Tables, old assertions, API version (additive) |
@@ -1060,7 +1060,7 @@ interface ReviewRequest {
 **Walk-through 1, a field: computational biology benchmarks.**
 
 1. Add `fields` row `biology/protein-structure`, tier `computational`.
-2. In `dimensions.ts`, `formalized` and `machine_checked` have `applies_to: ["formal"]`, so they disappear for this field. `replicated` applies to all tiers and is labeled "Re-run by someone else".
+2. In `dimensions.ts`, `formalized` and `machine_checked` have `tiers: ["formal"]`, so they disappear for this field. `replicated` applies to all tiers and is labeled "Re-run by someone else".
 3. A statement version has `kind = natural` and `language = en`. Its context holds the dataset version and metric in place of a toolchain.
 4. The headline rules for the tier are a second table in `headline.ts`. Levels 3 and 4 become "code public" and "re-run by others".
 5. Pages, API and disagreement rules run unchanged.
