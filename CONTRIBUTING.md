@@ -58,3 +58,8 @@ Dashboard issue.
 
 Mandrel is the exception: upgrade it with `pnpm exec mandrel update`, which also
 regenerates `.agents/`.
+
+## GitHub settings
+
+Merge rules, branch protection and security settings are in
+`scripts/github-settings.sh`. Change them there, then have an owner run it.
