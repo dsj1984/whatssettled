@@ -15,3 +15,5 @@ Each record is short: context, options, decision, consequences. All were accepte
 | [0009](0009-search.md) | Pagefind for people, exact lookup for agents |
 | [0010](0010-licensing.md) | MIT code, CC BY 4.0 data, facts and links from sources |
 | [0011](0011-source-lineage.md) | Record who copies whom, and count copies once |
+| [0012](0012-adapter-platform.md) | One adapter kit. New sources are a manifest and two functions, and start in shadow |
+| [0013](0013-beyond-mathematics.md) | One model for all fields, with its own words and rules for each tier |
