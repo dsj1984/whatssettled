@@ -391,7 +391,7 @@ Tone matters: "does not reflect yet" describes a difference and does not say the
 
 ### 3.8 Schema
 
-SQLite dialect, managed with Drizzle. Times are ISO 8601 UTC text. JSON columns hold valid JSON. Tables marked **R** are records, stored as one `.ndjson` file each in the data repository and never edited in place. Tables marked **D** are derived and rebuilt on every run.
+SQLite dialect, managed with Drizzle. Times are ISO 8601 UTC text. JSON columns hold valid JSON. Tables marked **R** are records, stored as one `.ndjson` file each in the data repository and never edited in place. Tables marked **D** are derived and rebuilt on every run. The built form is `packages/db/src/schema.ts`; it has no column defaults, because every record states every column.
 
 ```sql
 PRAGMA foreign_keys = ON;
@@ -1313,7 +1313,7 @@ Data repository `whatssettled-data` (CC BY 4.0), created at milestone 1:
 ```text
 records/<table>/*.ndjson      split by source and first hex digit, sorted by key
 ids/*.ndjson                  identifier ledgers
-derived/*.ndjson              disagreements, statuses, changes
+derived/<table>/*.ndjson      disagreements, statuses, changes
 .github/workflows/run.yml     the scheduled pipeline
 LICENSE, SOURCES.md           license and credits
 ```

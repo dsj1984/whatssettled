@@ -23,6 +23,8 @@ commands.
 | `pnpm run typecheck` | TypeScript, strict mode |
 | `pnpm run test` | Vitest, once |
 | `pnpm run test:watch` | Vitest, re-running on change |
+| `pnpm build:db <data> <out>` | Build the SQLite file from a data repository checkout |
+| `pnpm --filter @whatssettled/db schema:generate` | Update `schema.sql` after changing `schema.ts` |
 
 Tests are named `*.test.ts` and live beside the code or in `tests/`.
 

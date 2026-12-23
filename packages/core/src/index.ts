@@ -8,3 +8,4 @@ export * from './records.ts';
 export * from './tables.ts';
 export * from './text.ts';
 export * from './vocab/index.ts';
+export * from './vocabulary-check.ts';
