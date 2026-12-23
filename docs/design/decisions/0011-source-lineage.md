@@ -22,4 +22,4 @@ If the copying site has its own override for that problem, the position counts a
 
 - The largest class of disagreement needs no human judgment.
 - We can send a source a precise list: "these 165 changed upstream since your pin". That makes us useful to the registries we depend on.
-- Each connector must declare what it copies.
+- Each adapter must declare what it copies.

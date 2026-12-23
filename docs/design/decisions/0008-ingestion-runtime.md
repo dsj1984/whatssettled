@@ -26,4 +26,4 @@ TypeScript scripts in the code repository, run by a scheduled workflow in the **
 
 - Free, public and reproducible on a laptop with one command.
 - A dropped run means data is 12 hours older. An alert fires after 36 hours without a successful run.
-- Connectors are plain functions, so another runner can host them later.
+- Adapters are plain functions, so another runner can host them later.

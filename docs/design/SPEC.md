@@ -1,11 +1,11 @@
 # What's Settled: build specification
 
-**Version 1.0, 2026-12-23. Status: proposed, awaiting owner approval.**
+**Version 1.1, 2026-12-23. Status: proposed, awaiting owner approval.**
 
 This document is what a builder executes against. The [design overview](mockups/index.html) is what the owner reviews. If they differ, fix this file to match the approved overview. It covers the product, data model, architecture, stack, interface, governance and build plan. Companion files:
 
 - [Data source audit](data-source-audit.md): what each source provides, checked on 2026-12-23
-- [Decisions](decisions/README.md): eleven short records explaining the main choices
+- [Decisions](decisions/README.md): thirteen short records explaining the main choices
 - [Design overview and mockups](mockups/index.html): open the file in a browser. This is the version to review. It is also published as a Claude artifact
 
 "Must" marks a requirement. Numbers marked *estimate* are judgments and not measurements.
@@ -66,7 +66,10 @@ The MVP is limited to those three. Anything that repeats a claim tracker is cut.
 | Free-text search in the API | **Deferred** | Needs a database. Download the index meanwhile |
 | Page per Left to Solve record | **Cut** | 62,850 records, mostly thin. They answer in the API and have no page |
 | Mathfell, ProofSearch and other trackers as sources | **Deferred** | Add when one of them has evidence the current sources lack |
-| Accounts, submissions, peer review, reputation, comments, notifications, payments, other fields | **Out** | As the brief says. Section 4.7 keeps the door open |
+| Adapter kit: manifests, contract tests, shadow runs, drift detection | **In** | The product depends on adding sources cheaply. See 4.2 |
+| Agent-drafted repairs and source discovery | **Deferred** to platform step A | Needs real failures to learn from |
+| Fields other than mathematics | **Out** at launch, planned next | 4.11 has the order and the entry gate |
+| Accounts, submissions, peer review, reputation, comments, notifications, payments | **Out** | As the brief says. Section 4.7 keeps the door open |
 
 **Which problems get a page.** A problem is created when it has a research-level declaration in Formal Conjectures, an Erdős number, or a curated entry. That gives about 2,500 pages at launch (2,383 Formal Conjectures files with a research statement, plus 112 Erdős problems with no file). The design allows for 5,000.
 
@@ -91,13 +94,22 @@ Measured 90 days after launch.
 
 ### 1.6 Roadmap after the MVP
 
-| Phase | Adds | Starts when |
+The goal is every scientific field, plus a few areas next to science. Mathematics launches alone. Fields then arrive in phases, described in 4.11.
+
+Two tracks run side by side.
+
+**Fields.** Ten phases, 0 to 9, listed in 4.11. Phase 1 starts when the MVP has been live for 30 days with no unresolved wrong status. Each later phase starts when the one before has been live for 60 days, the owner's time is under 4 hours a month, and the next field passes the entry gate in 4.11.
+
+**Platform.** Each step has its own trigger:
+
+| Step | Adds | Starts when |
 | --- | --- | --- |
-| 2. More evidence | Other claim trackers, claim extraction from papers, API text search | The MVP meets "Continue", and at least 10 readers or agents ask for missing claims |
-| 3. A second field | One field from the next verification tier: computationally reproducible results | A named domain partner exists, with a source that has stable IDs and an open license |
-| 4. Submissions and priority | Signed submissions, timestamps, moderation | 20 or more unsolicited submissions arrive by issue form in one quarter |
-| 5. Agent and human review | Review requests, adjudication, reputation | Phase 4 is live, and 5 named reviewers have agreed to take part |
-| 6. Federation | Registries publish signed assertion feeds that we index | 2 registries ask to publish to us, or adopt our identifiers |
+| A. More evidence | Agent-drafted adapter repairs, source discovery, Mathfell and ProofSearch adapters, API text search | With field phase 1 |
+| B. Submissions and priority | Signed submissions, timestamps, moderation | 20 or more unsolicited submissions arrive by issue form in one quarter |
+| C. Agent and human review | Review requests, adjudication, reputation | Step B is live, and 5 named reviewers have agreed to take part |
+| D. Federation | Registries publish signed assertion feeds that we index | 2 registries ask to publish to us, or adopt our identifiers |
+
+The "Park" rule in 1.5 stops both tracks.
 
 Verification tiers, recorded on each field from day one: `formal` (proof can be machine-checked), `computational` (result can be re-run), `empirical` (result can be replicated), `interpretive` (contested by nature). A tier decides which dimensions apply and which headline rules run.
 
@@ -105,7 +117,7 @@ Verification tiers, recorded on each field from day one: `formal` (proof can be 
 
 The [audit](data-source-audit.md) has the full facts. This table is the build contract.
 
-| Source ID | Connector input | Cadence | Creates | Lineage |
+| Source ID | Adapter input | Cadence | Creates | Lineage |
 | --- | --- | --- | --- | --- |
 | `formal-conjectures` | Git at HEAD, `.lean` files and index JSON | Every run | Problems, statements, positions, evidence links | Root |
 | `erdos-db` | Git, `data/problems.yaml` | Every run | Problems, positions, prizes, OEIS references | Root |
@@ -116,7 +128,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `curated` | Files in `curation/` of the code repository | On change | Seed cases, Clay positions, independent checks | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
-The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. Reaching the cap means a connector is missing.
+The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. Reaching the cap means an adapter is missing. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 
 ## 3. Domain model
 
@@ -333,7 +345,7 @@ A proposal gets a score from 0 to 1. It is the sum of the weights that apply, ca
 
 - **0.50 or more:** goes to the review queue.
 - **Below 0.50:** discarded, but counted.
-- **No score is ever accepted automatically.** Only rules A1 to A6 accept.
+- **No score is ever accepted automatically.** Only rules A1 to A6 accept. Section 4.11 adds A7 and A8 for other fields.
 
 #### Relations
 
@@ -395,10 +407,12 @@ CREATE TABLE sources (
   kind            TEXT NOT NULL CHECK (kind IN ('registry','claimant','checker','prize_body','index','curated','reference')),
   upstream_id     TEXT REFERENCES sources(id),    -- lineage
   stale_after_h   INTEGER NOT NULL DEFAULT 48,
-  active          INTEGER NOT NULL DEFAULT 1
+  adapter_kind    TEXT NOT NULL CHECK (adapter_kind IN ('git','json-api','file','tap','feed','html','none')),
+  mode            TEXT NOT NULL DEFAULT 'sweep' CHECK (mode IN ('sweep','lookup')),
+  state           TEXT NOT NULL DEFAULT 'shadow' CHECK (state IN ('candidate','shadow','live','degraded','retired','hidden'))
 );
 
--- R: one row per connector run
+-- R: one row per adapter run
 CREATE TABLE runs (
   id              TEXT PRIMARY KEY,               -- ULID
   source_id       TEXT NOT NULL REFERENCES sources(id),
@@ -453,6 +467,7 @@ CREATE TABLE fields (
   parent_id       TEXT REFERENCES fields(id),
   name            TEXT NOT NULL,
   scheme_code     TEXT,                           -- MSC code such as '11'
+  openalex_id     TEXT,                           -- subject in the shared tree
   tier            TEXT NOT NULL CHECK (tier IN ('formal','computational','empirical','interpretive'))
 );
 CREATE TABLE problems (
@@ -493,7 +508,7 @@ CREATE TABLE statement_versions (
   body            TEXT,                           -- null when the license forbids display
   norm_hash       TEXT NOT NULL,
   lean_name       TEXT,
-  context_json    TEXT NOT NULL DEFAULT '{}',     -- toolchain, Mathlib commit, file, line, commit
+  context_json    TEXT NOT NULL DEFAULT '{}',     -- toolchain, commit, file, line. Other tiers: population, measure, dataset
   translates_id   TEXT REFERENCES statement_versions(id),
   source_record_version_id INTEGER REFERENCES source_record_versions(id),
   license_spdx    TEXT,
@@ -530,7 +545,7 @@ CREATE TABLE claim_actors (
 CREATE TABLE claim_statements (
   claim_id        TEXT NOT NULL REFERENCES claims(id),
   statement_version_id TEXT NOT NULL REFERENCES statement_versions(id),
-  effect          TEXT NOT NULL CHECK (effect IN ('proves','disproves','partial','independent','translates')),
+  effect          TEXT NOT NULL,                  -- checked in code by tier: 'proves', 'disproves', 'partial', 'independent', 'translates'
   match_rule      TEXT NOT NULL,                  -- 'A5' or 'curated'
   PRIMARY KEY (claim_id, statement_version_id)
 );
@@ -575,7 +590,7 @@ CREATE TABLE positions (
   id              TEXT PRIMARY KEY,
   statement_id    TEXT NOT NULL REFERENCES statements(id),
   source_id       TEXT NOT NULL REFERENCES sources(id),
-  value           TEXT NOT NULL CHECK (value IN ('open','claimed','proved','disproved','solved_unspecified','independent','prize_undecided','prize_awarded')),
+  value           TEXT NOT NULL,                  -- checked in code by tier, see 3.3 and 4.11
   original_word   TEXT NOT NULL,
   match_rule      TEXT NOT NULL,
   derived_from_position TEXT REFERENCES positions(id),
@@ -683,7 +698,7 @@ CREATE INDEX ix_dis_open      ON discrepancies(closed_at, type);
 CREATE INDEX ix_chg_at        ON changes(at);
 ```
 
-`dimension` is not a CHECK constraint so that a new one needs no migration. It is validated in code against `packages/core/dimensions.json`, which lists each dimension's values, order, labels and the tiers it applies to.
+`dimension`, `positions.value` and `claim_statements.effect` have no CHECK constraint, so that a new field needs no migration. Positions and effects are validated against `packages/core/vocab/<tier>.json`. In `vocab/empirical.json` and `vocab/computational.json` the effects are `reports`, `repeats` and `reruns`. Dimensions are validated against `packages/core/dimensions.json`, which lists each dimension's values, order, labels and the tiers it applies to.
 
 **Assertion ID.** `sha256(claim_id | statement_version_id | dimension | value | actor_id | source_url | asserted_at)`, first 16 hex digits. `observed_at` is left out, so seeing the same fact twice changes nothing. That is what makes a run idempotent. Position IDs hash `statement_id | source_id | value | asserted_at | derived_version`, plus a counter that goes up when a source returns to an earlier value.
 
@@ -719,19 +734,23 @@ One run, in order: `fetch`, `parse`, `resolve`, `assert`, `build-db`, `derive`, 
 
 The assertion is the seam that matters. It is self-contained, content-addressed and attributed, so it can come from a file, a form or another registry without changing meaning.
 
-### 4.2 Ingestion
+### 4.2 Ingestion: the adapter platform
 
-**Connector interface.** A new source implements this and nothing else:
+Sources are read by **adapters**. They are a core part of the product, not setup work, because the plan is to go from six sources to dozens. The kit does everything that is the same for every source, so an adapter holds only what is different. See [ADR 0012](decisions/0012-adapter-platform.md).
+
+#### What an adapter is
+
+A folder in `packages/adapters/<id>/` with four things: `manifest.ts`, `parse.ts`, `emit.ts` and `fixtures/`. The interface is:
 
 ```ts
-export interface Connector<Raw, Parsed> {
-  readonly source: SourceManifest;      // id, license, attribution, cadence, upstream, stale_after_h
+export interface Adapter<Raw, Parsed> {
+  readonly source: SourceManifest;      // see below
   readonly parserVersion: string;       // bump on any parsing change
 
-  /** Cheap check. Return the upstream version, or null if it cannot tell. */
+  /** Cheap check. Return the upstream version, or null if it cannot tell. Supplied by the kit for each kind. */
   probe(ctx: FetchContext): Promise<string | null>;
 
-  /** Yields raw items. Must respect ctx.minIntervalMs and ctx.signal. */
+  /** Yields raw items. Supplied by the kit for each kind. Override only for odd APIs. */
   fetch(ctx: FetchContext, since: string | null): AsyncIterable<RawItem<Raw>>;
 
   /** Pure. No network, no clock. */
@@ -753,9 +772,90 @@ export interface Connector<Raw, Parsed> {
 }
 ```
 
+The manifest is data, checked with Zod:
+
+```ts
+export const manifest = {
+  id: 'left-to-solve',
+  name: 'Left to Solve',
+  homeUrl: 'https://lefttosolve.com',
+  kind: 'json-api',                     // see the table of kinds
+  mode: 'sweep',                        // 'sweep' reads everything, 'lookup' asks only about records we hold
+  endpoints: { list: '/api/problems' },
+  cadence: 'daily',                     // 'every-run' | 'daily' | 'weekly' | 'monthly'
+  minIntervalMs: 1000,
+  staleAfterHours: 48,
+  upstream: 'formal-conjectures',       // lineage, or null
+  tiers: ['formal'],
+  license: { spdx: null, note: 'No license stated. Facts and links only', checkedAt: '2026-12-23' },
+  access: { termsUrl: null, robotsAllowed: true, checkedAt: '2026-12-23' },
+  attribution: 'Left to Solve',
+  stores: ['title', 'status', 'url'],   // fields we may keep. Anything else is dropped before saving
+  statusMap: { open: 'open', known: 'solved_unspecified' },
+} satisfies SourceManifest;
+```
+
+`stores` is enforced by the kit. A field that is not listed never reaches the data repository, which is how source licenses are respected by construction. An unknown status word is an error that holds the run. It is never guessed.
+
+#### Kinds
+
+| Kind | The kit supplies | Used at launch by | Later examples |
+| --- | --- | --- | --- |
+| `git` | Clone, commit as version, changed files | Formal Conjectures, Erdős, openai/math | Retraction Watch data |
+| `json-api` | Paging, ETag, back-off, incremental reads | Left to Solve, Palomar, Crescent | Crossref, OpenAlex, Particle Data Group |
+| `file` | Local or downloaded CSV, JSON and YAML, checksum as version | `curated` | FORRT on Zenodo, Epoch AI |
+| `tap` | Astronomy's standard table queries | None | NASA Exoplanet Archive |
+| `feed` | RSS, Atom and OAI-PMH, with a cursor | None | arXiv, society journals |
+| `html` | One polite fetch per page, text only | None | Sites with permission and no data format |
+
+`git`, `json-api` and `file` are built for the MVP. The others are built with the first source that needs one. `html` is the last resort. If a model extracts from such a page, the rules in 4.3 apply.
+
+**Sweep or lookup.** A sweep reads a whole source. A lookup sends only the identifiers we already hold, such as DOIs, in batches. Very large sources must use lookup. ClinicalTrials.gov had 603,967 studies in September 2026, and copying them all would add cost and no value.
+
+#### Life of an adapter
+
+| State | Meaning | Moves on when |
+| --- | --- | --- |
+| `candidate` | A scorecard exists, no code | It scores 7 or more of 10, and the license and access checks pass |
+| `shadow` | Runs on schedule. Output is stored apart and shown only in a report | Promotion rules below are met **and** the owner approves the pull request |
+| `live` | Publishes | A guard trips twice in a row, or data is stale |
+| `degraded` | Last good data stays up with its date. A repair is proposed | A repair passes, or 30 days pass |
+| `retired` | Never fetched. History stays, and positions leave the disagreement index | Only by a new pull request |
+| `hidden` | As retired, and nothing from it is displayed. Used when a source asks us to stop | Only by a new pull request |
+
+**Promotion from shadow** needs all of these: seven days of runs without an error; a second run with no upstream change writes nothing; no unknown status words; 50 random records checked against the source by an agent, with every mismatch explained; and no false match in its golden pairs.
+
+**Scorecard for candidates**, two points each: stable record IDs; explicit status words; a machine format; updated within a year; independent of sources we already have. Two checks are pass or fail and are never outvoted: terms and `robots.txt` allow automated reading, and the license lets us keep facts and links.
+
+#### Adding one
+
+1. `pnpm adapter:new <id> --kind json-api` writes the folder, a manifest with blanks, and tests that fail.
+2. An agent fills in the manifest, records 20 or more real responses as fixtures, and writes `parse` and `emit`.
+3. `pnpm adapter:check <id>` runs the contract tests. `pnpm ingest <id> --dry-run` prints what would change.
+4. The pull request carries the scorecard, the dry-run report and the audit paragraph. Merging puts the adapter in `shadow`.
+5. After seven days a second pull request, opened by the pipeline with the promotion report, sets it `live`.
+
+*Estimate:* half a session for a clean data file or API, one to two sessions for an awkward one. The owner reads two short pull requests per source.
+
+#### When a source changes
+
+Each run compares the shape of the responses with the last good run: field names, types, status words and counts. A difference is **drift**.
+
+- Added fields are logged. Nothing stops.
+- Missing fields, changed types or new status words hold the run and open one issue containing the difference and saved sample responses.
+- From platform step A, that issue starts an agent that updates the fixtures and parser and opens a pull request. It cannot merge, and it cannot loosen a guard. It gets three attempts a month per source, inside the model spend cap in 5.9.
+
+Response text is untrusted input. The repair agent has no secrets and no network beyond the saved samples, so instructions hidden in a source's data have nothing to reach.
+
+#### Finding new sources
+
+From platform step A, a monthly job asks which outside references appear most often in our records and reader reports, and searches for registries in the next planned field. It writes at most five scorecards into one issue. It never writes code or contacts anyone.
+
+#### Running them
+
 | Topic | MVP | Extension path | Trigger |
 | --- | --- | --- | --- |
-| Scheduling | GitHub Actions at 05:17 and 17:17 UTC | Cloudflare Workflows with one job per source | A run takes over 60 minutes, or a source needs hourly data |
+| Scheduling | GitHub Actions at 05:17 and 17:17 UTC, all due adapters in one job | A matrix with one job per adapter, then Cloudflare Workflows | A run takes over 60 minutes, or a source needs hourly data |
 | Idempotency | Content hashes. A second run with no upstream change makes no commit | Same | None |
 | Backfill | `fetch(since = null)`, and `pnpm replay` from snapshots | Parallel by source | More than 1 million records |
 | Snapshots | R2, see 3.4 | Same | None |
@@ -773,7 +873,7 @@ export interface Connector<Raw, Parsed> {
 | | MVP | Extension path | Trigger |
 | --- | --- | --- | --- |
 | Structured sources | Parsers | Same | |
-| openai/math | Deterministic parser for families, manuscripts, comparator theorems and withdrawals. `not_shown` is taken from the Lean scope file and curated for featured problems only | A model reads each scope file and proposes claims | Phase 2 |
+| openai/math | Deterministic parser for families, manuscripts, comparator theorems and withdrawals. `not_shown` is taken from the Lean scope file and curated for featured problems only | A model reads each scope file and proposes claims | Platform step A |
 | Papers and web pages | Curated by hand, capped at 100 | A model extracts atomic claims from arXiv papers | 10 or more requests for missing papers |
 
 **Extraction contract for later.** The model returns `{statement_quote, statement_location, effect, scope_limits, confidence}` for each claim. The quote must be found verbatim in the document, or the item is rejected. A second pass tries to refute it. Survivors are stored with `method = extracted_by_model`, and **cannot raise a level above 1** until a deterministic rule or a person links them.
@@ -825,6 +925,8 @@ Base: `https://whatssettled.com/api/v1`. JSON only, CORS open, no key.
 ```json
 {
   "ref": "WeierstrassCurve.Affine.Rat.weakBSD",
+  "field": "mathematics/number-theory",
+  "tier": "formal",
   "match": { "statement": "S21", "problem": "P7", "rule": "A2" },
   "headline": { "rule": "H6", "text": "A proof is claimed and independently computer-checked. No named expert review yet." },
   "vector": {
@@ -914,7 +1016,7 @@ So 200 problems cost about **$34**, once. Redoing 10 a month costs about $1.70. 
 | Beyond | How | Trigger |
 | --- | --- | --- |
 | 200 problems | Same pipeline. 2,500 would cost about $425 | Launch set holds under 2% reported errors for 60 days |
-| Mathematics | A prompt and rubric per field, and a named field reviewer | Phase 3 |
+| Mathematics | A prompt and rubric per field, and the reader from the entry gate in 4.11 | Field phase 2 |
 | English | `language` column and `/es/` routes, translated from the checked English version | A volunteer reviewer for that language |
 
 ### 4.7 Verification and review, designed for later
@@ -948,8 +1050,9 @@ interface ReviewRequest {
 
 | Adding | What changes | What does not |
 | --- | --- | --- |
-| **A field** | Rows in `fields` with a tier. Dimension labels for the tier. Optionally headline rules for the tier | Schema, connectors, API shape, pages |
-| **A source** | One connector, one row in `sources`, fixtures, a paragraph in the audit | Resolution rules, status model, UI |
+| **A field** in a tier we already have | Rows in `fields`, at least one adapter, a golden set, the entry gate in 4.11 | Schema, rules, API shape, page types |
+| **The first field of a tier** | Also `vocab/<tier>.json` and a headline rule table | Schema, API shape, page types |
+| **A source** | One adapter folder made with `pnpm adapter:new`, and a paragraph in the audit | Resolution rules, status model, UI |
 | **A verification method** | An actor of kind `tool`, a `method_detail` value, maybe a `Verifier` | Dimensions, headline rules, unless it is a new *kind* of evidence |
 | **A status dimension** | An entry in `dimensions.json`, an icon label, a headline rule if it should affect wording | Tables, old assertions, API version (additive) |
 | **A language** | Explanation rows, a UI string file, `/xx/` routes | Statements, status, IDs |
@@ -964,12 +1067,12 @@ interface ReviewRequest {
 
 **Walk-through 2, a source: Mathfell.**
 
-1. Create `packages/connectors/mathfell/` with a manifest: license CC BY 4.0, kind `index`, no upstream, stale after 7 days.
+1. Run `pnpm adapter:new mathfell --kind json-api`. Fill in the manifest: license CC BY 4.0, kind `index`, no upstream, stale after 7 days.
 2. `fetch` reads `claims.json`. `parse` returns one record per entry.
 3. `emit` maps `lean` to `machine_checked: passed`, `disputed` to `refuted: disputed`, `reviewed` to `human_reviewed`, but only where the entry names the reviewer.
 4. References to arXiv and openai/math families match by rule A6. The rest go to scoring.
 5. Record 20 real entries as fixtures, run `pnpm ingest mathfell --dry-run`, and read the printed diff.
-6. Turn it on. The first run is always `held`, for a person to look at.
+6. Merge it. It runs in `shadow` for seven days, and goes `live` when the promotion report is approved.
 
 **Walk-through 3, a verification method: a new independent Lean kernel.**
 
@@ -984,10 +1087,14 @@ interface ReviewRequest {
 | Failure | Effect | Mitigation |
 | --- | --- | --- |
 | A source disappears | Its positions stop moving | Snapshots keep the history. The page says "not reachable since". After 30 days its positions leave the disagreement index |
-| A source changes its terms or asks us to stop | Data may have to go | `active = 0` hides it in one commit. IDs keep working. Only facts and links were stored |
+| A source changes its terms or asks us to stop | Data may have to go | Setting `state` to `hidden` removes it from display in one commit. IDs keep working. Only facts and links were stored |
 | Wrong match | Status shown on the wrong problem. **The worst error** | Only named rules accept. A 200-case regression set. Undoing a match is one line, logged in `corrections` |
 | Mis-stated formalization | A true proof of the wrong thing | Fidelity claims, and versioned statements |
-| A parser breaks quietly | Mass wrong statuses | Guards hold the run. Fixtures from real responses |
+| A parser breaks quietly | Mass wrong statuses | Drift detection and guards hold the run. Fixtures from real responses |
+| Many adapters break at once | Repairs eat the owner's time | Broken ones go `degraded` and keep dated data. No new adapter while two or more are degraded |
+| A source's text tries to instruct the repair agent | Bad code proposed | The agent has no secrets or network, and cannot merge |
+| A field's status words are misread by outsiders to it | Wrong headline for a whole field | The entry gate needs a reader from the field and 100 golden pairs |
+| An author objects to "repeats did not find it" | Pressure, and possible unfairness | The headline states what is on record, and the objection is shown as a record of its own |
 | A lab does not cooperate, or objects | Pressure to change entries | We record public claims with links. Corrections need evidence |
 | A lab rewrites its repository history | Broken links | Links carry commit hashes. Snapshots hold what we saw |
 | Spam and gaming, once submissions open | False claims look official | Unverified submissions stay at level 1 and out of lists. See 7.5 |
@@ -1008,6 +1115,161 @@ interface ReviewRequest {
 **Data-quality metrics**, computed each run and stored: automatic match rate per source, queue length and oldest item, open disagreements by type, median age of position data per source, share of statuses with a source date, explanations by state, corrections in the last 90 days.
 
 **Public status page: yes**, at `/sources`, generated from `runs`. It shows each source's last successful check, record count and match rate. It costs nothing, and hiding staleness would contradict the product.
+
+### 4.11 Beyond mathematics
+
+This section designs the growth to all fields. None of it is built for launch, apart from the seams listed at the end. See [ADR 0013](decisions/0013-beyond-mathematics.md).
+
+#### What a page is in other fields
+
+Mathematics has lists of open problems. Other sciences mostly do not. [OpenFrontiers](https://arxiv.org/pdf/2610.37739) collected 12,151 open problems, and 93.4% are mathematics. The other sciences have findings that others then tried to repeat. So the page stays the same and is filled differently:
+
+| | Mathematics | Other sciences |
+| --- | --- | --- |
+| Problem | "Does every elliptic curve satisfy BSD?" | A question a finding answers: "Does using willpower make you worse at the next task?" |
+| Statement | Formal, with versions | A finding with its context: population or object, measure, conditions, dataset version |
+| Claim | A proof | The original paper, or a later study |
+| Evidence | Paper, Lean file, checker log | Paper, data, code, preregistration |
+| Check | Re-run of a proof checker | Same data re-run, or a repeat with new data |
+
+**Which findings get a page.** Only one with a check or an event on record: an independent repeat, a re-run, a change of official status, a verdict from an expert group or assessment body, or a retraction of a paper we already hold. A paper alone never creates a page. This rule keeps the site from becoming a copy of the literature.
+
+#### Status words by tier
+
+Allowed values live in `packages/core/vocab/<tier>.json`.
+
+| Tier | Positions a source can take | Dimensions that apply |
+| --- | --- | --- |
+| `formal` | As in 3.3 | The nine in 3.3 |
+| `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
+| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted` | Same |
+| `interpretive` | `argued`, `contested`, `consensus_reported` | `claimed`, `human_reviewed`, `community_accepted`, `refuted`, `superseded`, `retracted` |
+
+Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
+
+| Dimension | Values | Who can assert it |
+| --- | --- | --- |
+| `reproduced` | `passed`, `partial`, `failed` | A non-claimant who re-ran the **same** data or code |
+| `retracted` | `corrected`, `expression_of_concern`, `retracted`, `reinstated` | A publisher, or an index reporting the publisher |
+
+Outside mathematics, `replicated` requires **new** data. `retracted` applies in every tier, and on a mathematics page it shows only when a record exists.
+
+#### Headlines outside mathematics
+
+Take the first matching rule.
+
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| E1 | Every supporting paper has `retracted: retracted` | The paper behind this was retracted by {publisher}. |
+| E2 | An official catalog changed its position to `refuted` | {Source} now lists this as refuted. |
+| E3 | Independent repeats exist and point both ways | Repeat studies disagree. |
+| E4 | Repeats exist and none passed | Reported, but independent repeats did not find it. |
+| E5 | Repeats exist and all passed | Reported, and repeated by others with new data. |
+| E6 | `reproduced: failed` and no repeat | Reported, but re-running the same data gave a different result. |
+| E7 | `reproduced: passed` and no repeat | Reported. The same data gives the same result. Nobody has repeated it with new data, as far as we know. |
+| E8 | An official catalog lists it as `confirmed` | Listed as confirmed by {source}. |
+| E9 | Otherwise | Reported. We know of no independent check. |
+
+When independent sources take opposing positions, the disagreement sentence from 3.3 is added, as in mathematics. A source's own scale, such as GenCC's "limited" or the IPCC's "high confidence", is mapped to a position and always shown in its original words.
+
+A live `expression_of_concern` on the original paper is always added as a second sentence. A repeat that its own source calls uninformative does not count as passed or failed. `partial` counts as pointing both ways. The site never pools results or says what is true.
+
+#### Worked example: ego depletion
+
+This tests the model on a question from psychology. The facts come from the [Wikipedia article](https://en.wikipedia.org/wiki/Ego_depletion) and the papers it cites, read on 2026-12-23. The papers were not each opened.
+
+| Record | How it is stored |
+| --- | --- |
+| [Baumeister and others, 1998](https://doi.org/10.1037/0022-3514.74.5.1252): people who resisted chocolate gave up sooner on a puzzle | Claim, `claimed: asserted` |
+| [Hagger and others, 2010](https://doi.org/10.1037/a0019486): 198 tests pooled, d = 0.6 | Evidence, `stance: supports`. A pooled analysis is not an independent repeat |
+| [Hagger and others, 2016](https://doi.org/10.1177/1745691616652873): about two dozen labs, 2,141 people, no effect found | `replicated: failed` |
+| Baumeister and Vohs dispute the 2016 method | `refuted: disputed`, on the claim made by the 2016 study |
+| [Vohs and others, 2021](https://doi.org/10.1177/0956797621989733): 36 labs, 3,531 people, d = 0.06, no effect found | `replicated: failed` |
+
+Rule E4 gives: **"Reported, but independent repeats did not find it."** The page lists all five records, including the authors' objection. One lesson follows. A researcher who disputed the 2016 study led the 2021 one, so who ran a repeat matters to readers. `replicated` therefore stores any overlap between its authors and the authors of the original, and the page names who ran each repeat.
+
+#### Matching outside mathematics
+
+Two rules join A1 to A6. They accept automatically:
+
+| Rule | Signal | What it joins |
+| --- | --- | --- |
+| `A7` | Same DOI, after normalizing | The same **paper**. Never two findings |
+| `A8` | The source itself pairs a repeat with an original | The repeat's claim to the original's statement |
+
+One paper often reports several findings, so a shared DOI does not make two findings the same. There is no text matching of findings. If a source does not name the original, the repeat stays unlinked.
+
+#### Fields and subjects
+
+The subject tree uses [OpenAlex topics](https://help.openalex.org/data/topics/): 4 domains, 26 fields and 252 subfields. OpenAlex data is [CC0](https://help.openalex.org/api/). Mathematics keeps its MSC codes below that. One tree avoids inventing and maintaining our own.
+
+#### Field phases
+
+Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has a phase, so nothing is left undecided. One phase is built at a time. Sessions are *estimates*, and later ones are less certain.
+
+| Phase | Fields | What a page asks | First adapters | Main tier | Sessions |
+| --- | --- | --- | --- | --- | --- |
+| **0. Launch** | Mathematics | Is it proved, and who checked? | The six in section 2 | `formal` | 27 |
+| **1. Shared layer and neighbors** | Retractions for papers in all fields. Theoretical computer science, quantum information, mathematical physics | Same, plus: was the paper withdrawn? | Crossref with Retraction Watch. OpenFrontiers as a seed list | `formal` | 6 |
+| **2. People and society** | Psychology, social sciences, economics, business, decision sciences | Did it hold up when others tried it? | FORRT, SCORE | `empirical` | 6 |
+| **3. Physics and astronomy** | Particle physics, astronomy, condensed matter and the rest of physics | Is it confirmed, a candidate, or refuted? | NASA Exoplanet Archive, Particle Data Group | `empirical` | 5 |
+| **4. Computing and AI** | Computer science, AI capability claims | Do outside runs match the claimed score? | Epoch AI | `computational` | 5 |
+| **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, the cancer biology and Brazilian repeat projects, Conservation Evidence | `empirical` | 6 |
+| **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
+| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | IPCC statements through ClimateX. A second source is needed | `empirical` | 5 |
+| **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | ClinicalTrials.gov by lookup, FORRT | `empirical` | 6 |
+| **9. Humanities and nearby areas** | Arts and humanities, starting with archaeology and history of science. Cryptography and verified software | Who argues what, on which evidence? | None found. Needs partners | `interpretive` | 5 |
+
+Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 2 on 2026-12-23 (decision 6 in 8.5), and asked for all fields to be scoped. Later phases can swap without changing the design. Medicine waits because errors there can hurt people. Humanities wait because their tier is the hardest to state fairly.
+
+#### Scope of each phase
+
+**Phase 1.** In: a weekly lookup of every DOI we hold, and problems whose statements fit the `formal` rules. Out: a page for each retracted paper. Risk: the license of each OpenFrontiers collection differs, so each is checked before use.
+
+**Phase 2.** In: findings with at least one independent repeat. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.
+
+**Phase 3.** In: objects and measurements with an official status, including planets later refuted, and widely tested claims such as [LK-99](https://physicsworld.com/a/room-temperature-superconductor-lk-99-fails-replication-tests/), the supposed room-temperature superconductor. Out: a page for each of thousands of routine measurements. Condensed matter has no registry, so it uses the retraction layer and at most 20 curated entries. Risk: few disagreements, since most lists have one official keeper.
+
+**Phase 4.** In: published scores that someone else has re-run on the same test. Out: opinions about which AI is best, and any leaderboard of our own. Every score shows its test version and date. Risk: entries go out of date within weeks, so a claim older than 180 days without a newer run is labeled "may be out of date".
+
+**Phase 5.** In: links between genes and diseases as judged by several expert groups, results of organized repeat projects, and tested conservation actions. GenCC suits this site best, because it already keeps each group's verdict. In December 2021, [246 genes had conflicting verdicts](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/) for the same disease and inheritance. The cancer biology project repeated 158 effects from 23 papers. Out: individual patients' variants, and any advice on testing. Gene pages follow the extra rules for medicine below.
+
+**Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
+
+**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Risk: only one source is known, so the gate is not met today.
+
+**Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply.
+
+**Phase 9.** In: dated questions with physical or documentary evidence, and "is this scheme broken?" for cryptography. Out: matters of taste, faith or politics. Cryptography may move earlier if a partner appears, since its tier is `formal` or `computational`.
+
+**Left out of every phase:** politics and news fact-checking, legal questions, personal health advice, and forecasts. They have no agreed way to check a claim, other groups serve them, or an error could directly harm someone.
+
+#### Entry gate for a field
+
+All must be true before a field goes live:
+
+1. One adapter is live and a second is at least in shadow. A field with one source cannot show disagreement, so its pages say "one source".
+2. Headline rules for its tier exist, with a golden set of 100 matched pairs and no false match.
+3. One worked page passes the ten-second test with 4 of 5 people.
+4. A person who works in the field has read 20 pages and found no wrong status. They are named if they agree. **This is the one new recurring ask on the owner's time**, once per field.
+5. At least 50 pages would exist on the first day.
+
+#### Extra rules for medicine
+
+- Every page says it is not medical advice, above the first fact.
+- The headline describes studies and never a treatment decision.
+- No AI-written explanation appears until a person with medical training has read it. This is stricter than the rule for other fields.
+- No page is created for a question about doses, or about what a reader should take.
+
+#### What must be true at launch
+
+These seams are in the MVP so that nothing is rebuilt later:
+
+- Allowed positions and claim effects are checked in code by tier, not in the database.
+- `statement_versions.context_json` holds population, measure and dataset for later tiers.
+- `fields` carries a tier and an OpenAlex code from the first row.
+- `headline.ts` picks its rule table by tier.
+- The API returns `field` and `tier` with every status.
 
 ## 5. Technical stack
 
@@ -1036,9 +1298,10 @@ Code repository `whatssettled` (MIT):
 
 ```text
 apps/site/            Astro pages, Worker entry, API routes
-packages/core/        dimensions.json, headline.ts, discrepancy.ts, ids.ts, Zod types
+packages/core/        dimensions.json, vocab/, headline.ts, discrepancy.ts, ids.ts, Zod types
+packages/adapter-kit/ fetchers by kind, manifest schema, contract tests, drift, adapter:new
 packages/db/          Drizzle schema, build-db, queries, Repository interface
-packages/connectors/  one folder per source, each with fixtures/
+packages/adapters/    one folder per source, each with a manifest and fixtures/
 packages/pipeline/    run steps, resolve, assert, queue, replay
 packages/explain/     pack, draft, check, prompts/
 curation/             curated records, featured list, aliases (YAML)
@@ -1090,8 +1353,8 @@ KaTeX runs at build time and ships HTML and fonts, with no client script.
 
 | Area | Test | Gate |
 | --- | --- | --- |
-| Connectors | Fixtures: 20 or more real responses per source, with the expected parse. No network in tests | Every pull request |
-| Connector contract | One shared suite run on every connector: pure parse, stable hashes, guards present, license set | Every pull request |
+| Adapters | Fixtures: 20 or more real responses per source, with the expected parse. No network in tests | Every pull request |
+| Adapter contract | One shared suite run on every adapter: pure parse, stable hashes, guards present, license and access checked within a year, nothing emitted outside `stores`, unknown status word holds the run | Every pull request |
 | Source drift | A weekly live fetch of three records per source, checked against the schema | Opens an issue |
 | Identity resolution | `matches.golden.yaml`: 200 labeled pairs, at least 60 of them variants that must *not* match | **Any false merge fails.** Recall may not drop by more than 2 points |
 | Headlines | Table test with one case per rule, H1 to H13, plus the seven seed cases | Every pull request |
@@ -1127,6 +1390,13 @@ Prices checked on 2026-12-23. Domains are already owned and are left out.
 | GitHub Actions, public repository | $0 | $0 | $0, or a paid runner |
 | Explanations | $34 once, then under $2 | Up to $10, capped | Up to $50, by choice |
 | **Monthly total** | **$0 to $2** | **$6 to $16** | **$15 to $85** |
+
+#### What more fields cost
+
+Fields add records, not much traffic, so the columns above still apply. As an *estimate*, all phases in 4.11 fit the "10 times" column, because a page needs a check on record and very large sources are read by lookup. Two things change:
+
+- **Explanations** cost about $0.17 each, the same as in mathematics. Two hundred per field is about $34, once, and the $10 monthly cap spreads it over four months.
+- **Repairs drafted by an agent** have not been measured. They share the same $10 cap, so they can delay explanations but cannot raise the bill.
 
 #### Where the cliffs are
 
@@ -1407,17 +1677,29 @@ Each ends in something deployed and usable. A *session* is one focused block of 
 | --- | --- | --- | --- | --- | --- |
 | **0** | Spec approved | Open decisions answered or defaults accepted | 1 | Owner | None |
 | **1** | Skeleton live | Both repositories exist. Checks pass. A placeholder page is on a preview URL. Redirects tested. Restore from R2 tested | 2 | Owner creates the data repository and Cloudflare token | Account access |
-| **2** | Three sources in | Formal Conjectures, Erdős and Left to Solve run on schedule. A second run makes no commit. Guards proven by feeding a broken fixture. Counts within 2% of the audit method on the same day | 4 | 1 | Lean parsing edge cases |
+| **2** | Adapter kit and three sources | Formal Conjectures, Erdős and Left to Solve run on schedule through the kit. A second run makes no commit. Guards and drift detection proven by feeding a broken fixture. Counts within 2% of the audit method on the same day | 6 | 1 | Lean parsing edge cases, and a kit designed before its uses are known |
 | **3** | Identity and disagreements | 200-pair golden set passes with no false merge. Disagreement index generated. **Stop-or-go check: 25 real entries** | 4 | 2 | Too few real disagreements |
 | **4** | Problem pages | All page types match the mockups. Accessibility checks pass. Ten-second test passes with 4 of 5 people | 4 | 3 | The first screen fails the test |
-| **5** | Evidence sources | openai/math, Palomar, Crescent and curated checks. All seven seed cases match the audit or have a dated reason not to | 3 | 3 | Linking lab claims |
+| **5** | Evidence sources | openai/math, Palomar, Crescent and curated checks. The last two adapters need no change to the kit. All seven seed cases match the audit or have a dated reason not to | 3 | 3 | Linking lab claims |
 | **6** | API and downloads | All endpoints match their OpenAPI schema. An agent given only the API guide answers correctly for the seven seed cases | 2 | 5 | |
 | **7** | First 25 explanations | Pipeline runs in batch. Real cost measured. Owner has read all featured ones | 3 | 4 | Quality of drafts |
 | **8** | Launch | Checklist done | 2 | 5, 6, 7 | |
 
-**Total: about 25 sessions.** Milestones 5 and 4 can run side by side, as can 6 and 7.
+**Total: about 27 sessions.** Milestones 5 and 4 can run side by side, as can 6 and 7.
 
 The other 175 explanations follow in weekly batches of about 45, once the first 25 have been live for a week with no serious error.
+
+#### After launch
+
+The field phases and their session estimates are in 4.11. Phase 1 has three parts:
+
+| Part | Acceptance criteria | Sessions |
+| --- | --- | --- |
+| Retraction layer | Every DOI we hold is looked up weekly. A known retraction shows on its page | 2 |
+| Repairs and discovery | A deliberately broken fixture leads to a passing repair pull request | 2 |
+| Neighbors of mathematics | At least 50 new pages, with a license check on each source | 2 |
+
+Every later phase is done when its fields pass the entry gate, and its worked page is live and correct.
 
 ### 8.2 Launch checklist
 
@@ -1453,17 +1735,19 @@ This is the main way the project could fail. Each has a fixed limit.
 
 | Temptation | Limit |
 | --- | --- |
-| Adding claims by hand | 100 curated records. At the cap, build a connector or drop one |
+| Adding claims by hand | 100 curated records. At the cap, build an adapter or drop one |
 | Clearing every possible match | Queue of 25. The rest stay unlinked, visibly |
 | Keeping curated facts fresh | Each has `recheck_after`, 90 days by default. Past that the page says "last checked {date}" by itself |
 | Reading every explanation | Featured only. Others carry the AI label |
 | Writing news about each claim | None. The changes feed is generated |
 | Settling disputes | None. Record both sides |
+| Adding fields faster than they can be checked | One field at a time. Each passes the gate in 4.11 |
+| Nursing awkward sources | Three repair attempts, then `degraded`, then retired after 30 days |
 | Tuning match weights | Only when the golden set shows a failure |
 
 ### 8.5 Decisions for the owner
 
-The owner settled all five on 2026-12-23. The table keeps the options that were weighed.
+The owner settled all six on 2026-12-23. The table keeps the options that were weighed.
 
 | # | Decision | Options | Recommendation | State |
 | --- | --- | --- | --- | --- |
@@ -1472,6 +1756,7 @@ The owner settled all five on 2026-12-23. The table keeps the options that were 
 | 3 | **Publish explanations no person has read?** | (a) Yes, labeled, with featured ones read by you. (b) Only ones you have read, about 10 at launch | **Decided 2026-12-23: (a)** | Settled |
 | 4 | **Whose name is on it?** | (a) Area Code Technologies, with you named as maintainer. (b) Company only | **Decided 2026-12-23: (a).** Trust needs a person | Settled |
 | 5 | **Contact sources before launch?** The messages would come from you | (a) Yes, 7 days ahead. (b) Launch first | (a) was recommended. **Decided 2026-12-23: (b).** Launch first, then the owner sends the messages | Settled |
+| 6 | **Which big field comes first after mathematics?** | (a) Psychology and social science: widest interest, open data, hardest change to the wording. (b) Astronomy and particle physics: cleanest data, fewer disagreements. (c) AI capability claims: same audience, goes out of date fastest | **Decided 2026-12-23: (a).** Nothing before launch depends on it | Settled |
 
 ### 8.6 Where the brief's requirements are met
 
@@ -1483,7 +1768,8 @@ The owner settled all five on 2026-12-23. The table keeps the options that were 
 | Provenance everywhere | 3.4 |
 | Simple surface | 6.5, 6.6 |
 | Open data and export | 4.5 |
-| All fields, by tier | 1.6, 4.8 |
+| All fields, by tier | 1.6, 4.8, 4.11 |
+| Automatic adapters, and many more later | 4.2 |
 | Review and reputation | 4.7 |
 | Submissions and priority | 1.6, 4.5, 7.5 |
 | Agent status check | 4.5 |

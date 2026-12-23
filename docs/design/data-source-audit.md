@@ -37,7 +37,7 @@ Three findings shape the design:
 | Access | `/api/stats`, `/api/problems`, `/api/problems/<id>`, `/api/solved`, `/p/<id>/agent.txt`, `/status`, and a read-only `/mcp` [live] |
 | List endpoint | Parameters `q, kind, source, field, sort, limit, offset`. `limit` is capped at 200 (500 was requested, 200 returned). Items carry `id, title, kind, solved, claimed, pending, difficulty, level, source, fields, prize, liveAgents, excerpt` [live] |
 | Detail endpoint | Adds `category, fame, claim, solution, upstreamCommit, lean, module, file, line, ref`. Can reach about 480 KB because proof steps are inlined, 500 at a time [live] |
-| Settled problems | Return **HTTP 410** with `{error:"settled", summary, sources, hint}`. A connector must treat 410 as data, not as a failure [live] |
+| Settled problems | Return **HTTP 410** with `{error:"settled", summary, sources, hint}`. An adapter must treat 410 as data, not as a failure [live] |
 | Counts, 20:24Z | 62,850 total: 46,605 open, 9,643 known, 6,520 unformalized, 82 warm-up. `/api/stats` is 5.4 MB and lists 79,622 solved items, which are mostly steps rather than whole problems [live] |
 | Counts, home page | 62,827 total, 53,240 open, 3,921 "open problems solved here", 76,996 Lean proofs [copy, 03:13Z]. The two "open" figures use different definitions |
 | Rate limits | No published number and no rate-limit headers. The guidance is one request every few seconds and not to overload the site [live] |
@@ -180,12 +180,45 @@ None of these is added to MVP scope except where stated.
 | --- | --- | --- |
 | [Andrew Sutherland's verification pages](https://math.mit.edu/~drew/) | Independent re-runs of OpenAI's Lean proofs, covering [BSD](https://math.mit.edu/~drew/openai-bsd/), [abc](https://math.mit.edu/~drew/abc/), [Beal](https://math.mit.edu/~drew/beal/), [exotic 4-sphere](https://math.mit.edu/~drew/exotic4sphere/) and [extended RH](https://math.mit.edu/~drew/erh/) | The strongest replication evidence available. **Included in MVP** as curated evidence records, since it is a handful of pages |
 | [Clay Mathematics Institute](https://www.claymath.org/millennium-problems/) | Prize status for the Millennium Problems | **Included in MVP** as curated positions, since there are seven problems |
-| [Mathfell](https://mathfell.com) | A ledger of 1,555 AI-related results with `claims.json` | Overlaps with claim tracking. Candidate connector after MVP |
+| [Mathfell](https://mathfell.com) | A ledger of 1,555 AI-related results with `claims.json` | Overlaps with claim tracking. Candidate adapter after MVP |
 | [ProofSearch](https://proofsearch.org) | A catalog of all openai/math results with review states | Same |
 | [aimath.robertj1.com](https://aimath.robertj1.com) | 833 records of AI maths results | Same |
 | Wikidata | A possible hub of external identifiers | **[unverified]** The API could not be reached. Not relied on |
 
 **Effect on positioning.** The remaining gap is narrower than the brief assumes, and still real: one page per *problem*, showing where registries disagree and why, in words a layperson can follow. The spec is scoped to that gap.
+
+## Candidate sources for other fields
+
+Checked on 2026-12-23 by reading each source's documentation, except where stated. No API was called and no data was downloaded, so counts are the source's own. None of these is in the MVP. Section 4.11 of the [spec](SPEC.md#411-beyond-mathematics) uses this table.
+
+| Source | Field | Access | License | How it records status | Not verified |
+| --- | --- | --- | --- | --- | --- |
+| [Crossref with Retraction Watch](https://crossref.org/documentation/retrieve-metadata/retraction-watch/) | All | REST API by DOI, and a CSV in a git repository, updated every working day | Site text CC BY 4.0 | Retraction, correction, expression of concern, reinstatement | License of the dataset itself, record count |
+| [FORRT library of repeat studies](https://forrt.org/replication-hub/flora/) | Psychology and social science, open to others | Dataset on Zenodo (10.5281/zenodo.24461022) | Text CC BY 4.0 | Successful, failed, mixed, and codes for re-runs. [3,134 pairs](https://forrt.org/flora-replication-atlas/) | License on the dataset, update cadence, whether an API exists |
+| [SCORE](https://www.cos.io/score) | Social and behavioral science | Data on OSF (10.17605/OSF.IO/DTZX4) | Site text CC BY 4.0 | Reproduced, robust, replicated. About 3,900 claims evaluated | License of the data, overlap with FORRT |
+| [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html) | Astronomy | TAP queries, with CSV and JSON output | Use with acknowledgement | Confirmed, candidate, false positive. [Refuted objects are kept](https://exoplanetarchive.ipac.caltech.edu/docs/faq.html) | Request limits, refresh cadence |
+| [Particle Data Group](https://pdgapi.lbl.gov/doc/about.html) | Particle physics | REST API, Python package, database file | CC BY 4.0 for the 2026 Review | Measured values and limits | Whether evidence status is a field |
+| [Epoch AI benchmarks](https://epoch.ai/benchmarks/use-this-data) | AI capability | CSV archive, Python client | CC BY 4.0 | Its own runs are kept apart from outside runs | Request limits |
+| [GenCC](https://thegencc.org/terms.html) | Genetics | Public database | CC0 1.0 | Definitive, strong, moderate, limited, disputed, refuted, from each expert group separately. In December 2021 it held [15,241 verdicts from 12 groups](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/), and 246 genes had verdicts that conflict for the same disease and inheritance | Download format, current counts |
+| [Cancer biology repeat project](https://www.elifesciences.org/articles/71601) | Biology | Data on OSF (10.17605/osf.io/e5nvr) | None stated on the page | 158 effects from 23 papers, each judged on five criteria. Finished, so it is a one-time import | License of the data |
+| [Brazilian Reproducibility Initiative](https://sciety.org/articles/activity/10.7554/elife.111001.1) | Biology | Not found | Not found | 56 labs, 143 repeats of 56 experiments, 90 judged valid. 20% to 44% repeated, depending on the measure | Where the data is. The paper itself could not be opened |
+| [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known** |
+| [Materials Project](https://legacy.materialsproject.org/terms) | Materials, chemistry | API. Scraping is forbidden, and large downloads need an email first | CC BY 4.0, except the [GNoME set](https://docs.materialsproject.org/llms-full.txt), which is non-commercial | A `theoretical` flag: no known experimental structure matches | Whether a key is needed, request limits |
+| [NREL solar cell records](https://www.nrel.gov/pv/cell-efficiency.html) | Energy | [Spreadsheet](https://nrel.gov/pv/insights/posts/full-record-of-pv-cell-efficiency-data-now-publicly-available.html) of records since 1976 | Chart may be reused with credit. Data terms not stated | A record must be confirmed by a recognized test lab | Record count, data terms |
+| [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Paper is CC BY 4.0. Dataset license not checked | 8,094 IPCC statements, each rated low to very high confidence | Dataset license, IPCC's own terms for reuse |
+| ClinicalTrials.gov | Medicine | REST API v2, no key needed. 603,967 studies on 2026-09-22, according to a [third-party guide](https://intuitionlabs.ai/pdfs/clinicaltrials-gov-api-v2-pipeline.pdf) | Not read | Registration and results status, not whether a finding held up | Terms, request limits |
+| [OpenAlex](https://help.openalex.org/api/) | All, for subjects | API, free without a key for basic use | CC0 | None. Used for the [subject tree](https://help.openalex.org/data/topics/) | The daily limits |
+| [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Dataset files were not opened |
+
+### Similar projects outside mathematics
+
+| Project | What it is | Consequence |
+| --- | --- | --- |
+| [Scientific Challenge Atlas](https://micde.umich.edu/?p=50569), University of Michigan | A public registry of scientific problems that machines could attempt. Four theoretical physics entries at the check | Nearest in purpose. Possible partner. No API or license found |
+| [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) | A long-running list of problems in quantum information | Closed to updates since 2026-12-14. At most a one-time import |
+| [Nanopublications](https://knowledgepixels.com/nanopub-ecosystem-paper/) | A network of small, signed, permanent statements with provenance. 79,672 stored on 2026-05-04 | Study its format before designing the federation feed. It has not been tested against hostile users |
+
+**What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science, condensed matter physics or cryptography. The search was brief, so one may exist.
 
 ## How well records match across sources
 

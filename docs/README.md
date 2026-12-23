@@ -6,10 +6,10 @@ most are placeholders for now.
 
 | Document | Owns | State |
 | --- | --- | --- |
-| `design/` | The specification, decision records, source audit and mockups | In progress |
+| [`design/`](design/SPEC.md) | The specification, decision records, source audit and mockups | Awaiting approval |
 | [`architecture.md`](architecture.md) | How the system is structured | Placeholder |
 | [`tech-stack.md`](tech-stack.md) | What it is built with | Placeholder, constraints listed |
-| [`decisions.md`](decisions.md) | The index of decision records | Ready, no entries yet |
+| [`decisions.md`](decisions.md) | The index of decision records | Ready |
 | [`data-dictionary.md`](data-dictionary.md) | What every entity and field means | Placeholder |
 | [`dependency-map.md`](dependency-map.md) | What happens when a source or vendor fails | Placeholder |
 | [`patterns.md`](patterns.md) | Code conventions to match | Placeholder |

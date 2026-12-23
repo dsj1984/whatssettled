@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What's Settled design</title>
-<meta name="claude:search" content="Design review for What's Settled, a public registry of mathematics problems, claims and verification status. Shows live clickable mockups in a frame with desktop and phone sizes, then audit findings, scope, status model, stack, running cost, build plan and open decisions. Also known as a design spec, product design document or prototype gallery.">
+<meta name="claude:search" content="Design review for What's Settled, a public registry of mathematics problems, claims and verification status. Shows live clickable mockups in a frame with desktop and phone sizes, then audit findings, scope, status model, stack, running cost, build plan and open decisions. Covers automatic source adapters and ten field phases, from mathematics to physics, biology, chemistry, medicine and the humanities. Also known as a design spec, product design document or prototype gallery.">
 <link rel="stylesheet" href="style.css">
 <style>
 .lead{font-size:1.25rem;line-height:1.5;max-width:60ch}
@@ -34,8 +34,8 @@
 <main id="main" class="wrap">
 <section>
 <h1>What’s Settled: the design</h1>
-<p class="lead" style="margin-top:1rem">One page per mathematics problem that says, in plain words, what is claimed, who checked it, what is still open, and where registries disagree. It runs for $0 to $2 a month and takes about 25 working sessions to build.</p>
-<p><a href="#decisions">You settled the five open decisions</a> on Dec 23. What remains is your approval of the design.</p>
+<p class="lead" style="margin-top:1rem">One page per mathematics problem that says, in plain words, what is claimed, who checked it, what is still open, and where registries disagree. It runs for $0 to $2 a month and takes about 27 working sessions to build. Automatic adapters read every source, and the same design then grows to all scientific fields.</p>
+<p><a href="#decisions">You settled all six open decisions</a> on Dec 23. What remains is your approval of the design. New since you last looked: <a href="#adapters">automatic adapters</a> and <a href="#fields">all scientific fields</a>.</p>
 <div class="tabs" role="group" aria-label="Choose a page">
 <button data-p="problem-bsd.html" aria-pressed="true">Problem page</button><button data-p="problem-bsd-expert.html#expert" aria-pressed="false">Expert detail</button><button data-p="home.html" aria-pressed="false">Home</button><button data-p="disagreements.html" aria-pressed="false">Disagreements</button><button data-p="search.html" aria-pressed="false">Search</button><button data-p="browse.html" aria-pressed="false">Browse</button><button data-p="how-it-works.html" aria-pressed="false">How it works</button><button data-p="states.html" aria-pressed="false">Other states</button>
 </div>
@@ -61,13 +61,13 @@
 </ul></div></section>
 
 <section><h2>What gets built first</h2>
-<div class="pair"><div><h3>In</h3><ul><li>About 2,500 problem pages</li><li>Disagreements, with the reason for each</li><li>Plain-language explanations: 25 at launch, then 200</li><li>Search, browse, methodology page</li><li>Public API: “has this been solved, claimed or attempted?”</li><li>Full data download</li></ul></div>
-<div><h3>Out, with room left for it</h3><ul><li>Accounts, submissions, reviews, reputation</li><li>Fields other than mathematics</li><li>Pages for all 62,850 Left to Solve records. They answer in the API only</li><li>Solved totals or rankings of labs</li></ul></div></div>
+<div class="pair"><div><h3>In</h3><ul><li>About 2,500 problem pages</li><li>Disagreements, with the reason for each</li><li>Plain-language explanations: 25 at launch, then 200</li><li>Search, browse, methodology page</li><li>Public API: “has this been solved, claimed or attempted?”</li><li>Full data download</li><li>The adapter kit, so later sources are cheap to add</li></ul></div>
+<div><h3>Out, with room left for it</h3><ul><li>Accounts, submissions, reviews, reputation</li><li>Other fields, which follow in <a href="#fields">planned phases</a></li><li>Pages for all 62,850 Left to Solve records. They answer in the API only</li><li>Solved totals or rankings of labs</li></ul></div></div>
 <p style="margin-top:1rem"><b>Built-in stop point:</b> if fewer than 25 disagreements survive a manual check after the third milestone, the premise is wrong and the build stops.</p></section>
 
 <section><h2>How it works</h2>
 <ol class="flow">
-<li><b>Fetch</b>Six sources, twice a day, with raw copies kept.</li>
+<li><b>Fetch</b>Adapters read six sources, up to twice a day, and keep raw copies.</li>
 <li><b>Match</b>Exact names and links join records. Similar titles only suggest.</li>
 <li><b>Record</b>Who said what, when, where, about which wording. Never overwritten.</li>
 <li><b>Compare</b>Fixed rules write the headline and find disagreements.</li>
@@ -78,6 +78,43 @@
 <li><b>Nine separate records replace “solved”.</b> The page shows which exist and which are empty. No scores, no green or red.</li>
 <li><b>Copies are not votes.</b> When one site copies another, the data says so.</li>
 </ul></div></section>
+
+<section id="adapters"><h2>Automatic adapters</h2>
+<p class="prose">Each source is read by an adapter: a short description of the source plus two small functions. A shared kit does the fetching, politeness, copies, tests and change detection. A clean source should take about half a session to add, and an awkward one up to two.</p>
+<ol class="flow">
+<li><b>Score</b>Stable IDs, clear status words, a machine format, fresh, independent. Terms and license must allow it.</li>
+<li><b>Draft</b>An agent writes the adapter and tests it on saved real responses.</li>
+<li><b>Shadow</b>It runs for seven days and publishes nothing.</li>
+<li><b>Live</b>You approve one report. After that it runs by itself.</li>
+<li><b>Repair</b>If the source changes, the run stops and an agent proposes a fix. You merge it.</li>
+</ol>
+<div class="prose" style="margin-top:1.5rem"><ul>
+<li><b>AI never decides a status during a run.</b> It drafts adapters and repairs, which arrive as pull requests.</li>
+<li><b>Broken sources fail safely.</b> The last good data stays up with its date.</li>
+<li><b>Sites that refuse automated reading get no adapter.</b> The Erdős Problems site is one, so we read its public data file instead.</li>
+<li><b>At launch:</b> the kit and six sources. Agent repairs and a monthly search for new sources come next.</li>
+</ul></div></section>
+
+<section id="fields"><h2>From mathematics to every field</h2>
+<p class="prose">Mathematics launches alone. Other sciences have few lists of open problems, but good records of findings that others repeated, refuted or retracted. So the page stays the same and asks a different question: did it hold up?</p>
+<table class="stack"><caption>Field phases</caption><thead><tr><th scope="col">Phase</th><th scope="col">Fields</th><th scope="col">What a page asks</th><th scope="col">First sources</th><th scope="col">Sessions</th></tr></thead><tbody>
+<tr><th scope="row">0. Launch</th><td data-l="Fields">Mathematics</td><td data-l="Asks">Is it proved, and who checked?</td><td data-l="Sources">Six, listed in the audit</td><td data-l="Sessions">27</td></tr>
+<tr><th scope="row">1</th><td data-l="Fields">Retractions in all fields. Theoretical computer science, quantum information, mathematical physics</td><td data-l="Asks">Was the paper withdrawn?</td><td data-l="Sources"><a href="https://crossref.org/documentation/retrieve-metadata/retraction-watch/">Crossref with Retraction Watch</a>, <a href="https://arxiv.org/pdf/2610.37739">OpenFrontiers</a></td><td data-l="Sessions">6</td></tr>
+<tr><th scope="row">2. Your choice</th><td data-l="Fields">Psychology, social science, economics, business</td><td data-l="Asks">Did it hold up when others tried it?</td><td data-l="Sources"><a href="https://forrt.org/flora-replication-atlas/">FORRT</a>, with 3,134 study-and-repeat pairs, <a href="https://www.cos.io/score">SCORE</a></td><td data-l="Sessions">6</td></tr>
+<tr><th scope="row">3</th><td data-l="Fields">Physics and astronomy</td><td data-l="Asks">Is it confirmed, a candidate, or refuted?</td><td data-l="Sources"><a href="https://exoplanetarchive.ipac.caltech.edu/docs/faq.html">NASA Exoplanet Archive</a>, <a href="https://pdgapi.lbl.gov/doc/about.html">Particle Data Group</a></td><td data-l="Sessions">5</td></tr>
+<tr><th scope="row">4</th><td data-l="Fields">Computing and AI</td><td data-l="Asks">Do outside runs match the claimed score?</td><td data-l="Sources"><a href="https://epoch.ai/benchmarks/use-this-data">Epoch AI</a></td><td data-l="Sessions">5</td></tr>
+<tr><th scope="row">5</th><td data-l="Fields">Biology: genetics, neuroscience, microbiology, ecology</td><td data-l="Asks">Do expert groups agree? Did the experiment repeat?</td><td data-l="Sources"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/">GenCC</a>, with 246 genes in conflict in 2021, <a href="https://www.elifesciences.org/articles/71601">cancer biology repeats</a></td><td data-l="Sessions">6</td></tr>
+<tr><th scope="row">6</th><td data-l="Fields">Chemistry, materials, energy, engineering</td><td data-l="Asks">Was it made? Who measured the record?</td><td data-l="Sources"><a href="https://legacy.materialsproject.org/terms">Materials Project</a>, <a href="https://www.nrel.gov/pv/cell-efficiency.html">NREL solar records</a></td><td data-l="Sessions">5</td></tr>
+<tr><th scope="row">7</th><td data-l="Fields">Earth, climate, environment, agriculture</td><td data-l="Asks">How sure are the assessments, and has that changed?</td><td data-l="Sources"><a href="https://arxiv.org/html/2311.17107v1">IPCC statements</a>. A second source is missing</td><td data-l="Sessions">5</td></tr>
+<tr><th scope="row">8</th><td data-l="Fields">Medicine and health</td><td data-l="Asks">Did later trials agree with the first?</td><td data-l="Sources">ClinicalTrials.gov, FORRT</td><td data-l="Sessions">6</td></tr>
+<tr><th scope="row">9</th><td data-l="Fields">Humanities, starting with archaeology. Cryptography</td><td data-l="Asks">Who argues what, on which evidence?</td><td data-l="Sources">None found. Needs partners</td><td data-l="Sessions">5</td></tr>
+</tbody></table>
+<p>That is about 49 sessions after launch, one phase at a time. Each phase starts when the last has been stable for 60 days and your time is under 4 hours a month. The first gap is 30 days. The order after phase 2 can change without changing the design. Medicine comes late because errors there can hurt people.</p>
+<h3>What a page would say in psychology</h3>
+<p class="prose">“Does using willpower make you worse at the next task?” A <a href="https://doi.org/10.1037/0022-3514.74.5.1252">1998 paper</a> said yes. Repeats in about <a href="https://doi.org/10.1177/1745691616652873">two dozen labs in 2016</a> and in <a href="https://doi.org/10.1177/0956797621989733">36 labs in 2021</a> found no effect. Two researchers disputed the 2016 method. The headline would be: <b>“Reported, but independent repeats did not find it.”</b> The objection is listed too. <span class="dim">Facts from <a href="https://en.wikipedia.org/wiki/Ego_depletion">Wikipedia</a>, read Dec 23, 2026.</span></p>
+<h3>Left out of every phase</h3>
+<p class="prose">Politics and news fact-checking, legal questions, forecasts and personal health advice. They have no agreed way to check a claim, others serve them, or an error could hurt someone.</p>
+<p style="margin-top:1rem"><b>Before any field opens:</b> a live source and a second one in shadow, no false match in 100 test pairs, a passed ten-second test, and 20 pages read by someone who works in that field. Finding that reader is the one new recurring ask on your time.</p></section>
 
 <section><h2>Stack</h2>
 <p>Your usual stack, minus the parts that would sit idle.</p>
@@ -96,13 +133,13 @@
 <tr><th scope="row">10 times</th><td data-l="Page views">500,000</td><td data-l="API calls">1 million</td><td data-l="Problems">25,000</td><td data-l="Cost">$6 to $16</td></tr>
 <tr><th scope="row">100 times</th><td data-l="Page views">5 million</td><td data-l="API calls">10 million</td><td data-l="Problems">250,000</td><td data-l="Cost">$15 to $85</td></tr>
 </tbody></table>
-<p>The first 200 explanations cost about $34 once. The first cliff is 20,000 files, at about 9,000 problems, and the fix is Cloudflare’s $5 plan.</p></section>
+<p>The first 200 explanations cost about $34 once. The first cliff is 20,000 files, at about 9,000 problems, and the fix is Cloudflare’s $5 plan. All planned fields together should fit the “10 times” row. That is an estimate, because a page exists only where a check is on record.</p></section>
 
 <section><h2>Build plan</h2>
-<p>About 25 sessions. A session is one focused block of agent-assisted work that you review at the end. These are estimates.</p>
+<p>About 27 sessions. A session is one focused block of agent-assisted work that you review at the end. These are estimates.</p>
 <ol class="plan">
 <li><b>Skeleton live</b><span>Repositories, checks, preview site, redirects</span><span class="n">3 sessions</span></li>
-<li><b>Three sources in</b><span>Formal Conjectures, Erdős problems, Left to Solve</span><span class="n">4 sessions</span></li>
+<li><b>Adapter kit and three sources</b><span>Formal Conjectures, Erdős problems, Left to Solve</span><span class="n">6 sessions</span></li>
 <li><b>Matching and disagreements</b><span>200 test pairs with no false match. Stop-or-go check</span><span class="n">4 sessions</span></li>
 <li><b>Problem pages</b><span>Four of five people pass the ten-second test</span><span class="n">4 sessions</span></li>
 <li><b>Evidence sources</b><span>OpenAI, Palomar, Crescent, independent checks</span><span class="n">3 sessions</span></li>
@@ -110,7 +147,7 @@
 <li><b>First 25 explanations</b><span>Real cost measured, featured ones read by you</span><span class="n">3 sessions</span></li>
 <li><b>Launch</b><span>Facts re-checked, rollback rehearsed. Messages to sources follow</span><span class="n">2 sessions</span></li>
 </ol>
-<p style="margin-top:1rem"><b>Afterwards:</b> about 3 hours of your time a month. The review queue is capped at 25 items and hand-entered facts at 100, so upkeep cannot grow without limit.</p></section>
+<p style="margin-top:1rem"><b>Afterwards:</b> about 3 hours of your time a month. The review queue is capped at 25 items and hand-entered facts at 100, so upkeep cannot grow without limit. Each later field phase would take about 5 or 6 sessions.</p></section>
 
 <section id="decisions"><h2>Decisions you made</h2>
 <ol class="dec">
@@ -119,6 +156,7 @@
 <li><h3>Publish explanations no person has read?</h3><p><b>Decided on Dec 23: yes, clearly labeled, with the top 10 read by you.</b> Waiting for you to read them all means about 10 at launch.</p></li>
 <li><h3>Whose name is on it?</h3><p><b>Decided on Dec 23: Area Code Technologies, with you named as maintainer.</b> Trust needs a person.</p></li>
 <li><h3>Contact the sources before launch?</h3><p><b>Decided on Dec 23: no. Launch first, then you send the messages.</b> Launch does not wait on replies, so featured facts are re-checked on launch day.</p></li>
+<li><h3>Which big field comes first after mathematics?</h3><p><b>Decided on Dec 23: psychology and social science.</b> It has the widest interest and open data. It also needs the hardest change to the wording. Astronomy has cleaner data but fewer disagreements, and AI claims go out of date fastest.</p></li>
 </ol></section>
 
 <section><h2>Full detail</h2>
