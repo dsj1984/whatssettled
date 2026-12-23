@@ -1,28 +1,33 @@
 # Data dictionary
 
-> **Placeholder.** Nothing here is decided yet. Until it is filled in, use
-> `docs/design/SPEC.md`.
+This document says where the meaning of every stored entity and field is
+defined. The definitions themselves are in code, so they cannot drift from it.
 
-This document owns the meaning of every stored entity and field.
+| Question | Where it is answered |
+| --- | --- |
+| What each entity means, and why statements carry the status | [SPEC 3.1](design/SPEC.md#31-entities) |
+| ID formats, and what happens when problems merge or split | [SPEC 3.2](design/SPEC.md#32-canonical-identifiers), `packages/core/src/ids.ts` |
+| Status dimensions, their values and labels | `packages/core/src/dimensions.ts` |
+| What a source can say, and what a claim can do | `packages/core/src/vocab/` |
+| Every table: fields, types and allowed values | `packages/core/src/records.ts` |
+| Keys, and how each table is split into files | `packages/core/src/tables.ts` |
+| Foreign keys, constraints and indexes | `packages/db/src/schema.ts` |
 
-## Entities
+## Rules that hold everywhere
 
-_To fill in: each entity, its purpose and its relationships._
+- Names are `snake_case` and identical in SQL, NDJSON, the API and TypeScript.
+- Columns ending in `_json` hold real objects outside SQL.
+- Every column is always present. An unknown value is `null`, never missing.
+- `observed_at` is when we saw something, always in UTC. `asserted_at` is when
+  the source says it happened, often only a day, and `null` when it does not say.
+- Links must be `http` or `https`. Anything else is refused when a row is read
+  or written.
 
-## Identifiers
+## Files and database
 
-_To fill in: the canonical ID format and what happens to an ID when problems
-merge or split._
+The record is the NDJSON files in the data repository: `records/<table>/` for
+history, `derived/<table>/` for rows rebuilt on every run, and `ids/` for the
+ledgers of issued IDs. `RecordStore` in `packages/core` reads and writes them.
 
-## Status dimensions
-
-_To fill in: each dimension, its allowed values, and who or what can assert it._
-
-## Provenance fields
-
-_To fill in: the fields every assertion carries._
-
-## Tables
-
-_To fill in: fields, types, keys and indexes, or a link to the schema if it
-documents itself._
+The SQLite file is built from those files with
+`pnpm build:db <data repository> <output.sqlite>` and is never edited.

@@ -10,7 +10,7 @@ most are placeholders for now.
 | [`architecture.md`](architecture.md) | How the system is structured | Placeholder |
 | [`tech-stack.md`](tech-stack.md) | What it is built with | Placeholder, constraints listed |
 | [`decisions.md`](decisions.md) | The index of decision records | Ready |
-| [`data-dictionary.md`](data-dictionary.md) | What every entity and field means | Placeholder |
+| [`data-dictionary.md`](data-dictionary.md) | What every entity and field means | Ready |
 | [`dependency-map.md`](dependency-map.md) | What happens when a source or vendor fails | Placeholder |
 | [`patterns.md`](patterns.md) | Code conventions to match | Placeholder |
 | [`testing-strategy.md`](testing-strategy.md) | What is tested, and at which level | Placeholder |
