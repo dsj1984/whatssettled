@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Generated files: collapsed in pull request diffs.
+pnpm-lock.yaml linguist-generated=true
+.agents/** linguist-generated=true

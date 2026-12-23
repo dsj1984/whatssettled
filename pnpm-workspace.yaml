@@ -1,0 +1,31 @@
+# pnpm settings. Nothing here decides the app's folder layout: add `packages:`
+# when the scaffold creates workspaces.
+
+# Supply-chain hardening: no git or tarball dependencies hidden in
+# sub-dependencies, no silent downgrades, and a 7-day (10080-minute) wait
+# before a newly published version can be installed.
+blockExoticSubdeps: true
+trustPolicy: no-downgrade
+minimumReleaseAge: 10080
+# Mandrel is maintained by this repository's owner, so it skips the wait.
+minimumReleaseAgeExclude:
+  - mandrel
+
+# Mandrel's scripts under .agents/ import their runtime packages by bare name,
+# which only resolves in a hoisted node_modules.
+nodeLinker: hoisted
+
+# Keep pnpm's own binary out of the lockfile, so dependency scanners read one
+# plain document.
+pmOnFail: ignore
+
+# Exact versions only: Renovate moves them, and the diff says what changed.
+savePrefix: ""
+
+# Install scripts are off by default. Approve one only when it is needed.
+allowBuilds:
+  "@biomejs/biome": true
+  # core-js only prints a banner.
+  core-js: false
+  esbuild: true
+  mandrel: true

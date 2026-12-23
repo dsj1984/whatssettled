@@ -1,0 +1,61 @@
+# Contributing
+
+## Setup
+
+You need Node 26 (the exact version is in `.nvmrc`; 22.22.1 and later also
+work) and pnpm. Corepack installs the right pnpm version:
+
+```sh
+corepack enable
+pnpm install
+```
+
+`pnpm install` also sets up the Git hooks and generates Mandrel's slash
+commands.
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `pnpm run check` | Lint, typecheck and test: what CI runs on code |
+| `pnpm run lint` | Biome (code, JSON, CSS) and markdownlint (Markdown) |
+| `pnpm run lint:fix` | Apply Biome's safe fixes and formatting |
+| `pnpm run typecheck` | TypeScript, strict mode |
+| `pnpm run test` | Vitest, once |
+| `pnpm run test:watch` | Vitest, re-running on change |
+
+Tests are named `*.test.ts` and live beside the code or in `tests/`.
+
+## Git hooks
+
+- **Before a commit:** lints and formats the staged files.
+- **Commit message:** must be a
+  [Conventional Commit](https://www.conventionalcommits.org/).
+- **Before a push:** typecheck.
+
+## CI
+
+Every pull request runs `.github/workflows/ci.yml`:
+
+- **Lint, typecheck, test**, plus the pull request title, which becomes the
+  commit message on `main`.
+- **Secrets and workflows:** gitleaks over the full history, and actionlint and
+  zizmor over the workflows.
+- **New vulnerable dependencies:** blocks a pull request that adds a dependency
+  with a known high or critical advisory.
+
+`ci-required` passes only when all of these do. It is the one check branch
+protection requires, so new jobs never need a settings change: add the job to
+its `needs` list.
+
+CodeQL runs separately and reports under the Security tab.
+
+## Dependencies
+
+Versions are exact, and pnpm will not install one published less than 7 days
+ago. Renovate opens one pull request a week for minor and patch updates and
+merges it when CI passes. Major updates wait for approval on the Dependency
+Dashboard issue.
+
+Mandrel is the exception: upgrade it with `pnpm exec mandrel update`, which also
+regenerates `.agents/`.
