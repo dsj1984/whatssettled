@@ -38,13 +38,12 @@ Tests are named `*.test.ts` and live beside the code or in `tests/`.
 Every pull request runs `.github/workflows/ci.yml`:
 
 - **Lint, typecheck, test**, plus the pull request title, which becomes the
-  commit message on `main`.
+  commit message on `main`. When the lockfile changes, it also fails on any
+  dependency with a known high or critical advisory.
 - **Secrets and workflows:** gitleaks over the full history, and actionlint and
   zizmor over the workflows.
-- **New vulnerable dependencies:** blocks a pull request that adds a dependency
-  with a known high or critical advisory.
 
-`ci-required` passes only when all of these do. It is the one check branch
+`ci-required` passes only when both of these do. It is the one check branch
 protection requires, so new jobs never need a settings change: add the job to
 its `needs` list.
 

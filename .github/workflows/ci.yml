@@ -27,6 +27,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          # The merge commit and its parents, to compare against the base.
+          fetch-depth: 2
           persist-credentials: false
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -53,6 +55,13 @@ jobs:
       - name: Test
         if: ${{ !cancelled() }}
         run: pnpm run test
+      # Only when the lockfile changed, so an advisory published against
+      # something already on main does not block unrelated work.
+      - name: Vulnerable dependencies
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        run: |
+          git diff --quiet HEAD^1 HEAD -- pnpm-lock.yaml ||
+            pnpm audit --audit-level high
 
   security:
     name: Secrets and workflows
@@ -79,21 +88,9 @@ jobs:
         if: ${{ !cancelled() }}
         run: zizmor --offline --min-severity medium .github
 
-  dependencies:
-    name: New vulnerable dependencies
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    steps:
-      # Compares the pull request with its base, so an advisory published
-      # against something already on main does not block unrelated work.
-      - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
-        with:
-          fail-on-severity: high
-
   ci-required:
     name: ci-required
-    needs: [checks, security, dependencies]
+    needs: [checks, security]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 5
