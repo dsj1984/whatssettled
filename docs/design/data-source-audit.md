@@ -170,7 +170,7 @@ A nightly link check on OEIS is not needed. The A-number format is validated by 
 
 **What it does not do.** It has no problem identity, no comparison between registries, no plain-language page, and it grows only by hand. It had no entry for BSD, the Jacobian conjecture or the smooth Poincaré conjecture at the check. Hand curation has a visible cost: the Beal entry said no outside check existed as of 12-15, while [Sutherland's page](https://math.mit.edu/~drew/beal/) reports completed checks updated the same day.
 
-**Use:** ingest as evidence events with credit. Propose cooperation before launch.
+**Use:** ingest as evidence events with credit. Propose cooperation after launch.
 
 ## Additional sources found
 

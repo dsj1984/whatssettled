@@ -1379,7 +1379,7 @@ This is an engineering reading of the licenses and not legal advice.
 ### 7.4 Relations with sources
 
 - Sources are credited by name wherever their data appears. We send readers to them, and do not try to replace them.
-- Before launch, write to each source with a preview of its page and the list of differences we found.
+- Right after launch, write to each source with a link to its page and the list of differences we found. Until then they have had no chance to correct us, so every featured fact is re-checked on launch day.
 - **Correction or opt-out:** a source can ask for a fix, a different description, or removal. Removal is honored for anything beyond bare facts and links, within 7 days, and is noted publicly.
 - **Labs** can add a response, which is shown on the claim with their name. They cannot have a public claim removed because it is unwelcome.
 - **Priority disputes:** we record who claimed what and when, with links. We do not say who was first. If parties disagree, both accounts appear.
@@ -1429,9 +1429,9 @@ The other 175 explanations follow in weekly batches of about 45, once the first 
 - [ ] Error form and email address tested from outside
 - [ ] Rate limit and spend cap tested
 - [ ] Rollback rehearsed once
-- [ ] Every source told, with at least 7 days to answer
 - [ ] All facts on featured pages re-checked on launch day
 - [ ] Announcement: a post on the owner's site, the Lean community Zulip, Hacker News, and a note to the maintainers of each source. Lead with one finding from the disagreement index
+- [ ] After launch: messages to each source, drafted beforehand and sent by the owner
 
 ### 8.3 Maintenance
 
@@ -1467,11 +1467,11 @@ The owner settled all five on 2026-12-23. The table keeps the options that were 
 
 | # | Decision | Options | Recommendation | State |
 | --- | --- | --- | --- | --- |
-| 1 | **Go ahead, given that claim trackers now exist?** Crescent, Mathfell and ProofSearch did not feature in the brief | (a) Build as scoped here: by problem, disagreements, plain language. (b) Offer the disagreement index to Crescent as a joint feature. (c) Stop | **Decided 2026-12-23: (a).** Write to Crescent first | Settled |
+| 1 | **Go ahead, given that claim trackers now exist?** Crescent, Mathfell and ProofSearch did not feature in the brief | (a) Build as scoped here: by problem, disagreements, plain language. (b) Offer the disagreement index to Crescent as a joint feature. (c) Stop | **Decided 2026-12-23: (a)** | Settled |
 | 2 | **Data license** | CC BY 4.0, CC0, or CC BY-SA 4.0 | **Decided 2026-12-23: CC BY 4.0.** See [ADR 0010](decisions/0010-licensing.md) | Settled |
 | 3 | **Publish explanations no person has read?** | (a) Yes, labeled, with featured ones read by you. (b) Only ones you have read, about 10 at launch | **Decided 2026-12-23: (a)** | Settled |
 | 4 | **Whose name is on it?** | (a) Area Code Technologies, with you named as maintainer. (b) Company only | **Decided 2026-12-23: (a).** Trust needs a person | Settled |
-| 5 | **Contact sources before launch?** The messages would come from you | (a) Yes, 7 days ahead. (b) Launch first | **Decided 2026-12-23: (a).** They are partners and will spot our errors. Launch waits until the owner has sent the messages | Settled |
+| 5 | **Contact sources before launch?** The messages would come from you | (a) Yes, 7 days ahead. (b) Launch first | (a) was recommended. **Decided 2026-12-23: (b).** Launch first, then the owner sends the messages | Settled |
 
 ### 8.6 Where the brief's requirements are met
 
