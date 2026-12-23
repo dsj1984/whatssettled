@@ -1,0 +1,104 @@
+# The merge gate. Branch protection requires one check, `ci-required`, which
+# passes only when every other job here passed or was deliberately skipped.
+# To add a job, also add it to `ci-required`'s `needs` (a test enforces this).
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+    # `edited` re-checks the title, which becomes the squash commit message.
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Lint, typecheck, test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The merge commit and its parents, to compare against the base.
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Pull request title
+        if: github.event_name == 'pull_request'
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: printf '%s\n' "$PR_TITLE" | pnpm exec commitlint --verbose
+      # Each check runs even when an earlier one failed, so one run reports
+      # everything there is to fix.
+      - name: Biome
+        if: ${{ !cancelled() }}
+        run: pnpm run lint:biome --reporter=github
+      - name: Markdown
+        if: ${{ !cancelled() }}
+        run: pnpm run lint:md
+      - name: Typecheck
+        if: ${{ !cancelled() }}
+        run: pnpm run typecheck
+      - name: Test
+        if: ${{ !cancelled() }}
+        run: pnpm run test
+      # Only when the lockfile changed, so an advisory published against
+      # something already on main does not block unrelated work.
+      - name: Vulnerable dependencies
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        run: |
+          git diff --quiet HEAD^1 HEAD -- pnpm-lock.yaml ||
+            pnpm audit --audit-level high
+
+  security:
+    name: Secrets and workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install pinned tools
+        run: |
+          scripts/ci/install-tool.sh gitleaks
+          scripts/ci/install-tool.sh actionlint
+          scripts/ci/install-tool.sh zizmor
+      # Full history, not just the diff: this repository is public, so a secret
+      # removed in a later commit has still leaked.
+      - name: Secrets (gitleaks)
+        run: gitleaks git --redact --verbose .
+      - name: Workflow syntax (actionlint)
+        if: ${{ !cancelled() }}
+        run: actionlint
+      - name: Workflow security (zizmor)
+        if: ${{ !cancelled() }}
+        run: zizmor --offline --min-severity medium .github
+
+  ci-required:
+    name: ci-required
+    needs: [checks, security]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Every job passed or was skipped
+        env:
+          FAILED: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          echo "$RESULTS"
+          test "$FAILED" = false

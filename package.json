@@ -4,13 +4,39 @@
   "private": true,
   "license": "MIT",
   "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22.22.1 <27"
+  },
   "scripts": {
+    "check": "pnpm run lint && pnpm run typecheck && pnpm run test",
+    "lint": "pnpm run lint:biome && pnpm run lint:md",
+    "lint:biome": "biome check --error-on-warnings .",
+    "lint:md": "markdownlint-cli2",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "sync:commands": "node .agents/scripts/sync-claude-commands.js",
     "sync:agents": "node .agents/scripts/sync-claude-agents.js",
-    "prepare": "node -e \"process.exit(require('fs').existsSync('.agents/scripts')?1:0)\" || (node .agents/scripts/sync-claude-commands.js && node .agents/scripts/sync-claude-agents.js)",
+    "prepare": "husky && node .agents/scripts/sync-claude-commands.js && node .agents/scripts/sync-claude-agents.js",
     "bootstrap": "node .agents/scripts/bootstrap.js"
   },
   "dependencies": {
     "mandrel": "2.148.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@types/node": "26.6.12",
+    "husky": "9.1.7",
+    "lint-staged": "17.7.0",
+    "markdownlint-cli2": "0.24.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2",
+    "yaml": "2.9.1"
   }
 }

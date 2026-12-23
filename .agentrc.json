@@ -7,10 +7,14 @@
       "docsRoot": "docs",
       "tempRoot": "temp"
     },
-    "docsContextFiles": [
-      "design/SPEC.md",
-      "design/data-source-audit.md"
-    ]
+    "docsContextFiles": ["design/SPEC.md", "design/data-source-audit.md"],
+    "commands": {
+      "test": "pnpm run test",
+      "typecheck": "pnpm run typecheck",
+      "lint": "pnpm run lint",
+      "formatCheck": "pnpm run format:check",
+      "formatWrite": "pnpm run format"
+    }
   },
   "github": {
     "owner": "dsj1984",
@@ -18,7 +22,12 @@
     "operatorHandle": "@dsj1984",
     "projectNumber": null,
     "branchProtection": {
-      "enforce": false
+      "requiredChecks": [
+        {
+          "name": "ci-required",
+          "cmd": ["pnpm", "run", "check"]
+        }
+      ]
     }
   }
 }
