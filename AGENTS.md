@@ -12,16 +12,19 @@ What's Settled is a public registry of problems, claims and verification
 status. The design specification lives in `docs/design/`; build work executes
 against it. Nothing is scaffolded until the spec is approved.
 
-## Mandrel settings to finish with the app scaffold
+## Commands and checks
 
-The Story that scaffolds the app must also:
+`pnpm run check` runs everything CI runs on code: lint, typecheck and tests.
+Run it before you push. `pnpm run lint:fix` fixes most lint and format errors.
+[CONTRIBUTING.md](CONTRIBUTING.md) has setup, the other commands and the CI
+rules.
 
-- Add `test`, `lint` and `typecheck` scripts to `package.json`. Mandrel's close
-  gates call them by those names and fail while they are missing.
-- Pick the formatter. The `formatCheck` gate defaults to Biome; set
-  `project.commands.formatCheck` and `formatWrite` in `.agentrc.json` if the
-  project uses something else.
-- Add a CI workflow, list its check names in
-  `github.branchProtection.requiredChecks`, and remove
-  `github.branchProtection.enforce: false`. Protection stays off until then,
-  because required checks that nothing reports would block every merge.
+- Pull requests are squashed, so the title must be a Conventional Commit
+  (`feat: …`, `fix: …`, `docs: …`). CI checks it.
+- Pin dependencies to exact versions. pnpm refuses versions published less than
+  7 days ago; pick an older one instead of adding an exception.
+- `.agents/` is generated. Change it only with `mandrel update`.
+
+The Story that scaffolds the app must also extend these to cover it:
+`tsconfig.json` `include` (and `astro check` for `.astro` files), a build step
+in the `checks` job, and browser and accessibility tests with Playwright.

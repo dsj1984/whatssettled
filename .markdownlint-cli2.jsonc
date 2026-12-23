@@ -1,0 +1,16 @@
+{
+  "globs": ["**/*.md"],
+  "gitignore": true,
+  "ignores": [".agents/**", ".claude/**", "**/CHANGELOG.md"],
+  "config": {
+    "default": true,
+    // Line length and table layout are not worth failing a build over.
+    "MD013": false,
+    "MD060": false,
+    // The same heading may repeat under different parents.
+    "MD024": { "siblings_only": true },
+    // Inline HTML and front matter are legitimate here.
+    "MD033": false,
+    "MD041": false
+  }
+}
