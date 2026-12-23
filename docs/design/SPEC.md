@@ -1463,14 +1463,14 @@ This is the main way the project could fail. Each has a fixed limit.
 
 ### 8.5 Decisions for the owner
 
-Decisions 1 to 3 are settled. Decisions 4 and 5 are open, and the build can start on their defaults.
+Decisions 1 to 4 are settled. Decision 5 is open, and the build can start on its default.
 
 | # | Decision | Options | Recommendation | Default if unanswered |
 | --- | --- | --- | --- | --- |
 | 1 | **Go ahead, given that claim trackers now exist?** Crescent, Mathfell and ProofSearch did not feature in the brief | (a) Build as scoped here: by problem, disagreements, plain language. (b) Offer the disagreement index to Crescent as a joint feature. (c) Stop | **Decided 2026-12-23: (a).** Write to Crescent first | Settled |
 | 2 | **Data license** | CC BY 4.0, CC0, or CC BY-SA 4.0 | **Decided 2026-12-23: CC BY 4.0.** See [ADR 0010](decisions/0010-licensing.md) | Settled |
 | 3 | **Publish explanations no person has read?** | (a) Yes, labeled, with featured ones read by you. (b) Only ones you have read, about 10 at launch | **Decided 2026-12-23: (a)** | Settled |
-| 4 | **Whose name is on it?** | (a) Area Code Technologies, with you named as maintainer. (b) Company only | **(a)**. Trust needs a person, and it serves the personal-brand aim | (a) |
+| 4 | **Whose name is on it?** | (a) Area Code Technologies, with you named as maintainer. (b) Company only | **Decided 2026-12-23: (a).** Trust needs a person | Settled |
 | 5 | **Contact sources before launch?** The messages would come from you | (a) Yes, 7 days ahead. (b) Launch first | **(a)**. They are partners and will spot our errors | (a), and launch waits for you to send them |
 
 ### 8.6 Where the brief's requirements are met
