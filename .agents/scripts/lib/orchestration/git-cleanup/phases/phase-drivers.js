@@ -1,0 +1,287 @@
+/**
+ * Per-phase drivers for git-cleanup. Each exported `runXPhase` composes a
+ * pure `decideXPhase` (returns an action record) with an impure
+ * `executeXPhase`, prompting in between for `prompt-then-execute`.
+ *
+ * Every `runXPhase` takes an optional trailing `deps` bag: `prompt` (and
+ * `promptStash` for the stash phase) replaces the readline prompt, and every
+ * other key is forwarded to the phase module's plan / execute ctx as an
+ * injected seam (`fetchFn`, `deleteLocalFn`, `pruneFn`, `stashListerFn`, …).
+ * The CLI passes none, so production binds the real git / readline.
+ *
+ * @module lib/orchestration/git-cleanup/phases/phase-drivers
+ */
+
+import { Logger } from '../../../Logger.js';
+import { executeCleanup, planCleanup } from './branches.js';
+import { executeFastForward, planFastForward } from './fast-forward.js';
+import { buildGlobFilter } from './filters.js';
+import { promptStashDecision, promptYesNo } from './prompts.js';
+import { executePrune } from './prune.js';
+import {
+  renderCandidateList,
+  renderDeferredLine,
+  renderExecutionLine,
+  renderExecutionSummary,
+  renderPruneLine,
+} from './render.js';
+import {
+  buildAllowlistDecider,
+  executeStashes,
+  planStashes,
+} from './stashes.js';
+
+const TAG = '[git-cleanup]';
+
+function emitCandidateList(plan, opts, baseBranch) {
+  for (const l of renderCandidateList({ plan, opts, baseBranch }))
+    Logger.info(l);
+}
+
+function emitExecutionHuman(result) {
+  for (const r of result.worktrees) {
+    Logger.info(renderExecutionLine(r, 'worktree'));
+  }
+  for (const r of result.local) Logger.info(renderExecutionLine(r, 'local'));
+  for (const r of result.remote) Logger.info(renderExecutionLine(r, 'remote'));
+  for (const d of result.deferred ?? []) {
+    Logger.warn(renderDeferredLine(d));
+  }
+  const pruneLine = renderPruneLine(result.prune);
+  if (pruneLine) Logger.info(pruneLine);
+  const summary = renderExecutionSummary(result);
+  if (result.ok) Logger.info(summary);
+  else Logger.error(summary);
+}
+
+function decideFastForwardPhase(state) {
+  const { plan, opts, baseBranch, cwd } = state;
+  if (!plan.runnable) {
+    return {
+      kind: 'skip',
+      result: {
+        ok: true,
+        applied: false,
+        skipped: true,
+        reason: plan.reason,
+        behind: plan.behind ?? 0,
+      },
+      logMessage: `${TAG} ⏭️  ${baseBranch} skipped: ${plan.reason}`,
+    };
+  }
+  if (opts.dryRun) {
+    return {
+      kind: 'dry-run',
+      result: {
+        ok: true,
+        applied: false,
+        skipped: true,
+        reason: 'dry-run',
+        behind: plan.behind,
+      },
+      logMessage: `${TAG} DRY RUN — would fast-forward ${baseBranch} by ${plan.behind} commit(s)`,
+    };
+  }
+  const executeArgs = { cwd, baseBranch, plan };
+  if (!opts.yes) {
+    return {
+      kind: 'prompt-then-execute',
+      promptMessage: `${TAG} Fast-forward ${baseBranch} by ${plan.behind} commit(s)?`,
+      declinedResult: {
+        ok: true,
+        applied: false,
+        skipped: true,
+        reason: 'declined',
+        behind: plan.behind,
+      },
+      executeArgs,
+    };
+  }
+  return { kind: 'execute', executeArgs };
+}
+
+function executeFastForwardPhase(action, seams) {
+  if (action.kind === 'execute') {
+    return executeFastForward({ ...action.executeArgs, ...seams });
+  }
+  Logger.info(action.logMessage);
+  return action.result;
+}
+
+export async function runFastForwardPhase(opts, cwd, baseBranch, deps = {}) {
+  const { prompt = promptYesNo, ...seams } = deps;
+  Logger.info(`${TAG} ── phase: fast-forward-main ──`);
+  const plan = planFastForward({ cwd, baseBranch, ...seams });
+  const action = decideFastForwardPhase({ plan, opts, baseBranch, cwd });
+  if (action.kind === 'prompt-then-execute') {
+    const go = await prompt(action.promptMessage);
+    if (!go) return action.declinedResult;
+    return executeFastForward({ ...action.executeArgs, ...seams });
+  }
+  return executeFastForwardPhase(action, seams);
+}
+
+const PRUNE_SKIPPED = Object.freeze({
+  ok: true,
+  attempted: false,
+  remote: 'origin',
+  pruned: [],
+});
+
+export async function runPrunePhase(opts, cwd, deps = {}) {
+  const { prompt = promptYesNo, ...seams } = deps;
+  Logger.info(`${TAG} ── phase: prune-remotes ──`);
+  if (opts.dryRun) {
+    Logger.info(`${TAG} DRY RUN — would run \`git fetch --prune origin\``);
+    return { ...PRUNE_SKIPPED };
+  }
+  const go =
+    opts.yes ||
+    (await prompt(
+      `${TAG} Run \`git fetch --prune origin\` to drop stale tracking refs?`,
+    ));
+  if (!go) return { ...PRUNE_SKIPPED, reason: 'declined' };
+  return executePrune({ cwd, ...seams });
+}
+
+/**
+ * Remote-only candidates are listed but only deleted under `--remote`, so
+ * count just what will actually be reaped.
+ */
+function countActionableCandidates(candidates, remote) {
+  return remote
+    ? candidates.length
+    : candidates.filter((c) => c.localExists !== false).length;
+}
+
+function decideBranchPhase(state) {
+  const { plan, opts, cwd } = state;
+  if (opts.dryRun) {
+    return { kind: 'dry-run', plan, result: { plan, result: null } };
+  }
+  const actionableCount = countActionableCandidates(
+    plan.candidates,
+    opts.remote,
+  );
+  if (actionableCount === 0) {
+    return { kind: 'no-candidates', plan, result: { plan, result: null } };
+  }
+  const executeArgs = {
+    candidates: plan.candidates,
+    cwd,
+    remote: opts.remote,
+  };
+  if (!opts.yes) {
+    const contentMergedCount = plan.candidates.filter(
+      (c) => c.detectedBy === 'content-merged',
+    ).length;
+    const weakSignalNote =
+      contentMergedCount > 0
+        ? ` (${contentMergedCount} content-merged — weaker signal, verify before confirming)`
+        : '';
+    return {
+      kind: 'prompt-then-execute',
+      plan,
+      promptMessage: `${TAG} Reap ${actionableCount} merged branch(es)${opts.remote ? ' (including origin)' : ''}${weakSignalNote}?`,
+      declinedResult: { plan, result: null, declined: true },
+      executeArgs,
+    };
+  }
+  // Unattended: nobody saw the weak-signal note, so content-merged remote
+  // refs are withheld unless `--include-content-merged`.
+  return {
+    kind: 'execute',
+    plan,
+    executeArgs: {
+      ...executeArgs,
+      skipWeakSignal: opts.includeContentMerged !== true,
+    },
+  };
+}
+
+function executeBranchPhase(action, seams) {
+  const result = executeCleanup({ ...action.executeArgs, ...seams });
+  emitExecutionHuman(result);
+  return { plan: action.plan, result };
+}
+
+export async function runBranchPhase(opts, cwd, baseBranch, deps = {}) {
+  const { prompt = promptYesNo, ...seams } = deps;
+  Logger.info(`${TAG} ── phase: branches ──`);
+  const filter = buildGlobFilter({
+    include: opts.include,
+    exclude: opts.exclude,
+  });
+  // Always list remote-only candidates; deleting them still needs `--remote`.
+  const plan = planCleanup({
+    cwd,
+    baseBranch,
+    filter,
+    includeRemoteOnly: true,
+    ...seams,
+  });
+  emitCandidateList(plan, opts, baseBranch);
+  const action = decideBranchPhase({ plan, opts, cwd });
+  if (action.kind === 'prompt-then-execute') {
+    const go = await prompt(action.promptMessage);
+    if (!go) return action.declinedResult;
+  } else if (action.kind !== 'execute') {
+    return action.result;
+  }
+  return executeBranchPhase(action, seams);
+}
+
+function decideStashPhase(state) {
+  const { stashes, opts, cwd } = state;
+  if (opts.dryRun) {
+    return {
+      kind: 'dry-run',
+      stashes,
+      result: {
+        ok: true,
+        actions: stashes.map((s) => ({ ref: s.ref, action: 'keep' })),
+        failures: [],
+      },
+    };
+  }
+  if (opts.yes || opts.json) {
+    return {
+      kind: 'execute-allowlist',
+      executeArgs: { cwd, stashes, allowlist: opts.dropStashes },
+    };
+  }
+  return {
+    kind: 'execute-interactive',
+    executeArgs: { cwd, stashes },
+  };
+}
+
+function executeStashPhase(action, promptStash, seams) {
+  if (action.kind === 'dry-run') return action.result;
+  const { cwd, stashes, allowlist } = action.executeArgs;
+  const decideFn =
+    action.kind === 'execute-allowlist'
+      ? buildAllowlistDecider(allowlist)
+      : promptStash;
+  return executeStashes({ ...seams, cwd, stashes, decideFn });
+}
+
+export async function runStashPhase(opts, cwd, deps = {}) {
+  const { promptStash = promptStashDecision, ...seams } = deps;
+  Logger.info(`${TAG} ── phase: stashes ──`);
+  const { stashes } = planStashes({ cwd, ...seams });
+  if (stashes.length === 0) {
+    Logger.info(`${TAG} no stashes to triage`);
+    return { ok: true, actions: [], failures: [] };
+  }
+  for (const s of stashes) {
+    Logger.info(`${TAG}   • ${s.ref} (${s.createdAt}) ${s.message}`);
+  }
+  if (opts.dryRun) {
+    Logger.info(
+      `${TAG} DRY RUN — ${stashes.length} stash(es) listed; no drops applied`,
+    );
+  }
+  const action = decideStashPhase({ stashes, opts, cwd });
+  return executeStashPhase(action, promptStash, seams);
+}

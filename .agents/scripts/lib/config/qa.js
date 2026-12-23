@@ -1,0 +1,66 @@
+/**
+ * `qa.gherkinLint`. Opt-in, because an upgrade lands in every consumer at
+ * once and default-on would redden repos that never asked; once opted in it
+ * fails closed. Each feature resolves against its own scope's step roots so
+ * one app's steps cannot vouch for another's feature.
+ */
+
+import { isObject } from '../json-utils.js';
+
+const GHERKIN_LINT_DEFAULTS = Object.freeze({
+  exemptionTags: Object.freeze(['@skip']),
+  stepWaivers: Object.freeze([]),
+});
+
+function stringArray(value, fallback) {
+  if (!Array.isArray(value)) return [...fallback];
+  return value.filter((item) => typeof item === 'string' && item.length > 0);
+}
+
+/**
+ * @returns {{ name: string, featureRoots: string[], stepRoots: string[] }}
+ */
+function normalizeScope(name, raw) {
+  return {
+    name,
+    featureRoots: stringArray(raw?.featureRoots, []),
+    stepRoots: stringArray(raw?.stepRoots, []),
+  };
+}
+
+/**
+ * @returns {{
+ *   scopes: Array<{ name: string, featureRoots: string[], stepRoots: string[] }>,
+ *   exemptionTags: string[],
+ *   stepWaivers: string[],
+ * } | null} `null` when the block is absent or not an object
+ */
+function resolveGherkinLint(raw) {
+  if (!isObject(raw)) return null;
+  const scopesRaw = isObject(raw.scopes) ? raw.scopes : {};
+  return {
+    scopes: Object.keys(scopesRaw)
+      .sort()
+      .map((name) => normalizeScope(name, scopesRaw[name])),
+    exemptionTags: stringArray(
+      raw.exemptionTags,
+      GHERKIN_LINT_DEFAULTS.exemptionTags,
+    ),
+    stepWaivers: stringArray(
+      raw.stepWaivers,
+      GHERKIN_LINT_DEFAULTS.stepWaivers,
+    ),
+  };
+}
+
+/**
+ * @returns {ReturnType<typeof resolveGherkinLint>}
+ */
+export function getGherkinLint(config) {
+  return resolveGherkinLint(config?.qa?.gherkinLint);
+}
+
+export const __testing = Object.freeze({
+  GHERKIN_LINT_DEFAULTS,
+  resolveGherkinLint,
+});

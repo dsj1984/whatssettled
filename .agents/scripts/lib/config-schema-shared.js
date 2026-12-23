@@ -1,0 +1,22 @@
+/**
+ * Shell-injection pattern source (string form) used inside JSON Schema
+ * `not.pattern` clauses.
+ *
+ * Matches `;`, `&`, `|`, backtick, or `$(`.
+ */
+export const SHELL_INJECTION_PATTERN_STRING = '([;&|`]|\\$\\()';
+
+/**
+ * Stricter shell metacharacter pattern for orchestration runtime values
+ * (owner, repo, operator handle, webhook URL) where no shell metacharacters
+ * are ever legitimate.
+ */
+export const SHELL_INJECTION_RE_STRICT = /[&|;`<>()$]/;
+
+export {
+  BASELINE_ENVELOPE_FILE,
+  BASELINE_KIND_SCHEMA_FILES,
+  BASELINE_SCHEMA_FILES,
+  BASELINE_SCHEMAS_DIR,
+  buildBaselineSchemaAjv,
+} from './baseline-schema-registry.js';

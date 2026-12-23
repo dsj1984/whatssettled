@@ -1,0 +1,58 @@
+// Baseline schema registry: one AJV instance, so per-kind schemas' `allOf`
+// envelope references resolve. `BASELINE_SCHEMA_FILES` must match the
+// on-disk listing (a mirror-drift test enforces it).
+
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createAjv } from './util/ajv.js';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+export const BASELINE_SCHEMAS_DIR = path.resolve(
+  __dirname,
+  '..',
+  '..',
+  'schemas',
+  'baselines',
+);
+
+export const BASELINE_ENVELOPE_FILE = 'baseline-envelope.schema.json';
+
+export const BASELINE_KIND_SCHEMA_FILES = Object.freeze([
+  'coverage.schema.json',
+  'crap.schema.json',
+  'maintainability.schema.json',
+  'mutation.schema.json',
+  'bundle-size.schema.json',
+  'duplication.schema.json',
+]);
+
+/**
+ * Schemas for engine reports about baselines, not baselines themselves;
+ * registered because every file in the directory must be.
+ */
+const BASELINE_REPORT_SCHEMA_FILES = ['audit-baselines-envelope.schema.json'];
+
+export const BASELINE_SCHEMA_FILES = Object.freeze([
+  BASELINE_ENVELOPE_FILE,
+  ...BASELINE_KIND_SCHEMA_FILES,
+  ...BASELINE_REPORT_SCHEMA_FILES,
+]);
+
+/**
+ * Build an AJV instance with the envelope and every per-kind baseline schema
+ * pre-registered. Throws if any schema file is unreadable or fails to compile.
+ *
+ * @returns {import('ajv').default} configured AJV with all baseline schemas registered.
+ */
+export function buildBaselineSchemaAjv() {
+  const ajv = createAjv({ allErrors: true, strict: false });
+  for (const filename of BASELINE_SCHEMA_FILES) {
+    const filePath = path.join(BASELINE_SCHEMAS_DIR, filename);
+    const schema = JSON.parse(readFileSync(filePath, 'utf8'));
+    ajv.addSchema(schema, filename);
+  }
+  return ajv;
+}

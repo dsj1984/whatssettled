@@ -1,0 +1,326 @@
+{
+  "$schema": "../schemas/agentrc.schema.json",
+  "project": {
+    "baseBranch": "main",
+    "paths": {
+      "agentRoot": ".agents",
+      "docsRoot": "docs",
+      "tempRoot": "temp"
+    },
+    "docsContextFiles": [
+      "architecture.md",
+      "data-dictionary.md",
+      "decisions.md",
+      "patterns.md"
+    ],
+    "commands": {
+      "test": "npm test",
+      "typecheck": "npm run typecheck",
+      "lint": "npm run lint",
+      "formatCheck": "npx biome format .",
+      "formatWrite": "npx biome format --write ."
+    }
+  },
+  "github": {
+    "owner": "[OWNER]",
+    "repo": "[REPO]",
+    "projectNumber": null,
+    "projectOwner": null,
+    "operatorHandle": "@[USERNAME]",
+    "cliConfigDir": null,
+    "followUpRepos": {
+      "framework": "dsj1984/mandrel",
+      "platform": null
+    },
+    "branchProtection": {
+      "enforce": true,
+      "requiredChecks": [
+        {
+          "name": "lint",
+          "cmd": ["npm", "run", "lint"]
+        },
+        {
+          "name": "test",
+          "cmd": ["npm", "test"]
+        },
+        {
+          "name": "baselines",
+          "cmd": ["node", ".agents/scripts/check-baselines.js"]
+        }
+      ]
+    },
+    "mergeMethods": {
+      "allow_squash_merge": true,
+      "allow_rebase_merge": false,
+      "allow_merge_commit": false,
+      "allow_auto_merge": true,
+      "delete_branch_on_merge": true
+    },
+    "notifications": {
+      "mentionOperator": false,
+      "commentEvents": ["state-transition", "story-merged", "operator-message"],
+      "webhookEvents": [
+        "state-transition",
+        "story-merged",
+        "story-closing",
+        "operator-message",
+        "merge.unlanded",
+        "merge.flip-failed",
+        "coordination"
+      ]
+    },
+    "coordination": {
+      "enabled": true,
+      "trustedAuthors": []
+    }
+  },
+  "planning": {
+    "navigation": {
+      "routeGlobs": [],
+      "navRegistry": []
+    }
+  },
+  "delivery": {
+    "execution": {
+      "fullSuiteLock": true,
+      "workloads": [],
+      "preflightConcurrency": 1
+    },
+    "docsFreshness": {
+      "paths": ["README.md"]
+    },
+    "tempRetention": {
+      "enabled": true,
+      "classes": {
+        "orchestrationLogs": true,
+        "validationEvidence": true,
+        "auditResults": true,
+        "planDirs": true,
+        "scratch": true
+      }
+    },
+    "deliverRunner": {
+      "concurrencyCap": 3,
+      "footprintGuard": "enforce"
+    },
+    "worktreeIsolation": {
+      "enabled": true,
+      "root": ".worktrees",
+      "nodeModulesStrategy": "clone",
+      "primeFromPath": null,
+      "allowSymlinkOnWindows": false,
+      "reapOnSuccess": true,
+      "bootstrapFiles": [".env", ".mcp.json", ".agents/instructions.local.md"]
+    },
+    "quality": {
+      "gates": {
+        "coverage": {
+          "enabled": true,
+          "baselinePath": "baselines/coverage.json",
+          "tolerance": {
+            "kind": "absolute",
+            "value": 0
+          },
+          "floors": {
+            "*": {
+              "lines": 90,
+              "branches": 85,
+              "functions": 90
+            }
+          },
+          "coveragePath": "coverage/coverage-final.json",
+          "captureScript": "test:coverage",
+          "captureScope": "full",
+          "timeoutMs": 600000,
+          "onOverBudget": "block",
+          "suiteOfRecord": "local",
+          "ciRatchetCheck": null,
+          "nonInputGlobs": [],
+          "captureHandlesConfigChanges": false,
+          "ownFixDeltaMaxFiles": 0
+        },
+        "crap": {
+          "enabled": true,
+          "baselinePath": "baselines/crap.json",
+          "tolerance": {
+            "kind": "absolute",
+            "value": 0.05
+          },
+          "floors": {
+            "*": {
+              "max": 30,
+              "p95": 20,
+              "methodsAbove20": 50
+            }
+          },
+          "targetDirs": ["src"],
+          "newMethodCeiling": 30,
+          "requireCoverage": true,
+          "ignoreGlobs": [],
+          "untestableWiringGlobs": [],
+          "incrementalCoverage": {
+            "skipWhenUnchanged": true,
+            "baselineJoin": false
+          },
+          "previewScope": "file",
+          "coveragePath": null
+        },
+        "maintainability": {
+          "enabled": true,
+          "baselinePath": "baselines/maintainability.json",
+          "tolerance": {
+            "kind": "absolute",
+            "value": 0.5
+          },
+          "floors": {
+            "*": {
+              "min": 70
+            }
+          },
+          "targetDirs": [],
+          "ignoreGlobs": []
+        },
+        "mutation": {
+          "enabled": false,
+          "baselinePath": "baselines/mutation.json",
+          "tolerance": {
+            "kind": "percent",
+            "value": 0
+          },
+          "floors": {
+            "*": {
+              "score": 60
+            }
+          }
+        },
+        "bundle-size": {
+          "enabled": false,
+          "baselinePath": "baselines/bundle-size.json",
+          "tolerance": {
+            "kind": "percent",
+            "value": 0
+          },
+          "floors": {
+            "*": {}
+          },
+          "bundles": []
+        },
+        "duplication": {
+          "enabled": false,
+          "baselinePath": "baselines/duplication.json",
+          "tolerance": {
+            "kind": "absolute",
+            "value": 1
+          },
+          "floors": {
+            "*": {
+              "percentage": 25
+            }
+          },
+          "targetDirs": ["src"],
+          "additionalFormats": [],
+          "scanHeapMb": 4096,
+          "ignoreGlobs": []
+        }
+      },
+      "autoRefresh": {
+        "enabled": true
+      },
+      "ratchets": {
+        "coveredByLint": [],
+        "coveredByCi": []
+      },
+      "requireBaselines": false
+    },
+    "mergeWatch": {
+      "maxBudgetSeconds": 3600
+    },
+    "close": {
+      "baseSync": "always",
+      "revalidateAfterBaseSync": "full"
+    },
+    "codeReview": {
+      "providers": [
+        {
+          "name": "native"
+        },
+        {
+          "name": "llm-review",
+          "scopes": ["story"],
+          "optional": true
+        }
+      ],
+      "invokeTimeoutMs": 600000,
+      "maxChunkChars": 80000,
+      "maxRounds": 2,
+      "onNoVerdict": "report"
+    },
+    "refactorStage": {
+      "enabled": false
+    },
+    "feedbackLoop": {
+      "retroProposals": false,
+      "outcomeRecord": false
+    },
+    "ci": {
+      "autoMerge": "trust-ci",
+      "blockOnAdvisoryFailure": true,
+      "advisoryAllowlist": [],
+      "rerunAdvisory": 0
+    },
+    "pullRequest": {
+      "bodyTrailers": []
+    },
+    "handoff": {
+      "firstChecks": [],
+      "postSeatChecks": [],
+      "earlyReview": false
+    },
+    "routing": {
+      "roleScopedAgents": true,
+      "closeAndLand": true,
+      "sessionTitles": true,
+      "agentModels": {}
+    },
+    "dispatchModels": []
+  },
+  "qa": {
+    "featureRoot": "tests/features",
+    "fixturesManifest": "tests/fixtures/personas.json",
+    "environments": {
+      "local": {
+        "baseUrl": "http://localhost:3000",
+        "signInSeam": {
+          "urlTemplate": "/dev/sign-in-as/{persona}"
+        },
+        "database": {
+          "urlEnv": "DATABASE_URL"
+        }
+      },
+      "staging": {
+        "baseUrl": "https://staging.example.test",
+        "allowWrites": false
+      }
+    },
+    "personas": {
+      "admin": {
+        "credentialRef": "QA_ADMIN_CREDENTIAL"
+      },
+      "member": {
+        "credentialRef": "QA_MEMBER_CREDENTIAL"
+      }
+    },
+    "gherkinLint": {
+      "scopes": {
+        "web": {
+          "featureRoots": ["apps/web/tests/features"],
+          "stepRoots": ["apps/web/tests/steps"]
+        }
+      },
+      "exemptionTags": ["@skip"],
+      "stepWaivers": []
+    },
+    "consoleAllowlist": ["Download the React DevTools", "[HMR]"],
+    "designTokens": "src/styles/tokens.css"
+  }
+}

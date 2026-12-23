@@ -1,0 +1,24 @@
+{
+  "$schema": "./.agents/schemas/agentrc.schema.json",
+  "project": {
+    "baseBranch": "main",
+    "paths": {
+      "agentRoot": ".agents",
+      "docsRoot": "docs",
+      "tempRoot": "temp"
+    },
+    "docsContextFiles": [
+      "design/SPEC.md",
+      "design/data-source-audit.md"
+    ]
+  },
+  "github": {
+    "owner": "dsj1984",
+    "repo": "whatssettled",
+    "operatorHandle": "@dsj1984",
+    "projectNumber": null,
+    "branchProtection": {
+      "enforce": false
+    }
+  }
+}

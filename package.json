@@ -1,0 +1,16 @@
+{
+  "name": "whatssettled",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "sync:commands": "node .agents/scripts/sync-claude-commands.js",
+    "sync:agents": "node .agents/scripts/sync-claude-agents.js",
+    "prepare": "node -e \"process.exit(require('fs').existsSync('.agents/scripts')?1:0)\" || (node .agents/scripts/sync-claude-commands.js && node .agents/scripts/sync-claude-agents.js)",
+    "bootstrap": "node .agents/scripts/bootstrap.js"
+  },
+  "dependencies": {
+    "mandrel": "2.148.0"
+  }
+}
