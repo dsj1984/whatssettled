@@ -1,7 +1,7 @@
 import {
   defineAdapter,
   htmlToText,
-  settledFacts,
+  listedFacts,
   wikiArticle,
   wikiSection,
 } from '@whatssettled/adapter-kit';
@@ -66,7 +66,7 @@ export const adapter = defineAdapter({
     const { years, section } = fieldsSchema.parse(record.fields);
     const title = record.title ?? record.native_id;
     const subfield = SUBFIELDS.find(([heading]) => heading.test(section))?.[1];
-    return settledFacts({
+    return listedFacts({
       key: `physics:${record.native_id}`,
       title,
       label: 'The puzzle',

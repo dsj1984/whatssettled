@@ -22,7 +22,7 @@ export function wikiArticle(html: string): string | null {
   return /^https:\/\/en\.wikipedia\.org\/wiki\/[^?]+$/.test(url) ? encodeURI(decodeURI(url)) : null;
 }
 
-export interface SettledQuestion {
+export interface ListedQuestion {
   /** Names the question for good, such as `script:linear-b`. */
   readonly key: string;
   /** The page, when another source has one for the same question. Otherwise the key. */
@@ -34,7 +34,7 @@ export interface SettledQuestion {
   readonly question: string | null;
   readonly subfield: string;
   readonly tier: Tier;
-  readonly value: 'solved_unspecified' | 'discarded' | 'awarded';
+  readonly value: 'solved_unspecified' | 'stated_open' | 'discarded' | 'awarded';
   /** What the list says, such as "strongly solved, 1995". */
   readonly word: string;
   readonly url: string;
@@ -46,8 +46,8 @@ export interface SettledQuestion {
   readonly facts?: readonly { readonly name: string; readonly value: string }[];
 }
 
-/** One question that a list calls settled, on a page of its own. */
-export function settledFacts(question: SettledQuestion): FactsInput {
+/** One question that a list calls settled or open, on a page of its own. */
+export function listedFacts(question: ListedQuestion): FactsInput {
   const { key, page = key, title, names = [], label, tier, value, word, url } = question;
   const facts = [
     ...(question.facts ?? []),

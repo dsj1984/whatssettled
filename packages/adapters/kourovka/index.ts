@@ -1,4 +1,4 @@
-import { defineAdapter, settledFacts } from '@whatssettled/adapter-kit';
+import { defineAdapter, listedFacts } from '@whatssettled/adapter-kit';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 
@@ -82,7 +82,7 @@ export const adapter = defineAdapter({
 
   emit(record) {
     const { posed_by, posed_in, solution } = fieldsSchema.parse(record.fields);
-    return settledFacts({
+    return listedFacts({
       key: `kourovka:${record.native_id}`,
       title: record.title ?? record.native_id,
       label: 'The problem',

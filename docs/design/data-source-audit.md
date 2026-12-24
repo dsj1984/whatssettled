@@ -477,6 +477,25 @@ Checked 2026-12-24. Wikipedia, CC BY-SA 4.0, so only names, people, years and li
 - **Cryptography.** Its pages already say what is broken or approved.
 - **[Common misconceptions](https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics).** Each entry is a sentence without a name, and its text may not be copied under our license.
 
+## Open questions outside mathematics
+
+Checked 2026-12-24. Wikipedia, CC BY-SA 4.0, so only the name of an entry and links are stored. The questions on our pages are in our own words.
+
+| Page | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| Wikipedia's lists of unsolved problems in [physics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics), astronomy, biology, neuroscience, chemistry, geoscience, economics, statistics and information theory | `open-questions` | About 230 questions | Many entries are whole areas of research, which nobody could call solved. Only those in `names.ts` get a page |
+| [Philosophical problems](https://en.wikipedia.org/wiki/List_of_philosophical_problems) | `open-questions` | About 20 questions | The article does not call each one unsolved, so the page repeats its own words, "philosophical problem" |
+| [Undeciphered writing systems](https://en.wikipedia.org/wiki/Undeciphered_writing_systems) | `open-questions` | About 20 scripts | Some are partly read, and some may not be writing |
+| [Unsolved historical mysteries](https://en.wikipedia.org/wiki/List_of_unsolved_historical_mysteries_and_proposed_explanations) | `open-questions` | About 17 questions | Rumors and crimes against people of our time are left out |
+
+An entry that its article drops loses its position on the next weekly run. A new entry waits until somebody words it, and nothing breaks until then.
+
+**Nothing usable found:**
+
+- **Linguistics.** Wikipedia no longer has a list.
+- **Medicine.** Wikipedia's list names areas such as cancer and hardly any question.
+- **Fair division and computer science.** Mostly problems of mathematics that have a page already.
+
 ## Key solved problems of any age
 
 Checked 2026-12-24. Whoever solved them, and whenever.

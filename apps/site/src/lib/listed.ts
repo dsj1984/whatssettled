@@ -67,6 +67,15 @@ const SETTLED_READING: Reading = {
   isQuote: true,
 };
 
+/** For a question outside mathematics that a list calls open. */
+const OPEN_READING: Reading = {
+  text: 'We pass on what a list says. “Open” means that the people who wrote it saw no settled answer at the time. We have not looked for one since.',
+  anchor: 'lists',
+  link: 'How we read lists',
+  words: 'In its words',
+  isQuote: true,
+};
+
 /** A page that rests on what lists say, and neither on a proof nor on repeat studies. */
 export interface Listed {
   /** The status group, by its slug. */
@@ -113,6 +122,7 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   approved: 'listed',
   approved_with_limits: 'listed',
   argued: 'listed',
+  stated_open: 'none',
 };
 
 function tierOf(index: SiteIndex, problem: Problem): Tier | null {
@@ -157,9 +167,11 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
     reading:
       status === 'settled' && !isQuestion
         ? SETTLED_READING
-        : tier && tier in READING
-          ? READING[tier as keyof typeof READING]
-          : READING.empirical,
+        : status === 'open' && !isQuestion
+          ? OPEN_READING
+          : tier && tier in READING
+            ? READING[tier as keyof typeof READING]
+            : READING.empirical,
     status,
     headline: headline_text,
     says:
