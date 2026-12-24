@@ -40,3 +40,8 @@
   read:
     - https://en.wikipedia.org/wiki/Generalized_Poincar%C3%A9_conjecture
     - https://en.wikipedia.org/wiki/Exotic_sphere
+
+- problem: BeckFiala.beck_fiala_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Beck%E2%80%93Fiala_theorem
+    - https://en.wikipedia.org/wiki/Discrepancy_theory
