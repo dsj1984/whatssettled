@@ -37,8 +37,10 @@ reason with no entries has no page. A status always has one. A field includes th
 fields below it.
 
 A list has at most 50 pages as files. Combined filters, sorting and later pages use a
-query, and need JavaScript: `/browse?field=…&group=…&status=…&with=…&sort=…&page=…`. `/search`
+query, and need JavaScript: `/browse?field=…&group=…&status=…&with=…&ring=…&sort=…&page=…`. `/search`
 takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
+`ring` is a list with a ring and a part of it, such as `erdos.recent`. The parts are in
+`RING_PARTS` in `apps/site/src/explore/files.ts`.
 
 `/sitemap.xml`, which lists `/sitemap/{n}.xml`, and `/robots.txt` are also built, and so
 is a picture for each of the first 3,000 problems at `/social/{id}.png`, which other sites show beside a link. It never says a status,

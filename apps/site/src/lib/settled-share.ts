@@ -1,5 +1,7 @@
 import type { Position, Problem } from '@whatssettled/core';
 import { z } from 'zod';
+import { type RingFile, toGaps } from '../explore/files.ts';
+import { EVERYTHING, hrefOf } from '../explore/state.ts';
 import type { AreaSlug } from './area-names.ts';
 import { AREAS, areaOf } from './areas.ts';
 import { must, type SiteIndex } from './dataset.ts';
@@ -30,8 +32,10 @@ export interface SettledShare {
   of: string;
   /** What "recently" means here, such as "in 2026". */
   period: string;
+  /** The list of everything it counts. */
+  href: string;
   /** The parts of the ring, in the same words for every list. */
-  parts: { part: Part; text: string }[];
+  parts: { part: Part; text: string; href: string | null }[];
   /** How many answers were yes and how many no. */
   split: string;
   /** Some entries are about health, so the page has to say that it gives no advice. */
@@ -40,6 +44,8 @@ export interface SettledShare {
 
 /** One entry of a list. */
 interface Entry {
+  /** The problem whose page is about it. Null when it has none. */
+  problem: string | null;
   result: 'held' | 'fell' | 'open';
   /** Its fields and every field above them. */
   fields: ReadonlySet<string>;
@@ -49,6 +55,10 @@ interface Entry {
 }
 
 interface Yardstick {
+  /** Its name in an address. */
+  slug: string;
+  /** Where to find the entries that have no page here. */
+  elsewhere?: string;
   unit: string;
   entries: readonly Entry[];
   split: (held: string, fell: string) => string;
@@ -71,6 +81,9 @@ interface Period {
   from: string;
   /** In words, such as "in 2026". */
   text: string;
+  /** What came earlier, in words. */
+  before: string;
+  isDays: boolean;
 }
 
 /** What a source says now about each problem with a page. */
@@ -88,6 +101,7 @@ function saidBy(index: SiteIndex, source: string) {
 }
 
 const placeOf = (index: SiteIndex, problem: Problem) => ({
+  problem: problem.id,
   fields: fieldsWithParents(index, problem),
   medical: index.medical.has(problem.id),
 });
@@ -118,6 +132,7 @@ const PROVED = new Set(['proved', 'solved_unspecified', 'independent']);
 const isSolved = (value: string) => PROVED.has(value) || value === 'disproved';
 
 const erdosProblems = (index: SiteIndex): Yardstick => ({
+  slug: 'erdos',
   unit: 'Erdős problems',
   entries: saidBy(index, 'erdos-db').map(({ positions, ...place }) => {
     const values = positions.map(({ value }) => value);
@@ -156,14 +171,25 @@ function planets(index: SiteIndex): Yardstick {
     }
   }
   const fields = new Set(PLANET_FIELDS);
+  const pages = new Map(
+    saidBy(index, 'exoplanet-eu').flatMap(({ positions, problem }) =>
+      positions.map((position) => [
+        index.recordVersions.get(position.source_record_version_id ?? '')?.source_record_id,
+        problem,
+      ]),
+    ),
+  );
   return {
+    slug: 'planets',
+    elsewhere: 'in the Extrasolar Planets Encyclopaedia at exoplanet.eu',
     unit: 'reported planets',
     onlyYears: true,
-    entries: [...latest.values()].map(({ fields_json }) => {
+    entries: [...latest.values()].map(({ source_record_id, fields_json }) => {
       const { status, year } = planet.parse(fields_json);
       const isConfirmed = status === 'Confirmed';
       return {
         result: isConfirmed ? 'held' : status === 'Retracted' ? 'fell' : 'open',
+        problem: pages.get(source_record_id) ?? null,
         fields,
         medical: false,
         on: isConfirmed ? year : null,
@@ -176,6 +202,7 @@ function planets(index: SiteIndex): Yardstick {
 const isEstablished = (value: string) => value === 'confirmed';
 
 const particles = (index: SiteIndex): Yardstick => ({
+  slug: 'particles',
   unit: 'listed particles',
   entries: saidBy(index, 'particle-data-group').map(({ positions, ...place }) => ({
     ...place,
@@ -189,6 +216,7 @@ const particles = (index: SiteIndex): Yardstick => ({
 const approval = z.object({ decided_on: z.iso.date().nullable() });
 
 const earlyApprovals = (index: SiteIndex): Yardstick => ({
+  slug: 'approvals',
   unit: 'early drug approvals',
   entries: saidBy(index, 'fda-early-approvals').map(({ positions, ...place }) => {
     const values = positions.map(({ value }) => value);
@@ -208,6 +236,7 @@ const earlyApprovals = (index: SiteIndex): Yardstick => ({
 });
 
 const geneLinks = (index: SiteIndex): Yardstick => ({
+  slug: 'genes',
   unit: 'links between a gene and a disease',
   entries: saidBy(index, 'gencc').map(({ positions, ...place }) => {
     const values = new Set(positions.map(({ value }) => value));
@@ -273,6 +302,7 @@ function repeatedStudies(index: SiteIndex): Yardstick {
     }
   }
   return {
+    slug: 'studies',
     unit: 'repeated studies',
     onlyYears: true,
     entries,
@@ -292,6 +322,8 @@ const yardsticks = perIndex((index) => ({
 /** A ring before we know which period it shares with the others. */
 interface Draft {
   area: AreaSlug;
+  /** Null for the ring of a whole area. */
+  field: string | null;
   list: Yardstick;
   entries: readonly Entry[];
 }
@@ -299,26 +331,77 @@ interface Draft {
 const isRecent = ({ result, on }: Entry, { from }: Period) =>
   result !== 'open' && !!on && on >= from.slice(0, on.length);
 
+function daysOf(index: SiteIndex): Period {
+  const from = new Date(Date.parse(index.asOf) - RECENT_DAYS * DAY).toISOString().slice(0, 10);
+  return {
+    from,
+    text: `in the last ${RECENT_DAYS} days`,
+    before: `more than ${RECENT_DAYS} days ago`,
+    isDays: true,
+  };
+}
+
+/**
+ * A year younger than 90 days takes the one before with it, so that the stripes do not
+ * vanish on the first of January.
+ */
+function yearOf(index: SiteIndex): Period {
+  const year = daysOf(index).from.slice(0, 4);
+  const isThisYear = index.asOf.startsWith(year);
+  return {
+    from: `${year}-01-01`,
+    text: isThisYear ? `in ${year}` : `since January ${year}`,
+    before: `before ${year}`,
+    isDays: false,
+  };
+}
+
 /**
  * The last 90 days when every list knows the day and enough was settled, and otherwise
- * this year. A year younger than 90 days takes the one before with it, so that the stripes
- * do not vanish on the first of January.
+ * this year.
  */
 function periodFor(index: SiteIndex, drafts: readonly Draft[]): Period {
-  const from = new Date(Date.parse(index.asOf) - RECENT_DAYS * DAY).toISOString().slice(0, 10);
-  const days: Period = { from, text: `in the last ${RECENT_DAYS} days` };
+  const days = daysOf(index);
   const entries = drafts.flatMap((draft) => draft.entries);
   const recent = entries.filter((entry) => isRecent(entry, days)).length;
   const knowsDays = drafts.every(
-    ({ list }) => !list.onlyYears && (!list.watchedFrom || list.watchedFrom <= from),
+    ({ list }) => !list.onlyYears && (!list.watchedFrom || list.watchedFrom <= days.from),
   );
-  if (knowsDays && recent >= MOVEMENT * entries.length) return days;
-  const year = from.slice(0, 4);
-  const isThisYear = index.asOf.startsWith(year);
-  return { from: `${year}-01-01`, text: isThisYear ? `in ${year}` : `since January ${year}` };
+  return knowsDays && recent >= MOVEMENT * entries.length ? days : yearOf(index);
 }
 
-function shareOf({ area, list, entries }: Draft, period: Period): SettledShare {
+/** Which entries each list has, so that a part of a ring can open the problems it counts. */
+export function ringFiles(index: SiteIndex, rowOf: ReadonlyMap<string, number>) {
+  const [days, year] = [daysOf(index), yearOf(index)];
+  // See `RingFile` for the numbers.
+  const codeOf = (entry: Entry) => {
+    if (entry.result === 'open') return 0;
+    if (isRecent(entry, days)) return 3;
+    return isRecent(entry, year) ? 2 : 1;
+  };
+  return Object.values(yardsticks(index)).map(({ slug, unit, elsewhere, entries }) => {
+    const missing = [0, 0, 0, 0];
+    const rows: [number, number][] = [];
+    for (const entry of entries) {
+      const code = codeOf(entry);
+      const row = rowOf.get(entry.problem ?? '');
+      if (row === undefined) missing[code] = (missing[code] ?? 0) + 1;
+      else rows.push([row, code]);
+    }
+    rows.sort(([a], [b]) => a - b);
+    const file: RingFile = {
+      unit,
+      rows: toGaps(rows.map(([row]) => row)),
+      codes: rows.map(([, code]) => code).join(''),
+      periods: [year, days].map(({ text, before }) => ({ text, before })),
+      missing,
+      elsewhere: elsewhere ?? null,
+    };
+    return { slug, file };
+  });
+}
+
+function shareOf({ area, field, list, entries }: Draft, period: Period): SettledShare {
   const { unit, split, watchedFrom } = list;
   const held = entries.filter(({ result }) => result === 'held').length;
   const fell = entries.filter(({ result }) => result === 'fell').length;
@@ -326,25 +409,37 @@ function shareOf({ area, list, entries }: Draft, period: Period): SettledShare {
   const fresh = entries.filter((entry) => isRecent(entry, period)).length;
   // What a list without dates settled before we first read it, nobody can place.
   const isDated = !watchedFrom || watchedFrom <= period.from;
+  // The ring of an area leaves out the entries of others, so its lists have to as well.
+  const to = (part?: string) =>
+    hrefOf({
+      ...EVERYTHING,
+      field,
+      ring: [list.slug, ...(part || !field ? [part ?? 'all'] : []), ...(field ? [] : [area])].join(
+        '.',
+      ),
+    });
+  const days = period.isDays ? '90' : '';
+  const parts = [
+    isDated
+      ? (['done', settled - fresh, 'settled earlier', `earlier${days}`] as const)
+      : (['done', settled, 'settled', 'settled'] as const),
+    ['fresh', isDated ? fresh : null, 'recently settled', `recent${days}`] as const,
+    ['rest', entries.length - settled, 'not settled', 'open'] as const,
+  ];
   return {
     area,
+    href: to(),
     settled,
     fresh: isDated ? fresh : 0,
     total: entries.length,
     unit,
     of: `of ${number(entries.length)} ${unit}`,
     period: period.text,
-    parts: [
-      {
-        part: 'done',
-        text: `${number(isDated ? settled - fresh : settled)} settled${isDated ? ' earlier' : ''}`,
-      },
-      {
-        part: 'fresh',
-        text: isDated ? `${number(fresh)} recently settled` : 'no recent dates yet',
-      },
-      { part: 'rest', text: `${number(entries.length - settled)} not settled` },
-    ],
+    parts: parts.map(([part, n, words, slug]) => ({
+      part,
+      text: n === null ? 'no recent dates yet' : `${number(n)} ${words}`,
+      href: n ? to(slug) : null,
+    })),
     split: split(number(held), number(fell)),
     medical: entries.some(({ medical }) => medical),
   };
@@ -362,6 +457,7 @@ export const settledShares = perIndex((index): SettledShare[] => {
   const drafts = lists
     .map(([area, list]) => ({
       area,
+      field: null,
       list,
       entries: list.entries.filter(({ fields }) =>
         [...fields].some((id) => areaOf(id)?.slug === area),

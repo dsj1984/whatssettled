@@ -28,6 +28,8 @@ export interface ExploreState {
   group: string | null;
   status: string | null;
   with: readonly WithSlug[];
+  /** A list with a ring, and a part of it, such as "erdos.recent". See `RingFile`. */
+  ring: string | null;
   sort: Sort;
   page: number;
 }
@@ -38,13 +40,15 @@ export const EVERYTHING: ExploreState = {
   group: null,
   status: null,
   with: [],
+  ring: null,
   sort: 'suggested',
   page: 1,
 };
 
 /** The file of a list that has one, such as "field/mathematics/number-theory". */
 function listPath(state: ExploreState): string | null {
-  if (state.q || state.sort !== 'suggested' || state.page > MAX_LIST_PAGES) return null;
+  if (state.q || state.ring || state.sort !== 'suggested' || state.page > MAX_LIST_PAGES)
+    return null;
   const parts = [
     ...(state.field ? [`field/${state.field}`] : []),
     ...(state.group ? [`group/${state.group}`] : []),
@@ -65,6 +69,7 @@ export function hrefOf(state: ExploreState): string {
     ['group', state.group],
     ['status', state.status],
     ...state.with.map((slug) => ['with', slug]),
+    ['ring', state.ring],
     ['sort', state.sort === 'suggested' ? '' : state.sort],
     ['page', state.page > 1 ? String(state.page) : ''],
   ]
@@ -96,6 +101,7 @@ export function parseState(url: URL, fields: ReadonlySet<string>): ExploreState 
     group: status ? null : (STATUS_FAMILIES.find((f) => f.slug === group)?.slug ?? null),
     status,
     with: WITH_GROUPS.map((g) => g.slug).filter((slug) => having.includes(slug)),
+    ring: query.get('ring'),
     sort: SORTS.find((s) => s.slug === query.get('sort'))?.slug ?? 'suggested',
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,
   };

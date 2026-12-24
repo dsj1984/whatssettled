@@ -21,9 +21,9 @@ it('counts yes and no as settled, and a proof nobody has read as open', () => {
 it('counts planets that have no page', () => {
   expect(at('physical')).toMatchObject({ settled: 54, fresh: 2, total: 55 });
   expect(at('physical').parts).toEqual([
-    { part: 'done', text: '52 settled earlier' },
-    { part: 'fresh', text: '2 recently settled' },
-    { part: 'rest', text: '1 not settled' },
+    { part: 'done', text: '52 settled earlier', href: '/browse?ring=planets.earlier.physical' },
+    { part: 'fresh', text: '2 recently settled', href: '/browse?ring=planets.recent.physical' },
+    { part: 'rest', text: '1 not settled', href: '/browse?ring=planets.open.physical' },
   ]);
 });
 

@@ -1428,47 +1428,31 @@ body[data-area="all"] {
     margin-top: 0.375rem;
     font-size: 0.875rem;
   }
-  .areas-lead {
-    max-width: none;
-    margin: -1rem 0 0.875rem;
-    font-size: 0.9375rem;
-    color: var(--ink-2);
-  }
+  /* Each divider is on the left of a link, and the edge cuts off the first of a line. */
   .areas .fields {
+    display: flex;
+    flex-wrap: wrap;
     grid-row: 4;
-    padding-top: 1rem;
-  }
-  .areas .fields > ul {
+    align-content: start;
+    margin-top: 1rem;
     padding-top: 0.75rem;
+    overflow: hidden;
     border-top: 1px solid color-mix(in srgb, var(--area) 24%, var(--card));
   }
-  .areas a,
-  .areas summary {
-    display: block;
-    min-height: 0;
-    padding-block: 0.1875rem;
-    font-size: 0.9375rem;
-    font-weight: 400;
-    line-height: 1.35;
-    color: var(--ink);
-    text-decoration: none;
+  .areas .fields li {
+    position: relative;
+    left: -0.625rem;
+    margin: 0.3125rem 0;
+    padding-inline: 0.5625rem;
+    border-left: 1px solid color-mix(in srgb, var(--area) 45%, var(--card));
+    font-size: 0.8125rem;
+    line-height: 1.2;
   }
-  .areas a:hover,
-  .areas summary:hover {
+  .areas .fields a {
+    color: var(--area-ink);
     text-decoration: underline;
-  }
-  .areas details {
-    border: 0;
-  }
-  .areas summary {
-    display: flex;
-    justify-content: flex-start;
-    font-weight: 600;
-  }
-  .areas summary::after {
-    width: 0.375rem;
-    height: 0.375rem;
-    margin-left: 0;
+    text-decoration-color: color-mix(in srgb, currentcolor 40%, transparent);
+    text-underline-offset: 0.25em;
   }
   .areas-note {
     margin-top: 1rem;
@@ -1631,6 +1615,49 @@ body[data-area="all"] {
   .settled.one .dim {
     font-size: 0.9375rem;
   }
+  /* The whole card opens what its ring counts. The other links lie above that one. */
+  .ring-card {
+    position: relative;
+  }
+  .ring-all {
+    display: inline-block;
+    min-height: 1.5rem;
+    color: inherit;
+    text-decoration: none;
+  }
+  .ring-all::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 1.375rem;
+  }
+  .ring-card:hover .ring-all {
+    text-decoration: underline;
+  }
+  .ring-card :is(.title, .fields, .ring-parts, .dim) a {
+    position: relative;
+    z-index: 1;
+  }
+  /* Only the parts catch a pointer, and not the hole between them. */
+  .ring-card .share {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .ring-card .share a[href] {
+    pointer-events: stroke;
+  }
+  .ring-card .share a[href]:hover circle {
+    stroke-width: 34;
+  }
+  /* The marks show what they belong to, so the lines stay quiet until one is pointed at. */
+  .ring-parts a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .ring-parts a:hover {
+    text-decoration: underline;
+  }
   /* The key of one ring, beside it, in the color of its area. */
   .ring-parts {
     margin: 0.375rem 0 0;
@@ -1642,16 +1669,22 @@ body[data-area="all"] {
   .ring-parts li {
     display: flex;
     gap: 0.4375rem;
-    margin: 0.125rem 0 0;
+    margin: 0;
     font-size: inherit;
-    line-height: inherit;
+    line-height: 1.125rem;
     color: inherit;
+  }
+  /* High enough for a finger. */
+  .ring-parts span.text,
+  .ring-parts li > a {
+    display: block;
+    padding-block: 0.1875rem;
   }
   .ring-parts svg {
     flex: none;
     width: 0.875rem;
     height: 0.875rem;
-    margin-top: 0.15rem;
+    margin-top: 0.3125rem;
     stroke: var(--area);
   }
   .ring-parts .done {
@@ -2226,7 +2259,7 @@ body[data-area="all"] {
     /* One row that scrolls, so that the list below stays near. */
     .settled .ring-row {
       grid-auto-flow: column;
-      grid-auto-columns: 7.5rem;
+      grid-auto-columns: 9rem;
       grid-template-columns: none;
       overflow-x: auto;
       padding: 0.25rem;
@@ -2253,12 +2286,6 @@ body[data-area="all"] {
     }
     .areas .fields {
       grid-area: auto / 1 / auto / -1;
-      padding-top: 0.75rem;
-    }
-    .areas .fields ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0 1rem;
     }
     .two > div,
     .answer,
