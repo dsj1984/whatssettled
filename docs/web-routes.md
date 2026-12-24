@@ -25,8 +25,8 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/api` | How to use the data from a program |
 | `/about` | Who runs the site |
 
-Lists hold 50 entries. Later pages add a number: `/browse/status/open/2`. A list
-with no entries has no page.
+Lists hold 50 entries. Later pages add a number: `/browse/status/open/2`. A field or
+reason with no entries has no page. A status always has one.
 
 `/sitemap.xml` and `/robots.txt` are also built. `/data/problem-paths.json` is
 internal to the Worker and may change.
@@ -36,6 +36,7 @@ internal to the Worker and may change.
 | Anchor | Leads to |
 | --- | --- |
 | `#S70` | A statement, by its ID |
+| `#parts` | The list of parts, on a problem with several |
 | `#all` | The detail, with every section open |
 | `#expert` | The detail, with sections closed |
 | `#from-P90` | A line saying that P90 was merged into this problem |

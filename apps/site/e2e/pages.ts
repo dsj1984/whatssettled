@@ -7,6 +7,7 @@ export const PAGES = {
   accepted: '/p/P901-example-accepted-by-a-journal-with-a-name-like-erdos',
   withdrawn: '/p/P902-example-a-claim-that-was-withdrawn',
   noClaims: '/p/P903-example-no-claims-a-source-that-stopped-answering-and-b-odd-b-characters',
+  manyParts: '/p/P920-example-many-parts-and-two-sources-against-one',
   browse: '/browse',
   field: '/browse/field/mathematics/number-theory/2',
   status: '/browse/status/disputed',

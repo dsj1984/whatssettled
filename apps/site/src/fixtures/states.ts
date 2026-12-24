@@ -160,6 +160,45 @@ export function buildStates(): Dataset {
     url: `${EXAMPLE}/906`,
   });
 
+  // Two sources that agree with each other against a third, and more parts than
+  // fit on the first screen.
+  b.problem({
+    id: 'P920',
+    title: 'Example: many parts, and two sources against one',
+    fields: ['mathematics/number-theory'],
+    statements: Array.from({ length: 7 }, (_, i) => ({
+      id: `S92${i}`,
+      label: `Case ${i + 1}`,
+      lean: { name: `Example.case${i}`, file: `${EXAMPLE}/cases.lean`, body: ' : 1 < 2' },
+    })),
+  });
+  for (let i = 1; i < 7; i += 1) {
+    b.position({
+      statement: `S92${i}`,
+      source: 'formal-conjectures',
+      value: 'open',
+      word: 'open',
+      url: `${EXAMPLE}/cases`,
+    });
+  }
+  const [registry, formal, solved] = [
+    ['example-registry', 'open'] as const,
+    ['formal-conjectures', 'open'] as const,
+    ['left-to-solve', 'solved_unspecified'] as const,
+  ].map(([source, value]) =>
+    b.position({
+      statement: 'S920',
+      source,
+      value,
+      word: value === 'open' ? 'open' : 'solved',
+      url: `${EXAMPLE}/${source}/920`,
+    }),
+  );
+  if (registry && formal && solved) {
+    b.disagreement('position_conflict', 'S920', registry, solved, '2026-12-04');
+    b.disagreement('position_conflict', 'S920', formal, solved, '2026-12-03');
+  }
+
   // One claim for each step of evidence that the examples above leave out.
   const log = `${EXAMPLE}/log`;
   const outside: Check[] = [['replicated', 'passed', 'other-lab', log, '2026-11-02']];

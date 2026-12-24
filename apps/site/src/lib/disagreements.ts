@@ -150,6 +150,38 @@ function positionSentence(index: SiteIndex, position: Position): Rich {
   return parts;
 }
 
+/**
+ * Sources that give one answer against the same other side make one
+ * disagreement, not one each. A copy, or a source that others copy, stays on its
+ * own, because its sentence says so.
+ */
+export function groupRows(index: SiteIndex, rows: readonly Discrepancy[]): Discrepancy[][] {
+  const groups = new Map<string, Discrepancy[]>();
+  for (const row of rows) {
+    const left = row.left_position ? must(index.positions, row.left_position) : null;
+    const joins =
+      left &&
+      row.type === 'position_conflict' &&
+      !left.derived_from_position &&
+      copiesOf(index, left).length === 0;
+    const key = joins ? [row.statement_id, row.right_ref, left.value].join('|') : row.id;
+    groups.set(key, [...(groups.get(key) ?? []), row]);
+  }
+  return [...groups.values()];
+}
+
+/** "A and B say open." for sources that do not copy each other. */
+function sharedSentence(index: SiteIndex, positions: readonly Position[]): Rich {
+  const [first] = positions;
+  if (!first) return [];
+  if (positions.length === 1) return positionSentence(index, first);
+  const names = positions.flatMap((p, i) => [
+    ...(i === 0 ? [] : [i === positions.length - 1 ? ' and ' : ', ']),
+    sourceLink(index, p),
+  ]);
+  return [...names, ' say ', { text: positionWord(first), strong: true }, '.'];
+}
+
 function kindSentence(index: SiteIndex, type: DisagreementType, left: Position | null): string {
   if (type.id !== 'evidence_ahead' || !left) return type.kind;
   const n = 1 + copiesOf(index, left).length;
@@ -177,19 +209,25 @@ function aboutClaim(index: SiteIndex, claim: Claim, statement: Statement): Rich 
   ];
 }
 
-export function buildDisagreement(index: SiteIndex, row: Discrepancy): Disagreement {
+/** Takes one group from `groupRows`. */
+export function buildDisagreement(index: SiteIndex, rows: readonly Discrepancy[]): Disagreement {
+  const [row] = rows;
+  if (!row) throw new Error('A disagreement needs at least one record.');
   const type = DISAGREEMENT_TYPES.find((t) => t.id === row.type);
   if (!type) throw new Error(`Unknown disagreement type: ${row.type}`);
   const statement = must(index.statements, row.statement_id);
   const problem = must(index.problems, statement.problem_id);
-  const left = row.left_position ? must(index.positions, row.left_position) : null;
+  const lefts = rows.flatMap((r) =>
+    r.left_position ? [must(index.positions, r.left_position)] : [],
+  );
+  const left = lefts[0] ?? null;
   const claim = index.claims.get(row.right_ref);
   const rightPosition = index.positions.get(row.right_ref);
   if (!claim && !rightPosition) throw new Error(`Discrepancy ${row.id} has no right side.`);
 
-  const sources = [left, rightPosition].flatMap((p) => (p ? [p, ...copiesOf(index, p)] : []));
+  const sources = [...lefts, rightPosition].flatMap((p) => (p ? [p, ...copiesOf(index, p)] : []));
   const parts = index.statementsByProblem.get(problem.id) ?? [];
-  let leftText: Rich = left ? positionSentence(index, left) : [];
+  let leftText: Rich = sharedSentence(index, lefts);
   if (!left && claim) {
     const views = currentPositions(index, statement.id).filter((p) => !p.derived_from_position);
     leftText =
@@ -211,7 +249,7 @@ export function buildDisagreement(index: SiteIndex, row: Discrepancy): Disagreem
       : rightPosition
         ? positionSentence(index, rightPosition)
         : [],
-    since: formatDate(row.first_seen),
+    since: formatDate(rows.map((r) => r.first_seen).toSorted()[0] ?? row.first_seen),
     sourceIds: [...new Set(sources.map((p) => p.source_id))],
   };
 }
@@ -225,7 +263,7 @@ export function listDisagreements(index: SiteIndex): Disagreement[] {
   const typeRank = (type: string) => DISAGREEMENT_TYPES.findIndex((t) => t.id === type);
   // A question people know by name says more than one of its variants.
   const isMain = (statementId: string) => must(index.statements, statementId).role === 'main';
-  return index.data.discrepancies
+  const rows = index.data.discrepancies
     .filter((d) => d.closed_at === null)
     .toSorted(
       (a, b) =>
@@ -235,8 +273,8 @@ export function listDisagreements(index: SiteIndex): Disagreement[] {
         Number(isMain(b.statement_id)) - Number(isMain(a.statement_id)) ||
         b.first_seen.localeCompare(a.first_seen) ||
         a.id.localeCompare(b.id),
-    )
-    .map((row) => buildDisagreement(index, row));
+    );
+  return groupRows(index, rows).map((group) => buildDisagreement(index, group));
 }
 
 export interface StaleGroup {
@@ -274,9 +312,11 @@ export interface DifferNote {
 }
 
 /** The "sources differ" box on a problem page. */
-export function buildDifferNote(index: SiteIndex, d: Disagreement, row: Discrepancy): DifferNote {
+export function buildDifferNote(index: SiteIndex, rows: readonly Discrepancy[]): DifferNote {
+  const d = buildDisagreement(index, rows);
   const subject = d.statementLabel ? `: ${d.statementLabel}` : '';
-  const left = row.left_position ? must(index.positions, row.left_position) : null;
+  const leftId = rows[0]?.left_position;
+  const left = leftId ? must(index.positions, leftId) : null;
   if (d.type.id !== 'evidence_ahead' || !left) {
     return { title: `${d.kind}${subject}`, paragraphs: [d.left, d.right] };
   }

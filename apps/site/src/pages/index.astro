@@ -34,10 +34,7 @@ const changes = recentChanges(index);
         <p class="small">
           Try{' '}
           {featured.map((p, i) => (
-            <>
-              {i > 0 && (i === featured.length - 1 ? ' or ' : ', ')}
-              <a href={problemPath(p)}>{p.title}</a>
-            </>
+            <>{i > 0 && (i === featured.length - 1 ? ' or ' : ', ')}<a href={problemPath(p)}>{p.title}</a></>
           ))}
         </p>
       )

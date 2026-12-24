@@ -30,8 +30,16 @@ const several = page.statements.length > 1;
 const description = page.question
   ? inlineToText(page.question)
   : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
+/** More than this in one column would push the other answers off the first screen. */
+const MOST_ROWS = 4;
 const columns = [
-  { title: 'Claimed and checked', rows: page.claimed, empty: 'Nothing yet, as far as we know.' },
+  {
+    title: 'Claimed and checked',
+    rows: page.claimed,
+    empty: index.hasClaims
+      ? 'Nothing yet, as far as we know.'
+      : 'We have not read the sources that record claims yet.',
+  },
   {
     title: 'Still open',
     rows: page.open,
@@ -78,12 +86,15 @@ const searchItem: SearchItem = {
               <p>{empty}</p>
             ) : (
               <ul>
-                {rows.map((row) => (
+                {rows.slice(0, rows.length > MOST_ROWS + 1 ? MOST_ROWS : rows.length).map((row) => (
                   <li>
                     {row.label && <b>{row.label}. </b>}
                     <RichText parts={row.text} />
                   </li>
                 ))}
+                {rows.length > MOST_ROWS + 1 && (
+                  <li><a href="#parts">{rows.length - MOST_ROWS} more parts are listed below</a></li>
+                )}
               </ul>
             )}
           </div>
@@ -146,7 +157,7 @@ const searchItem: SearchItem = {
 
     {
       several && (
-        <section>
+        <section id="parts">
           <h2>Each part of the problem</h2>
           <ul class="parts">
             {page.parts.map((part) => (
