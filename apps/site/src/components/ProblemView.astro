@@ -29,13 +29,14 @@ const { finding, listed } = page;
 /** Neither kind of page has parts about proofs. */
 const isProof = !finding && !listed;
 const several = page.statements.length > 1;
-const description = page.question
+const summary = page.question
   ? inlineToText(page.question)
   : finding
     ? `“${page.title}”, ${finding.paper.by}: ${finding.headline}`
     : listed
       ? `${page.title}: ${listed.headline}`
       : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
+const description = page.caution ? `${summary} ${page.caution}` : summary;
 /** More than this in one column would push the other answers off the first screen. */
 const MOST_ROWS = 4;
 const columns = [
@@ -80,6 +81,7 @@ const columns = [
         </p>
       ))
     }
+    {page.caution && <p class="bar mb-3">{page.caution}</p>}
     <h1>{page.title}</h1>
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}

@@ -13,6 +13,7 @@ export const PAGES = {
   papers: '/p/P930-example-new-papers-and-no-claim-on-record',
   finding: '/p/P941-example-a-finding-with-repeats-that-differ',
   retracted: '/p/P940-example-a-finding-taken-back-by-its-publisher',
+  medical: '/p/P949-example-a-finding-about-health',
   listed: '/p/P1200-example-a-planet-that-two-lists-see-differently',
   findings: '/browse/field/psychology',
   browse: '/browse',

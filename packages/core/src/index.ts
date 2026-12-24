@@ -10,6 +10,7 @@ export * from './ids.ts';
 export * from './json.ts';
 export * from './ledger.ts';
 export * from './listed-headline.ts';
+export * from './medical.ts';
 export * from './names.ts';
 export * from './ndjson.ts';
 export * from './positions.ts';

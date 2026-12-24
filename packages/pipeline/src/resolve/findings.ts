@@ -2,12 +2,15 @@ import {
   compareText,
   fieldByNumber,
   isDimensionValue,
+  isMedicalSubject,
   OPEN_FIELDS,
   type Place,
   placeOfSubfield,
+  type Tier,
 } from '@whatssettled/core';
 import { z } from 'zod';
 import { type Entry, sameRef } from './entries.ts';
+import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
 
 /** Says in plain words what some of the papers found. */
@@ -34,28 +37,35 @@ const COGNITIVE_NEUROSCIENCE = '2805';
 const PSYCHOLOGY = '32';
 /** Pages about health need rules of their own first: immunology to veterinary medicine. */
 const HEALTH: readonly string[] = ['24', '27', '29', '30', '34', '35', '36'];
-/** Fields where a second subject in health, genetics or cancer makes a paper medical too. */
+/** Fields where a second subject that is medical makes the paper medical too. */
 const NEAR_HEALTH: readonly string[] = ['11', '13', '28'];
-const MEDICAL_PARTS: readonly string[] = ['1306', '1311'];
 
 const subjectsSchema = z.array(
   z.object({ field: z.string(), subfield: z.string(), name: z.string() }),
 );
 type Subject = z.output<typeof subjectsSchema>[number];
 
-/** Where a paper belongs, or why it has no page yet. */
-export function placeOf(subjects: readonly Subject[]): Place | { readonly heldBack: string } {
+/**
+ * Where a paper belongs, or why it has no page yet. Its source decides which kinds of
+ * field come into question: an experiment with people is no theorem of statistics.
+ */
+export function placeOf(
+  subjects: readonly Subject[],
+  tiers: readonly Tier[],
+): Place | { readonly heldBack: string } {
   const [first] = subjects;
   if (!first) return { heldBack: 'no subject known' };
   if (HEALTH.includes(first.field)) return { heldBack: 'health' };
   const isMedical = subjects.some(
-    ({ field, subfield }) => HEALTH.includes(field) || MEDICAL_PARTS.includes(subfield),
+    ({ field, subfield }) =>
+      isMedicalSubject(`fields/${field}`) || isMedicalSubject(`subfields/${subfield}`),
   );
   for (const { field, subfield } of subjects) {
     const place = placeOfSubfield(subfield);
     const mind = subfield === COGNITIVE_NEUROSCIENCE ? fieldByNumber(PSYCHOLOGY) : null;
     const [parent, part] = mind ? [mind, place?.rows[1]] : (place?.rows ?? []);
-    if (!parent || !part || !OPEN_FIELDS.has(mind ? PSYCHOLOGY : field)) continue;
+    if (!parent || !part || !tiers.includes(parent.tier)) continue;
+    if (!OPEN_FIELDS.has(mind ? PSYCHOLOGY : field)) continue;
     if (!mind && isMedical && NEAR_HEALTH.includes(field)) continue;
     const id = `${parent.id}/${part.id.split('/').at(-1)}`;
     return {
@@ -105,14 +115,21 @@ export function pagesOfFindings(entries: readonly Entry[]): {
     // Another source lists it too. The page is there, and the claim is shared.
     if (pages.has(key)) continue;
     const work = subjects.get(sameRef(entry, 'openalex') ?? '');
-    const known = subjectsSchema.parse(work?.record.fields.subjects ?? []);
-    const place = placeOf(known);
-    const reason = 'heldBack' in place ? place.heldBack : isChecked(entry) ? null : 'no result';
+    const place = placeOf(subjectsSchema.parse(work?.record.fields.subjects ?? []), entry.tiers);
+    const doi = sameRef(entry, 'doi');
+    const described = descriptions.get(doi ?? '') ?? entry;
+    const reason =
+      'heldBack' in place
+        ? place.heldBack
+        : !isChecked(entry)
+          ? 'no result'
+          : isAboutTaking(place.rows, [entry, described])
+            ? ABOUT_TAKING
+            : null;
     if ('heldBack' in place || reason !== null) {
       heldBack[reason ?? ''] = (heldBack[reason ?? ''] ?? 0) + 1;
       continue;
     }
-    const doi = sameRef(entry, 'doi');
     const label = entry.facts.actors[0]?.name ?? '';
     pages.set(key, {
       key,
@@ -123,7 +140,7 @@ export function pagesOfFindings(entries: readonly Entry[]): {
         ...(doi === null ? [] : [{ alias: doi, kind: 'external_id' } as const]),
       ],
       places: [place],
-      wording: descriptions.get(doi ?? '') ?? entry,
+      wording: described,
     });
   }
   return { pages: [...pages.values()], report: { listed: pages.size, heldBack } };

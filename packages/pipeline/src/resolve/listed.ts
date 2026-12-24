@@ -1,5 +1,6 @@
 import { type IdLedger, normalizeAlias, OPEN_FIELDS } from '@whatssettled/core';
 import type { Entry } from './entries.ts';
+import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
 import type { ResolvedProblems } from './problems.ts';
 import { placeOfCode } from './subjects.ts';
@@ -83,6 +84,15 @@ export function pagesOfLists(
     if (wrong) throw new Error(`${opener.id} is in the ${tier} tier, and ${key} also has ${wrong}`);
     if (!OPEN_FIELDS.has(field)) {
       hold('a field that is not open');
+      continue;
+    }
+    if (
+      isAboutTaking(
+        places.flatMap(({ rows }) => rows),
+        group,
+      )
+    ) {
+      hold(ABOUT_TAKING);
       continue;
     }
     if (

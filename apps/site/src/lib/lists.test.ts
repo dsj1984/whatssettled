@@ -52,7 +52,7 @@ describe('browse groups', () => {
     const [all, first] = fieldGroups(states);
     expect(all).toMatchObject({ name: 'Mathematics' });
     const others = fieldGroups(states).filter(({ name }) =>
-      ['Psychology', 'Physics and astronomy'].includes(name),
+      ['Psychology', 'Physics and astronomy', 'Medicine'].includes(name),
     );
     const every = [all, ...others].flatMap((group) => group?.problems ?? []);
     expect(new Set(every)).toEqual(new Set(activeProblems(states)));
