@@ -2,6 +2,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { type Adapter, defineAdapter, defineManifest, nameActor } from '@whatssettled/adapter-kit';
+import { currentPositions } from '@whatssettled/core';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { z } from 'zod';
@@ -19,7 +20,8 @@ const thing = z.object({
   title: z.string().default('Kepler-1 b'),
   subfields: z.array(z.string()).default(['2614']),
   tier: z.enum(['formal', 'empirical']).default('formal'),
-  opens: z.boolean().default(true),
+  opens: z.union([z.boolean(), z.literal('alone')]).default(true),
+  also: z.array(z.string()).default([]),
   saidBy: z.string().nullable().default(null),
   days: z.string().default('9.6'),
   /** The paper it rests on. */
@@ -70,9 +72,10 @@ function list(id: string, things: () => Thing[], papers = false): Adapter {
     emit(record) {
       const fields = thing.parse(record.fields);
       const speaker = nameActor(fields.saidBy ?? 'Nobody Else');
-      const { key, title, subfields, opens, doi, about } = fields;
+      const { key, title, subfields, opens, also, doi, about } = fields;
+      const agrees = { days: Number(fields.days) };
       return {
-        page: key === null ? null : { key, title, subfields, opens },
+        page: key === null ? null : { key, title, subfields, opens, also, agrees },
         actors: [speaker],
         statements: key
           ? [
@@ -241,5 +244,71 @@ describe('pages that sources ask for', () => {
     expect(data.claims).toHaveLength(1);
     expect(data.claim_statements).toMatchObject([{ effect: 'proves', match_rule: 'A9' }]);
     expect(status?.headline_rule).toMatch(/^H[89]$/);
+  });
+
+  describe('from sources that name a thing differently', () => {
+    const other = { id: 'x', key: 'planet:koi-1', value: 'proved', opens: false } as const;
+    const shown = (data: Awaited<ReturnType<typeof run>>['data']) =>
+      currentPositions(data).map((row) => row.source_id);
+
+    it('are joined when one page fits, by a name on either side', async () => {
+      two = [{ ...other, also: ['planet:a'] }];
+      expect(shown((await run()).data)).toEqual(['one', 'two']);
+      one = [{ id: 'a', key: 'planet:a', value: 'open', also: ['planet:koi-1'] }];
+      two = [other];
+      expect(shown((await run()).data)).toEqual(['one', 'two']);
+    });
+
+    it('get the claims that name the page by either key', async () => {
+      two = [
+        { ...other, also: ['planet:a'] },
+        { id: '10.1/a', key: null, value: 'open', doi: '10.1/a', about: 'planet:koi-1' },
+      ];
+      const { data } = await run();
+      expect(data.claim_statements).toMatchObject([
+        { statement_version_id: data.statement_versions[0]?.id, match_rule: 'A9' },
+      ]);
+    });
+
+    it('stay apart when two pages fit', async () => {
+      one = [
+        { id: 'a', key: 'planet:a', value: 'open' },
+        { id: 'b', key: 'planet:b', value: 'open', title: 'Kepler-2 b' },
+      ];
+      two = [{ ...other, also: ['planet:a', 'planet:b'] }];
+      const { data, listed } = await run();
+      expect(shown(data)).toEqual(['one', 'one']);
+      expect(listed.heldBack).toEqual({ 'names that fit more than one page': 1 });
+    });
+
+    it('stay apart when one source has two records for a page', async () => {
+      two = [
+        { ...other, also: ['planet:a'] },
+        { ...other, id: 'y', key: 'planet:a' },
+      ];
+      const { data, listed } = await run();
+      expect(data.positions).toHaveLength(2);
+      expect(listed.heldBack).toEqual({ 'names that fit more than one page': 1 });
+    });
+
+    it('stay apart when what they measured differs, even under one key', async () => {
+      two = [{ ...other, key: 'planet:a', days: '90', opens: true }];
+      const { data, active, listed } = await run();
+      expect(active).toHaveLength(1);
+      expect(shown(data)).toEqual(['one']);
+      expect(listed.heldBack).toEqual({ 'another thing under the same name': 1 });
+    });
+
+    it('keep the number of a page that only one of them had', async () => {
+      const kept = one;
+      one = [];
+      two = [{ ...other, also: ['planet:a'], opens: 'alone', title: 'KOI-1' }];
+      const [before] = (await run()).active;
+      expect(before?.title).toBe('KOI-1');
+      one = kept;
+      const { active } = await run();
+      expect(active).toMatchObject([{ id: before?.id, title: 'Kepler-1 b' }]);
+      expect((await run()).active).toEqual(active);
+    });
   });
 });
