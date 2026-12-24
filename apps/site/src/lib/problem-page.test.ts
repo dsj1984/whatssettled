@@ -30,6 +30,16 @@ describe('the first screen of a problem page', () => {
     }
   });
 
+  it('says "checked" only when every part in the column was checked', () => {
+    expect(pageOf('P7').claimedTitle).toBe('Claimed and checked');
+    // Its proof is disputed.
+    expect(pageOf('P5').claimedTitle).toBe('Claimed');
+    // A computer checked only part of it.
+    expect(pageOf('P906').claimedTitle).toBe('Claimed');
+    // A source lists it as settled, and there is no claim on record.
+    expect(pageOf('P905').claimedTitle).toBe('Listed as settled');
+  });
+
   it('says disproof when the claim is one', () => {
     const page = pageOf('P8');
     expect(sentences(page.claimed)[0]).toContain('OpenAI published a disproof');

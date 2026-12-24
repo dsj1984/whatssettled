@@ -350,7 +350,8 @@ export class DatasetBuilder {
       at: `${on}T00:00:00Z`,
       kind: 'assertion',
       before_text: null,
-      after_text: text,
+      // Real rows hold a headline, which is a full sentence.
+      after_text: `${text}.`,
       source_url: url,
     });
   }

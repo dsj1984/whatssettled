@@ -1569,7 +1569,7 @@ Every page has a mockup. Error, empty, loading and contested states are in [stat
 One page, two depths. A layperson never has to open anything. An expert never has to leave.
 
 1. **Title and the question** in one line
-2. **Claimed and checked / Still open:** one sentence per main statement, in two columns, each with its source. The titles describe evidence, because "settled" would be a verdict
+2. **Claimed and checked / Still open:** one sentence per main statement, in two columns, each with its source. The titles describe evidence, because "settled" would be a verdict. The first title says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled"
 3. **Status at a glance:** six marks for the leading claim
 4. **Where sources differ**, if they do
 5. **Explanation:** what is asked, why it matters, what it changes in the real world, words used. With its label

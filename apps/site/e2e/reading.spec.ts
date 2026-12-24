@@ -27,6 +27,16 @@ test('the answer is on the first screen', async ({ page, viewport }) => {
   }
 });
 
+// Without its own font the sign vanishes on many phones, and √2 reads as 2.
+test('a root sign has a font to be drawn with', async ({ page }) => {
+  await page.goto(PAGES.problem, { waitUntil: 'networkidle' });
+  await expect(page.locator('msqrt').first()).toBeVisible();
+  const status = await page.evaluate(
+    () => [...document.fonts].find((f) => f.family.includes('STIX Two Math Radical'))?.status,
+  );
+  expect(status).toBe('loaded');
+});
+
 test('a problem with many parts keeps its first screen short', async ({ page }) => {
   await page.goto(PAGES.manyParts);
   await page.getByRole('link', { name: '2 more parts are listed below' }).click();
