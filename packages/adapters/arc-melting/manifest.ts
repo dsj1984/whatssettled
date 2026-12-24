@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'arc-melting',
-  name: 'Arc-melting trials by Di Gianluca et al.',
+  name: 'Arc-melting trials (Di Gianluca et al.)',
   homeUrl: 'https://arxiv.org/abs/2611.09671',
   role: 'checker',
   kind: 'file',

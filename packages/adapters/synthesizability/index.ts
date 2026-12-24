@@ -9,10 +9,11 @@ const fieldsSchema = z.object({
   formula: z.string(),
 });
 
+/** In the words of the paper. */
 const FORMED = {
-  yes: { result: 'confirmed', words: 'Target formed' },
-  polymorph: { result: 'mixed', words: 'The formula formed, with another structure' },
-  no: { result: 'not_replicated', words: 'Target not formed' },
+  yes: { result: 'confirmed', words: 'successfully synthesized the target' },
+  polymorph: { result: 'mixed', words: 'synthesized a predicted or known polymorphs' },
+  no: { result: 'not_replicated', words: 'failed to synthesize the target' },
 } as const;
 
 export const adapter = defineAdapter({
@@ -37,10 +38,11 @@ export const adapter = defineAdapter({
       facts: [
         { name: 'Predicted by', value: database },
         { name: 'How it was tried', value: 'Heating mixed powders in a furnace' },
+        ...(comment ? [{ name: 'Note in the paper', value: comment }] : []),
       ],
       opens: true,
       result,
-      words: comment ? `${words}. ${comment}` : words,
+      words,
       on: '2025-11-03',
       license: 'CC-BY-4.0',
     });

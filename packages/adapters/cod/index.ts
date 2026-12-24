@@ -45,8 +45,17 @@ const STATUSES = { retracted: 'retracted' } as const;
 
 const INORGANIC_CHEMISTRY = '1604';
 const ORGANIC_CHEMISTRY = '1605';
-/** A structure made of these alone is organic. Any other element, usually a metal, makes it inorganic. */
+/** Carbon with these alone is organic. Any other element, usually a metal, makes it inorganic. */
 const ORGANIC_ELEMENTS = new Set('C H D N O F Cl Br I S P B Si'.split(' '));
+
+/** Diamond and the like are carbon alone, and count as inorganic. */
+function isOrganic(elements: readonly string[]): boolean {
+  return (
+    elements.length > 1 &&
+    elements.includes('C') &&
+    elements.every((element) => ORGANIC_ELEMENTS.has(element))
+  );
+}
 
 async function* fetchEntries(http: HttpClient): AsyncIterable<RawItem> {
   for (let offset = 0, total = 1; offset < total; offset += PAGE_SIZE) {
@@ -65,6 +74,7 @@ function cleanTitle(title: string): string {
     .replace(/\^([^^]*)\^/g, '$1')
     .replace(/~([^~]*)~/g, '$1')
     .replace(/\\\s+/g, '')
+    .replace(/\{([+-])\}/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -128,11 +138,7 @@ export const adapter = defineAdapter({
         title,
         names: [label, doi, `COD ${entry}`],
         label: 'The structure',
-        subfields: [
-          elements.every((element) => ORGANIC_ELEMENTS.has(element))
-            ? ORGANIC_CHEMISTRY
-            : INORGANIC_CHEMISTRY,
-        ],
+        subfields: [isOrganic(elements) ? ORGANIC_CHEMISTRY : INORGANIC_CHEMISTRY],
         opens: true,
       },
       statements: [

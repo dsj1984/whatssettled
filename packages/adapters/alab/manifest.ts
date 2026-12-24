@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'alab',
-  name: 'A-Lab, Berkeley',
+  name: 'A-Lab (Berkeley)',
   homeUrl: 'https://doi.org/10.1038/s41586-023-06734-w',
   role: 'claimant',
   kind: 'file',

@@ -29,7 +29,7 @@ describe('cod', () => {
     expect(facts.page).toMatchObject({
       key: 'paper:10.1103/physrevlett.125.016001',
       title: 'Pentadiamond: A hard carbon allotrope of a pentagonal network of sp2 and sp3 C atoms',
-      subfields: ['1605'],
+      subfields: ['1604'],
     });
     expect(facts.claims[0]?.actor_ids).toHaveLength(1);
     expect(facts.actors[0]?.name).toBe('Fujii et al. (2020)');
@@ -38,12 +38,18 @@ describe('cod', () => {
     ]);
   });
 
-  it('files a structure with a metal under inorganic chemistry', () => {
+  it('files a structure with a metal under inorganic chemistry, and one without under organic', () => {
     expect(read('10.1107/s1600536804028296').facts.page?.subfields).toEqual(['1604']);
+    const organic = readItem(adapter, item).filter(
+      (record) => emitFacts(adapter, record).page?.subfields[0] === '1605',
+    );
+    expect(organic.length).toBeGreaterThan(0);
+    for (const { fields } of organic) expect(fields.elements).toContain('C');
   });
 
   it('leaves the marks of chemical names out of titles', () => {
-    for (const record of readItem(adapter, item)) expect(record.title).not.toMatch(/[~^\\<>]/);
+    for (const record of readItem(adapter, item))
+      expect(record.title).not.toMatch(/[~^\\<>]|\{[+-]\}/);
   });
 
   it('reads every page of the list', async () => {

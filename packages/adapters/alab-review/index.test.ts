@@ -37,7 +37,7 @@ describe('alab-review', () => {
     expect([count('confirmed'), count('disputed')]).toEqual([4, 31]);
     expect(about('CaFe2P2O9')?.value).toBe('confirmed');
     expect(about('MnAgO2')?.original_word).toBe(
-      'The fit to the X-ray pattern is very poor; correctly identified, but already reported before',
+      'a very poor fit, such that the fitted model is meaningless … the compound is correctly identified but is already reported',
     );
   });
 

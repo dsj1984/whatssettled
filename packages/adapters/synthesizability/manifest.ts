@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'synthesizability',
-  name: 'Synthesis trials by Prein et al.',
+  name: 'Synthesis trials (Prein et al.)',
   homeUrl: 'https://arxiv.org/abs/2511.01790',
   role: 'checker',
   kind: 'file',

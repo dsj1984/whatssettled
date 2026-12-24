@@ -4,25 +4,24 @@ import { manifest } from './manifest.ts';
 
 const fieldsSchema = z.object({ entry: z.string(), errors: z.string(), formula: z.string() });
 
-/** The errors of Table I, shortened. */
+/** The errors as the caption of Table I puts them. */
 const ERRORS = {
-  '1': 'the fit to the X-ray pattern is very poor',
-  '2': 'the structure fitted is not the one predicted',
-  '3': 'there is no evidence for the predicted order of the atoms, and a disordered version was known',
-  '4': 'correctly identified, but already reported before',
+  '1': 'a very poor fit, such that the fitted model is meaningless',
+  '2': 'a different CIF has been used for refinement compared with that in the paper and in the Materials Project',
+  '3': 'the predicted structure has ordered cations but there is no evidence for order, and a known disordered version of the compound exists',
+  '4': 'the compound is correctly identified but is already reported',
 } as const;
 const KNOWN_BEFORE = '4';
+/** Said of the one compound without an error. */
+const NO_ERROR = 'seems to have been convincingly synthesized based on the provided PXRD data';
 
 /**
  * The paper agrees that a compound without errors was made. One that was known before
  * can be made too, whatever is wrong with the pattern.
  */
 function verdictOn(errors: readonly string[]) {
-  const reasons = errors.map((error) => readStatus(ERRORS, error)).join('; ');
-  if (errors.length === 0) {
-    return { result: 'confirmed', words: 'No error found in this result' } as const;
-  }
-  const words = `${reasons.charAt(0).toUpperCase()}${reasons.slice(1)}`;
+  if (errors.length === 0) return { result: 'confirmed', words: NO_ERROR } as const;
+  const words = errors.map((error) => readStatus(ERRORS, error)).join(' … ');
   return { result: errors.includes(KNOWN_BEFORE) ? 'confirmed' : 'disputed', words } as const;
 }
 

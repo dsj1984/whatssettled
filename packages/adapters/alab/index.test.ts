@@ -34,7 +34,7 @@ describe('alab', () => {
   it('says so when a person had to help', () => {
     expect(about('Mg3NiO4')).toMatchObject({
       value: 'confirmed',
-      original_word: expect.stringContaining('after people changed the steps'),
+      original_word: expect.stringContaining('manually reground'),
     });
   });
 

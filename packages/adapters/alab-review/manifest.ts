@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'alab-review',
-  name: 'Review of the A-Lab results by Leeman et al.',
+  name: 'Review of the A-Lab results (Leeman et al.)',
   homeUrl: 'https://doi.org/10.1103/PRXEnergy.3.011002',
   role: 'checker',
   kind: 'file',

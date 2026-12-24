@@ -424,6 +424,33 @@
         "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2213103"
       },
       "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Qadeer, Ghulam; Rama, Nasim Hasan; Chen, Wen-Tong",
+        "_cod_doi": "10.1107/S1600536807022593",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "2,6-Dimethoxybenzohydrazide",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C9H12N2O3",
+        "elements": ["C", "H", "N", "O"]
+      },
+      "id": "2213832",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2213832"
+      },
+      "relationships": {
+        "references": {
+          "data": [
+            {
+              "id": "2213832",
+              "type": "references"
+            }
+          ]
+        }
+      },
+      "type": "structures"
     }
   ],
   "links": {

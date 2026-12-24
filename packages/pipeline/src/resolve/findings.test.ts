@@ -220,6 +220,12 @@ describe('the field of a paper', () => {
     return 'heldBack' in place ? place.heldBack : place.rows.map((row) => row.id);
   };
 
+  it('is health when a paper about materials is about a medical subject too', () => {
+    const biomaterials = subject('25', '2502');
+    expect(fieldIds(biomaterials)).toEqual(['materials', 'materials/biomaterials']);
+    expect(fieldIds(biomaterials, subject('13', '1306'))).toBe('another field');
+  });
+
   it('is its best subject in a field that is open', () => {
     expect(fieldIds(subject('32', '3207'))).toEqual(['psychology', 'psychology/social-psychology']);
     expect(fieldIds(subject('12', '1202'), subject('33', '3312'))[0]).toBe('social-sciences');

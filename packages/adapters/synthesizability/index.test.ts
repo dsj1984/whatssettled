@@ -22,8 +22,6 @@ describeAdapterContract(adapter, {
 const facts = readItem(adapter, item).map((record) => emitFacts(adapter, record));
 const count = (value: string) =>
   facts.filter(({ positions }) => positions[0]?.value === value).length;
-const about = (formula: string) =>
-  facts.find(({ page }) => page?.names.includes(formula))?.positions[0];
 
 describe('synthesizability', () => {
   it('has the numbers of the paper: 7 made, 2 with another structure and 7 not', () => {
@@ -31,6 +29,10 @@ describe('synthesizability', () => {
   });
 
   it('keeps the remark that a sample was impure', () => {
-    expect(about('Y2MnFeO6')?.original_word).toBe('Target formed. 3% purity');
+    const page = facts.find(({ page }) => page?.names.includes('Y2MnFeO6'));
+    expect(page?.statements[0]?.context_json.facts).toContainEqual({
+      name: 'Note in the paper',
+      value: '3% purity',
+    });
   });
 });

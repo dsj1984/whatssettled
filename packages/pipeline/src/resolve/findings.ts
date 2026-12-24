@@ -38,7 +38,7 @@ const PSYCHOLOGY = '32';
 /** Pages about health need rules of their own first: immunology to veterinary medicine. */
 const HEALTH: readonly string[] = ['24', '27', '29', '30', '34', '35', '36'];
 /** Fields where a second subject that is medical makes the paper medical too. */
-const NEAR_HEALTH: readonly string[] = ['11', '13', '28'];
+const NEAR_HEALTH: readonly string[] = ['11', '13', '15', '16', '25', '28'];
 
 const subjectsSchema = z.array(
   z.object({ field: z.string(), subfield: z.string(), name: z.string() }),
