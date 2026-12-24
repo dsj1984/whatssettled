@@ -86,7 +86,8 @@ it out, so wording is tested without a browser.
 The rules are in [SPEC 6.7](design/SPEC.md#67-rules-for-plain-language-text).
 `packages/explain/prompts/` puts them to the model, and
 `packages/explain/src/lint.ts` enforces the ones that code can check. Change all
-three together.
+three together. One-line questions follow the same rules, in
+`prompts/question.md` and `prompts/question-check.md`.
 
 ## Accessibility
 

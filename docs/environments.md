@@ -21,7 +21,7 @@ Pull requests from forks get no preview, because they get no secrets.
 | --- | --- | --- |
 | `CLOUDFLARE_API_TOKEN` | Deploys the Workers and writes to R2. From the "Edit Cloudflare Workers" template, limited to this account and its three zones | Actions secret, in the code and the data repository |
 | `CLOUDFLARE_ACCOUNT_ID` | Names the account | Same |
-| `ANTHROPIC_API_KEY` | Writes explanations. From a workspace of its own with a $10 monthly limit. Only `explain.yml` uses it | Actions secret, in the data repository only |
+| `ANTHROPIC_API_KEY` | Writes explanations and one-line questions. From a workspace of its own with a $10 monthly limit. Only `explain.yml` uses it | Actions secret, in the data repository only |
 | `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means the hand-read sample, labeled as one. A file with no problems fails the build | Set by the build |
 | `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |
 | `CODE_COMMIT`, `DATA_COMMIT` | Written, with the date of the data, to `/data/build.json`, so a deploy can be checked | Set by the build |

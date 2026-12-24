@@ -43,3 +43,20 @@ anything.
 - **"The monthly limit is reached":** it goes on next month. The limit is
   `MONTHLY_CAP_USD` in `packages/explain/src/money.ts`, and the same limit is set
   on the workspace in the Anthropic console.
+
+## One-line questions
+
+Problems without an explanation get one plain question, which lists and the top
+of the page show. The daily run writes them after the explanations, from the same
+monthly money. Problems from any source and field are included as soon as we hold
+a formal wording or an English one that we may show.
+
+- **A question is wrong:** `pnpm explain questions withdraw P1000 --data
+  ../whatssettled-data` takes it off the site for good.
+- **It is right but reads badly:** `pnpm explain questions rewrite P1000 --data
+  ../whatssettled-data` asks for a new one in the next run.
+- **A problem has none:** `pnpm explain questions status` says what was given up
+  on and why. `pnpm explain questions plan` counts what is still to be written.
+- **Another model or prompt:** start the Explain workflow with `trial_writers`
+  set, for example to `opus:low,haiku:medium`. It writes questions for the same
+  sample with each model, publishes nothing, and reports quality and cost.

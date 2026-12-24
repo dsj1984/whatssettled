@@ -89,6 +89,12 @@ export const TABLES = {
   },
   prizes: { schema: records.prize, key: ['id'], kind: 'record', partition: 'single' },
   explanations: { schema: records.explanation, key: ['id'], kind: 'record', partition: 'hash' },
+  questions: {
+    schema: records.question,
+    key: ['problem_id', 'language'],
+    kind: 'record',
+    partition: 'hash',
+  },
   corrections: { schema: records.correction, key: ['id'], kind: 'record', partition: 'single' },
   discrepancies: {
     schema: records.discrepancy,

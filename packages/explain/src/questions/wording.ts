@@ -1,0 +1,89 @@
+import {
+  compareText,
+  type Dataset,
+  type Problem,
+  type Statement,
+  type StatementVersion,
+} from '@whatssettled/core';
+import { shorten } from '../pack.ts';
+import type { ReferenceReader } from '../references.ts';
+import type { CurrentVersions } from '../versions.ts';
+
+/** One line cannot cover more. The main statements come first. */
+const MAX_STATEMENTS = 4;
+const FILE_CHARS = 9_000;
+
+export interface Wording {
+  readonly statement: Statement;
+  readonly version: StatementVersion;
+}
+
+/** The main statements of every problem, and their parts, as far as we hold a text for them. */
+export function wordingsByProblem(
+  data: Pick<Dataset, 'statements'>,
+  versions: CurrentVersions,
+): Map<string, Wording[]> {
+  const found = new Map<string, Wording[]>();
+  for (const statement of data.statements) {
+    if (statement.lifecycle !== 'active') continue;
+    if (statement.role !== 'main' && statement.role !== 'part') continue;
+    const version = versions.of(statement.id) ?? versions.inWords(statement.id);
+    if (!version) continue;
+    const list = found.get(statement.problem_id);
+    if (list) list.push({ statement, version });
+    else found.set(statement.problem_id, [{ statement, version }]);
+  }
+  const place = ({ statement }: Wording) => (statement.role === 'main' ? 0 : 1);
+  for (const [id, list] of found) {
+    list.sort(
+      (a, b) =>
+        place(a) - place(b) ||
+        a.statement.sort - b.statement.sort ||
+        compareText(a.statement.id, b.statement.id),
+    );
+    found.set(id, list.slice(0, MAX_STATEMENTS));
+  }
+  return found;
+}
+
+function textOf({ statement, version }: Wording): string {
+  const { variables } = version.context_json;
+  return [
+    `${statement.label} (${statement.role})`,
+    ...(Array.isArray(variables) ? variables.map((line) => `variable ${line}`) : []),
+    `${version.lean_name ?? ''} ${version.body ?? ''}`.trim(),
+  ].join('\n');
+}
+
+/** A long file is cut to what surrounds the statement. The license on top says nothing. */
+export function excerpt(file: string, line: number, limit = FILE_CHARS): string {
+  const start = /^\s*\/-\s*Copyright[\s\S]*?-\/\s*/.exec(file)?.[0].length ?? 0;
+  if (file.length - start <= limit) return file.slice(start);
+  const statementAt = file.split('\n').slice(0, line).join('\n').length;
+  const from = Math.max(start, statementAt - Math.floor(limit * 0.7));
+  const cut = from > start ? '[The beginning is left out.]\n' : '';
+  return cut + shorten(file.slice(from), limit);
+}
+
+/** Everything the model gets about one problem. Read once, and never stored. */
+export async function describeProblem(
+  problem: Problem,
+  wordings: readonly Wording[],
+  names: { readonly aliases: readonly string[]; readonly fields: readonly string[] },
+  reader: Pick<ReferenceReader, 'readSourceFile'>,
+): Promise<string> {
+  const main = wordings[0]?.version;
+  const { url, commit, line } = main?.context_json ?? ({} as StatementVersion['context_json']);
+  // The file holds the definitions, without which a line of Lean says little.
+  const file =
+    main?.kind === 'formal' && typeof url === 'string'
+      ? await reader.readSourceFile(url, typeof commit === 'string' ? commit : null)
+      : null;
+  return [
+    `Problem: ${problem.title}`,
+    ...(names.aliases.length > 0 ? [`Also called: ${names.aliases.join('; ')}`] : []),
+    `Field: ${names.fields.join(', ') || 'not known'}`,
+    `<statements>\n${wordings.map(textOf).join('\n\n')}\n</statements>`,
+    ...(file ? [`<file>\n${excerpt(file, typeof line === 'number' ? line : 0)}\n</file>`] : []),
+  ].join('\n\n');
+}

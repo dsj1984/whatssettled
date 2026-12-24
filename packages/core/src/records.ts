@@ -326,6 +326,21 @@ export const explanation = z.strictObject({
   created_at: timestamp,
 });
 
+/**
+ * One line that says what a problem asks, for problems without an explanation.
+ * A new text replaces the old one, so there is one row per problem and language.
+ */
+export const question = z.strictObject({
+  problem_id: problemId,
+  language: z.string().regex(/^[a-z]{2}$/),
+  text,
+  based_on_json: z.array(statementVersionId),
+  state: z.enum(['ai_checked', 'out_of_date', 'withdrawn']),
+  model: text,
+  prompt_version: text,
+  created_at: timestamp,
+});
+
 export const correction = z.strictObject({
   id: text,
   subject_ref: text,
@@ -419,6 +434,7 @@ export type Prize = z.infer<typeof prize>;
 export type ExplanationBody = z.infer<typeof explanationBody>;
 export type Citation = z.infer<typeof citation>;
 export type Explanation = z.infer<typeof explanation>;
+export type Question = z.infer<typeof question>;
 export type Correction = z.infer<typeof correction>;
 export type Discrepancy = z.infer<typeof discrepancy>;
 export type VectorEntry = z.infer<typeof vectorEntry>;

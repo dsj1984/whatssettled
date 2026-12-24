@@ -10,9 +10,11 @@ import { createAnthropicModel } from './model.ts';
 import { MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
 import { buildPack } from './pack.ts';
 import { DRAFT_PROMPT, draftRequest, PROMPT_VERSION } from './prompts.ts';
+import { QUESTIONS_USAGE, questionsCommand } from './questions/cli.ts';
+import { questionState } from './questions/state.ts';
 import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
-import { type ExplainState, readExplainState, writeExplainState } from './state.ts';
+import { type ExplainState, explainState } from './state.ts';
 import { CurrentVersions } from './versions.ts';
 
 const USAGE = `Usage:
@@ -23,6 +25,7 @@ const USAGE = `Usage:
   pnpm explain review <explanation> --by <actor>   a named person has read it
   pnpm explain rewrite <explanation>               asks for a better version in the next run
   pnpm explain withdraw <explanation>              takes it off its page
+${QUESTIONS_USAGE}
 
 --data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
 $${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.`;
@@ -30,6 +33,8 @@ $${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanatio
 const POLL_MS = 60_000;
 /** Wikimedia asks unregistered tools to go slowly and one at a time. */
 const REFERENCE_INTERVAL_MS = 2_000;
+/** Questions read only files on GitHub, thousands of them. */
+const FILE_INTERVAL_MS = 300;
 
 const repoRoot = path.resolve(import.meta.dirname, '../../..');
 
@@ -40,9 +45,10 @@ const { values, positionals } = parseArgs({
     limit: { type: 'string' },
     wait: { type: 'string', default: '0' },
     by: { type: 'string' },
+    writers: { type: 'string' },
   },
 });
-const [command, subject] = positionals;
+const [command, subject, third] = positionals;
 
 function wholeNumber(text: string, name: string): number {
   if (!/^\d+$/.test(text)) throw new Error(`--${name} must be a whole number`);
@@ -68,10 +74,28 @@ function describeStatus(state: ExplainState): string {
   ].join('\n');
 }
 
+async function keepGoing(advance: () => Promise<boolean>): Promise<void> {
+  const deadline = Date.now() + wholeNumber(values.wait, 'wait') * 60_000;
+  while ((await advance()) && Date.now() + POLL_MS < deadline) await sleep(POLL_MS);
+}
+
 async function main(): Promise<void> {
   const store = new RecordStore(values.data);
+  if (command === 'questions') {
+    const { batches } = await explainState.read(values.data);
+    await questionsCommand(subject, third, {
+      store,
+      root: values.data,
+      reader: createReferenceReader(createHttpClient({ minIntervalMs: FILE_INTERVAL_MS })),
+      limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
+      writers: values.writers,
+      otherCharges: () => batches,
+      keepGoing,
+    });
+    return;
+  }
   if (command === 'status') {
-    console.log(describeStatus(await readExplainState(values.data)));
+    console.log(describeStatus(await explainState.read(values.data)));
     return;
   }
 
@@ -93,7 +117,7 @@ async function main(): Promise<void> {
     return;
   }
 
-  const state = await readExplainState(values.data);
+  const state = await explainState.read(values.data);
   const file = await readExtraReading(path.join(repoRoot, 'curation/references.yaml'));
   const extra = new ExtraReading(file, data);
   const reader = createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS }));
@@ -119,6 +143,7 @@ async function main(): Promise<void> {
   }
   if (command !== 'run') throw new Error(USAGE);
 
+  const { batches: questionBatches } = await questionState.read(values.data);
   const explainer = new Explainer({
     data,
     state,
@@ -126,15 +151,15 @@ async function main(): Promise<void> {
     reader,
     model: createAnthropicModel(),
     limit,
+    otherCharges: () => questionBatches,
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.
     save: async () => {
       await store.write('explanations', data.explanations);
-      await writeExplainState(values.data, state);
+      await explainState.write(values.data, state);
     },
   });
-  const deadline = Date.now() + wholeNumber(values.wait, 'wait') * 60_000;
-  while ((await explainer.advance()) && Date.now() + POLL_MS < deadline) await sleep(POLL_MS);
+  await keepGoing(() => explainer.advance());
   console.log(describeStatus(state));
 }
 
