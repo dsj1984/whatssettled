@@ -1275,6 +1275,8 @@ Mathematics has lists of open problems. Other sciences mostly do not. [OpenFront
 
 **Which findings get a page.** Only one with a check or an event on record: an independent repeat, a re-run, a change of official status, a verdict from an expert group or assessment body, or a retraction of a paper we already hold. A paper alone never creates a page. This rule keeps the site from becoming a copy of the literature.
 
+**Open questions are the exception.** Since 2026-12-24 a question also gets a page when a reference work, a public body or a published priority list calls it open. The headline names who says so, and that we did not check. A paper that merely ends with "more research is needed" is not such a list.
+
 #### Status words by tier
 
 Allowed values live in `packages/core/src/vocab/<tier>.ts`.
@@ -1282,9 +1284,9 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | Tier | Positions a source can take | Dimensions that apply |
 | --- | --- | --- |
 | `formal` | As in 3.3 | The nine in 3.3 |
-| `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded`, `solved_unspecified` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
-| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `solved_unspecified`, `discarded`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
-| `interpretive` | `argued`, and `solved_unspecified` for a puzzle such as an unread script | None yet |
+| `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded`, `solved_unspecified`, `stated_open` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
+| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `solved_unspecified`, `stated_open`, `discarded`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
+| `interpretive` | `argued`, and `solved_unspecified` or `stated_open` for a puzzle such as an unread script | None yet |
 | `security` | `broken`, `partly_broken`, `attack_reported`, `quantum_broken`, `flaws_reported`, `no_attack_listed`, `approved`, `approved_with_limits`, `being_retired`, `not_approved` | None yet |
 
 Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
@@ -1329,7 +1331,8 @@ These rules come first when a source with a list of its own takes a position:
 | E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
-| E12 | Only listed as `candidate` | Listed as a candidate by {source}. Not confirmed yet. |
+| E12 | Listed as `candidate`, and nothing above | Listed as a candidate by {source}. Not confirmed yet. |
+| E25 | Only listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
 
 A source that only says `reported` leaves the page to the rules about papers above. A source can pass on the verdict of somebody else, such as an expert group. The position then names that party in `said_by`, and two parties in one source can disagree.
 
@@ -1347,6 +1350,7 @@ The `computational` tier has a table of its own. Here `reproduced` means that so
 | C6 | Every outside check is `partial` | Reported, and an outside check got only part of the result. |
 | C7 | The only checks are by the people who reported it | Reported. The only checks we know of are by the people who reported it. |
 | C9 | No report of our own, and listed as `solved_unspecified` | Settled, according to {source}. |
+| C10 | No report of our own, and listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
 | C8 | Otherwise | Reported. We know of no outside check. |
 
 The `security` tier is about schemes that keep data safe. No source can show that one is safe, so no headline says so.
@@ -1369,6 +1373,7 @@ The `interpretive` tier compares the dates that scholars give. It says how far t
 | Rule | Condition | Headline |
 | --- | --- | --- |
 | I5 | Listed as `solved_unspecified` | Settled, according to {source}. |
+| I6 | Listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
 | I1 | A start or an end differs by more than five years | {n} sources differ. They put its start from {year} to {year}. |
 | I2 | At least two sources, and no such difference | {n} sources give the same dates. |
 | I3 | One source | One source dates this. |

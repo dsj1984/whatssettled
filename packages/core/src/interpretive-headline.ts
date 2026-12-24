@@ -1,5 +1,5 @@
 import type { Headline, HeadlineInput } from './headline.ts';
-import { settledByLists } from './listed-headline.ts';
+import { openByLists, settledByLists } from './listed-headline.ts';
 import { formatSpan, parseSpan, type Span, yearsBetween, yearsDiffer } from './years.ts';
 
 /**
@@ -9,6 +9,8 @@ import { formatSpan, parseSpan, type Span, yearsBetween, yearsDiffer } from './y
 export function interpretiveHeadline(input: HeadlineInput): Headline {
   const settled = settledByLists(input.listed, 'I5');
   if (settled) return settled;
+  const open = openByLists(input.listed, 'I6');
+  if (open) return open;
   const argued = input.listed.filter(({ value }) => value === 'argued');
   // A list takes its dates from books. The dates of a named author are most likely a copy.
   const named = new Set(argued.filter(({ by_list }) => !by_list).map(({ word }) => word));

@@ -1,7 +1,7 @@
 import {
   defineAdapter,
   htmlToText,
-  settledFacts,
+  listedFacts,
   wikiArticle,
   wikiSection,
 } from '@whatssettled/adapter-kit';
@@ -58,7 +58,7 @@ export const adapter = defineAdapter({
     const { section } = fieldsSchema.parse(record.fields);
     const subfield = SUBFIELDS[section];
     if (!subfield) throw new Error(`No field for the section ${section}`);
-    return settledFacts({
+    return listedFacts({
       key: `theory:${record.native_id}`,
       title: record.title ?? record.native_id,
       label: 'The theory',

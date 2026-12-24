@@ -8,6 +8,8 @@ export const interpretive = {
     'argued',
     // A reference work says that a puzzle was solved, such as how to read a script.
     'solved_unspecified',
+    // It lists the question as open. We have not looked for an answer since.
+    'stated_open',
   ],
   effects: [],
 } as const;

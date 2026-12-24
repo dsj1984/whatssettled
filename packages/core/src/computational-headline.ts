@@ -1,7 +1,7 @@
 import { outsideResults } from './empirical-headline.ts';
 import type { Headline, HeadlineInput } from './headline.ts';
 import { compareText } from './json.ts';
-import { settledByLists } from './listed-headline.ts';
+import { openByLists, settledByLists } from './listed-headline.ts';
 import type { StatementClaim } from './statement-claims.ts';
 
 type Rule = [Headline['rule'], string];
@@ -42,6 +42,8 @@ export function computationalHeadline(input: HeadlineInput): Headline {
   if (!claim) {
     const settled = settledByLists(input.listed, 'C9');
     if (settled) return settled;
+    const open = openByLists(input.listed, 'C10');
+    if (open) return open;
     return { rule: 'C8', text: 'Reported. We know of no outside check.', best_claim: null };
   }
   const notice = claim.vector.retracted?.entries.at(-1)?.value;

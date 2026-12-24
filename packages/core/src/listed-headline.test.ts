@@ -44,6 +44,13 @@ describe('a page that rests on lists', () => {
     [['solved_unspecified'], 'E22', 'Settled, according to Registry A.'],
     [['discarded'], 'E23', 'Discarded by science, according to Registry A.'],
     [['awarded'], 'E24', 'Recognized with the Registry A.'],
+    [
+      ['stated_open'],
+      'E25',
+      'Listed as open by Registry A. We have not checked whether it still is.',
+    ],
+    [['stated_open', 'solved_unspecified'], 'E22', 'Settled, according to Registry B.'],
+    [['stated_open', 'disputed'], 'E14', 'Listed as disputed by Registry B.'],
     [['candidate'], 'E12', 'Listed as a candidate by Registry A. Not confirmed yet.'],
     [['assessed_high'], 'E18', 'Stated with high confidence by Registry A.'],
     [

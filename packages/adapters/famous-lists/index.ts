@@ -1,4 +1,4 @@
-import { defineAdapter, htmlToText, settledFacts } from '@whatssettled/adapter-kit';
+import { defineAdapter, htmlToText, listedFacts } from '@whatssettled/adapter-kit';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 import { ENTRIES } from './names.ts';
@@ -69,7 +69,7 @@ export const adapter = defineAdapter({
     const { by, years } = fieldsSchema.parse(record.fields);
     const entry = ENTRIES[record.native_id];
     if (!entry) throw new Error(`${record.native_id} is not in names.ts`);
-    return settledFacts({
+    return listedFacts({
       key: `problem-list:${record.native_id}`,
       ...(entry.page ? { page: entry.page } : {}),
       title: entry.title,
