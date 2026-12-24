@@ -1,0 +1,24 @@
+{
+  "year": "2026",
+  "doi": "10.1016/j.ccrj.2026.100215",
+  "title": "Research priorities for intensive care: A stakeholder-informed priority-setting partnership",
+  "authors": "Keogh et al.",
+  "published": "2026-09-11",
+  "license": "CC-BY-4.0",
+  "word": "Research priorities",
+  "topic": "Intensive care",
+  "subfield": "2706",
+  "questions": {
+    "0": "How can digital technologies and decision-support tools (including artificial intelligence) be used safely and effectively to improve care and workflow in intensive care?",
+    "1": "How should clinicians decide when to start, continue, or stop [intensive care unit] treatments and life-sustaining therapies?",
+    "2": "What follow-up services and models of care best support recovery and wellbeing for [intensive care unit] survivors and their families?",
+    "4": "What workforce and leadership strategies best support high-performing and sustainable [intensive care unit] teams?",
+    "5": "Intensive care: how should monitoring, tests, and imaging be used to guide treatment decisions and avoid unnecessary harm?",
+    "6": "What strategies best prevent and manage delirium and sleep disruption in critically ill adults while maintaining patient safety?",
+    "7": "What strategies best optimise neurological care, prognosis, and recovery for critically ill patients with acute brain injury or hypoxic events?",
+    "8": "What metabolic and muscle-preserving therapies best prevent [intensive care unit]-acquired weakness and improve recovery after critical illness?",
+    "9": "What are the long-term physical, cognitive, and quality-of-life outcomes after critical illness, and how can these be prevented or improved?",
+    "10": "How can shared decision-making and goals-of-care discussions be best supported in [intensive care unit]?",
+    "11": "What communication approaches best support [intensive care unit] patients and families during critical illness?"
+  }
+}

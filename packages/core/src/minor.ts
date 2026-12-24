@@ -4,7 +4,12 @@ import type { Dataset } from './tables.ts';
  * Sources whose questions few people know by name. Such a question gives way to a problem
  * that it only mentions, stands last in lists, and is not looked for in new papers.
  */
-export const MINOR_SOURCES: ReadonlySet<string> = new Set(['arxiv-problems', 'mathoverflow']);
+export const MINOR_SOURCES: ReadonlySet<string> = new Set([
+  'arxiv-problems',
+  'mathoverflow',
+  'priority-lists',
+  'uk-research-questions',
+]);
 
 /** The problems whose wording comes from one of these sources. */
 export function minorProblems(

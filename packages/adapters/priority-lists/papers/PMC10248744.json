@@ -1,0 +1,20 @@
+{
+  "year": "2023",
+  "doi": "10.1001/jamanetworkopen.2023.16383",
+  "title": "Partnering With Patients, Caregivers, and Clinicians to Determine Research Priorities for Concussion",
+  "authors": "Osmond et al.",
+  "published": "2023-06-07",
+  "license": "CC-BY-4.0",
+  "word": "Research Priorities",
+  "topic": "Concussion",
+  "subfield": "2728",
+  "questions": {
+    "0": "What factors or tests best predict a prolonged recovery from concussion (known as postconcussion syndrome), and how can this information be used to develop a tailored strategy to manage the symptoms and support recovery?",
+    "1": "After a concussion, what is the best timing and approach to return to cognitive activities in educational settings (eg, school or university) and work settings to give the best outcome?",
+    "3": "After a concussion, what is the best approach for a return to physical activity, exercise, and sports (ie, timing, type, and intensity of activity) to give the best outcome?",
+    "4": "What is the most effective way to manage headache associated with concussion, and should people with a prior diagnosis of migraine be treated differently to get the best outcomes?",
+    "5": "What is the most effective way of differentiating prolonged concussion symptoms (known as postconcussion syndrome) from symptoms that are similar but unrelated to the concussion?",
+    "7": "What are the long-term effects of single or multiple concussions, and how do these effects impact day-to-day life?",
+    "9": "How can the training of front-line physicians and other health care providers to recognize, diagnose, and manage concussion be improved and kept up to date?"
+  }
+}

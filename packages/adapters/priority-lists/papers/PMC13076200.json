@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.1038/s41559-026-03020-6",
+  "title": "Priority questions for the next decade of blue carbon science",
+  "authors": "Macreadie et al.",
+  "published": "2026-03-24",
+  "license": "CC-BY-4.0",
+  "word": "Priority questions",
+  "topic": "Blue carbon",
+  "subfield": "2306",
+  "questions": {
+    "1": "Blue carbon: how can we develop affordable, high-quality methods for implementing restoration?",
+    "5": "Which innovative techniques, analytical tools and new data or proxies may improve the accuracy of blue carbon flux estimates?",
+    "6": "Can we simplify blue carbon crediting, while maintaining appropriate integrity standards?",
+    "7": "Which regions and flux types need priority measurement to improve blue carbon budgets?",
+    "8": "How can we enhance the accuracy of upscaling blue carbon estimates across scales?",
+    "9": "How can we ensure blue carbon data and communication methods effectively inform climate policy?"
+  }
+}

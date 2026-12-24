@@ -31,13 +31,14 @@ it('says who asked, and when', () => {
   if (!allergies) throw new Error('There are no records');
   expect(emitFacts(adapter, allergies)).toMatchObject({
     page: { key: 'uk-question:953734', subfields: ['2723'] },
-    statements: [
+    actors: [{ id: 'uk-food-standards-agency', name: 'Food Standards Agency' }],
+    positions: [
       {
-        body: null,
-        context_json: { facts: [{ name: 'Asked by', value: 'Food Standards Agency' }] },
+        value: 'stated_open',
+        original_word: 'Areas of Research Interest',
+        said_by: 'uk-food-standards-agency',
       },
     ],
-    positions: [{ value: 'stated_open', original_word: 'Areas of Research Interest' }],
   });
 });
 

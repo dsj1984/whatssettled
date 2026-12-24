@@ -1,0 +1,22 @@
+{
+  "year": "2025",
+  "doi": "10.1111/anae.16634",
+  "title": "Top 10 research priorities for sepsis research determined by patients, carers and clinicians",
+  "authors": "McPeake et al.",
+  "published": "2025-06-05",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Sepsis",
+  "subfield": "2706",
+  "questions": {
+    "0": "How can the diagnosis of sepsis become faster, more accurate and reliable?",
+    "2": "What is the role of treatments other than antibiotics in the care and management of sepsis?",
+    "3": "Can diagnostic tests be developed for sepsis that can be used wherever the person is receiving care (e.g. in a GP surgery, hospital, ambulance or at home)?",
+    "4": "Why and how do some people with sepsis become seriously ill very quickly?",
+    "5": "Would specialist sepsis services improve outcomes for people with sepsis during hospital treatment and for follow-up care?",
+    "6": "Are there ways to tailor treatment of sepsis to the individual (e.g. based on blood markers or other indicators)?",
+    "7": "How does an infection lead to sepsis?",
+    "8": "Would treatment before admission to hospital (e.g. provided by GPs or ambulance crews) improve outcomes for people with sepsis?",
+    "9": "What are the safest and most effective ways to treat sepsis using antibiotics?"
+  }
+}

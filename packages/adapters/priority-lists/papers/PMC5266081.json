@@ -1,0 +1,20 @@
+{
+  "year": "2016",
+  "doi": "10.1093/ecco-jcc/jjw144",
+  "title": "What Are the Top 10 Research Questions in the Treatment of Inflammatory Bowel Disease? A Priority Setting Partnership with the James Lind Alliance",
+  "authors": "Hart et al.",
+  "published": "2016-08-09",
+  "license": "CC-BY-4.0",
+  "word": "Research Questions",
+  "topic": "Inflammatory bowel disease",
+  "subfield": "2715",
+  "questions": {
+    "1": "Inflammatory bowel disease: what are the optimal markers combinations of markers [clinical, endoscopic, imaging, genetics, other biomarkers] for stratification of patients with regard to: [a] disease course;[ b] monitoring disease activity; and [c] treatment response?",
+    "2": "What role does diet have in the management of mildly active or inactive ulcerative colitis or Crohn’s disease to achieve normal daily activities and symptom control?",
+    "3": "How can pain be most effectively managed in people with [inflammatory bowel disease]?",
+    "4": "What is an optimal treatment strategy for perianal Crohn’s disease and what individual factors determine this?",
+    "7": "What is the association between [inflammatory bowel disease] and fatigue and how should it be managed?",
+    "8": "Does early surgery or later surgery for terminal ileal Crohn’s disease result in better outcomes [quality of life, cost-effectiveness]?",
+    "9": "Does influencing the gut microbiota influence the course of [inflammatory bowel disease]?"
+  }
+}

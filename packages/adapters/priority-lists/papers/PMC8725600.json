@@ -1,0 +1,33 @@
+{
+  "year": "2022",
+  "doi": "10.1128/msystems.01240-21",
+  "title": "Twenty Important Research Questions in Microbial Exposure and Social Equity",
+  "authors": "Robinson et al.",
+  "published": "2022-01-04",
+  "license": "CC-BY-4.0",
+  "word": "Research Questions",
+  "topic": "Microbes and social equity",
+  "subfield": "2404",
+  "questions": {
+    "0": "How do the microbiomes of displaced or migratory refugee populations compare to less mobile populations?",
+    "1": "Are there lifetime microbial consequences of early life a dversity?",
+    "2": "Given the benefits of microbial diversity, what are the effects of social isolation and institutional confinement on the health provision of microbiomes to people?",
+    "3": "What is the relationship between speaking an Indigenous language and practicing culture to microbiome integrity?",
+    "4": "What is the effect of cultural genocide on the microbiome?",
+    "5": "How do research institutions learn to better engage with Indigenous and other marginalized communities in microbiome research?",
+    "6": "How does pollution affect the human microbiome and are the impacts unequally distributed?",
+    "7": "How will climate change and related ecosystem degradation affect the environmental microbiome, and what will the impacts be on health?",
+    "8": "How do we define microbial inequality in urban environments, and can we better identify, map, and characterize these zones?",
+    "9": "How can safe and health-promoting environmental microbiomes be designed and/or restored in urban habitats to ensure equal benefits across society?",
+    "10": "Is there a relationship between the microbiome and mental health, and are vulnerable populations differentially affected?",
+    "11": "How might infectious diseases affect human microbiomes, and does socioeconomic status influence this relationship?",
+    "12": "In populations without the resources to recruit a beneficial microbiome, how can we incorporate microbiome interventions into the prevention and treatment of infections?",
+    "13": "Microbes and social equity: are some communities disproportionately exposed to infectious disease agents due to anthropogenic change, such as habitat destruction, human population migration, and climate change?",
+    "14": "Microbes and social equity: what lessons have we learned about remote connectivity during pandemics, and what are the implications for equity and protection from infection?",
+    "15": "How do we reorganize food systems to improve food availability, security, supply chain operations, and economic viability of agriculture, while promoting access to fresh foods to support a diverse microbiome?",
+    "17": "What types of reforms are needed in healthcare and policy, in order to address our understanding of chronic, socially mediated stress on the microbiome?",
+    "18": "How do we improve the translation of microbiome research findings to address social equity?",
+    "19": "What is the socioecological and political potential of learning about social inequities in microbial exposure?",
+    "22": "Microbes and social equity: what lessons have we learned about remote working during pandemics, and what are the implications for equity and protection from infection?"
+  }
+}

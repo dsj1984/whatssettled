@@ -1,0 +1,30 @@
+{
+  "year": "2019",
+  "doi": "10.1002/ieam.4180",
+  "title": "Towards Sustainable Environmental Quality: Priority Research Questions for the Australasian Region of Oceania",
+  "authors": "Gaw et al.",
+  "published": "2019-09-13",
+  "license": "CC-BY-4.0",
+  "word": "Priority Research Questions",
+  "topic": "Environmental quality in Australasia",
+  "subfield": "2310",
+  "questions": {
+    "0": "What are the most appropriate toxicological approaches to develop regulatory guidelines specifically for contaminants of emerging concern that address multimodes of action and sublethal effects?",
+    "1": "How can we identify and prioritize contaminants (traditional and emerging stressors) for sustainable management of ecosystems within different biogeographic regions?",
+    "2": "How can we identify and examine the environmental fate and toxicity of ingredients other than the stated “active” components in commercial formulations, individually and in chemical mixtures?",
+    "3": "How can we develop robust chemical assays and models to replace, refine, and reduce biological testing?",
+    "4": "How do we better understand the linkages between the structural and physicochemical properties of substances to predictively model fate and bioavailability in different environments?",
+    "5": "How do we develop better broad-screening analytical and information-processing techniques that do not require preselection of target contaminants?",
+    "6": "Environmental quality in Australasia: how do we use chemistry to better design sustainable waste management?",
+    "7": "How can we ensure sustainable supplies of clean water, energy development, and food security while simultaneously minimizing ecological impacts and protecting environmental quality?",
+    "8": "What are the combined impacts of various agrochemicals (e.g., veterinary medicines, pesticides) and eutrophication from intensive terrestrial farming operations on the health of aquatic and terrestrial organisms?",
+    "11": "Environmental quality in Australasia: what water quality guidelines are needed to protect temporary waters and associated ecosystems from the influences of development?",
+    "12": "What are the effects of short magnitude, frequency, and duration (e.g., intermittent, episodic) exposures to contaminants and other stressors, and how can these scenarios be effectively incorporated into water quality guidelines?",
+    "13": "Environmental quality in Australasia: how can we measure ecosystem resilience to and recovery following exposure to stressors?",
+    "14": "Are there differences in toxicological thresholds among native and nonnative organisms, and how can species sensitivity information from nonresident species be used to predict adverse outcomes and protect our unique biota and ecosystems?",
+    "16": "How do we exploit, collate, and integrate existing environmental toxicology, chemistry, and geospatial data to help develop robust risk assessment?",
+    "17": "Environmental quality in Australasia: how can prescreening techniques (e.g., in silico, in vitro) be developed, advanced, and validated to identify and predict whole organism effects?",
+    "18": "How can ecotoxicology information be integrated more closely during interpretation of ecological data?",
+    "19": "How do we advance ecotoxicology testing to be more relevant to ecological systems?"
+  }
+}

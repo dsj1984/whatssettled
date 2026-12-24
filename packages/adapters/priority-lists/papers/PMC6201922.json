@@ -1,0 +1,23 @@
+{
+  "year": "2018",
+  "doi": "10.1371/journal.pone.0206096",
+  "title": "Identifying top 10 primary care research priorities from international stakeholders using a modified Delphi method",
+  "authors": "O’Neill et al.",
+  "published": "2018-10-25",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Primary care",
+  "subfield": "2714",
+  "questions": {
+    "0": "How can primary care best address the social determinants of health and promote health equity?",
+    "1": "How should primary care be financed, organized, and staffed?",
+    "2": "Primary care: how best can universal health coverage be achieved in low and middle income countries?",
+    "3": "How should primary care performance be measured?",
+    "4": "What are the most effective ways to translate knowledge and evidence into primary care?",
+    "5": "Primary care: what are the most effective interventions to improve functional ability and quality of life in people with multimorbidity?",
+    "6": "What are the best ways to involve patients in the design and delivery of primary care?",
+    "7": "Primary care: how can Indigenous communities’ knowledge be integrated into the provision of clinical services at the individual level?",
+    "8": "How can primary care best promote healthy behaviours in the population?",
+    "9": "What are the effects of using electronic communication (including email, text messaging and electronic health record access) in the delivery of primary care?"
+  }
+}

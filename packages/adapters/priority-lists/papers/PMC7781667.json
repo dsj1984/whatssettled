@@ -1,0 +1,24 @@
+{
+  "year": "2021",
+  "doi": "10.1371/journal.pone.0244784",
+  "title": "Equine pituitary pars intermedia dysfunction: Identifying research priorities for diagnosis, treatment and prognosis through a priority setting partnership",
+  "authors": "Tatum et al.",
+  "published": "2021-01-04",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Equine pituitary disease (PPID)",
+  "subfield": "3402",
+  "questions": {
+    "0": "In horses with [pituitary pars intermedia dysfunction], what is the expected disease progression over a horse’s lifetime both with and without treatment?",
+    "1": "In horses with [pituitary pars intermedia dysfunction], does stress, concurrent illness and/or pain affect the reliability and accuracy of diagnostic tests?",
+    "2": "In horses with [pituitary pars intermedia dysfunction], are there any medical treatments, other than pergolide, that work?",
+    "3": "In horses with [pituitary pars intermedia dysfunction], what additional management strategies [i.e. feed & turnout] are best to use in conjunction with pergolide treatment?",
+    "4": "In horses with [pituitary pars intermedia dysfunction], are any non-prescription treatments [i.e. Agnus Castus, homeopathy, other herbal products] effective?",
+    "5": "In horses with [pituitary pars intermedia dysfunction] receiving treatment with pergolide, is the risk of laminitis reduced?",
+    "6": "In horses with [pituitary pars intermedia dysfunction], what are the side-effects of pergolide treatment [both long and short-term]?",
+    "7": "In horses with [pituitary pars intermedia dysfunction], does the dose of pergolide need to vary with the season?",
+    "8": "In horses with suspected [pituitary pars intermedia dysfunction], what is the best way to deal with inconclusive or conflicting test results and/or clinical signs [symptoms]?",
+    "9": "Equine pituitary disease (PPID): what is the best way of dealing with horses who do not respond to pergolide treatment?",
+    "10": "In horses with [pituitary pars intermedia dysfunction], what should be done when the maximum dose of pergolide has been reached but hormone levels are still elevated?"
+  }
+}
