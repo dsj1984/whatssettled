@@ -195,6 +195,26 @@ describe('QuestionWriter', () => {
     expect(data.questions).toHaveLength(1);
   });
 
+  it('leaves out a problem that has a page because a list asked for one', async () => {
+    const data = sampleData(2);
+    data.positions.push({
+      id: 'v_1',
+      statement_id: 'S1',
+      source_id: 'a-list',
+      value: 'open',
+      original_word: 'Open',
+      said_by: null,
+      source_url: 'https://example.org/1',
+      asserted_at: null,
+      observed_at: '2026-12-24T00:00:00.000Z',
+      source_record_version_id: null,
+      derived_from_position: null,
+      match_rule: 'A9',
+    });
+    const { writer } = setup({ data });
+    expect(writer.candidates().map((each) => each.problem_id)).toEqual(['P2']);
+  });
+
   it('leaves out a field until its cost is approved, also when a problem is in two', async () => {
     const data = sampleData(3);
     data.problem_fields.splice(1, 1, { problem_id: 'P2', field_id: 'physics/optics' });
