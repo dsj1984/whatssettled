@@ -938,7 +938,13 @@ Response text is untrusted input. The repair agent has no secrets and no network
 
 #### Finding new sources
 
-From platform step A, a monthly job asks which outside references appear most often in our records and reader reports, and searches for registries in the next planned field. It writes at most five scorecards into one issue. It never writes code or contacts anyone.
+`pnpm scout` runs with every pipeline run and searches once in 30 days. Built 2026-12-24.
+
+1. It takes the GitHub repositories that our own records link to at least three times, and the results of eight searches: five for mathematics, one each for physics, computer science and repeat studies. Forks, archived repositories, those without a change for a year and those we read already are left out.
+2. A model reads the description, the file names and the start of the README of at most 20 new ones, and fills in the scorecard. Each repository is judged once a year at most.
+3. The next run writes the best five into one issue labeled `new-source` in the data repository, which closes the issue of the month before. A repository is proposed when it covers many problems and scores 7 or more. A month without one opens no issue.
+
+It costs about 20 cents a month, inside the $5 for reading in 4.12. It never adds a source, writes code or contacts anyone, and the issue needs no answer. Websites outside GitHub, reader reports and data portals such as Zenodo are not searched yet.
 
 #### Running them
 
@@ -1389,6 +1395,14 @@ Psychology and the social sciences went live on 2026-12-24 without conditions 3 
 - No AI-written explanation appears until a person with medical training has read it. This is stricter than the rule for other fields.
 - No page is created for a question about doses, or about what a reader should take.
 
+As built on 2026-12-24, in `packages/core/src/medical.ts`:
+
+- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and seven subfields that OpenAlex files elsewhere, such as genetics and clinical psychology. One such subject is enough.
+- **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
+- **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
+- **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
+- **Publishing** a medical field needs the owner's explicit yes. Until then its pages are held back.
+
 #### What must be true at launch
 
 These seams are in the MVP so that nothing is rebuilt later:
@@ -1424,7 +1438,7 @@ Only titles and aliases that contain a real name are used, about 300 of them. A 
 
 **Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$5 a month** in code. That limit was set by the owner on 2026-12-24 and is separate from the $10 for explanations. Requests of one run are answered in the next.
 
-**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is next in line.
+**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is there to shorten that list.
 
 ## 5. Technical stack
 
@@ -1500,7 +1514,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 ### 5.6 Hosting and deployment
 
 - **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, and two R2 buckets: `whatssettled-data`, private, for raw responses, and `whatssettled-downloads` for the bulk files.
-- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
+- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com`, `whatissettled.com` and `www.whatissettled.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
 - **Previews:** each pull request that touches the site gets a Worker Preview, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.
@@ -1874,8 +1888,8 @@ Every later phase is done when its fields pass the entry gate, and its worked pa
 
 Changed 2026-12-24: the owner chose a quiet launch as soon as the site is technically ready. Seven clean data days, the ten-second test and the owner's reading of the featured explanations now come before the announcement, not before the launch. See [the launch runbook](../runbooks/launch.md).
 
-- [ ] DNS for three domains. HTTPS on all
-- [ ] Six hostnames reach the canonical one with a single 301, path kept. `http://www.whatssettled.com` takes two, because Always Use HTTPS acts first on its domain
+- [ ] DNS for four domains. HTTPS on all
+- [ ] Eight hostnames reach the canonical one with a single 301, path kept. `http://www.whatssettled.com` takes two, because Always Use HTTPS acts first on its domain
 - [ ] HSTS on after one week without trouble
 - [ ] `robots.txt`, sitemap, page titles, social preview images made from data. The images leave out the status, because other sites keep them after it changes
 - [ ] Analytics: **Cloudflare Web Analytics**, with no cookies and no consent banner. API use is counted from Worker logs
@@ -1888,7 +1902,7 @@ Changed 2026-12-24: the owner chose a quiet launch as soon as the site is techni
 
 ### 8.3 Maintenance
 
-**Runs by itself:** ingestion, the search for new papers, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
+**Runs by itself:** ingestion, the search for new papers and new sources, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
 
 #### Needs the owner
 

@@ -134,13 +134,14 @@ export class DatasetBuilder {
     code: string | null,
     parent: string | null,
     tier: Tier = 'formal',
+    openalex: string | null = null,
   ): void {
     this.data.fields.push({
       id,
       parent_id: parent,
       name,
       scheme_code: code,
-      openalex_id: null,
+      openalex_id: openalex,
       tier,
     });
   }

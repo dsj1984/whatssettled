@@ -191,6 +191,22 @@ describe('findings, from the sources to the headline', () => {
     answers['api.openalex.org'] = works;
     expect(findingOf(await run()).problem).toEqual(before.problem);
   });
+
+  it('has no page about a dose in a medical subject, and has one elsewhere', async () => {
+    const renamed = 'Is It a Matter of Dose? Recalling';
+    answers['flora.csv'] = (answers['flora.csv'] ?? '').replaceAll(
+      'Is It Light or Dark? Recalling',
+      renamed,
+    );
+    expect(findingOf(await run()).problem).toMatchObject({ lifecycle: 'active' });
+    // OpenAlex moves everything to clinical psychology.
+    answers['api.openalex.org'] = (answers['api.openalex.org'] ?? '')
+      .replaceAll(/\/fields\/\d+/g, '/fields/32')
+      .replaceAll(/\/subfields\/\d+/g, '/subfields/3203');
+    const after = await run();
+    expect(findingOf(after).problem).toMatchObject({ lifecycle: 'removed' });
+    expect(after.resolved.findings.heldBack['doses, or what to take']).toBe(1);
+  });
 });
 
 describe('the field of a paper', () => {

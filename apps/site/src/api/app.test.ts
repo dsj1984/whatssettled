@@ -132,6 +132,12 @@ describe('status', () => {
     });
   });
 
+  it('warns with every answer about medicine', async () => {
+    expect((await statusOf('S949')).caution).toContain('not medical advice');
+    expect((await answer('/problems/P949', contract.problemAnswer)).caution).not.toBeNull();
+    expect((await statusOf('S941')).caution).toBeNull();
+  });
+
   it('says who stands behind each value', async () => {
     const { vector, advice } = await statusOf('S901');
     expect(vector?.community_accepted).toEqual({
@@ -303,8 +309,9 @@ describe('lists', () => {
     expect(findings.items[0]?.headlines[0]?.rule).toMatch(/^E/);
     const results = await answer('/problems?field=computer-science', contract.problemList);
     expect(results.items[0]?.headlines[0]?.rule).toMatch(/^C/);
+    const health = await answer('/problems?field=medicine', contract.problemList);
     const { total } = await answer('/problems', contract.problemList);
-    expect(all.total + findings.total + results.total).toBe(total);
+    expect(all.total + findings.total + results.total + health.total).toBe(total);
     const disputed = await answer('/discrepancies?type=evidence_ahead', contract.discrepancyList);
     expect(disputed.items.length).toBeGreaterThan(0);
     expect(disputed.items.every(({ type }) => type === 'evidence_ahead')).toBe(true);

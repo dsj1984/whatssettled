@@ -4,6 +4,7 @@ import {
   compareText,
   DISCREPANCY_TYPES,
   type Discrepancy,
+  NOT_MEDICAL_ADVICE,
   type Position as PositionRow,
   type Problem,
   problemPath,
@@ -169,6 +170,7 @@ function problemItem(index: SiteIndex, problem: Problem): ProblemItem {
     url: problemUrl(problem),
     fields,
     tier: first.tier,
+    caution: index.medical.has(problem.id) ? NOT_MEDICAL_ADVICE : null,
     headlines: leadStatements(index, problem.id).map((statement) => ({
       statement: statement.id,
       label: statement.label,

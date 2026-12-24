@@ -9,6 +9,7 @@ export * from './headline.ts';
 export * from './ids.ts';
 export * from './json.ts';
 export * from './ledger.ts';
+export * from './medical.ts';
 export * from './ndjson.ts';
 export * from './positions.ts';
 export * from './records.ts';

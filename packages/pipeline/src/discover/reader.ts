@@ -2,6 +2,7 @@ import type { Dataset, PaperProblem } from '@whatssettled/core';
 import {
   Batches,
   type BatchModel,
+  type Charge,
   CurrentVersions,
   describeProblem,
   MISSING,
@@ -25,7 +26,10 @@ import {
 } from './reading.ts';
 import type { DiscoverState, Lead } from './state.ts';
 
-/** The most a calendar month (UTC) may cost. Dan's limit of 2026-12-24, apart from explanations. */
+/**
+ * The most a calendar month (UTC) may cost, the search for new sources included.
+ * Dan's limit of 2026-12-24, apart from explanations.
+ */
 export const READING_CAP_USD = 5;
 
 /** A batch that is lost with its run costs no more than this many readings. */
@@ -38,6 +42,8 @@ export interface PaperReaderOptions {
   readonly files: Pick<ReferenceReader, 'readSourceFile'>;
   /** Writes records and state to disk. Called before and after anything that costs money. */
   readonly save: () => Promise<void>;
+  /** What the search for new sources spent. Both stay under one limit. */
+  readonly otherCharges?: () => readonly Charge[];
   readonly log?: (line: string) => void;
   readonly now?: () => Date;
 }

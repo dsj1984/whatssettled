@@ -1,0 +1,57 @@
+import { describe, expect, it } from 'vitest';
+import { asksWhatToTake, medicalProblems } from './medical.ts';
+
+const field = (id: string, parent_id: string | null, openalex_id: string | null) => ({
+  id,
+  parent_id,
+  openalex_id,
+  name: id,
+  scheme_code: null,
+  tier: 'empirical' as const,
+});
+
+describe('medicalProblems', () => {
+  it('goes by any field of a problem, and by what the field is part of', () => {
+    const found = medicalProblems({
+      fields: [
+        field('medicine', null, 'fields/27'),
+        field('medicine/oncology', 'medicine', 'subfields/2730'),
+        field('psychology', null, 'fields/32'),
+        field('psychology/clinical-psychology', 'psychology', 'subfields/3203'),
+        field('psychology/social-psychology', 'psychology', 'subfields/3207'),
+        field('mathematics', null, null),
+      ],
+      problem_fields: [
+        { problem_id: 'P1', field_id: 'medicine/oncology' },
+        { problem_id: 'P2', field_id: 'psychology/clinical-psychology' },
+        { problem_id: 'P3', field_id: 'psychology/social-psychology' },
+        { problem_id: 'P4', field_id: 'mathematics' },
+        { problem_id: 'P5', field_id: 'mathematics' },
+        { problem_id: 'P5', field_id: 'medicine' },
+      ],
+    });
+    expect([...found]).toEqual(['P1', 'P2', 'P5']);
+  });
+});
+
+describe('asksWhatToTake', () => {
+  it.each([
+    'High-dose vitamin C and the common cold',
+    'Dosing of warfarin in older adults',
+    'Aspirin 81 mg for the prevention of stroke',
+    'Should pregnant women take iodine?',
+    'Which patients should be given statins?',
+    'How much water to drink during exercise',
+  ])('refuses “%s”', (title) => {
+    expect(asksWhatToTake(title)).toBe(true);
+  });
+
+  it.each([
+    'Hydroxychloroquine in patients hospitalized with COVID-19',
+    'Effect of a cash incentive on whether people take their medicine',
+    'Which genes are linked to asthma?',
+    'Oxygen therapy after a heart attack',
+  ])('allows “%s”', (title) => {
+    expect(asksWhatToTake(title)).toBe(false);
+  });
+});
