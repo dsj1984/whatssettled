@@ -3,6 +3,7 @@ import { STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
 import {
   CATALOG,
   type CatalogMeta,
+  COLUMNS,
   type Columns,
   type ExactFile,
   exactFile,
@@ -66,7 +67,7 @@ export class Catalog {
   }
 
   #columns(): Promise<Columns> {
-    return this.#keep('columns.gz', async (response) => {
+    return this.#keep(COLUMNS, async (response) => {
       const stream = response.body?.pipeThrough(new DecompressionStream('gzip'));
       return unpackColumns(await new Response(stream).arrayBuffer(), this.meta.total);
     });

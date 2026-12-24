@@ -18,7 +18,7 @@ export interface StatusGroup {
 
 /**
  * One group per kind of evidence on record, strongest disagreement first. The
- * catalog keeps one bit for each in 16, so there is no room for another.
+ * catalog keeps one bit for each in 32, so there is room for 32 groups.
  */
 export const STATUS_GROUPS: readonly StatusGroup[] = [
   {
