@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://pqshield.github.io/nist-sigs-zoo/',
   role: 'registry',
   kind: 'git',
-  state: 'shadow',
+  state: 'live',
   cadence: 'daily',
   minIntervalMs: 0,
   staleAfterHours: 72,
