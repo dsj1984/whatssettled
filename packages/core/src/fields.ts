@@ -477,6 +477,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '23', // Environmental science
   '25', // Materials
   '26', // Mathematics
+  '31', // Physics and astronomy
   '32', // Psychology
   '33', // Social sciences
 ]);

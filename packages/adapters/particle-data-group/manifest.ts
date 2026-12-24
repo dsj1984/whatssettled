@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://pdg.lbl.gov',
   role: 'registry',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   // The Review comes out once a year, with corrections in between.
   cadence: 'monthly',
   minIntervalMs: 5000,
