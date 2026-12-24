@@ -1588,16 +1588,18 @@ A row of marks, one per dimension, each with its name written out. Shape carries
 
 | Mark | Meaning |
 | --- | --- |
-| Filled circle | Yes, by someone other than the claimant |
-| Half-filled circle | Yes, but only by the claimant |
-| Empty circle | No record |
-| Circle with a cross | A problem was reported |
-| Ring with a dot | In lists only: a source calls it settled, and we hold no proof record |
+| Filled tile | Yes, by someone other than the claimant |
+| Outlined tile | Yes, but only by the claimant |
+| Dotted tile | No record |
+| Outlined tile with "!" | A problem was reported |
+| Outlined tile with a bookmark | In lists only: a source calls it settled, and we hold no proof record |
+
+A picture inside the tile says what was done, such as an eye for read by an expert.
 
 - **At a glance**, a reader sees six rows in everyday words: Claimed, Proof is public, Checked by computer, Re-checked by someone else, Read by a named expert, Accepted by the field.
 - **In detail**, all nine dimensions appear with value, who, when, method and link.
 - Marks are never added up. No "7 out of 9", no percentages, no progress bars, because the dimensions are not equal steps.
-- Empty circles are always shown. What is missing is information.
+- Dotted tiles are always shown. What is missing is information.
 
 "Proof is public" is not a dimension. It is computed from whether public evidence exists.
 
