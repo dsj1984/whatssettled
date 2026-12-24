@@ -54,6 +54,12 @@ jobs:
           path: apps/site/deploy
       - name: Configure
         run: node apps/site/scripts/deploy-config.ts apps/site/deploy
+      # Before the deploy, which needs the bucket to exist.
+      - name: Publish the downloads
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node apps/site/scripts/publish-downloads.ts apps/site/deploy/downloads
       - name: Deploy
         id: deploy
         working-directory: apps/site

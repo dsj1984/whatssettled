@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist && node scripts/check-dist.ts",
+    "build": "astro build && pagefind --site dist && node scripts/build-api.ts && node scripts/check-dist.ts",
+    "downloads": "node scripts/build-downloads.ts",
     "package": "node scripts/package.ts",
     "serve": "wrangler dev --port 8788",
     "typecheck": "astro check",
@@ -14,13 +15,16 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "4.3.5",
+    "@whatssettled/adapter-kit": "workspace:*",
     "@whatssettled/core": "workspace:*",
     "@whatssettled/db": "workspace:*",
+    "@whatssettled/pipeline": "workspace:*",
     "astro": "7.5.2",
     "hono": "5.0.3",
     "katex": "0.19.1",
     "pagefind": "1.6.0",
-    "tailwindcss": "4.3.5"
+    "tailwindcss": "4.3.5",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",

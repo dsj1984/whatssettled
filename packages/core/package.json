@@ -6,6 +6,7 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
+    "./hash": "./src/hash.ts",
     "./record-store": "./src/record-store.ts",
     "./text": "./src/text.ts"
   },

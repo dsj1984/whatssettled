@@ -10,7 +10,19 @@
   "preview_urls": true,
   "observability": { "enabled": true },
   // Pull request previews need this block, and `preview_urls` for an address.
-  "previews": {},
+  // It inherits no bindings. Previews read the real downloads, which they cannot change.
+  "previews": {
+    "r2_buckets": [{ "binding": "DOWNLOADS", "bucket_name": "whatssettled-downloads" }],
+    "ratelimits": [
+      { "name": "API_LIMIT", "namespace_id": "7102", "simple": { "limit": 20, "period": 10 } }
+    ]
+  },
+  // Made by scripts/publish-downloads.ts. The raw responses are in another bucket.
+  "r2_buckets": [{ "binding": "DOWNLOADS", "bucket_name": "whatssettled-downloads" }],
+  // The namespace is a number of our choosing, unique in the account.
+  "ratelimits": [
+    { "name": "API_LIMIT", "namespace_id": "7101", "simple": { "limit": 20, "period": 10 } }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",

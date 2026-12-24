@@ -56,6 +56,11 @@ jobs:
           CODE_COMMIT: ${{ steps.commits.outputs.code }}
           DATA_COMMIT: ${{ steps.commits.outputs.data }}
         run: pnpm run build
+      - name: Make the downloads
+        env:
+          SITE_DATABASE: ${{ github.workspace }}/.data/site.sqlite
+          DATA_COMMIT: ${{ steps.commits.outputs.data }}
+        run: pnpm --filter @whatssettled/site run downloads
       - name: Package
         run: pnpm --filter @whatssettled/site run package
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -64,5 +69,6 @@ jobs:
           path: |
             apps/site/deploy/worker/index.js
             apps/site/deploy/assets
+            apps/site/deploy/downloads
           if-no-files-found: error
           retention-days: 7

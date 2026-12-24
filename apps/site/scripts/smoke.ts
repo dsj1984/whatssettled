@@ -16,6 +16,8 @@ const CHECKS: Check[] = [
   { path: '/', status: 200, type: 'text/html', contains: '<title>What’s Settled</title>' },
   { path: '/data/problem-paths.json', status: 200, type: 'application/json' },
   { path: '/p/P999999999', status: 404, type: 'text/html', contains: '</html>' },
+  { path: '/api/v1/problems?limit=1', status: 200, type: 'application/json', contains: '"P' },
+  { path: '/api/v1/openapi.json', status: 200, type: 'application/json', contains: '/status' },
   { path: '/api/v1/not-an-endpoint', status: 404, type: 'application/problem+json' },
 ];
 

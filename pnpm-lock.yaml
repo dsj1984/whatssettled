@@ -57,12 +57,18 @@ importers:
       '@tailwindcss/vite':
         specifier: 4.3.5
         version: 4.3.5(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../packages/adapter-kit
       '@whatssettled/core':
         specifier: workspace:*
         version: link:../../packages/core
       '@whatssettled/db':
         specifier: workspace:*
         version: link:../../packages/db
+      '@whatssettled/pipeline':
+        specifier: workspace:*
+        version: link:../../packages/pipeline
       astro:
         specifier: 7.5.2
         version: 7.5.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
@@ -78,6 +84,9 @@ importers:
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
     devDependencies:
       '@astrojs/check':
         specifier: 0.9.12

@@ -6,7 +6,8 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
-    "./contract": "./src/contract.ts"
+    "./contract": "./src/contract.ts",
+    "./refs": "./src/refs.ts"
   },
   "dependencies": {
     "@whatssettled/core": "workspace:*",

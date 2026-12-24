@@ -3,10 +3,13 @@ import { cp, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 // Collects a finished build into deploy/: the bundled Worker and the files it
-// serves. The deploy job uploads exactly this, and builds nothing itself.
+// serves. The deploy job uploads exactly this, and builds nothing itself. The bulk downloads
+// are put beside them by build-downloads.ts.
 
 const site = fileURLToPath(new URL('..', import.meta.url));
-await rm(`${site}/deploy`, { recursive: true, force: true });
+for (const part of ['worker', 'assets']) {
+  await rm(`${site}/deploy/${part}`, { recursive: true, force: true });
+}
 execFileSync('pnpm', ['exec', 'wrangler', 'deploy', '--dry-run', '--outdir', 'deploy/worker'], {
   cwd: site,
   stdio: 'inherit',

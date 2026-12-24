@@ -12,6 +12,7 @@ contains a secret value.
 | Production | The Worker `whatssettled`. On its `workers.dev` address, hidden from search engines, until launch | `deploy.yml`, on every merge to `main` and after each data run |
 
 Previews and production both show the head of the public data repository.
+The downloads on a preview are those of production, which it can only read.
 Pull requests from forks get no preview, because they get no secrets.
 
 ## Variables and secrets
@@ -29,6 +30,14 @@ Pull requests from forks get no preview, because they get no secrets.
 The build job runs project code and dependencies and never sees a secret. A
 separate job holds the token. It uploads the finished files, and takes its
 configuration from code that is already merged.
+
+## Cloudflare resources
+
+| Resource | Holds | Made by |
+| --- | --- | --- |
+| R2 bucket `whatssettled-data` | Raw responses. **Private**: some sources do not let their text be republished | By hand, once |
+| R2 bucket `whatssettled-downloads` | Bulk files, all public | `publish-downloads.ts`, at the first deploy |
+| Rate limit namespaces `7101` and `7102` | API requests per address, in production and in previews | `wrangler.jsonc` |
 
 ## Domains and DNS
 
