@@ -66,12 +66,17 @@ function get(
 const text = { type: 'string' };
 const paging = [
   parameter('cursor', 'query', '`next_cursor` of the page before', text),
-  parameter('limit', 'query', 'Entries on a page', {
-    type: 'integer',
-    minimum: 1,
-    maximum: 200,
-    default: 50,
-  }),
+  parameter(
+    'limit',
+    'query',
+    'The most entries on a page. A page can hold fewer, and `next_cursor` is still set',
+    {
+      type: 'integer',
+      minimum: 1,
+      maximum: 200,
+      default: 50,
+    },
+  ),
 ];
 const LIST_ERRORS = {
   400: 'A filter, limit or cursor is not valid',

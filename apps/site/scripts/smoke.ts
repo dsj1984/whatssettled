@@ -59,15 +59,27 @@ export function staleness(dataAsOf: string, now: Date): string | null {
   return `the data is from ${dataAsOf}, more than ${STALE_AFTER_HOURS} hours ago`;
 }
 
-async function dataFailure(base: string): Promise<string | null> {
+interface Build {
+  data_as_of?: string;
+  /** Missing in builds from before the Worker rendered pages. */
+  rendered_page?: string | null;
+}
+
+/** Checks that need to know what the build holds. */
+async function buildFailures(base: string, fresh: boolean): Promise<(string | null)[]> {
   try {
     const response = await fetch(new URL('/data/build.json', base), {
       signal: AbortSignal.timeout(10_000),
     });
-    const { data_as_of } = (await response.json()) as { data_as_of?: string };
-    return staleness(data_as_of ?? 'an unknown date', new Date());
+    const { data_as_of, rendered_page: path } = (await response.json()) as Build;
+    return [
+      ...(fresh ? [staleness(data_as_of ?? 'an unknown date', new Date())] : []),
+      ...(path
+        ? [await failure(base, { path, status: 200, type: 'text/html', contains: '</html>' })]
+        : []),
+    ];
   } catch (error) {
-    return `/data/build.json: ${error instanceof Error ? error.message : String(error)}`;
+    return [`/data/build.json: ${error instanceof Error ? error.message : String(error)}`];
   }
 }
 
@@ -88,8 +100,8 @@ async function main(base: string, commit: string | undefined, fresh: boolean): P
   for (let attempt = 1; attempt <= 10; attempt += 1) {
     const results = await Promise.all([
       ...checks.map((check) => failure(base, check)),
-      ...(fresh ? [dataFailure(base)] : []),
-    ]);
+      buildFailures(base, fresh),
+    ]).then((answers) => answers.flat());
     failures = results.filter((result) => result !== null);
     if (failures.length === 0) {
       console.log(`${base} works: ${results.length} checks passed`);

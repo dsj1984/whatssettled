@@ -37,8 +37,15 @@ function readLimit(text: string | null): number {
   return limit;
 }
 
-/** One page of a list, and the cursor of the next. */
-export function page<T>(items: readonly T[], query: URLSearchParams, meta: Meta) {
+/** Which part of a list a request asks for. */
+export interface PageRequest {
+  start: number;
+  limit: number;
+  /** The cursor of an answer that starts at `next`. */
+  cursorAt(next: number | null): string | null;
+}
+
+export function readPage(query: URLSearchParams, meta: Meta): PageRequest {
   const limit = readLimit(query.get('limit'));
   const filters = filtersOf(query);
   const given = query.get('cursor');
@@ -53,14 +60,22 @@ export function page<T>(items: readonly T[], query: URLSearchParams, meta: Meta)
     }
     start = offset;
   }
+  const cursorAt = (next: number | null) =>
+    next === null
+      ? null
+      : btoa(JSON.stringify([meta.build, next, filters]))
+          .replaceAll('+', '-')
+          .replaceAll('/', '_')
+          .replaceAll('=', '');
+  return { start, limit, cursorAt };
+}
+
+/** One page of a list that was read whole. */
+export function page<T>(items: readonly T[], { start, limit, cursorAt }: PageRequest) {
   const end = start + limit;
-  const next = btoa(JSON.stringify([meta.build, end, filters]))
-    .replaceAll('+', '-')
-    .replaceAll('/', '_')
-    .replaceAll('=', '');
   return {
     items: items.slice(start, end),
     total: items.length,
-    next_cursor: end < items.length ? next : null,
+    next_cursor: cursorAt(end < items.length ? end : null),
   };
 }

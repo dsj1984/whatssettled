@@ -1,32 +1,29 @@
 import { z } from 'zod';
 import * as contract from './contract.ts';
-import type { ListFiles, ProblemFile } from './stored.ts';
+import type { LongLists, ShortLists } from './stored.ts';
 
-const lists = {
+const rows = {
   problems: contract.problemItem,
   discrepancies: contract.discrepancyItem,
   changes: contract.changeItem,
   sources: contract.sourceItem,
-} as const satisfies Record<keyof ListFiles, z.ZodType>;
+} as const satisfies Record<keyof (LongLists & ShortLists), z.ZodType>;
 
-function check(schema: z.ZodType, value: unknown, what: string): void {
+function check(schema: z.ZodType, value: { id: string }, what: string): void {
   const result = schema.safeParse(value);
   if (!result.success) {
-    throw new Error(`${what} does not match the API schema:\n${z.prettifyError(result.error)}`);
+    throw new Error(
+      `${what} ${value.id} does not match the API schema:\n${z.prettifyError(result.error)}`,
+    );
   }
 }
 
-/** Stops the build when a stored answer is not what the OpenAPI document promises. */
-export function checkApiFiles(files: ReadonlyMap<string, unknown>): void {
-  for (const [name, schema] of Object.entries(lists)) {
-    for (const item of files.get(`${name}.json`) as { id: string }[]) {
-      check(schema, item, `${name} ${item.id}`);
-    }
-  }
-  for (const [name, file] of files) {
-    if (!name.startsWith('problems/')) continue;
-    for (const [id, problem] of Object.entries(file as ProblemFile)) {
-      check(contract.problemOut, problem, id);
-    }
-  }
+// These stop the build when a stored answer is not what the OpenAPI document promises.
+
+export function checkRow(list: keyof typeof rows, row: { id: string }): void {
+  check(rows[list], row, list);
+}
+
+export function checkProblem(problem: { id: string }): void {
+  check(contract.problemOut, problem, 'problem');
 }

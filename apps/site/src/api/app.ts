@@ -1,13 +1,14 @@
 import { type Context, Hono } from 'hono';
 import { cors } from 'hono/cors';
-import { ADVICE, HEADLINE_RULES, LICENSE } from './advice.ts';
+import type { Assets } from '../packs/read.ts';
+import { ADVICE, LICENSE } from './advice.ts';
 import type { ClaimOut, ProblemOut } from './contract.ts';
 import { ApiError } from './errors.ts';
-import { page } from './pages.ts';
+import { page, readPage } from './pages.ts';
 import { canonicalRef, ownId } from './refs.ts';
-import { AssetRepository, type Assets, type Repository } from './repository.ts';
+import { AssetRepository, type Repository } from './repository.ts';
 import { matchedStatus, unmatchedStatus } from './status.ts';
-import type { Meta, Target } from './stored.ts';
+import type { LongLists, Meta, Target } from './stored.ts';
 
 export interface ApiBindings {
   ASSETS: Assets;
@@ -53,7 +54,11 @@ async function byId(c: Context<ApiEnv>, letter: string): Promise<[Target, Proble
   return [target, await repository.problem(target.problem)];
 }
 
-function knownFilter(name: string, value: string | null, known: readonly string[]): string | null {
+function knownFilter(
+  name: string,
+  value: string | null,
+  known: readonly string[] = [],
+): string | null {
   if (value === null || known.includes(value)) return value;
   const shown = known.length <= 20 ? ` It can be ${known.join(', ')}.` : '';
   throw new ApiError('bad-request', `${value} is not a ${name}.${shown}`);
@@ -166,34 +171,21 @@ api.get('/claims/:id', async (c) => {
   return reply(c, claim);
 });
 
-api.get('/problems', async (c) => {
-  const query = new URL(c.req.url).searchParams;
-  const meta = c.get('meta');
-  const field = knownFilter('field', query.get('field'), meta.fields);
-  const rule = knownFilter('headline', query.get('headline'), HEADLINE_RULES);
-  const problems = (await c.get('repository').list('problems')).filter(
-    (problem) =>
-      (field === null ||
-        problem.fields.some((each) => each === field || each.startsWith(`${field}/`))) &&
-      (rule === null || problem.headlines.some((headline) => headline.rule === rule)),
-  );
-  return reply(c, page(problems, query, meta));
-});
-
-api.get('/discrepancies', async (c) => {
-  const query = new URL(c.req.url).searchParams;
-  const meta = c.get('meta');
-  const type = knownFilter('type', query.get('type'), meta.discrepancy_types);
-  const source = knownFilter('source', query.get('source'), meta.sources);
-  const items = (await c.get('repository').list('discrepancies')).filter(
-    ({ type: each, left, right }) =>
-      (type === null || each === type) &&
-      (source === null ||
-        left?.source === source ||
-        ('source' in right && right.source === source)),
-  );
-  return reply(c, page(items, query, meta));
-});
+function filteredList(name: keyof LongLists) {
+  return async (c: Context<ApiEnv>) => {
+    const query = new URL(c.req.url).searchParams;
+    const meta = c.get('meta');
+    const filters = Object.fromEntries(
+      Object.entries(meta.lists[name].filters).map(([filter, known]) => [
+        filter,
+        knownFilter(filter, query.get(filter), known),
+      ]),
+    );
+    return reply(c, await c.get('repository').page(name, filters, readPage(query, meta)));
+  };
+}
+api.get('/problems', filteredList('problems'));
+api.get('/discrepancies', filteredList('discrepancies'));
 
 api.get('/changes', async (c) => {
   const query = new URL(c.req.url).searchParams;
@@ -205,7 +197,7 @@ api.get('/changes', async (c) => {
   const items = (await c.get('repository').list('changes')).filter(
     ({ at }) => Date.parse(at) >= from,
   );
-  return reply(c, page(items, query, c.get('meta')));
+  return reply(c, page(items, readPage(query, c.get('meta'))));
 });
 
 api.get('/sources', async (c) => reply(c, { items: await c.get('repository').list('sources') }));

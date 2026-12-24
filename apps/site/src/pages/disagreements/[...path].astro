@@ -13,6 +13,7 @@ import {
 } from '../../lib/disagreements.ts';
 import { paginate } from '../../lib/lists.ts';
 import { lookalikes } from '../../lib/not-disagreements.ts';
+import { perIndex } from '../../lib/per-index.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 
 interface View {
@@ -21,11 +22,31 @@ interface View {
   items: Disagreement[];
 }
 
+/** The same on every page of this kind. */
+export const overview = perIndex((index) => {
+  const all = listDisagreements(index);
+  const types = new Set(all.map((d) => d.type.id));
+  const sourceIds = new Set(all.flatMap((d) => d.sourceIds));
+  return {
+    ...foldStaleCopies(index, all),
+    reasons: [
+      { path: '', name: 'All' },
+      ...DISAGREEMENT_TYPES.filter((type) => types.has(type.id)).map((type) => ({
+        path: `reason/${type.slug}`,
+        name: type.filter,
+      })),
+    ],
+    sources: index.data.sources
+      .filter((source) => sourceIds.has(source.id))
+      .map((source) => ({ path: `source/${source.id}`, name: source.name })),
+  };
+});
+
 export const getStaticPaths = (() => {
   const index = siteIndex();
   const all = listDisagreements(index);
   const views: View[] = [
-    { path: '', name: 'All', items: foldStaleCopies(index, all).shown },
+    { path: '', name: 'All', items: overview(index).shown },
     ...DISAGREEMENT_TYPES.map((type) => ({
       path: `reason/${type.slug}`,
       name: type.filter,
@@ -51,18 +72,7 @@ export const getStaticPaths = (() => {
 
 const { view, slice } = Astro.props;
 const index = siteIndex();
-const all = listDisagreements(index);
-const { groups } = foldStaleCopies(index, all);
-const reasons = [
-  { path: '', name: 'All' },
-  ...DISAGREEMENT_TYPES.filter((type) => all.some((d) => d.type.id === type.id)).map((type) => ({
-    path: `reason/${type.slug}`,
-    name: type.filter,
-  })),
-];
-const sources = index.data.sources
-  .filter((source) => all.some((d) => d.sourceIds.includes(source.id)))
-  .map((source) => ({ path: `source/${source.id}`, name: source.name }));
+const { groups, reasons, sources } = overview(index);
 const href = (path: string) => (path ? `/disagreements/${path}` : '/disagreements');
 const first = view.path === '' && slice.page === 1;
 const heading =

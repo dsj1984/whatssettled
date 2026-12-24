@@ -25,7 +25,7 @@
     { "name": "API_LIMIT", "namespace_id": "7101", "simple": { "limit": 20, "period": 10 } }
   ],
   "assets": {
-    "directory": "./dist",
+    "directory": "./dist/client",
     "binding": "ASSETS",
     // Files are served without running the Worker, which is free and unmetered.
     // The Worker gets only requests that match no file.

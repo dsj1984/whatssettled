@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { canonicalRef, problemFile, refKey } from './refs.ts';
+import { canonicalRef, refKey } from './refs.ts';
 
 it.each([
   ['p7', 'P7'],
@@ -34,8 +34,4 @@ it.each([
 it('gives everything a key, even when it has no letters or digits', () => {
   expect(refKey('Erdős–Straus')).toBe('erdos straus');
   expect(refKey('∞')).toBe('∞');
-});
-
-it('puts twenty problems in a file', () => {
-  expect(['P1', 'P20', 'P21'].map(problemFile)).toEqual([0, 0, 1]);
 });
