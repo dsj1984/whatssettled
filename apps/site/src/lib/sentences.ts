@@ -1,13 +1,6 @@
 import { type Claim, type Statement, verdictOf } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
-import {
-  actorName,
-  buildCell,
-  claimantNames,
-  headlineOf,
-  isOpen,
-  publicEvidence,
-} from './status.ts';
+import { actorName, buildCell, headlineOf, isOpen, partyOf, publicEvidence } from './status.ts';
 import { formatDate, type Rich, type RichPart } from './text.ts';
 
 /** "proof" or "disproof", from what the claim says about this statement. */
@@ -22,13 +15,29 @@ function onDate(assertedAt: string | null, observedAt: string): string {
   return assertedAt ? ` on ${formatDate(assertedAt)}` : `, seen on ${formatDate(observedAt)}`;
 }
 
+/** "OpenAI published a proof", with a verb that fits what the source says they did. */
+function openingWords(index: SiteIndex, claim: Claim, noun: string): RichPart[] {
+  const party = partyOf(index, claim.id);
+  const evidence = publicEvidence(index, claim.id);
+  const formal = evidence.includes('code') ? `Lean ${noun}` : noun;
+  const link = (text: string): RichPart => ({ text, href: claim.source_url });
+  switch (party?.role) {
+    case 'claimant':
+      return [`${party.names} `, link(`${evidence.length > 0 ? 'published' : 'claims'} a ${noun}`)];
+    case 'formalizer':
+      return [`${party.names} `, link(`wrote a ${formal}`)];
+    case 'submitter':
+      return [`${party.names} `, link(`submitted a ${formal}`)];
+    default:
+      return [link(`A ${noun} was ${evidence.length > 0 ? 'published' : 'claimed'}`)];
+  }
+}
+
 /** Who claimed it, who checked it and what is missing, each with its link. */
 export function claimSentences(index: SiteIndex, claim: Claim, statement: Statement): Rich {
   const noun = resultWord(index, claim.id, statement.id);
-  const verb = publicEvidence(index, claim.id).length > 0 ? 'published' : 'claims';
   const parts: RichPart[] = [
-    `${claimantNames(index, claim.id)} `,
-    { text: `${verb} a ${noun}`, href: claim.source_url },
+    ...openingWords(index, claim, noun),
     claim.claimed_at ? ` on ${formatDate(claim.claimed_at)}. ` : '. ',
   ];
 
@@ -50,7 +59,9 @@ export function claimSentences(index: SiteIndex, claim: Claim, statement: Statem
         text:
           outside.lead.value === 'partial'
             ? 'checked part of it by computer'
-            : 're-checked it by computer',
+            : outside === replicated
+              ? 're-checked it by computer'
+              : 'checked it by computer',
         href: outside.lead.source_url,
       },
       `${onDate(outside.lead.asserted_at, outside.lead.observed_at)}. `,
@@ -127,9 +138,13 @@ export function overviewSentence(index: SiteIndex, statement: Statement): Rich {
   const partial = links.find((l) => l.effect === 'partial');
   if (status.headline_rule === 'H12' && partial) {
     const claim = must(index.claims, partial.claim_id);
+    const who = partyOf(index, claim.id)?.names;
     return [
-      `${claimantNames(index, claim.id)} `,
-      { text: 'claims partial results', href: claim.source_url },
+      who ? `${who} ` : '',
+      {
+        text: who ? 'claims partial results' : 'Partial results are claimed',
+        href: claim.source_url,
+      },
       ', which do not settle it.',
     ];
   }

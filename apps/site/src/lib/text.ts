@@ -46,6 +46,19 @@ export function countWord(n: number): string {
   return SMALL[n] ?? n.toLocaleString('en-US');
 }
 
+/** A full commit hash is too long to read, and its start is enough to find it. */
+export function shortVersion(version: string): string {
+  return /^[0-9a-f]{40}$/.test(version) ? version.slice(0, 7) : version;
+}
+
+/** Adds the name of a part to a title: "Title: Part", or "Title, variant: part". */
+export function withPart(title: string, label: string | null): string {
+  if (!label) return title;
+  return label.startsWith('Variant: ')
+    ? `${title}, variant: ${label.slice('Variant: '.length)}`
+    : `${title}: ${label}`;
+}
+
 export function capitalize(text: string): string {
   return text.charAt(0).toUpperCase() + text.slice(1);
 }

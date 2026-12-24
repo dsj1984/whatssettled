@@ -2,6 +2,7 @@ import {
   type Actor,
   assertionId,
   type Claim,
+  type ClaimActor,
   type ClaimStatement,
   type Dataset,
   type Dimension,
@@ -36,7 +37,12 @@ export type Check = [
 interface ClaimInput {
   id: string;
   title: string;
-  by: string;
+  /** Null when the source names nobody. */
+  by: string | null;
+  /** Defaults to claimant. */
+  role?: ClaimActor['role'];
+  /** The registry that reports the claim, when the party does not speak for itself. */
+  reportedBy?: string;
   on: string | null;
   url: string;
   about: { statement: string; effect: ClaimStatement['effect'] }[];
@@ -210,7 +216,10 @@ export class DatasetBuilder {
       supersedes_id: null,
     };
     this.data.claims.push(row);
-    this.data.claim_actors.push({ claim_id: input.id, actor_id: input.by, role: 'claimant' });
+    if (input.by) {
+      const role = input.role ?? 'claimant';
+      this.data.claim_actors.push({ claim_id: input.id, actor_id: input.by, role });
+    }
     for (const { statement, effect } of input.about) {
       this.data.claim_statements.push({
         claim_id: input.id,
@@ -232,7 +241,9 @@ export class DatasetBuilder {
         stance: 'supports',
       });
     }
-    this.#check(input.id, ['claimed', 'asserted', input.by, input.url, input.on]);
+    const speaker = input.reportedBy ?? input.by;
+    if (!speaker) throw new Error(`Nobody reports ${input.id}`);
+    this.#check(input.id, ['claimed', 'asserted', speaker, input.url, input.on]);
     for (const check of input.checks ?? []) this.#check(input.id, check);
     return row;
   }

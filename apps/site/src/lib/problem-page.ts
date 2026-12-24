@@ -25,11 +25,12 @@ import {
   buildCell,
   buildGlance,
   type Cell,
-  claimantNames,
   type GlanceItem,
   headlineOf,
   isOpen,
   leadStatements,
+  type PartyRole,
+  partyOf,
 } from './status.ts';
 import { capitalize, formatDate, joinList, type Rich } from './text.ts';
 
@@ -61,7 +62,8 @@ export interface EvidenceLink {
 export interface ClaimDetail {
   id: string;
   title: string;
-  who: string;
+  /** Null when the source names nobody. */
+  who: string | null;
   withdrawn: boolean;
   matchRule: string;
   cells: Cell[];
@@ -203,7 +205,7 @@ function claimDetail(index: SiteIndex, claim: Claim, tier: Tier, matchRule: stri
   return {
     id: claim.id,
     title: claim.title,
-    who: claimantNames(index, claim.id),
+    who: partyOf(index, claim.id)?.names ?? null,
     withdrawn: isWithdrawn(index, claim.id),
     matchRule,
     cells: dimensionsFor(tier).map((d) => buildCell(index, claim.id, d)),
@@ -263,17 +265,26 @@ const EVENT_VERBS: Record<string, string> = {
   'claimed:withdrawn': 'withdrew it',
 };
 
+const CLAIM_VERBS: Record<PartyRole, string> = {
+  claimant: 'claims',
+  formalizer: 'formalized',
+  submitter: 'submitted',
+};
+
 function timeline(index: SiteIndex, problem: Problem, claims: readonly Claim[]): TimelineEvent[] {
   const events: TimelineEvent[] = [];
   const add = (at: string, text: Rich, struck = false) =>
     events.push({ at, date: formatDate(at), text, struck });
 
   for (const claim of claims) {
-    const who = claimantNames(index, claim.id);
+    const party = partyOf(index, claim.id);
     if (claim.claimed_at) {
       add(
         claim.claimed_at,
-        [`${who} claims: `, { text: claim.title, href: claim.source_url }],
+        [
+          party ? `${party.names} ${CLAIM_VERBS[party.role]}: ` : 'Claimed: ',
+          { text: claim.title, href: claim.source_url },
+        ],
         isWithdrawn(index, claim.id),
       );
     }

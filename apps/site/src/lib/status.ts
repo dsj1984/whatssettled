@@ -1,5 +1,6 @@
 import {
   type Claim,
+  type ClaimActor,
   DIMENSIONS,
   type Dimension,
   type EvaluatedClaim,
@@ -93,13 +94,23 @@ export function actorName(index: SiteIndex, id: string): string {
   return must(index.actors, id).name;
 }
 
-export function claimantIds(index: SiteIndex, claimId: string): Set<string> {
-  const actors = index.actorsByClaim.get(claimId) ?? [];
-  return new Set(actors.filter((a) => a.role === 'claimant').map((a) => a.actor_id));
+export type PartyRole = ClaimActor['role'];
+
+export interface Party {
+  role: PartyRole;
+  names: string;
 }
 
-export function claimantNames(index: SiteIndex, claimId: string): string {
-  return joinList([...claimantIds(index, claimId)].map((id) => actorName(index, id)));
+/** A registered proof can formalize somebody else's paper, so the roles are kept apart. */
+const PARTY_ORDER: readonly PartyRole[] = ['claimant', 'formalizer', 'submitter'];
+
+/** Who is behind a claim, and in what role. Null when the source names nobody. */
+export function partyOf(index: SiteIndex, claimId: string): Party | null {
+  const actors = index.actorsByClaim.get(claimId) ?? [];
+  const role = PARTY_ORDER.find((r) => actors.some((a) => a.role === r));
+  if (!role) return null;
+  const ids = new Set(actors.filter((a) => a.role === role).map((a) => a.actor_id));
+  return { role, names: joinList([...ids].map((id) => actorName(index, id))) };
 }
 
 function when(entry: VectorEntry): string {
@@ -110,6 +121,17 @@ function markOf(entry: VectorEntry): Mark {
   if (PROBLEMS.has(entry.value)) return 'problem';
   if (NEUTRAL.has(entry.value)) return 'none';
   return entry.by_claimant ? 'claimant' : 'other';
+}
+
+/**
+ * Making a claim, and writing the proof down, are acts of the people behind it.
+ * A registry that reports them is not an outside check.
+ */
+function reportsOwnAct(index: SiteIndex, claimId: string, dimension: Dimension): boolean {
+  return (
+    dimension === 'claimed' ||
+    (dimension === 'formalized' && partyOf(index, claimId)?.role !== 'claimant')
+  );
 }
 
 /** The value that decides a cell. A claimant's rebuttal does not settle a dispute. */
@@ -132,18 +154,23 @@ export function buildCell(index: SiteIndex, claimId: string, dimension: Dimensio
     null;
   const ordered = lead ? [lead, ...entries.filter((e) => e !== lead)] : [];
   const problems = entries.filter((e) => PROBLEMS.has(e.value)).length;
+  const own = reportsOwnAct(index, claimId, dimension);
+  const mark = (entry: VectorEntry): Mark => {
+    const found = markOf(entry);
+    return own && found === 'other' ? 'claimant' : found;
+  };
   const inPart = lead && IN_PART.has(lead.value) ? 'only in part' : null;
   return {
     dimension,
     label: DIMENSIONS[dimension].label,
-    mark: lead ? markOf(lead) : 'none',
+    mark: lead ? mark(lead) : 'none',
     lead,
     note:
       problems > 0 && problems < entries.length
         ? `${problems} of ${entries.length} ${problems === 1 ? 'reports' : 'report'} a problem`
         : inPart,
     entries: ordered.map((e) => ({
-      mark: markOf(e),
+      mark: mark(e),
       value: valueWord(e.value),
       who: actorName(index, e.actor_id),
       when: formatSaid(e.asserted_at, e.observed_at),
@@ -179,7 +206,9 @@ export function buildGlance(index: SiteIndex, claim: Claim): GlanceItem[] {
     const { lead, mark, note } = buildCell(index, claim.id, dimension);
     if (!lead) return { mark, label, detail: 'No record found' };
     const day = formatDate(when(lead));
-    const said = `${actorName(index, lead.actor_id)}, ${lead.asserted_at ? day : `seen ${day}`}`;
+    // A registry can report the claim, but the people behind it made it.
+    const party = dimension === 'claimed' ? partyOf(index, claim.id)?.names : null;
+    const said = `${party ?? actorName(index, lead.actor_id)}, ${lead.asserted_at ? day : `seen ${day}`}`;
     const word = valueWord(lead.value);
     // "Disputed: Disputed" would say it twice.
     const prefix = (mark === 'none' || mark === 'problem') && word !== label ? `${word}. ` : '';

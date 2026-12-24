@@ -4,6 +4,7 @@ import { statementPath } from '@whatssettled/core';
 import { must } from '../lib/dataset.ts';
 import type { Disagreement } from '../lib/disagreements.ts';
 import { siteIndex } from '../lib/site-data.ts';
+import { withPart } from '../lib/text.ts';
 import RichText from './RichText.astro';
 
 interface Props {
@@ -18,7 +19,7 @@ const problem = (id: string): Problem => must(siteIndex().problems, id);
       <li id={d.id}>
         <h3>
           <a href={statementPath(problem(d.problemId), d.statementId)}>
-            {d.problemTitle}{d.statementLabel && `: ${d.statementLabel}`}
+            {withPart(d.problemTitle, d.statementLabel)}
           </a>
         </h3>
         <p class="kind">{d.kind}</p>

@@ -21,7 +21,8 @@ describe('the disagreement list', () => {
     ]);
     expect(all[7]?.type.id).toBe('position_conflict');
     expect(all[8]?.type.id).toBe('review_pending');
-    expect(all[9]?.problemId).toMatch(/^P10/);
+    expect(all.slice(9, 11).map((d) => d.problemId)).toEqual(['P921', 'P921']);
+    expect(all[11]?.problemId).toMatch(/^P10/);
   });
 
   it('names the original and its copy as one side', () => {
@@ -43,6 +44,24 @@ describe('the disagreement list', () => {
     expect(same[0]?.since).toBe('Dec 3, 2026');
     expect(same[0]?.sourceIds).toHaveLength(3);
     expect(pageOf('P920').differ).toHaveLength(1);
+  });
+
+  it('counts registries that miss the same proof as one gap', () => {
+    const [main, variant, ...rest] = all.filter((d) => d.problemId === 'P921');
+    expect(rest).toEqual([]);
+    expect(main?.kind).toContain('two registries');
+    expect(main?.statementLabel).toBeNull();
+    expect(richToText(main?.left ?? [])).toBe(
+      'Formal Conjectures says open. Left to Solve says open, with a claim noted.',
+    );
+    expect(variant?.statementLabel).toBe('Variant: larger numbers');
+    const [note, other] = pageOf('P921').differ;
+    expect(note?.title).toBe('Two registries still list this as open');
+    expect(other?.title).toBe('Two registries still list this as open, variant: larger numbers');
+    expect(richToText(note?.paragraphs[0] ?? [])).toBe(
+      'Formal Conjectures says “research open”. Left to Solve says “open, claimed”. ' +
+        'A checked proof is on record that neither reflects yet.',
+    );
   });
 
   it('says that a claim is about another version', () => {
