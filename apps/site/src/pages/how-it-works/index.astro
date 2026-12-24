@@ -110,7 +110,7 @@ const groups = STATUS_GROUPS.filter((group) => {
           Which studies repeat a paper, and how each one turned out, comes from FORRT, a group of
           researchers who read and code them. Retractions and other notices come from Crossref and
           Retraction Watch. A repeat study that was itself retracted does not count. A repeat by some of the paper’s own authors is shown, and does not count
-          as an outside check. Papers about health are left out for now.
+          as an outside check.
         </p>
         <p>
           These pages started in December 2026. No researcher of these fields has checked them yet,
@@ -125,6 +125,20 @@ const groups = STATUS_GROUPS.filter((group) => {
           {FINDING_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
+    </section>
+  )}
+  {siteIndex().medical.size > 0 && (
+    <section id="medicine" class="prose">
+      <h2>Medicine and health</h2>
+      <p>
+        These pages are not medical advice, and each one says so above its title. They have no text
+        written by AI, and no page is about doses. Nobody with medical training has checked them yet.
+      </p>
+      <p>
+        For drugs that were approved early in the United States, we show what the FDA says became of
+        the approval. Its lists do not say why an approval was withdrawn, and they keep drugs that are
+        no longer sold. Where the FDA lists a brand as discontinued, the page says so at the top.
+      </p>
     </section>
   )}
   {hasFindings && hasLists && (

@@ -21,6 +21,8 @@ describe('medicalProblems', () => {
         field('psychology/social-psychology', 'psychology', 'subfields/3207'),
         field('mathematics', null, null),
         field('environment/toxicology', 'environment', 'subfields/2307'),
+        field('neuroscience', null, 'fields/28'),
+        field('neuroscience/sensory-systems', 'neuroscience', 'subfields/2809'),
       ],
       problem_fields: [
         { problem_id: 'P1', field_id: 'medicine/oncology' },
@@ -30,9 +32,10 @@ describe('medicalProblems', () => {
         { problem_id: 'P5', field_id: 'mathematics' },
         { problem_id: 'P5', field_id: 'medicine' },
         { problem_id: 'P6', field_id: 'environment/toxicology' },
+        { problem_id: 'P7', field_id: 'neuroscience/sensory-systems' },
       ],
     });
-    expect([...found]).toEqual(['P1', 'P2', 'P5', 'P6']);
+    expect([...found]).toEqual(['P1', 'P2', 'P5', 'P6', 'P7']);
   });
 });
 

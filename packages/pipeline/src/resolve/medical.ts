@@ -1,4 +1,4 @@
-import { asksWhatToTake, isMedicalSubject, type Row } from '@whatssettled/core';
+import { asksWhatToTake, followsMedicalRules, type Row } from '@whatssettled/core';
 import type { Entry } from './entries.ts';
 
 /** Medicine has no page about these, in the title or in the words that say what was found. */
@@ -7,7 +7,7 @@ export function isAboutTaking(
   entries: readonly Entry[],
 ): boolean {
   return (
-    place.some((field) => isMedicalSubject(field.openalex_id)) &&
+    place.some((field) => followsMedicalRules(field.openalex_id)) &&
     entries.some(({ record, facts }) =>
       [record.title, ...facts.statements.map((statement) => statement.body)].some((text) =>
         asksWhatToTake(text ?? ''),

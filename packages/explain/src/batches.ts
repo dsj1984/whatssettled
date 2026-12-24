@@ -1,5 +1,13 @@
 import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from './model.ts';
-import { addUsage, type Charge, MONTHLY_CAP_USD, NO_USAGE, spentInMonth } from './money.ts';
+import {
+  addUsage,
+  type Charge,
+  leftInRound,
+  MONTHLY_CAP_USD,
+  NO_USAGE,
+  type Round,
+  spentInMonth,
+} from './money.ts';
 import type { BatchRecord } from './state.ts';
 
 /** For a request that the results do not mention. */
@@ -80,8 +88,13 @@ export class Batches<R = ModelRequest> {
     }
   }
 
-  /** Whether this much more is sure to stay under the cap. */
-  hasRoomFor(usd: number): boolean {
+  /** Whether this much more is sure to stay under the cap, or within the round that pays. */
+  hasRoomFor(usd: number, round?: Round): boolean {
+    if (round) {
+      if (usd <= leftInRound(this.#options.batches, round)) return true;
+      this.#log(`The money for the round "${round}" does not cover more now. The rest waits.`);
+      return false;
+    }
     const { batches, otherCharges, capUsd: cap = MONTHLY_CAP_USD } = this.#options;
     const capUsd = typeof cap === 'number' ? cap : cap(this.#now);
     const spent = spentInMonth([...batches, ...(otherCharges?.() ?? [])], this.#now);
@@ -94,6 +107,7 @@ export class Batches<R = ModelRequest> {
     requests: readonly R[],
     reservedUsd: number,
     onSent: (batchId: string) => void,
+    round?: Round,
   ): Promise<void> {
     if (requests.length === 0) return;
     const { batches, model, save } = this.#options;
@@ -102,6 +116,7 @@ export class Batches<R = ModelRequest> {
       submitted_at: this.#now.toISOString(),
       reserved_usd: reservedUsd,
       settled: null,
+      ...(round && { round }),
     };
     batches.push(batch);
     await save();
