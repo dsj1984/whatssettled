@@ -54,6 +54,9 @@ Three findings shape the design:
 - `data/status_overrides.json` holds 172 hand-made overrides: 134 claimed, 23 solved, 15 open [repo].
 - The agent brief for [weak BSD over ℚ](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD/agent.txt), generated 20:23Z, says about one in five problems listed as open turned out to be solved elsewhere, and still lists the problem as open [live].
 
+- `kind: unformalized` is also what the site gives questions too vague to state formally. Of the 2,155 well-regarded MathOverflow questions it lists, 507 carry it, and many of those ask for a book or an opinion [measured, 2026-12-24].
+- For entries from arXiv and MathOverflow the site repeats that the problem was open when somebody wrote about it. It gives no date and no sign that anyone looked again.
+
 **Use:** full list sweep once a day (315 requests at one every three seconds, about 16 minutes). Fetch detail only for rows that changed and belong to a problem we publish. Store identifiers, titles, statuses and hashes. Do not republish descriptions.
 
 ## Formal Conjectures
@@ -204,6 +207,26 @@ Checked 2026-12-24.
 - **License:** descriptions are CC0. Each paper has its own license, so we link to papers and copy one sentence of the abstract.
 - **Traps:** `created` is the date of the newest version, not the first. The identifier gives the month of the first. A withdrawn paper stays listed, and only its comments say so.
 - **Use:** leads, never positions or claims. See [SPEC 4.12](SPEC.md#412-finding-new-results).
+
+### Papers that pose a problem
+
+Checked 2026-12-24. Read by the adapter `arxiv-problems`.
+
+- **What it is:** the abstracts of the 3,367 papers that Left to Solve lists.
+- **Access:** through [DataCite](https://support.datacite.org/docs/api), which registers a DOI for every arXiv paper and holds its title, authors, areas, dates, abstract and comments. 100 papers a request, so 34 requests. No key. The [limit](https://support.datacite.org/docs/rate-limit) is far higher, and the API has no `robots.txt`.
+- **Why not arXiv itself:** its interface for single papers is on `export.arxiv.org`, whose `robots.txt` disallows everything. The OAI-PMH host gives one paper at a time, or all of a day.
+- **License:** DataCite's metadata is [CC0](https://support.datacite.org/docs/datacite-data-file-use-policy), and so are arXiv's descriptions.
+- **Traps:** a title is that of the paper, which can be about something it proves. About one abstract in 16 never says what is open, and gets no page.
+
+## MathOverflow
+
+Checked 2026-12-24. Read by the adapter `mathoverflow`.
+
+- **What it is:** a site where mathematicians ask each other questions. Left to Solve lists about 35,800 of them.
+- **Access:** only the [Stack Exchange API](https://api.stackexchange.com/docs). The website's `robots.txt` disallows everything, so its pages are linked and never fetched. Without a key a program gets 300 requests a day per address and 25 pages of 100 per list, which is why the adapter reads three lists. An address shared with others can run out early.
+- **License:** text is CC BY-SA, version 2.5, 3.0 or 4.0 by date. We do not copy it. The [API terms](https://stackoverflow.com/legal/api-terms-of-use) ask for visible credit, with links to the question and to the person who asked.
+- **Votes:** in the list, with "accepted answer" and "answers that earned votes". Of the questions that Left to Solve lists, 207 have 25 votes and no accepted answer, and about 1,950 more have 10 votes and no answer that earned one.
+- **Traps:** many well-liked questions ask for a list, a book or advice.
 
 ## Websites of AI labs and mathematicians
 

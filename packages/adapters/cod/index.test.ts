@@ -61,7 +61,7 @@ describe('cod', () => {
         return { status: 200, body: page(151), etag: null };
       },
     };
-    for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [] }));
+    for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [], asked: () => [] }));
     expect(asked).toEqual(['0', '100']);
   });
 });

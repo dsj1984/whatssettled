@@ -748,7 +748,7 @@ function addQuestions(b: DatasetBuilder): void {
     b.position({
       statement: `S${number}`,
       source: 'list-one',
-      value: number === 1240 ? 'claimed' : 'open',
+      value: number === 1240 ? 'claimed' : 'stated_open',
       word: number === 1240 ? 'Claimed solved' : 'Open',
       url: `${EXAMPLE}/list-one/${number}`,
       ownPage: true,

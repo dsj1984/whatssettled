@@ -44,7 +44,7 @@ describe('sutherland', () => {
         return { status: 200, body: read('home'), etag: null };
       },
     };
-    for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [] }));
+    for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [], asked: () => [] }));
     expect(asked).toHaveLength(15);
     expect(asked[1]).toBe('https://math.mit.edu/~drew/openai-bsd/');
   });

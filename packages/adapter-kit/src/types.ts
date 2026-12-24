@@ -51,6 +51,11 @@ export interface FetchContext {
    * `withEvidence`, also those of the papers that entries give as evidence.
    */
   known(scheme: ExternalRef['scheme'], withEvidence?: boolean): readonly string[];
+  /**
+   * Also for `lookup`: what other sources have an entry about without opening a page, by
+   * the part of the page's key before the colon. For `arxiv-problem` that gives papers.
+   */
+  asked(scheme: string): readonly string[];
 }
 
 /** Limits outside which a run is held instead of published. */

@@ -515,6 +515,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   for (const c of explanation?.citations_json ?? []) credits.add(c.title);
 
   const listed = buildListed(index, problem);
+  if (listed?.says?.source) credits.add(listed.says.source);
   return {
     id: problem.id,
     path: problemPath(problem),

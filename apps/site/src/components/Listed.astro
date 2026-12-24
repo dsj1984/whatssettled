@@ -24,7 +24,7 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
           <p class="small dim">
             {says.source ? (
               <>
-                As written by {says.url ? <a href={says.url}>{says.source}</a> : says.source}{says.license && `, ${says.license.replaceAll('-', ' ')}`}.
+                Quoted from {says.url ? <a href={says.url}>{says.source}</a> : says.source}{says.license && `, ${says.license.replaceAll('-', ' ')}`}.
               </>
             ) : (
               'In our own words. The sources below have the exact question.'

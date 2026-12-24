@@ -1,7 +1,8 @@
-import { type IdLedger, normalizeAlias } from '@whatssettled/core';
+import { type IdLedger, MINOR_SOURCES, normalizeAlias, type Row } from '@whatssettled/core';
 import type { Entry } from './entries.ts';
 import { joinByOtherNames } from './joins.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
+import { mentionsAny, type Named } from './mentions.ts';
 import type { Page } from './pages.ts';
 import { plainMath } from './plain-math.ts';
 import type { ResolvedProblems } from './problems.ts';
@@ -20,25 +21,32 @@ export interface ListedReport {
   readonly heldBack: Readonly<Record<string, number>>;
 }
 
-/** The names of every problem that has a page, leaving out the pages made here. */
-function takenNames(
+/** Every problem that has a page, leaving out the pages made here. */
+function problemsWithPages(
   rows: Pick<ResolvedProblems, 'problems' | 'aliases'>,
   ledger: IdLedger,
-): Set<string> {
+): Named[] {
   const ours = new Set(
     ledger.entries.filter((row) => row.issued_for.startsWith(PREFIX)).map((row) => row.id),
   );
-  const active = new Set(
-    rows.problems
-      .filter((row) => row.lifecycle === 'active' && !ours.has(row.id))
-      .map((row) => row.id),
+  const aliasesOf = new Map<string, Row<'aliases'>[]>();
+  for (const row of rows.aliases) {
+    const known = aliasesOf.get(row.problem_id);
+    if (known) known.push(row);
+    else aliasesOf.set(row.problem_id, [row]);
+  }
+  return rows.problems
+    .filter((row) => row.lifecycle === 'active' && !ours.has(row.id))
+    .map(({ id, title }) => ({ id, title, aliases: aliasesOf.get(id) ?? [] }));
+}
+
+function takenNames(problems: readonly Named[]): Set<string> {
+  return new Set(
+    problems.flatMap(({ title, aliases }) => [
+      normalizeAlias(title),
+      ...aliases.filter(({ kind }) => kind === 'name').map(({ alias }) => normalizeAlias(alias)),
+    ]),
   );
-  return new Set([
-    ...rows.problems.filter((row) => active.has(row.id)).map((row) => normalizeAlias(row.title)),
-    ...rows.aliases
-      .filter((row) => row.kind === 'name' && active.has(row.problem_id))
-      .map((row) => row.norm),
-  ]);
 }
 
 /** What a source that joined a page calls the thing, such as "Hilbert's tenth problem". */
@@ -69,7 +77,8 @@ export function pagesOfLists(
   readonly members: ReadonlyMap<string, readonly Entry[]>;
   readonly report: ListedReport;
 } {
-  const taken = takenNames(known, ledger);
+  const elsewhere = problemsWithPages(known, ledger);
+  const taken = takenNames(elsewhere);
   const heldBack: Record<string, number> = {};
   const hold = (why: string) => {
     heldBack[why] = (heldBack[why] ?? 0) + 1;
@@ -81,8 +90,13 @@ export function pagesOfLists(
 
   const pages: Page[] = [];
   const members = new Map<string, readonly Entry[]>();
-  for (const group of groups) {
-    const opener = group.find((entry) => entry.facts.page?.opens);
+  const openerOf = (group: readonly Entry[]) => group.find((entry) => entry.facts.page?.opens);
+  const isMinor = (group: readonly Entry[]) => MINOR_SOURCES.has(openerOf(group)?.sourceId ?? '');
+  // Little known questions come last, when every other page has its names.
+  const inOrder = groups.toSorted((a, b) => Number(isMinor(a)) - Number(isMinor(b)));
+  let mentions: ReturnType<typeof mentionsAny> | null = null;
+  for (const group of inOrder) {
+    const opener = openerOf(group);
     const page = opener?.facts.page;
     if (!opener || !page) {
       hold('nothing that opens a page');
@@ -117,6 +131,22 @@ export function pagesOfLists(
     ) {
       hold('the name of a problem we list');
       continue;
+    }
+    if (isMinor(group)) {
+      if (group.every(({ facts }) => facts.positions.length === 0)) {
+        hold('nothing that says where it stands');
+        continue;
+      }
+      mentions ??= mentionsAny([
+        ...elsewhere,
+        ...pages
+          .filter((each) => each.places[0]?.tier === 'formal')
+          .map(({ key: id, title, names: aliases }) => ({ id, title, aliases })),
+      ]);
+      if (mentions(opener)) {
+        hold('about a problem we list');
+        continue;
+      }
     }
     pages.push({
       key,

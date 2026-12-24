@@ -104,7 +104,7 @@ describe('flora', () => {
       },
     };
     const items = [];
-    const context = { http, repoRoot: '', known: () => [] };
+    const context = { http, repoRoot: '', known: () => [], asked: () => [] };
     for await (const each of adapter.fetch(context)) items.push(each);
     expect(items).toEqual([item]);
     expect(asked).toEqual([

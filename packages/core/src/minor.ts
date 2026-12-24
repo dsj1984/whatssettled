@@ -1,0 +1,19 @@
+import type { Dataset } from './tables.ts';
+
+/**
+ * Sources whose questions few people know by name. Such a question gives way to a problem
+ * that it only mentions, stands last in lists, and is not looked for in new papers.
+ */
+export const MINOR_SOURCES: ReadonlySet<string> = new Set(['arxiv-problems', 'mathoverflow']);
+
+/** The problems whose wording comes from one of these sources. */
+export function minorProblems(
+  data: Pick<Dataset, 'statements' | 'statement_versions'>,
+): ReadonlySet<string> {
+  const minor = new Set(
+    data.statement_versions
+      .filter((row) => MINOR_SOURCES.has(row.source_record_version_id?.split(':')[0] ?? ''))
+      .map((row) => row.statement_id),
+  );
+  return new Set(data.statements.flatMap((row) => (minor.has(row.id) ? row.problem_id : [])));
+}

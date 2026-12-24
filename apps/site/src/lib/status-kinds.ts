@@ -63,7 +63,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   open: {
     mark: 'none',
     note: 'We know of no live claim of a full answer. Some lists only say that it was open when they were written',
-    rules: ['H11', 'H15', 'H12', 'H14', 'H13', 'E25', 'C10', 'I6'],
+    rules: ['H11', 'H15', 'H12', 'H14', 'H17', 'H13', 'E25', 'C10', 'I6'],
   },
   retracted: {
     mark: 'problem',

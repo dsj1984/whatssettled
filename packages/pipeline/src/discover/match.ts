@@ -1,4 +1,4 @@
-import { type Dataset, normalizeAlias } from '@whatssettled/core';
+import { normalizeAlias, type Row } from '@whatssettled/core';
 
 export interface ProblemMatch {
   readonly problemId: string;
@@ -76,13 +76,21 @@ const RESULT =
 const ASSUMED =
   /\b(?:assum\w*|conditional\w*|under (?:the )?(?:\w+ ){0,3}(?:hypothesis|conjecture)|motivated by|based on|analogu?e?s? of|inspired by|implies|consequences? of)\b/;
 
+/** The columns that names are read from. */
+interface NamedRows {
+  readonly problems: readonly Pick<Row<'problems'>, 'id' | 'title' | 'lifecycle'>[];
+  readonly aliases: readonly Row<'aliases'>[];
+  readonly fields: readonly Pick<Row<'fields'>, 'id' | 'tier'>[];
+  readonly problem_fields: readonly Row<'problem_fields'>[];
+}
+
 /** Finds which of our problems a paper names. */
 export class Matcher {
   readonly #byNumber = new Map<number, string>();
   readonly #byName = new Map<string, string[]>();
   readonly #names: RegExp | null;
 
-  constructor(data: Pick<Dataset, 'problems' | 'aliases' | 'fields' | 'problem_fields'>) {
+  constructor(data: NamedRows) {
     // The titles of findings are titles of papers. "The bystander problem" names no conjecture.
     // Titles in other fields, such as "Kepler-22 b", name no problem at all.
     const others = new Set(data.fields.filter((row) => row.tier !== 'formal').map((row) => row.id));

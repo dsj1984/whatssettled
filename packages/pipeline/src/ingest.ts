@@ -199,6 +199,18 @@ function knownRefs(
   return [...new Set(found)].sort(compareText);
 }
 
+/** The pages that entries belong on and do not open, by the rest of their keys. */
+function askedPages(tables: Tables, adapters: readonly Adapter[], scheme: string): string[] {
+  const sweeps = adapters.filter((each) => each.manifest.mode === 'sweep');
+  const prefix = `${scheme}:`;
+  const keys = readEntries(tables, sweeps).flatMap(({ gone, facts: { page } }) =>
+    !gone && page?.opens === false && page.key.startsWith(prefix)
+      ? page.key.slice(prefix.length)
+      : [],
+  );
+  return [...new Set(keys)].sort(compareText);
+}
+
 /** Lookups last, so that they also ask about what the others found in this run. */
 function sweepsFirst(adapters: readonly Adapter[]): Adapter[] {
   const rank = ({ manifest }: Adapter) => (manifest.mode === 'lookup' ? 1 : 0);
@@ -220,6 +232,7 @@ async function ingestSource(
     repoRoot: options.repoRoot,
     known: (scheme, withEvidence = false) =>
       knownRefs(tables, options.adapters ?? [], scheme, withEvidence),
+    asked: (scheme) => askedPages(tables, options.adapters ?? [], scheme),
     ...options.context?.(adapter),
   };
   const state = await readState(store.root, manifest.id);

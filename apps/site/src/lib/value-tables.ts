@@ -30,6 +30,7 @@ export const DIMENSION_TABLE = DIMENSION_NAMES.map((id) => ({
 
 const POSITION_MEANINGS: Partial<Record<PositionValue, string>> = {
   open: 'Not settled',
+  stated_open: 'Open when it was asked. The source has not checked again since',
   claimed: 'Still open there, but the source knows of a claim',
   proved: 'Settled: the statement is true',
   disproved: 'Settled: the statement is false',

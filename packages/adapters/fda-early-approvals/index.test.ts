@@ -40,7 +40,12 @@ describe('fda-early-approvals', () => {
       return { status: 200, body: isList ? page : '{"results":[]}', etag: null };
     };
     const items = [];
-    for await (const item of adapter.fetch({ http: { get }, repoRoot: '', known: () => [] })) {
+    for await (const item of adapter.fetch({
+      http: { get },
+      repoRoot: '',
+      known: () => [],
+      asked: () => [],
+    })) {
       items.push(item);
     }
     expect(items).toHaveLength(1);

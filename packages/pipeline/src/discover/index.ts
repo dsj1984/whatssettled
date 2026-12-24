@@ -1,5 +1,11 @@
 import { createHttpClient, type HttpClient, type SourceManifest } from '@whatssettled/adapter-kit';
-import { compareText, type Dataset, type Paper, shortHash } from '@whatssettled/core';
+import {
+  compareText,
+  type Dataset,
+  minorProblems,
+  type Paper,
+  shortHash,
+} from '@whatssettled/core';
 import { type SourceReport, sourceRow } from '../ingest.ts';
 import { ulid } from '../ulid.ts';
 import { arxiv } from './arxiv.ts';
@@ -63,12 +69,14 @@ export interface DiscoverOptions {
 
 /**
  * Leaves out the pages that a reference work opened for results that are long proved. Many
- * papers name those, none of them settles anything, and reading each one costs money.
+ * papers name those, none of them settles anything, and reading each one costs money. Also
+ * leaves out questions that few people know, whose titles borrow the names of famous ones.
  */
-function withoutKnownResults(data: Dataset): Dataset {
+function withoutUnwanted(data: Dataset): Dataset {
   const references = new Set(
     data.sources.filter((row) => row.kind === 'reference').map((row) => row.id),
   );
+  const minor = minorProblems(data);
   const known = new Set(
     data.positions
       .filter((row) => row.match_rule === 'A9' && references.has(row.source_id))
@@ -77,7 +85,10 @@ function withoutKnownResults(data: Dataset): Dataset {
   const problems = new Set(
     data.statements.filter((row) => known.has(row.id)).map((row) => row.problem_id),
   );
-  return { ...data, problems: data.problems.filter((row) => !problems.has(row.id)) };
+  return {
+    ...data,
+    problems: data.problems.filter((row) => !problems.has(row.id) && !minor.has(row.id)),
+  };
 }
 
 /**
@@ -87,7 +98,7 @@ function withoutKnownResults(data: Dataset): Dataset {
 export async function discover(options: DiscoverOptions): Promise<SourceReport[]> {
   const { data, state } = options;
   const now = options.now ?? (() => new Date());
-  const matcher = new Matcher(withoutKnownResults(data));
+  const matcher = new Matcher(withoutUnwanted(data));
   const reports: SourceReport[] = [];
   for (const feed of options.feeds ?? FEEDS) {
     const { manifest } = feed;
