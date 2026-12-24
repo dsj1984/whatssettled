@@ -27,6 +27,11 @@ const GLYPHS = {
   lock: '<path d="M8 11.5h8V17H8zM9.7 11.5V9.3a2.3 2.3 0 0 1 4.6 0v2.2"/>',
   paper: '<path d="M8.5 6.5H13l3 3v8H8.5zM12.6 6.8V10h3.2"/>',
   person: '<circle cx="12" cy="9.3" r="2.5"/><path d="M7 17c.6-2.7 2.4-4 5-4s4.4 1.3 5 4"/>',
+  pill: '<path d="M8.2 15.8a3 3 0 0 1 0-4.2l3.4-3.4a3 3 0 0 1 4.2 4.2l-3.4 3.4a3 3 0 0 1-4.2 0zM9.9 9.9l4.2 4.2"/>',
+  pillCheck:
+    '<path d="M6.9 13.6a2.6 2.6 0 0 1 0-3.7l2.5-2.5a2.6 2.6 0 0 1 3.7 3.7l-2.5 2.5a2.6 2.6 0 0 1-3.7 0zM8.2 8.6l3.7 3.7M12 16l2 2 4-4.5"/>',
+  pillOff:
+    '<path d="M8.2 15.8a3 3 0 0 1 0-4.2l3.4-3.4a3 3 0 0 1 4.2 4.2l-3.4 3.4a3 3 0 0 1-4.2 0zM7 7l10 10"/>',
   prize: '<circle cx="12" cy="9.8" r="3.2"/><path d="M10.2 12.8l-.7 4.7L12 16l2.5 1.5-.7-4.7"/>',
   screen: '<path d="M6 7h12v8H6zM9 18h6"/>',
   undo: '<path d="M9.5 7L6.5 10l3 3M6.5 10h7a3.3 3.3 0 0 1 0 6.6H9"/>',
@@ -100,6 +105,9 @@ const ABOUT: Record<string, Glyph> = {
   'listed-as-confirmed': 'list',
   candidate: 'hourglass',
   rated: 'gauge',
+  'approval-withdrawn': 'pillOff',
+  'approved-and-confirmed': 'pillCheck',
+  'approved-early': 'pill',
   'a-disagreement': 'differ',
   'a-prize': 'prize',
   'an-explanation': 'book',

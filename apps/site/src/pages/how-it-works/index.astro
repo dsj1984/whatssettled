@@ -72,7 +72,7 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
           groups.map((group) => (
             <tr role="row">
               <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
-              <td role="cell">{group.note}</td>
+              <td role="cell">{kindOf(group).note}</td>
             </tr>
           ))
         }
