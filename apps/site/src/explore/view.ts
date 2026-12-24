@@ -59,7 +59,9 @@ export function rowHtml(row: Row): string {
 function facet(text: string, href: string, on: boolean, extra = '', kind = ''): string {
   // Following a filter that is on takes it off.
   const current = on ? ' aria-current="true"' : '';
-  const off = on ? '<span class="off" aria-hidden="true">×</span>' : '';
+  const off = on
+    ? '<span class="vh"> (on, follow to remove)</span><span class="off" aria-hidden="true">×</span>'
+    : '';
   return `<li${kind ? ` class="${kind}"` : ''}><a href="${escapeHtml(href)}"${current}>${text}${extra}${off}</a></li>`;
 }
 

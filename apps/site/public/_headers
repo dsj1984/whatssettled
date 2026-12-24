@@ -5,6 +5,12 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), geolocation=(), microphone=()
+  Speculation-Rules: "/speculation-rules.json"
+
+# Fetches a page when a reader points at its link, so it opens at once. Browsers
+# that do not know the header ignore it.
+/speculation-rules.json
+  Content-Type: application/speculationrules+json
 
 # File names here contain a hash of the content.
 /_astro/*
