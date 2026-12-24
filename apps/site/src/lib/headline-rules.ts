@@ -67,6 +67,11 @@ export const HEADLINE_TABLE = [
     say: 'Open. (Source) notes a claim. We hold no record of it.',
     when: 'A source we track mentions a claim that we have not recorded',
   },
+  {
+    rule: 'H17',
+    say: 'Listed as open by (source). We have not checked whether it still is.',
+    when: 'A source repeats that it was open when it was asked, and nothing else is on record',
+  },
   { rule: 'H13', say: 'Open. We know of no claimed proof.', when: 'Nothing found' },
 ] as const;
 

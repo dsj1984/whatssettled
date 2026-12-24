@@ -125,7 +125,12 @@ describe('reprodb', () => {
       },
     };
     const items = [];
-    for await (const each of adapter.fetch({ http, repoRoot: '', known: () => [] })) {
+    for await (const each of adapter.fetch({
+      http,
+      repoRoot: '',
+      known: () => [],
+      asked: () => [],
+    })) {
       items.push(each);
     }
     expect(items).toMatchObject([{ body: '[1]', context: { authors: '[2]' } }]);

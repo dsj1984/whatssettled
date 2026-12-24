@@ -108,7 +108,7 @@ describe('crossref', () => {
     const dois = Array.from({ length: 41 }, (_, i) => `10.1000/${i}`);
     const known = (scheme: string) =>
       scheme === 'doi' ? ['wiebe_2004', '10.1000/a,b', '10.1000/a b', ...dois] : [];
-    for await (const _ of adapter.fetch({ http, repoRoot: '', known }));
+    for await (const _ of adapter.fetch({ http, repoRoot: '', known, asked: () => [] }));
     expect(asked.map((list) => list.length)).toEqual([40, 1]);
     expect(asked.flat()).toEqual(dois.map((doi) => `doi:${doi}`));
   });

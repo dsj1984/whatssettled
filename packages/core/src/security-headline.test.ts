@@ -8,6 +8,7 @@ const headline = (...positions: [by: string, value: string][]) => {
     has_partial_claim: false,
     settled_by: [],
     claimed_by: [],
+    stated_open_by: [],
     found: null,
     dissent: [],
     listed: positions.map(([name, value]) => ({ name, value, word: value, by_list: true })),

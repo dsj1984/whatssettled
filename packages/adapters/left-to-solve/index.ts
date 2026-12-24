@@ -52,6 +52,29 @@ const KINDS = {
   warmup: null,
 } as const;
 
+/**
+ * The page for an entry that it took from an abstract on arXiv or from MathOverflow. The
+ * sources of those two open the page, and only for what is good enough. A question from
+ * MathOverflow that nobody could put in exact words asks for a book or an explanation more
+ * often than for a proof, so it gets none.
+ */
+function pageOf(id: string, { kind }: Fields): string | null {
+  const [, collection, number] = /^(arxiv|mo)-(\d+|\d{4}\.\d{4,5})$/.exec(id) ?? [];
+  if (!number || (collection === 'mo' && kind === 'unformalized')) return null;
+  return `${collection === 'mo' ? 'mathoverflow' : 'arxiv-problem'}:${number}`;
+}
+
+/**
+ * For such an entry the site says "open as stated" in the paper, and "not re-checked against
+ * later work". A solution there is one to its own formal wording, which can differ from the
+ * question, so it is a claim.
+ */
+function statedPositionOf(fields: Fields) {
+  const value = positionOf(fields);
+  if (value === 'open') return 'stated_open';
+  return value === 'solved_unspecified' && fields.kind !== 'known' ? 'claimed' : value;
+}
+
 /** SPEC 3.3. A solution recorded on the site outranks a claim, and both outrank `kind`. */
 function positionOf(fields: Fields) {
   const value = readStatus(KINDS, fields.kind);
@@ -78,7 +101,7 @@ function refsOf(record: StoredRecord): ExternalRef[] {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
     const page = pageSchema.parse(JSON.parse(item.body));
@@ -108,9 +131,21 @@ export const adapter = defineAdapter({
 
   emit(record) {
     const fields = fieldsSchema.parse(record.fields);
-    const value = positionOf(fields);
     const key = record.native_id;
+    const page = pageOf(key, fields);
+    const value = page ? statedPositionOf(fields) : positionOf(fields);
     return {
+      ...(page && value
+        ? {
+            page: {
+              key: page,
+              title: record.title ?? key,
+              label: 'The question',
+              subfields: ['msc:00'],
+              opens: false,
+            },
+          }
+        : {}),
       statements: [
         {
           key,

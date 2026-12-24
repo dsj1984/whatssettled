@@ -35,7 +35,7 @@ describe('openalex', () => {
     };
     const known = (scheme: string) =>
       scheme === 'openalex' ? Array.from({ length: 101 }, (_, i) => `W${i}`) : [];
-    for await (const _ of adapter.fetch({ http, repoRoot: '', known }));
+    for await (const _ of adapter.fetch({ http, repoRoot: '', known, asked: () => [] }));
     const lists = asked.map((url) => url.searchParams.get('filter')?.split('|').length);
     expect(lists).toEqual([100, 1]);
   });

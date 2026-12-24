@@ -14,7 +14,7 @@ import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 8;
+export const HEADLINE_RULE_VERSION = 9;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -25,6 +25,11 @@ export interface HeadlineInput {
   readonly settled_by: readonly string[];
   /** Names of independent sources that note a claim and still list the statement as open. */
   readonly claimed_by: readonly string[];
+  /**
+   * Names of independent sources that only repeat that it was open when it was asked. Empty
+   * as soon as one source keeps track and lists it as open.
+   */
+  readonly stated_open_by: readonly string[];
   /** What says that the statement is settled, when only an automatic reader has looked at it. */
   readonly found: Paper['kind'] | null;
   /** What each independent source says, by its name, for tiers whose rules read lists. */
@@ -144,7 +149,7 @@ export function formalHeadline(input: HeadlineInput): Headline {
     };
   }
 
-  // From here the headline itself says "Open", so sources that say so add nothing.
+  // From here nearly every headline says "Open" itself, so sources that say so add nothing.
   const past = input.claims
     .filter((claim) => claim.state === 'withdrawn' || claim.state === 'refuted')
     .sort((a, b) => compareText(b.claimed_at ?? '', a.claimed_at ?? ''));
@@ -162,6 +167,10 @@ export function formalHeadline(input: HeadlineInput): Headline {
     const notes = input.claimed_by.length === 1 ? 'notes' : 'note';
     const text = `Open. ${listNames(input.claimed_by)} ${notes} a claim. We hold no record of it.`;
     return { rule: 'H14', text, best_claim: null };
+  }
+  if (input.stated_open_by.length > 0) {
+    const text = `Listed as open by ${listNames(input.stated_open_by)}. We have not checked whether it still is.`;
+    return { rule: 'H17', text, best_claim: null };
   }
   return { rule: 'H13', text: 'Open. We know of no claimed proof.', best_claim: null };
 }
@@ -253,6 +262,16 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
     };
     listed.set(position.statement_id, [...(listed.get(position.statement_id) ?? []), row]);
   }
+  /** Null for a statement that a source lists as open today. */
+  const statedOpenBy = new Map<string, Set<string> | null>();
+  for (const position of current) {
+    if (verdictOf(position.value) !== 'open') continue;
+    const names = statedOpenBy.get(position.statement_id);
+    if (position.value !== 'stated_open') statedOpenBy.set(position.statement_id, null);
+    else if (names !== null) {
+      statedOpenBy.set(position.statement_id, new Set(names).add(nameOf(position)));
+    }
+  }
   const settledBy = namesFor('settled');
   const claimedBy = namesFor('claimed');
 
@@ -279,6 +298,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
         has_partial_claim: partial.has(statement.id),
         settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),
         claimed_by: [...(claimedBy.get(statement.id) ?? [])].sort(compareText),
+        stated_open_by: [...(statedOpenBy.get(statement.id) ?? [])].sort(compareText),
         found: inPapers.get(statement.id)?.kind ?? null,
         listed: listed.get(statement.id) ?? [],
         dissent: [...(behind.get(statement.id)?.values() ?? [])],

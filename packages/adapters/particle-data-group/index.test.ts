@@ -70,7 +70,7 @@ describe('particle-data-group', () => {
         return { status: 200, body: links.join(' '), etag: null };
       },
     };
-    for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [] }));
+    for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [], asked: () => [] }));
     expect(asked).toEqual(['https://pdglive.lbl.gov/', nucleons.url]);
   });
 });

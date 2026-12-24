@@ -127,6 +127,20 @@ describe('each headline rule', () => {
     expect(world.headline).toEqual(['H14', text]);
   });
 
+  it('H17: open only in the words of whoever asked', () => {
+    world.position('a', 'stated_open');
+    expect(world.headline).toEqual([
+      'H17',
+      'Listed as open by Registry A. We have not checked whether it still is.',
+    ]);
+  });
+
+  it('H13: a source that keeps track counts for more', () => {
+    world.position('a', 'stated_open');
+    world.position('b', 'open');
+    expect(world.headline[0]).toBe('H13');
+  });
+
   it('H13: nothing', () => {
     world.position('a', 'open');
     expect(world.headline).toEqual(['H13', 'Open. We know of no claimed proof.']);

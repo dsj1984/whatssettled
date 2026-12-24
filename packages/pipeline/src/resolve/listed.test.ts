@@ -2,7 +2,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { type Adapter, defineAdapter, defineManifest, nameActor } from '@whatssettled/adapter-kit';
-import { currentPositions } from '@whatssettled/core';
+import { currentPositions, minorProblems } from '@whatssettled/core';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { z } from 'zod';
@@ -130,6 +130,8 @@ function list(id: string, things: () => Thing[], papers = false): Adapter {
 let folder: string;
 let store: RecordStore;
 let day: number;
+/** The name of the first list. */
+let first: string;
 let one: Thing[];
 let two: Thing[];
 
@@ -137,6 +139,7 @@ beforeEach(async () => {
   folder = await mkdtemp(path.join(tmpdir(), 'listed-'));
   store = new RecordStore(folder);
   day = 0;
+  first = 'one';
   one = [{ id: 'a', key: 'planet:a', value: 'open' }];
   two = [];
 });
@@ -145,13 +148,13 @@ afterEach(() => rm(folder, { recursive: true }));
 async function run() {
   day += 1;
   const now = () => new Date(Date.UTC(2027, 0, 1 + day, 6));
-  const adapters = [list('one', () => one, true), list('two', () => two, true)];
+  const adapters = [list(first, () => one, true), list('two', () => two, true)];
   const reports = await ingest(adapters, {
     store,
     snapshots: null,
     repoRoot: REPO_ROOT,
     context: () => ({ http: { get: () => Promise.reject(new Error('No site to ask')) } }),
-    accept: new Set(['one', 'two']),
+    accept: new Set([first, 'two']),
     now,
   });
   expect(reports.flatMap(({ problems }) => problems)).toEqual([]);
@@ -244,6 +247,33 @@ describe('pages that sources ask for', () => {
     expect(data.claims).toHaveLength(1);
     expect(data.claim_statements).toMatchObject([{ effect: 'proves', match_rule: 'A9' }]);
     expect(status?.headline_rule).toMatch(/^H[89]$/);
+  });
+
+  describe('for questions that few people know', () => {
+    const question = { id: 'q', key: 'mathoverflow:1', value: 'open' } as const;
+    const famous = { id: 'x', key: 'planet:x', value: 'open', title: "Tuza's conjecture" } as const;
+    beforeEach(() => {
+      first = 'mathoverflow';
+    });
+
+    it('give way to a problem that they name, whatever the order of the lists', async () => {
+      one = [{ ...question, title: "A question on Tuza's conjecture for planar graphs" }];
+      expect((await run()).active).toHaveLength(1);
+      two = [famous];
+      const { active, listed } = await run();
+      expect(active.map((row) => row.title)).toEqual([famous.title]);
+      expect(listed.heldBack).toEqual({ 'about a problem we list': 1 });
+      expect((await run()).active).toEqual(active);
+    });
+
+    it('stay when they are about something else', async () => {
+      one = [{ ...question, title: 'Can every triangle be cut into ten equal parts?' }];
+      two = [famous];
+      const { active, data } = await run();
+      expect(active).toHaveLength(2);
+      const minor = minorProblems(data);
+      expect(active.filter((row) => minor.has(row.id))).toMatchObject([{ title: one[0]?.title }]);
+    });
   });
 
   describe('from sources that name a thing differently', () => {
