@@ -4,7 +4,7 @@ import app from './index.ts';
 const files: Record<string, () => Response> = {
   '/404': () => new Response('<h1>Page not found</h1>'),
   '/data/problem-paths.json': () =>
-    Response.json({ P7: '/p/P7-a-new-slug', P9: '/p/P7-a-new-slug' }),
+    Response.json({ P7: '/p/P7-a-new-slug', P9: '/p/P7-a-new-slug#from-P9' }),
 };
 const env = {
   ASSETS: {
@@ -19,7 +19,8 @@ describe('short and old problem addresses', () => {
     ['/p/P7', '/p/P7-a-new-slug'],
     ['/p/p7', '/p/P7-a-new-slug'],
     ['/p/P7-an-old-slug', '/p/P7-a-new-slug'],
-    ['/p/P9-merged-into-P7', '/p/P7-a-new-slug'],
+    ['/p/P9-merged-into-P7', '/p/P7-a-new-slug#from-P9'],
+    ['/p/P9?view=expert', '/p/P7-a-new-slug?view=expert#from-P9'],
     ['/p/P7?view=expert', '/p/P7-a-new-slug?view=expert'],
   ])('sends %s to %s', async (from, to) => {
     const response = await get(from);

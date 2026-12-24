@@ -1,0 +1,25 @@
+---
+import type { FormalText } from '../lib/problem-page.ts';
+import Inline from './Inline.astro';
+
+interface Props {
+  formal: FormalText;
+  /** True where the page repeats the main statement above the detail. */
+  lead?: boolean;
+}
+const { formal, lead = false } = Astro.props;
+// Two scrolling regions on a page must not share a name.
+const label = `${lead ? 'Main Lean statement' : 'Lean statement'} ${formal.versionId}`;
+---
+{
+  formal.body && (
+    <pre tabindex="0" role="region" aria-label={label}><code>{formal.body}</code></pre>
+  )
+}
+{formal.inWords && <p class="small"><b>In words:</b> <Inline text={formal.inWords} /></p>}
+{!formal.body && <p class="small">We hold no exact statement for this part yet.</p>}
+<p class="small dim">
+  {formal.sourceUrl && <><a href={formal.sourceUrl}>Source file</a>{formal.license && `, ${formal.license}`}. </>}
+  Version {formal.versionId}, recorded {formal.recordedOn}.
+  {formal.leanName && <>Name: <code>{formal.leanName}</code></>}
+</p>

@@ -1,0 +1,67 @@
+---
+import type { Citation, ExplanationBody } from '@whatssettled/core';
+import Inline from './Inline.astro';
+
+interface Props {
+  body: ExplanationBody;
+  citations: ReadonlyMap<string, Citation>;
+  label: string;
+}
+const { body, citations, label } = Astro.props;
+type Cited = ExplanationBody['one_line'];
+
+const USE = {
+  direct: 'Directly useful.',
+  indirect: 'Indirectly useful.',
+  none_known: 'No known practical use.',
+} as const;
+const sections: { title: string; lead?: string; paragraphs: Cited[] }[] = [
+  { title: 'What is being asked', paragraphs: body.what_is_asked },
+  { title: 'Why it matters', paragraphs: body.why_it_matters },
+  {
+    title: 'What it changes in the real world',
+    lead: USE[body.real_world.kind],
+    paragraphs: body.real_world.text,
+  },
+];
+const cited = (paragraph: Cited) =>
+  paragraph.cites.map((id) => {
+    const citation = citations.get(id);
+    if (!citation) throw new Error(`The explanation cites ${id}, which it does not list.`);
+    return citation;
+  });
+---
+<section class="read" aria-label="Explanation">
+  <div class="prose">
+    <p class="tag">{label}</p>
+    {
+      sections.map(({ title, lead, paragraphs }) => (
+        <>
+          <h2>{title}</h2>
+          {paragraphs.map((paragraph, i) => (
+            <p>
+              {i === 0 && lead && <b>{lead} </b>}
+              <Inline text={paragraph.text} />{' '}
+              <cite>[{cited(paragraph).map((c, n) => <>{n > 0 && ', '}<a href={c.url}>{c.title}</a></>)}]</cite>
+            </p>
+          ))}
+        </>
+      ))
+    }
+  </div>
+  {
+    body.terms.length > 0 && (
+      <aside aria-label="Words used here">
+        <h3>Words used here</h3>
+        <dl>
+          {body.terms.map(({ term, meaning }) => (
+            <>
+              <dt>{term}</dt>
+              <dd><Inline text={meaning} /></dd>
+            </>
+          ))}
+        </dl>
+      </aside>
+    )
+  }
+</section>

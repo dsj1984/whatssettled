@@ -1,0 +1,26 @@
+/** One address for each page type. Add a line with each new type. */
+export const PAGES = {
+  home: '/',
+  problem: '/p/P7-birch-and-swinnerton-dyer-conjecture',
+  conflicting: '/p/P900-example-two-checked-claims-with-opposite-results',
+  // Its title has a letter that needs the extra font files.
+  accepted: '/p/P901-example-accepted-by-a-journal-with-a-name-like-erdos',
+  withdrawn: '/p/P902-example-a-claim-that-was-withdrawn',
+  noClaims: '/p/P903-example-no-claims-a-source-that-stopped-answering-and-b-odd-b-characters',
+  browse: '/browse',
+  field: '/browse/field/mathematics/number-theory/2',
+  status: '/browse/status/disputed',
+  disagreements: '/disagreements',
+  reason: '/disagreements/reason/different-versions',
+  search: '/search?q=conjecture',
+  howItWorks: '/how-it-works',
+  corrections: '/how-it-works/corrections',
+  sources: '/sources',
+  api: '/api',
+  about: '/about',
+  notFound: '/not-a-page',
+} as const;
+
+/** The most a first visit may download, compressed, fonts included. SPEC 5.8. */
+export const PAGE_BUDGET = 100_000;
+export const SCRIPT_BUDGET = 10_000;

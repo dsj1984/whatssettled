@@ -1,0 +1,18 @@
+---
+import Page from '../layouts/Page.astro';
+import { REPOSITORY } from '../lib/links.ts';
+---
+<Page
+  title="API and data | What’s Settled"
+  description="How to look up a status from a program, and how to download everything."
+>
+  <section class="prose">
+    <h1>API and data</h1>
+    <p class="ask">Everything here can be reused under CC BY 4.0, with credit.</p>
+    <p>
+      The JSON API and the bulk downloads are not live yet. They will answer lookups by our
+      identifiers, by Lean name and by the identifiers of the sources we read.
+    </p>
+    <p><a href={REPOSITORY}>Follow the work in the code repository</a></p>
+  </section>
+</Page>

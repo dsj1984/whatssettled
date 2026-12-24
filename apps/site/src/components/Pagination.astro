@@ -1,0 +1,21 @@
+---
+interface Props {
+  /** Path of page 1. Later pages add "/2", "/3" and so on. */
+  base: string;
+  page: number;
+  pages: number;
+}
+const { base, page, pages } = Astro.props;
+const href = (n: number) => (n === 1 ? base : `${base}/${n}`);
+---
+{
+  pages > 1 && (
+    <nav aria-label="Pages">
+      <ul class="filter">
+        {page > 1 && <li><a href={href(page - 1)} rel="prev">Previous page</a></li>}
+        <li>Page {page} of {pages}</li>
+        {page < pages && <li><a href={href(page + 1)} rel="next">Next page</a></li>}
+      </ul>
+    </nav>
+  )
+}

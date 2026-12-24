@@ -1,26 +1,71 @@
 # Style guide
 
-> **Placeholder.** Nothing here is decided yet. Until it is filled in, use
-> `docs/design/SPEC.md` and the mockups in `docs/design/mockups/`.
-
-This document owns how the product looks and reads.
+This document owns how the product looks and reads. The reasons are in
+[SPEC 6](design/SPEC.md#6-interface), and the mockups in `design/mockups/` show
+the intended result.
 
 ## Design language
 
-_To fill in: typography, color, spacing and where the token values live._
+A well-kept public record: calm, exact, readable. Nothing moves.
+
+Colors, fonts and widths are variables at the top of
+`apps/site/src/styles/global.css`, with light and dark values. Use the variables
+and never a literal color. There is no green and no red. `--differ` is the only
+signal color, means "sources differ here", and always comes with words.
+
+- **Atkinson Hyperlegible Next** for the interface and body text.
+- **STIX Two Text** for problem titles and mathematics.
+- The system monospace font for Lean code.
+
+Font files are in `apps/site/src/styles/fonts/`, with licenses in
+`apps/site/public/licenses/`. Letters outside basic Latin, such as "ő", are in
+separate files that load only on pages that use them. To fit the page weight
+budget, `pyftsubset` cut three files down:
+
+- the two `latin-ext` files to `U+0100-017F,U+0218-021B`
+- the italic to `U+0020-007E,U+2013,U+2014,U+2019,U+201C,U+201D`
 
 ## Status display
 
-_To fill in: how the status vector is shown without reducing it to a traffic
-light, including its text equivalent._
+| Mark | Meaning |
+| --- | --- |
+| Filled circle | Yes, by someone other than the claimant |
+| Half-filled circle | Yes, by the claimant only |
+| Dotted circle | No record found |
+| Circle with a cross | A problem was reported |
+
+- Every mark has its name in words beside it. Shape carries the meaning, not
+  color.
+- Never add marks up: no totals, percentages or progress bars.
+- Always show the empty ones. What is missing is information.
+- Headlines come from `packages/core`. Do not write one by hand.
 
 ## Components
 
-_To fill in: the shared components and when to use each._
+These are in `apps/site/src/components/`.
+
+| Component | Use it for |
+| --- | --- |
+| `RichText` | A sentence with links to its sources |
+| `Inline` | Stored text that holds mathematics or code |
+| `Mark`, `MarkKey` | A status mark, and the key to all four |
+| `ProblemList`, `DisagreementList` | Any list of problems or disagreements |
+| `ClaimTable` | The nine dimensions of one claim |
+| `FormalStatement` | Lean code with its source, license and version |
+| `Explanation` | A plain-language explanation with its label |
+
+View models in `apps/site/src/lib/` decide what a page says. Templates only lay
+it out, so wording is tested without a browser.
 
 ## Voice
 
-_To fill in: tone, reading level and spelling._
+- Say who and when: "OpenAI published a proof on Dec 19, 2026."
+- Describe the evidence, not the truth: "independently computer-checked", never
+  "confirmed true".
+- Say what is missing as plainly as what is there.
+- No exclamation marks, no "breakthrough", no talk of labs racing.
+- Buttons and links say what they do: "Report an error".
+- American spelling. Dates read "Dec 19, 2026".
 
 ## Plain-language explanations
 
@@ -29,4 +74,8 @@ to say a problem has no known application._
 
 ## Accessibility
 
-_To fill in: keyboard, contrast and screen-reader requirements._
+- No serious problem in axe at 390 and 1280 pixels, in light and dark.
+- Everything works from the keyboard, and the first Tab offers a skip link.
+- Everything except live search works without JavaScript.
+- Nothing scrolls sideways except Lean code, inside its own focusable box.
+- Mathematics is MathML, so screen readers can read it.

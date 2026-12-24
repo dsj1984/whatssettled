@@ -1,0 +1,140 @@
+import type { Claim, Statement } from '@whatssettled/core';
+import { must, type SiteIndex } from './dataset.ts';
+import {
+  actorName,
+  buildCell,
+  claimantNames,
+  headlineOf,
+  isOpen,
+  publicEvidence,
+} from './status.ts';
+import { formatDate, type Rich, type RichPart } from './text.ts';
+
+/** "proof" or "disproof", from what the claim says about this statement. */
+export function resultWord(index: SiteIndex, claimId: string, statementId: string): string {
+  const link = (index.statementsByClaim.get(claimId) ?? []).find(
+    (l) => l.statement_id === statementId,
+  );
+  return link?.effect === 'disproves' ? 'disproof' : 'proof';
+}
+
+function onDate(assertedAt: string | null, observedAt: string): string {
+  return assertedAt ? ` on ${formatDate(assertedAt)}` : `, seen on ${formatDate(observedAt)}`;
+}
+
+/** Who claimed it, who checked it and what is missing, each with its link. */
+export function claimSentences(index: SiteIndex, claim: Claim, statement: Statement): Rich {
+  const noun = resultWord(index, claim.id, statement.id);
+  const verb = publicEvidence(index, claim.id).length > 0 ? 'published' : 'claims';
+  const parts: RichPart[] = [
+    `${claimantNames(index, claim.id)} `,
+    { text: `${verb} a ${noun}`, href: claim.source_url },
+    claim.claimed_at ? ` on ${formatDate(claim.claimed_at)}. ` : '. ',
+  ];
+
+  const replicated = buildCell(index, claim.id, 'replicated');
+  const checked = buildCell(index, claim.id, 'machine_checked');
+  const outside = [replicated, checked].find((cell) => cell.mark === 'other' && cell.lead);
+  const failed = [replicated, checked].find((cell) => cell.mark === 'problem' && cell.lead);
+  if (failed?.lead) {
+    parts.push(
+      `${actorName(index, failed.lead.actor_id)} `,
+      { text: 'reported a failed check', href: failed.lead.source_url },
+      `${onDate(failed.lead.asserted_at, failed.lead.observed_at)}. `,
+    );
+  } else if (outside?.lead) {
+    parts.push(
+      `${actorName(index, outside.lead.actor_id)} `,
+      { text: 're-checked it by computer', href: outside.lead.source_url },
+      `${onDate(outside.lead.asserted_at, outside.lead.observed_at)}. `,
+    );
+  } else if (checked.lead) {
+    parts.push('Only the authors’ own ', {
+      text: 'computer check',
+      href: checked.lead.source_url,
+    });
+    parts.push(' is on record. ');
+  }
+
+  const dispute = buildCell(index, claim.id, 'refuted');
+  if (dispute.mark === 'problem' && dispute.lead) {
+    parts.push(
+      'The claim ',
+      {
+        text: dispute.lead.value === 'refuted' ? 'has been refuted' : 'is disputed',
+        href: dispute.lead.source_url,
+      },
+      '. ',
+    );
+  }
+
+  const accepted = buildCell(index, claim.id, 'community_accepted');
+  const read = buildCell(index, claim.id, 'human_reviewed');
+  if (accepted.mark === 'other' && accepted.lead) {
+    parts.push(
+      `${actorName(index, accepted.lead.actor_id)} `,
+      { text: 'accepted it', href: accepted.lead.source_url },
+      `${onDate(accepted.lead.asserted_at, accepted.lead.observed_at)}.`,
+    );
+  } else if (read.mark === 'other' && read.lead) {
+    parts.push(
+      `${actorName(index, read.lead.actor_id)} `,
+      { text: 'read it', href: read.lead.source_url },
+      ' and reported no issue.',
+    );
+  } else if (read.mark === 'problem' && read.lead) {
+    parts.push(
+      `${actorName(index, read.lead.actor_id)} read it and `,
+      { text: 'reported an issue', href: read.lead.source_url },
+      '.',
+    );
+  } else if (read.mark === 'none') {
+    parts.push('We have found no named expert review.');
+  }
+  return parts;
+}
+
+/** One statement in the two columns at the top of a problem page. */
+export function overviewSentence(index: SiteIndex, statement: Statement): Rich {
+  const status = headlineOf(index, statement);
+  const links = index.claimLinksByStatement.get(statement.id) ?? [];
+  if (status.best_claim_id && !isOpen(status.headline_rule)) {
+    const best = must(index.claims, status.best_claim_id);
+    const others = links
+      .filter((l) => l.effect !== 'partial' && l.claim_id !== best.id)
+      .map((l) => must(index.evaluated, l.claim_id))
+      .filter((c) => c.state === 'live');
+    const sentences = claimSentences(index, best, statement);
+    if (status.headline_rule === 'H1') {
+      const rival = others.find(
+        (c) =>
+          c.level >= 3 &&
+          resultWord(index, c.id, statement.id) !== resultWord(index, best.id, statement.id),
+      );
+      const answer = rival ? claimSentences(index, must(index.claims, rival.id), statement) : [];
+      return [`${status.headline_text} `, ...sentences, ' ', ...answer];
+    }
+    return others.length > 0 ? [...sentences, ' Other claims are listed below.'] : sentences;
+  }
+
+  const partial = links.find((l) => l.effect === 'partial');
+  if (status.headline_rule === 'H12' && partial) {
+    const claim = must(index.claims, partial.claim_id);
+    return [
+      `${claimantNames(index, claim.id)} `,
+      { text: 'claims partial results', href: claim.source_url },
+      ', which do not settle it.',
+    ];
+  }
+
+  const independent = (index.positionsByStatement.get(statement.id) ?? []).find(
+    (p) => p.derived_from_position === null,
+  );
+  if (!independent) return [status.headline_text];
+  const source = must(index.sources, independent.source_id);
+  return [
+    `${status.headline_text} `,
+    { text: `Source: ${source.name}`, href: independent.source_url },
+    '.',
+  ];
+}

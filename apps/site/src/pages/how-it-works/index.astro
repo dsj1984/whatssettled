@@ -1,0 +1,96 @@
+---
+import { HEADLINE_RULE_VERSION } from '@whatssettled/core';
+import MarkKey from '../../components/MarkKey.astro';
+import Page from '../../layouts/Page.astro';
+import { HEADLINE_TABLE } from '../../lib/headline-rules.ts';
+import { reportUrl } from '../../lib/links.ts';
+---
+<Page
+  title="How it works | What’s Settled"
+  description="We record who said what, when, and where. We do not decide what is true."
+  section="how-it-works"
+>
+  <section>
+    <h1>How it works</h1>
+    <p class="ask">We record who said what, when, and where. We do not decide what is true.</p>
+    <div class="two">
+      <div>
+        <h2>What a page here tells you</h2>
+        <ul>
+          <li>A named person or group said this, on this date, at this link.</li>
+          <li>We matched it to this exact statement, using a rule we name.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What it does not tell you</h2>
+        <ul>
+          <li>That a theorem is true or a proof is correct.</li>
+          <li>That a problem is open because we found nothing.</li>
+          <li>Who was first.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="prose">
+    <h2>Why “solved” is not one thing</h2>
+    <p>
+      A computer can check every step of a proof and still be checking the wrong statement. An
+      expert can read a proof and miss a gap. So we keep nine separate records for each claim, and
+      show you which are empty.
+    </p>
+    <h3>The marks</h3>
+    <MarkKey />
+  </section>
+  <section>
+    <h2>The sentence at the top of each problem</h2>
+    <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
+    <table class="stack">
+      <caption>Headline rules, version {HEADLINE_RULE_VERSION}</caption>
+      <thead><tr><th scope="col">We say</th><th scope="col">When</th></tr></thead>
+      <tbody>
+        {HEADLINE_TABLE.map(({ say, when }) => <tr><th scope="row">{say}</th><td>{when}</td></tr>)}
+      </tbody>
+    </table>
+    <p class="small dim">If a claim is a disproof, the sentence says so. When a source is behind, a second sentence
+      says how many still list it as open.</p>
+  </section>
+  <section class="prose">
+    <h2>How we match problems across sites</h2>
+    <p>
+      Only exact identifiers and direct links can join two records automatically. Similar titles are
+      never enough, because “the BSD conjecture” can mean at least four different statements.
+      Possible matches wait for a person.
+    </p>
+  </section>
+  <section class="prose">
+    <h2>How explanations are written</h2>
+    <p>
+      An AI model drafts each one from a fixed set of sources. A second pass tries to find mistakes.
+      The label on the page says whether a person has read it. Explanations never state whether a
+      problem is settled. That part comes from the records.
+    </p>
+  </section>
+  <section class="prose">
+    <h2>Identifiers last</h2>
+    <p>
+      Every identifier we have published will lead to the thing, to whatever replaced it, or to a
+      page that explains why it was removed.
+    </p>
+  </section>
+  <section class="prose" id="errors">
+    <h2>Errors and corrections</h2>
+    <p>
+      Every problem page has a “Report an error” link. We aim to fix or hide a wrong status or a
+      wrong match within two days, and everything else within fourteen. These are targets for one
+      person. Each correction stays visible, with what was wrong and what changed.
+    </p>
+    <p>
+      If you run a source and want something fixed, described differently or removed, the same link
+      works.
+    </p>
+    <p>
+      <a href={reportUrl('/how-it-works')}>Report an error</a> or
+      <a href="/how-it-works/corrections">read past corrections</a>
+    </p>
+  </section>
+</Page>

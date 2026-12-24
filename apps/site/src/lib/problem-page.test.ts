@@ -1,0 +1,110 @@
+import { describe, expect, it } from 'vitest';
+import { buildCell } from './status.ts';
+import { pageOf, states } from './testing.ts';
+import { richToText } from './text.ts';
+
+const sentences = (rows: { text: Parameters<typeof richToText>[0] }[]) =>
+  rows.map((row) => richToText(row.text));
+
+describe('the first screen of a problem page', () => {
+  it('separates the proved part of BSD from the open parts', () => {
+    const page = pageOf('P7');
+    expect(page.claimed.map((row) => row.label)).toEqual(['Counting part, for ordinary fractions']);
+    expect(sentences(page.claimed)).toEqual([
+      'OpenAI published a proof on Dec 19, 2026. Andrew Sutherland re-checked it by computer on Dec 20, 2026. We have found no named expert review.',
+    ]);
+    expect(page.open.map((row) => row.label)).toEqual([
+      'Full formula, for ordinary fractions',
+      'Counting part, for other number fields',
+    ]);
+  });
+
+  it('links every sentence to a source', () => {
+    for (const problem of states.data.problems.filter((p) => p.lifecycle === 'active')) {
+      const page = pageOf(problem.id);
+      for (const row of [...page.claimed, ...page.open]) {
+        const links = row.text.filter((part) => typeof part !== 'string' && part.href);
+        // A withdrawn claim is explained in the timeline, which has the link.
+        if (problem.id !== 'P902') expect(links.length, problem.id).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('says disproof when the claim is one', () => {
+    const page = pageOf('P8');
+    expect(sentences(page.claimed)[0]).toContain('OpenAI published a disproof');
+    expect(sentences(page.claimed)[0]).toContain('Other claims are listed below.');
+    expect(page.glance?.title).toBe('How far the claimed disproof has been checked');
+  });
+
+  it('shows both sides when checked claims conflict', () => {
+    const page = pageOf('P900');
+    const [text] = sentences(page.claimed);
+    expect(text).toContain('Example Lab published a proof');
+    expect(text).toContain('Other Lab claims a disproof');
+    expect(page.contested).toBe(true);
+  });
+
+  it('leaves the marks out when there is no claim', () => {
+    const page = pageOf('P903');
+    expect(page.claimed).toEqual([]);
+    expect(page.glance).toBeNull();
+    expect(page.explanation).toBeNull();
+  });
+});
+
+describe('status marks', () => {
+  it('separates an outside check from the claimant’s own', () => {
+    expect(buildCell(states, 'C340', 'machine_checked').mark).toBe('other');
+    expect(buildCell(states, 'C900', 'machine_checked').mark).toBe('claimant');
+    expect(buildCell(states, 'C340', 'human_reviewed').mark).toBe('none');
+  });
+
+  it('never lets a pass outvote a reported problem', () => {
+    const cell = buildCell(states, 'C900', 'human_reviewed');
+    expect(cell.mark).toBe('problem');
+    expect(cell.note).toBe('1 of 2 reports a problem');
+    expect(cell.entries).toHaveLength(2);
+  });
+
+  it('adds a seventh mark only when the claim is disputed', () => {
+    expect(pageOf('P7').glance?.items).toHaveLength(6);
+    expect(pageOf('P5').glance?.items.at(-1)).toMatchObject({ label: 'Disputed', mark: 'problem' });
+  });
+});
+
+describe('the rest of the page', () => {
+  it('counts a copy as the same opinion', () => {
+    const [note] = pageOf('P7').differ;
+    expect(note?.title).toBe(
+      'Two registries still list this as open: Counting part, for ordinary fractions',
+    );
+    expect(richToText(note?.paragraphs[0] ?? [])).toContain('one opinion and not two');
+  });
+
+  it('says once that a re-run passed, though it is recorded as two values', () => {
+    const reruns = pageOf('P3').timeline.filter((e) => richToText(e.text).includes('Sutherland'));
+    expect(reruns).toHaveLength(1);
+  });
+
+  it('keeps a withdrawn claim, struck out, with the withdrawal after it', () => {
+    const { timeline, open } = pageOf('P902');
+    expect(timeline.map((e) => e.struck)).toEqual([true, false]);
+    expect(richToText(timeline[1]?.text ?? [])).toContain('withdrew it');
+    expect(sentences(open)).toEqual(['Open. An earlier claim was withdrawn.']);
+  });
+
+  it('keeps the last answer of a source that stopped answering', () => {
+    expect(pageOf('P903').unreachable).toEqual([
+      'Example Registry has not answered since Dec 23, 2026. Its last known answer was “open”.',
+    ]);
+  });
+
+  it('knows which problems were merged into it', () => {
+    expect(pageOf('P903').mergedFrom).toEqual(['P904']);
+  });
+
+  it('labels an explanation no person has read', () => {
+    expect(pageOf('P7').explanation?.label).toContain('Not yet reviewed by a person');
+  });
+});

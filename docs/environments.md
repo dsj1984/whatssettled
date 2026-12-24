@@ -20,7 +20,8 @@ Pull requests from forks get no preview, because they get no secrets.
 | --- | --- | --- |
 | `CLOUDFLARE_API_TOKEN` | Deploys the Workers and writes to R2. From the "Edit Cloudflare Workers" template, limited to this account and its three zones | Actions secret, in the code and the data repository |
 | `CLOUDFLARE_ACCOUNT_ID` | Names the account | Same |
-| `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means an empty site | Set by the build |
+| `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset, or a file with no problems yet, means the hand-read sample, labeled as one. At launch, make a file with no problems fail the build instead (`apps/site/src/lib/site-data.ts`) | Set by the build |
+| `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |
 | `CODE_COMMIT`, `DATA_COMMIT` | Written to `/data/build.json`, so a deploy can be checked | Set by the build |
 | `CHROMIUM_PATH` | A browser for the end-to-end tests other than Playwright's own | Your shell, if needed |
 

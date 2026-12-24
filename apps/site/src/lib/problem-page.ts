@@ -1,0 +1,467 @@
+import {
+  type Assertion,
+  type Citation,
+  type Claim,
+  dimensionsFor,
+  type Explanation,
+  type ExplanationBody,
+  type Problem,
+  problemPath,
+  type Statement,
+  statementPath,
+  type Tier,
+} from '@whatssettled/core';
+import { must, type SiteIndex } from './dataset.ts';
+import {
+  buildDifferNote,
+  buildDisagreement,
+  currentPositions,
+  type DifferNote,
+  positionWord,
+} from './disagreements.ts';
+import { overviewSentence, resultWord } from './sentences.ts';
+import {
+  actorName,
+  buildCell,
+  buildGlance,
+  type Cell,
+  claimantNames,
+  type GlanceItem,
+  headlineOf,
+  isOpen,
+  leadStatements,
+} from './status.ts';
+import { capitalize, formatDate, joinList, type Rich } from './text.ts';
+
+export interface PartRow {
+  id: string;
+  label: string;
+  plain: string | null;
+  headline: string;
+}
+
+export interface FormalText {
+  versionId: string;
+  body: string | null;
+  leanName: string | null;
+  license: string | null;
+  sourceName: string | null;
+  sourceUrl: string | null;
+  recordedOn: string;
+  inWords: string | null;
+}
+
+export interface EvidenceLink {
+  kind: string;
+  url: string;
+  version: string | null;
+  attacks: boolean;
+}
+
+export interface ClaimDetail {
+  id: string;
+  title: string;
+  who: string;
+  withdrawn: boolean;
+  matchRule: string;
+  cells: Cell[];
+  evidence: EvidenceLink[];
+  axioms: string[];
+  notShown: string | null;
+  sourceUrl: string;
+}
+
+export interface PositionLine {
+  source: string;
+  url: string;
+  says: string;
+  original: string;
+  when: string;
+  notes: string;
+}
+
+export interface StatementDetail {
+  id: string;
+  label: string;
+  headline: string;
+  formal: FormalText[];
+  claims: ClaimDetail[];
+  positions: PositionLine[];
+}
+
+export interface TimelineEvent {
+  at: string;
+  date: string;
+  text: Rich;
+  struck: boolean;
+}
+
+export interface ProblemPage {
+  id: string;
+  path: string;
+  title: string;
+  fields: { id: string; name: string }[];
+  question: string | null;
+  claimed: { label: string | null; text: Rich }[];
+  open: { label: string | null; text: Rich }[];
+  glance: { title: string; items: GlanceItem[] } | null;
+  contested: boolean;
+  differ: DifferNote[];
+  explanation: {
+    label: string;
+    body: ExplanationBody;
+    citations: ReadonlyMap<string, Citation>;
+  } | null;
+  parts: PartRow[];
+  statements: StatementDetail[];
+  timeline: TimelineEvent[];
+  related: Rich[];
+  unreachable: string[];
+  mergedFrom: string[];
+  credits: string;
+  asOf: string;
+}
+
+const EVIDENCE_WORDS: Record<string, string> = {
+  paper: 'Paper',
+  lean_proof: 'Lean proof',
+  checker_log: 'Check log',
+  computation: 'Computation',
+  dataset: 'Dataset',
+  web_page: 'Web page',
+};
+
+function currentExplanation(index: SiteIndex, problemId: string): Explanation | null {
+  const usable = (index.explanationsByProblem.get(problemId) ?? [])
+    .filter((e) => e.language === 'en' && !['draft', 'withdrawn'].includes(e.state))
+    .toSorted((a, b) => b.version - a.version);
+  return usable[0] ?? null;
+}
+
+export function questionOf(index: SiteIndex, problemId: string): string | null {
+  return currentExplanation(index, problemId)?.body_json.one_line.text ?? null;
+}
+
+function explanationLabel(index: SiteIndex, row: Explanation): string {
+  if (row.state === 'out_of_date') {
+    const based = new Set(
+      row.based_on_json.flatMap((id) => index.statementVersions.get(id)?.statement_id ?? []),
+    );
+    const changed = [...based]
+      .flatMap((id) => index.versionsByStatement.get(id) ?? [])
+      .filter((v) => v.kind === 'formal' && v.created_at > row.created_at)
+      .map((v) => v.created_at)
+      .toSorted()
+      .at(-1);
+    return changed
+      ? `The statement changed on ${formatDate(changed)}. This text describes the earlier version.`
+      : 'The statement has changed. This text describes the earlier version.';
+  }
+  if (row.state === 'human_reviewed' && row.reviewer_id) {
+    return `Written by AI and reviewed by ${actorName(index, row.reviewer_id)}.`;
+  }
+  return 'Written by AI and checked against the sources. Not yet reviewed by a person.';
+}
+
+function formalTexts(index: SiteIndex, statement: Statement): FormalText[] {
+  const versions = index.versionsByStatement.get(statement.id) ?? [];
+  return versions
+    .filter((v) => v.kind === 'formal')
+    .toSorted((a, b) => b.created_at.localeCompare(a.created_at))
+    .map((v) => {
+      const record = v.source_record_version_id
+        ? index.recordVersions.get(v.source_record_version_id)
+        : undefined;
+      const sourceId = record?.source_record_id.split(':')[0];
+      const url = v.context_json.url;
+      return {
+        versionId: v.id,
+        body: v.body,
+        leanName: v.lean_name,
+        license: v.license_spdx,
+        sourceName: sourceId ? (index.sources.get(sourceId)?.name ?? null) : null,
+        sourceUrl: typeof url === 'string' ? url : null,
+        recordedOn: formatDate(v.created_at),
+        inWords: versions.find((w) => w.translates_id === v.id)?.body ?? null,
+      };
+    });
+}
+
+function isWithdrawn(index: SiteIndex, claimId: string): boolean {
+  return must(index.evaluated, claimId).state === 'withdrawn';
+}
+
+function claimDetail(index: SiteIndex, claim: Claim, tier: Tier, matchRule: string): ClaimDetail {
+  const evidence = index.evidenceByClaim.get(claim.id) ?? [];
+  const axioms = evidence.flatMap((e) => {
+    const listed = e.details_json.axioms;
+    return Array.isArray(listed) ? listed.map(String) : [];
+  });
+  return {
+    id: claim.id,
+    title: claim.title,
+    who: claimantNames(index, claim.id),
+    withdrawn: isWithdrawn(index, claim.id),
+    matchRule,
+    cells: dimensionsFor(tier).map((d) => buildCell(index, claim.id, d)),
+    evidence: evidence.map((e) => ({
+      kind: EVIDENCE_WORDS[e.kind] ?? e.kind,
+      url: e.url,
+      version: e.version_ref,
+      attacks: e.stance === 'attacks',
+    })),
+    axioms: [...new Set(axioms)],
+    notShown: claim.not_shown,
+    sourceUrl: claim.source_url,
+  };
+}
+
+function positionLines(index: SiteIndex, statementId: string): PositionLine[] {
+  return currentPositions(index, statementId).map((p) => {
+    const record = p.source_record_version_id
+      ? index.recordVersions.get(p.source_record_version_id)
+      : undefined;
+    const upstream = p.derived_from_position
+      ? index.positions.get(p.derived_from_position)
+      : undefined;
+    const origin = upstream
+      ? `Copied from ${must(index.sources, upstream.source_id).name}${record?.derived_version ? ` at version ${record.derived_version}` : ''}`
+      : 'Independent';
+    return {
+      source: must(index.sources, p.source_id).name,
+      url: p.source_url,
+      says: capitalize(positionWord(p)),
+      original: p.original_word,
+      when: p.asserted_at ? formatDate(p.asserted_at) : `Seen on ${formatDate(p.observed_at)}`,
+      notes: `${origin}. ${p.asserted_at ? '' : 'The source gives no date. '}Matched by ${p.match_rule === 'curated' ? 'a person' : `rule ${p.match_rule}`}.`,
+    };
+  });
+}
+
+const EVENT_VERBS: Record<string, string> = {
+  'machine_checked:passed': 'reports that a computer check passed',
+  'machine_checked:partial': 'reports that a computer check passed in part',
+  'machine_checked:failed': 'reports that a computer check failed',
+  'replicated:passed': 're-ran the check, and it passed',
+  'replicated:partial': 're-ran the check, and it passed in part',
+  'replicated:failed': 're-ran the check, and it failed',
+  'agent_reviewed:no_issue_found': 'reviewed it and found no issue',
+  'agent_reviewed:issue_found': 'reviewed it and found an issue',
+  'agent_reviewed:inconclusive': 'reviewed it without a clear result',
+  'human_reviewed:no_issue_found': 'read it and found no issue',
+  'human_reviewed:issue_found': 'read it and found an issue',
+  'human_reviewed:inconclusive': 'read it without a clear result',
+  'community_accepted:accepted': 'accepted it',
+  'community_accepted:contested': 'contested it',
+  'refuted:disputed': 'disputes it',
+  'refuted:refuted': 'reports that it is refuted',
+  'refuted:rebutted': 'answers the objection',
+  'superseded:superseded': 'replaced it with a newer claim',
+  'claimed:withdrawn': 'withdrew it',
+};
+
+function timeline(index: SiteIndex, problem: Problem, claims: readonly Claim[]): TimelineEvent[] {
+  const events: TimelineEvent[] = [];
+  const add = (at: string, text: Rich, struck = false) =>
+    events.push({ at, date: formatDate(at), text, struck });
+
+  for (const claim of claims) {
+    const who = claimantNames(index, claim.id);
+    if (claim.claimed_at) {
+      add(
+        claim.claimed_at,
+        [`${who} claims: `, { text: claim.title, href: claim.source_url }],
+        isWithdrawn(index, claim.id),
+      );
+    }
+    const dated = (index.assertionsByClaim.get(claim.id) ?? []).filter(
+      (a): a is Assertion & { asserted_at: string } => a.asserted_at !== null,
+    );
+    for (const a of dated) {
+      const verb = EVENT_VERBS[`${a.dimension}:${a.value}`];
+      // A re-run is recorded both as a check and as a replication. Say it once.
+      const twin =
+        a.dimension === 'machine_checked' &&
+        dated.some(
+          (b) =>
+            b.dimension === 'replicated' &&
+            b.value === a.value &&
+            b.actor_id === a.actor_id &&
+            b.source_url === a.source_url,
+        );
+      if (!verb || twin) continue;
+      add(a.asserted_at, [
+        `${claim.title}: ${actorName(index, a.actor_id)} `,
+        { text: verb, href: a.source_url },
+        a.method_detail && a.dimension === 'claimed' ? `. ${a.method_detail}` : '',
+      ]);
+    }
+  }
+
+  const subjects = [
+    problem.id,
+    ...(index.statementsByProblem.get(problem.id) ?? []).map((s) => s.id),
+  ];
+  for (const c of subjects.flatMap((id) => index.correctionsBySubject.get(id) ?? [])) {
+    const link = c.reported_url ? [' ', { text: 'Report', href: c.reported_url }] : [];
+    add(c.corrected_at, [`We corrected this page. ${c.what_was_wrong} ${c.what_changed}`, ...link]);
+  }
+  return events.toSorted((a, b) => a.at.localeCompare(b.at));
+}
+
+const RELATION_WORDS: Record<string, [forward: string, backward: string]> = {
+  equivalent: ['is equivalent to', 'is equivalent to'],
+  implies: ['implies', 'follows from'],
+  special_case_of: ['is a special case of', 'includes, as a special case,'],
+  generalizes: ['generalizes', 'is a special case of'],
+  variant_of: ['is a variant of', 'has the variant'],
+  negation_of: ['is the opposite of', 'is the opposite of'],
+  split_from: ['was split from', 'was split into'],
+};
+
+function relatedStatements(index: SiteIndex, problem: Problem): Rich[] {
+  const seen = new Set<unknown>();
+  return (index.statementsByProblem.get(problem.id) ?? []).flatMap((statement) =>
+    (index.relationsByStatement.get(statement.id) ?? []).flatMap(({ relation }) => {
+      if (seen.has(relation)) return [];
+      seen.add(relation);
+      const forward = relation.from_statement === statement.id;
+      const other = must(
+        index.statements,
+        forward ? relation.to_statement : relation.from_statement,
+      );
+      const otherProblem = must(index.problems, other.problem_id);
+      const [ahead, back] = RELATION_WORDS[relation.kind] ?? [relation.kind, relation.kind];
+      const inside = otherProblem.id === problem.id;
+      const oneWay = relation.kind === 'implies' ? ' The reverse does not follow.' : '';
+      return [
+        [
+          { text: statement.label, strong: true },
+          ` ${forward ? ahead : back} `,
+          {
+            text: inside ? other.label : `${otherProblem.title}: ${other.label}`,
+            href: inside ? `#${other.id}` : statementPath(otherProblem, other.id),
+          },
+          '.',
+          oneWay,
+          ...(relation.evidence_url
+            ? [' ', { text: 'Evidence', href: relation.evidence_url }]
+            : []),
+        ],
+      ];
+    }),
+  );
+}
+
+/** Sources that stopped answering. Their last answer stays on the page, with this note. */
+function unreachableSources(index: SiteIndex, statements: readonly Statement[]): string[] {
+  const notes = new Map<string, string>();
+  for (const p of statements.flatMap((s) => currentPositions(index, s.id))) {
+    const source = must(index.sources, p.source_id);
+    if (source.state !== 'degraded' || notes.has(source.id)) continue;
+    const lastGood = (index.runsBySource.get(source.id) ?? []).find((r) =>
+      ['ok', 'unchanged'].includes(r.outcome),
+    );
+    const since = formatDate(lastGood?.started_at ?? p.observed_at);
+    notes.set(
+      source.id,
+      `${source.name} has not answered since ${since}. Its last known answer was “${p.original_word}”.`,
+    );
+  }
+  return [...notes.values()];
+}
+
+export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {
+  const statements = index.statementsByProblem.get(problem.id) ?? [];
+  const lead = leadStatements(index, problem.id);
+  const fields = (index.fieldsByProblem.get(problem.id) ?? []).map((f) =>
+    must(index.fields, f.field_id),
+  );
+  const tier = fields[0]?.tier ?? 'formal';
+  const labelled = statements.length > 1;
+  const explanation = currentExplanation(index, problem.id);
+  const plain = new Map(
+    explanation?.body_json.parts.map((p) => [p.statement_id, p.plain.text] as const),
+  );
+
+  const column = (open: boolean) =>
+    lead
+      .filter((s) => isOpen(headlineOf(index, s).headline_rule) === open)
+      .map((s) => ({ label: labelled ? s.label : null, text: overviewSentence(index, s) }));
+
+  const shown = lead.find((s) => {
+    const status = headlineOf(index, s);
+    return status.best_claim_id !== null && !isOpen(status.headline_rule);
+  });
+  const shownClaim = shown
+    ? must(index.claims, headlineOf(index, shown).best_claim_id ?? '')
+    : null;
+
+  const discrepancies = statements.flatMap(
+    (s) => index.openDiscrepanciesByStatement.get(s.id) ?? [],
+  );
+  const claims = new Map<string, Claim>();
+  const details = statements.map((s): StatementDetail => {
+    const links = index.claimLinksByStatement.get(s.id) ?? [];
+    return {
+      id: s.id,
+      label: s.label,
+      headline: headlineOf(index, s).headline_text,
+      formal: formalTexts(index, s),
+      claims: links.map((l) => {
+        const claim = must(index.claims, l.claim_id);
+        claims.set(claim.id, claim);
+        return claimDetail(index, claim, tier, l.match_rule);
+      }),
+      positions: positionLines(index, s.id),
+    };
+  });
+
+  const credits = new Set<string>();
+  for (const s of details) for (const p of s.positions) credits.add(p.source);
+  for (const claim of claims.values()) {
+    for (const a of index.assertionsByClaim.get(claim.id) ?? []) {
+      credits.add(actorName(index, a.actor_id));
+    }
+  }
+  for (const c of explanation?.citations_json ?? []) credits.add(c.title);
+
+  return {
+    id: problem.id,
+    path: problemPath(problem),
+    title: problem.title,
+    fields: fields.map((f) => ({ id: f.id, name: f.name })),
+    question: explanation?.body_json.one_line.text ?? null,
+    claimed: column(false),
+    open: column(true),
+    glance:
+      shown && shownClaim
+        ? {
+            title: `How far the claimed ${resultWord(index, shownClaim.id, shown.id)} has been checked${labelled ? `: ${shown.label}` : ''}`,
+            items: buildGlance(index, shownClaim),
+          }
+        : null,
+    contested: statements.some((s) => ['H1', 'H2'].includes(headlineOf(index, s).headline_rule)),
+    differ: discrepancies.map((row) => buildDifferNote(index, buildDisagreement(index, row), row)),
+    explanation: explanation
+      ? {
+          label: explanationLabel(index, explanation),
+          body: explanation.body_json,
+          citations: new Map(explanation.citations_json.map((c) => [c.id, c])),
+        }
+      : null,
+    parts: statements.map((s) => ({
+      id: s.id,
+      label: s.label,
+      plain: plain.get(s.id) ?? null,
+      headline: headlineOf(index, s).headline_text,
+    })),
+    statements: details,
+    timeline: timeline(index, problem, [...claims.values()]),
+    related: relatedStatements(index, problem),
+    unreachable: unreachableSources(index, statements),
+    mergedFrom: (index.mergedInto.get(problem.id) ?? []).map((p) => p.id),
+    credits: joinList([...credits]),
+    asOf: index.asOf,
+  };
+}

@@ -1,0 +1,108 @@
+import katex from 'katex';
+
+/** Text with links, built by code. Components escape it, so no HTML passes through. */
+export type Rich = readonly RichPart[];
+export type RichPart = string | { text: string; href?: string; strong?: boolean };
+
+export function richToText(rich: Rich): string {
+  return rich.map((part) => (typeof part === 'string' ? part : part.text)).join('');
+}
+
+const DAY = new Intl.DateTimeFormat('en-US', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+const CLOCK = new Intl.DateTimeFormat('en-US', {
+  hour: '2-digit',
+  minute: '2-digit',
+  hourCycle: 'h23',
+  timeZone: 'UTC',
+});
+
+export function formatDate(iso: string): string {
+  return DAY.format(new Date(iso));
+}
+
+export function formatDateTime(iso: string): string {
+  return `${formatDate(iso)}, ${CLOCK.format(new Date(iso))} UTC`;
+}
+
+/** Never presents the day we looked as the day the source spoke. */
+export function formatSaid(assertedAt: string | null, observedAt: string): string {
+  return assertedAt ? formatDate(assertedAt) : `seen on ${formatDate(observedAt)}`;
+}
+
+export function joinList(items: readonly string[]): string {
+  return new Intl.ListFormat('en-US', { type: 'conjunction' })
+    .format(items)
+    .replace(/, and /, ' and ');
+}
+
+const SMALL = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+
+export function countWord(n: number): string {
+  return SMALL[n] ?? n.toLocaleString('en-US');
+}
+
+export function capitalize(text: string): string {
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+export function plural(n: number, one: string, many = `${one}s`): string {
+  return n === 1 ? one : many;
+}
+
+const ESCAPES: Record<string, string> = {
+  '&': '&amp;',
+  '<': '&lt;',
+  '>': '&gt;',
+  '"': '&quot;',
+};
+
+function escapeHtml(text: string): string {
+  return text.replace(/[&<>"]/g, (c) => ESCAPES[c] ?? c);
+}
+
+function math(source: string): string {
+  // MathML needs no stylesheet, fonts or script, and screen readers can read it.
+  return katex
+    .renderToString(source, { output: 'mathml', throwOnError: true, strict: 'error', trust: false })
+    .replace(/^<span class="katex">|<\/span>$/g, '');
+}
+
+/**
+ * The only markup allowed in explanations: `$math$`, `**bold**`, `*italic*` and
+ * `` `code` ``. Everything else is escaped, because the text is drafted by a model.
+ */
+export function inlineToHtml(text: string): string {
+  return text
+    .split(/(\$[^$]+\$|`[^`]+`)/)
+    .map((piece) => {
+      if (/^\$[^$]+\$$/.test(piece)) return math(piece.slice(1, -1));
+      if (/^`[^`]+`$/.test(piece)) return `<code>${escapeHtml(piece.slice(1, -1))}</code>`;
+      return escapeHtml(piece)
+        .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+        .replace(/\*([^*]+)\*/g, '<i>$1</i>');
+    })
+    .join('');
+}
+
+const SUPERSCRIPTS = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+
+function mathToText(source: string): string {
+  return source
+    .replace(/\^\{?(\d+)\}?/g, (_, digits: string) =>
+      [...digits].map((d) => SUPERSCRIPTS[Number(d)]).join(''),
+    )
+    .replace(/-/g, '−');
+}
+
+/** The same text without markup, for search results and page descriptions. */
+export function inlineToText(text: string): string {
+  return text
+    .replace(/\$([^$]+)\$/g, (_, source: string) => mathToText(source))
+    .replace(/\*\*?([^*]+)\*\*?/g, '$1')
+    .replace(/`/g, '');
+}

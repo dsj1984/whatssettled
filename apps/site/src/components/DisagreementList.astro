@@ -1,0 +1,33 @@
+---
+import type { Problem } from '@whatssettled/core';
+import { statementPath } from '@whatssettled/core';
+import { must } from '../lib/dataset.ts';
+import type { Disagreement } from '../lib/disagreements.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import RichText from './RichText.astro';
+
+interface Props {
+  items: readonly Disagreement[];
+}
+const { items } = Astro.props;
+const problem = (id: string): Problem => must(siteIndex().problems, id);
+---
+<ul class="items">
+  {
+    items.map((d) => (
+      <li id={d.id}>
+        <h3>
+          <a href={statementPath(problem(d.problemId), d.statementId)}>
+            {d.problemTitle}{d.statementLabel && `: ${d.statementLabel}`}
+          </a>
+        </h3>
+        <p class="kind">{d.kind}</p>
+        <div class="sides">
+          <p><RichText parts={d.left} /></p>
+          <p><RichText parts={d.right} /></p>
+        </div>
+        <p class="fine dim">Standing since {d.since}</p>
+      </li>
+    ))
+  }
+</ul>

@@ -1,0 +1,63 @@
+import { describe, expect, it } from 'vitest';
+import { foldStaleCopies, listDisagreements } from './disagreements.ts';
+import { lookalikes } from './not-disagreements.ts';
+import { states } from './testing.ts';
+import { richToText } from './text.ts';
+
+const all = listDisagreements(states);
+const find = (problemId: string, type: string) =>
+  all.find((d) => d.problemId === problemId && d.type.id === type);
+
+describe('the disagreement list', () => {
+  it('puts featured problems first, then the more important reasons', () => {
+    expect(all.slice(0, 7).map((d) => d.type.id)).toEqual([
+      'evidence_ahead',
+      'evidence_ahead',
+      'evidence_ahead',
+      'variant_mismatch',
+      'claim_disputed',
+      'prize_lag',
+      'stale_copy',
+    ]);
+    expect(all[7]?.problemId).toMatch(/^P10/);
+  });
+
+  it('names the original and its copy as one side', () => {
+    const bsd = find('P7', 'evidence_ahead');
+    expect(richToText(bsd?.left ?? [])).toBe(
+      'Formal Conjectures and Left to Solve, which copies it, say open.',
+    );
+    expect(bsd?.kind).toContain('two registries');
+    expect(bsd?.sourceIds).toEqual(['formal-conjectures', 'left-to-solve']);
+  });
+
+  it('says that a claim is about another version', () => {
+    const mismatch = find('P5', 'variant_mismatch');
+    expect(richToText(mismatch?.right ?? [])).toMatch(
+      /^The claim is about a different version: Breakdown, with an outside force\./,
+    );
+  });
+
+  it('dates a stale copy by the version it came from', () => {
+    expect(richToText(find('P8', 'stale_copy')?.left ?? [])).toBe(
+      'Left to Solve says open. It copied Formal Conjectures at version 9097e2f.',
+    );
+  });
+
+  it('folds a large batch of stale copies and leaves the rest', () => {
+    const { shown, groups } = foldStaleCopies(states, all);
+    expect(groups).toEqual([{ sourceId: 'left-to-solve', sourceName: 'Left to Solve', count: 56 }]);
+    expect(shown.length + 56).toBe(all.length);
+    expect(foldStaleCopies(states, all.slice(0, 7)).groups).toEqual([]);
+  });
+});
+
+it('drops a hand-written lookalike once the data stops supporting it', () => {
+  expect(lookalikes(states)).toHaveLength(2);
+  const id = states.data.statement_versions.find((v) => v.lean_name?.endsWith('strongBSD'));
+  const status = new Map(states.status);
+  const old = status.get(id?.statement_id ?? '');
+  if (!old) throw new Error('The sample lost its strong BSD statement');
+  status.set(old.statement_id, { ...old, headline_rule: 'H6' });
+  expect(lookalikes({ ...states, status })).toHaveLength(1);
+});

@@ -8,6 +8,8 @@ export default defineConfig({
   site: SITE_ORIGIN,
   output: 'static',
   trailingSlash: 'never',
+  // The default drops the space at a line break between text and a link.
+  compressHTML: true,
   // `/about` is about.html, which Cloudflare serves without a redirect.
   build: { format: 'file', inlineStylesheets: 'never' },
   vite: {

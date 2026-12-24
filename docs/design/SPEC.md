@@ -1346,7 +1346,7 @@ Each is in its ADR: [data store](decisions/0001-data-store.md), [rendering](deci
 
 Latest on npm on 2026-12-23: `astro` 7.5.3, `@astrojs/cloudflare` 15.0.0, `tailwindcss` 4.3.5, `hono` 5.0.5, `drizzle-orm` 0.45.4, `zod` 4.6.7, `@biomejs/biome` 2.6.12, `vitest` 5.1.2, `@playwright/test` 1.66.1, `axe-core` 4.14.1, `pagefind` 1.6.0, `katex` 0.19.1, `yaml` 2.9.1, `@anthropic-ai/sdk` 1.25.0. Pin exact versions at milestone 1. Use the TypeScript version set by the repository's tooling.
 
-KaTeX runs at build time and ships HTML and fonts, with no client script.
+KaTeX runs at build time and ships MathML only, which every current browser draws. Pages carry no KaTeX fonts, stylesheet or script, and screen readers get the mathematics itself.
 
 ### 5.5 Dependency policy
 
@@ -1365,7 +1365,7 @@ KaTeX runs at build time and ships HTML and fonts, with no client script.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.
 - **Secrets:** a Cloudflare token limited to this account's Workers and R2 and its three zones, held only by the job that uploads, and an Anthropic key used only by the explanation workflow. Neither is available to pull requests from forks.
-- **Headers:** a content security policy with `default-src 'self'` and no inline script, HSTS, `nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`.
+- **Headers:** a content security policy with `default-src 'self'` and no inline script or style (`'wasm-unsafe-eval'` is allowed so that Pagefind can start), HSTS, `nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`.
 
 ### 5.7 Testing
 
@@ -1444,6 +1444,8 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 /api                      API guide and downloads
 /about                    Who runs this
 ```
+
+Lists have their own addresses under `/browse` and `/disagreements`. The full set is in [web-routes.md](../web-routes.md).
 
 Header: name, search box, then Browse, Disagreements, How it works. Footer: Sources, API and data, Corrections, About, license, data time. No menus inside menus. On a phone the search box gets its own row.
 
@@ -1543,7 +1545,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 | No explanation | "We have not written a plain-language explanation yet." The formal statement moves up |
 | AI-checked explanation | Label: "Written by AI and checked against the sources. Not yet reviewed by a person." |
 | Out of date | Label: "The statement changed on {date}. This text describes the earlier version." |
-| Merged | Redirect, with a line: "You followed a link to P90, which is the same problem." |
+| Merged | Redirect to the other page at `#from-P90`, which shows a line: "You followed a link to P90, which is the same problem as this one." Other visitors do not see it |
 | Source unreachable | The position stays, with "last confirmed {date}" |
 | Withdrawn claim | Stays in the timeline, struck out, with the reason |
 

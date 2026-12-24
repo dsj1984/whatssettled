@@ -1,0 +1,77 @@
+---
+import type { ClaimDetail } from '../lib/problem-page.ts';
+import { formatDate } from '../lib/text.ts';
+import Mark from './Mark.astro';
+
+interface Props {
+  claim: ClaimDetail;
+  asOf: string;
+}
+const { claim, asOf } = Astro.props;
+---
+<div id={claim.id}>
+  <table class="stack">
+    <caption class:list={{ struck: claim.withdrawn }}>
+      Claim {claim.id}: {claim.who}, {claim.title}
+    </caption>
+    <thead>
+      <tr>
+        <th scope="col">Dimension</th>
+        <th scope="col">Value</th>
+        <th scope="col">Who</th>
+        <th scope="col">When</th>
+        <th scope="col">Source</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        claim.cells.map((cell) =>
+          cell.entries.length === 0 ? (
+            <tr>
+              <th scope="row"><span class="cell"><Mark mark={cell.mark} /><span>{cell.label}</span></span></th>
+              <td data-l="Value">No record</td>
+              <td />
+              <td data-l="Last looked">{formatDate(asOf)}</td>
+              <td />
+            </tr>
+          ) : (
+            cell.entries.map((entry, i) => (
+              <tr>
+                <th scope="row">
+                  <span class="cell"><Mark mark={entry.mark} /><span>{cell.label}</span></span>
+                </th>
+                <td data-l="Value">{entry.value}{i === 0 && cell.note && `. ${cell.note}`}</td>
+                <td data-l="Who">{entry.who}</td>
+                <td data-l="When">{entry.when}</td>
+                <td data-l="Source"><a href={entry.url}>{new URL(entry.url).hostname}</a>
+                  <span class="block fine dim">{entry.method}</span></td>
+              </tr>
+            ))
+          ),
+        )
+      }
+    </tbody>
+  </table>
+  {
+    claim.evidence.length > 0 && (
+      <p class="small">
+        <b>Evidence:</b>{' '}
+{claim.evidence.map((e, i) => (
+          <>{i > 0 && ', '}<a href={e.url}>{e.kind}</a>{e.attacks && ' (against)'}{e.version && ` (${e.version})`}</>
+        ))}
+      </p>
+    )
+  }
+  {
+    claim.axioms.length > 0 && (
+      <p class="small">
+        <b>Axioms used:</b> {claim.axioms.map((axiom, i) => <>{i > 0 && ', '}<code>{axiom}</code></>)}
+      </p>
+    )
+  }
+  {claim.notShown && <p class="small"><b>Not shown:</b> {claim.notShown}</p>}
+  <p class="small dim">
+    Matched to this statement by {claim.matchRule === 'curated' ? 'a person' : `rule ${claim.matchRule}`}.
+    <a href={claim.sourceUrl}>Original claim</a>
+  </p>
+</div>

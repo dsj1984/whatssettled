@@ -1,10 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
+import { PAGES } from './pages.ts';
 
-/** One address for each page type. Add a line with each new type. */
-const PAGES = ['/', '/not-a-page'];
-
-for (const path of PAGES) {
+for (const path of Object.values(PAGES)) {
   test(`${path} has no accessibility problems and stays inside the screen`, async ({ page }) => {
     const errors: string[] = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -12,6 +10,12 @@ for (const path of PAGES) {
       if (message.text().includes('Content Security Policy')) errors.push(message.text());
     });
     await page.goto(path);
+    // Closed sections hide their contents from the checks.
+    await page.evaluate(() => {
+      for (const section of document.querySelectorAll('details')) section.open = true;
+    });
+    if (path.startsWith('/search'))
+      await expect(page.locator('#search-results li')).not.toHaveCount(0);
 
     for (const colorScheme of ['light', 'dark'] as const) {
       await page.emulateMedia({ colorScheme });

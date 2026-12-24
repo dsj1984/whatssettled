@@ -25,7 +25,7 @@ commands.
 | `pnpm run test:watch` | Vitest, re-running on change |
 | `pnpm run dev` | Serve the site, rebuilding on change |
 | `pnpm run build` | Build the site, then check its links, scripts and file count |
-| `pnpm run e2e` | Browser and accessibility tests on the built site, in Cloudflare's runtime |
+| `pnpm run e2e` | Build with test data, then browser and accessibility tests in Cloudflare's runtime |
 | `pnpm build:db <data> <out>` | Build the SQLite file from a data repository checkout |
 | `pnpm --filter @whatssettled/db schema:generate` | Update `schema.sql` after changing `schema.ts` |
 | `pnpm ingest --dry-run` | Read every source and print what would change |
@@ -33,7 +33,13 @@ commands.
 | `pnpm replay --snapshots <dir>` | Rebuild records from saved responses with the current parsers |
 | `pnpm adapter:new <id> --kind json-api` | Start a new source |
 
-`SITE_DATABASE=/absolute/path.sqlite` picks the records the site shows. Before
+`SITE_DATABASE=/absolute/path.sqlite` picks the records the site shows. Without
+it, or until it holds a problem, the site shows a hand-read sample, says so on
+every page and asks search engines to stay away. `SITE_FIXTURE=states` adds
+invented problems that cover every kind of page, and `pnpm run e2e` builds the
+site that way first.
+
+Before
 the first `pnpm run e2e`, run
 `pnpm --filter @whatssettled/site exec playwright install chromium`, or set
 `CHROMIUM_PATH` to a browser you have.

@@ -63,6 +63,12 @@
           "correctness": { "noUnusedImports": "off", "noUnusedVariables": "off" }
         }
       }
+    },
+    {
+      // Compares selectors by their last part alone, so `.menu li` and a later
+      // `.list li` count as a clash though no element matches both.
+      "includes": ["apps/site/src/styles/*.css"],
+      "linter": { "rules": { "style": { "noDescendingSpecificity": "off" } } }
     }
   ]
 }

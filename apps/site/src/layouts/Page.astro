@@ -1,0 +1,99 @@
+---
+import SearchForm from '../components/SearchForm.astro';
+import { REPOSITORY } from '../lib/links.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import { formatDateTime } from '../lib/text.ts';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Which menu item this page belongs to. */
+  section?: 'browse' | 'disagreements' | 'how-it-works';
+  /** False on pages that carry their own search box. */
+  search?: boolean;
+  /** Keep the page out of search engines and out of our own index. */
+  noindex?: boolean;
+}
+const { title, description, section, search = true, noindex = false } = Astro.props;
+const { asOf, sample } = siteIndex();
+const menu = [
+  { id: 'browse', text: 'Browse' },
+  { id: 'disagreements', text: 'Disagreements' },
+  { id: 'how-it-works', text: 'How it works' },
+] as const;
+const canonical = new URL(
+  Astro.url.pathname.replace(/(\/index)?(\.html)?$/, '') || '/',
+  Astro.site,
+);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="What’s Settled" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {(noindex || sample) && <meta name="robots" content="noindex" />}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="/">What’s Settled</a>
+        {search && <SearchForm />}
+        <nav aria-label="Main">
+          <ul>
+            {
+              menu.map(({ id, text }) => (
+                <li>
+                  <a href={`/${id}`} aria-current={section === id ? 'page' : undefined}>
+                    {text}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+    {
+      sample && (
+        <aside class="bg-panel" aria-label="About this data">
+          <p class="wrap fine py-2 mb-0 max-w-[70rem]">
+            Preview with sample data, read by hand on Dec 23, 2026. Identifiers may change.
+          </p>
+        </aside>
+      )
+    }
+    <p id="late" class="bar" role="status" hidden data-as-of={asOf}>
+      Our last successful update was {formatDateTime(asOf)}. Some records may be behind.
+    </p>
+    <main id="main"><div class="wrap"><slot /></div></main>
+    <footer>
+      <div class="wrap">
+        <ul>
+          <li><a href="/sources">Sources</a></li>
+          <li><a href="/api">API and data</a></li>
+          <li><a href="/how-it-works/corrections">Corrections</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href={REPOSITORY}>Code</a></li>
+        </ul>
+        <p class="small">
+          Data as of <time datetime={asOf}>{formatDateTime(asOf)}</time>. Data and explanations:
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: MIT. An Area
+          Code Technologies project.
+        </p>
+      </div>
+    </footer>
+    <script src="../scripts/late.ts"></script>
+  </body>
+</html>
