@@ -139,6 +139,7 @@ export const adapter = defineAdapter({
         key: `animal-species:${record.native_id}`,
         title: `Is ${name} a species of its own?`,
         names: [name],
+        label: 'The species',
         subfields: ['1105'],
         opens: false,
       },

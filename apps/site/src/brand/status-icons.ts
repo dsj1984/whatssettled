@@ -1,4 +1,5 @@
-import { STATUS_GROUPS, type StatusMark, WITH_GROUPS } from '../lib/status-groups.ts';
+import { STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
+import { kindOf, type StatusMark } from '../lib/status-kinds.ts';
 
 // One family with the logo: a glyph on a rounded tile. The glyph says what was
 // done, and the tile says who stands behind it. Shape carries both, never color.
@@ -19,13 +20,18 @@ const GLYPHS = {
   differ: '<path d="M7.5 10h9M7.5 14h9M14 7l-4 10"/>',
   double: '<path d="M5.5 12.5l3 3L14 9M12 15l.5.5 6-6.5"/>',
   eye: '<path d="M5.5 12C7.1 9.3 9.3 8 12 8s4.9 1.3 6.5 4c-1.6 2.7-3.8 4-6.5 4s-4.9-1.3-6.5-4z"/><circle cx="12" cy="12" r="1.2"/>',
+  gauge: '<path d="M6.5 15.5a5.6 5.6 0 1 1 11 0M12 15l2.6-4.2"/>',
   hall: '<path d="M6.5 10L12 6.8l5.5 3.2zM8.2 12v3.5M12 12v3.5M15.8 12v3.5M6.5 17.5h11"/>',
+  hourglass: '<path d="M8.5 7h7M8.5 17h7M9.3 7c0 3 5.4 4.2 5.4 10M14.7 7c0 3-5.4 4.2-5.4 10"/>',
+  list: '<path d="M7 8.5h10M7 12h4M7 15.5h3M12.5 14.5l2 2 3.5-4"/>',
   lock: '<path d="M8 11.5h8V17H8zM9.7 11.5V9.3a2.3 2.3 0 0 1 4.6 0v2.2"/>',
   paper: '<path d="M8.5 6.5H13l3 3v8H8.5zM12.6 6.8V10h3.2"/>',
   person: '<circle cx="12" cy="9.3" r="2.5"/><path d="M7 17c.6-2.7 2.4-4 5-4s4.4 1.3 5 4"/>',
   prize: '<circle cx="12" cy="9.8" r="3.2"/><path d="M10.2 12.8l-.7 4.7L12 16l2.5 1.5-.7-4.7"/>',
   screen: '<path d="M6 7h12v8H6zM9 18h6"/>',
   undo: '<path d="M9.5 7L6.5 10l3 3M6.5 10h7a3.3 3.3 0 0 1 0 6.6H9"/>',
+  split: '<path d="M12 17v-4M12 13L7.5 7.5M12 13l4.5-5.5"/>',
+  strike: '<path d="M7.5 12h9"/>',
   waves: '<path d="M6.5 10c1.8-2 3.7-2 5.5 0s3.7 2 5.5 0M6.5 14.5c1.8-2 3.7-2 5.5 0s3.7 2 5.5 0"/>',
 } as const;
 export type Glyph = keyof typeof GLYPHS;
@@ -89,6 +95,11 @@ const ABOUT: Record<string, Glyph> = {
   'not-found-again': 'cross',
   'found-again': 'again',
   'no-outside-repeat': 'person',
+  'disputed-in-lists': 'split',
+  'listed-as-refuted': 'strike',
+  'listed-as-confirmed': 'list',
+  candidate: 'hourglass',
+  rated: 'gauge',
   'a-disagreement': 'differ',
   'a-prize': 'prize',
   'an-explanation': 'book',
@@ -105,6 +116,6 @@ function symbol(slug: string, mark: StatusMark): string {
  * small, and so does the code that draws it in the browser.
  */
 export const ICON_SHEET = `<svg hidden aria-hidden="true">${[
-  ...STATUS_GROUPS.map(({ slug, mark }) => symbol(slug, mark)),
+  ...STATUS_GROUPS.map((group) => symbol(group.slug, kindOf(group).mark)),
   ...WITH_GROUPS.map(({ slug }) => symbol(slug, 'claimant')),
 ].join('')}</svg>`;

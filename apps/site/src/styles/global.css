@@ -1106,6 +1106,15 @@
       clip-path: inset(50%);
     }
   }
+  /* The menu no longer fits beside the name, so it gets a full row. */
+  @media (max-width: 430px) {
+    .top nav {
+      flex-basis: 100%;
+    }
+    .top nav ul {
+      justify-content: space-between;
+    }
+  }
   .sort select {
     font: inherit;
     color: var(--ink);

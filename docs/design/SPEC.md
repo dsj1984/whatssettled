@@ -646,6 +646,7 @@ CREATE TABLE positions (
   source_id       TEXT NOT NULL REFERENCES sources(id),
   value           TEXT NOT NULL,                  -- checked in code by tier, see 3.3 and 4.11
   original_word   TEXT NOT NULL,
+  said_by         TEXT REFERENCES actors(id),     -- set when the source passes on somebody's verdict
   match_rule      TEXT NOT NULL,
   derived_from_position TEXT REFERENCES positions(id),
   source_record_version_id TEXT REFERENCES source_record_versions(id),
@@ -938,7 +939,13 @@ Response text is untrusted input. The repair agent has no secrets and no network
 
 #### Finding new sources
 
-From platform step A, a monthly job asks which outside references appear most often in our records and reader reports, and searches for registries in the next planned field. It writes at most five scorecards into one issue. It never writes code or contacts anyone.
+`pnpm scout` runs with every pipeline run and searches once in 30 days. Built 2026-12-24.
+
+1. It takes the GitHub repositories that our own records link to at least three times, and the results of eight searches: five for mathematics, one each for physics, computer science and repeat studies. Forks, archived repositories, those without a change for a year and those we read already are left out.
+2. A model reads the description, the file names and the start of the README of at most 20 new ones, and fills in the scorecard. Each repository is judged once a year at most.
+3. The next run writes the best five into one issue labeled `new-source` in the data repository, which closes the issue of the month before. A repository is proposed when it covers many problems and scores 7 or more. A month without one opens no issue.
+
+It costs about 20 cents a month, inside the $5 for reading in 4.12. It never adds a source, writes code or contacts anyone, and the issue needs no answer. Websites outside GitHub, reader reports and data portals such as Zenodo are not searched yet.
 
 #### Running them
 
@@ -1218,7 +1225,7 @@ interface ReviewRequest {
 
 ### 4.11 Beyond mathematics
 
-This section designs the growth to all fields. Field phase 2 is built and live. The rest is not, apart from the seams listed at the end. See [ADR 0013](decisions/0013-beyond-mathematics.md).
+This section designs the growth to all fields. Field phase 2 is live. The layer that all fields share is built, and the other phases are being built on it at the same time. See [ADR 0013](decisions/0013-beyond-mathematics.md).
 
 #### What a page is in other fields
 
@@ -1242,7 +1249,7 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | --- | --- | --- |
 | `formal` | As in 3.3 | The nine in 3.3 |
 | `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
-| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted` | Same |
+| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
 | `interpretive` | `argued`, `contested`, `consensus_reported` | `claimed`, `human_reviewed`, `community_accepted`, `refuted`, `superseded`, `retracted` |
 
 Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
@@ -1270,9 +1277,35 @@ Take the first matching rule.
 | E11 | The only repeats share an author with the paper | Reported. The only repeat studies we know of share an author with the paper. |
 | E9 | Otherwise | Reported. We know of no outside check. |
 
-E2 (an official catalog now lists it as refuted) and E8 (a catalog lists it as confirmed) are not built, because no source of this kind is read yet.
+These rules come first when a source with a list of its own takes a position:
 
-When independent sources take opposing positions, the disagreement sentence from 3.3 is added, as in mathematics. A source's own scale, such as GenCC's "limited" or the IPCC's "high confidence", is mapped to a position and always shown in its original words.
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says confirmed, and {B} says refuted. |
+| E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
+| E2 | Listed as `refuted` | Listed as refuted by {source}. |
+| E16 | Listed as `retracted` | Listed as retracted by {source}. |
+| E15 | Listed as `not_replicated` | Tried again and not found, according to {source}. |
+| E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
+| E18 | Rated by an assessment | Stated with high confidence by {source}. |
+| E12 | Only listed as `candidate` | Listed as a candidate by {source}. Not confirmed yet. |
+
+A source that only says `reported` leaves the page to the rules about papers above. A source can pass on the verdict of somebody else, such as an expert group. The position then names that party in `said_by`, and two parties in one source can disagree.
+
+`candidate` against `confirmed` is a disagreement, and the headline adds that one source still says candidate. When independent sources take opposing positions in mathematics, the disagreement sentence from 3.3 is added. A source's own scale, such as GenCC's "limited" or the IPCC's "high confidence", is mapped to a position and always shown in its original words.
+
+The `computational` tier has a table of its own. Here `reproduced` means that somebody else ran the same code, test or steps, and `replicated` that they got there in their own way, which counts for more.
+
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| C1 | The newest notice about the paper is `retracted: retracted` | The paper behind this has been retracted. |
+| C2 | Outside checks have different results | Reported. Outside checks had different results. |
+| C3 | Every outside check is `failed` | Reported, but an outside check did not get the same result. |
+| C4 | `replicated: passed`, and nothing against it | Reported, and an independent attempt got the same result. |
+| C5 | `reproduced: passed`, and nothing against it | Reported, and somebody else ran the same thing and got the same result. |
+| C6 | Every outside check is `partial` | Reported, and an outside check got only part of the result. |
+| C7 | The only checks are by the people who reported it | Reported. The only checks we know of are by the people who reported it. |
+| C8 | Otherwise | Reported. We know of no outside check. |
 
 A live `expression_of_concern` on the original paper is always added as a second sentence. So is a re-run that raised problems when repeats exist. A repeat that its own source calls uninformative does not count as passed or failed, and the page still lists it. The site never pools results or says what is true.
 
@@ -1303,22 +1336,27 @@ Rule E4 gives: **"Reported, but repeat studies did not find it."** The page list
 
 #### Matching outside mathematics
 
-Two rules join A1 to A6. They accept automatically:
+Three rules join A1 to A6. They accept automatically:
 
 | Rule | Signal | What it joins |
 | --- | --- | --- |
 | `A7` | Same DOI, after normalizing | The same **paper**. Never two findings |
 | `A8` | The source itself pairs a repeat with an original | The repeat's claim to the original's statement |
+| `A9` | The same key for the thing itself, such as `exoplanet:kepler-22-b` | A record, and its claims, to the page of that thing |
 
 One paper often reports several findings, so a shared DOI does not make two findings the same. There is no text matching of findings. If a source does not name the original, the repeat stays unlinked.
 
+**How a source asks for a page (A9).** Its adapter returns `page` with a key, a title and subfields. Records with one key share one page with one statement, whatever their source. The key decides the number of the page for ever. A record with `opens: false` adds to a page and never makes one. When a page is no longer asked for, it is taken down and keeps its number. In a field of mathematics, a page whose name is the name of a problem we already list is held back and counted, because it may be the same problem.
+
+**One paper is one claim.** A source that lists papers says so in its manifest. The ID of its record is the DOI, and the claim about the paper is shared by all such sources.
+
 #### Fields and subjects
 
-The subject tree uses [OpenAlex topics](https://help.openalex.org/data/topics/): 4 domains, 26 fields and 252 subfields. OpenAlex data is [CC0](https://help.openalex.org/api/). Mathematics keeps its MSC codes below that. One tree avoids inventing and maintaining our own.
+The subject tree uses [OpenAlex topics](https://help.openalex.org/data/topics/): 4 domains, 26 fields and 252 subfields. OpenAlex data is [CC0](https://help.openalex.org/api/). Mathematics keeps its MSC codes below that. One tree avoids inventing and maintaining our own. The whole table is in `packages/core/src/fields.ts`, with a tier for each field. It also holds the few fields that OpenAlex lacks, and `OPEN_FIELDS`, the list of fields whose pages may show. Pages in any other field are held back and counted in the report of each run.
 
 #### Field phases
 
-Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has a phase, so nothing is left undecided. One phase is built at a time. Sessions are *estimates*, and later ones are less certain.
+Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has a phase, so nothing is left undecided. The owner asked on 2026-12-24 to start all of them, so they are built at the same time. Sessions are *estimates*, and later ones are less certain.
 
 | Phase | Fields | What a page asks | First adapters | Main tier | Sessions |
 | --- | --- | --- | --- | --- | --- |
@@ -1369,7 +1407,7 @@ All must be true before a field goes live:
 4. A person who works in the field has read 20 pages and found no wrong status. They are named if they agree. **This is the one new recurring ask on the owner's time**, once per field.
 5. At least 50 pages would exist on the first day.
 
-Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met.
+Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met. On the same day the owner extended this to every other field except medicine and pages about genes: conditions 3 and 4 follow later there, and the rest hold.
 
 #### Extra rules for medicine
 
@@ -1377,6 +1415,14 @@ Psychology and the social sciences went live on 2026-12-24 without conditions 3 
 - The headline describes studies and never a treatment decision.
 - No AI-written explanation appears until a person with medical training has read it. This is stricter than the rule for other fields.
 - No page is created for a question about doses, or about what a reader should take.
+
+As built on 2026-12-24, in `packages/core/src/medical.ts`:
+
+- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and seven subfields that OpenAlex files elsewhere, such as genetics and clinical psychology. One such subject is enough.
+- **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
+- **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
+- **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
+- **Publishing** a medical field needs the owner's explicit yes. Until then its pages are held back.
 
 #### What must be true at launch
 
@@ -1413,7 +1459,7 @@ Only titles and aliases that contain a real name are used, about 300 of them. A 
 
 **Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$5 a month** in code. That limit was set by the owner on 2026-12-24 and is separate from the $10 for explanations. Requests of one run are answered in the next.
 
-**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is next in line.
+**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is there to shorten that list.
 
 ## 5. Technical stack
 
@@ -1489,7 +1535,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 ### 5.6 Hosting and deployment
 
 - **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, and two R2 buckets: `whatssettled-data`, private, for raw responses, and `whatssettled-downloads` for the bulk files.
-- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
+- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com`, `whatissettled.com` and `www.whatissettled.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
 - **Previews:** each pull request that touches the site gets a Worker Preview, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.
@@ -1578,7 +1624,7 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
 Lists have their own addresses under `/browse` and `/disagreements`. The full set is in [web-routes.md](../web-routes.md).
 
-Header: name, search box, then Browse, Disagreements, How it works. Footer: Sources, API and data, Corrections, About, Donate, license, data time. No menus inside menus. On a phone the search box gets its own row. The box offers problems while the reader types, and `/` reaches it from any page.
+Header: name, search box, then Browse, Disagreements, How it works, Donate. Footer: Sources, API and data, Corrections, About, Donate, license, data time. No menus inside menus. On a phone the search box gets its own row. The box offers problems while the reader types, and `/` reaches it from any page.
 
 **Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and three yes-or-no filters combine, and the address holds the choice. With one science the filter lists its fields. With several it lists the sciences, and opens the chosen one.
 
@@ -1863,8 +1909,8 @@ Every later phase is done when its fields pass the entry gate, and its worked pa
 
 Changed 2026-12-24: the owner chose a quiet launch as soon as the site is technically ready. Seven clean data days, the ten-second test and the owner's reading of the featured explanations now come before the announcement, not before the launch. See [the launch runbook](../runbooks/launch.md).
 
-- [ ] DNS for three domains. HTTPS on all
-- [ ] Six hostnames reach the canonical one with a single 301, path kept. `http://www.whatssettled.com` takes two, because Always Use HTTPS acts first on its domain
+- [ ] DNS for four domains. HTTPS on all
+- [ ] Eight hostnames reach the canonical one with a single 301, path kept. `http://www.whatssettled.com` takes two, because Always Use HTTPS acts first on its domain
 - [ ] HSTS on after one week without trouble
 - [ ] `robots.txt`, sitemap, page titles, social preview images made from data. The images leave out the status, because other sites keep them after it changes
 - [ ] Analytics: **Cloudflare Web Analytics**, with no cookies and no consent banner. API use is counted from Worker logs
@@ -1877,7 +1923,7 @@ Changed 2026-12-24: the owner chose a quiet launch as soon as the site is techni
 
 ### 8.3 Maintenance
 
-**Runs by itself:** ingestion, the search for new papers, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
+**Runs by itself:** ingestion, the search for new papers and new sources, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
 
 #### Needs the owner
 

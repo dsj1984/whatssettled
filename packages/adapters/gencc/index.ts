@@ -124,6 +124,7 @@ export const adapter = defineAdapter({
         key: `gene-disease:${[gene_id, disease_id, fields.inheritance_id].map(slug).join('/')}`,
         title: `Does the gene ${gene} cause ${disease}?${inheritance ? ` (${inheritance})` : ''}`,
         names: [gene, disease],
+        label: 'The link',
         // Genetics (clinical), which keeps to the rules for medicine, and Genetics.
         subfields: ['2716', '1311'],
         opens: fields.opens,

@@ -1,8 +1,8 @@
-import type { Evidence, Problem, VectorEntry } from '@whatssettled/core';
+import type { Evidence, Problem, Tier, VectorEntry } from '@whatssettled/core';
 import { z } from 'zod';
 import { must, type SiteIndex } from './dataset.ts';
 import { headlineOf, partyOf } from './status.ts';
-import { type Mark, statusOfRule } from './status-groups.ts';
+import { type Mark, statusOfRule } from './status-kinds.ts';
 import { formatDate } from './text.ts';
 
 /** What a source of repeat studies keeps about each one. */
@@ -12,20 +12,37 @@ const repeatSchema = z.object({
   title: z.string(),
   result: z.enum(['passed', 'partial', 'failed']).nullable(),
   shares_authors: z.boolean().nullable(),
+  /** What the check measured, in words, when that says more than whether it passed. */
+  got: z.string().nullish(),
 });
 
 export interface RepeatStudy {
   by: string;
   title: string;
   url: string;
-  /** Whether it had data of its own, which is the harder test. */
+  /** Whether it had data or a way of its own, which is the harder test. */
   data: string;
+  got: string | null;
   mark: Mark;
   result: string;
   sameAuthors: string;
 }
 
+/** What differs between a study of people and a result that a computer gave. */
+interface Wording {
+  readonly caption: string;
+  readonly heading: string;
+  readonly study: string;
+  readonly data: string;
+  readonly own: string;
+  readonly says: string;
+  readonly advice: string;
+  /** The section of "How it works" about it. */
+  readonly anchor: string;
+}
+
 export interface Finding {
+  words: Wording;
   paper: { by: string; url: string };
   /** The status group, by its slug. */
   status: string;
@@ -37,13 +54,48 @@ export interface Finding {
   repeats: RepeatStudy[];
 }
 
-const DATA = { replicated: 'New data', reproduced: 'The same data' };
+type Kind = 'empirical' | 'computational';
+const SAME = { passed: 'Got the same result', failed: 'Got another result' };
+const DATA = {
+  empirical: { replicated: 'New data', reproduced: 'The same data' },
+  computational: { replicated: 'In their own way', reproduced: 'The same code, test or steps' },
+};
 const RESULTS = {
-  replicated: { passed: 'Found it again', partial: 'Found part of it', failed: 'Did not find it' },
-  reproduced: {
-    passed: 'Got the same result',
-    partial: 'Raised problems',
-    failed: 'Got another result',
+  empirical: {
+    replicated: {
+      passed: 'Found it again',
+      partial: 'Found part of it',
+      failed: 'Did not find it',
+    },
+    reproduced: { ...SAME, partial: 'Raised problems' },
+  },
+  computational: {
+    replicated: { ...SAME, partial: 'Got part of the result' },
+    reproduced: { ...SAME, partial: 'Got part of the result' },
+  },
+};
+const WORDS: Readonly<Record<Kind, Wording>> = {
+  empirical: {
+    anchor: 'findings',
+    heading: 'Studies that tried it again',
+    caption: 'Each study on record, and what it found',
+    study: 'Study',
+    data: 'Data',
+    own: 'Shares an author with the paper',
+    says: 'What was tested',
+    advice:
+      'A paper often reports several findings, and a later study may test only one of them. A study that did not find the effect does not prove that there is none: its people, place or methods can differ. A study that did find it does not prove the explanation behind it.',
+  },
+  computational: {
+    anchor: 'results',
+    heading: 'Who checked it',
+    caption: 'Each check on record, and what came out',
+    study: 'Check',
+    data: 'How',
+    own: 'By the people who reported it',
+    says: 'What was reported',
+    advice:
+      'Getting the same result shows that the code or the test does what was reported. It does not show that the method is a good one, or that it works elsewhere. Another result does not prove a mistake either: a different version, setting or machine can be the reason.',
   },
 };
 const NOTICES: Readonly<Record<string, string>> = {
@@ -53,17 +105,23 @@ const NOTICES: Readonly<Record<string, string>> = {
   reinstated: 'The paper was retracted and later reinstated',
 };
 
-export function isFinding(index: SiteIndex, problem: Problem): boolean {
+function kindOf(index: SiteIndex, problem: Problem): Kind | null {
   const [first] = index.fieldsByProblem.get(problem.id) ?? [];
-  return first !== undefined && must(index.fields, first.field_id).tier === 'empirical';
+  const tier: Tier | null = first ? must(index.fields, first.field_id).tier : null;
+  return tier === 'empirical' || tier === 'computational' ? tier : null;
+}
+
+export function isFinding(index: SiteIndex, problem: Problem): boolean {
+  return kindOf(index, problem) !== null;
 }
 
 /** The one paper that a finding was reported in. */
 function paperOf(index: SiteIndex, problem: Problem) {
-  if (!isFinding(index, problem)) return null;
+  const kind = kindOf(index, problem);
+  if (!kind) return null;
   const [statement] = index.statementsByProblem.get(problem.id) ?? [];
   const [link] = index.claimLinksByStatement.get(statement?.id ?? '') ?? [];
-  return statement && link ? { statement, claim: must(index.claims, link.claim_id) } : null;
+  return statement && link ? { kind, statement, claim: must(index.claims, link.claim_id) } : null;
 }
 
 /** "Bem (2011)", or null when this is not a finding. */
@@ -72,7 +130,7 @@ export function authorsOf(index: SiteIndex, problem: Problem): string | null {
   return paper && (partyOf(index, paper.claim.id)?.names ?? null);
 }
 
-function repeatStudy(row: Evidence): RepeatStudy[] {
+function repeatStudy(kind: Kind, row: Evidence): RepeatStudy[] {
   const { success, data } = repeatSchema.safeParse(row.details_json);
   if (!success) return [];
   const { repeat, result, shares_authors: shares } = data;
@@ -83,9 +141,10 @@ function repeatStudy(row: Evidence): RepeatStudy[] {
       by: data.by,
       title: data.title,
       url: row.url,
-      data: DATA[repeat],
+      data: DATA[kind][repeat],
+      got: data.got ?? null,
       mark,
-      result: result === null ? 'No clear result' : RESULTS[repeat][result],
+      result: result === null ? 'No clear result' : RESULTS[kind][repeat][result],
       sameAuthors: shares === null ? 'Not known' : shares ? 'Yes' : 'No',
     },
   ];
@@ -100,7 +159,7 @@ function noticeText(entry: VectorEntry): string {
 export function buildFinding(index: SiteIndex, problem: Problem): Finding | null {
   const paper = paperOf(index, problem);
   if (!paper) return null;
-  const { statement, claim } = paper;
+  const { kind, statement, claim } = paper;
   const { headline_rule, headline_text } = headlineOf(index, statement);
   const notice = must(index.evaluated, claim.id).vector.retracted?.entries.at(-1);
   const wording = (index.versionsByStatement.get(statement.id) ?? []).at(-1);
@@ -109,6 +168,7 @@ export function buildFinding(index: SiteIndex, problem: Problem): Finding | null
   // With only a title to go by, the wording repeats what the heading says.
   const isDescribed = wording?.context_json.basis === 'description';
   return {
+    words: WORDS[kind],
     paper: { by: authorsOf(index, problem) ?? 'The authors', url: claim.source_url },
     status: statusOfRule(headline_rule).slug,
     headline: headline_text,
@@ -117,6 +177,6 @@ export function buildFinding(index: SiteIndex, problem: Problem): Finding | null
       isDescribed && wording.body && source
         ? { text: wording.body, url: source.home_url, source: source.name }
         : null,
-    repeats: (index.evidenceByClaim.get(claim.id) ?? []).flatMap(repeatStudy),
+    repeats: (index.evidenceByClaim.get(claim.id) ?? []).flatMap((row) => repeatStudy(kind, row)),
   };
 }

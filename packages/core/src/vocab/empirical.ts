@@ -10,6 +10,10 @@ export const empirical = {
     'disputed',
     'refuted',
     'retracted',
+    // An official assessment rates how sure it is. It confirms nothing.
+    'assessed_high',
+    'assessed_medium',
+    'assessed_low',
   ],
   /** A paper reports a finding. A repeat of it is a check of that claim, not a claim of its own. */
   effects: ['reports'],

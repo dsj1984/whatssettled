@@ -15,6 +15,7 @@ import { PaperReader, READING_CAP_USD } from './discover/reader.ts';
 import { createPaperReader } from './discover/reading.ts';
 import { discoverState } from './discover/state.ts';
 import { ingest, type SourceReport } from './ingest.ts';
+import { GitHubIssues } from './issues.ts';
 import { replay } from './replay.ts';
 import {
   formatClaims,
@@ -27,6 +28,11 @@ import { readCuration } from './resolve/curation.ts';
 import { resolve } from './resolve/index.ts';
 import { answerQueue, isAnswer, showQueue } from './resolve/show-queue.ts';
 import { isScaffoldKind, scaffoldAdapter } from './scaffold.ts';
+import { GitHub } from './scout/github.ts';
+import { Scout } from './scout/index.ts';
+import { createJudge } from './scout/judge.ts';
+import { proposals, proposalText, propose } from './scout/report.ts';
+import { scoutState } from './scout/state.ts';
 import { SnapshotFolder } from './snapshot.ts';
 
 const USAGE = `Usage:
@@ -36,6 +42,7 @@ const USAGE = `Usage:
   pnpm resolve [--data dir]
   pnpm claims [--data dir]
   pnpm discover [--data dir] [--send]
+  pnpm scout [--data dir]
   pnpm derive [--data dir]
   pnpm queue [<id> same|variant|different] [--data dir]
   pnpm adapter:new <id> --kind git|json-api|file
@@ -44,6 +51,7 @@ resolve matches the saved entries of all sources and gives problems their IDs.
 claims attaches claims and the checks of them to those problems.
 discover looks for new papers about those problems and collects what the reader said.
 With --send it only sends what waits for the reader, which costs money.
+scout looks once a month for repositories that could become a source, which costs money.
 derive computes disagreements, headlines and changes from what is saved.
 queue shows possible matches that need a person, or saves an answer.
 
@@ -186,9 +194,13 @@ async function runClaims(args: string[]): Promise<void> {
   console.log(formatClaims(await linkClaims({ store, adapters, curation })));
 }
 
-/** The reader is an outside service like any source: when it fails, that is an alert. */
-async function askReader(work: () => Promise<number>, unit: string): Promise<SourceReport> {
-  const base = { sourceId: 'paper-reader', notes: [], statusChanges: [], degraded: false };
+/** An outside service is like any source: when it fails, that is an alert. */
+async function attempt(
+  sourceId: string,
+  unit: string,
+  work: () => Promise<number>,
+): Promise<SourceReport> {
+  const base = { sourceId, notes: [], statusChanges: [], degraded: false };
   try {
     return { ...base, outcome: 'ok', counts: { [unit]: await work() }, problems: [] };
   } catch (error) {
@@ -208,6 +220,7 @@ async function runDiscover(args: string[]): Promise<void> {
   const store = new RecordStore(values.data);
   const data = await store.readAll();
   const state = await discoverState.read(store.root);
+  const scouted = await scoutState.read(store.root);
   const save = async () => {
     forgetUnlinkedPapers(data, state);
     await store.write('sources', data.sources);
@@ -228,21 +241,58 @@ async function runDiscover(args: string[]): Promise<void> {
       state,
       save,
       model: createPaperReader(),
+      otherCharges: () => scouted.batches,
       files: createReferenceReader(createHttpClient({ minIntervalMs: 100 })),
       log: console.log,
     });
     reports.push(
       values.send
-        ? await askReader(() => reader.send(), 'sent')
-        : await askReader(() => reader.collect(), 'read'),
+        ? await attempt('paper-reader', 'sent', () => reader.send())
+        : await attempt('paper-reader', 'read', () => reader.collect()),
     );
   } else console.log('ANTHROPIC_API_KEY is not set, so no paper is read.');
   console.log(formatReport(reports));
-  const spent = spentInMonth(state.batches, new Date());
+  const spent = spentInMonth([...state.batches, ...scouted.batches], new Date());
   console.log(
     `${data.paper_problems.length} links to papers, ${state.leads.length} waiting to be read. Reading cost $${spent.toFixed(3)} of $${READING_CAP_USD} this month.`,
   );
   await alert(reports);
+}
+
+async function runScout(args: string[]): Promise<void> {
+  const { store } = readDataArgs(args);
+  const { ALERTS_TOKEN: token, ANTHROPIC_API_KEY, GITHUB_REPOSITORY: repository } = process.env;
+  if (!ANTHROPIC_API_KEY) {
+    console.log('ANTHROPIC_API_KEY is not set, so nothing is searched.');
+    return;
+  }
+  const state = await scoutState.read(store.root);
+  const papers = await discoverState.read(store.root);
+  const save = () => scoutState.write(store.root, state);
+  const scout = new Scout({
+    data: await store.readAll(),
+    state,
+    save,
+    github: new GitHub(createHttpClient({ minIntervalMs: 1000 }), token),
+    model: createJudge(),
+    otherCharges: () => papers.batches,
+    log: console.log,
+  });
+  const report = await attempt('source-scout', 'proposed', async () => {
+    await scout.collect();
+    const fresh = state.judged.filter((each) => !each.reported);
+    if (fresh.length > 0) console.log(proposalText(proposals(fresh), fresh.length));
+    const proposed =
+      token && repository
+        ? await propose(state.judged, new Date(), new GitHubIssues({ repository, token }))
+        : 0;
+    await save();
+    await scout.search();
+    await scout.send();
+    return proposed;
+  });
+  console.log(formatReport([report]));
+  await alert([report]);
 }
 
 async function runDerive(args: string[]): Promise<void> {
@@ -268,6 +318,7 @@ try {
   else if (command === 'resolve') await runResolve(rest);
   else if (command === 'claims') await runClaims(rest);
   else if (command === 'discover') await runDiscover(rest);
+  else if (command === 'scout') await runScout(rest);
   else if (command === 'derive') await runDerive(rest);
   else if (command === 'queue') await runQueue(rest);
   else if (command === 'new') await runNew(rest);

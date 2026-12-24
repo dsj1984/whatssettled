@@ -39,6 +39,6 @@ describe('mammal-diversity', () => {
     const facts = emitFacts(adapter, record);
     expect(facts.page?.title).toBe('Is the Red Wolf a species of its own?');
     expect(facts.positions[0]?.value).toMatch(/^(?:confirmed|disputed)$/);
-    expect(facts.refs.filter((ref) => ref.relation === 'cites').length).toBeGreaterThan(0);
+    expect(JSON.stringify(facts.statements[0]?.context_json)).toContain('https://doi.org/10.');
   });
 });

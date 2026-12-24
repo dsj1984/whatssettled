@@ -1,0 +1,83 @@
+import { beforeEach, describe, expect, it } from 'vitest';
+import { deriveDiscrepancies } from './discrepancy.ts';
+import { World } from './testing.ts';
+
+let world: World;
+beforeEach(() => {
+  world = new World();
+  for (const field of world.data.fields) field.tier = 'empirical';
+});
+
+/** The headline when each source says one of these. */
+function headline(...values: string[]) {
+  values.forEach((value, i) => {
+    world.position('abcdef'.charAt(i), value);
+  });
+  world.data.discrepancies.push(...deriveDiscrepancies(world.data, '2027-01-01T00:00:00.000Z'));
+  return world.headline;
+}
+
+describe('a page that rests on lists', () => {
+  it.each([
+    [['confirmed'], 'E8', 'Listed as confirmed by Registry A.'],
+    [['confirmed', 'confirmed'], 'E8', 'Listed as confirmed by Registry A and Registry B.'],
+    [['refuted'], 'E2', 'Listed as refuted by Registry A.'],
+    [['retracted'], 'E16', 'Listed as retracted by Registry A.'],
+    [['not_replicated'], 'E15', 'Tried again and not found, according to Registry A.'],
+    [['disputed'], 'E14', 'Listed as disputed by Registry A.'],
+    [['mixed'], 'E14', 'Listed with mixed results by Registry A.'],
+    [['candidate'], 'E12', 'Listed as a candidate by Registry A. Not confirmed yet.'],
+    [['assessed_high'], 'E18', 'Stated with high confidence by Registry A.'],
+    [
+      ['assessed_high', 'assessed_low'],
+      'E18',
+      'Stated with high confidence by Registry A, and with low confidence by Registry B.',
+    ],
+    [
+      ['confirmed', 'refuted'],
+      'E13',
+      'Sources disagree. Registry A says confirmed, and Registry B says refuted.',
+    ],
+    [
+      ['reported', 'disputed'],
+      'E13',
+      'Sources disagree. Registry A says reported, and Registry B says disputed.',
+    ],
+    [
+      ['confirmed', 'candidate'],
+      'E8',
+      'Listed as confirmed by Registry A. 1 source still says candidate.',
+    ],
+    [['reported'], 'E9', 'Reported. We know of no outside check.'],
+    [['reported', 'not_replicated'], 'E15', 'Tried again and not found, according to Registry B.'],
+  ])('%j gives %s', (values, rule, text) => {
+    expect(headline(...values)).toEqual([rule, text]);
+  });
+
+  it('names who gives the verdict, and not the list that passes it on', () => {
+    world.position('a', 'confirmed');
+    world.position('a', 'refuted', { record: 'second' });
+    const [first, second] = world.data.positions;
+    if (!first || !second) throw new Error('No positions');
+    first.said_by = 'outsider';
+    second.said_by = 'journal';
+    expect(headline()).toEqual([
+      'E13',
+      'Sources disagree. The outsider says confirmed, and The journal says refuted.',
+    ]);
+    expect(world.data.discrepancies).toHaveLength(1);
+  });
+});
+
+describe('disagreements between lists', () => {
+  it.each([
+    [['confirmed', 'refuted'], 1],
+    [['confirmed', 'candidate'], 1],
+    [['confirmed', 'reported'], 0],
+    [['reported', 'not_replicated'], 0],
+    [['assessed_high', 'assessed_medium'], 0],
+  ])('%j make %i', (values, count) => {
+    headline(...values);
+    expect(world.data.discrepancies).toHaveLength(count);
+  });
+});

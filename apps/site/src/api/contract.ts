@@ -44,12 +44,13 @@ const stamp = {
 };
 
 export const headline = z
-  .strictObject({ rule: z.string().regex(/^[EH]\d+$/), text })
+  .strictObject({ rule: z.string().regex(/^[CEH]\d+$/), text })
   .describe('What the evidence adds up to. The rules are at https://whatssettled.com/how-it-works');
 
 export const positionOut = z
   .strictObject({
     source: text,
+    said_by: text.nullable().describe('Who said it, when the source passes it on'),
     value: position.shape.value,
     original_word: text.describe("The source's own word"),
     independent: z.boolean().describe('False when the source copied another one'),
@@ -70,6 +71,10 @@ const nullableByDimension = <T extends z.ZodType>(cell: T) =>
       z.ZodNullable<T>
     >,
   );
+
+const caution = text
+  .nullable()
+  .describe('Set for anything about medicine or health. Show it above what you take from here');
 
 const claimState = z.enum(['live', 'withdrawn', 'refuted', 'superseded']);
 const level = z
@@ -168,6 +173,7 @@ export const status = z.strictObject({
     .describe('How the sources disagree about any of the statements you asked about'),
   other_statements: z.array(statementLink).describe('The rest of the problem'),
   advice: z.enum(Object.values(ADVICE)),
+  caution,
   url,
   ...stamp,
 });
@@ -253,6 +259,7 @@ const problemLink = z.strictObject({ id: problemId, title: text, url });
 export const problemItem = problemLink.extend({
   fields: z.array(text),
   tier: z.enum(TIERS),
+  caution,
   headlines: z
     .array(z.strictObject({ statement: statementId, label: text, ...headline.shape }))
     .describe('One for each main statement'),

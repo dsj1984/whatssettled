@@ -51,6 +51,26 @@ describe('the page of a finding', () => {
   });
 });
 
+describe('the page of a computed result', () => {
+  it('says what the check measured, in words that are not about studies of people', () => {
+    const problem = states.data.problems.find((row) => row.id === 'P962');
+    const result = problem && buildFinding(states, problem);
+    expect(result).toMatchObject({
+      status: 'not-found-again',
+      headline: 'Reported, but an outside check did not get the same result.',
+      words: { heading: 'Who checked it' },
+      repeats: [
+        {
+          result: 'Got another result',
+          data: 'The same code, test or steps',
+          got: 'Scored 61.2%. Reported: 70.3%.',
+          mark: 'problem',
+        },
+      ],
+    });
+  });
+});
+
 it('a question of mathematics has no such page and nobody who reported it', () => {
   const problem = states.data.problems.find((row) => row.id === 'P900');
   expect(problem && [buildFinding(states, problem), authorsOf(states, problem)]).toEqual([

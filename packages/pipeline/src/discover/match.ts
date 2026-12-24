@@ -84,11 +84,10 @@ export class Matcher {
 
   constructor(data: Pick<Dataset, 'problems' | 'aliases' | 'fields' | 'problem_fields'>) {
     // The titles of findings are titles of papers. "The bystander problem" names no conjecture.
-    const empirical = new Set(
-      data.fields.filter((row) => row.tier === 'empirical').map((row) => row.id),
-    );
+    // Titles in other fields, such as "Kepler-22 b", name no problem at all.
+    const others = new Set(data.fields.filter((row) => row.tier !== 'formal').map((row) => row.id));
     const findings = new Set(
-      data.problem_fields.filter((row) => empirical.has(row.field_id)).map((row) => row.problem_id),
+      data.problem_fields.filter((row) => others.has(row.field_id)).map((row) => row.problem_id),
     );
     const active = new Set(
       data.problems

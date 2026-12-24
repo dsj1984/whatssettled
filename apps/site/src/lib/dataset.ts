@@ -1,4 +1,10 @@
-import { currentPositions, type Dataset, evaluateClaims, versionNumber } from '@whatssettled/core';
+import {
+  currentPositions,
+  type Dataset,
+  evaluateClaims,
+  medicalProblems,
+  versionNumber,
+} from '@whatssettled/core';
 import { survivorOf } from './problem-paths.ts';
 
 export interface DataInfo {
@@ -58,6 +64,8 @@ export function indexDataset(data: Dataset, info: DataInfo) {
     status: keyed(data.statement_status, (s) => s.statement_id),
     recordVersions: keyed(data.source_record_versions, (v) => v.id),
     statementVersions,
+    /** Problems that the extra rules for medicine hold for. */
+    medical: medicalProblems(data),
     fieldsByProblem: grouped(data.problem_fields, (f) => f.problem_id),
     aliasesByProblem: grouped(data.aliases, (a) => a.problem_id),
     statementsByProblem: grouped(

@@ -7,3 +7,9 @@ useDefault = true
 description = "Public Web Analytics token"
 regexTarget = "secret"
 regexes = ['''^6fd2218de1804a889a2cc955eeca4de6$''']
+
+# "AR6-WGII-Chapter2" is how climate scientists cite a chapter of a report.
+[[allowlists]]
+description = "Names of chapters in reports of the IPCC"
+regexTarget = "secret"
+regexes = ['''^(?:AR[1-9]|TAR|SR1\.5|SRCCL|SROCC)(?:-[A-Za-z0-9]+)+$''']

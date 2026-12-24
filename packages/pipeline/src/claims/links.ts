@@ -1,17 +1,21 @@
-import type { IdLedger } from '@whatssettled/core';
-import { compareText, type Dataset, type Row } from '@whatssettled/core';
+import {
+  type ClaimEffect,
+  compareText,
+  type Dataset,
+  type IdLedger,
+  type Row,
+} from '@whatssettled/core';
 import type { Entry } from '../resolve/entries.ts';
-import { FINDINGS_ANCHOR, findingKey } from '../resolve/findings.ts';
+import { findingKey } from '../resolve/findings.ts';
 import { FORMAL_ANCHOR } from '../resolve/groups.ts';
+import { pageKey } from '../resolve/listed.ts';
 import type { ClaimGroup } from './groups.ts';
-
-export type Effect = 'proves' | 'disproves' | 'partial' | 'independent' | 'reports';
 
 /** One claim about one statement, and the rule that says so. SPEC 3.6. */
 export interface Link {
   readonly statementId: string;
-  readonly effect: Effect;
-  readonly rule: 'A5' | 'A8' | 'curated';
+  readonly effect: ClaimEffect;
+  readonly rule: 'A5' | 'A8' | 'A9' | 'curated';
 }
 
 export interface FoundLinks {
@@ -38,21 +42,34 @@ export function statementsByName(
   return names;
 }
 
-/** The statement of a finding, for a claim that a paper makes about it. Rule A8. */
-export function findingLink(
-  { root }: ClaimGroup,
+/**
+ * The statements of pages that sources asked for: a tested paper (rule A8), the page of
+ * the record that makes the claim, and any page a claim names by its key (rule A9).
+ */
+export function pageLinks(
+  { members, about }: ClaimGroup,
   ledger: IdLedger,
   active: ReadonlySet<string>,
-): Link | null {
-  if (!isFinding(root.entry)) return null;
-  const statementId = ledger.find(findingKey(root.entry));
-  return statementId !== null && active.has(statementId)
-    ? { statementId, effect: 'reports', rule: 'A8' }
-    : null;
-}
-
-export function isFinding(entry: Entry): boolean {
-  return entry.sourceId === FINDINGS_ANCHOR;
+): Link[] {
+  const links = new Map<string, Link>();
+  const add = (key: string, effect: ClaimEffect, rule: Link['rule']) => {
+    const statementId = ledger.find(key);
+    if (statementId !== null && active.has(statementId)) {
+      links.set(statementId, { statementId, effect, rule });
+    }
+  };
+  for (const { entry } of members) {
+    if (entry.isPaper) add(findingKey(entry), 'reports', 'A8');
+    const { page, positions } = entry.facts;
+    // A claim about a question of mathematics has to say what it does to it.
+    const isFormal = positions.some((position) => position.tier === 'formal');
+    if (page && !isFormal) add(pageKey(page.key), 'reports', 'A9');
+  }
+  for (const subject of about) {
+    // Which words a tier allows is checked for all links when the database is built.
+    if ('page' in subject) add(pageKey(subject.page), subject.effect as ClaimEffect, 'A9');
+  }
+  return [...links.values()];
 }
 
 /** A file on GitHub at any version, or null for a link to anything else. */
@@ -99,7 +116,7 @@ function keysOfClaim(group: ClaimGroup): Set<string> {
 }
 
 /** What a proof of the declaration says about the problem, in the registry's own reading. */
-function effectOf(entry: Entry): Effect {
+function effectOf(entry: Entry): ClaimEffect {
   const value = entry.facts.positions[0]?.value;
   return value === 'disproved' ? 'disproves' : value === 'independent' ? 'independent' : 'proves';
 }
@@ -116,10 +133,12 @@ export function findLinks(
   const links = new Map<ClaimGroup, Map<string, Link>>(groups.map((group) => [group, new Map()]));
   const unknown: string[] = [];
   /** How curated links read a statement, for one that the registry negated or left unsaid. */
-  const reading = new Map<string, Effect>();
+  const reading = new Map<string, ClaimEffect>();
   const inFile = statementsInFile(entries, statementOf);
   for (const group of groups) {
-    for (const { lean_name, file, effect } of group.about) {
+    for (const subject of group.about) {
+      if ('page' in subject) continue;
+      const { lean_name, file, effect } = subject;
       const statementId = file === null ? statementOf.get(lean_name) : inFile(file, lean_name);
       if (statementId === undefined) {
         unknown.push(`${group.ref} is about ${lean_name}`);

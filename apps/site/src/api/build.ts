@@ -4,6 +4,7 @@ import {
   compareText,
   DISCREPANCY_TYPES,
   type Discrepancy,
+  NOT_MEDICAL_ADVICE,
   type Position as PositionRow,
   type Problem,
   problemPath,
@@ -50,6 +51,7 @@ export function positionOut(index: SiteIndex, row: PositionRow): Position {
   const version = index.recordVersions.get(row.source_record_version_id ?? '');
   return {
     source: row.source_id,
+    said_by: row.said_by && actorName(index, row.said_by),
     value: row.value,
     original_word: row.original_word,
     independent: upstream === null,
@@ -169,6 +171,7 @@ function problemItem(index: SiteIndex, problem: Problem): ProblemItem {
     url: problemUrl(problem),
     fields,
     tier: first.tier,
+    caution: index.medical.has(problem.id) ? NOT_MEDICAL_ADVICE : null,
     headlines: leadStatements(index, problem.id).map((statement) => ({
       statement: statement.id,
       label: statement.label,

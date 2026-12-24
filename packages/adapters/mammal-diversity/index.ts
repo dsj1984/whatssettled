@@ -1,6 +1,7 @@
 import {
   animalNameKey,
   defineAdapter,
+  doiUrl,
   normalizeDoi,
   parseCsv,
   type RawItem,
@@ -102,6 +103,7 @@ export const adapter = defineAdapter({
         key: `animal-species:${key}`,
         title: `Is the ${common} a species of its own?`,
         names: [common, name],
+        label: 'The species',
         // Ecology, Evolution, Behavior and Systematics.
         subfields: ['1105'],
         opens: true,
@@ -123,6 +125,7 @@ export const adapter = defineAdapter({
               { name: 'First described', value: `${author}, ${year}` },
               ...(countries.length > 0 ? [{ name: 'Lives in', value: countries.join(', ') }] : []),
               ...(note ? [{ name: `Note by the ${manifest.name}`, value: note }] : []),
+              ...cites.map((doi) => ({ name: 'Paper it cites', value: doi, url: doiUrl(doi) })),
             ],
           },
           license_spdx: manifest.license.spdx,
@@ -138,10 +141,7 @@ export const adapter = defineAdapter({
           asserted_at: null,
         },
       ],
-      refs: [
-        { scheme: 'animal-name', value: key, relation: 'same' },
-        ...cites.map((value) => ({ scheme: 'doi', value, relation: 'cites' }) as const),
-      ],
+      refs: [{ scheme: 'animal-name', value: key, relation: 'same' }],
     };
   },
 

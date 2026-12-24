@@ -43,7 +43,7 @@ export const positionInput = z.strictObject({
   original_word: text,
   source_url: webUrl,
   asserted_at: sourceDate.nullable(),
-  /** Who said it, when a source passes on the verdicts of several groups. An actor of the record. */
+  /** An actor of this record, when the source passes on the verdict of somebody else. */
   said_by: text.nullable().default(null),
 });
 
@@ -88,15 +88,48 @@ export const actorInput = z.strictObject({
 });
 
 /** What a claim says about a statement, for a source that names the statement itself. */
-export const claimSubject = z.strictObject({
+const leanSubject = z.strictObject({
   lean_name: text,
   /** The file in Formal Conjectures, when the source gives the name without its namespace. */
   file: text.nullable().default(null),
   effect: z.enum(['proves', 'disproves', 'partial', 'independent']),
 });
+/** The same for a page that a source made. The effect is a word of the page's tier. */
+const pageSubject = z.strictObject({ page: text, effect: text });
+export const claimSubject = z.union([leanSubject, pageSubject]);
+
+/**
+ * Asks for a page with one statement about the thing this record lists. Leave it out
+ * for a source that only says something about problems that others list.
+ */
+export const pageInput = z.strictObject({
+  /**
+   * Names the thing itself in a scheme that others can use too, such as
+   * `exoplanet:kepler-22-b`. Records with the same key share a page, whatever their
+   * source. It decides the number of the page, so it must never change.
+   */
+  key: z.string().regex(/^[a-z][a-z0-9-]*:\S(?:.*\S)?$/),
+  title: text,
+  /** Other names that readers may search for. */
+  names: z.array(text).default([]),
+  /** What the one statement is called. */
+  label: text.default('The claim'),
+  /**
+   * Subfields in OpenAlex, such as `3103`, the main one first, all of one tier. Also
+   * classes of the MSC for mathematics, such as `msc:68`, and fields that OpenAlex does
+   * not have, such as `own:verified-software`. The tables are in core/src/fields.ts.
+   */
+  subfields: z.array(z.string().regex(/^(?:\d{4}|msc:\d{2}[A-Z]?|own:[a-z-]+)$/)).min(1),
+  /** False for a record that adds to a page and is no reason to have one. */
+  opens: z.boolean().default(true),
+});
 
 export const claimInput = z.strictObject({
-  /** Names the claim within this record. Others refer to it as `{record ID}#{key}`. */
+  /**
+   * Names the claim within this record. Others refer to it as `{record ID}#{key}`. The
+   * key `paper` means the paper that the record's own ID stands for, such as a DOI. It is
+   * one claim, however many sources list it, and others refer to it as `paper:{ID}`.
+   */
   key: text,
   kind: z.enum(['result', 'fidelity', 'relation']),
   title: text,
@@ -148,17 +181,6 @@ export const reviewInput = z.strictObject({
   reviewed_at: sourceDate.nullable(),
 });
 
-/** The page a record belongs on. Records with the same key share one. */
-export const pageInput = z.strictObject({
-  key: text,
-  title: text,
-  names: z.array(text).default([]),
-  /** Numbers of OpenAlex subfields. */
-  subfields: z.array(z.string().regex(/^\d{4}$/)).min(1),
-  /** False for a record that adds to a page and never creates one. */
-  opens: z.boolean(),
-});
-
 export const factsSchema = z
   .strictObject({
     page: pageInput.nullable().default(null),
@@ -189,6 +211,7 @@ export const factsSchema = z
       ...facts.claims.flatMap((claim) => claim.actor_ids),
       ...facts.assertions.map((assertion) => assertion.actor_id),
       ...facts.reviews.map((review) => review.reviewer_id),
+      ...facts.positions.flatMap((position) => position.said_by ?? []),
     ];
     for (const id of new Set(named)) {
       if (!actors.has(id)) problem(`no actor has the ID ${id}`);
@@ -198,6 +221,9 @@ export const factsSchema = z
       if (evidence_key !== null && !evidence.has(`${claim_key} ${evidence_key}`)) {
         problem(`no evidence of ${claim_key} has the key ${evidence_key}`);
       }
+    }
+    if (facts.page?.opens && facts.statements.length !== 1) {
+      problem('a record that opens a page needs exactly one statement');
     }
     for (const { tier, value } of facts.positions) {
       if (!isPositionValue(tier, value)) problem(`${value} is not a ${tier} position`);
@@ -212,6 +238,7 @@ export type PrizeInput = z.output<typeof prizeInput>;
 export type ExternalRef = z.output<typeof externalRef>;
 export type ActorInput = z.output<typeof actorInput>;
 export type ReviewInput = z.output<typeof reviewInput>;
+export type PageInput = z.output<typeof pageInput>;
 export type ClaimInput = z.output<typeof claimInput>;
 export type EvidenceInput = z.output<typeof evidenceInput>;
 export type AssertionInput = z.output<typeof assertionInput>;

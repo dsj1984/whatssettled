@@ -41,12 +41,12 @@ configuration from code that is already merged.
 
 ## Domains and DNS
 
-All three domains use Cloudflare's name servers.
+All four domains use Cloudflare's name servers.
 
 | Host | Answered by |
 | --- | --- |
 | `whatssettled.com` | Custom domain of the Worker `whatssettled` |
-| `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com` | Custom domains of the Worker `whatssettled-redirects`, which sends each to the same path on `whatssettled.com` |
+| `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com`, `whatissettled.com`, `www.whatissettled.com` | Custom domains of the Worker `whatssettled-redirects`, which sends each to the same path on `whatssettled.com` |
 
 Cloudflare creates the DNS records and certificates when a Worker with a custom
 domain is deployed. None are created by hand.

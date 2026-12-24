@@ -1,0 +1,91 @@
+import type { Headline, HeadlineInput, Listed } from './headline.ts';
+import { dissentSentence, listNames } from './names.ts';
+
+/** How a sentence reports each word. The order is the one they are named in. */
+const SAYS = {
+  reported: 'reported',
+  confirmed: 'confirmed',
+  refuted: 'refuted',
+  retracted: 'retracted',
+  not_replicated: 'not found again',
+  disputed: 'disputed',
+  mixed: 'mixed results',
+} as const;
+type Word = keyof typeof SAYS;
+
+const CONFIDENCE = {
+  assessed_high: 'high',
+  assessed_medium: 'medium',
+  assessed_low: 'low',
+} as const;
+
+function namesFor(listed: readonly Listed[], value: string): string[] {
+  return [...new Set(listed.filter((each) => each.value === value).map(({ name }) => name))].sort();
+}
+
+/**
+ * Applies the first matching rule for a page that rests on what lists say, and not on
+ * a paper of our own. SPEC 4.11. Null when no list gives a verdict.
+ */
+export function listedHeadline({
+  listed,
+  dissent,
+}: Pick<HeadlineInput, 'listed' | 'dissent'>): Headline | null {
+  const by = (value: string) => namesFor(listed, value);
+  const headline = (rule: Headline['rule'], text: string): Headline => ({
+    rule,
+    text: `${text}${dissentSentence(dissent)}`,
+    best_claim: null,
+  });
+
+  const said = (Object.keys(SAYS) as Word[]).filter((word) => by(word).length > 0);
+  const doubts = said.filter((word) => word !== 'confirmed' && word !== 'reported');
+  // A report nobody could repeat is no disagreement between lists. A denied one is.
+  const denied = doubts.includes('refuted') || doubts.includes('disputed');
+  const isOpposed = said.includes('confirmed')
+    ? doubts.length > 0
+    : said.includes('reported') && denied;
+  if (isOpposed) {
+    const parts = said.map((word) => {
+      const names = by(word);
+      return `${listNames(names)} ${names.length === 1 ? 'says' : 'say'} ${SAYS[word]}`;
+    });
+    const last = parts.pop();
+    // The sentence already names who differs, so a second one would repeat it.
+    const text = `Sources disagree. ${parts.join(', ')}, and ${last}.`;
+    return { rule: 'E13', text, best_claim: null };
+  }
+  const [doubt] = doubts;
+  if (said.includes('confirmed')) {
+    return headline('E8', `Listed as confirmed by ${listNames(by('confirmed'))}.`);
+  }
+  if (doubt) {
+    const names = listNames(by(doubt));
+    switch (doubt) {
+      case 'refuted':
+        return headline('E2', `Listed as refuted by ${names}.`);
+      case 'retracted':
+        return headline('E16', `Listed as retracted by ${names}.`);
+      case 'not_replicated':
+        return headline('E15', `Tried again and not found, according to ${names}.`);
+      case 'disputed':
+        return headline('E14', `Listed as disputed by ${names}.`);
+      default:
+        return headline('E14', `Listed with mixed results by ${names}.`);
+    }
+  }
+
+  const ratings = Object.entries(CONFIDENCE).flatMap(([value, confidence]) => {
+    const names = by(value);
+    return names.length > 0 ? [`with ${confidence} confidence by ${listNames(names)}`] : [];
+  });
+  if (ratings.length > 0) return headline('E18', `Stated ${ratings.join(', and ')}.`);
+
+  // Every list is waiting, so none of them is behind another.
+  if (by('candidate').length > 0) {
+    const text = `Listed as a candidate by ${listNames(by('candidate'))}. Not confirmed yet.`;
+    return { rule: 'E12', text, best_claim: null };
+  }
+  // They only report it, and the paper itself may have more to say.
+  return null;
+}

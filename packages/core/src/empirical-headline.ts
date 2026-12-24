@@ -1,10 +1,11 @@
 import type { Headline, HeadlineInput } from './headline.ts';
 import { compareText } from './json.ts';
+import { listedHeadline } from './listed-headline.ts';
 import type { VectorEntry } from './records.ts';
 import type { StatementClaim } from './statement-claims.ts';
 
-/** What the studies on record add up to, leaving out those that share an author with the paper. */
-function outsideResults(entries: readonly VectorEntry[]): Set<string> {
+/** What the studies on record add up to, leaving out those by the people behind the claim. */
+export function outsideResults(entries: readonly VectorEntry[]): Set<string> {
   return new Set(entries.filter((entry) => !entry.by_claimant).map((entry) => entry.value));
 }
 
@@ -30,8 +31,11 @@ function repeatHeadline(repeats: readonly VectorEntry[]): [Headline['rule'], str
 /**
  * Applies the first matching rule of the table in SPEC 4.11. The words are about
  * the paper, because sources pair a repeat with a paper and not with one finding.
+ * Where lists give a verdict, theirs comes first.
  */
 export function empiricalHeadline(input: HeadlineInput): Headline {
+  const fromLists = listedHeadline(input);
+  if (fromLists) return fromLists;
   const [paper]: readonly StatementClaim[] = input.claims.toSorted((a, b) =>
     compareText(a.id, b.id),
   );
