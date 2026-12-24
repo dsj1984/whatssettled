@@ -1,4 +1,10 @@
-import { decodeEntities, defineAdapter, htmlToText, readStatus } from '@whatssettled/adapter-kit';
+import {
+  defineAdapter,
+  htmlToText,
+  readStatus,
+  wikiArticle,
+  wikiSection,
+} from '@whatssettled/adapter-kit';
 import { slugify } from '@whatssettled/core';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
@@ -24,22 +30,6 @@ const fieldsSchema = z.object({
   field: z.string().nullable(),
 });
 
-/** The part of the page below one heading, up to the next. */
-function section(html: string, id: string): string {
-  const start = html.indexOf(`<h2 id="${id}"`);
-  if (start === -1) throw new Error(`The page has no section ${id}`);
-  const end = html.indexOf('<h2 ', start + 1);
-  return html.slice(start, end === -1 ? undefined : end);
-}
-
-/** The article that a piece of the page opens with. Null for one that does not exist. */
-function article(html: string): string | null {
-  const [, tag = '', address = ''] = /^\s*(<a\b[^>]*\bhref="([^"]*)"[^>]*>)/.exec(html) ?? [];
-  if (/redlink=1|class="[^"]*\bnew\b/.test(tag)) return null;
-  const url = decodeEntities(address);
-  return /^https:\/\/en\.wikipedia\.org\/wiki\/[^?]+$/.test(url) ? encodeURI(decodeURI(url)) : null;
-}
-
 /** "Bieberbach conjecture, 1916" and "Hirsch conjecture (disproved 2010)" without the end. */
 function nameOf(html: string): string {
   const name = htmlToText(html)
@@ -51,19 +41,21 @@ function nameOf(html: string): string {
 }
 
 function provedIn(html: string) {
-  return [...section(html, PROVED).matchAll(/<tr\b[^>]*>(.*?)<\/tr>/gs)].flatMap(([, row = '']) => {
-    const cells = [...row.matchAll(/<td\b[^>]*>(.*?)<\/td>/gs)].map(([, cell = '']) => cell);
-    const [date = '', by = '', name = '', field = ''] = cells;
-    // The head of the table, and rows that somebody left empty.
-    if (htmlToText(name) === '') return [];
-    const year = htmlToText(date).replace(/ \([^)]*\)$/, '');
-    if (!(Number(/\d{4}/.exec(year)?.[0]) <= LAST_YEAR)) return [];
-    return [{ name, year, by: htmlToText(by), field: htmlToText(field), result: 'proved' }];
-  });
+  return [...wikiSection(html, PROVED).matchAll(/<tr\b[^>]*>(.*?)<\/tr>/gs)].flatMap(
+    ([, row = '']) => {
+      const cells = [...row.matchAll(/<td\b[^>]*>(.*?)<\/td>/gs)].map(([, cell = '']) => cell);
+      const [date = '', by = '', name = '', field = ''] = cells;
+      // The head of the table, and rows that somebody left empty.
+      if (htmlToText(name) === '') return [];
+      const year = htmlToText(date).replace(/ \([^)]*\)$/, '');
+      if (!(Number(/\d{4}/.exec(year)?.[0]) <= LAST_YEAR)) return [];
+      return [{ name, year, by: htmlToText(by), field: htmlToText(field), result: 'proved' }];
+    },
+  );
 }
 
 function disprovedIn(html: string) {
-  return [...section(html, REFUTED).matchAll(/<li\b[^>]*>(.*?)<\/li>/gs)].flatMap(
+  return [...wikiSection(html, REFUTED).matchAll(/<li\b[^>]*>(.*?)<\/li>/gs)].flatMap(
     ([, name = '']) =>
       htmlToText(name).includes('not a conjecture to start with')
         ? []
@@ -78,7 +70,7 @@ export const adapter = defineAdapter({
   parse(item) {
     return [...provedIn(item.body), ...disprovedIn(item.body)].map(({ name, ...fields }) => ({
       native_id: slugify(nameOf(name)),
-      url: article(name) ?? manifest.homeUrl,
+      url: wikiArticle(name) ?? manifest.homeUrl,
       title: nameOf(name),
       fields,
     }));

@@ -10,6 +10,9 @@ export const empirical = {
     'disputed',
     'refuted',
     'retracted',
+    // A reference work says that a puzzle was solved, or that science gave up a theory.
+    'solved_unspecified',
+    'discarded',
     // An official assessment rates how sure it is. It confirms nothing.
     'assessed_high',
     'assessed_medium',

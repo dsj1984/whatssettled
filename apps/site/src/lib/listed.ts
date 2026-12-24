@@ -58,6 +58,15 @@ const READING = {
   },
 } as const satisfies Partial<Record<Tier, Reading>>;
 
+/** For a question outside mathematics that a reference work calls settled. */
+const SETTLED_READING: Reading = {
+  text: 'We pass on what a reference work says. “Settled” means that it lists the question as answered, or the theory as given up. Science can still come back to it.',
+  anchor: 'lists',
+  link: 'How we read lists',
+  words: 'In its words',
+  isQuote: true,
+};
+
 /** A page that rests on what lists say, and neither on a proof nor on repeat studies. */
 export interface Listed {
   /** The status group, by its slug. */
@@ -93,6 +102,7 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   proved: 'listed',
   disproved: 'listed',
   solved_unspecified: 'listed',
+  discarded: 'listed',
   broken: 'problem',
   partly_broken: 'problem',
   attack_reported: 'problem',
@@ -140,10 +150,16 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const source = index.sources.get(record?.source_record_id.split(':')[0] ?? '');
   const { url, our_words: isOurs } = wording?.context_json ?? {};
   const isQuestion = tier === 'formal';
+  const status = statusOfRule(headline_rule).slug;
   const text = wording && wording.body !== problem.title ? wording.body : null;
   return {
-    reading: tier && tier in READING ? READING[tier as keyof typeof READING] : READING.empirical,
-    status: statusOfRule(headline_rule).slug,
+    reading:
+      status === 'settled' && !isQuestion
+        ? SETTLED_READING
+        : tier && tier in READING
+          ? READING[tier as keyof typeof READING]
+          : READING.empirical,
+    status,
     headline: headline_text,
     says:
       text !== null || isQuestion

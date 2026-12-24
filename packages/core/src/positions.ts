@@ -20,6 +20,7 @@ const VERDICTS: Readonly<Record<string, Verdict>> = {
   confirmed: 'settled',
   refuted: 'settled',
   retracted: 'settled',
+  discarded: 'settled',
 };
 
 export function verdictOf(value: string): Verdict | null {

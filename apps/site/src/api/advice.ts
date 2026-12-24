@@ -64,6 +64,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   I2: 'views',
   I3: 'views',
   I4: 'views',
+  I5: 'settled',
   E2: 'listed',
   E8: 'listed',
   E12: 'listed',
@@ -75,6 +76,8 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   E19: 'listed',
   E20: 'listed',
   E21: 'listed',
+  E22: 'settled',
+  E23: 'settled',
   C1: 'retracted',
   C2: 'reported',
   C3: 'reported',
@@ -83,6 +86,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   C6: 'reported',
   C7: 'reported',
   C8: 'reported',
+  C9: 'settled',
 };
 
 export const HEADLINE_RULES: readonly string[] = Object.keys(BY_RULE);

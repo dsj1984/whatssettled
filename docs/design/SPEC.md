@@ -145,6 +145,10 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `chronontology` | The API of the German Archaeological Institute | Once a month | The same, from a handful of handbooks | Root |
 | `thousand-theorems` | Git, one short file for each theorem | Once a day | Pages for proved theorems, positions | Root |
 | `solved-conjectures` | Wikipedia's list of conjectures, one page | Once a week | Pages for conjectures that were proved or disproved, positions | Root |
+| `solved-physics` | Wikipedia's list of unsolved problems in physics, the section on solved ones | Once a week | Pages for puzzles of physics and astronomy that were solved, positions | Root |
+| `discarded-theories` | Wikipedia's list of superseded theories, one page | Once a week | Pages for theories that science gave up, in eight subjects, positions | Root |
+| `deciphered-scripts` | Wikipedia's article on decipherment, one table | Once a week | Pages for ancient scripts that can be read again, positions | Root |
+| `solved-games` | Wikipedia's article on solved games, two sections | Once a week | Pages for games whose best play is known, positions | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
 **Settled mathematics.** Lists of open problems name few results that are long proved, so two reference works add them. They open pages like the lists of 4.11, and a page has a name, who proved it and when, and links. Four rules keep them honest:
@@ -153,6 +157,15 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 - Wikipedia's other lists, such as "Problems solved since 2020", are not read, for the same reason.
 - Theorems of physics, economics and engineering are left out unless they have a formal proof, because they rest on a model of the world.
 - The paper search of 4.12 does not look for these names, because each paper read costs money.
+
+**Settled questions in other fields.** Four parts of Wikipedia list them in a form that a program can read: solved puzzles of physics, theories that science gave up, scripts that were deciphered and games that were solved. They follow the rules above, and these:
+
+- An answer has to be a few years old: from 2020 or before in physics, from 2023 or before for games, and from 2005 or before for scripts, because scholars argue about those for decades.
+- What the list itself calls disputed, claimed or almost finished is left out.
+- A theory whose name alone would mislead beside the word "discarded" is left out, such as "Transmutation of species", an old name for evolution. The names are in `names.ts` of the adapter. A new entry gets a page without anybody adding it.
+- A theory about health follows the rules for medicine in 4.11.
+
+The other fields have no such list that a program can read. The [audit](data-source-audit.md#settled-questions-outside-mathematics) says what was looked at.
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 
@@ -1268,9 +1281,9 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | Tier | Positions a source can take | Dimensions that apply |
 | --- | --- | --- |
 | `formal` | As in 3.3 | The nine in 3.3 |
-| `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
-| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
-| `interpretive` | `argued` | None yet |
+| `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded`, `solved_unspecified` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
+| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `solved_unspecified`, `discarded`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
+| `interpretive` | `argued`, and `solved_unspecified` for a puzzle such as an unread script | None yet |
 | `security` | `broken`, `partly_broken`, `attack_reported`, `quantum_broken`, `flaws_reported`, `no_attack_listed`, `approved`, `approved_with_limits`, `being_retired`, `not_approved` | None yet |
 
 Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
@@ -1306,6 +1319,8 @@ These rules come first when a source with a list of its own takes a position:
 | E20 | `benefit_verified` | Approved early. The required trials later confirmed a benefit, according to {source}. |
 | E19 | `approved_early` | Approved early. The trials that must confirm a benefit are not finished, according to {source}. |
 | E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says “{its own word}”, and {B} says “{its own word}”. From three sources on, our words: {A} says confirmed, and {B} and {C} say refuted. |
+| E23 | Listed as `discarded` | Discarded by science, according to {source}. |
+| E22 | Listed as `solved_unspecified` | Settled, according to {source}. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
@@ -1329,6 +1344,7 @@ The `computational` tier has a table of its own. Here `reproduced` means that so
 | C5 | `reproduced: passed`, and nothing against it | Reported, and somebody else ran the same thing and got the same result. |
 | C6 | Every outside check is `partial` | Reported, and an outside check got only part of the result. |
 | C7 | The only checks are by the people who reported it | Reported. The only checks we know of are by the people who reported it. |
+| C9 | No report of our own, and listed as `solved_unspecified` | Settled, according to {source}. |
 | C8 | Otherwise | Reported. We know of no outside check. |
 
 The `security` tier is about schemes that keep data safe. No source can show that one is safe, so no headline says so.
@@ -1350,6 +1366,7 @@ The `interpretive` tier compares the dates that scholars give. It says how far t
 
 | Rule | Condition | Headline |
 | --- | --- | --- |
+| I5 | Listed as `solved_unspecified` | Settled, according to {source}. |
 | I1 | A start or an end differs by more than five years | {n} sources differ. They put its start from {year} to {year}. |
 | I2 | At least two sources, and no such difference | {n} sources give the same dates. |
 | I3 | One source | One source dates this. |
