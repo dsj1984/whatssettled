@@ -55,11 +55,11 @@ jobs:
       - name: Configure
         run: node apps/site/scripts/deploy-config.ts apps/site/deploy
       # Before the deploy, which needs the bucket to exist.
-      - name: Publish the downloads
+      - name: Publish the downloads and assets
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: node apps/site/scripts/publish-downloads.ts apps/site/deploy/downloads
+        run: node apps/site/scripts/publish-downloads.ts apps/site/deploy/downloads apps/site/deploy/assets/_astro
       - name: Deploy
         id: deploy
         working-directory: apps/site

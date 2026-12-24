@@ -149,3 +149,27 @@ it('answers unknown API paths with problem details that any site can read', asyn
   const response = await get('/api/v1/nothing');
   expect(response.headers.get('Access-Control-Allow-Origin')).toBe('*');
 });
+
+describe('assets of another version', () => {
+  const DOWNLOADS = {
+    get: async (key: string) =>
+      key === 'assets/Shell.old.css'
+        ? { size: 1, httpEtag: '"a"', body: new Blob(['a']).stream() }
+        : null,
+  };
+  const ask = (path: string) =>
+    app.request(`https://example.org${path}`, {}, { ...env, DOWNLOADS });
+
+  it('come from the bucket', async () => {
+    const response = await ask('/_astro/Shell.old.css');
+    expect(response.status).toBe(200);
+    expect(response.headers.get('Content-Type')).toBe('text/css; charset=utf-8');
+    expect(response.headers.get('Cache-Control')).toContain('immutable');
+    expect(response.headers.get('X-Content-Type-Options')).toBe('nosniff');
+  });
+
+  it('are missing when no version had them', async () => {
+    expect((await ask('/_astro/Shell.never.css')).status).toBe(404);
+    expect((await get('/_astro/Shell.old.css')).status).toBe(404);
+  });
+});

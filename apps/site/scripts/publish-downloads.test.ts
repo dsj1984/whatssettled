@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, expect, it } from 'vitest';
 import { describeFile } from './downloads.ts';
-import { publishDownloads } from './publish-downloads.ts';
+import { publishAssets, publishDownloads } from './publish-downloads.ts';
 
 let folder: string;
 let calls: string[];
@@ -76,4 +76,9 @@ it('refuses a file that changed, and a name that leaves the folder', async () =>
   await expect(publishDownloads(folder, account)).rejects.toThrow('a.txt is not the file');
   await writeManifest([{ ...describeFile('x', Buffer.from('')), name: '../secret' }]);
   await expect(publishDownloads(folder, account)).rejects.toThrow();
+});
+
+it('keeps the assets of a version', async () => {
+  expect(await publishAssets(folder, account)).toBe(2);
+  expect(stored).toContain('/whatssettled-downloads/objects/assets/a.txt');
 });
