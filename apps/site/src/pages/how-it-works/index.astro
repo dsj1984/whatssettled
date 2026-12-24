@@ -1,10 +1,12 @@
 ---
 import { HEADLINE_RULE_VERSION } from '@whatssettled/core';
 import ContactEmail from '../../components/ContactEmail.astro';
+import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import Page from '../../layouts/Page.astro';
 import { HEADLINE_TABLE } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
+import { STATUS_GROUPS } from '../../lib/status-groups.ts';
 ---
 <Page
   title="How it works | What’s Settled"
@@ -39,8 +41,27 @@ import { reportUrl } from '../../lib/links.ts';
       expert can read a proof and miss a gap. So we keep nine separate records for each claim, and
       show you which are empty.
     </p>
-    <h3>The marks</h3>
+    <h3 id="marks">The marks</h3>
     <MarkKey />
+    <h3>The status in a list</h3>
+    <p>
+      A problem with several parts can show more than one. A ring
+      with a dot appears only in lists: a source calls the problem settled, and we hold no proof record.
+    </p>
+    <table class="stack">
+      <caption>Status words, strongest disagreement first</caption>
+      <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        {
+          STATUS_GROUPS.map((group) => (
+            <tr>
+              <th scope="row"><span class="cell"><Mark mark={group.mark} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
+              <td>{group.note}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
   </section>
   <section>
     <h2>The sentence at the top of each problem</h2>

@@ -15,7 +15,7 @@ for (const path of Object.values(PAGES)) {
       for (const section of document.querySelectorAll('details')) section.open = true;
     });
     if (path.startsWith('/search'))
-      await expect(page.locator('#search-results li')).not.toHaveCount(0);
+      await expect(page.locator('#explore-rows li')).not.toHaveCount(0);
 
     for (const colorScheme of ['light', 'dark'] as const) {
       await page.emulateMedia({ colorScheme });

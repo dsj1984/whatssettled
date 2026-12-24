@@ -20,7 +20,7 @@ are in [`decisions.md`](decisions.md).
 | What files cannot do | One small Worker with Hono |
 | The record | NDJSON files in `whatssettled-data`, checked with Zod |
 | Queries at build time | SQLite, built on every run, through Drizzle and libSQL |
-| Search | Pagefind (not built yet) |
+| Search and filters | Our own index files, read by the browser |
 | Ingestion | TypeScript on scheduled GitHub Actions (being built) |
 | Raw source snapshots | Cloudflare R2 (being built) |
 | Explanations | Claude Opus 5.6 through Anthropic's Batch API, with its TypeScript SDK |

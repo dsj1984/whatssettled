@@ -102,12 +102,13 @@ export function inlineToHtml(text: string): string {
     .join('');
 }
 
-const SUPERSCRIPTS = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+const NORMAL = '0123456789nkxyz';
+const RAISED = '⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵏˣʸᶻ';
 
 function mathToText(source: string): string {
   return source
-    .replace(/\^\{?(\d+)\}?/g, (_, digits: string) =>
-      [...digits].map((d) => SUPERSCRIPTS[Number(d)]).join(''),
+    .replace(/\^(?:([0-9nkxyz])|\{([0-9nkxyz]+)\})/g, (_, one = '', more = '') =>
+      [...`${one}${more}`].map((c) => RAISED[NORMAL.indexOf(c)]).join(''),
     )
     .replace(/-/g, '−');
 }

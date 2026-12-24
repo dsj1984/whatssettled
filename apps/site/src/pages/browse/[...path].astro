@@ -1,42 +1,55 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import Pagination from '../../components/Pagination.astro';
-import ProblemList from '../../components/ProblemList.astro';
+import Explorer from '../../components/Explorer.astro';
 import Page from '../../layouts/Page.astro';
-import { buildProblemItem, fieldGroups, paginate, statusGroups } from '../../lib/lists.ts';
+import {
+  activeProblems,
+  type BrowseGroup,
+  fieldGroups,
+  paginate,
+  statusGroups,
+  withGroups,
+} from '../../lib/lists.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 
 export const getStaticPaths = (() => {
   const index = siteIndex();
-  return [...fieldGroups(index), ...statusGroups(index)].flatMap((group) =>
+  const everything: BrowseGroup = {
+    path: '',
+    name: 'All problems',
+    note: null,
+    filter: {},
+    problems: activeProblems(index),
+  };
+  const groups = [everything, ...fieldGroups(index), ...statusGroups(index), ...withGroups(index)];
+  return groups.flatMap((group) =>
     paginate(group.problems).map((slice) => ({
-      params: { path: slice.page === 1 ? group.path : `${group.path}/${slice.page}` },
+      params: {
+        path:
+          [group.path, slice.page > 1 ? String(slice.page) : ''].filter(Boolean).join('/') ||
+          undefined,
+      },
       props: { group, slice },
     })),
   );
 }) satisfies GetStaticPaths;
 
 const { group, slice } = Astro.props;
-const index = siteIndex();
 const suffix = slice.page > 1 ? `, page ${slice.page}` : '';
 ---
 <Page
   title={`${group.name}${suffix} | What’s Settled`}
-  description={`Problems listed under “${group.name}”, with the evidence on record for each.`}
+  description={group.path
+    ? `Problems listed under “${group.name}”, with the evidence on record for each.`
+    : 'Search every problem, or filter by field and by the evidence on record.'}
   section="browse"
+  search={false}
 >
-  <section>
-    <p class="crumb pt-0 mb-2"><a href="/browse">Browse</a></p>
-    <h1>{group.name}</h1>
-    {group.note && <p class="ask">{group.note}.</p>}
-    <h2 class="vh">Problems</h2>
-    {
-      slice.items.length > 0 ? (
-        <ProblemList items={slice.items.map((p) => buildProblemItem(index, p))} />
-      ) : (
-        <p class="mt-4">No problems here right now.</p>
-      )
-    }
-    <Pagination base={`/browse/${group.path}`} page={slice.page} pages={slice.pages} />
-  </section>
+  <Explorer
+    title={group.name}
+    note={group.note && `${group.note}.`}
+    filter={group.filter}
+    slice={slice}
+    total={group.problems.length}
+  />
 </Page>

@@ -1,5 +1,5 @@
 import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
-import { activeProblems, fieldGroups, statusGroups } from '../lib/lists.ts';
+import { activeProblems, fieldGroups, statusGroups, withGroups } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 export const GET = () => {
@@ -13,7 +13,9 @@ export const GET = () => {
     '/sources',
     '/api',
     '/about',
-    ...[...fieldGroups(index), ...statusGroups(index)].map((group) => `/browse/${group.path}`),
+    ...[...fieldGroups(index), ...statusGroups(index), ...withGroups(index)].map(
+      (group) => `/browse/${group.path}`,
+    ),
     ...activeProblems(index).map(problemPath),
   ];
   // Every path is made of our own slugs and IDs, so none needs escaping.

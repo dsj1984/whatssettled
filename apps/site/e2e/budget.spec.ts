@@ -4,8 +4,8 @@ import { PAGE_BUDGET, PAGES, SCRIPT_BUDGET } from './pages.ts';
 test.skip(({ viewport }) => viewport?.width !== 390, 'Both sizes load the same files');
 
 for (const [name, path] of Object.entries(PAGES)) {
-  // Search loads its engine and index on top, which SPEC 5.8 allows.
-  if (name === 'search') continue;
+  // These read the catalog on top, which SPEC 5.8 allows.
+  if (name === 'search' || name === 'combined') continue;
   test(`${name} stays inside the page and script budgets`, async ({ page }) => {
     const client = await page.context().newCDPSession(page);
     await client.send('Network.enable');

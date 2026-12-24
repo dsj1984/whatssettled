@@ -10,12 +10,13 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 
 | Address | Shows |
 | --- | --- |
-| `/` | Search, latest disagreements, recent changes |
-| `/search?q=` | Search results. Needs JavaScript; links to `/browse` without it |
+| `/` | Search, well-known problems, fields, disagreements, recent changes |
+| `/search?q=` | Search results, with the filters below. Needs JavaScript; links to `/browse` without it |
 | `/p/{id}-{slug}` | One problem, all levels of detail |
-| `/browse` | Problems by field, by status and with a prize |
+| `/browse` | Every problem, with filters |
 | `/browse/field/{field}` | Problems in a field, such as `mathematics/number-theory` |
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
+| `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize` or `an-explanation` |
 | `/disagreements` | Where sources differ |
 | `/disagreements/reason/{reason}` | The same, for one kind of disagreement |
 | `/disagreements/source/{source}` | The same, for one source |
@@ -26,19 +27,25 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/about` | Who runs the site |
 
 Lists hold 50 entries. Later pages add a number: `/browse/status/open/2`. A field or
-reason with no entries has no page. A status always has one.
+reason with no entries has no page. A status always has one. A field includes the
+fields below it.
+
+A list has at most 50 pages as files. Combined filters, sorting and later pages use a
+query, and need JavaScript: `/browse?field=…&status=…&with=…&sort=…&page=…`. `/search`
+takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
 
 `/sitemap.xml` and `/robots.txt` are also built, and so is a picture for each problem
 at `/social/{id}.png`, which other sites show beside a link. It never says a status,
 because they keep it after the status has changed. `/data/problem-paths.json` is
-internal to the Worker and may change, and so is everything in `/data/api/`.
+internal to the Worker and may change, and so is everything in `/data/api/` and
+`/data/catalog/`.
 
 ### Anchors on a problem page
 
 | Anchor | Leads to |
 | --- | --- |
 | `#S70` | A statement, by its ID |
-| `#parts` | The list of parts, on a problem with several |
+| `#parts` | The parts |
 | `#all` | The detail, with every section open |
 | `#expert` | The detail, with sections closed |
 | `#from-P90` | A line saying that P90 was merged into this problem |

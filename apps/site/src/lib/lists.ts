@@ -1,119 +1,70 @@
-import { normalizeAlias, type Problem, problemPath, statementPath } from '@whatssettled/core';
+import { type Problem, problemPath, statementPath } from '@whatssettled/core';
+import type { CatalogEntry } from '../explore/build.ts';
+import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
+import type { FieldCount, Row } from '../explore/view.ts';
 import { must, type SiteIndex } from './dataset.ts';
-import { questionOf } from './problem-page.ts';
-import { headlineOf, leadStatements } from './status.ts';
-import { formatDate, withPart } from './text.ts';
+import { explanationOf, questionOf } from './problem-page.ts';
+import { actorName, headlineOf, leadStatements } from './status.ts';
+import { STATUS_GROUPS, statusOfRule, WITH_GROUPS, type WithSlug } from './status-groups.ts';
+import { formatDate, inlineToText, withPart } from './text.ts';
 
-export const PAGE_SIZE = 50;
-const RECENT_CHANGES = 6;
+const RECENT_CHANGES = 5;
+/** Other names that a row shows. Search knows them all. */
+const MOST_NAMES = 2;
 const QUIET_AFTER_DAYS = 14;
 
-/** One group per kind of evidence on record, strongest disagreement first. */
-export const STATUS_GROUPS = [
-  {
-    slug: 'conflicting',
-    name: 'Conflicting claims',
-    note: 'Two checked claims with opposite results',
-    rules: ['H1'],
-  },
-  {
-    slug: 'disputed',
-    name: 'Claimed, and disputed',
-    note: 'Someone has raised a problem that is not resolved',
-    rules: ['H2'],
-  },
-  {
-    slug: 'accepted',
-    name: 'Accepted by the field',
-    note: 'A journal, academy or prize body has accepted it',
-    rules: ['H3'],
-  },
-  {
-    slug: 'checked-and-read',
-    name: 'Claimed, checked and read',
-    note: 'Independent computer check and a named expert',
-    rules: ['H4'],
-  },
-  {
-    slug: 'read-by-an-expert',
-    name: 'Claimed and read by an expert',
-    note: 'No independent computer check on record',
-    rules: ['H5'],
-  },
-  {
-    slug: 'independently-checked',
-    name: 'Claimed and independently checked',
-    note: 'No named expert review on record',
-    rules: ['H6'],
-  },
-  {
-    slug: 'checked-by-its-authors',
-    name: 'Claimed, checked only by its authors',
-    note: 'No outside check on record',
-    rules: ['H7'],
-  },
-  { slug: 'not-checked', name: 'Claimed, not checked', note: 'The proof is public', rules: ['H8'] },
-  {
-    slug: 'not-public',
-    name: 'Claimed, not public',
-    note: 'There is nothing to check yet',
-    rules: ['H9'],
-  },
-  {
-    slug: 'settled-elsewhere',
-    name: 'Listed as settled elsewhere',
-    note: 'We hold no proof record',
-    rules: ['H10'],
-  },
-  {
-    slug: 'open',
-    name: 'Open',
-    note: 'No live claim of a full proof',
-    rules: ['H11', 'H12', 'H14', 'H13'],
-  },
-] as const;
-
-export interface ProblemItem {
-  id: string;
-  path: string;
-  title: string;
-  question: string | null;
-  headlines: { label: string | null; text: string }[];
-  disagreement: boolean;
-  fields: string;
-  alsoCalled: string[];
+/** The groups that the main parts of a problem fall in, in the order of STATUS_GROUPS. */
+function statusesOf(index: SiteIndex, problem: Problem): number[] {
+  const groups = leadStatements(index, problem.id).map((s) =>
+    STATUS_GROUPS.indexOf(statusOfRule(headlineOf(index, s).headline_rule)),
+  );
+  return [...new Set(groups)].sort((a, b) => a - b);
 }
 
-export function buildProblemItem(index: SiteIndex, problem: Problem): ProblemItem {
+function isDisputedBySources(index: SiteIndex, problem: Problem): boolean {
   const statements = index.statementsByProblem.get(problem.id) ?? [];
+  return statements.some((s) => index.openDiscrepanciesByStatement.has(s.id));
+}
+
+export function buildRow(index: SiteIndex, problem: Problem): Row {
   const aliases = index.aliasesByProblem.get(problem.id) ?? [];
+  const question = questionOf(index, problem.id);
   return {
     id: problem.id,
     path: problemPath(problem),
-    title: problem.title,
-    question: questionOf(index, problem.id),
-    headlines: leadStatements(index, problem.id)
-      .slice(0, 3)
-      .map((s) => ({
-        label: statements.length > 1 ? s.label : null,
-        text: headlineOf(index, s).headline_text,
-      })),
-    disagreement: statements.some((s) => index.openDiscrepanciesByStatement.has(s.id)),
-    fields: (index.fieldsByProblem.get(problem.id) ?? [])
-      .map((f) => must(index.fields, f.field_id).name)
-      .join(', '),
+    title: inlineToText(problem.title),
+    question: question && inlineToText(question),
+    statuses: statusesOf(index, problem),
+    disagreement: isDisputedBySources(index, problem),
+    fields: (index.fieldsByProblem.get(problem.id) ?? []).map(
+      (f) => must(index.fields, f.field_id).name,
+    ),
     alsoCalled: aliases
       .filter((a) => ['name', 'abbreviation'].includes(a.kind) && a.alias !== problem.title)
-      .map((a) => a.alias),
+      .map((a) => a.alias)
+      .slice(0, MOST_NAMES),
   };
 }
 
-/** Featured problems first, then by title. */
+/** Numbers inside a title count as numbers, so 9 comes before 10. */
+const byTitle = new Intl.Collator('en', { numeric: true });
+
+const activeByIndex = new WeakMap<SiteIndex, Problem[]>();
+
+/** The order "Suggested": featured problems, then explained ones, then by title. */
 export function activeProblems(index: SiteIndex): Problem[] {
-  const rank = (p: Problem) => p.featured_rank ?? Number.MAX_SAFE_INTEGER;
-  return index.data.problems
-    .filter((p) => p.lifecycle === 'active')
-    .toSorted((a, b) => rank(a) - rank(b) || a.title.localeCompare(b.title, 'en'));
+  let active = activeByIndex.get(index);
+  if (!active) {
+    const rank = (p: Problem) =>
+      p.featured_rank ?? Number.MAX_SAFE_INTEGER - (questionOf(index, p.id) ? 1 : 0);
+    active = index.data.problems
+      .filter((p) => p.lifecycle === 'active')
+      .map((problem) => ({ problem, rank: rank(problem) }))
+      .sort((a, b) => a.rank - b.rank || byTitle.compare(a.problem.title, b.problem.title))
+      .map(({ problem }) => problem);
+    activeByIndex.set(index, active);
+  }
+  return active;
 }
 
 export interface BrowseGroup {
@@ -121,53 +72,118 @@ export interface BrowseGroup {
   path: string;
   name: string;
   note: string | null;
+  /** What the filters show on this list. */
+  filter: Partial<ExploreState>;
   problems: Problem[];
 }
 
+/** The fields of a problem and every field above them. */
+export function fieldsWithParents(index: SiteIndex, problem: Problem): Set<string> {
+  const ids = new Set<string>();
+  for (const { field_id } of index.fieldsByProblem.get(problem.id) ?? []) {
+    for (let id: string | null = field_id; id !== null; id = must(index.fields, id).parent_id) {
+      ids.add(id);
+    }
+  }
+  return ids;
+}
+
+/** Fields with at least one problem, largest first. A field includes the ones below it. */
 export function fieldGroups(index: SiteIndex): BrowseGroup[] {
-  const problems = activeProblems(index);
-  return index.data.fields
-    .map((field) => ({
-      path: `field/${field.id}`,
-      name: field.name,
+  const problems = new Map<string, Problem[]>();
+  for (const problem of activeProblems(index)) {
+    for (const id of fieldsWithParents(index, problem)) {
+      const list = problems.get(id);
+      if (list) list.push(problem);
+      else problems.set(id, [problem]);
+    }
+  }
+  return [...problems]
+    .map(([id, list]) => ({
+      path: `field/${id}`,
+      name: must(index.fields, id).name,
       note: null,
-      problems: problems.filter((p) =>
-        (index.fieldsByProblem.get(p.id) ?? []).some((f) => f.field_id === field.id),
-      ),
+      filter: { field: id },
+      problems: list,
     }))
-    .filter((g) => g.problems.length > 0)
     .toSorted((a, b) => b.problems.length - a.problems.length || a.name.localeCompare(b.name));
+}
+
+export function fieldCounts(index: SiteIndex): FieldCount[] {
+  return fieldGroups(index).map(({ filter, name, problems }) => {
+    const id = filter.field ?? '';
+    return { id, name, parent: must(index.fields, id).parent_id, count: problems.length };
+  });
 }
 
 /** Every group is kept, even an empty one, because its page explains what the words mean. */
 export function statusGroups(index: SiteIndex): BrowseGroup[] {
   const problems = activeProblems(index).map((problem) => ({
     problem,
-    rules: new Set(
-      leadStatements(index, problem.id).map((s) => headlineOf(index, s).headline_rule),
-    ),
+    statuses: statusesOf(index, problem),
   }));
-  return STATUS_GROUPS.map((group) => ({
+  return STATUS_GROUPS.map((group, i) => ({
     path: `status/${group.slug}`,
     name: group.name,
     note: group.note,
-    problems: problems
-      .filter(({ rules }) => group.rules.some((rule) => rules.has(rule)))
-      .map(({ problem }) => problem),
+    filter: { status: group.slug },
+    problems: problems.filter(({ statuses }) => statuses.includes(i)).map((p) => p.problem),
   }));
 }
 
-export interface PrizeGroup {
-  name: string;
-  amount: string | null;
-  sourceUrl: string;
-  problems: Problem[];
+function having(index: SiteIndex, problem: Problem, slug: WithSlug): boolean {
+  if (slug === 'a-disagreement') return isDisputedBySources(index, problem);
+  if (slug === 'an-explanation') return questionOf(index, problem.id) !== null;
+  const statements = index.statementsByProblem.get(problem.id) ?? [];
+  return statements.some((s) => index.prizesByStatement.has(s.id));
 }
 
-export function prizeGroups(index: SiteIndex): PrizeGroup[] {
-  const groups = new Map<string, PrizeGroup>();
-  for (const prize of index.data.prizes) {
-    const problem = must(index.problems, must(index.statements, prize.statement_id).problem_id);
+export function withGroups(index: SiteIndex): BrowseGroup[] {
+  return WITH_GROUPS.map(({ slug, name, note }) => ({
+    path: `with/${slug}`,
+    name,
+    note,
+    filter: { with: [slug] },
+    problems: activeProblems(index).filter((p) => having(index, p, slug)),
+  }));
+}
+
+/** Everything a reader might search or filter by, in the order "Suggested". */
+export function catalogEntries(
+  index: SiteIndex,
+  fields: readonly { id: string }[],
+): CatalogEntry[] {
+  const place = new Map(fields.map((field, i) => [field.id, i]));
+  const shared = sharedEndings(index);
+  const changedAt = new Map<string, string>();
+  for (const { statement_id, at } of index.data.changes) {
+    const { problem_id } = must(index.statements, statement_id);
+    if (at > (changedAt.get(problem_id) ?? '')) changedAt.set(problem_id, at);
+  }
+  return activeProblems(index).map((problem) => ({
+    row: buildRow(index, problem),
+    names: searchTerms(index, problem, shared),
+    text: searchText(index, problem),
+    fields: [...fieldsWithParents(index, problem)].map((id) => place.get(id) ?? 0),
+    having: WITH_GROUPS.reduce(
+      (bits, { slug }, i) => (having(index, problem, slug) ? bits | (1 << i) : bits),
+      0,
+    ),
+    changedAt: changedAt.get(problem.id) ?? null,
+  }));
+}
+
+export interface PrizeLine {
+  name: string;
+  amount: string | null;
+  url: string;
+}
+
+/** The prizes for any part of a problem, each once. */
+export function prizesOf(index: SiteIndex, problem: Problem): PrizeLine[] {
+  const statements = index.statementsByProblem.get(problem.id) ?? [];
+  const lines = new Map<string, PrizeLine>();
+  for (const prize of statements.flatMap((s) => index.prizesByStatement.get(s.id) ?? [])) {
     const amount =
       prize.amount === null
         ? null
@@ -176,17 +192,9 @@ export function prizeGroups(index: SiteIndex): PrizeGroup[] {
             currency: prize.currency ?? 'USD',
             maximumFractionDigits: 0,
           }).format(prize.amount);
-    const key = `${prize.name}|${amount}`;
-    const group = groups.get(key) ?? {
-      name: prize.name,
-      amount,
-      sourceUrl: prize.source_url,
-      problems: [],
-    };
-    if (!group.problems.includes(problem)) group.problems.push(problem);
-    groups.set(key, group);
+    lines.set(`${prize.name}|${amount}`, { name: prize.name, amount, url: prize.source_url });
   }
-  return [...groups.values()];
+  return [...lines.values()];
 }
 
 export interface ChangeItem {
@@ -230,20 +238,64 @@ export interface PageSlice<T> {
   pages: number;
 }
 
-/** Always at least one page, so an empty group still has somewhere to say it is empty. */
+/**
+ * Always at least one page, so an empty group still has somewhere to say it is empty.
+ * Pages past the limit are counted and not returned.
+ */
 export function paginate<T>(items: readonly T[], size = PAGE_SIZE): PageSlice<T>[] {
   const pages = Math.max(1, Math.ceil(items.length / size));
-  return Array.from({ length: pages }, (_, i) => ({
+  return Array.from({ length: Math.min(pages, MAX_LIST_PAGES) }, (_, i) => ({
     items: items.slice(i * size, (i + 1) * size),
     page: i + 1,
     pages,
   }));
 }
 
-/** Names, numbers and identifiers a reader might type. The last Lean segment also counts. */
-export function searchTerms(index: SiteIndex, problem: Problem): string[] {
-  const aliases = (index.aliasesByProblem.get(problem.id) ?? []).flatMap((a) =>
-    a.kind === 'lean_name' ? [a.alias, a.alias.split('.').at(-1) ?? a.alias] : [a.alias],
-  );
-  return [...new Set([problem.id, problem.title, ...aliases].map(normalizeAlias))];
+const leanEnding = (name: string) => name.split('.').at(-1) ?? name;
+
+/**
+ * Names, numbers and identifiers a reader might type. The end of a Lean name also
+ * counts, unless other problems share it: many end in a word such as "prime".
+ */
+function searchTerms(index: SiteIndex, problem: Problem, shared: ReadonlySet<string>): string[] {
+  const aliases = index.aliasesByProblem.get(problem.id) ?? [];
+  const endings = aliases
+    .filter((a) => a.kind === 'lean_name')
+    .map((a) => leanEnding(a.alias))
+    .filter((ending) => !shared.has(ending));
+  return [...new Set([problem.id, problem.title, ...aliases.map((a) => a.alias), ...endings])];
+}
+
+function sharedEndings(index: SiteIndex): Set<string> {
+  const owner = new Map<string, string>();
+  const shared = new Set<string>();
+  for (const { alias, kind, problem_id } of index.data.aliases) {
+    if (kind !== 'lean_name') continue;
+    const ending = leanEnding(alias);
+    if ((owner.get(ending) ?? problem_id) !== problem_id) shared.add(ending);
+    owner.set(ending, problem_id);
+  }
+  return shared;
+}
+
+/** Its parts, its fields, who claimed or checked it, and the explanation. */
+function searchText(index: SiteIndex, problem: Problem): string {
+  const statements = index.statementsByProblem.get(problem.id) ?? [];
+  const claims = statements.flatMap((s) => index.claimLinksByStatement.get(s.id) ?? []);
+  const people = claims.flatMap(({ claim_id }) => [
+    ...(index.actorsByClaim.get(claim_id) ?? []),
+    ...(index.assertionsByClaim.get(claim_id) ?? []),
+  ]);
+  const explanation = explanationOf(index, problem.id);
+  const written = explanation
+    ? [explanation.one_line, ...explanation.what_is_asked, ...explanation.why_it_matters]
+    : [];
+  return [
+    ...statements.map((s) => s.label),
+    ...(index.fieldsByProblem.get(problem.id) ?? []).map(
+      (f) => must(index.fields, f.field_id).name,
+    ),
+    ...new Set(people.map((p) => actorName(index, p.actor_id))),
+    ...written.map((paragraph) => inlineToText(paragraph.text)),
+  ].join(' ');
 }

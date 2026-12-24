@@ -1,0 +1,59 @@
+---
+import type { StatementDetail } from '../lib/problem-page.ts';
+import { formatDate } from '../lib/text.ts';
+import ClaimTable from './ClaimTable.astro';
+import FormalStatement from './FormalStatement.astro';
+
+interface Props {
+  statement: StatementDetail;
+  asOf: string;
+}
+const { statement: s, asOf } = Astro.props;
+---
+<details>
+  <summary>Formal statement<span class="vh">, {s.id}</span></summary>
+  <div>
+    {s.formal.map((formal) => <FormalStatement formal={formal} />)}
+    {s.formal.length === 0 && <p>We hold no exact statement for this part yet.</p>}
+  </div>
+</details>
+<details>
+  <summary>Claims and checks<span class="vh">, {s.id}</span> <span class="n">{s.claims.length}</span></summary>
+  <div>
+    {s.claims.map((claim) => <ClaimTable claim={claim} asOf={asOf} />)}
+    {s.claims.length === 0 && <p>We know of no claim about this part.</p>}
+  </div>
+</details>
+<details>
+  <summary>What each source says<span class="vh">, {s.id}</span> <span class="n">{s.positions.length}</span></summary>
+  <div>
+    {
+      s.positions.length === 0 ? (
+        <p>No source we track has a view on this part.</p>
+      ) : (
+        <table class="stack">
+          <caption>Positions on {formatDate(asOf)}</caption>
+          <thead>
+            <tr>
+              <th scope="col">Source</th>
+              <th scope="col">It says</th>
+              <th scope="col">When</th>
+              <th scope="col">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            {s.positions.map((p) => (
+              <tr>
+                <th scope="row"><a href={p.url}>{p.source}</a></th>
+                <td data-l="It says">{p.says}. In its words: “{p.original}”</td>
+                <td data-l="When">{p.when}</td>
+                <td data-l="Notes">{p.notes}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )
+    }
+  </div>
+</details>
+<p class="fine dim">Statement {s.id}</p>

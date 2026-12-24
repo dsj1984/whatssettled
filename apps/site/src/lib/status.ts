@@ -9,10 +9,8 @@ import {
   type VectorEntry,
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
+import type { Mark } from './status-groups.ts';
 import { capitalize, formatDate, formatSaid, joinList } from './text.ts';
-
-/** Who stands behind a value. Shown as a shape, so it survives print and color blindness. */
-export type Mark = 'other' | 'claimant' | 'none' | 'problem';
 
 export const MARK_MEANINGS: readonly { mark: Mark; text: string }[] = [
   { mark: 'other', text: 'Yes, by someone other than the claimant' },

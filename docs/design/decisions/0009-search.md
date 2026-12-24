@@ -1,6 +1,6 @@
 # ADR 0009: Search
 
-**Status:** accepted, 2026-12-23
+**Status:** superseded by [0014](0014-catalog-files.md) for people, 2026-12-24. Exact lookup for agents stands
 
 ## Context
 

@@ -76,5 +76,8 @@ Worker finds the file that an identifier belongs to and returns part of it. Code
 and data are deployed as one version, so they always fit together. Handlers use
 the `Repository` interface, so a database can replace the files later.
 
+Search and filters run in the reader's browser. `scripts/build-catalog.ts` writes the
+index files they read ([ADR 0014](design/decisions/0014-catalog-files.md)).
+
 The bulk files are made in the same build. The deploy job puts them in an R2
 bucket of their own just before it publishes the site.

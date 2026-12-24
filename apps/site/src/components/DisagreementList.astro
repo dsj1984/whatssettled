@@ -13,21 +13,23 @@ interface Props {
 const { items } = Astro.props;
 const problem = (id: string): Problem => must(siteIndex().problems, id);
 ---
-<ul class="items">
+<ul class="splits">
   {
     items.map((d) => (
       <li id={d.id}>
-        <h3>
-          <a href={statementPath(problem(d.problemId), d.statementId)}>
-            {withPart(d.problemTitle, d.statementLabel)}
-          </a>
-        </h3>
-        <p class="kind">{d.kind}</p>
+        <div>
+          <h3>
+            <a href={statementPath(problem(d.problemId), d.statementId)}>
+              {withPart(d.problemTitle, d.statementLabel)}
+            </a>
+          </h3>
+          <p class="meta">{d.kind}, since {d.since}</p>
+        </div>
         <div class="sides">
           <p><RichText parts={d.left} /></p>
+          <span aria-hidden="true">≠</span>
           <p><RichText parts={d.right} /></p>
         </div>
-        <p class="fine dim">Standing since {d.since}</p>
       </li>
     ))
   }

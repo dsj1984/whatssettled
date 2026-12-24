@@ -1,0 +1,81 @@
+---
+import type { Problem } from '@whatssettled/core';
+import { EVERYTHING, type ExploreState, hrefOf, SORTS } from '../explore/state.ts';
+import {
+  chipsHtml,
+  count,
+  fieldFacets,
+  rowHtml,
+  statusFacets,
+  withFacets,
+} from '../explore/view.ts';
+import { buildRow, fieldCounts, type PageSlice, statusGroups } from '../lib/lists.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import Pagination from './Pagination.astro';
+import SearchForm from './SearchForm.astro';
+
+interface Props {
+  title: string;
+  note?: string | null;
+  filter?: Partial<ExploreState>;
+  slice?: PageSlice<Problem>;
+  /** Problems on all pages of the list. */
+  total?: number;
+}
+const { title, note = null, filter = {}, slice, total = 0 } = Astro.props;
+const index = siteIndex();
+const state: ExploreState = { ...EVERYTHING, ...filter, page: slice?.page ?? 1 };
+const empty = new Set(
+  statusGroups(index).flatMap((g) => (g.problems.length === 0 ? [g.filter.status ?? ''] : [])),
+);
+const fields = fieldCounts(index);
+---
+<section class="explore" id="explore">
+  <div class="explore-top">
+    <h1 id="explore-title">{title}</h1>
+    <p id="explore-note" class="dim" hidden={!note}>{note}</p>
+    <SearchForm big suggest={false} />
+  </div>
+  <details class="rail" id="filters">
+    <summary>Filters</summary>
+    <nav aria-label="Filters">
+      <h2>Status</h2>
+      <ul class="facet" id="facet-status" set:html={statusFacets(state, empty)} />
+      <p class="fine"><a href="/how-it-works#marks">What these mean</a></p>
+      <h2>Only show</h2>
+      <ul class="facet" id="facet-with" set:html={withFacets(state)} />
+      <h2>Field</h2>
+      <div id="facet-field" set:html={fieldFacets(state, fields)} />
+    </nav>
+  </details>
+  <div class="found">
+    <div class="found-top">
+      <p id="explore-count" role="status">
+        {slice && `${count(total)} ${total === 1 ? 'problem' : 'problems'}`}
+      </p>
+      <ul id="explore-chips" class="chips" aria-label="Filters that are on" set:html={chipsHtml(state, fields)} />
+      <label class="sort" hidden>
+        <span>Sort by</span>
+        <select id="explore-sort">
+          {SORTS.map(({ slug, name }) => <option value={slug}>{name}</option>)}
+        </select>
+      </label>
+    </div>
+    <h2 class="vh">Problems</h2>
+    <ul id="explore-rows" class="rows" set:html={(slice?.items ?? []).map((p) => rowHtml(buildRow(index, p))).join('')} />
+    <p id="explore-empty" class="nothing" hidden={!slice || slice.items.length > 0}>No problems here right now.</p>
+    <p id="explore-failed" class="bar" hidden>
+      Search and filters could not load. <a href="/browse">Browse the lists instead</a>
+    </p>
+    <noscript>
+      <p class="bar">
+        Search and combined filters need JavaScript. Each single filter works without it.
+        <a href="/browse">Browse all problems</a>
+      </p>
+    </noscript>
+    <div id="explore-pages">
+      <Pagination page={state.page} pages={slice?.pages ?? 1} href={(page) => hrefOf({ ...state, page })} />
+    </div>
+  </div>
+</section>
+<script src="../scripts/explore.ts"></script>
