@@ -1,0 +1,2555 @@
+{
+  "nobelPrizes": [
+    {
+      "awardYear": "1901",
+      "dateAwarded": "1901-11-12",
+      "laureates": [
+        {
+          "id": "160",
+          "knownName": {
+            "en": "Jacobus H. van 't Hoff"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary services he has rendered by the discovery of the laws of chemical dynamics and osmotic pressure in solutions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1902",
+      "dateAwarded": "1902-11-11",
+      "laureates": [
+        {
+          "id": "161",
+          "knownName": {
+            "en": "Emil Fischer"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary services he has rendered by his work on sugar and purine syntheses"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1903",
+      "dateAwarded": "1903-11-12",
+      "laureates": [
+        {
+          "id": "162",
+          "knownName": {
+            "en": "Svante Arrhenius"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary services he has rendered to the advancement of chemistry by his electrolytic theory of dissociation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1904",
+      "dateAwarded": "1904-11-08",
+      "laureates": [
+        {
+          "id": "163",
+          "knownName": {
+            "en": "Sir William Ramsay"
+          },
+          "motivation": {
+            "en": "in recognition of his services in the discovery of the inert gaseous elements in air, and his determination of their place in the periodic system"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1905",
+      "dateAwarded": "1905-11-09",
+      "laureates": [
+        {
+          "id": "164",
+          "knownName": {
+            "en": "Adolf von Baeyer"
+          },
+          "motivation": {
+            "en": "in recognition of his services in the advancement of organic chemistry and the chemical industry, through his work on organic dyes and hydroaromatic compounds"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1906",
+      "dateAwarded": "1906-11-12",
+      "laureates": [
+        {
+          "id": "165",
+          "knownName": {
+            "en": "Henri Moissan"
+          },
+          "motivation": {
+            "en": "in recognition of the great services rendered by him in his investigation and isolation of the element fluorine, and for the adoption in the service of science of the electric furnace called after him"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1907",
+      "dateAwarded": "1907-11-12",
+      "laureates": [
+        {
+          "id": "166",
+          "knownName": {
+            "en": "Eduard Buchner"
+          },
+          "motivation": {
+            "en": "for his biochemical researches and his discovery of cell-free fermentation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1908",
+      "dateAwarded": "1908-11-10",
+      "laureates": [
+        {
+          "id": "167",
+          "knownName": {
+            "en": "Ernest Rutherford"
+          },
+          "motivation": {
+            "en": "for his investigations into the disintegration of the elements, and the chemistry of radioactive substances"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1909",
+      "dateAwarded": "1909-11-09",
+      "laureates": [
+        {
+          "id": "168",
+          "knownName": {
+            "en": "Wilhelm Ostwald"
+          },
+          "motivation": {
+            "en": "in recognition of his work on catalysis and for his investigations into the fundamental principles governing chemical equilibria and rates of reaction"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1910",
+      "dateAwarded": "1910-11-12",
+      "laureates": [
+        {
+          "id": "169",
+          "knownName": {
+            "en": "Otto Wallach"
+          },
+          "motivation": {
+            "en": "in recognition of his services to organic chemistry and the chemical industry by his pioneer work in the field of alicyclic compounds"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1911",
+      "dateAwarded": "1911-11-07",
+      "laureates": [
+        {
+          "id": "6",
+          "knownName": {
+            "en": "Marie Curie"
+          },
+          "motivation": {
+            "en": "in recognition of her services to the advancement of chemistry by the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1912",
+      "dateAwarded": "1912-11-12",
+      "laureates": [
+        {
+          "id": "172",
+          "knownName": {
+            "en": "Victor Grignard"
+          },
+          "motivation": {
+            "en": "for the discovery of the so-called Grignard reagent, which in recent years has greatly advanced the progress of organic chemistry"
+          }
+        },
+        {
+          "id": "173",
+          "knownName": {
+            "en": "Paul Sabatier"
+          },
+          "motivation": {
+            "en": "for his method of hydrogenating organic compounds in the presence of finely disintegrated metals whereby the progress of organic chemistry has been greatly advanced in recent years"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1913",
+      "dateAwarded": "1913-11-11",
+      "laureates": [
+        {
+          "id": "174",
+          "knownName": {
+            "en": "Alfred Werner"
+          },
+          "motivation": {
+            "en": "in recognition of his work on the linkage of atoms in molecules by which he has thrown new light on earlier investigations and opened up new fields of research especially in inorganic chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1914",
+      "dateAwarded": "1915-11-11",
+      "laureates": [
+        {
+          "id": "175",
+          "knownName": {
+            "en": "Theodore W. Richards"
+          },
+          "motivation": {
+            "en": "in recognition of his accurate determinations of the atomic weight of a large number of chemical elements"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1915",
+      "dateAwarded": "1915-11-11",
+      "laureates": [
+        {
+          "id": "176",
+          "knownName": {
+            "en": "Richard Willstätter"
+          },
+          "motivation": {
+            "en": "for his researches on plant pigments, especially chlorophyll"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1916",
+      "dateAwarded": "1916-10-01"
+    },
+    {
+      "awardYear": "1917"
+    },
+    {
+      "awardYear": "1918",
+      "dateAwarded": "1919-11-13",
+      "laureates": [
+        {
+          "id": "177",
+          "knownName": {
+            "en": "Fritz Haber"
+          },
+          "motivation": {
+            "en": "for the synthesis of ammonia from its elements"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1919"
+    },
+    {
+      "awardYear": "1920",
+      "dateAwarded": "1921-11-10",
+      "laureates": [
+        {
+          "id": "178",
+          "knownName": {
+            "en": "Walther Nernst"
+          },
+          "motivation": {
+            "en": "in recognition of his work in thermochemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1921",
+      "dateAwarded": "1922-11-09",
+      "laureates": [
+        {
+          "id": "179",
+          "knownName": {
+            "en": "Frederick Soddy"
+          },
+          "motivation": {
+            "en": "for his contributions to our knowledge of the chemistry of radioactive substances, and his investigations into the origin and nature of isotopes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1922",
+      "dateAwarded": "1922-11-09",
+      "laureates": [
+        {
+          "id": "180",
+          "knownName": {
+            "en": "Francis W. Aston"
+          },
+          "motivation": {
+            "en": "for his discovery, by means of his mass spectrograph, of isotopes, in a large number of non-radioactive elements, and for his enunciation of the whole-number rule"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1923",
+      "dateAwarded": "1923-11-13",
+      "laureates": [
+        {
+          "id": "181",
+          "knownName": {
+            "en": "Fritz Pregl"
+          },
+          "motivation": {
+            "en": "for his invention of the method of micro-analysis of organic substances"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1924"
+    },
+    {
+      "awardYear": "1925",
+      "dateAwarded": "1926-11-11",
+      "laureates": [
+        {
+          "id": "182",
+          "knownName": {
+            "en": "Richard Zsigmondy"
+          },
+          "motivation": {
+            "en": "for his demonstration of the heterogenous nature of colloid solutions and for the methods he used, which have since become fundamental in modern colloid chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1926",
+      "dateAwarded": "1926-11-11",
+      "laureates": [
+        {
+          "id": "183",
+          "knownName": {
+            "en": "The Svedberg"
+          },
+          "motivation": {
+            "en": "for his work on disperse systems"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1927",
+      "dateAwarded": "1928-11-13",
+      "laureates": [
+        {
+          "id": "184",
+          "knownName": {
+            "en": "Heinrich Wieland"
+          },
+          "motivation": {
+            "en": "for his investigations of the constitution of the bile acids and related substances"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1928",
+      "dateAwarded": "1928-11-13",
+      "laureates": [
+        {
+          "id": "185",
+          "knownName": {
+            "en": "Adolf Windaus"
+          },
+          "motivation": {
+            "en": "for the services rendered through his research into the constitution of the sterols and their connection with the vitamins"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1929",
+      "dateAwarded": "1929-11-12",
+      "laureates": [
+        {
+          "id": "186",
+          "knownName": {
+            "en": "Arthur Harden"
+          },
+          "motivation": {
+            "en": "for their investigations on the fermentation of sugar and fermentative enzymes"
+          }
+        },
+        {
+          "id": "187",
+          "knownName": {
+            "en": "Hans von Euler-Chelpin"
+          },
+          "motivation": {
+            "en": "for their investigations on the fermentation of sugar and fermentative enzymes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1930",
+      "dateAwarded": "1930-11-13",
+      "laureates": [
+        {
+          "id": "188",
+          "knownName": {
+            "en": "Hans Fischer"
+          },
+          "motivation": {
+            "en": "for his researches into the constitution of haemin and chlorophyll and especially for his synthesis of haemin"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1931",
+      "dateAwarded": "1931-11-12",
+      "laureates": [
+        {
+          "id": "189",
+          "knownName": {
+            "en": "Carl Bosch"
+          },
+          "motivation": {
+            "en": "in recognition of their contributions to the invention and development of chemical high pressure methods"
+          }
+        },
+        {
+          "id": "190",
+          "knownName": {
+            "en": "Friedrich Bergius"
+          },
+          "motivation": {
+            "en": "in recognition of their contributions to the invention and development of chemical high pressure methods"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1932",
+      "dateAwarded": "1932-11-10",
+      "laureates": [
+        {
+          "id": "191",
+          "knownName": {
+            "en": "Irving Langmuir"
+          },
+          "motivation": {
+            "en": "for his discoveries and investigations in surface chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1933"
+    },
+    {
+      "awardYear": "1934",
+      "dateAwarded": "1934-11-15",
+      "laureates": [
+        {
+          "id": "192",
+          "knownName": {
+            "en": "Harold C. Urey"
+          },
+          "motivation": {
+            "en": "for his discovery of heavy hydrogen"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1935",
+      "dateAwarded": "1935-11-14",
+      "laureates": [
+        {
+          "id": "193",
+          "knownName": {
+            "en": "Frédéric Joliot"
+          },
+          "motivation": {
+            "en": "in recognition of their synthesis of new radioactive elements"
+          }
+        },
+        {
+          "id": "194",
+          "knownName": {
+            "en": "Irène Joliot-Curie"
+          },
+          "motivation": {
+            "en": "in recognition of their synthesis of new radioactive elements"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1936",
+      "dateAwarded": "1936-11-12",
+      "laureates": [
+        {
+          "id": "195",
+          "knownName": {
+            "en": "Peter Debye"
+          },
+          "motivation": {
+            "en": "for his contributions to our knowledge of molecular structure through his investigations on dipole moments and on the diffraction of X-rays and electrons in gases"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1937",
+      "dateAwarded": "1937-11-11",
+      "laureates": [
+        {
+          "id": "196",
+          "knownName": {
+            "en": "Norman Haworth"
+          },
+          "motivation": {
+            "en": "for his investigations on carbohydrates and vitamin C"
+          }
+        },
+        {
+          "id": "197",
+          "knownName": {
+            "en": "Paul Karrer"
+          },
+          "motivation": {
+            "en": "for his investigations on carotenoids, flavins and vitamins A and B2"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1938",
+      "dateAwarded": "1939-11-09",
+      "laureates": [
+        {
+          "id": "198",
+          "knownName": {
+            "en": "Richard Kuhn"
+          },
+          "motivation": {
+            "en": "for his work on carotenoids and vitamins"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1939",
+      "dateAwarded": "1939-11-09",
+      "laureates": [
+        {
+          "id": "199",
+          "knownName": {
+            "en": "Adolf Butenandt"
+          },
+          "motivation": {
+            "en": "for his work on sex hormones"
+          }
+        },
+        {
+          "id": "200",
+          "knownName": {
+            "en": "Leopold Ruzicka"
+          },
+          "motivation": {
+            "en": "for his work on polymethylenes and higher terpenes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1940"
+    },
+    {
+      "awardYear": "1941"
+    },
+    {
+      "awardYear": "1942"
+    },
+    {
+      "awardYear": "1943",
+      "dateAwarded": "1944-11-09",
+      "laureates": [
+        {
+          "id": "201",
+          "knownName": {
+            "en": "George de Hevesy"
+          },
+          "motivation": {
+            "en": "for his work on the use of isotopes as tracers in the study of chemical processes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1944",
+      "dateAwarded": "1945-11-15",
+      "laureates": [
+        {
+          "id": "202",
+          "knownName": {
+            "en": "Otto Hahn"
+          },
+          "motivation": {
+            "en": "for his discovery of the fission of heavy nuclei"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1945",
+      "dateAwarded": "1945-11-15",
+      "laureates": [
+        {
+          "id": "203",
+          "knownName": {
+            "en": "Artturi Virtanen"
+          },
+          "motivation": {
+            "en": "for his research and inventions in agricultural and nutrition chemistry, especially for his fodder preservation method"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1946",
+      "dateAwarded": "1946-11-14",
+      "laureates": [
+        {
+          "id": "204",
+          "knownName": {
+            "en": "James B. Sumner"
+          },
+          "motivation": {
+            "en": "for his discovery that enzymes can be crystallized"
+          }
+        },
+        {
+          "id": "205",
+          "knownName": {
+            "en": "John H. Northrop"
+          },
+          "motivation": {
+            "en": "for their preparation of enzymes and virus proteins in a pure form"
+          }
+        },
+        {
+          "id": "206",
+          "knownName": {
+            "en": "Wendell M. Stanley"
+          },
+          "motivation": {
+            "en": "for their preparation of enzymes and virus proteins in a pure form"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1947",
+      "dateAwarded": "1947-11-13",
+      "laureates": [
+        {
+          "id": "207",
+          "knownName": {
+            "en": "Sir Robert Robinson"
+          },
+          "motivation": {
+            "en": "for his investigations on plant products of biological importance, especially the alkaloids"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1948",
+      "dateAwarded": "1948-11-04",
+      "laureates": [
+        {
+          "id": "208",
+          "knownName": {
+            "en": "Arne Tiselius"
+          },
+          "motivation": {
+            "en": "for his research on electrophoresis and adsorption analysis, especially for his discoveries concerning the complex nature of the serum proteins"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1949",
+      "dateAwarded": "1949-11-03",
+      "laureates": [
+        {
+          "id": "209",
+          "knownName": {
+            "en": "William F. Giauque"
+          },
+          "motivation": {
+            "en": "for his contributions in the field of chemical thermodynamics, particularly concerning the behaviour of substances at extremely low temperatures"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1950",
+      "dateAwarded": "1950-11-10",
+      "laureates": [
+        {
+          "id": "210",
+          "knownName": {
+            "en": "Otto Diels"
+          },
+          "motivation": {
+            "en": "for their discovery and development of the diene synthesis"
+          }
+        },
+        {
+          "id": "211",
+          "knownName": {
+            "en": "Kurt Alder"
+          },
+          "motivation": {
+            "en": "for their discovery and development of the diene synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1951",
+      "dateAwarded": "1951-11-15",
+      "laureates": [
+        {
+          "id": "212",
+          "knownName": {
+            "en": "Edwin M. McMillan"
+          },
+          "motivation": {
+            "en": "for their discoveries in the chemistry of the transuranium elements"
+          }
+        },
+        {
+          "id": "213",
+          "knownName": {
+            "en": "Glenn T. Seaborg"
+          },
+          "motivation": {
+            "en": "for their discoveries in the chemistry of the transuranium elements"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1952",
+      "dateAwarded": "1952-11-06",
+      "laureates": [
+        {
+          "id": "214",
+          "knownName": {
+            "en": "Archer J.P. Martin"
+          },
+          "motivation": {
+            "en": "for their invention of partition chromatography"
+          }
+        },
+        {
+          "id": "215",
+          "knownName": {
+            "en": "Richard L.M. Synge"
+          },
+          "motivation": {
+            "en": "for their invention of partition chromatography"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1953",
+      "dateAwarded": "1953-11-04",
+      "laureates": [
+        {
+          "id": "216",
+          "knownName": {
+            "en": "Hermann Staudinger"
+          },
+          "motivation": {
+            "en": "for his discoveries in the field of macromolecular chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1954",
+      "dateAwarded": "1954-11-03",
+      "laureates": [
+        {
+          "id": "217",
+          "knownName": {
+            "en": "Linus Pauling"
+          },
+          "motivation": {
+            "en": "for his research into the nature of the chemical bond and its application to the elucidation of the structure of complex substances"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1955",
+      "dateAwarded": "1955-11-02",
+      "laureates": [
+        {
+          "id": "218",
+          "knownName": {
+            "en": "Vincent du Vigneaud"
+          },
+          "motivation": {
+            "en": "for his work on biochemically important sulphur compounds, especially for the first synthesis of a polypeptide hormone"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1956",
+      "dateAwarded": "1956-11-01",
+      "laureates": [
+        {
+          "id": "219",
+          "knownName": {
+            "en": "Sir Cyril Hinshelwood"
+          },
+          "motivation": {
+            "en": "for their researches into the mechanism of chemical reactions"
+          }
+        },
+        {
+          "id": "220",
+          "knownName": {
+            "en": "Nikolay Semenov"
+          },
+          "motivation": {
+            "en": "for their researches into the mechanism of chemical reactions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1957",
+      "dateAwarded": "1957-10-31",
+      "laureates": [
+        {
+          "id": "221",
+          "knownName": {
+            "en": "Lord Todd"
+          },
+          "motivation": {
+            "en": "for his work on nucleotides and nucleotide co-enzymes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1958",
+      "dateAwarded": "1958-10-28",
+      "laureates": [
+        {
+          "id": "222",
+          "knownName": {
+            "en": "Frederick Sanger"
+          },
+          "motivation": {
+            "en": "for his work on the structure of proteins, especially that of insulin"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1959",
+      "dateAwarded": "1959-10-26",
+      "laureates": [
+        {
+          "id": "223",
+          "knownName": {
+            "en": "Jaroslav Heyrovsky"
+          },
+          "motivation": {
+            "en": "for his discovery and development of the polarographic methods of analysis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1960",
+      "dateAwarded": "1960-11-03",
+      "laureates": [
+        {
+          "id": "224",
+          "knownName": {
+            "en": "Willard F. Libby"
+          },
+          "motivation": {
+            "en": "for his method to use carbon-14 for age determination in archaeology, geology, geophysics, and other branches of science"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1961",
+      "dateAwarded": "1961-11-02",
+      "laureates": [
+        {
+          "id": "225",
+          "knownName": {
+            "en": "Melvin Calvin"
+          },
+          "motivation": {
+            "en": "for his research on the carbon dioxide assimilation in plants"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1962",
+      "dateAwarded": "1962-11-01",
+      "laureates": [
+        {
+          "id": "226",
+          "knownName": {
+            "en": "Max F. Perutz"
+          },
+          "motivation": {
+            "en": "for their studies of the structures of globular proteins"
+          }
+        },
+        {
+          "id": "227",
+          "knownName": {
+            "en": "John C. Kendrew"
+          },
+          "motivation": {
+            "en": "for their studies of the structures of globular proteins"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1963",
+      "dateAwarded": "1963-11-05",
+      "laureates": [
+        {
+          "id": "228",
+          "knownName": {
+            "en": "Karl Ziegler"
+          },
+          "motivation": {
+            "en": "for their discoveries in the field of the chemistry and technology of high polymers"
+          }
+        },
+        {
+          "id": "229",
+          "knownName": {
+            "en": "Giulio Natta"
+          },
+          "motivation": {
+            "en": "for their discoveries in the field of the chemistry and technology of high polymers"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1964",
+      "dateAwarded": "1964-10-29",
+      "laureates": [
+        {
+          "id": "230",
+          "knownName": {
+            "en": "Dorothy Crowfoot Hodgkin"
+          },
+          "motivation": {
+            "en": "for her determinations by X-ray techniques of the structures of important biochemical substances"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1965",
+      "dateAwarded": "1965-10-21",
+      "laureates": [
+        {
+          "id": "231",
+          "knownName": {
+            "en": "Robert B. Woodward"
+          },
+          "motivation": {
+            "en": "for his outstanding achievements in the art of organic synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1966",
+      "dateAwarded": "1966-11-03",
+      "laureates": [
+        {
+          "id": "232",
+          "knownName": {
+            "en": "Robert S. Mulliken"
+          },
+          "motivation": {
+            "en": "for his fundamental work concerning chemical bonds and the electronic structure of molecules by the molecular orbital method"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1967",
+      "dateAwarded": "1967-10-30",
+      "laureates": [
+        {
+          "id": "233",
+          "knownName": {
+            "en": "Manfred Eigen"
+          },
+          "motivation": {
+            "en": "for their studies of extremely fast chemical reactions, effected by disturbing the equilibrium by means of very short pulses of energy"
+          }
+        },
+        {
+          "id": "234",
+          "knownName": {
+            "en": "Ronald G.W. Norrish"
+          },
+          "motivation": {
+            "en": "for their studies of extremely fast chemical reactions, effected by disturbing the equilibrium by means of very short pulses of energy"
+          }
+        },
+        {
+          "id": "235",
+          "knownName": {
+            "en": "George Porter"
+          },
+          "motivation": {
+            "en": "for their studies of extremely fast chemical reactions, effected by disturbing the equilibrium by means of very short pulses of energy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1968",
+      "dateAwarded": "1968-10-30",
+      "laureates": [
+        {
+          "id": "236",
+          "knownName": {
+            "en": "Lars Onsager"
+          },
+          "motivation": {
+            "en": "for the discovery of the reciprocal relations bearing his name, which are fundamental for the thermodynamics of irreversible processes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1969",
+      "dateAwarded": "1969-10-30",
+      "laureates": [
+        {
+          "id": "237",
+          "knownName": {
+            "en": "Derek Barton"
+          },
+          "motivation": {
+            "en": "for their contributions to the development of the concept of conformation and its application in chemistry"
+          }
+        },
+        {
+          "id": "238",
+          "knownName": {
+            "en": "Odd Hassel"
+          },
+          "motivation": {
+            "en": "for their contributions to the development of the concept of conformation and its application in chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1970",
+      "dateAwarded": "1970-10-27",
+      "laureates": [
+        {
+          "id": "239",
+          "knownName": {
+            "en": "Luis Leloir"
+          },
+          "motivation": {
+            "en": "for his discovery of sugar nucleotides and their role in the biosynthesis of carbohydrates"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1971",
+      "dateAwarded": "1971-11-02",
+      "laureates": [
+        {
+          "id": "240",
+          "knownName": {
+            "en": "Gerhard Herzberg"
+          },
+          "motivation": {
+            "en": "for his contributions to the knowledge of electronic structure and geometry of molecules, particularly free radicals"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1972",
+      "dateAwarded": "1972-10-20",
+      "laureates": [
+        {
+          "id": "241",
+          "knownName": {
+            "en": "Christian Anfinsen"
+          },
+          "motivation": {
+            "en": "for his work on ribonuclease, especially concerning the connection between the amino acid sequence and the biologically active conformation"
+          }
+        },
+        {
+          "id": "242",
+          "knownName": {
+            "en": "Stanford Moore"
+          },
+          "motivation": {
+            "en": "for their contribution to the understanding of the connection between chemical structure and catalytic activity of the active centre of the ribonuclease molecule"
+          }
+        },
+        {
+          "id": "243",
+          "knownName": {
+            "en": "William H. Stein"
+          },
+          "motivation": {
+            "en": "for their contribution to the understanding of the connection between chemical structure and catalytic activity of the active centre of the ribonuclease molecule"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1973",
+      "dateAwarded": "1973-10-23",
+      "laureates": [
+        {
+          "id": "244",
+          "knownName": {
+            "en": "Ernst Otto Fischer"
+          },
+          "motivation": {
+            "en": "for their pioneering work, performed independently, on the chemistry of the organometallic, so called sandwich compounds"
+          }
+        },
+        {
+          "id": "245",
+          "knownName": {
+            "en": "Geoffrey Wilkinson"
+          },
+          "motivation": {
+            "en": "for their pioneering work, performed independently, on the chemistry of the organometallic, so called sandwich compounds"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1974",
+      "dateAwarded": "1974-10-15",
+      "laureates": [
+        {
+          "id": "246",
+          "knownName": {
+            "en": "Paul J. Flory"
+          },
+          "motivation": {
+            "en": "for his fundamental achievements, both theoretical and experimental, in the physical chemistry of the macromolecules"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1975",
+      "dateAwarded": "1975-10-17",
+      "laureates": [
+        {
+          "id": "247",
+          "knownName": {
+            "en": "John Cornforth"
+          },
+          "motivation": {
+            "en": "for his work on the stereochemistry of enzyme-catalyzed reactions"
+          }
+        },
+        {
+          "id": "248",
+          "knownName": {
+            "en": "Vladimir Prelog"
+          },
+          "motivation": {
+            "en": "for his research into the stereochemistry of organic molecules and reactions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1976",
+      "dateAwarded": "1976-10-18",
+      "laureates": [
+        {
+          "id": "249",
+          "knownName": {
+            "en": "William Lipscomb"
+          },
+          "motivation": {
+            "en": "for his studies on the structure of boranes illuminating problems of chemical bonding"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1977",
+      "dateAwarded": "1977-10-11",
+      "laureates": [
+        {
+          "id": "250",
+          "knownName": {
+            "en": "Ilya Prigogine"
+          },
+          "motivation": {
+            "en": "for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1978",
+      "dateAwarded": "1978-10-17",
+      "laureates": [
+        {
+          "id": "251",
+          "knownName": {
+            "en": "Peter Mitchell"
+          },
+          "motivation": {
+            "en": "for his contribution to the understanding of biological energy transfer through the formulation of the chemiosmotic theory"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1979",
+      "dateAwarded": "1979-10-15",
+      "laureates": [
+        {
+          "id": "252",
+          "knownName": {
+            "en": "Herbert C. Brown"
+          },
+          "motivation": {
+            "en": "for their development of the use of boron- and phosphorus-containing compounds, respectively, into important reagents in organic synthesis"
+          }
+        },
+        {
+          "id": "253",
+          "knownName": {
+            "en": "Georg Wittig"
+          },
+          "motivation": {
+            "en": "for their development of the use of boron- and phosphorus-containing compounds, respectively, into important reagents in organic synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1980",
+      "dateAwarded": "1980-10-14",
+      "laureates": [
+        {
+          "id": "254",
+          "knownName": {
+            "en": "Paul Berg"
+          },
+          "motivation": {
+            "en": "for his fundamental studies of the biochemistry of nucleic acids, with particular regard to recombinant-DNA"
+          }
+        },
+        {
+          "id": "255",
+          "knownName": {
+            "en": "Walter Gilbert"
+          },
+          "motivation": {
+            "en": "for their contributions concerning the determination of base sequences in nucleic acids"
+          }
+        },
+        {
+          "id": "222",
+          "knownName": {
+            "en": "Frederick Sanger"
+          },
+          "motivation": {
+            "en": "for their contributions concerning the determination of base sequences in nucleic acids"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1981",
+      "dateAwarded": "1981-10-19",
+      "laureates": [
+        {
+          "id": "257",
+          "knownName": {
+            "en": "Kenichi Fukui"
+          },
+          "motivation": {
+            "en": "for their theories, developed independently, concerning the course of chemical reactions"
+          }
+        },
+        {
+          "id": "258",
+          "knownName": {
+            "en": "Roald Hoffmann"
+          },
+          "motivation": {
+            "en": "for their theories, developed independently, concerning the course of chemical reactions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1982",
+      "dateAwarded": "1982-10-18",
+      "laureates": [
+        {
+          "id": "259",
+          "knownName": {
+            "en": "Aaron Klug"
+          },
+          "motivation": {
+            "en": "for his development of crystallographic electron microscopy and his structural elucidation of biologically important nucleic acid-protein complexes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1983",
+      "dateAwarded": "1983-10-19",
+      "laureates": [
+        {
+          "id": "260",
+          "knownName": {
+            "en": "Henry Taube"
+          },
+          "motivation": {
+            "en": "for his work on the mechanisms of electron transfer reactions, especially in metal complexes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1984",
+      "dateAwarded": "1984-10-17",
+      "laureates": [
+        {
+          "id": "261",
+          "knownName": {
+            "en": "Bruce Merrifield"
+          },
+          "motivation": {
+            "en": "for his development of methodology for chemical synthesis on a solid matrix"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1985",
+      "dateAwarded": "1985-10-16",
+      "laureates": [
+        {
+          "id": "262",
+          "knownName": {
+            "en": "Herbert A. Hauptman"
+          },
+          "motivation": {
+            "en": "for their outstanding achievements in the development of direct methods for the determination of crystal structures"
+          }
+        },
+        {
+          "id": "263",
+          "knownName": {
+            "en": "Jerome Karle"
+          },
+          "motivation": {
+            "en": "for their outstanding achievements in the development of direct methods for the determination of crystal structures"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1986",
+      "dateAwarded": "1986-10-15",
+      "laureates": [
+        {
+          "id": "264",
+          "knownName": {
+            "en": "Dudley R. Herschbach"
+          },
+          "motivation": {
+            "en": "for their contributions concerning the dynamics of chemical elementary processes"
+          }
+        },
+        {
+          "id": "265",
+          "knownName": {
+            "en": "Yuan T. Lee"
+          },
+          "motivation": {
+            "en": "for their contributions concerning the dynamics of chemical elementary processes"
+          }
+        },
+        {
+          "id": "266",
+          "knownName": {
+            "en": "John C. Polanyi"
+          },
+          "motivation": {
+            "en": "for their contributions concerning the dynamics of chemical elementary processes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1987",
+      "dateAwarded": "1987-10-14",
+      "laureates": [
+        {
+          "id": "267",
+          "knownName": {
+            "en": "Donald J. Cram"
+          },
+          "motivation": {
+            "en": "for their development and use of molecules with structure-specific interactions of high selectivity"
+          }
+        },
+        {
+          "id": "268",
+          "knownName": {
+            "en": "Jean-Marie Lehn"
+          },
+          "motivation": {
+            "en": "for their development and use of molecules with structure-specific interactions of high selectivity"
+          }
+        },
+        {
+          "id": "269",
+          "knownName": {
+            "en": "Charles J. Pedersen"
+          },
+          "motivation": {
+            "en": "for their development and use of molecules with structure-specific interactions of high selectivity"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1988",
+      "dateAwarded": "1988-10-19",
+      "laureates": [
+        {
+          "id": "270",
+          "knownName": {
+            "en": "Johann Deisenhofer"
+          },
+          "motivation": {
+            "en": "for the determination of the three-dimensional structure of a photosynthetic reaction centre"
+          }
+        },
+        {
+          "id": "271",
+          "knownName": {
+            "en": "Robert Huber"
+          },
+          "motivation": {
+            "en": "for the determination of the three-dimensional structure of a photosynthetic reaction centre"
+          }
+        },
+        {
+          "id": "272",
+          "knownName": {
+            "en": "Hartmut Michel"
+          },
+          "motivation": {
+            "en": "for the determination of the three-dimensional structure of a photosynthetic reaction centre"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1989",
+      "dateAwarded": "1989-10-12",
+      "laureates": [
+        {
+          "id": "273",
+          "knownName": {
+            "en": "Sidney Altman"
+          },
+          "motivation": {
+            "en": "for their discovery of catalytic properties of RNA"
+          }
+        },
+        {
+          "id": "274",
+          "knownName": {
+            "en": "Thomas R. Cech"
+          },
+          "motivation": {
+            "en": "for their discovery of catalytic properties of RNA"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1990",
+      "dateAwarded": "1990-10-17",
+      "laureates": [
+        {
+          "id": "275",
+          "knownName": {
+            "en": "Elias James Corey"
+          },
+          "motivation": {
+            "en": "for his development of the theory and methodology of organic synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1991",
+      "dateAwarded": "1991-10-16",
+      "laureates": [
+        {
+          "id": "276",
+          "knownName": {
+            "en": "Richard R. Ernst"
+          },
+          "motivation": {
+            "en": "for his contributions to the development of the methodology of high resolution nuclear magnetic resonance (NMR) spectroscopy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1992",
+      "dateAwarded": "1992-10-14",
+      "laureates": [
+        {
+          "id": "277",
+          "knownName": {
+            "en": "Rudolph A. Marcus"
+          },
+          "motivation": {
+            "en": "for his contributions to the theory of electron transfer reactions in chemical systems"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1993",
+      "dateAwarded": "1993-10-13",
+      "laureates": [
+        {
+          "id": "278",
+          "knownName": {
+            "en": "Kary B. Mullis"
+          },
+          "motivation": {
+            "en": "for his invention of the polymerase chain reaction (PCR) method"
+          }
+        },
+        {
+          "id": "279",
+          "knownName": {
+            "en": "Michael Smith"
+          },
+          "motivation": {
+            "en": "for his fundamental contributions to the establishment of oligonucleotide-based, site-directed mutagenesis and its development for protein studies"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1994",
+      "dateAwarded": "1994-10-12",
+      "laureates": [
+        {
+          "id": "280",
+          "knownName": {
+            "en": "George A. Olah"
+          },
+          "motivation": {
+            "en": "for his contribution to carbocation chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1995",
+      "dateAwarded": "1995-10-11",
+      "laureates": [
+        {
+          "id": "281",
+          "knownName": {
+            "en": "Paul J. Crutzen"
+          },
+          "motivation": {
+            "en": "for their work in atmospheric chemistry, particularly concerning the formation and decomposition of ozone"
+          }
+        },
+        {
+          "id": "282",
+          "knownName": {
+            "en": "Mario J. Molina"
+          },
+          "motivation": {
+            "en": "for their work in atmospheric chemistry, particularly concerning the formation and decomposition of ozone"
+          }
+        },
+        {
+          "id": "283",
+          "knownName": {
+            "en": "F. Sherwood Rowland"
+          },
+          "motivation": {
+            "en": "for their work in atmospheric chemistry, particularly concerning the formation and decomposition of ozone"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1996",
+      "dateAwarded": "1996-10-09",
+      "laureates": [
+        {
+          "id": "284",
+          "knownName": {
+            "en": "Robert F. Curl Jr."
+          },
+          "motivation": {
+            "en": "for their discovery of fullerenes"
+          }
+        },
+        {
+          "id": "285",
+          "knownName": {
+            "en": "Sir Harold Kroto"
+          },
+          "motivation": {
+            "en": "for their discovery of fullerenes"
+          }
+        },
+        {
+          "id": "286",
+          "knownName": {
+            "en": "Richard E. Smalley"
+          },
+          "motivation": {
+            "en": "for their discovery of fullerenes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1997",
+      "dateAwarded": "1997-10-15",
+      "laureates": [
+        {
+          "id": "287",
+          "knownName": {
+            "en": "Paul D. Boyer"
+          },
+          "motivation": {
+            "en": "for their elucidation of the enzymatic mechanism underlying the synthesis of adenosine triphosphate (ATP)"
+          }
+        },
+        {
+          "id": "288",
+          "knownName": {
+            "en": "John E. Walker"
+          },
+          "motivation": {
+            "en": "for their elucidation of the enzymatic mechanism underlying the synthesis of adenosine triphosphate (ATP)"
+          }
+        },
+        {
+          "id": "289",
+          "knownName": {
+            "en": "Jens C. Skou"
+          },
+          "motivation": {
+            "en": "for the first discovery of an ion-transporting enzyme, Na+, K+ -ATPase"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1998",
+      "dateAwarded": "1998-10-13",
+      "laureates": [
+        {
+          "id": "290",
+          "knownName": {
+            "en": "Walter Kohn"
+          },
+          "motivation": {
+            "en": "for his development of the density-functional theory"
+          }
+        },
+        {
+          "id": "291",
+          "knownName": {
+            "en": "John Pople"
+          },
+          "motivation": {
+            "en": "for his development of computational methods in quantum chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1999",
+      "dateAwarded": "1999-10-12",
+      "laureates": [
+        {
+          "id": "292",
+          "knownName": {
+            "en": "Ahmed Zewail"
+          },
+          "motivation": {
+            "en": "for his studies of the transition states of chemical reactions using femtosecond spectroscopy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2000",
+      "dateAwarded": "2000-10-10",
+      "laureates": [
+        {
+          "id": "729",
+          "knownName": {
+            "en": "Alan Heeger"
+          },
+          "motivation": {
+            "en": "for the discovery and development of conductive polymers"
+          }
+        },
+        {
+          "id": "730",
+          "knownName": {
+            "en": "Alan MacDiarmid"
+          },
+          "motivation": {
+            "en": "for the discovery and development of conductive polymers"
+          }
+        },
+        {
+          "id": "731",
+          "knownName": {
+            "en": "Hideki Shirakawa"
+          },
+          "motivation": {
+            "en": "for the discovery and development of conductive polymers"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2001",
+      "dateAwarded": "2001-10-10",
+      "laureates": [
+        {
+          "id": "741",
+          "knownName": {
+            "en": "William Knowles"
+          },
+          "motivation": {
+            "en": "for their work on chirally catalysed hydrogenation reactions"
+          }
+        },
+        {
+          "id": "742",
+          "knownName": {
+            "en": "Ryoji Noyori"
+          },
+          "motivation": {
+            "en": "for their work on chirally catalysed hydrogenation reactions"
+          }
+        },
+        {
+          "id": "743",
+          "knownName": {
+            "en": "K. Barry Sharpless"
+          },
+          "motivation": {
+            "en": "for his work on chirally catalysed oxidation reactions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2002",
+      "dateAwarded": "2002-10-09",
+      "laureates": [
+        {
+          "id": "756",
+          "knownName": {
+            "en": "John B. Fenn"
+          },
+          "motivation": {
+            "en": "for their development of soft desorption ionisation methods for mass spectrometric analyses of biological macromolecules"
+          }
+        },
+        {
+          "id": "757",
+          "knownName": {
+            "en": "Koichi Tanaka"
+          },
+          "motivation": {
+            "en": "for their development of soft desorption ionisation methods for mass spectrometric analyses of biological macromolecules"
+          }
+        },
+        {
+          "id": "758",
+          "knownName": {
+            "en": "Kurt Wüthrich"
+          },
+          "motivation": {
+            "en": "for his development of nuclear magnetic resonance spectroscopy for determining the three-dimensional structure of biological macromolecules in solution"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2003",
+      "dateAwarded": "2003-10-08",
+      "laureates": [
+        {
+          "id": "769",
+          "knownName": {
+            "en": "Peter Agre"
+          },
+          "motivation": {
+            "en": "for the discovery of water channels"
+          }
+        },
+        {
+          "id": "770",
+          "knownName": {
+            "en": "Roderick MacKinnon"
+          },
+          "motivation": {
+            "en": "for structural and mechanistic studies of ion channels"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2004",
+      "dateAwarded": "2004-10-06",
+      "laureates": [
+        {
+          "id": "779",
+          "knownName": {
+            "en": "Aaron Ciechanover"
+          },
+          "motivation": {
+            "en": "for the discovery of ubiquitin-mediated protein degradation"
+          }
+        },
+        {
+          "id": "780",
+          "knownName": {
+            "en": "Avram Hershko"
+          },
+          "motivation": {
+            "en": "for the discovery of ubiquitin-mediated protein degradation"
+          }
+        },
+        {
+          "id": "781",
+          "knownName": {
+            "en": "Irwin Rose"
+          },
+          "motivation": {
+            "en": "for the discovery of ubiquitin-mediated protein degradation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2005",
+      "dateAwarded": "2005-10-05",
+      "laureates": [
+        {
+          "id": "794",
+          "knownName": {
+            "en": "Yves Chauvin"
+          },
+          "motivation": {
+            "en": "for the development of the metathesis method in organic synthesis"
+          }
+        },
+        {
+          "id": "795",
+          "knownName": {
+            "en": "Robert H. Grubbs"
+          },
+          "motivation": {
+            "en": "for the development of the metathesis method in organic synthesis"
+          }
+        },
+        {
+          "id": "796",
+          "knownName": {
+            "en": "Richard R. Schrock"
+          },
+          "motivation": {
+            "en": "for the development of the metathesis method in organic synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2006",
+      "dateAwarded": "2006-10-04",
+      "laureates": [
+        {
+          "id": "806",
+          "knownName": {
+            "en": "Roger D. Kornberg"
+          },
+          "motivation": {
+            "en": "for his studies of the molecular basis of eukaryotic transcription"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2007",
+      "dateAwarded": "2007-10-10",
+      "laureates": [
+        {
+          "id": "816",
+          "knownName": {
+            "en": "Gerhard Ertl"
+          },
+          "motivation": {
+            "en": "for his studies of chemical processes on solid surfaces"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2008",
+      "dateAwarded": "2008-10-08",
+      "laureates": [
+        {
+          "id": "829",
+          "knownName": {
+            "en": "Osamu Shimomura"
+          },
+          "motivation": {
+            "en": "for the discovery and development of the green fluorescent protein, GFP"
+          }
+        },
+        {
+          "id": "830",
+          "knownName": {
+            "en": "Martin Chalfie"
+          },
+          "motivation": {
+            "en": "for the discovery and development of the green fluorescent protein, GFP"
+          }
+        },
+        {
+          "id": "831",
+          "knownName": {
+            "en": "Roger Y. Tsien"
+          },
+          "motivation": {
+            "en": "for the discovery and development of the green fluorescent protein, GFP"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2009",
+      "dateAwarded": "2009-10-07",
+      "laureates": [
+        {
+          "id": "841",
+          "knownName": {
+            "en": "Venkatraman Ramakrishnan"
+          },
+          "motivation": {
+            "en": "for studies of the structure and function of the ribosome"
+          }
+        },
+        {
+          "id": "842",
+          "knownName": {
+            "en": "Thomas A. Steitz"
+          },
+          "motivation": {
+            "en": "for studies of the structure and function of the ribosome"
+          }
+        },
+        {
+          "id": "843",
+          "knownName": {
+            "en": "Ada E. Yonath"
+          },
+          "motivation": {
+            "en": "for studies of the structure and function of the ribosome"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2010",
+      "dateAwarded": "2010-10-06",
+      "laureates": [
+        {
+          "id": "851",
+          "knownName": {
+            "en": "Richard F. Heck"
+          },
+          "motivation": {
+            "en": "for palladium-catalyzed cross couplings in organic synthesis"
+          }
+        },
+        {
+          "id": "852",
+          "knownName": {
+            "en": "Ei-ichi Negishi"
+          },
+          "motivation": {
+            "en": "for palladium-catalyzed cross couplings in organic synthesis"
+          }
+        },
+        {
+          "id": "853",
+          "knownName": {
+            "en": "Akira Suzuki"
+          },
+          "motivation": {
+            "en": "for palladium-catalyzed cross couplings in organic synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2011",
+      "dateAwarded": "2011-10-05",
+      "laureates": [
+        {
+          "id": "867",
+          "knownName": {
+            "en": "Dan Shechtman"
+          },
+          "motivation": {
+            "en": "for the discovery of quasicrystals"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2012",
+      "dateAwarded": "2012-10-10",
+      "laureates": [
+        {
+          "id": "878",
+          "knownName": {
+            "en": "Robert J. Lefkowitz"
+          },
+          "motivation": {
+            "en": "for studies of G-protein-coupled receptors"
+          }
+        },
+        {
+          "id": "879",
+          "knownName": {
+            "en": "Brian Kobilka"
+          },
+          "motivation": {
+            "en": "for studies of G-protein-coupled receptors"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2013",
+      "dateAwarded": "2013-10-09",
+      "laureates": [
+        {
+          "id": "889",
+          "knownName": {
+            "en": "Martin Karplus"
+          },
+          "motivation": {
+            "en": "for the development of multiscale models for complex chemical systems"
+          }
+        },
+        {
+          "id": "890",
+          "knownName": {
+            "en": "Michael Levitt"
+          },
+          "motivation": {
+            "en": "for the development of multiscale models for complex chemical systems"
+          }
+        },
+        {
+          "id": "891",
+          "knownName": {
+            "en": "Arieh Warshel"
+          },
+          "motivation": {
+            "en": "for the development of multiscale models for complex chemical systems"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2014",
+      "dateAwarded": "2014-10-08",
+      "laureates": [
+        {
+          "id": "909",
+          "knownName": {
+            "en": "Eric Betzig"
+          },
+          "motivation": {
+            "en": "for the development of super-resolved fluorescence microscopy"
+          }
+        },
+        {
+          "id": "910",
+          "knownName": {
+            "en": "Stefan W. Hell"
+          },
+          "motivation": {
+            "en": "for the development of super-resolved fluorescence microscopy"
+          }
+        },
+        {
+          "id": "911",
+          "knownName": {
+            "en": "William E. Moerner"
+          },
+          "motivation": {
+            "en": "for the development of super-resolved fluorescence microscopy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2015",
+      "dateAwarded": "2015-10-07",
+      "laureates": [
+        {
+          "id": "921",
+          "knownName": {
+            "en": "Tomas Lindahl"
+          },
+          "motivation": {
+            "en": "for mechanistic studies of DNA repair"
+          }
+        },
+        {
+          "id": "922",
+          "knownName": {
+            "en": "Paul Modrich"
+          },
+          "motivation": {
+            "en": "for mechanistic studies of DNA repair"
+          }
+        },
+        {
+          "id": "923",
+          "knownName": {
+            "en": "Aziz Sancar"
+          },
+          "motivation": {
+            "en": "for mechanistic studies of DNA repair"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2016",
+      "dateAwarded": "2016-10-05",
+      "laureates": [
+        {
+          "id": "931",
+          "knownName": {
+            "en": "Jean-Pierre Sauvage"
+          },
+          "motivation": {
+            "en": "for the design and synthesis of molecular machines"
+          }
+        },
+        {
+          "id": "932",
+          "knownName": {
+            "en": "Sir J. Fraser Stoddart"
+          },
+          "motivation": {
+            "en": "for the design and synthesis of molecular machines"
+          }
+        },
+        {
+          "id": "933",
+          "knownName": {
+            "en": "Bernard L. Feringa"
+          },
+          "motivation": {
+            "en": "for the design and synthesis of molecular machines"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2017",
+      "dateAwarded": "2017-10-04",
+      "laureates": [
+        {
+          "id": "944",
+          "knownName": {
+            "en": "Jacques Dubochet"
+          },
+          "motivation": {
+            "en": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution"
+          }
+        },
+        {
+          "id": "945",
+          "knownName": {
+            "en": "Joachim Frank"
+          },
+          "motivation": {
+            "en": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution"
+          }
+        },
+        {
+          "id": "946",
+          "knownName": {
+            "en": "Richard Henderson"
+          },
+          "motivation": {
+            "en": "for developing cryo-electron microscopy for the high-resolution structure determination of biomolecules in solution"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2018",
+      "dateAwarded": "2018-10-03",
+      "laureates": [
+        {
+          "id": "963",
+          "knownName": {
+            "en": "Frances H. Arnold"
+          },
+          "motivation": {
+            "en": "for the directed evolution of enzymes"
+          }
+        },
+        {
+          "id": "964",
+          "knownName": {
+            "en": "George P. Smith"
+          },
+          "motivation": {
+            "en": "for the phage display of peptides and antibodies"
+          }
+        },
+        {
+          "id": "965",
+          "knownName": {
+            "en": "Sir Gregory P. Winter"
+          },
+          "motivation": {
+            "en": "for the phage display of peptides and antibodies"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2019",
+      "dateAwarded": "2019-10-09",
+      "laureates": [
+        {
+          "id": "976",
+          "knownName": {
+            "en": "John B. Goodenough"
+          },
+          "motivation": {
+            "en": "for the development of lithium-ion batteries"
+          }
+        },
+        {
+          "id": "977",
+          "knownName": {
+            "en": "M. Stanley Whittingham"
+          },
+          "motivation": {
+            "en": "for the development of lithium-ion batteries"
+          }
+        },
+        {
+          "id": "978",
+          "knownName": {
+            "en": "Akira Yoshino"
+          },
+          "motivation": {
+            "en": "for the development of lithium-ion batteries"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2020",
+      "dateAwarded": "2020-10-07",
+      "laureates": [
+        {
+          "id": "991",
+          "knownName": {
+            "en": "Emmanuelle Charpentier"
+          },
+          "motivation": {
+            "en": "for the development of a method for genome editing"
+          }
+        },
+        {
+          "id": "992",
+          "knownName": {
+            "en": "Jennifer A. Doudna"
+          },
+          "motivation": {
+            "en": "for the development of a method for genome editing"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2021",
+      "dateAwarded": "2021-10-06",
+      "laureates": [
+        {
+          "id": "1002",
+          "knownName": {
+            "en": "Benjamin List"
+          },
+          "motivation": {
+            "en": "for the development of asymmetric organocatalysis"
+          }
+        },
+        {
+          "id": "1003",
+          "knownName": {
+            "en": "David W.C. MacMillan"
+          },
+          "motivation": {
+            "en": "for the development of asymmetric organocatalysis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2022",
+      "dateAwarded": "2022-10-05",
+      "laureates": [
+        {
+          "id": "1015",
+          "knownName": {
+            "en": "Carolyn Bertozzi"
+          },
+          "motivation": {
+            "en": "for the development of click chemistry and bioorthogonal chemistry"
+          }
+        },
+        {
+          "id": "1016",
+          "knownName": {
+            "en": "Morten Meldal"
+          },
+          "motivation": {
+            "en": "for the development of click chemistry and bioorthogonal chemistry"
+          }
+        },
+        {
+          "id": "743",
+          "knownName": {
+            "en": "K. Barry Sharpless"
+          },
+          "motivation": {
+            "en": "for the development of click chemistry and bioorthogonal chemistry"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2023",
+      "dateAwarded": "2023-10-04",
+      "laureates": [
+        {
+          "id": "1029",
+          "knownName": {
+            "en": "Moungi Bawendi"
+          },
+          "motivation": {
+            "en": "for the discovery and synthesis of quantum dots"
+          }
+        },
+        {
+          "id": "1030",
+          "knownName": {
+            "en": "Louis Brus"
+          },
+          "motivation": {
+            "en": "for the discovery and synthesis of quantum dots"
+          }
+        },
+        {
+          "id": "1031",
+          "knownName": {
+            "en": "Aleksey Yekimov "
+          },
+          "motivation": {
+            "en": "for the discovery and synthesis of quantum dots"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2024",
+      "dateAwarded": "2024-10-09",
+      "laureates": [
+        {
+          "id": "1039",
+          "knownName": {
+            "en": "David Baker"
+          },
+          "motivation": {
+            "en": "for computational protein design"
+          }
+        },
+        {
+          "id": "1040",
+          "knownName": {
+            "en": "Demis Hassabis"
+          },
+          "motivation": {
+            "en": "for protein structure prediction"
+          }
+        },
+        {
+          "id": "1041",
+          "knownName": {
+            "en": "John Jumper"
+          },
+          "motivation": {
+            "en": "for protein structure prediction"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2025",
+      "dateAwarded": "2025-10-08",
+      "laureates": [
+        {
+          "id": "1053",
+          "knownName": {
+            "en": "Susumu Kitagawa"
+          },
+          "motivation": {
+            "en": "for the development of metal–organic frameworks"
+          }
+        },
+        {
+          "id": "1054",
+          "knownName": {
+            "en": "Richard Robson"
+          },
+          "motivation": {
+            "en": "for the development of metal–organic frameworks"
+          }
+        },
+        {
+          "id": "1055",
+          "knownName": {
+            "en": "Omar M. Yaghi"
+          },
+          "motivation": {
+            "en": "for the development of metal–organic frameworks"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2026",
+      "dateAwarded": "2026-10-07",
+      "laureates": [
+        {
+          "id": "1065",
+          "knownName": {
+            "en": "Henri B. Kagan"
+          },
+          "motivation": {
+            "en": "for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis"
+          }
+        },
+        {
+          "id": "1066",
+          "knownName": {
+            "en": "Kenso Soai"
+          },
+          "motivation": {
+            "en": "for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis"
+          }
+        }
+      ]
+    }
+  ]
+}

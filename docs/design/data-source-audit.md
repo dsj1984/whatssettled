@@ -486,6 +486,8 @@ Checked 2026-12-24. Whoever solved them, and whenever.
 | [Kourovka Notebook](https://arxiv.org/abs/1401.0300), as data in [UnsolvedMath](https://huggingface.co/datasets/ulamai/UnsolvedMath) (CC BY 4.0) | `kourovka` | 629 problems in group theory from its archive of solved ones, with who posed and who solved them | The notebook itself has no license for reuse, so its wording is not stored. 176 more are confirmed by its editors, many of them preprints from this year, and are left out |
 | Wikipedia on [Hilbert's](https://en.wikipedia.org/wiki/Hilbert's_problems), [Smale's](https://en.wikipedia.org/wiki/Smale's_problems), [Thurston's](https://en.wikipedia.org/wiki/Thurston's_24_questions) and [Simon's](https://en.wikipedia.org/wiki/Simon_problems) problems (facts only) | `famous-lists` | 41 solved entries, with a question in our words | Entries for 2026 are recent claims, so nothing after 2023 counts |
 | [Nobel Prize in Physics](https://www.nobelprize.org/about/developer-zone-2/) (CC0) | `nobel-physics` | 101 discoveries and theories since 1901, with a question in our words | A prize honors work and does not say that a question is settled, so it has a headline of its own. The prize for 1938 names new elements that were not |
+| [Nobel Prize in Chemistry](https://www.nobelprize.org/about/developer-zone-2/) (CC0) | `nobel-chemistry` | 62 discoveries and theories, with a question in our words except in biochemistry | Many prizes honor a method or a material, which answers no question. The structures of 1927 and 1928 were later found wrong |
+| [Nobel Prize in Physiology or Medicine](https://www.nobelprize.org/about/developer-zone-2/) (CC0) | `nobel-medicine` | 103 discoveries. The rules for medicine hold, so titles are the prize's own words | Lobotomy (1949) and a parasite said to cause cancer (1926) are discredited, and other treatments were given up. `names.ts` lists what is left out and why |
 
 **Read, and not used:**
 
@@ -493,6 +495,7 @@ Checked 2026-12-24. Whoever solved them, and whenever.
 - **[Open Problem Garden](http://www.openproblemgarden.org).** Of 31 solved entries, about a third are one author's questions about their own theory.
 - **UnsolvedPhysics.** Open questions that a model drew from papers, and almost none solved.
 - **Milestones atlas.** Most of it comes from Formal Conjectures and the Erdős problems, which we read at their source.
+- **Prize in Economic Sciences in Memory of Alfred Nobel**, from the same source. Nearly all of its 58 years honor a theory, a method or an analysis, and economists still argue about several. "Accepted by the field" would claim too much.
 - **[Timeline of fundamental physics discoveries](https://en.wikipedia.org/wiki/Timeline_of_fundamental_physics_discoveries) and list of experiments.** Discoveries stand beside inventions, proposals and models that were given up.
 
 ## Read, and not used
