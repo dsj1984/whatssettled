@@ -1,6 +1,7 @@
 export * from './changes.ts';
 export * from './dimensions.ts';
 export * from './discrepancy.ts';
+export * from './empirical-headline.ts';
 export * from './evaluate-claim.ts';
 export * from './hash.ts';
 export * from './headline.ts';

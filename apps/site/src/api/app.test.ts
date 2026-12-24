@@ -299,7 +299,10 @@ describe('lists', () => {
     const claimed = await answer('/problems?headline=H1', contract.problemList);
     expect(claimed.items.map(({ id }) => id)).toEqual(['P900']);
     const all = await answer('/problems?field=mathematics', contract.problemList);
-    expect(all.total).toBe((await answer('/problems', contract.problemList)).total);
+    const findings = await answer('/problems?field=psychology', contract.problemList);
+    expect(findings.items[0]?.headlines[0]?.rule).toMatch(/^E/);
+    const { total } = await answer('/problems', contract.problemList);
+    expect(all.total + findings.total).toBe(total);
     const disputed = await answer('/discrepancies?type=evidence_ahead', contract.discrepancyList);
     expect(disputed.items.length).toBeGreaterThan(0);
     expect(disputed.items.every(({ type }) => type === 'evidence_ahead')).toBe(true);

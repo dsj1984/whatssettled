@@ -7,16 +7,18 @@ import {
 } from '@whatssettled/core';
 
 const DIMENSION_WORDS: Record<Dimension, string> = {
-  claimed: 'Somebody says they have a proof or a disproof',
+  claimed: 'Somebody says they have a proof or a disproof, or reports a finding',
   formalized: 'How much of it is written in a proof language. That does not mean anyone ran it',
   machine_checked: 'A proof checker was run on it',
   replicated:
-    'Somebody who did not make the claim ran the check again, or derived the result again',
+    'Somebody who did not make the claim ran the check again, or derived the result again. For a finding, a study with new data',
+  reproduced: 'The same data was analyzed again',
   agent_reviewed: 'An AI system read it',
   human_reviewed: 'A named person who did not make the claim read all of it',
   community_accepted: 'A journal, academy or prize body gave its verdict',
   refuted: 'Somebody objected. disputed: not resolved. rebutted: the objection was answered',
   superseded: 'A newer version replaced it',
+  retracted: 'The publisher corrected the paper, warned about it or took it back',
 };
 
 /** The parts of a status vector, in reader's words. */
@@ -26,7 +28,7 @@ export const DIMENSION_TABLE = DIMENSION_NAMES.map((id) => ({
   values: DIMENSIONS[id].values,
 }));
 
-const POSITION_MEANINGS: Record<PositionValue, string> = {
+const POSITION_MEANINGS: Partial<Record<PositionValue, string>> = {
   open: 'Not settled',
   claimed: 'Still open there, but the source knows of a claim',
   proved: 'Settled: the statement is true',
@@ -40,5 +42,5 @@ const POSITION_MEANINGS: Record<PositionValue, string> = {
 /** What a registry can say about a mathematical statement. */
 export const POSITION_TABLE = vocabularyFor('formal').positions.map((id) => ({
   id,
-  say: POSITION_MEANINGS[id],
+  say: POSITION_MEANINGS[id] ?? id,
 }));

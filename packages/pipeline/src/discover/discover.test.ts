@@ -158,6 +158,21 @@ describe('matching papers to problems', () => {
   const matcher = new Matcher(sample());
   const match = (title: string, abstract = '') => matcher.match({ title, abstract, comments: '' });
 
+  it('does not take the title of a finding for the name of a conjecture', () => {
+    const data = sample();
+    data.fields.push({
+      id: 'psychology',
+      parent_id: null,
+      name: 'Psychology',
+      scheme_code: null,
+      openalex_id: null,
+      tier: 'empirical',
+    });
+    data.problem_fields.push({ problem_id: 'P2', field_id: 'psychology' });
+    expect(new Matcher(data).names).not.toContain('borodin kostochka conjecture');
+    expect(matcher.names).toContain('borodin kostochka conjecture');
+  });
+
   it('tells a number from a name', () => {
     expect(match('A short proof of Erdős Problem 550')).toEqual([
       { problemId: 'P1', rule: 'number' },

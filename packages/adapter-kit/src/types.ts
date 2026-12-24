@@ -1,5 +1,5 @@
 import type { JsonObject } from '@whatssettled/core';
-import type { FactsInput } from './facts.ts';
+import type { ExternalRef, FactsInput } from './facts.ts';
 import type { HttpClient } from './http.ts';
 import type { SourceManifest } from './manifest.ts';
 
@@ -45,6 +45,11 @@ export interface FetchContext {
   readonly http: HttpClient;
   /** Root of the code repository, for sources that live in it. */
   readonly repoRoot: string;
+  /**
+   * For a source in `lookup` mode: the identifiers of one kind that the entries
+   * we hold say are their own, sorted. It asks about these and nothing else.
+   */
+  known(scheme: ExternalRef['scheme']): readonly string[];
 }
 
 /** Limits outside which a run is held instead of published. */

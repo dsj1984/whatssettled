@@ -21,6 +21,7 @@ import {
   slugify,
   sourceRecordId,
   sourceRecordVersionId,
+  type Tier,
 } from '@whatssettled/core';
 
 /** A valid ULID per source, because every record version names the run that read it. */
@@ -36,6 +37,15 @@ export type Check = [
   on: string | null,
 ];
 
+/** What the source of repeat studies keeps about one of them. */
+export interface Repeat {
+  repeat: 'replicated' | 'reproduced';
+  by: string;
+  title: string;
+  result: 'passed' | 'partial' | 'failed' | null;
+  shares_authors: boolean | null;
+}
+
 interface ClaimInput {
   id: string;
   title: string;
@@ -48,7 +58,7 @@ interface ClaimInput {
   on: string | null;
   url: string;
   about: { statement: string; effect: ClaimStatement['effect'] }[];
-  evidence?: Pick<Evidence, 'kind' | 'url'>[];
+  evidence?: (Pick<Evidence, 'kind' | 'url'> & { repeat?: Repeat })[];
   axioms?: string[];
   notShown?: string;
   checks?: Check[];
@@ -69,6 +79,8 @@ interface StatementInput {
   label: string;
   role?: Statement['role'];
   lean?: { name: string; file: string; body: string; words?: string };
+  /** A finding has words and nothing formal. */
+  finding?: string;
 }
 
 /** Writes valid rows for every table from short descriptions. */
@@ -115,14 +127,20 @@ export class DatasetBuilder {
     this.data.actors.push({ id, name, kind, url, operator_id: null });
   }
 
-  field(id: string, name: string, code: string | null, parent: string | null): void {
+  field(
+    id: string,
+    name: string,
+    code: string | null,
+    parent: string | null,
+    tier: Tier = 'formal',
+  ): void {
     this.data.fields.push({
       id,
       parent_id: parent,
       name,
       scheme_code: code,
       openalex_id: null,
-      tier: 'formal',
+      tier,
     });
   }
 
@@ -169,10 +187,10 @@ export class DatasetBuilder {
     this.data.statement_versions.push({
       id: formalId,
       statement_id: s.id,
-      kind: 'formal',
-      language: 'lean4',
-      body: s.lean?.body ?? null,
-      norm_hash: sha256Hex(s.lean?.body ?? s.id),
+      kind: s.finding ? 'natural' : 'formal',
+      language: s.finding ? 'en' : 'lean4',
+      body: s.finding ?? s.lean?.body ?? null,
+      norm_hash: sha256Hex(s.finding ?? s.lean?.body ?? s.id),
       lean_name: s.lean?.name ?? null,
       context_json: s.lean ? { url: s.lean.file } : {},
       translates_id: null,
@@ -239,7 +257,11 @@ export class DatasetBuilder {
         url: e.url,
         version_ref: null,
         external_id: null,
-        details_json: input.axioms && e.kind === 'checker_log' ? { axioms: input.axioms } : {},
+        details_json: e.repeat
+          ? { ...e.repeat }
+          : input.axioms && e.kind === 'checker_log'
+            ? { axioms: input.axioms }
+            : {},
         stance: 'supports',
       });
     }
@@ -247,10 +269,21 @@ export class DatasetBuilder {
     if (!speaker) throw new Error(`Nobody reports ${input.id}`);
     this.#check(input.id, ['claimed', 'asserted', speaker, input.url, input.on]);
     for (const check of input.checks ?? []) this.#check(input.id, check);
+    for (const { url, repeat } of input.evidence ?? []) {
+      if (!repeat || repeat.result === null) continue;
+      const evidence = this.data.evidence.find((row) => row.url === url);
+      const actor = slugify(repeat.by);
+      this.actor(actor, repeat.by, 'team');
+      this.#check(input.id, [repeat.repeat, repeat.result, actor, url, '2021'], evidence?.id);
+    }
     return row;
   }
 
-  #check(claimId: string, [dimension, value, actor, url, on]: Check): void {
+  #check(
+    claimId: string,
+    [dimension, value, actor, url, on]: Check,
+    evidence_id: string | null = null,
+  ): void {
     const identity = {
       claim_id: claimId,
       statement_version_id: null,
@@ -265,7 +298,7 @@ export class DatasetBuilder {
       ...identity,
       method: 'curated',
       method_detail: null,
-      evidence_id: null,
+      evidence_id,
       review_id: null,
       source_record_version_id: null,
       observed_at: this.#observedAt,

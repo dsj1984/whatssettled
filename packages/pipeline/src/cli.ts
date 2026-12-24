@@ -101,6 +101,7 @@ async function runIngest(args: string[]): Promise<void> {
         force: values.force,
         accept,
         dryRun: values['dry-run'],
+        adapters: all,
       })),
     );
   }

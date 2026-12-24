@@ -28,6 +28,7 @@ const DISPLAY_ORDER: Partial<Record<Dimension, readonly string[]>> = {
   formalized: ['full_proof', 'partial_proof', 'statement_only'],
   machine_checked: ['failed', 'passed', 'partial'],
   replicated: ['failed', 'passed', 'partial'],
+  reproduced: ['failed', 'partial', 'passed'],
   agent_reviewed: ['issue_found', 'no_issue_found', 'inconclusive'],
   human_reviewed: ['issue_found', 'no_issue_found', 'inconclusive'],
   community_accepted: ['contested', 'accepted'],
@@ -37,6 +38,7 @@ const DISPLAY_ORDER: Partial<Record<Dimension, readonly string[]>> = {
 export const CHECKS = [
   'machine_checked',
   'replicated',
+  'reproduced',
   'agent_reviewed',
   'human_reviewed',
 ] as const satisfies readonly Dimension[];
@@ -55,14 +57,18 @@ function byAge(a: VectorEntry, b: VectorEntry): number {
 }
 
 /** Each actor's newest value, oldest first. */
-function currentEntries(assertions: readonly Assertion[], parties: Parties): VectorEntry[] {
+function currentEntries(
+  assertions: readonly Assertion[],
+  parties: Parties,
+  sharedAuthors: ReadonlySet<string>,
+): VectorEntry[] {
   const entries = assertions
     .map(
       (row): VectorEntry => ({
         assertion_id: row.id,
         value: row.value,
         actor_id: row.actor_id,
-        by_claimant: parties.includes(row.actor_id),
+        by_claimant: parties.includes(row.actor_id) || sharedAuthors.has(row.evidence_id ?? ''),
         method: row.method,
         method_detail: row.method_detail,
         source_url: row.source_url,
@@ -130,6 +136,10 @@ export function evaluateClaims(dataset: Dataset): Map<string, EvaluatedClaim> {
   const withPublicEvidence = new Set(
     dataset.evidence.filter((row) => row.stance === 'supports').map((row) => row.claim_id),
   );
+  // A repeat by some of the original authors is on record, and not an outside check.
+  const sharedAuthors = new Set(
+    dataset.evidence.filter((row) => row.details_json.shares_authors === true).map((row) => row.id),
+  );
   const replaced = new Set(dataset.claims.map((claim) => claim.supersedes_id));
 
   const evaluate = (id: string, claimed_at: string | null): EvaluatedClaim => {
@@ -139,7 +149,7 @@ export function evaluateClaims(dataset: Dataset): Map<string, EvaluatedClaim> {
     );
     const byDimension = groupBy(assertionsOf.get(id) ?? [], (row) => row.dimension);
     const entriesOf = (dimension: Dimension) =>
-      currentEntries(byDimension.get(dimension) ?? [], parties);
+      currentEntries(byDimension.get(dimension) ?? [], parties, sharedAuthors);
 
     const cell = (dimension: Dimension): VectorCell | null => {
       const entries = entriesOf(dimension);

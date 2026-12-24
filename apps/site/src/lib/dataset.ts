@@ -1,4 +1,4 @@
-import { currentPositions, type Dataset, evaluateClaims } from '@whatssettled/core';
+import { currentPositions, type Dataset, evaluateClaims, versionNumber } from '@whatssettled/core';
 import { survivorOf } from './problem-paths.ts';
 
 export interface DataInfo {
@@ -66,7 +66,10 @@ export function indexDataset(data: Dataset, info: DataInfo) {
         .toSorted((a, b) => a.sort - b.sort || a.id.localeCompare(b.id, 'en', { numeric: true })),
       (s) => s.problem_id,
     ),
-    versionsByStatement: grouped(data.statement_versions, (v) => v.statement_id),
+    versionsByStatement: grouped(
+      data.statement_versions.toSorted((a, b) => versionNumber(a) - versionNumber(b)),
+      (v) => v.statement_id,
+    ),
     claimLinksByStatement: grouped(claimLinks, (l) => l.statement_id),
     statementsByClaim: grouped(claimLinks, (l) => l.claim_id),
     actorsByClaim: grouped(data.claim_actors, (a) => a.claim_id),

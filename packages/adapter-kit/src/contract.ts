@@ -9,8 +9,9 @@ const CHECKED_WITHIN_DAYS = 366;
 export interface ContractOptions {
   /** Real responses. At least 20 records between them. */
   readonly fixtures: readonly RawItem[];
-  /** One of the fixtures, changed to carry a status word that does not exist. */
-  readonly unknownStatus: RawItem;
+  /** One of the fixtures, changed to carry a status word that does not exist. Null when
+   * the source has no status words. */
+  readonly unknownStatus: RawItem | null;
   /** Set when the fixtures are the whole source and it has fewer than 20 records. */
   readonly complete?: boolean;
   readonly now?: Date;
@@ -71,9 +72,11 @@ export function describeAdapterContract(adapter: Adapter, options: ContractOptio
       }
     });
 
-    it('stops at a status word it does not know', () => {
+    const { unknownStatus } = options;
+    it.skipIf(unknownStatus === null)('stops at a status word it does not know', () => {
       expect(() => {
-        for (const record of readItem(adapter, options.unknownStatus)) emitFacts(adapter, record);
+        for (const record of readItem(adapter, unknownStatus as RawItem))
+          emitFacts(adapter, record);
       }).toThrow(UnknownStatusWordError);
     });
   });

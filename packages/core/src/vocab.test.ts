@@ -11,14 +11,20 @@ describe('vocabulary', () => {
   });
 
   it('refuses a tier that has no words yet, instead of accepting anything', () => {
-    expect(() => vocabularyFor('empirical')).toThrow('empirical');
+    expect(() => vocabularyFor('computational')).toThrow('computational');
   });
 });
 
 describe('dimensions', () => {
-  it('applies all nine to mathematics', () => {
-    expect(DIMENSION_NAMES).toHaveLength(9);
-    expect(dimensionsFor('formal')).toEqual(DIMENSION_NAMES);
+  it('leaves out of mathematics what only a study can have', () => {
+    const others = DIMENSION_NAMES.filter((name) => !dimensionsFor('formal').includes(name));
+    expect(others).toEqual(['reproduced', 'retracted']);
+  });
+
+  it('has words for findings', () => {
+    expect(isClaimEffect('empirical', 'reports')).toBe(true);
+    expect(isClaimEffect('empirical', 'proves')).toBe(false);
+    expect(isPositionValue('empirical', 'not_replicated')).toBe(true);
   });
 
   it('leaves proof-only dimensions out of other tiers', () => {

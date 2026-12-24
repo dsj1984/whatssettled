@@ -11,6 +11,8 @@ in code, documentation and the interface.
 | Problem | A question with a canonical identity in the registry. |
 | Statement | One version of what a problem asks, either formal or in natural language. |
 | Claim | An assertion that a problem, or a version of it, has been resolved or advanced. |
+| Finding | A problem in a field where results are tested by repeating studies. Its page is about one published paper. |
+| Repeat study | A study that tested a finding again. With new data it asserts `replicated`, with the same data `reproduced`. |
 | Evidence | What supports a claim, such as a manuscript or a formal proof. |
 | Review | An assessment of a claim or its evidence by a person or an agent. |
 | Source | An external registry, repository or publication the project reads from. |

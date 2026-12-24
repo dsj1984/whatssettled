@@ -1,0 +1,741 @@
+{
+  "message": {
+    "items": [
+      {
+        "DOI": "10.1001/archgenpsychiatry.2012.124",
+        "title": ["Increased Genetic Vulnerability to Smoking at CHRNA5 in Early-Onset Smokers"],
+        "publisher": "American Medical Association (AMA)"
+      },
+      {
+        "DOI": "10.1001/archpediatrics.2010.124",
+        "title": [
+          "Impact of a Mentoring and Skills Group Program on Mental Health Outcomes for Maltreated Children in Foster Care"
+        ],
+        "publisher": "American Medical Association (AMA)"
+      },
+      {
+        "DOI": "10.1001/jamapsychiatry.2014.763",
+        "title": [
+          "Subtyping Attention-Deficit/Hyperactivity Disorder Using Temperament Dimensions"
+        ],
+        "publisher": "American Medical Association (AMA)",
+        "updated-by": [
+          {
+            "DOI": "10.1001/jamapsychiatry.2018.0013",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2018, 3, 7]],
+              "date-time": "2018-03-07T00:00:00Z",
+              "timestamp": 1520380800000
+            },
+            "record-id": "17577"
+          }
+        ]
+      },
+      {
+        "DOI": "10.1002/(sici)1520-6653(199924)13:1<5::aid-dir2>3.0.co;2-9",
+        "title": [
+          "Trust and concern in consumers’ perceptions of marketing information management practices"
+        ],
+        "publisher": "SAGE Publications"
+      },
+      {
+        "DOI": "10.1002/acp.1376",
+        "title": [
+          "Eyewitness memory following discussion: using the MORI technique with a Western sample"
+        ],
+        "publisher": "Wiley"
+      },
+      {
+        "DOI": "10.1002/bdm.586",
+        "title": ["Incidental environmental anchors"],
+        "publisher": "Wiley"
+      },
+      {
+        "DOI": "10.1002/tea.21227",
+        "title": [
+          "“Science capital”: A conceptual, methodological, and empirical argument for extending bourdieusian notions of capital beyond the arts"
+        ],
+        "publisher": "Wiley",
+        "updated-by": [
+          {
+            "DOI": "10.1002/tea.21478",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2018, 12, 28]],
+              "date-time": "2018-12-28T00:00:00Z",
+              "timestamp": 1545955200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1007/s10926-019-09849-y",
+        "title": [
+          "Implementation of Early Intervention Protocol in Australia for ‘High Risk’ Injured Workers is Associated with Fewer Lost Work Days Over 2 Years Than Usual (Stepped) Care"
+        ],
+        "publisher": "Springer Science and Business Media LLC",
+        "updated-by": [
+          {
+            "DOI": "10.1007/s10926-019-09855-0",
+            "type": "correction",
+            "label": "Correction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2019, 8, 14]],
+              "date-time": "2019-08-14T00:00:00Z",
+              "timestamp": 1565740800000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1016/j.cell.2013.04.008",
+        "title": [
+          "RETRACTED: Betatrophin: A Hormone that Controls Pancreatic β Cell Proliferation"
+        ],
+        "publisher": "Elsevier BV",
+        "updated-by": [
+          {
+            "DOI": "10.1016/j.cell.2016.12.017",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2017, 1, 1]],
+              "date-time": "2017-01-01T00:00:00Z",
+              "timestamp": 1483228800000
+            },
+            "record-id": "6040"
+          },
+          {
+            "DOI": "10.1016/j.cell.2013.04.008",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2013, 5, 9]],
+              "date-time": "2013-05-09T00:00:00Z",
+              "timestamp": 1368057600000
+            }
+          },
+          {
+            "DOI": "10.1016/j.cell.2016.12.017",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2017, 1, 12]],
+              "date-time": "2017-01-12T00:00:00Z",
+              "timestamp": 1484179200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1016/j.cogpsych.2017.07.001",
+        "title": ["Clear evidence for item limits in visual working memory"],
+        "publisher": "Elsevier BV",
+        "updated-by": [
+          {
+            "DOI": "10.1016/j.cogpsych.2018.10.002",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2018, 12, 1]],
+              "date-time": "2018-12-01T00:00:00Z",
+              "timestamp": 1543622400000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1016/j.drugalcdep.2021.108610",
+        "title": [
+          "Sex differences in circulating inflammatory mediators as a function of substance use disorder"
+        ],
+        "publisher": "Elsevier BV",
+        "updated-by": [
+          {
+            "DOI": "10.1016/j.drugalcdep.2021.108743",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2021, 7, 1]],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1017/s0954579419000580",
+        "title": [
+          "Pubertal development mediates the association between family environment and brain structure and function in childhood"
+        ],
+        "publisher": "Cambridge University Press (CUP)",
+        "updated-by": [
+          {
+            "DOI": "10.1017/s0954579420000322",
+            "type": "addendum",
+            "label": "Addendum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2019, 7, 1]],
+              "date-time": "2019-07-01T00:00:00Z",
+              "timestamp": 1561939200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1037/0012-1649.43.6.1428",
+        "title": ["School readiness and later achievement."],
+        "publisher": "American Psychological Association (APA)",
+        "updated-by": [
+          {
+            "DOI": "10.1037/0012-1649.44.1.217",
+            "type": "correction",
+            "label": "Correction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2008, 1, 14]],
+              "date-time": "2008-01-14T00:00:00Z",
+              "timestamp": 1200268800000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1037/0022-006x.62.3.636",
+        "title": [
+          "The experience of \"forgetting\" childhood abuse: A national survey of psychologists."
+        ],
+        "publisher": "American Psychological Association (APA)",
+        "updated-by": [
+          {
+            "DOI": "10.1037/0022-006x.62.4.800",
+            "type": "correction",
+            "label": "Correction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2006, 7, 10]],
+              "date-time": "2006-07-10T00:00:00Z",
+              "timestamp": 1152489600000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1037/0022-3514.73.2.321",
+        "title": ["Interpersonal forgiving in close relationships."],
+        "publisher": "American Psychological Association (APA)",
+        "updated-by": [
+          {
+            "DOI": "10.1037/0022-3514.77.2.218",
+            "type": "correction",
+            "label": "Correction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2010, 7, 12]],
+              "date-time": "2010-07-12T00:00:00Z",
+              "timestamp": 1278892800000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1037/0022-3514.94.1.60",
+        "title": [
+          "Individual differences in the regulation of intergroup bias: The role of conflict monitoring and neural signals for control."
+        ],
+        "publisher": "American Psychological Association (APA)",
+        "updated-by": [
+          {
+            "DOI": "10.1037/0022-3514.94.3.545",
+            "type": "correction",
+            "label": "Correction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2008, 2, 18]],
+              "date-time": "2008-02-18T00:00:00Z",
+              "timestamp": 1203292800000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1037/a0038543",
+        "title": [
+          "Preparatory power posing affects nonverbal presence and job interview performance."
+        ],
+        "publisher": "American Psychological Association (APA)",
+        "updated-by": [
+          {
+            "DOI": "10.1037/apl0000317",
+            "type": "correction",
+            "label": "Correction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2018, 5, 14]],
+              "date-time": "2018-05-14T00:00:00Z",
+              "timestamp": 1526256000000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1037/cou0000131",
+        "title": [
+          "Do psychotherapists improve with time and experience? A longitudinal analysis of outcomes in a clinical setting."
+        ],
+        "publisher": "American Psychological Association (APA)",
+        "updated-by": [
+          {
+            "DOI": "10.1037/cou0000666",
+            "type": "correction",
+            "label": "Correction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2023, 7, 10]],
+              "date-time": "2023-07-10T00:00:00Z",
+              "timestamp": 1688947200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1038/nature09557",
+        "title": [
+          "Tumour vascularization via endothelial differentiation of glioblastoma stem-like cells"
+        ],
+        "publisher": "Springer Science and Business Media LLC",
+        "updated-by": [
+          {
+            "DOI": "10.1038/nature10410",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2011, 9, 7]],
+              "date-time": "2011-09-07T00:00:00Z",
+              "timestamp": 1315353600000
+            }
+          },
+          {
+            "DOI": "10.1038/nature09734",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2011, 1, 19]],
+              "date-time": "2011-01-19T00:00:00Z",
+              "timestamp": 1295395200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1038/ng.3598",
+        "title": [
+          "Meta-analysis of 375,000 individuals identifies 38 susceptibility loci for migraine"
+        ],
+        "publisher": "Springer Science and Business Media LLC",
+        "updated-by": [
+          {
+            "DOI": "10.1038/ng1016-1296c",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2016, 9, 28]],
+              "date-time": "2016-09-28T00:00:00Z",
+              "timestamp": 1475020800000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1038/ng.520",
+        "title": [
+          "New genetic loci implicated in fasting glucose homeostasis and their impact on type 2 diabetes risk"
+        ],
+        "publisher": "Springer Science and Business Media LLC",
+        "updated-by": [
+          {
+            "DOI": "10.1038/ng0510-464a",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2010, 5, 1]],
+              "date-time": "2010-05-01T00:00:00Z",
+              "timestamp": 1272672000000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1038/ng2048",
+        "title": ["Variation in FTO contributes to childhood obesity and severe adult obesity"],
+        "publisher": "Springer Science and Business Media LLC",
+        "updated-by": [
+          {
+            "DOI": "10.1038/ng1007-1285c",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2007, 10, 1]],
+              "date-time": "2007-10-01T00:00:00Z",
+              "timestamp": 1191196800000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1038/nm.2753",
+        "title": [
+          "Melanoma exosomes educate bone marrow progenitor cells toward a pro-metastatic phenotype through MET"
+        ],
+        "publisher": "Springer Science and Business Media LLC",
+        "updated-by": [
+          {
+            "DOI": "10.1038/nm1216-1502b",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2016, 12, 6]],
+              "date-time": "2016-12-06T00:00:00Z",
+              "timestamp": 1480982400000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1038/nm.4246",
+        "title": [
+          "Resting-state connectivity biomarkers define neurophysiological subtypes of depression"
+        ],
+        "publisher": "Springer Science and Business Media LLC",
+        "updated-by": [
+          {
+            "DOI": "10.1038/nm0217-264d",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2017, 2, 1]],
+              "date-time": "2017-02-01T00:00:00Z",
+              "timestamp": 1485907200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1073/pnas.1209746109",
+        "title": [
+          "RETRACTED: Signing at the beginning makes ethics salient and decreases dishonest                    self-reports in comparison to signing at the end"
+        ],
+        "publisher": "National Academy of Sciences",
+        "updated-by": [
+          {
+            "DOI": "10.1073/pnas.2115397118",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2021, 9, 13]],
+              "date-time": "2021-09-13T00:00:00Z",
+              "timestamp": 1631491200000
+            },
+            "record-id": "32321"
+          },
+          {
+            "DOI": "10.1073/pnas.2115397118",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2021, 9, 13]],
+              "date-time": "2021-09-13T00:00:00Z",
+              "timestamp": 1631491200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1086/661890",
+        "title": ["Retracted: Super Size Me: Product Size as a Signal of Status"],
+        "publisher": "Oxford University Press (OUP)",
+        "updated-by": [
+          {
+            "DOI": "10.1093/jcr/ucad055",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2023, 10, 29]],
+              "date-time": "2023-10-29T00:00:00Z",
+              "timestamp": 1698537600000
+            },
+            "record-id": "48643"
+          },
+          {
+            "DOI": "10.1093/jcr/ucad037",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2023, 6, 8]],
+              "date-time": "2023-06-08T00:00:00Z",
+              "timestamp": 1686182400000
+            },
+            "record-id": "48642"
+          }
+        ]
+      },
+      {
+        "DOI": "10.1111/1467-9280.00441",
+        "title": [
+          "RETRACTED: Procrastination, Deadlines, and Performance: Self-Control by Precommitment"
+        ],
+        "publisher": "SAGE Publications",
+        "updated-by": [
+          {
+            "DOI": "10.1177/09567976261488042",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2026, 9, 2]],
+              "date-time": "2026-09-02T00:00:00Z",
+              "timestamp": 1788307200000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1111/ajps.12004",
+        "title": [
+          "Deep Interactions with MRP: Election Turnout and Voting Patterns Among Small Electoral Subgroups"
+        ],
+        "publisher": "Wiley",
+        "updated-by": [
+          {
+            "DOI": "10.1111/ajps.12104",
+            "type": "erratum",
+            "label": "Erratum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2014, 1, 17]],
+              "date-time": "2014-01-17T00:00:00Z",
+              "timestamp": 1389916800000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1111/j.0956-7976.2004.00757.x",
+        "title": ["Effort for Payment"],
+        "publisher": "SAGE Publications",
+        "updated-by": [
+          {
+            "DOI": "10.1177/09567976211035782",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2021, 7, 23]],
+              "date-time": "2021-07-23T00:00:00Z",
+              "timestamp": 1626998400000
+            },
+            "record-id": "31115"
+          },
+          {
+            "DOI": "10.1177/09567976211035782",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2021, 7, 23]],
+              "date-time": "2021-07-23T00:00:00Z",
+              "timestamp": 1626998400000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1126/science.abh4340",
+        "title": [
+          "RETRACTED: In vivo direct imaging of neuronal activity at high temporospatial resolution"
+        ],
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "updated-by": [
+          {
+            "DOI": "10.1126/science.adk4448",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2023, 8, 24]],
+              "date-time": "2023-08-24T00:00:00Z",
+              "timestamp": 1692835200000
+            },
+            "record-id": "67340"
+          },
+          {
+            "DOI": "10.1126/science.aec1773",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2025, 9, 25]],
+              "date-time": "2025-09-25T00:00:00Z",
+              "timestamp": 1758758400000
+            },
+            "record-id": "67343"
+          },
+          {
+            "DOI": "10.1126/science.adk4448",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2023, 8, 24]],
+              "date-time": "2023-08-24T00:00:00Z",
+              "timestamp": 1692835200000
+            }
+          },
+          {
+            "DOI": "10.1126/science.aec1773",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2025, 9, 25]],
+              "date-time": "2025-09-25T00:00:00Z",
+              "timestamp": 1758758400000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.1177/0956797611432497",
+        "title": ["Is It Light or Dark? Recalling Moral Behavior Changes Perception of Brightness"],
+        "publisher": "SAGE Publications",
+        "updated-by": [
+          {
+            "DOI": "10.1177/09567976211058727",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2021, 11, 9]],
+              "date-time": "2021-11-09T00:00:00Z",
+              "timestamp": 1636416000000
+            },
+            "record-id": "33914"
+          }
+        ]
+      },
+      {
+        "DOI": "10.1177/1948550611410890",
+        "title": [
+          "RETRACTED: Sense Creative! The Impact of Global and Local Vision, Hearing, Touching, Tasting and Smelling on Creative and Analytic Thought"
+        ],
+        "publisher": "SAGE Publications",
+        "updated-by": [
+          {
+            "DOI": "10.1177/1948550614561461",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2014, 11, 24]],
+              "date-time": "2014-11-24T00:00:00Z",
+              "timestamp": 1416787200000
+            },
+            "record-id": "17218"
+          }
+        ]
+      },
+      {
+        "DOI": "10.1257/aer.20210369",
+        "title": ["RETRACTED BY THE AUTHORS: Dividend Taxes and the Allocation of Capital"],
+        "publisher": "American Economic Association",
+        "updated-by": [
+          {
+            "DOI": "10.1257/aer.113.7.2053",
+            "type": "retraction",
+            "label": "Retraction",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2023, 7, 1]],
+              "date-time": "2023-07-01T00:00:00Z",
+              "timestamp": 1688169600000
+            },
+            "record-id": "45874"
+          }
+        ]
+      },
+      {
+        "DOI": "10.1509/jmkr.45.6.633",
+        "title": ["The Dishonesty of Honest People: A Theory of Self-Concept Maintenance"],
+        "publisher": "SAGE Publications",
+        "updated-by": [
+          {
+            "DOI": "10.1177/00222437241285882",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "retraction-watch",
+            "updated": {
+              "date-parts": [[2024, 9, 20]],
+              "date-time": "2024-09-20T00:00:00Z",
+              "timestamp": 1726790400000
+            },
+            "record-id": "57108"
+          },
+          {
+            "DOI": "10.1177/00222437241285882",
+            "type": "expression_of_concern",
+            "label": "Expression of concern",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2024, 9, 20]],
+              "date-time": "2024-09-20T00:00:00Z",
+              "timestamp": 1726790400000
+            }
+          }
+        ]
+      },
+      {
+        "DOI": "10.3389/fpsyg.2017.00790",
+        "title": [
+          "Cognitive Investments in Academic Success: The Role of Need for Cognition at University"
+        ],
+        "publisher": "Frontiers Media SA",
+        "updated-by": [
+          {
+            "DOI": "10.3389/fpsyg.2017.01272",
+            "type": "corrigendum",
+            "label": "Corrigendum",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [[2017, 7, 21]],
+              "date-time": "2017-07-21T00:00:00Z",
+              "timestamp": 1500595200000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

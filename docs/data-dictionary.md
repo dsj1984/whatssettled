@@ -20,7 +20,8 @@ defined. The definitions themselves are in code, so they cannot drift from it.
 - Columns ending in `_json` hold real objects outside SQL.
 - Every column is always present. An unknown value is `null`, never missing.
 - `observed_at` is when we saw something, always in UTC. `asserted_at` is when
-  the source says it happened, often only a day, and `null` when it does not say.
+  the source says it happened, often only a day or a year, and `null` when it
+  does not say.
 - Links must be `http` or `https`. Anything else is refused when a row is read
   or written.
 
