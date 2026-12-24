@@ -2,7 +2,7 @@ import { normalizeAlias, type Problem, problemPath, statementPath } from '@whats
 import { must, type SiteIndex } from './dataset.ts';
 import { questionOf } from './problem-page.ts';
 import { headlineOf, leadStatements } from './status.ts';
-import { formatDate } from './text.ts';
+import { formatDate, withPart } from './text.ts';
 
 export const PAGE_SIZE = 50;
 const RECENT_CHANGES = 6;
@@ -212,7 +212,7 @@ export function recentChanges(index: SiteIndex): {
       return {
         date: formatDate(change.at),
         iso: change.at,
-        title: several ? `${problem.title}, ${statement.label}` : problem.title,
+        title: withPart(problem.title, several ? statement.label : null),
         path: statementPath(problem, statement.id),
         text: change.after_text,
         url: change.source_url,

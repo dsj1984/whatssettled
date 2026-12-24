@@ -26,7 +26,7 @@ const lastGood = (id: string) =>
       <thead>
         <tr>
           <th scope="col">Source</th>
-          <th scope="col">What we take</th>
+          <th scope="col">Credit</th>
           <th scope="col">Last read</th>
           <th scope="col">License</th>
         </tr>
@@ -39,7 +39,7 @@ const lastGood = (id: string) =>
             return (
               <tr>
                 <th scope="row"><a href={source.home_url}>{source.name}</a></th>
-                <td data-l="We take">
+                <td data-l="Credit">
                   {source.attribution}
                   {upstream && <span class="block fine dim">Not independent of {upstream}</span>}
                 </td>

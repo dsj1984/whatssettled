@@ -104,6 +104,7 @@ export interface ProblemPage {
   title: string;
   fields: { id: string; name: string }[];
   question: string | null;
+  claimedTitle: string;
   claimed: { label: string | null; text: Rich }[];
   open: { label: string | null; text: Rich }[];
   /** A variant or part that the first screen leaves out is open. */
@@ -385,6 +386,18 @@ function unreachableSources(index: SiteIndex, statements: readonly Statement[]):
   return [...notes.values()];
 }
 
+/** Computer check, expert reading or acceptance on record, and no open objection. */
+const CHECKED = ['H1', 'H3', 'H4', 'H5', 'H6', 'H7'];
+/** A source lists it as settled, and we hold no claim. */
+const LISTED = 'H10';
+
+/** Says "checked" only when that holds for every part in the column. */
+function claimedTitle(rules: string[]): string {
+  if (rules.every((rule) => CHECKED.includes(rule))) return 'Claimed and checked';
+  if (rules.every((rule) => rule === LISTED)) return 'Listed as settled';
+  return rules.includes(LISTED) ? 'Claimed or listed as settled' : 'Claimed';
+}
+
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   const lead = leadStatements(index, problem.id);
@@ -446,6 +459,9 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     title: problem.title,
     fields: fields.map((f) => ({ id: f.id, name: f.name })),
     question: explanation?.body_json.one_line.text ?? null,
+    claimedTitle: claimedTitle(
+      lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),
+    ),
     claimed: column(false),
     open: column(true),
     openElsewhere: statements.some(

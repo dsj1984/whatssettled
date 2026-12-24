@@ -340,6 +340,11 @@ theorem weakBSD [E.IsElliptic] : WeakBSD E := by
           meaning: 'An equation of the form $y^2 = x^3 + ax + b$, with a few exceptions.',
         },
         {
+          term: 'Number field',
+          meaning:
+            'The fractions, or a larger number system made by adding roots of equations, such as $\\sqrt{2}$.',
+        },
+        {
           term: 'Rank',
           meaning:
             'How many independent solutions are needed to generate the infinite part of the full set. Rank 0 means finitely many.',
