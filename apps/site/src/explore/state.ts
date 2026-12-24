@@ -1,4 +1,9 @@
-import { STATUS_GROUPS, WITH_GROUPS, type WithSlug } from '../lib/status-groups.ts';
+import {
+  STATUS_FAMILIES,
+  STATUS_GROUPS,
+  WITH_GROUPS,
+  type WithSlug,
+} from '../lib/status-groups.ts';
 
 /** Problems on one page of a list. */
 export const PAGE_SIZE = 50;
@@ -19,6 +24,8 @@ export type Sort = (typeof SORTS)[number]['slug'];
 export interface ExploreState {
   q: string;
   field: string | null;
+  /** A family of statuses. Null when one exact status is chosen. */
+  group: string | null;
   status: string | null;
   with: readonly WithSlug[];
   sort: Sort;
@@ -28,6 +35,7 @@ export interface ExploreState {
 export const EVERYTHING: ExploreState = {
   q: '',
   field: null,
+  group: null,
   status: null,
   with: [],
   sort: 'suggested',
@@ -39,6 +47,7 @@ function listPath(state: ExploreState): string | null {
   if (state.q || state.sort !== 'suggested' || state.page > MAX_LIST_PAGES) return null;
   const parts = [
     ...(state.field ? [`field/${state.field}`] : []),
+    ...(state.group ? [`group/${state.group}`] : []),
     ...(state.status ? [`status/${state.status}`] : []),
     ...state.with.map((slug) => `with/${slug}`),
   ];
@@ -53,6 +62,7 @@ export function hrefOf(state: ExploreState): string {
   const query = [
     ['q', state.q],
     ['field', state.field],
+    ['group', state.group],
     ['status', state.status],
     ...state.with.map((slug) => ['with', slug]),
     ['sort', state.sort === 'suggested' ? '' : state.sort],
@@ -74,13 +84,17 @@ export function parseState(url: URL, fields: ReadonlySet<string>): ExploreState 
   const query = url.searchParams;
 
   const field = inPath('field') ?? query.get('field');
-  const status = inPath('status') ?? query.get('status');
+  const wanted = inPath('status') ?? query.get('status');
+  const status = STATUS_GROUPS.find((g) => g.slug === wanted)?.slug ?? null;
+  const group = inPath('group') ?? query.get('group');
   const having = [inPath('with'), ...query.getAll('with')];
   const page = Number(numbered ? last : (query.get('page') ?? 1));
   return {
     q: (query.get('q') ?? '').trim(),
     field: field && fields.has(field) ? field : null,
-    status: STATUS_GROUPS.find((g) => g.slug === status)?.slug ?? null,
+    // An exact status says more than its family.
+    group: status ? null : (STATUS_FAMILIES.find((f) => f.slug === group)?.slug ?? null),
+    status,
     with: WITH_GROUPS.map((g) => g.slug).filter((slug) => having.includes(slug)),
     sort: SORTS.find((s) => s.slug === query.get('sort'))?.slug ?? 'suggested',
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,

@@ -12,29 +12,34 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   own page.
 - Titles in lists, filters and menus are in ink. The link color is for links inside
   text, which are also underlined.
-- Group with space first, then a thin line, then a panel. No heavy borders.
+- Group with space first, then a card or a panel. No heavy borders.
+- A page shows where it belongs. A field or a problem has the color and the drawing of
+  its area at the top. Pages about the site itself have neither.
 
 Colors, fonts and widths are variables at the top of
 `apps/site/src/styles/global.css`, with light and dark values. Use the variables
-and never a literal color. There is no green and no red. `--differ` is the only
-signal color, means "sources differ here", and always comes with words.
+and never a literal color. There is no green and no red.
 
-- **Atkinson Hyperlegible Next** for the interface and body text.
-- **STIX Two Text** for problem titles and mathematics.
+Color means the area of science, and nothing else. `data-area` on an element gives it
+`--area` for fills and `--area-ink` for text. Always put the name of the field or area
+beside it. Never color a status, and never use these four for the series of a chart
+that is not about areas. `apps/site/src/lib/areas.ts` says which field is in which
+area, and a test fails for a new field without one. The drawings come from
+`apps/site/src/brand/patterns.ts`, through the same `icons` command as the logo.
+
+- **Figtree** for everything but formulas.
+- **STIX Two Math** for formulas.
 - The system monospace font for Lean code.
 
 Each font has a fallback stretched to its size, so nothing moves when the real one
-arrives. A new font needs one too. The two that every page uses are preloaded in
-`layouts/Page.astro`.
+arrives. A new font needs one too. The one that every page uses is preloaded in
+`layouts/Shell.astro`.
 
 Font files are in `apps/site/src/styles/fonts/`, with licenses in
-`apps/site/public/licenses/`. Letters outside basic Latin, such as "ő", are in
-separate files that load only on pages that use them. To fit the page weight
-budget, `fonttools` cut four files down:
-
-- the two Atkinson files to weights 400 to 700
-- the two `latin-ext` files to `U+0100-017F,U+0218-021B`
-- the italic to `U+0020-007E,U+2013,U+2014,U+2019,U+201C,U+201D`
+`apps/site/public/licenses/`. Letters outside basic Latin, such as "ő", are in a
+separate file that loads only on pages that use them. To fit the page weight budget,
+`fonttools` cut Figtree to weights 400 to 700, and that second file to
+`U+0100-017F,U+0218-021B`.
 
 Three files hold part of STIX Two Math: `stix-two-math.woff2` the letters and signs of
 most formulas, and `-signs` and `-letters` the rarer ones. The `unicode-range` of each in
@@ -46,7 +51,7 @@ loads only the files that its formulas need. A sign that none has comes from the
 ## Logo
 
 A question mark that comes to rest on a solid square, the sign that ends a proof
-(∎). It is on a tile, beside the name in STIX Two Text Semi-Bold.
+(∎). It is on a tile, beside the name in Figtree Bold.
 
 - `apps/site/src/brand/mark.ts` holds the drawing. Everything else comes from it:
   `Logo` in the header, the icons in `public/` and the link preview pictures.
@@ -76,6 +81,8 @@ by the field. `apps/site/src/brand/status-icons.ts` holds the pictures, in one f
 the logo. A new picture is lines 1.8 wide on a square of 24, and has to be clear at
 18 pixels.
 
+- The filter has seven groups of statuses, in `lib/status-groups.ts`. A problem always
+  shows its exact status. A new status needs a group.
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
 - Never add marks up: no totals, percentages or progress bars. The one exception, early
@@ -94,6 +101,8 @@ These are in `apps/site/src/components/`.
 | `Logo` | The site's own mark. Hidden from screen readers, so the name goes beside it |
 | `StatusIcon` | The icon of a status, as lists show it |
 | `Mark`, `MarkKey` | The mark for one kind of check, and the key to all four |
+| `FieldsMenu` | The menu of every field in the header |
+| `Picks` | A row of links to choose from |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
 | `DisagreementList` | Any list of disagreements |
 | `WaitList` | Lines from the year a question was asked to the year it was answered |
@@ -132,5 +141,6 @@ three together. One-line questions follow the same rules, in
   blocks, and some browsers then stop treating it as a table.
 - Everything works from the keyboard, and the first Tab offers a skip link.
 - Everything except live search works without JavaScript.
-- Nothing scrolls sideways except Lean code, inside its own focusable box.
+- Nothing scrolls sideways except Lean code, inside its own focusable box, and on phones
+  the rows of filters, where the keyboard brings each link into sight.
 - Mathematics is MathML, so screen readers can read it.

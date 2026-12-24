@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import DisagreementList from '../../components/DisagreementList.astro';
 import Pagination from '../../components/Pagination.astro';
+import Picks from '../../components/Picks.astro';
 import RichText from '../../components/RichText.astro';
 import { MAX_LIST_PAGES } from '../../explore/state.ts';
 import Page from '../../layouts/Page.astro';
@@ -77,6 +78,8 @@ const href = (path: string) => (path ? `/disagreements/${path}` : '/disagreement
 const first = view.path === '' && slice.page === 1;
 const heading =
   view.path === '' ? 'Where registries disagree' : `Where registries disagree: ${view.name}`;
+const linked = (links: { path: string; name: string }[]) =>
+  links.map(({ path, name }) => ({ href: href(path), name }));
 const suffix = slice.page > 1 ? `, page ${slice.page}` : '';
 const alike = first ? lookalikes(index) : [];
 ---
@@ -86,37 +89,21 @@ const alike = first ? lookalikes(index) : [];
   section="disagreements"
 >
   <section class="explore">
-    <div class="explore-top">
+    <div class="band">
       <h1>{heading}</h1>
-      <p class="dim">
+      <p class="ask">
         The same problem can be “open” on one site and “solved” on another. Here is each case, and
         the reason.
       </p>
     </div>
-    <details class="rail" id="filters">
-      <summary>Filters</summary>
-      <div>
-        {
-          [
-            { label: 'Reason', links: reasons },
-            { label: 'Source', links: sources },
-          ].map(({ label, links }) => (
-            <nav aria-label={`Filter by ${label.toLowerCase()}`}>
-              <h2>{label}</h2>
-              <ul class="facet">
-                {links.map((link) => (
-                  <li>
-                    <a href={href(link.path)} aria-current={link.path === view.path ? 'page' : undefined}>
-                      {link.name}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          ))
-        }
-      </div>
-    </details>
+    <nav id="filters" aria-label="Filters">
+      <h2 class="vh">Reason</h2>
+      <Picks links={linked(reasons)} current={href(view.path)} />
+      <details class="more" open={view.path.startsWith('source/')}>
+        <summary>Choose a source</summary>
+        <Picks links={linked(sources)} current={href(view.path)} />
+      </details>
+    </nav>
     <div class="found">
       <h2 class="vh">Disagreements</h2>
       {
@@ -160,5 +147,4 @@ const alike = first ? lookalikes(index) : [];
       </section>
     )
   }
-  <script src="../../scripts/filters.ts"></script>
 </Page>

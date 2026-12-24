@@ -1,10 +1,12 @@
 import type { Catalog } from '../explore/catalog.ts';
-import { iconSvg } from '../explore/view.ts';
+import { areaDot, iconSvg, type Row } from '../explore/view.ts';
 import { STATUS_GROUPS } from '../lib/status-groups.ts';
 
 // Offers problems below the search box while the reader types.
 
 const MOST = 6;
+/** Fields offered to search in alone. */
+const MOST_FIELDS = 2;
 /** Fewer letters match too much to help, and would load the most. */
 const SHORTEST = 3;
 
@@ -21,20 +23,26 @@ function open(): Promise<Catalog> {
   return catalog;
 }
 
-function option(text: string, path: string, statuses: number[]): HTMLLIElement {
+function option(text: string, path: string, row?: Row): HTMLLIElement {
   const item = document.createElement('li');
   item.role = 'option';
   item.dataset.path = path;
   const name = document.createElement('span');
   name.className = 'grow';
   name.textContent = text;
+  if (row) {
+    item.innerHTML = areaDot(row.area);
+    const field = document.createElement('small');
+    field.textContent = row.fields[0] ?? '';
+    name.append(field);
+  }
   item.append(name);
-  const group = STATUS_GROUPS[statuses[0] ?? -1];
-  if (group) {
+  const group = STATUS_GROUPS[row?.statuses[0] ?? -1];
+  if (row && group) {
     const state = document.createElement('span');
     state.className = 'state';
     state.innerHTML = iconSvg(group.slug);
-    state.append(statuses.length > 1 ? `${group.short}, in part` : group.short);
+    state.append(row.statuses.length > 1 ? `${group.short}, in part` : group.short);
     item.append(state);
   }
   return item;
@@ -64,10 +72,19 @@ export function attach(box: HTMLInputElement, options: HTMLElement): void {
     const rows = await all.rows(found.subarray(0, MOST));
     if (turn !== newest) return;
     if (rows.length === 0) return close();
-    const items = rows.map((row) => option(row.title, row.path, row.statuses));
+    const items = rows.map((row) => option(row.title, row.path, row));
+    const address = `/search?q=${encodeURIComponent(query)}`;
+    const sciences = [...new Set(rows.flatMap((row) => row.science ?? []))];
+    // A word such as "memory" means different things in different fields.
+    if (sciences.length > 1) {
+      for (const id of sciences.slice(0, MOST_FIELDS)) {
+        const field = all.meta.fields.find((f) => f.id === id);
+        if (field) items.push(option(`Only in ${field.name}`, `${address}&field=${id}`));
+      }
+    }
     if (found.length > MOST) {
       const every = `See all ${found.length.toLocaleString('en-US')} results`;
-      items.push(option(every, `/search?q=${encodeURIComponent(query)}`, []));
+      items.push(option(every, address));
     }
     items.forEach((item, i) => {
       item.id = `suggestion-${i}`;

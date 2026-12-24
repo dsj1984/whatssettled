@@ -1,6 +1,6 @@
-import type { SiteInfo } from '../lib/dataset.ts';
 import type { PrizeLine } from '../lib/lists.ts';
 import type { ProblemPage } from '../lib/problem-page.ts';
+import type { SiteInfo } from '../lib/site-info.ts';
 
 // The files that the build writes and the Worker reads, to answer for any
 // problem page that is not a file. Both sides are deployed together.

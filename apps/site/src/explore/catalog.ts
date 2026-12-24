@@ -1,5 +1,5 @@
 import { normalizeAlias } from '@whatssettled/core/text';
-import { STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
+import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
 import {
   CATALOG,
   type CatalogMeta,
@@ -146,7 +146,13 @@ export class Catalog {
       state.q ? this.search(state.q) : Int32Array.from({ length: total }, (_, i) => i),
     ]);
     const { statuses, having, changed, byName, fieldStart } = columns;
-    const status = 1 << STATUS_GROUPS.findIndex((g) => g.slug === state.status);
+    const chosen = state.status
+      ? [state.status]
+      : (STATUS_FAMILIES.find((f) => f.slug === state.group)?.groups ?? []);
+    const mask = STATUS_GROUPS.reduce(
+      (bits, g, i) => (chosen.includes(g.slug) ? bits | (1 << i) : bits),
+      0,
+    );
     const wanted = WITH_GROUPS.reduce(
       (bits, g, i) => (state.with.includes(g.slug) ? bits | (1 << i) : bits),
       0,
@@ -159,7 +165,7 @@ export class Catalog {
       if (((having[row] ?? 0) & wanted) !== wanted) return false;
       const own = columns.fields.subarray(fieldStart[row], fieldStart[row + 1]);
       const inField = field < 0 || own.includes(field);
-      const inStatus = !state.status || ((statuses[row] ?? 0) & status) !== 0;
+      const inStatus = mask === 0 || ((statuses[row] ?? 0) & mask) !== 0;
       if (inField) seenStatuses |= statuses[row] ?? 0;
       if (inStatus) for (const f of own) perField[f] = (perField[f] ?? 0) + 1;
       return inField && inStatus;

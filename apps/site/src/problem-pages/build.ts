@@ -1,9 +1,10 @@
 import { type Problem, problemPath, shortHash } from '@whatssettled/core';
-import { type SiteIndex, siteInfo } from '../lib/dataset.ts';
+import type { SiteIndex } from '../lib/dataset.ts';
 import { activeProblems, prizesOf } from '../lib/lists.ts';
 import { perIndex } from '../lib/per-index.ts';
 import { buildProblemPage } from '../lib/problem-page.ts';
 import { survivorOf } from '../lib/problem-paths.ts';
+import { siteInfo } from '../lib/site-info.ts';
 import { buildPacks, packsFor } from '../packs/build.ts';
 import { DEFAULT_PREVIEW, problemPreviewPath } from '../social/paths.ts';
 import {

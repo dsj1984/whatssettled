@@ -1759,38 +1759,50 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
 Lists have their own addresses under `/browse` and `/disagreements`. The full set is in [web-routes.md](../web-routes.md).
 
-Header: name, search box, then Browse, Disagreements, How it works, Donate. Footer: Sources, API and data, Corrections, About, Donate, license, data time. No menus inside menus. On a phone the search box gets its own row. The box offers problems while the reader types, and `/` reaches it from any page.
+Header: name, a menu of every field, Disagreements, How it works, Donate, and a search box. Footer: Sources, API and data, Corrections, About, Donate, license, data time. On a phone the menu holds the other pages too, and the search box is a round button that opens over the header. The box offers problems while the reader types, with the field of each, and offers to look in one field only. `Ctrl` or `⌘` with `K` reaches it from any page.
 
-**Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and three yes-or-no filters combine, and the address holds the choice. With one science the filter lists its fields. With several it lists the sciences, and opens the chosen one.
+**Four areas.** With 24 fields in use, a flat list no longer helps. Every field belongs to one of four areas: Mathematics and computing, Physical world, Life and health, Mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
+
+**Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and three yes-or-no filters combine, and the address holds the choice. The field filter goes one step at a time: the fields, then the parts of the chosen one.
+
+**Seven groups of statuses.** The 32 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses. A problem always shows its exact status and never the name of the group.
 
 ### 6.2 Design language
 
 The feel is a well-kept public record: calm, exact, readable. Nothing moves and nothing competes with the words. Marks, cards and space carry what words do not have to: a list shows a mark and two or three words where it used to show a sentence.
 
-**Type.** Two families, self-hosted, both under the SIL Open Font License.
+On 2026-12-24 the owner said that many pages blended together, and chose the style "Lens" out of three. Each area has a color and a line drawing. The page of a field or a problem has a soft glow of its color and its drawing at the top, so a reader sees at a glance where they are.
+
+**Type.** Self-hosted, under the SIL Open Font License.
 
 | Use | Family | Why |
 | --- | --- | --- |
-| Interface and body | Atkinson Hyperlegible Next | Drawn to keep similar letters apart, which suits identifiers such as `S1l0` |
-| Problem titles and mathematics | STIX Two Text | Made for scientific publishing. Marks what is mathematics and what is our commentary |
+| Everything but formulas | Figtree | Clear at small sizes, and friendly at large ones without looking informal |
+| Formulas | STIX Two Math | Made for scientific publishing. Marks what is mathematics and what is our commentary |
 | Lean code | System monospace | No download |
 
 Body text is 17 px on 1.6 line height, at most 66 characters wide. Titles in lists are in ink and not in the link color, so a page of 50 is not a page of blue.
 
-**Color.** One ink, one accent, one signal.
+**Color.** Ink and grays, and one color for each area.
 
 | Token | Light | Dark | Use |
 | --- | --- | --- | --- |
-| `--paper` | `#ffffff` | `#12171d` | Page |
-| `--panel` | `#f2f5f7` | `#1b222a` | Grouped content |
-| `--ink` | `#17212b` | `#e8edf2` | Text, marks |
-| `--ink-2` | `#51606e` | `#a5b3c0` | Secondary text |
-| `--line` | `#cdd6dd` | `#33404c` | Rules |
-| `--link` | `#0b5394` | `#8cc4f5` | Links, focus |
-| `--differ` | `#8a3b00` | `#ffb37a` | Disagreement only |
-| `--differ-bg` | `#fff3e8` | `#33241a` | Behind a disagreement note |
+| `--paper` | `#fbfbfd` | `#0e1014` | Page |
+| `--card` | `#ffffff` | `#171a20` | Cards, menus, search box |
+| `--panel` | `#f1f3f6` | `#1e222a` | Grouped content |
+| `--ink` | `#101218` | `#eef0f5` | Text, marks |
+| `--ink-2` | `#474d59` | `#b3b9c6` | Secondary text |
+| `--line` | `#e4e6ec` | `#2c313b` | Rules |
+| `--edge` | `#8a909c` | `#747b8a` | Borders of what can be filled in |
 
-There is **no green and no red**. Color never says true or false. The one signal color means "sources differ here", and always comes with words.
+| Area | Color, light and dark | Its text, light and dark | Drawing |
+| --- | --- | --- | --- |
+| Mathematics and computing | `#2f4bd8`, `#8ea2ff` | `#1d2f96`, `#b9c5ff` | Prime numbers on a spiral |
+| Physical world | `#0096a6`, `#35bccb` | `#044e57`, `#9be4ec` | Orbits |
+| Life and health | `#8c1f72`, `#e07cc4` | `#701a5b`, `#f5b8e2` | Two strands |
+| Mind and society | `#c06a00`, `#f0a04b` | `#743600`, `#ffcf9a` | People and their ties |
+
+There is **no green and no red**. A color says which area something belongs to. It never says true or false, and never marks a status. The name of the field is always beside it. The four can be told apart by readers who do not see all colors. "Sources disagree" is bold ink with its own mark.
 
 ### 6.3 Showing status
 
@@ -1828,7 +1840,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** one-line statement, search box with three example links, six well-known problems as cards, the largest fields, how long eight answers took, disagreements (three), recent changes (five).
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, the four areas with their largest fields, six problems from different areas as cards, how long eight answers took, disagreements (three), recent changes (five).
 - **Empty:** if nothing changed in 14 days, "No status changes since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
@@ -1879,7 +1891,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 
 #### Browse ([mockup](mockups/browse.html))
 
-- Filters for status, field, disagreement, prize and explanation, beside a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. Scripts combine filters, sort and reach the rest.
+- Filters for status, field, disagreement, prize and explanation, above a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. Scripts combine filters, sort and reach the rest.
 - A field shows how many problems it holds. A status does not, because that would be a solved total.
 - No solved totals and no league tables of labs or registries.
 

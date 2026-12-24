@@ -2,14 +2,15 @@ import { type Problem, problemPath, statementPath } from '@whatssettled/core';
 import type { CatalogEntry } from '../explore/build.ts';
 import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
 import type { FieldCount, Row } from '../explore/view.ts';
+import { areaOf } from './areas.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import { authorsOf, buildFinding } from './finding.ts';
 import { isListed } from './listed.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
-import { STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
-import { kindOf, statusOfRule } from './status-kinds.ts';
+import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
+import { FAMILY_NOTES, kindOf, statusOfRule } from './status-kinds.ts';
 import { formatDate, inlineToText, withPart } from './text.ts';
 
 const RECENT_CHANGES = 5;
@@ -34,6 +35,8 @@ export function buildRow(index: SiteIndex, problem: Problem): Row {
   const aliases = index.aliasesByProblem.get(problem.id) ?? [];
   const question = questionOf(index, problem.id);
   const by = isListed(index, problem) ? null : authorsOf(index, problem);
+  const fields = index.fieldsByProblem.get(problem.id) ?? [];
+  const [first] = fields;
   return {
     id: problem.id,
     path: problemPath(problem),
@@ -42,9 +45,9 @@ export function buildRow(index: SiteIndex, problem: Problem): Row {
     by,
     statuses: statusesOf(index, problem),
     disagreement: isDisputedBySources(index, problem),
-    fields: (index.fieldsByProblem.get(problem.id) ?? []).map(
-      (f) => must(index.fields, f.field_id).name,
-    ),
+    fields: fields.map((f) => must(index.fields, f.field_id).name),
+    area: areaOf(first?.field_id)?.slug ?? null,
+    science: first?.field_id.split('/')[0] ?? null,
     alsoCalled: aliases
       .filter(
         (a) =>
@@ -131,22 +134,36 @@ export const fieldGroups = perIndex((index): BrowseGroup[] => {
 export const fieldCounts = perIndex((index): FieldCount[] => {
   return fieldGroups(index).map(({ filter, name, problems }) => {
     const id = filter.field ?? '';
-    return { id, name, parent: must(index.fields, id).parent_id, count: problems.length };
+    const parent = must(index.fields, id).parent_id;
+    return { id, name, parent, area: areaOf(id)?.slug ?? null, count: problems.length };
   });
 });
 
+const withStatuses = perIndex((index) =>
+  activeProblems(index).map((problem) => ({ problem, statuses: statusesOf(index, problem) })),
+);
+
 /** Every group is kept, even an empty one, because its page explains what the words mean. */
 export const statusGroups = perIndex((index): BrowseGroup[] => {
-  const problems = activeProblems(index).map((problem) => ({
-    problem,
-    statuses: statusesOf(index, problem),
-  }));
+  const problems = withStatuses(index);
   return STATUS_GROUPS.map((group, i) => ({
     path: `status/${group.slug}`,
     name: group.name,
     note: kindOf(group).note,
     filter: { status: group.slug },
     problems: problems.filter(({ statuses }) => statuses.includes(i)).map((p) => p.problem),
+  }));
+});
+
+export const familyGroups = perIndex((index): BrowseGroup[] => {
+  return STATUS_FAMILIES.map(({ slug, name, groups }) => ({
+    path: `group/${slug}`,
+    name,
+    note: FAMILY_NOTES[slug] ?? null,
+    filter: { group: slug },
+    problems: withStatuses(index)
+      .filter(({ statuses }) => statuses.some((i) => groups.includes(STATUS_GROUPS[i]?.slug ?? '')))
+      .map(({ problem }) => problem),
   }));
 });
 

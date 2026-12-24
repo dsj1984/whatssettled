@@ -14,16 +14,6 @@ export interface DataInfo {
   sample: boolean;
 }
 
-/** Facts about the dataset as a whole, printed on every page. */
-export interface SiteInfo extends DataInfo {
-  /** False until a source that records claimed proofs has been read. */
-  hasClaims: boolean;
-}
-
-export function siteInfo({ asOf, sample, hasClaims }: SiteInfo): SiteInfo {
-  return { asOf, sample, hasClaims };
-}
-
 function keyed<T>(rows: readonly T[], key: (row: T) => string): Map<string, T> {
   return new Map(rows.map((row) => [key(row), row]));
 }

@@ -173,6 +173,76 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
   },
 ];
 
+/** Statuses that answer a reader in the same way. */
+export interface StatusFamily {
+  slug: string;
+  name: string;
+  /** Slugs in STATUS_GROUPS. The first lends its icon. */
+  groups: readonly [string, ...string[]];
+}
+
+/** What the filters offer first. Each status is in exactly one, and a list still shows the status itself. */
+export const STATUS_FAMILIES: readonly StatusFamily[] = [
+  { slug: 'settled', name: 'Settled', groups: ['settled', 'accepted'] },
+  {
+    slug: 'held-up',
+    name: 'Held up',
+    groups: [
+      'found-again',
+      'checked-and-read',
+      'read-by-an-expert',
+      'independently-checked',
+      'listed-as-confirmed',
+      'approved-and-confirmed',
+      'agencies-agree',
+      'no-difference',
+    ],
+  },
+  { slug: 'open', name: 'Open', groups: ['open'] },
+  {
+    slug: 'waiting',
+    name: 'Waiting for a check',
+    groups: [
+      'no-outside-repeat',
+      'checked-by-its-authors',
+      'not-checked',
+      'not-public',
+      'candidate',
+      'approved-early',
+    ],
+  },
+  {
+    slug: 'disputed',
+    name: 'Disputed or mixed',
+    groups: [
+      'disputed',
+      'conflicting',
+      'settled-elsewhere',
+      'mixed-results',
+      'disputed-in-lists',
+      'agencies-differ',
+      'sources-differ',
+    ],
+  },
+  {
+    slug: 'did-not-hold-up',
+    name: 'Did not hold up',
+    groups: [
+      'not-found-again',
+      'listed-as-refuted',
+      'retracted',
+      'broken',
+      'quantum-breakable',
+      'approval-withdrawn',
+    ],
+  },
+  { slug: 'under-review', name: 'Under review', groups: ['rated', 'no-serious-attack'] },
+];
+
+export function familyOf(status: string | null): StatusFamily | undefined {
+  return STATUS_FAMILIES.find((family) => status !== null && family.groups.includes(status));
+}
+
 /** Yes-or-no filters that work beside a field and a status. */
 export const WITH_GROUPS = [
   {

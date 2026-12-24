@@ -1,0 +1,14 @@
+---
+interface Props {
+  links: readonly { href: string; name: string }[];
+  current: string;
+}
+const { links, current } = Astro.props;
+---
+<ul class="picks">
+  {
+    links.map(({ href, name }) => (
+      <li><a href={href} aria-current={href === current ? 'page' : undefined}>{name}</a></li>
+    ))
+  }
+</ul>

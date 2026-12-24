@@ -1,0 +1,38 @@
+---
+import { count } from '../explore/view.ts';
+import type { AreaMenu } from '../lib/site-info.ts';
+
+interface Props {
+  areas: readonly AreaMenu[];
+  current: boolean;
+  /** The rest of the menu, which has no room of its own on a phone. */
+  others: readonly { id: string; text: string }[];
+}
+const { areas, current, others } = Astro.props;
+---
+<details class="menu" id="menu">
+  <summary class:list={{ on: current }}>Fields</summary>
+  <div class="mega">
+    {
+      areas.map((area) => (
+        <div data-area={area.slug}>
+          <p class="area-name"><i class="dot" />{area.name}</p>
+          <ul>
+            {area.fields.map((field) => (
+              <li>
+                <a href={`/browse/field/${field.id}`}>
+                  {field.name}
+                  <span class="n">{count(field.count)}<span class="vh"> problems</span></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+    <ul class="mega-end">
+      <li><a href="/browse">All problems</a></li>
+      {others.map(({ id, text }) => <li class="narrow"><a href={`/${id}`}>{text}</a></li>)}
+    </ul>
+  </div>
+</details>

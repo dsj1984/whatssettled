@@ -4,6 +4,8 @@ import { EVERYTHING, type ExploreState, hrefOf, SORTS } from '../explore/state.t
 import {
   chipsHtml,
   count,
+  crumbHtml,
+  familyFacets,
   fieldFacets,
   rowHtml,
   statusFacets,
@@ -31,29 +33,29 @@ const empty = new Set(
 const fields = fieldCounts(index);
 ---
 <section class="explore" id="explore">
-  <div class="explore-top">
+  <div class="band">
+    <span class="pattern"></span>
+    <p id="explore-crumb" class="crumb" set:html={crumbHtml(state, fields)} />
     <h1 id="explore-title">{title}</h1>
-    <p id="explore-note" class="dim" hidden={!note}>{note}</p>
+    <p id="explore-note" class="ask" hidden={!note}>{note}</p>
     <SearchForm big suggest={false} />
   </div>
-  <details class="rail" id="filters">
-    <summary>Filters</summary>
-    <nav aria-label="Filters">
-      <h2>Status</h2>
-      <ul class="facet" id="facet-status" set:html={statusFacets(state, empty)} />
-      <p class="fine"><a href="/how-it-works#marks">What these mean</a></p>
-      <h2>Only show</h2>
-      <ul class="facet" id="facet-with" set:html={withFacets(state)} />
-      <h2>Field</h2>
-      <div id="facet-field" set:html={fieldFacets(state, fields)} />
-    </nav>
-  </details>
+  <nav id="filters" aria-label="Filters">
+    <h2 class="vh">Field</h2>
+    <div id="facet-field" set:html={fieldFacets(state, fields)} />
+    <h2 class="vh">Status</h2>
+    <ul class="tabs" id="facet-group" set:html={familyFacets(state, empty)} />
+    <ul class="picks" id="facet-status" aria-label="Exact status" set:html={statusFacets(state, empty)} />
+    <h2 class="vh">Only show</h2>
+    <ul class="picks" id="facet-with" set:html={withFacets(state)} />
+  </nav>
   <div class="found">
     <div class="found-top">
       <p id="explore-count" role="status">
         {slice && `${count(total)} ${total === 1 ? 'problem' : 'problems'}`}
       </p>
       <ul id="explore-chips" class="chips" aria-label="Filters that are on" set:html={chipsHtml(state, fields)} />
+      <a class="dim" href="/how-it-works#marks">What the marks mean</a>
       <label class="sort" hidden>
         <span>Sort by</span>
         <select id="explore-sort">

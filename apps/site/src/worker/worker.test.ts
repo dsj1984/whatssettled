@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { must } from '../lib/dataset.ts';
+import { siteInfo } from '../lib/site-info.ts';
 import { states } from '../lib/testing.ts';
 import { buildPageFiles, problemView } from '../problem-pages/build.ts';
 import type { RenderProblem } from '../problem-pages/render.ts';
@@ -42,7 +43,7 @@ describe('problem pages without a file', () => {
     // Nothing may be lost on the way through JSON.
     expect(render.mock.calls[0]?.[1]).toEqual({
       view: problemView(states, must(states.problems, 'P903')),
-      info: { asOf: states.asOf, sample: true, hasClaims: true },
+      info: siteInfo(states),
     });
   });
 

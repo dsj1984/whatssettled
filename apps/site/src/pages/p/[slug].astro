@@ -2,8 +2,8 @@
 import { problemPath } from '@whatssettled/core';
 import type { GetStaticPaths } from 'astro';
 import ProblemView from '../../components/ProblemView.astro';
-import { siteInfo } from '../../lib/dataset.ts';
 import { siteIndex } from '../../lib/site-data.ts';
+import { siteInfo } from '../../lib/site-info.ts';
 import { problemsAsFiles, problemView } from '../../problem-pages/build.ts';
 
 // The most prominent problems. The Worker renders every other one from the same

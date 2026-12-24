@@ -1,8 +1,9 @@
 ---
 import { SITE_ORIGIN } from '@whatssettled/core';
 import Shell from '../layouts/Shell.astro';
-import type { SiteInfo } from '../lib/dataset.ts';
+import { areaOf } from '../lib/areas.ts';
 import { reportUrl } from '../lib/links.ts';
+import type { SiteInfo } from '../lib/site-info.ts';
 import { formatDate, inlineToText } from '../lib/text.ts';
 import type { ProblemView } from '../problem-pages/stored.ts';
 import DifferNotes from './DifferNotes.astro';
@@ -28,6 +29,7 @@ const { page, prizes, preview } = view;
 const { finding, listed } = page;
 /** Neither kind of page has parts about proofs. */
 const isProof = !finding && !listed;
+const area = areaOf(page.fields[0]?.id);
 const several = page.statements.length > 1;
 const summary = page.question
   ? inlineToText(page.question)
@@ -39,6 +41,8 @@ const summary = page.question
 const description = page.caution ? `${summary} ${page.caution}` : summary;
 /** More than this in one column would push the other answers off the first screen. */
 const MOST_ROWS = 4;
+/** Longer titles, in letters, get a smaller size. */
+const LONG_TITLE = 60;
 const columns = [
   {
     title: page.claimedTitle,
@@ -61,11 +65,14 @@ const columns = [
   title={`${page.title} | What’s Settled`}
   description={description}
   section="browse"
+  area={area?.slug}
   preview={preview}
 >
   <article>
+    <div class="band">
+    <span class="pattern"></span>
     <p class="crumb">
-      <a href="/browse">Browse</a>
+      {area && <span><i class="dot" data-area={area.slug} />{area.name}</span>}
       {page.fields.map((field) => <a href={`/browse/field/${field.id}`}>{field.name}</a>)}
       <span>{finding ? 'Finding' : listed && !listed.isQuestion ? 'Entry' : 'Problem'} {page.id}</span>
       {
@@ -82,14 +89,15 @@ const columns = [
       ))
     }
     {page.caution && <p class="bar mb-3">{page.caution}</p>}
-    <h1>{page.title}</h1>
+    <h1 class:list={{ long: page.title.length > LONG_TITLE }}>{page.title}</h1>
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
+    </div>
 
     {finding && <Finding finding={finding} question={page.question} id={page.statements[0]?.id} />}
     {listed && <Listed listed={listed} question={page.question} id={page.statements[0]?.id} />}
     {isProof && (
-    <div class="two" class:list={{ 'mt-4': !page.question }}>
+    <div class="two">
       {
         columns.map(({ title, rows, empty }) => (
           <div>
