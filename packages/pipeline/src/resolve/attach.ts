@@ -103,6 +103,13 @@ export class PositionHistory {
     this.#ofRecord.delete(record);
   }
 
+  /** A better address for the same entry is no news, so its rows stay and point there. */
+  #moveLinks(record: string, source_url: string): void {
+    const rows = (this.#ofRecord.get(record) ?? []).map((row) => ({ ...row, source_url }));
+    for (const row of rows) this.#rows.set(row.id, row);
+    this.#ofRecord.set(record, rows);
+  }
+
   /** Adds a row if the source says something new. Upstream entries must come first. */
   record(entry: Entry, match: Match): void {
     const [position] = entry.facts.positions;
@@ -128,6 +135,7 @@ export class PositionHistory {
       (known.derived_from_position === null) === (derived === null) &&
       versionOf(known) === derived_version
     ) {
+      this.#moveLinks(entry.id, source_url);
       return;
     }
 

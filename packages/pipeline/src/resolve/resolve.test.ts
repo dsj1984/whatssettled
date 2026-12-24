@@ -118,7 +118,7 @@ class World {
     });
   }
 
-  async numbered(number: number, status: string): Promise<void> {
+  async numbered(number: number, status: string, table_row?: number): Promise<void> {
     await this.save('erdos-db', String(number), {
       title: `Erdős Problem ${number}`,
       fields: {
@@ -134,6 +134,7 @@ class World {
         prize: null,
         status,
         tags: ['number theory'],
+        ...(table_row === undefined ? {} : { table_row }),
       },
     });
   }
@@ -246,6 +247,18 @@ describe('matching', () => {
     world.later();
     await world.run();
     expect(await world.store.readAll()).toEqual(before);
+  });
+
+  it('follows a new address without calling it a new position', async () => {
+    await world.numbered(7, 'open');
+    await world.run();
+    const [before] = await world.store.read('positions');
+    world.later();
+    await world.numbered(7, 'open', 7);
+    await world.run();
+    const source_url = 'https://teorth.github.io/erdosproblems/?page=7&pageSize=1';
+    expect(await world.store.read('positions')).toEqual([{ ...before, source_url }]);
+    expect(await world.store.read('changes')).toEqual([]);
   });
 });
 

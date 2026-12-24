@@ -39,6 +39,7 @@ export const manifest = defineManifest({
     'oeis',
     'prize',
     'status',
+    'table_row',
     'tags',
   ],
 });
