@@ -1,0 +1,22 @@
+---
+import type { ProblemPage } from '../lib/problem-page.ts';
+import RichText from './RichText.astro';
+
+interface Props {
+  notes: ProblemPage['differ'];
+}
+const { notes } = Astro.props;
+---
+{
+  notes.length > 0 && (
+    <div id="differ">
+      <div class="differs">{notes.map((note) => (
+        <div class="differ">
+          <h2>{note.title}</h2>
+          {note.paragraphs.map((parts) => <p><RichText parts={parts} /></p>)}
+        </div>
+      ))}</div>
+      <p class="small"><a href="/disagreements">See all disagreements</a></p>
+    </div>
+  )
+}

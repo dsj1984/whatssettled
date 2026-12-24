@@ -1,6 +1,7 @@
 ---
 import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
 import type { GetStaticPaths } from 'astro';
+import DifferNotes from '../../components/DifferNotes.astro';
 import Explanation from '../../components/Explanation.astro';
 import FormalStatement from '../../components/FormalStatement.astro';
 import Inline from '../../components/Inline.astro';
@@ -111,6 +112,7 @@ const columns = [
     }
 
     <div class="flex flex-col">
+      {page.contested && <DifferNotes notes={page.differ} />}
       {
         page.glance && (
           <div class="glance">
@@ -127,19 +129,7 @@ const columns = [
           </div>
         )
       }
-      {
-        page.differ.length > 0 && (
-          <div id="differ" class:list={{ '-order-1': page.contested }}>
-            <div class="differs">{page.differ.map((note) => (
-              <div class="differ">
-                <h2>{note.title}</h2>
-                {note.paragraphs.map((parts) => <p><RichText parts={parts} /></p>)}
-              </div>
-            ))}</div>
-            <p class="small"><a href="/disagreements">See all disagreements</a></p>
-          </div>
-        )
-      }
+      {!page.contested && <DifferNotes notes={page.differ} />}
     </div>
 
     {

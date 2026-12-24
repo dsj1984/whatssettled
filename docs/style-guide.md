@@ -23,6 +23,10 @@ signal color, means "sources differ here", and always comes with words.
 - **STIX Two Text** for problem titles and mathematics.
 - The system monospace font for Lean code.
 
+Each font has a fallback stretched to its size, so nothing moves when the real one
+arrives. A new font needs one too. The two that every page uses are preloaded in
+`layouts/Page.astro`.
+
 Font files are in `apps/site/src/styles/fonts/`, with licenses in
 `apps/site/public/licenses/`. Letters outside basic Latin, such as "ő", are in
 separate files that load only on pages that use them. To fit the page weight
@@ -90,7 +94,10 @@ three together.
 
 ## Accessibility
 
-- No serious problem in axe at 390 and 1280 pixels, in light and dark.
+- The target is WCAG 2.2 AA. No problem in axe at 390 and 1280 pixels, in light and dark.
+- Nothing scrolls sideways at 320 pixels, also with the text spacing of WCAG 1.4.12.
+- A `table.stack` and each part of it has its ARIA role. On phones it is laid out as
+  blocks, and some browsers then stop treating it as a table.
 - Everything works from the keyboard, and the first Tab offers a skip link.
 - Everything except live search works without JavaScript.
 - Nothing scrolls sideways except Lean code, inside its own focusable box.

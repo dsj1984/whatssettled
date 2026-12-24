@@ -10,40 +10,40 @@ interface Props {
 const { claim, asOf } = Astro.props;
 ---
 <div id={claim.id}>
-  <table class="stack">
+  <table class="stack" role="table">
     <caption class:list={{ struck: claim.withdrawn }}>
-      Claim {claim.id}: {claim.who && `${claim.who}, `}{claim.title}
+      Claim {claim.id}: {claim.who && `${claim.who}, `}{claim.title}{claim.withdrawn && ' (withdrawn)'}
     </caption>
-    <thead>
-      <tr>
-        <th scope="col">Dimension</th>
-        <th scope="col">Value</th>
-        <th scope="col">Who</th>
-        <th scope="col">When</th>
-        <th scope="col">Source</th>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">Dimension</th>
+        <th role="columnheader" scope="col">Value</th>
+        <th role="columnheader" scope="col">Who</th>
+        <th role="columnheader" scope="col">When</th>
+        <th role="columnheader" scope="col">Source</th>
       </tr>
     </thead>
-    <tbody>
+    <tbody role="rowgroup">
       {
         claim.cells.map((cell) =>
           cell.entries.length === 0 ? (
-            <tr>
-              <th scope="row"><span class="cell"><Mark mark={cell.mark} /><span>{cell.label}</span></span></th>
-              <td data-l="Value">No record</td>
-              <td />
-              <td data-l="Last looked">{formatDate(asOf)}</td>
-              <td />
+            <tr role="row">
+              <th role="rowheader" scope="row"><span class="cell"><Mark mark={cell.mark} /><span>{cell.label}</span></span></th>
+              <td role="cell" data-l="Value">No record</td>
+              <td role="cell" />
+              <td role="cell" data-l="Last looked">{formatDate(asOf)}</td>
+              <td role="cell" />
             </tr>
           ) : (
             cell.entries.map((entry, i) => (
-              <tr>
-                <th scope="row">
+              <tr role="row">
+                <th role="rowheader" scope="row">
                   <span class="cell"><Mark mark={entry.mark} /><span>{cell.label}</span></span>
                 </th>
-                <td data-l="Value">{entry.value}{i === 0 && cell.note && `. ${cell.note}`}</td>
-                <td data-l="Who">{entry.who}</td>
-                <td data-l="When">{entry.when}</td>
-                <td data-l="Source"><a href={entry.url}>{new URL(entry.url).hostname}</a>
+                <td role="cell" data-l="Value">{entry.value}{i === 0 && cell.note && `. ${cell.note}`}</td>
+                <td role="cell" data-l="Who">{entry.who}</td>
+                <td role="cell" data-l="When">{entry.when}</td>
+                <td role="cell" data-l="Source"><a href={entry.url}>{new URL(entry.url).hostname}</a>
                   <span class="block fine dim">{entry.method}</span></td>
               </tr>
             ))

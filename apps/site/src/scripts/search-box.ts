@@ -1,4 +1,4 @@
-// Lets "/" reach the search box, and adds suggestions the first time it is used.
+// Lets Ctrl+K or Command+K reach the search box, and adds suggestions the first time it is used.
 // Most visits never search, so they do not load that code.
 const box = document.querySelector<HTMLInputElement>('#q');
 const list = document.getElementById('suggestions');
@@ -18,11 +18,13 @@ if (box && list) {
 }
 
 document.addEventListener('keydown', (event) => {
-  const busy = event.target instanceof Element && event.target.closest('input, textarea, select');
-  if (event.key !== '/' || busy || event.metaKey || event.ctrlKey || event.altKey) return;
+  // With a modifier key, because a single character sets off by accident for people
+  // who speak to their computer (WCAG 2.1.4).
+  const combined = (event.ctrlKey || event.metaKey) && !event.altKey && !event.shiftKey;
+  if (!box || !combined || event.key.toLowerCase() !== 'k') return;
   event.preventDefault();
-  box?.focus();
-  box?.select();
+  box.focus();
+  box.select();
 });
 
 export {};
