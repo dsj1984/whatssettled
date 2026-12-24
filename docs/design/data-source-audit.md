@@ -292,6 +292,28 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | [OpenAlex](https://help.openalex.org/api/) | All, for subjects | API, free without a key for basic use | CC0 | None. Used for the [subject tree](https://help.openalex.org/data/topics/) | The daily limits |
 | [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Dataset files were not opened |
 
+### Chemistry, materials, energy and engineering, as built
+
+Read on 2026-12-24 for field phase 6. Counts are [measured].
+
+| Source | Adapter | Access and terms | What it gives |
+| --- | --- | --- | --- |
+| [Crystallography Open Database](https://www.crystallography.net/cod/) | `cod` | OPTIMADE interface, open to robots at one request in 5 seconds. [CC0](https://www.crystallography.net/cod/) | 151 of 535,261 structures are marked `retracted`, each with its own DOI. Crossref answered for 109 of them, and lists a retraction for every one |
+| [Best research-cell efficiencies](https://www.nlr.gov/pv/cell-efficiency), National Laboratory of the Rockies (formerly NREL) | `nlr-cells` | Excel file, open to robots. [Free to use and copy](https://www.nlr.gov/disclaimer) if the notice goes with every copy and the laboratory is credited. The notice also asks users to indemnify it | 567 measurements of 28 types of solar cell since 1976. 89 name no test center |
+| [A-Lab](https://doi.org/10.1038/s41586-023-06734-w), a robot laboratory | `alab` | One table and one figure, copied once. CC BY 4.0 | 57 predicted compounds: 36 made, 4 unclear, 17 not made. Two of the 17 were made later with human help |
+| [Review of the A-Lab results](https://doi.org/10.1103/PRXEnergy.3.011002) | `alab-review` | One table, copied once. CC BY 4.0 | 36 compounds. It disputes 32 of them, 31 of which are still in the A-Lab paper |
+| [Arc-melting trials](https://arxiv.org/abs/2611.09671) | `arc-melting` | Two tables, copied once. CC BY 4.0 | 34 predicted compounds. 5 formed as predicted |
+| [Synthesis trials](https://arxiv.org/abs/2511.01790) | `synthesizability` | One table, copied once. CC BY 4.0 | 16 predicted compounds. 7 formed as predicted, 2 with another structure |
+
+The four papers are finished, so their tables are files in this repository and nobody has to keep them up. Figure 2 of the A-Lab paper shows one label twice (MgTi2NiO6) and leaves out KNaTi2(PO5)2, which the supplement lists. Both bars mean "made", so the result is the same.
+
+**Looked at and not used:**
+
+- **[Materials Project](https://next-gen.materialsproject.org/)** has the flag that says whether a structure was ever made. Its open OPTIMADE interface leaves that flag out, and its own API needs a key from a personal account.
+- **[Repeat syntheses of 130 metal-organic frameworks](https://doi.org/10.1021/acs.jpcc.5c08003).** The article is CC BY, but the list that pairs each repeat with an original is [CC BY-NC](https://acs.figshare.com/articles/journal_contribution/Examination_of_Replicate_Syntheses_of_Metal_Organic_Frameworks_as_a_Window_into_Reproducibility_in_Materials_Chemistry/31061987).
+- **[FORRT](https://forrt.org/replication-hub/flora/)** has 13 papers whose first subject is engineering, energy or materials. Most are about walking, running or health.
+- **Records for whole solar modules** are published as a picture only.
+
 ### Similar projects outside mathematics
 
 | Project | What it is | Consequence |

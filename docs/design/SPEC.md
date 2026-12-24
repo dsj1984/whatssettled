@@ -1349,6 +1349,15 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
+As built on 2026-12-24:
+
+- **Three kinds of page.** Whether a predicted material can be made (107), the best confirmed efficiency of each type of solar cell (28), and crystal structures that were withdrawn (151).
+- **A prediction is known by its database entry or by the paper that tried it**, never by its formula, because one formula can have several structures.
+- **Failing once is not proof.** A material that did not form is `not_replicated`, and the page shows the words of the paper. It says nothing about other ways to make it.
+- **A solar cell page follows the record.** Its statement gets a new version when a better cell is confirmed. Some laboratories measure cells that they made themselves, so the page always names both.
+- **A withdrawn structure gets a page because a database holds it and marks it.** That is not a page for every retracted paper, which phase 1 rules out.
+- **No recipes.** Pages say what was tried and what formed. Ingredients, temperatures and times in the sources are not stored.
+
 **Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Risk: only one source is known, so the gate is not met today.
 
 **Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply.

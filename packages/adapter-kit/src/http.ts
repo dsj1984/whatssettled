@@ -35,7 +35,12 @@ export interface HttpResponse {
 }
 
 export interface HttpClient {
-  get(url: string, headers?: Record<string, string>): Promise<HttpResponse>;
+  /** Ask for `base64` when the file is not text, such as an Excel file. */
+  get(
+    url: string,
+    headers?: Record<string, string>,
+    encoding?: 'utf8' | 'base64',
+  ): Promise<HttpResponse>;
 }
 
 export interface HttpClientOptions {
@@ -72,7 +77,7 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
   }
 
   return {
-    async get(url, headers = {}) {
+    async get(url, headers = {}, encoding = 'utf8') {
       for (let tries = 0; ; tries += 1) {
         const backoff = RETRY_DELAYS_MS[tries];
         let retryAfter: number | null = null;
@@ -86,7 +91,7 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
           if (response.ok || response.status === 304) {
             return {
               status: response.status,
-              body: await readBody(response, url),
+              body: await readBody(response, url, encoding),
               etag: response.headers.get('etag'),
             };
           }
@@ -118,7 +123,11 @@ export function parseRetryAfter(value: string | null, now: number): number | nul
   return Number.isNaN(date) ? null : Math.max(0, date - now);
 }
 
-async function readBody(response: Response, url: string): Promise<string> {
+async function readBody(
+  response: Response,
+  url: string,
+  encoding: 'utf8' | 'base64',
+): Promise<string> {
   if (!response.body) return '';
   const chunks: Uint8Array[] = [];
   let bytes = 0;
@@ -127,5 +136,5 @@ async function readBody(response: Response, url: string): Promise<string> {
     if (bytes > MAX_BYTES) throw new Error(`${url} sent more than ${MAX_BYTES} bytes`);
     chunks.push(chunk);
   }
-  return Buffer.concat(chunks).toString('utf8');
+  return Buffer.concat(chunks).toString(encoding);
 }

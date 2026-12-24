@@ -110,6 +110,33 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/alab:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/alab-review:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/arc-melting:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/clay:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -118,6 +145,15 @@ importers:
       yaml:
         specifier: 2.9.1
         version: 2.9.1
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/cod:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -200,6 +236,18 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/nlr-cells:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/openai-math:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -228,6 +276,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/sutherland:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/synthesizability:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
