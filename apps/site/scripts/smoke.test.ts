@@ -20,3 +20,12 @@ it('reports a site that cannot be reached', async () => {
   );
   expect(result).toBe('/: connection refused');
 });
+
+it('insists on noindex where a copy of the site must stay out of search results', async () => {
+  const ask = (headers: Record<string, string>) =>
+    failure('https://example.org', { ...check, hidden: true }, async () => {
+      return new Response('hello', { headers: { 'Content-Type': 'text/html', ...headers } });
+    });
+  expect(await ask({ 'X-Robots-Tag': 'noindex' })).toBeNull();
+  expect(await ask({})).toBe('/: search engines are allowed');
+});
