@@ -7,6 +7,7 @@ import {
   statementPath,
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
+import { perIndex } from './per-index.ts';
 import { claimSentences } from './sentences.ts';
 import {
   capitalize,
@@ -280,7 +281,7 @@ export function buildDisagreement(index: SiteIndex, rows: readonly Discrepancy[]
 }
 
 /** Every open disagreement, most important first. */
-export function listDisagreements(index: SiteIndex): Disagreement[] {
+export const listDisagreements = perIndex((index): Disagreement[] => {
   const featured = (statementId: string): number => {
     const { problem_id } = must(index.statements, statementId);
     return must(index.problems, problem_id).featured_rank ?? Number.POSITIVE_INFINITY;
@@ -300,7 +301,7 @@ export function listDisagreements(index: SiteIndex): Disagreement[] {
         a.id.localeCompare(b.id),
     );
   return groupRows(index, rows).map((group) => buildDisagreement(index, group));
-}
+});
 
 export interface StaleGroup {
   sourceId: string;

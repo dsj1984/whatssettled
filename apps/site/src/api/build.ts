@@ -13,13 +13,15 @@ import {
   shortHash,
   statementPath,
 } from '@whatssettled/core';
-import type { Entry } from '@whatssettled/pipeline';
 import { must, type SiteIndex } from '../lib/dataset.ts';
 import { currentPositions, listDisagreements } from '../lib/disagreements.ts';
 import { activeProblems } from '../lib/lists.ts';
 import { papersOf } from '../lib/papers.ts';
 import { headlineOf, leadStatements } from '../lib/status.ts';
-import { buildRefs } from './build-refs.ts';
+import { buildPacks, packsFor } from '../packs/build.ts';
+import { HEADLINE_RULES } from './advice.ts';
+import { buildRefs, type EntryOf } from './build-refs.ts';
+import { checkProblem, checkRow } from './check.ts';
 import type {
   ChangeItem,
   ClaimOut,
@@ -30,8 +32,8 @@ import type {
   SourceItem,
   StatementOut,
 } from './contract.ts';
-import { problemFile } from './refs.ts';
-import type { ListFiles, Meta, ProblemFile } from './stored.ts';
+import { bitsFile, ROWS_PER_FILE, rowsFile, toBits } from './lists.ts';
+import type { ListMeta, LongLists, Meta, ShortLists } from './stored.ts';
 
 const problemUrl = (problem: Problem) => `${SITE_ORIGIN}${problemPath(problem)}`;
 const statementUrl = (problem: Problem, id: string) =>
@@ -150,12 +152,10 @@ function claimOut(index: SiteIndex, claim: Claim, url: string): ClaimOut {
       ...row,
       actor_name: actorName(index, row.actor_id),
     })),
-    reviews: index.data.reviews
-      .filter((row) => row.claim_id === claim.id)
-      .map(({ claim_id: _, ...row }) => ({
-        ...row,
-        reviewer_name: actorName(index, row.reviewer_id),
-      })),
+    reviews: (index.reviewsByClaim.get(claim.id) ?? []).map(({ claim_id: _, ...row }) => ({
+      ...row,
+      reviewer_name: actorName(index, row.reviewer_id),
+    })),
   };
 }
 
@@ -283,46 +283,108 @@ function sourceItems(index: SiteIndex): SourceItem[] {
     });
 }
 
+function* shortLists(lists: ShortLists): Generator<ApiFile> {
+  for (const row of lists.changes) checkRow('changes', row);
+  for (const row of lists.sources) checkRow('sources', row);
+  for (const [name, rows] of Object.entries(lists)) yield [`${name}.json`, JSON.stringify(rows)];
+}
+
+type Filter<T> = [name: string, values: readonly string[], has: (row: T, value: string) => boolean];
+
+function* longList<K extends keyof LongLists>(
+  name: K,
+  rows: readonly LongLists[K][],
+  filters: readonly Filter<LongLists[K]>[],
+): Generator<ApiFile> {
+  for (const row of rows) checkRow(name, row);
+  for (let file = 0; file * ROWS_PER_FILE < rows.length; file += 1) {
+    const part = rows.slice(file * ROWS_PER_FILE, (file + 1) * ROWS_PER_FILE);
+    yield [rowsFile(name, file), JSON.stringify(part)];
+  }
+  for (const [filter, values, has] of filters) {
+    for (const [i, value] of values.entries()) {
+      const bits = toBits(rows.length, (row) => has(rows[row] as LongLists[K], value));
+      yield [bitsFile(name, filter, i), bits];
+    }
+  }
+}
+
+/** A file of the API: its path below API_FILES, and its content. */
+export type ApiFile = [path: string, content: string | Uint8Array];
+
 /**
- * Every file of the API, by its path. `entries` holds what the adapters read
- * from the source records, for the ones that are not matched to a problem.
+ * Every file of the API, one at a time, because all of them together can be
+ * larger than memory. Each answer is checked against the published schema.
+ * `entryOf` gives what an adapter reads from a source record, for the ones that
+ * are not matched to a problem.
  */
-export function buildApiFiles(
+export function* buildApiFiles(
   index: SiteIndex,
-  entries: readonly Entry[],
+  entryOf: EntryOf,
   code: string,
-): Map<string, unknown> {
+): Generator<ApiFile> {
   const active = activeProblems(index);
   const discrepancies = new Map(index.data.discrepancies.map((row) => [row.id, row]));
-  const lists: ListFiles = {
-    problems: active.map((problem) => problemItem(index, problem)),
-    discrepancies: listDisagreements(index).map(({ id }) =>
-      discrepancyItem(index, must(discrepancies, id)),
-    ),
-    changes: changeItems(index),
-    sources: sourceItems(index),
-  };
-  const files = new Map<string, unknown>(
-    Object.entries(lists).map(([name, items]) => [`${name}.json`, items]),
+  const problemRows = active.map((problem) => problemItem(index, problem));
+  const discrepancyRows = listDisagreements(index).map(({ id }) =>
+    discrepancyItem(index, must(discrepancies, id)),
   );
-  const problemFiles = new Map<string, ProblemFile>();
-  for (const problem of active) {
-    const name = `problems/${problemFile(problem.id)}.json`;
-    const file = problemFiles.get(name) ?? {};
-    file[problem.id] = problemOut(index, problem);
-    problemFiles.set(name, file);
-  }
-  for (const [name, file] of problemFiles) files.set(name, file);
-  for (const [shard, file] of buildRefs(index, entries)) files.set(`refs/${shard}.json`, file);
+  const short: ShortLists = { changes: changeItems(index), sources: sourceItems(index) };
+  const problemFilters: Filter<ProblemItem>[] = [
+    [
+      'field',
+      index.data.fields.map((field) => field.id),
+      (row, id) => row.fields.some((each) => each === id || each.startsWith(`${id}/`)),
+    ],
+    ['headline', HEADLINE_RULES, (row, rule) => row.headlines.some((each) => each.rule === rule)],
+  ];
+  const discrepancyFilters: Filter<DiscrepancyItem>[] = [
+    ['type', DISCREPANCY_TYPES, (row, type) => row.type === type],
+    [
+      'source',
+      short.sources.map((source) => source.id),
+      ({ left, right }, id) => left?.source === id || ('source' in right && right.source === id),
+    ],
+  ];
+  const metaOf = <T>(rows: readonly T[], filters: readonly Filter<T>[]): ListMeta => ({
+    total: rows.length,
+    filters: Object.fromEntries(filters.map(([name, values]) => [name, values])),
+  });
 
-  const contents = [...files].map(([name, file]) => [name, shortHash(JSON.stringify(file))]);
+  const problemOf = (id: string) => {
+    const problem = problemOut(index, must(index.problems, id));
+    checkProblem(problem);
+    return problem;
+  };
+  const ids = active.map((problem) => problem.id);
+  const refs = buildRefs(index, entryOf);
+  const keys = [...refs.keys()];
+  const targetsOf = (key: string) => must(refs, key);
+  const packs = { problems: packsFor(ids, problemOf), refs: packsFor(keys, targetsOf) };
+
+  const contents: [string, string][] = [];
+  const parts = [
+    longList('problems', problemRows, problemFilters),
+    longList('discrepancies', discrepancyRows, discrepancyFilters),
+    buildPacks('problems', packs.problems, ids, problemOf),
+    buildPacks('refs', packs.refs, keys, targetsOf),
+    shortLists(short),
+  ];
+  for (const part of parts) {
+    for (const [path, content] of part) {
+      contents.push([path, shortHash(content)]);
+      yield [path, content];
+    }
+  }
   const meta: Meta = {
     // The code is part of it, because it also decides what an answer looks like.
     build: shortHash(JSON.stringify([code, index.asOf, contents])),
     data_as_of: index.asOf,
-    fields: index.data.fields.map((field) => field.id),
-    sources: lists.sources.map((source) => source.id),
-    discrepancy_types: [...DISCREPANCY_TYPES],
+    packs,
+    lists: {
+      problems: metaOf(problemRows, problemFilters),
+      discrepancies: metaOf(discrepancyRows, discrepancyFilters),
+    },
   };
-  return files.set('meta.json', meta);
+  yield ['meta.json', JSON.stringify(meta)];
 }

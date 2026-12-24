@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import app from '../worker/index.ts';
+import { createWorker } from '../worker/worker.ts';
 
 const content = 'twelve bytes';
 const bucket = {
@@ -17,6 +17,7 @@ const bucket = {
     return { ...about, body: new Response(content).body };
   },
 };
+const app = createWorker(async () => new Response());
 const get = (path: string, headers = {}, env: object = { DOWNLOADS: bucket }) =>
   app.request(`https://example.org/downloads/${path}`, { headers }, env);
 

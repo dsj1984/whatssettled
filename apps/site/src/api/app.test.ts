@@ -2,10 +2,10 @@ import type { Entry } from '@whatssettled/pipeline';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { z } from 'zod';
 import { states } from '../lib/testing.ts';
-import app from '../worker/index.ts';
+import { createWorker } from '../worker/worker.ts';
 import { ADVICE } from './advice.ts';
 import { buildApiFiles } from './build.ts';
-import { checkApiFiles } from './check.ts';
+import { checkRow } from './check.ts';
 import * as contract from './contract.ts';
 import { openApiDocument } from './openapi.ts';
 import { matchedStatus } from './status.ts';
@@ -65,20 +65,23 @@ const index = {
     })),
   },
 };
-const files = buildApiFiles(
-  index,
-  extra.map(({ entry }) => entry),
-  'code',
+const app = createWorker(async () => new Response());
+const files = new Map(
+  buildApiFiles(
+    index,
+    (record) => extra.find(({ entry }) => entry.id === record.id)?.entry ?? null,
+    'code',
+  ),
 );
 
 const read = vi.fn();
-const assets = (from: Map<string, unknown>) => ({
+const assets = (from: ReadonlyMap<string, string | Uint8Array>) => ({
   fetch: async (input: RequestInfo | URL) => {
     const name = new URL(String(input)).pathname.replace('/data/api/', '');
     read(name);
-    return from.has(name)
-      ? Response.json(from.get(name))
-      : new Response('Page not found', { status: 404 });
+    const file = from.get(name);
+    if (file === undefined) return new Response('Page not found', { status: 404 });
+    return new Response(typeof file === 'string' ? file : Buffer.from(file));
   },
 });
 let env: Record<string, unknown>;
@@ -106,9 +109,8 @@ async function problem(path: string) {
 }
 
 it('stores only answers that match the published schema', () => {
-  expect(() => checkApiFiles(files)).not.toThrow();
-  const broken = new Map(files).set('sources.json', [{ id: 'x' }]);
-  expect(() => checkApiFiles(broken)).toThrow('sources x does not match the API schema');
+  // Building them above has checked them all.
+  expect(() => checkRow('sources', { id: 'x' })).toThrow('sources x does not match the API schema');
 });
 
 describe('status', () => {
@@ -289,7 +291,7 @@ describe('lists', () => {
   it('refuses a cursor after the data changed, or with other filters', async () => {
     const { next_cursor } = await answer('/problems?limit=1', contract.problemList);
     expect((await problem(`/problems?headline=H1&cursor=${next_cursor}`)).status).toBe(400);
-    env = { ASSETS: assets(buildApiFiles(index, [], 'other code')) };
+    env = { ASSETS: assets(new Map(buildApiFiles(index, () => null, 'other code'))) };
     expect((await problem(`/problems?cursor=${next_cursor}`)).status).toBe(409);
   });
 
@@ -357,7 +359,7 @@ describe('serving', () => {
     expect(body).toMatchObject({ status: 500, detail: 'Try again in a minute.' });
     expect(log).toHaveBeenCalledOnce();
     log.mockRestore();
-    missing.set('sources.json', files.get('sources.json'));
+    missing.set('sources.json', files.get('sources.json') ?? '');
     expect((await get('/sources')).status).toBe(200);
   });
 });

@@ -17,9 +17,13 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45
     outputs:
       code_commit: ${{ steps.commits.outputs.code }}
+    env:
+      # The runner has 16 GB, and Node uses only 4 of them unless told otherwise.
+      # With 300,000 problems the build needs about 10. See ADR 0015.
+      NODE_OPTIONS: --max-old-space-size=13000
     steps:
       # The repository is named because the data repository also calls this.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

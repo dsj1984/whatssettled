@@ -1,0 +1,9 @@
+---
+import ProblemView from '../../components/ProblemView.astro';
+
+// Rendered by the Worker for a problem that has no file. It has no public
+// address: problem-pages/serve.ts calls it with the data of the page.
+export const prerender = false;
+const { view, info } = Astro.locals;
+---
+<ProblemView view={view} info={info} />
