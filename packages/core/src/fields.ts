@@ -460,10 +460,13 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
  * counts them.
  */
 export const OPEN_FIELDS: ReadonlySet<string> = new Set([
+  '11', // Agriculture and organisms
   '14', // Business
   '16', // Chemistry
   '18', // Decision sciences
+  '19', // Earth and planetary science
   '20', // Economics
+  '23', // Environmental science
   '25', // Materials
   '26', // Mathematics
   '32', // Psychology

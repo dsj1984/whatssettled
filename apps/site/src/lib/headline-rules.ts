@@ -114,7 +114,7 @@ export const FINDING_HEADLINE_TABLE = [
 export const LISTED_HEADLINE_TABLE = [
   {
     rule: 'E13',
-    say: 'Sources disagree. (Source) says confirmed, and (source) says refuted.',
+    say: 'Sources disagree. (Source) says “(its words)”, and (source) says “(its words)”.',
     when: 'Two lists give answers that do not go together',
   },
   {
