@@ -36,6 +36,22 @@ budget, `pyftsubset` cut three files down:
 one, and many phones have none, so "√2" would read as "2". It loads only on
 pages with a root.
 
+## Logo
+
+A question mark that comes to rest on a solid square, the sign that ends a proof
+(∎). It is on a tile, beside the name in STIX Two Text Semi-Bold.
+
+- `apps/site/src/brand/mark.ts` holds the drawing. Everything else comes from it:
+  `Logo` in the header, the icons in `public/` and the link preview pictures.
+  After a change, run `pnpm --filter @whatssettled/site run icons` and commit the
+  files it writes.
+- `docs/brand/` has the logo with the name, for use outside the site.
+- One color, ink or white. Do not tilt, outline or animate it.
+- It never stands for a status, and no status mark looks like it.
+- The 404 page shows it with a dotted, empty square: a question with nothing to
+  rest on.
+- Link preview pictures name the problem and what it asks, and never its status.
+
 ## Status display
 
 | Mark | Meaning |
@@ -60,6 +76,7 @@ These are in `apps/site/src/components/`.
 | --- | --- |
 | `RichText` | A sentence with links to its sources |
 | `Inline` | Stored text that holds mathematics or code |
+| `Logo` | The site's own mark. Hidden from screen readers, so the name goes beside it |
 | `Mark`, `MarkKey` | A status mark, and the key to all four |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
 | `DisagreementList` | Any list of disagreements |
