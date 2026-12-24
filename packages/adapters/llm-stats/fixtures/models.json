@@ -1,0 +1,2590 @@
+[
+  {
+    "folder": "data/organizations/ai21/models/jamba-1.5-large",
+    "organization": {
+      "name": "AI21 Labs"
+    },
+    "model": {
+      "name": "Jamba 1.5 Large",
+      "release_date": "2024-08-22"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "jamba-1.5-large",
+        "score": 0.369,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/ai21labs/AI21-Jamba-1.5-Large",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/ai21/models/jamba-1.5-mini",
+    "organization": {
+      "name": "AI21 Labs"
+    },
+    "model": {
+      "name": "Jamba 1.5 Mini",
+      "release_date": "2024-08-22"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "jamba-1.5-mini",
+        "score": 0.323,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/ai21labs/AI21-Jamba-1.5-Mini",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/amazon/models/nova-lite",
+    "organization": {
+      "name": "Amazon"
+    },
+    "model": {
+      "name": "Nova Lite",
+      "release_date": "2024-11-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "nova-lite",
+        "score": 0.42,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card",
+        "analysis_method": "6-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/amazon/models/nova-micro",
+    "organization": {
+      "name": "Amazon"
+    },
+    "model": {
+      "name": "Nova Micro",
+      "release_date": "2024-11-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "nova-micro",
+        "score": 0.4,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card",
+        "analysis_method": "0-shot Chain-of-Thought"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/amazon/models/nova-pro",
+    "organization": {
+      "name": "Amazon"
+    },
+    "model": {
+      "name": "Nova Pro",
+      "release_date": "2024-11-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "nova-pro",
+        "score": 0.469,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card",
+        "analysis_method": "6-shot Chain-of-Thought"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-3-5-haiku-20241022",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude 3.5 Haiku",
+      "release_date": "2024-10-22"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-3-5-haiku-20241022",
+        "score": 0.416,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-3-5-haiku",
+        "analysis_method": "0-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-3-5-sonnet-20240620",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude 3.5 Sonnet",
+      "release_date": "2024-06-21"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-3-5-sonnet-20240620",
+        "score": 0.594,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-3-5-sonnet",
+        "analysis_method": "0-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-3-5-sonnet-20241022",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude 3.5 Sonnet",
+      "release_date": "2024-10-22"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-3-5-sonnet-20241022",
+        "score": 0.672,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf",
+        "analysis_method": "Maj@32 5-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-3-7-sonnet-20250219",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude 3.7 Sonnet",
+      "release_date": "2025-02-24"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-3-7-sonnet-20250219",
+        "score": 0.848,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-3-7-sonnet",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-3-haiku-20240307",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude 3 Haiku",
+      "release_date": "2024-03-13"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-3-haiku-20240307",
+        "score": 0.333,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-3-haiku",
+        "analysis_method": "0-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-3-opus-20240229",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude 3 Opus",
+      "release_date": "2024-02-29"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-3-opus-20240229",
+        "score": 0.504,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-3-family",
+        "analysis_method": "0-shot CoT - Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-3-sonnet-20240229",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude 3 Sonnet",
+      "release_date": "2024-02-29"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-3-sonnet-20240229",
+        "score": 0.404,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-3-family",
+        "analysis_method": "0-shot CoT - Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-haiku-4-5-20251015",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude Haiku 4.5",
+      "release_date": "2025-10-15"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-haiku-4-5-20251015",
+        "score": 0.73,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-haiku-4-5",
+        "analysis_method": "Diamond subset"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-opus-4-1-20250805",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude Opus 4.1",
+      "release_date": "2025-08-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-opus-4-1-20250805",
+        "score": 0.809,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-opus-4-1",
+        "analysis_method": "Diamond: Extended thinking (up to 64K tokens)"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-opus-4-20250514",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude Opus 4",
+      "release_date": "2025-05-22"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-opus-4-20250514",
+        "score": 0.796,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-4",
+        "analysis_method": "Diamond: Extended thinking (up to 64K tokens) with parallel test-time compute (multiple attempts, internal scoring model selection). Based on footnote 5 and blog appendix."
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-sonnet-4-20250514",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude Sonnet 4",
+      "release_date": "2025-05-22"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-sonnet-4-20250514",
+        "score": 0.754,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-4",
+        "analysis_method": "Diamond: Extended thinking (up to 64K tokens) with parallel test-time compute (multiple attempts, internal scoring model selection). Based on footnote 5 and blog appendix."
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/anthropic/models/claude-sonnet-4-5-20250929",
+    "organization": {
+      "name": "Anthropic"
+    },
+    "model": {
+      "name": "Claude Sonnet 4.5",
+      "release_date": "2025-09-29"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "claude-sonnet-4-5-20250929",
+        "score": 0.834,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://www.anthropic.com/news/claude-sonnet-4-5",
+        "analysis_method": "Graduate-level reasoning"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-0528",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek-R1-0528",
+      "release_date": "2025-05-28"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-0528",
+        "score": 0.81,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1",
+        "analysis_method": "Pass@1, Thinking mode"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-distill-llama-70b",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek R1 Distill Llama 70B",
+      "release_date": "2025-01-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-distill-llama-70b",
+        "score": 0.652,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+        "analysis_method": "Diamond, Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-distill-llama-8b",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek R1 Distill Llama 8B",
+      "release_date": "2025-01-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-distill-llama-8b",
+        "score": 0.49,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "analysis_method": "Diamond, Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-distill-qwen-1.5b",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek R1 Distill Qwen 1.5B",
+      "release_date": "2025-01-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-distill-qwen-1.5b",
+        "score": 0.338,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "analysis_method": "Diamond, Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-distill-qwen-14b",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek R1 Distill Qwen 14B",
+      "release_date": "2025-01-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-distill-qwen-14b",
+        "score": 0.591,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+        "analysis_method": "Diamond, Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-distill-qwen-32b",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek R1 Distill Qwen 32B",
+      "release_date": "2025-01-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-distill-qwen-32b",
+        "score": 0.621,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+        "analysis_method": "Diamond, Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-distill-qwen-7b",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek R1 Distill Qwen 7B",
+      "release_date": "2025-01-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-distill-qwen-7b",
+        "score": 0.491,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+        "analysis_method": "Diamond, Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-r1-zero",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek R1 Zero",
+      "release_date": "2025-01-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-r1-zero",
+        "score": 0.733,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://arxiv.org/abs/2501.12948",
+        "analysis_method": "Pass@1 Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-v3-0324",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek-V3 0324",
+      "release_date": "2025-03-25"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-v3-0324",
+        "score": 0.684,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://api-docs.deepseek.com/news/news250325",
+        "analysis_method": "Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-v3.1",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek-V3.1",
+      "release_date": "2025-01-10"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-v3.1",
+        "score": 0.749,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1",
+        "analysis_method": "Pass@1, Non-Thinking mode"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-v3.2-exp",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek-V3.2-Exp",
+      "release_date": "2025-09-29"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-v3.2-exp",
+        "score": 0.799,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp",
+        "analysis_method": "Reasoning Mode (w/o Tool Use)"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/deepseek/models/deepseek-v3",
+    "organization": {
+      "name": "DeepSeek"
+    },
+    "model": {
+      "name": "DeepSeek-V3",
+      "release_date": "2024-12-25"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "deepseek-v3",
+        "score": 0.591,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://github.com/deepseek-ai/DeepSeek-V3",
+        "analysis_method": "Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-1.0-pro",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 1.0 Pro",
+      "release_date": "2024-02-15"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-1.0-pro",
+        "score": 0.279,
+        "is_self_reported": false,
+        "self_reported_source_link": "https://example.com/benchmark-image",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-1.5-flash-8b",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 1.5 Flash 8B",
+      "release_date": "2024-03-15"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-1.5-flash-8b",
+        "score": 0.384,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://deepmind.google/technologies/gemini/flash/",
+        "analysis_method": "Accuracy on expert-written science questions"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-1.5-flash",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 1.5 Flash",
+      "release_date": "2024-05-01"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-1.5-flash",
+        "score": 0.51,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://deepmind.google/technologies/gemini/flash/",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-1.5-pro",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 1.5 Pro",
+      "release_date": "2024-05-01"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-1.5-pro",
+        "score": 0.591,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://deepmind.google/technologies/gemini/pro/",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-2.0-flash-lite",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 2.0 Flash-Lite",
+      "release_date": "2025-02-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-2.0-flash-lite",
+        "score": 0.515,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.google.dev/gemini-api/docs/models",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-2.0-flash-thinking",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 2.0 Flash Thinking",
+      "release_date": "2025-01-21"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-2.0-flash-thinking",
+        "score": 0.742,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.google.dev/gemini-api/docs/models/gemini#evaluation",
+        "analysis_method": "Challenging science questions requiring chain-of-thought reasoning"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-2.0-flash",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 2.0 Flash",
+      "release_date": "2024-12-01"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-2.0-flash",
+        "score": 0.621,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/",
+        "analysis_method": "Challenging dataset of questions written by domain experts in biology, physics, and chemistry"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-2.5-flash-lite",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 2.5 Flash-Lite",
+      "release_date": "2025-06-17"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-2.5-flash-lite",
+        "score": 0.646,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://deepmind.google/models/gemini/flash-lite/",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-2.5-flash",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 2.5 Flash",
+      "release_date": "2025-05-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-2.5-flash",
+        "score": 0.828,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://developers.googleblog.com/en/start-building-with-gemini-25-flash/",
+        "analysis_method": "Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-2.5-pro-preview-06-05",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 2.5 Pro Preview 06-05",
+      "release_date": "2025-06-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-2.5-pro-preview-06-05",
+        "score": 0.864,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://blog.google/products/gemini/gemini-2-5-pro-latest-preview/",
+        "analysis_method": "Single attempt Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-2.5-pro",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini 2.5 Pro",
+      "release_date": "2025-05-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-2.5-pro",
+        "score": 0.83,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://deepmind.google/models/gemini/pro/",
+        "analysis_method": "Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemini-diffusion",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemini Diffusion",
+      "release_date": "2025-05-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemini-diffusion",
+        "score": 0.404,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://deepmind.google/models/gemini-diffusion/",
+        "analysis_method": "pass @1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3-12b-it",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3 12B",
+      "release_date": "2025-03-12"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3-12b-it",
+        "score": 0.409,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.google.dev/gemma/docs/core/model_card_3",
+        "analysis_method": "0-shot evaluation diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3-1b-it",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3 1B",
+      "release_date": "2025-03-12"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3-1b-it",
+        "score": 0.192,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.google.dev/gemma/docs/core/model_card_3",
+        "analysis_method": "0-shot evaluation diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3-27b-it",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3 27B",
+      "release_date": "2025-03-12"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3-27b-it",
+        "score": 0.424,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.google.dev/gemma/docs/core/model_card_3",
+        "analysis_method": "0-shot evaluation diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3-4b-it",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3 4B",
+      "release_date": "2025-03-12"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3-4b-it",
+        "score": 0.308,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.google.dev/gemma/docs/core/model_card_3",
+        "analysis_method": "0-shot evaluation diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3n-e2b-it-litert-preview",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3n E2B Instructed LiteRT (Preview)",
+      "release_date": "2025-05-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3n-e2b-it-litert-preview",
+        "score": 0.248,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/google/gemma-3n-E2B-it-litert-preview",
+        "analysis_method": "Diamond, 0-shot RelaxedAccuracy/accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3n-e2b-it",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3n E2B Instructed",
+      "release_date": "2025-06-26"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3n-e2b-it",
+        "score": 0.248,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/google/gemma-3n-E2B-it",
+        "analysis_method": "Diamond. 0-shot"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3n-e4b-it-litert-preview",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3n E4B Instructed LiteRT Preview",
+      "release_date": "2025-05-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3n-e4b-it-litert-preview",
+        "score": 0.237,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/google/gemma-3n-E4B-it-litert-preview",
+        "analysis_method": "Diamond, 0-shot RelaxedAccuracy/accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/google/models/gemma-3n-e4b-it",
+    "organization": {
+      "name": "Google"
+    },
+    "model": {
+      "name": "Gemma 3n E4B Instructed",
+      "release_date": "2025-06-26"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gemma-3n-e4b-it",
+        "score": 0.237,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/google/gemma-3n-E4B-it",
+        "analysis_method": "Diamond. 0-shot"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-3.1-405b-instruct",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 3.1 405B Instruct",
+      "release_date": "2024-07-23"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.1-405b-instruct",
+        "score": 0.507,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/meta-llama/Meta-Llama-3.1-405B-Instruct",
+        "analysis_method": "0-shot"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-3.1-70b-instruct",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 3.1 70B Instruct",
+      "release_date": "2024-07-23"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.1-70b-instruct",
+        "score": 0.417,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/meta-llama/Meta-Llama-3.1-70B-Instruct",
+        "analysis_method": "0-shot"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-3.1-8b-instruct",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 3.1 8B Instruct",
+      "release_date": "2024-07-23"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.1-8b-instruct",
+        "score": 0.304,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/meta-llama/Meta-Llama-3.1-8B-Instruct",
+        "analysis_method": "0-shot"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-3.2-11b-instruct",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 3.2 11B Instruct",
+      "release_date": "2024-09-25"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.2-11b-instruct",
+        "score": 0.328,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct",
+        "analysis_method": "0-shot, CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-3.2-3b-instruct",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 3.2 3B Instruct",
+      "release_date": "2024-09-25"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.2-3b-instruct",
+        "score": 0.328,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
+        "analysis_method": "0-shot, acc"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-3.2-90b-instruct",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 3.2 90B Instruct",
+      "release_date": "2024-09-25"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.2-90b-instruct",
+        "score": 0.467,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/",
+        "analysis_method": "0-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-3.3-70b-instruct",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 3.3 70B Instruct",
+      "release_date": "2024-12-06"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.3-70b-instruct",
+        "score": 0.505,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md",
+        "analysis_method": "0-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-4-maverick",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 4 Maverick",
+      "release_date": "2025-04-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-4-maverick",
+        "score": 0.698,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+        "analysis_method": "0-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/meta/models/llama-4-scout",
+    "organization": {
+      "name": "Meta"
+    },
+    "model": {
+      "name": "Llama 4 Scout",
+      "release_date": "2025-04-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-4-scout",
+        "score": 0.572,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+        "analysis_method": "0-shot (accuracy)"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/microsoft/models/phi-3.5-mini-instruct",
+    "organization": {
+      "name": "Microsoft"
+    },
+    "model": {
+      "name": "Phi-3.5-mini-instruct",
+      "release_date": "2024-08-23"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "phi-3.5-mini-instruct",
+        "score": 0.304,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct",
+        "analysis_method": "0-shot chain-of-thought"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/microsoft/models/phi-3.5-moe-instruct",
+    "organization": {
+      "name": "Microsoft"
+    },
+    "model": {
+      "name": "Phi-3.5-MoE-instruct",
+      "release_date": "2024-08-23"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "phi-3.5-moe-instruct",
+        "score": 0.368,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/microsoft/Phi-3.5-MoE-instruct",
+        "analysis_method": "0-shot chain-of-thought"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/microsoft/models/phi-4-mini-reasoning",
+    "organization": {
+      "name": "Microsoft"
+    },
+    "model": {
+      "name": "Phi 4 Mini Reasoning",
+      "release_date": "2025-04-30"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "phi-4-mini-reasoning",
+        "score": 0.52,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/microsoft/Phi-4-mini-reasoning",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/microsoft/models/phi-4-mini",
+    "organization": {
+      "name": "Microsoft"
+    },
+    "model": {
+      "name": "Phi 4 Mini",
+      "release_date": "2025-02-01"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "phi-4-mini",
+        "score": 0.252,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+        "analysis_method": "0-shot, CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/microsoft/models/phi-4-reasoning-plus",
+    "organization": {
+      "name": "Microsoft"
+    },
+    "model": {
+      "name": "Phi 4 Reasoning Plus",
+      "release_date": "2025-04-30"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "phi-4-reasoning-plus",
+        "score": 0.689,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/microsoft/Phi-4-reasoning-plus",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/microsoft/models/phi-4-reasoning",
+    "organization": {
+      "name": "Microsoft"
+    },
+    "model": {
+      "name": "Phi 4 Reasoning",
+      "release_date": "2025-04-30"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "phi-4-reasoning",
+        "score": 0.658,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/microsoft/Phi-4-reasoning",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/microsoft/models/phi-4",
+    "organization": {
+      "name": "Microsoft"
+    },
+    "model": {
+      "name": "Phi 4",
+      "release_date": "2024-12-12"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "phi-4",
+        "score": 0.561,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://arxiv.org/pdf/2412.08905",
+        "analysis_method": "simple-evals"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/mistral/models/magistral-medium",
+    "organization": {
+      "name": "Mistral AI"
+    },
+    "model": {
+      "name": "Magistral Medium",
+      "release_date": "2025-06-10"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "magistral-medium",
+        "score": 0.708,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://arxiv.org/pdf/2506.10910",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/mistral/models/magistral-small-2506",
+    "organization": {
+      "name": "Mistral AI"
+    },
+    "model": {
+      "name": "Magistral Small 2506",
+      "release_date": "2025-06-10"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "magistral-small-2506",
+        "score": 0.6818,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/mistralai/Magistral-Small-2506",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/mistral/models/mistral-small-24b-base-2501",
+    "organization": {
+      "name": "Mistral AI"
+    },
+    "model": {
+      "name": "Mistral Small 3 24B Base",
+      "release_date": "2025-01-30"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "mistral-small-24b-base-2501",
+        "score": 0.3437,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501",
+        "analysis_method": "5-shot, CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/mistral/models/mistral-small-24b-instruct-2501",
+    "organization": {
+      "name": "Mistral AI"
+    },
+    "model": {
+      "name": "Mistral Small 3 24B Instruct",
+      "release_date": "2025-01-30"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "mistral-small-24b-instruct-2501",
+        "score": 0.453,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501",
+        "analysis_method": "5 shot COT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/mistral/models/mistral-small-3.1-24b-base-2503",
+    "organization": {
+      "name": "Mistral AI"
+    },
+    "model": {
+      "name": "Mistral Small 3.1 24B Base",
+      "release_date": "2025-03-17"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "mistral-small-3.1-24b-base-2503",
+        "score": 0.375,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Base-2503",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/mistral/models/mistral-small-3.1-24b-instruct-2503",
+    "organization": {
+      "name": "Mistral AI"
+    },
+    "model": {
+      "name": "Mistral Small 3.1 24B Instruct",
+      "release_date": "2025-03-17"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "mistral-small-3.1-24b-instruct-2503",
+        "score": 0.4596,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+        "analysis_method": "Diamond, 5-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/mistral/models/mistral-small-3.2-24b-instruct-2506",
+    "organization": {
+      "name": "Mistral AI"
+    },
+    "model": {
+      "name": "Mistral Small 3.2 24B Instruct",
+      "release_date": "2025-06-20"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "mistral-small-3.2-24b-instruct-2506",
+        "score": 0.4422,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+        "analysis_method": "5-shot CoT"
+      },
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "mistral-small-3.2-24b-instruct-2506",
+        "score": 0.4613,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+        "analysis_method": "5-shot CoT"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/moonshotai/models/kimi-k2-0905",
+    "organization": {
+      "name": "Moonshot AI"
+    },
+    "model": {
+      "name": "Kimi K2 0905",
+      "release_date": "2025-09-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "kimi-k2-0905",
+        "score": 0.758,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://moonshot.cn/blog/kimi-k2-0905",
+        "analysis_method": null
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/moonshotai/models/kimi-k2-base",
+    "organization": {
+      "name": "Moonshot AI"
+    },
+    "model": {
+      "name": "Kimi K2 Base",
+      "release_date": "2025-07-11"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "kimi-k2-base",
+        "score": 0.481,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://github.com/MoonshotAI/Kimi-K2",
+        "analysis_method": "Diamond Avg@8"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/moonshotai/models/kimi-k2-instruct-0905",
+    "organization": {
+      "name": "Moonshot AI"
+    },
+    "model": {
+      "name": "Kimi K2-Instruct-0905",
+      "release_date": "2025-09-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "kimi-k2-instruct-0905",
+        "score": 0.751,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://moonshotai.github.io/Kimi-K2/",
+        "analysis_method": "Diamond - Avg@8"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/moonshotai/models/kimi-k2-instruct",
+    "organization": {
+      "name": "Moonshot AI"
+    },
+    "model": {
+      "name": "Kimi K2 Instruct",
+      "release_date": "2025-07-11"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "kimi-k2-instruct",
+        "score": 0.751,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://moonshotai.github.io/Kimi-K2/",
+        "analysis_method": "Diamond Avg@8"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/nvidia/models/llama-3.1-nemotron-nano-8b-v1",
+    "organization": {
+      "name": "NVIDIA"
+    },
+    "model": {
+      "name": "Llama 3.1 Nemotron Nano 8B V1",
+      "release_date": "2025-03-18"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.1-nemotron-nano-8b-v1",
+        "score": 0.541,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-nano-8b-v1/modelcard",
+        "analysis_method": "Diamond, Pass@1, Reasoning"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/nvidia/models/llama-3.1-nemotron-ultra-253b-v1",
+    "organization": {
+      "name": "NVIDIA"
+    },
+    "model": {
+      "name": "Llama 3.1 Nemotron Ultra 253B v1",
+      "release_date": "2025-04-07"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.1-nemotron-ultra-253b-v1",
+        "score": 0.7601,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-ultra-253b-v1/modelcard",
+        "analysis_method": "Pass@1, Reasoning"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/nvidia/models/llama-3.3-nemotron-super-49b-v1",
+    "organization": {
+      "name": "NVIDIA"
+    },
+    "model": {
+      "name": "Llama-3.3 Nemotron Super 49B v1",
+      "release_date": "2025-03-18"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "llama-3.3-nemotron-super-49b-v1",
+        "score": 0.6667,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1/modelcard",
+        "analysis_method": "Pass@1, Reasoning On"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/nvidia/models/nemotron-nano-9b-v2",
+    "organization": {
+      "name": "NVIDIA"
+    },
+    "model": {
+      "name": "Nemotron Nano 9B v2",
+      "release_date": "2025-08-18"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "nvidia-nemotron-nano-9b-v2",
+        "score": 0.64,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://build.nvidia.com/nvidia/nvidia-nemotron-nano-9b-v2/modelcard",
+        "analysis_method": "Score, Reasoning On"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-3.5-turbo-0125",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-3.5 Turbo",
+      "release_date": "2023-03-21"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-3.5-turbo-0125",
+        "score": 0.308,
+        "is_self_reported": false,
+        "self_reported_source_link": "https://example.com/benchmark-image",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4-0613",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4",
+      "release_date": "2023-06-13"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4-0613",
+        "score": 0.357,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/hello-gpt-4o/",
+        "analysis_method": "5-shot, Commonsense reasoning"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4-turbo-2024-04-09",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4 Turbo",
+      "release_date": "2024-04-09"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4-turbo-2024-04-09",
+        "score": 0.48,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/hello-gpt-4o/",
+        "analysis_method": "General-Purpose Question Answering"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4.1-2025-04-14",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4.1",
+      "release_date": "2025-04-14"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4.1-2025-04-14",
+        "score": 0.663,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/introducing-gpt-5-for-developers/",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4.1-mini-2025-04-14",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4.1 mini",
+      "release_date": "2025-04-14"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4.1-mini-2025-04-14",
+        "score": 0.65,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/introducing-gpt-5-for-developers/",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4.1-nano-2025-04-14",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4.1 nano",
+      "release_date": "2025-04-14"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4.1-nano-2025-04-14",
+        "score": 0.503,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/gpt-4-1/",
+        "analysis_method": "Diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4.5",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4.5",
+      "release_date": "2025-02-27"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4.5",
+        "score": 0.695,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/gpt-4-1/",
+        "analysis_method": "Accuracy (Diamond)"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4o-2024-05-13",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4o",
+      "release_date": "2024-05-13"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4o-2024-05-13",
+        "score": 0.536,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/blog/gpt-4o",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4o-2024-08-06",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4o",
+      "release_date": "2024-08-06"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4o-2024-08-06",
+        "score": 0.701,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/gpt-5/",
+        "analysis_method": "GPT-4o - Diamond no thinking no tools"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-4o-mini-2024-07-18",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-4o mini",
+      "release_date": "2024-07-18"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-4o-mini-2024-07-18",
+        "score": 0.402,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/blog/gpt-4o-mini-announcement",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-5-2025-08-07",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-5",
+      "release_date": "2025-08-07"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-5-2025-08-07",
+        "score": 0.857,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/gpt-5/",
+        "analysis_method": "GPT-5 - Diamond thinking no tools"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-5-mini-2025-08-07",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-5 mini",
+      "release_date": "2025-08-07"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-5-mini-2025-08-07",
+        "score": 0.823,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/gpt-5/",
+        "analysis_method": "GPT-5 mini - Diamond thinking no tools"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-5-nano-2025-08-07",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT-5 nano",
+      "release_date": "2025-08-07"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-5-nano-2025-08-07",
+        "score": 0.712,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/gpt-5/",
+        "analysis_method": "GPT-5 nano - Diamond thinking no tools"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-oss-120b",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT OSS 120B",
+      "release_date": "2025-08-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-oss-120b",
+        "score": 0.801,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/introducing-gpt-oss/",
+        "analysis_method": "Without tools"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/gpt-oss-20b",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "GPT OSS 20B",
+      "release_date": "2025-08-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "gpt-oss-20b",
+        "score": 0.715,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/introducing-gpt-oss/",
+        "analysis_method": "Diamond (without tools)"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/o1-2024-12-17",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "o1",
+      "release_date": "2024-12-17"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "o1-2024-12-17",
+        "score": 0.78,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/openai-o3-mini/",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/o1-mini",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "o1-mini",
+      "release_date": "2024-09-12"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "o1-mini",
+        "score": 0.6,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning/",
+        "analysis_method": "Diamond, 0-shot Chain of Thought"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/o1-preview",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "o1-preview",
+      "release_date": "2024-09-12"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "o1-preview",
+        "score": 0.733,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/learning-to-reason-with-llms/",
+        "analysis_method": "pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/o1-pro",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "o1-pro",
+      "release_date": "2024-12-17"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "o1-pro",
+        "score": 0.79,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/introducing-chatgpt-pro/",
+        "analysis_method": "Diamond, Pass@1 accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/o3-2025-04-16",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "o3",
+      "release_date": "2025-04-16"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "o3-2025-04-16",
+        "score": 0.833,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/introducing-o3-and-o4-mini/",
+        "analysis_method": "OpenAI o3 - Diamond thinking no tools"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/o3-mini",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "o3-mini",
+      "release_date": "2025-01-30"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "o3-mini",
+        "score": 0.772,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/gpt-4-1/",
+        "analysis_method": "diamond"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/openai/models/o4-mini",
+    "organization": {
+      "name": "OpenAI"
+    },
+    "model": {
+      "name": "o4-mini",
+      "release_date": "2025-04-16"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "o4-mini",
+        "score": 0.814,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://openai.com/index/introducing-o3-and-o4-mini/",
+        "analysis_method": "diamond accuracy (no tools)"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen-2.5-14b-instruct",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2.5 14B Instruct",
+      "release_date": "2024-09-19"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen-2.5-14b-instruct",
+        "score": 0.455,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen2.5-llm/",
+        "analysis_method": "GPQA benchmark evaluation"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen-2.5-32b-instruct",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2.5 32B Instruct",
+      "release_date": "2024-09-19"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen-2.5-32b-instruct",
+        "score": 0.495,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen2.5-llm/",
+        "analysis_method": "GPQA benchmark evaluation"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen-2.5-72b-instruct",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2.5 72B Instruct",
+      "release_date": "2024-09-19"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen-2.5-72b-instruct",
+        "score": 0.49,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen2.5/",
+        "analysis_method": "GPQA benchmark evaluation"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen-2.5-7b-instruct",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2.5 7B Instruct",
+      "release_date": "2024-09-19"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen-2.5-7b-instruct",
+        "score": 0.364,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen2.5-llm/",
+        "analysis_method": "GPQA benchmark evaluation"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen2-72b-instruct",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2 72B Instruct",
+      "release_date": "2024-07-23"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen2-72b-instruct",
+        "score": 0.424,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/Qwen/Qwen2-72B",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen2-7b-instruct",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2 7B Instruct",
+      "release_date": "2024-07-23"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen2-7b-instruct",
+        "score": 0.253,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/Qwen/Qwen2-7B-Instruct",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen2.5-omni-7b",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2.5-Omni-7B",
+      "release_date": "2025-03-27"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen2.5-omni-7b",
+        "score": 0.308,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://github.com/QwenLM/Qwen2.5-Omni",
+        "analysis_method": "Score"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen2.5-vl-32b",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen2.5 VL 32B Instruct",
+      "release_date": "2025-02-28"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen2.5-vl-32b",
+        "score": 0.46,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct",
+        "analysis_method": "Score"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen3-235b-a22b-instruct-2507",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen3-235B-A22B-Instruct-2507",
+      "release_date": "2025-07-22"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen3-235b-a22b-instruct-2507",
+        "score": 0.775,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen3-235b-a22b-thinking-2507",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen3-235B-A22B-Thinking-2507",
+      "release_date": "2025-07-25"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen3-235b-a22b-thinking-2507",
+        "score": 0.811,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen3-thinking/",
+        "analysis_method": null
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen3-235b-a22b",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen3 235B A22B",
+      "release_date": "2025-04-29"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen3-235b-a22b",
+        "score": 0.4747,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen3/",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen3-30b-a3b",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen3 30B A3B",
+      "release_date": "2025-04-29"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen3-30b-a3b",
+        "score": 0.658,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen3/",
+        "analysis_method": "Accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen3-next-80b-a3b-instruct",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen3-Next-80B-A3B-Instruct",
+      "release_date": "2025-09-10"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen3-next-80b-a3b-instruct",
+        "score": 0.729,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen3-next/",
+        "analysis_method": null
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwen3-next-80b-a3b-thinking",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "Qwen3-Next-80B-A3B-Thinking",
+      "release_date": "2025-09-10"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwen3-next-80b-a3b-thinking",
+        "score": 0.772,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwen3-next/",
+        "analysis_method": null
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwq-32b-preview",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "QwQ-32B-Preview",
+      "release_date": "2024-11-28"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwq-32b-preview",
+        "score": 0.652,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwenlm.github.io/blog/qwq-32b-preview/",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/qwen/models/qwq-32b",
+    "organization": {
+      "name": "Alibaba Cloud / Qwen Team"
+    },
+    "model": {
+      "name": "QwQ-32B",
+      "release_date": "2025-03-05"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "qwq-32b",
+        "score": 0.652,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://qwen-ai.com/qwq-32b/",
+        "analysis_method": "Pass@1"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-1.5",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok-1.5",
+      "release_date": "2024-03-28"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-1.5",
+        "score": 0.359,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.ai/blog/grok-2",
+        "analysis_method": "0-shot"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-2-mini",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok-2 mini",
+      "release_date": "2024-08-13"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-2-mini",
+        "score": 0.51,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.ai/blog/grok-2",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-2",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok-2",
+      "release_date": "2024-08-13"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-2",
+        "score": 0.56,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.ai/blog/grok-2",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-3-mini",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok-3 Mini",
+      "release_date": "2025-02-17"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-3-mini",
+        "score": 0.84,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.ai/blog/grok-3",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-3",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok-3",
+      "release_date": "2025-02-17"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-3",
+        "score": 0.846,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.ai/blog/grok-3",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-4-fast",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok 4 Fast",
+      "release_date": "2025-08-28"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-4-fast",
+        "score": 0.857,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.ai/news/grok-4-fast",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-4-heavy",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok-4 Heavy",
+      "release_date": "2025-07-09"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-4-heavy",
+        "score": 0.884,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.com/xai/status/1943158495588815072",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/xai/models/grok-4",
+    "organization": {
+      "name": "xAI"
+    },
+    "model": {
+      "name": "Grok-4",
+      "release_date": "2025-07-09"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "grok-4",
+        "score": 0.875,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://x.com/xai/status/1943158495588815072",
+        "analysis_method": "accuracy"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/zai-org/models/glm-4.5-air",
+    "organization": {
+      "name": "Zhipu AI"
+    },
+    "model": {
+      "name": "GLM-4.5-Air",
+      "release_date": "2025-07-28"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "glm-4.5-air",
+        "score": 0.75,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://z.ai/blog/glm-4.5",
+        "analysis_method": "Avg@8"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/zai-org/models/glm-4.5",
+    "organization": {
+      "name": "Zhipu AI"
+    },
+    "model": {
+      "name": "GLM-4.5",
+      "release_date": "2025-07-28"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "glm-4.5",
+        "score": 0.791,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://z.ai/blog/glm-4.5",
+        "analysis_method": "Avg@8"
+      }
+    ]
+  },
+  {
+    "folder": "data/organizations/zai-org/models/glm-4.6",
+    "organization": {
+      "name": "Zhipu AI"
+    },
+    "model": {
+      "name": "GLM-4.6",
+      "release_date": "2025-09-30"
+    },
+    "scores": [
+      {
+        "benchmark_id": "gpqa",
+        "model_id": "glm-4.6",
+        "score": 0.81,
+        "is_self_reported": true,
+        "self_reported_source_link": "https://z.ai/blog/glm-4.6",
+        "analysis_method": "standard"
+      }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { cleanName } from './actors.ts';
-import { stripTags } from './html.ts';
+import { decodeEntities, stripTags } from './html.ts';
 
 it.each([
   ['Ada Lovelace <ada@mail.example.org>', 'Ada Lovelace'],
@@ -24,4 +24,9 @@ it('stripTags leaves no tag behind, and keeps a formula', () => {
   expect(stripTags('The <i>abc</i> conjecture')).toBe('The abc conjecture');
   expect(stripTags('<scr<b>ipt>x')).toBe('x');
   expect(stripTags('Gaps for n < 5 and m > 2')).toBe('Gaps for n < 5 and m > 2');
+});
+
+it('decodeEntities reads each entity once', () => {
+  expect(decodeEntities('Vote&amp;Check, E&#38;F &#x26; &lt;1%')).toBe('Vote&Check, E&F & <1%');
+  expect(decodeEntities('&amp;lt; &unknown; AT&T &#0;')).toBe('&lt; &unknown; AT&T &#0;');
 });

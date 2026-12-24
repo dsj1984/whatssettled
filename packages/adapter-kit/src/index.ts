@@ -13,5 +13,6 @@ export * from './materials.ts';
 export * from './papers.ts';
 export * from './record.ts';
 export * from './refs.ts';
+export * from './scores.ts';
 export * from './types.ts';
 export * from './zenodo.ts';

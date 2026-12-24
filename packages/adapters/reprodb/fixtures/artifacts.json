@@ -1,0 +1,658 @@
+[
+  {
+    "conference": "ATC",
+    "category": "systems",
+    "year": 2022,
+    "title": "Zero-Change Object Transmission for Distributed Big Data Analytics",
+    "badges": ["functional", "reproduced"],
+    "artifact_urls": [],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "CAIS",
+    "category": "systems",
+    "year": 2026,
+    "title": "AgentStop: Terminating Local AI Agents Early to Save Energy in Consumer Devices",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["https://github.com/brave-experiments/AgentStop"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "EUROSYS",
+    "category": "systems",
+    "year": 2021,
+    "title": "Accelerating Graph Sampling for Graph Machine Learning using GPUs",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://github.com/plasma-umass/NextDoor",
+      "https://github.com/abhijangda/nextdoor-experiments/"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://doi.org/10.1145/3447786.3456244",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "FAST",
+    "category": "systems",
+    "year": 2024,
+    "title": "RFUSE: Modernizing Userspace Filesystem Framework through Scalable Kernel-Userspace Communication",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://www.usenix.org/system/files/fast24-cho.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "OSDI",
+    "category": "systems",
+    "year": 2020,
+    "title": "Testing Database Engines via Pivoted Query Synthesis",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["http://doi.org/10.5281/zenodo.4005705"],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.4005705",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "OSDI",
+    "category": "systems",
+    "year": 2024,
+    "title": "Data-flow Availability: Achieving Timing Assurance on Autonomous Systems",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["https://github.com/WUSTL-CSPL/Shore-Userspace"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "OSDI",
+    "category": "systems",
+    "year": 2024,
+    "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["https://anonymous.4open.science/r/sarathi-serve-osdi-artifact-5EB8/"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SC",
+    "category": "systems",
+    "year": 2021,
+    "title": "LCCG: A Locality-Centric Hardware Accelerator for High Throughput of Concurrent Graph Processing",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["https://doi.org/10.5281/zenodo.5155769"],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.5155769",
+    "paper_url": "https://doi.org/3458817.3480854",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SOSP",
+    "category": "systems",
+    "year": 2019,
+    "title": "Verifying concurrent, crash-safe systems with Perennial",
+    "badges": ["Available", "Functional", "Reproduced"],
+    "artifact_urls": ["https://github.com/mit-pdos/perennial/tree/master/artifact"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ACSAC",
+    "category": "security",
+    "year": 2023,
+    "title": "Artemis: Defanging Software Supply Chain Attacks in Multi-repository Update Systems",
+    "badges": ["reusable", "reproduced"],
+    "artifact_urls": ["https://github.com/mnm678/artemis-artifacts"],
+    "artifinder_urls": ["https://theupdateframework.github.io/specification/latest"],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "NDSS",
+    "category": "security",
+    "year": 2024,
+    "title": "Overconfidence is a Dangerous Thing: Mitigating Membership Inference Attacks by Enforcing Less Confident Prediction",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://doi.org/10.5281/zenodo.8271276",
+      "https://github.com/DependableSystemsLab/MIA_defense_HAMP"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.8271276",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "PETS",
+    "category": "security",
+    "year": 2025,
+    "title": "The Last Hop Attack: Why Loop Cover Traffic over Fixed Cascades Threatens Anonymity",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://github.com/Ti-ger/Last_Hop_Attack/tree/2e5ea768949f8689c9320d4f5d2002ff6b20e34c"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://petsymposium.org/popets/2025/popets-2025-0067.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SP",
+    "category": "security",
+    "year": 2026,
+    "title": "The Secrets Must Not Flow: Scaling Security Verification to Large Codebases",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://doi.org/10.5281/zenodo.17099763",
+      "https://github.com/viperproject/diodon-artifact"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.17099763",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "USENIXSEC",
+    "category": "security",
+    "year": 2022,
+    "title": "Orca: Blocklisting in Sender-Anonymous Messaging",
+    "badges": ["Badges: Available", "Functional", "Reproduced"],
+    "artifact_urls": ["https://github.com/nirvantyagi/orca/releases/tag/usenix-sec22-ae"],
+    "artifinder_urls": [
+      "https://github.com/nirvantyagi/orca",
+      "https://github.com/nirvantyagi/orcaof"
+    ],
+    "doi": "",
+    "paper_url": "https://www.usenix.org/conference/usenixsecurity22/presentation/tyagi",
+    "appendix_url": "https://secartifacts.github.io/usenixsec2022/appendix-files/sec22summerae-final1.pdf",
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "WOOT",
+    "category": "security",
+    "year": 2024,
+    "title": "Exploiting Android’s Hardened Memory Allocator",
+    "badges": ["Badges: Available", "Functional", "Reproduced"],
+    "artifact_urls": ["https://github.com/HexHive/scudo-exploitation/tree/woot24"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://www.usenix.org/conference/woot24/presentation/mao",
+    "appendix_url": "https://secartifacts.github.io/woot2024/appendix-files/woot24ae-final1.pdf",
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "PETS",
+    "category": "security",
+    "year": 2025,
+    "title": "Estimating Group Means Under Local Differential Privacy",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://github.com/mad-lab-fau/ldp-group-mean/tree/9fe89f92f36af8973e6b59115030ac75d8f3cdac"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://petsymposium.org/popets/2025/popets-2025-0129.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "PETS",
+    "category": "security",
+    "year": 2025,
+    "title": "Estimating Group Means Under Local Differential Privacy",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://github.com/mad-lab-fau/ldp-group-mean/tree/9fe89f92f36af8973e6b59115030ac75d8f3cdac"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://www.petsymposium.org/popets/2025/popets-2025-0129.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "PETS",
+    "category": "security",
+    "year": 2025,
+    "title": "Vote&amp;Check: Secure Postal Voting with Reduced Trust Assumptions",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["https://inria.hal.science/hal-04813613"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://petsymposium.org/popets/2025/popets-2025-0101.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ATC",
+    "category": "systems",
+    "year": 2026,
+    "title": "HeapLENS: Heap Layout Evaluation &#38; Navigation Suite",
+    "badges": ["Available", "Functional", "Reproduced"],
+    "artifact_urls": [
+      "https://doi.org/10.5281/zenodo.23206285",
+      "https://github.com/trbot86/heaplens-artifact"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.23206285",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ATC",
+    "category": "systems",
+    "year": 2024,
+    "title": "A Tale of Two Paths: Toward a Hybrid Data Plane for Efﬁcient Far-Memory Applications",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["https://github.com/FereX98/atlas-ae/tree/main"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "USENIXSEC",
+    "category": "security",
+    "year": 2026,
+    "title": "The Adverse Effects of Omitting Records in Differential Privacy: How Sampling and Suppression Degrade the Privacy–Utility Tradeoff (USENIX Security 2026 Artifact)",
+    "badges": ["Badges: Available", "Functional", "Reproduced"],
+    "artifact_urls": [
+      "https://zenodo.org/records/17977527",
+      "https://github.com/kit-ps/Sampling-and-Suppression-in-DP-USENIX-26"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.17977527",
+    "paper_url": null,
+    "appendix_url": "https://secartifacts.github.io/usenixsec2026/appendix-files/sec26cycle1ae-final144.pdf",
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SOSP",
+    "category": "systems",
+    "year": 2023,
+    "title": "Grove: a Separation-Logic Library for Verifying Distributed Systems",
+    "badges": ["Available", "Functional", "Reproduced"],
+    "artifact_urls": ["https://github.com/mit-pdos/grove-artifact"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://doi.org/10.1145/3600006.3613172",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "PETS",
+    "category": "security",
+    "year": 2025,
+    "title": "AlphaFL: Secure Aggregation with Malicious² Security for Federated Learning against Dishonest Majority",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://github.com/Barkhausen-Institut/AlphaFL/tree/555426323ddbc2d0f463a5b84d3f8b2a9be3f231"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://petsymposium.org/popets/2025/popets-2025-0134.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ATC",
+    "category": "systems",
+    "year": 2022,
+    "title": "Addrminer: A Comprehensive Global Active IPv6 Address Discovery System",
+    "badges": ["available"],
+    "artifact_urls": ["https://github.com/AddrMiner/AddrMiner"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ACSAC",
+    "category": "security",
+    "year": 2019,
+    "title": "FuzzBuilder: Automated building greybox fuzzing environment for C/C++ library",
+    "badges": ["reusable"],
+    "artifact_urls": ["https://github.com/hksecurity/FuzzBuilder"],
+    "artifinder_urls": ["https://github.com/hksecurity/FuzzBuilder.2"],
+    "doi": "",
+    "paper_url": "https://dl.acm.org/doi/pdf/10.1145/3359789.3359846",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ACSAC",
+    "category": "security",
+    "year": 2024,
+    "title": "Faking deduplication to prevent timing side-channel attacks on memory deduplication",
+    "badges": ["reviewed"],
+    "artifact_urls": [
+      "https://www.dropbox.com/scl/fi/ldgwvte9ud2egj8xl25y3/ACSAC2024-Artifact-1.zip?rlkey=axfmzm5gqpxcsk4ngyjnrkx58&st=cwip9nw4&dl=0"
+    ],
+    "artifinder_urls": ["https://github.com/jl3/FakeDD"],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ACSAC",
+    "category": "security",
+    "year": 2024,
+    "title": "SpecCFA: Enhancing Control Flow Attestation/Auditing via Application-Aware Sub-Path Speculation",
+    "badges": ["reproducible"],
+    "artifact_urls": ["https://github.com/RIT-CHAOS-SEC/SpecCFA"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SYSTEX",
+    "category": "security",
+    "year": 2024,
+    "title": "Delegating Verification for Remote Attestation using TEE",
+    "badges": ["Artifacts Available + Functional"],
+    "artifact_urls": [
+      "https://github.com/hatena75/ProxyVerifier_QVS/tree/49fbc48af05806f9cea76bd0f56fc40ce729bad0"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SYSTEX",
+    "category": "security",
+    "year": 2024,
+    "title": "duet: Combining a Trustworthy Controller with a Confidential Computing Environment",
+    "badges": ["Artifacts Available + Functional + Reusable"],
+    "artifact_urls": [
+      "https://github.com/Nokia-Bell-Labs/tee-duet/tree/9eb44fe5e1b60519656b93630b9f5cbf5a111861"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SYSTEX",
+    "category": "security",
+    "year": 2024,
+    "title": "Revisiting Rollbacks on Smart Contracts in TEE-protected Private Blockchains",
+    "badges": ["Artifacts Available"],
+    "artifact_urls": [
+      "https://github.com/chenchanglew/systex2024/tree/2bd229b4d4c4e6be9648c411aa8e4d744eff3524"
+    ],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "USENIXSEC",
+    "category": "security",
+    "year": 2020,
+    "title": "A Comprehensive Quality Evaluation of Security and Privacy Advice on the Web",
+    "badges": ["Artifact Evaluated"],
+    "artifact_urls": ["http://securityadvice.cs.umd.edu/"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://www.usenix.org/system/files/sec20-redmiles.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "WOOT",
+    "category": "security",
+    "year": 2021,
+    "title": "An In-memory Embedding of CPython for Offensive Use",
+    "badges": ["ORO", "ROR-R"],
+    "artifact_urls": ["https://zenodo.org/record/4638251"],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.4638251",
+    "paper_url": "https://www.ieee-security.org/TC/SP2021/SPW2021/WOOT21/files/woot21-sharfuddin-slides.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "WOOT",
+    "category": "security",
+    "year": 2023,
+    "title": "Hakuin: Optimizing Blind SQL Injection with Probabilistic Language Models",
+    "badges": ["ORO", "ROR"],
+    "artifact_urls": ["https://zenodo.org/record/7804243"],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.7804243",
+    "paper_url": "https://wootconference.org/papers/woot23-paper17.pdf",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "WOOT",
+    "category": "security",
+    "year": 2025,
+    "title": "Oops, It Halted Again: Exploiting PLC Memory for Fun and Profit in Industrial Control Systems",
+    "badges": ["Badges:"],
+    "artifact_urls": [],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://www.usenix.org/conference/woot25/presentation/jo",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "ATC",
+    "category": "systems",
+    "year": 2026,
+    "title": "The GPU Changes Everything: Rethinking GPU I/O Stack at Massive Scale",
+    "badges": ["Available", "Functional", "Reproduced"],
+    "artifact_urls": [
+      "https://doi.org/10.5281/zenodo.23270957",
+      "https://github.com/ScaleXLab/ATC26-ShaperIO"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.23270957",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "OSDI",
+    "category": "systems",
+    "year": 2020,
+    "title": "From WiscKey to Bourbon: A Learned Index for Log-Structured Merge Trees",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": ["https://bitbucket.org/daiyifandanny/learned-leveldb/src/master/"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SC",
+    "category": "systems",
+    "year": 2021,
+    "title": "Online Evolutionary Batch Size Orchestration for Scheduling Deep Learning Workloads in GPU Clusters",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://doi.org/10.5281/zenodo.5513082",
+      "https://github.com/kurisusnowdeng/ones_sc21"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.5513082",
+    "paper_url": "https://doi.org/3458817.3480859",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SOSP",
+    "category": "systems",
+    "year": 2025,
+    "title": "FlexGuard: Fast Mutual Exclusion Independent of Subscription",
+    "badges": ["Available", "Functional", "Reproduced"],
+    "artifact_urls": ["https://gitlab.inria.fr/flexguard/flexguard"],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": "https://doi.org/10.1145/3731569.3764852",
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "NDSS",
+    "category": "security",
+    "year": 2026,
+    "title": "FirmCross: Detecting Taint-style Vulnerabilities in Modern C-Lua Hybrid Web Services of Linux-based Firmware",
+    "badges": ["functional", "reproduced"],
+    "artifact_urls": [],
+    "artifinder_urls": [],
+    "doi": "",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "SP",
+    "category": "security",
+    "year": 2026,
+    "title": "Towards Practical Zero-Knowledge Proof for PSPACE",
+    "badges": ["available", "functional", "reproduced"],
+    "artifact_urls": [
+      "https://doi.org/10.5281/zenodo.17381317",
+      "https://github.com/PP-FM/zkqbf-suite"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.17381317",
+    "paper_url": null,
+    "appendix_url": null,
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "USENIXSEC",
+    "category": "security",
+    "year": 2023,
+    "title": "TAP: Transparent and Privacy-Preserving Data Services",
+    "badges": ["Badges: Available", "Functional", "Reproduced"],
+    "artifact_urls": [
+      "https://github.com/tap-group/transparent-data-service/tree/9e97cd42e12fb2941253b0960d4689bf944889a0"
+    ],
+    "artifinder_urls": [
+      "https://github.com/tap-group/transparent-data-service",
+      "https://github.com/tap-group"
+    ],
+    "doi": "",
+    "paper_url": "https://www.usenix.org/conference/usenixsecurity23/presentation/reijsbergen",
+    "appendix_url": "https://secartifacts.github.io/usenixsec2023/appendix-files/sec23winterae-final4.pdf",
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "USENIXSEC",
+    "category": "security",
+    "year": 2025,
+    "title": "The Cost of Performance: Breaking ThreadX with Kernel Object Masquerading Attacks",
+    "badges": ["Badges: Available", "Functional", "Reproduced"],
+    "artifact_urls": [
+      "https://doi.org/10.5281/zenodo.14643155",
+      "https://github.com/x-codingman/KOM-experiments"
+    ],
+    "artifinder_urls": ["https://doi.org/10.5281/zenodo.14754680"],
+    "doi": "10.5281/zenodo.14643155",
+    "paper_url": null,
+    "appendix_url": "https://secartifacts.github.io/usenixsec2025/appendix-files/sec25cycle1ae-final37.pdf",
+    "paper_id": null,
+    "award": null
+  },
+  {
+    "conference": "USENIXSEC",
+    "category": "security",
+    "year": 2026,
+    "title": "KernelRCA: Facilitating Root Cause Analysis of Memory Corruptions in Linux Kernel with Contextual Causality Chain",
+    "badges": ["Badges: Available", "Functional", "Reproduced"],
+    "artifact_urls": [
+      "https://zenodo.org/records/18410035",
+      "https://github.com/xiaoguai0992/KernelRCA"
+    ],
+    "artifinder_urls": [],
+    "doi": "10.5281/zenodo.18410035",
+    "paper_url": null,
+    "appendix_url": "https://secartifacts.github.io/usenixsec2026/appendix-files/sec26cycle1ae-final22.pdf",
+    "paper_id": null,
+    "award": null
+  }
+]
