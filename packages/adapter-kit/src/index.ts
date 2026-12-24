@@ -4,6 +4,7 @@ export * from './drift.ts';
 export * from './facts.ts';
 export * from './git.ts';
 export * from './guards.ts';
+export * from './html.ts';
 export * from './http.ts';
 export * from './json-api.ts';
 export * from './manifest.ts';

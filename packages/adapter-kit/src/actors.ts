@@ -1,11 +1,21 @@
 import { shortHash, slugify } from '@whatssettled/core';
 import type { ActorInput } from './facts.ts';
 
-/** Mail addresses that some people type into a name field. We never keep them. */
-const MAIL_ADDRESS = /\s*[<([]?[^\s<>()[\]]+@[^\s<>()[\]]+\.[^\s<>()[\]]+[>)\]]?/g;
+/** Some people type a mail address into a name field. We never keep them. */
+function isMailAddress(word: string): boolean {
+  const at = word.indexOf('@');
+  return at > 0 && word.indexOf('.', at + 2) > 0;
+}
 
 export function cleanName(name: string): string {
-  const cleaned = name.replace(MAIL_ADDRESS, '').replace(/\s+/g, ' ').trim();
+  // Names come from public forms, so this splits instead of matching with one slow pattern.
+  const cleaned = name
+    .split(/([\s<>()[\]]+)/)
+    .filter((word) => !isMailAddress(word))
+    .join('')
+    .replace(/\s+/g, ' ')
+    .replace(/[<([] ?[>)\]]/g, '')
+    .trim();
   return cleaned === '' ? 'Unnamed' : cleaned;
 }
 
