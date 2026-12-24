@@ -1,0 +1,2849 @@
+{
+  "nobelPrizes": [
+    {
+      "awardYear": "1901",
+      "dateAwarded": "1901-10-30",
+      "laureates": [
+        {
+          "id": "293",
+          "knownName": {
+            "en": "Emil von Behring"
+          },
+          "motivation": {
+            "en": "for his work on serum therapy, especially its application against diphtheria, by which he has opened a new road in the domain of medical science and thereby placed in the hands of the physician a victorious weapon against illness and deaths"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1902",
+      "dateAwarded": "1902-10-30",
+      "laureates": [
+        {
+          "id": "294",
+          "knownName": {
+            "en": "Ronald Ross"
+          },
+          "motivation": {
+            "en": "for his work on malaria, by which he has shown how it enters the organism and thereby has laid the foundation for successful research on this disease and methods of combating it"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1903",
+      "dateAwarded": "1903-10-15",
+      "laureates": [
+        {
+          "id": "295",
+          "knownName": {
+            "en": "Niels Ryberg Finsen"
+          },
+          "motivation": {
+            "en": "in recognition of his contribution to the treatment of diseases, especially lupus vulgaris, with concentrated light radiation, whereby he has opened a new avenue for medical science"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1904",
+      "dateAwarded": "1904-10-20",
+      "laureates": [
+        {
+          "id": "296",
+          "knownName": {
+            "en": "Ivan Pavlov"
+          },
+          "motivation": {
+            "en": "in recognition of his work on the physiology of digestion, through which knowledge on vital aspects of the subject has been transformed and enlarged"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1905",
+      "dateAwarded": "1905-10-12",
+      "laureates": [
+        {
+          "id": "297",
+          "knownName": {
+            "en": "Robert Koch"
+          },
+          "motivation": {
+            "en": "for his investigations and discoveries in relation to tuberculosis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1906",
+      "dateAwarded": "1906-10-25",
+      "laureates": [
+        {
+          "id": "298",
+          "knownName": {
+            "en": "Camillo Golgi"
+          },
+          "motivation": {
+            "en": "in recognition of their work on the structure of the nervous system"
+          }
+        },
+        {
+          "id": "299",
+          "knownName": {
+            "en": "Santiago Ramón y Cajal"
+          },
+          "motivation": {
+            "en": "in recognition of their work on the structure of the nervous system"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1907",
+      "dateAwarded": "1907-10-31",
+      "laureates": [
+        {
+          "id": "300",
+          "knownName": {
+            "en": "Alphonse Laveran"
+          },
+          "motivation": {
+            "en": "in recognition of his work on the role played by protozoa in causing diseases"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1908",
+      "dateAwarded": "1908-10-29",
+      "laureates": [
+        {
+          "id": "301",
+          "knownName": {
+            "en": "Ilya Mechnikov"
+          },
+          "motivation": {
+            "en": "in recognition of their work on immunity"
+          }
+        },
+        {
+          "id": "302",
+          "knownName": {
+            "en": "Paul Ehrlich"
+          },
+          "motivation": {
+            "en": "in recognition of their work on immunity"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1909",
+      "dateAwarded": "1909-10-28",
+      "laureates": [
+        {
+          "id": "303",
+          "knownName": {
+            "en": "Theodor Kocher"
+          },
+          "motivation": {
+            "en": "for his work on the physiology, pathology and surgery of the thyroid gland"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1910",
+      "dateAwarded": "1910-10-20",
+      "laureates": [
+        {
+          "id": "304",
+          "knownName": {
+            "en": "Albrecht Kossel"
+          },
+          "motivation": {
+            "en": "in recognition of the contributions to our knowledge of cell chemistry made through his work on proteins, including the nucleic substances"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1911",
+      "dateAwarded": "1911-10-19",
+      "laureates": [
+        {
+          "id": "305",
+          "knownName": {
+            "en": "Allvar Gullstrand"
+          },
+          "motivation": {
+            "en": "for his work on the dioptrics of the eye"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1912",
+      "dateAwarded": "1912-10-10",
+      "laureates": [
+        {
+          "id": "306",
+          "knownName": {
+            "en": "Alexis Carrel"
+          },
+          "motivation": {
+            "en": "in recognition of his work on vascular suture and the transplantation of blood vessels and organs"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1913",
+      "dateAwarded": "1913-10-30",
+      "laureates": [
+        {
+          "id": "307",
+          "knownName": {
+            "en": "Charles Richet"
+          },
+          "motivation": {
+            "en": "in recognition of his work on anaphylaxis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1914",
+      "dateAwarded": "1915-10-29",
+      "laureates": [
+        {
+          "id": "308",
+          "knownName": {
+            "en": "Robert Bárány"
+          },
+          "motivation": {
+            "en": "for his work on the physiology and pathology of the vestibular apparatus"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1915"
+    },
+    {
+      "awardYear": "1916",
+      "dateAwarded": "1916-10-01"
+    },
+    {
+      "awardYear": "1917"
+    },
+    {
+      "awardYear": "1918"
+    },
+    {
+      "awardYear": "1919",
+      "dateAwarded": "1920-10-28",
+      "laureates": [
+        {
+          "id": "309",
+          "knownName": {
+            "en": "Jules Bordet"
+          },
+          "motivation": {
+            "en": "for his discoveries relating to immunity"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1920",
+      "dateAwarded": "1920-10-28",
+      "laureates": [
+        {
+          "id": "310",
+          "knownName": {
+            "en": "August Krogh"
+          },
+          "motivation": {
+            "en": "for his discovery of the capillary motor regulating mechanism"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1921"
+    },
+    {
+      "awardYear": "1922",
+      "dateAwarded": "1922-10-25",
+      "laureates": [
+        {
+          "id": "311",
+          "knownName": {
+            "en": "Archibald V. Hill"
+          },
+          "motivation": {
+            "en": "for his discovery relating to the production of heat in the muscle"
+          }
+        },
+        {
+          "id": "312",
+          "knownName": {
+            "en": "Otto Meyerhof"
+          },
+          "motivation": {
+            "en": "for his discovery of the fixed relationship between the consumption of oxygen and the metabolism of lactic acid in the muscle"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1923",
+      "dateAwarded": "1923-10-25",
+      "laureates": [
+        {
+          "id": "313",
+          "knownName": {
+            "en": "Frederick G. Banting"
+          },
+          "motivation": {
+            "en": "for the discovery of insulin"
+          }
+        },
+        {
+          "id": "314",
+          "knownName": {
+            "en": "John Macleod"
+          },
+          "motivation": {
+            "en": "for the discovery of insulin"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1924",
+      "dateAwarded": "1924-10-23",
+      "laureates": [
+        {
+          "id": "315",
+          "knownName": {
+            "en": "Willem Einthoven"
+          },
+          "motivation": {
+            "en": "for his discovery of the mechanism of the electrocardiogram"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1925"
+    },
+    {
+      "awardYear": "1926",
+      "dateAwarded": "1927-10-27",
+      "laureates": [
+        {
+          "id": "316",
+          "knownName": {
+            "en": "Johannes Fibiger"
+          },
+          "motivation": {
+            "en": "for his discovery of the Spiroptera carcinoma"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1927",
+      "dateAwarded": "1927-10-27",
+      "laureates": [
+        {
+          "id": "317",
+          "knownName": {
+            "en": "Julius Wagner-Jauregg"
+          },
+          "motivation": {
+            "en": "for his discovery of the therapeutic value of malaria inoculation in the treatment of dementia paralytica"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1928",
+      "dateAwarded": "1928-10-25",
+      "laureates": [
+        {
+          "id": "318",
+          "knownName": {
+            "en": "Charles Nicolle"
+          },
+          "motivation": {
+            "en": "for his work on typhus"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1929",
+      "dateAwarded": "1929-10-31",
+      "laureates": [
+        {
+          "id": "319",
+          "knownName": {
+            "en": "Christiaan Eijkman"
+          },
+          "motivation": {
+            "en": "for his discovery of the antineuritic vitamin"
+          }
+        },
+        {
+          "id": "320",
+          "knownName": {
+            "en": "Sir Frederick Hopkins"
+          },
+          "motivation": {
+            "en": "for his discovery of the growth-stimulating vitamins"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1930",
+      "dateAwarded": "1930-10-30",
+      "laureates": [
+        {
+          "id": "321",
+          "knownName": {
+            "en": "Karl Landsteiner"
+          },
+          "motivation": {
+            "en": "for his discovery of human blood groups"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1931",
+      "dateAwarded": "1931-10-29",
+      "laureates": [
+        {
+          "id": "322",
+          "knownName": {
+            "en": "Otto Warburg"
+          },
+          "motivation": {
+            "en": "for his discovery of the nature and mode of action of the respiratory enzyme"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1932",
+      "dateAwarded": "1932-10-27",
+      "laureates": [
+        {
+          "id": "323",
+          "knownName": {
+            "en": "Sir Charles Sherrington"
+          },
+          "motivation": {
+            "en": "for their discoveries regarding the functions of neurons"
+          }
+        },
+        {
+          "id": "324",
+          "knownName": {
+            "en": "Edgar Adrian"
+          },
+          "motivation": {
+            "en": "for their discoveries regarding the functions of neurons"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1933",
+      "dateAwarded": "1933-10-20",
+      "laureates": [
+        {
+          "id": "325",
+          "knownName": {
+            "en": "Thomas H. Morgan"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning the role played by the chromosome in heredity"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1934",
+      "dateAwarded": "1934-10-25",
+      "laureates": [
+        {
+          "id": "326",
+          "knownName": {
+            "en": "George H. Whipple"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning liver therapy in cases of anaemia"
+          }
+        },
+        {
+          "id": "327",
+          "knownName": {
+            "en": "George R. Minot"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning liver therapy in cases of anaemia"
+          }
+        },
+        {
+          "id": "328",
+          "knownName": {
+            "en": "William P. Murphy"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning liver therapy in cases of anaemia"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1935",
+      "dateAwarded": "1935-10-24",
+      "laureates": [
+        {
+          "id": "329",
+          "knownName": {
+            "en": "Hans Spemann"
+          },
+          "motivation": {
+            "en": "for his discovery of the organizer effect in embryonic development"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1936",
+      "dateAwarded": "1936-10-29",
+      "laureates": [
+        {
+          "id": "330",
+          "knownName": {
+            "en": "Sir Henry Dale"
+          },
+          "motivation": {
+            "en": "for their discoveries relating to chemical transmission of nerve impulses"
+          }
+        },
+        {
+          "id": "331",
+          "knownName": {
+            "en": "Otto Loewi"
+          },
+          "motivation": {
+            "en": "for their discoveries relating to chemical transmission of nerve impulses"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1937",
+      "dateAwarded": "1937-10-28",
+      "laureates": [
+        {
+          "id": "332",
+          "knownName": {
+            "en": "Albert Szent-Györgyi"
+          },
+          "motivation": {
+            "en": "for his discoveries in connection with the biological combustion processes, with special reference to vitamin C and the catalysis of fumaric acid"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1938",
+      "dateAwarded": "1939-10-26",
+      "laureates": [
+        {
+          "id": "333",
+          "knownName": {
+            "en": "Corneille Heymans"
+          },
+          "motivation": {
+            "en": "for the discovery of the role played by the sinus and aortic mechanisms in the regulation of respiration"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1939",
+      "dateAwarded": "1939-10-26",
+      "laureates": [
+        {
+          "id": "334",
+          "knownName": {
+            "en": "Gerhard Domagk"
+          },
+          "motivation": {
+            "en": "for the discovery of the antibacterial effects of prontosil"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1940"
+    },
+    {
+      "awardYear": "1941"
+    },
+    {
+      "awardYear": "1942"
+    },
+    {
+      "awardYear": "1943",
+      "dateAwarded": "1944-10-26",
+      "laureates": [
+        {
+          "id": "335",
+          "knownName": {
+            "en": "Henrik Dam"
+          },
+          "motivation": {
+            "en": "for his discovery of vitamin K"
+          }
+        },
+        {
+          "id": "336",
+          "knownName": {
+            "en": "Edward A. Doisy"
+          },
+          "motivation": {
+            "en": "for his discovery of the chemical nature of vitamin K"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1944",
+      "dateAwarded": "1944-10-26",
+      "laureates": [
+        {
+          "id": "337",
+          "knownName": {
+            "en": "Joseph Erlanger"
+          },
+          "motivation": {
+            "en": "for their discoveries relating to the highly differentiated functions of single nerve fibres"
+          }
+        },
+        {
+          "id": "338",
+          "knownName": {
+            "en": "Herbert S. Gasser"
+          },
+          "motivation": {
+            "en": "for their discoveries relating to the highly differentiated functions of single nerve fibres"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1945",
+      "dateAwarded": "1945-10-25",
+      "laureates": [
+        {
+          "id": "339",
+          "knownName": {
+            "en": "Sir Alexander Fleming"
+          },
+          "motivation": {
+            "en": "for the discovery of penicillin and its curative effect in various infectious diseases"
+          }
+        },
+        {
+          "id": "340",
+          "knownName": {
+            "en": "Ernst B. Chain"
+          },
+          "motivation": {
+            "en": "for the discovery of penicillin and its curative effect in various infectious diseases"
+          }
+        },
+        {
+          "id": "341",
+          "knownName": {
+            "en": "Sir Howard Florey"
+          },
+          "motivation": {
+            "en": "for the discovery of penicillin and its curative effect in various infectious diseases"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1946",
+      "dateAwarded": "1946-10-31",
+      "laureates": [
+        {
+          "id": "342",
+          "knownName": {
+            "en": "Hermann J. Muller"
+          },
+          "motivation": {
+            "en": "for the discovery of the production of mutations by means of X-ray irradiation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1947",
+      "dateAwarded": "1947-10-23",
+      "laureates": [
+        {
+          "id": "343",
+          "knownName": {
+            "en": "Carl Cori"
+          },
+          "motivation": {
+            "en": "for their discovery of the course of the catalytic conversion of glycogen"
+          }
+        },
+        {
+          "id": "344",
+          "knownName": {
+            "en": "Gerty Cori"
+          },
+          "motivation": {
+            "en": "for their discovery of the course of the catalytic conversion of glycogen"
+          }
+        },
+        {
+          "id": "345",
+          "knownName": {
+            "en": "Bernardo Houssay"
+          },
+          "motivation": {
+            "en": "for his discovery of the part played by the hormone of the anterior pituitary lobe in the metabolism of sugar"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1948",
+      "dateAwarded": "1948-10-28",
+      "laureates": [
+        {
+          "id": "346",
+          "knownName": {
+            "en": "Paul Müller"
+          },
+          "motivation": {
+            "en": "for his discovery of the high efficiency of DDT as a contact poison against several arthropods"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1949",
+      "dateAwarded": "1949-10-27",
+      "laureates": [
+        {
+          "id": "347",
+          "knownName": {
+            "en": "Walter Hess"
+          },
+          "motivation": {
+            "en": "for his discovery of the functional organization of the interbrain as a coordinator of the activities of the internal organs"
+          }
+        },
+        {
+          "id": "348",
+          "knownName": {
+            "en": "Egas Moniz"
+          },
+          "motivation": {
+            "en": "for his discovery of the therapeutic value of leucotomy in certain psychoses"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1950",
+      "dateAwarded": "1950-10-26",
+      "laureates": [
+        {
+          "id": "349",
+          "knownName": {
+            "en": "Edward C. Kendall"
+          },
+          "motivation": {
+            "en": "for their discoveries relating to the hormones of the adrenal cortex, their structure and biological effects"
+          }
+        },
+        {
+          "id": "350",
+          "knownName": {
+            "en": "Tadeus Reichstein"
+          },
+          "motivation": {
+            "en": "for their discoveries relating to the hormones of the adrenal cortex, their structure and biological effects"
+          }
+        },
+        {
+          "id": "351",
+          "knownName": {
+            "en": "Philip S. Hench"
+          },
+          "motivation": {
+            "en": "for their discoveries relating to the hormones of the adrenal cortex, their structure and biological effects"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1951",
+      "dateAwarded": "1951-10-18",
+      "laureates": [
+        {
+          "id": "352",
+          "knownName": {
+            "en": "Max Theiler"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning yellow fever and how to combat it"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1952",
+      "dateAwarded": "1952-10-23",
+      "laureates": [
+        {
+          "id": "353",
+          "knownName": {
+            "en": "Selman A. Waksman"
+          },
+          "motivation": {
+            "en": "for his discovery of streptomycin, the first antibiotic effective against tuberculosis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1953",
+      "dateAwarded": "1953-10-22",
+      "laureates": [
+        {
+          "id": "354",
+          "knownName": {
+            "en": "Hans Krebs"
+          },
+          "motivation": {
+            "en": "for his discovery of the citric acid cycle"
+          }
+        },
+        {
+          "id": "355",
+          "knownName": {
+            "en": "Fritz Lipmann"
+          },
+          "motivation": {
+            "en": "for his discovery of co-enzyme A and its importance for intermediary metabolism"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1954",
+      "dateAwarded": "1954-10-21",
+      "laureates": [
+        {
+          "id": "356",
+          "knownName": {
+            "en": "John F. Enders"
+          },
+          "motivation": {
+            "en": "for their discovery of the ability of poliomyelitis viruses to grow in cultures of various types of tissue"
+          }
+        },
+        {
+          "id": "357",
+          "knownName": {
+            "en": "Thomas H. Weller"
+          },
+          "motivation": {
+            "en": "for their discovery of the ability of poliomyelitis viruses to grow in cultures of various types of tissue"
+          }
+        },
+        {
+          "id": "358",
+          "knownName": {
+            "en": "Frederick C. Robbins"
+          },
+          "motivation": {
+            "en": "for their discovery of the ability of poliomyelitis viruses to grow in cultures of various types of tissue"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1955",
+      "dateAwarded": "1955-10-20",
+      "laureates": [
+        {
+          "id": "359",
+          "knownName": {
+            "en": "Hugo Theorell"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning the nature and mode of action of oxidation enzymes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1956",
+      "dateAwarded": "1956-10-18",
+      "laureates": [
+        {
+          "id": "360",
+          "knownName": {
+            "en": "André F. Cournand"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning heart catheterization and pathological changes in the circulatory system"
+          }
+        },
+        {
+          "id": "361",
+          "knownName": {
+            "en": "Werner Forssmann"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning heart catheterization and pathological changes in the circulatory system"
+          }
+        },
+        {
+          "id": "362",
+          "knownName": {
+            "en": "Dickinson W. Richards"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning heart catheterization and pathological changes in the circulatory system"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1957",
+      "dateAwarded": "1957-10-24",
+      "laureates": [
+        {
+          "id": "363",
+          "knownName": {
+            "en": "Daniel Bovet"
+          },
+          "motivation": {
+            "en": "for his discoveries relating to synthetic compounds that inhibit the action of certain body substances, and especially their action on the vascular system and the skeletal muscles"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1958",
+      "dateAwarded": "1958-10-30",
+      "laureates": [
+        {
+          "id": "364",
+          "knownName": {
+            "en": "George Beadle"
+          },
+          "motivation": {
+            "en": "for their discovery that genes act by regulating definite chemical events"
+          }
+        },
+        {
+          "id": "365",
+          "knownName": {
+            "en": "Edward Tatum"
+          },
+          "motivation": {
+            "en": "for their discovery that genes act by regulating definite chemical events"
+          }
+        },
+        {
+          "id": "366",
+          "knownName": {
+            "en": "Joshua Lederberg"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning genetic recombination and the organization of the genetic material of bacteria"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1959",
+      "dateAwarded": "1959-10-15",
+      "laureates": [
+        {
+          "id": "367",
+          "knownName": {
+            "en": "Severo Ochoa"
+          },
+          "motivation": {
+            "en": "for their discovery of the mechanisms in the biological synthesis of ribonucleic acid and deoxyribonucleic acid"
+          }
+        },
+        {
+          "id": "368",
+          "knownName": {
+            "en": "Arthur Kornberg"
+          },
+          "motivation": {
+            "en": "for their discovery of the mechanisms in the biological synthesis of ribonucleic acid and deoxyribonucleic acid"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1960",
+      "dateAwarded": "1960-10-20",
+      "laureates": [
+        {
+          "id": "369",
+          "knownName": {
+            "en": "Sir Frank Macfarlane Burnet"
+          },
+          "motivation": {
+            "en": "for discovery of acquired immunological tolerance"
+          }
+        },
+        {
+          "id": "370",
+          "knownName": {
+            "en": "Peter Medawar"
+          },
+          "motivation": {
+            "en": "for discovery of acquired immunological tolerance"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1961",
+      "dateAwarded": "1961-10-19",
+      "laureates": [
+        {
+          "id": "371",
+          "knownName": {
+            "en": "Georg von Békésy"
+          },
+          "motivation": {
+            "en": "for his discoveries of the physical mechanism of stimulation within the cochlea"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1962",
+      "dateAwarded": "1962-10-18",
+      "laureates": [
+        {
+          "id": "372",
+          "knownName": {
+            "en": "Francis Crick"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material"
+          }
+        },
+        {
+          "id": "373",
+          "knownName": {
+            "en": "James Watson"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material"
+          }
+        },
+        {
+          "id": "374",
+          "knownName": {
+            "en": "Maurice Wilkins"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1963",
+      "dateAwarded": "1963-10-17",
+      "laureates": [
+        {
+          "id": "375",
+          "knownName": {
+            "en": "Sir John Eccles"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane"
+          }
+        },
+        {
+          "id": "376",
+          "knownName": {
+            "en": "Alan Hodgkin"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane"
+          }
+        },
+        {
+          "id": "377",
+          "knownName": {
+            "en": "Andrew Huxley"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1964",
+      "dateAwarded": "1964-10-15",
+      "laureates": [
+        {
+          "id": "378",
+          "knownName": {
+            "en": "Konrad Bloch"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the mechanism and regulation of the cholesterol and fatty acid metabolism"
+          }
+        },
+        {
+          "id": "379",
+          "knownName": {
+            "en": "Feodor Lynen"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the mechanism and regulation of the cholesterol and fatty acid metabolism"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1965",
+      "dateAwarded": "1965-10-14",
+      "laureates": [
+        {
+          "id": "380",
+          "knownName": {
+            "en": "François Jacob"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetic control of enzyme and virus synthesis"
+          }
+        },
+        {
+          "id": "381",
+          "knownName": {
+            "en": "André Lwoff"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetic control of enzyme and virus synthesis"
+          }
+        },
+        {
+          "id": "382",
+          "knownName": {
+            "en": "Jacques Monod"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetic control of enzyme and virus synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1966",
+      "dateAwarded": "1966-10-13",
+      "laureates": [
+        {
+          "id": "383",
+          "knownName": {
+            "en": "Peyton Rous"
+          },
+          "motivation": {
+            "en": "for his discovery of tumour-inducing viruses"
+          }
+        },
+        {
+          "id": "384",
+          "knownName": {
+            "en": "Charles B. Huggins"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning hormonal treatment of prostatic cancer"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1967",
+      "dateAwarded": "1967-10-18",
+      "laureates": [
+        {
+          "id": "385",
+          "knownName": {
+            "en": "Ragnar Granit"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the primary physiological and chemical visual processes in the eye"
+          }
+        },
+        {
+          "id": "386",
+          "knownName": {
+            "en": "Keffer Hartline"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the primary physiological and chemical visual processes in the eye"
+          }
+        },
+        {
+          "id": "387",
+          "knownName": {
+            "en": "George Wald"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the primary physiological and chemical visual processes in the eye"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1968",
+      "dateAwarded": "1968-10-16",
+      "laureates": [
+        {
+          "id": "388",
+          "knownName": {
+            "en": "Robert W. Holley"
+          },
+          "motivation": {
+            "en": "for their interpretation of the genetic code and its function in protein synthesis"
+          }
+        },
+        {
+          "id": "389",
+          "knownName": {
+            "en": "H. Gobind Khorana"
+          },
+          "motivation": {
+            "en": "for their interpretation of the genetic code and its function in protein synthesis"
+          }
+        },
+        {
+          "id": "390",
+          "knownName": {
+            "en": "Marshall W. Nirenberg"
+          },
+          "motivation": {
+            "en": "for their interpretation of the genetic code and its function in protein synthesis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1969",
+      "dateAwarded": "1969-10-16",
+      "laureates": [
+        {
+          "id": "391",
+          "knownName": {
+            "en": "Max Delbrück"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the replication mechanism and the genetic structure of viruses"
+          }
+        },
+        {
+          "id": "392",
+          "knownName": {
+            "en": "Alfred D. Hershey"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the replication mechanism and the genetic structure of viruses"
+          }
+        },
+        {
+          "id": "393",
+          "knownName": {
+            "en": "Salvador E. Luria"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the replication mechanism and the genetic structure of viruses"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1970",
+      "dateAwarded": "1970-10-15",
+      "laureates": [
+        {
+          "id": "394",
+          "knownName": {
+            "en": "Sir Bernard Katz"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the humoral transmitters in the nerve terminals and the mechanism for their storage, release and inactivation"
+          }
+        },
+        {
+          "id": "395",
+          "knownName": {
+            "en": "Ulf von Euler"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the humoral transmitters in the nerve terminals and the mechanism for their storage, release and inactivation"
+          }
+        },
+        {
+          "id": "396",
+          "knownName": {
+            "en": "Julius Axelrod"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the humoral transmitters in the nerve terminals and the mechanism for their storage, release and inactivation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1971",
+      "dateAwarded": "1971-10-14",
+      "laureates": [
+        {
+          "id": "397",
+          "knownName": {
+            "en": "Earl W. Sutherland, Jr."
+          },
+          "motivation": {
+            "en": "for his discoveries concerning the mechanisms of the action of hormones"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1972",
+      "dateAwarded": "1972-10-12",
+      "laureates": [
+        {
+          "id": "398",
+          "knownName": {
+            "en": "Gerald M. Edelman"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the chemical structure of antibodies"
+          }
+        },
+        {
+          "id": "399",
+          "knownName": {
+            "en": "Rodney R. Porter"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the chemical structure of antibodies"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1973",
+      "dateAwarded": "1973-10-11",
+      "laureates": [
+        {
+          "id": "400",
+          "knownName": {
+            "en": "Karl von Frisch"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning organization and elicitation of individual and social behaviour patterns"
+          }
+        },
+        {
+          "id": "401",
+          "knownName": {
+            "en": "Konrad Lorenz"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning organization and elicitation of individual and social behaviour patterns"
+          }
+        },
+        {
+          "id": "402",
+          "knownName": {
+            "en": "Nikolaas Tinbergen"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning organization and elicitation of individual and social behaviour patterns"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1974",
+      "dateAwarded": "1974-10-10",
+      "laureates": [
+        {
+          "id": "403",
+          "knownName": {
+            "en": "Albert Claude"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the structural and functional organization of the cell"
+          }
+        },
+        {
+          "id": "404",
+          "knownName": {
+            "en": "Christian de Duve"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the structural and functional organization of the cell"
+          }
+        },
+        {
+          "id": "405",
+          "knownName": {
+            "en": "George E. Palade"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the structural and functional organization of the cell"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1975",
+      "dateAwarded": "1975-10-16",
+      "laureates": [
+        {
+          "id": "406",
+          "knownName": {
+            "en": "David Baltimore"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell"
+          }
+        },
+        {
+          "id": "407",
+          "knownName": {
+            "en": "Renato Dulbecco"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell"
+          }
+        },
+        {
+          "id": "408",
+          "knownName": {
+            "en": "Howard M. Temin"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the interaction between tumour viruses and the genetic material of the cell"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1976",
+      "dateAwarded": "1976-10-14",
+      "laureates": [
+        {
+          "id": "409",
+          "knownName": {
+            "en": "Baruch S. Blumberg"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning new mechanisms for the origin and dissemination of infectious diseases"
+          }
+        },
+        {
+          "id": "410",
+          "knownName": {
+            "en": "D. Carleton Gajdusek"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning new mechanisms for the origin and dissemination of infectious diseases"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1977",
+      "dateAwarded": "1977-10-13",
+      "laureates": [
+        {
+          "id": "411",
+          "knownName": {
+            "en": "Roger Guillemin"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the peptide hormone production of the brain"
+          }
+        },
+        {
+          "id": "412",
+          "knownName": {
+            "en": "Andrew V. Schally"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the peptide hormone production of the brain"
+          }
+        },
+        {
+          "id": "413",
+          "knownName": {
+            "en": "Rosalyn Yalow"
+          },
+          "motivation": {
+            "en": "for the development of radioimmunoassays of peptide hormones"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1978",
+      "dateAwarded": "1978-10-12",
+      "laureates": [
+        {
+          "id": "414",
+          "knownName": {
+            "en": "Werner Arber"
+          },
+          "motivation": {
+            "en": "for the discovery of restriction enzymes and their application to problems of molecular genetics"
+          }
+        },
+        {
+          "id": "415",
+          "knownName": {
+            "en": "Daniel Nathans"
+          },
+          "motivation": {
+            "en": "for the discovery of restriction enzymes and their application to problems of molecular genetics"
+          }
+        },
+        {
+          "id": "416",
+          "knownName": {
+            "en": "Hamilton O. Smith"
+          },
+          "motivation": {
+            "en": "for the discovery of restriction enzymes and their application to problems of molecular genetics"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1979",
+      "dateAwarded": "1979-10-11",
+      "laureates": [
+        {
+          "id": "417",
+          "knownName": {
+            "en": "Allan M. Cormack"
+          },
+          "motivation": {
+            "en": "for the development of computer assisted tomography"
+          }
+        },
+        {
+          "id": "418",
+          "knownName": {
+            "en": "Godfrey N. Hounsfield"
+          },
+          "motivation": {
+            "en": "for the development of computer assisted tomography"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1980",
+      "dateAwarded": "1980-10-10",
+      "laureates": [
+        {
+          "id": "419",
+          "knownName": {
+            "en": "Baruj Benacerraf"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetically determined structures on the cell surface that regulate immunological reactions"
+          }
+        },
+        {
+          "id": "420",
+          "knownName": {
+            "en": "Jean Dausset"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetically determined structures on the cell surface that regulate immunological reactions"
+          }
+        },
+        {
+          "id": "421",
+          "knownName": {
+            "en": "George D. Snell"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetically determined structures on the cell surface that regulate immunological reactions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1981",
+      "dateAwarded": "1981-10-09",
+      "laureates": [
+        {
+          "id": "422",
+          "knownName": {
+            "en": "Roger W. Sperry"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning the functional specialization of the cerebral hemispheres"
+          }
+        },
+        {
+          "id": "423",
+          "knownName": {
+            "en": "David H. Hubel"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning information processing in the visual system"
+          }
+        },
+        {
+          "id": "424",
+          "knownName": {
+            "en": "Torsten N. Wiesel"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning information processing in the visual system"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1982",
+      "dateAwarded": "1982-10-11",
+      "laureates": [
+        {
+          "id": "425",
+          "knownName": {
+            "en": "Sune K. Bergström"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning prostaglandins and related biologically active substances"
+          }
+        },
+        {
+          "id": "426",
+          "knownName": {
+            "en": "Bengt I. Samuelsson"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning prostaglandins and related biologically active substances"
+          }
+        },
+        {
+          "id": "427",
+          "knownName": {
+            "en": "John R. Vane"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning prostaglandins and related biologically active substances"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1983",
+      "dateAwarded": "1983-10-10",
+      "laureates": [
+        {
+          "id": "428",
+          "knownName": {
+            "en": "Barbara McClintock"
+          },
+          "motivation": {
+            "en": "for her discovery of mobile genetic elements"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1984",
+      "dateAwarded": "1984-10-15",
+      "laureates": [
+        {
+          "id": "429",
+          "knownName": {
+            "en": "Niels K. Jerne"
+          },
+          "motivation": {
+            "en": "for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies"
+          }
+        },
+        {
+          "id": "430",
+          "knownName": {
+            "en": "Georges J.F. Köhler"
+          },
+          "motivation": {
+            "en": "for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies"
+          }
+        },
+        {
+          "id": "431",
+          "knownName": {
+            "en": "César Milstein"
+          },
+          "motivation": {
+            "en": "for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1985",
+      "dateAwarded": "1985-10-14",
+      "laureates": [
+        {
+          "id": "432",
+          "knownName": {
+            "en": "Michael S. Brown"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the regulation of cholesterol metabolism"
+          }
+        },
+        {
+          "id": "433",
+          "knownName": {
+            "en": "Joseph L. Goldstein"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the regulation of cholesterol metabolism"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1986",
+      "dateAwarded": "1986-10-13",
+      "laureates": [
+        {
+          "id": "434",
+          "knownName": {
+            "en": "Stanley Cohen"
+          },
+          "motivation": {
+            "en": "for their discoveries of growth factors"
+          }
+        },
+        {
+          "id": "435",
+          "knownName": {
+            "en": "Rita Levi-Montalcini"
+          },
+          "motivation": {
+            "en": "for their discoveries of growth factors"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1987",
+      "dateAwarded": "1987-10-12",
+      "laureates": [
+        {
+          "id": "436",
+          "knownName": {
+            "en": "Susumu Tonegawa"
+          },
+          "motivation": {
+            "en": "for his discovery of the genetic principle for generation of antibody diversity"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1988",
+      "dateAwarded": "1988-10-17",
+      "laureates": [
+        {
+          "id": "437",
+          "knownName": {
+            "en": "Sir James W. Black"
+          },
+          "motivation": {
+            "en": "for their discoveries of important principles for drug treatment"
+          }
+        },
+        {
+          "id": "438",
+          "knownName": {
+            "en": "Gertrude B. Elion"
+          },
+          "motivation": {
+            "en": "for their discoveries of important principles for drug treatment"
+          }
+        },
+        {
+          "id": "439",
+          "knownName": {
+            "en": "George H. Hitchings"
+          },
+          "motivation": {
+            "en": "for their discoveries of important principles for drug treatment"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1989",
+      "dateAwarded": "1989-10-09",
+      "laureates": [
+        {
+          "id": "440",
+          "knownName": {
+            "en": "J. Michael Bishop"
+          },
+          "motivation": {
+            "en": "for their discovery of the cellular origin of retroviral oncogenes"
+          }
+        },
+        {
+          "id": "441",
+          "knownName": {
+            "en": "Harold E. Varmus"
+          },
+          "motivation": {
+            "en": "for their discovery of the cellular origin of retroviral oncogenes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1990",
+      "dateAwarded": "1990-10-08",
+      "laureates": [
+        {
+          "id": "442",
+          "knownName": {
+            "en": "Joseph E. Murray"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning organ and cell transplantation in the treatment of human disease"
+          }
+        },
+        {
+          "id": "443",
+          "knownName": {
+            "en": "E. Donnall Thomas"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning organ and cell transplantation in the treatment of human disease"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1991",
+      "dateAwarded": "1991-10-07",
+      "laureates": [
+        {
+          "id": "444",
+          "knownName": {
+            "en": "Erwin Neher"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the function of single ion channels in cells"
+          }
+        },
+        {
+          "id": "445",
+          "knownName": {
+            "en": "Bert Sakmann"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the function of single ion channels in cells"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1992",
+      "dateAwarded": "1992-10-12",
+      "laureates": [
+        {
+          "id": "446",
+          "knownName": {
+            "en": "Edmond H. Fischer"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning reversible protein phosphorylation as a biological regulatory mechanism"
+          }
+        },
+        {
+          "id": "447",
+          "knownName": {
+            "en": "Edwin G. Krebs"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning reversible protein phosphorylation as a biological regulatory mechanism"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1993",
+      "dateAwarded": "1993-10-11",
+      "laureates": [
+        {
+          "id": "448",
+          "knownName": {
+            "en": "Richard J. Roberts"
+          },
+          "motivation": {
+            "en": "for their discoveries of split genes"
+          }
+        },
+        {
+          "id": "449",
+          "knownName": {
+            "en": "Phillip A. Sharp"
+          },
+          "motivation": {
+            "en": "for their discoveries of split genes"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1994",
+      "dateAwarded": "1994-10-10",
+      "laureates": [
+        {
+          "id": "450",
+          "knownName": {
+            "en": "Alfred G. Gilman"
+          },
+          "motivation": {
+            "en": "for their discovery of G-proteins and the role of these proteins in signal transduction in cells"
+          }
+        },
+        {
+          "id": "451",
+          "knownName": {
+            "en": "Martin Rodbell"
+          },
+          "motivation": {
+            "en": "for their discovery of G-proteins and the role of these proteins in signal transduction in cells"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1995",
+      "dateAwarded": "1995-10-09",
+      "laureates": [
+        {
+          "id": "452",
+          "knownName": {
+            "en": "Edward B. Lewis"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the genetic control of early embryonic development"
+          }
+        },
+        {
+          "id": "453",
+          "knownName": {
+            "en": "Christiane Nüsslein-Volhard"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the genetic control of early embryonic development"
+          }
+        },
+        {
+          "id": "454",
+          "knownName": {
+            "en": "Eric F. Wieschaus"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the genetic control of early embryonic development"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1996",
+      "dateAwarded": "1996-10-07",
+      "laureates": [
+        {
+          "id": "455",
+          "knownName": {
+            "en": "Peter C. Doherty"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the specificity of the cell mediated immune defence"
+          }
+        },
+        {
+          "id": "456",
+          "knownName": {
+            "en": "Rolf M. Zinkernagel"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the specificity of the cell mediated immune defence"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1997",
+      "dateAwarded": "1997-10-06",
+      "laureates": [
+        {
+          "id": "457",
+          "knownName": {
+            "en": "Stanley B. Prusiner"
+          },
+          "motivation": {
+            "en": "for his discovery of Prions - a new biological principle of infection"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1998",
+      "dateAwarded": "1998-10-12",
+      "laureates": [
+        {
+          "id": "458",
+          "knownName": {
+            "en": "Robert F. Furchgott"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning nitric oxide as a signalling molecule in the cardiovascular system"
+          }
+        },
+        {
+          "id": "459",
+          "knownName": {
+            "en": "Louis J. Ignarro"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning nitric oxide as a signalling molecule in the cardiovascular system"
+          }
+        },
+        {
+          "id": "460",
+          "knownName": {
+            "en": "Ferid Murad"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning nitric oxide as a signalling molecule in the cardiovascular system"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1999",
+      "dateAwarded": "1999-10-11",
+      "laureates": [
+        {
+          "id": "461",
+          "knownName": {
+            "en": "Günter Blobel"
+          },
+          "motivation": {
+            "en": "for the discovery that proteins have intrinsic signals that govern their transport and localization in the cell"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2000",
+      "dateAwarded": "2000-10-09",
+      "laureates": [
+        {
+          "id": "722",
+          "knownName": {
+            "en": "Arvid Carlsson"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning signal transduction in the nervous system"
+          }
+        },
+        {
+          "id": "723",
+          "knownName": {
+            "en": "Paul Greengard"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning signal transduction in the nervous system"
+          }
+        },
+        {
+          "id": "724",
+          "knownName": {
+            "en": "Eric Kandel"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning signal transduction in the nervous system"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2001",
+      "dateAwarded": "2001-10-08",
+      "laureates": [
+        {
+          "id": "735",
+          "knownName": {
+            "en": "Leland Hartwell"
+          },
+          "motivation": {
+            "en": "for their discoveries of key regulators of the cell cycle"
+          }
+        },
+        {
+          "id": "736",
+          "knownName": {
+            "en": "Tim Hunt"
+          },
+          "motivation": {
+            "en": "for their discoveries of key regulators of the cell cycle"
+          }
+        },
+        {
+          "id": "737",
+          "knownName": {
+            "en": "Sir Paul Nurse"
+          },
+          "motivation": {
+            "en": "for their discoveries of key regulators of the cell cycle"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2002",
+      "dateAwarded": "2002-10-07",
+      "laureates": [
+        {
+          "id": "750",
+          "knownName": {
+            "en": "Sydney Brenner"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetic regulation of organ development and programmed cell death"
+          }
+        },
+        {
+          "id": "751",
+          "knownName": {
+            "en": "H. Robert Horvitz"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetic regulation of organ development and programmed cell death"
+          }
+        },
+        {
+          "id": "752",
+          "knownName": {
+            "en": "John E. Sulston"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning genetic regulation of organ development and programmed cell death"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2003",
+      "dateAwarded": "2003-10-06",
+      "laureates": [
+        {
+          "id": "764",
+          "knownName": {
+            "en": "Paul C. Lauterbur"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning magnetic resonance imaging"
+          }
+        },
+        {
+          "id": "765",
+          "knownName": {
+            "en": "Sir Peter Mansfield"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning magnetic resonance imaging"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2004",
+      "dateAwarded": "2004-10-04",
+      "laureates": [
+        {
+          "id": "774",
+          "knownName": {
+            "en": "Richard Axel"
+          },
+          "motivation": {
+            "en": "for their discoveries of odorant receptors and the organization of the olfactory system"
+          }
+        },
+        {
+          "id": "775",
+          "knownName": {
+            "en": "Linda B. Buck"
+          },
+          "motivation": {
+            "en": "for their discoveries of odorant receptors and the organization of the olfactory system"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2005",
+      "dateAwarded": "2005-10-03",
+      "laureates": [
+        {
+          "id": "789",
+          "knownName": {
+            "en": "Barry J. Marshall"
+          },
+          "motivation": {
+            "en": "for their discovery of the bacterium <i>Helicobacter pylori</i> and its role in gastritis and peptic ulcer disease"
+          }
+        },
+        {
+          "id": "790",
+          "knownName": {
+            "en": "J. Robin Warren"
+          },
+          "motivation": {
+            "en": "for their discovery of the bacterium <i>Helicobacter pylori</i> and its role in gastritis and peptic ulcer disease"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2006",
+      "dateAwarded": "2006-10-02",
+      "laureates": [
+        {
+          "id": "802",
+          "knownName": {
+            "en": "Andrew Z. Fire"
+          },
+          "motivation": {
+            "en": "for their discovery of RNA interference - gene silencing by double-stranded RNA"
+          }
+        },
+        {
+          "id": "803",
+          "knownName": {
+            "en": "Craig C. Mello"
+          },
+          "motivation": {
+            "en": "for their discovery of RNA interference - gene silencing by double-stranded RNA"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2007",
+      "dateAwarded": "2007-10-08",
+      "laureates": [
+        {
+          "id": "811",
+          "knownName": {
+            "en": "Mario R. Capecchi"
+          },
+          "motivation": {
+            "en": "for their discoveries of principles for introducing specific gene modifications in mice by the use of embryonic stem cells"
+          }
+        },
+        {
+          "id": "812",
+          "knownName": {
+            "en": "Sir Martin J. Evans"
+          },
+          "motivation": {
+            "en": "for their discoveries of principles for introducing specific gene modifications in mice by the use of embryonic stem cells"
+          }
+        },
+        {
+          "id": "813",
+          "knownName": {
+            "en": "Oliver Smithies"
+          },
+          "motivation": {
+            "en": "for their discoveries of principles for introducing specific gene modifications in mice by the use of embryonic stem cells"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2008",
+      "dateAwarded": "2008-10-06",
+      "laureates": [
+        {
+          "id": "823",
+          "knownName": {
+            "en": "Harald zur Hausen"
+          },
+          "motivation": {
+            "en": "for his discovery of human papilloma viruses causing cervical cancer"
+          }
+        },
+        {
+          "id": "824",
+          "knownName": {
+            "en": "Françoise Barré-Sinoussi"
+          },
+          "motivation": {
+            "en": "for their discovery of human immunodeficiency virus"
+          }
+        },
+        {
+          "id": "825",
+          "knownName": {
+            "en": "Luc Montagnier"
+          },
+          "motivation": {
+            "en": "for their discovery of human immunodeficiency virus"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2009",
+      "dateAwarded": "2009-10-05",
+      "laureates": [
+        {
+          "id": "835",
+          "knownName": {
+            "en": "Elizabeth H. Blackburn"
+          },
+          "motivation": {
+            "en": "for the discovery of how chromosomes are protected by telomeres and the enzyme telomerase"
+          }
+        },
+        {
+          "id": "836",
+          "knownName": {
+            "en": "Carol W. Greider"
+          },
+          "motivation": {
+            "en": "for the discovery of how chromosomes are protected by telomeres and the enzyme telomerase"
+          }
+        },
+        {
+          "id": "837",
+          "knownName": {
+            "en": "Jack W. Szostak"
+          },
+          "motivation": {
+            "en": "for the discovery of how chromosomes are protected by telomeres and the enzyme telomerase"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2010",
+      "dateAwarded": "2010-10-04",
+      "laureates": [
+        {
+          "id": "848",
+          "knownName": {
+            "en": "Robert G. Edwards"
+          },
+          "motivation": {
+            "en": "for the development of in vitro fertilization"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2011",
+      "dateAwarded": "2011-10-03",
+      "laureates": [
+        {
+          "id": "861",
+          "knownName": {
+            "en": "Bruce A. Beutler"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the activation of innate immunity"
+          }
+        },
+        {
+          "id": "862",
+          "knownName": {
+            "en": "Jules A. Hoffmann"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning the activation of innate immunity"
+          }
+        },
+        {
+          "id": "863",
+          "knownName": {
+            "en": "Ralph M. Steinman"
+          },
+          "motivation": {
+            "en": "for his discovery of the dendritic cell and its role in adaptive immunity"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2012",
+      "dateAwarded": "2012-10-08",
+      "laureates": [
+        {
+          "id": "874",
+          "knownName": {
+            "en": "Sir John B. Gurdon"
+          },
+          "motivation": {
+            "en": "for the discovery that mature cells can be reprogrammed to become pluripotent"
+          }
+        },
+        {
+          "id": "875",
+          "knownName": {
+            "en": "Shinya Yamanaka"
+          },
+          "motivation": {
+            "en": "for the discovery that mature cells can be reprogrammed to become pluripotent"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2013",
+      "dateAwarded": "2013-10-07",
+      "laureates": [
+        {
+          "id": "884",
+          "knownName": {
+            "en": "James E. Rothman"
+          },
+          "motivation": {
+            "en": "for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells"
+          }
+        },
+        {
+          "id": "885",
+          "knownName": {
+            "en": "Randy W. Schekman"
+          },
+          "motivation": {
+            "en": "for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells"
+          }
+        },
+        {
+          "id": "886",
+          "knownName": {
+            "en": "Thomas C. Südhof"
+          },
+          "motivation": {
+            "en": "for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2014",
+      "dateAwarded": "2014-10-06",
+      "laureates": [
+        {
+          "id": "903",
+          "knownName": {
+            "en": "John O'Keefe"
+          },
+          "motivation": {
+            "en": "for their discoveries of cells that constitute a positioning system in the brain"
+          }
+        },
+        {
+          "id": "904",
+          "knownName": {
+            "en": "May-Britt Moser"
+          },
+          "motivation": {
+            "en": "for their discoveries of cells that constitute a positioning system in the brain"
+          }
+        },
+        {
+          "id": "905",
+          "knownName": {
+            "en": "Edvard I. Moser"
+          },
+          "motivation": {
+            "en": "for their discoveries of cells that constitute a positioning system in the brain"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2015",
+      "dateAwarded": "2015-10-05",
+      "laureates": [
+        {
+          "id": "916",
+          "knownName": {
+            "en": "William C. Campbell"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning a novel therapy against infections caused by roundworm parasites"
+          }
+        },
+        {
+          "id": "917",
+          "knownName": {
+            "en": "Satoshi Ōmura"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning a novel therapy against infections caused by roundworm parasites"
+          }
+        },
+        {
+          "id": "918",
+          "knownName": {
+            "en": "Tu Youyou"
+          },
+          "motivation": {
+            "en": "for her discoveries concerning a novel therapy against Malaria"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2016",
+      "dateAwarded": "2016-10-03",
+      "laureates": [
+        {
+          "id": "927",
+          "knownName": {
+            "en": "Yoshinori Ohsumi"
+          },
+          "motivation": {
+            "en": "for his discoveries of mechanisms for autophagy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2017",
+      "dateAwarded": "2017-10-02",
+      "laureates": [
+        {
+          "id": "938",
+          "knownName": {
+            "en": "Jeffrey C. Hall"
+          },
+          "motivation": {
+            "en": "for their discoveries of molecular mechanisms controlling the circadian rhythm"
+          }
+        },
+        {
+          "id": "939",
+          "knownName": {
+            "en": "Michael Rosbash"
+          },
+          "motivation": {
+            "en": "for their discoveries of molecular mechanisms controlling the circadian rhythm"
+          }
+        },
+        {
+          "id": "940",
+          "knownName": {
+            "en": "Michael W. Young"
+          },
+          "motivation": {
+            "en": "for their discoveries of molecular mechanisms controlling the circadian rhythm"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2018",
+      "dateAwarded": "2018-10-01",
+      "laureates": [
+        {
+          "id": "958",
+          "knownName": {
+            "en": "James P. Allison"
+          },
+          "motivation": {
+            "en": "for their discovery of cancer therapy by inhibition of negative immune regulation"
+          }
+        },
+        {
+          "id": "959",
+          "knownName": {
+            "en": "Tasuku Honjo"
+          },
+          "motivation": {
+            "en": "for their discovery of cancer therapy by inhibition of negative immune regulation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2019",
+      "dateAwarded": "2019-10-07",
+      "laureates": [
+        {
+          "id": "970",
+          "knownName": {
+            "en": "William G. Kaelin Jr"
+          },
+          "motivation": {
+            "en": "for their discoveries of how cells sense and adapt to oxygen availability"
+          }
+        },
+        {
+          "id": "971",
+          "knownName": {
+            "en": "Sir Peter J. Ratcliffe"
+          },
+          "motivation": {
+            "en": "for their discoveries of how cells sense and adapt to oxygen availability"
+          }
+        },
+        {
+          "id": "972",
+          "knownName": {
+            "en": "Gregg L. Semenza"
+          },
+          "motivation": {
+            "en": "for their discoveries of how cells sense and adapt to oxygen availability"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2020",
+      "dateAwarded": "2020-10-05",
+      "laureates": [
+        {
+          "id": "985",
+          "knownName": {
+            "en": "Harvey J. Alter"
+          },
+          "motivation": {
+            "en": "for the discovery of Hepatitis C virus"
+          }
+        },
+        {
+          "id": "986",
+          "knownName": {
+            "en": "Michael Houghton"
+          },
+          "motivation": {
+            "en": "for the discovery of Hepatitis C virus"
+          }
+        },
+        {
+          "id": "987",
+          "knownName": {
+            "en": "Charles M. Rice"
+          },
+          "motivation": {
+            "en": "for the discovery of Hepatitis C virus"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2021",
+      "dateAwarded": "2021-10-04",
+      "laureates": [
+        {
+          "id": "997",
+          "knownName": {
+            "en": "David Julius"
+          },
+          "motivation": {
+            "en": "for their discoveries of receptors for temperature and touch"
+          }
+        },
+        {
+          "id": "998",
+          "knownName": {
+            "en": "Ardem Patapoutian"
+          },
+          "motivation": {
+            "en": "for their discoveries of receptors for temperature and touch"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2022",
+      "dateAwarded": "2022-10-03",
+      "laureates": [
+        {
+          "id": "1011",
+          "knownName": {
+            "en": "Svante Pääbo"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning the genomes of extinct hominins and human evolution"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2023",
+      "dateAwarded": "2023-10-02",
+      "laureates": [
+        {
+          "id": "1024",
+          "knownName": {
+            "en": "Katalin Karikó"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19"
+          }
+        },
+        {
+          "id": "1025",
+          "knownName": {
+            "en": "Drew Weissman"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2024",
+      "dateAwarded": "2024-10-07",
+      "laureates": [
+        {
+          "id": "1035",
+          "knownName": {
+            "en": "Victor Ambros"
+          },
+          "motivation": {
+            "en": "for the discovery of microRNA and its role in post-transcriptional gene regulation"
+          }
+        },
+        {
+          "id": "1036",
+          "knownName": {
+            "en": "Gary Ruvkun"
+          },
+          "motivation": {
+            "en": "for the discovery of microRNA and its role in post-transcriptional gene regulation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2025",
+      "dateAwarded": "2025-10-06",
+      "laureates": [
+        {
+          "id": "1047",
+          "knownName": {
+            "en": "Mary E. Brunkow"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning peripheral immune tolerance"
+          }
+        },
+        {
+          "id": "1048",
+          "knownName": {
+            "en": "Fred Ramsdell"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning peripheral immune tolerance"
+          }
+        },
+        {
+          "id": "1049",
+          "knownName": {
+            "en": "Shimon Sakaguchi"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning peripheral immune tolerance"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2026",
+      "dateAwarded": "2026-10-05",
+      "laureates": [
+        {
+          "id": "1061",
+          "knownName": {
+            "en": "Karl Deisseroth"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning light-gated ion channels and optogenetics"
+          }
+        },
+        {
+          "id": "1062",
+          "knownName": {
+            "en": "Peter Hegemann"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning light-gated ion channels and optogenetics"
+          }
+        },
+        {
+          "id": "1063",
+          "knownName": {
+            "en": "Georg Nagel"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning light-gated ion channels and optogenetics"
+          }
+        }
+      ]
+    }
+  ]
+}

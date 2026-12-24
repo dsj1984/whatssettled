@@ -1,19 +1,14 @@
+import type { NobelEntry } from '@whatssettled/adapter-kit';
+
 /**
  * What each prize for a discovery or a theory answered, in our own words, by year and
  * first laureate. Claude wrote these on 2026-12-24. Prizes for inventions and methods are
  * left out, and so is 1938: the "new elements" it names turned out to be something else.
- * A prize from after this list needs no entry. See index.ts.
+ * A prize from after this list needs no entry.
  */
-export interface Entry {
-  readonly title: string;
-  readonly question: string;
-  /** A subfield of OpenAlex, or one of our own. */
-  readonly subfield: string;
-}
-
 export const LISTED_UNTIL = 2026;
 
-export const ENTRIES: Readonly<Record<string, Entry>> = {
+export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1901-1': {
     title: 'X-rays',
     question: 'Can invisible rays pass through solid matter and leave an image behind it?',

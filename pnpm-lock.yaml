@@ -416,14 +416,23 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/nobel-chemistry:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
+  packages/adapters/nobel-medicine:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/nobel-physics:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
-      zod:
-        specifier: 4.6.7
-        version: 4.6.7
 
   packages/adapters/open-quantum:
     dependencies:
