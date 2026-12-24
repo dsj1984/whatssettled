@@ -1324,13 +1324,15 @@ As built for psychology and the social sciences on 2026-12-24:
 - **A paper about health has no page**, even when psychology is its second subject. Health needs the extra rules below. Papers whose subjects are in no open field, or are unknown, wait as well. Each run reports how many.
 - **Dates can be a year only**, because that is all FORRT gives.
 
-As built for computer science on 2026-12-24. The four sources are in `shadow`, so nothing shows until they go live:
+As built for computer science on 2026-12-24, and live from that day under the owner's decision for new fields, without a researcher's check or a week in shadow:
 
 - **Two kinds of page.** One is about a paper whose results the artifact evaluation committee of its conference got again. The other is about the score that the makers of an AI model reported on a public test, and that Epoch AI ran too.
 - **Only a badge that says "reproduced" counts.** Other badges are about the code. A paper without a badge has no page, because most authors never ask for one and that says nothing about their results.
 - **A score needs both halves.** A reported score without an outside run gets no page, and neither does a run without a report. So the site never says that nobody checked a model only because a name did not match.
 - **"The same" has a margin.** The best outside run may lie below the reported score by twice its own standard error. A lower score counts as "not the same" only if the model was not told to think briefly, and if it did better than guessing. Otherwise there is no page. The page shows both numbers and the margin.
 - **One test so far,** GPQA Diamond. It has one fixed set of questions and one way to count. Scores on programming tests depend on the tools around the model, so they do not compare.
+- **The field has two parts of its own,** "Security and privacy" and "Computer systems". OpenAlex has no such subjects, and ReproDB sorts its conferences this way.
+- **The comparison is ours, and the page says so.** The position is stored with the method `derived`. Scores are compared before entries without a claim are dropped, because a run says nothing until it is set beside a report.
 - **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
 
 #### Worked example: ego depletion

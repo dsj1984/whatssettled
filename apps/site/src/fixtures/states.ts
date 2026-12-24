@@ -588,7 +588,9 @@ function addResults(b: DatasetBuilder): void {
     },
     {
       name: 'that came out lower',
-      repeats: [check('Test lab three', 'failed', { got: 'Scored 61.2%. Reported: 70.3%.' })],
+      repeats: [
+        check('Test lab three', 'failed', { got: 'Scored 61.2%. Reported: 70.3%.', isOurs: true }),
+      ],
     },
     {
       name: 'that others rebuilt',

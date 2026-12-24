@@ -107,7 +107,11 @@ export function pagesOfLists(
       key,
       title: page.title,
       label: page.label,
-      names: page.names.map((alias) => ({ alias, kind: 'name' })),
+      names: page.names.map((alias) => ({
+        alias,
+        // Readers search by DOI, and it is not another name for the paper.
+        kind: /^10\.\d{4,}\//.test(alias) ? 'external_id' : 'name',
+      })),
       places,
       wording: opener,
     });

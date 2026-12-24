@@ -52,6 +52,8 @@ export interface Finding {
   /** What the paper found, in the words of the source, when it says so. */
   says: { text: string; url: string; source: string } | null;
   repeats: RepeatStudy[];
+  /** Who decided how each check came out: the source of the check, or we by comparing. */
+  basis: string;
 }
 
 type Kind = 'empirical' | 'computational';
@@ -161,7 +163,9 @@ export function buildFinding(index: SiteIndex, problem: Problem): Finding | null
   if (!paper) return null;
   const { kind, statement, claim } = paper;
   const { headline_rule, headline_text } = headlineOf(index, statement);
-  const notice = must(index.evaluated, claim.id).vector.retracted?.entries.at(-1);
+  const { vector } = must(index.evaluated, claim.id);
+  const notice = vector.retracted?.entries.at(-1);
+  const isCompared = vector.reproduced?.entries.some(({ method }) => method === 'derived');
   const wording = (index.versionsByStatement.get(statement.id) ?? []).at(-1);
   const record = index.recordVersions.get(wording?.source_record_version_id ?? '');
   const source = index.sources.get(record?.source_record_id.split(':')[0] ?? '');
@@ -177,6 +181,9 @@ export function buildFinding(index: SiteIndex, problem: Problem): Finding | null
       isDescribed && wording.body && source
         ? { text: wording.body, url: source.home_url, source: source.name }
         : null,
+    basis: isCompared
+      ? 'We compared the two numbers ourselves, and allowed for chance.'
+      : 'The results are those that the source gives.',
     repeats: (index.evidenceByClaim.get(claim.id) ?? []).flatMap((row) => repeatStudy(kind, row)),
   };
 }

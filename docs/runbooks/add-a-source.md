@@ -49,7 +49,8 @@ page: {
   records with the same key share a page. It decides the number of the page, so
   never change how it is made.
 - **`subfields`** are numbers from OpenAlex, the main one first. For mathematics
-  use `msc:68`, and for a field that OpenAlex lacks `own:verified-software`. The
+  use `msc:68`, and for what OpenAlex lacks `own:verified-software` (a field)
+  or `own:security` (a part of a field). The
   tables are in `packages/core/src/fields.ts`.
 - **`opens: false`** is for a record that adds to a page and is no reason to
   have one. With `'alone'` it opens a page only while no other record does.

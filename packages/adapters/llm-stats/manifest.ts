@@ -6,8 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://github.com/JonathanChavezTamales/llm-leaderboard',
   role: 'index',
   kind: 'git',
-  // A new source publishes nothing until it is promoted. See SPEC 4.2.
-  state: 'shadow',
+  state: 'live',
   // Its open data ends in October 2025. It is kept for what companies said before then.
   cadence: 'monthly',
   minIntervalMs: 3000,

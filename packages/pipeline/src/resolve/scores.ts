@@ -19,6 +19,13 @@ const REPORTERS = ['hugging-face', 'llm-stats'] as const;
 /** Runs the same tests itself. */
 const OUTSIDE = 'epoch';
 
+const SOURCES: readonly string[] = [...REPORTERS, OUTSIDE];
+
+/** Whether what an entry says depends on `withComparedScores`. */
+export function isOfScores({ sourceId }: Entry): boolean {
+  return SOURCES.includes(sourceId);
+}
+
 const TESTER = nameActor('Epoch AI', 'organization', 'https://epoch.ai');
 
 /** A model that was told to think briefly can score lower for that reason alone. */
@@ -161,10 +168,7 @@ export function withComparedScores(entries: readonly Entry[]): Entry[] {
       facts.set(run.id, factsSchema.parse(checkFacts(entry, compared)));
     }
   }
-  const sources: readonly string[] = [...REPORTERS, OUTSIDE];
   return entries.map((entry) =>
-    sources.includes(entry.sourceId) && !entry.gone
-      ? { ...entry, facts: facts.get(entry.id) ?? NOTHING }
-      : entry,
+    isOfScores(entry) && !entry.gone ? { ...entry, facts: facts.get(entry.id) ?? NOTHING } : entry,
   );
 }
