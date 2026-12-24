@@ -3,6 +3,7 @@ import { compareText, normalizeAlias, shortHash } from '@whatssettled/core';
 import {
   CATALOG,
   type CatalogMeta,
+  COLUMNS,
   type ExactFile,
   exactFile,
   packColumns,
@@ -119,7 +120,7 @@ export function buildCatalogFiles(
     fieldStart[n + 1] = (fieldStart[n] ?? 0) + entry.fields.length;
   });
   const columns = packColumns({
-    statuses: Uint16Array.from(entries, ({ row }) =>
+    statuses: Uint32Array.from(entries, ({ row }) =>
       row.statuses.reduce((bits, i) => bits | (1 << i), 0),
     ),
     having: Uint8Array.from(entries, (entry) => entry.having),
@@ -131,7 +132,7 @@ export function buildCatalogFiles(
     fields: Uint16Array.from(entries.flatMap((entry) => entry.fields)),
   });
   // Cloudflare compresses text on the way out, but not this.
-  files.set('columns.gz', gzipSync(columns, { level: 9 }));
+  files.set(COLUMNS, gzipSync(columns, { level: 9 }));
 
   // A folder of its own for each content: a page that is open during a deploy never
   // mixes two catalogs, and the browser can keep the files for good.

@@ -1,3 +1,4 @@
+import { gunzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import {
   catalogEntries,
@@ -6,9 +7,11 @@ import {
   statusGroups,
   withGroups,
 } from '../lib/lists.ts';
+import { STATUS_GROUPS } from '../lib/status-groups.ts';
 import { states } from '../lib/testing.ts';
 import { buildCatalogFiles, type CatalogEntry } from './build.ts';
 import { Catalog } from './catalog.ts';
+import { COLUMNS, unpackColumns } from './files.ts';
 import { EVERYTHING, type ExploreState, PAGE_SIZE } from './state.ts';
 
 const fields = fieldCounts(states).map(({ id, name, parent }) => ({ id, name, parent }));
@@ -19,6 +22,19 @@ function serve(files: ReadonlyMap<string, string | Uint8Array>): Promise<Catalog
     return new Response(file as BodyInit | undefined, { status: file === undefined ? 404 : 200 });
   });
 }
+
+it('keeps every one of the 32 statuses there is room for', () => {
+  const [entry] = catalogEntries(states, fields);
+  if (!entry) throw new Error('The fixtures have no problem');
+  const all = Array.from({ length: 32 }, (_, i) => i);
+  const entries = all.map((i) => ({ ...entry, row: { ...entry.row, statuses: [i] } }));
+  const files = [...buildCatalogFiles(entries, fields)];
+  const packed = files.find(([path]) => path.endsWith(COLUMNS))?.[1] as Uint8Array;
+  const { buffer } = Uint8Array.from(gunzipSync(packed));
+  const { statuses } = unpackColumns(buffer, entries.length);
+  expect(all.map((i) => ((statuses[i] ?? 0) & (1 << i)) !== 0)).toEqual(all.map(() => true));
+  expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32);
+});
 
 const catalog = await serve(buildCatalogFiles(catalogEntries(states, fields), fields));
 const view = (change: Partial<ExploreState>) => catalog.explore({ ...EVERYTHING, ...change });
