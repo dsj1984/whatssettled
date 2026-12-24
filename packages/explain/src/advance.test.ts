@@ -329,6 +329,21 @@ describe('decisions by a person', () => {
     expect(data.explanations.at(-1)).toMatchObject({ id: 'P1.en.v2', state: 'ai_checked' });
   });
 
+  it('keeps the old text when its rewrite fails, unless the statement changed', async () => {
+    const refused = () => {
+      const always = [1, 2, 3].map((n) => [`P1-check-${n}`, [issue('overclaim')]]);
+      return new FakeModel(Object.fromEntries(always));
+    };
+    const { data, state } = await published();
+    rewrite(data, 'P1.en.v1');
+    await finish(setup({ data, state, model: refused() }).explainer);
+    expect(data.explanations.map((row) => row.state)).toEqual(['ai_checked']);
+
+    addVersion(data, 'S11', 2);
+    await finish(setup({ data, state, model: refused() }).explainer);
+    expect(data.explanations.map((row) => row.state)).toEqual(['out_of_date']);
+  });
+
   it('keeps a withdrawn text off the page', async () => {
     const { data, state } = await published();
     expect(withdraw(data, 'P1.en.v1')).toEqual(['P1.en.v1']);

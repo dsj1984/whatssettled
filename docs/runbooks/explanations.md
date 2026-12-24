@@ -20,7 +20,7 @@ it. Commit what they change in the data repository, then run its deploy.
 
 `pnpm explain rewrite P7.en.v1 --data ../whatssettled-data` asks for a new
 version. The old one stays on the page, labeled out of date, until the next run
-replaces it. Change the prompt first, or the new text may have the same fault.
+replaces it, or gives up and keeps the old one. Change the prompt first, or the new text may have the same fault.
 
 ## A person has read a text
 

@@ -32,6 +32,24 @@ export function rewrite(data: Data, id: string): void {
 }
 
 /**
+ * After a rewrite that came to nothing. The text that was to be replaced still
+ * describes the current statements, so it loses the label again. A text whose
+ * statement did change keeps it.
+ */
+export function keepOldText(data: Data, problemId: string, basedOn: readonly string[]): void {
+  const newest = data.explanations
+    .filter((row) => row.problem_id === problemId && row.language === 'en')
+    .reduce<Dataset['explanations'][number] | null>(
+      (best, row) => (row.version > (best?.version ?? 0) ? row : best),
+      null,
+    );
+  if (newest?.state !== 'out_of_date') return;
+  const current = new Set(basedOn);
+  const same = newest.based_on_json.length === current.size;
+  if (same && newest.based_on_json.every((id) => current.has(id))) newest.state = 'ai_checked';
+}
+
+/**
  * Takes a wrong text off its page. Older versions go too, or the page would
  * fall back to one of them.
  */
