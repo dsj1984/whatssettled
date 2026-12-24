@@ -305,17 +305,6 @@ describe('QuestionWriter', () => {
     expect(state.items).toHaveLength(1);
   });
 
-  it('may spend more in the month of the first round, and not after it', async () => {
-    const spentIn = async (now: Date) => {
-      const others = [{ submitted_at: now.toISOString(), reserved_usd: 20, settled: { usd: 20 } }];
-      const { model, writer } = setup({ more: { now: () => now, otherCharges: () => others } });
-      await finish(writer);
-      return model.batches.length;
-    };
-    expect(await spentIn(NOW)).toBeGreaterThan(0);
-    expect(await spentIn(new Date('2027-01-01T00:00:00Z'))).toBe(0);
-  });
-
   it('stays under the cap that it shares with explanations', async () => {
     const now = new Date('2027-01-10T00:00:00Z');
     const spent = {

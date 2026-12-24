@@ -21,17 +21,6 @@ export function pricedAs(name: string | undefined): ModelName {
 export const MONTHLY_CAP_USD = 10;
 
 /**
- * Extra for one-line questions, by month. The owner approved up to $80, once, on
- * 2026-12-24 for the first round. The $8 spent before it came out of the usual cap.
- */
-const EXTRA_FOR_QUESTIONS_USD: Readonly<Record<string, number>> = { '2026-12': 77 };
-
-/** The most that questions and explanations together may cost before questions stop. */
-export function questionCapUsd(now: Date): number {
-  return MONTHLY_CAP_USD + (EXTRA_FOR_QUESTIONS_USD[monthOf(now)] ?? 0);
-}
-
-/**
  * A sum the owner approved for one group of problems, outside every monthly cap. `lists`
  * is $12, once, approved on 2026-12-24 for the problems that three lists brought: quantum
  * information, mathematical physics and computing theory. `texts` is $15, once, approved

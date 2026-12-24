@@ -16,7 +16,7 @@ credentials, and the running cost.
 | A source sends wrong or broken data | Every row is checked against its schema. A run that changes too much, or uses an unknown status word, is held | [A source needs attention](runbooks/source-needs-attention.md) |
 | A source's text tries to instruct the model that writes explanations | The model has no tools and no secrets. Its text is checked by rules and a second pass, and is labeled as written by AI | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
 | Someone floods the API | A limit for each address, applied by Cloudflare. Pages and files do not run the Worker | `apps/site/wrangler.jsonc` |
-| Model spending runs away | A cap of $10 a month (more in December 2026, for the first round of questions), reserved before each request | `packages/explain/src/money.ts` |
+| Model spending runs away | A cap of $10 a month, and fixed sums that the owner approved once, reserved before each request | `packages/explain/src/money.ts` |
 | A pull request steals a credential | The job that builds never sees a secret. The job that holds the token runs only merged code. Forks get no secrets | `.github/workflows/` |
 | A dependency is compromised | Exact versions, no version younger than a week, no install scripts unless approved, actions pinned to a commit | `pnpm-workspace.yaml`, `renovate.json` |
 | A secret is committed | gitleaks reads the full history on every pull request | `.github/workflows/ci.yml` |
