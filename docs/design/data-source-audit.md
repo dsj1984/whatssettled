@@ -223,6 +223,26 @@ and one quote of at most 40 words.
 | Quanta Magazine | **Not read** | They forbid automated collection |
 | Math, Inc. | **Not read** | None found. The sitemap has no dates, so nothing tells what is new |
 
+## NASA Exoplanet Archive
+
+Checked and added on 2026-12-24. The archive serves its tables through [TAP](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html), and three requests a day read everything: the planets, how many papers measured each, and the page of [removed planets](https://exoplanetarchive.ipac.caltech.edu/docs/removed_targets.html), which names the papers that refute them. It gave 6,557 planets. It asks for an [acknowledgement](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html) and sets no other condition that we found. Its robots.txt allows us and says `ai-train=no`, which is not what we do.
+
+## exoplanet.eu
+
+Checked and added on 2026-12-24. [The catalog](https://exoplanet.eu/catalog/) can be downloaded as one CSV file, under CC BY 4.0 according to the foot of its pages. It gave 11,921 entries. Without an empty `query_f` in the address it leaves out everything that is not confirmed. There is no robots.txt. Connections from our build machine were often cut off, so a run may need its retries.
+
+**Matching with NASA.** 6,243 planets are in both. Many have different names, so names alone are not trusted: a pair is refused when the length of the year differs by more than 1.5 times, which happened 58 times. Some of those are planets of one star whose letters the two catalogs swap. The golden set holds 100 pairs drawn by place in the sky and length of the year. 94 are joined, 6 are kept apart and none is wrong.
+
+**Real disagreements.** NASA lists 10 planets as false positives that exoplanet.eu lists as confirmed.
+
+## Particle Data Group
+
+Checked and added on 2026-12-24. The ratings of particles are on about 20 pages of [pdgLive](https://pdglive.lbl.gov/), and the *Review* is under CC BY 4.0. Its [API](https://pdgapi.lbl.gov/doc/) is meant for occasional use, so we read the pages once a month, slowly. They gave 416 particles. Baryons have one to four stars, and mesons a dot or none. The names are in LaTeX, and an unknown command stops the page instead of showing a wrong name.
+
+## Gravitational Wave Open Science Center
+
+Checked and added on 2026-12-24. [The event API](https://gwosc.org/eventapi/) gives all lists as JSON, under CC BY 4.0. It is read as two sources, because the lists have two authors. The teams of LIGO, Virgo and KAGRA have 521 signals. The [IAS-O3a list](https://gwosc.org/IAS-O3a/) is by an outside group that searched the same data, and has 42. An event is named after the second it came, so the two match exactly. The lists of the first detectors are left out, because one of their signals was a planted test.
+
 ## FORRT: FLoRA and FReD
 
 Checked 2026-12-24.
@@ -349,25 +369,43 @@ Checked 2026-12-24.
 - **Use:** claims by the makers. 39 models have both a reported score and a run by Epoch: 33 agree, 6 do not.
 - **Gap:** no open source lists what companies reported about closed models after October 2025.
 
-## NASA Exoplanet Archive
+## Lists of attacks on encryption: PQShield's zoo and ngcc.dev
 
-Checked and added on 2026-12-24. The archive serves its tables through [TAP](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html), and three requests a day read everything: the planets, how many papers measured each, and the page of [removed planets](https://exoplanetarchive.ipac.caltech.edu/docs/removed_targets.html), which names the papers that refute them. It gave 6,557 planets. It asks for an [acknowledgement](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html) and sets no other condition that we found. Its robots.txt allows us and says `ai-train=no`, which is not what we do.
+Checked 2026-12-24.
 
-## exoplanet.eu
+- **What they are:** two teams that follow new schemes meant to withstand quantum computers. PQShield's [Signatures Zoo](https://github.com/PQShield/nist-sigs-zoo) has 134 schemes. [ngcc.dev](https://ngcc.dev), by Markku-Juhani Saarinen, has 119 entries of China's competition and 9 of NIST's.
+- **Access:** YAML files in git, and two HTML pages. Both change almost every day.
+- **License:** the zoo's data is CC BY-SA 4.0 and ngcc.dev states none. Only facts are stored: names, numbers, dates, counts and severity. The text of a finding is never stored.
+- **Values:** the zoo marks broken parameter sets and warnings. ngcc.dev gives each finding a severity, a scope and a status, such as `confirmed`, `lead` or `withdrawn`.
+- **Traps:** a name can stand for two schemes, such as the UVW signature and the UVW key exchange. The competition's number tells them apart.
+- **Use:** positions. 85 schemes are in at least two of our sources. In 14 cases ngcc.dev lists a confirmed serious finding and the zoo does not.
 
-Checked and added on 2026-12-24. [The catalog](https://exoplanet.eu/catalog/) can be downloaded as one CSV file, under CC BY 4.0 according to the foot of its pages. It gave 11,921 entries. Without an empty `query_f` in the address it leaves out everything that is not confirmed. There is no robots.txt. Connections from our build machine were often cut off, so a run may need its retries.
+## crypto-status
 
-**Matching with NASA.** 6,243 planets are in both. Many have different names, so names alone are not trusted: a pair is refused when the length of the year differs by more than 1.5 times, which happened 58 times. Some of those are planets of one star whose letters the two catalogs swap. The golden set holds 100 pairs drawn by place in the sky and length of the year. 94 are joined, 6 are kept apart and none is wrong.
+Checked 2026-12-24.
 
-**Real disagreements.** NASA lists 10 planets as false positives that exoplanet.eu lists as confirmed.
+- **What it is:** [what eight agencies say](https://github.com/quacktheplanet/crypto-status) about 34 encryption methods in 17 official documents, among them NIST, NSA, BSI and ANSSI.
+- **License:** CC0. **Access:** one JSON file in git.
+- **Traps:** an agency can approve a method for one use and refuse it for another, or set a last year. The page shows all of its words.
+- **Use:** one position for each agency and method.
 
-## Particle Data Group
+## PeriodO
 
-Checked and added on 2026-12-24. The ratings of particles are on about 20 pages of [pdgLive](https://pdglive.lbl.gov/), and the *Review* is under CC BY 4.0. Its [API](https://pdgapi.lbl.gov/doc/) is meant for occasional use, so we read the pages once a month, slowly. They gave 416 particles. Baryons have one to four stars, and mesons a dot or none. The names are in LaTeX, and an unknown command stops the page instead of showing a wrong name.
+Checked 2026-12-24.
 
-## Gravitational Wave Open Science Center
+- **What it is:** a [gazetteer](https://perio.do/en/) of how scholars and institutions define historical periods. 508 publications, 9,537 definitions.
+- **License:** public domain. **Access:** [one JSON file](https://data.perio.do/d.json), always sent with zstd compression, which Node 26 reads and Node 22 does not.
+- **Traps:** some editors typed 2670 BC as the ISO year -2670, which is 2671 BC, so a plain year in the author's own label wins. A few minus signs are missing. Two dynasties can share a name.
+- **Use:** positions, for the 244 periods that at least two authors date in the same area.
 
-Checked and added on 2026-12-24. [The event API](https://gwosc.org/eventapi/) gives all lists as JSON, under CC BY 4.0. It is read as two sources, because the lists have two authors. The teams of LIGO, Virgo and KAGRA have 521 signals. The [IAS-O3a list](https://gwosc.org/IAS-O3a/) is by an outside group that searched the same data, and has 42. An event is named after the second it came, so the two match exactly. The lists of the first detectors are left out, because one of their signals was a planted test.
+## ChronOntology
+
+Checked 2026-12-24.
+
+- **What it is:** [a list of periods](https://chronontology.dainst.org) by the German Archaeological Institute, with dates taken from handbooks. 1,423 entries are its own. The rest are copies of PeriodO and the Getty's list, and are not read.
+- **License:** CC BY 4.0. Its descriptions are not stored.
+- **Traps:** long answers are cut off in the middle, so it is read ten entries at a time, and one at a time when that fails. Places are numbers in a second service. 478 entries have an English name, a place and both dates. Of the 29 names and areas it shares with all of PeriodO, 17 repeat dates that PeriodO has from the same book.
+- **Use:** positions, on pages that PeriodO opens.
 
 ## FDA lists of accelerated approvals
 
@@ -382,6 +420,8 @@ Checked 2026-12-24.
 - **Left out:** a twelfth list of cancer approvals for new doses and forms, because medicine has no pages about doses.
 
 ## Read, and not used
+
+For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no license and has not been updated for long. The [Archive of Formal Proofs](https://www.isa-afp.org) (1,076 entries, 544 in computer science) has no second source beside it: the [Rocq package index](https://github.com/rocq-prover/opam) records no result of a check. Wikidata's query service and article pages disallow automated reading in `robots.txt`. No list of open questions in the history of science was found.
 
 **ClinicalTrials.gov** has the results of trials, and its `robots.txt` forbids automated readers to use its API. **PubMed's** API host (eutils) forbids them everything. By the rule in [Add a source](../runbooks/add-a-source.md) neither gets an adapter. Checked 2026-12-24.
 
@@ -433,7 +473,7 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) | A long-running list of problems in quantum information | Closed to updates since 2026-12-14. At most a one-time import |
 | [Nanopublications](https://knowledgepixels.com/nanopub-ecosystem-paper/) | A network of small, signed, permanent statements with provenance. 79,672 stored on 2026-05-04 | Study its format before designing the federation feed. It has not been tested against hostile users |
 
-**What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science, condensed matter physics or cryptography. The search was brief, so one may exist.
+**What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science or condensed matter physics. The search was brief, so one may exist. For cryptography a second search found lists of attacks, described above.
 
 ## How well records match across sources
 

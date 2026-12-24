@@ -10,7 +10,7 @@ interface Props {
   id: string | undefined;
 }
 const { listed, question, id } = Astro.props;
-const { says, lines, facts, papers } = listed;
+const { says, lines, facts, papers, reading } = listed;
 ---
 {
   says && (
@@ -18,8 +18,7 @@ const { says, lines, facts, papers } = listed;
       <p class:list={[question ? 'mt-3' : 'ask']}>{says.text}</p>
       {says.source && (
         <p class="small dim">
-          {says.isOurs ? 'In our words, from the data of' : 'As written by'}{' '}
-          {says.url ? <a href={says.url}>{says.source}</a> : says.source}.
+          As written by {says.url ? <a href={says.url}>{says.source}</a> : says.source}.
         </p>
       )}
     </>
@@ -35,12 +34,12 @@ const { says, lines, facts, papers } = listed;
 <section>
   <h2>What each source says</h2>
   <table class="stack" role="table">
-    <caption>Every source on record, with its own word</caption>
+    <caption>Every source on record, with a link to it</caption>
     <thead role="rowgroup">
       <tr role="row">
         <th role="columnheader" scope="col">Who</th>
         <th role="columnheader" scope="col">It says</th>
-        <th role="columnheader" scope="col">In its words</th>
+        <th role="columnheader" scope="col">{reading.words}</th>
         <th role="columnheader" scope="col">When</th>
       </tr>
     </thead>
@@ -53,7 +52,7 @@ const { says, lines, facts, papers } = listed;
               {line.through && <span class="block small dim font-normal">Listed by {line.through}</span>}
             </th>
             <td role="cell" data-l="It says"><span class="cell"><Mark mark={line.mark} /><span>{line.says}</span></span></td>
-            <td role="cell" data-l="In its words">“{line.word}”</td>
+            <td role="cell" data-l={reading.words}>{reading.isQuote ? `“${line.word}”` : line.word}</td>
             <td role="cell" data-l="When">{line.when}</td>
           </tr>
         ))
@@ -66,7 +65,7 @@ const { says, lines, facts, papers } = listed;
     <section>
       <h2>Details</h2>
       <table class="stack" role="table">
-        <caption>As given by {says?.source ?? 'the source'}</caption>
+        <caption>{says?.source ? `As given by ${says.source}` : 'What the sources add'}</caption>
         <thead role="rowgroup">
           <tr role="row">
             <th role="columnheader" scope="col">Detail</th>
@@ -100,7 +99,6 @@ const { says, lines, facts, papers } = listed;
 <section class="prose">
   <h2>How to read this</h2>
   <p>
-    We pass on what each source says. A word such as “confirmed” follows the rules of that source,
-    and two sources can use it differently. <a href="/how-it-works#lists">How we read lists</a>
+    {reading.text} <a href={`/how-it-works#${reading.anchor}`}>{reading.link}</a>
   </p>
 </section>

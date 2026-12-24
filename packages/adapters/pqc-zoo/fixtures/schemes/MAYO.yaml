@@ -1,0 +1,87 @@
+name: MAYO
+website: https://pqmayo.org
+category: Multivariate
+versions:
+  - version: Round 3
+    date: "2026-08-31"
+    programmes:
+      nist-onramp: round-3
+    parametersets:
+      - name: five
+      - name: three
+      - name: two
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2247">link</a>
+      - name: one
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2247">link</a>
+      - name: alt (85 76 9 9 16)
+      - name: alt (80 70 10 7 16)
+      - name: alt (77 66 11 6 16)
+      - name: alt (98 64 16 4 16)
+      - name: alt (102 62 21 3 16)
+      - name: alt (110 60 30 2 16)
+      - name: alt (146 58 58 1 16)
+      - name: alt (123 114 9 13 16)
+      - name: alt (115 104 11 10 16)
+      - name: alt (114 102 12 9 16)
+      - name: alt (113 100 13 8 16)
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2444">link</a>
+      - name: alt (112 98 14 7 16)
+        broken: Note left out <a href="https://eprint.iacr.org/2026/2444">link</a>
+      - name: alt (118 96 16 6 16)
+        broken: Note left out <a href="https://eprint.iacr.org/2026/2444">link</a>
+      - name: alt (137 96 20 5 16)
+      - name: alt (155 96 24 4 16)
+      - name: alt (161 94 32 3 16)
+      - name: alt (174 92 46 2 16)
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2272">link</a>
+      - name: alt (227 90 90 1 16)
+      - name: alt (153 142 11 13 16)
+      - name: alt (153 140 13 11 16)
+      - name: alt (152 138 14 10 16)
+      - name: alt (152 136 16 9 16)
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2444">link</a>
+      - name: alt (151 134 17 8 16)
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2444">link</a>
+      - name: alt (152 132 19 7 16)
+        broken: Note left out <a href="https://eprint.iacr.org/2026/2444">link</a>
+      - name: alt (168 132 22 6 16)
+        broken: Note left out <a href="https://eprint.iacr.org/2026/2444">link</a>
+      - name: alt (192 132 27 5 16)
+      - name: alt (212 130 33 4 16)
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2272">link</a>
+      - name: alt (222 128 43 3 16)
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2272">link</a>
+      - name: alt (241 126 63 2 16)
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2272">link</a>
+      - name: alt (318 126 126 1 16)
+  - version: Round 2
+    date: "2025-03-26"
+    parametersets:
+      - name: five
+      - name: three
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2247">link</a>
+      - name: two
+        broken: Note left out <a href="https://eprint.iacr.org/2025/1143">link</a>
+      - name: one
+        broken: Note left out <a href="https://eprint.iacr.org/2026/2247">link</a> <a href="https://eprint.iacr.org/2026/1054">link</a>
+  - version: Round 2
+    date: "2025-02-05"
+    programmes:
+      nist-onramp: round-2
+    parametersets:
+      - name: five
+      - name: three
+        warning: Note left out <a href="https://eprint.iacr.org/2026/2247">link</a>
+      - name: two
+        broken: Note left out <a href="https://eprint.iacr.org/2025/1143">link</a>
+      - name: one
+        broken: Note left out <a href="https://eprint.iacr.org/2026/2247">link</a> <a href="https://eprint.iacr.org/2026/1054">link</a>
+  - version: Round 1
+    date: "2023-06-01"
+    programmes:
+      nist-onramp: round-1
+    parametersets:
+      - name: five
+      - name: three
+      - name: two
+      - name: one

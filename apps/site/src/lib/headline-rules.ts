@@ -110,6 +110,70 @@ export const FINDING_HEADLINE_TABLE = [
   { rule: 'E9', say: 'Reported. We know of no outside check.', when: 'Nothing found' },
 ] as const;
 
+/** The security table of SPEC 4.11, for schemes and algorithms in cryptography. */
+export const SECURITY_HEADLINE_TABLE = [
+  {
+    rule: 'K1',
+    say: 'Listed as broken by (source).',
+    when: 'Somebody who tracks attacks says so for every version of its settings',
+  },
+  {
+    rule: 'K2',
+    say: 'Listed as broken in some versions by (source).',
+    when: 'The same, for some of its settings and not for others',
+  },
+  {
+    rule: 'K3',
+    say: 'A serious weakness is reported by (source).',
+    when: 'A confirmed serious flaw in the design, or a warning about one',
+  },
+  {
+    rule: 'K4',
+    say: 'A large quantum computer would break it.',
+    when: 'It is safe only as long as nobody has such a machine',
+  },
+  {
+    rule: 'K5',
+    say: 'Agencies differ.',
+    when: 'National agencies do not give the same advice. Who says what follows',
+  },
+  {
+    rule: 'K6',
+    say: 'Approved by (agencies).',
+    when: 'All agencies on record give the same advice, which can also be not to use it',
+  },
+  {
+    rule: 'K7',
+    say: 'No confirmed serious attack on the design is listed.',
+    when: 'Only smaller flaws, unproven leads or mistakes in the code are reported',
+  },
+  {
+    rule: 'K8',
+    say: 'No attack is listed. That does not show that it is safe.',
+    when: 'Nothing found',
+  },
+] as const;
+
+/** The interpretive table of SPEC 4.11, for the dates of historical periods. */
+export const INTERPRETIVE_HEADLINE_TABLE = [
+  {
+    rule: 'I1',
+    say: '(Number) sources differ. They put its (start or end) from (year) to (year)',
+    when: 'Two of them are more than five years apart',
+  },
+  {
+    rule: 'I2',
+    say: '(Number) sources give the same dates:',
+    when: 'None are more than five years apart',
+  },
+  { rule: 'I3', say: 'One source dates this:', when: 'Only one is on record' },
+  {
+    rule: 'I4',
+    say: 'Scholars have views on this.',
+    when: 'A view is on record that is not a pair of dates',
+  },
+] as const;
+
 /** The rows of SPEC 4.11 for a page that rests on lists. They come before the table above. */
 export const LISTED_HEADLINE_TABLE = [
   {
@@ -207,4 +271,6 @@ export const ALL_HEADLINES = [
   ...LISTED_HEADLINE_TABLE,
   ...FINDING_HEADLINE_TABLE,
   ...COMPUTED_HEADLINE_TABLE,
+  ...SECURITY_HEADLINE_TABLE,
+  ...INTERPRETIVE_HEADLINE_TABLE,
 ];

@@ -1,0 +1,16 @@
+name: Biscuit
+website: https://www.biscuit-pqc.org/
+category: Multivariate
+versions:
+  - version: Round 1
+    date: "2023-06-01"
+    programmes:
+      nist-onramp: round-1
+    parametersets:
+      - name: 256s
+      - name: 192s
+      - name: 256f
+      - name: 192f
+      - name: 128s
+      - name: 128f
+    warning: Note left out

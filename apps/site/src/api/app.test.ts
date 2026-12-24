@@ -311,9 +311,16 @@ describe('lists', () => {
     const results = await answer('/problems?field=computer-science', contract.problemList);
     expect(results.items[0]?.headlines[0]?.rule).toMatch(/^C/);
     const health = await answer('/problems?field=medicine', contract.problemList);
+    const schemes = await answer('/problems?field=cryptography', contract.problemList);
+    expect(schemes.items[0]?.headlines[0]?.rule).toMatch(/^K/);
+    const periods = await answer('/problems?field=archeology', contract.problemList);
+    expect(periods.items[0]?.headlines[0]?.rule).toMatch(/^I/);
     const { total } = await answer('/problems', contract.problemList);
     const listed = await answer('/problems?field=physics', contract.problemList);
-    const others = [findings, results, health, listed].reduce((sum, list) => sum + list.total, 0);
+    const others = [findings, results, health, listed, schemes, periods].reduce(
+      (sum, list) => sum + list.total,
+      0,
+    );
     expect(all.total + others).toBe(total);
     const disputed = await answer('/discrepancies?type=evidence_ahead', contract.discrepancyList);
     expect(disputed.items.length).toBeGreaterThan(0);

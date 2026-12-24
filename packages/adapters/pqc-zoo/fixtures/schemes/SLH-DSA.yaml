@@ -1,0 +1,18 @@
+name: SLH-DSA
+website: https://sphincs.org/
+category: Symmetric
+versions:
+  - version: FIPS 205
+    date: "2024-08-13"
+    programmes:
+      nist-pqc: standardised
+    parametersets:
+      - name: SHAKE-192s
+      - name: SHAKE-256s
+      - name: SHAKE-128s
+      - name: SHAKE-256f
+      - name: SHAKE-192f
+      - name: SHAKE-128f
+      - name: SHAKE-128-24
+      - name: SHAKE-192-24
+      - name: SHAKE-256-24

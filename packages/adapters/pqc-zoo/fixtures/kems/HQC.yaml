@@ -1,0 +1,9 @@
+name: HQC
+website: https://pqc-hqc.org/
+category: Code-based
+programmes:
+  nist-pqc: selected
+parametersets:
+  - name: HQC-128
+  - name: HQC-192
+  - name: HQC-256

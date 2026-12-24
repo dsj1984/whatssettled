@@ -1,0 +1,55 @@
+name: AIMer
+website: https://www.aimer-signature.org/
+category: Symmetric
+versions:
+  - version: v3.0
+    date: "2026-07-31"
+    programmes:
+      kpqc: selected
+    parametersets:
+      - name: AIMer-128f
+      - name: AIMer-128s
+      - name: AIMer-192f
+      - name: AIMer-192s
+      - name: AIMer-256f
+      - name: AIMer-256s
+  - version: v2.1
+    date: "2024-07-12"
+    parametersets:
+      - name: AIMer-128f
+      - name: AIMer-128s
+      - name: AIMer-192f
+      - name: AIMer-192s
+      - name: AIMer-256f
+      - name: AIMer-256s
+    broken: Note left out <a href="https://eprint.iacr.org/2026/2235">link</a> <a href="https://eprint.iacr.org/2026/903">link</a>
+  - version: v2.0
+    date: "2024-02-23"
+    programmes:
+      kpqc: round-2
+    parametersets:
+      - name: AIMer-128f
+      - name: AIMer-128s
+      - name: AIMer-192f
+      - name: AIMer-192s
+      - name: AIMer-256f
+      - name: AIMer-256s
+    broken: Note left out <a href="https://eprint.iacr.org/2026/2235">link</a> <a href="https://eprint.iacr.org/2026/903">link</a>
+  - version: v1.0
+    date: "2023-06-01"
+    programmes:
+      nist-onramp: round-1
+    parametersets:
+      - name: L5_PARAM4
+      - name: L3_PARAM4
+      - name: L1_PARAM4
+      - name: L5_PARAM3
+      - name: L3_PARAM3
+      - name: L5_PARAM2
+      - name: L1_PARAM3
+      - name: L3_PARAM2
+      - name: L5_PARAM1
+      - name: L3_PARAM1
+      - name: L1_PARAM2
+      - name: L1_PARAM1
+    warning: Note left out <a href="https://eprint.iacr.org/2023/1133">link</a> <a href="https://eprint.iacr.org/2023/1397">link</a>

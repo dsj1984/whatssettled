@@ -1,0 +1,685 @@
+{
+  "places": {
+    "2042877": "Memphis",
+    "2042894": "Nile",
+    "2042921": "Thebes",
+    "2044223": "Europe",
+    "2065659": "Osteuropa",
+    "2066109": "Republic of Albania",
+    "2066443": "Bulgaria",
+    "2070079": "Greece",
+    "2070247": "Kykládes",
+    "2086499": "Syria",
+    "2096803": "Palestine",
+    "2179802": "Kreta",
+    "2277479": "Levant",
+    "2283126": "Anatolia",
+    "2283169": "Lebanon",
+    "2296218": "Amarna",
+    "2296349": "Macedonia",
+    "2359745": "Cyprus",
+    "2359911": "Hellenistic World",
+    "2359917": "Islamic World",
+    "2379494": "Mainland Greece",
+    "2414100": "Metropolitan France",
+    "2751681": "Sawad"
+  },
+  "total": 30,
+  "results": [
+    {
+      "resource": {
+        "id": "zEVOuscYnzzn",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Iron IIA"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-1000",
+              "notAfter": "-900"
+            },
+            "end": {
+              "notBefore": "-925",
+              "notAfter": "-800"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2277479"]
+      }
+    },
+    {
+      "resource": {
+        "id": "WdFT3FMp4unG",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Philia", "Philia Phase"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-2400",
+              "notAfter": "-2350"
+            },
+            "end": {
+              "at": "-2250"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2359745"]
+      }
+    },
+    {
+      "resource": {
+        "id": "mSrGeypeMHjw",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Klassik"],
+          "en": ["Classic"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-490",
+              "notAfter": "-480"
+            },
+            "end": {
+              "notBefore": "-330",
+              "notAfter": "-320"
+            }
+          }
+        ],
+        "hasCoreArea": [
+          "http://gazetteer.dainst.org/place/2070079",
+          "http://gazetteer.dainst.org/place/2283126",
+          "http://gazetteer.dainst.org/place/2066109",
+          "http://gazetteer.dainst.org/place/2296349",
+          "http://gazetteer.dainst.org/place/2066443"
+        ]
+      }
+    },
+    {
+      "resource": {
+        "id": "bj2sxjclftfw",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Neolithic", "New Stone Age"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-10000"
+            },
+            "end": {
+              "at": "-5300"
+            }
+          }
+        ],
+        "hasCoreArea": [
+          "http://gazetteer.dainst.org/place/2086499",
+          "http://gazetteer.dainst.org/place/2096803",
+          "http://gazetteer.dainst.org/place/2283169"
+        ]
+      }
+    },
+    {
+      "resource": {
+        "id": "K5glD8hjpaZB",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["18th dynasty"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-1550"
+            },
+            "end": {
+              "at": "-1295"
+            }
+          }
+        ],
+        "hasCoreArea": [
+          "http://gazetteer.dainst.org/place/2042921",
+          "http://gazetteer.dainst.org/place/2042877",
+          "http://gazetteer.dainst.org/place/2296218"
+        ]
+      }
+    },
+    {
+      "resource": {
+        "id": "U2tLV4i9BhSG",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Chalcolithic"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-4000",
+              "notAfter": "-3900"
+            },
+            "end": {
+              "notBefore": "-2500",
+              "notAfter": "-2400"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2359745"]
+      }
+    },
+    {
+      "resource": {
+        "id": "anG2pmK0097C",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Sh III B", "SH III B", "Späthelladisch III B"],
+          "en": ["LH III B", "Late Helladic III B"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-1330",
+              "notAfter": "-1315"
+            },
+            "end": {
+              "notBefore": "-1200",
+              "notAfter": "-1190"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2379494"]
+      }
+    },
+    {
+      "resource": {
+        "id": "fMQFPVKbYjdR",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Pre-Pottery Neolithic B", "PPNB"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-8500"
+            },
+            "end": {
+              "at": "-6500"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2277479"]
+      }
+    },
+    {
+      "resource": {
+        "id": "O9QbjsUYQyfh",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Hochhellenistisch"],
+          "en": ["Middle Hellenistic", "High Hellenistic"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-220"
+            },
+            "end": {
+              "at": "-150"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2359911"]
+      }
+    },
+    {
+      "resource": {
+        "id": "kf17V19w3CWv",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Erste Zwischenzeit"],
+          "en": ["First Intermediate Period"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2160"
+            },
+            "end": {
+              "at": "-2055"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2042894"]
+      }
+    },
+    {
+      "resource": {
+        "id": "2nlPhnxbsVmA",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Frühdynastische Zeit"],
+          "en": ["Early Dynastic Period"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-3000"
+            },
+            "end": {
+              "at": "-2686"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2042894"]
+      }
+    },
+    {
+      "resource": {
+        "id": "iSj6SwX4NZbO",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["2nd Dynasty"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2890"
+            },
+            "end": {
+              "at": "-2686"
+            }
+          }
+        ],
+        "hasCoreArea": ["https://gazetteer.dainst.org/place/2042894"]
+      }
+    },
+    {
+      "resource": {
+        "id": "4XeWN5lpQooL",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Fm II", "FM II", "Frühminoisch II"],
+          "en": ["EM II", "Early Minoan II"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2650"
+            },
+            "end": {
+              "at": "-2200"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2179802"]
+      }
+    },
+    {
+      "resource": {
+        "id": "rYh7ggsMyaSj",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Bronzezeit"],
+          "en": ["Bronze Age"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2500"
+            },
+            "end": {
+              "at": "-750"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2044223"]
+      }
+    },
+    {
+      "resource": {
+        "id": "ZpocwkvytUpd",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Sm II", "SM II", "LM II", "Spätminoisch II"],
+          "en": ["Late Minoan II"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-1460"
+            },
+            "end": {
+              "at": "-1410"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2179802"]
+      }
+    },
+    {
+      "resource": {
+        "id": "PF7xYowU4Yu0",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["MIddle Cypriot", "MC"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2000"
+            },
+            "end": {
+              "at": "-1700"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2359745"]
+      }
+    },
+    {
+      "resource": {
+        "id": "OhCEL9ryU4HL",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Sk I", "SK I", "Spätkykladisch I"],
+          "en": ["LC I", "Late Cycladic I"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-1700",
+              "notAfter": "-1675"
+            },
+            "end": {
+              "notBefore": "-1625",
+              "notAfter": "-1600"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2070247"]
+      }
+    },
+    {
+      "resource": {
+        "id": "jreQ1Jue2fms",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Aceramic Neolithic", "Cypro-PPN"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-9000"
+            },
+            "end": {
+              "at": "-5200"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2359745"]
+      }
+    },
+    {
+      "resource": {
+        "id": "p0qvojDBQkKo",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Mm II", "MM II", "Mittelminoisch II"],
+          "en": ["MM II", "Middle Minoan II"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-1850"
+            },
+            "end": {
+              "at": "-1700"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2179802"]
+      }
+    },
+    {
+      "resource": {
+        "id": "34BjTKmpEiVr",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Ceramic Neolithic"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-5200",
+              "notAfter": "-5000"
+            },
+            "end": {
+              "notBefore": "-4500",
+              "notAfter": "-4000"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2359745"]
+      }
+    },
+    {
+      "resource": {
+        "id": "P5Z5GW8eOMbY",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Sm III", "SM III", "LM III", "Spätminoisch III"],
+          "en": ["Late Minoan III"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-1410"
+            },
+            "end": {
+              "at": "-1050"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2179802"]
+      }
+    },
+    {
+      "resource": {
+        "id": "kn2zrUYdWAe8",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Altes Reich"],
+          "en": ["Old Kingdom"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2686"
+            },
+            "end": {
+              "at": "-2181"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2042894"]
+      }
+    },
+    {
+      "resource": {
+        "id": "TaEmPyLwffTK",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Early Dynastic III"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2600"
+            },
+            "end": {
+              "at": "-2350"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2751681"]
+      }
+    },
+    {
+      "resource": {
+        "id": "QJRW5c8hT4gE",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Jungpaläolithikum"],
+          "en": [
+            "Upper Palaeolithic",
+            "Upper Paleolithic ",
+            "Late Palaeolithic",
+            "Late Paleolithic "
+          ]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-35000"
+            },
+            "end": {
+              "at": "-10000"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2044223"]
+      }
+    },
+    {
+      "resource": {
+        "id": "3i1UvjawzQ73",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Sh I", "SH I", "Späthelladisch I"],
+          "en": ["LH I", "Late Helladic I"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "notBefore": "-1700",
+              "notAfter": "-1675"
+            },
+            "end": {
+              "notBefore": "-1635",
+              "notAfter": "-1600"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2379494"]
+      }
+    },
+    {
+      "resource": {
+        "id": "SueWBkmPorKb",
+        "provenance": "Chronontology",
+        "names": {
+          "fr": ["Br. moyen I", "Bronze moyen I"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-1580"
+            },
+            "end": {
+              "at": "-1420"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2414100"]
+      }
+    },
+    {
+      "resource": {
+        "id": "79lRnSqB0at0",
+        "provenance": "Chronontology",
+        "names": {
+          "fr": ["Br. final III", "Bronze final III"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-950"
+            },
+            "end": {
+              "at": "-800"
+            }
+          }
+        ],
+        "hasCoreArea": ["http://gazetteer.dainst.org/place/2414100"]
+      }
+    },
+    {
+      "resource": {
+        "id": "9UeeW0zC3jTh",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Ghassulian"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-4100"
+            },
+            "end": {
+              "at": "-3500"
+            }
+          }
+        ],
+        "hasCoreArea": []
+      }
+    },
+    {
+      "resource": {
+        "id": "I2ez2g61rEvF",
+        "provenance": "Chronontology",
+        "names": {
+          "en": ["Polada"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "-2400"
+            },
+            "end": {
+              "at": "-1400"
+            }
+          }
+        ],
+        "hasCoreArea": [
+          "http://gazetteer.dainst.org/place/2379542",
+          "http://gazetteer.dainst.org/place/2379491"
+        ]
+      }
+    },
+    {
+      "resource": {
+        "id": "xQrbdRW9y0Y3",
+        "provenance": "Chronontology",
+        "names": {
+          "de": ["Islamisch"],
+          "en": ["Islamic"]
+        },
+        "hasTimespan": [
+          {
+            "begin": {
+              "at": "634"
+            },
+            "end": {
+              "at": "present"
+            }
+          }
+        ],
+        "hasCoreArea": [
+          "http://gazetteer.dainst.org/place/2359917",
+          "http://gazetteer.dainst.org/place/2065659"
+        ]
+      }
+    }
+  ]
+}
