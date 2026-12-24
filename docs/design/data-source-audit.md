@@ -114,7 +114,7 @@ Three findings shape the design:
 
 **Important policy signal.** The repository README says erdosproblems.com stopped displaying statuses and solved tallies on 2026-10-06. The discussion behind that decision could not be read: the forum refuses automated access, and that was respected. A stored copy of [problem 1](https://www.erdosproblems.com/1), of unknown date, showed "open" where the YAML says disproved with a Lean proof.
 
-**Use:** YAML only. Link to the site, never fetch it, never quote its prose. Credit "Erdős problems database contributors". Follow its lead and publish no solved-count leaderboards.
+**Use:** YAML only. Link each status to the database's [interactive table](https://teorth.github.io/erdosproblems/), which shows it, and each problem to the site. Never fetch the site, never quote its prose. Credit "Erdős problems database contributors". Follow its lead and publish no solved-count leaderboards.
 
 **As built, 2026-12-24.** 4,114 records from 165 pages. Paging is by cursor. All entries are `registered`, and 16 carry the trust level `qualified`. The adapter walks everything once a day, because results change after they are published.
 

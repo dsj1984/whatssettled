@@ -34,6 +34,8 @@ const fieldsSchema = z.object({
   oeis: z.array(z.string()),
   prize: z.string().nullable(),
   status: z.string(),
+  /** Missing from versions saved before we kept it. */
+  table_row: z.int().positive().optional(),
 });
 
 /**
@@ -72,16 +74,27 @@ function parsePrize(text: string | null): { amount: number; currency: string } |
   return match && currency ? { amount: Number(match[2]), currency } : null;
 }
 
+/**
+ * The problem's own website stopped showing statuses on 2026-10-06, so a fact
+ * links to the database's table instead, opened at one problem. The table's
+ * search box also matches sequence numbers and comments, which would put other
+ * problems first. Pages of one row do not.
+ */
+function tableUrl(row: number | undefined): string {
+  const table = 'https://teorth.github.io/erdosproblems/';
+  return row === undefined ? table : `${table}?page=${row}&pageSize=1`;
+}
+
 function readEntries(body: string): unknown[] {
   return z.array(z.unknown()).parse(parseYaml(body));
 }
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
-    return readEntries(item.body).map((raw) => {
+    return readEntries(item.body).map((raw, index) => {
       const entry = entrySchema.parse(raw);
       return {
         native_id: entry.number,
@@ -100,6 +113,7 @@ export const adapter = defineAdapter({
           oeis: entry.oeis.filter((value) => /^A\d{6}$/.test(value)),
           prize: entry.prize === undefined || entry.prize === 'no' ? null : entry.prize,
           status: entry.status.state,
+          table_row: index + 1,
           tags: entry.tags,
         },
         locator: { commit: item.context.commit ?? null },
@@ -111,6 +125,7 @@ export const adapter = defineAdapter({
     const fields = fieldsSchema.parse(record.fields);
     const key = record.native_id;
     const prize = parsePrize(fields.prize);
+    const source_url = tableUrl(fields.table_row);
     const hasLeanProof = readStatus(FORMAL_STATES, fields.formal_state);
     const informal = readStatus(POSITIONS, fields.informal_state);
     const isClaimed = hasLeanProof && AWAITING_A_READER.has(fields.informal_state);
@@ -136,13 +151,11 @@ export const adapter = defineAdapter({
           tier: 'formal',
           value: isClaimed ? 'claimed' : informal,
           original_word: fields.status,
-          source_url: record.url,
+          source_url,
           asserted_at: (isClaimed ? fields.formal_updated : null) ?? fields.informal_updated,
         },
       ],
-      prizes: prize
-        ? [{ statement_key: key, name: 'Erdős prize', ...prize, source_url: record.url }]
-        : [],
+      prizes: prize ? [{ statement_key: key, name: 'Erdős prize', ...prize, source_url }] : [],
       refs: [
         { scheme: 'erdos', value: key, relation: 'same' },
         ...fields.oeis.map((value) => ({ scheme: 'oeis', value, relation: 'cites' }) as const),

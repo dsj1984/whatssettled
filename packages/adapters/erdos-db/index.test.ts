@@ -35,6 +35,14 @@ describe('erdos-db', () => {
     });
   });
 
+  it('links facts to the page that shows the status, and the record to its home page', () => {
+    // The third problem of the fixture is number 4.
+    const url = 'https://teorth.github.io/erdosproblems/?page=3&pageSize=1';
+    expect(facts.get('4')?.positions[0]?.source_url).toBe(url);
+    expect(facts.get('4')?.prizes[0]?.source_url).toBe(url);
+    expect(readItem(adapter, item)[2]?.url).toBe('https://www.erdosproblems.com/4');
+  });
+
   it('reads "open (Lean)" as a proof that waits for a reader, and links the proof', () => {
     const third = facts.get('3');
     expect(third?.positions[0]).toMatchObject({
