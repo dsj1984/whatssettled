@@ -1327,7 +1327,7 @@ Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has 
 | **4. Computing and AI** | Computer science, AI capability claims | Do outside runs match the claimed score? | Epoch AI | `computational` | 5 |
 | **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, the cancer biology and Brazilian repeat projects, Conservation Evidence | `empirical` | 6 |
 | **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
-| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | IPCC statements through ClimateX. A second source is needed | `empirical` | 5 |
+| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | The Fifth US National Climate Assessment, and the IPCC's risk diagrams | `empirical` | 5 |
 | **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | ClinicalTrials.gov by lookup, FORRT | `empirical` | 6 |
 | **9. Humanities and nearby areas** | Arts and humanities, starting with archaeology and history of science. Cryptography and verified software | Who argues what, on which evidence? | None found. Needs partners | `interpretive` | 5 |
 
@@ -1347,7 +1347,14 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
-**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Risk: only one source is known, so the gate is not met today.
+**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Two sources are built: 70 statements of the [Fifth US National Climate Assessment](https://nca5.climate.us/) and 98 climate risks from the [IPCC's risk diagrams](https://climrisk.org/cree/), of which five show how five reports in a row rated them. Both are finished reports, so nothing needs regular attention. Next: the European Commission's [evidence library on farming](https://www.nature.com/articles/s41597-024-03682-6), whose site is closed until January 2027. Rules:
+
+- An assessment's rating is not a check. It gets positions of its own, by low, medium or high confidence, and never `confirmed`. The page shows the original words.
+- A statement with several ratings counts as its least sure part.
+- The page of a climate risk is about the step from moderate to high risk. It takes the rating of the newest report and lists the older ones.
+- Statements about health wait for the rules of medicine. Statements about society, energy and policy are not read.
+- The US statements were picked once, by reading every rated sentence in 20 chapters. A key message is written as a paragraph, and most of its sentences make no sense alone.
+- The text of the IPCC is not stored, because its [terms](https://www.ipcc.ch/copyright/) allow only short excerpts. This rules out ClimateX, which copies 8,094 statements.
 
 **Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply.
 
