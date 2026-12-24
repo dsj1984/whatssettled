@@ -9,6 +9,8 @@ const featured = z.strictObject({
   /** Replaces the title of the source. */
   title: z.string().min(1).optional(),
   aliases: z.array(z.string().min(1)).default([]),
+  /** Labels by Lean name, in the order readers should see them. The rest follow. */
+  statements: z.record(z.string(), z.string().min(1)).default({}),
 });
 export type Featured = z.output<typeof featured>;
 

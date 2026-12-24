@@ -9,6 +9,8 @@
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": true },
+  // Pull request previews need this block. It adds nothing to the settings here.
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",

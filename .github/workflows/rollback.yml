@@ -1,0 +1,51 @@
+# Puts an earlier version of the site back at once. The next deploy replaces it,
+# so fix the cause too. See docs/runbooks/deploy-and-roll-back.md
+name: Roll back
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version ID to go back to. Empty means the previous one
+        type: string
+
+# Never while a deploy is running.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  rollback:
+    name: Roll back
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: production
+    env:
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - run: pnpm install --frozen-lockfile
+      - name: Roll back
+        working-directory: apps/site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VERSION: ${{ inputs.version }}
+          ACTOR: ${{ github.actor }}
+        run: >-
+          pnpm exec wrangler rollback ${VERSION:+"$VERSION"} --yes
+          --message "Rolled back by $ACTOR"
+      - name: Check the live site
+        env:
+          # At launch this becomes https://whatssettled.com
+          SITE: https://whatssettled.dsj1984.workers.dev
+        run: node apps/site/scripts/smoke.ts "$SITE"

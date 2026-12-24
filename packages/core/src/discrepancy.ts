@@ -181,7 +181,12 @@ export function deriveDiscrepancies(dataset: Dataset, now: string): Discrepancy[
       });
     }
   }
+  const claims = new Set(dataset.claims.map((claim) => claim.id));
+  const exists = (reference: string | null) =>
+    reference === null || sourceOf.has(reference) || claims.has(reference);
   for (const row of previous.values()) {
+    // It rested on a match that was taken back, so it never was a disagreement.
+    if (!exists(row.left_position) || !exists(row.right_ref)) continue;
     if (!result.has(row.id)) result.set(row.id, { ...row, closed_at: row.closed_at ?? now });
   }
   return [...result.values()];

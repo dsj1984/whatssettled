@@ -33,11 +33,12 @@ export function matchEntry(
     const rule = entry.sourceId === NUMBER_ANCHOR ? 'A4' : 'A1';
     return own ? { statementId: own, rule } : null;
   }
+  // A shared Lean name is only proof for a copy and for a reference a person wrote.
   const name = sameRef(entry, 'lean-decl');
-  if (name !== null && entry.record.derived_from === `${FORMAL_ANCHOR}:${name}`) {
-    const copied = statementOf.get(entry.record.derived_from);
-    if (copied) return { statementId: copied, rule: 'A2' };
-  }
+  const formal = name === null ? undefined : `${FORMAL_ANCHOR}:${name}`;
+  const named = statementOf.get(formal ?? '');
+  if (named && entry.record.derived_from === formal) return { statementId: named, rule: 'A2' };
+  if (named && entry.curated) return { statementId: named, rule: 'curated' };
   const number = sameRef(entry, 'erdos');
   const numbered = number === null ? undefined : statementOfNumber.get(number);
   if (numbered) return { statementId: numbered, rule: 'A4' };
@@ -91,6 +92,15 @@ export class PositionHistory {
     if (!upstream || verdict === null || verdict === 'claimed') return null;
     const repeated = upstream.findLast((row) => verdictOf(row.value) === verdict);
     return (repeated ?? (verdict === 'open' ? upstream.at(-1) : undefined))?.id ?? null;
+  }
+
+  /**
+   * Takes back what an entry was recorded as saying, once it turns out to be about
+   * something else. That was our mistake, so it is no part of the source's history.
+   */
+  forget(record: string): void {
+    for (const { id } of this.#ofRecord.get(record) ?? []) this.#rows.delete(id);
+    this.#ofRecord.delete(record);
   }
 
   /** Adds a row if the source says something new. Upstream entries must come first. */

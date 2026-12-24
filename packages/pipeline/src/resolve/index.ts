@@ -74,6 +74,7 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
     const match = matchEntry(entry, resolved, answers);
     if (match) attach(entry, match);
     else {
+      history.forget(entry.id);
       unattached.push(entry);
       unmatched[entry.sourceId] = (unmatched[entry.sourceId] ?? 0) + 1;
     }

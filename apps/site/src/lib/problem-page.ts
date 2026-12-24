@@ -104,6 +104,8 @@ export interface ProblemPage {
   question: string | null;
   claimed: { label: string | null; text: Rich }[];
   open: { label: string | null; text: Rich }[];
+  /** A variant or part that the first screen leaves out is open. */
+  openElsewhere: boolean;
   glance: { title: string; items: GlanceItem[] } | null;
   contested: boolean;
   differ: DifferNote[];
@@ -434,6 +436,9 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     question: explanation?.body_json.one_line.text ?? null,
     claimed: column(false),
     open: column(true),
+    openElsewhere: statements.some(
+      (s) => !lead.includes(s) && isOpen(headlineOf(index, s).headline_rule),
+    ),
     glance:
       shown && shownClaim
         ? {

@@ -19,7 +19,8 @@ describe('the disagreement list', () => {
       'prize_lag',
       'stale_copy',
     ]);
-    expect(all[7]?.problemId).toMatch(/^P10/);
+    expect(all[7]?.type.id).toBe('review_pending');
+    expect(all[8]?.problemId).toMatch(/^P10/);
   });
 
   it('names the original and its copy as one side', () => {
@@ -42,6 +43,12 @@ describe('the disagreement list', () => {
     expect(richToText(find('P8', 'stale_copy')?.left ?? [])).toBe(
       'Left to Solve says open. It copied Formal Conjectures at version 9097e2f.',
     );
+  });
+
+  it('keeps "open" in view when a source has a proof it has not accepted', () => {
+    const pending = find('P905', 'review_pending');
+    expect(richToText(pending?.left ?? [])).toMatch(/ says open, with a claim noted\.$/);
+    expect(richToText(pending?.right ?? [])).toBe('Formal Conjectures says proved.');
   });
 
   it('folds a large batch of stale copies and leaves the rest', () => {

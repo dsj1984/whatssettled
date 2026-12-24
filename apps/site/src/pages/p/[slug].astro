@@ -32,7 +32,13 @@ const description = page.question
   : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
 const columns = [
   { title: 'Claimed and checked', rows: page.claimed, empty: 'Nothing yet, as far as we know.' },
-  { title: 'Still open', rows: page.open, empty: 'No part that we list is open.' },
+  {
+    title: 'Still open',
+    rows: page.open,
+    empty: page.openElsewhere
+      ? 'Not the main part. Some other versions are open. They are listed below.'
+      : 'No part that we list is open.',
+  },
 ];
 const terms = searchTerms(index, problem);
 const searchItem: SearchItem = {

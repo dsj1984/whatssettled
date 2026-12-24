@@ -27,13 +27,25 @@ flowchart LR
 | Folder | Responsibility | May import |
 | --- | --- | --- |
 | `packages/core` | Row types, status words, IDs, headline rules, reading and writing the record | Nothing here |
+| `packages/adapter-kit` | What every source adapter is built from: fetching, manifests, facts, guards | `core` |
+| `packages/adapters` | One folder for each source | `adapter-kit`, `core` |
+| `packages/pipeline` | The steps of a run: read the sources, match, derive | `core`, `adapter-kit`, `adapters` |
 | `packages/db` | Builds the SQLite file and reads it back | `core` |
 | `packages/explain` | Writes the plain-language explanations with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
 | `apps/site` | Pages, and the Worker for what files cannot do | `core`, `db` at build time only |
 | `apps/redirects` | Sends the other domains to the main one | Nothing here |
 
-Ingestion, in `packages/adapter-kit`, `packages/adapters` and
-`packages/pipeline`, is being built. It uses `core` and never `db`.
+## A run
+
+Each step is a command that reads and writes the data repository, so any of them
+can be repeated alone. A repeat with nothing new changes no file.
+
+1. `pnpm ingest` fetches the sources and saves entries that changed.
+2. `pnpm resolve` decides which entries are about the same statement, gives out
+   IDs and writes down what each source says. It works from saved entries and
+   fetches nothing. The rules are in [SPEC 3.6](design/SPEC.md#36-identity-resolution).
+3. `pnpm derive` computes the disagreements, then the headlines, then what
+   changed since the last run ([SPEC 3.7](design/SPEC.md#37-discrepancies)).
 
 ## Boundaries that matter
 
@@ -41,8 +53,10 @@ Ingestion, in `packages/adapter-kit`, `packages/adapters` and
 - **Rows are checked at the edge.** `RecordStore` validates every row it reads or
   writes, so the code behind it can trust what it gets. References between rows
   and words that depend on the field are checked when the database is built.
+- **Matching never guesses.** Only an identifier joins two entries. A similar title
+  is a question for a person, in a queue of at most 25 that may stay unanswered.
 - **Status is computed in one place.** `deriveStatuses` in `packages/core` turns
-  evidence into headlines. Pages and the API show the result and decide nothing.
+  evidence into headlines, and `deriveDiscrepancies` finds the disagreements. Pages and the API show the result and decide nothing.
 - **Explanations hold no status.** `packages/explain` never puts it in the text,
   so a new proof cannot make a text false. Its texts are data like any other: the
   site does not know how they were made.

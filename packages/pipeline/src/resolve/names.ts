@@ -15,16 +15,22 @@ export function cleanTitle(title: string): string {
     .trim();
 }
 
+/** Lean names use underscores and capitals where people put spaces. */
 function words(name: string): string {
-  return name.replace(/_+/g, ' ').replace(/\s+/g, ' ').trim();
+  return name
+    .replace(/_+/g, ' ')
+    .replace(/(?<=[a-z])(?=[A-Z])/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
 /** What readers see for one statement of a problem, from its Lean name. */
 export function labelOf(leanName: string, role: string, onlyMain: boolean): string {
+  if (role === 'main' && onlyMain) return 'Main statement';
   const marker = role === 'variant' ? '.variants.' : '.parts.';
   const at = leanName.indexOf(marker);
   if (role === 'main' || at === -1) {
-    return onlyMain ? 'Main statement' : words(leanName.split('.').at(-1) ?? leanName);
+    return capitalize(words(leanName.split('.').at(-1) ?? leanName));
   }
   const rest = leanName
     .slice(at + marker.length)
@@ -33,6 +39,24 @@ export function labelOf(leanName: string, role: string, onlyMain: boolean): stri
     .map(words)
     .join(', ');
   return role === 'variant' ? `Variant: ${rest}` : `Part ${rest}`;
+}
+
+function capitalize(text: string): string {
+  return text.slice(0, 1).toUpperCase() + text.slice(1);
+}
+
+/** Adds the namespace to labels that would otherwise be the same, such as two weak forms. */
+export function distinctLabels(
+  items: readonly { readonly name: string; readonly label: string }[],
+): string[] {
+  return items.map(({ name, label }) => {
+    if (items.filter((other) => other.label === label).length === 1) return label;
+    const namespace = name
+      .replace(/\.(?:parts|variants)\..*$/, '.')
+      .split('.')
+      .at(-2);
+    return namespace ? `${label} (${words(namespace)})` : label;
+  });
 }
 
 const ROLE_ORDER = ['main', 'part', 'variant', 'special_case', 'generalization'];

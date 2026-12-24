@@ -1,4 +1,4 @@
-import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
+import { compareText, problemPath, SITE_ORIGIN } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { type MatchAnswer, saveAnswer } from './curation.ts';
 
@@ -14,9 +14,11 @@ export async function showQueue(store: RecordStore): Promise<string> {
   );
   const statements = new Map((await store.read('statements')).map((row) => [row.id, row]));
   const problems = new Map((await store.read('problems')).map((row) => [row.id, row]));
-  const bodies = new Map(
-    (await store.read('statement_versions')).map((row) => [row.statement_id, row.body]),
+  // The newest wording comes last, so it is the one that stays.
+  const versions = (await store.read('statement_versions')).toSorted((a, b) =>
+    compareText(a.created_at, b.created_at),
   );
+  const bodies = new Map(versions.map((row) => [row.statement_id, row.body]));
   const items = queued.map((row) => {
     const problem = problems.get(statements.get(row.right_ref)?.problem_id ?? '');
     const body = (bodies.get(row.right_ref) ?? '').split('\n').slice(0, BODY_LINES);

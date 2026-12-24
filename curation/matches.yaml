@@ -1,3 +1,8 @@
 # Answers to possible matches, one for each pair, written by `pnpm queue`. `same`
 # attaches the entry to the statement. `variant` and `different` keep them apart.
-# Nothing that is answered here is asked again.
+# Nothing that is answered here is asked again. An example:
+#
+# - record: "left-to-solve:wp-woodall-s-conjecture"
+#   statement: S6123
+#   answer: same
+#   on: '2026-12-24'

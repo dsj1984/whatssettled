@@ -18,7 +18,8 @@ import {
   roleIn,
   wordingHash,
 } from './groups.ts';
-import { cleanTitle, compareStatements, labelOf } from './names.ts';
+import { cleanTitle, compareStatements, distinctLabels, labelOf } from './names.ts';
+import { plainMath } from './plain-math.ts';
 import { subjectOf, subjectOfTag } from './subjects.ts';
 
 const ROOT_FIELD: Row<'fields'> = {
@@ -63,18 +64,32 @@ interface Item {
   readonly entry: Entry;
   readonly name: string;
   readonly role: Row<'statements'>['role'];
+  readonly label: string;
 }
 
-function itemsOf({ number, formal }: Group): Item[] {
+/** In the order of the page. The curation file can name and order those of a featured problem. */
+function itemsOf({ number, formal }: Group, choice: Featured | undefined): Item[] {
   const present = formal.filter((entry) => !entry.gone);
   const hasWhole = present.some((entry) => isWholeProblem(entry, number));
-  return present
+  const items = present
     .map((entry) => ({
       entry,
       name: entry.record.native_id,
       role: isWholeProblem(entry, number) ? 'main' : roleIn(entry, number, hasWhole),
     }))
     .sort(compareStatements);
+  const onlyMain = items.filter(({ role }) => role === 'main').length === 1;
+  const labels = distinctLabels(
+    items.map(({ name, role }) => ({ name, label: labelOf(name, role, onlyMain) })),
+  );
+  const chosen = Object.keys(choice?.statements ?? {});
+  const place = (name: string) => (chosen.includes(name) ? chosen.indexOf(name) : chosen.length);
+  return items
+    .map((item, index) => ({
+      ...item,
+      label: choice?.statements[item.name] ?? labels[index] ?? item.name,
+    }))
+    .sort((a, b) => place(a.name) - place(b.name));
 }
 
 /** The rows as they are rebuilt, one group at a time. */
@@ -118,13 +133,23 @@ class ProblemBuilder {
   }
 
   add(group: Group): void {
-    const items = itemsOf(group);
+    const rank = this.#rankOf(group);
+    const items = itemsOf(group, this.#featured[rank]);
     const statementIds = this.#knownStatements(group);
     const problemId = this.#problemIdOf(group, items, statementIds);
     if (problemId === null) return;
     this.#placeWhole(group, items, problemId);
     this.#placeItems(group, items, problemId, statementIds);
-    this.#describe(group, items, problemId);
+    this.#describe(group, items, problemId, rank);
+  }
+
+  /** Where the curation file lists this problem, or -1. */
+  #rankOf({ number, formal }: Group): number {
+    return this.#featured.findIndex(
+      ({ problem }) =>
+        (number !== null && problem === `erdos:${number}`) ||
+        formal.some((entry) => !entry.gone && entry.record.native_id === problem),
+    );
   }
 
   /** The IDs this group's formal entries had before, also under an older name. */
@@ -191,8 +216,7 @@ class ProblemBuilder {
     problemId: string,
     statementIds: ReadonlyMap<string, string>,
   ): void {
-    const onlyMain = items.filter(({ role }) => role === 'main').length === 1;
-    for (const [index, { entry, name, role }] of items.entries()) {
+    for (const [index, { entry, role, label }] of items.entries()) {
       const id = isWholeProblem(entry, number)
         ? this.#ledgers.statement.issue(`erdos:${number}`, this.#now)
         : (statementIds.get(entry.id) ?? this.#ledgers.statement.issue(entry.id, this.#now));
@@ -202,7 +226,7 @@ class ProblemBuilder {
         id,
         problem_id: problemId,
         role,
-        label: labelOf(name, role, onlyMain),
+        label,
         sort: index + 1,
         lifecycle: 'active',
         successor_id: null,
@@ -229,7 +253,7 @@ class ProblemBuilder {
       body: input.body,
       norm_hash,
       lean_name: input.lean_name,
-      context_json: input.context_json,
+      context_json: { ...input.context_json, url: entry.record.url },
       translates_id: null,
       source_record_version_id: entry.version.id,
       license_spdx: input.license_spdx,
@@ -238,15 +262,10 @@ class ProblemBuilder {
   }
 
   /** The title, the names it can be found by, and the subjects. */
-  #describe(group: Group, items: readonly Item[], problemId: string): void {
+  #describe(group: Group, items: readonly Item[], problemId: string, rank: number): void {
     const { number, numbered, formal } = group;
     const source = items.length > 0 ? formal.find((entry) => !entry.gone) : (numbered ?? formal[0]);
-    const original = cleanTitle(source?.record.title ?? '');
-    const rank = this.#featured.findIndex(
-      ({ problem }) =>
-        (number !== null && problem === `erdos:${number}`) ||
-        items.some(({ name }) => name === problem),
-    );
+    const original = plainMath(cleanTitle(source?.record.title ?? ''));
     const choice = this.#featured[rank];
     const title =
       choice?.title ??

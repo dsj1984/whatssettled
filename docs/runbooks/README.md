@@ -7,11 +7,12 @@ in the same pull request that adds the runbook.
 | --- | --- |
 | [A source needs attention](source-needs-attention.md) | An `alert` issue names a source that failed or was held |
 | [Add a source](add-a-source.md) | A new registry should be read automatically |
+| [Matches](matches.md) | Two entries were matched wrongly or not at all, a problem needs a better title, or you want to answer the review queue |
 | [Deploy and roll back](deploy-and-roll-back.md) | The site must be published again, or a bad version taken back |
 | [Explanations](explanations.md) | A plain-language text is wrong, was read by a person, or was not written |
 
 ## Expected next
 
-- Correct a wrong status or a wrong match
+- Correct a wrong status
 - Back up and restore the data
 - Rotate a credential

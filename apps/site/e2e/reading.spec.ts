@@ -57,6 +57,14 @@ test('a search with no match says that this proves nothing', async ({ page }) =>
   );
 });
 
+test('a reader can report an error with or without a GitHub account', async ({ page }) => {
+  await page.goto(PAGES.sources);
+  const report = page.getByRole('link', { name: 'Report an error' });
+  await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fsources$/);
+  await page.goto(PAGES.about);
+  await expect(page.locator('main a[href^="mailto:"]')).toBeVisible();
+});
+
 test.describe('without scripts', () => {
   test.use({ javaScriptEnabled: false });
 
