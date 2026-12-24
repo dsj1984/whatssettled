@@ -1,5 +1,7 @@
 export * from './dimensions.ts';
+export * from './evaluate-claim.ts';
 export * from './hash.ts';
+export * from './headline.ts';
 export * from './ids.ts';
 export * from './json.ts';
 export * from './ledger.ts';

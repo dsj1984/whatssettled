@@ -276,7 +276,19 @@ Then take the first matching rule, using the claim with the highest level:
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
 | H13 | Otherwise | Open. We know of no claimed proof. |
 
-If a discrepancy is open, append: "{N} source(s) still say {value}." The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
+If a discrepancy is open, append: "{N} source(s) still say {value}."
+
+Details the table leaves open, as built:
+
+- **Who is independent.** An AI system or tool counts with whoever runs it. A lab's own system cannot confirm the lab's claim.
+- **Disputes.** The claimants' own rebuttal is shown, but it does not settle a dispute that someone else raised.
+- **Failed checks.** When any check failed or found an issue, append: "A check has reported a problem." H8 then says "No passed check", and H6 leaves out "No named expert review yet" if a person has reviewed it.
+- **H1.** If the two claims were not both checked by computer, say "Each has passed a check."
+- **Partial claims.** "No live claim" in H10 and H11 means no live claim about the whole statement, so a partial result never hides that a source lists the statement as settled.
+- **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
+- **H10** names only sources that are `live` or `degraded`, and never a copy.
+
+The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
 
 The problem page headline is the list of its main statements' headlines. It is not combined into one.
 
