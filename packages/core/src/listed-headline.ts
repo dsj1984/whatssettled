@@ -26,6 +26,12 @@ const APPROVALS = [
   ['approved_early', 'E19', 'The trials that must confirm a benefit are not finished'],
 ] as const;
 
+/** What a reference work says about a question that is no longer open. */
+const SETTLED = [
+  ['discarded', 'E23', 'Discarded by science'],
+  ['solved_unspecified', 'E22', 'Settled'],
+] as const;
+
 function namesFor(listed: readonly Listed[], value: string): string[] {
   return [...new Set(listed.filter((each) => each.value === value).map(({ name }) => name))].sort();
 }
@@ -43,6 +49,13 @@ function inOwnWords(listed: readonly Listed[], order: readonly string[]): string
     .toSorted((a, b) => order.indexOf(a.value) - order.indexOf(b.value))
     .map(({ name, word }) => `${name} says “${word}”`);
   return `Sources disagree. ${quotes.join(', and ')}.`;
+}
+
+/** Null when no reference work says that the question is settled. */
+export function settledByLists(listed: readonly Listed[], rule: Headline['rule']): Headline | null {
+  const names = namesFor(listed, 'solved_unspecified');
+  if (names.length === 0) return null;
+  return { rule, text: `Settled, according to ${listNames(names)}.`, best_claim: null };
 }
 
 /**
@@ -84,6 +97,11 @@ export function listedHeadline({
     // The sentence already names who differs, so a second one would repeat it.
     const text = `Sources disagree. ${parts.join(', ')}, and ${last}.`;
     return { rule: 'E13', text, best_claim: null };
+  }
+  for (const [value, rule, settled] of SETTLED) {
+    if (by(value).length > 0) {
+      return headline(rule, `${settled}, according to ${listNames(by(value))}.`);
+    }
   }
   const [doubt] = doubts;
   if (said.includes('confirmed')) {

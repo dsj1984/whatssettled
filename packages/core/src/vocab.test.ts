@@ -11,7 +11,11 @@ describe('vocabulary', () => {
   });
 
   it('has no word for right or wrong about a view, or for safe about a scheme', () => {
-    expect(vocabularyFor('interpretive').positions).toEqual(['argued']);
+    expect(vocabularyFor('interpretive').positions).toEqual([
+      'argued',
+      // About a puzzle, such as how to read a script, and never about a view.
+      'solved_unspecified',
+    ]);
     expect(isPositionValue('security', 'safe')).toBe(false);
     expect(isPositionValue('security', 'proved')).toBe(false);
   });

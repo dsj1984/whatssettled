@@ -459,6 +459,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
 const OWN_PARTS: Readonly<Record<string, { name: string; field: string }>> = {
   security: { name: 'Security and privacy', field: '17' },
   systems: { name: 'Computer systems', field: '17' },
+  'general-physics': { name: 'General physics', field: '31' },
 };
 
 /**

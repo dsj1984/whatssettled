@@ -23,8 +23,8 @@ interface StatusKind {
 export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   settled: {
     mark: 'listed',
-    note: 'A source we name lists it as proved, disproved or solved, and none that we read differs',
-    rules: ['H16'],
+    note: 'A source we name lists it as proved, disproved, solved or given up, and none that we read differs',
+    rules: ['H16', 'E22', 'E23', 'C9', 'I5'],
   },
   conflicting: { mark: 'problem', note: 'Two checked claims with opposite results', rules: ['H1'] },
   disputed: {

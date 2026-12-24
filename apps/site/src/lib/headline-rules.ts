@@ -162,6 +162,11 @@ export const SECURITY_HEADLINE_TABLE = [
 /** The interpretive table of SPEC 4.11, for the dates of historical periods. */
 export const INTERPRETIVE_HEADLINE_TABLE = [
   {
+    rule: 'I5',
+    say: 'Settled, according to (source).',
+    when: 'A reference work lists it as solved, such as how to read a script',
+  },
+  {
     rule: 'I1',
     say: '(Number) sources differ. They put its (start or end) from (year) to (year)',
     when: 'Two of them are more than five years apart',
@@ -200,6 +205,16 @@ export const LISTED_HEADLINE_TABLE = [
     rule: 'E13',
     say: 'Sources disagree. (Source) says “(its words)”, and (source) says “(its words)”.',
     when: 'Two lists give answers that do not go together',
+  },
+  {
+    rule: 'E23',
+    say: 'Discarded by science, according to (source).',
+    when: 'A reference work lists it as a theory that was given up',
+  },
+  {
+    rule: 'E22',
+    say: 'Settled, according to (source).',
+    when: 'A reference work lists it as a puzzle that was solved',
   },
   {
     rule: 'E8',
@@ -266,6 +281,11 @@ export const COMPUTED_HEADLINE_TABLE = [
     rule: 'C7',
     say: 'Reported. The only checks we know of are by the people who reported it.',
     when: 'Nobody else has a check on record',
+  },
+  {
+    rule: 'C9',
+    say: 'Settled, according to (source).',
+    when: 'A reference work lists it as solved, and we hold no report of our own',
   },
   { rule: 'C8', say: 'Reported. We know of no outside check.', when: 'Nothing found' },
 ] as const;

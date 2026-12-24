@@ -459,6 +459,25 @@ Checked 2026-12-24.
 - **License:** CC BY-SA 4.0, which ours does not fit. Only facts are stored: names, people, years and links. `robots.txt` allows articles and forbids the API, so the article is read.
 - **Trap:** its lists of recent solutions name proofs that were announced weeks ago, some of them disputed or unchecked.
 
+## Settled questions outside mathematics
+
+Checked 2026-12-24. Wikipedia, CC BY-SA 4.0, so only names, people, years and links are stored.
+
+| Page | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [Unsolved problems in physics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics) | `solved-physics` | 17 puzzles solved in the past 30 years | It lists some answers within a year or so of their paper |
+| [Superseded theories in science](https://en.wikipedia.org/wiki/Superseded_theories_in_science) | `discarded-theories` | About 60 theories in biology, chemistry, physics, astronomy, geography, geology, psychology and medicine | Some entries are people, treatments or ideas still in use |
+| [Decipherment](https://en.wikipedia.org/wiki/Decipherment) | `deciphered-scripts` | 24 scripts, with who read them and when | Linear Elamite (2022) is still argued about |
+| [Solved game](https://en.wikipedia.org/wiki/Solved_game) | `solved-games` | 28 games | Othello is listed, and called contested in the same entry |
+
+**Nothing usable found:**
+
+- **Astronomy, chemistry, neuroscience, computer science, statistics, economics and fair division.** Wikipedia's lists of unsolved problems in these have no section for solved ones.
+- **Economics, business, decision sciences, social sciences, environment, agriculture, materials, neuroscience and pharmacology.** No list of settled questions was found. Their pages keep the status that repeat studies, assessments and registries give.
+- **Cryptography.** Its pages already say what is broken or approved.
+- **[Common misconceptions](https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics).** Each entry is a sentence without a name, and its text may not be copied under our license.
+- **Lists of prizes, such as the Nobel Prize.** A prize honors work and does not say that a question is settled.
+
 ## Read, and not used
 
 For quantum information, computing theory and mathematical physics, checked 2026-12-24:
