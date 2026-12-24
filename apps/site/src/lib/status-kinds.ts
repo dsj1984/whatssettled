@@ -187,6 +187,18 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   },
 };
 
+/** What each family means, by its slug. Browsers get it with the catalog. */
+export const FAMILY_NOTES: Readonly<Record<string, string>> = {
+  settled: 'A source we name lists it as settled, or the field has accepted it',
+  'held-up':
+    'Others checked it, or repeated it and got the same result, or lists of specialists agree',
+  open: 'No live claim of a full proof',
+  waiting: 'Someone reported it, and we know of no outside check yet',
+  disputed: 'Later checks or sources give different answers',
+  'did-not-hold-up': 'Others did not find it again, or it was refuted, broken or taken back',
+  'under-review': 'Experts keep judging it, and no single result settles it',
+};
+
 export function kindOf({ slug }: StatusGroup): StatusKind {
   const kind = STATUS_KINDS[slug];
   if (!kind) throw new Error(`STATUS_KINDS does not describe the status ${slug}`);

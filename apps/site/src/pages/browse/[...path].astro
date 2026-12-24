@@ -2,9 +2,11 @@
 import type { GetStaticPaths } from 'astro';
 import Explorer from '../../components/Explorer.astro';
 import Page from '../../layouts/Page.astro';
+import { areaOf } from '../../lib/areas.ts';
 import {
   activeProblems,
   type BrowseGroup,
+  familyGroups,
   fieldGroups,
   paginate,
   statusGroups,
@@ -21,7 +23,13 @@ export const getStaticPaths = (() => {
     filter: {},
     problems: activeProblems(index),
   };
-  const groups = [everything, ...fieldGroups(index), ...statusGroups(index), ...withGroups(index)];
+  const groups = [
+    everything,
+    ...fieldGroups(index),
+    ...familyGroups(index),
+    ...statusGroups(index),
+    ...withGroups(index),
+  ];
   return groups.flatMap((group) =>
     paginate(group.problems).map((slice) => ({
       params: {
@@ -43,6 +51,7 @@ const suffix = slice.page > 1 ? `, page ${slice.page}` : '';
     ? `Problems listed under “${group.name}”, with the evidence on record for each.`
     : 'Search every problem, or filter by field and by the evidence on record.'}
   section="browse"
+  area={areaOf(group.filter.field)?.slug}
   search={false}
 >
   <Explorer

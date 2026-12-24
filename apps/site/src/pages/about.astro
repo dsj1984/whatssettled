@@ -1,12 +1,13 @@
 ---
 import ContactEmail from '../components/ContactEmail.astro';
 import Page from '../layouts/Page.astro';
+import { INTRO_LINE } from '../lib/intro.ts';
 import { REPOSITORY, reportUrl } from '../lib/links.ts';
 ---
 <Page title="About | What’s Settled" description="Who runs What’s Settled, and what it is for.">
   <section class="prose">
     <h1>About</h1>
-    <p class="ask">What has been proved, what has only been claimed, and who checked.</p>
+    <p class="ask">{INTRO_LINE}</p>
     <p>
       AI systems now produce mathematical claims faster than people can review them. Registries
       record these claims in different ways and on different days. What’s Settled gives each problem

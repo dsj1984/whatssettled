@@ -1,9 +1,9 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
-import { siteInfo } from '../src/lib/dataset.ts';
 import { activeProblems } from '../src/lib/lists.ts';
 import { siteIndex } from '../src/lib/site-data.ts';
+import { siteInfo } from '../src/lib/site-info.ts';
 import { problemsAsFiles, problemView } from '../src/problem-pages/build.ts';
 import type { RenderProblem } from '../src/problem-pages/render.ts';
 import type { ProblemView } from '../src/problem-pages/stored.ts';

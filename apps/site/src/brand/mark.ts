@@ -2,10 +2,10 @@
 // that ends a proof. The curve is the question mark of STIX Two Text Semi-Bold,
 // so it matches the name beside it. Not a status mark, and it never stands for one.
 
-export const INK = '#17212b';
-export const INK_IN_THE_DARK = '#e8edf2';
+export const INK = '#101218';
+export const INK_IN_THE_DARK = '#eef0f5';
 export const PAPER = '#fff';
-const PAPER_IN_THE_DARK = '#12171d';
+const PAPER_IN_THE_DARK = '#0e1014';
 
 /** Everything here is drawn on a square this wide. */
 export const GRID = 32;

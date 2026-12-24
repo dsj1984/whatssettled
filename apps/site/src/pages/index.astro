@@ -1,81 +1,80 @@
 ---
-import { problemPath } from '@whatssettled/core';
 import DisagreementList from '../components/DisagreementList.astro';
 import SearchForm from '../components/SearchForm.astro';
 import WaitsPreview from '../components/WaitsPreview.astro';
-import { count, rowHtml, visibleFields } from '../explore/view.ts';
+import { cardHtml, count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { foldStaleCopies, listDisagreements } from '../lib/disagreements.ts';
-import { activeProblems, buildRow, fieldCounts, recentChanges } from '../lib/lists.ts';
+import { INTRO, INTRO_LINE } from '../lib/intro.ts';
+import { activeProblems, buildRow, recentChanges } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
+import { areaMenu } from '../lib/site-info.ts';
 
-const MOST_FIELDS = 12;
+const MOST_CARDS = 6;
+const MOST_FIELDS = 4;
+/** One or two from each area, so that the first cards show how much the site covers. */
+const STARTERS = ['P1584', 'P24657', 'P4344', 'P25428', 'P18652', 'P1580'];
 
 const index = siteIndex();
 const problems = activeProblems(index);
-const featured = problems.filter((p) => p.featured_rank !== null).slice(0, 6);
+const starters = [
+  ...STARTERS.flatMap((id) => problems.find((p) => p.id === id) ?? []),
+  ...problems.filter((p) => p.featured_rank !== null && !STARTERS.includes(p.id)),
+].slice(0, MOST_CARDS);
+const areas = areaMenu(index);
 const seen = new Set<string>();
 const disagreements = foldStaleCopies(index, listDisagreements(index))
   .shown.filter((d) => !seen.has(d.problemId) && seen.add(d.problemId))
   .slice(0, 3);
 const changes = recentChanges(index);
-const all = visibleFields(fieldCounts(index), null).map(({ field }) => field);
-const fields = all.slice(0, MOST_FIELDS);
-const largest = Math.max(1, ...fields.map((field) => field.count));
 ---
 <Page
   title="What’s Settled"
-  description="What has been proved, what has only been claimed, and who checked."
+  description={INTRO_LINE}
+  area="all"
   search={false}
 >
   <div class="hero">
-    <h1>What has been proved, what has only been claimed, and who checked.</h1>
+    <h1>{INTRO}</h1>
+    <p>{INTRO_LINE}</p>
     <SearchForm big />
-    {
-      featured.length > 0 && (
-        <p class="small dim">
-          Try{' '}
-          {featured.slice(0, 3).map((p, i, shown) => (
-            <>{i > 0 && (i === shown.length - 1 ? ' or ' : ', ')}<a href={problemPath(p)}>{p.title}</a></>
-          ))}
-        </p>
-      )
-    }
-    <p class="small dim">
-      Or see what is <a href="/browse/status/settled">settled</a> and what is <a href="/browse/status/open">open</a>
+    <p class="or">
+      Or see what is <a href="/browse/group/settled">settled</a>, <a href="/browse/group/open">open</a> and <a href="/browse/group/disputed">disputed</a>
     </p>
   </div>
-  {
-    featured.length > 0 && (
-      <section>
-        <div class="head">
-          <h2>Start with a famous one</h2>
-          <a href="/browse/with/an-explanation">All explained problems</a>
+  <section class="ways">
+    <h2 class="vh">Fields</h2>
+    {
+      areas.map((area) => (
+        <div class="way" data-area={area.slug}>
+          <span class="pattern" />
+          <h3>{area.name}</h3>
+          <ul>
+            {area.fields.slice(0, MOST_FIELDS).map((field) => (
+              <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
+            ))}
+          </ul>
+          {area.fields.length > MOST_FIELDS && (
+            <details>
+              <summary>{area.fields.length - MOST_FIELDS} more</summary>
+              <ul>
+                {area.fields.slice(MOST_FIELDS).map((field) => (
+                  <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
+                ))}
+              </ul>
+            </details>
+          )}
+          <p>{count(area.count)} problems</p>
         </div>
-        <ul class="cards" set:html={featured.map((p) => rowHtml(buildRow(index, p))).join('')} />
-      </section>
-    )
-  }
+      ))
+    }
+  </section>
   <section>
     <div class="head">
-      <h2>Explore by field</h2>
+      <h2>Start with one of these</h2>
       <a href="/browse">All {count(problems.length)} problems</a>
     </div>
-    <ul class="fields">
-      {
-        fields.map((field) => (
-          <li>
-            <a href={`/browse/field/${field.id}`}>
-              <span>{field.name}</span>
-              <span class="n">{count(field.count)}<span class="vh"> problems</span></span>
-              <svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true">
-                <rect width={Math.max(1, (100 * field.count) / largest)} height="1" />
-              </svg>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
+    <ul class="cards" set:html={starters.map((p) => cardHtml(buildRow(index, p))).join('')} />
   </section>
   <WaitsPreview />
   <section>

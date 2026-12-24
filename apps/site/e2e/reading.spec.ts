@@ -39,20 +39,35 @@ test('filters combine, share an address, and come off again', async ({ page }) =
   const status = page.getByRole('status').first();
   const before = await status.textContent();
   const filters = page.locator('#filters');
-  if (!(await filters.getAttribute('open').then((open) => open !== null))) {
-    await filters.locator('> summary').click();
-  }
-  await filters.getByRole('link', { name: 'Disputed', exact: true }).click();
-  await expect(page).toHaveURL('/browse?field=mathematics/number-theory&status=disputed');
+  await filters.getByRole('link', { name: 'Disputed or mixed' }).click();
+  await expect(page).toHaveURL('/browse?field=mathematics/number-theory&group=disputed');
   await expect(status).not.toHaveText(before ?? '');
   const both = (await status.textContent()) ?? '';
 
   await page.reload();
   await expect(status).toHaveText(both);
   await page.getByRole('link', { name: 'Remove filter: Number theory' }).click();
-  await expect(page).toHaveURL('/browse/status/disputed');
+  await expect(page).toHaveURL('/browse/group/disputed');
   await page.goBack();
   await expect(status).toHaveText(both);
+});
+
+test('the menu leads to every field, and the page takes the color of its area', async ({
+  page,
+}) => {
+  await page.goto(PAGES.about);
+  const menu = page.locator('#menu');
+  await menu.locator('summary').click();
+  await expect(menu.getByText('Mind and society')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(menu).not.toHaveAttribute('open');
+  await page.keyboard.press('Enter');
+  await menu.getByRole('link', { name: /^Psychology/ }).click();
+  await expect(page).toHaveURL(PAGES.findings);
+  await expect(page.locator('body')).toHaveAttribute('data-area', 'society');
+  await page.getByRole('link', { name: 'All fields' }).click();
+  await expect(page).toHaveURL('/browse');
+  await expect(page.locator('body')).not.toHaveAttribute('data-area');
 });
 
 test('typing on a list searches inside it', async ({ page }) => {
@@ -149,9 +164,6 @@ test.describe('without scripts', () => {
   test('each filter is a page of its own', async ({ page }) => {
     await page.goto('/browse');
     const filters = page.locator('#filters');
-    if (!(await filters.getByRole('link').first().isVisible())) {
-      await filters.locator('> summary').click();
-    }
     await filters.getByRole('link', { name: 'Has a prize' }).click();
     await expect(page).toHaveURL('/browse/with/a-prize');
     await expect(page.locator('#explore-rows li')).not.toHaveCount(0);

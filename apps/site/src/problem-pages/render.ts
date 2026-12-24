@@ -1,5 +1,5 @@
 import { createApp } from 'astro/app/entrypoint';
-import type { SiteInfo } from '../lib/dataset.ts';
+import type { SiteInfo } from '../lib/site-info.ts';
 import type { ProblemView } from './stored.ts';
 
 // The part of the Worker that Astro builds: the server entry point of the

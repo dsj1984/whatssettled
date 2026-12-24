@@ -16,6 +16,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/p/{id}-{slug}` | One problem, all levels of detail |
 | `/browse` | Every problem, with filters |
 | `/browse/field/{field}` | Problems in a field, such as `mathematics/number-theory` |
+| `/browse/group/{group}` | Problems in one of the seven groups of statuses, such as `held-up` |
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
 | `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize` or `an-explanation` |
 | `/disagreements` | Where sources differ |
@@ -34,7 +35,7 @@ reason with no entries has no page. A status always has one. A field includes th
 fields below it.
 
 A list has at most 50 pages as files. Combined filters, sorting and later pages use a
-query, and need JavaScript: `/browse?field=…&status=…&with=…&sort=…&page=…`. `/search`
+query, and need JavaScript: `/browse?field=…&group=…&status=…&with=…&sort=…&page=…`. `/search`
 takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
 
 `/sitemap.xml`, which lists `/sitemap/{n}.xml`, and `/robots.txt` are also built, and so

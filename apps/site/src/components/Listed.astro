@@ -25,7 +25,7 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
     </>
   )
 }
-<div class="glance" id={id}>
+<div class="glance stand" id={id}>
   <h2>Where it stands</h2>
   <p class="verdict"><StatusIcon slug={listed.status} /><span>{listed.headline}</span></p>
   <p class="small dim mt-3">
@@ -91,23 +91,15 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
   facts.length > 0 && (
     <section>
       <h2>Details</h2>
-      <table class="stack" role="table">
-        <caption>{says?.source ? `As given by ${says.source}` : 'What the sources add'}</caption>
-        <thead role="rowgroup">
-          <tr role="row">
-            <th role="columnheader" scope="col">Detail</th>
-            <th role="columnheader" scope="col">Value</th>
-          </tr>
-        </thead>
-        <tbody role="rowgroup">
-          {facts.map((fact) => (
-            <tr role="row">
-              <th role="rowheader" scope="row">{fact.name}</th>
-              <td role="cell" data-l="Value">{fact.url ? <a href={fact.url}>{fact.value}</a> : fact.value}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      <p class="small dim">{says?.source ? `As given by ${says.source}` : 'What the sources add'}</p>
+      <dl class="facts">
+        {facts.map((fact) => (
+          <div>
+            <dt>{fact.name}</dt>
+            <dd>{fact.url ? <a href={fact.url}>{fact.value}</a> : fact.value}</dd>
+          </div>
+        ))}
+      </dl>
     </section>
   )
 }

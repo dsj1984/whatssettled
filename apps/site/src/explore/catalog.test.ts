@@ -2,6 +2,7 @@ import { gunzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import {
   catalogEntries,
+  familyGroups,
   fieldCounts,
   fieldGroups,
   statusGroups,
@@ -14,7 +15,7 @@ import { Catalog } from './catalog.ts';
 import { COLUMNS, unpackColumns } from './files.ts';
 import { EVERYTHING, type ExploreState, PAGE_SIZE } from './state.ts';
 
-const fields = fieldCounts(states).map(({ id, name, parent }) => ({ id, name, parent }));
+const fields = fieldCounts(states).map(({ count, ...field }) => field);
 
 function serve(files: ReadonlyMap<string, string | Uint8Array>): Promise<Catalog> {
   return Catalog.open(async (path) => {
@@ -78,7 +79,12 @@ describe('search', () => {
 
 // The build and the browser filter with different code, so hold one to the other.
 describe('filters', () => {
-  const groups = [...fieldGroups(states), ...statusGroups(states), ...withGroups(states)];
+  const groups = [
+    ...fieldGroups(states),
+    ...familyGroups(states),
+    ...statusGroups(states),
+    ...withGroups(states),
+  ];
   it.each(groups.map((g) => [g.path, g] as const))('%s matches its page', async (_, group) => {
     const { total, rows } = await view(group.filter);
     expect(total).toBe(group.problems.length);
@@ -115,6 +121,8 @@ describe('a very large word list', () => {
         disagreement: false,
         fields: [],
         by: null,
+        area: null,
+        science: null,
         alsoCalled: [],
       },
       names: [`P${n}`],

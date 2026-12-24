@@ -1,6 +1,6 @@
 import { gzipSync } from 'node:zlib';
 import { compareText, normalizeAlias, shortHash } from '@whatssettled/core';
-import { STATUS_KINDS } from '../lib/status-kinds.ts';
+import { FAMILY_NOTES, STATUS_KINDS } from '../lib/status-kinds.ts';
 import {
   CATALOG,
   type CatalogMeta,
@@ -146,7 +146,10 @@ export function buildCatalogFiles(
     base,
     total: entries.length,
     fields,
-    notes: Object.fromEntries(Object.entries(STATUS_KINDS).map(([slug, { note }]) => [slug, note])),
+    notes: Object.fromEntries([
+      ...Object.entries(STATUS_KINDS).map(([slug, { note }]) => [slug, note]),
+      ...Object.entries(FAMILY_NOTES).map(([slug, note]) => [`group/${slug}`, note]),
+    ]),
     exactFiles: exact.length,
     split: words.split,
   };

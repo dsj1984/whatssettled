@@ -1,4 +1,5 @@
 import { normalizeAlias } from '@whatssettled/core/text';
+import type { AreaSlug } from '../lib/area-names.ts';
 
 // The catalog is a set of files that lets a browser search and filter every
 // problem without a server. This module is the format, shared by the code that
@@ -20,8 +21,8 @@ export interface CatalogMeta {
   /** The folder of the other files. */
   base: string;
   total: number;
-  fields: { id: string; name: string; parent: string | null }[];
-  /** What each status means, by its slug. */
+  fields: { id: string; name: string; parent: string | null; area: AreaSlug | null }[];
+  /** What each status means, by its slug, and each family, by `group/` and its slug. */
   notes: Record<string, string>;
   exactFiles: number;
   /** Two-letter starts with so many words that they are split by the third letter. */

@@ -3,14 +3,15 @@ import { type ExploreState, hrefOf, parseState, SORTS } from '../explore/state.t
 import {
   chipsHtml,
   count,
+  crumbHtml,
+  familyFacets,
   fieldFacets,
   pagerHtml,
   rowHtml,
   statusFacets,
   withFacets,
 } from '../explore/view.ts';
-import { STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
-import './filters.ts';
+import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
 
 // Turns the lists into one place to search and filter. The page arrives with its
 // list in place, so nothing loads until the reader asks for something else.
@@ -24,6 +25,8 @@ function element<T extends HTMLElement>(id: string): T {
 const root = element('explore');
 const title = element('explore-title');
 const note = element('explore-note');
+const crumb = element('explore-crumb');
+const families = element('facet-group');
 const input = element<HTMLInputElement>('q');
 const status = element('explore-count');
 const chips = element('explore-chips');
@@ -32,6 +35,12 @@ const rows = element('explore-rows');
 const empty = element('explore-empty');
 const failed = element('explore-failed');
 const pager = element('explore-pages');
+
+/** On a phone the families are one row that scrolls, so bring the chosen one into it. */
+function showChosen(): void {
+  const chosen = families.querySelector<HTMLElement>('[aria-current]');
+  if (chosen) families.scrollLeft = chosen.offsetLeft - families.offsetLeft - 16;
+}
 
 let catalog: Promise<Catalog> | undefined;
 let newest = 0;
@@ -44,9 +53,13 @@ function open(): Promise<Catalog> {
   return catalog;
 }
 
+const resultsFor = (q: string) => `Results for “${q}”`;
+
 function headingOf(state: ExploreState, { fields, notes }: Catalog['meta']) {
-  if (state.q) return { name: `Results for “${state.q}”`, text: '' };
-  const group = STATUS_GROUPS.find((g) => g.slug === state.status);
+  if (state.q) return { name: resultsFor(state.q), text: '' };
+  const group =
+    STATUS_GROUPS.find((g) => g.slug === state.status) ??
+    STATUS_FAMILIES.find((f) => f.slug === state.group);
   const names = [
     fields.find((f) => f.id === state.field)?.name,
     group?.name,
@@ -55,7 +68,7 @@ function headingOf(state: ExploreState, { fields, notes }: Catalog['meta']) {
   // Two filters make no good title. The chips below name them.
   if (names.length > 1) return { name: 'Problems', text: '' };
   const having = WITH_GROUPS.find((g) => state.with.includes(g.slug));
-  const text = (group && notes[group.slug]) ?? having?.note;
+  const text = (group && notes[state.group ? `group/${group.slug}` : group.slug]) ?? having?.note;
   return { name: names[0] ?? 'All problems', text: text ? `${text}.` : '' };
 }
 
@@ -91,6 +104,12 @@ async function show(url: URL): Promise<void> {
     const pages = pagerHtml(result.page, result.pages, (page) => hrefOf({ ...state, page }));
     pager.innerHTML = pages && `<nav aria-label="Pages">${pages}</nav>`;
     empty.hidden = result.total > 0 || state.q !== '';
+    const area = result.fields.find((f) => f.id === state.field)?.area;
+    if (area) document.body.dataset.area = area;
+    else delete document.body.dataset.area;
+    crumb.innerHTML = crumbHtml(state, result.fields);
+    families.innerHTML = familyFacets(state, result.emptyStatuses);
+    showChosen();
     element('facet-status').innerHTML = statusFacets(state, result.emptyStatuses);
     element('facet-with').innerHTML = withFacets(state);
     const more = root.querySelector<HTMLDetailsElement>('.more')?.open ?? false;
@@ -110,6 +129,7 @@ async function show(url: URL): Promise<void> {
     if (turn === newest) {
       root.removeAttribute('aria-busy');
       root.dataset.ready = '';
+      delete root.dataset.waiting;
     }
   }
 }
@@ -168,11 +188,14 @@ addEventListener('popstate', () => {
 });
 
 title.tabIndex = -1;
+showChosen();
 sort.closest('label')?.removeAttribute('hidden');
 input.value = new URLSearchParams(location.search).get('q') ?? '';
 // The file of a list already shows what a plain address asks for.
 if (location.search) {
   // It holds another list than the address asks for, so do not show that one meanwhile.
+  root.dataset.waiting = '';
+  if (input.value) title.textContent = resultsFor(input.value);
   rows.replaceChildren();
   pager.replaceChildren();
   status.textContent = '';

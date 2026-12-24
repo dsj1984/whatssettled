@@ -15,8 +15,8 @@ import {
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
 import { siteIndex } from '../../lib/site-data.ts';
-import { STATUS_GROUPS } from '../../lib/status-groups.ts';
-import { kindOf } from '../../lib/status-kinds.ts';
+import { STATUS_FAMILIES, STATUS_GROUPS } from '../../lib/status-groups.ts';
+import { FAMILY_NOTES, kindOf } from '../../lib/status-kinds.ts';
 
 /** Nothing here speaks of findings before the first one has a page. */
 const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
@@ -27,6 +27,10 @@ const groups = STATUS_GROUPS.filter((group) => {
   const { finding, tier } = kindOf(group);
   return tier ? tiers.has(tier) : hasFindings || hasResults || !finding;
 });
+const families = STATUS_FAMILIES.map((family) => ({
+  ...family,
+  shown: groups.filter(({ slug }) => family.groups.includes(slug)),
+})).filter(({ shown }) => shown.length > 0);
 ---
 <Page
   title="How it works | What’s Settled"
@@ -73,18 +77,26 @@ const groups = STATUS_GROUPS.filter((group) => {
       solved, and that no source we read says otherwise. We repeat its word and do not judge the proof.
     </p>
     <table class="stack" role="table">
-      <caption>Status words, settled first and then the strongest disagreement</caption>
+      <caption>Status words, in the seven groups of the filter</caption>
       <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
-      <tbody role="rowgroup">
-        {
-          groups.map((group) => (
+      {
+        families.map((family) => (
+          <tbody role="rowgroup">
             <tr role="row">
-              <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
-              <td role="cell">{kindOf(group).note}</td>
+              <th role="columnheader" scope="rowgroup" colspan="2">
+                <a href={`/browse/group/${family.slug}`}>{family.name}</a>
+                <span class="block small dim font-normal">{FAMILY_NOTES[family.slug]}</span>
+              </th>
             </tr>
-          ))
-        }
-      </tbody>
+            {family.shown.map((group) => (
+              <tr role="row">
+                <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
+                <td role="cell">{kindOf(group).note}</td>
+              </tr>
+            ))}
+          </tbody>
+        ))
+      }
     </table>
   </section>
   <section>

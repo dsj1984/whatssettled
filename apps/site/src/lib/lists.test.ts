@@ -11,8 +11,8 @@ import {
   statusGroups,
   withGroups,
 } from './lists.ts';
-import { STATUS_GROUPS } from './status-groups.ts';
-import { kindOf, STATUS_KINDS } from './status-kinds.ts';
+import { STATUS_FAMILIES, STATUS_GROUPS } from './status-groups.ts';
+import { FAMILY_NOTES, kindOf, STATUS_KINDS } from './status-kinds.ts';
 import { states } from './testing.ts';
 
 describe('browse groups', () => {
@@ -39,6 +39,12 @@ describe('browse groups', () => {
     expect(Object.keys(STATUS_KINDS)).toEqual(STATUS_GROUPS.map(({ slug }) => slug));
     // The catalog keeps them as the bits of a 32-bit number.
     expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32);
+  });
+
+  it('put every status in exactly one family', () => {
+    const slugs = STATUS_GROUPS.map(({ slug }) => slug);
+    expect(STATUS_FAMILIES.flatMap(({ groups }) => groups).toSorted()).toEqual(slugs.toSorted());
+    expect(Object.keys(FAMILY_NOTES)).toEqual(STATUS_FAMILIES.map(({ slug }) => slug));
   });
 
   it('name a prize once for a problem, however many parts it covers', () => {

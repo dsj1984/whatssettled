@@ -25,6 +25,7 @@ export const PAGES = {
   combined: '/browse?field=mathematics/number-theory&status=open',
   field: '/browse/field/mathematics/number-theory/2',
   status: '/browse/status/disputed',
+  family: '/browse/group/disputed',
   disagreements: '/disagreements',
   reason: '/disagreements/reason/different-versions',
   waits: '/waits',

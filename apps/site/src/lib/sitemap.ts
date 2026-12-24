@@ -1,6 +1,6 @@
 import { problemPath } from '@whatssettled/core';
 import type { SiteIndex } from './dataset.ts';
-import { activeProblems, fieldGroups, statusGroups, withGroups } from './lists.ts';
+import { activeProblems, familyGroups, fieldGroups, statusGroups, withGroups } from './lists.ts';
 
 /** The most that search engines read from one file is 50,000. */
 const ADDRESSES_PER_PART = 40_000;
@@ -18,9 +18,12 @@ export function sitemapParts(index: SiteIndex): string[][] {
     '/api',
     '/about',
     '/donate',
-    ...[...fieldGroups(index), ...statusGroups(index), ...withGroups(index)].map(
-      (group) => `/browse/${group.path}`,
-    ),
+    ...[
+      ...fieldGroups(index),
+      ...familyGroups(index),
+      ...statusGroups(index),
+      ...withGroups(index),
+    ].map((group) => `/browse/${group.path}`),
     ...activeProblems(index).map(problemPath),
   ];
   return Array.from({ length: Math.ceil(paths.length / ADDRESSES_PER_PART) }, (_, i) =>

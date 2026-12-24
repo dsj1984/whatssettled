@@ -13,6 +13,8 @@ describe('the address of a view', () => {
     [`/browse/field/${NUMBERS}`, { field: NUMBERS }],
     [`/browse/field/${NUMBERS}/3`, { field: NUMBERS, page: 3 }],
     ['/browse/status/open', { status: 'open' }],
+    ['/browse/group/held-up', { group: 'held-up' }],
+    [`/browse?field=${NUMBERS}&group=open`, { field: NUMBERS, group: 'open' }],
     ['/browse/with/a-prize/2', { with: ['a-prize'], page: 2 }],
     [`/browse?field=${NUMBERS}&status=open`, { field: NUMBERS, status: 'open' }],
     ['/browse?with=a-disagreement&with=a-prize', { with: ['a-disagreement', 'a-prize'] }],
