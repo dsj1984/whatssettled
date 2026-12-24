@@ -334,8 +334,7 @@ Read on 2026-12-24 for field phase 6. Counts are [measured].
 
 | Source | Adapter | Access and terms | What it gives |
 | --- | --- | --- | --- |
-| [Crystallography Open Database](https://www.crystallography.net/cod/) | `cod` | OPTIMADE interface, open to robots at one request in 5 seconds. [CC0](https://www.crystallography.net/cod/) | 151 of 535,261 structures are marked `retracted`, each with its own DOI. Crossref answered for 109 of them, and lists a retraction for every one |
-| [Best research-cell efficiencies](https://www.nlr.gov/pv/cell-efficiency), National Laboratory of the Rockies (formerly NREL) | `nlr-cells` | Excel file, open to robots. [Free to use and copy](https://www.nlr.gov/disclaimer) if the notice goes with every copy and the laboratory is credited. The notice also asks users to indemnify it | 567 measurements of 28 types of solar cell since 1976. 89 name no test center |
+| [Crystallography Open Database](https://www.crystallography.net/cod/) | `cod` | OPTIMADE interface, open to robots at one request in 5 seconds. [CC0](https://www.crystallography.net/cod/) | 151 of 535,261 structures are marked `retracted`, each with its own DOI. Crossref lists a retraction for the paper of every one |
 | [A-Lab](https://doi.org/10.1038/s41586-023-06734-w), a robot laboratory | `alab` | One table and one figure, copied once. CC BY 4.0 | 57 predicted compounds: 36 made, 4 unclear, 17 not made. Two of the 17 were made later with human help |
 | [Review of the A-Lab results](https://doi.org/10.1103/PRXEnergy.3.011002) | `alab-review` | One table, copied once. CC BY 4.0 | 36 compounds. It disputes 32 of them, 31 of which are still in the A-Lab paper |
 | [Arc-melting trials](https://arxiv.org/abs/2611.09671) | `arc-melting` | Two tables, copied once. CC BY 4.0 | 34 predicted compounds. 5 formed as predicted |
@@ -345,6 +344,7 @@ The four papers are finished, so their tables are files in this repository and n
 
 **Looked at and not used:**
 
+- **[Best research-cell efficiencies](https://www.nlr.gov/pv/cell-efficiency)**, National Laboratory of the Rockies (formerly NREL). An Excel file, open to robots, with 567 measurements of 28 types of solar cell since 1976. [Its terms](https://www.nlr.gov/disclaimer) allow copies that carry the whole notice, and ask users to indemnify the laboratory. The owner has yet to decide on that. Energy would also need a second source and 50 pages.
 - **[Materials Project](https://next-gen.materialsproject.org/)** has the flag that says whether a structure was ever made. Its open OPTIMADE interface leaves that flag out, and its own API needs a key from a personal account.
 - **[Repeat syntheses of 130 metal-organic frameworks](https://doi.org/10.1021/acs.jpcc.5c08003).** The article is CC BY, but the list that pairs each repeat with an original is [CC BY-NC](https://acs.figshare.com/articles/journal_contribution/Examination_of_Replicate_Syntheses_of_Metal_Organic_Frameworks_as_a_Window_into_Reproducibility_in_Materials_Chemistry/31061987).
 - **[FORRT](https://forrt.org/replication-hub/flora/)** has 13 papers whose first subject is engineering, energy or materials. Most are about walking, running or health.

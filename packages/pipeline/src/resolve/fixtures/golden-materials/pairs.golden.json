@@ -1,0 +1,602 @@
+[
+  {
+    "kind": "material",
+    "id": "mp-1228067",
+    "left": "Ba2ZrSnO6",
+    "right": "Ba2ZrSnO6"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1214664",
+    "left": "Ba6Na2Ta2V2O17",
+    "right": "Ba6Na2Ta2V2O17"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1214658",
+    "left": "Ba6Na2V2Sb2O17",
+    "right": "Ba6Na2V2Sb2O17"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1045787",
+    "left": "CaCo(PO3)4",
+    "right": "CaCo(PO3)4"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1040941",
+    "left": "CaFe2P2O9",
+    "right": "CaFe2P2O9"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1045779",
+    "left": "CaMn(PO3)4",
+    "right": "CaMn(PO3)4"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1045813",
+    "left": "CaNi(PO3)4",
+    "right": "CaNi(PO3)4"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1224890",
+    "left": "FeSb3Pb4O13",
+    "right": "FeSb3Pb4O13"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1224490",
+    "left": "Hf2Sb2Pb4O13",
+    "right": "Hf2Sb2Pb4O13"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1223746",
+    "left": "InSb3Pb4O13",
+    "right": "InSb3Pb4O13"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1224541",
+    "left": "K2TiCr(PO4)3",
+    "right": "K2TiCr(PO4)3"
+  },
+  {
+    "kind": "material",
+    "id": "mp-532755",
+    "left": "K4MgFe3(PO4)5",
+    "right": "K4MgFe3(PO4)5"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1224290",
+    "left": "K4TiSn3(PO5)4",
+    "right": "K4TiSn3(PO5)4"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1523149",
+    "left": "KBaPrWO6",
+    "right": "KBaPrWO6"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1016190",
+    "left": "KMn3O6",
+    "right": "KMn3O6"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1223429",
+    "left": "KNaP6(PbO3)8",
+    "right": "KNaP6(PbO3)8"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1211611",
+    "left": "KNaTi2(PO5)2",
+    "right": "KNaTi2(PO5)2"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1223421",
+    "left": "KPr9(Si3O13)2",
+    "right": "KPr9(Si3O13)2"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1222170",
+    "left": "Mg3MnNi3O8",
+    "right": "Mg3MnNi3O8"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1099253",
+    "left": "Mg3NiO4",
+    "right": "Mg3NiO4"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1041741",
+    "left": "MgCuP2O7",
+    "right": "MgCuP2O7"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1045786",
+    "left": "MgNi(PO3)4",
+    "right": "MgNi(PO3)4"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1221952",
+    "left": "MgTi2NiO6",
+    "right": "MgTi2NiO6"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1222070",
+    "left": "MgTi4(PO4)6",
+    "right": "MgTi4(PO4)6"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1222158",
+    "left": "MgV4Cu3O14",
+    "right": "MgV4Cu3O14"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1210613",
+    "left": "Mn2VPO7",
+    "right": "Mn2VPO7"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1222033",
+    "left": "Mn4Zn3(NiO6)2",
+    "right": "Mn4Zn3(NiO6)2"
+  },
+  {
+    "kind": "material",
+    "id": "mp-996995",
+    "left": "MnAgO2",
+    "right": "MnAgO2"
+  },
+  {
+    "kind": "material",
+    "id": "mp-725491",
+    "left": "Na3Ca18Fe(PO4)14",
+    "right": "Na3Ca18Fe(PO4)14"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1173791",
+    "left": "Na7Mg7Fe5(PO4)12",
+    "right": "Na7Mg7Fe5(PO4)12"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1221075",
+    "left": "NaCaMgFe(SiO3)4",
+    "right": "NaCaMgFe(SiO3)4"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1173592",
+    "left": "NaMnFe(PO4)2",
+    "right": "NaMnFe(PO4)2"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1219056",
+    "left": "Sn2Sb2Pb4O13",
+    "right": "Sn2Sb2Pb4O13"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1207946",
+    "left": "Y3In2Ga3O12",
+    "right": "Y3In2Ga3O12"
+  },
+  {
+    "kind": "material",
+    "id": "mp-1215826",
+    "left": "Zr2Sb2Pb4O13",
+    "right": "Zr2Sb2Pb4O13"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807022593",
+    "left": "2,6-Dimethoxybenzohydrazide",
+    "right": "2,6-Dimethoxybenzohydrazide"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807053494",
+    "left": "<i>catena</i>-Poly[[(acetato-κ<i>O</i>)(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')cobalt(II)]-μ-acetato-κ^2^<i>O</i>:<i>O</i>']",
+    "right": "<i>catena</i> -Poly[[(acetato-κ <i>O</i> )(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)cobalt(II)]-μ-acetato-κ <sup>2</sup> <i>O</i> : <i>O</i> ′]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807065361",
+    "left": "Oxalatobis(propane-1,3-diamine)manganese(II) chloride monohydrate",
+    "right": "Oxalatobis(propane-1,3-diamine)manganese(II) chloride monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536808010507",
+    "left": "Diaquabis(pyridine-2-carboxylato-κ^2^<i>N</i>,<i>O</i>)cobalt(II)",
+    "right": "Diaquabis(pyridine-2-carboxylato-κ<sup>2</sup><i>N</i>,<i>O</i>)cobalt(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807042122",
+    "left": "<i>catena</i>-Poly[[(2,2'-bipyridine-κ^2^<i>N</i>,<i>N</i>')iron(II)]-μ-5-carboxy-4-carboxylatoimidazol-1-ido-κ^4^<i>N</i>^3^,<i>O</i>^4^:<i>N</i>^1^,<i>O</i>^5^]",
+    "right": "<i>catena</i> -Poly[[(2,2′-bipyridine-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)iron(II)]-μ-5-carboxy-4-carboxylatoimidazol-1-ido-κ <sup>4</sup> <i>N</i> <sup>3</sup> , <i>O</i> <sup>4</sup> : <i>N</i> <sup>1</sup> , <i>O</i> <sup>5</sup> ]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536805040432",
+    "left": "Bis(4-bromo-2-formylphenolato-κ^2^<i>O</i>,<i>O</i>')zinc(II)",
+    "right": "Bis(4-bromo-2-formylphenolato-κ <sup>2</sup> <i>O</i> , <i>O</i> ′)zinc(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807047526",
+    "left": "<i>N</i>-(2-Amino-3-pyridyl)urea monohydrate",
+    "right": "<i>N</i> -(2-Amino-3-pyridyl)urea monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s160053680903236x",
+    "left": "Terephthalic acid‒4,4'-bipyridine (2/1)",
+    "right": "Terephthalic acid–4,4′-bipyridine (2/1)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807032540",
+    "left": "{μ-6,6'-Diethoxy-2,2'-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}trinitratopraseodymium(III)zinc(II)",
+    "right": "{μ-6,6′-Diethoxy-2,2′-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}trinitratopraseodymium(III)zinc(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1103/physrevlett.125.016001",
+    "left": "Pentadiamond: A hard carbon allotrope of a pentagonal network of sp2 and sp3 C atoms",
+    "right": "Pentadiamond: A Hard Carbon Allotrope of a Pentagonal Network of <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msup><mml:mrow><mml:mi>sp</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math> and <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msup><mml:mrow><mml:mi>sp</mml:mi></mml:mrow><mml:mrow><mml:mn>3</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math> C Atoms"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536808028389",
+    "left": "<i>catena</i>-Poly[[(2,2'-bipyridine-κ^2^<i>N</i>,<i>N</i>')nickel(II)]-μ-oxalato-κ^4^<i>O</i>^1^,<i>O</i>^2^:<i>O</i>^1'^,<i>O</i>^2'^]",
+    "right": "<i>catena</i> -Poly[[(2,2′-bipyridine-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)nickel(II)]-μ-oxalato-κ <sup>4</sup> <i>O</i> <sup>1</sup> , <i>O</i> <sup>2</sup> : <i>O</i> <sup>1′</sup> , <i>O</i> <sup>2′</sup> ]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807035350",
+    "left": "(1,10-Phenanthroline-κ^2^<i>N</i>,<i>N</i>')tris(3-phenylpropanoato-κ<i>O</i>)neodymium(III)",
+    "right": "(1,10-Phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)tris(3-phenylpropanoato-κ <i>O</i> )neodymium(III)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807004096",
+    "left": "(Dimethylglyoxime-κ^2^<i>N</i>,<i>N</i>')bis(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')zinc(II) dinitrate dihydrate",
+    "right": "(Dimethylglyoxime-κ<sup>2</sup><i>N</i>,<i>N</i>′)bis(1,10-phenanthroline-κ<sup>2</sup><i>N</i>,<i>N</i>′)zinc(II) dinitrate dihydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807039384",
+    "left": "<i>catena</i>-Poly[[chloridonickel(II)]-di-μ-chlorido-[chloridonickel(II)]-μ-4,4'-methylenebis(3,5-dimethylpyrazole)-κ^2^<i>N</i>^2^:<i>N</i>^2'^]",
+    "right": "<i>catena</i> -Poly[[chloridonickel(II)]-di-μ-chlorido-[chloridonickel(II)]-μ-4,4′-methylenebis(3,5-dimethylpyrazole)-κ <sup>2</sup> <i>N</i> <sup>2</sup> : <i>N</i> <sup>2′</sup> ]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807045485",
+    "left": "<i>catena</i>-Poly[hexakis(μ~2~-anilinoacetamide)bis(1,10-phenanthroline)disamarium(III]",
+    "right": "<i>catena</i> -Poly[hexakis(μ <sub>2</sub> -anilinoacetamide)bis(1,10-phenanthroline)disamarium(III]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807045230",
+    "left": "3-Hydroxy-2,4,6-trinitropyridine monohydrate",
+    "right": "3-Hydroxy-2,4,6-trinitropyridine monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807068614",
+    "left": "<i>catena</i>-Poly[[(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')praseodymium(III)]-di-μ-phenoxyacetato-κ^4^<i>O</i>:<i>O</i>'-[(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')praseodymium(III)]-di-μ-phenoxyacetato-κ^4^<i>O</i>:<i>O</i>'-di-μ-phenoxyacetato-κ^3^<i>O</i>,<i>O</i>':<i>O</i>;κ^3^<i>O</i>:<i>O</i>,<i>O</i>']",
+    "right": "<i>catena</i> -Poly[[(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)praseodymium(III)]-di-μ-phenoxyacetato-κ <sup>4</sup> <i>O</i> : <i>O</i> ′-[(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)praseodymium(III)]-di-μ-phenoxyacetato-κ <sup>4</sup> <i>O</i> : <i>O</i> ′-di-μ-phenoxyacetato-κ <sup>3</sup> <i>O</i> , <i>O</i> ′: <i>O</i> ;κ <sup>3</sup> <i>O</i> : <i>O</i> , <i>O</i> ′]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536808023507",
+    "left": "Tetra-μ-2,5-difluorobenzoato-bis[(2,2'-bipyridine)(2,5-difluorobenzoato)gadolinium(III)]",
+    "right": "Tetra-μ-2,5-difluorobenzoato-bis[(2,2′-bipyridine)(2,5-difluorobenzoato)gadolinium(III)]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536808018552",
+    "left": "Bis(pentane-2,4-dionato)bis[2-(4-pyridyl)-4,4,5,5-tetramethylimidazoline-1-oxyl 3-oxide]nickel(II)",
+    "right": "Bis(pentane-2,4-dionato)bis[2-(4-pyridyl)-4,4,5,5-tetramethylimidazoline-1-oxyl 3-oxide]nickel(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807028061",
+    "left": "(1,10-Phenanthroline)tris(phenoxyacetato)cerium(III)",
+    "right": "(1,10-Phenanthroline)tris(phenoxyacetato)cerium(III)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807057996",
+    "left": "μ-Oxido-bis({4,4'-dibromo-2,2'-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}chromium(III))",
+    "right": "μ-Oxido-bis({4,4′-dibromo-2,2′-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}chromium(III))"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807047733",
+    "left": "<i>catena</i>-Poly[hexakis(μ~2~-anilinoacetamide)bis(1,10-phenanthroline)dipraseodymium(III)]",
+    "right": "<i>catena</i> -Poly[hexakis(μ <sub>2</sub> -anilinoacetamide)bis(1,10-phenanthroline)dipraseodymium(III)]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807027171",
+    "left": "(1,10-Phenanthroline)tris(phenoxyacetato)lanthanum(III)",
+    "right": "(1,10-Phenanthroline)tris(phenoxyacetato)lanthanum(III)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807027195",
+    "left": "Polymeric KNOF~2~",
+    "right": "Polymeric KNOF <sub>2</sub>"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807039050",
+    "left": "Poly[[[μ~4~-4,4'-carbonylbis(benzene-3,4-dicarboxylato)]tetrakis(1,10-phenanthroline)dipalladium(II)] dihydrate]",
+    "right": "Poly[[[μ <sub>4</sub> -4,4′-carbonylbis(benzene-3,4-dicarboxylato)]tetrakis(1,10-phenanthroline)dipalladium(II)] dihydrate]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807046466",
+    "left": "Poly[[aqua(2,2'-bipyridine)(μ~3~-pyridine-3,4-dicarboxylato)nickel(II)] monohydrate]",
+    "right": "Poly[[aqua(2,2′-bipyridine)(μ <sub>3</sub> -pyridine-3,4-dicarboxylato)nickel(II)] monohydrate]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807040652",
+    "left": "2-(1-Hydroxy-2-pyridyl)acetamide monohydrate",
+    "right": "2-(1-Hydroxy-2-pyridyl)acetamide monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536808017984",
+    "left": "Diazidobis(2,2'-biimidazole)manganese(II)",
+    "right": "Diazidobis(2,2′-biimidazole)manganese(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536805010913",
+    "left": "Bis(salicylaldehydo)zinc(II)",
+    "right": "Bis(salicylaldehydo)zinc(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536806050240",
+    "left": "Tris(quinolin-8-olato-κ^2^<i>N</i>,<i>O</i>)cobalt(III) glyoxal hemisolvate monohydrate",
+    "right": "Tris(quinolin-8-olato-κ <sup>2</sup> <i>N</i> , <i>O</i> )cobalt(III) glyoxal hemisolvate monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807031121",
+    "left": "{6,6'-Diethoxy-2,2'-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}trinitratoeuropium(III)zinc(II)",
+    "right": "{6,6′-Diethoxy-2,2′-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}trinitratoeuropium(III)zinc(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807056735",
+    "left": "Dichlorido(1,10-phenanthroline)copper(II)",
+    "right": "Dichlorido(1,10-phenanthroline)copper(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s160053680704086x",
+    "left": "<i>N</i>-(2-Hydroxyphenyl)carbamic acid‒ammonia (1/1)",
+    "right": "<i>N</i> -(2-Hydroxyphenyl)carbamic acid–ammonia (1/1)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536805026358",
+    "left": "Poly[diaquadi-μ~3~-malonato-μ-pyrazine-dinickel(II)]",
+    "right": "Poly[diaquadi-μ <sub>3</sub> -malonato-μ-pyrazine-dinickel(II)]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807026852",
+    "left": "Tetrakis(pyrazine-κ<i>N</i>)bis(thiocyanato-κ<i>N</i>)manganese(II)",
+    "right": "Tetrakis(pyrazine-κ <i>N</i> )bis(thiocyanato-κ <i>N</i> )manganese(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807001171",
+    "left": "(8-Quinolinol-κ^2^<i>N</i>,<i>O</i>)bis(8-quinolinolato-κ^2^<i>N</i>,<i>O</i>)zinc(II) glyoxal hemisolvate monohydrate",
+    "right": "(8-Quinolinol-κ <sup>2</sup> <i>N</i> , <i>O</i> )bis(8-quinolinolato-κ <sup>2</sup> <i>N</i> , <i>O</i> )zinc(II) glyoxal hemisolvate monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807048489",
+    "left": "<i>catena</i>-Poly[[tetra-μ-anilinoacetato-bis(1,10-phenanthroline)dineodymium(III)]-di-μ-anilinoacetato]",
+    "right": "<i>catena</i> -Poly[[tetra-μ-anilinoacetato-bis(1,10-phenanthroline)dineodymium(III)]-di-μ-anilinoacetato]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807045199",
+    "left": "2-Hydroxy-5-nitrobenzene-1,3-dicarboxylic acid monohydrate",
+    "right": "2-Hydroxy-5-nitrobenzene-1,3-dicarboxylic acid monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807031224",
+    "left": "(Dihydroxyglyoxime-κ^2^<i>N</i>,<i>N</i>')bis(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')cobalt(II) dinitrate dihydrate",
+    "right": "(Dihydroxyglyoxime-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)bis(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)cobalt(II) dinitrate dihydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807035076",
+    "left": "(Dihydroxyglyoxime-κ^2^<i>N</i>,<i>N</i>')bis(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')manganese(II) dinitrate dihydrate",
+    "right": "(Dihydroxyglyoxime-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)bis(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)manganese(II) dinitrate dihydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536806015704",
+    "left": "Bis(2-formylphenolato)cobalt(II)",
+    "right": "Bis(2-formylphenolato)cobalt(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807018831",
+    "left": "Tetrakis(nitrato-κ^2^<i>O</i>,<i>O</i>')bis(4-phenylpyridine-κ<i>N</i>)cerium(IV)",
+    "right": "Tetrakis(nitrato-κ <sup>2</sup> <i>O</i> , <i>O</i> ′)bis(4-phenylpyridine-κ <i>N</i> )cerium(IV)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536806041122",
+    "left": "Aquachlorobis(1,10-phenanthroline)cobalt(II) chloride thiourea solvate",
+    "right": "Aquachlorobis(1,10-phenanthroline)cobalt(II) chloride thiourea solvate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807054876",
+    "left": "<i>N</i>'-(3-Nitro-4-pyridylcarbonyl)pyridine-4-carbohydrazide",
+    "right": "<i>N</i> ′-(3-Nitro-4-pyridylcarbonyl)pyridine-4-carbohydrazide"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s160053680701879x",
+    "left": "Tetrakis(pyridine-κ<i>N</i>)bis(thiocyanato-κ<i>N</i>)copper(II)",
+    "right": "Tetrakis(pyridine-κ <i>N</i> )bis(thiocyanato-κ <i>N</i> )copper(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536806030637",
+    "left": "Tetraaqua(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')copper(II) naphthalene-1,5-disulfonate dihydrate",
+    "right": "Tetraaqua(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)copper(II) naphthalene-1,5-disulfonate dihydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807037488",
+    "left": "{6,6'-Dimethoxy-2,2'-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}methanol-μ-nitrato-dinitratopraseodymium(III)zinc(II)",
+    "right": "{6,6′-Dimethoxy-2,2′-[ethane-1,2-diylbis(nitrilomethylidyne)]diphenolato}methanol-μ-nitrato-dinitratopraseodymium(III)zinc(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s160053680706254x",
+    "left": "<i>catena</i>-Poly[[(nitrato-κ<i>O</i>)(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')manganese(II)]-μ-nitrato-κ^2^<i>O</i>:<i>O</i>']",
+    "right": "<i>catena</i> -Poly[[(nitrato-κ <i>O</i> )(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)manganese(II)]-μ-nitrato-κ <sup>2</sup> <i>O</i> : <i>O</i> ′]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807049665",
+    "left": "μ-Oxido-bis{chlorido[tris(2-pyridylmethyl)amine]iron(III)} bis(hexafluoridophosphate)",
+    "right": "μ-Oxido-bis{chlorido[tris(2-pyridylmethyl)amine]iron(III)} bis(hexafluoridophosphate)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807052464",
+    "left": "<i>N</i>-(2-Fluorophenyl)carbamic acid monohydrate",
+    "right": "<i>N</i> -(2-Fluorophenyl)carbamic acid monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s160053680700791x",
+    "left": "Chloridobis(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')copper(I) hexahydrate",
+    "right": "Chloridobis(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)copper(I) hexahydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807040779",
+    "left": "1-Hydroxy-4,6-dinitropyridine-2-carboxamide monohydrate",
+    "right": "1-Hydroxy-4,6-dinitropyridine-2-carboxamide monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807047575",
+    "left": "Poly[aqua(2,2'-bipyridine)(μ~3~-pyridine-2,4-dicarboxylato)palladium(II)]",
+    "right": "Poly[aqua(2,2′-bipyridine)(μ <sub>3</sub> -pyridine-2,4-dicarboxylato)palladium(II)]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807048477",
+    "left": "2-Ammonio-3-carboxy-5-nitrobenzoate monohydrate",
+    "right": "2-Ammonio-3-carboxy-5-nitrobenzoate monohydrate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807043528",
+    "left": "<i>catena</i>-Poly[[bis(μ-anilinoacetato-κ^2^<i>O</i>:<i>O</i>')bis(μ-anilinoacetato-κ^3^<i>O</i>,<i>O</i>':<i>O</i>)bis[(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')samarium(III)]-μ-anilinoacetato-κ^2^<i>O</i>:<i>O</i>']",
+    "right": "<i>catena</i> -Poly[[bis(μ-anilinoacetato-κ <sup>2</sup> <i>O</i> : <i>O</i> ′)bis(μ-anilinoacetato-κ <sup>3</sup> <i>O</i> , <i>O</i> ′: <i>O</i> )bis[(1,10-phenanthroline-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)samarium(III)]-μ-anilinoacetato-κ <sup>2</sup> <i>O</i> : <i>O</i> ′]"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807054372",
+    "left": "Hexaaquanickel(II) bis(4-aminobenzenesulfonate)",
+    "right": "Hexaaquanickel(II) bis(4-aminobenzenesulfonate)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807031613",
+    "left": "Bis(2,2'-bipyridyl-κ^2^<i>N</i>,<i>N</i>')bis(thiocyanato-κ<i>N</i>)nickel(II)",
+    "right": "Bis(2,2′-bipyridyl-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)bis(thiocyanato-κ <i>N</i> )nickel(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807039724",
+    "left": "2-Fluoro-3,5-dinitrobenzoic acid‒ammonia (1/1)",
+    "right": "2-Fluoro-3,5-dinitrobenzoic acid–ammonia (1/1)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807042390",
+    "left": "<i>trans</i>-Bis(ethylenediamine-κ^2^<i>N</i>,<i>N</i>')bis(nitrato-κ<i>O</i>)zinc(II)",
+    "right": "<i>trans</i> -Bis(ethylenediamine-κ <sup>2</sup> <i>N</i> , <i>N</i> ′)bis(nitrato-κ <i>O</i> )zinc(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807056309",
+    "left": "Bis(4-chloro-2-formylphenolato)nickel(II)",
+    "right": "Bis(4-chloro-2-formylphenolato)nickel(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536809005765",
+    "left": "Diaquabis(pyridine-2-carboxylato-κ^2^<i>N</i>,<i>O</i>)iron(II)",
+    "right": "Diaquabis(pyridine-2-carboxylato-κ <sup>2</sup> <i>N</i> , <i>O</i> )iron(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536806021039",
+    "left": "Bis(2-formylphenolato-κ^2^<i>O</i>,<i>O</i>')manganese(II)",
+    "right": "Bis(2-formylphenolato-κ <sup>2</sup> <i>O</i> , <i>O</i> ′)manganese(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536809034874",
+    "left": "Tris(ethylenediamine)manganese(II) sulfate",
+    "right": "Tris(ethylenediamine)manganese(II) sulfate"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s160053680800809x",
+    "left": "Bis(2-ethoxy-6-formylphenolato-κ^2^<i>O</i>^1^,<i>O</i>^6^)nickel(II)",
+    "right": "Bis(2-ethoxy-6-formylphenolato-κ <sup>2</sup> <i>O</i> <sup>1</sup> , <i>O</i> <sup>6</sup> )nickel(II)"
+  },
+  {
+    "kind": "structure",
+    "id": "10.1107/s1600536807021721",
+    "left": "Bis(2-formylphenolato-κ^2^<i>O</i>,<i>O</i>')iron(II)",
+    "right": "Bis(2-formylphenolato-κ <sup>2</sup> <i>O</i> , <i>O</i> ′)iron(II)"
+  }
+]

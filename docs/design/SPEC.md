@@ -1402,10 +1402,11 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 As built on 2026-12-24:
 
-- **Three kinds of page.** Whether a predicted material can be made (107), the best confirmed efficiency of each type of solar cell (28), and crystal structures that were withdrawn (151).
+- **Two kinds of page are live.** Whether a predicted material can be made (107), and crystal structures that were withdrawn (151). The A-Lab robot laboratory and a review of its results disagree about 30 of the materials.
+- **Chemistry and materials passed the entry gate** except conditions 3 and 4, which the owner put off. The golden set is in `packages/pipeline/src/resolve/golden-materials.test.ts`. A paper of chemistry or materials that OpenAlex also files under a medical subject is held back with the health papers.
+- **Energy, engineering and chemical engineering are not open.** The one source found for energy, the best confirmed efficiency of each type of solar cell, gives 28 pages. The gate asks for 50, and for a second source. Its terms are also with the owner.
 - **A prediction is known by its database entry or by the paper that tried it**, never by its formula, because one formula can have several structures.
 - **Failing once is not proof.** A material that did not form is `not_replicated`, and the page shows the words of the paper. It says nothing about other ways to make it.
-- **A solar cell page follows the record.** Its statement gets a new version when a better cell is confirmed. Some laboratories measure cells that they made themselves, so the page always names both.
 - **A withdrawn structure gets a page because a database holds it and marks it.** That is not a page for every retracted paper, which phase 1 rules out.
 - **No recipes.** Pages say what was tried and what formed. Ingredients, temperatures and times in the sources are not stored.
 
