@@ -1,8 +1,8 @@
 ---
 import { HEADLINE_RULE_VERSION } from '@whatssettled/core';
 import ContactEmail from '../../components/ContactEmail.astro';
-import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
+import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
 import { HEADLINE_TABLE } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
@@ -45,8 +45,9 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
     <MarkKey />
     <h3>The status in a list</h3>
     <p>
-      A problem with several parts can show more than one. A ring
-      with a dot appears only in lists: a source calls the problem settled, and we hold no proof record.
+      A problem with several parts can show more than one. The picture says what was done, and the
+      tile still says who did it. A bookmark appears only here: a source calls the problem settled,
+      and we hold no proof record.
     </p>
     <table class="stack">
       <caption>Status words, strongest disagreement first</caption>
@@ -55,7 +56,7 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
         {
           STATUS_GROUPS.map((group) => (
             <tr>
-              <th scope="row"><span class="cell"><Mark mark={group.mark} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
+              <th scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
               <td>{group.note}</td>
             </tr>
           ))

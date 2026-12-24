@@ -110,7 +110,11 @@ describe('status marks', () => {
 
   it('adds a seventh mark only when the claim is disputed', () => {
     expect(pageOf('P7').glance?.items).toHaveLength(6);
-    expect(pageOf('P5').glance?.items.at(-1)).toMatchObject({ label: 'Disputed', mark: 'problem' });
+    expect(pageOf('P5').glance?.items.at(-1)).toMatchObject({
+      label: 'Disputed',
+      mark: 'problem',
+      icon: 'alert',
+    });
   });
 });
 

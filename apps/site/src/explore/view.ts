@@ -1,9 +1,4 @@
-import {
-  STATUS_GROUPS,
-  type StatusMark,
-  WITH_GROUPS,
-  type WithSlug,
-} from '../lib/status-groups.ts';
+import { STATUS_GROUPS, WITH_GROUPS, type WithSlug } from '../lib/status-groups.ts';
 import { type ExploreState, hrefOf } from './state.ts';
 
 // The build and the browser draw the same lists, so both call these functions.
@@ -42,33 +37,22 @@ export function escapeHtml(text: string): string {
 
 export const count = (n: number): string => n.toLocaleString('en-US');
 
-const SHAPES: Record<StatusMark, string> = {
-  other: '<circle class="f" fill="currentColor" cx="10" cy="10" r="8"/>',
-  claimant: '<path class="f" fill="currentColor" d="M10 2a8 8 0 0 0 0 16z"/>',
-  none: '',
-  problem: '<path d="M6.5 6.5l7 7m0-7l-7 7"/>',
-  listed: '<circle class="f" fill="currentColor" cx="10" cy="10" r="2.5"/>',
-};
-
-/** The attributes keep the marks apart when the stylesheet does not load. */
-export function markSvg(mark: StatusMark): string {
-  const dashes = mark === 'none' ? ' stroke-dasharray="2.5 2.5"' : '';
-  return `<svg class="mk" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="8"${dashes}/>${SHAPES[mark]}</svg>`;
+/** The icon of a status or a yes-or-no filter. Page.astro puts the drawings in every page. */
+export function iconSvg(slug: string): string {
+  return `<svg class="mk" width="20" height="20" aria-hidden="true"><use href="#i-${slug}"/></svg>`;
 }
 
 export function rowHtml(row: Row): string {
   const statuses = row.statuses.flatMap((i) => {
     const group = STATUS_GROUPS[i];
-    return group ? [`<li>${markSvg(group.mark)}${escapeHtml(group.short)}</li>`] : [];
+    return group ? [`<li>${iconSvg(group.slug)}${escapeHtml(group.short)}</li>`] : [];
   });
   const also = row.alsoCalled.length > 0 ? [`Also called ${row.alsoCalled.join(', ')}`] : [];
   const meta = [row.fields.join(', '), row.id, ...also].filter(Boolean).map(escapeHtml);
   return `<li class="row"><div><h3><a href="${escapeHtml(row.path)}">${escapeHtml(row.title)}</a></h3>${
     row.question ? `<p>${escapeHtml(row.question)}</p>` : ''
   }<p class="meta">${meta.join('<span class="dot"> · </span>')}</p></div><ul class="states" aria-label="Status">${statuses.join('')}${
-    row.disagreement
-      ? '<li class="kind"><span aria-hidden="true">≠</span>Sources disagree</li>'
-      : ''
+    row.disagreement ? `<li class="kind">${iconSvg('a-disagreement')}Sources disagree</li>` : ''
   }</ul></li>`;
 }
 
@@ -86,7 +70,7 @@ export function statusFacets(state: ExploreState, empty: ReadonlySet<string>): s
     .map((group) => {
       const on = state.status === group.slug;
       const href = hrefOf({ ...state, status: on ? null : group.slug, page: 1 });
-      const text = `${markSvg(group.mark)}<span class="grow">${escapeHtml(group.short)}</span>`;
+      const text = `${iconSvg(group.slug)}<span class="grow">${escapeHtml(group.short)}</span>`;
       return facet(text, href, on);
     })
     .join('');
@@ -97,7 +81,7 @@ export function withFacets(state: ExploreState): string {
     const on = state.with.includes(slug);
     const rest: WithSlug[] = state.with.filter((other) => other !== slug);
     const href = hrefOf({ ...state, with: on ? rest : [...rest, slug], page: 1 });
-    return facet(`<span class="grow">${escapeHtml(name)}</span>`, href, on);
+    return facet(`${iconSvg(slug)}<span class="grow">${escapeHtml(name)}</span>`, href, on);
   }).join('');
 }
 

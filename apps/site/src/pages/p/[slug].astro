@@ -8,6 +8,7 @@ import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import RichText from '../../components/RichText.astro';
 import StatementDetail from '../../components/StatementDetail.astro';
+import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
 import { reportUrl } from '../../lib/links.ts';
 import { activeProblems, prizesOf } from '../../lib/lists.ts';
@@ -88,7 +89,7 @@ const columns = [
               <ul>
                 {rows.slice(0, rows.length > MOST_ROWS + 1 ? MOST_ROWS : rows.length).map((row) => (
                   <li>
-                    <Mark mark={row.mark} />
+                    <StatusIcon slug={row.status} />
                     <span>
                       {row.label && <b>{row.label}. </b>}
                       <RichText parts={row.text} />
@@ -119,7 +120,7 @@ const columns = [
             <ul class="marks">
               {page.glance.items.map((mark) => (
                 <li class:list={{ none: mark.mark === 'none' }}>
-                  <Mark mark={mark.mark} />
+                  <Mark mark={mark.mark} icon={mark.icon} />
                   <span><b>{mark.label}<span class="vh">: </span></b><span>{mark.detail}</span></span>
                 </li>
               ))}
@@ -172,7 +173,7 @@ const columns = [
             several ? (
               <details class="part" id={s.id}>
                 <summary>
-                  <Mark mark={s.mark} />
+                  <StatusIcon slug={s.status} />
                   <span class="grow">
                     <b>{s.label}</b>
                     {s.plain && <span class="block dim"><Inline text={s.plain} /></span>}

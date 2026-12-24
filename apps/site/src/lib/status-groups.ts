@@ -114,8 +114,16 @@ export function statusOfRule(rule: string): StatusGroup {
 
 /** Yes-or-no filters that work beside a field and a status. */
 export const WITH_GROUPS = [
-  { slug: 'a-disagreement', name: 'Sources disagree', note: 'At least two sources differ' },
-  { slug: 'a-prize', name: 'Has a prize', note: 'Someone has offered money for an answer' },
+  {
+    slug: 'a-disagreement',
+    name: 'Sources disagree',
+    note: 'At least two sources differ',
+  },
+  {
+    slug: 'a-prize',
+    name: 'Has a prize',
+    note: 'Someone has offered money for an answer',
+  },
   {
     slug: 'an-explanation',
     name: 'Explained in plain words',

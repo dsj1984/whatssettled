@@ -1,0 +1,9 @@
+---
+import { iconSvg } from '../explore/view.ts';
+
+interface Props {
+  /** Of a status group, or of a yes-or-no filter. */
+  slug: string;
+}
+---
+<Fragment set:html={iconSvg(Astro.props.slug)} />

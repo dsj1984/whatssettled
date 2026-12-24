@@ -8,6 +8,7 @@ import {
   type Statement,
   type VectorEntry,
 } from '@whatssettled/core';
+import type { Glyph } from '../brand/status-icons.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import type { Mark } from './status-groups.ts';
 import { capitalize, formatDate, formatSaid, joinList } from './text.ts';
@@ -180,6 +181,7 @@ export function buildCell(index: SiteIndex, claimId: string, dimension: Dimensio
 
 export interface GlanceItem {
   mark: Mark;
+  icon: Glyph;
   label: string;
   detail: string;
 }
@@ -200,9 +202,11 @@ export function publicEvidence(index: SiteIndex, claimId: string): string[] {
 
 /** Six marks in everyday words, plus a seventh when someone has raised a problem. */
 export function buildGlance(index: SiteIndex, claim: Claim): GlanceItem[] {
-  const fromCell = (dimension: Dimension, label: string): GlanceItem => {
+  const fromCell = (dimension: Dimension, label: string, about: Glyph): GlanceItem => {
     const { lead, mark, note } = buildCell(index, claim.id, dimension);
-    if (!lead) return { mark, label, detail: 'No record found' };
+    // A reported problem matters more than what it was about, which the label says.
+    const icon = mark === 'problem' ? 'alert' : about;
+    if (!lead) return { mark, icon, label, detail: 'No record found' };
     const day = formatDate(when(lead));
     // A registry can report the claim, but the people behind it made it.
     const party = dimension === 'claimed' ? partyOf(index, claim.id)?.names : null;
@@ -210,25 +214,26 @@ export function buildGlance(index: SiteIndex, claim: Claim): GlanceItem[] {
     const word = valueWord(lead.value);
     // "Disputed: Disputed" would say it twice.
     const prefix = (mark === 'none' || mark === 'problem') && word !== label ? `${word}. ` : '';
-    return { mark, label, detail: `${prefix}${said}${note ? ` (${note})` : ''}` };
+    return { mark, icon, label, detail: `${prefix}${said}${note ? ` (${note})` : ''}` };
   };
   const evidence = publicEvidence(index, claim.id);
   const items: GlanceItem[] = [
-    fromCell('claimed', 'Claimed'),
+    fromCell('claimed', 'Claimed', 'claim'),
     evidence.length > 0
       ? {
           mark: 'claimant',
+          icon: 'paper',
           label: 'Proof is public',
           detail: capitalize(joinList(evidence)),
         }
-      : { mark: 'none', label: 'Proof is public', detail: 'No record found' },
-    fromCell('machine_checked', 'Checked by computer'),
-    fromCell('replicated', 'Re-checked by someone else'),
-    fromCell('human_reviewed', 'Read by a named expert'),
-    fromCell('community_accepted', 'Accepted by the field'),
+      : { mark: 'none', icon: 'paper', label: 'Proof is public', detail: 'No record found' },
+    fromCell('machine_checked', 'Checked by computer', 'screen'),
+    fromCell('replicated', 'Re-checked by someone else', 'double'),
+    fromCell('human_reviewed', 'Read by a named expert', 'eye'),
+    fromCell('community_accepted', 'Accepted by the field', 'hall'),
   ];
   const disputed = buildCell(index, claim.id, 'refuted');
-  if (disputed.mark === 'problem') items.push(fromCell('refuted', 'Disputed'));
+  if (disputed.mark === 'problem') items.push(fromCell('refuted', 'Disputed', 'alert'));
   return items;
 }
 
