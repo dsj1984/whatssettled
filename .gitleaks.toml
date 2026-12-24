@@ -13,3 +13,12 @@ regexes = ['''^6fd2218de1804a889a2cc955eeca4de6$''']
 description = "Names of chapters in reports of the IPCC"
 regexTarget = "secret"
 regexes = ['''^(?:AR[1-9]|TAR|SR1\.5|SRCCL|SROCC)(?:-[A-Za-z0-9]+)+$''']
+
+# "model_key" is our short name for an AI model, such as "gpt-5-mini".
+[[allowlists]]
+description = "Names of AI models in the test data about their scores"
+targetRules = ["generic-api-key"]
+condition = "AND"
+regexTarget = "match"
+regexes = ['''model_key"\s*:\s*"[a-z0-9.-]+"''']
+paths = ['''^packages/pipeline/src/resolve/fixtures/golden-computing/records/''']
