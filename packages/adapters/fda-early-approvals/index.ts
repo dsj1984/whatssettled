@@ -144,16 +144,21 @@ async function* fetchLists(http: HttpClient): AsyncIterable<RawItem> {
 }
 
 function factsOf({ decided_on, trials_due, list }: Fields): { name: string; value: string }[] {
-  if (list === 'Verified Clinical Benefit') {
-    return [{ name: 'Full approval', value: decided_on ?? 'Date not given' }];
-  }
+  const decided = decided_on ?? 'Date not given';
   if (list === 'Withdrawn') {
     return [
-      { name: 'Withdrawn', value: decided_on ?? 'Date not given' },
+      { name: 'Withdrawn', value: decided },
       { name: 'Reason', value: 'The list does not give one' },
     ];
   }
-  return trials_due ? [{ name: 'Planned end of the required trials', value: trials_due }] : [];
+  const dates =
+    list === 'Verified Clinical Benefit'
+      ? [{ name: 'Full approval', value: decided }]
+      : trials_due
+        ? [{ name: 'Planned end of the required trials', value: trials_due }]
+        : [];
+  // A maker can stop selling a drug, and the lists keep it.
+  return [...dates, { name: 'Still on sale', value: 'The list does not say' }];
 }
 
 export const adapter = defineAdapter({
