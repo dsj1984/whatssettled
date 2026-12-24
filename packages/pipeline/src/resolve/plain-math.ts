@@ -33,6 +33,7 @@ const SYMBOLS: Readonly<Record<string, string>> = {
   pm: '±',
   prod: '∏',
   psi: 'ψ',
+  R: 'ℝ',
   rfloor: '⌋',
   rho: 'ρ',
   sigma: 'σ',

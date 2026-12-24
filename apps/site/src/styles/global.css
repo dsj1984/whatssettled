@@ -40,10 +40,11 @@
   font-display: swap;
   unicode-range: U+0100-017F, U+0218-021B;
 }
-/* Only the root sign, in every height. Without a mathematics font it is not drawn at all. */
+/* The signs and letters that formulas use most. Without a mathematics font a browser draws
+   no roots, puts limits in the wrong place and takes ℂ for C. */
 @font-face {
-  font-family: "STIX Two Math Radical";
-  src: url(fonts/stix-two-math-radical.woff2) format("woff2");
+  font-family: "Formulas";
+  src: url(fonts/stix-two-math.woff2) format("woff2");
   font-display: swap;
 }
 /* Drawn until the real fonts arrive, and stretched to their size so that no line moves.
@@ -121,16 +122,11 @@
     /* biome-ignore lint/complexity/noImportantStyles: a later display rule must not reveal it. */
     display: none !important;
   }
-  math,
-  :is(msqrt, mroot) > * {
-    font-family: "STIX Two Math", "Cambria Math", "Noto Sans Math", var(--math), math;
+  math {
+    font-family: "STIX Two Math", "Formulas", "Cambria Math", "Noto Sans Math", var(--math), math;
   }
   math {
     font-size: 1.06em;
-  }
-  msqrt,
-  mroot {
-    font-family: "STIX Two Math Radical", "STIX Two Math", "Cambria Math", math;
   }
   html {
     scroll-padding-top: 1rem;
@@ -552,6 +548,17 @@
   }
   .crumb a {
     color: var(--ink-2);
+  }
+  /* A long formula scrolls by itself, so that the page does not. */
+  .formula {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-block: 0.75rem;
+    overflow-x: auto;
+  }
+  .formula > math {
+    flex: 1 0 auto;
   }
   .ask {
     font-size: 1.25rem;

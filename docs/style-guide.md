@@ -36,10 +36,11 @@ budget, `fonttools` cut four files down:
 - the two `latin-ext` files to `U+0100-017F,U+0218-021B`
 - the italic to `U+0020-007E,U+2013,U+2014,U+2019,U+201C,U+201D`
 
-`stix-two-math-radical.woff2` is STIX Two Math cut to `U+0020,U+221A`, with
-`--layout-features='*'`. Browsers draw a root sign only from a font that has
-one, and many phones have none, so "√2" would read as "2". It loads only on
-pages with a root.
+`stix-two-math.woff2` is STIX Two Math cut to digits, italic, script and blackboard
+letters, Greek, and the signs that our sources use most, with `--layout-features=''`.
+Most phones have no font for mathematics. Without one a root sign is missing, limits
+land in the wrong place and ℂ reads as C. It loads only on pages with a formula.
+A sign it lacks comes from the device.
 
 ## Logo
 

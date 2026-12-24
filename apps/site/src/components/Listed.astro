@@ -1,5 +1,6 @@
 ---
 import type { Listed } from '../lib/listed.ts';
+import { statementToHtml } from '../lib/text.ts';
 import Mark from './Mark.astro';
 import StatusIcon from './StatusIcon.astro';
 
@@ -10,10 +11,11 @@ interface Props {
   id: string | undefined;
 }
 const { listed, question, id } = Astro.props;
-const { says, lines, facts, papers } = listed;
+const { says, lines, facts, papers, isQuestion } = listed;
+const [firstLine] = lines;
 ---
 {
-  says && (
+  says && !isQuestion && (
     <>
       <p class:list={[question ? 'mt-3' : 'ask']}>{says.text}</p>
       {says.source && (
@@ -31,6 +33,26 @@ const { says, lines, facts, papers } = listed;
     No researcher of this field has checked this page yet. Follow the links before you rely on it.
   </p>
 </div>
+{
+  says && isQuestion && (
+    <section class="prose">
+      <h2>The question</h2>
+      {says.text ? (
+        <>
+          <Fragment set:html={statementToHtml(says.text)} />
+          <p class="small dim">
+            As written by {says.url ? <a href={says.url}>{says.source}</a> : says.source}{says.license && `, ${says.license.replaceAll('-', ' ')}`}.
+          </p>
+        </>
+      ) : (
+        <p>
+          {says.source} gives no license to copy its wording.
+          {says.url && <a href={says.url}>Read the question there</a>}
+        </p>
+      )}
+    </section>
+  )
+}
 <section>
   <h2>What each source says</h2>
   <table class="stack" role="table">
@@ -99,7 +121,7 @@ const { says, lines, facts, papers } = listed;
 <section class="prose">
   <h2>How to read this</h2>
   <p>
-    We pass on what each source says. A word such as “confirmed” follows the rules of that source,
+    We pass on what each source says. A word such as “{firstLine?.word}” follows the rules of that source,
     and two sources can use it differently. <a href="/how-it-works#lists">How we read lists</a>
   </p>
 </section>

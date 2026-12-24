@@ -3,6 +3,7 @@ import type { Entry } from './entries.ts';
 import { joinByOtherNames } from './joins.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
+import { plainMath } from './plain-math.ts';
 import type { ResolvedProblems } from './problems.ts';
 import { placeOfCode } from './subjects.ts';
 
@@ -105,7 +106,8 @@ export function pagesOfLists(
     }
     pages.push({
       key,
-      title: page.title,
+      // Elsewhere a dollar sign is money.
+      title: tier === 'formal' ? plainMath(page.title) : page.title,
       label: page.label,
       names: page.names.map((alias) => ({ alias, kind: 'name' })),
       places,

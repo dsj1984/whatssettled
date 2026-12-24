@@ -81,10 +81,65 @@ function escapeHtml(text: string): string {
 }
 
 function math(source: string): string {
+  return texToHtml(source, false);
+}
+
+function texToHtml(source: string, displayMode: boolean): string {
   // MathML needs no stylesheet, fonts or script, and screen readers can read it.
   return katex
-    .renderToString(source, { output: 'mathml', throwOnError: true, strict: 'error', trust: false })
-    .replace(/^<span class="katex">|<\/span>$/g, '');
+    .renderToString(source, {
+      output: 'mathml',
+      displayMode,
+      throwOnError: true,
+      strict: 'error',
+      trust: false,
+    })
+    .replace(/^<span class="katex">|<\/span>$/g, '')
+    .replace(
+      /<mi mathvariant="(script|double-struck|fraktur|bold|bold-italic)">([A-Za-z])<\/mi>/g,
+      (whole, style: string, letter: string) => {
+        const drawn = styledLetter(style, letter);
+        return drawn ? `<mi mathvariant="normal">${drawn}</mi>` : whole;
+      },
+    );
+}
+
+/** Where the capitals of each style begin in Unicode. The small letters follow them. */
+const STYLES: Readonly<Record<string, number>> = {
+  bold: 0x1d400,
+  'bold-italic': 0x1d468,
+  script: 0x1d49c,
+  fraktur: 0x1d504,
+  'double-struck': 0x1d538,
+};
+/** Letters that Unicode had before it had the rest of their style. */
+const OLDER: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  script: {
+    B: 'ℬ',
+    E: 'ℰ',
+    F: 'ℱ',
+    H: 'ℋ',
+    I: 'ℐ',
+    L: 'ℒ',
+    M: 'ℳ',
+    R: 'ℛ',
+    e: 'ℯ',
+    g: 'ℊ',
+    o: 'ℴ',
+  },
+  fraktur: { C: 'ℭ', H: 'ℌ', I: 'ℑ', R: 'ℜ', Z: 'ℨ' },
+  'double-struck': { C: 'ℂ', H: 'ℍ', N: 'ℕ', P: 'ℙ', Q: 'ℚ', R: 'ℝ', Z: 'ℤ' },
+};
+
+/** Browsers ignore the style that MathML gives a letter, so ℝ would be drawn as R. */
+function styledLetter(style: string, letter: string): string | null {
+  const older = OLDER[style]?.[letter];
+  if (older) return older;
+  const start = STYLES[style];
+  if (start === undefined) return null;
+  const isSmall = letter >= 'a';
+  const place = letter.charCodeAt(0) - (isSmall ? 97 - 26 : 65);
+  return String.fromCodePoint(start + place);
 }
 
 /**
@@ -121,6 +176,52 @@ export function paperTextToHtml(text: string): string {
       }
       return escapeHtml(piece.replace(/---?/g, '–').replace(/(?<!\\)~/g, ' '));
     })
+    .join('');
+}
+
+const TEX =
+  /(\\begin\{(equation|align|gather|multline)(\*?)\}[\s\S]*?\\end\{\2\3\}|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$\$[^$]+\$\$|\$[^$]+\$)/;
+
+/**
+ * A question as mathematicians wrote it: paragraphs, with formulas inside a line and on
+ * lines of their own. A formula that KaTeX can not read is shown as they typed it.
+ */
+export function statementToHtml(text: string): string {
+  const formula = (piece: string) => {
+    const isInline = /^(?:\$[^$]|\\\()/.test(piece);
+    const number = /\\tag\{([^}]*)\}/.exec(piece)?.[1];
+    const source = piece
+      .replace(/\\tag\{[^}]*\}/, '')
+      .replace(/^(?:\$\$?|\\[([])|(?:\$\$?|\\[)\]])$/g, '');
+    try {
+      const html = texToHtml(source, !isInline);
+      if (isInline) return html;
+      return `<span class="formula" role="group" aria-label="Formula" tabindex="0">${html}${number ? `<span>(${escapeHtml(number)})</span>` : ''}</span>`;
+    } catch {
+      return `<code>${escapeHtml(piece)}</code>`;
+    }
+  };
+  // A blank line ends a paragraph, but not inside a formula.
+  const paragraphs: string[] = [''];
+  const add = (html: string) => {
+    paragraphs[paragraphs.length - 1] += html;
+  };
+  let rest = text.trim();
+  for (let found = TEX.exec(rest); found; found = TEX.exec(rest)) {
+    const [whole] = found;
+    addText(rest.slice(0, found.index));
+    add(formula(whole));
+    rest = rest.slice(found.index + whole.length);
+  }
+  addText(rest);
+  function addText(plain: string) {
+    const [first = '', ...others] = plain.split(/\n\s*\n/);
+    add(escapeHtml(first));
+    paragraphs.push(...others.map(escapeHtml));
+  }
+  return paragraphs
+    .filter((html) => html.trim() !== '')
+    .map((html) => `<p>${html.trim()}</p>`)
     .join('');
 }
 

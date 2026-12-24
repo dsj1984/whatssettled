@@ -67,7 +67,7 @@ const columns = [
     <p class="crumb">
       <a href="/browse">Browse</a>
       {page.fields.map((field) => <a href={`/browse/field/${field.id}`}>{field.name}</a>)}
-      <span>{finding ? 'Finding' : listed ? 'Entry' : 'Problem'} {page.id}</span>
+      <span>{finding ? 'Finding' : listed && !listed.isQuestion ? 'Entry' : 'Problem'} {page.id}</span>
       {
         prizes.map((prize) => (
           <a href={prize.url}>{prize.amount && `${prize.amount}, `}{prize.name}</a>
