@@ -260,7 +260,8 @@ export class DatasetBuilder {
   }
 
   position(input: PositionInput): Position {
-    const nativeId = new URL(input.url).pathname;
+    // One record for each statement, as every adapter does.
+    const nativeId = `${new URL(input.url).pathname}#${input.statement}`;
     const recordId = sourceRecordId(input.source, nativeId);
     const contentHash = sha256Hex(`${input.statement}|${input.value}|${input.url}`);
     const recordVersionId = sourceRecordVersionId(recordId, contentHash);

@@ -1,28 +1,24 @@
 import { DIMENSION_NAMES } from './dimensions.ts';
-import { CHECKS, type EvaluatedClaim, evaluateClaims } from './evaluate-claim.ts';
+import { CHECKS } from './evaluate-claim.ts';
 import { compareText } from './json.ts';
-import type { Position, StatementStatus, StatementVersion, StatusVector } from './records.ts';
+import { currentPositions, type Verdict, verdictOf } from './positions.ts';
+import type { StatementStatus, StatusVector } from './records.ts';
+import { claimsOnStatements, type StatementClaim } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 1;
-
-type Result = 'proves' | 'disproves' | 'independent';
-
-interface CandidateClaim extends EvaluatedClaim {
-  readonly result: Result;
-  /** It was made about a formal wording that has since been replaced. */
-  readonly earlier_wording: boolean;
-}
+export const HEADLINE_RULE_VERSION = 2;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
   /** Claims about the whole statement, whatever their state. */
-  readonly claims: readonly CandidateClaim[];
+  readonly claims: readonly StatementClaim[];
   readonly has_partial_claim: boolean;
   /** Names of independent sources that list the statement as settled. */
   readonly settled_by: readonly string[];
+  /** Names of independent sources that note a claim and still list the statement as open. */
+  readonly claimed_by: readonly string[];
   /** For each open disagreement, the word of a source that is behind. One per source. */
   readonly dissent: readonly string[];
 }
@@ -30,7 +26,7 @@ export interface HeadlineInput {
 export interface Headline {
   readonly rule: `H${number}`;
   readonly text: string;
-  readonly best_claim: CandidateClaim | null;
+  readonly best_claim: StatementClaim | null;
 }
 
 /** The article is part of the name, because "independence proof" takes "An". */
@@ -46,7 +42,7 @@ const ACCEPTED = {
 };
 
 /** Highest level first. At the same level an undisputed claim, then an earlier one. */
-function byStrength(a: CandidateClaim, b: CandidateClaim): number {
+function byStrength(a: StatementClaim, b: StatementClaim): number {
   return (
     b.level - a.level ||
     Number(a.disputed) - Number(b.disputed) ||
@@ -64,13 +60,14 @@ function dissentSentence(dissent: readonly string[]): string {
   for (const value of dissent) counts.set(value, (counts.get(value) ?? 0) + 1);
   return [...counts]
     .sort(([a], [b]) => compareText(a, b))
-    .map(([value, count]) =>
-      count === 1 ? ` 1 source still says ${value}.` : ` ${count} sources still say ${value}.`,
-    )
+    .map(([value, count]) => {
+      const says = count === 1 ? '1 source still says' : `${count} sources still say`;
+      return ` ${says} ${value === 'claimed' ? 'open, with a proof claimed' : value}.`;
+    })
     .join('');
 }
 
-function claimHeadline(best: CandidateClaim): [Headline['rule'], string] {
+function claimHeadline(best: StatementClaim): [Headline['rule'], string] {
   const claimed = CLAIMED[best.result];
   if (best.disputed) return ['H2', `${claimed} is claimed, and the claim is disputed.`];
   switch (best.level) {
@@ -143,6 +140,11 @@ export function formalHeadline(input: HeadlineInput): Headline {
   if (input.has_partial_claim) {
     return { rule: 'H12', text: 'Open. Partial results are claimed.', best_claim: null };
   }
+  if (input.claimed_by.length > 0) {
+    const notes = input.claimed_by.length === 1 ? 'notes' : 'note';
+    const text = `Open. ${listNames(input.claimed_by)} ${notes} a claim. We hold no record of it.`;
+    return { rule: 'H14', text, best_claim: null };
+  }
   return { rule: 'H13', text: 'Open. We know of no claimed proof.', best_claim: null };
 }
 
@@ -153,101 +155,38 @@ const NO_RECORD = Object.fromEntries(
   DIMENSION_NAMES.map((dimension) => [dimension, null]),
 ) as StatusVector;
 
-const SETTLED = new Set(['proved', 'disproved', 'solved_unspecified', 'independent']);
-const BEHIND = new Set(['open', 'claimed']);
-
-function versionNumber(version: StatementVersion): number {
-  return Number(version.id.slice(version.id.indexOf('.v') + 2));
-}
-
-/** The newest position of each source on each statement, keyed by both. */
-function currentPositions(dataset: Dataset): Position[] {
-  const published = new Set(
-    dataset.sources
-      .filter((source) => source.state === 'live' || source.state === 'degraded')
-      .map((source) => source.id),
-  );
-  const newest = new Map<string, Position>();
-  for (const position of dataset.positions) {
-    if (!published.has(position.source_id)) continue;
-    const key = `${position.statement_id} ${position.source_id}`;
-    const known = newest.get(key);
-    if (known === undefined || compareText(known.observed_at, position.observed_at) < 0) {
-      newest.set(key, position);
-    }
-  }
-  return [...newest.values()];
-}
-
 /**
  * The headline and status vector of every active statement. Run it after the
  * disagreements are computed, because open ones add a sentence.
  */
 export function deriveStatuses(dataset: Dataset): StatementStatus[] {
-  const evaluated = evaluateClaims(dataset);
   const tiers = problemTiers(dataset);
-  const versions = new Map(dataset.statement_versions.map((version) => [version.id, version]));
-  const kindOf = new Map(dataset.claims.map((claim) => [claim.id, claim.kind]));
+  const { whole, partial } = claimsOnStatements(dataset);
   const sourceName = new Map(dataset.sources.map((source) => [source.id, source.name]));
-
-  // A proof of a wording that was shown to mean something else proves nothing here.
-  const misstated = new Set(
-    dataset.claim_statements
-      .filter(
-        (link) =>
-          kindOf.get(link.claim_id) === 'fidelity' &&
-          evaluated.get(link.claim_id)?.state === 'refuted' &&
-          versions.get(link.statement_version_id)?.kind === 'formal',
-      )
-      .map((link) => link.statement_version_id),
-  );
-  const newestFormal = new Map<string, number>();
-  for (const version of dataset.statement_versions) {
-    if (version.kind !== 'formal') continue;
-    const known = newestFormal.get(version.statement_id) ?? 0;
-    newestFormal.set(version.statement_id, Math.max(known, versionNumber(version)));
-  }
-
-  const claims = new Map<string, Map<string, CandidateClaim>>();
-  const partial = new Set<string>();
-  for (const link of dataset.claim_statements) {
-    const version = versions.get(link.statement_version_id);
-    const claim = evaluated.get(link.claim_id);
-    if (!version || !claim || kindOf.get(claim.id) !== 'result' || misstated.has(version.id)) {
-      continue;
-    }
-    if (link.effect === 'partial' && claim.state === 'live') partial.add(version.statement_id);
-    if (link.effect !== 'proves' && link.effect !== 'disproves' && link.effect !== 'independent') {
-      continue;
-    }
-    const ofStatement = claims.get(version.statement_id) ?? new Map<string, CandidateClaim>();
-    const earlier_wording =
-      version.kind === 'formal' &&
-      versionNumber(version) < (newestFormal.get(version.statement_id) ?? 0);
-    // One claim can be attached to several wordings. The current one counts.
-    if (ofStatement.get(claim.id)?.earlier_wording !== false) {
-      ofStatement.set(claim.id, { ...claim, result: link.effect, earlier_wording });
-    }
-    claims.set(version.statement_id, ofStatement);
-  }
-
   const current = currentPositions(dataset);
   const currentById = new Map(current.map((position) => [position.id, position]));
-  const settledBy = new Map<string, string[]>();
-  for (const position of current) {
-    // A copy is the same opinion as the original, so it is not named as a source.
-    if (position.derived_from_position !== null || !SETTLED.has(position.value)) continue;
-    const names = settledBy.get(position.statement_id) ?? [];
-    names.push(sourceName.get(position.source_id) ?? position.source_id);
-    settledBy.set(position.statement_id, names);
-  }
+  const namesFor = (verdict: Verdict): Map<string, Set<string>> => {
+    const byStatement = new Map<string, Set<string>>();
+    for (const position of current) {
+      // A copy is the same opinion as the original, so it is not named as a source.
+      if (position.derived_from_position !== null || verdictOf(position.value) !== verdict) {
+        continue;
+      }
+      const names = byStatement.get(position.statement_id) ?? new Set();
+      names.add(sourceName.get(position.source_id) ?? position.source_id);
+      byStatement.set(position.statement_id, names);
+    }
+    return byStatement;
+  };
+  const settledBy = namesFor('settled');
+  const claimedBy = namesFor('claimed');
 
   const behind = new Map<string, Map<string, string>>();
   for (const discrepancy of dataset.discrepancies) {
     if (discrepancy.closed_at !== null) continue;
     for (const reference of [discrepancy.left_position, discrepancy.right_ref]) {
       const position = reference === null ? undefined : currentById.get(reference);
-      if (!position || !BEHIND.has(position.value)) continue;
+      if (!position || ['settled', null].includes(verdictOf(position.value))) continue;
       const bySource = behind.get(discrepancy.statement_id) ?? new Map<string, string>();
       behind.set(discrepancy.statement_id, bySource.set(position.source_id, position.value));
     }
@@ -263,9 +202,10 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
         );
       }
       const { rule, text, best_claim } = RULES[tier]({
-        claims: [...(claims.get(statement.id)?.values() ?? [])],
+        claims: whole.get(statement.id) ?? [],
         has_partial_claim: partial.has(statement.id),
-        settled_by: (settledBy.get(statement.id) ?? []).sort(compareText),
+        settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),
+        claimed_by: [...(claimedBy.get(statement.id) ?? [])].sort(compareText),
         dissent: [...(behind.get(statement.id)?.values() ?? [])],
       });
       return {

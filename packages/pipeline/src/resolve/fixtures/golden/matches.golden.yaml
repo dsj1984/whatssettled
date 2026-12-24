@@ -1,0 +1,919 @@
+# Pairs of real entries, saved on 2026-12-24, with whether both are about the same
+# statement. Claude labeled them by reading both entries, and no mathematician has
+# checked the labels. "different" includes a part or variant beside its main problem.
+#
+# found: false marks a pair that is the same and that no rule can prove. Losing one
+# costs a missed comparison. Joining a "different" pair would publish an error.
+
+- pair: ["erdos-db:81", "formal-conjectures:Erdos81.erdos_81"]
+  label: same
+  why: number
+- pair: ["erdos-db:96", "formal-conjectures:Erdos96.erdos_96"]
+  label: same
+  why: number
+- pair: ["erdos-db:212", "formal-conjectures:Erdos212.erdos_212"]
+  label: same
+  why: number
+- pair: ["erdos-db:348", "formal-conjectures:Erdos348.erdos_348"]
+  label: same
+  why: number
+- pair: ["erdos-db:623", "formal-conjectures:Erdos623.erdos_623"]
+  label: same
+  why: number
+- pair: ["erdos-db:768", "formal-conjectures:Erdos768.erdos_768"]
+  label: same
+  why: number
+- pair: ["erdos-db:906", "formal-conjectures:Erdos906.erdos_906"]
+  label: same
+  why: number
+- pair: ["erdos-db:919", "formal-conjectures:Erdos919.erdos_919"]
+  label: same
+  why: number
+- pair: ["erdos-db:996", "formal-conjectures:Erdos996.erdos_996"]
+  label: same
+  why: number
+- pair: ["erdos-db:1199", "formal-conjectures:Erdos1199.erdos_1199"]
+  label: same
+  why: number
+- pair: ["erdos-db:1207", "formal-conjectures:Erdos1207.erdos_1207"]
+  label: same
+  why: number
+- pair: ["erdos-db:536", "formal-conjectures:Erdos536.erdos_536"]
+  label: same
+  why: number
+- pair: ["erdos-db:226", "formal-conjectures:Erdos226.erdos_226"]
+  label: same
+  why: number
+- pair: ["erdos-db:478", "formal-conjectures:Erdos478.erdos_478"]
+  label: same
+  why: number
+- pair: ["erdos-db:980", "formal-conjectures:Erdos980.erdos_980"]
+  label: same
+  why: number
+- pair: ["erdos-db:614", "formal-conjectures:Erdos614.erdos_614"]
+  label: same
+  why: number
+- pair: ["erdos-db:462", "formal-conjectures:Erdos462.erdos_462"]
+  label: same
+  why: number
+- pair: ["erdos-db:848", "formal-conjectures:Erdos848.erdos_848"]
+  label: same
+  why: number
+- pair: ["erdos-db:904", "formal-conjectures:Erdos904.erdos_904"]
+  label: same
+  why: number
+- pair: ["erdos-db:1077", "formal-conjectures:Erdos1077.erdos_1077"]
+  label: same
+  why: number
+- pair: ["erdos-db:995", "formal-conjectures:Erdos995.erdos_995"]
+  label: same
+  why: number
+- pair: ["erdos-db:136", "formal-conjectures:Erdos136.erdos_136"]
+  label: same
+  why: number
+- pair: ["erdos-db:1214", "formal-conjectures:Erdos1214.erdos_1214"]
+  label: same
+  why: number
+- pair: ["erdos-db:986", "formal-conjectures:Erdos986.erdos_986"]
+  label: same
+  why: number
+- pair: ["erdos-db:1056", "formal-conjectures:Erdos1056.erdos_1056"]
+  label: same
+  why: number
+- pair: ["erdos-db:306", "formal-conjectures:Erdos306.erdos_306"]
+  label: same
+  why: number
+- pair: ["erdos-db:1028", "formal-conjectures:Erdos1028.erdos_1028"]
+  label: same
+  why: number
+- pair: ["erdos-db:1076", "formal-conjectures:Erdos1076.erdos_1076"]
+  label: same
+  why: number
+- pair: ["erdos-db:616", "formal-conjectures:Erdos616.erdos_616"]
+  label: same
+  why: number
+- pair: ["erdos-db:912", "formal-conjectures:Erdos912.erdos_912"]
+  label: same
+  why: number
+- pair: ["erdos-db:771", "formal-conjectures:Erdos771.erdos_771"]
+  label: same
+  why: number
+- pair: ["erdos-db:694", "formal-conjectures:Erdos694.erdos_694"]
+  label: same
+  why: number
+- pair: ["erdos-db:1064", "formal-conjectures:Erdos1064.erdos_1064"]
+  label: same
+  why: number
+- pair: ["erdos-db:558", "formal-conjectures:Erdos558.erdos_558"]
+  label: same
+  why: number
+- pair: ["erdos-db:424", "formal-conjectures:Erdos424.erdos_424"]
+  label: same
+  why: number
+- pair: ["erdos-db:131", "formal-conjectures:Erdos131.erdos_131"]
+  label: same
+  why: number
+- pair: ["erdos-db:875", "formal-conjectures:Erdos875.erdos_875"]
+  label: same
+  why: number
+- pair: ["erdos-db:1073", "formal-conjectures:Erdos1073.erdos_1073"]
+  label: same
+  why: number
+- pair: ["erdos-db:763", "formal-conjectures:Erdos763.erdos_763"]
+  label: same
+  why: number
+- pair: ["erdos-db:1164", "formal-conjectures:Erdos1164.erdos_1164"]
+  label: same
+  why: number
+- pair: ["erdos-db:1025", "formal-conjectures:Erdos1025.erdos_1025"]
+  label: same
+  why: number
+- pair: ["erdos-db:661", "formal-conjectures:Erdos661.erdos_661"]
+  label: same
+  why: number
+- pair: ["erdos-db:691", "formal-conjectures:Erdos691.erdos_691"]
+  label: same
+  why: number
+- pair: ["erdos-db:837", "formal-conjectures:Erdos837.erdos_837"]
+  label: same
+  why: number
+- pair: ["erdos-db:787", "formal-conjectures:Erdos787.erdos_787"]
+  label: same
+  why: number
+- pair:
+    [
+      "left-to-solve:Bugeaud06.problem_10_6_variant_1",
+      "formal-conjectures:Bugeaud06.problem_10_6_variant_1",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four",
+      "formal-conjectures:PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos857.erdos_857", "formal-conjectures:Erdos857.erdos_857"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Green21.green_21.variants.milicevic",
+      "formal-conjectures:Green21.green_21.variants.milicevic",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture",
+      "formal-conjectures:ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:BeckFiala.beck_fiala_conjecture",
+      "formal-conjectures:BeckFiala.beck_fiala_conjecture",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos1199.erdos_1199", "formal-conjectures:Erdos1199.erdos_1199"]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos81.erdos_81", "formal-conjectures:Erdos81.erdos_81"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos338.erdos_338.variants.same_order_after_finite_removal",
+      "formal-conjectures:Erdos338.erdos_338.variants.same_order_after_finite_removal",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:OeisA157237.conjecture", "formal-conjectures:OeisA157237.conjecture"]
+  label: same
+  why: lean
+- pair: ["left-to-solve:OeisA217317.conjecture", "formal-conjectures:OeisA217317.conjecture"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Idoneal.idoneal_numbers_completeness",
+      "formal-conjectures:Idoneal.idoneal_numbers_completeness",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:BalancedPrimes.balanced_primes_order",
+      "formal-conjectures:BalancedPrimes.balanced_primes_order",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos4.erdos_4", "formal-conjectures:Erdos4.erdos_4"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos1101.erdos_1101.parts.i",
+      "formal-conjectures:Erdos1101.erdos_1101.parts.i",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Green14.W_3_22_eq", "formal-conjectures:Green14.W_3_22_eq"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos5.erdos_5.variants.pintz",
+      "formal-conjectures:Erdos5.erdos_5.variants.pintz",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos326.erdos_326.variants.eq",
+      "formal-conjectures:Erdos326.erdos_326.variants.eq",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:MonochromaticQuantumGraph.eqSystem14_no_solution_d3",
+      "formal-conjectures:MonochromaticQuantumGraph.eqSystem14_no_solution_d3",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos357.erdos_357.parts.ii.littleO_version",
+      "formal-conjectures:Erdos357.erdos_357.parts.ii.littleO_version",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:OeisA242775.conjecture", "formal-conjectures:OeisA242775.conjecture"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos856.erdos_856.variants.tang_zhang_three_lower",
+      "formal-conjectures:Erdos856.erdos_856.variants.tang_zhang_three_lower",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos1204.erdos_1204.variants.B_upper",
+      "formal-conjectures:Erdos1204.erdos_1204.variants.B_upper",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos664.erdos_664.variants.block_design",
+      "formal-conjectures:Erdos664.erdos_664.variants.block_design",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos887.erdos_887.variants.rosenfeld_infinite",
+      "formal-conjectures:Erdos887.erdos_887.variants.rosenfeld_infinite",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos572.erdos_572", "formal-conjectures:Erdos572.erdos_572"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos324.erdos_324.variants.quintic",
+      "formal-conjectures:Erdos324.erdos_324.variants.quintic",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:OeisA219023.conjecture_4", "formal-conjectures:OeisA219023.conjecture_4"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos936.erdos_936.variants.factorial_sub_one",
+      "formal-conjectures:Erdos936.erdos_936.variants.factorial_sub_one",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos420.erdos_420.parts.iii",
+      "formal-conjectures:Erdos420.erdos_420.parts.iii",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Green82.green_82_lower_bound",
+      "formal-conjectures:Green82.green_82_lower_bound",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos912.erdos_912.variants.tao",
+      "formal-conjectures:Erdos912.erdos_912.variants.tao",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos535.erdos_535.variants.abbott_hanson",
+      "formal-conjectures:Erdos535.erdos_535.variants.abbott_hanson",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos886.erdos_886", "formal-conjectures:Erdos886.erdos_886"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos188.erdos_188.variants.nonempty",
+      "formal-conjectures:Erdos188.erdos_188.variants.nonempty",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:EisenbudGreenHarris.eisenbud_green_harris.variants.clements_lindstrom",
+      "formal-conjectures:EisenbudGreenHarris.eisenbud_green_harris.variants.clements_lindstrom",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos918.erdos_918.variants.all_subgraphs.parts.ii",
+      "formal-conjectures:Erdos918.erdos_918.variants.all_subgraphs.parts.ii",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos787.erdos_787.variants.beker",
+      "formal-conjectures:Erdos787.erdos_787.variants.beker",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos652.erdos_652.variants.first",
+      "formal-conjectures:Erdos652.erdos_652.variants.first",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos32.erdos_32.variants.log_squared",
+      "formal-conjectures:Erdos32.erdos_32.variants.log_squared",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos65.erdos_65.variants.liu_montgomery",
+      "formal-conjectures:Erdos65.erdos_65.variants.liu_montgomery",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:DescartesNumber.descartes_non_example_factor_gt_ten_pow_twelve",
+      "formal-conjectures:DescartesNumber.descartes_non_example_factor_gt_ten_pow_twelve",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:LovaszConjecture.lovasz_conjecture",
+      "formal-conjectures:LovaszConjecture.lovasz_conjecture",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos1209.erdos_1209.parts.iii.c",
+      "formal-conjectures:Erdos1209.erdos_1209.parts.iii.c",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos1049.erdos_1049", "formal-conjectures:Erdos1049.erdos_1049"]
+  label: same
+  why: lean
+- pair: ["left-to-solve:OeisA229969.conjecture_5b", "formal-conjectures:OeisA229969.conjecture_5b"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos940.erdos_940.variants.two",
+      "formal-conjectures:Erdos940.erdos_940.variants.two",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos965.erdos_965.variants.generalization",
+      "formal-conjectures:Erdos965.erdos_965.variants.generalization",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:RamseyNumbers.ramsey_number_five_five",
+      "formal-conjectures:RamseyNumbers.ramsey_number_five_five",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos213.erdos_213", "formal-conjectures:Erdos213.erdos_213"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos699.erdos_szekeres_strengthening",
+      "formal-conjectures:Erdos699.erdos_szekeres_strengthening",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:Erdos51.erdos_51", "formal-conjectures:Erdos51.erdos_51"]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos983.erdos_983.variants.erdos_straus",
+      "formal-conjectures:Erdos983.erdos_983.variants.erdos_straus",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Green27.green_27.variants.lower_be23",
+      "formal-conjectures:Green27.green_27.variants.lower_be23",
+    ]
+  label: same
+  why: lean
+- pair:
+    [
+      "left-to-solve:Erdos174.erdos_174.variants.graham",
+      "formal-conjectures:Erdos174.erdos_174.variants.graham",
+    ]
+  label: same
+  why: lean
+- pair: ["left-to-solve:erdos-1172", "erdos-db:1172"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-524", "erdos-db:524"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-1011", "erdos-db:1011"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-132", "erdos-db:132"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-671", "erdos-db:671"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-638", "erdos-db:638"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-301", "erdos-db:301"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-201", "erdos-db:201"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-411", "erdos-db:411"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-1218", "erdos-db:1218"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-149", "erdos-db:149"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-791", "erdos-db:791"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-130", "erdos-db:130"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-520", "erdos-db:520"]
+  label: same
+  why: number
+- pair: ["left-to-solve:erdos-1097", "erdos-db:1097"]
+  label: same
+  why: number
+- pair: ["erdos-db:878", "formal-conjectures:Erdos878.erdos_878.parts.ii"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:668", "formal-conjectures:Erdos668.erdos_668.parts.ii"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:382", "formal-conjectures:Erdos382.erdos_382.parts.ii"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:1186", "formal-conjectures:Erdos1186.erdos_1186.variants.prs_bounds"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:819", "formal-conjectures:Erdos819.erdos_819.variants.erdos_freud_lower"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:210", "formal-conjectures:Erdos210.erdos_210.variants.even_upper_bound"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:132", "formal-conjectures:Erdos132.erdos_132.variants.polynomial_count"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:393", "formal-conjectures:Erdos393.erdos_393.variants.berend_osgood"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:770", "formal-conjectures:Erdos770.erdos_770.variants.three"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:301", "formal-conjectures:Erdos301.erdos_301.variants.lower_half"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:1", "formal-conjectures:Erdos1.erdos_1.variants.least_N_5"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:358", "formal-conjectures:Erdos358.erdos_358.variants.one_le"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:1109", "formal-conjectures:Erdos1109.erdos_1109.variants.erdos_sarkozy_upper"]
+  label: different
+  why: part of the numbered problem
+- pair:
+    ["erdos-db:985", "formal-conjectures:Erdos985.erdos_985.variants.two_three_five_primitive_root"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:201", "formal-conjectures:Erdos201.erdos_201.variants.G_three_five"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:535", "formal-conjectures:Erdos535.erdos_535.variants.sunflower_erdos_rado"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:556", "formal-conjectures:Erdos556.erdos_556.variants.odd_lower_bound"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:897", "formal-conjectures:Erdos897.erdos_897.parts.ii"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:70", "formal-conjectures:Erdos70.erdos_70.variants.omega_one"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:973", "formal-conjectures:Erdos973.erdos_973.variants.le_one"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:168", "formal-conjectures:Erdos168.erdos_168.parts.i"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:138", "formal-conjectures:Erdos138.erdos_138.variants.prime"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:434", "formal-conjectures:Erdos434.erdos_434.parts.i"]
+  label: different
+  why: part of the numbered problem
+- pair:
+    ["erdos-db:338", "formal-conjectures:Erdos338.erdos_338.variants.basis_after_finite_removal"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:78", "formal-conjectures:Erdos78.erdos_78.variants.little_o_sqrt"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:441", "formal-conjectures:Erdos441.erdos_441.variants.lower_bound"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:940", "formal-conjectures:Erdos940.erdos_940.variants.three_cubes"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:775", "formal-conjectures:Erdos775.erdos_775.variants.moon_moser"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:440", "formal-conjectures:Erdos440.erdos_440.parts.i"]
+  label: different
+  why: part of the numbered problem
+- pair: ["erdos-db:917", "formal-conjectures:Erdos917.erdos_917.variants.erdos_three_dvd"]
+  label: different
+  why: part of the numbered problem
+- pair:
+    [
+      "left-to-solve:Erdos368.erdos_368.variants.tendsto",
+      "formal-conjectures:Erdos368.erdos_368.lower_bound",
+    ]
+  label: different
+  why: variant against main
+- pair: ["left-to-solve:Erdos660.erdos_660.variants.Er75f", "formal-conjectures:Erdos660.erdos_660"]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Green69.green_69.variants.elekes_szabo", "formal-conjectures:Green69.green_69"]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Erdos500.erdos_500.variants.asymptotic",
+      "formal-conjectures:Erdos500.erdos_500",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Erdos304.erdos_304.variants.upper_1950",
+      "formal-conjectures:Erdos304.upper_bound",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Erdos902.erdos_902.variants.szekeres_lower",
+      "formal-conjectures:Erdos902.erdos_902",
+    ]
+  label: different
+  why: variant against main
+- pair: ["left-to-solve:Green84.green_84.variants.golay", "formal-conjectures:Green84.green_84"]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Green43.green_43.variants.alon_peres", "formal-conjectures:Green43.green_43"]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Erdos1169.erdos_1169.variants.finite_blue_target",
+      "formal-conjectures:Erdos1169.erdos_1169",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Erdos174.erdos_174.variants.leader_russell_walters",
+      "formal-conjectures:Erdos174.erdos_174",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos305.erdos_305.variants.yokota", "formal-conjectures:Erdos305.erdos_305"]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:CramerConjecture.cramer_conjecture.variants.granville",
+      "formal-conjectures:CramerConjecture.cramer_conjecture",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos11.erdos_11.variants.not_four_dvd", "formal-conjectures:Erdos11.erdos_11"]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos785.erdos_785.variants.danzer", "formal-conjectures:Erdos785.erdos_785"]
+  label: different
+  why: variant against main
+- pair: ["left-to-solve:Erdos976.erdos_976.variants.erdos", "formal-conjectures:Erdos976.erdos_976"]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Erdos156.erdos_156.variants.ruzsa_upper_bound",
+      "formal-conjectures:Erdos156.erdos_156",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos619.erdos_619.variants.h_five_le", "formal-conjectures:Erdos619.erdos_619"]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos238.erdos_238.variants.small_c1", "formal-conjectures:Erdos238.erdos_238"]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos1184.erdos_1184.variants.upper", "formal-conjectures:Erdos1184.erdos_1184"]
+  label: different
+  why: variant against main
+- pair: ["left-to-solve:Erdos70.erdos_70.variants.omega_one", "formal-conjectures:Erdos70.erdos_70"]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos762.erdos_762.variants.steiner", "formal-conjectures:Erdos762.erdos_762"]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:HajosConjecture.hajos_conjecture.variants.catlin",
+      "formal-conjectures:HajosConjecture.hajos_conjecture",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Green97.green_97.variants.bowtell_keevash",
+      "formal-conjectures:Green97.green_97",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:Erdos174.erdos_174.variants.simplex", "formal-conjectures:Erdos174.erdos_174"]
+  label: different
+  why: variant against main
+- pair:
+    [
+      "left-to-solve:Erdos806.erdos_806.variants.erdos_newman",
+      "formal-conjectures:Erdos806.erdos_806",
+    ]
+  label: different
+  why: variant against main
+- pair:
+    ["left-to-solve:wp-hilbert-s-12th-problem", "formal-conjectures:Hilbert17.hilbert_17th_problem"]
+  label: different
+  why: similar title
+- pair:
+    ["left-to-solve:wp-hilbert-s-9th-problem", "formal-conjectures:Hilbert17.hilbert_17th_problem"]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:opg-d-urers-conjecture",
+      "formal-conjectures:DubnerConjecture.dubner_conjecture",
+    ]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:wp-tate-conjecture",
+      "formal-conjectures:SatoTateConjecture.satoTate_conjecture",
+    ]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:wp-chvatal-s-toughness-conjecture",
+      "formal-conjectures:Chvatal.exists_maximal_star",
+    ]
+  label: different
+  why: similar title
+- pair: ["left-to-solve:mo-330781", "formal-conjectures:ABC.abc"]
+  label: different
+  why: similar title
+- pair: ["left-to-solve:arxiv-2103.13542", "formal-conjectures:RiemannZetaMoments.moment_isEquiv"]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:opg-divisibility-of-central-binomial-coefficients",
+      "formal-conjectures:Arxiv.2601.09510.central_binom_four_or_nine",
+    ]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:arxiv-2403.17783",
+      "formal-conjectures:Arxiv.2403.17783.quasiprimitive_intersecting_bound",
+    ]
+  label: different
+  why: similar title
+- pair: ["left-to-solve:Mills.exists-prime", "formal-conjectures:Mills.exists_least"]
+  label: different
+  why: similar title
+- pair: ["left-to-solve:RamanujanTau.-_two", "formal-conjectures:RamanujanTau.ramanujan_petersson"]
+  label: different
+  why: similar title
+- pair: ["left-to-solve:wp-conjecture", "formal-conjectures:Kourovka.8.8.kourovka_8_8b"]
+  label: different
+  why: similar title
+- pair: ["left-to-solve:wp-conjecture", "formal-conjectures:Kourovka.2.80.kourovka_2_80"]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:Erdos158.erdos_158.variants.isSidon-prime",
+      "formal-conjectures:Erdos158.erdos_158",
+    ]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:RiemannZetaMoments.moment_isEquiv-115",
+      "formal-conjectures:RiemannZetaMoments.moment_isEquiv",
+    ]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:arxiv-2608.27697",
+      "formal-conjectures:Arxiv.2608.27697.infinite_sporadic_no_triangular_pair",
+    ]
+  label: different
+  why: similar title
+- pair:
+    ["left-to-solve:mo-253518", "formal-conjectures:GraphIsomorphism.isPolyTime_graphIsomorphic"]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:wp-birch-and-swinnerton-dyer-conjecture",
+      "formal-conjectures:WeierstrassCurve.Affine.Rat.weakBSD",
+    ]
+  label: different
+  why: similar title
+- pair:
+    [
+      "left-to-solve:wp-stable-field-conjecture",
+      "formal-conjectures:StableFieldConjecture.stable_field_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-woodall-s-conjecture",
+      "formal-conjectures:WoodallConjecture.woodall_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-dittert-conjecture",
+      "formal-conjectures:Arxiv.2312.00464.dittert_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-finite-lattice-representation-problem",
+      "formal-conjectures:FiniteLatticeRepresentationProblem.finite_lattice_representation_problem",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wpc-crouzeix-conjecture",
+      "formal-conjectures:CrouzeixConjecture.crouzeix_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    ["left-to-solve:wpc-komlos-conjecture", "formal-conjectures:KomlosConjecture.komlos_conjecture"]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-grunbaum-nash-williams-conjecture",
+      "formal-conjectures:GrunbaumNashWilliamsConjecture.grunbaum_nash_williams_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-szymanski-s-conjecture",
+      "formal-conjectures:SzymanskiConjecture.szymanski_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:opg-the-borodin-kostochka-conjecture",
+      "formal-conjectures:BorodinKostochkaConjecture.borodin_kostochka_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-agrawal-s-conjecture",
+      "formal-conjectures:AgrawalConjecture.agrawal_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-rota-s-basis-conjecture",
+      "formal-conjectures:RotaBasisConjecture.rota_basis_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false
+- pair:
+    [
+      "left-to-solve:wp-exponent-pair-conjecture",
+      "formal-conjectures:ExponentPair.exponent_pair_conjecture",
+    ]
+  label: same
+  why: same title
+  found: false

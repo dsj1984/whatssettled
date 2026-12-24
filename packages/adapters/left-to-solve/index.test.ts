@@ -49,6 +49,14 @@ describe('left-to-solve', () => {
     });
   });
 
+  it('links its own Erdős entries to the database they came from', () => {
+    const record = records.find((each) => each.native_id === 'erdos-689');
+    expect(record?.derived_from).toBe('erdos-db:689');
+    expect(record && emitFacts(adapter, record).refs).toEqual([
+      { scheme: 'erdos', value: '689', relation: 'same' },
+    ]);
+  });
+
   it('never saves descriptions', () => {
     for (const record of records) expect(record.fields).not.toHaveProperty('excerpt');
   });

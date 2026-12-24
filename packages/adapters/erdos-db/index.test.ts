@@ -35,10 +35,20 @@ describe('erdos-db', () => {
     });
   });
 
-  it('keeps a problem open when only a Lean proof is on record, and links the proof', () => {
+  it('reads "open (Lean)" as a proof that waits for a reader, and links the proof', () => {
     const third = facts.get('3');
-    expect(third?.positions[0]).toMatchObject({ value: 'open', original_word: 'open (Lean)' });
+    expect(third?.positions[0]).toMatchObject({
+      value: 'claimed',
+      original_word: 'open (Lean)',
+      asserted_at: '2026-10-16',
+    });
     expect(third?.refs.filter((ref) => ref.relation === 'formal_proof')).toHaveLength(1);
+  });
+
+  it.each(['not provable', 'not disprovable'])('reads "%s" as open', (word) => {
+    const body = item.body.replaceAll('"falsifiable"', `"${word}"`);
+    const [record] = readItem(adapter, { ...item, body }).filter((each) => each.native_id === '23');
+    expect(record && emitFacts(adapter, record).positions[0]?.value).toBe('open');
   });
 
   it('knows the other currencies', () => {

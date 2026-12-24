@@ -35,11 +35,25 @@ _To fill in: how recorded source data is stored and refreshed._
 
 ## Identity-resolution regressions
 
-_To fill in: the known matches and non-matches that must keep passing._
+`packages/pipeline/src/resolve/fixtures/golden/` holds 468 real entries as they
+were saved on 2026-12-24, and `matches.golden.yaml` with 200 labeled pairs of them.
+73 are look-alikes that must stay apart, such as Hilbert's 9th and 17th problems, or
+a variant beside its main problem. Joining any of them fails the test. So does
+losing a match that an identifier proves.
+
+Claude labeled the pairs, and no mathematician has checked the labels. When a wrong
+match is reported, add the pair.
+
+What happens over time, such as a rename, a copy that falls behind or an answer from
+the queue, is tested in `resolve.test.ts` with small invented entries.
 
 ## Discrepancy snapshots
 
-_To fill in: how generated discrepancies are checked._
+The same saved entries must give exactly the list in `disagreements.golden.txt`,
+one readable line for each. When a rule changes on purpose, update it with
+`pnpm vitest run packages/pipeline/src/resolve/golden.test.ts -u` and read the
+difference in the pull request. Each rule has its own cases in
+`packages/core/src/discrepancy.test.ts`.
 
 ## Accessibility
 

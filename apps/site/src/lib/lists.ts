@@ -69,7 +69,7 @@ export const STATUS_GROUPS = [
     slug: 'open',
     name: 'Open',
     note: 'No live claim of a full proof',
-    rules: ['H11', 'H12', 'H13'],
+    rules: ['H11', 'H12', 'H14', 'H13'],
   },
 ] as const;
 

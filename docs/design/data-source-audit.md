@@ -232,6 +232,8 @@ All figures [measured] on 2026-12-23 from the repository snapshots above.
 | openai/math to Formal Conjectures | Exact theorem name | 2 of 637 |
 | Formal Conjectures to Palomar | Proof link | 568 distinct Palomar IDs |
 
+**Superseded on 2026-12-24.** On the live site only 10 to 16 entries are out of date, because it applies its own changes on top of the repository. In the other direction, about 140 entries are settled there and open in Formal Conjectures. See [the disagreement check](disagreement-check.md).
+
 Limits: the 165 figure compares the two repositories, and Left to Solve's live site applies overrides on top, so some of these are already corrected there. The 77 figure includes problems where the formal main theorem covers only part of the question.
 
 ## Seed cases

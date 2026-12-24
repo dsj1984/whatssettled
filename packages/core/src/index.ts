@@ -1,4 +1,6 @@
+export * from './changes.ts';
 export * from './dimensions.ts';
+export * from './discrepancy.ts';
 export * from './evaluate-claim.ts';
 export * from './hash.ts';
 export * from './headline.ts';
@@ -6,7 +8,9 @@ export * from './ids.ts';
 export * from './json.ts';
 export * from './ledger.ts';
 export * from './ndjson.ts';
+export * from './positions.ts';
 export * from './records.ts';
+export * from './statement-claims.ts';
 export * from './tables.ts';
 export * from './text.ts';
 export * from './vocab/index.ts';

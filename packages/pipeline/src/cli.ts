@@ -5,9 +5,13 @@ import { parseArgs } from 'node:util';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { loadAdapters, pickAdapters } from './adapters.ts';
 import { syncAlerts } from './alerts.ts';
+import { derive } from './derive.ts';
 import { ingest, type SourceReport } from './ingest.ts';
 import { replay } from './replay.ts';
-import { formatReport, formatSources } from './report.ts';
+import { formatDerive, formatReport, formatResolve, formatSources } from './report.ts';
+import { readCuration } from './resolve/curation.ts';
+import { resolve } from './resolve/index.ts';
+import { answerQueue, isAnswer, showQueue } from './resolve/show-queue.ts';
 import { isScaffoldKind, scaffoldAdapter } from './scaffold.ts';
 import { SnapshotFolder } from './snapshot.ts';
 
@@ -15,7 +19,14 @@ const USAGE = `Usage:
   pnpm ingest [source...] [--data dir] [--snapshots dir] [--dry-run] [--force]
               [--accept source]... [--report file]
   pnpm replay [source...] --snapshots dir [--data dir] [--from YYYY-MM-DD]
+  pnpm resolve [--data dir]
+  pnpm derive [--data dir]
+  pnpm queue [<id> same|variant|different] [--data dir]
   pnpm adapter:new <id> --kind git|json-api|file
+
+resolve matches the saved entries of all sources and gives problems their IDs.
+derive computes disagreements, headlines and changes from what is saved.
+queue shows possible matches that need a person, or saves an answer.
 
 --data defaults to ./data, which is not committed here.
 --snapshots keeps every raw response, which a later replay needs.
@@ -125,10 +136,45 @@ async function runNew(args: string[]): Promise<void> {
   );
 }
 
+function readDataArgs(args: string[]) {
+  const { values, positionals } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { data: { type: 'string', default: 'data' } },
+  });
+  return { store: new RecordStore(values.data), positionals };
+}
+
+async function runResolve(args: string[]): Promise<void> {
+  const { store } = readDataArgs(args);
+  const adapters = await loadAdapters(repoRoot);
+  const curation = await readCuration(repoRoot);
+  console.log(formatResolve(await resolve({ store, adapters, curation })));
+}
+
+async function runDerive(args: string[]): Promise<void> {
+  console.log(formatDerive(await derive(readDataArgs(args).store)));
+}
+
+async function runQueue(args: string[]): Promise<void> {
+  const { store, positionals } = readDataArgs(args);
+  const [id, answer] = positionals;
+  if (id === undefined) {
+    console.log(await showQueue(store));
+    return;
+  }
+  if (!isAnswer(answer)) throw new Error(USAGE);
+  const { record, statement } = await answerQueue(store, repoRoot, id, answer);
+  console.log(`Saved in curation/matches.yaml: ${record} and ${statement} are ${answer}.`);
+}
+
 const [command, ...rest] = process.argv.slice(2);
 try {
   if (command === 'ingest') await runIngest(rest);
   else if (command === 'replay') await runReplay(rest);
+  else if (command === 'resolve') await runResolve(rest);
+  else if (command === 'derive') await runDerive(rest);
+  else if (command === 'queue') await runQueue(rest);
   else if (command === 'new') await runNew(rest);
   else throw new Error(USAGE);
 } catch (error) {

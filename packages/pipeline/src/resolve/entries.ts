@@ -1,0 +1,56 @@
+import { type Adapter, emitFacts, type Facts, type StoredRecord } from '@whatssettled/adapter-kit';
+import { compareText, type Dataset, type Row } from '@whatssettled/core';
+import { toStoredRecord } from '../history.ts';
+
+/** A source record as it stands, with what its adapter reads from it. */
+export interface Entry {
+  readonly id: string;
+  readonly sourceId: string;
+  readonly version: Row<'source_record_versions'>;
+  readonly record: StoredRecord;
+  readonly facts: Facts;
+  readonly gone: boolean;
+  /** Listed by hand for this site, so what it refers to was checked by a person. */
+  readonly curated: boolean;
+}
+
+/** The newest version of every record of the sources that have an adapter. */
+export function readEntries(
+  data: Pick<Dataset, 'source_records' | 'source_record_versions'>,
+  adapters: readonly Adapter[],
+): Entry[] {
+  const adapterOf = new Map(adapters.map((adapter) => [adapter.manifest.id, adapter]));
+  const newest = new Map<string, Row<'source_record_versions'>>();
+  for (const version of data.source_record_versions) {
+    const known = newest.get(version.source_record_id);
+    if (!known || compareText(known.observed_at, version.observed_at) < 0) {
+      newest.set(version.source_record_id, version);
+    }
+  }
+  return data.source_records.flatMap((row) => {
+    const adapter = adapterOf.get(row.source_id);
+    const version = newest.get(row.id);
+    if (!adapter || !version) return [];
+    const record = toStoredRecord(row, version);
+    let facts: Facts;
+    try {
+      facts = emitFacts(adapter, record);
+    } catch (cause) {
+      // A record that left its source keeps the shape an older parser gave it.
+      if (row.gone_at !== null) return [];
+      throw new Error(`${row.id} can not be read by the current adapter`, { cause });
+    }
+    if (facts.statements.length > 1 || facts.positions.length > 1) {
+      throw new Error(`${row.id} is about more than one statement. Give each its own record.`);
+    }
+    const gone = row.gone_at !== null;
+    const curated = ['curated', 'prize_body'].includes(adapter.manifest.role);
+    return [{ id: row.id, sourceId: row.source_id, version, record, facts, gone, curated }];
+  });
+}
+
+export function sameRef(entry: Entry, scheme: string): string | null {
+  return (
+    entry.facts.refs.find((ref) => ref.scheme === scheme && ref.relation === 'same')?.value ?? null
+  );
+}

@@ -1,0 +1,43 @@
+# Matches, titles and the review queue
+
+Use this when two entries were matched wrongly or not at all, when a problem needs
+a better title, or when you want to answer the review queue. None of it is needed
+for the site to keep running.
+
+All commands take the data repository with `--data <folder>`.
+
+## Answer the queue
+
+The queue holds at most 25 entries that may be about a problem we have. Most
+important first.
+
+1. `pnpm queue --data ../whatssettled-data` lists them, each beside the statement.
+2. `pnpm queue <id> same --data ../whatssettled-data`, or `variant` or `different`.
+   Say `same` only if both ask exactly the same question.
+3. Commit the change to `curation/matches.yaml` and open a pull request. The next
+   run uses it and does not ask again.
+
+An item that nobody answers for 60 days is dropped.
+
+## Join two entries by hand
+
+Add an answer to `curation/matches.yaml` in the form shown at its top. It works for
+any entry that no rule attaches.
+
+## Undo a wrong match
+
+- **An answer from the queue was wrong.** Change it to `different` in
+  `curation/matches.yaml`.
+- **A rule was wrong.** The source's own identifier points to the wrong problem.
+  Report it to the source. If it can not wait, change what the source's adapter
+  reads. Then add the pair to `matches.golden.yaml` as `different`, so that it can
+  not come back.
+
+The next run removes what the entry was recorded as saying, and any disagreement
+that rested on it. The data repository's history still has both.
+
+## Give a problem a title or a place on the front page
+
+Edit `curation/featured.yaml`. The order there is the order on the site. `title`
+replaces the title from the source, `aliases` adds names people search for, and
+`statements` names the parts. Old names keep working in search.

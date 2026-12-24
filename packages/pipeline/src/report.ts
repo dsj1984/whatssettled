@@ -1,5 +1,7 @@
 import type { SourceManifest } from '@whatssettled/adapter-kit';
+import type { DeriveReport } from './derive.ts';
 import type { SourceReport } from './ingest.ts';
+import type { ResolveReport } from './resolve/index.ts';
 
 const LISTED = 20;
 
@@ -24,6 +26,27 @@ export function formatReport(reports: readonly SourceReport[]): string {
       ...list('status changes', report.statusChanges),
     ])
     .join('\n');
+}
+
+export function formatResolve(report: ResolveReport): string {
+  const sources = new Set([...Object.keys(report.matched), ...Object.keys(report.unmatched)]);
+  return [
+    `${report.problems} problems with ${report.statements} statements`,
+    ...[...sources].map((source) => {
+      const rules = Object.entries(report.matched[source] ?? {});
+      const matched = rules.map(([rule, count]) => `${count} by ${rule}`).join(', ');
+      return `  ${source}: ${matched || 'none'}, ${report.unmatched[source] ?? 0} without a problem`;
+    }),
+    `Possible matches: ${report.queued} to review, ${report.waiting} waiting behind them, ${report.discarded} too weak`,
+  ].join('\n');
+}
+
+export function formatDerive(report: DeriveReport): string {
+  return [
+    `Disagreements on ${report.statements} statements`,
+    ...Object.entries(report.disagreements).map(([type, count]) => `  ${type.padEnd(18)} ${count}`),
+    `${report.newChanges} headlines changed since the last run`,
+  ].join('\n');
 }
 
 /** SOURCES.md of the data repository: who the data comes from, and on what terms. */

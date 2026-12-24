@@ -1,0 +1,108 @@
+/** Two-digit classes of the Mathematics Subject Classification 2020, https://msc2020.org. */
+const MSC: Readonly<Record<string, string>> = {
+  '00': 'General mathematics',
+  '01': 'History and biography',
+  '03': 'Logic and foundations',
+  '05': 'Combinatorics',
+  '06': 'Order and lattices',
+  '08': 'General algebraic systems',
+  '11': 'Number theory',
+  '12': 'Field theory and polynomials',
+  '13': 'Commutative algebra',
+  '14': 'Algebraic geometry',
+  '15': 'Linear and multilinear algebra',
+  '16': 'Associative rings and algebras',
+  '17': 'Nonassociative rings and algebras',
+  '18': 'Category theory',
+  '19': 'K-theory',
+  '20': 'Group theory',
+  '22': 'Topological groups and Lie groups',
+  '26': 'Real functions',
+  '28': 'Measure and integration',
+  '30': 'Functions of a complex variable',
+  '31': 'Potential theory',
+  '32': 'Several complex variables',
+  '33': 'Special functions',
+  '34': 'Ordinary differential equations',
+  '35': 'Partial differential equations',
+  '37': 'Dynamical systems',
+  '39': 'Difference and functional equations',
+  '40': 'Sequences and series',
+  '41': 'Approximations and expansions',
+  '42': 'Harmonic analysis',
+  '43': 'Abstract harmonic analysis',
+  '44': 'Integral transforms',
+  '45': 'Integral equations',
+  '46': 'Functional analysis',
+  '47': 'Operator theory',
+  '49': 'Calculus of variations and optimal control',
+  '51': 'Geometry',
+  '52': 'Convex and discrete geometry',
+  '53': 'Differential geometry',
+  '54': 'General topology',
+  '55': 'Algebraic topology',
+  '57': 'Manifolds and cell complexes',
+  '58': 'Global analysis',
+  '60': 'Probability',
+  '62': 'Statistics',
+  '65': 'Numerical analysis',
+  '68': 'Computer science',
+  '70': 'Mechanics of particles and systems',
+  '74': 'Mechanics of deformable solids',
+  '76': 'Fluid mechanics',
+  '78': 'Optics and electromagnetism',
+  '80': 'Thermodynamics and heat transfer',
+  '81': 'Quantum theory',
+  '82': 'Statistical mechanics',
+  '83': 'Relativity and gravitation',
+  '85': 'Astronomy and astrophysics',
+  '86': 'Geophysics',
+  '90': 'Operations research',
+  '91': 'Game theory and economics',
+  '92': 'Biology and other natural sciences',
+  '93': 'Systems theory and control',
+  '94': 'Information and communication',
+  '97': 'Mathematics education',
+};
+
+/** Topics of the Erdős database. A tag that is not here only adds nothing. */
+const ERDOS_TAGS: Readonly<Record<string, string>> = {
+  'additive basis': '11',
+  'additive combinatorics': '11',
+  algebra: '08',
+  analysis: '26',
+  'chromatic number': '05',
+  combinatorics: '05',
+  convex: '52',
+  distances: '52',
+  geometry: '52',
+  'graph theory': '05',
+  'group theory': '20',
+  hypergraphs: '05',
+  irrationality: '11',
+  'number theory': '11',
+  polynomials: '30',
+  primes: '11',
+  probability: '60',
+  'ramsey theory': '05',
+  'set theory': '03',
+  topology: '54',
+};
+
+export interface Subject {
+  readonly id: string;
+  readonly name: string;
+  readonly code: string;
+}
+
+export function subjectOf(mscClass: string): Subject | null {
+  const code = mscClass.padStart(2, '0');
+  const name = MSC[code];
+  if (name === undefined) return null;
+  return { id: `mathematics/${name.toLowerCase().replaceAll(' ', '-')}`, name, code };
+}
+
+export function subjectOfTag(tag: string): Subject | null {
+  const code = ERDOS_TAGS[tag];
+  return code === undefined ? null : subjectOf(code);
+}
