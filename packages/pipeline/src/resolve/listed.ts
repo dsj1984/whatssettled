@@ -1,5 +1,6 @@
 import { type IdLedger, normalizeAlias } from '@whatssettled/core';
 import type { Entry } from './entries.ts';
+import { joinByOtherNames } from './joins.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
 import type { ResolvedProblems } from './problems.ts';
@@ -41,7 +42,8 @@ function takenNames(
 
 /**
  * The pages that sources ask for, one for each key, and the records about each. The key
- * is an identifier that a source wrote down, so nothing is matched by its words.
+ * is an identifier that a source wrote down, so nothing is matched by its words. Sources
+ * that name one thing differently are joined first.
  */
 export function pagesOfLists(
   entries: readonly Entry[],
@@ -53,29 +55,28 @@ export function pagesOfLists(
   readonly members: ReadonlyMap<string, readonly Entry[]>;
   readonly report: ListedReport;
 } {
-  const groups = new Map<string, Entry[]>();
-  for (const entry of entries) {
-    if (entry.gone || entry.facts.page === null) continue;
-    const key = pageKey(entry.facts.page.key);
-    const group = groups.get(key);
-    if (group) group.push(entry);
-    else groups.set(key, [entry]);
-  }
   const taken = takenNames(known, ledger);
   const heldBack: Record<string, number> = {};
   const hold = (why: string) => {
     heldBack[why] = (heldBack[why] ?? 0) + 1;
   };
+  const asking = entries.filter((entry) => !entry.gone && entry.facts.page !== null);
+  const { groups, unclear, contradicted } = joinByOtherNames(asking);
+  for (const _ of unclear) hold('names that fit more than one page');
+  for (const _ of contradicted) hold('another thing under the same name');
+
   const pages: Page[] = [];
   const members = new Map<string, readonly Entry[]>();
-  for (const [key, group] of groups) {
-    // The first in the order of the sources' names, so that the title does not move about.
+  for (const group of groups) {
     const opener = group.find((entry) => entry.facts.page?.opens);
     const page = opener?.facts.page;
     if (!opener || !page) {
       hold('nothing that opens a page');
       continue;
     }
+    // A page keeps its number when a source with another name for the thing takes it over.
+    const keys = [opener, ...group].flatMap((entry) => pageKey(entry.facts.page?.key ?? ''));
+    const key = keys.find((each) => ledger.find(each) !== null) ?? pageKey(page.key);
     const places = page.subfields.map(placeOfCode);
     const [{ tier, field } = { tier: null, field: '' }] = places;
     const wrong = [

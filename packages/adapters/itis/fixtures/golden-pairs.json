@@ -1,0 +1,602 @@
+[
+  {
+    "name": "Nycticebus hilleri",
+    "itis": "Nycticebus hilleri",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Mazama americana",
+    "itis": "Mazama americana",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Tragelaphus angasii",
+    "itis": "Nyala angasii",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Nyctereutes viverrinus",
+    "itis": "Nyctereutes viverrinus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Plecturocebus caquetensis",
+    "itis": "Plecturocebus caquetensis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Sylvilagus sanctaemartae",
+    "itis": "Sylvilagus sanctaemartae",
+    "status": "synonym",
+    "part_of": "Sylvilagus gabbi"
+  },
+  {
+    "name": "Scarturus heptneri",
+    "itis": "Allactaga elater heptneri",
+    "status": "synonym",
+    "part_of": "Allactaga elater"
+  },
+  {
+    "name": "Sylvilagus holzneri",
+    "itis": "Lepus sylvaticus holzneri",
+    "status": "synonym",
+    "part_of": "Sylvilagus floridanus"
+  },
+  {
+    "name": "Meriones penicilliger",
+    "itis": "Pallasiomys meridianus penicilliger",
+    "status": "synonym",
+    "part_of": "Meriones meridianus"
+  },
+  {
+    "name": "Reithrodontomys australis",
+    "itis": "Reithrodontomys australis",
+    "status": "synonym",
+    "part_of": "Reithrodontomys sumichrasti"
+  },
+  {
+    "name": "Kerivoula crypta",
+    "itis": "Kerivoula crypta",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Sylvilagus tapetillus",
+    "itis": "Sylvilagus tapetillus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Hipposideros brachyotus",
+    "itis": "Hipposideros galeritus brachyotis",
+    "status": "subspecies",
+    "part_of": "Hipposideros galeritus"
+  },
+  {
+    "name": "Saguinus nigricollis",
+    "itis": "Leontocebus nigricollis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Antechinus mimetes",
+    "itis": "Antechinus mimetes",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Canis lupaster",
+    "itis": "Canis lupaster",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Pteronotus rubiginosus",
+    "itis": "Pteronotus rubiginosus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Blarina shermani",
+    "itis": "Blarina shermani",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Barbastella darjelingensis",
+    "itis": "Barbastella darjelingensis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Otomys karoensis",
+    "itis": "Otomys karoensis",
+    "status": "synonym",
+    "part_of": "Otomys saundersiae"
+  },
+  {
+    "name": "Phyllotis nogalaris",
+    "itis": "Phyllotis nogalaris",
+    "status": "synonym",
+    "part_of": "Phyllotis osilae"
+  },
+  {
+    "name": "Reithrodontomys albilabris",
+    "itis": "Reithrodontomys microdon albilabris",
+    "status": "synonym",
+    "part_of": "Reithrodontomys microdon"
+  },
+  {
+    "name": "Peromyscus laceianus",
+    "itis": "Peromyscus pectoralis laceianus",
+    "status": "synonym",
+    "part_of": "Peromyscus pectoralis"
+  },
+  {
+    "name": "Spilogale interrupta",
+    "itis": "Spilogale interrupta",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Pteronotus portoricensis",
+    "itis": "Pteronotus portoricensis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Myotis badius",
+    "itis": "Myotis badius",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Plecturocebus cupreus",
+    "itis": "Plecturocebus cupreus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Sorex nepalensis",
+    "itis": "Sorex bedfordiae nepalensis",
+    "status": "subspecies",
+    "part_of": "Sorex bedfordiae"
+  },
+  {
+    "name": "Plecotus homochrous",
+    "itis": "Plecotus homochrous",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Rhogeessa velilla",
+    "itis": "Rhogeessa velilla",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Saimiri macrodon",
+    "itis": "Saimiri macrodon",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Bubalus bubalis",
+    "itis": "Bubalus bubalis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Otomys auratus",
+    "itis": "Otomys irroratus auratus",
+    "status": "synonym",
+    "part_of": "Otomys irroratus"
+  },
+  {
+    "name": "Presbytis sabana",
+    "itis": "Presbytis sabana",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Nannospalax monticola",
+    "itis": "Spalax monticola",
+    "status": "synonym",
+    "part_of": "Spalax leucodon"
+  },
+  {
+    "name": "Propithecus candidus",
+    "itis": "Propithecus candidus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Cephalophorus rubidus",
+    "itis": "Cephalophus rubidus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Biswamoyopterus laoensis",
+    "itis": "Biswamoyopterus laoensis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Cratogeomys planiceps",
+    "itis": "Cratogeomys planiceps",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Sousa plumbea",
+    "itis": "Sousa plumbea",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Sylvilagus nicefori",
+    "itis": "Sylvilagus nicefori",
+    "status": "synonym",
+    "part_of": "Sylvilagus fulvescens"
+  },
+  {
+    "name": "Trachypithecus mauritius",
+    "itis": "Trachypithecus mauritius",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Niviventer mekongis",
+    "itis": "Rattus blythi mekongis",
+    "status": "synonym",
+    "part_of": "Niviventer fulvescens"
+  },
+  {
+    "name": "Microdipodops ruficollaris",
+    "itis": "Microdipodops pallidus ruficollaris",
+    "status": "subspecies",
+    "part_of": "Microdipodops pallidus"
+  },
+  {
+    "name": "Hipposideros gentilis",
+    "itis": "Hipposideros gentilis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Myotis weberi",
+    "itis": "Myotis weberi",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Rhinolophus septentrionalis",
+    "itis": "Rhinolophus sinicus septentrionalis",
+    "status": "subspecies",
+    "part_of": "Rhinolophus sinicus"
+  },
+  {
+    "name": "Peromyscus xenurus",
+    "itis": "Peromyscus xenurus",
+    "status": "synonym",
+    "part_of": "Peromyscus melanophrys"
+  },
+  {
+    "name": "Plecturocebus bernhardi",
+    "itis": "Plecturocebus bernhardi",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Rhabdomys intermedius",
+    "itis": "Arvicanthis pumilio intermedius",
+    "status": "synonym",
+    "part_of": "Rhabdomys pumilio"
+  },
+  {
+    "name": "Aethalodelphis obscurus",
+    "itis": "Lagenorhynchus obscurus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Priapomys leonardi",
+    "itis": "Hylopetes alboniger leonardi",
+    "status": "subspecies",
+    "part_of": "Hylopetes alboniger"
+  },
+  {
+    "name": "Pteronotus pusillus",
+    "itis": "Pteronotus pusillus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Nycticebus javanicus",
+    "itis": "Nycticebus javanicus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Uroderma davisi",
+    "itis": "Uroderma davisi",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Saimiri collinsi",
+    "itis": "Saimiri collinsi",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Litocranius walleri",
+    "itis": "Litocranius walleri",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Sylvilagus fulvescens",
+    "itis": "Sylvilagus fulvescens",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Gerbilliscus giffardi",
+    "itis": "Tatera giffardi",
+    "status": "synonym",
+    "part_of": "Gerbilliscus kempii"
+  },
+  {
+    "name": "Naemorhedus caudatus",
+    "itis": "Naemorhedus caudatus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Tonatia bakeri",
+    "itis": "Tonatia bakeri",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Megascapheus connectens",
+    "itis": "Megascapheus connectens",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Mesechinus miodon",
+    "itis": "Mesechinus miodon",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Peromyscus amplus",
+    "itis": "Peromyscus amplus",
+    "status": "synonym",
+    "part_of": "Peromyscus difficilis"
+  },
+  {
+    "name": "Saguinus ursula",
+    "itis": "Saguinus ursula",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Gerbilliscus vicinus",
+    "itis": "Gerbillus vicinus",
+    "status": "synonym",
+    "part_of": "Gerbilliscus robustus"
+  },
+  {
+    "name": "Artibeus intermedius",
+    "itis": "Artibeus lituratus intermedius",
+    "status": "subspecies",
+    "part_of": "Artibeus lituratus"
+  },
+  {
+    "name": "Felis lybica",
+    "itis": "Felis lybica",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Sminthopsis stalkeri",
+    "itis": "Sminthopsis macroura stalkeri",
+    "status": "subspecies",
+    "part_of": "Sminthopsis macroura"
+  },
+  {
+    "name": "Cephalophorus rufilatus",
+    "itis": "Cephalophus rufilatus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Chiropotes sagulatus",
+    "itis": "Chiropotes sagulatus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Ictidomys parvidens",
+    "itis": "Ictidomys parvidens",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Tonatia maresi",
+    "itis": "Tonatia maresi",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Dasymys medius",
+    "itis": "Dasymys medius",
+    "status": "synonym",
+    "part_of": "Dasymys incomtus"
+  },
+  {
+    "name": "Miniopterus pallidus",
+    "itis": "Miniopterus pallidus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Nyctophilus daedalus",
+    "itis": "Nyctophilus daedalus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Bdeogale omnivora",
+    "itis": "Bdeogale crassicauda omnivora",
+    "status": "subspecies",
+    "part_of": "Bdeogale crassicauda"
+  },
+  {
+    "name": "Ozimops cobourgianus",
+    "itis": "Ozimops cobourgianus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Gazella arabica",
+    "itis": "Gazella arabica",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Cryptotis pueblensis",
+    "itis": "Cryptotis pueblensis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Rhinolophus chaseni",
+    "itis": "Rhinolophus chaseni",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Marmosa zeledoni",
+    "itis": "Marmosa zeledoni",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Gazella bennettii",
+    "itis": "Gazella bennettii",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Ochotona opaca",
+    "itis": "Ochotona opaca",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Megascapheus baileyi",
+    "itis": "Megascapheus baileyi",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Miniopterus fuliginosus",
+    "itis": "Miniopterus fuliginosus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Petaurista nobilis",
+    "itis": "Petaurista nobilis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Cebus albifrons",
+    "itis": "Cebus albifrons",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Microtus dukecampbelli",
+    "itis": "Microtus pennsylvanicus dukecampbelli",
+    "status": "synonym",
+    "part_of": "Microtus pennsylvanicus"
+  },
+  {
+    "name": "Canis rufus",
+    "itis": "Canis rufus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Marmosops carri",
+    "itis": "Marmosops carri",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Myoictis wavica",
+    "itis": "Myoictis wavicus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Coleura gallarum",
+    "itis": "Coleura gallarum",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Platyrrhinus aquilus",
+    "itis": "Platyrrhinus aquilus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Arctocephalus galapagoensis",
+    "itis": "Arctocephalus galapagoensis",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Eptesicus fuscus",
+    "itis": "Eptesicus fuscus",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Galea leucoblephara",
+    "itis": "Galea leucoblephara",
+    "status": "species",
+    "part_of": null
+  },
+  {
+    "name": "Calomys frida",
+    "itis": "Hesperomys frida",
+    "status": "synonym",
+    "part_of": "Calomys sorellus"
+  },
+  {
+    "name": "Eothenomys eleusis",
+    "itis": "Microtus melanogaster eleusis",
+    "status": "synonym",
+    "part_of": "Eothenomys melanogaster"
+  },
+  {
+    "name": "Cratogeomys perotensis",
+    "itis": "Cratogeomys perotensis",
+    "status": "species",
+    "part_of": null
+  }
+]

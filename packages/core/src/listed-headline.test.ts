@@ -51,12 +51,12 @@ describe('a page that rests on lists', () => {
     [
       ['confirmed', 'refuted'],
       'E13',
-      'Sources disagree. Registry A says confirmed, and Registry B says refuted.',
+      'Sources disagree. Registry A says “confirmed”, and Registry B says “refuted”.',
     ],
     [
       ['reported', 'disputed'],
       'E13',
-      'Sources disagree. Registry A says reported, and Registry B says disputed.',
+      'Sources disagree. Registry A says “reported”, and Registry B says “disputed”.',
     ],
     [
       ['confirmed', 'candidate'],
@@ -69,6 +69,24 @@ describe('a page that rests on lists', () => {
     expect(headline(...values)).toEqual([rule, text]);
   });
 
+  it('sums up what three or more sources say', () => {
+    expect(headline('confirmed', 'refuted', 'refuted')).toEqual([
+      'E13',
+      'Sources disagree. Registry A says confirmed, and Registry B and Registry C say refuted.',
+    ]);
+  });
+
+  it('does not quote a long text', () => {
+    world.position('a', 'confirmed');
+    world.position('b', 'refuted');
+    const [, second] = world.data.positions;
+    if (!second) throw new Error('No positions');
+    second.original_word = 'x'.repeat(61);
+    expect(headline()[1]).toBe(
+      'Sources disagree. Registry A says confirmed, and Registry B says refuted.',
+    );
+  });
+
   it('names who gives the verdict, and not the list that passes it on', () => {
     world.position('a', 'confirmed');
     world.position('a', 'refuted', { record: 'second' });
@@ -78,7 +96,7 @@ describe('a page that rests on lists', () => {
     second.said_by = 'journal';
     expect(headline()).toEqual([
       'E13',
-      'Sources disagree. The outsider says confirmed, and The journal says refuted.',
+      'Sources disagree. The outsider says “confirmed”, and The journal says “refuted”.',
     ]);
     expect(world.data.discrepancies).toHaveLength(1);
   });

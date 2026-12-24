@@ -30,6 +30,21 @@ function namesFor(listed: readonly Listed[], value: string): string[] {
   return [...new Set(listed.filter((each) => each.value === value).map(({ name }) => name))].sort();
 }
 
+/** Longer words of a source would make the sentence hard to read. */
+const LONGEST_QUOTE = 60;
+
+/**
+ * Two sources, each in its own words. Ours can mislead: a list of animals does not
+ * refute one, it calls it a subspecies. Null when it takes more than two short quotes.
+ */
+function inOwnWords(listed: readonly Listed[], order: readonly string[]): string | null {
+  if (listed.length !== 2 || listed.some(({ word }) => word.length > LONGEST_QUOTE)) return null;
+  const quotes = listed
+    .toSorted((a, b) => order.indexOf(a.value) - order.indexOf(b.value))
+    .map(({ name, word }) => `${name} says “${word}”`);
+  return `Sources disagree. ${quotes.join(', and ')}.`;
+}
+
 /**
  * Applies the first matching rule for a page that rests on what lists say, and not on
  * a paper of our own. SPEC 4.11. Null when no list gives a verdict.
@@ -59,6 +74,8 @@ export function listedHeadline({
     ? doubts.length > 0
     : said.includes('reported') && denied;
   if (isOpposed) {
+    const quoted = inOwnWords(listed, said);
+    if (quoted) return { rule: 'E13', text: quoted, best_claim: null };
     const parts = said.map((word) => {
       const names = by(word);
       return `${listNames(names)} ${names.length === 1 ? 'says' : 'say'} ${SAYS[word]}`;

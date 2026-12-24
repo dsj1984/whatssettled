@@ -1,0 +1,3162 @@
+{
+  "response": {
+    "numFound": 263,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": [
+      {
+        "tsn": "180008",
+        "nameWOInd": "Eptesicus fuscus",
+        "taxonAuthor": "(Palisot de Beauvois, 1796)",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180008:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Eptesicini$Genus:Eptesicus$Subgenus:Eptesicus (Eptesicus)$Species:Eptesicus fuscus$"
+        ]
+      },
+      {
+        "tsn": "180112",
+        "nameWOInd": "Lepus americanus",
+        "taxonAuthor": "Erxleben, 1777",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180112:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Lepus$Species:Lepus americanus$"
+        ]
+      },
+      {
+        "tsn": "180124",
+        "nameWOInd": "Sylvilagus floridanus",
+        "taxonAuthor": "(J. A. Allen, 1890)",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180124:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus floridanus$"
+        ]
+      },
+      {
+        "tsn": "180276",
+        "nameWOInd": "Peromyscus maniculatus",
+        "taxonAuthor": "(Wagner, 1845)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180276:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus maniculatus$"
+        ]
+      },
+      {
+        "tsn": "180285",
+        "nameWOInd": "Peromyscus difficilis",
+        "taxonAuthor": "(J. A. Allen, 1891)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180285:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus difficilis$"
+        ]
+      },
+      {
+        "tsn": "180289",
+        "nameWOInd": "Peromyscus pectoralis",
+        "taxonAuthor": "Osgood, 1904",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180289:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus pectoralis$"
+        ]
+      },
+      {
+        "tsn": "180297",
+        "nameWOInd": "Microtus pennsylvanicus",
+        "taxonAuthor": "(Ord, 1815)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180297:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Arvicolinae$Genus:Microtus$Subgenus:Microtus (Mynomes)$Species:Microtus pennsylvanicus$"
+        ]
+      },
+      {
+        "tsn": "180445",
+        "nameWOInd": "Lagenorhynchus obscurus",
+        "taxonAuthor": "(Gray, 1828)",
+        "usage": "valid",
+        "updateDate": "2023-12-07 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180445:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Cetacea$Suborder:Odontoceti$Family:Delphinidae$Genus:Lagenorhynchus$Species:Lagenorhynchus obscurus$"
+        ]
+      },
+      {
+        "tsn": "180575",
+        "nameWOInd": "Procyon lotor",
+        "taxonAuthor": "(Linnaeus, 1758)",
+        "usage": "valid",
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180575:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Procyonidae$Genus:Procyon$Species:Procyon lotor$"
+        ]
+      },
+      {
+        "tsn": "180600",
+        "nameWOInd": "Canis rufus",
+        "taxonAuthor": "Audubon and Bachman, 1851",
+        "usage": "valid",
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180600:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Canis$Species:Canis rufus$"
+        ]
+      },
+      {
+        "tsn": "180634",
+        "nameWOInd": "Arctocephalus galapagoensis",
+        "taxonAuthor": "Heller, 1904",
+        "usage": "valid",
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180634:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Otariidae$Genus:Arctocephalus$Species:Arctocephalus galapagoensis$"
+        ]
+      },
+      {
+        "tsn": "183799",
+        "nameWOInd": "Felis lybica",
+        "taxonAuthor": "Forster, 1780",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "183799:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Feliformia$Family:Felidae$Subfamily:Felinae$Genus:Felis$Species:Felis lybica$"
+        ]
+      },
+      {
+        "tsn": "183803",
+        "nameWOInd": "Panthera leo",
+        "taxonAuthor": "(Linnaeus, 1758)",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "183803:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Feliformia$Family:Felidae$Subfamily:Pantherinae$Genus:Panthera$Species:Panthera leo$"
+        ]
+      },
+      {
+        "tsn": "202373",
+        "nameWOInd": "Microtus pennsylvanicus dukecampbelli",
+        "taxonAuthor": "Woods, Post and Kilpatrick, 1982",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["180297"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "180297:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Arvicolinae$Genus:Microtus$Subgenus:Microtus (Mynomes)$Species:Microtus pennsylvanicus$"
+        ]
+      },
+      {
+        "tsn": "552476",
+        "nameWOInd": "Bubalus bubalis",
+        "taxonAuthor": "(Linnaeus, 1758)",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "552476:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Bovinae$Tribe:Bovini$Genus:Bubalus$Species:Bubalus bubalis$"
+        ]
+      },
+      {
+        "tsn": "552524",
+        "nameWOInd": "Ornithorhynchus anatinus",
+        "taxonAuthor": "(Shaw, 1799)",
+        "usage": "valid",
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "552524:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Prototheria$Order:Monotremata$Family:Ornithorhynchidae$Genus:Ornithorhynchus$Species:Ornithorhynchus anatinus$"
+        ]
+      },
+      {
+        "tsn": "572932",
+        "nameWOInd": "Saguinus nigricollis",
+        "taxonAuthor": "(Spix, 1823)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["998617"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "998617:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Callitrichidae$Genus:Leontocebus$Species:Leontocebus nigricollis$"
+        ]
+      },
+      {
+        "tsn": "572971",
+        "nameWOInd": "Callicebus cupreus",
+        "taxonAuthor": "(Spix, 1823)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1025127"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1025127:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Callicebinae$Genus:Plecturocebus$Species:Plecturocebus cupreus$"
+        ]
+      },
+      {
+        "tsn": "572975",
+        "nameWOInd": "Cebus albifrons",
+        "taxonAuthor": "(Humboldt, 1812)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "572975:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Cebidae$Subfamily:Cebinae$Genus:Cebus$Species:Cebus albifrons$"
+        ]
+      },
+      {
+        "tsn": "573045",
+        "nameWOInd": "Presbytis melalophos",
+        "taxonAuthor": "(Raffles, 1821)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "573045:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Presbytis$Species:Presbytis melalophos$"
+        ]
+      },
+      {
+        "tsn": "585215",
+        "nameWOInd": "Dasymys incomtus",
+        "taxonAuthor": "(Sundevall, 1847)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "585215:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Murinae$Genus:Dasymys$Species:Dasymys incomtus$"
+        ]
+      },
+      {
+        "tsn": "585431",
+        "nameWOInd": "Niviventer fulvescens",
+        "taxonAuthor": "(Gray, 1847)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "585431:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Murinae$Genus:Niviventer$Species:Niviventer fulvescens$"
+        ]
+      },
+      {
+        "tsn": "585562",
+        "nameWOInd": "Rhabdomys pumilio",
+        "taxonAuthor": "(Sparrman, 1784)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "585562:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Murinae$Genus:Rhabdomys$Species:Rhabdomys pumilio$"
+        ]
+      },
+      {
+        "tsn": "609735",
+        "nameWOInd": "Allactaga elater",
+        "taxonAuthor": "(Lichtenstein, 1828)",
+        "usage": "valid",
+        "updateDate": "2014-12-22 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "609735:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Dipodoidea$Family:Dipodidae$Subfamily:Allactaginae$Genus:Allactaga$Subgenus:Allactaga (Allactaga)$Species:Allactaga elater$"
+        ]
+      },
+      {
+        "tsn": "612153",
+        "nameWOInd": "Callicebus bernhardi",
+        "taxonAuthor": "M. van Roosmalen, T. van Roosmalen and Mittermeier, 2002",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1025121"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1025121:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Callicebinae$Genus:Plecturocebus$Species:Plecturocebus bernhardi$"
+        ]
+      },
+      {
+        "tsn": "612594",
+        "nameWOInd": "Sousa plumbea",
+        "taxonAuthor": "(G. Cuvier, 1829)",
+        "usage": "valid",
+        "updateDate": "2023-12-07 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "612594:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Cetacea$Suborder:Odontoceti$Family:Delphinidae$Genus:Sousa$Species:Sousa plumbea$"
+        ]
+      },
+      {
+        "tsn": "612627",
+        "nameWOInd": "Lagenorhynchus obscurus obscurus",
+        "taxonAuthor": "(Gray, 1828)",
+        "usage": "valid",
+        "updateDate": "2023-12-07 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "612627:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Cetacea$Suborder:Odontoceti$Family:Delphinidae$Genus:Lagenorhynchus$Species:Lagenorhynchus obscurus$Subspecies:Lagenorhynchus obscurus obscurus$"
+        ]
+      },
+      {
+        "tsn": "621969",
+        "nameWOInd": "Procyon insularis",
+        "taxonAuthor": "Merriam, 1898",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["727474"],
+        "updateDate": "2022-09-24 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "727474:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Procyonidae$Genus:Procyon$Species:Procyon lotor$Subspecies:Procyon lotor insularis$"
+        ]
+      },
+      {
+        "tsn": "622059",
+        "nameWOInd": "Panthera leo leo",
+        "taxonAuthor": "(Linnaeus, 1758)",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "622059:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Feliformia$Family:Felidae$Subfamily:Pantherinae$Genus:Panthera$Species:Panthera leo$Subspecies:Panthera leo leo$"
+        ]
+      },
+      {
+        "tsn": "625067",
+        "nameWOInd": "Mazama americana",
+        "taxonAuthor": "(Erxleben, 1777)",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625067:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Cervidae$Subfamily:Capreolinae$Tribe:Odocoileini$Genus:Mazama$Species:Mazama americana$"
+        ]
+      },
+      {
+        "tsn": "625087",
+        "nameWOInd": "Gazella arabica",
+        "taxonAuthor": "(Lichtenstein, 1827)",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625087:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Gazella$Species:Gazella arabica$"
+        ]
+      },
+      {
+        "tsn": "625088",
+        "nameWOInd": "Gazella bennettii",
+        "taxonAuthor": "(Sykes, 1831)",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625088:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Gazella$Species:Gazella bennettii$"
+        ]
+      },
+      {
+        "tsn": "625103",
+        "nameWOInd": "Litocranius walleri",
+        "taxonAuthor": "(Brooke, 1879)",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625103:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Litocranius$Species:Litocranius walleri$"
+        ]
+      },
+      {
+        "tsn": "625128",
+        "nameWOInd": "Tragelaphus angasii",
+        "taxonAuthor": "Angas, 1849",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1277536"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1277536:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Bovinae$Tribe:Tragelaphini$Genus:Nyala$Species:Nyala angasii$"
+        ]
+      },
+      {
+        "tsn": "625148",
+        "nameWOInd": "Naemorhedus caudatus",
+        "taxonAuthor": "(Milne-Edwards, 1867)",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625148:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Caprini$Genus:Naemorhedus$Species:Naemorhedus caudatus$"
+        ]
+      },
+      {
+        "tsn": "625171",
+        "nameWOInd": "Cephalophus rubidus",
+        "taxonAuthor": "Thomas, 1901",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625171:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Cephalophini$Genus:Cephalophus$Species:Cephalophus rubidus$"
+        ]
+      },
+      {
+        "tsn": "625172",
+        "nameWOInd": "Cephalophus rufilatus",
+        "taxonAuthor": "Gray, 1846",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625172:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Cephalophini$Genus:Cephalophus$Species:Cephalophus rufilatus$"
+        ]
+      },
+      {
+        "tsn": "625349",
+        "nameWOInd": "Lepus nigricollis",
+        "taxonAuthor": "F. Cuvier, 1823",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625349:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Lepus$Species:Lepus nigricollis$"
+        ]
+      },
+      {
+        "tsn": "631505",
+        "nameWOInd": "Hipposideros galeritus",
+        "taxonAuthor": "Cantor, 1846",
+        "usage": "valid",
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "631505:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Hipposideridae$Genus:Hipposideros$Species:Hipposideros galeritus$"
+        ]
+      },
+      {
+        "tsn": "632328",
+        "nameWOInd": "Callosciurus caniceps",
+        "taxonAuthor": "(Gray, 1842)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632328:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Callosciurinae$Genus:Callosciurus$Species:Callosciurus caniceps$"
+        ]
+      },
+      {
+        "tsn": "632407",
+        "nameWOInd": "Prosciurillus weberi",
+        "taxonAuthor": "(Jentink, 1890)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632407:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Callosciurinae$Genus:Prosciurillus$Species:Prosciurillus weberi$"
+        ]
+      },
+      {
+        "tsn": "632512",
+        "nameWOInd": "Petaurista nobilis",
+        "taxonAuthor": "(Gray, 1842)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632512:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Sciurinae$Tribe:Pteromyini$Genus:Petaurista$Species:Petaurista nobilis$"
+        ]
+      },
+      {
+        "tsn": "632795",
+        "nameWOInd": "Otomys irroratus",
+        "taxonAuthor": "(Brants, 1827)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632795:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Otomyinae$Genus:Otomys$Species:Otomys irroratus$"
+        ]
+      },
+      {
+        "tsn": "632799",
+        "nameWOInd": "Otomys saundersiae",
+        "taxonAuthor": "Roberts, 1929",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632799:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Otomyinae$Genus:Otomys$Species:Otomys saundersiae$"
+        ]
+      },
+      {
+        "tsn": "632842",
+        "nameWOInd": "Eothenomys melanogaster",
+        "taxonAuthor": "(Milne-Edwards, 1871)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632842:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Arvicolinae$Genus:Eothenomys$Species:Eothenomys melanogaster$"
+        ]
+      },
+      {
+        "tsn": "632920",
+        "nameWOInd": "Gerbillus aquilus",
+        "taxonAuthor": "Schlitter and Setzer, 1972",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632920:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Gerbillinae$Genus:Gerbillus$Subgenus:Gerbillus (Gerbillus)$Species:Gerbillus aquilus$"
+        ]
+      },
+      {
+        "tsn": "632981",
+        "nameWOInd": "Meriones meridianus",
+        "taxonAuthor": "(Pallas, 1773)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632981:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Gerbillinae$Genus:Meriones$Subgenus:Meriones (Pallasiomys)$Species:Meriones meridianus$"
+        ]
+      },
+      {
+        "tsn": "633099",
+        "nameWOInd": "Calomys sorellus",
+        "taxonAuthor": "(Thomas, 1900)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633099:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Sigmodontinae$Genus:Calomys$Species:Calomys sorellus$"
+        ]
+      },
+      {
+        "tsn": "633281",
+        "nameWOInd": "Peromyscus melanophrys",
+        "taxonAuthor": "(Coues, 1874)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633281:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus melanophrys$"
+        ]
+      },
+      {
+        "tsn": "633310",
+        "nameWOInd": "Phyllotis osilae",
+        "taxonAuthor": "J. A. Allen, 1901",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633310:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Sigmodontinae$Genus:Phyllotis$Species:Phyllotis osilae$"
+        ]
+      },
+      {
+        "tsn": "633325",
+        "nameWOInd": "Reithrodontomys microdon",
+        "taxonAuthor": "Merriam, 1901",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633325:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Reithrodontomys$Subgenus:Reithrodontomys (Aporodon)$Species:Reithrodontomys microdon$"
+        ]
+      },
+      {
+        "tsn": "633329",
+        "nameWOInd": "Reithrodontomys sumichrasti",
+        "taxonAuthor": "(Saussure, 1861)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633329:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Reithrodontomys$Subgenus:Reithrodontomys (Reithrodontomys)$Species:Reithrodontomys sumichrasti$"
+        ]
+      },
+      {
+        "tsn": "709488",
+        "nameWOInd": "Marmosops fuscatus carri",
+        "taxonAuthor": "(J. A. Allen and Chapman, 1897)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1255670"],
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1255670:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Didelphimorphia$Family:Didelphidae$Subfamily:Didelphinae$Tribe:Thylamyini$Genus:Marmosops$Subgenus:Marmosops (Sciophanes)$Species:Marmosops carri$"
+        ]
+      },
+      {
+        "tsn": "709898",
+        "nameWOInd": "Blarina carolinensis shermani",
+        "taxonAuthor": "Hamilton, 1955",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1229288"],
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1229288:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Soricidae$Subfamily:Soricinae$Tribe:Blarinini$Genus:Blarina$Species:Blarina shermani$"
+        ]
+      },
+      {
+        "tsn": "709967",
+        "nameWOInd": "Cryptotis parva pueblensis",
+        "taxonAuthor": "Jackson, 1933",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1229258"],
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1229258:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Soricidae$Subfamily:Soricinae$Tribe:Blarinini$Genus:Cryptotis$Species:Cryptotis pueblensis$"
+        ]
+      },
+      {
+        "tsn": "726338",
+        "nameWOInd": "Felis silvestris lybica",
+        "taxonAuthor": "Forster, 1780",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1229875"],
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1229875:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Feliformia$Family:Felidae$Subfamily:Felinae$Genus:Felis$Species:Felis lybica$Subspecies:Felis lybica lybica$"
+        ]
+      },
+      {
+        "tsn": "726624",
+        "nameWOInd": "Bdeogale crassicauda omnivora",
+        "taxonAuthor": "Heller, 1913",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "726624:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Feliformia$Family:Herpestidae$Subfamily:Herpestinae$Genus:Bdeogale$Species:Bdeogale crassicauda$Subspecies:Bdeogale crassicauda omnivora$"
+        ]
+      },
+      {
+        "tsn": "726783",
+        "nameWOInd": "Canis aureus lupaster",
+        "taxonAuthor": "Hemprich and Ehrenberg, 1833",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["998422"],
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "998422:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Canis$Species:Canis lupaster$"
+        ]
+      },
+      {
+        "tsn": "726841",
+        "nameWOInd": "Canis lupus rufus",
+        "taxonAuthor": "Audubon and Bachman, 1851",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["180600"],
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "180600:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Canis$Species:Canis rufus$"
+        ]
+      },
+      {
+        "tsn": "726881",
+        "nameWOInd": "Nyctereutes procyonoides viverrinus",
+        "taxonAuthor": "(Temminck, 1839)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1271728"],
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1271728:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Nyctereutes$Species:Nyctereutes viverrinus$Subspecies:Nyctereutes viverrinus viverrinus$"
+        ]
+      },
+      {
+        "tsn": "727411",
+        "nameWOInd": "Spilogale putorius interrupta",
+        "taxonAuthor": "(Rafinesque, 1820)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1192482"],
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1192482:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Mephitidae$Genus:Spilogale$Species:Spilogale interrupta$"
+        ]
+      },
+      {
+        "tsn": "727474",
+        "nameWOInd": "Procyon lotor insularis",
+        "taxonAuthor": "Merriam, 1898",
+        "usage": "valid",
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "727474:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Procyonidae$Genus:Procyon$Species:Procyon lotor$Subspecies:Procyon lotor insularis$"
+        ]
+      },
+      {
+        "tsn": "727809",
+        "nameWOInd": "Lepus americanus americanus",
+        "taxonAuthor": "Erxleben, 1777",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "727809:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Lepus$Species:Lepus americanus$Subspecies:Lepus americanus americanus$"
+        ]
+      },
+      {
+        "tsn": "727866",
+        "nameWOInd": "Lepus nigricollis nigricollis",
+        "taxonAuthor": "F. Cuvier, 1823",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "727866:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Lepus$Species:Lepus nigricollis$Subspecies:Lepus nigricollis nigricollis$"
+        ]
+      },
+      {
+        "tsn": "727952",
+        "nameWOInd": "Sylvilagus brasiliensis fulvescens",
+        "taxonAuthor": "J. A. Allen, 1912",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1089958"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1089958:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus fulvescens$"
+        ]
+      },
+      {
+        "tsn": "727960",
+        "nameWOInd": "Sylvilagus brasiliensis sanctaemartae",
+        "taxonAuthor": "Hershkovitz, 1950",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["1090086"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1090086:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus gabbi$Subspecies:Sylvilagus gabbi gabbi$"
+        ]
+      },
+      {
+        "tsn": "727962",
+        "nameWOInd": "Sylvilagus brasiliensis tapetillus",
+        "taxonAuthor": "Thomas, 1913",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1089942"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1089942:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus tapetillus$"
+        ]
+      },
+      {
+        "tsn": "727970",
+        "nameWOInd": "Sylvilagus floridanus holzneri",
+        "taxonAuthor": "(Mearns, 1896)",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["180124"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "180124:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus floridanus$"
+        ]
+      },
+      {
+        "tsn": "771011",
+        "nameWOInd": "Delphinus plumbeus",
+        "taxonAuthor": "G. Cuvier, 1829",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["612594"],
+        "updateDate": "2023-12-07 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "612594:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Cetacea$Suborder:Odontoceti$Family:Delphinidae$Genus:Sousa$Species:Sousa plumbea$"
+        ]
+      },
+      {
+        "tsn": "771014",
+        "nameWOInd": "Steno plumbeus",
+        "taxonAuthor": "(G. Cuvier, 1829)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["612594"],
+        "updateDate": "2023-12-07 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "612594:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Cetacea$Suborder:Odontoceti$Family:Delphinidae$Genus:Sousa$Species:Sousa plumbea$"
+        ]
+      },
+      {
+        "tsn": "771056",
+        "nameWOInd": "Delphinus obscurus",
+        "taxonAuthor": "Gray, 1828",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["180445"],
+        "updateDate": "2023-12-07 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180445:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Cetacea$Suborder:Odontoceti$Family:Delphinidae$Genus:Lagenorhynchus$Species:Lagenorhynchus obscurus$"
+        ]
+      },
+      {
+        "tsn": "825528",
+        "nameWOInd": "Galea musteloides leucoblephara",
+        "taxonAuthor": "(Burmeister, 1861)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1221883"],
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1221883:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Hystricomorpha$Infraorder:Hystricognathi$Family:Caviidae$Subfamily:Caviinae$Genus:Galea$Species:Galea leucoblephara$Subspecies:Galea leucoblephara leucoblephara$"
+        ]
+      },
+      {
+        "tsn": "898430",
+        "nameWOInd": "Mazama americana americana",
+        "taxonAuthor": "(Erxleben, 1777)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["625067"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "625067:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Cervidae$Subfamily:Capreolinae$Tribe:Odocoileini$Genus:Mazama$Species:Mazama americana$"
+        ]
+      },
+      {
+        "tsn": "898594",
+        "nameWOInd": "Giraffa camelopardalis reticulata",
+        "taxonAuthor": "de Winton, 1899",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1012248"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1012248:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Giraffidae$Genus:Giraffa$Species:Giraffa reticulata$"
+        ]
+      },
+      {
+        "tsn": "898633",
+        "nameWOInd": "Gazella arabica arabica",
+        "taxonAuthor": "(Lichtenstein, 1827)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["625087"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "625087:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Gazella$Species:Gazella arabica$"
+        ]
+      },
+      {
+        "tsn": "898635",
+        "nameWOInd": "Gazella bennettii bennettii",
+        "taxonAuthor": "(Sykes, 1831)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["625088"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "625088:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Gazella$Species:Gazella bennettii$"
+        ]
+      },
+      {
+        "tsn": "898659",
+        "nameWOInd": "Litocranius walleri walleri",
+        "taxonAuthor": "(Brooke, 1879)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["625103"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "625103:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Litocranius$Species:Litocranius walleri$"
+        ]
+      },
+      {
+        "tsn": "898720",
+        "nameWOInd": "Bubalus bubalis bubalis",
+        "taxonAuthor": "(Linnaeus, 1758)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["552476"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "552476:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Bovinae$Tribe:Bovini$Genus:Bubalus$Species:Bubalus bubalis$"
+        ]
+      },
+      {
+        "tsn": "898831",
+        "nameWOInd": "Cephalophus nigrifrons rubidus",
+        "taxonAuthor": "Thomas, 1901",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["625171"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "625171:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Cephalophini$Genus:Cephalophus$Species:Cephalophus rubidus$"
+        ]
+      },
+      {
+        "tsn": "900170",
+        "nameWOInd": "Cratogeomys perotensis",
+        "taxonAuthor": "Merriam, 1895",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "900170:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Geomyini$Genus:Cratogeomys$Species:Cratogeomys perotensis$"
+        ]
+      },
+      {
+        "tsn": "900176",
+        "nameWOInd": "Platygeomys planiceps",
+        "taxonAuthor": "Merriam, 1895",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["900191"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "900191:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Geomyini$Genus:Cratogeomys$Species:Cratogeomys planiceps$"
+        ]
+      },
+      {
+        "tsn": "900191",
+        "nameWOInd": "Cratogeomys planiceps",
+        "taxonAuthor": "(Merriam, 1895)",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "900191:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Geomyini$Genus:Cratogeomys$Species:Cratogeomys planiceps$"
+        ]
+      },
+      {
+        "tsn": "900231",
+        "nameWOInd": "Cratogeomys merriami perotensis",
+        "taxonAuthor": "Merriam, 1895",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["900170"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "900170:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Geomyini$Genus:Cratogeomys$Species:Cratogeomys perotensis$"
+        ]
+      },
+      {
+        "tsn": "900237",
+        "nameWOInd": "Cratogeomys tylorhinus planiceps",
+        "taxonAuthor": "(Merriam, 1895)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["900191"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "900191:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Geomyini$Genus:Cratogeomys$Species:Cratogeomys planiceps$"
+        ]
+      },
+      {
+        "tsn": "900332",
+        "nameWOInd": "Thomomys bottae baileyi",
+        "taxonAuthor": "Merriam, 1901",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1280547"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1280547:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus baileyi$Subspecies:Megascapheus baileyi baileyi$"
+        ]
+      },
+      {
+        "tsn": "900351",
+        "nameWOInd": "Thomomys bottae connectens",
+        "taxonAuthor": "Hall, 1936",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1280422"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1280422:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus connectens$"
+        ]
+      },
+      {
+        "tsn": "900536",
+        "nameWOInd": "Thomomys umbrinus intermedius",
+        "taxonAuthor": "Mearns, 1897",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1280542"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1280542:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus umbrinus$Subspecies:Megascapheus umbrinus intermedius$"
+        ]
+      },
+      {
+        "tsn": "900623",
+        "nameWOInd": "Pappogeomys tylorhinus planiceps",
+        "taxonAuthor": "(Merriam, 1895)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["900191"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "900191:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Geomyini$Genus:Cratogeomys$Species:Cratogeomys planiceps$"
+        ]
+      },
+      {
+        "tsn": "900769",
+        "nameWOInd": "Microdipodops pallidus ruficollaris",
+        "taxonAuthor": "Hall, 1941",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "900769:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Heteromyidae$Subfamily:Dipodomyinae$Genus:Microdipodops$Species:Microdipodops pallidus$Subspecies:Microdipodops pallidus ruficollaris$"
+        ]
+      },
+      {
+        "tsn": "930267",
+        "nameWOInd": "Ictidomys parvidens",
+        "taxonAuthor": "(Mearns, 1896)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "930267:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Xerinae$Tribe:Marmotini$Genus:Ictidomys$Species:Ictidomys parvidens$"
+        ]
+      },
+      {
+        "tsn": "930328",
+        "nameWOInd": "Petaurista caniceps",
+        "taxonAuthor": "(Gray, 1842)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "930328:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Sciurinae$Tribe:Pteromyini$Genus:Petaurista$Species:Petaurista caniceps$"
+        ]
+      },
+      {
+        "tsn": "930358",
+        "nameWOInd": "Sciurus weberi",
+        "taxonAuthor": "Jentink, 1890",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["632407"],
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632407:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Callosciurinae$Genus:Prosciurillus$Species:Prosciurillus weberi$"
+        ]
+      },
+      {
+        "tsn": "930360",
+        "nameWOInd": "Biswamoyopterus laoensis",
+        "taxonAuthor": "Sanamxay, Douangboubpha, Bumrungsri, Xayavong, Xayaphet, Satasook and Bates, 2013",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "930360:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Sciurinae$Tribe:Pteromyini$Genus:Biswamoyopterus$Species:Biswamoyopterus laoensis$"
+        ]
+      },
+      {
+        "tsn": "930630",
+        "nameWOInd": "Petaurista elegans caniceps",
+        "taxonAuthor": "(Gray, 1842)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["930328"],
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "930328:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Sciurinae$Tribe:Pteromyini$Genus:Petaurista$Species:Petaurista caniceps$"
+        ]
+      },
+      {
+        "tsn": "930639",
+        "nameWOInd": "Petaurista nobilis nobilis",
+        "taxonAuthor": "(Gray, 1842)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "930639:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Sciurinae$Tribe:Pteromyini$Genus:Petaurista$Species:Petaurista nobilis$Subspecies:Petaurista nobilis nobilis$"
+        ]
+      },
+      {
+        "tsn": "930672",
+        "nameWOInd": "Callosciurus caniceps caniceps",
+        "taxonAuthor": "(Gray, 1842)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "930672:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Callosciurinae$Genus:Callosciurus$Species:Callosciurus caniceps$Subspecies:Callosciurus caniceps caniceps$"
+        ]
+      },
+      {
+        "tsn": "931271",
+        "nameWOInd": "Hylopetes alboniger leonardi",
+        "taxonAuthor": "(Thomas, 1921)",
+        "usage": "valid",
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "931271:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Sciurinae$Tribe:Pteromyini$Genus:Hylopetes$Species:Hylopetes alboniger$Subspecies:Hylopetes alboniger leonardi$"
+        ]
+      },
+      {
+        "tsn": "931332",
+        "nameWOInd": "Spermophilus mexicanus parvidens",
+        "taxonAuthor": "Mearns, 1896",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["930267"],
+        "updateDate": "2013-11-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "930267:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Sciuromorpha$Family:Sciuridae$Subfamily:Xerinae$Tribe:Marmotini$Genus:Ictidomys$Species:Ictidomys parvidens$"
+        ]
+      },
+      {
+        "tsn": "933471",
+        "nameWOInd": "Blarina brevicauda shermani",
+        "taxonAuthor": "Hamilton, 1955",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1229288"],
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1229288:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Soricidae$Subfamily:Soricinae$Tribe:Blarinini$Genus:Blarina$Species:Blarina shermani$"
+        ]
+      },
+      {
+        "tsn": "944092",
+        "nameWOInd": "Propithecus candidus",
+        "taxonAuthor": "Grandidier, 1871",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944092:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Strepsirrhini$Infraorder:Lemuriformes$Superfamily:Lemuroidea$Family:Indriidae$Genus:Propithecus$Species:Propithecus candidus$"
+        ]
+      },
+      {
+        "tsn": "944108",
+        "nameWOInd": "Nycticebus javanicus",
+        "taxonAuthor": "É. Geoffroy Saint-Hilaire, 1812",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944108:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Strepsirrhini$Infraorder:Lorisiformes$Family:Lorisidae$Subfamily:Lorisinae$Genus:Nycticebus$Species:Nycticebus javanicus$"
+        ]
+      },
+      {
+        "tsn": "944146",
+        "nameWOInd": "Saguinus ursulus",
+        "taxonAuthor": "Hoffmannsegg, 1807",
+        "usage": "invalid",
+        "unacceptReason": "unavailable, literature misspelling",
+        "acceptedTSN": ["998635"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "998635:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Callitrichidae$Genus:Saguinus$Species:Saguinus ursula$"
+        ]
+      },
+      {
+        "tsn": "944149",
+        "nameWOInd": "Saimiri macrodon",
+        "taxonAuthor": "Elliot, 1907",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944149:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Cebidae$Subfamily:Saimiriinae$Genus:Saimiri$Species:Saimiri macrodon$"
+        ]
+      },
+      {
+        "tsn": "944178",
+        "nameWOInd": "Chiropotes sagulatus",
+        "taxonAuthor": "(Traill, 1821)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944178:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Pitheciinae$Genus:Chiropotes$Species:Chiropotes sagulatus$"
+        ]
+      },
+      {
+        "tsn": "944230",
+        "nameWOInd": "Piliocolobus badius",
+        "taxonAuthor": "(Kerr, 1792)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944230:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Colobini$Genus:Piliocolobus$Species:Piliocolobus badius$"
+        ]
+      },
+      {
+        "tsn": "944249",
+        "nameWOInd": "Presbytis sabana",
+        "taxonAuthor": "(Thomas, 1893)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944249:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Presbytis$Species:Presbytis sabana$"
+        ]
+      },
+      {
+        "tsn": "944271",
+        "nameWOInd": "Trachypithecus mauritius",
+        "taxonAuthor": "(Griffith, 1821)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944271:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Trachypithecus$Species:Trachypithecus mauritius$"
+        ]
+      },
+      {
+        "tsn": "944439",
+        "nameWOInd": "Simia sagulata",
+        "taxonAuthor": "Traill, 1821",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["944178"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944178:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Pitheciinae$Genus:Chiropotes$Species:Chiropotes sagulatus$"
+        ]
+      },
+      {
+        "tsn": "944733",
+        "nameWOInd": "Colobolus fuliginosus",
+        "taxonAuthor": "Ogilby, 1835",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["945544"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "945544:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Colobini$Genus:Piliocolobus$Species:Piliocolobus badius$Subspecies:Piliocolobus badius temminckii$"
+        ]
+      },
+      {
+        "tsn": "944744",
+        "nameWOInd": "Semnopithecus nobilis",
+        "taxonAuthor": "Gray, 1842",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["573045"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "573045:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Presbytis$Species:Presbytis melalophos$"
+        ]
+      },
+      {
+        "tsn": "945112",
+        "nameWOInd": "Saguinus nigricollis nigricollis",
+        "taxonAuthor": "(Spix, 1823)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["998645"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "998645:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Callitrichidae$Genus:Leontocebus$Species:Leontocebus nigricollis$Subspecies:Leontocebus nigricollis nigricollis$"
+        ]
+      },
+      {
+        "tsn": "945138",
+        "nameWOInd": "Saimiri sciureus collinsi",
+        "taxonAuthor": "Osgood, 1916",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["998637"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "998637:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Cebidae$Subfamily:Saimiriinae$Genus:Saimiri$Species:Saimiri collinsi$"
+        ]
+      },
+      {
+        "tsn": "945516",
+        "nameWOInd": "Nycticebus coucang hilleri",
+        "taxonAuthor": "Stone and Rehn, 1902",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1214117"],
+        "updateDate": "2023-09-23 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1214117:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Strepsirrhini$Infraorder:Lorisiformes$Family:Lorisidae$Subfamily:Lorisinae$Genus:Nycticebus$Species:Nycticebus hilleri$"
+        ]
+      },
+      {
+        "tsn": "945518",
+        "nameWOInd": "Nycticebus coucang javanicus",
+        "taxonAuthor": "É. Geoffroy Saint-Hilaire, 1812",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["944108"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "944108:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Strepsirrhini$Infraorder:Lorisiformes$Family:Lorisidae$Subfamily:Lorisinae$Genus:Nycticebus$Species:Nycticebus javanicus$"
+        ]
+      },
+      {
+        "tsn": "945544",
+        "nameWOInd": "Piliocolobus badius temminckii",
+        "taxonAuthor": "(Kuhl, 1820)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "945544:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Colobini$Genus:Piliocolobus$Species:Piliocolobus badius$Subspecies:Piliocolobus badius temminckii$"
+        ]
+      },
+      {
+        "tsn": "945567",
+        "nameWOInd": "Presbytis hosei sabana",
+        "taxonAuthor": "(Thomas, 1893)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["944249"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "944249:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Presbytis$Species:Presbytis sabana$"
+        ]
+      },
+      {
+        "tsn": "945578",
+        "nameWOInd": "Propithecus diadema candidus",
+        "taxonAuthor": "Grandidier, 1871",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["944092"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "944092:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Strepsirrhini$Infraorder:Lemuriformes$Superfamily:Lemuroidea$Family:Indriidae$Genus:Propithecus$Species:Propithecus candidus$"
+        ]
+      },
+      {
+        "tsn": "945594",
+        "nameWOInd": "Saimiri sciureus macrodon",
+        "taxonAuthor": "Elliot, 1907",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["944149"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "944149:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Cebidae$Subfamily:Saimiriinae$Genus:Saimiri$Species:Saimiri macrodon$"
+        ]
+      },
+      {
+        "tsn": "945602",
+        "nameWOInd": "Trachypithecus auratus mauritius",
+        "taxonAuthor": "(Griffith, 1821)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["944271"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "944271:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Trachypithecus$Species:Trachypithecus mauritius$"
+        ]
+      },
+      {
+        "tsn": "946010",
+        "nameWOInd": "Rhinolophus sinicus",
+        "taxonAuthor": "K. Andersen, 1905",
+        "usage": "valid",
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "946010:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Rhinolophidae$Genus:Rhinolophus$Species:Rhinolophus sinicus$"
+        ]
+      },
+      {
+        "tsn": "946356",
+        "nameWOInd": "Nyctophilus daedalus",
+        "taxonAuthor": "Thomas, 1915",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "946356:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Vespertilionini$Genus:Nyctophilus$Species:Nyctophilus daedalus$"
+        ]
+      },
+      {
+        "tsn": "946401",
+        "nameWOInd": "Rhinolophus chaseni",
+        "taxonAuthor": "Sanborn, 1939",
+        "usage": "valid",
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "946401:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Rhinolophidae$Genus:Rhinolophus$Species:Rhinolophus chaseni$"
+        ]
+      },
+      {
+        "tsn": "946427",
+        "nameWOInd": "Phyllorhina brachyota",
+        "taxonAuthor": "Dobson, 1874",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["948067"],
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "948067:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Hipposideridae$Genus:Hipposideros$Species:Hipposideros galeritus$Subspecies:Hipposideros galeritus brachyotis$"
+        ]
+      },
+      {
+        "tsn": "946493",
+        "nameWOInd": "Plecotus darjelingensis",
+        "taxonAuthor": "Hodgson, 1855",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1157354"],
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1157354:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Plecotini$Genus:Barbastella$Species:Barbastella darjelingensis$"
+        ]
+      },
+      {
+        "tsn": "946495",
+        "nameWOInd": "Plecotus homochrous",
+        "taxonAuthor": "Hodgson, 1847",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "946495:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Plecotini$Genus:Plecotus$Species:Plecotus homochrous$"
+        ]
+      },
+      {
+        "tsn": "946548",
+        "nameWOInd": "Vespertilio fuliginosa",
+        "taxonAuthor": "Hodgson, 1835",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1159228"],
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1159228:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Miniopteridae$Genus:Miniopterus$Species:Miniopterus fuliginosus$"
+        ]
+      },
+      {
+        "tsn": "946605",
+        "nameWOInd": "Hipposideros gentilis",
+        "taxonAuthor": "K. Andersen, 1918",
+        "usage": "valid",
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "946605:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Hipposideridae$Genus:Hipposideros$Species:Hipposideros gentilis$"
+        ]
+      },
+      {
+        "tsn": "946632",
+        "nameWOInd": "Kerivoula weberi",
+        "taxonAuthor": "Jentink, 1890",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1157409"],
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1157409:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Myotinae$Genus:Myotis$Subgenus:Myotis (Chrysopteron)$Species:Myotis weberi$"
+        ]
+      },
+      {
+        "tsn": "946786",
+        "nameWOInd": "Chilonycteris portoricensis",
+        "taxonAuthor": "Miller, 1902",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1148789"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148789:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus portoricensis$"
+        ]
+      },
+      {
+        "tsn": "946787",
+        "nameWOInd": "Chilonycteris rubiginosa",
+        "taxonAuthor": "Wagner, 1843",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1148793"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148793:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus rubiginosus$"
+        ]
+      },
+      {
+        "tsn": "947124",
+        "nameWOInd": "Vespertilio fuscus",
+        "taxonAuthor": "Palisot de Beauvois, 1796",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["947637"],
+        "updateDate": "2014-08-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "947637:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Eptesicini$Genus:Eptesicus$Subgenus:Eptesicus (Eptesicus)$Species:Eptesicus fuscus$Subspecies:Eptesicus fuscus fuscus$"
+        ]
+      },
+      {
+        "tsn": "947178",
+        "nameWOInd": "Vampyrops aquilus",
+        "taxonAuthor": "Handley and Ferris, 1972",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1148807"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148807:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Stenodermatinae$Tribe:Stenodermatini$Subtribe:Vampyressina$Genus:Platyrrhinus$Species:Platyrrhinus aquilus$"
+        ]
+      },
+      {
+        "tsn": "947242",
+        "nameWOInd": "Myotis badius",
+        "taxonAuthor": "Tiunov, Kruskop and Feng, 2011",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "947242:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Myotinae$Genus:Myotis$Subgenus:Myotis (Myotis)$Species:Myotis badius$"
+        ]
+      },
+      {
+        "tsn": "947260",
+        "nameWOInd": "Miniopterus pallidus",
+        "taxonAuthor": "Thomas, 1907",
+        "usage": "valid",
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "947260:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Miniopteridae$Genus:Miniopterus$Species:Miniopterus pallidus$"
+        ]
+      },
+      {
+        "tsn": "947375",
+        "nameWOInd": "Uroderma davisi",
+        "taxonAuthor": "Baker and McDaniel, 1972",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "947375:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Stenodermatinae$Tribe:Stenodermatini$Subtribe:Vampyressina$Genus:Uroderma$Species:Uroderma davisi$"
+        ]
+      },
+      {
+        "tsn": "947637",
+        "nameWOInd": "Eptesicus fuscus fuscus",
+        "taxonAuthor": "(Palisot de Beauvois, 1796)",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "947637:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Eptesicini$Genus:Eptesicus$Subgenus:Eptesicus (Eptesicus)$Species:Eptesicus fuscus$Subspecies:Eptesicus fuscus fuscus$"
+        ]
+      },
+      {
+        "tsn": "947925",
+        "nameWOInd": "Rhinolophus borneensis chaseni",
+        "taxonAuthor": "Sanborn, 1939",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["946401"],
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "946401:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Rhinolophidae$Genus:Rhinolophus$Species:Rhinolophus chaseni$"
+        ]
+      },
+      {
+        "tsn": "948009",
+        "nameWOInd": "Rhinolophus sinicus septentrionalis",
+        "taxonAuthor": "Sanborn, 1939",
+        "usage": "valid",
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "948009:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Rhinolophidae$Genus:Rhinolophus$Species:Rhinolophus sinicus$Subspecies:Rhinolophus sinicus septentrionalis$"
+        ]
+      },
+      {
+        "tsn": "948067",
+        "nameWOInd": "Hipposideros galeritus brachyotis",
+        "taxonAuthor": "(Dobson, 1874)",
+        "usage": "valid",
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "948067:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Hipposideridae$Genus:Hipposideros$Species:Hipposideros galeritus$Subspecies:Hipposideros galeritus brachyotis$"
+        ]
+      },
+      {
+        "tsn": "948213",
+        "nameWOInd": "Tonatia saurophila bakeri",
+        "taxonAuthor": "Williams, Willig and Reid, 1995",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1148825"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1148825:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Phyllostominae$Tribe:Phyllostomini$Genus:Tonatia$Species:Tonatia bakeri$"
+        ]
+      },
+      {
+        "tsn": "948214",
+        "nameWOInd": "Tonatia saurophila maresi",
+        "taxonAuthor": "Williams, Willig and Reid, 1995",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1148826"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1148826:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Phyllostominae$Tribe:Phyllostomini$Genus:Tonatia$Species:Tonatia maresi$"
+        ]
+      },
+      {
+        "tsn": "948262",
+        "nameWOInd": "Uroderma bilobatum davisi",
+        "taxonAuthor": "Baker and McDaniel, 1972",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["947375"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "947375:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Stenodermatinae$Tribe:Stenodermatini$Subtribe:Vampyressina$Genus:Uroderma$Species:Uroderma davisi$"
+        ]
+      },
+      {
+        "tsn": "948275",
+        "nameWOInd": "Pteronotus parnellii portoricensis",
+        "taxonAuthor": "(Miller, 1902)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1148789"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1148789:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus portoricensis$"
+        ]
+      },
+      {
+        "tsn": "948276",
+        "nameWOInd": "Pteronotus parnellii pusillus",
+        "taxonAuthor": "(G. M. Allen, 1917)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1148788"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1148788:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus pusillus$"
+        ]
+      },
+      {
+        "tsn": "948277",
+        "nameWOInd": "Pteronotus parnellii rubiginosus",
+        "taxonAuthor": "(Wagner, 1843)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1148793"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1148793:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus rubiginosus$"
+        ]
+      },
+      {
+        "tsn": "948335",
+        "nameWOInd": "Mormopterus loriae cobourgiana",
+        "taxonAuthor": "(Johnson, 1959)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1159208"],
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1159208:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Molossidae$Subfamily:Molossinae$Genus:Ozimops$Species:Ozimops cobourgianus$"
+        ]
+      },
+      {
+        "tsn": "948440",
+        "nameWOInd": "Nyctophilus bifax daedalus",
+        "taxonAuthor": "Thomas, 1915",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["946356"],
+        "updateDate": "2014-08-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "946356:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Vespertilionini$Genus:Nyctophilus$Species:Nyctophilus daedalus$"
+        ]
+      },
+      {
+        "tsn": "948485",
+        "nameWOInd": "Barbastella leucomelas darjelingensis",
+        "taxonAuthor": "(Hodgson, 1855)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1157354"],
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1157354:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Plecotini$Genus:Barbastella$Species:Barbastella darjelingensis$"
+        ]
+      },
+      {
+        "tsn": "948488",
+        "nameWOInd": "Plecotus auritus homochrous",
+        "taxonAuthor": "Hodgson, 1847",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["946495"],
+        "updateDate": "2014-08-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "946495:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Plecotini$Genus:Plecotus$Species:Plecotus homochrous$"
+        ]
+      },
+      {
+        "tsn": "948572",
+        "nameWOInd": "Myotis formosus weberi",
+        "taxonAuthor": "(Jentink, 1890)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1157409"],
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1157409:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Myotinae$Genus:Myotis$Subgenus:Myotis (Chrysopteron)$Species:Myotis weberi$"
+        ]
+      },
+      {
+        "tsn": "948651",
+        "nameWOInd": "Miniopterus schreibersii fuliginosus",
+        "taxonAuthor": "(Hodgson, 1835)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1159228"],
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1159228:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Miniopteridae$Genus:Miniopterus$Species:Miniopterus fuliginosus$"
+        ]
+      },
+      {
+        "tsn": "948657",
+        "nameWOInd": "Miniopterus schreibersii pallidus",
+        "taxonAuthor": "Thomas, 1907",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["947260"],
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "947260:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Miniopteridae$Genus:Miniopterus$Species:Miniopterus pallidus$"
+        ]
+      },
+      {
+        "tsn": "948732",
+        "nameWOInd": "Rhinolophus thomasi septentrionalis",
+        "taxonAuthor": "Sanborn, 1939",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["948009"],
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "948009:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Rhinolophidae$Genus:Rhinolophus$Species:Rhinolophus sinicus$Subspecies:Rhinolophus sinicus septentrionalis$"
+        ]
+      },
+      {
+        "tsn": "948760",
+        "nameWOInd": "Hipposideros pomona gentilis",
+        "taxonAuthor": "K. Andersen, 1918",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1141287"],
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1141287:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Hipposideridae$Genus:Hipposideros$Species:Hipposideros gentilis$Subspecies:Hipposideros gentilis gentilis$"
+        ]
+      },
+      {
+        "tsn": "948800",
+        "nameWOInd": "Tadarida loriae cobourgiana",
+        "taxonAuthor": "Johnson, 1959",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1159208"],
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1159208:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Molossidae$Subfamily:Molossinae$Genus:Ozimops$Species:Ozimops cobourgianus$"
+        ]
+      },
+      {
+        "tsn": "948878",
+        "nameWOInd": "Platyrrhinus umbratus aquilus",
+        "taxonAuthor": "(Handley and Ferris, 1972)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1148807"],
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1148807:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Stenodermatinae$Tribe:Stenodermatini$Subtribe:Vampyressina$Genus:Platyrrhinus$Species:Platyrrhinus aquilus$"
+        ]
+      },
+      {
+        "tsn": "952192",
+        "nameWOInd": "Allactaga elater heptneri",
+        "taxonAuthor": "Pavlenko and Denisenko, 1976",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["609735"],
+        "updateDate": "2014-12-22 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "609735:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Dipodoidea$Family:Dipodidae$Subfamily:Allactaginae$Genus:Allactaga$Subgenus:Allactaga (Allactaga)$Species:Allactaga elater$"
+        ]
+      },
+      {
+        "tsn": "970564",
+        "nameWOInd": "Spalax leucodon",
+        "taxonAuthor": "Nordmann, 1840",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "970564:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Spalacidae$Subfamily:Spalacinae$Genus:Spalax$Species:Spalax leucodon$"
+        ]
+      },
+      {
+        "tsn": "970795",
+        "nameWOInd": "Gerbilliscus robustus",
+        "taxonAuthor": "(Cretzschmar, 1826)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "970795:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Gerbillinae$Genus:Gerbilliscus$Subgenus:Gerbilliscus (Taterona)$Species:Gerbilliscus robustus$"
+        ]
+      },
+      {
+        "tsn": "970958",
+        "nameWOInd": "Spalax monticola",
+        "taxonAuthor": "Nehring, 1898",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["970564"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "970564:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Spalacidae$Subfamily:Spalacinae$Genus:Spalax$Species:Spalax leucodon$"
+        ]
+      },
+      {
+        "tsn": "971210",
+        "nameWOInd": "Microtus insularis",
+        "taxonAuthor": "Bailey, 1898",
+        "usage": "invalid",
+        "unacceptReason": "homonym & junior synonym",
+        "acceptedTSN": ["180297"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180297:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Arvicolinae$Genus:Microtus$Subgenus:Microtus (Mynomes)$Species:Microtus pennsylvanicus$"
+        ]
+      },
+      {
+        "tsn": "971453",
+        "nameWOInd": "Peromyscus amplus",
+        "taxonAuthor": "Osgood, 1904",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["180285"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "180285:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus difficilis$"
+        ]
+      },
+      {
+        "tsn": "971503",
+        "nameWOInd": "Peromyscus xenurus",
+        "taxonAuthor": "Osgood, 1904",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["633281"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633281:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus melanophrys$"
+        ]
+      },
+      {
+        "tsn": "971546",
+        "nameWOInd": "Reithrodontomys australis",
+        "taxonAuthor": "J. A. Allen, 1895",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["633329"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633329:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Reithrodontomys$Subgenus:Reithrodontomys (Reithrodontomys)$Species:Reithrodontomys sumichrasti$"
+        ]
+      },
+      {
+        "tsn": "971563",
+        "nameWOInd": "Hesperomys frida",
+        "taxonAuthor": "Thomas, 1917",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["633099"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633099:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Sigmodontinae$Genus:Calomys$Species:Calomys sorellus$"
+        ]
+      },
+      {
+        "tsn": "971640",
+        "nameWOInd": "Phyllotis nogalaris",
+        "taxonAuthor": "Thomas, 1921",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["633310"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "633310:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Sigmodontinae$Genus:Phyllotis$Species:Phyllotis osilae$"
+        ]
+      },
+      {
+        "tsn": "971719",
+        "nameWOInd": "Tatera giffardi",
+        "taxonAuthor": "Wroughton, 1906",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["972400"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "972400:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Gerbillinae$Genus:Gerbilliscus$Subgenus:Gerbilliscus (Taterona)$Species:Gerbilliscus kempii$"
+        ]
+      },
+      {
+        "tsn": "971729",
+        "nameWOInd": "Gerbillus vicinus",
+        "taxonAuthor": "Peters, 1878",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["970795"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "970795:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Gerbillinae$Genus:Gerbilliscus$Subgenus:Gerbilliscus (Taterona)$Species:Gerbilliscus robustus$"
+        ]
+      },
+      {
+        "tsn": "971905",
+        "nameWOInd": "Dasymys medius",
+        "taxonAuthor": "Thomas, 1906",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["585215"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "585215:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Murinae$Genus:Dasymys$Species:Dasymys incomtus$"
+        ]
+      },
+      {
+        "tsn": "972386",
+        "nameWOInd": "Otomys karoensis",
+        "taxonAuthor": "Roberts, 1931",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["632799"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "632799:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Otomyinae$Genus:Otomys$Species:Otomys saundersiae$"
+        ]
+      },
+      {
+        "tsn": "972400",
+        "nameWOInd": "Gerbilliscus kempii",
+        "taxonAuthor": "(Wroughton, 1906)",
+        "usage": "valid",
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "972400:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Gerbillinae$Genus:Gerbilliscus$Subgenus:Gerbilliscus (Taterona)$Species:Gerbilliscus kempii$"
+        ]
+      },
+      {
+        "tsn": "972728",
+        "nameWOInd": "Microtus melanogaster eleusis",
+        "taxonAuthor": "Thomas, 1911",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["632842"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "632842:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Arvicolinae$Genus:Eothenomys$Species:Eothenomys melanogaster$"
+        ]
+      },
+      {
+        "tsn": "973277",
+        "nameWOInd": "Peromyscus oreas rubidus",
+        "taxonAuthor": "Osgood, 1901",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["180276"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "180276:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus maniculatus$"
+        ]
+      },
+      {
+        "tsn": "973307",
+        "nameWOInd": "Peromyscus pectoralis laceianus",
+        "taxonAuthor": "Bailey, 1906",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["180289"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "180289:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Peromyscus$Species:Peromyscus pectoralis$"
+        ]
+      },
+      {
+        "tsn": "973353",
+        "nameWOInd": "Reithrodontomys microdon albilabris",
+        "taxonAuthor": "Merriam, 1901",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["633325"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "633325:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Cricetidae$Subfamily:Neotominae$Genus:Reithrodontomys$Subgenus:Reithrodontomys (Aporodon)$Species:Reithrodontomys microdon$"
+        ]
+      },
+      {
+        "tsn": "973531",
+        "nameWOInd": "Pallasiomys meridianus penicilliger",
+        "taxonAuthor": "Heptner, 1933",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["632981"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "632981:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Gerbillinae$Genus:Meriones$Subgenus:Meriones (Pallasiomys)$Species:Meriones meridianus$"
+        ]
+      },
+      {
+        "tsn": "973917",
+        "nameWOInd": "Rattus blythi mekongis",
+        "taxonAuthor": "Robinson and Kloss, 1922",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["585431"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "585431:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Murinae$Genus:Niviventer$Species:Niviventer fulvescens$"
+        ]
+      },
+      {
+        "tsn": "974087",
+        "nameWOInd": "Arvicanthis pumilio intermedius",
+        "taxonAuthor": "Wroughton, 1905",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["585562"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "585562:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Murinae$Genus:Rhabdomys$Species:Rhabdomys pumilio$"
+        ]
+      },
+      {
+        "tsn": "974122",
+        "nameWOInd": "Otomys irroratus auratus",
+        "taxonAuthor": "Wroughton, 1906",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["632795"],
+        "updateDate": "2015-04-30 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "632795:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Myomorpha$Superfamily:Muroidea$Family:Muridae$Subfamily:Otomyinae$Genus:Otomys$Species:Otomys irroratus$"
+        ]
+      },
+      {
+        "tsn": "974248",
+        "nameWOInd": "Mormopterus cobourgianus",
+        "taxonAuthor": "(Johnson, 1959)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1159208"],
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1159208:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Molossidae$Subfamily:Molossinae$Genus:Ozimops$Species:Ozimops cobourgianus$"
+        ]
+      },
+      {
+        "tsn": "998422",
+        "nameWOInd": "Canis lupaster",
+        "taxonAuthor": "Hemprich and Ehrenberg, 1833",
+        "usage": "valid",
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "998422:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Canis$Species:Canis lupaster$"
+        ]
+      },
+      {
+        "tsn": "998423",
+        "nameWOInd": "Canis lupaster lupaster",
+        "taxonAuthor": "Hemprich and Ehrenberg, 1833",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["998422"],
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "998422:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Canis$Species:Canis lupaster$"
+        ]
+      },
+      {
+        "tsn": "998617",
+        "nameWOInd": "Leontocebus nigricollis",
+        "taxonAuthor": "(Spix, 1823)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "998617:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Callitrichidae$Genus:Leontocebus$Species:Leontocebus nigricollis$"
+        ]
+      },
+      {
+        "tsn": "998618",
+        "nameWOInd": "Midas nigricollis",
+        "taxonAuthor": "Spix, 1823",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["998617"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "998617:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Callitrichidae$Genus:Leontocebus$Species:Leontocebus nigricollis$"
+        ]
+      },
+      {
+        "tsn": "998635",
+        "nameWOInd": "Saguinus ursula",
+        "taxonAuthor": "Hoffmannsegg, 1807",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "998635:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Callitrichidae$Genus:Saguinus$Species:Saguinus ursula$"
+        ]
+      },
+      {
+        "tsn": "998637",
+        "nameWOInd": "Saimiri collinsi",
+        "taxonAuthor": "Osgood, 1916",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "998637:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Cebidae$Subfamily:Saimiriinae$Genus:Saimiri$Species:Saimiri collinsi$"
+        ]
+      },
+      {
+        "tsn": "998645",
+        "nameWOInd": "Leontocebus nigricollis nigricollis",
+        "taxonAuthor": "(Spix, 1823)",
+        "usage": "valid",
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "998645:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Callitrichidae$Genus:Leontocebus$Species:Leontocebus nigricollis$Subspecies:Leontocebus nigricollis nigricollis$"
+        ]
+      },
+      {
+        "tsn": "1012248",
+        "nameWOInd": "Giraffa reticulata",
+        "taxonAuthor": "de Winton, 1899",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1012248:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Giraffidae$Genus:Giraffa$Species:Giraffa reticulata$"
+        ]
+      },
+      {
+        "tsn": "1025121",
+        "nameWOInd": "Plecturocebus bernhardi",
+        "taxonAuthor": "(M. van Roosmalen, T. van Roosmalen and Mittermeier, 2002)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1025121:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Callicebinae$Genus:Plecturocebus$Species:Plecturocebus bernhardi$"
+        ]
+      },
+      {
+        "tsn": "1025127",
+        "nameWOInd": "Plecturocebus cupreus",
+        "taxonAuthor": "(Spix, 1823)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1025127:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Callicebinae$Genus:Plecturocebus$Species:Plecturocebus cupreus$"
+        ]
+      },
+      {
+        "tsn": "1025130",
+        "nameWOInd": "Plecturocebus caquetensis",
+        "taxonAuthor": "(Defler, Bueno and Garcia, 2010)",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1025130:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Callicebinae$Genus:Plecturocebus$Species:Plecturocebus caquetensis$"
+        ]
+      },
+      {
+        "tsn": "1025147",
+        "nameWOInd": "Callicebus caquetensis",
+        "taxonAuthor": "Defler, Bueno and Garcia, 2010",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1025130"],
+        "updateDate": "2021-03-29 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1025130:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Callicebinae$Genus:Plecturocebus$Species:Plecturocebus caquetensis$"
+        ]
+      },
+      {
+        "tsn": "1089906",
+        "nameWOInd": "Ochotona opaca",
+        "taxonAuthor": "Argyropulo, 1939",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1089906:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Ochotonidae$Genus:Ochotona$Subgenus:Ochotona (Pika)$Species:Ochotona opaca$"
+        ]
+      },
+      {
+        "tsn": "1089942",
+        "nameWOInd": "Sylvilagus tapetillus",
+        "taxonAuthor": "Thomas, 1913",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1089942:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus tapetillus$"
+        ]
+      },
+      {
+        "tsn": "1089948",
+        "nameWOInd": "Sylvilagus gabbi",
+        "taxonAuthor": "(J. A. Allen, 1877)",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1089948:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus gabbi$"
+        ]
+      },
+      {
+        "tsn": "1089958",
+        "nameWOInd": "Sylvilagus fulvescens",
+        "taxonAuthor": "J. A. Allen, 1912",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1089958:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus fulvescens$"
+        ]
+      },
+      {
+        "tsn": "1089961",
+        "nameWOInd": "Sylvilagus nicefori",
+        "taxonAuthor": "Thomas, 1921",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["1089958"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1089958:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus fulvescens$"
+        ]
+      },
+      {
+        "tsn": "1089997",
+        "nameWOInd": "Sylvilagus sanctaemartae",
+        "taxonAuthor": "Hershkovitz, 1950",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["1090086"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1090086:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus gabbi$Subspecies:Sylvilagus gabbi gabbi$"
+        ]
+      },
+      {
+        "tsn": "1090067",
+        "nameWOInd": "Lepus sylvaticus holzneri",
+        "taxonAuthor": "Mearns, 1896",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["180124"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "180124:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus floridanus$"
+        ]
+      },
+      {
+        "tsn": "1090080",
+        "nameWOInd": "Sylvilagus andinus fulvescens",
+        "taxonAuthor": "J. A. Allen, 1912",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1089958"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1089958:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus fulvescens$"
+        ]
+      },
+      {
+        "tsn": "1090084",
+        "nameWOInd": "Sylvilagus andinus nicefori",
+        "taxonAuthor": "Thomas, 1921",
+        "usage": "invalid",
+        "unacceptReason": "junior synonym",
+        "acceptedTSN": ["1089958"],
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1089958:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus fulvescens$"
+        ]
+      },
+      {
+        "tsn": "1090086",
+        "nameWOInd": "Sylvilagus gabbi gabbi",
+        "taxonAuthor": "(J. A. Allen, 1877)",
+        "usage": "valid",
+        "updateDate": "2019-04-27 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1090086:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Lagomorpha$Family:Leporidae$Genus:Sylvilagus$Species:Sylvilagus gabbi$Subspecies:Sylvilagus gabbi gabbi$"
+        ]
+      },
+      {
+        "tsn": "1141287",
+        "nameWOInd": "Hipposideros gentilis gentilis",
+        "taxonAuthor": "K. Andersen, 1918",
+        "usage": "valid",
+        "updateDate": "2020-10-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1141287:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yinpterochiroptera$Superfamily:Rhinolophoidea$Family:Hipposideridae$Genus:Hipposideros$Species:Hipposideros gentilis$Subspecies:Hipposideros gentilis gentilis$"
+        ]
+      },
+      {
+        "tsn": "1147559",
+        "nameWOInd": "Cebus albifrons albifrons",
+        "taxonAuthor": "(Humboldt, 1812)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["572975"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "572975:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Cebidae$Subfamily:Cebinae$Genus:Cebus$Species:Cebus albifrons$"
+        ]
+      },
+      {
+        "tsn": "1148788",
+        "nameWOInd": "Pteronotus pusillus",
+        "taxonAuthor": "(G. M. Allen, 1917)",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148788:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus pusillus$"
+        ]
+      },
+      {
+        "tsn": "1148789",
+        "nameWOInd": "Pteronotus portoricensis",
+        "taxonAuthor": "(Miller, 1902)",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148789:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus portoricensis$"
+        ]
+      },
+      {
+        "tsn": "1148793",
+        "nameWOInd": "Pteronotus rubiginosus",
+        "taxonAuthor": "(Wagner, 1843)",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148793:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Mormoopidae$Genus:Pteronotus$Subgenus:Pteronotus (Phyllodia)$Species:Pteronotus rubiginosus$"
+        ]
+      },
+      {
+        "tsn": "1148807",
+        "nameWOInd": "Platyrrhinus aquilus",
+        "taxonAuthor": "(Handley and Ferris, 1972)",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148807:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Stenodermatinae$Tribe:Stenodermatini$Subtribe:Vampyressina$Genus:Platyrrhinus$Species:Platyrrhinus aquilus$"
+        ]
+      },
+      {
+        "tsn": "1148825",
+        "nameWOInd": "Tonatia bakeri",
+        "taxonAuthor": "Williams, Willig and Reid, 1995",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148825:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Phyllostominae$Tribe:Phyllostomini$Genus:Tonatia$Species:Tonatia bakeri$"
+        ]
+      },
+      {
+        "tsn": "1148826",
+        "nameWOInd": "Tonatia maresi",
+        "taxonAuthor": "Williams, Willig and Reid, 1995",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1148826:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Phyllostominae$Tribe:Phyllostomini$Genus:Tonatia$Species:Tonatia maresi$"
+        ]
+      },
+      {
+        "tsn": "1148855",
+        "nameWOInd": "Artibeus lituratus intermedius",
+        "taxonAuthor": "J. A. Allen, 1897",
+        "usage": "valid",
+        "updateDate": "2021-04-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1148855:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Noctilionoidea$Family:Phyllostomidae$Subfamily:Stenodermatinae$Tribe:Stenodermatini$Subtribe:Artibeina$Genus:Artibeus$Subgenus:Artibeus (Artibeus)$Species:Artibeus lituratus$Subspecies:Artibeus lituratus intermedius$"
+        ]
+      },
+      {
+        "tsn": "1149091",
+        "nameWOInd": "Coleura gallarum",
+        "taxonAuthor": "Thomas, 1915",
+        "usage": "valid",
+        "updateDate": "2021-05-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1149091:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Emballonuroidea$Family:Emballonuridae$Subfamily:Emballonurinae$Tribe:Emballonurini$Genus:Coleura$Species:Coleura gallarum$"
+        ]
+      },
+      {
+        "tsn": "1157354",
+        "nameWOInd": "Barbastella darjelingensis",
+        "taxonAuthor": "(Hodgson, 1855)",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1157354:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Plecotini$Genus:Barbastella$Species:Barbastella darjelingensis$"
+        ]
+      },
+      {
+        "tsn": "1157401",
+        "nameWOInd": "Rhogeessa velilla",
+        "taxonAuthor": "Thomas, 1903",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1157401:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Vespertilioninae$Tribe:Antrozoini$Genus:Rhogeessa$Species:Rhogeessa velilla$"
+        ]
+      },
+      {
+        "tsn": "1157406",
+        "nameWOInd": "Kerivoula crypta",
+        "taxonAuthor": "Wroughton and Ryley, 1913",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1157406:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Kerivoulinae$Genus:Kerivoula$Species:Kerivoula crypta$"
+        ]
+      },
+      {
+        "tsn": "1157409",
+        "nameWOInd": "Myotis weberi",
+        "taxonAuthor": "(Jentink, 1890)",
+        "usage": "valid",
+        "updateDate": "2021-07-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1157409:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Vespertilionidae$Subfamily:Myotinae$Genus:Myotis$Subgenus:Myotis (Chrysopteron)$Species:Myotis weberi$"
+        ]
+      },
+      {
+        "tsn": "1159208",
+        "nameWOInd": "Ozimops cobourgianus",
+        "taxonAuthor": "(Johnson, 1959)",
+        "usage": "valid",
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1159208:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Molossidae$Subfamily:Molossinae$Genus:Ozimops$Species:Ozimops cobourgianus$"
+        ]
+      },
+      {
+        "tsn": "1159228",
+        "nameWOInd": "Miniopterus fuliginosus",
+        "taxonAuthor": "(Hodgson, 1835)",
+        "usage": "valid",
+        "updateDate": "2021-09-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1159228:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Chiroptera$Suborder:Yangochiroptera$Superfamily:Vespertilionoidea$Family:Miniopteridae$Genus:Miniopterus$Species:Miniopterus fuliginosus$"
+        ]
+      },
+      {
+        "tsn": "1192460",
+        "nameWOInd": "Mephitis interrupta",
+        "taxonAuthor": "Rafinesque, 1820",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1192482"],
+        "updateDate": "2022-09-24 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1192482:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Mephitidae$Genus:Spilogale$Species:Spilogale interrupta$"
+        ]
+      },
+      {
+        "tsn": "1192482",
+        "nameWOInd": "Spilogale interrupta",
+        "taxonAuthor": "(Rafinesque, 1820)",
+        "usage": "valid",
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1192482:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Mephitidae$Genus:Spilogale$Species:Spilogale interrupta$"
+        ]
+      },
+      {
+        "tsn": "1214117",
+        "nameWOInd": "Nycticebus hilleri",
+        "taxonAuthor": "Stone and Rehn, 1902",
+        "usage": "valid",
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1214117:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Strepsirrhini$Infraorder:Lorisiformes$Family:Lorisidae$Subfamily:Lorisinae$Genus:Nycticebus$Species:Nycticebus hilleri$"
+        ]
+      },
+      {
+        "tsn": "1221718",
+        "nameWOInd": "Galea leucoblephara",
+        "taxonAuthor": "(Burmeister, 1861)",
+        "usage": "valid",
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1221718:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Hystricomorpha$Infraorder:Hystricognathi$Family:Caviidae$Subfamily:Caviinae$Genus:Galea$Species:Galea leucoblephara$"
+        ]
+      },
+      {
+        "tsn": "1221779",
+        "nameWOInd": "Anoema leucoblephara",
+        "taxonAuthor": "Burmeister, 1861",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1221718"],
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1221718:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Hystricomorpha$Infraorder:Hystricognathi$Family:Caviidae$Subfamily:Caviinae$Genus:Galea$Species:Galea leucoblephara$"
+        ]
+      },
+      {
+        "tsn": "1221883",
+        "nameWOInd": "Galea leucoblephara leucoblephara",
+        "taxonAuthor": "(Burmeister, 1861)",
+        "usage": "valid",
+        "updateDate": "2024-02-26 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1221883:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Hystricomorpha$Infraorder:Hystricognathi$Family:Caviidae$Subfamily:Caviinae$Genus:Galea$Species:Galea leucoblephara$Subspecies:Galea leucoblephara leucoblephara$"
+        ]
+      },
+      {
+        "tsn": "1229218",
+        "nameWOInd": "Mesechinus miodon",
+        "taxonAuthor": "(Thomas, 1908)",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1229218:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Erinaceidae$Subfamily:Erinaceinae$Genus:Mesechinus$Species:Mesechinus miodon$"
+        ]
+      },
+      {
+        "tsn": "1229258",
+        "nameWOInd": "Cryptotis pueblensis",
+        "taxonAuthor": "Jackson, 1933",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1229258:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Soricidae$Subfamily:Soricinae$Tribe:Blarinini$Genus:Cryptotis$Species:Cryptotis pueblensis$"
+        ]
+      },
+      {
+        "tsn": "1229288",
+        "nameWOInd": "Blarina shermani",
+        "taxonAuthor": "Hamilton, 1955",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1229288:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Soricidae$Subfamily:Soricinae$Tribe:Blarinini$Genus:Blarina$Species:Blarina shermani$"
+        ]
+      },
+      {
+        "tsn": "1229464",
+        "nameWOInd": "Erinaceus miodon",
+        "taxonAuthor": "Thomas, 1908",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1229218"],
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1229218:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Erinaceidae$Subfamily:Erinaceinae$Genus:Mesechinus$Species:Mesechinus miodon$"
+        ]
+      },
+      {
+        "tsn": "1229521",
+        "nameWOInd": "Sorex bedfordiae nepalensis",
+        "taxonAuthor": "Weigel, 1969",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1229521:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Soricidae$Subfamily:Soricinae$Tribe:Soricini$Genus:Sorex$Species:Sorex bedfordiae$Subspecies:Sorex bedfordiae nepalensis$"
+        ]
+      },
+      {
+        "tsn": "1229585",
+        "nameWOInd": "Cryptotis pergracilis pueblensis",
+        "taxonAuthor": "Jackson, 1933",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1229258"],
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1229258:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Eulipotyphla$Family:Soricidae$Subfamily:Soricinae$Tribe:Blarinini$Genus:Cryptotis$Species:Cryptotis pueblensis$"
+        ]
+      },
+      {
+        "tsn": "1229678",
+        "nameWOInd": "Felis leo",
+        "taxonAuthor": "Linnaeus, 1758",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["183803"],
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "183803:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Feliformia$Family:Felidae$Subfamily:Pantherinae$Genus:Panthera$Species:Panthera leo$"
+        ]
+      },
+      {
+        "tsn": "1229875",
+        "nameWOInd": "Felis lybica lybica",
+        "taxonAuthor": "Forster, 1780",
+        "usage": "valid",
+        "updateDate": "2024-06-25 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1229875:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Feliformia$Family:Felidae$Subfamily:Felinae$Genus:Felis$Species:Felis lybica$Subspecies:Felis lybica lybica$"
+        ]
+      },
+      {
+        "tsn": "1255399",
+        "nameWOInd": "Marmosa zeledoni",
+        "taxonAuthor": "Goldman, 1911",
+        "usage": "valid",
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1255399:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Didelphimorphia$Family:Didelphidae$Subfamily:Didelphinae$Tribe:Marmosini$Genus:Marmosa$Subgenus:Marmosa (Exulomarmosa)$Species:Marmosa zeledoni$"
+        ]
+      },
+      {
+        "tsn": "1255481",
+        "nameWOInd": "Myoictis wavicus",
+        "taxonAuthor": "Tate, 1947",
+        "usage": "valid",
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1255481:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Dasyuromorphia$Family:Dasyuridae$Subfamily:Dasyurinae$Tribe:Dasyurini$Genus:Myoictis$Species:Myoictis wavicus$"
+        ]
+      },
+      {
+        "tsn": "1255670",
+        "nameWOInd": "Marmosops carri",
+        "taxonAuthor": "(J. A. Allen and Chapman, 1897)",
+        "usage": "valid",
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1255670:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Didelphimorphia$Family:Didelphidae$Subfamily:Didelphinae$Tribe:Thylamyini$Genus:Marmosops$Subgenus:Marmosops (Sciophanes)$Species:Marmosops carri$"
+        ]
+      },
+      {
+        "tsn": "1255671",
+        "nameWOInd": "Thylamys carri",
+        "taxonAuthor": "J. A. Allen and Chapman, 1897",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1255670"],
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1255670:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Didelphimorphia$Family:Didelphidae$Subfamily:Didelphinae$Tribe:Thylamyini$Genus:Marmosops$Subgenus:Marmosops (Sciophanes)$Species:Marmosops carri$"
+        ]
+      },
+      {
+        "tsn": "1255676",
+        "nameWOInd": "Antechinus mimetes",
+        "taxonAuthor": "(Thomas, 1924)",
+        "usage": "valid",
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1255676:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Dasyuromorphia$Family:Dasyuridae$Subfamily:Dasyurinae$Tribe:Phascogalini$Genus:Antechinus$Species:Antechinus mimetes$"
+        ]
+      },
+      {
+        "tsn": "1255735",
+        "nameWOInd": "Antechinus swainsonii mimetes",
+        "taxonAuthor": "(Thomas, 1924)",
+        "usage": "invalid",
+        "unacceptReason": "subsequent name/combination",
+        "acceptedTSN": ["1255811"],
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1255811:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Dasyuromorphia$Family:Dasyuridae$Subfamily:Dasyurinae$Tribe:Phascogalini$Genus:Antechinus$Species:Antechinus mimetes$Subspecies:Antechinus mimetes mimetes$"
+        ]
+      },
+      {
+        "tsn": "1255742",
+        "nameWOInd": "Sminthopsis macroura stalkeri",
+        "taxonAuthor": "Thomas, 1906",
+        "usage": "valid",
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1255742:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Dasyuromorphia$Family:Dasyuridae$Subfamily:Sminthopsinae$Genus:Sminthopsis$Species:Sminthopsis macroura$Subspecies:Sminthopsis macroura stalkeri$"
+        ]
+      },
+      {
+        "tsn": "1255811",
+        "nameWOInd": "Antechinus mimetes mimetes",
+        "taxonAuthor": "(Thomas, 1924)",
+        "usage": "valid",
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1255811:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Dasyuromorphia$Family:Dasyuridae$Subfamily:Dasyurinae$Tribe:Phascogalini$Genus:Antechinus$Species:Antechinus mimetes$Subspecies:Antechinus mimetes mimetes$"
+        ]
+      },
+      {
+        "tsn": "1255813",
+        "nameWOInd": "Phascogale swainsonii mimetes",
+        "taxonAuthor": "Thomas, 1924",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1255676"],
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1255676:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Metatheria$Order:Dasyuromorphia$Family:Dasyuridae$Subfamily:Dasyurinae$Tribe:Phascogalini$Genus:Antechinus$Species:Antechinus mimetes$"
+        ]
+      },
+      {
+        "tsn": "1256445",
+        "nameWOInd": "Platypus anatinus",
+        "taxonAuthor": "Shaw, 1799",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["552524"],
+        "updateDate": "2025-03-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "552524:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Prototheria$Order:Monotremata$Family:Ornithorhynchidae$Genus:Ornithorhynchus$Species:Ornithorhynchus anatinus$"
+        ]
+      },
+      {
+        "tsn": "1271668",
+        "nameWOInd": "Nyctereutes viverrinus",
+        "taxonAuthor": "(Temminck, 1839)",
+        "usage": "valid",
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1271668:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Nyctereutes$Species:Nyctereutes viverrinus$"
+        ]
+      },
+      {
+        "tsn": "1271691",
+        "nameWOInd": "Canis viverrinus",
+        "taxonAuthor": "Temminck, 1839",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1271668"],
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1271668:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Nyctereutes$Species:Nyctereutes viverrinus$"
+        ]
+      },
+      {
+        "tsn": "1271728",
+        "nameWOInd": "Nyctereutes viverrinus viverrinus",
+        "taxonAuthor": "(Temminck, 1839)",
+        "usage": "valid",
+        "updateDate": "2025-09-19 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1271728:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Carnivora$Suborder:Caniformia$Family:Canidae$Genus:Nyctereutes$Species:Nyctereutes viverrinus$Subspecies:Nyctereutes viverrinus viverrinus$"
+        ]
+      },
+      {
+        "tsn": "1277284",
+        "nameWOInd": "Moschus americanus",
+        "taxonAuthor": "Erxleben, 1777",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["625067"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625067:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Cervidae$Subfamily:Capreolinae$Tribe:Odocoileini$Genus:Mazama$Species:Mazama americana$"
+        ]
+      },
+      {
+        "tsn": "1277430",
+        "nameWOInd": "Antilope caudata",
+        "taxonAuthor": "Milne-Edwards, 1867",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["625148"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625148:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Caprini$Genus:Naemorhedus$Species:Naemorhedus caudatus$"
+        ]
+      },
+      {
+        "tsn": "1277468",
+        "nameWOInd": "Antilope arabica",
+        "taxonAuthor": "Lichtenstein, 1827",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["625087"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625087:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Gazella$Species:Gazella arabica$"
+        ]
+      },
+      {
+        "tsn": "1277485",
+        "nameWOInd": "Antilope bennettii",
+        "taxonAuthor": "Sykes, 1831",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["625088"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625088:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Gazella$Species:Gazella bennettii$"
+        ]
+      },
+      {
+        "tsn": "1277489",
+        "nameWOInd": "Gazella walleri",
+        "taxonAuthor": "Brooke, 1879",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["625103"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "625103:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Antilopinae$Tribe:Antilopini$Genus:Litocranius$Species:Litocranius walleri$"
+        ]
+      },
+      {
+        "tsn": "1277524",
+        "nameWOInd": "Bos bubalis",
+        "taxonAuthor": "Linnaeus, 1758",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["552476"],
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "552476:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Bovinae$Tribe:Bovini$Genus:Bubalus$Species:Bubalus bubalis$"
+        ]
+      },
+      {
+        "tsn": "1277536",
+        "nameWOInd": "Nyala angasii",
+        "taxonAuthor": "(Angas, 1849)",
+        "usage": "valid",
+        "updateDate": "2026-01-21 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1277536:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Artiodactyla$Family:Bovidae$Subfamily:Bovinae$Tribe:Tragelaphini$Genus:Nyala$Species:Nyala angasii$"
+        ]
+      },
+      {
+        "tsn": "1280419",
+        "nameWOInd": "Megascapheus baileyi",
+        "taxonAuthor": "(Merriam, 1901)",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1280419:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus baileyi$"
+        ]
+      },
+      {
+        "tsn": "1280422",
+        "nameWOInd": "Megascapheus connectens",
+        "taxonAuthor": "(Hall, 1936)",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1280422:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus connectens$"
+        ]
+      },
+      {
+        "tsn": "1280430",
+        "nameWOInd": "Megascapheus umbrinus",
+        "taxonAuthor": "(Richardson, 1829)",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1280430:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus umbrinus$"
+        ]
+      },
+      {
+        "tsn": "1280433",
+        "nameWOInd": "Thomomys baileyi",
+        "taxonAuthor": "Merriam, 1901",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1280419"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1280419:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus baileyi$"
+        ]
+      },
+      {
+        "tsn": "1280542",
+        "nameWOInd": "Megascapheus umbrinus intermedius",
+        "taxonAuthor": "(Mearns, 1897)",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1280542:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus umbrinus$Subspecies:Megascapheus umbrinus intermedius$"
+        ]
+      },
+      {
+        "tsn": "1280544",
+        "nameWOInd": "Thomomys fulvus intermedius",
+        "taxonAuthor": "Mearns, 1897",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1280542"],
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1280542:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus umbrinus$Subspecies:Megascapheus umbrinus intermedius$"
+        ]
+      },
+      {
+        "tsn": "1280547",
+        "nameWOInd": "Megascapheus baileyi baileyi",
+        "taxonAuthor": "(Merriam, 1901)",
+        "usage": "valid",
+        "updateDate": "2026-03-18 00:00:00",
+        "rank": "Subspecies",
+        "hierarchySoFarWRanks": [
+          "1280547:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Rodentia$Suborder:Castorimorpha$Family:Geomyidae$Subfamily:Geomyinae$Tribe:Thomomyini$Genus:Megascapheus$Species:Megascapheus baileyi$Subspecies:Megascapheus baileyi baileyi$"
+        ]
+      },
+      {
+        "tsn": "1294331",
+        "nameWOInd": "Callithrix cuprea",
+        "taxonAuthor": "Spix, 1823",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["1025127"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "1025127:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Pitheciidae$Subfamily:Callicebinae$Genus:Plecturocebus$Species:Plecturocebus cupreus$"
+        ]
+      },
+      {
+        "tsn": "1294400",
+        "nameWOInd": "Simia albifrons",
+        "taxonAuthor": "Humboldt, 1812",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["572975"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "572975:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Family:Cebidae$Subfamily:Cebinae$Genus:Cebus$Species:Cebus albifrons$"
+        ]
+      },
+      {
+        "tsn": "1294487",
+        "nameWOInd": "Semnopithecus sabanus",
+        "taxonAuthor": "Thomas, 1893",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["944249"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944249:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Presbytis$Species:Presbytis sabana$"
+        ]
+      },
+      {
+        "tsn": "1294503",
+        "nameWOInd": "Simia mauritius",
+        "taxonAuthor": "Griffith, 1821",
+        "usage": "invalid",
+        "unacceptReason": "original name/combination",
+        "acceptedTSN": ["944271"],
+        "updateDate": "2026-11-17 00:00:00",
+        "rank": "Species",
+        "hierarchySoFarWRanks": [
+          "944271:$Kingdom:Animalia$Subkingdom:Bilateria$Infrakingdom:Deuterostomia$Phylum:Chordata$Subphylum:Vertebrata$Infraphylum:Gnathostomata$Superclass:Tetrapoda$Class:Mammalia$Subclass:Theria$Infraclass:Eutheria$Order:Primates$Suborder:Haplorrhini$Infraorder:Simiiformes$Superfamily:Cercopithecoidea$Family:Cercopithecidae$Subfamily:Colobinae$Tribe:Presbytini$Genus:Trachypithecus$Species:Trachypithecus mauritius$"
+        ]
+      }
+    ]
+  }
+}

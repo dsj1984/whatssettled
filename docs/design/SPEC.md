@@ -1119,7 +1119,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 
 So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
-**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. An explanation's `one_line` replaces it. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
+**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1288,7 +1288,7 @@ These rules come first when a source with a list of its own takes a position:
 | E21 | An early approval is `approval_withdrawn` | Approved early. The approval was later withdrawn, according to {source}. |
 | E20 | `benefit_verified` | Approved early. The required trials later confirmed a benefit, according to {source}. |
 | E19 | `approved_early` | Approved early. The trials that must confirm a benefit are not finished, according to {source}. |
-| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says confirmed, and {B} says refuted. |
+| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says “{its own word}”, and {B} says “{its own word}”. From three sources on, our words: {A} says confirmed, and {B} and {C} say refuted. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
@@ -1362,7 +1362,9 @@ Three rules join A1 to A6. They accept automatically:
 
 One paper often reports several findings, so a shared DOI does not make two findings the same. There is no text matching of findings. If a source does not name the original, the repeat stays unlinked.
 
-**How a source asks for a page (A9).** Its adapter returns `page` with a key, a title and subfields. Records with one key share one page with one statement, whatever their source. The key decides the number of the page for ever. A record with `opens: false` adds to a page and never makes one. When a page is no longer asked for, it is taken down and keeps its number. In a field of mathematics, a page whose name is the name of a problem we already list is held back and counted, because it may be the same problem.
+**How a source asks for a page (A9).** Its adapter returns `page` with a key, a title and subfields. Records with one key share one page with one statement, whatever their source. The key decides the number of the page for ever. A record with `opens: false` adds to a page and never makes one, and one with `opens: 'alone'` makes one only while no other record does. When a page is no longer asked for, it is taken down and keeps its number. In a field of mathematics, a page whose name is the name of a problem we already list is held back and counted, because it may be the same problem.
+
+**When sources name a thing differently.** A record can carry more keys in `also`, such as the names a planet has in other catalogs. They count only for a record that has no page by its own key and does not open one with `opens: true`. It joins the one page that fits. If two fit, or if its source already has a record there, it joins none. `agrees` holds measured values, such as the length of a planet's year. When two records give the same one and differ by more than 1.5 times, they are not about the same thing, even under the same key. Every record kept off a page is counted in the report of the run, because a missing record does less harm than a verdict on something else.
 
 **One paper is one claim.** A source that lists papers says so in its manifest. The ID of its record is the DOI, and the claim about the paper is shared by all such sources.
 
@@ -1381,9 +1383,9 @@ Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has 
 | **2. People and society** | Psychology, social sciences, economics, business, decision sciences | Did it hold up when others tried it? | FORRT, SCORE | `empirical` | 6 |
 | **3. Physics and astronomy** | Particle physics, astronomy, condensed matter and the rest of physics | Is it confirmed, a candidate, or refuted? | NASA Exoplanet Archive, Particle Data Group | `empirical` | 5 |
 | **4. Computing and AI** | Computer science, AI capability claims | Do outside runs match the claimed score? | Epoch AI | `computational` | 5 |
-| **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, the cancer biology and Brazilian repeat projects, Conservation Evidence | `empirical` | 6 |
+| **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, FORRT, the Mammal Diversity Database with ITIS | `empirical` | 6 |
 | **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
-| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | IPCC statements through ClimateX. A second source is needed | `empirical` | 5 |
+| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | The Fifth US National Climate Assessment, and the IPCC's risk diagrams | `empirical` | 5 |
 | **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | FDA lists of accelerated approvals, FORRT | `empirical` | 6 |
 | **9. Humanities and nearby areas** | Arts and humanities, starting with archaeology and history of science. Cryptography and verified software | Who argues what, on which evidence? | None found. Needs partners | `interpretive` | 5 |
 
@@ -1401,9 +1403,18 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 5.** In: links between genes and diseases as judged by several expert groups, results of organized repeat projects, and tested conservation actions. GenCC suits this site best, because it already keeps each group's verdict. In December 2021, [246 genes had conflicting verdicts](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/) for the same disease and inheritance. The cancer biology project repeated 158 effects from 23 papers. Out: individual patients' variants, and any advice on testing. Gene pages follow the extra rules for medicine below.
 
+As built on 2026-12-24, in shadow: GenCC for genes and diseases, and two lists of mammals for a third kind of page, "is this animal a species of its own?". Conservation Evidence is out, because its license forbids commercial reuse. The two repeat projects cannot be read automatically, and FORRT lists many of the cancer repeats. Papers in biochemistry and genetics (field 13) stay closed until medicine opens, because many are about cancer or about genes and diseases without saying so in their subjects. A paper about ecology, organisms or neuroscience is held back when any of its subjects is medical. The [audit](data-source-audit.md#gencc) has the numbers and the sources that were turned down.
+
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
-**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Risk: only one source is known, so the gate is not met today.
+**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Two sources are built: 70 statements of the [Fifth US National Climate Assessment](https://nca5.climate.us/) and 98 climate risks from the [IPCC's risk diagrams](https://climrisk.org/cree/), of which five show how five reports in a row rated them. Both are finished reports, so nothing needs regular attention. Next: the European Commission's [evidence library on farming](https://www.nature.com/articles/s41597-024-03682-6), whose site is closed until January 2027. Rules:
+
+- An assessment's rating is not a check. It gets positions of its own, by low, medium or high confidence, and never `confirmed`. The page shows the original words.
+- A statement with several ratings counts as its least sure part.
+- The page of a climate risk is about the step from moderate to high risk. It takes the rating of the newest report and lists the older ones.
+- Statements about health wait for the rules of medicine. Statements about society, energy and policy are not read.
+- The US statements were picked once, by reading every rated sentence in 20 chapters. A key message is written as a paragraph, and most of its sentences make no sense alone.
+- The text of the IPCC is not stored, because its [terms](https://www.ipcc.ch/copyright/) allow only short excerpts. This rules out ClimateX, which copies 8,094 statements.
 
 **Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply. ClinicalTrials.gov forbids automated use of its API, so the first new source is the FDA's lists of drugs that were approved early, on the condition that later trials confirm a benefit. They answer the same question in the words of the regulator. Papers about health that FORRT lists come beside them.
 
@@ -1423,6 +1434,8 @@ All must be true before a field goes live:
 
 Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met. On the same day the owner extended this to every other field except medicine and pages about genes: conditions 3 and 4 follow later there, and the rest hold.
 
+Agriculture, earth science and environmental science opened on the same day. Their two climate assessments went live without the seven days in shadow, because both are finished reports that no longer change.
+
 #### Extra rules for medicine
 
 - Every page says it is not medical advice, above the first fact.
@@ -1432,7 +1445,7 @@ Psychology and the social sciences went live on 2026-12-24 without conditions 3 
 
 As built on 2026-12-24, in `packages/core/src/medical.ts`:
 
-- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and seven subfields that OpenAlex files elsewhere, such as genetics and clinical psychology. One such subject is enough.
+- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and eight subfields that OpenAlex files elsewhere, such as genetics, toxicology and clinical psychology. One such subject is enough.
 - **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
 - **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.

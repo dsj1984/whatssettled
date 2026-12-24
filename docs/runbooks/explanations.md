@@ -55,6 +55,9 @@ a formal wording or an English one that we may show.
   ../whatssettled-data` takes it off the site for good.
 - **It is right but reads badly:** `pnpm explain questions rewrite P1000 --data
   ../whatssettled-data` asks for a new one in the next run.
+- **A prompt has changed:** `pnpm explain questions recheck --data
+  ../whatssettled-data` puts the questions of older prompts through the new check
+  in the next run. One that fails is taken off the site and written again.
 - **A problem has none:** `pnpm explain questions status` says what was given up
   on and why. `pnpm explain questions plan` counts what is still to be written.
 - **Another model or prompt:** start the Explain workflow with `trial_writers`

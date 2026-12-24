@@ -254,6 +254,69 @@ Checked 2026-12-24.
 - **Traps:** one value that is not a DOI makes the whole list fail.
 - **Use:** `retracted` assertions about papers that we already list. A retraction alone never creates a page.
 
+## GenCC
+
+Read on 2026-12-24. The [Gene Curation Coalition](https://thegencc.org/) collects what expert groups say about links between a gene and a disease.
+
+- **Access:** one [CSV](https://thegencc.org/download) of 28 MB, made for programs, with a limit of 20 downloads a day. Its `robots.txt` allows readers other than the AI and SEO crawlers it names, with a delay of 10 seconds. It names Anthropic's crawlers, so only our own reader fetches it. We read it once a week.
+- **License:** CC0. It asks for credit to GenCC and its groups. It says that the data is not for diagnosis or medical decisions.
+- **Content** [measured]: 31,860 verdicts from 19 groups on 16,348 links, where a link is a gene, a disease and a way of inheritance. At least two groups judged 6,329 links. Of those, 24 have a group that calls the evidence definitive, strong or moderate beside one that disputes, refutes or finds none.
+- **What we keep:** 22,075 verdicts on 6,569 links: those that two groups judged, or that one disputes or refutes. The notes of the groups are not kept.
+- **Traps:** a few dates are typing errors, such as 1930. The older format of the file ended on 2026-09-30.
+
+## Mammal Diversity Database and ITIS
+
+Read on 2026-12-24. Both say which mammals are species of their own. A page asks that question for one animal.
+
+- **[Mammal Diversity Database](https://www.mammaldiversity.org/):** [CSV on Zenodo](https://doi.org/10.5281/zenodo.4139722), CC BY 4.0, version 2.5 with 6,904 species. The editors note why they treat an animal as they do and cite the papers. The name of the file holds the version, so it is found on the record's page. Its copy of the IUCN Red List status is not kept, because the Red List has terms of its own.
+- **[ITIS](https://www.itis.gov/):** run by United States agencies and partners. A [search service for programs](https://www.itis.gov/solr_documentation.html), CC0, no key. One request gives all 25,306 names of mammals (17 MB, 12 seconds). The service has no `robots.txt`.
+- **How they are matched** [measured]: by the last word of the name, its first author, its year and the family. Zoological naming never changes the first three when an animal is moved. Nothing is matched by likeness. A name is left out when two animals in one list share all four parts, or when ITIS leads to two species. 100 pairs drawn at random were read, and all were the same animal. Claude read them, not a zoologist.
+- **Which get a page** [measured]: 1,016 species that the editors flag as questionable or say were split from another. ITIS has 839 of them, and treats 269 as part of another species.
+
+### Sources for biology that we do not read
+
+Checked on 2026-12-24.
+
+| Source | Why not |
+| --- | --- |
+| [Conservation Evidence](https://www.conservationevidence.com/content/page/83) | CC BY-NC, which does not fit our CC BY data. Its `robots.txt` also turns away AI readers |
+| [Paleobiology Database](https://paleobiodb.org/) | A very good fit: every published opinion on whether an extinct animal is valid. But `robots.txt` closes `/data1.2/`, its API. **Worth asking its team** |
+| [ReproSci](https://reprosci.epfl.ch/workspaces/3tebs5), claims on the immunity of flies | Its page says the data cannot be reused in a publication without the authors' agreement. **Worth asking** |
+| Cancer biology repeat project | OSF answers automated readers with 403. FORRT already lists many of its repeats |
+| Brazilian Reproducibility Initiative | [Data](https://doi.org/10.7910/DVN/ZJRDIV) is CC BY 4.0, but Harvard Dataverse and OSF answer with 403 |
+| World bird lists (AviList, IOC, Clements) | Their sites turn away automated readers |
+| NCBI Taxonomy | `robots.txt` on its file server closes everything |
+| [Open Tree of Life](https://tree.opentreeoflife.org/) | Its site answered 503. **Not checked** |
+
+## Climate assessments: NCA5 and the IPCC's risk diagrams
+
+Checked 2026-12-24.
+
+### Fifth US National Climate Assessment (NCA5, 2023)
+
+- **Access:** web pages, one for each chapter. The government closed its own site in 2025. The former Climate.gov team hosts an unchanged copy at [nca5.climate.us](https://nca5.climate.us/), and its `robots.txt` allows everything.
+- **License:** CC0. [Appendix 1](https://nca5.climate.us/chapter/appendix-1) says that the authors gave up all rights to the content. Figures can belong to others and are not read.
+- **Values:** `low`, `medium`, `high` and `very high confidence`, often with a likelihood such as `very likely`. The ratings stand inside the sentences, in marked elements. A few statements are called `unequivocal` instead.
+- **Traps:** chapter 18 writes its ratings as plain text, and one rating in chapter 24 is misspelled. Neither place is used.
+- **Checked:** all 70 statements and their ratings are the same in the PDF chapters of the report.
+
+### Risk diagrams of the IPCC ("burning embers")
+
+- **Access:** one JSON file on Zenodo, [12626977](https://doi.org/10.5281/zenodo.12626977), with 178 diagrams from the reports of 2001 to 2022. The version is part of the file's name.
+- **License:** CC BY 4.0. Its authors [say](https://climrisk.org/cree/ember/31/) that the IPCC confirmed the data may be shared. The descriptions in the file quote the IPCC and are not stored.
+- **Values:** `L`, `M`, `MH`, `H` and `VH` for each step between two levels of risk. Older reports leave some out.
+- **Traps:** diagrams for the ocean count the warming of the sea surface, and a few count sea level, carbon dioxide or land use. The last three are not read. Some names have spelling mistakes, which are kept.
+- **Checked:** the range and rating of all 98 risks are the same on the project's own web pages.
+
+### Climate sources that cannot be used
+
+- **ClimateX** and other copies of IPCC statements: the dataset says CC BY 4.0, but the [IPCC's terms](https://www.ipcc.ch/copyright/) allow only short excerpts and no derived collections.
+- **Data service of the US Global Change Research Program**: offline.
+
+### Farming practices, waiting
+
+- **[Farming practices library](https://data.europa.eu/89h/4e3c371a-be72-4ea0-aa0b-45f8cdda2064)** of the European Commission's Joint Research Centre: which farming practices help or harm soil, water, climate and harvests, according to published meta-analyses. Its sites are closed until 3 January 2027, so neither the file nor its license could be read.
+
 ## ReproDB
 
 Checked 2026-12-24.
@@ -333,10 +396,10 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | [GenCC](https://thegencc.org/terms.html) | Genetics | Public database | CC0 1.0 | Definitive, strong, moderate, limited, disputed, refuted, from each expert group separately. In December 2021 it held [15,241 verdicts from 12 groups](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/), and 246 genes had verdicts that conflict for the same disease and inheritance | Download format, current counts |
 | [Cancer biology repeat project](https://www.elifesciences.org/articles/71601) | Biology | Data on OSF (10.17605/osf.io/e5nvr) | None stated on the page | 158 effects from 23 papers, each judged on five criteria. Finished, so it is a one-time import | License of the data |
 | [Brazilian Reproducibility Initiative](https://sciety.org/articles/activity/10.7554/elife.111001.1) | Biology | Not found | Not found | 56 labs, 143 repeats of 56 experiments, 90 judged valid. 20% to 44% repeated, depending on the measure | Where the data is. The paper itself could not be opened |
-| [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known** |
+| [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known.** Checked since: [not usable](#sources-for-biology-that-we-do-not-read) |
 | [Materials Project](https://legacy.materialsproject.org/terms) | Materials, chemistry | API. Scraping is forbidden, and large downloads need an email first | CC BY 4.0, except the [GNoME set](https://docs.materialsproject.org/llms-full.txt), which is non-commercial | A `theoretical` flag: no known experimental structure matches | Whether a key is needed, request limits |
 | [NREL solar cell records](https://www.nrel.gov/pv/cell-efficiency.html) | Energy | [Spreadsheet](https://nrel.gov/pv/insights/posts/full-record-of-pv-cell-efficiency-data-now-publicly-available.html) of records since 1976 | Chart may be reused with credit. Data terms not stated | A record must be confirmed by a recognized test lab | Record count, data terms |
-| [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Paper is CC BY 4.0. Dataset license not checked | 8,094 IPCC statements, each rated low to very high confidence | Dataset license, IPCC's own terms for reuse |
+| [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Says CC BY 4.0, but the IPCC's terms do not allow it. **Not used** | 8,094 IPCC statements, each rated low to very high confidence | |
 | ClinicalTrials.gov | Medicine | REST API v2, no key needed. 603,967 studies on 2026-09-22, according to a [third-party guide](https://intuitionlabs.ai/pdfs/clinicaltrials-gov-api-v2-pipeline.pdf) | Not read | Registration and results status, not whether a finding held up | Terms, request limits |
 | [OpenAlex](https://help.openalex.org/api/) | All, for subjects | API, free without a key for basic use | CC0 | None. Used for the [subject tree](https://help.openalex.org/data/topics/) | The daily limits |
 | [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Dataset files were not opened |
