@@ -872,7 +872,7 @@ export const manifest = defineManifest({
 
 **Scorecard for candidates**, two points each: stable record IDs; explicit status words; a machine format; updated within a year; independent of sources we already have. Two checks are pass or fail and are never outvoted: terms and `robots.txt` allow automated reading, and the license lets us keep facts and links.
 
-The first three sources (Formal Conjectures, Erdős, Left to Solve) start `live`, because the site is not public yet and their counts were checked against the audit. Seven clean days are required of them before launch instead.
+The first three sources (Formal Conjectures, Erdős, Left to Solve) start `live`, because the site is not public yet and their counts were checked against the audit. Seven clean days are required of them before the announcement instead.
 
 #### Adding one
 
@@ -1761,6 +1761,8 @@ The field phases and their session estimates are in 4.11. Phase 1 has three part
 Every later phase is done when its fields pass the entry gate, and its worked page is live and correct.
 
 ### 8.2 Launch checklist
+
+Changed 2026-12-24: the owner chose a quiet launch as soon as the site is technically ready. Seven clean data days, the ten-second test and the owner's reading of the featured explanations now come before the announcement, not before the launch. See [the launch runbook](../runbooks/launch.md).
 
 - [ ] DNS for three domains. HTTPS on all
 - [ ] Six hostnames reach the canonical one with a single 301, path kept
