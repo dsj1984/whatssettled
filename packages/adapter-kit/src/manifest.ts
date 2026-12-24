@@ -1,4 +1,4 @@
-import { TIERS } from '@whatssettled/core';
+import { CADENCES, TIERS } from '@whatssettled/core';
 import { z } from 'zod';
 
 /**
@@ -98,7 +98,7 @@ const common = z.strictObject({
   role: z.enum(['registry', 'claimant', 'checker', 'prize_body', 'index', 'curated', 'reference']),
   mode: z.enum(['sweep', 'lookup']).default('sweep'),
   state: z.enum(['shadow', 'live', 'degraded', 'retired', 'hidden']),
-  cadence: z.enum(['every-run', 'daily', 'weekly', 'monthly']),
+  cadence: z.enum(CADENCES),
   minIntervalMs: z.int().min(0),
   staleAfterHours: z.int().positive(),
   /** The source this one copies from, or null. */

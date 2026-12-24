@@ -1250,6 +1250,36 @@ body[data-area="all"] {
     display: flex;
     gap: 0.5rem;
   }
+  .checks tbody th {
+    width: 32%;
+  }
+  .checks .fine {
+    display: block;
+    font-weight: 400;
+    overflow-wrap: anywhere;
+  }
+  .health {
+    white-space: nowrap;
+  }
+  /* A full mark is up to date and an empty one is not. The words say the same. */
+  .health::before {
+    content: "";
+    display: inline-block;
+    width: 0.625rem;
+    height: 0.625rem;
+    margin-right: 0.5rem;
+    border: 2px solid currentcolor;
+    border-radius: 50%;
+  }
+  .health[data-health="good"]::before {
+    border-width: 0.3125rem;
+  }
+  .health:not([data-health="good"]) {
+    font-weight: 700;
+  }
+  .troubled {
+    margin-top: 0.75rem;
+  }
   .cell .mk {
     width: 1.1875rem;
     height: 1.1875rem;
@@ -1290,7 +1320,9 @@ body[data-area="all"] {
     background: var(--panel);
     padding: 0.75rem 1.25rem;
     border-radius: 1rem;
-    margin: 0;
+    width: calc(100% - 3rem);
+    max-width: 69rem;
+    margin: 0 auto;
   }
 
   /* home */
@@ -2140,6 +2172,23 @@ body[data-area="all"] {
     }
     .stack .cell {
       display: inline-flex;
+    }
+    .checks tbody th {
+      width: auto;
+    }
+    /* Sixty sources with a line for each fact would be a very long page. */
+    .checks td .fine {
+      display: inline;
+    }
+    .checks td .fine::before {
+      content: " (";
+    }
+    .checks td .fine::after {
+      content: ")";
+    }
+    .checks td[data-l="Health"]::before,
+    .checks td[data-l="Last new data"] {
+      display: none;
     }
   }
 

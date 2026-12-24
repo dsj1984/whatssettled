@@ -46,11 +46,13 @@ export const sources = sqliteTable(
     stale_after_h: integer().notNull(),
     adapter_kind: words(source.shape.adapter_kind.options).notNull(),
     mode: words(source.shape.mode.options).notNull(),
+    cadence: words(core.CADENCES),
     state: words(source.shape.state.options).notNull(),
   },
   (t) => [
     oneOf('sources_kind', t.kind, source.shape.kind.options),
     oneOf('sources_adapter_kind', t.adapter_kind, source.shape.adapter_kind.options),
+    oneOf('sources_cadence', t.cadence, core.CADENCES),
     oneOf('sources_mode', t.mode, source.shape.mode.options),
     oneOf('sources_state', t.state, source.shape.state.options),
   ],

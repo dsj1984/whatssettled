@@ -496,6 +496,7 @@ CREATE TABLE sources (
   stale_after_h   INTEGER NOT NULL DEFAULT 48,
   adapter_kind    TEXT NOT NULL CHECK (adapter_kind IN ('git','json-api','file','tap','feed','html','none')),
   mode            TEXT NOT NULL DEFAULT 'sweep' CHECK (mode IN ('sweep','lookup')),
+  cadence         TEXT CHECK (cadence IN ('every-run','daily','weekly','monthly')),
   state           TEXT NOT NULL DEFAULT 'shadow' CHECK (state IN ('candidate','shadow','live','degraded','retired','hidden'))
 );
 
@@ -1254,7 +1255,7 @@ interface ReviewRequest {
 
 **Data-quality metrics**, computed each run and stored: automatic match rate per source, queue length and oldest item, open disagreements by type, median age of position data per source, share of statuses with a source date, explanations by state, corrections in the last 90 days.
 
-**Public status page: yes**, at `/sources`, generated from `runs`. It shows each source's last successful check, record count and match rate. It costs nothing, and hiding staleness would contradict the product.
+**Public status page: yes**, at `/sources`, generated from `runs`. It shows each source's health, last successful check, schedule, last new data, record count, and how many of its records are on our pages. A source is up to date while its last good check is newer than its own `stale_after_h`. The reader's browser checks this again, so the page stays right if the runs stop. It costs nothing, and hiding staleness would contradict the product.
 
 ### 4.11 Beyond mathematics
 

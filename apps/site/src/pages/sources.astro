@@ -1,19 +1,68 @@
 ---
+import Answer from '../components/Answer.astro';
+import Section from '../components/Section.astro';
+import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { siteIndex } from '../lib/site-data.ts';
-import { formatDateTime } from '../lib/text.ts';
+import {
+  CADENCE_TEXT,
+  HEALTH_NOTE,
+  HEALTH_TEXT,
+  type SourceStatus,
+  sourceStatuses,
+  summaryOf,
+} from '../lib/source-health.ts';
+import { formatDate, formatDateTime } from '../lib/text.ts';
 
 const index = siteIndex();
-// Sources on trial or taken down are not shown.
-const sources = index.data.sources
-  .filter((s) => !['candidate', 'shadow', 'hidden'].includes(s.state))
-  .toSorted((a, b) => a.name.localeCompare(b.name));
-const lastGood = (id: string) =>
-  (index.runsBySource.get(id) ?? []).find((run) => ['ok', 'unchanged'].includes(run.outcome));
+const all = sourceStatuses(index);
+const troubled = all.filter(({ health }) => HEALTH_NOTE[health]);
+
+const isFeed = ({ source }: SourceStatus) => source.adapter_kind === 'feed';
+const isLookup = ({ source }: SourceStatus) => source.mode === 'lookup';
+const groups = [
+  {
+    id: 'lists',
+    title: 'Lists and results',
+    note: 'What our pages show comes from these.',
+    rows: all.filter((row) => !isFeed(row) && !isLookup(row)),
+  },
+  {
+    id: 'reference',
+    title: 'Reference works',
+    note: 'We look up names, dates and papers here.',
+    rows: all.filter((row) => !isFeed(row) && isLookup(row)),
+  },
+  {
+    id: 'news',
+    title: 'Watched for news',
+    note: 'We search these for new papers and posts about problems we list. They have no records of their own here.',
+    rows: all.filter(isFeed),
+  },
+].filter(({ rows }) => rows.length > 0);
+
+/** Who to credit, on what terms, and whose word it repeats. */
+function termsOf({ source }: SourceStatus): string {
+  const { name, attribution, license_spdx, license_note } = source;
+  const upstream = source.upstream_id && index.sources.get(source.upstream_id)?.name;
+  return [
+    ...(attribution === name ? [] : [`Credit: ${attribution}`]),
+    license_spdx
+      ? `License: ${license_spdx}`
+      : (license_note ?? 'No license stated. We store facts only'),
+    ...(upstream ? [`Not independent of ${upstream}`] : []),
+  ].join('. ');
+}
+
+function usedText({ records, used }: SourceStatus): string | null {
+  if (used === 0) return null;
+  return used === records ? 'all on our pages' : `${count(used)} on our pages`;
+}
 ---
-<Page section="sources"
+<Page
+  section="sources"
   title="Sources | What’s Settled"
-  description="Where the records come from, when each was last read, and its license."
+  description="Where the records come from, whether each source is up to date, when it was last checked, and its license."
 >
   <div class="band">
     <h1>Sources</h1>
@@ -22,41 +71,75 @@ const lastGood = (id: string) =>
       its origin.
     </p>
   </div>
-  <section>
-    <table class="stack" role="table">
-      <caption>Sources we read</caption>
-      <thead role="rowgroup">
-        <tr role="row">
-          <th role="columnheader" scope="col">Source</th>
-          <th role="columnheader" scope="col">Credit</th>
-          <th role="columnheader" scope="col">Last read</th>
-          <th role="columnheader" scope="col">License</th>
-        </tr>
-      </thead>
-      <tbody role="rowgroup">
-        {
-          sources.map((source) => {
-            const run = lastGood(source.id);
-            const upstream = source.upstream_id && index.sources.get(source.upstream_id)?.name;
-            return (
-              <tr role="row">
-                <th role="rowheader" scope="row"><a href={source.home_url}>{source.name}</a></th>
-                <td role="cell" data-l="Credit">
-                  {source.attribution}
-                  {upstream && <span class="block fine dim">Not independent of {upstream}</span>}
-                </td>
-                <td role="cell" data-l="Last read">
-                  {run ? formatDateTime(run.finished_at ?? run.started_at) : 'Not yet'}
-                  {source.state === 'degraded' && '. It is not answering now'}
-                  {source.state === 'retired' && '. We no longer read it'}
-                </td>
-                <td role="cell" data-l="License">{source.license_spdx ?? source.license_note ?? 'Not stated. We store facts only'}</td>
-              </tr>
-            );
-          })
-        }
-      </tbody>
-    </table>
-    <p><a href="/disagreements">See where they disagree</a></p>
-  </section>
+  <Answer>
+    <h3 id="summary">{summaryOf(all.map(({ health }) => health))}</h3>
+    {
+      troubled.length > 0 && (
+        <ul class="troubled">
+          {troubled.map(({ source, health }) => (
+            <li>
+              <strong>{source.name}.</strong> {HEALTH_NOTE[health]}
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    <p class="foot">
+      Our last run was {formatDateTime(index.asOf)}. Each source has its own schedule, and is up to
+      date while its last good check is recent enough for it.
+    </p>
+  </Answer>
+  {
+    groups.map(({ id, title, note, rows }) => (
+      <Section title={title} note={note} id={id}>
+        <table class="stack checks" role="table">
+          <caption class="vh">{title}</caption>
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" scope="col">Source</th>
+              <th role="columnheader" scope="col">Health</th>
+              <th role="columnheader" scope="col">Last good check</th>
+              <th role="columnheader" scope="col">Last new data</th>
+              {id !== 'news' && (
+                <th role="columnheader" scope="col">Records</th>
+              )}
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            {rows.map((row) => {
+              const { source, health, lastGood, lastNew, lateAt } = row;
+              return (
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <a href={source.home_url}>{source.name}</a>
+                    <span class="fine dim">{termsOf(row)}</span>
+                  </th>
+                  <td role="cell" data-l="Health">
+                    <span class="health" data-health={health} data-late-at={lateAt}>{HEALTH_TEXT[health]}</span>
+                  </td>
+                  <td role="cell" data-l="Last good check">
+                    {lastGood ? <time datetime={lastGood}>{formatDateTime(lastGood)}</time> : 'None yet'}
+                    {source.cadence && health !== 'retired' && (
+                      <span class="fine dim">{CADENCE_TEXT[source.cadence]}</span>
+                    )}
+                  </td>
+                  <td role="cell" data-l="Last new data">
+                    {lastNew ? <time datetime={lastNew}>{formatDate(lastNew)}</time> : 'None yet'}
+                  </td>
+                  {id !== 'news' && (
+                    <td role="cell" data-l="Records">
+                      {count(row.records)}
+                      {usedText(row) && <span class="fine dim">{usedText(row)}</span>}
+                    </td>
+                  )}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </Section>
+    ))
+  }
+  <p class="mt-6"><a href="/disagreements">See where they disagree</a></p>
+  <script src="../scripts/sources.ts"></script>
 </Page>
