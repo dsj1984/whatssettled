@@ -340,6 +340,7 @@ export const DISCREPANCY_TYPES = [
   'variant_mismatch',
   'prize_lag',
   'position_conflict',
+  'review_pending',
   'evidence_ahead',
   'internal_conflict',
   'claim_disputed',

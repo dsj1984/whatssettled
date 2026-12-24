@@ -28,8 +28,9 @@ const entrySchema = z.object({
 const fieldsSchema = z.object({
   informal_state: z.string(),
   informal_updated: date.nullable(),
-  formal_url: z.string().nullable(),
   formal_state: z.string(),
+  formal_updated: date.nullable(),
+  formal_url: z.string().nullable(),
   oeis: z.array(z.string()),
   prize: z.string().nullable(),
   status: z.string(),
@@ -37,7 +38,10 @@ const fieldsSchema = z.object({
 
 /**
  * SPEC 3.3. "Falsifiable", "verifiable" and "decidable" describe what kind of
- * evidence would settle a problem that nobody has settled.
+ * evidence would settle a problem that nobody has settled. "Not provable" and
+ * "not disprovable" are half of an independence proof, and the database's guide
+ * calls those problems open:
+ * https://github.com/teorth/erdosproblems/blob/main/CONTRIBUTING.md
  */
 const POSITIONS = {
   open: 'open',
@@ -48,9 +52,15 @@ const POSITIONS = {
   disproved: 'disproved',
   solved: 'solved_unspecified',
   independent: 'independent',
-  'not provable': 'independent',
-  'not disprovable': 'independent',
+  'not provable': 'open',
+  'not disprovable': 'open',
 } as const;
+
+/**
+ * With a Lean proof on file, these mean that a solution was verified by computer
+ * and that no person has read it yet, in the words of the same guide.
+ */
+const AWAITING_A_READER = new Set(['open', 'falsifiable', 'verifiable', 'decidable']);
 
 const FORMAL_STATES = { unformalized: false, Lean: true } as const;
 
@@ -68,7 +78,7 @@ function readEntries(body: string): unknown[] {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     return readEntries(item.body).map((raw) => {
@@ -102,6 +112,8 @@ export const adapter = defineAdapter({
     const key = record.native_id;
     const prize = parsePrize(fields.prize);
     const hasLeanProof = readStatus(FORMAL_STATES, fields.formal_state);
+    const informal = readStatus(POSITIONS, fields.informal_state);
+    const isClaimed = hasLeanProof && AWAITING_A_READER.has(fields.informal_state);
     const facts: FactsInput = {
       statements: [
         {
@@ -122,10 +134,10 @@ export const adapter = defineAdapter({
         {
           statement_key: key,
           tier: 'formal',
-          value: readStatus(POSITIONS, fields.informal_state),
+          value: isClaimed ? 'claimed' : informal,
           original_word: fields.status,
           source_url: record.url,
-          asserted_at: fields.informal_updated,
+          asserted_at: (isClaimed ? fields.formal_updated : null) ?? fields.informal_updated,
         },
       ],
       prizes: prize

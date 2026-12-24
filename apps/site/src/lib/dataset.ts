@@ -1,4 +1,4 @@
-import { type Dataset, evaluateClaims } from '@whatssettled/core';
+import { currentPositions, type Dataset, evaluateClaims } from '@whatssettled/core';
 import { survivorOf } from './problem-paths.ts';
 
 /** Facts about the dataset as a whole, printed on every page. */
@@ -62,7 +62,7 @@ export function indexDataset(data: Dataset, info: DataInfo) {
     evidenceByClaim: grouped(data.evidence, (e) => e.claim_id),
     evaluated: evaluateClaims(data),
     assertionsByClaim: grouped(data.assertions, (a) => a.claim_id),
-    positionsByStatement: grouped(data.positions, (p) => p.statement_id),
+    positionsByStatement: grouped(currentPositions(data), (p) => p.statement_id),
     relationsByStatement: grouped(
       data.relations.flatMap((r) => [
         { at: r.from_statement, relation: r },

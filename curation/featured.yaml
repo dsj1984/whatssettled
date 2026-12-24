@@ -1,0 +1,32 @@
+# The problems shown first, in this order. `problem` is a Lean name, or `erdos:`
+# and a number. `title` replaces the title of the source. These also come first
+# for explanations and for possible matches that need an answer.
+
+- problem: WeierstrassCurve.Affine.Rat.weakBSD
+  title: Birch and Swinnerton-Dyer conjecture
+  aliases: [BSD, weak BSD, strong BSD]
+- problem: RiemannHypothesis.riemannHypothesis
+  title: Riemann hypothesis
+  aliases: [RH, generalized Riemann hypothesis, extended Riemann hypothesis]
+- problem: ComplexityTheory.P_ne_NP
+  title: P versus NP
+  aliases: [P = NP, P vs NP]
+- problem: NavierStokes.navier_stokes_existence_and_smoothness_R3
+  title: Navier–Stokes existence and smoothness
+  aliases: [Navier–Stokes equations]
+- problem: ABC.abc
+  title: abc conjecture
+  aliases: [Oesterlé–Masser conjecture]
+- problem: BealConjecture.beal_conjecture
+  title: Beal conjecture
+- problem: JacobianConjecture.jacobian_conjecture
+  title: Jacobian conjecture
+  aliases: [Keller's problem]
+- problem: PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four
+  title: Poincaré conjecture and its smooth versions
+  aliases: [smooth Poincaré conjecture, exotic 4-sphere]
+- problem: TwinPrimes.twin_primes
+  title: Twin prime conjecture
+- problem: GoldbachConjecture.goldbach
+  title: Goldbach's conjecture
+  aliases: [Goldbach conjecture]

@@ -19,6 +19,12 @@ export const DISAGREEMENT_TYPES = [
     kind: 'Sources give different answers',
   },
   {
+    id: 'review_pending',
+    slug: 'proof-awaiting-a-reader',
+    filter: 'Proof awaiting a reader',
+    kind: 'One source counts a proof that another has not accepted yet',
+  },
+  {
     id: 'evidence_ahead',
     slug: 'proof-not-reflected',
     filter: 'Proof not reflected yet',
@@ -90,19 +96,9 @@ export function positionWord(position: Position): string {
   return POSITION_WORDS[position.value] ?? position.value;
 }
 
-/** A source's newest answer. Older ones stay in the record but are no longer its view. */
+/** What each source says now, with the ones that speak for themselves first. */
 export function currentPositions(index: SiteIndex, statementId: string): Position[] {
-  const latest = new Map<string, Position>();
-  for (const p of index.positionsByStatement.get(statementId) ?? []) {
-    const record = p.source_record_version_id
-      ? index.recordVersions.get(p.source_record_version_id)?.source_record_id
-      : undefined;
-    // One source can hold two records of the same statement, and both count.
-    const key = `${p.source_id}|${record ?? p.source_url}`;
-    const known = latest.get(key);
-    if (!known || p.observed_at >= known.observed_at) latest.set(key, p);
-  }
-  return [...latest.values()].toSorted(
+  return (index.positionsByStatement.get(statementId) ?? []).toSorted(
     (a, b) => Number(a.derived_from_position !== null) - Number(b.derived_from_position !== null),
   );
 }
