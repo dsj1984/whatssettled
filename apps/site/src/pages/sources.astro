@@ -11,7 +11,7 @@ const sources = index.data.sources
 const lastGood = (id: string) =>
   (index.runsBySource.get(id) ?? []).find((run) => ['ok', 'unchanged'].includes(run.outcome));
 ---
-<Page
+<Page section="sources"
   title="Sources | What’s Settled"
   description="Where the records come from, when each was last read, and its license."
 >

@@ -129,6 +129,20 @@ test('the header stays in view and covers neither a linked section nor its own m
   await expect(page).not.toHaveURL('/');
 });
 
+test('the parts of the header never touch', async ({ page }) => {
+  await page.goto('/about');
+  for (const width of [320, 390, 768, 900, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    const box = async (part: string) =>
+      (await page.locator(part).boundingBox()) ?? { x: 0, width: 0 };
+    const brand = await box('.brand');
+    const menu = await box('.top .pane');
+    const search = await box('.top form');
+    expect(brand.x + brand.width, `${width} px`).toBeLessThan(menu.x);
+    expect(menu.x + menu.width, `${width} px`).toBeLessThan(search.x);
+  }
+});
+
 test('one link opens every section', async ({ page }) => {
   await page.goto(PAGES.problem);
   const total = await page.locator('main details').count();
