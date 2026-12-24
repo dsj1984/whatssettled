@@ -6,6 +6,9 @@ import { CANONICAL_HOST } from '../src/index.ts';
 // Asks every address the site answers to, over HTTP and HTTPS, whether it leads
 // to the canonical one in a single step with the path and query kept. A bad
 // certificate also fails, because the request then does.
+//
+// http://www.whatssettled.com may take a step to HTTPS first: Always Use HTTPS covers
+// its whole domain and acts before the Worker. The HTTPS address is asked too.
 
 const PATH = '/p/P7?view=expert';
 const PAUSE_MS = 20_000;
@@ -26,14 +29,17 @@ export async function redirectFailure(
   request: typeof fetch = fetch,
 ): Promise<string | null> {
   const target = `https://${CANONICAL_HOST}${PATH}`;
+  const { protocol, host } = new URL(address);
+  const isUpgradedFirst = protocol === 'http:' && host.endsWith(`.${CANONICAL_HOST}`);
+  const targets = isUpgradedFirst ? [target, `https://${host}${PATH}`] : [target];
   try {
     const response = await request(`${address}${PATH}`, {
       redirect: 'manual',
       signal: AbortSignal.timeout(10_000),
     });
     const location = response.headers.get('location');
-    if (response.status === 301 && location === target) return null;
-    return `${address}: ${response.status} to ${location ?? 'nowhere'}, not 301 to ${target}`;
+    if (response.status === 301 && location && targets.includes(location)) return null;
+    return `${address}: ${response.status} to ${location ?? 'nowhere'}, not 301 to ${targets.join(' or ')}`;
   } catch (error) {
     const reason = error instanceof Error ? (error.cause ?? error.message) : error;
     return `${address}: ${String(reason)}`;

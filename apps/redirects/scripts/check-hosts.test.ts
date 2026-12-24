@@ -41,6 +41,14 @@ it.each([
   expect(failure).toContain('http://isitsettled.com: ');
 });
 
+it('accepts a first step to HTTPS on www.whatssettled.com, and only there', async () => {
+  const upgrade: typeof fetch = async (input) =>
+    Response.redirect(String(input).replace('http:', 'https:'), 301);
+  expect(await redirectFailure('http://www.whatssettled.com', upgrade)).toBeNull();
+  expect(await redirectFailure('https://www.whatssettled.com', upgrade)).not.toBeNull();
+  expect(await redirectFailure('http://www.isitsettled.com', upgrade)).not.toBeNull();
+});
+
 it('reports an address that does not answer', async () => {
   const failure = await redirectFailure('https://isitsettled.com', async () => {
     throw new TypeError('fetch failed', { cause: new Error('getaddrinfo ENOTFOUND') });

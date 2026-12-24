@@ -1765,7 +1765,7 @@ Every later phase is done when its fields pass the entry gate, and its worked pa
 Changed 2026-12-24: the owner chose a quiet launch as soon as the site is technically ready. Seven clean data days, the ten-second test and the owner's reading of the featured explanations now come before the announcement, not before the launch. See [the launch runbook](../runbooks/launch.md).
 
 - [ ] DNS for three domains. HTTPS on all
-- [ ] Six hostnames reach the canonical one with a single 301, path kept
+- [ ] Six hostnames reach the canonical one with a single 301, path kept. `http://www.whatssettled.com` takes two, because Always Use HTTPS acts first on its domain
 - [ ] HSTS on after one week without trouble
 - [ ] `robots.txt`, sitemap, page titles, social preview images made from data. The images leave out the status, because other sites keep them after it changes
 - [ ] Analytics: **Cloudflare Web Analytics**, with no cookies and no consent banner. API use is counted from Worker logs
