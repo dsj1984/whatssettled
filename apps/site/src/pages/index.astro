@@ -1,33 +1,53 @@
 ---
-import DisagreementList from '../components/DisagreementList.astro';
+import { problemPath } from '@whatssettled/core';
+import AreaCards from '../components/AreaCards.astro';
 import SearchForm from '../components/SearchForm.astro';
-import SettledRings from '../components/SettledRings.astro';
-import WaitsPreview from '../components/WaitsPreview.astro';
-import { cardHtml, count } from '../explore/view.ts';
+import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { foldStaleCopies, listDisagreements } from '../lib/disagreements.ts';
 import { INTRO, INTRO_LINE } from '../lib/intro.ts';
-import { activeProblems, buildRow, recentChanges } from '../lib/lists.ts';
+import { activeProblems, recentChanges } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { areaMenu } from '../lib/site-info.ts';
+import { inlineToText, withPart } from '../lib/text.ts';
+import { longestWaits, yearsOf } from '../lib/waits.ts';
 
-const MOST_CARDS = 6;
-const MOST_FIELDS = 4;
-/** One or two from each area, so that the first cards show how much the site covers. */
-const STARTERS = ['P1584', 'P24657', 'P4344', 'P25428', 'P18652', 'P1580'];
+/** Well known, short to read, and from different areas. */
+const STARTERS = ['P1584', 'P24657', 'P25428'];
 
 const index = siteIndex();
 const problems = activeProblems(index);
-const starters = [
-  ...STARTERS.flatMap((id) => problems.find((p) => p.id === id) ?? []),
-  ...problems.filter((p) => p.featured_rank !== null && !STARTERS.includes(p.id)),
-].slice(0, MOST_CARDS);
-const areas = areaMenu(index);
-const seen = new Set<string>();
-const disagreements = foldStaleCopies(index, listDisagreements(index))
-  .shown.filter((d) => !seen.has(d.problemId) && seen.add(d.problemId))
-  .slice(0, 3);
-const changes = recentChanges(index);
+const starters = STARTERS.flatMap((id) => problems.find((p) => p.id === id) ?? []);
+
+const [split] = foldStaleCopies(index, listDisagreements(index)).shown;
+const [change] = recentChanges(index, 1).items;
+const wait = longestWaits(index).toSorted((a, b) => yearsOf(b) - yearsOf(a))[0];
+const more = [
+  {
+    title: 'Where sources disagree',
+    href: '/disagreements',
+    example: split && {
+      name: withPart(split.problemTitle, split.statementLabel),
+      text: `${split.kind}.`,
+    },
+    empty: 'No open disagreements.',
+  },
+  {
+    title: 'How long an answer takes',
+    href: '/waits',
+    example: wait && {
+      name: wait.title,
+      text: `${yearsOf(wait) === 1 ? '1 year' : `${yearsOf(wait)} years`}, from ${Math.floor(wait.from)} to ${Math.floor(wait.to)}.`,
+    },
+    empty: 'No source with both years has been read yet.',
+  },
+  {
+    title: 'Recent changes',
+    href: '/changes',
+    example: change && { name: change.title, text: change.text },
+    empty: 'No status changes on record yet.',
+  },
+];
 ---
 <Page
   title="What’s Settled"
@@ -40,74 +60,25 @@ const changes = recentChanges(index);
     <p>{INTRO_LINE}</p>
     <SearchForm big />
     <p class="or">
-      Or see what is <a href="/browse/group/settled">settled</a>, <a href="/browse/group/open">open</a> and <a href="/browse/group/disputed">disputed</a>
+      {starters.length > 0 && 'Try '}
+      {starters.map((p) => <><a href={problemPath(p)}>{inlineToText(p.title)}</a>, </>)}
+      {starters.length > 0 ? 'or see' : 'See'} <a href="/browse">all {count(problems.length)} problems</a>
     </p>
   </div>
-  <section class="ways">
-    <h2 class="vh">Fields</h2>
-    {
-      areas.map((area) => (
-        <div class="way" data-area={area.slug}>
-          <span class="pattern" />
-          <h3>{area.name}</h3>
-          <ul>
-            {area.fields.slice(0, MOST_FIELDS).map((field) => (
-              <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
-            ))}
-          </ul>
-          {area.fields.length > MOST_FIELDS && (
-            <details>
-              <summary>{area.fields.length - MOST_FIELDS} more</summary>
-              <ul>
-                {area.fields.slice(MOST_FIELDS).map((field) => (
-                  <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
-                ))}
-              </ul>
-            </details>
-          )}
-          <p>{count(area.count)} problems</p>
-        </div>
-      ))
-    }
-  </section>
-  <SettledRings />
+  <AreaCards areas={areaMenu(index)} />
   <section>
-    <div class="head">
-      <h2>Start with one of these</h2>
-      <a href="/browse">All {count(problems.length)} problems</a>
-    </div>
-    <ul class="cards" set:html={starters.map((p) => cardHtml(buildRow(index, p))).join('')} />
-  </section>
-  <WaitsPreview />
-  <section>
-    <div class="head">
-      <h2>Where sources disagree</h2>
-      <a href="/disagreements">All disagreements</a>
-    </div>
-    {
-      disagreements.length > 0 ? (
-        <DisagreementList items={disagreements} />
-      ) : (
-        <p>No open disagreements.</p>
-      )
-    }
-  </section>
-  <section>
-    <div class="head"><h2>Recent changes</h2></div>
-    {changes.quietSince && <p>No status changes since {changes.quietSince}.</p>}
-    {changes.items.length === 0 && <p>No status changes on record yet.</p>}
-    <ol class="time">
+    <h2 class="vh">More to see</h2>
+    <ul class="more-links">
       {
-        changes.items.map((change) => (
+        more.map(({ title, href, example, empty }) => (
           <li>
-            <time datetime={change.iso}>{change.date}</time>
-            <span>
-              <a class="title" href={change.path}>{change.title}</a>
-              <span class="dim">{change.text} <a href={change.url}>Source</a></span>
-            </span>
+            <h3><a href={href}>{title}</a></h3>
+            <p>
+              {example ? <><b>{example.name}.</b> {example.text}</> : empty}
+            </p>
           </li>
         ))
       }
-    </ol>
+    </ul>
   </section>
 </Page>

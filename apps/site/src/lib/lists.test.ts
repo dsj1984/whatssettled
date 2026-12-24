@@ -91,13 +91,13 @@ it('a list stops at the page limit and still says how long it is', () => {
 
 describe('recent changes', () => {
   it('are newest first', () => {
-    const { items, quietSince } = recentChanges(states);
+    const { items, quietSince } = recentChanges(states, 5);
     expect(items[0]?.date).toBe('Dec 23, 2026');
     expect(quietSince).toBeNull();
   });
 
   it('say so when nothing has changed for two weeks', () => {
-    expect(recentChanges({ ...states, asOf: '2027-01-20T00:00:00Z' }).quietSince).toBe(
+    expect(recentChanges({ ...states, asOf: '2027-01-20T00:00:00Z' }, 5).quietSince).toBe(
       'Dec 23, 2026',
     );
   });

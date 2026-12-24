@@ -13,6 +13,7 @@ export function sitemapParts(index: SiteIndex): string[][] {
     '/disagreements',
     '/settled',
     '/waits',
+    '/changes',
     '/how-it-works',
     '/how-it-works/corrections',
     '/sources',
