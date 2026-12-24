@@ -134,6 +134,10 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `fred` | FORRT's older FReD table, a CSV on Zenodo | Once a week | Sentences that say what a paper tested | Same group as `flora` |
 | `openalex` | Works by ID, 100 a request, for the papers above | Once a week | Subjects of papers | Root |
 | `crossref` | Works by DOI, 40 a request, for the papers above | Once a week | Retractions, warnings and corrections | Root |
+| `reprodb` | ReproDB's list of papers with their badges, two JSON files | Once a day | Papers in computer science, and the check by a conference committee | Root |
+| `epoch` | Epoch AI's own test runs, one CSV | Once a day | Outside runs, compared with what was reported | Root, and is a checker |
+| `hugging-face` | The leaderboard of one test, one JSON response | Once a day | Scores that makers of open models reported | Root, and is a claimant |
+| `llm-stats` | Git, scores of companies' models until October 2025 | Once a month | Scores that companies reported | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
@@ -1306,6 +1310,15 @@ As built for psychology and the social sciences on 2026-12-24:
 - **A paper about health has no page**, even when psychology is its second subject. Health needs the extra rules below. Papers whose subjects are in no open field, or are unknown, wait as well. Each run reports how many.
 - **Dates can be a year only**, because that is all FORRT gives.
 
+As built for computer science on 2026-12-24. The four sources are in `shadow`, so nothing shows until they go live:
+
+- **Two kinds of page.** One is about a paper whose results the artifact evaluation committee of its conference got again. The other is about the score that the makers of an AI model reported on a public test, and that Epoch AI ran too.
+- **Only a badge that says "reproduced" counts.** Other badges are about the code. A paper without a badge has no page, because most authors never ask for one and that says nothing about their results.
+- **A score needs both halves.** A reported score without an outside run gets no page, and neither does a run without a report. So the site never says that nobody checked a model only because a name did not match.
+- **"The same" has a margin.** The best outside run may lie below the reported score by twice its own standard error. A lower score counts as "not the same" only if the model was not told to think briefly, and if it did better than guessing. Otherwise there is no page. The page shows both numbers and the margin.
+- **One test so far,** GPQA Diamond. It has one fixed set of questions and one way to count. Scores on programming tests depend on the tools around the model, so they do not compare.
+- **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
+
 #### Worked example: ego depletion
 
 This tests the model on a question from psychology. The facts come from the [Wikipedia article](https://en.wikipedia.org/wiki/Ego_depletion) and the papers it cites, read on 2026-12-23. The papers were not each opened.
@@ -1362,7 +1375,7 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 3.** In: objects and measurements with an official status, including planets later refuted, and widely tested claims such as [LK-99](https://physicsworld.com/a/room-temperature-superconductor-lk-99-fails-replication-tests/), the supposed room-temperature superconductor. Out: a page for each of thousands of routine measurements. Condensed matter has no registry, so it uses the retraction layer and at most 20 curated entries. Risk: few disagreements, since most lists have one official keeper.
 
-**Phase 4.** In: published scores that someone else has re-run on the same test. Out: opinions about which AI is best, and any leaderboard of our own. Every score shows its test version and date. Risk: entries go out of date within weeks, so a claim older than 180 days without a newer run is labeled "may be out of date".
+**Phase 4.** In: published scores that someone else has re-run on the same test. Out: opinions about which AI is best, and any leaderboard of our own. Every score shows its test version and date. The label "may be out of date" that was planned here is not needed: a page is about one fixed version of a model, and shows the date of each run.
 
 **Phase 5.** In: links between genes and diseases as judged by several expert groups, results of organized repeat projects, and tested conservation actions. GenCC suits this site best, because it already keeps each group's verdict. In December 2021, [246 genes had conflicting verdicts](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/) for the same disease and inheritance. The cancer biology project repeated 158 effects from 23 papers. Out: individual patients' variants, and any advice on testing. Gene pages follow the extra rules for medicine below.
 

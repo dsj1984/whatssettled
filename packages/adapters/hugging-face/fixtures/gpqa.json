@@ -1,0 +1,1512 @@
+[
+  {
+    "rank": 1,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 100,
+    "verified": false,
+    "source": {
+      "url": "https://jibay.ir/Jibay-6/",
+      "name": "Jibay AI",
+      "isExternal": true
+    },
+    "modelId": "Jibay-Ai/Jibay_6",
+    "author": {
+      "name": "Jibay-Ai",
+      "fullname": "JibayAI",
+      "type": "org"
+    },
+    "notes": "Jibay 6 | Reasoning effort: Max"
+  },
+  {
+    "rank": 2,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 94.44,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-180B-RSI",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-180B-RSI",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond, all 198 items; majority vote over up to 16 samples (temperature=1.0, top_p=0.95, top_k=20); thinking budget 131,072 tokens; bf16"
+  },
+  {
+    "rank": 3,
+    "filename": ".eval_results/Kimi-K3.1-Pro.yaml",
+    "value": 94.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "name": "Kimi-K3.1-Pro model card",
+      "isExternal": false
+    },
+    "modelId": "moonshotai/Kimi-K3.1-Pro",
+    "author": {
+      "name": "moonshotai",
+      "fullname": "Moonshot AI",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 4,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 93.5,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "moonshotai/Kimi-K3",
+    "author": {
+      "name": "moonshotai",
+      "fullname": "Moonshot AI",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 5,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 93.5,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "name": "Model Card",
+      "isExternal": true
+    },
+    "modelId": "ExclusiveMoviesOfficial/Kimi-K3",
+    "author": {
+      "name": "ExclusiveMoviesOfficial",
+      "fullname": "Exclusive Movies LTD",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 6,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 93.43,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-397B-ZTC",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-397B-ZTC",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond, all 198 items; greedy decoding (temperature=0), single sample (no voting / no test-time engine); weights released in FP8 (W8A8, compressed-tensors)"
+  },
+  {
+    "rank": 7,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 93,
+    "verified": false,
+    "source": {
+      "url": "https://thinkingmachines.ai/model-card/inkling-2-small/",
+      "name": "Inkling 2 Small model card",
+      "isExternal": true
+    },
+    "modelId": "thinkingmachines/Inkling-2-Small",
+    "author": {
+      "name": "thinkingmachines",
+      "fullname": "Thinking Machines Lab",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 8,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 92.93,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-760B-RSI",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-760B-RSI",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond, all 198 items; single sample (temperature=1.0, top_p=0.95, top_k=20, seed 2000); reasoning_effort 100; context 65,536 tokens; vLLM 0.34.0, 4 x H200"
+  },
+  {
+    "rank": 9,
+    "filename": ".eval_results/ornith-1.5-397b.yaml",
+    "value": 92.8,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B",
+      "name": "Ornith-1.5-397B model card",
+      "isExternal": false
+    },
+    "modelId": "ornith-ai/Ornith-1.5-397B",
+    "author": {
+      "name": "ornith-ai",
+      "fullname": "Ornith",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 10,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 92.6,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "Qwen/Qwen3.8-2.4T-A95B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 11,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 92.3,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/tencent/Hy4-preview",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "tencent/Hy4-preview",
+    "author": {
+      "name": "tencent",
+      "fullname": "Tencent",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 12,
+    "filename": ".eval_results/Qwen3.8-Flash-Next.yaml",
+    "value": 91.7,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "name": "Qwen3.8-Flash-Next model card",
+      "isExternal": false
+    },
+    "modelId": "Qwen/Qwen3.8-Flash-Next",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 13,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 91.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/zai-org/GLM-5.2",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "zai-org/GLM-5.2",
+    "author": {
+      "name": "zai-org",
+      "fullname": "Z.ai",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 14,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 90.9,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-398B-JGOS",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-398B-JGOS",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "greedy decoding (temperature=0), single-sample (no voting / no test-time engine), max_tokens=16384, options shuffled seed=42; hardware: NVIDIA B200 x6 (TP2 x PP3), vLLM bfloat16"
+  },
+  {
+    "rank": 15,
+    "filename": ".eval_results/DeepSeek-V4.1-Flash.yaml",
+    "value": 90.9,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+      "name": "DeepSeek-V4.1-Flash model card",
+      "isExternal": false
+    },
+    "modelId": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "author": {
+      "name": "deepseek-ai",
+      "fullname": "DeepSeek",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 16,
+    "filename": ".eval_results/Beam-1.0-501B-A23B.yaml",
+    "value": 90.6,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+      "name": "Beam 1.0 model card",
+      "isExternal": false
+    },
+    "modelId": "reflection/Beam-1.0-501B-A23B",
+    "author": {
+      "name": "reflection",
+      "fullname": "Reflection",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 17,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 90.5,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.6",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "63e0eea7af523c37e5a77966",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/63e0eea7af523c37e5a77966/B6Qs5bgr8wXcy2tPl6CVQ.jpeg",
+        "fullname": "Nathan Habib",
+        "name": "SaylorTwift",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 564,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "moonshotai/Kimi-K2.6",
+    "author": {
+      "name": "moonshotai",
+      "fullname": "Moonshot AI",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 18,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 90.4,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/tencent/Hy3",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "tencent/Hy3",
+    "author": {
+      "name": "tencent",
+      "fullname": "Tencent",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 19,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 90.1,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "deepseek-ai/DeepSeek-V4-Pro",
+    "author": {
+      "name": "deepseek-ai",
+      "fullname": "DeepSeek",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 20,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 90,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/nitrai-research/Moderato-V1-Pro",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "nitrai-research/Moderato-V1-Pro",
+    "author": {
+      "name": "nitrai-research",
+      "fullname": "NitrAI",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 21,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 90,
+    "verified": false,
+    "source": {
+      "url": "https://jibay.ir/Jibay-6/",
+      "name": "Jibay AI",
+      "isExternal": true
+    },
+    "modelId": "Jibay-Ai/Jibay_6",
+    "author": {
+      "name": "Jibay-Ai",
+      "fullname": "JibayAI",
+      "type": "org"
+    },
+    "notes": "Jibay 6 | Reasoning effort: xHigh"
+  },
+  {
+    "rank": 22,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 89.8,
+    "verified": false,
+    "source": {
+      "url": "https://arxiv.org/abs/2605.26494",
+      "name": "Paper (Table 4)",
+      "isExternal": true
+    },
+    "modelId": "MiniMaxAI/MiniMax-M2.7",
+    "author": {
+      "name": "MiniMaxAI",
+      "fullname": "MiniMax",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 23,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 89.5,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/thinkingmachines/Inkling-Small",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "thinkingmachines/Inkling-Small",
+    "author": {
+      "name": "thinkingmachines",
+      "fullname": "Thinking Machines Lab",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 24,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 89.39,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-28B-REASON",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-28B-REASON",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "Measured with the Darwin-DELPHI test-time engine (multi-sample consensus; protocol details proprietary). Not a single-sample Pass@1 score."
+  },
+  {
+    "rank": 25,
+    "filename": ".eval_results/Qwen3.8-27B.yaml",
+    "value": 89.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "name": "Qwen3.8-27B model card",
+      "isExternal": false
+    },
+    "modelId": "Qwen/Qwen3.8-27B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 26,
+    "filename": ".eval_results/ornith-1.5-35b-a3b.yaml",
+    "value": 89.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B",
+      "name": "Ornith-1.5-35B-A3B model card",
+      "isExternal": false
+    },
+    "modelId": "ornith-ai/Ornith-1.5-35B-A3B",
+    "author": {
+      "name": "ornith-ai",
+      "fullname": "Ornith",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 27,
+    "filename": ".eval_results/Muse-Spark-Open-816B-A42B.yaml",
+    "value": 89,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
+      "name": "Muse Spark Open model card",
+      "isExternal": false
+    },
+    "modelId": "meta-models/Muse-Spark-Open-816B-A42B",
+    "author": {
+      "name": "meta-models",
+      "fullname": "Meta Inc.",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 28,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 88.9,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/meituan-longcat/LongCat-2.0",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "meituan-longcat/LongCat-2.0",
+    "author": {
+      "name": "meituan-longcat",
+      "fullname": "LongCat",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 29,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 88.89,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond, all 198 items, 176 correct. ZTC-gated adaptive compute: pass 1 greedy (temperature 0, thinking on, think budget 49,152 tokens) on every item; items flagged low-confidence by the built-in ZTC decision model, plus items whose thinking hit the budget, (67/198) re-evaluated with majority-of-4 sampling (temperature 0.6, top_p 0.95, top_k 20, think budget 98,304 tokens; a tie keeps the pass-1 answer). Gating uses the ZTC confidence only, never the answer key. Answer read from the final text after thinking (ANSWER: LETTER); an unparseable answer counts as wrong. Options shuffled with a fixed per-item seed. vLLM, FP8 base weights with Darwin weights applied."
+  },
+  {
+    "rank": 30,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 88.4,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "63e0eea7af523c37e5a77966",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/63e0eea7af523c37e5a77966/B6Qs5bgr8wXcy2tPl6CVQ.jpeg",
+        "fullname": "Nathan Habib",
+        "name": "SaylorTwift",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 564,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "Qwen/Qwen3.5-397B-A17B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 31,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 88.4,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-36B-Opus",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-36B-Opus",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "Two-pass protocol: pass 1 greedy 145/198 (73.2%); questions missed in pass 1 re-evaluated with majority-of-8 sampling (temperature 0.7, max_tokens 5120), final 175/198 (88.4%). Not a single-sample Pass@1 score."
+  },
+  {
+    "rank": 32,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 88.38,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-60B-DUO",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-60B-DUO",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "DELPHI cascade: two backends, 8 samples each at temperature 0.7 with cross-verification. Not a single-sample Pass@1 score."
+  },
+  {
+    "rank": 33,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 88.27,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "inclusionAI/Ring-2.6-1T",
+    "author": {
+      "name": "inclusionAI",
+      "fullname": "inclusionAI",
+      "type": "org"
+    },
+    "notes": "xhigh reasoning effort, Pass@1"
+  },
+  {
+    "rank": 34,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 88.1,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "deepseek-ai/DeepSeek-V4-Flash",
+    "author": {
+      "name": "deepseek-ai",
+      "fullname": "DeepSeek",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 35,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 87.9,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
+    "author": {
+      "name": "nvidia",
+      "fullname": "NVIDIA",
+      "type": "org"
+    },
+    "notes": "No tools"
+  },
+  {
+    "rank": 36,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 87.8787878788,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/97/fa/97faabc6-a7ca-4cad-8d29-307103287d91.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "zai-org/GLM-4.7-FP8",
+    "author": {
+      "name": "zai-org",
+      "fullname": "Z.ai",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 37,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 87.8,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "Qwen/Qwen3.6-27B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 38,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 87.6,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "5f1158120c833276f61f1a84",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/1608042047613-5f1158120c833276f61f1a84.jpeg",
+        "fullname": "Niels Rogge",
+        "name": "nielsr",
+        "type": "user",
+        "isPro": false,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 1405,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "moonshotai/Kimi-K2.5",
+    "author": {
+      "name": "moonshotai",
+      "fullname": "Moonshot AI",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 39,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 87.3737373737,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/5c/4b/5c4b9bd9-14db-4c11-bf99-9661461459f6.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "moonshotai/Kimi-K2.5",
+    "author": {
+      "name": "moonshotai",
+      "fullname": "Moonshot AI",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 40,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 87.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/tencent/Hy3-preview",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "tencent/Hy3-preview",
+    "author": {
+      "name": "tencent",
+      "fullname": "Tencent",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 41,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 87.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/thinkingmachines/Inkling",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "thinkingmachines/Inkling",
+    "author": {
+      "name": "thinkingmachines",
+      "fullname": "Thinking Machines Lab",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 42,
+    "filename": ".eval_results/Bienenelfe-1.1.yaml",
+    "value": 87.1,
+    "verified": false,
+    "modelId": "Aleph-Alpha/Bienenelfe-1.1",
+    "author": {
+      "name": "Aleph-Alpha",
+      "fullname": "Aleph Alpha",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 43,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 87,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "author": {
+      "name": "nvidia",
+      "fullname": "NVIDIA",
+      "type": "org"
+    },
+    "notes": "No tools"
+  },
+  {
+    "rank": 44,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 86.9,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-27B-Opus",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-27B-Opus",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "Standard inference, Pass@1"
+  },
+  {
+    "rank": 45,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 86.9,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "Qwen/Qwen4-35B-A3B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond."
+  },
+  {
+    "rank": 46,
+    "filename": ".eval_results/gpqa_1.yaml",
+    "value": 86.6,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "63e0eea7af523c37e5a77966",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/63e0eea7af523c37e5a77966/B6Qs5bgr8wXcy2tPl6CVQ.jpeg",
+        "fullname": "Nathan Habib",
+        "name": "SaylorTwift",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 564,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "Qwen/Qwen3.5-122B-A10B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 47,
+    "filename": ".eval_results/ornith-1.5-9b.yaml",
+    "value": 86.4,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B",
+      "name": "Ornith-1.5-9B model card",
+      "isExternal": false
+    },
+    "modelId": "ornith-ai/Ornith-1.5-9B",
+    "author": {
+      "name": "ornith-ai",
+      "fullname": "Ornith",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 48,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 86.36,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Ourbox-35B-JGOS",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Ourbox-35B-JGOS",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "majority-of-8+ (maj@8 with 16-vote tiebreaker)"
+  },
+  {
+    "rank": 49,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 86.3,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/upstage/Solar-Open2-250B",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "upstage/Solar-Open2-250B",
+    "author": {
+      "name": "upstage",
+      "fullname": "upstage",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 50,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 86.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/zai-org/GLM-5.1",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "zai-org/GLM-5.1",
+    "author": {
+      "name": "zai-org",
+      "fullname": "Z.ai",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 51,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 86.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/zai-org/GLM-5.1",
+      "name": "Model Card",
+      "isExternal": true
+    },
+    "modelId": "INCModel3/GLM-5.1-MXFP4-Mixed-CT-AutoRound",
+    "author": {
+      "name": "INCModel3",
+      "fullname": "INC Optimized Models 3",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 52,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 86,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/zai-org/GLM-5",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "zai-org/GLM-5",
+    "author": {
+      "name": "zai-org",
+      "fullname": "Z.ai",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 53,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 86,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "Qwen/Qwen3.6-35B-A3B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 54,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 85.9,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-31B-Opus",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-31B-Opus",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "Measured with the Darwin-DELPHI test-time engine on top of the model (multi-sample; protocol details proprietary). Not a single-sample Pass@1 score."
+  },
+  {
+    "rank": 55,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 85.7,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/zai-org/GLM-4.7",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "62d648291fa3e4e7ae3fa6e8",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/62d648291fa3e4e7ae3fa6e8/oatOwf8Xqe5eDbCSuYqCd.png",
+        "fullname": "ben burtenshaw",
+        "name": "burtenshaw",
+        "type": "user",
+        "isPro": false,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 5254,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "zai-org/GLM-4.7",
+    "author": {
+      "name": "zai-org",
+      "fullname": "Z.ai",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 56,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 85.6,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/skt/A.X-K2/blob/fb412dcd22e9c5ac43b2967d6c5e8a7d0e667b0f/README.md#L134-L152",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "skt/A.X-K2",
+    "author": {
+      "name": "skt",
+      "fullname": "SK Telecom",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 57,
+    "filename": ".eval_results/gpqa_1.yaml",
+    "value": 85.5,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "63e0eea7af523c37e5a77966",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/63e0eea7af523c37e5a77966/B6Qs5bgr8wXcy2tPl6CVQ.jpeg",
+        "fullname": "Nathan Habib",
+        "name": "SaylorTwift",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 564,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "Qwen/Qwen3.5-27B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 58,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 85.3535353535,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/8a/87/8a87d622-4abb-48a7-8ac3-594e31a85525.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "zai-org/GLM-5-FP8",
+    "author": {
+      "name": "zai-org",
+      "fullname": "Z.ai",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 59,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 85.2,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "63e0eea7af523c37e5a77966",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/63e0eea7af523c37e5a77966/B6Qs5bgr8wXcy2tPl6CVQ.jpeg",
+        "fullname": "Nathan Habib",
+        "name": "SaylorTwift",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 564,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "MiniMaxAI/MiniMax-M2.5",
+    "author": {
+      "name": "MiniMaxAI",
+      "fullname": "MiniMax",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 60,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 85,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-4B-David",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-4B-David",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "maj@8 (temperature 1.0) on 50 questions sampled from the 198-question set. Not a full-set single-sample Pass@1 score."
+  },
+  {
+    "rank": 61,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 85,
+    "verified": false,
+    "source": {
+      "url": "https://jibay.ir/Jibay-6/",
+      "name": "Jibay AI",
+      "isExternal": true
+    },
+    "modelId": "Jibay-Ai/Jibay_6",
+    "author": {
+      "name": "Jibay-Ai",
+      "fullname": "JibayAI",
+      "type": "org"
+    },
+    "notes": "Jibay 6 | Reasoning effort: Low"
+  },
+  {
+    "rank": 62,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 84.8484848485,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/58/60/5860f5bd-926e-4ece-bc87-a1af551a6280.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "Qwen/Qwen3.5-122B-A10B",
+    "author": {
+      "name": "Qwen",
+      "fullname": "Qwen",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 63,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 84.5,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "62d648291fa3e4e7ae3fa6e8",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/62d648291fa3e4e7ae3fa6e8/oatOwf8Xqe5eDbCSuYqCd.png",
+        "fullname": "ben burtenshaw",
+        "name": "burtenshaw",
+        "type": "user",
+        "isPro": false,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 5254,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "moonshotai/Kimi-K2-Thinking",
+    "author": {
+      "name": "moonshotai",
+      "fullname": "Moonshot AI",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 64,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 84.34,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/FINAL-Bench/Darwin-9B-NEG",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "FINAL-Bench/Darwin-9B-NEG",
+    "author": {
+      "name": "FINAL-Bench",
+      "fullname": "FINAL_Bench",
+      "type": "org"
+    },
+    "notes": "NEG + choice-order permutation + temperature-sampled ensemble (about 20x compute). Greedy single pass with NEG: 63.64%. Not a single-sample Pass@1 score."
+  },
+  {
+    "rank": 65,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 84.34,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/JGOS-Model/JGOS-31B-Citizen",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "JGOS-Model/JGOS-31B-Citizen",
+    "author": {
+      "name": "JGOS-Model",
+      "fullname": "JGOS",
+      "type": "org"
+    },
+    "notes": "maj@8 + DELPHI + near-miss maj@32-64 weighted vote, Pass@1 (167/198)"
+  },
+  {
+    "rank": 66,
+    "filename": ".eval_results/openPangu-2.0-Flash.yaml",
+    "value": 83.7,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/openpangu/openPangu-2.0-Flash",
+      "name": "openPangu-2.0-Flash model card",
+      "isExternal": false
+    },
+    "modelId": "openpangu/openPangu-2.0-Flash",
+    "author": {
+      "name": "openpangu",
+      "fullname": "openPangu",
+      "type": "org"
+    },
+    "notes": "Avg@4, Thinking"
+  },
+  {
+    "rank": 67,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 83.5,
+    "verified": false,
+    "source": {
+      "url": "https://arxiv.org/abs/2602.10604",
+      "name": "Step 3.5 Flash Paper",
+      "isExternal": true,
+      "author": {
+        "_id": "63e0eea7af523c37e5a77966",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/63e0eea7af523c37e5a77966/B6Qs5bgr8wXcy2tPl6CVQ.jpeg",
+        "fullname": "Nathan Habib",
+        "name": "SaylorTwift",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 564,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "stepfun-ai/Step-3.5-Flash",
+    "author": {
+      "name": "stepfun-ai",
+      "fullname": "StepFun",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 68,
+    "filename": ".eval_results/Muse-Glimmer-30B.yaml",
+    "value": 83.5,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+      "name": "Muse Glimmer-30B model card",
+      "isExternal": false
+    },
+    "modelId": "meta-models/Muse-Glimmer-30B",
+    "author": {
+      "name": "meta-models",
+      "fullname": "Meta Inc.",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 69,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 83.3333333333,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/36/22/3622b785-41c0-4a96-b867-5bde46851587.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "XiaomiMiMo/MiMo-V2-Flash",
+    "author": {
+      "name": "XiaomiMiMo",
+      "fullname": "Xiaomi MiMo",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 70,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 83.3333333333,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/52/23/522348c0-d242-4517-b97c-4e55c4261882.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "zai-org/GLM-5.1-FP8",
+    "author": {
+      "name": "zai-org",
+      "fullname": "Z.ai",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 129,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 34.3434343434,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/af/03/af03cc06-a493-48b7-a049-61d9b690c8f3.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "CohereLabs/c4ai-command-r-plus-08-2024",
+    "author": {
+      "name": "CohereLabs",
+      "fullname": "Cohere Labs",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 130,
+    "filename": ".eval_results/gpqa_diamond.yaml",
+    "value": 31.7,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/ibm-granite/granite-4.1-3b",
+      "name": "Model Card",
+      "isExternal": false,
+      "author": {
+        "_id": "63e0eea7af523c37e5a77966",
+        "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/63e0eea7af523c37e5a77966/B6Qs5bgr8wXcy2tPl6CVQ.jpeg",
+        "fullname": "Nathan Habib",
+        "name": "SaylorTwift",
+        "type": "user",
+        "isPro": true,
+        "isHf": true,
+        "isHfAdmin": false,
+        "isMod": false,
+        "followerCount": 564,
+        "isUserFollowing": false
+      }
+    },
+    "modelId": "ibm-granite/granite-4.1-3b",
+    "author": {
+      "name": "ibm-granite",
+      "fullname": "IBM Granite",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 131,
+    "filename": ".eval_results/mellum2.yaml",
+    "value": 31.31,
+    "verified": false,
+    "modelId": "JetBrains/Mellum2-12B-A2.5B-Base-Pretrain",
+    "author": {
+      "name": "JetBrains",
+      "fullname": "JetBrains",
+      "type": "org"
+    },
+    "notes": "pre-training eval, no-tools"
+  },
+  {
+    "rank": 132,
+    "filename": ".eval_results/mellum2.yaml",
+    "value": 31.31,
+    "verified": false,
+    "modelId": "JetBrains/Mellum2-12B-A2.5B-Base",
+    "author": {
+      "name": "JetBrains",
+      "fullname": "JetBrains",
+      "type": "org"
+    },
+    "notes": "pre-training eval (pre-YaRN), no-tools"
+  },
+  {
+    "rank": 133,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 29.29,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/LiquidAI/LFM2-8B-A1B",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "LiquidAI/LFM2-8B-A1B",
+    "author": {
+      "name": "LiquidAI",
+      "fullname": "Liquid AI",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 134,
+    "filename": ".eval_results/Aion-1.0-Instruct-2.3B.yaml",
+    "value": 28.18,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+      "name": "Aion-1.0-Instruct-2.3B model card",
+      "isExternal": false
+    },
+    "modelId": "microsoft/Aion-1.0-Instruct-2.3B",
+    "author": {
+      "name": "microsoft",
+      "fullname": "Microsoft",
+      "type": "org"
+    }
+  },
+  {
+    "rank": 135,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 26.7676767677,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/9a/17/9a17fcf2-ee22-4a4f-b992-0d07290a56fc.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "CohereLabs/c4ai-command-r-08-2024",
+    "author": {
+      "name": "CohereLabs",
+      "fullname": "Cohere Labs",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 136,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 26.7676767677,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/69/1d/691d4ef0-94b0-47e2-a7c9-b85f1bdc625b.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "CohereLabs/c4ai-command-r7b-12-2024",
+    "author": {
+      "name": "CohereLabs",
+      "fullname": "Cohere Labs",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  },
+  {
+    "rank": 137,
+    "filename": ".eval_results/gpqa.yaml",
+    "value": 26.26,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/openbmb/MiniCPM5-1B",
+      "name": "Model Card",
+      "isExternal": false
+    },
+    "modelId": "openbmb/MiniCPM5-1B",
+    "author": {
+      "name": "openbmb",
+      "fullname": "OpenBMB",
+      "type": "org"
+    },
+    "notes": "Thinking mode."
+  },
+  {
+    "rank": 138,
+    "filename": ".eval_results/gpqa-diamond.yaml",
+    "value": 18.6868686869,
+    "verified": false,
+    "source": {
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore/blob/192329fb7d6b15b7b0936a1a58ae862aa7e8ba24/flat/objects/aa/ad/aaad0db3-7c5b-4834-a1a2-d96624bdd003.json",
+      "name": "EvalEval",
+      "isExternal": true
+    },
+    "modelId": "meta-llama/Llama-3.2-1B-Instruct",
+    "author": {
+      "name": "meta-llama",
+      "fullname": "Meta Llama",
+      "type": "org"
+    },
+    "notes": "GPQA Diamond"
+  }
+]
