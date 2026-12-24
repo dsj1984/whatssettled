@@ -66,7 +66,10 @@ const STOP = new Set(
   variants statement claim question answer always never infinitely finite infinite positive integer
   integers there's let suppose prove proof constant every kourovka notebook approved early
   treatment patients adult patient cause gene autosomal dominant recessive species own material
-  predicted`.split(/\s+/),
+  predicted behind order game first second third fourth fifth sixth seventh eighth ninth
+  tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth`.split(
+    /\s+/,
+  ),
 );
 
 /** The formula signs go, because "\\le" and "x_1" are in everything. */
@@ -161,7 +164,7 @@ function collect(index: SiteIndex) {
       }
     }
     const fields = index.fieldsByProblem.get(problem.id) ?? [];
-    const isFormal = must(index.fields, fields[0]?.field_id ?? '').tier === 'formal';
+    const { tier } = must(index.fields, fields[0]?.field_id ?? '');
     for (const { id } of index.statementsByProblem.get(problem.id) ?? []) {
       for (const { claim_id } of index.claimLinksByStatement.get(id) ?? []) {
         const covered = new Set(
@@ -175,8 +178,10 @@ function collect(index: SiteIndex) {
             why: 'Covered by the same claimed result',
             strength: 1,
           });
-        if (isFormal) continue;
-        for (const { url } of index.evidenceByClaim.get(claim_id) ?? []) {
+        // Elsewhere one address can hold the checks of a whole conference.
+        if (tier !== 'empirical') continue;
+        for (const { url, kind } of index.evidenceByClaim.get(claim_id) ?? []) {
+          if (kind !== 'paper') continue;
           const list = checks.get(url);
           if (list) list.push(problem);
           else checks.set(url, [problem]);

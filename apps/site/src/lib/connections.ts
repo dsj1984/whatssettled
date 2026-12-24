@@ -85,12 +85,19 @@ const period: Read = ({ places, span }) =>
     shared('place', place, 0.8, (name) => `Also about ${name}`, startOfSpan(span)),
   );
 
-const prize: Read = ({ laureates, year }) => [
-  ...textsOf(laureates).map((name) =>
-    shared('laureate', name, 1, () => `Also a Nobel Prize for ${name}`),
-  ),
-  { key: 'nobel', why: 'Nobel Prizes of nearby years', strength: 0.3, at: yearOf(year) },
-];
+const prize =
+  (subject: string): Read =>
+  ({ laureates, year }) => [
+    ...textsOf(laureates).map((name) =>
+      shared('laureate', name, 1, () => `Also a Nobel Prize for ${name}`),
+    ),
+    {
+      key: `nobel:${subject}`,
+      why: `Nobel Prizes in ${subject} of nearby years`,
+      strength: 0.3,
+      at: yearOf(year),
+    },
+  ];
 
 /** The word that the other list of schemes uses. */
 const KINDS: Readonly<Record<string, string>> = {
@@ -139,9 +146,9 @@ const READERS: Readonly<Record<string, Read>> = {
   ],
   periodo: period,
   chronontology: period,
-  'nobel-physics': prize,
-  'nobel-chemistry': prize,
-  'nobel-medicine': prize,
+  'nobel-physics': prize('physics'),
+  'nobel-chemistry': prize('chemistry'),
+  'nobel-medicine': prize('medicine'),
   'pqc-zoo': scheme,
   'ngcc-dev': scheme,
   'crypto-status': ({ use }) => [shared('use', use, 0.5, (name) => `Also used for ${name}`)],
@@ -202,6 +209,8 @@ export const NAMES_ONLY: ReadonlySet<string> = new Set([
   'alab-review',
   'arc-melting',
   'synthesizability',
+  'ngcc-dev',
+  'pqc-zoo',
 ]);
 
 export function connectionsOf(source: string, fields: JsonObject, title: string): Connection[] {
