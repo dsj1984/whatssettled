@@ -24,6 +24,8 @@ const stateSchema = z.strictObject({
   /** For each feed, the newest day seen. The next run starts with that day again. */
   cursors: z.record(z.string(), z.iso.date()),
   leads: z.array(lead),
+  /** For each website, the posts that its feed lists and that we have read. */
+  visited: z.record(z.string(), z.array(z.string())).default({}),
   /** For each paper dealt with, a hash of what it said then. A changed abstract is read again. */
   seen: z.record(z.string(), z.string()),
   batches: z.array(batchSchema),
@@ -33,6 +35,7 @@ export type DiscoverState = z.infer<typeof stateSchema>;
 export const discoverState = new StateFile<DiscoverState>('discover.json', stateSchema, () => ({
   cursors: {},
   leads: [],
+  visited: {},
   seen: {},
   batches: [],
 }));

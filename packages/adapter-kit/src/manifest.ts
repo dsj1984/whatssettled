@@ -63,12 +63,28 @@ const fileInput = z.strictObject({
 /** New records since a date. Read by `pnpm discover`, and not by an adapter. */
 const feedInput = z.strictObject({
   kind: z.literal('feed'),
-  feed: z.strictObject({
-    protocol: z.literal('oai-pmh'),
-    url: httpsUrl,
-    metadataPrefix: z.string(),
-    set: z.string(),
-  }),
+  feed: z.discriminatedUnion('protocol', [
+    z.strictObject({
+      protocol: z.literal('oai-pmh'),
+      url: httpsUrl,
+      metadataPrefix: z.string(),
+      set: z.string(),
+    }),
+    z.strictObject({
+      protocol: z.literal('rss'),
+      url: httpsUrl,
+      /** Whether we may open a post that the feed only announces. */
+      openPosts: z.boolean(),
+      /** Other hosts of the same owner to which its posts may lead. */
+      alsoHosts: z.array(z.string()).default([]),
+    }),
+    z.strictObject({
+      protocol: z.literal('sitemap'),
+      url: httpsUrl,
+      /** The start of the addresses that are posts. */
+      include: httpsUrl,
+    }),
+  ]),
 });
 
 const common = z.strictObject({

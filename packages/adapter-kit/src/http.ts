@@ -19,6 +19,15 @@ export class HttpError extends Error {
   }
 }
 
+/** An address led to a host that we did not ask for, so nothing was read. */
+export class RedirectedAway extends Error {
+  override readonly name = 'RedirectedAway';
+
+  constructor(url: string, target: string) {
+    super(`${url} redirected to another host: ${target}`);
+  }
+}
+
 export interface HttpResponse {
   readonly status: number;
   readonly body: string;
@@ -31,6 +40,8 @@ export interface HttpClient {
 
 export interface HttpClientOptions {
   readonly minIntervalMs: number;
+  /** Other hosts that a redirect may lead to. */
+  readonly alsoHosts?: readonly string[];
   readonly fetch?: typeof fetch;
   readonly sleep?: (ms: number) => Promise<unknown>;
   readonly now?: () => number;
@@ -38,7 +49,7 @@ export interface HttpClientOptions {
 
 /**
  * One client per source. It spaces requests out, retries what is worth
- * retrying, and never follows a redirect to another host.
+ * retrying, and accepts no redirect to a host that the source did not name.
  */
 export function createHttpClient(options: HttpClientOptions): HttpClient {
   const doFetch = options.fetch ?? fetch;
@@ -68,8 +79,9 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
         let failure: unknown;
         try {
           const response = await attempt(url, headers);
-          if (response.url && new URL(response.url).host !== new URL(url).host) {
-            throw new Error(`${url} redirected to another host: ${response.url}`);
+          const host = new URL(response.url || url).host;
+          if (host !== new URL(url).host && !options.alsoHosts?.includes(host)) {
+            throw new RedirectedAway(url, response.url);
           }
           if (response.ok || response.status === 304) {
             return {

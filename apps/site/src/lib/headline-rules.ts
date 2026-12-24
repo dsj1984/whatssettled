@@ -49,8 +49,8 @@ export const HEADLINE_TABLE = [
   { rule: 'H11', say: 'Open. An earlier claim was (withdrawn or refuted).', when: 'No live claim' },
   {
     rule: 'H15',
-    say: 'Open. A paper says it settles this. We know of no check of it.',
-    when: 'An automatic reader found the paper. Nobody we read has recorded it',
+    say: 'Open. (A paper or a post) says this is settled. We know of no check of it.',
+    when: 'An automatic reader found it. No source we read has recorded it',
   },
   {
     rule: 'H12',

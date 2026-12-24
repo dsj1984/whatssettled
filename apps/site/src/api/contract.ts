@@ -229,7 +229,8 @@ export const claimOut = z.strictObject({
 
 export const paperOut = z
   .strictObject({
-    ...paper.pick({ title: true, url: true, version_date: true, withdrawn: true }).shape,
+    ...paper.pick({ title: true, kind: true, url: true, version_date: true, withdrawn: true })
+      .shape,
     authors: z.array(text),
     ...paperProblem.pick({
       match_rule: true,
@@ -242,7 +243,7 @@ export const paperOut = z
     statements: z.array(statementId).describe('What it says it settles'),
   })
   .describe(
-    'A new paper that names the problem. A computer found it and a model read the abstract. Nobody has checked it, so it is a lead and not evidence',
+    'A new paper, or a post on the website of an AI lab or a mathematician, that names the problem. A computer found it and a model read the abstract or the passage. Nobody has checked it, so it is a lead and not evidence',
   );
 
 const problemLink = z.strictObject({ id: problemId, title: text, url });

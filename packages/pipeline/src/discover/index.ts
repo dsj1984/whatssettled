@@ -4,19 +4,25 @@ import { type SourceReport, sourceRow } from '../ingest.ts';
 import { ulid } from '../ulid.ts';
 import { arxiv } from './arxiv.ts';
 import { Matcher } from './match.ts';
-import { type FoundPaper, readOaiFeed } from './oai.ts';
+import { listPosts, matchPost, openPost, type PostMatch } from './news.ts';
+import { type FoundPaper, type OaiFeed, readOaiFeed } from './oai.ts';
 import type { DiscoverState, Lead } from './state.ts';
+import { type FeedManifest, websites } from './websites.ts';
 
 /** Raise this when the parser or the matcher changes. It is stored with every run. */
-const PARSER_VERSION = '1';
+const PARSER_VERSION = '2';
 
 /** A page holds about 1,300 papers, which is two days. A backlog takes several runs. */
 const MAX_PAGES = 40;
 /** Leads that wait for a reader. Beyond that the oldest are given up. */
 const MAX_WAITING = 300;
+/** Posts opened on one website in one run. */
+const MAX_POSTS = 20;
+/** A website that is down for part of a day is no reason to write to the owner. */
+const FAILURES_BEFORE_ALERT = 4;
 
 export interface FeedSource {
-  readonly manifest: Extract<SourceManifest, { kind: 'feed' }>;
+  readonly manifest: FeedManifest;
   /** Where to begin on the first run. */
   readonly startDay: string;
   /** Whether a paper first appeared late enough to be new to the sources we read. */
@@ -37,6 +43,12 @@ export const FEEDS: readonly FeedSource[] = [
     isNew: firstSeenFrom('2601'),
     isRecent: firstSeenFrom('2610'),
   },
+  ...websites.map((manifest) => ({
+    manifest,
+    startDay: '2026-10-01',
+    isNew: () => true,
+    isRecent: () => true,
+  })),
 ];
 
 export interface DiscoverOptions {
@@ -62,11 +74,18 @@ export async function discover(options: DiscoverOptions): Promise<SourceReport[]
     const { manifest } = feed;
     const startedAt = now();
     const http =
-      options.http?.(manifest) ?? createHttpClient({ minIntervalMs: manifest.minIntervalMs });
+      options.http?.(manifest) ??
+      createHttpClient({
+        minIntervalMs: manifest.minIntervalMs,
+        alsoHosts: manifest.feed.protocol === 'rss' ? manifest.feed.alsoHosts : [],
+      });
     const intake = new Intake(feed, data, state, matcher, startedAt.toISOString());
     let problem: string | null = null;
     try {
-      problem = await readFeed(feed, state, http, intake, startedAt, options.maxPages);
+      const { feed: address } = manifest;
+      if (address.protocol === 'oai-pmh') {
+        problem = await readPapers(feed, address, state, http, intake, startedAt, options.maxPages);
+      } else await readPosts(feed, address, state, http, intake, matcher);
     } catch (error) {
       problem = error instanceof Error ? error.message : String(error);
     }
@@ -86,12 +105,13 @@ export async function discover(options: DiscoverOptions): Promise<SourceReport[]
       counts_json: { ...intake.counts },
       error: problem,
     });
+    const quiet = problem !== null && isPassing(manifest, data);
     reports.push({
       sourceId: manifest.id,
-      outcome,
+      outcome: quiet ? 'unchanged' : outcome,
       counts: intake.counts,
-      problems: problem ? [problem] : [],
-      notes: [],
+      problems: problem && !quiet ? [problem] : [],
+      notes: problem && quiet ? [`Not reached this time: ${problem}`] : [],
       statusChanges: [],
       degraded: false,
     });
@@ -100,9 +120,60 @@ export async function discover(options: DiscoverOptions): Promise<SourceReport[]
   return reports;
 }
 
-/** Returns what went wrong, or null. */
-async function readFeed(
+/** Whether a website has failed only a few times in a row, this time included. */
+function isPassing({ id, feed }: FeedManifest, data: Dataset): boolean {
+  if (feed.protocol === 'oai-pmh') return false;
+  const last = data.runs
+    .filter((run) => run.source_id === id)
+    .sort((a, b) => compareText(b.started_at, a.started_at))
+    .slice(0, FAILURES_BEFORE_ALERT);
+  return last.length < FAILURES_BEFORE_ALERT || last.some((run) => run.outcome !== 'failed');
+}
+
+/** Reads the posts of a website that are new to us, each of them once. */
+async function readPosts(
   { manifest, startDay }: FeedSource,
+  address: Exclude<FeedManifest['feed'], OaiFeed>,
+  state: DiscoverState,
+  http: HttpClient,
+  intake: Intake,
+  matcher: Matcher,
+): Promise<void> {
+  const listed = (await listPosts(address, http)).filter((post) => post.day >= startDay);
+  const urls = new Set(listed.map((post) => post.url));
+  const visited = new Set((state.visited[manifest.id] ?? []).filter((url) => urls.has(url)));
+  const remember = () => {
+    state.visited[manifest.id] = [...visited].sort(compareText);
+  };
+  remember();
+  for (const post of listed.filter(({ url }) => !visited.has(url)).slice(0, MAX_POSTS)) {
+    const page = await openPost(post, address, http);
+    visited.add(post.url);
+    remember();
+    const day = page.publishedDay ?? post.day;
+    // A sitemap gives the day of the last change, and old posts change too.
+    if (page.title === '' || day < startDay) continue;
+    intake.takePost(
+      {
+        // Addresses are long, and the identifier goes into the names of requests.
+        nativeId: shortHash(post.url),
+        url: post.url,
+        title: page.title.replace(/ \| [^|]+$/, ''),
+        authors: [manifest.name],
+        abstract: '',
+        comments: '',
+        versionDate: day,
+        withdrawn: false,
+      },
+      matchPost(matcher, page),
+    );
+  }
+}
+
+/** Returns what went wrong, or null. */
+async function readPapers(
+  { manifest, startDay }: FeedSource,
+  address: OaiFeed,
   state: DiscoverState,
   http: HttpClient,
   intake: Intake,
@@ -115,7 +186,7 @@ async function readFeed(
     startedAt.toISOString().slice(0, 10),
   ].sort(compareText);
   let pages = 0;
-  for await (const page of readOaiFeed(manifest.feed, since, http)) {
+  for await (const page of readOaiFeed(address, since, http)) {
     for (const paper of page.papers) intake.take(paper);
     // Page by page, so that a failure on the way loses only the rest.
     if (page.lastDay && page.lastDay > (state.cursors[manifest.id] ?? '')) {
@@ -188,10 +259,24 @@ class Intake {
     }
   }
 
+  /** Even a number is only a lead here, because a post can give one in passing. */
+  takePost(found: FoundPaper, matches: readonly PostMatch[]): void {
+    this.counts.papers += 1;
+    if (matches.length === 0) return;
+    const id = `${this.#feed.manifest.id}:${found.nativeId}`;
+    this.changed = true;
+    this.#keep(id, found, this.#papers.get(id));
+    for (const { problemId, rule, excerpt } of matches) {
+      this.counts[rule === 'number' ? 'numbered' : 'named'] += 1;
+      this.#state.leads.push(newLead(id, problemId, rule, { ...found, abstract: excerpt }));
+    }
+  }
+
   #keep(id: string, found: FoundPaper, known: Paper | undefined): void {
     const row: Paper = {
       id,
       source_id: this.#feed.manifest.id,
+      kind: this.#feed.manifest.feed.protocol === 'oai-pmh' ? 'paper' : 'post',
       title: found.title,
       authors_json: [...found.authors],
       url: found.url,

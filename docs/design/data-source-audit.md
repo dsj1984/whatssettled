@@ -205,6 +205,24 @@ Checked 2026-12-24.
 - **Traps:** `created` is the date of the newest version, not the first. The identifier gives the month of the first. A withdrawn paper stays listed, and only its comments say so.
 - **Use:** leads, never positions or claims. See [SPEC 4.12](SPEC.md#412-finding-new-results).
 
+## Websites of AI labs and mathematicians
+
+Looked at on 2026-12-24 for the search in [SPEC 4.12](SPEC.md#412-finding-new-results).
+All of them allow every program in `robots.txt`. We keep the title, the date, a link
+and one quote of at most 40 words.
+
+| Website | How it is read | Terms |
+| --- | --- | --- |
+| [OpenAI](https://openai.com/news/) | [RSS](https://openai.com/news/rss.xml), titles and summaries only | They forbid extracting data from its services by program. The feed is made for programs, so the posts stay closed |
+| [Google DeepMind](https://deepmind.google/blog/), [Google Research](https://research.google/blog/) | RSS, then each new post | Automated reading is allowed as far as `robots.txt` goes |
+| [Harmonic](https://www.harmonic.fun/news/) | [Sitemap](https://www.harmonic.fun/sitemap.xml), then each new post | They forbid automated reading that is excessive. This is one page per post, once |
+| [Axiom](https://axiommath.ai/research/blog/) | [Sitemap](https://axiommath.ai/sitemap.xml), then each new post | None found |
+| Blogs of [Terence Tao](https://terrytao.wordpress.com), [Gil Kalai](https://gilkalai.wordpress.com) and the [Xena Project](https://xenaproject.wordpress.com) | RSS with the whole posts | Nothing about programs in those of WordPress.com |
+| [Lean community](https://leanprover-community.github.io/blog/) | RSS | None found |
+| Anthropic | **Not read** | They forbid access by program |
+| Quanta Magazine | **Not read** | They forbid automated collection |
+| Math, Inc. | **Not read** | None found. The sitemap has no dates, so nothing tells what is new |
+
 ## Additional sources found
 
 None of these is added to MVP scope except where stated.

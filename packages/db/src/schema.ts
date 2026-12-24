@@ -435,6 +435,7 @@ export const papers = sqliteTable('papers', {
   source_id: text()
     .notNull()
     .references(() => sources.id),
+  kind: words(core.PAPER_KINDS).notNull(),
   title: text().notNull(),
   authors_json: text({ mode: 'json' }).$type<string[]>().notNull(),
   url: text().notNull(),
