@@ -16,8 +16,9 @@ const letters = (text: string) => asciiFold(text).replace(/[^a-z]/g, '');
 
 /** "D. J. Kitchener in D. J. Kitchener & Maryanto" gives `kitchener`. */
 function firstFamilyName(author: string): string {
-  const [first = ''] = author.replace(/\s+in\s.*$/, '').split(/,|&|\sand\s|\set al/);
-  return letters(first.trim().split(/\s+/).at(-1) ?? '');
+  const words = author.split(/\s+/).filter(Boolean).join(' ');
+  const [first = ''] = words.split(/,|&| and | et al| in /);
+  return letters(first.trim().split(' ').at(-1) ?? '');
 }
 
 /**
