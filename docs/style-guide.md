@@ -20,7 +20,7 @@ Colors, fonts and widths are variables at the top of
 `apps/site/src/styles/global.css`, with light and dark values. Use the variables
 and never a literal color. There is no green and no red.
 
-Color means the area of science, and nothing else. `data-area` on an element gives it
+Color means the area of science, and nothing else. The logo alone has all four. `data-area` on an element gives it
 `--area` for fills and `--area-ink` for text. Always put the name of the field or area
 beside it. Never color a status, and never use these four for the series of a chart
 that is not about areas. `apps/site/src/lib/areas.ts` says which field is in which
@@ -50,35 +50,37 @@ loads only the files that its formulas need. A sign that none has comes from the
 
 ## Logo
 
-A question mark that comes to rest on a solid square, the sign that ends a proof
-(∎). It is on a tile, beside the name in Figtree Bold.
+Two circles, and the solid lens where they meet: two sources, and the part on which
+they agree. The circles carry the colors of the four areas. The name beside it is in
+Figtree Bold.
 
 - `apps/site/src/brand/mark.ts` holds the drawing. Everything else comes from it:
   `Logo` in the header, the icons in `public/` and the link preview pictures.
   After a change, run `pnpm --filter @whatssettled/site run icons` and commit the
   files it writes.
-- `docs/brand/` has the logo with the name, for use outside the site.
-- One color, ink or white. Do not tilt, outline or animate it.
-- It never stands for a status. Status marks share its rounded tile and never its
-  question mark with a square.
-- The 404 page shows it with a dotted, empty square: a question with nothing to
-  rest on.
+- `docs/brand/` has the logo with the name in color and in one color, for use outside
+  the site.
+- In color on a plain ground. On a ground with a color of its own, `drawPlainMark`
+  draws it in one color. Do not turn, outline or animate it.
+- This is the one place where the four colors appear together and name no area.
+- It never stands for a status, and no status icon has two circles.
+- The 404 page shows it with one circle missing.
 - Link preview pictures name the problem and what it asks, and never its status.
 
 ## Status display
 
 | Mark | Meaning |
 | --- | --- |
-| Filled tile | Yes, by someone other than the claimant |
-| Outlined tile | Yes, by the claimant only |
-| Dotted tile | No record found |
-| Outlined tile with "!" | A problem was reported |
-| Outlined tile with a bookmark | In lists only: a source calls it settled, and we hold no proof record |
+| Filled disc | Yes, by someone other than the claimant |
+| Outlined disc | Yes, by the claimant only |
+| Dotted disc | No record found |
+| Outlined disc with "!" | A problem was reported |
+| Outlined disc with a bookmark | In lists only: a source calls it settled, and we hold no proof record |
 
-The tile says who stands behind it, and the picture inside says what was done:
+The disc says who stands behind it, and the picture inside says what was done:
 an eye for read by an expert, a screen for checked by computer, a hall for accepted
-by the field. `apps/site/src/brand/status-icons.ts` holds the pictures, in one family with
-the logo. A new picture is lines 1.8 wide on a square of 24, and has to be clear at
+by the field. `apps/site/src/brand/status-icons.ts` holds the pictures, round like
+the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear at
 18 pixels.
 
 - The filter has seven groups of statuses, in `lib/status-groups.ts`. A problem always

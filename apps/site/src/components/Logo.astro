@@ -1,4 +1,13 @@
 ---
-import { GRID, LOGO } from '../brand/mark.ts';
+import { FIRST, GRID, LENS, LIGHT, SECOND } from '../brand/mark.ts';
+
+// The style sheet swaps the colors in the dark theme. Once on a page, because of the ids.
+const [math, physical] = LIGHT.first;
+const [life, society] = LIGHT.second;
 ---
-<svg class="logo" viewBox={`0 0 ${GRID} ${GRID}`} width="24" height="24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d={LOGO} /></svg>
+<svg class="logo" viewBox={`0 0 ${GRID} ${GRID}`} width="28" height="28" aria-hidden="true">
+  <linearGradient id="logo-1" x2=".35" y2="1"><stop class="math" stop-color={math} /><stop class="physical" offset="1" stop-color={physical} /></linearGradient>
+  <linearGradient id="logo-2" x2=".35" y2="1"><stop class="life" stop-color={life} /><stop class="society" offset="1" stop-color={society} /></linearGradient>
+  <circle {...FIRST} fill="url(#logo-1)" /><circle {...SECOND} fill="url(#logo-2)" />
+  <path d={LENS} fill="currentColor" />
+</svg>
