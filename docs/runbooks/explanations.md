@@ -16,6 +16,12 @@ it. Commit what they change in the data repository, then run its deploy.
 3. If the same mistake could happen again, change a prompt or a rule in
    `packages/explain`, with a test for a rule.
 
+## A text is right but reads badly
+
+`pnpm explain rewrite P7.en.v1 --data ../whatssettled-data` asks for a new
+version. The old one stays on the page, labeled out of date, until the next run
+replaces it. Change the prompt first, or the new text may have the same fault.
+
 ## A person has read a text
 
 `pnpm explain review P7.en.v1 --by <actor> --data ../whatssettled-data`
@@ -29,7 +35,7 @@ names them. A later version starts again as unreviewed.
 and what was spent. `pnpm explain plan` lists what comes next. Neither costs
 anything.
 
-- **Given up on:** the second draft failed too. It is tried again when the
+- **Given up on:** the third draft failed too. It is tried again when the
   statement or a prompt changes. If the draft lacked facts, add reading to
   `curation/references.yaml`. `pnpm explain pack P7` shows what the model gets.
 - **Not in the plan:** it has no formal statement, or it is past the limit

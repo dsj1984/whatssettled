@@ -24,6 +24,7 @@ export const ISSUE_TYPES = [
   'overclaim',
   'status_leak',
   'invented_application',
+  'unclear_question',
   'reading_level',
 ] as const;
 

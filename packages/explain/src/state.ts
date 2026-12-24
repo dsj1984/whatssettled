@@ -30,14 +30,14 @@ const item = z.strictObject({
   based_on: z.array(z.string()),
   prompt_version: z.string(),
   stage: z.enum(['draft', 'check']),
-  /** 1, or 2 for the one redraft that SPEC 4.6 allows. */
-  attempt: z.union([z.literal(1), z.literal(2)]),
+  /** Counts the drafts, up to `MAX_ATTEMPTS`. */
+  attempt: z.int().positive(),
   /** This stage came back empty once already. */
   retried: z.boolean(),
   /** Null while it waits to be sent. */
   batch_id: z.string().nullable(),
   draft: draftSchema.nullable(),
-  /** What the second attempt must fix. */
+  /** What the next attempt must fix. */
   issues: z.array(z.string()),
   pack_sha256: z.string().nullable(),
   entries: z.array(entry),

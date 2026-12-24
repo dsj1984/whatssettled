@@ -26,6 +26,9 @@ import { MAX_EXPLAINED, selectProblems } from './select.ts';
 import type { ExplainState, Item } from './state.ts';
 import { CurrentVersions } from './versions.ts';
 
+/** The first draft and the two redrafts that SPEC 4.6 allows. */
+const MAX_ATTEMPTS = 3;
+
 export interface Work {
   readonly data: Dataset;
   readonly state: ExplainState;
@@ -173,8 +176,11 @@ export class Explainer {
 
   #sendBack(item: Item, issues: string[]): void {
     this.#log(`${item.problem_id} attempt ${item.attempt} has ${issues.length} problems.`);
-    if (item.attempt === 2) this.#drop(item, issues);
-    else Object.assign(item, { stage: 'draft', attempt: 2, retried: false, issues });
+    if (item.attempt >= MAX_ATTEMPTS) this.#drop(item, issues);
+    else {
+      const attempt = item.attempt + 1;
+      Object.assign(item, { stage: 'draft', attempt, retried: false, issues });
+    }
   }
 
   #drop(item: Item, reasons: string[]): void {
