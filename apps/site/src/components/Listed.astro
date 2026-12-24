@@ -90,7 +90,7 @@ const { says, lines, facts, papers, reading } = listed;
       <h2>Papers about it</h2>
       <ul>
         {papers.map((paper) => (
-          <li><a href={paper.url}>{paper.title}</a>{paper.by && `, ${paper.by}`}</li>
+          <li><a href={paper.url}>{paper.title}</a>{paper.by && `, ${paper.by}`}{paper.notice && <>. {paper.notice.text} <a href={paper.notice.url}>Read the notice</a></>}</li>
         ))}
       </ul>
     </section>

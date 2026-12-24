@@ -1298,7 +1298,7 @@ These rules come first when a source with a list of its own takes a position:
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
-| E15 | Listed as `not_replicated` | Tried again and not found, according to {source}. |
+| E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
 | E12 | Only listed as `candidate` | Listed as a candidate by {source}. Not confirmed yet. |
@@ -1455,6 +1455,16 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 As built on 2026-12-24: two lists of mammals for a third kind of page, "is this animal a species of its own?", and GenCC for genes and diseases. The species pages and the papers about organisms and ecology (field 11) are open. GenCC stays in shadow until the maintainer approves gene pages. Conservation Evidence is out, because its license forbids commercial reuse. The two repeat projects cannot be read automatically, and FORRT lists many of the cancer repeats. Papers in biochemistry and genetics (field 13) stay closed until medicine opens, because many are about cancer or about genes and diseases without saying so in their subjects. Neuroscience (field 28) stays closed for the same reason: of its 14 papers, several link genes to depression or panic disorder and no subject says so. A paper about ecology or organisms is held back when any of its subjects is medical. The [audit](data-source-audit.md#gencc) has the numbers and the sources that were turned down.
 
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
+
+As built on 2026-12-24:
+
+- **Two kinds of page are live.** Whether a predicted material can be made (107), and crystal structures that were withdrawn (151). The A-Lab robot laboratory and a review of its results disagree about 30 of the materials.
+- **Chemistry and materials passed the entry gate** except conditions 3 and 4, which the owner put off. The golden set is in `packages/pipeline/src/resolve/golden-materials.test.ts`. A paper of chemistry or materials that OpenAlex also files under a medical subject is held back with the health papers.
+- **Energy, engineering and chemical engineering are not open.** The one source found for energy, the best confirmed efficiency of each type of solar cell, gives 28 pages. The gate asks for 50, and for a second source. Its terms are also with the owner.
+- **A prediction is known by its database entry or by the paper that tried it**, never by its formula, because one formula can have several structures.
+- **Failing once is not proof.** A material that did not form is `not_replicated`, and the page shows the words of the paper. It says nothing about other ways to make it.
+- **A withdrawn structure gets a page because a database holds it and marks it.** That is not a page for every retracted paper, which phase 1 rules out.
+- **No recipes.** Pages say what was tried and what formed. Ingredients, temperatures and times in the sources are not stored.
 
 **Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Two sources are built: 70 statements of the [Fifth US National Climate Assessment](https://nca5.climate.us/) and 98 climate risks from the [IPCC's risk diagrams](https://climrisk.org/cree/), of which five show how five reports in a row rated them. Both are finished reports, so nothing needs regular attention. Next: the European Commission's [evidence library on farming](https://www.nature.com/articles/s41597-024-03682-6), whose site is closed until January 2027. Rules:
 

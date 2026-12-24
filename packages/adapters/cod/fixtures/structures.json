@@ -1,0 +1,493 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "_cod_authors": "Fujii, Y.; Maruyama, M.; Cuong, N.T.; Okada, S.",
+        "_cod_doi": "10.1103/PhysRevLett.125.016001",
+        "_cod_journal": "Physical Review Letters",
+        "_cod_status": "retracted",
+        "_cod_title": "Pentadiamond: A hard carbon allotrope of a pentagonal network of sp2 and sp3 C atoms",
+        "_cod_year": "2020",
+        "chemical_formula_descriptive": "C",
+        "elements": ["C"]
+      },
+      "id": "1558625",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/1558625"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Fang, Rui-Qin; Xiao, Zhu-Ping; Cao, Ping; Shi, Da-Hua; Zhu, Hai-Liang",
+        "_cod_doi": "10.1107/S0108270107001977",
+        "_cod_journal": "Acta Crystallographica Section C",
+        "_cod_status": "retracted",
+        "_cod_title": "A novel heterocyclic compound: <i>catena</i>-poly[[[diaquasodium(I)]-di-μ-aqua] hemi(1,5-dihydroxy-4,8,9-trioxa-2,6-diazabicyclo[3.3.1]nona-2,6-diene-3,7-diolate)]",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C4H18N2Na2O15",
+        "elements": ["C", "H", "N", "Na", "O"]
+      },
+      "id": "2015946",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2015946"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhang, Ping",
+        "_cod_doi": "10.1107/S1600536804028296",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "<i>trans</i>-Bis{1-[3-(cyclohexylamino)propyliminomethyl]-2-naphtholato}copper(II) dichloride dihydrate",
+        "_cod_year": "2004",
+        "chemical_formula_descriptive": "C40H56Cl2CuN4O4",
+        "elements": ["C", "Cl", "Cu", "H", "N", "O"]
+      },
+      "id": "2204639",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2204639"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Sun, Yu-Xi; Gao, Gen-Zhi",
+        "_cod_doi": "10.1107/S160053680500187X",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Bis(4-bromo-2-formylphenolato-κ^2^<i>O,O</i>')copper(II)",
+        "_cod_year": "2005",
+        "chemical_formula_descriptive": "C14H8Br2CuO4",
+        "elements": ["Br", "C", "Cu", "H", "O"]
+      },
+      "id": "2205159",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2205159"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Xiong, Zheng-Ying; Liu, Li-Jiang",
+        "_cod_doi": "10.1107/S1600536805010913",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Bis(salicylaldehydo)zinc(II)",
+        "_cod_year": "2005",
+        "chemical_formula_descriptive": "C14H10O4Zn",
+        "elements": ["C", "H", "O", "Zn"]
+      },
+      "id": "2205720",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2205720"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Liu, Ying; Dou, Jianmin; Wang, Daqi; Li, Dacheng",
+        "_cod_doi": "10.1107/S1600536805026358",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Poly[diaquadi-μ~3~-malonato-μ-pyrazine-dinickel(II)]",
+        "_cod_year": "2005",
+        "chemical_formula_descriptive": "C10H12N2Ni2O10",
+        "elements": ["C", "H", "N", "Ni", "O"]
+      },
+      "id": "2206769",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2206769"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Chen, Guang; Zhao, Bin; Sun, Min; Qi, Wei",
+        "_cod_doi": "10.1107/S1600536805026796",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "[<i>N</i>,<i>N</i>'-Bis(2-hydroxynaphthylmethylene)-1,2-ethanediaminato]zinc(II)",
+        "_cod_year": "2005",
+        "chemical_formula_descriptive": "C24H18N2O2Zn",
+        "elements": ["C", "H", "N", "O", "Zn"]
+      },
+      "id": "2206829",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2206829"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Chen, Qiang",
+        "_cod_doi": "10.1107/S1600536805040432",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Bis(4-bromo-2-formylphenolato-κ^2^<i>O</i>,<i>O</i>')zinc(II)",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C14H8Br2O4Zn",
+        "elements": ["Br", "C", "H", "O", "Zn"]
+      },
+      "id": "2207893",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2207893"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Li, Yan-Guo; Chen, Hong-Ji",
+        "_cod_doi": "10.1107/S1600536806012931",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Bis(2-formylphenolato-κ^2^<i>O</i>,<i>O</i>')nickel(II)",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C14H10NiO4",
+        "elements": ["C", "H", "Ni", "O"]
+      },
+      "id": "2208960",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2208960"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Qiu, Xiao-Yang",
+        "_cod_doi": "10.1107/S1600536806015704",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Bis(2-formylphenolato)cobalt(II)",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C14H10CoO4",
+        "elements": ["C", "Co", "H", "O"]
+      },
+      "id": "2209290",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2209290"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Wang, Qing; Fang, Xiao-Niu",
+        "_cod_doi": "10.1107/S1600536806021039",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Bis(2-formylphenolato-κ^2^<i>O</i>,<i>O</i>')manganese(II)",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C14H10MnO4",
+        "elements": ["C", "H", "Mn", "O"]
+      },
+      "id": "2209444",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2209444"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Liu, Ju-Tao; Fan, Sheng-Di; Li, De-Qian",
+        "_cod_doi": "10.1107/S1600536806030637",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Tetraaqua(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')copper(II) naphthalene-1,5-disulfonate dihydrate",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C22H26CuN2O12S2",
+        "elements": ["C", "Cu", "H", "N", "O", "S"]
+      },
+      "id": "2210325",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2210325"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Liu, Ju-Tao; Fan, Sheng-Di",
+        "_cod_doi": "10.1107/S1600536806035410",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Tetraaqua(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')nickel(II) naphthalene-1,5-disulfonate dihydrate",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C22H26N2NiO12S2",
+        "elements": ["C", "H", "N", "Ni", "O", "S"]
+      },
+      "id": "2210535",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2210535"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Liu, Ying; Dou, Jian-Min; Wang, Da-Qi; Zhang, Xian-Xi; Zhou, Lei",
+        "_cod_doi": "10.1107/S1600536806038141",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "<i>catena</i>-Poly[[[diaqua(6-carboxypyridine-2-carboxylato)samarium(II)]-μ-pyridine-2,6-dicarboxylato] tetrahydrate]",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C14H19N2O14Sm",
+        "elements": ["C", "H", "N", "O", "Sm"]
+      },
+      "id": "2210889",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2210889"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, Hua; Zeng, Xi-Rui; Liu, Yin-Qiu; Luo, Qiu-Yan",
+        "_cod_doi": "10.1107/S1600536806041122",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Aquachlorobis(1,10-phenanthroline)cobalt(II) chloride thiourea solvate",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C25H22Cl2CoN6OS",
+        "elements": ["C", "Cl", "Co", "H", "N", "O", "S"]
+      },
+      "id": "2211060",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2211060"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Sui, Yan; Xiao, Yi-An; Fang, Xiao-Niu; Zeng, Xi-Rui; Li, Meng-Hua",
+        "_cod_doi": "10.1107/S160053680604565X",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "A new dinuclear Cu^II^‒Lu^III^ complex with a salen-type Schiff base ligand",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C20H22CuLuN5O13",
+        "elements": ["C", "Cu", "H", "Lu", "N", "O"]
+      },
+      "id": "2211250",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2211250"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Luo, Q.-Y.",
+        "_cod_doi": "10.1107/S1600536806047295",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "<i>cis</i>-Dichlorobis(1,10-phenanthroline)cobalt(II)",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C24H16Cl2CoN4",
+        "elements": ["C", "Cl", "Co", "H", "N"]
+      },
+      "id": "2211456",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2211456"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Liu, Y.-Q.; Luo, Q.-Y.",
+        "_cod_doi": "10.1107/S1600536806050240",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Tris(quinolin-8-olato-κ^2^<i>N</i>,<i>O</i>)cobalt(III) glyoxal hemisolvate monohydrate",
+        "_cod_year": "2006",
+        "chemical_formula_descriptive": "C28H21CoN3O5",
+        "elements": ["C", "Co", "H", "N", "O"]
+      },
+      "id": "2211463",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2211463"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Luo, Q.-Y.",
+        "_cod_doi": "10.1107/S1600536806053530",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Aquachlorobis(1,10-phenanthroline)cobalt(II) chloride thioacetamide solvate",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C26H23Cl2CoN5OS",
+        "elements": ["C", "Cl", "Co", "H", "N", "O", "S"]
+      },
+      "id": "2211708",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2211708"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Liu, Y.-Q.; Luo, Q.-Y.",
+        "_cod_doi": "10.1107/S1600536806053232",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "(8-Quinolinol-κ^2^<i>N</i>,<i>O</i>)bis(8-quinolinolato-κ^2^<i>N</i>,<i>O</i>)nickel(II) glyoxal hemisolvate monohydrate",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C28H22N3NiO5",
+        "elements": ["C", "H", "N", "Ni", "O"]
+      },
+      "id": "2211760",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2211760"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Luo, Q.-Y.; Li, M.-L.; Xiao, S.-Z.",
+        "_cod_doi": "10.1107/S1600536807001171",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "(8-Quinolinol-κ^2^<i>N</i>,<i>O</i>)bis(8-quinolinolato-κ^2^<i>N</i>,<i>O</i>)zinc(II) glyoxal hemisolvate monohydrate",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C28H22N3O5Zn",
+        "elements": ["C", "H", "N", "O", "Zn"]
+      },
+      "id": "2211998",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2211998"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Yang, X.-M.; Luo, Q.-Y.; Li, M.-L.",
+        "_cod_doi": "10.1107/S1600536807004102",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "(Dimethylglyoxime-κ^2^<i>N</i>,<i>N</i>')bis(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')nickel(II) dinitrate dihydrate",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C28H28N8NiO10",
+        "elements": ["C", "H", "N", "Ni", "O"]
+      },
+      "id": "2212236",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2212236"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Yang, X.-M.; Luo, Q.-Y.; Li, M.-L.",
+        "_cod_doi": "10.1107/S1600536807004096",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "(Dimethylglyoxime-κ^2^<i>N</i>,<i>N</i>')bis(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')zinc(II) dinitrate dihydrate",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C28H28N8O10Zn",
+        "elements": ["C", "H", "N", "O", "Zn"]
+      },
+      "id": "2212237",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2212237"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Yang, X.-M.; Luo, Q.-Y.; Xiao, S.-Z.",
+        "_cod_doi": "10.1107/S160053680700791X",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Chloridobis(1,10-phenanthroline-κ^2^<i>N</i>,<i>N</i>')copper(I) hexahydrate",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C24H30ClCuN4O6",
+        "elements": ["C", "Cl", "Cu", "H", "N", "O"]
+      },
+      "id": "2212444",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2212444"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Zhong, H.; Zeng, X.-R.; Yang, X.-M.; Luo, Q.-Y.",
+        "_cod_doi": "10.1107/S1600536807018831",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "Tetrakis(nitrato-κ^2^<i>O</i>,<i>O</i>')bis(4-phenylpyridine-κ<i>N</i>)cerium(IV)",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C22H18CeN6O12",
+        "elements": ["C", "Ce", "H", "N", "O"]
+      },
+      "id": "2213103",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2213103"
+      },
+      "type": "structures"
+    },
+    {
+      "attributes": {
+        "_cod_authors": "Qadeer, Ghulam; Rama, Nasim Hasan; Chen, Wen-Tong",
+        "_cod_doi": "10.1107/S1600536807022593",
+        "_cod_journal": "Acta Crystallographica Section E",
+        "_cod_status": "retracted",
+        "_cod_title": "2,6-Dimethoxybenzohydrazide",
+        "_cod_year": "2007",
+        "chemical_formula_descriptive": "C9H12N2O3",
+        "elements": ["C", "H", "N", "O"]
+      },
+      "id": "2213832",
+      "links": {
+        "self": "https://www.crystallography.net/cod/optimade/v1.1.0/structures/2213832"
+      },
+      "relationships": {
+        "references": {
+          "data": [
+            {
+              "id": "2213832",
+              "type": "references"
+            }
+          ]
+        }
+      },
+      "type": "structures"
+    }
+  ],
+  "links": {
+    "base_url": "https://www.crystallography.net/cod/optimade/v1.1.0/",
+    "first": {
+      "href": "https://www.crystallography.net/cod/optimade/v1.1.0/structures?page_limit=100&filter=_cod_status%3D%22retracted%22&response_fields=_cod_status%2C_cod_doi%2C_cod_title%2C_cod_year%2C_cod_authors%2C_cod_journal%2Cchemical_formula_descriptive%2Celements"
+    },
+    "next": {
+      "href": "https://www.crystallography.net/cod/optimade/v1.1.0/structures?page_offset=100&page_limit=100&filter=_cod_status%3D%22retracted%22&response_fields=_cod_status%2C_cod_doi%2C_cod_title%2C_cod_year%2C_cod_authors%2C_cod_journal%2Cchemical_formula_descriptive%2Celements"
+    }
+  },
+  "meta": {
+    "api_version": "1.1.0",
+    "data_available": 535261,
+    "data_returned": 151,
+    "implementation": {
+      "issue_tracker": {
+        "href": "https://projects.ibt.lt/repositories/projects/cod-optimade/issues"
+      },
+      "maintainer": {
+        "email": "cod-bugs@ibt.lt"
+      },
+      "name": "Crystallography Open Database",
+      "source_url": "svn://cod4/cod/tags/v0.15.0/cgi-bin/optimade.pl@304057",
+      "version": "1-dev"
+    },
+    "last_id": "2216190",
+    "more_data_available": true,
+    "provider": {
+      "description": "Crystallography Open Database",
+      "name": "Crystallography Open Database",
+      "prefix": "cod"
+    },
+    "query": {
+      "representation": "/structures?filter=_cod_status%3D%22retracted%22&page_limit=100&page_offset=0&response_fields=_cod_status%2C_cod_doi%2C_cod_title%2C_cod_year%2C_cod_authors%2C_cod_journal%2Cchemical_formula_descriptive%2Celements"
+    },
+    "schema": "https://schemas.optimade.org/openapi/v1.1.0/optimade.json",
+    "time_stamp": "2026-12-24T14:00:28Z"
+  }
+}

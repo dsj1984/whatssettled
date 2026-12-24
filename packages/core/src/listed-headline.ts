@@ -7,7 +7,7 @@ const SAYS = {
   confirmed: 'confirmed',
   refuted: 'refuted',
   retracted: 'retracted',
-  not_replicated: 'not found again',
+  not_replicated: 'not found',
   disputed: 'disputed',
   mixed: 'mixed results',
 } as const;
@@ -97,7 +97,7 @@ export function listedHeadline({
       case 'retracted':
         return headline('E16', `Listed as retracted by ${names}.`);
       case 'not_replicated':
-        return headline('E15', `Tried again and not found, according to ${names}.`);
+        return headline('E15', `Tested and not found, according to ${names}.`);
       case 'disputed':
         return headline('E14', `Listed as disputed by ${names}.`);
       default:

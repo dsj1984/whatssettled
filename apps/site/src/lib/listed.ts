@@ -1,6 +1,7 @@
 import { factsOf, type Problem, type StatementFact, type Tier } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { currentPositions, positionWord, speakerName } from './disagreements.ts';
+import { type Finding, noticeOf } from './finding.ts';
 import { headlineOf, partyOf } from './status.ts';
 import { type StatusMark, statusOfRule } from './status-kinds.ts';
 import { capitalize, formatDate } from './text.ts';
@@ -59,7 +60,7 @@ export interface Listed {
   says: { text: string; url: string | null; source: string | null } | null;
   lines: ListedLine[];
   facts: StatementFact[];
-  papers: { title: string; by: string | null; url: string }[];
+  papers: { title: string; by: string | null; url: string; notice: Finding['notice'] }[];
   reading: Reading;
 }
 
@@ -138,6 +139,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
         title: claim.title,
         by: partyOf(index, claim_id)?.names ?? null,
         url: claim.source_url,
+        notice: noticeOf(index, claim_id),
       };
     }),
   };
