@@ -1,4 +1,4 @@
-import { readStatus } from '@whatssettled/adapter-kit';
+import { readStatus, stripTags } from '@whatssettled/adapter-kit';
 
 /** One PDF of a result family. */
 export interface Manuscript {
@@ -47,10 +47,7 @@ function dateOfFolder(folder: string): string | null {
 
 /** Titles carry a few HTML tags for italics. */
 function plain(text: string): string {
-  return text
-    .replace(/<\/?[a-z]+>/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
+  return stripTags(text).replace(/\s+/g, ' ').trim();
 }
 
 /** CONTENTS.md is one table: a cell for each family, then one for each of its manuscripts. */

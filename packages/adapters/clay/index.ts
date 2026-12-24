@@ -1,4 +1,4 @@
-import { defineAdapter, readStatus } from '@whatssettled/adapter-kit';
+import { defineAdapter, readStatus, stripTags } from '@whatssettled/adapter-kit';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 
@@ -31,8 +31,7 @@ const PRIZE = 1_000_000;
 const ENTITIES: Readonly<Record<string, string>> = { amp: '&', '#038': '&', '#8217': '’' };
 
 function text(html: string): string {
-  return html
-    .replace(/<[^>]*>/g, '')
+  return stripTags(html)
     .replace(/&(#?\w+);/g, (whole, name: string) => ENTITIES[name] ?? whole)
     .trim();
 }
