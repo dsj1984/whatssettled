@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://gwosc.org',
   role: 'registry',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'weekly',
   minIntervalMs: 2000,
   staleAfterHours: 240,

@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://exoplanetarchive.ipac.caltech.edu',
   role: 'registry',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'daily',
   minIntervalMs: 5000,
   staleAfterHours: 72,

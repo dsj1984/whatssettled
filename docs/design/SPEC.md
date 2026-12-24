@@ -1459,7 +1459,7 @@ As built for the three subjects on 2026-12-24:
 
 **Phase 3.** In: planets of other stars, particles and gravitational waves, each with the verdict of the lists that keep them, including planets later refuted. Out: a page for each of thousands of routine measurements.
 
-As built on 2026-12-24:
+As built on 2026-12-24, and live since the same day:
 
 - **Planets.** The NASA Exoplanet Archive opens a page for each planet it lists or has removed, about 6,560. exoplanet.eu adds its own verdict to those. It opens a page only for a planet that it calls unconfirmed, controversial or retracted, about 110. Its other 5,500 entries are routine candidates and get no page.
 - **Particles.** The Particle Data Group rates 416. It is the only list of its kind, so these pages have one source.

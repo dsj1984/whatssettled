@@ -484,6 +484,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '28', // Neuroscience
   '29', // Nursing
   '30', // Pharmacology
+  '31', // Physics and astronomy
   '32', // Psychology
   '33', // Social sciences
   '34', // Veterinary medicine

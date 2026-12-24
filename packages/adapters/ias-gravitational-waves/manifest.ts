@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://gwosc.org/IAS-O3a/',
   role: 'registry',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'monthly',
   minIntervalMs: 2000,
   staleAfterHours: 24 * 70,
