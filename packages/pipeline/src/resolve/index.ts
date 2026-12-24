@@ -3,7 +3,7 @@ import { currentPositions, type Dataset, type Row, type TableName } from '@whats
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { type Match, matchEntry, PositionHistory, prizesOf } from './attach.ts';
 import type { Curation } from './curation.ts';
-import { type Entry, readEntries } from './entries.ts';
+import { type Entry, isPublished, readEntries } from './entries.ts';
 import { type FindingsReport, resolveFindings } from './findings.ts';
 import { FORMAL_ANCHOR, NUMBER_ANCHOR } from './groups.ts';
 import { resolveProblems } from './problems.ts';
@@ -55,7 +55,7 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
   const entries = readEntries(data, adapters.filter(isFormal));
   const papers = readEntries(
     data,
-    adapters.filter((adapter) => !isFormal(adapter)),
+    adapters.filter((adapter) => !isFormal(adapter) && isPublished(adapter)),
   );
   const resolved = resolveProblems(data, entries, ledgers, curation.featured, now);
   const { report: findings, ...listed } = resolveFindings(resolved, papers, ledgers, now);

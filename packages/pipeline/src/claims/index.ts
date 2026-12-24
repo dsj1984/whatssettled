@@ -9,7 +9,7 @@ import {
   shortHash,
 } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
-import { readEntries } from '../resolve/entries.ts';
+import { isPublished, readEntries } from '../resolve/entries.ts';
 import { FORMAL_ANCHOR } from '../resolve/groups.ts';
 import type { ClaimCuration } from './curation.ts';
 import { type ClaimGroup, groupClaims, type Member } from './groups.ts';
@@ -257,7 +257,9 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
   const data = await store.readAll();
   // Registries make no claims, except that one of them links to proofs.
   const sources = adapters.filter(
-    ({ manifest }) => manifest.role !== 'registry' || manifest.id === FORMAL_ANCHOR,
+    (adapter) =>
+      (adapter.manifest.role !== 'registry' || adapter.manifest.id === FORMAL_ANCHOR) &&
+      (adapter.manifest.tiers.includes('formal') || isPublished(adapter)),
   );
   const entries = readEntries(data, sources);
   // A repeat or a notice that its source took back no longer counts. A proof stays on record.

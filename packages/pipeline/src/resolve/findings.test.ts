@@ -66,12 +66,12 @@ function notice(type: string, on: string): string {
 }
 
 /** One whole run of the pipeline, a week after the last. */
-async function run() {
+async function run(states: Readonly<Record<string, 'live' | 'hidden'>> = {}) {
   day += 7;
   const now = () => new Date(Date.UTC(2027, 0, 1 + day, 6));
   const adapters: Adapter[] = all.map((adapter) => ({
     ...adapter,
-    manifest: { ...adapter.manifest, state: 'live' as const },
+    manifest: { ...adapter.manifest, state: states[adapter.manifest.id] ?? 'live' },
   }));
   const reports = await ingest(adapters, {
     store,
@@ -162,6 +162,21 @@ describe('findings, from the sources to the headline', () => {
     expect(after.map((row) => row.id.split('.')[1])).toEqual(['v2', 'v3']);
     expect(after.at(-1)?.body).toBe(title?.body);
     expect(new Set(after.map((row) => row.norm_hash)).size).toBe(after.length);
+  });
+
+  it('takes every page down when FORRT is hidden, and brings them back', async () => {
+    const before = await run();
+    const hidden = await run({ flora: 'hidden' });
+    expect(hidden.resolved.findings.listed).toBe(0);
+    expect(hidden.data.problems.filter((row) => row.lifecycle === 'active')).toEqual([]);
+    expect(hidden.data.problems).toHaveLength(before.data.problems.length);
+    expect((await run()).data.problems).toEqual(before.data.problems);
+  });
+
+  it('forgets a retraction when Crossref is hidden', async () => {
+    answers['api.crossref.org'] = notice('retraction', '2026-02-03');
+    expect(findingOf(await run()).status?.headline_rule).toBe('E1');
+    expect(findingOf(await run({ crossref: 'hidden' })).status?.headline_rule).toBe('E4');
   });
 
   it('keeps the number of a page that is taken down, and brings it back', async () => {
