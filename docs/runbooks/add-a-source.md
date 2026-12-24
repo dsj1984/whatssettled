@@ -1,5 +1,9 @@
 # Add a source
 
+Once a month the pipeline proposes sources in an issue labeled `new-source` in the
+data repository. It needs no answer. To add one, check the scorecard yourself and
+start below.
+
 Use this when a registry should be read automatically. The rules for choosing
 one, and the states it goes through, are in
 [SPEC 4.2](../design/SPEC.md#42-ingestion-the-adapter-platform).
