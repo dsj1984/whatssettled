@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/check-dist.ts",
-    "bundle": "wrangler deploy --dry-run --outdir bundle",
+    "package": "node scripts/package.ts",
     "serve": "wrangler dev --port 8788",
     "typecheck": "astro check",
     "e2e": "playwright test"

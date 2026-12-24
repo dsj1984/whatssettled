@@ -1356,10 +1356,10 @@ KaTeX runs at build time and ships HTML and fonts, with no client script.
 
 - **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, one R2 bucket, `whatssettled-data`.
 - **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested. Until launch neither Worker has a domain, and the site is on `workers.dev`, hidden from search engines.
-- **Previews:** each pull request uploads a version with a preview alias, built from the latest data, with `X-Robots-Tag: noindex`.
+- **Previews:** each pull request that touches the site gets a Worker Preview, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.
-- **Secrets:** a Cloudflare token limited to this Worker and bucket, and an Anthropic key used only by the explanation workflow. Neither is available to pull requests from forks.
+- **Secrets:** a Cloudflare token limited to this account's Workers and R2 and its three zones, held only by the job that uploads, and an Anthropic key used only by the explanation workflow. Neither is available to pull requests from forks.
 - **Headers:** a content security policy with `default-src 'self'` and no inline script, HSTS, `nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`.
 
 ### 5.7 Testing

@@ -7,8 +7,8 @@ most are placeholders for now.
 | Document | Owns | State |
 | --- | --- | --- |
 | [`design/`](design/SPEC.md) | The specification, decision records, source audit and mockups | Approved |
-| [`architecture.md`](architecture.md) | How the system is structured | Placeholder |
-| [`tech-stack.md`](tech-stack.md) | What it is built with | Placeholder, constraints listed |
+| [`architecture.md`](architecture.md) | How the system is structured | Ready for the built parts |
+| [`tech-stack.md`](tech-stack.md) | What it is built with | Ready |
 | [`decisions.md`](decisions.md) | The index of decision records | Ready |
 | [`data-dictionary.md`](data-dictionary.md) | What every entity and field means | Ready |
 | [`dependency-map.md`](dependency-map.md) | What happens when a source or vendor fails | Placeholder |
@@ -17,9 +17,9 @@ most are placeholders for now.
 | [`style-guide.md`](style-guide.md) | How the product looks and reads | Placeholder |
 | [`web-routes.md`](web-routes.md) | Public URLs and the API | Placeholder |
 | [`security.md`](security.md) | Security controls in force | Placeholder |
-| [`environments.md`](environments.md) | Environments, variables and domains | Placeholder |
+| [`environments.md`](environments.md) | Environments, variables and domains | Ready |
 | [`operations.md`](operations.md) | How the live system is run | Placeholder |
-| [`runbooks/`](runbooks/README.md) | Step-by-step procedures | Placeholder |
+| [`runbooks/`](runbooks/README.md) | Step-by-step procedures | Deploy and roll back |
 | [`personas.md`](personas.md) | Who the product is for | Draft |
 | [`glossary.md`](glossary.md) | What the project's terms mean | Draft |
 
