@@ -1,0 +1,110 @@
+# The mathematics problems that most people have heard of, best known first. They get
+# an explanation right after the featured ones. Chosen by hand on 2026-12-24 for the
+# round of 100 that the owner approved that day; the last few are there in case others
+# are given up on. Each entry is a Lean name, title or alias, as in references.yaml.
+# Nothing here goes out of date, so it needs no upkeep.
+
+- CollatzConjecture.collatz_conjecture # Collatz conjecture
+- MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area # Moving Sofa Problem
+- Erdos508.HadwigerNelsonAtLeast4 # Hadwiger-Nelson problem
+- RamseyNumbers.ramsey_number_five_five # Ramsey numbers
+- PerfectNumbers.infinitely_many_even_perfect # Perfect numbers
+- InscribedSquare.exists_inscribed_rectangle # Inscribed square problem
+- LegendreConjecture.bounded_gap_legendre # Legendre's conjecture
+- InverseGalois.inverse_galois_problem # Inverse Galois problem
+- SumOfThreeCubes.isSumOfThreeCubesRat_any # Sum of three cubes
+- Erdos242.erdos_242 # Erdős-Straus conjecture
+- GraphIsomorphism.isPolyTime_graphIsomorphic # The graph isomorphism problem
+- PolyTime.isPolyTime_primeFactorsList # Polynomial-time computability of factoring
+- Irrational.algebraicIndependent_e_pi # Open questions on irrationality of numbers
+- NormalNumber.pi_normal_base_ten # Normality of mathematical constants
+- Kakeya.kakeya_2d # Kakeya problem
+- LonelyRunnerConjecture.lonely_runner_conjecture # Lonely runner conjecture
+- UnionClosed.union_closed # Union-closed sets conjecture
+- Erdos20.erdos_20 # Sunflower conjecture
+- Erdos107.erdos_107 # Happy ending problem
+- EulerBrick.cuboidOne # Open questions regarding the existence of Euler bricks
+- MagicSquares.exists_magic_square_squares # Magic Squares
+- Mersenne.catalans_mersenne_conjecture # Conjectures about Mersenne primes
+- Fermat.exists_fermat_not_squarefree # Open questions about Fermat numbers
+- CramerConjecture.cramer_conjecture # Cramér's Conjecture on Prime Gaps
+- Schinzel.schinzel_conjecture # Hypothesis H
+- Bunyakovsky.bunyakovsky_conjecture # Bunyakovsky conjecture
+- ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i # Artin's conjecture on primitive roots
+- Schanuel.schanuel_conjecture # Schanuel's Conjecture
+- LittlewoodConjecture.littlewood_conjecture # Littlewood conjectures
+- InvariantSubspaceProblem.Invariant_subspace_problem # Invariant Subspace Problem
+- Mandelbrot.MLC # Conjectures about the Mandelbrot and Multibrot sets
+- MoserWorm.convex_mosers_worm_problem # Moser's Worm
+- LebesgueUniversalCovering.lebesgue_universal_covering_problem # Lebesgue's universal covering problem
+- Rule30.centerColumn_frequency_half # The Rule 30 Prize Problems
+- LangtonsAnt.highway_conjecture # Langton's Ant
+- DedekindNumber.Dedekind_10 # Dedekind Numbers
+- EulerSumOfPowers.eulers_sum_of_powers_conjecture # Euler's sum of powers conjecture
+- Catalan.catalans_conjecture # Catalan's conjecture and related Diophantine equations
+- FermatCatalanConjecture.fermat_catalan # Fermat-Catalan conjecture
+- Brocard.brocard_conjecture # Brocard's Conjecture
+- Erdos398.erdos_398 # Brocard's problem
+- Andrica.andrica_conjecture # Andrica's conjecture
+- Firoozbakht.firoozbakht_conjecture # Firoozbakht's conjecture
+- Oppermann.oppermann_conjecture # Oppermann's Conjecture
+- Gilbreath.gilbreath_conjecture # Gilbreath's conjecture
+- AmicableNumbers.infinitely_many_amicable # Amicable numbers
+- LychrelNumbers.isLychrel10_196 # Lychrel numbers in base 10
+- Taxicab.taxicab_for_5_2_2 # Taxicab numbers
+- CongruentNumber.Tunnell_even # Congruent Number
+- GracefulLabeling.graceful_tree_conjecture # Graceful Tree Conjecture (Ringel–Kotzig conjecture)
+- ReconstructionConjecture.edge_reconstruction_conjecture # The reconstruction conjecture
+- Hadamard.HadamardConjecture # Hadamard's conjecture
+- Conway99Graph.conway99Graph # Conway's 99-graph problem
+- TotalColoringConjecture.total_coloring_conjecture # The total colouring conjecture (Behzad 1965, Vizing 1968)
+- HedetniemiConjecture.hedetniemi_conjecture # Hedetniemi's conjecture (1966)
+- VizingConjecture.vizing_conjecture # Vizing's conjecture (1968)
+- SidorenkoConjecture.sidorenko_K2 # Sidorenko's conjecture (1993)
+- Erdos90.erdos_90 # Unit distance problem
+- Erdos139.erdos_139 # Szemerédi's theorem
+- Erdos219.erdos_219 # Green-Tao theorem
+- Erdos507.erdos_507.equivalent # Heilbronn triangle problem
+- LovaszConjecture.lovasz_conjecture # Lovász's conjecture on Hamiltonian paths in vertex-transitive graphs (1970)
+- Kaplansky.UnitConjecture.counterexamples.i # Kaplansky's Conjectures
+- AndrewsCurtis.andrews_curtis_conjecture # The Andrews-Curtis conjecture
+- BoundedBurnsideProblem.bounded_burnside_problem # Bounded Burnside problem
+- AlgebraicGeometry.resolution_of_singularities # Resolution of singularities
+- ModularityConjecture.modularity_conjecture # Modularity conjecture
+- SatoTateConjecture.satoTate_conjecture # Sato–Tate conjecture
+- MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture # Montgomery's GUE pair correlation conjecture for zeta zeros
+- RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven # Particular values of the Riemann zeta function
+- SkewesNumber.littlewood_pi_minus_li_infinite_sign_changes # Skewes's Number and Sign Changes of π(x) - li(x)
+- Transcendental.exp_add_pi_transcendental # Open questions on transcendence of numbers
+- GaussCircleProblem.error_isBigO # Gauss circle problem
+- LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem # Lehmer's Mahler measure problem
+- LehmerTotient.lehmer_totient # Lehmer's totient problem
+- CarmichaelTotient.carchimaelTotient_bound # Carmichael's totient function conjecture
+- AgohGiuga.agoh_giuga # Agoh-Giuga conjecture
+- Singmaster.singmaster # Singmaster's conjecture
+- MarkovNumbers.markov_unicity_conjecture # Markov numbers
+- RamanujanTau.lehmer_ramanujan_tau # Ramanujan τ-function
+- Sendov.sendov_conjecture # Sendov's conjecture
+- Falconer.falconer_conjecture # Falconer's distance set conjecture
+- Borsuk.borsuk_conjecture # Borsuk's conjecture
+- Rupert.is_every_convex_polyhedron_rupert # Is Every Convex Polyhedron Rupert?
+- RationalDistanceProblem.rational_distance_problem # Rational distance problem
+- ErdosUlamProblem.erdos_ulam_problem # The Erdős–Ulam problem
+- SquarePacking.least_eleven_square_packing_in_square # Packing
+- Erdos952.erdos_952 # Gaussian moat problem
+- VaughtConjecture.vaught_conjecture # Vaught conjecture
+- ComplexityTheory.NP_ne_coNP # Relations between complexity classes
+- PolyTime.isPolyTime_discreteLogDecision # Polynomial-time computability of the discrete logarithm
+- PostCorrespondenceProblem.pcp_four_decidable # Post correspondence problem for a fixed number of word pairs
+- SierpinskiNumber.extended_sierpinski_problem # Sierpiński number
+- OeisA108129.conjecture # Riesel Problem
+- OneTwoThreeConjecture.one_two_three_conjecture # The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004)
+- Arxiv.«2110.04263».multiplicative_persistence_conjecture # Multiplicative persistence
+- KomlosConjecture.komlos_conjecture # Komlós conjecture
+- CernyConjecture.cerny_conjecture # Černý Conjecture
+- Hilbert7.hilbert_7th_problem # Hilbert's seventh problem
+- Hilbert17.hilbert_17th_problem # Hilbert's 17th problem
+- FibonacciPrimes.fib_primes_infinite # Fibonacci Primes
+- KummerVandiver.kummer_vandiver # Kummer–Vandiver conjecture
+- RotaBasisConjecture.rota_basis_conjecture # Rota's basis conjecture
+- HardyLittlewood.first_hardy_littlewood_conjecture # First Hardy–Littlewood conjecture

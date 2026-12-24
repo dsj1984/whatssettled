@@ -45,3 +45,108 @@
   read:
     - https://en.wikipedia.org/wiki/Beck%E2%80%93Fiala_theorem
     - https://en.wikipedia.org/wiki/Discrepancy_theory
+
+- problem: Erdos242.erdos_242
+  read:
+    - https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Straus_conjecture
+    - https://en.wikipedia.org/wiki/Egyptian_fraction
+
+- problem: OeisA108129.conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Riesel_number
+
+- problem: Erdos90.erdos_90
+  read:
+    - https://en.wikipedia.org/wiki/Unit_distance_graph
+
+- problem: Erdos139.erdos_139
+  read:
+    - https://en.wikipedia.org/wiki/Szemer%C3%A9di%27s_theorem
+    - https://en.wikipedia.org/wiki/Arithmetic_progression
+
+- problem: Erdos219.erdos_219
+  read:
+    - https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem
+    - https://en.wikipedia.org/wiki/Primes_in_arithmetic_progression
+
+- problem: Erdos507.erdos_507.equivalent
+  read:
+    - https://en.wikipedia.org/wiki/Heilbronn_triangle_problem
+
+- problem: Arxiv.«2110.04263».multiplicative_persistence_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Persistence_of_a_number
+
+- problem: Erdos508.HadwigerNelsonAtLeast4
+  read:
+    - https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem
+    - https://en.wikipedia.org/wiki/Moser_spindle
+
+- problem: Erdos20.erdos_20
+  read:
+    - https://en.wikipedia.org/wiki/Sunflower_(mathematics)
+
+- problem: EulerSumOfPowers.eulers_sum_of_powers_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Euler%27s_sum_of_powers_conjecture
+
+- problem: ComplexityTheory.NP_ne_coNP
+  read:
+    - https://en.wikipedia.org/wiki/P_versus_NP_problem
+    - https://en.wikipedia.org/wiki/Computational_complexity_theory
+    - https://en.wikipedia.org/wiki/Co-NP
+
+- problem: GraphIsomorphism.isPolyTime_graphIsomorphic
+  read:
+    - https://en.wikipedia.org/wiki/Graph_isomorphism_problem
+    - https://en.wikipedia.org/wiki/Graph_isomorphism
+
+- problem: PolyTime.isPolyTime_primeFactorsList
+  read:
+    - https://en.wikipedia.org/wiki/Integer_factorization
+    - https://en.wikipedia.org/wiki/RSA_cryptosystem
+
+- problem: PolyTime.isPolyTime_discreteLogDecision
+  read:
+    - https://en.wikipedia.org/wiki/Discrete_logarithm
+    - https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
+
+- problem: SquarePacking.least_eleven_square_packing_in_square
+  read:
+    - https://en.wikipedia.org/wiki/Square_packing
+    - https://en.wikipedia.org/wiki/Circle_packing_in_a_square
+
+- problem: CernyConjecture.cerny_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Synchronizing_word
+
+- problem: Hadamard.HadamardConjecture
+  read:
+    - https://en.wikipedia.org/wiki/Hadamard_matrix
+
+- problem: RamseyNumbers.ramsey_number_five_five
+  read:
+    - https://en.wikipedia.org/wiki/Ramsey%27s_theorem
+
+- problem: Mandelbrot.MLC
+  read:
+    - https://en.wikipedia.org/wiki/Mandelbrot_set
+
+- problem: Fermat.exists_fermat_not_squarefree
+  read:
+    - https://en.wikipedia.org/wiki/Fermat_number
+    - https://en.wikipedia.org/wiki/Constructible_polygon
+
+- problem: Mersenne.catalans_mersenne_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Mersenne_prime
+    - https://en.wikipedia.org/wiki/Mersenne_conjectures
+
+- problem: Irrational.algebraicIndependent_e_pi
+  read:
+    - https://en.wikipedia.org/wiki/Irrational_number
+    - https://en.wikipedia.org/wiki/Euler%27s_constant
+
+- problem: KomlosConjecture.komlos_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Discrepancy_theory

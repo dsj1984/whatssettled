@@ -8,8 +8,9 @@ import { selectProblems } from './select.ts';
 import { emptyState } from './state.ts';
 import { sampleData } from './testing.ts';
 import { CurrentVersions } from './versions.ts';
+import { findWellKnown, readWellKnown } from './well-known.ts';
 
-function select(data = sampleData(5), limit = 10) {
+function select(data = sampleData(5), limit = 10, wellKnown: string[] = []) {
   return selectProblems(
     data,
     emptyState(),
@@ -17,6 +18,7 @@ function select(data = sampleData(5), limit = 10) {
     new ExtraReading([], data),
     'v1',
     limit,
+    wellKnown,
   ).map((each) => [each.problem_id, each.reason]);
 }
 
@@ -53,6 +55,12 @@ describe('selectProblems', () => {
       ['P2', 'article'],
     ]);
     expect(select(data, 2)).toHaveLength(2);
+    expect(select(data, 4, ['P2', 'P5', 'P1'])).toEqual([
+      ['P5', 'featured'],
+      ['P2', 'well known'],
+      ['P1', 'well known'],
+      ['P4', 'disagreement'],
+    ]);
   });
 
   it('leaves out medicine, which needs a reader with medical training', () => {
@@ -80,6 +88,23 @@ describe('selectProblems', () => {
       if (version.statement_id.startsWith('S2')) version.body = null;
     }
     expect(select(data)).toEqual([]);
+  });
+});
+
+describe('findWellKnown', () => {
+  it('keeps the order, and reports names that fit no problem', () => {
+    const names = ['Problem 3', 'Missing', 'BSD.S11', 'problem 3'];
+    expect(findWellKnown(names, sampleData(3))).toEqual({
+      ids: ['P3', 'P1'],
+      unmatched: ['Missing'],
+    });
+  });
+
+  it('can read the real file, which names nothing twice', async () => {
+    const file = path.resolve(import.meta.dirname, '../../../curation/well-known.yaml');
+    const names = await readWellKnown(file);
+    expect(names.length).toBeGreaterThan(0);
+    expect(new Set(names).size).toBe(names.length);
   });
 });
 

@@ -4,7 +4,7 @@ import { Explainer } from './advance.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading } from './extra-reading.ts';
 import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from './model.ts';
-import { spentInMonth } from './money.ts';
+import { leftInRound, spentInMonth } from './money.ts';
 import { ReferenceUnavailable } from './references.ts';
 import type { Draft } from './schema.ts';
 import { type ExplainState, emptyState } from './state.ts';
@@ -261,6 +261,35 @@ describe('the spending cap', () => {
     await finish(explainer);
     expect(spentInMonth(state.batches, NOW)).toBeLessThanOrEqual(capUsd);
     expect(data.explanations.length).toBeLessThan(9);
+  });
+
+  it('uses up the money of a round first, then the monthly cap', async () => {
+    const texts = {
+      id: 'batch_texts',
+      submitted_at: '2026-12-01T00:00:00Z',
+      reserved_usd: 14.3,
+      round: 'texts' as const,
+    };
+    const state = emptyState();
+    state.batches.push({
+      ...texts,
+      settled: { usd: 14.3, input_tokens: 1, output_tokens: 1, at: '2026-12-01T00:00:00Z' },
+    });
+    const { data, explainer } = setup({ data: sampleData(9), state, options: { round: 'texts' } });
+    await explainer.advance();
+    expect(state.batches[1]?.round).toBe('texts');
+    expect(leftInRound(state.batches, 'texts')).toBeGreaterThanOrEqual(0);
+    await finish(explainer);
+    expect(leftInRound(state.batches, 'texts')).toBeGreaterThanOrEqual(0);
+    expect(state.batches.at(-1)?.round).toBeUndefined();
+    expect(data.explanations).toHaveLength(9);
+  });
+
+  it('does not touch the monthly cap while a batch of the round is running', async () => {
+    const { state, explainer } = setup({ data: sampleData(200), options: { round: 'texts' } });
+    await explainer.advance();
+    expect(state.items.some((item) => item.batch_id === null)).toBe(true);
+    expect(spentInMonth(state.batches, NOW)).toBe(0);
   });
 
   it('starts again in the next month', async () => {
