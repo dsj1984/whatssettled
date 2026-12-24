@@ -21,34 +21,34 @@ const lastGood = (id: string) =>
       We send readers to these sites and do not try to replace them. A link next to each fact goes to
       its origin.
     </p>
-    <table class="stack">
+    <table class="stack" role="table">
       <caption>Sources we read</caption>
-      <thead>
-        <tr>
-          <th scope="col">Source</th>
-          <th scope="col">Credit</th>
-          <th scope="col">Last read</th>
-          <th scope="col">License</th>
+      <thead role="rowgroup">
+        <tr role="row">
+          <th role="columnheader" scope="col">Source</th>
+          <th role="columnheader" scope="col">Credit</th>
+          <th role="columnheader" scope="col">Last read</th>
+          <th role="columnheader" scope="col">License</th>
         </tr>
       </thead>
-      <tbody>
+      <tbody role="rowgroup">
         {
           sources.map((source) => {
             const run = lastGood(source.id);
             const upstream = source.upstream_id && index.sources.get(source.upstream_id)?.name;
             return (
-              <tr>
-                <th scope="row"><a href={source.home_url}>{source.name}</a></th>
-                <td data-l="Credit">
+              <tr role="row">
+                <th role="rowheader" scope="row"><a href={source.home_url}>{source.name}</a></th>
+                <td role="cell" data-l="Credit">
                   {source.attribution}
                   {upstream && <span class="block fine dim">Not independent of {upstream}</span>}
                 </td>
-                <td data-l="Last read">
+                <td role="cell" data-l="Last read">
                   {run ? formatDateTime(run.finished_at ?? run.started_at) : 'Not yet'}
                   {source.state === 'degraded' && '. It is not answering now'}
                   {source.state === 'retired' && '. We no longer read it'}
                 </td>
-                <td data-l="License">{source.license_spdx ?? source.license_note ?? 'Not stated. We store facts only'}</td>
+                <td role="cell" data-l="License">{source.license_spdx ?? source.license_note ?? 'Not stated. We store facts only'}</td>
               </tr>
             );
           })

@@ -23,6 +23,10 @@ signal color, means "sources differ here", and always comes with words.
 - **STIX Two Text** for problem titles and mathematics.
 - The system monospace font for Lean code.
 
+Each font has a fallback stretched to its size, so nothing moves when the real one
+arrives. A new font needs one too. The two that every page uses are preloaded in
+`layouts/Page.astro`.
+
 Font files are in `apps/site/src/styles/fonts/`, with licenses in
 `apps/site/public/licenses/`. Letters outside basic Latin, such as "ő", are in
 separate files that load only on pages that use them. To fit the page weight
@@ -35,6 +39,22 @@ budget, `pyftsubset` cut three files down:
 `--layout-features='*'`. Browsers draw a root sign only from a font that has
 one, and many phones have none, so "√2" would read as "2". It loads only on
 pages with a root.
+
+## Logo
+
+A question mark that comes to rest on a solid square, the sign that ends a proof
+(∎). It is on a tile, beside the name in STIX Two Text Semi-Bold.
+
+- `apps/site/src/brand/mark.ts` holds the drawing. Everything else comes from it:
+  `Logo` in the header, the icons in `public/` and the link preview pictures.
+  After a change, run `pnpm --filter @whatssettled/site run icons` and commit the
+  files it writes.
+- `docs/brand/` has the logo with the name, for use outside the site.
+- One color, ink or white. Do not tilt, outline or animate it.
+- It never stands for a status, and no status mark looks like it.
+- The 404 page shows it with a dotted, empty square: a question with nothing to
+  rest on.
+- Link preview pictures name the problem and what it asks, and never its status.
 
 ## Status display
 
@@ -60,6 +80,7 @@ These are in `apps/site/src/components/`.
 | --- | --- |
 | `RichText` | A sentence with links to its sources |
 | `Inline` | Stored text that holds mathematics or code |
+| `Logo` | The site's own mark. Hidden from screen readers, so the name goes beside it |
 | `Mark`, `MarkKey` | A status mark, and the key to all four |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
 | `DisagreementList` | Any list of disagreements |
@@ -91,7 +112,10 @@ three together. One-line questions follow the same rules, in
 
 ## Accessibility
 
-- No serious problem in axe at 390 and 1280 pixels, in light and dark.
+- The target is WCAG 2.2 AA. No problem in axe at 390 and 1280 pixels, in light and dark.
+- Nothing scrolls sideways at 320 pixels, also with the text spacing of WCAG 1.4.12.
+- A `table.stack` and each part of it has its ARIA role. On phones it is laid out as
+  blocks, and some browsers then stop treating it as a table.
 - Everything works from the keyboard, and the first Tab offers a skip link.
 - Everything except live search works without JavaScript.
 - Nothing scrolls sideways except Lean code, inside its own focusable box.

@@ -1,10 +1,12 @@
 ---
-import Mark from '../components/Mark.astro';
+import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import { ANALYTICS_TOKEN, REPOSITORY, reportUrl } from '../lib/links.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { formatDateTime } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
+import uiFont from '../styles/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
+import titleFont from '../styles/fonts/stix-two-text-latin-600-normal.woff2?url';
 import '../styles/global.css';
 
 interface Props {
@@ -55,15 +57,25 @@ const canonical = new URL(
     <meta property="og:image:width" content={String(PREVIEW_SIZE.width)} />
     <meta property="og:image:height" content={String(PREVIEW_SIZE.height)} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image:alt" content={title} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     {(noindex || sample) && <meta name="robots" content="noindex" />}
+    {/* Every page draws its first screen with these two. */}
+    {
+      [uiFont, titleFont].map((href) => (
+        <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
+      ))
+    }
     <slot name="head" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="top">
       <div class="wrap">
-        <a class="brand" href="/"><Mark mark="claimant" />What’s Settled</a>
+        <a class="brand" href="/"><Logo />What’s Settled</a>
         {search && <SearchForm />}
         <nav aria-label="Main">
           <ul>

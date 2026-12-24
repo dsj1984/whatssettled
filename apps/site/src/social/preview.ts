@@ -1,6 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import type { Problem } from '@whatssettled/core';
 import sharp, { type CreateRaw } from 'sharp';
+import { BLOCK, GRID, HOOK, INK, PAPER } from '../brand/mark.ts';
 import { must, type SiteIndex } from '../lib/dataset.ts';
 import { questionOf } from '../lib/problem-page.ts';
 import { inlineToText } from '../lib/text.ts';
@@ -29,10 +30,11 @@ export function problemPreview(index: SiteIndex, problem: Problem): Preview {
 }
 
 const MARGIN = 80;
-const TEXT_TOP = 170;
+const PANEL = 270;
+const TEXT_WIDTH = PREVIEW_SIZE.width - PANEL - MARGIN - 60;
+const TEXT_TOP = 160;
 const TEXT_BOTTOM = 570;
 const GAP = 44;
-const INK = '#17212b';
 const INK_2 = '#51606e';
 
 const font = (file: string) => fileURLToPath(new URL(`fonts/${file}`, import.meta.url));
@@ -42,13 +44,15 @@ const BODY = {
   fontfile: font('atkinson-hyperlegible-next-400.ttf'),
 };
 
+const MARK_HEIGHT = 560;
+
+/** The name of the site at the top, and its mark on a panel to the right. */
 const FRAME = Buffer.from(
   `<svg xmlns="http://www.w3.org/2000/svg" width="${PREVIEW_SIZE.width}" height="${PREVIEW_SIZE.height}">
-  <rect width="100%" height="100%" fill="#fff"/>
-  <rect width="100%" height="12" fill="${INK}"/>
-  <g transform="translate(${MARGIN} 68) scale(2.4)">
-    <circle cx="10" cy="10" r="8" fill="none" stroke="${INK}" stroke-width="2"/>
-    <path d="M10 2a8 8 0 0 0 0 16z" fill="${INK}"/>
+  <rect width="100%" height="100%" fill="${PAPER}"/>
+  <rect x="${PREVIEW_SIZE.width - PANEL}" width="${PANEL}" height="100%" fill="${INK}"/>
+  <g transform="translate(${PREVIEW_SIZE.width - PANEL / 2 - MARK_HEIGHT / 2} ${(PREVIEW_SIZE.height - MARK_HEIGHT) / 2}) scale(${MARK_HEIGHT / GRID})">
+    <path d="${HOOK}${BLOCK}" fill="${PAPER}"/>
   </g>
 </svg>`,
 );
@@ -68,7 +72,7 @@ async function drawText(
       text: `<span foreground="${color}">${escapeMarkup(text)}</span>`,
       font: `${style.font} ${size}`,
       fontfile: style.fontfile,
-      width: PREVIEW_SIZE.width - 2 * MARGIN,
+      width: TEXT_WIDTH,
       // At 72 dots per inch a point is a pixel.
       dpi: 72,
       rgba: true,
@@ -87,7 +91,7 @@ let background: Promise<Buffer> | undefined;
 async function drawBackground(): Promise<Buffer> {
   const brand = await drawText('What’s Settled', TITLE, 38, INK);
   return sharp(FRAME)
-    .composite([{ ...brand, left: MARGIN + 64, top: 78 }])
+    .composite([{ ...brand, left: MARGIN, top: 72 }])
     .png()
     .toBuffer();
 }

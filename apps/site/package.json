@@ -8,6 +8,7 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/build-catalog.ts && node scripts/build-api.ts && node scripts/build-social.ts && node scripts/check-dist.ts",
     "downloads": "node scripts/build-downloads.ts",
+    "icons": "node scripts/build-icons.ts",
     "package": "node scripts/package.ts",
     "serve": "wrangler dev --port 8788",
     "typecheck": "astro check",

@@ -31,23 +31,23 @@ const { statement: s, asOf } = Astro.props;
       s.positions.length === 0 ? (
         <p>No source we track has a view on this part.</p>
       ) : (
-        <table class="stack">
+        <table class="stack" role="table">
           <caption>Positions on {formatDate(asOf)}</caption>
-          <thead>
-            <tr>
-              <th scope="col">Source</th>
-              <th scope="col">It says</th>
-              <th scope="col">When</th>
-              <th scope="col">Notes</th>
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" scope="col">Source</th>
+              <th role="columnheader" scope="col">It says</th>
+              <th role="columnheader" scope="col">When</th>
+              <th role="columnheader" scope="col">Notes</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup">
             {s.positions.map((p) => (
-              <tr>
-                <th scope="row"><a href={p.url}>{p.source}</a></th>
-                <td data-l="It says">{p.says}. In its words: “{p.original}”</td>
-                <td data-l="When">{p.when}</td>
-                <td data-l="Notes">{p.notes}</td>
+              <tr role="row">
+                <th role="rowheader" scope="row"><a href={p.url}>{p.source}</a></th>
+                <td role="cell" data-l="It says">{p.says}. In its words: “{p.original}”</td>
+                <td role="cell" data-l="When">{p.when}</td>
+                <td role="cell" data-l="Notes">{p.notes}</td>
               </tr>
             ))}
           </tbody>

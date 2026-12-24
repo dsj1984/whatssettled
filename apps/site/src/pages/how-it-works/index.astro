@@ -48,15 +48,15 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
       A problem with several parts can show more than one. A ring
       with a dot appears only in lists: a source calls the problem settled, and we hold no proof record.
     </p>
-    <table class="stack">
+    <table class="stack" role="table">
       <caption>Status words, strongest disagreement first</caption>
-      <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
-      <tbody>
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
+      <tbody role="rowgroup">
         {
           STATUS_GROUPS.map((group) => (
-            <tr>
-              <th scope="row"><span class="cell"><Mark mark={group.mark} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
-              <td>{group.note}</td>
+            <tr role="row">
+              <th role="rowheader" scope="row"><span class="cell"><Mark mark={group.mark} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
+              <td role="cell">{group.note}</td>
             </tr>
           ))
         }
@@ -66,11 +66,11 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
   <section>
     <h2>The sentence at the top of each problem</h2>
     <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
-    <table class="stack">
+    <table class="stack" role="table">
       <caption>Headline rules, version {HEADLINE_RULE_VERSION}</caption>
-      <thead><tr><th scope="col">We say</th><th scope="col">When</th></tr></thead>
-      <tbody>
-        {HEADLINE_TABLE.map(({ say, when }) => <tr><th scope="row">{say}</th><td>{when}</td></tr>)}
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+      <tbody role="rowgroup">
+        {HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
       </tbody>
     </table>
     <p class="small dim">If a claim is a disproof, the sentence says so. When a source is behind, a second sentence

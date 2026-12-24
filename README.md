@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/logo-for-dark-backgrounds.svg">
+  <img src="docs/brand/logo-for-light-backgrounds.svg" alt="" width="260">
+</picture>
+
 # What's Settled
 
 A public registry of problems, claims and verification status across fields of

@@ -1480,16 +1480,16 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 | Disagreements | Snapshot test over a frozen dataset holding the seed cases | A changed snapshot must be approved in review |
 | Idempotency | Run the pipeline twice on fixtures. The second commit is empty | Every pull request |
 | Replay | Rebuild from fixture snapshots and compare hashes | Every pull request |
-| Accessibility | axe-core on every page type at 390 and 1280 pixels, plus keyboard paths | Zero serious or critical issues |
+| Accessibility | axe-core on every page type at 390 and 1280 pixels, no sideways scrolling at 320 pixels or with wider text spacing, plus keyboard paths | Zero issues |
 | Pages | Playwright: search, open the BSD page, expand detail, follow a source link | Every pull request |
 | Links | Internal links in full. External links weekly, sampled | Broken internal link fails |
-| Budgets | Page weight, file count, build time | See 5.8 |
+| Budgets | Page weight, time to the main content, layout shift, file count, build time | See 5.8 |
 | Prose | Status words in an explanation, banned words, missing citations | Blocks publication |
 
 ### 5.8 Performance budgets
 
 - Problem page: 100 KB or less compressed on first load, fonts included. 10 KB or less of script.
-- Largest Contentful Paint of 1.5 seconds or less on a mid-range phone over 4G.
+- Largest Contentful Paint of 1.5 seconds or less on a mid-range phone over 4G. Cumulative Layout Shift under 0.05.
 - Search results within 200 ms of typing, after the index loads. With 300,000 problems and a processor slowed four times, a filter takes under half a second and a search under one.
 - 18,000 files per deployment. Build time of 10 minutes.
 
@@ -1727,6 +1727,7 @@ Target: WCAG 2.2 AA.
 - Focus is a 3 px outline in the link color. A skip link comes first.
 - Contrast of 4.5 to 1 or better for all text, and 3 to 1 for marks.
 - Mathematics is rendered with MathML included. Every formula in the main text also has a sentence in words.
+- No shortcut is a single character. Ctrl+K or Command+K reaches the search box.
 - Touch targets are at least 24 px, and 44 px for main actions.
 - Print style: details open, links show their address.
 - Reduced motion is moot, since nothing animates.
