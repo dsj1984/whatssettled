@@ -1,13 +1,14 @@
 import { shortHash } from './hash.ts';
 import { byStrength } from './headline.ts';
 import { compareText } from './json.ts';
-import { currentPositions, verdictOf } from './positions.ts';
+import { currentPositions, speakerOf, verdictOf } from './positions.ts';
 import type { Discrepancy, Position } from './records.ts';
 import { claimsOnStatements } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
+import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule changes. It is stored with every disagreement. */
-export const DISCREPANCY_RULE_VERSION = 2;
+export const DISCREPANCY_RULE_VERSION = 3;
 
 type DiscrepancyType = Discrepancy['type'];
 
@@ -26,6 +27,9 @@ const CHECKED_LEVEL = 4;
 /** The rule that matches by a problem's number, which says nothing about the exact wording. */
 const NUMBER_RULE = 'A4';
 
+/** What stands against "confirmed" in a list of findings. */
+const DOUBTS = ['refuted', 'retracted', 'not_replicated', 'disputed', 'mixed'];
+
 /**
  * Whether one says yes and the other no. "Proved" and "disproved" depend on how
  * the question was put, so they are compared only when both sources are known to
@@ -34,7 +38,10 @@ const NUMBER_RULE = 'A4';
 function oppositeAnswers(a: Position, b: Position): boolean {
   if (a.match_rule === NUMBER_RULE || b.match_rule === NUMBER_RULE) return false;
   const values = new Set([a.value, b.value]);
-  return values.has('proved') && values.has('disproved');
+  if (values.has('proved')) return values.has('disproved');
+  if (values.has('assessed_high')) return values.has('assessed_low');
+  if (values.has('confirmed')) return DOUBTS.some((word) => values.has(word));
+  return values.has('reported') && (values.has('refuted') || values.has('disputed'));
 }
 
 /** The type of disagreement between two positions, or null when they agree well enough. */
@@ -42,7 +49,7 @@ function comparePositions(a: Position, b: Position): DiscrepancyType | null {
   const verdicts = new Set([verdictOf(a.value), verdictOf(b.value)]);
   const settled = verdicts.has('settled');
   const conflict = (settled && verdicts.has('open')) || oppositeAnswers(a, b);
-  if (a.source_id === b.source_id) return conflict ? 'internal_conflict' : null;
+  if (speakerOf(a) === speakerOf(b)) return conflict ? 'internal_conflict' : null;
   if (conflict) return 'position_conflict';
   return settled && verdicts.has('claimed') ? 'review_pending' : null;
 }
@@ -50,7 +57,7 @@ function comparePositions(a: Position, b: Position): DiscrepancyType | null {
 /** The source that is behind goes first, so a reader meets "open" before "settled". */
 function openFirst(a: Position, b: Position): [Position, Position] {
   const rank = (position: Position) => (verdictOf(position.value) === 'settled' ? 1 : 0);
-  const order = rank(a) - rank(b) || compareText(a.source_id, b.source_id);
+  const order = rank(a) - rank(b) || compareText(speakerOf(a), speakerOf(b));
   return order < 0 || (order === 0 && compareText(a.id, b.id) <= 0) ? [a, b] : [b, a];
 }
 
@@ -76,7 +83,7 @@ function* betweenPositions(positions: readonly Position[]): Generator<Found> {
         type,
         left_position: left.id,
         right_ref: right.id,
-        parties: [left.source_id, right.source_id],
+        parties: [speakerOf(left), speakerOf(right)],
       };
     }
   }
@@ -155,18 +162,22 @@ function* aboutClaims(
  */
 export function deriveDiscrepancies(dataset: Dataset, now: string): Discrepancy[] {
   const { whole } = claimsOnStatements(dataset);
+  const tiers = problemTiers(dataset);
   const byStatement = groupByStatement(currentPositions(dataset));
   const sourceOf = new Map(dataset.positions.map((position) => [position.id, position.source_id]));
   const previous = new Map(dataset.discrepancies.map((row) => [row.id, row]));
   const result = new Map<string, Discrepancy>();
 
-  for (const { id: statementId, lifecycle } of dataset.statements) {
+  for (const { id: statementId, problem_id, lifecycle } of dataset.statements) {
     if (lifecycle !== 'active') continue;
     const positions = byStatement.get(statementId) ?? [];
     const found = [
       ...staleCopies(positions, sourceOf),
       ...betweenPositions(positions),
-      ...aboutClaims(statementId, positions, dataset, whole),
+      // These compare a list with a proof. A repeat of a study is not one.
+      ...(tiers.get(problem_id) === 'formal'
+        ? aboutClaims(statementId, positions, dataset, whole)
+        : []),
     ];
     for (const { type, parties, left_position, right_ref } of found) {
       const id = `d_${shortHash(JSON.stringify([statementId, type, ...parties]))}`;

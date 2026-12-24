@@ -19,10 +19,15 @@ describe('the disagreement list', () => {
       'prize_lag',
       'stale_copy',
     ]);
-    expect(all[7]?.type.id).toBe('position_conflict');
-    expect(all[8]?.type.id).toBe('review_pending');
-    expect(all.slice(9, 11).map((d) => d.problemId)).toEqual(['P921', 'P921']);
-    expect(all[11]?.problemId).toMatch(/^P10/);
+    expect(all[7]).toMatchObject({
+      type: { id: 'position_conflict' },
+      left: [{ text: 'Example list one' }, ' says ', { text: 'confirmed' }, '.'],
+      right: [{ text: 'Example sky group' }, ' says ', { text: 'refuted' }, '.'],
+    });
+    expect(all[8]?.type.id).toBe('position_conflict');
+    expect(all[9]?.type.id).toBe('review_pending');
+    expect(all.slice(10, 12).map((d) => d.problemId)).toEqual(['P921', 'P921']);
+    expect(all[12]?.problemId).toMatch(/^P10/);
   });
 
   it('names the original and its copy as one side', () => {

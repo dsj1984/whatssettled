@@ -20,8 +20,10 @@ import {
   type DifferNote,
   groupRows,
   positionWord,
+  speakerName,
 } from './disagreements.ts';
 import { buildFinding, type Finding } from './finding.ts';
+import { buildListed, type Listed } from './listed.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import {
@@ -36,7 +38,7 @@ import {
   type PartyRole,
   partyOf,
 } from './status.ts';
-import { statusOfRule } from './status-groups.ts';
+import { statusOfRule } from './status-kinds.ts';
 import { capitalize, formatDate, joinList, type Rich } from './text.ts';
 
 export interface FormalText {
@@ -120,6 +122,8 @@ export interface ProblemPage {
   questionLabel: string | null;
   /** Set for a finding of a study. The parts of the page about proofs then do not apply. */
   finding: Finding | null;
+  /** Set for a page that rests on lists. Parts about proofs do not apply here either. */
+  listed: Listed | null;
   claimedTitle: string;
   claimed: OverviewRow[];
   open: OverviewRow[];
@@ -275,7 +279,7 @@ function positionLines(index: SiteIndex, statementId: string): PositionLine[] {
       ? `Copied from ${must(index.sources, upstream.source_id).name}${record?.derived_version ? ` at version ${record.derived_version}` : ''}`
       : 'Independent';
     return {
-      source: must(index.sources, p.source_id).name,
+      source: speakerName(index, p),
       url: p.source_url,
       says: capitalize(positionWord(p)),
       original: p.original_word,
@@ -493,7 +497,10 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   });
 
   const credits = new Set<string>();
-  for (const s of details) for (const p of s.positions) credits.add(p.source);
+  for (const p of statements.flatMap((s) => currentPositions(index, s.id))) {
+    credits.add(must(index.sources, p.source_id).name);
+    credits.add(speakerName(index, p));
+  }
   for (const claim of claims.values()) {
     for (const a of index.assertionsByClaim.get(claim.id) ?? []) {
       credits.add(actorName(index, a.actor_id));
@@ -501,6 +508,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   }
   for (const c of explanation?.citations_json ?? []) credits.add(c.title);
 
+  const listed = buildListed(index, problem);
   return {
     id: problem.id,
     path: problemPath(problem),
@@ -509,7 +517,8 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     caution: index.medical.has(problem.id) ? NOT_MEDICAL_ADVICE : null,
     question: questionOf(index, problem.id),
     questionLabel: questionLabel(index, problem.id),
-    finding: buildFinding(index, problem),
+    finding: listed ? null : buildFinding(index, problem),
+    listed,
     claimedTitle: claimedTitle(
       lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),
     ),
@@ -526,7 +535,10 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
           }
         : null,
     contested: statements.some((s) => ['H1', 'H2'].includes(headlineOf(index, s).headline_rule)),
-    differ: groupRows(index, discrepancies).map((rows) => buildDifferNote(index, rows)),
+    // The table of what each source says shows it already.
+    differ: listed
+      ? []
+      : groupRows(index, discrepancies).map((rows) => buildDifferNote(index, rows)),
     explanation: explanation
       ? {
           label: explanationLabel(index, explanation),

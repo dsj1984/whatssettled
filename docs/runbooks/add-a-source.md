@@ -23,9 +23,48 @@ one, and the states it goes through, are in
    status word. Remove text we may not republish.
 5. Write `parse` and `emit` in `index.ts`. Both are pure. Read status words with
    `readStatus`, which stops at a word it does not know.
+   To give each thing in the source a page of its own, return `page` from
+   `emit`. See [Pages for a new field](#pages-for-a-new-field).
 6. Run `pnpm adapter:check`, then `pnpm ingest <id> --dry-run`.
 7. Open a pull request with the dry-run report and a paragraph for the
    [audit](../design/data-source-audit.md).
 
 A new source starts in `shadow`: it runs, and its records go to a separate
 folder that nothing publishes. A second pull request sets it `live`.
+
+## Pages for a new field
+
+A source outside the lists of open problems asks for its pages itself:
+
+```ts
+page: {
+  key: 'exoplanet:kepler-22-b',
+  title: 'Kepler-22 b',
+  names: ['KOI-87.01'],
+  subfields: ['3103'],
+},
+```
+
+- **`key`** names the thing in a scheme that other sources can use too. Two
+  records with the same key share a page. It decides the number of the page, so
+  never change how it is made.
+- **`subfields`** are numbers from OpenAlex, the main one first. For mathematics
+  use `msc:68`, and for a field that OpenAlex lacks `own:verified-software`. The
+  tables are in `packages/core/src/fields.ts`.
+- **`opens: false`** is for a record that adds to a page and is no reason to
+  have one.
+- Return one statement with it. Put details such as a size or a year in its
+  `context_json.facts`, as `{ name, value, url? }`. The page prints them.
+- Give a position a `said_by` when the source passes on the verdict of somebody
+  else. It is the ID of an actor in the same record.
+- A claim in the record is about that page. To be about another page, use
+  `about: [{ page: 'exoplanet:kepler-22-b', effect: 'reports' }]`.
+- For a list of papers, set `pages: 'papers'` in the manifest and use the DOI as
+  `native_id`.
+
+Pages show once the field is in `OPEN_FIELDS`. Add it when the field passes the
+[entry gate](../design/SPEC.md#entry-gate-for-a-field). `pnpm resolve` prints how many
+pages it made, and why it held others back.
+
+A new status needs a group in `status-groups.ts`, its rules in `status-kinds.ts`,
+an icon in `status-icons.ts` and a row in `headline-rules.ts`, all in `apps/site/src`.

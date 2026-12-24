@@ -245,6 +245,8 @@ export const position = z.strictObject({
   value: text,
   original_word: text,
   match_rule: text,
+  /** Set when the source passes on the verdict of somebody else. */
+  said_by: slug.nullable().default(null),
   derived_from_position: positionIdText.nullable(),
   source_record_version_id: sourceRecordVersionIdText.nullable(),
   source_url: webUrl,

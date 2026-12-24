@@ -44,12 +44,13 @@ const stamp = {
 };
 
 export const headline = z
-  .strictObject({ rule: z.string().regex(/^[EH]\d+$/), text })
+  .strictObject({ rule: z.string().regex(/^[CEH]\d+$/), text })
   .describe('What the evidence adds up to. The rules are at https://whatssettled.com/how-it-works');
 
 export const positionOut = z
   .strictObject({
     source: text,
+    said_by: text.nullable().describe('Who said it, when the source passes it on'),
     value: position.shape.value,
     original_word: text.describe("The source's own word"),
     independent: z.boolean().describe('False when the source copied another one'),

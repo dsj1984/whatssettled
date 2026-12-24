@@ -54,7 +54,7 @@ describe('crossref', () => {
     );
     if (!record) throw new Error('The paper is not in the fixture');
     expect(adapter.emit(record)).toMatchObject({
-      claims: [{ same_as: 'flora:10.1073/pnas.1209746109#paper' }],
+      claims: [{ same_as: 'paper:10.1073/pnas.1209746109' }],
       assertions: [
         {
           dimension: 'retracted',

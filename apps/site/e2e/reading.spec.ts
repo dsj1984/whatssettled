@@ -42,7 +42,7 @@ test('filters combine, share an address, and come off again', async ({ page }) =
   if (!(await filters.getAttribute('open').then((open) => open !== null))) {
     await filters.locator('> summary').click();
   }
-  await filters.getByRole('link', { name: 'Disputed' }).click();
+  await filters.getByRole('link', { name: 'Disputed', exact: true }).click();
   await expect(page).toHaveURL('/browse?field=mathematics/number-theory&status=disputed');
   await expect(status).not.toHaveText(before ?? '');
   const both = (await status.textContent()) ?? '';

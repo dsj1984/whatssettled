@@ -4,8 +4,10 @@ import type { RecordStore } from '@whatssettled/core/record-store';
 import { type Match, matchEntry, PositionHistory, prizesOf } from './attach.ts';
 import type { Curation } from './curation.ts';
 import { type Entry, isPublished, readEntries } from './entries.ts';
-import { type FindingsReport, resolveFindings } from './findings.ts';
+import { type FindingsReport, pagesOfFindings } from './findings.ts';
 import { FORMAL_ANCHOR, NUMBER_ANCHOR } from './groups.ts';
+import { type ListedReport, pagesOfLists } from './listed.ts';
+import { writePages } from './pages.ts';
 import { resolveProblems } from './problems.ts';
 import { propose, updateQueue } from './queue.ts';
 
@@ -20,6 +22,7 @@ export interface ResolveReport {
   readonly problems: number;
   readonly statements: number;
   readonly findings: FindingsReport;
+  readonly listed: ListedReport;
   /** Entries attached by each rule, by source. */
   readonly matched: Readonly<Record<string, Readonly<Record<string, number>>>>;
   /** Entries with no problem of ours, by source. */
@@ -50,19 +53,38 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
     statement: await store.readLedger('statement'),
   };
 
-  // Findings are known by the DOI of their paper, so only the rest needs matching.
+  // Only mathematics needs matching. The others name what they are about by an identifier.
   const isFormal = ({ manifest }: Adapter) => manifest.tiers.includes('formal');
   const entries = readEntries(data, adapters.filter(isFormal));
-  const papers = readEntries(
+  const others = readEntries(
     data,
     adapters.filter((adapter) => !isFormal(adapter) && isPublished(adapter)),
   );
   const resolved = resolveProblems(data, entries, ledgers, curation.featured, now);
-  const { report: findings, ...listed } = resolveFindings(resolved, papers, ledgers, now);
   const answers = new Map(curation.answers.map((answer) => [answer.record, answer]));
   const known = new Set(resolved.statements.map((row) => row.id));
   for (const { record, statement } of curation.answers) {
     if (!known.has(statement)) throw new Error(`The answer for ${record} names ${statement}`);
+  }
+
+  const matchOf = new Map(
+    entries.flatMap((entry) => {
+      const match = entry.gone ? null : matchEntry(entry, resolved, answers);
+      return match ? [[entry, match] as const] : [];
+    }),
+  );
+  // A question we list already gets no second page.
+  const shown = new Set(adapters.filter(isPublished).map((adapter) => adapter.manifest.id));
+  const asking = [...entries, ...others].filter(
+    (entry) => shown.has(entry.sourceId) && !matchOf.has(entry),
+  );
+  const findings = pagesOfFindings(others);
+  const lists = pagesOfLists(asking, resolved, ledgers.problem);
+  const listed = writePages(resolved, [...findings.pages, ...lists.pages], ledgers, now);
+  for (const [key, members] of lists.members) {
+    const statementId = ledgers.statement.find(key);
+    if (statementId === null) throw new Error(`${key} has no statement`);
+    for (const entry of members) matchOf.set(entry, { statementId, rule: 'A9' });
   }
 
   const history = new PositionHistory(data, now);
@@ -78,9 +100,10 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
     const counts = matched[entry.sourceId] ?? {};
     matched[entry.sourceId] = { ...counts, [match.rule]: (counts[match.rule] ?? 0) + 1 };
   };
-  for (const entry of inOrderOfLineage(entries)) {
+  const listing = others.filter((entry) => entry.facts.page !== null);
+  for (const entry of inOrderOfLineage([...entries, ...listing])) {
     if (entry.gone) continue;
-    const match = matchEntry(entry, resolved, answers);
+    const match = matchOf.get(entry);
     if (match) attach(entry, match);
     else {
       history.forget(entry.id);
@@ -114,14 +137,18 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
   await write('statements', listed.statements);
   await write('statement_versions', listed.statement_versions);
   await write('positions', positions);
-  const ours = new Set(entries.flatMap((entry) => prizesOf(entry, NOWHERE).map((row) => row.id)));
+  await write('actors', withSpeakers(data.actors, [...matchOf.keys()]));
+  const ours = new Set(
+    [...entries, ...listing].flatMap((entry) => prizesOf(entry, NOWHERE).map((row) => row.id)),
+  );
   await write('prizes', [...data.prizes.filter((row) => !ours.has(row.id)), ...prizes]);
   await write('match_decisions', decisions);
 
   return {
     problems: listed.problems.filter((row) => row.lifecycle === 'active').length,
     statements: listed.statements.filter((row) => row.lifecycle === 'active').length,
-    findings,
+    findings: findings.report,
+    listed: lists.report,
     matched,
     unmatched,
     queued,
@@ -132,3 +159,15 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
 
 /** For asking which prize IDs an entry owns, wherever it is attached. */
 const NOWHERE: Match = { statementId: 'S1', rule: 'A1' };
+
+/** Those whose verdicts a list passes on. What is on record about somebody stays. */
+function withSpeakers(known: readonly Row<'actors'>[], entries: readonly Entry[]): Row<'actors'>[] {
+  const actors = new Map(known.map((row) => [row.id, row]));
+  for (const { facts } of entries) {
+    const speakers = new Set(facts.positions.map((position) => position.said_by));
+    for (const actor of facts.actors) {
+      if (speakers.has(actor.id) && !actors.has(actor.id)) actors.set(actor.id, actor);
+    }
+  }
+  return [...actors.values()];
+}

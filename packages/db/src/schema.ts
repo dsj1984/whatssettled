@@ -373,6 +373,7 @@ export const positions = sqliteTable(
     value: text().notNull(),
     original_word: text().notNull(),
     match_rule: text().notNull(),
+    said_by: text().references(() => actors.id),
     derived_from_position: text().references((): AnySQLiteColumn => positions.id),
     source_record_version_id: text().references(() => source_record_versions.id),
     source_url: text().notNull(),

@@ -110,7 +110,7 @@ function standing(notices: readonly Notice[]): { notice: Notice; value: Value } 
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   probe: async () => null,
   fetch: ({ http, known }) => fetchWorks(http, known('doi')),
@@ -149,7 +149,7 @@ export const adapter = defineAdapter({
           not_shown: null,
           source_url: record.url,
           actor_ids: [actor.id],
-          same_as: `flora:${record.native_id}#paper`,
+          same_as: `paper:${record.native_id}`,
         },
       ],
       assertions: [

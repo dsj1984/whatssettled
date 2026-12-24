@@ -10,6 +10,7 @@ import Explanation from './Explanation.astro';
 import Finding from './Finding.astro';
 import FormalStatement from './FormalStatement.astro';
 import Inline from './Inline.astro';
+import Listed from './Listed.astro';
 import Mark from './Mark.astro';
 import MarkKey from './MarkKey.astro';
 import NewPapers from './NewPapers.astro';
@@ -24,13 +25,17 @@ interface Props {
 // The Worker renders this too, and it has no database. Everything comes in through the props.
 const { info, view } = Astro.props;
 const { page, prizes, preview } = view;
-const { finding } = page;
+const { finding, listed } = page;
+/** Neither kind of page has parts about proofs. */
+const isProof = !finding && !listed;
 const several = page.statements.length > 1;
 const summary = page.question
   ? inlineToText(page.question)
   : finding
     ? `“${page.title}”, ${finding.paper.by}: ${finding.headline}`
-    : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
+    : listed
+      ? `${page.title}: ${listed.headline}`
+      : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
 const description = page.caution ? `${summary} ${page.caution}` : summary;
 /** More than this in one column would push the other answers off the first screen. */
 const MOST_ROWS = 4;
@@ -62,7 +67,7 @@ const columns = [
     <p class="crumb">
       <a href="/browse">Browse</a>
       {page.fields.map((field) => <a href={`/browse/field/${field.id}`}>{field.name}</a>)}
-      <span>{finding ? 'Finding' : 'Problem'} {page.id}</span>
+      <span>{finding ? 'Finding' : listed ? 'Entry' : 'Problem'} {page.id}</span>
       {
         prizes.map((prize) => (
           <a href={prize.url}>{prize.amount && `${prize.amount}, `}{prize.name}</a>
@@ -82,7 +87,8 @@ const columns = [
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
 
     {finding && <Finding finding={finding} question={page.question} id={page.statements[0]?.id} />}
-    {!finding && (
+    {listed && <Listed listed={listed} question={page.question} id={page.statements[0]?.id} />}
+    {isProof && (
     <div class="two" class:list={{ 'mt-4': !page.question }}>
       {
         columns.map(({ title, rows, empty }) => (
@@ -121,7 +127,7 @@ const columns = [
     <div class="flex flex-col">
       {page.contested && <DifferNotes notes={page.differ} />}
       {
-        page.glance && !finding && (
+        page.glance && isProof && (
           <div class="glance">
             <h2>{page.glance.title}</h2>
             <ul class="marks">
@@ -142,7 +148,7 @@ const columns = [
     {
       page.explanation ? (
         <Explanation {...page.explanation} />
-      ) : finding ? null : (
+      ) : !isProof ? null : (
         <section>
           <h2>The exact statement</h2>
           <p>We have not written a plain-language explanation yet.</p>
@@ -157,7 +163,7 @@ const columns = [
     {page.papers.length > 0 && <NewPapers papers={page.papers} />}
 
     <section id="expert">
-      {!finding && <>
+      {isProof && <>
       <div class="head">
         <h2>{several ? 'Each part, in detail' : 'In detail'}</h2>
         <p id="all">
@@ -188,7 +194,7 @@ const columns = [
       </div>
       </>}
       {
-        page.timeline.length > 0 && !finding && (
+        page.timeline.length > 0 && isProof && (
           <div class="stmt">
             <h3>Timeline</h3>
             <ol class="time">
