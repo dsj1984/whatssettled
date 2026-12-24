@@ -58,3 +58,20 @@ it('goes to the page of the Zoo for the same question, and only then', () => {
   // Its page there is about CSS codes, and this one about stabilizer codes.
   expect(factsOf('A7').page).toMatchObject({ opens: true, also: [] });
 });
+
+it('reads the date of an entry from the sitemap, and its page up to the footer', async () => {
+  const get = async (url: string) => ({
+    url,
+    body: url.endsWith('.xml')
+      ? read('sitemap.xml')
+      : `<head></head><body>${read('N1.html')}<footer></footer><script>again</script></body>`,
+    etag: null,
+  });
+  const context = { http: { get } } as unknown as Parameters<typeof adapter.fetch>[0];
+  const pages = [];
+  for await (const page of adapter.fetch(context)) pages.push(page);
+  const [first] = pages;
+  expect(first?.context.edited).toMatch(/^2026-/);
+  expect(first?.body).toBe(read('N1.html'));
+  expect(await adapter.probe(context)).toMatch(/^25 entries, 2026-/);
+});

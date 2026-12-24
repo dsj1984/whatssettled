@@ -102,8 +102,9 @@ async function* fetchPages(http: HttpClient): AsyncIterable<RawItem> {
   const { body: sitemap } = await http.get(SITEMAP);
   for (const { id, url, edited } of entriesOf(sitemap)) {
     const { body } = await http.get(url);
-    // The scripts hold the same page a second time.
-    const page = body.replace(/<script\b[^>]*>.*?<\/script>/gs, '');
+    // After it come scripts that hold the same page a second time.
+    const page = between(body, '<body>', '<footer');
+    if (page === null) throw new Error(`${id} has no body or no footer`);
     yield { name: id, url, body: page, context: { edited } };
   }
 }
