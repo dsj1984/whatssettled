@@ -1,0 +1,35 @@
+formula,symmetry,group,outcome
+ZrPt5Si,P4/mmm,On-hull structure,"On-hull ZrPt₅Si, 97 wt% after anneal (ZrPt₃ 3 wt%); new compound"
+YAl3Cu2,P6/mmm,On-hull structure,"Predicted Al/Cu order on the CaCu₅ lattice (order parameter 0.7 after anneal); La₃Al₁₁-type Y₃(Al,Cu)₁₁ and unidentified lines"
+GdPt2Ge,Cmcm,On-hull structure,"YPd₂Si-type Pnma (lowest in Alexandria), 94 wt% after anneal, small oxide fraction; OQMD Cmcm structure absent; new compound"
+TiPt5Si,P4/mmm,On-hull structure,"On-hull TiPt₅Si, 91 wt% after anneal; new compound"
+YSnCu,P6₃mc,On-hull structure,On-hull LiGaGe-type YSnCu formed; previously known compound
+ScCrC2,P6₃/mmc,On-hull structure,"On-hull P6₃/mmc ScCrC₂, nearly single phase (about 95 wt%); previously known"
+YCoSi,P4/nmm,Above-hull polymorph,"Known Pnma YCoSi polymorph (+32 meV) formed, textured; not the on-hull P4/nmm structure"
+YCoSi3,I4mm,Above-hull polymorph,"Cmmm polymorph (+8 meV), nearly single phase after anneal; on-hull I4mm structure absent"
+Al8FeCo7,Pm-3m,Disordered parent of on-hull structure,"B2 Al(Fe,Co), Al ordered (η 0.9); Fe/Co order undetermined"
+Hf2MoIr,Fm-3m,Disordered parent of on-hull structure,"bcc Hf-Mo-Ir after anneal, partial Hf order; Mo/Ir order absent; Ti₂Ni-type Hf₂Ir 12 wt%"
+Al4FeCo3,Im-3m,Disordered parent of on-hull structure,"B2 Al(Fe,Co), Al ordered (η 0.9); Fe/Co order undetermined"
+Sc2PdCu,Fm-3m,Disordered parent of on-hull structure,"B2 Sc(Cu,Pd), Sc ordered; Heusler Cu/Pd order absent; cut-face scan"
+Sc3Pd2Cu,P4/mmm,Disordered parent of on-hull structure,"B2 Sc(Cu,Pd) after anneal, Sc ordered; Cu/Pd layer order of the on-hull structure absent"
+ScPd5Au2,Pbam,Disordered parent of on-hull structure,"fcc (Sc,Pd,Au) solution; Pbam order absent in range; bulk scan"
+Al2MnAu6,C2/m,Disordered parent of on-hull structure,"C11b Au₂(Al,Mn), partial Au order; Mn/Al order undetermined"
+Sc2Pd5Au,Pbam,Disordered parent of on-hull structure,"L1₂ Sc(Pd,Au)₃; Pbam Pd/Au order absent"
+PtNiGe2,P2₁/m,Disordered parent of on-hull structure,"MnP-type (Ni,Pt)Ge, parent of the on-hull structure, Ni/Pt order absent; pattern unresolved"
+Gd3Sn6Co,Cmcm,Disordered parent of on-hull structure,Known CeNiSi₂-type GdCoₓSn₂; Co ordering of the on-hull structure absent
+ScPd2Au,P4/mmm,Other solid solution,"Hexagonal Sc(Pd,Au)₃ majority; fcc-stacked Sc(Pd,Au)₃ minority is the L1₂ parent of the on-hull structure"
+ScPd2Cu,I4/mmm,"Multiphase, on-hull structure not formed","fcc-derived Sc(Cu,Pd)₃-type plus hexagonal phase; compositions undetermined"
+La5Al3Co2,Cmcm,"Multiphase, on-hull structure not formed","Known La₄Co₃Al₃ majority; on-hull structure not identified, minority up to ~10 wt% not excluded"
+TiPt5Ge,P4/mmm,"Multiphase, on-hull structure not formed","Pt + Fe₂P-type Pt₂Ge, no Ti-bearing phase identified; on-hull structure absent"
+Ti2Pt8Si,P4/mmm,"Multiphase, on-hull structure not formed",TiPt₅Si-type and Pt-rich fcc phase formed; on-hull structure absent
+LaNiSi3,I4mm,"Multiphase, on-hull structure not formed","Multiphase, known compounds; on-hull structure absent"
+GdSn6Co4,I-42m,"Multiphase, on-hull structure not formed","Multiphase, known compounds, GdCo₆Sn₆ the largest; on-hull structure absent"
+NbNi2B2,I4/mmm,"Multiphase, on-hull structure not formed","Multiphase: Ni₃B, NbB₂, τ-boride Nb₂Ni₂₁B₆; on-hull structure absent"
+GdFeGe2,P2₁/m,"Multiphase, on-hull structure not formed",Two known phases and two minor ones; on-hull structure absent
+Gd2Fe3Ge5,C2/c,"Multiphase, on-hull structure not formed","Multiphase, four known phases; on-hull structure absent"
+GdFeGe3,I4mm,"Multiphase, on-hull structure not formed","Multiphase, three known phases; on-hull structure absent"
+LaRuC2,Cmcm,"Multiphase, on-hull structure not formed",Ru and probably La(OH)₃; on-hull structure absent
+Pd6Cu5Ge,Cmmm,On-hull structure did not form but structure(s) unresolved,"Not Cmmm; B2-type when measured on a cut face, broad fcc after grinding; unresolved"
+La2PdAu2,C2/m,On-hull structure did not form but structure(s) unresolved,"Not the on-hull structure; multiphase, no phase identified"
+Ti2Pt8Ge,P4/mmm,On-hull structure did not form but structure(s) unresolved,Pt-rich fcc-type phase plus unidentified lines; on-hull structure absent
+ScPdCu4,F-43m,On-hull structure did not form but structure(s) unresolved,"Broad pattern, no well-defined lines; on-hull structure absent"

@@ -1,0 +1,602 @@
+[
+  {
+    "nasa": "K2-165 d",
+    "exoplanet_eu": "K2-165 d",
+    "arcsec": 0.6,
+    "days": [14.101361, 14.101361]
+  },
+  {
+    "nasa": "Kepler-663 b",
+    "exoplanet_eu": "Kepler-663 b",
+    "arcsec": 0.2,
+    "days": [4.99678284, 4.99678284]
+  },
+  {
+    "nasa": "TOI-2989 b",
+    "exoplanet_eu": "TOI-2989 b",
+    "arcsec": 8.6,
+    "days": [3.122832, 3.122832]
+  },
+  {
+    "nasa": "TOI-5422 b",
+    "exoplanet_eu": "TOI-5422 b",
+    "arcsec": 0.0,
+    "days": [5.377219, 5.377219]
+  },
+  {
+    "nasa": "Kepler-1839 b",
+    "exoplanet_eu": "Kepler-1839 b",
+    "arcsec": 0.1,
+    "days": [5.056759834, 5.056759834]
+  },
+  {
+    "nasa": "HATS-29 b",
+    "exoplanet_eu": "HATS-29 b",
+    "arcsec": 0.6,
+    "days": [4.6058749, 4.6058749]
+  },
+  {
+    "nasa": "Kepler-257 c",
+    "exoplanet_eu": "Kepler-257 c",
+    "arcsec": 0.0,
+    "days": [6.581484, 6.581484]
+  },
+  {
+    "nasa": "TOI-558 b",
+    "exoplanet_eu": "TOI-558 b",
+    "arcsec": 0.3,
+    "days": [14.574071, 14.574071]
+  },
+  {
+    "nasa": "Kepler-1078 b",
+    "exoplanet_eu": "Kepler-1078 b",
+    "arcsec": 0.1,
+    "days": [3.00725242, 3.00725242]
+  },
+  {
+    "nasa": "BD+42 2315 b",
+    "exoplanet_eu": "BD+42 2315 b",
+    "arcsec": 0.3,
+    "days": [123.05, 123.05]
+  },
+  {
+    "nasa": "tau Cet h",
+    "exoplanet_eu": "tau Cet h",
+    "arcsec": 28.9,
+    "days": [49.41, 49.41]
+  },
+  {
+    "nasa": "11 UMi b",
+    "exoplanet_eu": "11 UMi b",
+    "arcsec": 0.5,
+    "days": [516.21997, 516.22]
+  },
+  {
+    "nasa": "Kepler-1330 b",
+    "exoplanet_eu": "Kepler-1330 b",
+    "arcsec": 0.1,
+    "days": [10.10769068, 10.10769068]
+  },
+  {
+    "nasa": "HD 45184 c",
+    "exoplanet_eu": "HD 45184 c",
+    "arcsec": 4.7,
+    "days": [13.1354, 13.1354]
+  },
+  {
+    "nasa": "Kepler-1515 b",
+    "exoplanet_eu": "Kepler-1515 b",
+    "arcsec": 0.2,
+    "days": [214.3114164, 214.3114164]
+  },
+  {
+    "nasa": "Kepler-237 c",
+    "exoplanet_eu": "Kepler-237 c",
+    "arcsec": 0.3,
+    "days": [8.103636, 8.103636]
+  },
+  {
+    "nasa": "Kepler-23 d",
+    "exoplanet_eu": "Kepler-23 d",
+    "arcsec": 0.1,
+    "days": [15.27, 15.274299]
+  },
+  {
+    "nasa": "TOI-4336 A b",
+    "exoplanet_eu": "TOI-4336 Ab",
+    "arcsec": 2.6,
+    "days": [16.336351, 16.33635]
+  },
+  {
+    "nasa": "Kepler-1321 d",
+    "exoplanet_eu": "Kepler-1321 d",
+    "arcsec": 0.3,
+    "days": [5.720920086, 5.720920086]
+  },
+  {
+    "nasa": "WASP-181 b",
+    "exoplanet_eu": "WASP-181 b",
+    "arcsec": 5.6,
+    "days": [4.5195064, 4.5195064]
+  },
+  {
+    "nasa": "Kepler-1524 b",
+    "exoplanet_eu": "Kepler-1524 b",
+    "arcsec": 0.1,
+    "days": [70.9674603, 70.9674603]
+  },
+  {
+    "nasa": "K2-321 b",
+    "exoplanet_eu": "K2-321 b",
+    "arcsec": 1.9,
+    "days": [2.2979749, 2.2979749]
+  },
+  {
+    "nasa": "Kepler-994 b",
+    "exoplanet_eu": "Kepler-994 b",
+    "arcsec": 0.7,
+    "days": [1.151166506, 1.15116651]
+  },
+  {
+    "nasa": "Kepler-284 b",
+    "exoplanet_eu": "Kepler-284 b",
+    "arcsec": 0.3,
+    "days": [12.699149, 12.699149]
+  },
+  {
+    "nasa": "K2-239 c",
+    "exoplanet_eu": "K2-239 c",
+    "arcsec": 0.6,
+    "days": [7.775, 7.775]
+  },
+  {
+    "nasa": "K2-271 b",
+    "exoplanet_eu": "K2-271 b",
+    "arcsec": 0.6,
+    "days": [8.562421, 8.562421]
+  },
+  {
+    "nasa": "TOI-1245 b",
+    "exoplanet_eu": "TOI-1245 b",
+    "arcsec": 0.9,
+    "days": [4.8204406, 4.8204406]
+  },
+  {
+    "nasa": "TOI-5699 b",
+    "exoplanet_eu": "TOI-5699 b",
+    "arcsec": 0.6,
+    "days": [22.0185, 22.0185]
+  },
+  {
+    "nasa": "HATS-9 b",
+    "exoplanet_eu": "HATS-9 b",
+    "arcsec": 0.3,
+    "days": [1.915291, 1.915291]
+  },
+  {
+    "nasa": "K2-325 b",
+    "exoplanet_eu": "K2-325 b",
+    "arcsec": 0.6,
+    "days": [6.93, 6.93]
+  },
+  {
+    "nasa": "Kepler-270 c",
+    "exoplanet_eu": "Kepler-270 c",
+    "arcsec": 0.1,
+    "days": [25.262887, 25.262887]
+  },
+  {
+    "nasa": "TOI-778 b",
+    "exoplanet_eu": "TOI-778 b",
+    "arcsec": 1.8,
+    "days": [4.633611, 4.633611]
+  },
+  {
+    "nasa": "HD 118203 b",
+    "exoplanet_eu": "HD 118203 b",
+    "arcsec": 3.5,
+    "days": [6.1349779, 6.13499]
+  },
+  {
+    "nasa": "Kepler-1623 b",
+    "exoplanet_eu": "Kepler-1623 b",
+    "arcsec": 0.1,
+    "days": [4.36128348, 4.36128348]
+  },
+  {
+    "nasa": "Kepler-1024 b",
+    "exoplanet_eu": "Kepler-1024 b",
+    "arcsec": 0.2,
+    "days": [66.4162133, 66.4162133]
+  },
+  {
+    "nasa": "Kepler-282 c",
+    "exoplanet_eu": "Kepler-282 c",
+    "arcsec": 0.2,
+    "days": [13.638723, 13.638723]
+  },
+  {
+    "nasa": "Kepler-6 b",
+    "exoplanet_eu": "Kepler-6 b",
+    "arcsec": 0.0,
+    "days": [3.2346996, 3.2346996]
+  },
+  {
+    "nasa": "HD 34445 b",
+    "exoplanet_eu": "HD 34445 b",
+    "arcsec": 2.2,
+    "days": [1049.0, 1056.7]
+  },
+  {
+    "nasa": "Kepler-1326 b",
+    "exoplanet_eu": "Kepler-1326 b",
+    "arcsec": 0.2,
+    "days": [42.3514267, 42.3514267]
+  },
+  {
+    "nasa": "K2-172 c",
+    "exoplanet_eu": "K2-172 c",
+    "arcsec": 0.9,
+    "days": [29.62682, 29.62682]
+  },
+  {
+    "nasa": "KELT-24 b",
+    "exoplanet_eu": "MASCARA-3 Ab",
+    "arcsec": 0.9,
+    "days": [5.55149296, 5.5514926]
+  },
+  {
+    "nasa": "HD 148164 c",
+    "exoplanet_eu": "HD 148164 b",
+    "arcsec": 8.2,
+    "days": [5062.0, 5062.0]
+  },
+  {
+    "nasa": "Kepler-862 b",
+    "exoplanet_eu": "Kepler-862 Ab",
+    "arcsec": 0.3,
+    "days": [3.148664534, 3.14866453]
+  },
+  {
+    "nasa": "EPIC 220674823 b",
+    "exoplanet_eu": "K2-106 b",
+    "arcsec": 0.9,
+    "days": [0.57130782, 0.5713127]
+  },
+  {
+    "nasa": "K2-32 d",
+    "exoplanet_eu": "K2-32 Ad",
+    "arcsec": 0.9,
+    "days": [31.71701, 31.7142]
+  },
+  {
+    "nasa": "TOI-697 b",
+    "exoplanet_eu": "TOI-697 Ab",
+    "arcsec": 0.6,
+    "days": [8.60788713593, 8.60787]
+  },
+  {
+    "nasa": "Kepler-1965 b",
+    "exoplanet_eu": "Kepler-1965 Ab",
+    "arcsec": 0.3,
+    "days": [41.86869812, 41.86869812]
+  },
+  {
+    "nasa": "TOI-172 b",
+    "exoplanet_eu": "TOI-172 Ab",
+    "arcsec": 4.7,
+    "days": [9.47725, 9.47721]
+  },
+  {
+    "nasa": "WASP-8 b",
+    "exoplanet_eu": "WASP-8 Ab",
+    "arcsec": 2.6,
+    "days": [8.15872, 8.158713]
+  },
+  {
+    "nasa": "Kepler-847 b",
+    "exoplanet_eu": "Kepler-847 Ab",
+    "arcsec": 0.3,
+    "days": [2.343231895, 2.3432319]
+  },
+  {
+    "nasa": "HD 134606 e",
+    "exoplanet_eu": "HD 134606 Ae",
+    "arcsec": 3.4,
+    "days": [4.3203, 4.3203]
+  },
+  {
+    "nasa": "K2-329 b",
+    "exoplanet_eu": "K2-329 Ab",
+    "arcsec": 7.3,
+    "days": [12.4551225, 12.4551225]
+  },
+  {
+    "nasa": "Kepler-1388 d",
+    "exoplanet_eu": "Kepler-1388 Ad",
+    "arcsec": 0.3,
+    "days": [20.9568158, 20.9568158]
+  },
+  {
+    "nasa": "Kepler-1031 b",
+    "exoplanet_eu": "Kepler-1031 Ab",
+    "arcsec": 0.3,
+    "days": [1.22621732, 1.22621732]
+  },
+  {
+    "nasa": "TOI-1898 b",
+    "exoplanet_eu": "HD 83342 b",
+    "arcsec": 1.2,
+    "days": [45.52234, 45.522149]
+  },
+  {
+    "nasa": "KOI-3680 b",
+    "exoplanet_eu": "Kepler-1657 b",
+    "arcsec": 0.1,
+    "days": [141.241671, 141.241671]
+  },
+  {
+    "nasa": "Kepler-799 c",
+    "exoplanet_eu": "Kepler-799 Ac",
+    "arcsec": 0.3,
+    "days": [15.19419956, 15.19419956]
+  },
+  {
+    "nasa": "Kepler-369 c",
+    "exoplanet_eu": "Kepler-369 Ac",
+    "arcsec": 0.2,
+    "days": [14.871572, 14.871572]
+  },
+  {
+    "nasa": "HD 96700 b",
+    "exoplanet_eu": "HD 96700 Ab",
+    "arcsec": 3.4,
+    "days": [8.1245, 8.1245]
+  },
+  {
+    "nasa": "14 And b",
+    "exoplanet_eu": "14 And Ab",
+    "arcsec": 9.3,
+    "days": [186.76, 185.84]
+  },
+  {
+    "nasa": "Kepler-83 c",
+    "exoplanet_eu": "Kepler-83 Ac",
+    "arcsec": 0.2,
+    "days": [20.09, 20.09017037]
+  },
+  {
+    "nasa": "TOI-654.01",
+    "exoplanet_eu": "TOI-654 b",
+    "arcsec": 1.4,
+    "days": [1.527561, 1.527561]
+  },
+  {
+    "nasa": "Kepler-1371 c",
+    "exoplanet_eu": "Kepler-1371 Ac",
+    "arcsec": 0.1,
+    "days": [2.00541269, 2.00541269]
+  },
+  {
+    "nasa": "HD 103774 b",
+    "exoplanet_eu": "HD 103774 Ab",
+    "arcsec": 7.9,
+    "days": [5.8881, 5.8881]
+  },
+  {
+    "nasa": "Kepler-1943 b",
+    "exoplanet_eu": "Kepler-1943 Ab",
+    "arcsec": 0.1,
+    "days": [4.850180149, 4.850180149]
+  },
+  {
+    "nasa": "TOI-1453 c",
+    "exoplanet_eu": "TOI-1453 Ac",
+    "arcsec": 1.1,
+    "days": [6.5886982, 6.5886982]
+  },
+  {
+    "nasa": "TOI-2010 b",
+    "exoplanet_eu": "TOI-2010 Ab",
+    "arcsec": 0.8,
+    "days": [141.834025, 141.834025]
+  },
+  {
+    "nasa": "Kepler-1987 d",
+    "exoplanet_eu": "Kepler-1987 Bd",
+    "arcsec": 0.1,
+    "days": [5.644914154, 5.644889832]
+  },
+  {
+    "nasa": "Kepler-1888 b",
+    "exoplanet_eu": "Kepler-1888 Ab",
+    "arcsec": 0.6,
+    "days": [11.39169979, 11.39169979]
+  },
+  {
+    "nasa": "Kepler-1371 b",
+    "exoplanet_eu": "Kepler-1371 Ab",
+    "arcsec": 0.1,
+    "days": [3.4462039, 3.4462039]
+  },
+  {
+    "nasa": "Kepler-1424 b",
+    "exoplanet_eu": "Kepler-1424 Ab",
+    "arcsec": 0.1,
+    "days": [29.6091744, 29.6091744]
+  },
+  {
+    "nasa": "Kepler-1914 b",
+    "exoplanet_eu": "Kepler-1914 Ab",
+    "arcsec": 0.1,
+    "days": [30.82789993, 30.82789993]
+  },
+  {
+    "nasa": "HD 73583 b",
+    "exoplanet_eu": "HD 73583 Ab",
+    "arcsec": 2.9,
+    "days": [6.398042, 6.398042]
+  },
+  {
+    "nasa": "DMPP-7 b",
+    "exoplanet_eu": "HD 118006 b",
+    "arcsec": 1.0,
+    "days": [4.92666, 4.92666]
+  },
+  {
+    "nasa": "Kepler-1649 b",
+    "exoplanet_eu": "Kepler-1649 Ab",
+    "arcsec": 2.6,
+    "days": [8.689099, 8.689099]
+  },
+  {
+    "nasa": "TOI-5388.01",
+    "exoplanet_eu": "TOI-5388 b",
+    "arcsec": 11.4,
+    "days": [2.5946748, 2.5946748]
+  },
+  {
+    "nasa": "HD 11505 b",
+    "exoplanet_eu": "HD 11505 Ab",
+    "arcsec": 6.1,
+    "days": [32669.22247, 32669.2]
+  },
+  {
+    "nasa": "WASP-130 b",
+    "exoplanet_eu": "WASP-130 Ab",
+    "arcsec": 4.9,
+    "days": [11.55098, 11.55098]
+  },
+  {
+    "nasa": "Kepler-362 b",
+    "exoplanet_eu": "Kepler-362 Ab",
+    "arcsec": 0.1,
+    "days": [10.327186, 10.327186]
+  },
+  {
+    "nasa": "KIC 8121913 b",
+    "exoplanet_eu": "Kepler-1970 b",
+    "arcsec": 0.0,
+    "days": [3.294601, 3.294601]
+  },
+  {
+    "nasa": "K2-368 c",
+    "exoplanet_eu": "K2-368 d",
+    "arcsec": 6.1,
+    "days": [9.660186, 9.65869]
+  },
+  {
+    "nasa": "Kepler-1697 b",
+    "exoplanet_eu": "Kepler-1697 Ab",
+    "arcsec": 0.3,
+    "days": [33.4969, 33.4969]
+  },
+  {
+    "nasa": "Kepler-1897 b",
+    "exoplanet_eu": "Kepler-1897 Ab",
+    "arcsec": 0.2,
+    "days": [24.22030067, 24.22030067]
+  },
+  {
+    "nasa": "HD 210702 b",
+    "exoplanet_eu": "HD 210702 Ab",
+    "arcsec": 4.7,
+    "days": [355.5, 354.1]
+  },
+  {
+    "nasa": "HD 112300 b",
+    "exoplanet_eu": "del Vir b",
+    "arcsec": 4.3,
+    "days": [466.63, 466.63]
+  },
+  {
+    "nasa": "K2-352 b",
+    "exoplanet_eu": "K2-352 d",
+    "arcsec": 2.4,
+    "days": [3.665912, 3.665912]
+  },
+  {
+    "nasa": "WASP-168 b",
+    "exoplanet_eu": "WASP-168 Ab",
+    "arcsec": 2.9,
+    "days": [4.153658, 4.153658]
+  },
+  {
+    "nasa": "TOI-905 b",
+    "exoplanet_eu": "TOI-905 Ab",
+    "arcsec": 0.4,
+    "days": [3.739494, 3.739494]
+  },
+  {
+    "nasa": "BD+63 1405 b",
+    "exoplanet_eu": "BD+63 1405 Ab",
+    "arcsec": 5.2,
+    "days": [1198.48, 1198.48]
+  },
+  {
+    "nasa": "K2-352 d",
+    "exoplanet_eu": "K2-352 c",
+    "arcsec": 2.4,
+    "days": [14.871387, 14.87]
+  },
+  {
+    "nasa": "gam Lib c",
+    "exoplanet_eu": "gamma Lib c",
+    "arcsec": 5.1,
+    "days": [966.49, 964.6]
+  },
+  {
+    "nasa": "TOI-1744.01",
+    "exoplanet_eu": "TOI-1744 Ab",
+    "arcsec": 0.3,
+    "days": [22.341702927, 22.341702927]
+  },
+  {
+    "nasa": "Kepler-1388 b",
+    "exoplanet_eu": "Kepler-1388 Ab",
+    "arcsec": 0.3,
+    "days": [12.2854603, 12.2854603]
+  },
+  {
+    "nasa": "HD 110014 b",
+    "exoplanet_eu": "chi Vir b",
+    "arcsec": 10.2,
+    "days": [835.477, 835.477]
+  },
+  {
+    "nasa": "Kepler-54 b",
+    "exoplanet_eu": "Kepler-54 Ab",
+    "arcsec": 0.4,
+    "days": [8.0109434, 8.0109434]
+  },
+  {
+    "nasa": "HD 31253 b",
+    "exoplanet_eu": "HD 31253 Ab",
+    "arcsec": 3.8,
+    "days": [466.0, 466.0]
+  },
+  {
+    "nasa": "Kepler-27 b",
+    "exoplanet_eu": "Kepler-27 Ab",
+    "arcsec": 0.0,
+    "days": [15.3348, 15.3348]
+  },
+  {
+    "nasa": "EPIC 249893012 b",
+    "exoplanet_eu": "K2-314 b",
+    "arcsec": 6.1,
+    "days": [3.5951, 3.5951]
+  },
+  {
+    "nasa": "Kepler-1309 b",
+    "exoplanet_eu": "Kepler-1309 Ab",
+    "arcsec": 0.3,
+    "days": [28.8432647, 28.8432647]
+  },
+  {
+    "nasa": "TOI-1710 b",
+    "exoplanet_eu": "TOI-1710 Ab",
+    "arcsec": 4.1,
+    "days": [24.28336, 24.283385]
+  }
+]

@@ -78,8 +78,8 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
   },
   {
     slug: 'not-found-again',
-    name: 'Reported, not found again',
-    short: 'Not found again',
+    name: 'Tested and not found',
+    short: 'Tested, not found',
   },
   {
     slug: 'found-again',

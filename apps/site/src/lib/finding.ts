@@ -1,4 +1,4 @@
-import type { Evidence, Problem, Tier, VectorEntry } from '@whatssettled/core';
+import type { Evidence, Problem, Tier } from '@whatssettled/core';
 import { z } from 'zod';
 import { must, type SiteIndex } from './dataset.ts';
 import { headlineOf, partyOf } from './status.ts';
@@ -152,9 +152,12 @@ function repeatStudy(kind: Kind, row: Evidence): RepeatStudy[] {
   ];
 }
 
-function noticeText(entry: VectorEntry): string {
+/** What the publisher last said about a paper, such as that it was retracted. */
+export function noticeOf(index: SiteIndex, claimId: string): Finding['notice'] {
+  const entry = must(index.evaluated, claimId).vector.retracted?.entries.at(-1);
+  if (!entry) return null;
   const on = entry.asserted_at ? `, on ${formatDate(entry.asserted_at)}` : '';
-  return `${NOTICES[entry.value] ?? entry.value}${on}.`;
+  return { text: `${NOTICES[entry.value] ?? entry.value}${on}.`, url: entry.source_url };
 }
 
 /** Null for a question of mathematics, which has a page of another kind. */
@@ -164,7 +167,6 @@ export function buildFinding(index: SiteIndex, problem: Problem): Finding | null
   const { kind, statement, claim } = paper;
   const { headline_rule, headline_text } = headlineOf(index, statement);
   const { vector } = must(index.evaluated, claim.id);
-  const notice = vector.retracted?.entries.at(-1);
   const isCompared = vector.reproduced?.entries.some(({ method }) => method === 'derived');
   const wording = (index.versionsByStatement.get(statement.id) ?? []).at(-1);
   const record = index.recordVersions.get(wording?.source_record_version_id ?? '');
@@ -176,7 +178,7 @@ export function buildFinding(index: SiteIndex, problem: Problem): Finding | null
     paper: { by: authorsOf(index, problem) ?? 'The authors', url: claim.source_url },
     status: statusOfRule(headline_rule).slug,
     headline: headline_text,
-    notice: notice ? { text: noticeText(notice), url: notice.source_url } : null,
+    notice: noticeOf(index, claim.id),
     says:
       isDescribed && wording.body && source
         ? { text: wording.body, url: source.home_url, source: source.name }

@@ -223,6 +223,26 @@ and one quote of at most 40 words.
 | Quanta Magazine | **Not read** | They forbid automated collection |
 | Math, Inc. | **Not read** | None found. The sitemap has no dates, so nothing tells what is new |
 
+## NASA Exoplanet Archive
+
+Checked and added on 2026-12-24. The archive serves its tables through [TAP](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html), and three requests a day read everything: the planets, how many papers measured each, and the page of [removed planets](https://exoplanetarchive.ipac.caltech.edu/docs/removed_targets.html), which names the papers that refute them. It gave 6,557 planets. It asks for an [acknowledgement](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html) and sets no other condition that we found. Its robots.txt allows us and says `ai-train=no`, which is not what we do.
+
+## exoplanet.eu
+
+Checked and added on 2026-12-24. [The catalog](https://exoplanet.eu/catalog/) can be downloaded as one CSV file, under CC BY 4.0 according to the foot of its pages. It gave 11,921 entries. Without an empty `query_f` in the address it leaves out everything that is not confirmed. There is no robots.txt. Connections from our build machine were often cut off, so a run may need its retries.
+
+**Matching with NASA.** 6,243 planets are in both. Many have different names, so names alone are not trusted: a pair is refused when the length of the year differs by more than 1.5 times, which happened 58 times. Some of those are planets of one star whose letters the two catalogs swap. The golden set holds 100 pairs drawn by place in the sky and length of the year. 94 are joined, 6 are kept apart and none is wrong.
+
+**Real disagreements.** NASA lists 10 planets as false positives that exoplanet.eu lists as confirmed.
+
+## Particle Data Group
+
+Checked and added on 2026-12-24. The ratings of particles are on about 20 pages of [pdgLive](https://pdglive.lbl.gov/), and the *Review* is under CC BY 4.0. Its [API](https://pdgapi.lbl.gov/doc/) is meant for occasional use, so we read the pages once a month, slowly. They gave 416 particles. Baryons have one to four stars, and mesons a dot or none. The names are in LaTeX, and an unknown command stops the page instead of showing a wrong name.
+
+## Gravitational Wave Open Science Center
+
+Checked and added on 2026-12-24. [The event API](https://gwosc.org/eventapi/) gives all lists as JSON, under CC BY 4.0. It is read as two sources, because the lists have two authors. The teams of LIGO, Virgo and KAGRA have 521 signals. The [IAS-O3a list](https://gwosc.org/IAS-O3a/) is by an outside group that searched the same data, and has 42. An event is named after the second it came, so the two match exactly. The lists of the first detectors are left out, because one of their signals was a planted test.
+
 ## FORRT: FLoRA and FReD
 
 Checked 2026-12-24.
@@ -475,6 +495,28 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | ClinicalTrials.gov | Medicine | REST API v2, no key needed. 603,967 studies on 2026-09-22, according to a [third-party guide](https://intuitionlabs.ai/pdfs/clinicaltrials-gov-api-v2-pipeline.pdf) | Not read | Registration and results status, not whether a finding held up | Terms, request limits |
 | [OpenAlex](https://help.openalex.org/api/) | All, for subjects | API, free without a key for basic use | CC0 | None. Used for the [subject tree](https://help.openalex.org/data/topics/) | The daily limits |
 | [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Dataset files were not opened |
+
+### Chemistry, materials, energy and engineering, as built
+
+Read on 2026-12-24 for field phase 6. Counts are [measured].
+
+| Source | Adapter | Access and terms | What it gives |
+| --- | --- | --- | --- |
+| [Crystallography Open Database](https://www.crystallography.net/cod/) | `cod` | OPTIMADE interface, open to robots at one request in 5 seconds. [CC0](https://www.crystallography.net/cod/) | 151 of 535,261 structures are marked `retracted`, each with its own DOI. Crossref lists a retraction for the paper of every one |
+| [A-Lab](https://doi.org/10.1038/s41586-023-06734-w), a robot laboratory | `alab` | One table and one figure, copied once. CC BY 4.0 | 57 predicted compounds: 36 made, 4 unclear, 17 not made. Two of the 17 were made later with human help |
+| [Review of the A-Lab results](https://doi.org/10.1103/PRXEnergy.3.011002) | `alab-review` | One table, copied once. CC BY 4.0 | 36 compounds. It disputes 32 of them, 31 of which are still in the A-Lab paper |
+| [Arc-melting trials](https://arxiv.org/abs/2611.09671) | `arc-melting` | Two tables, copied once. CC BY 4.0 | 34 predicted compounds. 5 formed as predicted |
+| [Synthesis trials](https://arxiv.org/abs/2511.01790) | `synthesizability` | One table, copied once. CC BY 4.0 | 16 predicted compounds. 7 formed as predicted, 2 with another structure |
+
+The four papers are finished, so their tables are files in this repository and nobody has to keep them up. Figure 2 of the A-Lab paper shows one label twice (MgTi2NiO6) and leaves out KNaTi2(PO5)2, which the supplement lists. Both bars mean "made", so the result is the same.
+
+**Looked at and not used:**
+
+- **[Best research-cell efficiencies](https://www.nlr.gov/pv/cell-efficiency)**, National Laboratory of the Rockies (formerly NREL). An Excel file, open to robots, with 567 measurements of 28 types of solar cell since 1976. [Its terms](https://www.nlr.gov/disclaimer) allow copies that carry the whole notice, and ask users to indemnify the laboratory. The owner has yet to decide on that. Energy would also need a second source and 50 pages.
+- **[Materials Project](https://next-gen.materialsproject.org/)** has the flag that says whether a structure was ever made. Its open OPTIMADE interface leaves that flag out, and its own API needs a key from a personal account.
+- **[Repeat syntheses of 130 metal-organic frameworks](https://doi.org/10.1021/acs.jpcc.5c08003).** The article is CC BY, but the list that pairs each repeat with an original is [CC BY-NC](https://acs.figshare.com/articles/journal_contribution/Examination_of_Replicate_Syntheses_of_Metal_Organic_Frameworks_as_a_Window_into_Reproducibility_in_Materials_Chemistry/31061987).
+- **[FORRT](https://forrt.org/replication-hub/flora/)** has 13 papers whose first subject is engineering, energy or materials. Most are about walking, running or health.
+- **Records for whole solar modules** are published as a picture only.
 
 ### Similar projects outside mathematics
 

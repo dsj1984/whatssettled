@@ -23,7 +23,7 @@ describe('a page that rests on lists', () => {
     [['confirmed', 'confirmed'], 'E8', 'Listed as confirmed by Registry A and Registry B.'],
     [['refuted'], 'E2', 'Listed as refuted by Registry A.'],
     [['retracted'], 'E16', 'Listed as retracted by Registry A.'],
-    [['not_replicated'], 'E15', 'Tried again and not found, according to Registry A.'],
+    [['not_replicated'], 'E15', 'Tested and not found, according to Registry A.'],
     [['disputed'], 'E14', 'Listed as disputed by Registry A.'],
     [['mixed'], 'E14', 'Listed with mixed results by Registry A.'],
     [
@@ -64,7 +64,7 @@ describe('a page that rests on lists', () => {
       'Listed as confirmed by Registry A. 1 source still says candidate.',
     ],
     [['reported'], 'E9', 'Reported. We know of no outside check.'],
-    [['reported', 'not_replicated'], 'E15', 'Tried again and not found, according to Registry B.'],
+    [['reported', 'not_replicated'], 'E15', 'Tested and not found, according to Registry B.'],
   ])('%j gives %s', (values, rule, text) => {
     expect(headline(...values)).toEqual([rule, text]);
   });

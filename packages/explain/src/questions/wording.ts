@@ -1,6 +1,7 @@
 import {
   compareText,
   type Dataset,
+  isOurWording,
   type Problem,
   type Statement,
   type StatementVersion,
@@ -39,6 +40,8 @@ export function wordingsByProblem(
     const version = versions.of(statement.id) ?? versions.inWords(statement.id);
     // The title of a paper does not say what was tested, and we do not guess.
     if (!version || version.context_json.basis === 'title') continue;
+    // Such a sentence is plain already, and thousands of them would use up the budget.
+    if (isOurWording(version.context_json)) continue;
     const negated = version.context_json.negated === true;
     const not = !negated ? null : refuted.has(statement.id) ? 'records_answer' : 'is_claimed';
     const list = found.get(statement.problem_id);
