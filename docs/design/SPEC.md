@@ -1914,9 +1914,13 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Home:** four rings after the areas, computed in `apps/site/src/lib/settled-share.ts` with every update.
 - **What the number is:** the share of one list that has a clear answer, yes or no. It is never a share of our pages, because that would mostly show which lists we read.
 - **Which lists:** a list needs its open entries beside its settled ones, keeps an entry once it is settled, is read whole, and says in its own words what is settled. Today: `erdos-db`, `exoplanet-eu`, `fda-early-approvals`, and the repeat studies of `flora`.
-- **No ring:** computing, cryptography, chemistry, materials, climate, species and archaeology have no such list yet.
+- **Field pages:** the first page of a field shows its own ring and one for each of its parts. A part shows only its own. These also use `particle-data-group` and `gencc`. The owner picked this on 2026-12-24.
+- **At least 50 entries:** a field with fewer on a list gets no ring from it, because the percentage would mislead.
+- **Page `/settled`:** every ring by area, and the fields without a fair number with the reason.
+- **No ring:** computing, cryptography, chemistry, materials, climate, species and archaeology have no such list yet. Their pages show a dotted ring and say why.
+- **Filters:** the rings belong to a plain field list. Any other filter hides them, and the script takes them from the page of the field.
 - **What is new:** one line per ring with what this year added, where the list gives dates. The dates of `erdos-db` also move for edits, so it shows what waits for a reader instead.
-- **Words:** the list is named beside the number, and "How we count" leads to How it works.
+- **Words:** the list is named beside the number, and "How we count" leads to How it works. Rings of different lists are never ranked.
 
 #### How long an answer takes
 

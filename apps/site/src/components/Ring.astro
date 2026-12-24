@@ -2,12 +2,17 @@
 import { percentSettled, type SettledShare } from '../lib/settled-share.ts';
 
 interface Props {
-  share: Pick<SettledShare, 'area' | 'held' | 'fell' | 'total'>;
+  share: Pick<SettledShare, 'held' | 'fell' | 'total'>;
+  /** Different for each ring of a page. */
+  id: string;
+  /** Drawn small, so the stripes have to be wider to be seen. */
+  small?: boolean;
 }
-const { share } = Astro.props;
+const { share, id, small = false } = Astro.props;
 
 const percent = percentSettled(share);
-const pattern = `ring-${share.area}`;
+const pattern = `ring-${id.replaceAll('/', '-')}`;
+const [step, line] = small ? [12, 5] : [7, 2.6];
 /** Between the two arcs, in percent of the ring. */
 const GAP = 0.6;
 /** The shortest arc that can still be seen. */
@@ -17,9 +22,9 @@ const fell = share.fell > 0 ? Math.max(LEAST, (100 * share.fell) / share.total -
 ---
 <svg class="share" viewBox="0 0 200 200" role="img" aria-label={`${percent}%`}>
   <defs>
-    <pattern id={pattern} width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect class="fell-ground" width="7" height="7" />
-      <rect class="fell-line" width="2.6" height="7" />
+    <pattern id={pattern} width={step} height={step} patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect class="fell-ground" width={step} height={step} />
+      <rect class="fell-line" width={line} height={step} />
     </pattern>
   </defs>
   <g transform="rotate(-90 100 100)">

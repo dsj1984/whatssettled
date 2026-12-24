@@ -22,6 +22,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/disagreements` | Where sources differ |
 | `/disagreements/reason/{reason}` | The same, for one kind of disagreement |
 | `/disagreements/source/{source}` | The same, for one source |
+| `/settled` | How much is settled: a ring for each field and part of one that a list can speak for |
 | `/waits` | How long answers took, and what became of early drug approvals |
 | `/how-it-works` | Methods, marks and headline rules |
 | `/how-it-works/corrections` | Every correction, newest first |

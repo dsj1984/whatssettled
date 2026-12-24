@@ -243,3 +243,13 @@ test('the sources page says what is wrong, and notices when the runs have stoppe
   await expect(summary).toHaveText(/^0 of \d+ sources are up to date$/);
   await expect(row).toContainText('Behind schedule');
 });
+
+test('the rings of a field leave when another filter joins, and come back', async ({ page }) => {
+  await page.goto('/browse/field/physics');
+  const rings = page.locator('#explore-settled .share');
+  await expect(rings.first()).toBeVisible();
+  await page.locator('#facet-group a', { hasText: 'Open' }).first().click();
+  await expect(rings).toHaveCount(0);
+  await page.goBack();
+  await expect(rings.first()).toBeVisible();
+});

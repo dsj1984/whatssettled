@@ -1,0 +1,64 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import NoRing from '../components/NoRing.astro';
+import RingKey from '../components/RingKey.astro';
+import RingRow from '../components/RingRow.astro';
+import Section from '../components/Section.astro';
+import Page from '../layouts/Page.astro';
+import { allShares, LEAST_ENTRIES } from '../lib/settled-share.ts';
+import { siteIndex } from '../lib/site-data.ts';
+
+const index = siteIndex();
+const { areas, without, tooFew } = allShares(index);
+---
+<Page
+  title="How much is settled? | What’s Settled"
+  description="The share of questions with a clear answer, for each field where a list can tell us."
+>
+  <div class="band">
+    <h1>How much is settled?</h1>
+    <p class="ask">The share with a clear answer, wherever a list can tell us.</p>
+  </div>
+  <section class="prose">
+    <p class="dim">
+      Each ring is about one list, and not about a whole field. A list counts only when it keeps its
+      open entries beside its settled ones, and has at least {LEAST_ENTRIES} of them in that field.
+      Rings of different lists cannot be compared.
+      <a href="/how-it-works#how-much-is-settled">How we count</a>.
+    </p>
+    {areas.length > 0 ? <RingKey /> : <p>No list that can say this has been read yet.</p>}
+  </section>
+  {
+    areas.map(({ slug, name, shares }) => (
+      <div data-area={slug}>
+        <Section title={name} id={slug}>
+          <RingRow shares={shares} />
+          {shares.some(({ medical }) => medical) && <p class="fine dim after-rings">{NOT_MEDICAL_ADVICE}</p>}
+        </Section>
+      </div>
+    ))
+  }
+  {
+    without.length + tooFew.length > 0 && (
+      <Section title="No fair number yet" id="without">
+        <ul class="ring-row">
+          {without.map(({ id, name, why }) => (
+            <li>
+              <NoRing />
+              <a class="title" href={`/browse/field/${id}`}>{name}</a>
+              <span>{why}</span>
+            </li>
+          ))}
+        </ul>
+        {tooFew.length > 0 && (
+          <p class="dim after-rings">
+            The lists we read have too few entries in these fields:{' '}
+            {tooFew.map(({ id, name }, i) => (
+              <Fragment>{i > 0 && ', '}<a href={`/browse/field/${id}`}>{name}</a></Fragment>
+            ))}.
+          </p>
+        )}
+      </Section>
+    )
+  }
+</Page>
