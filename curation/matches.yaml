@@ -78,3 +78,61 @@
   statement: S1485
   answer: same
   on: "2026-12-24"
+
+# Settled problems that we list already, from the two lists of settled mathematics. Claude
+# read each pair side by side.
+
+- record: "solved-conjectures:poincare-conjecture"
+  statement: S4499
+  answer: same
+  on: "2026-12-24"
+
+- record: "solved-conjectures:goldbachs-weak-conjecture"
+  statement: S5988
+  answer: same
+  on: "2026-12-24"
+
+- record: "solved-conjectures:hedetniemis-conjecture"
+  statement: S6018
+  answer: same
+  on: "2026-12-24"
+
+- record: "solved-conjectures:taniyama-shimura-conjecture"
+  statement: S6183
+  answer: same
+  on: "2026-12-24"
+
+- record: "solved-conjectures:cameron-erdos-conjecture"
+  statement: S2159
+  answer: same
+  on: "2026-12-24"
+
+- record: "solved-conjectures:duffin-schaeffer-conjecture"
+  statement: S2923
+  answer: same
+  on: "2026-12-24"
+
+- record: "thousand-theorems:Q649469"
+  statement: S6183
+  answer: same
+  on: "2026-12-24"
+
+- record: "thousand-theorems:Q1046232"
+  statement: S410
+  answer: same
+  on: "2026-12-24"
+
+- record: "thousand-theorems:Q922012"
+  statement: S648
+  answer: same
+  on: "2026-12-24"
+
+- record: "thousand-theorems:Q2993308"
+  statement: S2159
+  answer: same
+  on: "2026-12-24"
+
+- record: "thousand-theorems:Q3527091"
+  statement: S5996
+  answer: same
+  on: "2026-12-24"

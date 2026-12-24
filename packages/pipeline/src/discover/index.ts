@@ -62,13 +62,32 @@ export interface DiscoverOptions {
 }
 
 /**
+ * Leaves out the pages that a reference work opened for results that are long proved. Many
+ * papers name those, none of them settles anything, and reading each one costs money.
+ */
+function withoutKnownResults(data: Dataset): Dataset {
+  const references = new Set(
+    data.sources.filter((row) => row.kind === 'reference').map((row) => row.id),
+  );
+  const known = new Set(
+    data.positions
+      .filter((row) => row.match_rule === 'A9' && references.has(row.source_id))
+      .map((row) => row.statement_id),
+  );
+  const problems = new Set(
+    data.statements.filter((row) => known.has(row.id)).map((row) => row.problem_id),
+  );
+  return { ...data, problems: data.problems.filter((row) => !problems.has(row.id)) };
+}
+
+/**
  * Reads what the feeds announced since the last run and keeps the papers that
  * concern a listed problem. A feed that fails is an alert and stops nothing.
  */
 export async function discover(options: DiscoverOptions): Promise<SourceReport[]> {
   const { data, state } = options;
   const now = options.now ?? (() => new Date());
-  const matcher = new Matcher(data);
+  const matcher = new Matcher(withoutKnownResults(data));
   const reports: SourceReport[] = [];
   for (const feed of options.feeds ?? FEEDS) {
     const { manifest } = feed;

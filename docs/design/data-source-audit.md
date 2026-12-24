@@ -443,6 +443,22 @@ Checked 2026-12-24.
 - **License:** none, so only titles, status words and links are stored.
 - **Trap:** the status is prose. It is read only when it opens with "Open", "Solved" or "Settled".
 
+## 1000+ theorems
+
+Checked 2026-12-24.
+
+- **What it is:** [1,200 theorems](https://1000-plus.github.io) from Wikipedia's list of theorems, one YAML file each, with a subject class and who proved it in which proof assistant.
+- **License:** the Unlicense (public domain).
+- **Traps:** several theorems share a name, and only the linked article tells them apart. The class `00` holds physics. An entry can be formalized in statement only, as Fermat's Last Theorem is.
+
+## Wikipedia's list of conjectures
+
+Checked 2026-12-24.
+
+- **What it is:** [one page](https://en.wikipedia.org/wiki/List_of_conjectures) with about 60 conjectures that were proved, with names and years, and 25 that were disproved.
+- **License:** CC BY-SA 4.0, which ours does not fit. Only facts are stored: names, people, years and links. `robots.txt` allows articles and forbids the API, so the article is read.
+- **Trap:** its lists of recent solutions name proofs that were announced weeks ago, some of them disputed or unchecked.
+
 ## Read, and not used
 
 For quantum information, computing theory and mathematical physics, checked 2026-12-24:

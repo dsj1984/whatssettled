@@ -168,7 +168,8 @@ export function overviewSentence(index: SiteIndex, statement: Statement): Rich {
   const own = (index.positionsByStatement.get(statement.id) ?? []).filter(
     (p) => p.derived_from_position === null,
   );
-  const verdict = { H10: 'settled', H14: 'claimed' }[status.headline_rule] ?? 'open';
+  const verdict =
+    { H10: 'settled', H16: 'settled', H14: 'claimed' }[status.headline_rule] ?? 'open';
   const independent = own.find((p) => verdictOf(p.value) === verdict) ?? own[0];
   if (!independent) return [status.headline_text];
   const source = must(index.sources, independent.source_id);

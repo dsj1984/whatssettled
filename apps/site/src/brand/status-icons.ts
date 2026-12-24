@@ -24,6 +24,7 @@ const GLYPHS = {
   differ: '<path d="M7.5 10h9M7.5 14h9M14 7l-4 10"/>',
   double: '<path d="M5.5 12.5l3 3L14 9M12 15l.5.5 6-6.5"/>',
   eye: '<path d="M5.5 12C7.1 9.3 9.3 8 12 8s4.9 1.3 6.5 4c-1.6 2.7-3.8 4-6.5 4s-4.9-1.3-6.5-4z"/><circle cx="12" cy="12" r="1.2"/>',
+  flag: '<path d="M8.5 17.5v-11h8l-2 3 2 3h-8"/>',
   gauge: '<path d="M6.5 15.5a5.6 5.6 0 1 1 11 0M12 15l2.6-4.2"/>',
   hall: '<path d="M6.5 10L12 6.8l5.5 3.2zM8.2 12v3.5M12 12v3.5M15.8 12v3.5M6.5 17.5h11"/>',
   hourglass: '<path d="M8.5 7h7M8.5 17h7M9.3 7c0 3 5.4 4.2 5.4 10M14.7 7c0 3-5.4 4.2-5.4 10"/>',
@@ -94,6 +95,7 @@ export function markSvg(mark: StatusMark, glyph: Glyph | undefined = PLAIN[mark]
 
 /** What each status and yes-or-no filter is about, by its slug. */
 const ABOUT: Record<string, Glyph> = {
+  settled: 'flag',
   conflicting: 'clash',
   disputed: 'alert',
   accepted: 'hall',

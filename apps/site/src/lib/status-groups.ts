@@ -7,10 +7,15 @@ export interface StatusGroup {
 }
 
 /**
- * One group per kind of evidence on record, strongest disagreement first. The
- * catalog keeps one bit for each in 32, so there is room for 32 groups.
+ * One group per kind of evidence on record. Settled comes first, and then the strongest
+ * disagreement. The catalog keeps one bit for each in 32, so there is no room for another.
  */
 export const STATUS_GROUPS: readonly StatusGroup[] = [
+  {
+    slug: 'settled',
+    name: 'Settled',
+    short: 'Settled',
+  },
   {
     slug: 'conflicting',
     name: 'Conflicting claims',
@@ -58,7 +63,7 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
   },
   {
     slug: 'settled-elsewhere',
-    name: 'Listed as settled elsewhere',
+    name: 'Listed as settled, and sources differ',
     short: 'Listed as settled',
   },
   {

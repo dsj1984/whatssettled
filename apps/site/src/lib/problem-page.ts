@@ -437,13 +437,14 @@ function unreachableSources(index: SiteIndex, statements: readonly Statement[]):
 /** Computer check, expert reading or acceptance on record, and no open objection. */
 const CHECKED = ['H1', 'H3', 'H4', 'H5', 'H6', 'H7'];
 /** A source lists it as settled, and we hold no claim. */
-const LISTED = 'H10';
+const LISTED = ['H10', 'H16'];
 
 /** Says "checked" only when that holds for every part in the column. */
 function claimedTitle(rules: string[]): string {
   if (rules.every((rule) => CHECKED.includes(rule))) return 'Claimed and checked';
-  if (rules.every((rule) => rule === LISTED)) return 'Listed as settled';
-  return rules.includes(LISTED) ? 'Claimed or listed as settled' : 'Claimed';
+  const isListed = (rule: string) => LISTED.includes(rule);
+  if (rules.every(isListed)) return 'Listed as settled';
+  return rules.some(isListed) ? 'Claimed or listed as settled' : 'Claimed';
 }
 
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {

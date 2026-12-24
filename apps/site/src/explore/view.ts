@@ -72,7 +72,10 @@ function facet(text: string, href: string, on: boolean, extra = '', kind = ''): 
 /** Leaves out what would show nothing, so the list is as short as it can be. */
 export function statusFacets(state: ExploreState, empty: ReadonlySet<string>): string {
   const shown = STATUS_GROUPS.filter((g) => g.slug === state.status || !empty.has(g.slug));
+  // The two answers most readers look for come before the shades between them.
+  const isMain = (slug: string) => slug === 'settled' || slug === 'open';
   return shown
+    .toSorted((a, b) => Number(isMain(b.slug)) - Number(isMain(a.slug)))
     .map((group) => {
       const on = state.status === group.slug;
       const href = hrefOf({ ...state, status: on ? null : group.slug, page: 1 });

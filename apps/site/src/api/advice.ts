@@ -42,6 +42,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   H13: 'open',
   H14: 'open',
   H15: 'paper',
+  H16: 'settled',
   E1: 'retracted',
   E3: 'reported',
   E4: 'reported',

@@ -21,6 +21,11 @@ interface StatusKind {
 
 /** What the build knows about each group in STATUS_GROUPS, by its slug. */
 export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
+  settled: {
+    mark: 'listed',
+    note: 'A source we name lists it as proved, disproved or solved, and none that we read differs',
+    rules: ['H16'],
+  },
   conflicting: { mark: 'problem', note: 'Two checked claims with opposite results', rules: ['H1'] },
   disputed: {
     mark: 'problem',
@@ -50,7 +55,11 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   'checked-by-its-authors': { mark: 'claimant', note: 'No outside check on record', rules: ['H7'] },
   'not-checked': { mark: 'claimant', note: 'The proof is public', rules: ['H8'] },
   'not-public': { mark: 'claimant', note: 'There is nothing to check yet', rules: ['H9'] },
-  'settled-elsewhere': { mark: 'listed', note: 'We hold no proof record', rules: ['H10'] },
+  'settled-elsewhere': {
+    mark: 'listed',
+    note: 'Another source still says open, and we hold no proof record',
+    rules: ['H10'],
+  },
   open: {
     mark: 'none',
     note: 'No live claim of a full proof',

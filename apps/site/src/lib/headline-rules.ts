@@ -42,9 +42,14 @@ export const HEADLINE_TABLE = [
   },
   { rule: 'H9', say: 'A proof is claimed, but it is not public.', when: 'Nothing to check' },
   {
+    rule: 'H16',
+    say: 'Settled, according to (source).',
+    when: 'A source says so, and no source that we read says otherwise. We have no claim on file',
+  },
+  {
     rule: 'H10',
     say: 'Listed as settled by (source). We hold no proof record.',
-    when: 'A registry says so, and we have no claim on file',
+    when: 'A source says so, another one differs, and we have no claim on file',
   },
   { rule: 'H11', say: 'Open. An earlier claim was (withdrawn or refuted).', when: 'No live claim' },
   {

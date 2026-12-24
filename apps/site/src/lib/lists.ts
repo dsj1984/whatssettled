@@ -58,11 +58,27 @@ export function buildRow(index: SiteIndex, problem: Problem): Row {
 /** Numbers inside a title count as numbers, so 9 comes before 10. */
 const byTitle = new Intl.Collator('en', { numeric: true });
 
-/** The order "Suggested": featured problems, then explained ones, then those with a question, then by title. */
+/** A list short enough that everything on it is well known. */
+const WELL_KNOWN = 'solved-conjectures';
+
+function isWellKnown(index: SiteIndex, problem: Problem): boolean {
+  const statements = index.statementsByProblem.get(problem.id) ?? [];
+  return statements.some((s) =>
+    (index.positionsByStatement.get(s.id) ?? []).some((p) => p.source_id === WELL_KNOWN),
+  );
+}
+
+/**
+ * The order "Suggested": featured problems, then explained ones, then famous conjectures
+ * that are settled, then those with a question, then by title.
+ */
 export const activeProblems = perIndex((index): Problem[] => {
-  const rank = (p: Problem) =>
-    p.featured_rank ??
-    Number.MAX_SAFE_INTEGER - (explanationOf(index, p.id) ? 2 : questionOf(index, p.id) ? 1 : 0);
+  const interest = (p: Problem) => {
+    if (explanationOf(index, p.id)) return 3;
+    if (isWellKnown(index, p)) return 2;
+    return questionOf(index, p.id) ? 1 : 0;
+  };
+  const rank = (p: Problem) => p.featured_rank ?? Number.MAX_SAFE_INTEGER - interest(p);
   return index.data.problems
     .filter((p) => p.lifecycle === 'active')
     .map((problem) => ({ problem, rank: rank(problem) }))
