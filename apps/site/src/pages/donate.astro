@@ -1,0 +1,31 @@
+---
+import ContactEmail from '../components/ContactEmail.astro';
+import Page from '../layouts/Page.astro';
+import { DONATE_URL } from '../lib/links.ts';
+---
+<Page title="Donate | What’s Settled" description="How to support What’s Settled, and what donations pay for.">
+  <section class="prose">
+    <h1>Donate</h1>
+    <p class="ask">What’s Settled is free to read and reuse. Donations help pay to run it.</p>
+    <p><a class="btn" href={DONATE_URL}>Donate with Stripe</a></p>
+    <p>
+      You choose the amount on Stripe’s page. Stripe handles the payment, so your card number never
+      reaches this site.
+    </p>
+    <h2>What it pays for</h2>
+    <ul>
+      <li>Writing plain-language explanations, which costs about $0.15 each in AI use</li>
+      <li>Hosting, which costs more as problems and readers are added</li>
+    </ul>
+    <h2>What it does not change</h2>
+    <p>
+      A donation has no effect on what a page says, which problems are listed or how a claim is
+      described. Those follow the <a href="/how-it-works">same rules</a> for everyone.
+    </p>
+    <h2>Who receives it</h2>
+    <p>
+      Donations go to Area Code Technologies, which runs this site. They are not tax-deductible. For
+      questions or a refund, write to <ContactEmail />.
+    </p>
+  </section>
+</Page>

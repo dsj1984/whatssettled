@@ -25,6 +25,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/sources` | What we read, when, and under which license |
 | `/api` | How to use the data from a program |
 | `/about` | Who runs the site |
+| `/donate` | What donations pay for, and a link to pay on Stripe |
 
 Lists hold 50 entries. Later pages add a number: `/browse/status/open/2`. A field or
 reason with no entries has no page. A status always has one. A field includes the
