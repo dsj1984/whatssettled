@@ -56,6 +56,13 @@ describe('readMessage', () => {
     expect(usd('a-model-we-do-not-know')).toBe(usd('claude-opus-5-6'));
   });
 
+  it('counts the surcharge for work kept in the US', () => {
+    const usage = { input_tokens: 10, output_tokens: 20, inference_geo: 'us' };
+    const reply = readMessage(message({ usage: usage as Anthropic.Usage }));
+    expect(reply.usd).toBeCloseTo(0.000242, 9);
+    expect(reply.region).toBe('us');
+  });
+
   it('copes with an empty or broken reply', () => {
     expect(readMessage(message({ content: [] })).reason).toBe('the reply was not JSON');
   });
