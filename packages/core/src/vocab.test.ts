@@ -10,8 +10,10 @@ describe('vocabulary', () => {
     expect(isClaimEffect('formal', 'repeats')).toBe(false);
   });
 
-  it('refuses a tier that has no words yet, instead of accepting anything', () => {
-    expect(() => vocabularyFor('interpretive')).toThrow('interpretive');
+  it('has no word for right or wrong about a view, or for safe about a scheme', () => {
+    expect(vocabularyFor('interpretive').positions).toEqual(['argued']);
+    expect(isPositionValue('security', 'safe')).toBe(false);
+    expect(isPositionValue('security', 'proved')).toBe(false);
   });
 });
 

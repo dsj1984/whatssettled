@@ -1,3 +1,4 @@
+import { TIERS } from '@whatssettled/core';
 import { z } from 'zod';
 
 /**
@@ -100,13 +101,13 @@ const common = z.strictObject({
   staleAfterHours: z.int().positive(),
   /** The source this one copies from, or null. */
   upstream: z.string().nullable(),
+  tiers: z.array(z.enum(TIERS)).min(1),
   /**
    * `papers`: every record is a paper that others tested, and gets a page. The
    * record's ID is the DOI, or another lasting ID for a paper that has none, and it
    * makes one claim. Papers with the same ID share a page and that claim.
    */
   pages: z.enum(['papers']).nullable().default(null),
-  tiers: z.array(z.enum(['formal', 'computational', 'empirical', 'interpretive'])).min(1),
   license: z.strictObject({
     spdx: z.string().nullable(),
     note: z.string().nullable(),

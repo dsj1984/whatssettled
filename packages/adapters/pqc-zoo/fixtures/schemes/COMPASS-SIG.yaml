@@ -1,0 +1,23 @@
+name: COMPASS-SIG
+website: https://www.niccs.org.cn/niccs/Round1Additional/pc/content/content_2101561076912574464.html
+category: Lattices
+versions:
+  - version: Round 1
+    date: "2026-09-20"
+    programmes:
+      china-ngcc: round-1
+    parametersets:
+      - name: COMPASS-SIG-128
+      - name: COMPASS-SIG-256
+        implementation: Note left out <a href="https://ngcc.dev/reports/sign-06.html#sign-06-6-the-shake-wrapper-compresses-the-message-representative-input-to-256-bits">link</a>
+      - name: COMPASS-SIG-384
+        implementation:
+          Note left out <a href="https://ngcc.dev/reports/sign-06.html#sign-06-2-the-implementation-expands-the-entire-key-pair-from-a-256-bit-root">link</a> <a href="https://ngcc.dev/reports/sign-06.html#sign-06-1-the-implemented-message-representative-caps-forgery-security-at-256-bits">link</a>
+          <a href="https://ngcc.dev/reports/sign-06.html#sign-06-6-the-shake-wrapper-compresses-the-message-representative-input-to-256-bits">link</a> <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/7IKAN5MO7PADYUNOO6PUQNQP6VP7YW7C/">link</a>
+          <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/5GFCMSYVGVAEWZQAYUR6QFMGBFDYQ6MT/">link</a>
+      - name: COMPASS-SIG-512
+        implementation:
+          Note left out <a href="https://ngcc.dev/reports/sign-06.html#sign-06-2-the-implementation-expands-the-entire-key-pair-from-a-256-bit-root">link</a> <a href="https://ngcc.dev/reports/sign-06.html#sign-06-1-the-implemented-message-representative-caps-forgery-security-at-256-bits">link</a>
+          <a href="https://ngcc.dev/reports/sign-06.html#sign-06-6-the-shake-wrapper-compresses-the-message-representative-input-to-256-bits">link</a> <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/7IKAN5MO7PADYUNOO6PUQNQP6VP7YW7C/">link</a>
+          <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/5GFCMSYVGVAEWZQAYUR6QFMGBFDYQ6MT/">link</a>
+    findings_url: https://ngcc.dev/reports/sign-06.html

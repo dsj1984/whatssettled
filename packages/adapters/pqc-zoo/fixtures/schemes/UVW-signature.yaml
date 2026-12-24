@@ -1,0 +1,17 @@
+name: UVW signature
+website: https://www.niccs.org.cn/niccs/Round1Additional/pc/content/content_2101561105735831552.html
+category: Code-based
+versions:
+  - version: Round 1
+    date: "2026-09-20"
+    programmes:
+      china-ngcc: round-1
+    parametersets:
+      - name: UVW-128
+        broken: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/SDUWEI2UT7BAEIDNVKTSMJF3YYJXUDFQ/">link</a>
+      - name: UVW-256
+        broken: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/SDUWEI2UT7BAEIDNVKTSMJF3YYJXUDFQ/">link</a> <a href="https://ngcc.dev/reports/sign-32.html#sign-32-3-pair-correlated-signatures-recover-an-equivalent-uvw-128-or-uvw-256-signing-key">link</a>
+      - name: UVW-512
+        warning: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/SDUWEI2UT7BAEIDNVKTSMJF3YYJXUDFQ/">link</a> <a href="https://ngcc.dev/reports/sign-32.html#sign-32-3-pair-correlated-signatures-recover-an-equivalent-uvw-128-or-uvw-256-signing-key">link</a>
+    findings_url: https://ngcc.dev/reports/sign-32.html
+    implementation: Note left out <a href="https://ngcc.dev/reports/sign-32.html#sign-32-1-every-signature-is-accepted">link</a>

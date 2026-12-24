@@ -451,6 +451,7 @@ const FIELDS: Readonly<
 
 /** Subjects that OpenAlex does not have, by their ID. Add one only when nothing above fits. */
 const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
+  cryptography: { name: 'Cryptography', tier: 'security' },
   'verified-software': { name: 'Verified software', tier: 'formal' },
 };
 

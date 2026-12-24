@@ -47,6 +47,11 @@ losing a match that an identifier proves.
 Claude labeled the pairs, and no mathematician has checked the labels. When a wrong
 match is reported, add the pair.
 
+`fixtures/golden-pages/` holds pairs of entries for fields whose pages open from
+lists. In cryptography 85 pairs are about one scheme, which is every scheme that two
+sources had on 2026-12-24. In archaeology there are 100. Look-alikes, such as a
+signature and a key exchange with one name, must stay apart. Claude labeled these too.
+
 What happens over time, such as a rename, a copy that falls behind or an answer from
 the queue, is tested in `resolve.test.ts` with small invented entries.
 
