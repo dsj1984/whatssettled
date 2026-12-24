@@ -412,6 +412,7 @@ export function buildStates(): Dataset {
 
   addFindings(b);
   addListed(b);
+  addResults(b);
   return b.build();
 }
 
@@ -561,5 +562,70 @@ function addListed(b: DatasetBuilder): void {
     if (left && right) {
       b.disagreement('position_conflict', `S${number}`, left, right, '2026-12-23');
     }
+  });
+}
+
+/** Invented scores and papers, one for each headline that a computed result can have. */
+function addResults(b: DatasetBuilder): void {
+  b.field('computer-science', 'Computer science', null, null, 'computational');
+  const check = (by: string, result: Repeat['result'], more: Partial<Repeat> = {}): Repeat => ({
+    repeat: 'reproduced',
+    by,
+    title: `A run by ${by}`,
+    result,
+    shares_authors: false,
+    ...more,
+  });
+  const results: { name: string; repeats: Repeat[]; checks?: Check[] }[] = [
+    {
+      name: 'in a paper that was retracted',
+      repeats: [],
+      checks: [['retracted', 'retracted', 'example-journal', `${EXAMPLE}/taken-back`, null]],
+    },
+    {
+      name: 'with checks that differ',
+      repeats: [check('Test lab one', 'passed'), check('Test lab two', 'failed')],
+    },
+    {
+      name: 'that came out lower',
+      repeats: [check('Test lab three', 'failed', { got: 'Scored 61.2%. Reported: 70.3%.' })],
+    },
+    {
+      name: 'that others rebuilt',
+      repeats: [check('Moreau (2021)', 'passed', { repeat: 'replicated' })],
+    },
+    { name: 'that others ran again', repeats: [check('A review committee', 'passed')] },
+    { name: 'that came out in part', repeats: [check('Tanaka (2021)', 'partial')] },
+    {
+      name: 'checked by its own lab',
+      repeats: [check('Results lab again', 'passed', { shares_authors: true })],
+    },
+    { name: 'that nobody checked', repeats: [] },
+  ];
+  b.actor('results-lab', 'Results lab', 'organization');
+  results.forEach(({ name, repeats, checks = [] }, i) => {
+    const number = 960 + i;
+    b.problem({
+      id: `P${number}`,
+      title: `Example: a result ${name}`,
+      fields: ['computer-science'],
+      statements: [
+        { id: `S${number}`, label: 'The result', finding: `A program scores high, ${name}.` },
+      ],
+    });
+    b.claim({
+      id: `C${number}`,
+      title: `A result ${name}`,
+      by: 'results-lab',
+      on: '2026-02-03',
+      url: `${EXAMPLE}/${number}`,
+      about: [{ statement: `S${number}`, effect: 'reports' }],
+      evidence: repeats.map((repeat, n) => ({
+        kind: 'computation',
+        url: `${EXAMPLE}/${number}/run-${n + 1}`,
+        repeat,
+      })),
+      checks,
+    });
   });
 }

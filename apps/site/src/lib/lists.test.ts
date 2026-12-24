@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { MAX_LIST_PAGES } from '../explore/state.ts';
-import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE, LISTED_HEADLINE_TABLE } from './headline-rules.ts';
+import { ALL_HEADLINES } from './headline-rules.ts';
 import {
   activeProblems,
   buildRow,
@@ -34,9 +34,7 @@ describe('browse groups', () => {
   });
 
   it('cover each headline rule exactly once', () => {
-    const rules = [...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...LISTED_HEADLINE_TABLE].map(
-      (r) => r.rule,
-    );
+    const rules = ALL_HEADLINES.map((r) => r.rule);
     expect(STATUS_GROUPS.flatMap((g) => kindOf(g).rules).sort()).toEqual([...rules].sort());
     expect(Object.keys(STATUS_KINDS)).toEqual(STATUS_GROUPS.map(({ slug }) => slug));
     // The catalog keeps them as the bits of a 32-bit number.
@@ -54,7 +52,7 @@ describe('browse groups', () => {
     const [all, first] = fieldGroups(states);
     expect(all).toMatchObject({ name: 'Mathematics' });
     const others = fieldGroups(states).filter(({ name }) =>
-      ['Psychology', 'Physics and astronomy', 'Medicine'].includes(name),
+      ['Psychology', 'Physics and astronomy', 'Medicine', 'Computer science'].includes(name),
     );
     const every = [all, ...others].flatMap((group) => group?.problems ?? []);
     expect(new Set(every)).toEqual(new Set(activeProblems(states)));
@@ -102,17 +100,14 @@ describe('the published headline table', () => {
         .replaceAll('§', '.+')}`,
     );
 
-  it.each([...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...LISTED_HEADLINE_TABLE])(
-    '$rule reads as the rule writes it',
-    ({ rule, say }) => {
-      const headlines = states.data.statement_status.filter((s) => s.headline_rule === rule);
-      expect(headlines.length).toBeGreaterThan(0);
-      for (const { headline_text } of headlines) {
-        const text = headline_text
-          .replace('A disproof', 'A proof')
-          .replace('No passed check', 'No check');
-        expect(text).toMatch(pattern(say));
-      }
-    },
-  );
+  it.each(ALL_HEADLINES)('$rule reads as the rule writes it', ({ rule, say }) => {
+    const headlines = states.data.statement_status.filter((s) => s.headline_rule === rule);
+    expect(headlines.length).toBeGreaterThan(0);
+    for (const { headline_text } of headlines) {
+      const text = headline_text
+        .replace('A disproof', 'A proof')
+        .replace('No passed check', 'No check');
+      expect(text).toMatch(pattern(say));
+    }
+  });
 });

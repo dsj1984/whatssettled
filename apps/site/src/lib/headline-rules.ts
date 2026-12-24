@@ -145,3 +145,51 @@ export const LISTED_HEADLINE_TABLE = [
     when: 'No list has confirmed it',
   },
 ] as const;
+
+/** The second table of SPEC 4.11, for results that come out of code, a test or a calculation. */
+export const COMPUTED_HEADLINE_TABLE = [
+  {
+    rule: 'C1',
+    say: 'The paper behind this has been retracted.',
+    when: 'The publisher or Retraction Watch lists a retraction',
+  },
+  {
+    rule: 'C2',
+    say: 'Reported. Outside checks had different results.',
+    when: 'Checks by other people do not agree',
+  },
+  {
+    rule: 'C3',
+    say: 'Reported, but an outside check did not get the same result.',
+    when: 'Every check by other people came out another way',
+  },
+  {
+    rule: 'C4',
+    say: 'Reported, and an independent attempt got the same result.',
+    when: 'Other people got there with code or methods of their own',
+  },
+  {
+    rule: 'C5',
+    say: 'Reported, and somebody else ran the same thing and got the same result.',
+    when: 'Other people used the same code, test or steps',
+  },
+  {
+    rule: 'C6',
+    say: 'Reported, and an outside check got only part of the result.',
+    when: 'Some of it came out the same, and some did not',
+  },
+  {
+    rule: 'C7',
+    say: 'Reported. The only checks we know of are by the people who reported it.',
+    when: 'Nobody else has a check on record',
+  },
+  { rule: 'C8', say: 'Reported. We know of no outside check.', when: 'Nothing found' },
+] as const;
+
+/** Every rule there is. A new table joins here, and the API and the tests follow. */
+export const ALL_HEADLINES = [
+  ...HEADLINE_TABLE,
+  ...LISTED_HEADLINE_TABLE,
+  ...FINDING_HEADLINE_TABLE,
+  ...COMPUTED_HEADLINE_TABLE,
+];

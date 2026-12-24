@@ -1,4 +1,5 @@
 export * from './changes.ts';
+export * from './computational-headline.ts';
 export * from './dimensions.ts';
 export * from './discrepancy.ts';
 export * from './empirical-headline.ts';

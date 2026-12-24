@@ -44,7 +44,7 @@ const stamp = {
 };
 
 export const headline = z
-  .strictObject({ rule: z.string().regex(/^[EH]\d+$/), text })
+  .strictObject({ rule: z.string().regex(/^[CEH]\d+$/), text })
   .describe('What the evidence adds up to. The rules are at https://whatssettled.com/how-it-works');
 
 export const positionOut = z

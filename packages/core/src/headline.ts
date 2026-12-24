@@ -1,3 +1,4 @@
+import { computationalHeadline } from './computational-headline.ts';
 import { DIMENSION_NAMES } from './dimensions.ts';
 import { empiricalHeadline } from './empirical-headline.ts';
 import { CHECKS } from './evaluate-claim.ts';
@@ -38,7 +39,7 @@ export interface Listed {
 }
 
 export interface Headline {
-  readonly rule: `H${number}` | `E${number}`;
+  readonly rule: `H${number}` | `E${number}` | `C${number}`;
   readonly text: string;
   readonly best_claim: StatementClaim | null;
 }
@@ -196,6 +197,7 @@ export function settledInPapers(
 /** The rule table for each tier. A new tier needs its own before its first field. */
 const RULES: Partial<Record<Tier, (input: HeadlineInput) => Headline>> = {
   formal: formalHeadline,
+  computational: computationalHeadline,
   empirical: empiricalHeadline,
 };
 

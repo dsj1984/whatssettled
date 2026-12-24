@@ -497,7 +497,10 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   });
 
   const credits = new Set<string>();
-  for (const s of details) for (const p of s.positions) credits.add(p.source);
+  for (const p of statements.flatMap((s) => currentPositions(index, s.id))) {
+    credits.add(must(index.sources, p.source_id).name);
+    credits.add(speakerName(index, p));
+  }
   for (const claim of claims.values()) {
     for (const a of index.assertionsByClaim.get(claim.id) ?? []) {
       credits.add(actorName(index, a.actor_id));

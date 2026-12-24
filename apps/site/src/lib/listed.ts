@@ -22,7 +22,7 @@ export interface Listed {
   /** The status group, by its slug. */
   status: string;
   headline: string;
-  says: { text: string; url: string | null; source: string } | null;
+  says: { text: string; url: string | null; source: string | null } | null;
   lines: ListedLine[];
   facts: StatementFact[];
   papers: { title: string; by: string | null; url: string }[];
@@ -42,8 +42,12 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
 
 export function isListed(index: SiteIndex, problem: Problem): boolean {
   const [field] = index.fieldsByProblem.get(problem.id) ?? [];
-  if (!field || must(index.fields, field.field_id).tier === 'formal') return false;
+  const tier = field && must(index.fields, field.field_id).tier;
+  if (!tier || tier === 'formal') return false;
   const statements = index.statementsByProblem.get(problem.id) ?? [];
+  // A computed result with a claim shows who checked it, which says more than a list does.
+  const hasOwnPage = statements.some(({ id }) => index.claimLinksByStatement.has(id));
+  if (tier === 'computational' && hasOwnPage) return false;
   return statements.some(({ id }) => index.positionsByStatement.has(id));
 }
 
@@ -64,7 +68,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
         ? {
             text: wording.body,
             url: typeof url === 'string' ? url : null,
-            source: source?.name ?? 'the source',
+            source: source?.name ?? null,
           }
         : null,
     lines: currentPositions(index, statement.id).map((position) => ({

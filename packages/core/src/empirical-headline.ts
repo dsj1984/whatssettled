@@ -4,8 +4,8 @@ import { listedHeadline } from './listed-headline.ts';
 import type { VectorEntry } from './records.ts';
 import type { StatementClaim } from './statement-claims.ts';
 
-/** What the studies on record add up to, leaving out those that share an author with the paper. */
-function outsideResults(entries: readonly VectorEntry[]): Set<string> {
+/** What the studies on record add up to, leaving out those by the people behind the claim. */
+export function outsideResults(entries: readonly VectorEntry[]): Set<string> {
   return new Set(entries.filter((entry) => !entry.by_claimant).map((entry) => entry.value));
 }
 
