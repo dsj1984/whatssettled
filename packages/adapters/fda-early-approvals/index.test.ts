@@ -10,7 +10,7 @@ const body = readFileSync(path.join(import.meta.dirname, 'fixtures/lists.json'),
 const itemOf = (pages: unknown) => ({
   name: 'lists.json',
   url: adapter.manifest.homeUrl,
-  body: typeof pages === 'string' ? pages : JSON.stringify(pages),
+  body: typeof pages === 'string' ? pages : JSON.stringify({ lists: pages, products: [] }),
   context: {},
 });
 
@@ -35,14 +35,20 @@ describe('fda-early-approvals', () => {
     const asked: string[] = [];
     const get = async (url: string) => {
       asked.push(url);
-      return { status: 200, body: '<p></p>', etag: null };
+      const isList = !url.startsWith('https://api.fda.gov/');
+      const page = asked.length === 1 ? table(["New's (new)", 'For a cancer', '1/2/2024', '']) : '';
+      return { status: 200, body: isList ? page : '{"results":[]}', etag: null };
     };
     const items = [];
     for await (const item of adapter.fetch({ http: { get }, repoRoot: '', known: () => [] })) {
       items.push(item);
     }
     expect(items).toHaveLength(1);
-    expect(asked).toEqual(Object.values(LISTS).map(({ url }) => url));
+    const lists = Object.values(LISTS).map(({ url }) => url);
+    expect(asked.slice(0, lists.length)).toEqual(lists);
+    expect(asked.slice(lists.length)).toEqual([
+      'https://api.fda.gov/drug/drugsfda.json?search=products.brand_name%3A%28%22NEWS%22%29&limit=1000',
+    ]);
   });
 
   it('says what became of an approval, in the words of the FDA', () => {
@@ -58,6 +64,7 @@ describe('fda-early-approvals', () => {
       { name: 'Early approval', value: '2020-06-15' },
       { name: 'Withdrawn', value: '2026-09-30' },
       { name: 'Reason', value: 'The list does not give one' },
+      { name: 'Brand still sold in the US', value: expect.any(String) },
     ]);
     expect(byId('leqembi-2023-01-06').facts.positions[0]?.value).toBe('benefit_verified');
     expect(byId('folotyn-2009-09-24').facts).toMatchObject({
@@ -99,6 +106,27 @@ describe('fda-early-approvals', () => {
       decided_on: '2026-03-04',
       trials_due: null,
     });
+  });
+
+  it('says at the top when a brand is no longer sold', () => {
+    const lists = {
+      'cancer-ongoing': table(
+        ['Gone (gone)', 'For a cancer', '1/2/2024', ''],
+        ['Half (half)', 'For a cancer', '1/2/2024', ''],
+        ['Other (other)', 'For a cancer', '1/2/2024', ''],
+      ),
+    };
+    const products = [
+      { brand_name: 'GONE', marketing_status: 'Discontinued' },
+      { brand_name: 'HALF', marketing_status: 'Discontinued' },
+      { brand_name: 'HALF', marketing_status: 'Prescription' },
+    ];
+    const [gone, half, other] = readItem(adapter, itemOf(JSON.stringify({ lists, products })));
+    expect([gone, half, other].map((each) => each?.fields.sold)).toEqual([false, true, null]);
+    if (!gone || !half) throw new Error('No records');
+    const bodyOf = (record: typeof gone) => emitFacts(adapter, record).statements[0]?.body;
+    expect(bodyOf(gone)).toMatch(/now lists the brand as discontinued\.$/);
+    expect(bodyOf(half)).not.toContain('discontinued');
   });
 
   it('stops when a table has other columns', () => {

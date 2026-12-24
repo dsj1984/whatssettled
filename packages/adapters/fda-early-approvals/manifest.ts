@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'fda-early-approvals',
-  name: 'FDA accelerated approvals',
+  name: 'FDA',
   homeUrl: 'https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program',
   role: 'registry',
   kind: 'file',
@@ -34,5 +34,6 @@ export const manifest = defineManifest({
     'group',
     'list',
     'trials_due',
+    'sold',
   ],
 });

@@ -24,6 +24,8 @@ const fieldsSchema = z.object({
   decided_on: z.iso.date().nullable(),
   /** When the last of the required trials was to end, by the first plan. */
   trials_due: z.iso.date().nullable(),
+  /** Whether the brand is sold in the United States. Null for a brand that is not on the list. */
+  sold: z.boolean().nullable(),
 });
 type Fields = z.output<typeof fieldsSchema>;
 
@@ -51,7 +53,8 @@ function dateIn(cell: string): string | null {
   return z.iso.date().safeParse(date).success ? date : null;
 }
 
-interface Row extends Fields {
+type Listed = Omit<Fields, 'sold'>;
+interface Row extends Listed {
   readonly url: string;
 }
 
@@ -70,7 +73,7 @@ function rowsOf(list: string, html: string): Row[] {
     const [drug = '', indication = '', approved = ''] = cells;
     const last = dateIn(cells.at(-1) ?? '');
     const isOngoing = page.word === 'Ongoing';
-    const fields = fieldsSchema.parse({
+    const fields = fieldsSchema.omit({ sold: true }).parse({
       drug,
       indication,
       approved_on: dateIn(approved),
@@ -108,14 +111,16 @@ const sameWords = (text: string) => slugify(text.replace(/[^\p{L}\p{N}]+/gu, ' '
  * a correction of the text, which is likely when a list changes, does not make a new page.
  */
 function parseLists(item: RawItem): ParsedRecord[] {
-  const pages = z.record(z.string(), z.string()).parse(JSON.parse(item.body));
-  const rows = Object.entries(pages).flatMap(([list, html]) => rowsOf(list, html));
+  const { lists, products } = bodySchema.parse(JSON.parse(item.body));
+  const rows = Object.entries(lists).flatMap(([list, html]) => rowsOf(list, html));
   const brand = (row: Row) => slugify(row.drug.replace(/\(.*$/, ''));
+  const soldOf = salesOf(products);
   return [...groupBy(rows, (row) => `${brand(row)}-${row.approved_on}`)].flatMap(
     ([id, sameDay]) => {
       const uses = groupBy(sameDay, (row) => sameWords(row.indication));
       return [...uses].map(([use, same]) => {
-        const { url, ...fields } = joinRows(same);
+        const { url, ...listed } = joinRows(same);
+        const fields: Fields = { ...listed, sold: soldOf.get(brandOf(listed.drug)) ?? null };
         return {
           native_id: uses.size === 1 ? id : `${id}-${shortHash(use)}`,
           url,
@@ -127,10 +132,43 @@ function parseLists(item: RawItem): ParsedRecord[] {
   );
 }
 
+/** The FDA's list of products, which says what became of each brand. */
+const PRODUCTS = 'https://api.fda.gov/drug/drugsfda.json';
+const BRANDS_PER_REQUEST = 50;
+
+const productSchema = z.object({ brand_name: z.string(), marketing_status: z.string() });
+type Product = z.output<typeof productSchema>;
+const answerSchema = z.object({
+  results: z.array(z.object({ products: z.array(productSchema).default([]) })),
+});
+const bodySchema = z.object({
+  lists: z.record(z.string(), z.string()),
+  products: z.array(productSchema),
+});
+
+/** "Fluad (influenza vaccine)" is sold as FLUAD. Signs that a search gives a meaning are left out. */
+function brandOf(drug: string): string {
+  const name = drug.replace(/[(;].*$/, '');
+  return name
+    .replace(/[^\p{L}\p{N} -]/gu, '')
+    .trim()
+    .toUpperCase();
+}
+
+/** A brand is off sale when the FDA lists all its strengths and forms as discontinued. */
+function salesOf(products: readonly Product[]): Map<string, boolean> {
+  const sold = new Map<string, boolean>();
+  for (const { brand_name, marketing_status } of products) {
+    const brand = brandOf(brand_name);
+    sold.set(brand, (sold.get(brand) ?? false) || marketing_status !== 'Discontinued');
+  }
+  return sold;
+}
+
 const LONGEST_USE = 80;
 
 /** The start of the FDA's text about the use, as it is. A shorter form could change its meaning. */
-function titleOf({ drug, indication, approved_on }: Fields): string {
+function titleOf({ drug, indication, approved_on }: Listed): string {
   const cut = indication.slice(0, LONGEST_USE + 1).replace(/[\s,;:(]+\S*$/, '');
   const use = indication.length <= LONGEST_USE ? indication.replace(/\.$/, '') : `${cut}…`;
   return `${drug}, approved early in ${approved_on.slice(0, 4)}: “${use}”`;
@@ -139,26 +177,54 @@ function titleOf({ drug, indication, approved_on }: Fields): string {
 async function* fetchLists(http: HttpClient): AsyncIterable<RawItem> {
   const pages: Record<string, string> = {};
   for (const [list, { url }] of Object.entries(LISTS)) pages[list] = (await http.get(url)).body;
+  const drugs = Object.entries(pages).flatMap(([list, html]) => rowsOf(list, html));
+  const brands = [...new Set(drugs.map(({ drug }) => brandOf(drug)))].filter(Boolean).sort();
+  const products: Product[] = [];
+  for (let i = 0; i < brands.length; i += BRANDS_PER_REQUEST) {
+    const names = brands.slice(i, i + BRANDS_PER_REQUEST).map((name) => `"${name}"`);
+    const query = new URLSearchParams({
+      search: `products.brand_name:(${names.join(' ')})`,
+      limit: '1000',
+    });
+    const { results } = answerSchema.parse(
+      JSON.parse((await http.get(`${PRODUCTS}?${query}`)).body),
+    );
+    products.push(...results.flatMap((each) => each.products));
+  }
   // Together, because one approval can be on two lists.
-  yield { name: 'lists.json', url: manifest.homeUrl, body: JSON.stringify(pages), context: {} };
+  const body = JSON.stringify({ lists: pages, products });
+  yield { name: 'lists.json', url: manifest.homeUrl, body, context: {} };
 }
 
-function factsOf({ decided_on, trials_due, list }: Fields): { name: string; value: string }[] {
+const SOLD = {
+  yes: 'Yes, by the FDA’s list of products',
+  no: 'No. The FDA lists the brand as discontinued. Others may sell the same drug',
+  unknown: 'Not known. The brand is not on the FDA’s list of products',
+} as const;
+
+function factsOf({
+  decided_on,
+  trials_due,
+  list,
+  sold,
+}: Fields): { name: string; value: string }[] {
   const decided = decided_on ?? 'Date not given';
+  const sale = {
+    name: 'Brand still sold in the US',
+    value: SOLD[sold === null ? 'unknown' : sold ? 'yes' : 'no'],
+  };
   if (list === 'Withdrawn') {
     return [
       { name: 'Withdrawn', value: decided },
       { name: 'Reason', value: 'The list does not give one' },
+      sale,
     ];
   }
-  const dates =
-    list === 'Verified Clinical Benefit'
-      ? [{ name: 'Full approval', value: decided }]
-      : trials_due
-        ? [{ name: 'Planned end of the required trials', value: trials_due }]
-        : [];
-  // A maker can stop selling a drug, and the lists keep it.
-  return [...dates, { name: 'Still on sale', value: 'The list does not say' }];
+  if (list === 'Verified Clinical Benefit')
+    return [{ name: 'Full approval', value: decided }, sale];
+  return trials_due
+    ? [{ name: 'Planned end of the required trials', value: trials_due }, sale]
+    : [sale];
 }
 
 export const adapter = defineAdapter({
@@ -172,7 +238,9 @@ export const adapter = defineAdapter({
   emit(record): FactsInput {
     const fields = fieldsSchema.parse(record.fields);
     const { drug, indication, approved_on, decided_on, group, list } = fields;
-    const body = `The FDA approved ${drug} early for this use: “${indication}”`;
+    // First on the page, because the other words read as if one could still get the drug.
+    const gone = fields.sold === false ? ' The FDA now lists the brand as discontinued.' : '';
+    const body = `The FDA approved ${drug} early for this use: “${indication}”${gone}`;
     return {
       page: {
         key: `${manifest.id}:${record.native_id}`,
@@ -212,7 +280,7 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) =>
-    Object.entries(JSON.parse(item.body) as Record<string, string>).map(([list, html]) => ({
+    Object.entries(bodySchema.parse(JSON.parse(item.body)).lists).map(([list, html]) => ({
       list,
       rows: firstTable(html).length,
     })),

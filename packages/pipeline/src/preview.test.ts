@@ -11,8 +11,9 @@ import { resolve } from './resolve/index.ts';
 
 const REPO_ROOT = path.resolve(import.meta.dirname, '../../..');
 const ID = 'fda-early-approvals';
-const pages: Record<string, string> = JSON.parse(
-  readFileSync(path.join(REPO_ROOT, `packages/adapters/${ID}/fixtures/lists.json`), 'utf8'),
+const body = readFileSync(
+  path.join(REPO_ROOT, `packages/adapters/${ID}/fixtures/lists.json`),
+  'utf8',
 );
 // In shadow whatever the manifest says, so that the test outlives the day it goes live.
 const adapters = (await loadAdapters(REPO_ROOT))
@@ -23,7 +24,7 @@ const adapters = (await loadAdapters(REPO_ROOT))
       yield {
         name: 'lists.json',
         url: 'https://example.org',
-        body: JSON.stringify(pages),
+        body,
         context: {},
       };
     },
