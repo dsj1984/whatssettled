@@ -20,6 +20,21 @@ export function pricedAs(name: string | undefined): ModelName {
 /** The most a calendar month (UTC) may cost. The provider console has the same limit. */
 export const MONTHLY_CAP_USD = 10;
 
+/**
+ * Extra for one-line questions, by month. The owner approved up to $80, once, on
+ * 2026-12-24 for the first round. The $8 spent before it came out of the usual cap.
+ */
+const EXTRA_FOR_QUESTIONS_USD: Readonly<Record<string, number>> = { '2026-12': 77 };
+
+/** The most that questions and explanations together may cost before questions stop. */
+export function questionCapUsd(now: Date): number {
+  return MONTHLY_CAP_USD + (EXTRA_FOR_QUESTIONS_USD[monthOf(now)] ?? 0);
+}
+
+function monthOf(now: Date): string {
+  return now.toISOString().slice(0, 7);
+}
+
 /** Room for thinking and the text. A normal draft uses about a third of it. */
 export const MAX_OUTPUT_TOKENS = 16_000;
 
@@ -68,7 +83,7 @@ export interface Charge {
 
 /** Spent and promised in the month of `now`. A batch counts in the month it was sent. */
 export function spentInMonth(charges: readonly Charge[], now: Date): number {
-  const month = now.toISOString().slice(0, 7);
+  const month = monthOf(now);
   return charges
     .filter((charge) => charge.submitted_at.startsWith(month))
     .reduce((sum, charge) => sum + (charge.settled?.usd ?? charge.reserved_usd), 0);

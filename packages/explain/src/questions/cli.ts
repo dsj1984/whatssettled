@@ -1,7 +1,7 @@
 import { type Dataset, parseId } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { createAnthropicModel } from '../model.ts';
-import { type Charge, MONTHLY_CAP_USD, spentInMonth } from '../money.ts';
+import { type Charge, questionCapUsd, spentInMonth } from '../money.ts';
 import type { ReferenceReader } from '../references.ts';
 import { QUESTION_PROMPT, writeRequest } from './prompts.ts';
 import { type QuestionState, questionState } from './state.ts';
@@ -49,7 +49,7 @@ function describeStatus(data: Dataset, state: QuestionState, others: readonly Ch
   const mine = state.batches.reduce((sum, batch) => sum + (batch.settled?.usd ?? 0), 0);
   const spent = spentInMonth([...state.batches, ...others], now);
   return [
-    `This month, explanations included: $${spent.toFixed(3)} of $${MONTHLY_CAP_USD}`,
+    `This month, explanations included: $${spent.toFixed(3)} of $${questionCapUsd(now)}`,
     `Questions written: ${data.questions.length}, for $${mine.toFixed(3)} since the start`,
     `In progress: ${state.items.length}`,
     `Given up on: ${state.dropped.length}`,
