@@ -1,0 +1,29 @@
+{
+  "name": "@whatssettled/site",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/check-dist.ts",
+    "bundle": "wrangler deploy --dry-run --outdir bundle",
+    "serve": "wrangler dev --port 8788",
+    "typecheck": "astro check",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@whatssettled/core": "workspace:*",
+    "@whatssettled/db": "workspace:*",
+    "astro": "7.5.2",
+    "hono": "5.0.3",
+    "tailwindcss": "4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "wrangler": "4.175.0"
+  }
+}

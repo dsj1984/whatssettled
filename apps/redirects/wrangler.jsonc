@@ -1,0 +1,17 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  // Sends the other domains to whatssettled.com. Not deployed until launch: a
+  // deploy creates the DNS records and certificates for the hosts below.
+  "name": "whatssettled-redirects",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "www.whatssettled.com", "custom_domain": true },
+    { "pattern": "isitsettled.com", "custom_domain": true },
+    { "pattern": "www.isitsettled.com", "custom_domain": true },
+    { "pattern": "problemregistry.com", "custom_domain": true },
+    { "pattern": "www.problemregistry.com", "custom_domain": true }
+  ]
+}

@@ -18,7 +18,7 @@ The brief names Cloudflare Pages/Workers. The owner's existing production stack 
 
 ## Decision
 
-One Worker with static assets, in the Area Code Technologies account. `whatssettled.com` is canonical. `www`, `isitsettled.com` and `problemregistry.com` redirect to it with a 301 through Cloudflare Single Redirects, which the free plan allows ([10 rules per zone](https://developers.cloudflare.com/rules/url-forwarding/)).
+One Worker with static assets, in the Area Code Technologies account. `whatssettled.com` is canonical. `www`, `isitsettled.com` and `problemregistry.com` redirect to it with a 301. The first plan was Cloudflare Single Redirects. As built it is a second small Worker, because its hosts, DNS records and certificates then come from one tested file.
 
 GitHub Actions deploys. Every pull request gets a preview URL marked `noindex`. Rollback means redeploying the previous Worker version, which takes one command.
 

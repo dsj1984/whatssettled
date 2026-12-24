@@ -1310,6 +1310,7 @@ Code repository `whatssettled` (MIT):
 
 ```text
 apps/site/            Astro pages, Worker entry, API routes
+apps/redirects/       the Worker that sends the other domains to whatssettled.com
 packages/core/        dimensions.ts, vocab/, headline.ts, discrepancy.ts, ids.ts, Zod types, record store
 packages/adapter-kit/ fetchers by kind, manifest schema, contract tests, drift, adapter:new
 packages/db/          Drizzle schema, build-db, queries, Repository interface
@@ -1354,7 +1355,7 @@ KaTeX runs at build time and ships HTML and fonts, with no client script.
 ### 5.6 Hosting and deployment
 
 - **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, one R2 bucket, `whatssettled-data`.
-- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made with Single Redirects in each zone. Each aliased host needs a proxied placeholder DNS record.
+- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested. Until launch neither Worker has a domain, and the site is on `workers.dev`, hidden from search engines.
 - **Previews:** each pull request uploads a version with a preview alias, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.

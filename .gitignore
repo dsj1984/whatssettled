@@ -32,6 +32,7 @@ temp/
 
 # Build and test output.
 dist/
+/apps/site/deploy/
 coverage/
 .astro/
 .wrangler/

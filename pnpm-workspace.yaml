@@ -31,3 +31,5 @@ allowBuilds:
   core-js: false
   esbuild: true
   mandrel: true
+  # Works from its optional binary package without the script.
+  workerd: false

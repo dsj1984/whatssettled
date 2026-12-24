@@ -52,5 +52,17 @@
         "noVar": "error"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      // Biome does not see that an Astro template uses what its script block
+      // declares. `astro check` reports the ones that are really unused.
+      "includes": ["**/*.astro"],
+      "linter": {
+        "rules": {
+          "correctness": { "noUnusedImports": "off", "noUnusedVariables": "off" }
+        }
+      }
+    }
+  ]
 }

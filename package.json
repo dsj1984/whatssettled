@@ -16,14 +16,17 @@
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
     "format:check": "biome format .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && pnpm --filter @whatssettled/site typecheck",
     "test": "vitest run",
     "test:watch": "vitest",
     "sync:commands": "node .agents/scripts/sync-claude-commands.js",
     "sync:agents": "node .agents/scripts/sync-claude-agents.js",
     "prepare": "husky && node .agents/scripts/sync-claude-commands.js && node .agents/scripts/sync-claude-agents.js",
     "bootstrap": "node .agents/scripts/bootstrap.js",
-    "build:db": "node packages/db/src/cli.ts"
+    "build:db": "node packages/db/src/cli.ts",
+    "build": "pnpm --filter @whatssettled/site build",
+    "e2e": "pnpm --filter @whatssettled/site e2e",
+    "dev": "pnpm --filter @whatssettled/site dev"
   },
   "dependencies": {
     "mandrel": "2.148.0"
