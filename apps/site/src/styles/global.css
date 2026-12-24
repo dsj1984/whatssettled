@@ -932,6 +932,110 @@
     fill: var(--ink-2);
   }
 
+  /* waits: a line from the question to its answer */
+  .waits li,
+  .waits-axis {
+    display: grid;
+    grid-template-columns: 17rem minmax(0, 1fr) 7.5rem;
+    gap: 0 1.5rem;
+    align-items: stretch;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+  .waits li > span {
+    padding-block: 0.375rem;
+    align-self: center;
+  }
+  .wait {
+    width: 100%;
+    height: 100%;
+    min-height: 24px;
+    /* The last mark and year reach a little past the edge. */
+    overflow: visible;
+    stroke: var(--ink);
+    stroke-width: 2;
+    fill: none;
+  }
+  .wait .tick {
+    stroke: var(--line);
+    stroke-width: 1;
+  }
+  .wait line.waiting {
+    stroke-dasharray: 2 5;
+  }
+  .wait circle.answered {
+    fill: var(--ink);
+  }
+  .wait circle.waiting {
+    fill: var(--paper);
+  }
+  .wait.end {
+    width: 0.875rem;
+    height: 0.875rem;
+    min-height: 0;
+    align-self: center;
+  }
+  .waits-axis svg {
+    grid-column: 2;
+    width: 100%;
+    overflow: visible;
+  }
+  .waits-axis text,
+  .bars text {
+    font-size: 0.875rem;
+    fill: var(--ink-2);
+  }
+  .waits-axis + .key,
+  .waits-axis + .key + p {
+    margin-top: 1rem;
+  }
+  .bars {
+    display: block;
+    overflow: visible;
+    width: 100%;
+    fill: var(--ink);
+    stroke: none;
+  }
+  .bars line {
+    stroke: var(--line);
+  }
+  .bars .middle {
+    stroke: var(--ink-2);
+    stroke-dasharray: 3 3;
+  }
+  .outcomes > li {
+    display: grid;
+    grid-template-columns: 17rem minmax(0, 1fr);
+    gap: 0.75rem 1.5rem;
+    padding-block: 1.25rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.9375rem;
+  }
+  .dots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 0;
+    max-width: none;
+    align-content: start;
+  }
+  .dots i {
+    width: 10px;
+    height: 10px;
+    border: 5px solid var(--ink);
+    border-radius: 50%;
+  }
+  .dots.waiting i {
+    border-width: 1.5px;
+  }
+  .dots.withdrawn i {
+    border: 0;
+    border-radius: 0;
+    background:
+      linear-gradient(45deg, transparent 43%, var(--ink) 43% 57%, transparent 57%),
+      linear-gradient(-45deg, transparent 43%, var(--ink) 43% 57%, transparent 57%);
+  }
+
   /* lists */
   .rows > li,
   .splits > li {
@@ -1185,6 +1289,22 @@
   }
 
   @media (max-width: 59.99rem) {
+    .waits li,
+    .waits-axis,
+    .outcomes > li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .waits li {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 0 1rem;
+    }
+    .waits svg {
+      grid-area: 2 / 1 / auto / -1;
+      height: 24px;
+    }
+    .waits-axis svg {
+      grid-column: 1;
+    }
     .cards,
     .fields {
       grid-template-columns: repeat(2, minmax(0, 1fr));

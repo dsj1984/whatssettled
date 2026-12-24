@@ -11,7 +11,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 
 | Address | Shows |
 | --- | --- |
-| `/` | Search, well-known problems, fields, disagreements, recent changes |
+| `/` | Search, well-known problems, fields, long waits, disagreements, recent changes |
 | `/search?q=` | Search results, with the filters below. Needs JavaScript; links to `/browse` without it |
 | `/p/{id}-{slug}` | One problem, all levels of detail |
 | `/browse` | Every problem, with filters |
@@ -21,6 +21,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/disagreements` | Where sources differ |
 | `/disagreements/reason/{reason}` | The same, for one kind of disagreement |
 | `/disagreements/source/{source}` | The same, for one source |
+| `/waits` | How long answers took, and what became of early drug approvals |
 | `/how-it-works` | Methods, marks and headline rules |
 | `/how-it-works/corrections` | Every correction, newest first |
 | `/sources` | What we read, when, and under which license |

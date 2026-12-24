@@ -1,0 +1,53 @@
+---
+import { countByYears, middleWait, type Wait } from '../lib/waits.ts';
+
+interface Props {
+  waits: readonly Wait[];
+  /** The longest wait of all charts on the page, so that they share one scale. */
+  longest: number;
+}
+const { waits, longest } = Astro.props;
+
+const HEIGHT = 120;
+const TOP = 24;
+const counts = countByYears(waits);
+const tallest = Math.max(...counts);
+const step = 100 / (longest + 1);
+const height = (n: number) => (HEIGHT * n) / tallest;
+const ticks = Array.from({ length: Math.floor(longest / 10) + 1 }, (_, i) => i * 10);
+const middle = middleWait(waits);
+const middleAt = `${((middle + 0.5) * step).toFixed(2)}%`;
+const percent = (n: number) => `${n.toFixed(2)}%`;
+---
+<svg
+  class="bars"
+  height={TOP + HEIGHT + 24}
+  role="img"
+  aria-label={`Half of these waits took about ${Math.round(middle)} years or less, and the longest was ${counts.length - 1}.`}
+>
+  {
+    counts.map(
+      (n, years) =>
+        n > 0 && (
+          <rect
+            x={percent(years * step + step * 0.06)}
+            width={percent(step * 0.88)}
+            y={(TOP + HEIGHT - height(n)).toFixed(1)}
+            height={height(n).toFixed(1)}
+          />
+        ),
+    )
+  }
+  <line x2="100%" y1={TOP + HEIGHT} y2={TOP + HEIGHT} />
+  <line class="middle" x1={middleAt} x2={middleAt} y2={TOP + HEIGHT} />
+  <svg x={middleAt} overflow="visible">
+    <text x="8" y="13">Half took about {Math.round(middle)} years or less</text>
+  </svg>
+  {
+    ticks.map((years) => (
+      <text x={percent((years + 0.5) * step)} y={TOP + HEIGHT + 18} text-anchor="middle">
+        {years}
+      </text>
+    ))
+  }
+</svg>

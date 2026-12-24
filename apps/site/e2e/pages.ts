@@ -27,6 +27,7 @@ export const PAGES = {
   status: '/browse/status/disputed',
   disagreements: '/disagreements',
   reason: '/disagreements/reason/different-versions',
+  waits: '/waits',
   search: '/search?q=conjecture',
   howItWorks: '/how-it-works',
   corrections: '/how-it-works/corrections',
