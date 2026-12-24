@@ -27,9 +27,23 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
   'subfields/3306', // Health, as a social science
 ]);
 
-/** Whether the rules for medicine hold for a field with this number, such as `fields/27`. */
+/**
+ * Whole fields that follow the rules for medicine although many of their papers are not
+ * medical. Some link a gene to an illness, and none of their subjects says so.
+ */
+const NEXT_TO_MEDICINE: ReadonlySet<string> = new Set([
+  'fields/13', // Genetics and molecular biology
+  'fields/28', // Neuroscience
+]);
+
+/** Whether a field with this number, such as `fields/27`, is about health itself. */
 export function isMedicalSubject(openalexId: string | null): boolean {
   return openalexId !== null && MEDICAL_SUBJECTS.has(openalexId);
+}
+
+/** Whether the rules for medicine hold for the pages of a field with this number. */
+export function followsMedicalRules(openalexId: string | null): boolean {
+  return isMedicalSubject(openalexId) || (openalexId !== null && NEXT_TO_MEDICINE.has(openalexId));
 }
 
 /** The problems that the rules for medicine hold for: any of their fields, or what it is part of. */
@@ -39,7 +53,7 @@ export function medicalProblems(
   const fields = new Map(data.fields.map((row) => [row.id, row]));
   const isMedical = (id: string | null): boolean => {
     const row = id === null ? undefined : fields.get(id);
-    return row !== undefined && (isMedicalSubject(row.openalex_id) || isMedical(row.parent_id));
+    return row !== undefined && (followsMedicalRules(row.openalex_id) || isMedical(row.parent_id));
   };
   const medical = new Set([...fields.keys()].filter(isMedical));
   return new Set(

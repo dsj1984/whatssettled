@@ -247,15 +247,21 @@ describe('the field of a paper', () => {
     return 'heldBack' in place ? place.heldBack : place.rows.map((row) => row.id);
   };
 
-  it('is health when a paper about materials is about a medical subject too', () => {
+  it('is not materials when a paper is about a medical subject too', () => {
     const biomaterials = subject('25', '2502');
     expect(fieldIds(biomaterials)).toEqual(['materials', 'materials/biomaterials']);
-    expect(fieldIds(biomaterials, subject('13', '1306'))).toBe('another field');
+    expect(fieldIds(biomaterials, subject('27'))).toBe('another field');
+    expect(fieldIds(biomaterials, subject('13', '1306'))[0]).toBe('biology');
   });
 
   it('is its best subject in a field that is open', () => {
     expect(fieldIds(subject('32', '3207'))).toEqual(['psychology', 'psychology/social-psychology']);
     expect(fieldIds(subject('12', '1202'), subject('33', '3312'))[0]).toBe('social-sciences');
+  });
+
+  it('stays in genetics or neuroscience when medicine is a second subject', () => {
+    expect(fieldIds(subject('28', '2809'), subject('27'))[0]).toBe('neuroscience');
+    expect(fieldIds(subject('13', '1312'), subject('13', '1306'))[0]).toBe('biology');
   });
 
   it('is psychology for cognitive neuroscience', () => {

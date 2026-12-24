@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://thegencc.org/',
   role: 'index',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'weekly',
   // The crawl delay in its robots.txt.
   minIntervalMs: 10_000,

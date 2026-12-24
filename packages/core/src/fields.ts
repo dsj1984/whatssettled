@@ -469,6 +469,7 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string }>> = {
 export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '11', // Agriculture and organisms
   '12', // Arts and humanities
+  '13', // Genetics and molecular biology
   '14', // Business
   '16', // Chemistry
   '17', // Computer science
@@ -478,6 +479,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '23', // Environmental science
   '25', // Materials
   '26', // Mathematics
+  '28', // Neuroscience
   '32', // Psychology
   '33', // Social sciences
   'cryptography',
