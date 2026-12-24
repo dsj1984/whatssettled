@@ -1842,7 +1842,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box, the four areas with their largest fields, six problems from different areas as cards, how long eight answers took, disagreements (three), recent changes (five).
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, the four areas with their largest fields, how much is settled in each, six problems from different areas as cards, how long three answers took, disagreements (three), recent changes (five).
 - **Empty:** if nothing changed in 14 days, "No status changes since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
@@ -1898,14 +1898,24 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 - Filters for status, field, disagreement, prize and explanation, above a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. Scripts combine filters, sort and reach the rest.
 - A field shows how many problems it holds. A status does not, because that would be a solved total.
-- No solved totals and no league tables of labs or registries.
+- No solved totals and no league tables of labs or registries. The rings below are the exception.
+
+#### How much is settled
+
+- **Purpose:** show at a glance that science settles things, and that settled can also mean "no". The owner asked for percentages on 2026-12-24 and picked rings, which ends the rule against them for this one use.
+- **Home:** four rings after the areas, computed in `apps/site/src/lib/settled-share.ts` with every update.
+- **What the number is:** the share of one list that has a clear answer, yes or no. It is never a share of our pages, because that would mostly show which lists we read.
+- **Which lists:** a list needs its open entries beside its settled ones, keeps an entry once it is settled, is read whole, and says in its own words what is settled. Today: `erdos-db`, `exoplanet-eu`, `fda-early-approvals`, and the repeat studies of `flora`.
+- **No ring:** computing, cryptography, chemistry, materials, climate, species and archaeology have no such list yet.
+- **What is new:** one line per ring with what this year added, where the list gives dates. The dates of `erdos-db` also move for edits, so it shows what waits for a reader instead.
+- **Words:** the list is named beside the number, and "How we count" leads to How it works.
 
 #### How long an answer takes
 
 - **Purpose:** show progress without a score. A line runs from the year a question was asked to the year it was answered.
-- **Home:** a section with the longest waits of each kind, chosen by rule in `apps/site/src/lib/waits.ts`, so nobody keeps a list.
+- **Home:** a section with the longest answered wait of each subject, chosen by rule in `apps/site/src/lib/waits.ts`, so nobody keeps a list.
 - **Page `/waits`:** for each field, how long waits were and the longest ones. Then what became of the drugs that the FDA approved early.
-- **Counts:** the page counts early approvals by outcome. The owner approved this exception to "no solved totals" on 2026-12-24. The counts are decisions of one regulator, not a score for a field or a lab.
+- **Counts:** the page counts early approvals by outcome. The owner approved this as the first exception to "no solved totals" on 2026-12-24. The counts are decisions of one regulator, not a score for a field or a lab.
 - **Which sources:** only those that give both years: `solved-physics`, `kourovka` and `fda-early-approvals`. `flora` is left out, because it holds only some repeats, and "first repeated in" would often be wrong.
 - **Medicine:** the caution shows on both, and withdrawn approvals say that the lists give no reason.
 
