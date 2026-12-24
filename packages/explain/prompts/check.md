@@ -31,8 +31,10 @@ Report each problem you find as one issue with a type:
 - `unclear_question`: `one_line` uses a word or idea that someone who remembers
   only school arithmetic and simple equations would have to look up, even if the
   draft explains it further down. Everyday words, and school words such as
-  fraction, prime number, equation or triangle, are fine. Leaving out a detail
-  is fine too, if the question is still about the same thing.
+  fraction, prime number, equation or triangle, are fine. It is also unclear
+  when it holds so many conditions that a reader must go over it twice. This line
+  gives only the gist, so a missing condition or a loose word in it is not a
+  `wrong_statement`, as long as it points at the same problem.
 - `reading_level`: a sentence that a reader without mathematics after school
   could not follow, or a technical term that is not explained. Use it for every
   field except `one_line`.

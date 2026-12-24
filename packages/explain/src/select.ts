@@ -5,11 +5,12 @@ import type { ExplainState } from './state.ts';
 import type { CurrentVersions } from './versions.ts';
 
 /**
- * How many problems may have an explanation. SPEC 8.1 starts with 25 and adds
+ * How many problems may have an explanation. SPEC 8.1 starts with 25, plus the
+ * Beck–Fiala conjecture, which was featured after those were written, and adds
  * the rest once those have been live for a week with no serious error. Raise it
  * in a pull request.
  */
-export const MAX_EXPLAINED = 25;
+export const MAX_EXPLAINED = 26;
 
 export interface Candidate {
   readonly problem_id: string;
