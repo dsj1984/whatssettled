@@ -1,0 +1,23 @@
+---
+import type { SettledShare } from '../lib/settled-share.ts';
+
+// The key of one ring, in the words of its own list. Every ring has one beside it, because
+// a shared key further down was missed.
+interface Props {
+  share: Pick<SettledShare, 'parts'>;
+}
+const { share } = Astro.props;
+---
+<ul class="ring-parts">
+  {
+    share.parts.map(({ part, text }) => (
+      <li>
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <rect class={part} x="1" y="1" width="14" height="14" rx="4" />
+          {part === 'fresh' && <path d="M3 13 13 3M2 7 7 2M9 14l5-5" />}
+        </svg>
+        {text}
+      </li>
+    ))
+  }
+</ul>

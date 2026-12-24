@@ -1,10 +1,10 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
-import { settledShares } from '../lib/settled-share.ts';
+import { settledShares, WHAT_A_RING_IS } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import Ring from './Ring.astro';
-import RingKey from './RingKey.astro';
+import RingParts from './RingParts.astro';
 
 interface Props {
   areas: readonly AreaMenu[];
@@ -20,6 +20,7 @@ const cards = Astro.props.areas.map((area) => ({
 ---
 <section>
   <h2 class="vh">Fields, and how much is settled</h2>
+  {shares.length > 0 && <p class="areas-lead">{WHAT_A_RING_IS}</p>}
   <ul class="areas">
     {
       cards.map(({ slug, name, share, parts: [first, rest] }) => (
@@ -28,11 +29,11 @@ const cards = Astro.props.areas.map((area) => ({
           {share && (
             <>
               <Ring share={share} id={slug} />
-              <p>
-                {share.of}
-                <span>{share.split}</span>
-                {share.news && <span>{share.news}</span>}
-              </p>
+              <div class="says">
+                <p>{share.of}</p>
+                <RingParts share={share} />
+                {share.next && <p class="small dim">{share.next}</p>}
+              </div>
             </>
           )}
           <div class="fields">
@@ -59,9 +60,8 @@ const cards = Astro.props.areas.map((area) => ({
   {
     shares.length > 0 && (
       <div class="areas-note">
-        <RingKey />
         <p>
-          Settled does not mean true. Each number is about one well-kept list, and not about the whole area.
+          Each ring is one list, not the whole area. Settled can mean yes or no.
           <a href="/settled">All fields</a>, <a href="/how-it-works#how-much-is-settled">how we count</a>.
           {shares.some(({ medical }) => medical) && ` ${NOT_MEDICAL_ADVICE}`}
         </p>

@@ -1,6 +1,7 @@
 ---
 import type { FieldShare } from '../lib/settled-share.ts';
 import Ring from './Ring.astro';
+import RingParts from './RingParts.astro';
 
 interface Props {
   shares: readonly FieldShare[];
@@ -14,6 +15,7 @@ const { shares } = Astro.props;
         <Ring small share={share} id={`${share.field}-${share.unit.replaceAll(' ', '-')}`} />
         <a class="title" href={`/browse/field/${share.field}`}>{share.name}</a>
         <span>{share.of}</span>
+        <RingParts share={share} />
       </li>
     ))
   }

@@ -2,7 +2,7 @@
 import { percentSettled, type SettledShare } from '../lib/settled-share.ts';
 
 interface Props {
-  share: Pick<SettledShare, 'held' | 'fell' | 'total'>;
+  share: Pick<SettledShare, 'settled' | 'fresh' | 'total'>;
   /** Different for each ring of a page. */
   id: string;
   /** Drawn small, so the stripes have to be wider to be seen. */
@@ -15,25 +15,27 @@ const pattern = `ring-${id.replaceAll('/', '-')}`;
 const [step, line] = small ? [12, 5] : [7, 2.6];
 /** Between the two arcs, in percent of the ring. */
 const GAP = 0.6;
-/** The shortest arc that can still be seen. */
-const LEAST = 0.8;
-const held = (100 * share.held) / share.total;
-const fell = share.fell > 0 ? Math.max(LEAST, (100 * share.fell) / share.total - GAP) : 0;
+/** The shortest arc that can be seen on a phone. It takes what it lacks from the solid one. */
+const LEAST = 3;
+const settled = (100 * share.settled) / share.total;
+const fresh =
+  share.fresh > 0 ? Math.min(settled, Math.max(LEAST, (100 * share.fresh) / share.total)) : 0;
+const done = settled - fresh - (fresh > 0 ? GAP : 0);
 ---
 <svg class="share" viewBox="0 0 200 200" role="img" aria-label={`${percent}%`}>
   <defs>
     <pattern id={pattern} width={step} height={step} patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect class="fell-ground" width={step} height={step} />
-      <rect class="fell-line" width={line} height={step} />
+      <rect class="fresh-ground" width={step} height={step} />
+      <rect class="fresh-line" width={line} height={step} />
     </pattern>
   </defs>
   <g transform="rotate(-90 100 100)">
     <circle class="rest" cx="100" cy="100" r="84" />
-    {held > 0 && (
-      <circle class="held" cx="100" cy="100" r="84" pathLength="100" stroke-dasharray={`${held.toFixed(2)} 100`} />
+    {done > 0 && (
+      <circle class="done" cx="100" cy="100" r="84" pathLength="100" stroke-dasharray={`${done.toFixed(2)} 100`} />
     )}
-    {fell > 0 && (
-      <circle cx="100" cy="100" r="84" pathLength="100" stroke={`url(#${pattern})`} stroke-dasharray={`${fell.toFixed(2)} 100`} stroke-dashoffset={(-held - GAP).toFixed(2)} />
+    {fresh > 0 && (
+      <circle cx="100" cy="100" r="84" pathLength="100" stroke={`url(#${pattern})`} stroke-dasharray={`${fresh.toFixed(2)} 100`} stroke-dashoffset={(fresh - settled).toFixed(2)} />
     )}
   </g>
   <text x="100" y="115" text-anchor="middle">{percent}%</text>

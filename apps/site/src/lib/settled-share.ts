@@ -1,4 +1,4 @@
-import type { Problem } from '@whatssettled/core';
+import type { Position, Problem } from '@whatssettled/core';
 import { z } from 'zod';
 import type { AreaSlug } from './area-names.ts';
 import { AREAS, areaOf } from './areas.ts';
@@ -6,24 +6,34 @@ import { must, type SiteIndex } from './dataset.ts';
 import { fieldGroups, fieldsWithParents } from './lists.ts';
 import { perIndex } from './per-index.ts';
 
+/** Settled earlier, newly settled, or not settled. */
+type Part = 'done' | 'fresh' | 'rest';
+
+/** Said once before the first ring of a page. The words beside each ring do the rest. */
+export const WHAT_A_RING_IS =
+  'In each ring, solid is settled, striped is new, and pale is not settled yet.';
+
 /**
  * How much of one list has a clear answer. Only a list that keeps its open entries beside
  * its settled ones can say that, so most of our sources cannot carry a share.
  */
 export interface SettledShare {
   area: AreaSlug;
-  /** Settled, and it held up: proved, confirmed or found again. */
-  held: number;
-  /** Settled the other way: disproved, withdrawn or not found again. */
-  fell: number;
+  /** Everything with a clear answer, yes or no. */
+  settled: number;
+  /** The part of it that is new. Zero when the list does not say when. */
+  fresh: number;
   total: number;
   /** The entries in a few words, such as "early drug approvals". */
   unit: string;
   /** What the percentage is a percentage of. It follows the number. */
   of: string;
+  /** The parts of the ring in words. A part without entries is left out. */
+  parts: { part: Part; text: string }[];
+  /** How many answers were yes and how many no. */
   split: string;
-  /** What this year added, or what is close. Null when there is nothing to report. */
-  news: string | null;
+  /** What is close to settled. Null when the list does not say. */
+  next: string | null;
   /** Some entries are about health, so the page has to say that it gives no advice. */
   medical: boolean;
 }
@@ -34,7 +44,7 @@ interface Entry {
   /** Its fields and every field above them. */
   fields: ReadonlySet<string>;
   medical: boolean;
-  /** When it was settled, or found. Null when the list does not say. */
+  /** When it was settled, or found. Null when nobody says. */
   year?: number | null;
   /** Checked by a computer, and by nobody else yet. */
   unread?: boolean;
@@ -44,23 +54,29 @@ interface Yardstick {
   unit: string;
   entries: readonly Entry[];
   of: (total: string) => string;
+  /** What follows the number of settled entries, and of the others. */
+  words: { settled: string; rest: string };
   split: (held: string, fell: string) => string;
-  news: (entries: readonly Entry[], asOf: string) => string | null;
+  next?: (entries: readonly Entry[]) => string | null;
+  /**
+   * The first year that all dates are known for. A list without dates of its own gets them
+   * from what we saw change, so its first year here is not whole.
+   */
+  datedFrom?: number;
 }
 
 const number = (n: number) => n.toLocaleString('en-US');
 
-/** What the latest year with any news added. Early in January that is still last year. */
-const newsOfYear =
-  (say: (count: string, one: boolean, year: number) => string): Yardstick['news'] =>
-  (entries, asOf) => {
-    const now = Number(asOf.slice(0, 4));
-    for (const year of [now, now - 1]) {
-      const count = entries.filter((each) => each.year === year).length;
-      if (count > 0) return say(number(count), count === 1, year);
-    }
-    return null;
-  };
+const DAY = 24 * 60 * 60 * 1000;
+/** So that the stripes do not vanish on the first of January. */
+const AT_LEAST_DAYS = 90;
+
+/**
+ * The first year that counts as new. Most lists give only the year of an answer, so a
+ * period of days would leave them out.
+ */
+const newSince = (asOf: string) =>
+  new Date(Date.parse(asOf) - AT_LEAST_DAYS * DAY).getUTCFullYear();
 
 /** What a source says now about each problem with a page. */
 function saidBy(index: SiteIndex, source: string) {
@@ -81,7 +97,27 @@ const placeOf = (index: SiteIndex, problem: Problem) => ({
   medical: index.medical.has(problem.id),
 });
 
+/** The year in which we saw a source change its word to a settled one, if we did. */
+function yearSeen(index: SiteIndex, current: Position, isSettled: (value: string) => boolean) {
+  const before = (allPositions(index).get(current.statement_id) ?? []).filter(
+    ({ source_id, observed_at }) =>
+      source_id === current.source_id && observed_at < current.observed_at,
+  );
+  return isSettled(current.value) && before.some(({ value }) => !isSettled(value))
+    ? Number(current.observed_at.slice(0, 4))
+    : null;
+}
+
+const allPositions = perIndex((index) => Map.groupBy(index.data.positions, (p) => p.statement_id));
+
+/** The year after we first read a source, which is the first one that we saw all of. */
+function firstWholeYear(index: SiteIndex, source: string): number {
+  const first = index.runsBySource.get(source)?.at(-1)?.started_at ?? index.asOf;
+  return Number(first.slice(0, 4)) + 1;
+}
+
 const PROVED = new Set(['proved', 'solved_unspecified', 'independent']);
+const isSolved = (value: string) => PROVED.has(value) || value === 'disproved';
 
 const erdosProblems = (index: SiteIndex): Yardstick => ({
   unit: 'Erdős problems',
@@ -95,16 +131,17 @@ const erdosProblems = (index: SiteIndex): Yardstick => ({
           ? 'fell'
           : 'open',
       unread: values.includes('claimed'),
+      year: positions.map((p) => yearSeen(index, p, isSolved)).find(Boolean) ?? null,
     };
   }),
+  datedFrom: firstWholeYear(index, 'erdos-db'),
   of: (total) => `of ${total} problems of Paul Erdős are solved`,
+  words: { settled: 'solved', rest: 'still open' },
   split: (held, fell) => `${held} proved or solved, ${fell} disproved`,
-  news(entries) {
+  next(entries) {
     const unread = entries.filter((entry) => entry.unread).length;
     if (unread === 0) return null;
-    const are =
-      unread === 1 ? 'is checked by computer and waits' : 'are checked by computer and wait';
-    return `${number(unread)} more ${are} for a reader`;
+    return `${number(unread)} open ${unread === 1 ? 'one' : 'ones'} passed a computer check`;
   },
 });
 
@@ -140,22 +177,24 @@ function planets(index: SiteIndex): Yardstick {
       };
     }),
     of: (total) => `of ${total} reported planets are confirmed or ruled out`,
+    words: { settled: 'settled', rest: 'not confirmed yet' },
     split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
-    news: newsOfYear(
-      (count, one, year) => `${count} confirmed ${one ? 'planet' : 'planets'} found in ${year}`,
-    ),
   };
 }
+
+const isEstablished = (value: string) => value === 'confirmed';
 
 const particles = (index: SiteIndex): Yardstick => ({
   unit: 'listed particles',
   entries: saidBy(index, 'particle-data-group').map(({ positions, ...place }) => ({
     ...place,
-    result: positions.some(({ value }) => value === 'confirmed') ? 'held' : 'open',
+    year: positions.map((p) => yearSeen(index, p, isEstablished)).find(Boolean) ?? null,
+    result: positions.some(({ value }) => isEstablished(value)) ? 'held' : 'open',
   })),
+  datedFrom: firstWholeYear(index, 'particle-data-group'),
   of: (total) => `of ${total} listed particles are established`,
+  words: { settled: 'established', rest: 'not established' },
   split: (held) => `${held} established. The list does not mark the ones that were ruled out`,
-  news: () => null,
 });
 
 const approval = z.object({ decided_on: z.iso.date().nullable() });
@@ -177,8 +216,8 @@ const earlyApprovals = (index: SiteIndex): Yardstick => ({
     };
   }),
   of: (total) => `of ${total} early drug approvals have a final decision`,
+  words: { settled: 'decided', rest: 'still waiting' },
   split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
-  news: newsOfYear((count, one, year) => `${count} ${one ? 'decision' : 'decisions'} in ${year}`),
 });
 
 const geneLinks = (index: SiteIndex): Yardstick => ({
@@ -197,8 +236,8 @@ const geneLinks = (index: SiteIndex): Yardstick => ({
     };
   }),
   of: (total) => `of ${total} links between a gene and a disease are well supported or ruled out`,
+  words: { settled: 'settled', rest: 'not clear yet' },
   split: (held, fell) => `${held} well supported, ${fell} ruled out`,
-  news: () => null,
 });
 
 const repeatStudy = z.object({ repeat: z.string(), shares_authors: z.boolean().nullable() });
@@ -249,9 +288,7 @@ function repeatedStudies(index: SiteIndex): Yardstick {
     entries,
     of: (total) => `of ${total} studies got a clear yes or no when repeated`,
     split: (held, fell) => `${held} found again, ${fell} not found again`,
-    news: newsOfYear(
-      (count, one, year) => `${count} first ${one ? 'answer' : 'answers'} in ${year}`,
-    ),
+    words: { settled: 'answered', rest: 'without a clear answer' },
   };
 }
 
@@ -267,20 +304,40 @@ const yardsticks = perIndex((index) => ({
 function shareOf(
   index: SiteIndex,
   area: AreaSlug,
-  { unit, of, split, news }: Yardstick,
+  { unit, of, words, split, next, datedFrom = 0 }: Yardstick,
   entries: readonly Entry[],
 ): SettledShare {
+  const since = newSince(index.asOf);
   const held = entries.filter(({ result }) => result === 'held').length;
   const fell = entries.filter(({ result }) => result === 'fell').length;
+  const settled = held + fell;
+  const fresh =
+    since < datedFrom
+      ? 0
+      : entries.filter(({ result, year }) => result !== 'open' && year && year >= since).length;
+  const isOneYear = since === Number(index.asOf.slice(0, 4));
+  const say = {
+    done: `${words.settled}${fresh > 0 ? ` before ${since}` : ''}`,
+    fresh: isOneYear ? `new in ${since}` : `new since January ${since}`,
+    rest: words.rest,
+  };
+  const counts = [
+    ['done', settled - fresh],
+    ['fresh', fresh],
+    ['rest', entries.length - settled],
+  ] as const;
   return {
     area,
-    held,
-    fell,
+    settled,
+    fresh,
     total: entries.length,
     unit,
     of: of(number(entries.length)),
+    parts: counts.flatMap(([part, n]) =>
+      n > 0 ? [{ part, text: `${number(n)} ${say[part]}` }] : [],
+    ),
     split: split(number(held), number(fell)),
-    news: news(entries, index.asOf),
+    next: next?.(entries) ?? null,
     medical: entries.some(({ medical }) => medical),
   };
 }
@@ -380,8 +437,8 @@ export const allShares = perIndex((index) => {
     const shares = fields
       .filter((id) => present.has(id))
       .flatMap((id) => fieldShares(index, id))
-      .filter(({ unit, held, fell, total }) => {
-        const key = [unit, held, fell, total].join();
+      .filter(({ unit, settled, fresh, total }) => {
+        const key = [unit, settled, fresh, total].join();
         return !seen.has(key) && seen.add(key);
       });
     return { slug, name, shares };
@@ -398,12 +455,7 @@ export const allShares = perIndex((index) => {
 });
 
 /** Never 0% or 100% by rounding alone, because those say "nothing" and "everything". */
-export function percentSettled({
-  held,
-  fell,
-  total,
-}: Pick<SettledShare, 'held' | 'fell' | 'total'>) {
-  const settled = held + fell;
+export function percentSettled({ settled, total }: Pick<SettledShare, 'settled' | 'total'>) {
   if (settled === 0 || settled === total) return settled === 0 ? 0 : 100;
   return Math.min(99, Math.max(1, Math.round((100 * settled) / total)));
 }
