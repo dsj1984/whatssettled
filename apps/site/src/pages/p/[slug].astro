@@ -75,6 +75,7 @@ const columns = [
     }
     <h1>{page.title}</h1>
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
+    {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
 
     <div class="two" class:list={{ 'mt-4': !page.question }}>
       {

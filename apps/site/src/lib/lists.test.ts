@@ -3,11 +3,13 @@ import { MAX_LIST_PAGES } from '../explore/state.ts';
 import { HEADLINE_TABLE } from './headline-rules.ts';
 import {
   activeProblems,
+  buildRow,
   fieldGroups,
   paginate,
   prizesOf,
   recentChanges,
   statusGroups,
+  withGroups,
 } from './lists.ts';
 import { STATUS_GROUPS } from './status-groups.ts';
 import { states } from './testing.ts';
@@ -15,6 +17,14 @@ import { states } from './testing.ts';
 describe('browse groups', () => {
   it('leave out merged problems', () => {
     expect(activeProblems(states).some((p) => p.id === 'P904')).toBe(false);
+  });
+
+  it('show a question in a row without calling the problem explained', () => {
+    const riemann = activeProblems(states).find((p) => p.id === 'P2');
+    if (!riemann) throw new Error('P2 is missing');
+    expect(buildRow(states, riemann).question).toContain('prime numbers');
+    const explained = withGroups(states).find((group) => group.path === 'with/an-explanation');
+    expect(explained?.problems.map((p) => p.id)).toEqual(['P7']);
   });
 
   it('put every problem in at least one status', () => {

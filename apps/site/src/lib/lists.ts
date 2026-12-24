@@ -51,12 +51,13 @@ const byTitle = new Intl.Collator('en', { numeric: true });
 
 const activeByIndex = new WeakMap<SiteIndex, Problem[]>();
 
-/** The order "Suggested": featured problems, then explained ones, then by title. */
+/** The order "Suggested": featured problems, then explained ones, then those with a question, then by title. */
 export function activeProblems(index: SiteIndex): Problem[] {
   let active = activeByIndex.get(index);
   if (!active) {
     const rank = (p: Problem) =>
-      p.featured_rank ?? Number.MAX_SAFE_INTEGER - (questionOf(index, p.id) ? 1 : 0);
+      p.featured_rank ??
+      Number.MAX_SAFE_INTEGER - (explanationOf(index, p.id) ? 2 : questionOf(index, p.id) ? 1 : 0);
     active = index.data.problems
       .filter((p) => p.lifecycle === 'active')
       .map((problem) => ({ problem, rank: rank(problem) }))
@@ -133,7 +134,7 @@ export function statusGroups(index: SiteIndex): BrowseGroup[] {
 
 function having(index: SiteIndex, problem: Problem, slug: WithSlug): boolean {
   if (slug === 'a-disagreement') return isDisputedBySources(index, problem);
-  if (slug === 'an-explanation') return questionOf(index, problem.id) !== null;
+  if (slug === 'an-explanation') return explanationOf(index, problem.id) !== null;
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   return statements.some((s) => index.prizesByStatement.has(s.id));
 }
@@ -288,14 +289,16 @@ function searchText(index: SiteIndex, problem: Problem): string {
   ]);
   const explanation = explanationOf(index, problem.id);
   const written = explanation
-    ? [explanation.one_line, ...explanation.what_is_asked, ...explanation.why_it_matters]
+    ? [...explanation.what_is_asked, ...explanation.why_it_matters].map(({ text }) => text)
     : [];
+  const question = questionOf(index, problem.id);
+  if (question) written.unshift(question);
   return [
     ...statements.map((s) => s.label),
     ...(index.fieldsByProblem.get(problem.id) ?? []).map(
       (f) => must(index.fields, f.field_id).name,
     ),
     ...new Set(people.map((p) => actorName(index, p.actor_id))),
-    ...written.map((paragraph) => inlineToText(paragraph.text)),
+    ...written.map(inlineToText),
   ].join(' ');
 }

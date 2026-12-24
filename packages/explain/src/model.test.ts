@@ -36,6 +36,7 @@ describe('readMessage', () => {
       json: { issues: [] },
       reason: null,
       usage: { input_tokens: 10, output_tokens: 20 },
+      usd: 0.00022,
     });
   });
 
@@ -48,6 +49,12 @@ describe('readMessage', () => {
       expect(reply.usage.output_tokens).toBe(20);
     },
   );
+
+  it('uses the price of the model that answered', () => {
+    const usd = (model: string) => readMessage(message({ model })).usd;
+    expect(usd('claude-haiku-5-5')).toBeCloseTo(0.0000055);
+    expect(usd('a-model-we-do-not-know')).toBe(usd('claude-opus-5-6'));
+  });
 
   it('copes with an empty or broken reply', () => {
     expect(readMessage(message({ content: [] })).reason).toBe('the reply was not JSON');

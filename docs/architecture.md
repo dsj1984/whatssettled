@@ -31,7 +31,7 @@ flowchart LR
 | `packages/adapters` | One folder for each source | `adapter-kit`, `core` |
 | `packages/pipeline` | The steps of a run: read the sources, match, derive | `core`, `adapter-kit`, `adapters` |
 | `packages/db` | Builds the SQLite file and reads it back | `core` |
-| `packages/explain` | Writes the plain-language explanations with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
+| `packages/explain` | Writes the plain-language explanations and one-line questions with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
 | `apps/site` | Pages, and the Worker for the API, downloads and redirects | `core`, `db`, `adapter-kit` and `pipeline`. In the Worker, only `core/hash`, `core/text` and `adapter-kit/refs` |
 | `apps/redirects` | Sends the other domains to the main one | Nothing here |
 

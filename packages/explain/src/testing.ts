@@ -46,7 +46,7 @@ export function addVersion(data: Dataset, statementId: string, version: number):
     body: `: Claim${version} E`,
     norm_hash: HASH,
     lean_name: `BSD.${statementId}`,
-    context_json: { commit: 'abc123', variables: ['(E : Curve)'] },
+    context_json: { commit: 'abc123', url: FILE_URL, variables: ['(E : Curve)'] },
     translates_id: null,
     source_record_version_id: recordVersion,
     license_spdx: 'Apache-2.0',

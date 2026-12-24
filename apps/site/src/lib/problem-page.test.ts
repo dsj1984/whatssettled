@@ -152,6 +152,16 @@ describe('the rest of the page', () => {
   it('labels an explanation no person has read', () => {
     expect(pageOf('P7').explanation?.label).toContain('Not yet reviewed by a person');
   });
+
+  it('says once who wrote the question', () => {
+    expect(pageOf('P2')).toMatchObject({
+      question: expect.stringContaining('prime numbers'),
+      questionLabel: expect.stringContaining('written by AI'),
+      explanation: null,
+    });
+    expect(pageOf('P7').questionLabel).toBeNull();
+    expect(pageOf('P3')).toMatchObject({ question: null, questionLabel: null });
+  });
 });
 
 describe('what only a source tells us', () => {

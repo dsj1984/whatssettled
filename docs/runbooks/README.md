@@ -10,7 +10,7 @@ in the same pull request that adds the runbook.
 | [Matches](matches.md) | Two entries were matched wrongly or not at all, a problem needs a better title, or you want to answer the review queue |
 | [Deploy and roll back](deploy-and-roll-back.md) | The site must be published again, or a bad version taken back |
 | [Launch](launch.md) | The site is ready to move to whatssettled.com |
-| [Explanations](explanations.md) | A plain-language text is wrong, was read by a person, or was not written |
+| [Explanations](explanations.md) | A plain-language text or a one-line question is wrong, was read by a person, or was not written |
 
 ## Expected next
 

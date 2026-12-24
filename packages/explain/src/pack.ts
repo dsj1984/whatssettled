@@ -98,7 +98,7 @@ export function isArticle(link: string): boolean {
   return wikipediaTitle(link) !== null;
 }
 
-function shorten(text: string, limit: number): string {
+export function shorten(text: string, limit: number): string {
   if (text.length <= limit) return text;
   const cut = text.slice(0, limit);
   return `${cut.slice(0, Math.max(cut.lastIndexOf('\n'), limit / 2))}\n[The rest is left out.]`;
