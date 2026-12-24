@@ -1,12 +1,12 @@
 import { type Dataset, parseId } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
-import { createAnthropicModel, type ModelSettings } from '../model.ts';
-import { type Charge, MONTHLY_CAP_USD, pricedAs, spentInMonth } from '../money.ts';
+import { createAnthropicModel } from '../model.ts';
+import { type Charge, MONTHLY_CAP_USD, spentInMonth } from '../money.ts';
 import type { ReferenceReader } from '../references.ts';
 import { QUESTION_PROMPT, writeRequest } from './prompts.ts';
 import { type QuestionState, questionState } from './state.ts';
-import { spread, Trial } from './trial.ts';
-import { QuestionWriter, WRITER } from './writer.ts';
+import { parseWriters, spread, Trial } from './trial.ts';
+import { QuestionWriter } from './writer.ts';
 
 export const QUESTIONS_USAGE = `  pnpm explain questions run [--limit n] [--wait minutes]   at most n problems in this run
   pnpm explain questions plan                      how many are to be written, and the next ones
@@ -42,18 +42,6 @@ function readOnce(reader: ReferenceReader): Pick<ReferenceReader, 'readSourceFil
       return file;
     },
   };
-}
-
-function parseWriters(text: string): ModelSettings[] {
-  return text.split(',').map((each) => {
-    const [name, effort = 'low'] = each.split(':');
-    const model = pricedAs(`claude-${name}`);
-    if (!model.startsWith(`claude-${name}`)) throw new Error(`There is no model "${name}"`);
-    if (effort !== 'low' && effort !== 'medium' && effort !== 'high') {
-      throw new Error(`There is no effort "${effort}"`);
-    }
-    return { ...WRITER, model, effort };
-  });
 }
 
 function describeStatus(data: Dataset, state: QuestionState, others: readonly Charge[]): string {

@@ -1,11 +1,11 @@
 import type { Dataset } from '@whatssettled/core';
 import type { BatchModel, ModelSettings } from '../model.ts';
-import type { Charge } from '../money.ts';
+import { type Charge, type ModelName, PRICES } from '../money.ts';
 import type { ReferenceReader } from '../references.ts';
 import type { BatchRecord } from '../state.ts';
 import type { QuestionCandidate } from './select.ts';
 import { emptyQuestionState, type QuestionState } from './state.ts';
-import { QuestionWriter } from './writer.ts';
+import { QuestionWriter, WRITER } from './writer.ts';
 
 export interface TrialWork {
   readonly data: Dataset;
@@ -17,6 +17,19 @@ export interface TrialWork {
   /** Gets every batch of the trial, so that its cost counts even if the run dies. */
   readonly save: (batches: readonly BatchRecord[]) => Promise<void>;
   readonly log?: (line: string) => void;
+}
+
+/** Reads a list such as "opus:low,haiku:medium". */
+export function parseWriters(text: string): ModelSettings[] {
+  return text.split(',').map((each) => {
+    const [name, effort = 'low'] = each.split(':');
+    const model = (Object.keys(PRICES) as ModelName[]).find((id) => id.split('-')[1] === name);
+    if (!model) throw new Error(`There is no model "${name}"`);
+    if (effort !== 'low' && effort !== 'medium' && effort !== 'high') {
+      throw new Error(`There is no effort "${effort}"`);
+    }
+    return { ...WRITER, model, effort };
+  });
 }
 
 /** Problems spread evenly over a list, so that a sample holds old and new, easy and hard. */
