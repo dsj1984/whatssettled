@@ -12,7 +12,7 @@ credentials, and the running cost.
 
 | Threat | Control | Where |
 | --- | --- | --- |
-| A source's text carries a script or a bad link | Pages escape all text. The content security policy allows no inline script and no other site's script. Links must be web addresses | `apps/site/public/_headers`, `packages/core/src/records.ts` |
+| A source's text carries a script or a bad link | Pages escape all text. The content security policy allows no inline script, and from other sites only Cloudflare's visit counter. Links must be web addresses | `apps/site/public/_headers`, `packages/core/src/records.ts` |
 | A source sends wrong or broken data | Every row is checked against its schema. A run that changes too much, or uses an unknown status word, is held | [A source needs attention](runbooks/source-needs-attention.md) |
 | A source's text tries to instruct the model that writes explanations | The model has no tools and no secrets. Its text is checked by rules and a second pass, and is labeled as written by AI | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
 | Someone floods the API | A limit for each address, applied by Cloudflare. Pages and files do not run the Worker | `apps/site/wrangler.jsonc` |
@@ -28,7 +28,7 @@ The record names people who made, submitted or checked a claim, as the source
 names them, with a link to where it does. It holds nothing else about them.
 
 About readers, the site keeps nothing and sets no cookies. Cloudflare sees
-addresses in order to serve pages and apply the API limit.
+addresses in order to serve pages, count visits and apply the API limit.
 
 Error reports are public GitHub issues.
 

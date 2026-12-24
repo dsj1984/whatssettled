@@ -1,20 +1,33 @@
 # Launch
 
 Use this once, to move the site from its `workers.dev` address to
-`whatssettled.com` and tell people about it. Launching is merging one pull
+`whatssettled.com`, and later to tell people about it. Launching is merging one pull
 request, called the launch pull request below. It stays a draft until then.
 
 ## Before the day
 
-All of these must be true. The first three need the owner.
+On 2026-12-24 the owner chose a quiet launch, without an announcement, as soon as
+the site was technically ready. These had to be true:
+
+- In the Cloudflare dashboard, **Web Analytics** has the site
+  `whatssettled.com`, set to be installed with a JavaScript snippet. The token from
+  the snippet is in the launch pull request
+- In the dashboard, `whatssettled.com` has **Always Use HTTPS** on, under
+  **SSL/TLS**, **Edge Certificates**. The other two domains have it off, or they
+  would need two redirects instead of one
+- No open issue labeled `alert`, and no error report about a wrong status
+
+## Before the announcement
+
+These were launch conditions until the launch became a quiet one. They now come
+before telling people about the site. The first two need the owner.
 
 - [ ] Five people who are not mathematicians took the ten-second test, and four
       passed ([SPEC 6.6](../design/SPEC.md#66-the-ten-second-test))
 - [ ] The owner has read the ten featured explanations, and each is
-      [recorded as read](explanations.md#a-person-has-read-a-text)
-- [ ] The token for Cloudflare Web Analytics is in the launch pull request
+      [recorded as read](explanations.md#a-person-has-read-a-text). Until then
+      each says that no person has reviewed it
 - [ ] Seven days in a row of clean data runs, counted with the command below
-- [ ] No open issue labeled `alert`, and no error report about a wrong status
 
 A day is clean when a scheduled run succeeded and no source failed or was held.
 Run this in an up-to-date checkout of the data repository:
@@ -36,18 +49,21 @@ The first command must print nothing for those days.
    wrong before going on.
 3. Mark the launch pull request ready and merge it. Merging deploys both Workers,
    and Cloudflare makes the DNS records and certificates.
-4. In the Cloudflare dashboard, open `whatssettled.com`, **SSL/TLS**, **Edge
-   Certificates**, and turn on **Always Use HTTPS**. Leave it off for the other two
-   domains: they would then need two redirects instead of one.
-5. Start the **Redirects** workflow again. It passes when all six addresses
-   answer correctly over HTTP and HTTPS.
-6. Start the **Monitor** workflow.
-7. Open the site on a phone. Search, open a problem, follow a source link and open
+4. Watch the **Deploy** and **Redirects** workflows. Redirects passes when all six
+   addresses answer correctly over HTTP and HTTPS, which can take 20 minutes.
+5. Start the **Monitor** workflow.
+6. Open the site on a phone. Search, open a problem, follow a source link and open
    the error form. Paste a problem's address into a chat app and look at the
    picture. Send a message to the contact address from an account outside the
    company.
-8. Post the announcement.
-9. Send the messages to the sources.
+
+## Announcing it
+
+1. Check that the conditions under [Before the announcement](#before-the-announcement)
+   are true.
+2. Check the counts and the example in the drafts against the data of that day.
+3. Post the announcement.
+4. Send the messages to the sources.
 
 ## If it goes wrong
 

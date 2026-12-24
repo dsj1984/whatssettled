@@ -30,7 +30,7 @@ owner. Each cause has one issue, and it closes by itself when the cause is gone.
 
 | Alert | Raised when | What to do |
 | --- | --- | --- |
-| The site is not answering correctly | A page or the API gives a wrong answer, or the data is more than 36 hours old | [Deploy and roll back](runbooks/deploy-and-roll-back.md), or look at the last data runs |
+| The site is not answering correctly | A page, the API or a redirect gives a wrong answer, or the data is more than 36 hours old | [Deploy and roll back](runbooks/deploy-and-roll-back.md), or look at the last data runs |
 | A source failed or was held | One source could not be read, or its result looked wrong | [A source needs attention](runbooks/source-needs-attention.md) |
 
 A failed workflow is also emailed by GitHub. Errors in the Worker are in the

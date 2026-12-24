@@ -872,7 +872,7 @@ export const manifest = defineManifest({
 
 **Scorecard for candidates**, two points each: stable record IDs; explicit status words; a machine format; updated within a year; independent of sources we already have. Two checks are pass or fail and are never outvoted: terms and `robots.txt` allow automated reading, and the license lets us keep facts and links.
 
-The first three sources (Formal Conjectures, Erdős, Left to Solve) start `live`, because the site is not public yet and their counts were checked against the audit. Seven clean days are required of them before launch instead.
+The first three sources (Formal Conjectures, Erdős, Left to Solve) start `live`, because the site is not public yet and their counts were checked against the audit. Seven clean days are required of them before the announcement instead.
 
 #### Adding one
 
@@ -1399,12 +1399,12 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 ### 5.6 Hosting and deployment
 
 - **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, and two R2 buckets: `whatssettled-data`, private, for raw responses, and `whatssettled-downloads` for the bulk files.
-- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested. Until launch neither Worker has a domain, and the site is on `workers.dev`, hidden from search engines.
+- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
 - **Previews:** each pull request that touches the site gets a Worker Preview, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.
 - **Secrets:** a Cloudflare token limited to this account's Workers and R2 and its three zones, held only by the job that uploads, and an Anthropic key used only by the explanation workflow. Neither is available to pull requests from forks.
-- **Headers:** a content security policy with `default-src 'self'` and no inline script or style (`'wasm-unsafe-eval'` is allowed so that Pagefind can start), HSTS, `nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`.
+- **Headers:** a content security policy with `default-src 'self'` and no inline script or style (`'wasm-unsafe-eval'` is allowed so that Pagefind can start, and Cloudflare's visit counter so that visits are counted), HSTS, `nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`.
 
 ### 5.7 Testing
 
@@ -1761,6 +1761,8 @@ The field phases and their session estimates are in 4.11. Phase 1 has three part
 Every later phase is done when its fields pass the entry gate, and its worked page is live and correct.
 
 ### 8.2 Launch checklist
+
+Changed 2026-12-24: the owner chose a quiet launch as soon as the site is technically ready. Seven clean data days, the ten-second test and the owner's reading of the featured explanations now come before the announcement, not before the launch. See [the launch runbook](../runbooks/launch.md).
 
 - [ ] DNS for three domains. HTTPS on all
 - [ ] Six hostnames reach the canonical one with a single 301, path kept

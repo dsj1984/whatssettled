@@ -1,6 +1,6 @@
 ---
 import SearchForm from '../components/SearchForm.astro';
-import { REPOSITORY, reportUrl } from '../lib/links.ts';
+import { ANALYTICS_TOKEN, REPOSITORY, reportUrl } from '../lib/links.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { formatDateTime } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
@@ -120,5 +120,15 @@ const canonical = new URL(
       </div>
     </footer>
     <script src="../scripts/late.ts"></script>
+    {
+      !sample && (
+        <script
+          is:inline
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: ANALYTICS_TOKEN })}
+        />
+      )
+    }
   </body>
 </html>
