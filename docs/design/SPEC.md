@@ -1590,7 +1590,7 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
 Lists have their own addresses under `/browse` and `/disagreements`. The full set is in [web-routes.md](../web-routes.md).
 
-Header: name, search box, then Browse, Disagreements, How it works. Footer: Sources, API and data, Corrections, About, Donate, license, data time. No menus inside menus. On a phone the search box gets its own row. The box offers problems while the reader types, and `/` reaches it from any page.
+Header: name, search box, then Browse, Disagreements, How it works, Donate. Footer: Sources, API and data, Corrections, About, Donate, license, data time. No menus inside menus. On a phone the search box gets its own row. The box offers problems while the reader types, and `/` reaches it from any page.
 
 **Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and three yes-or-no filters combine, and the address holds the choice. With one science the filter lists its fields. With several it lists the sciences, and opens the chosen one.
 

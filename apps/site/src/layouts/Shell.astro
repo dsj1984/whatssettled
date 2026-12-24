@@ -15,7 +15,7 @@ export interface Props {
   title: string;
   description: string;
   /** Which menu item this page belongs to. */
-  section?: 'browse' | 'disagreements' | 'how-it-works';
+  section?: 'browse' | 'disagreements' | 'how-it-works' | 'donate';
   /** False on pages that carry their own search box. */
   search?: boolean;
   /** Keep the page out of search engines and out of our own index. */
@@ -36,6 +36,7 @@ const menu = [
   { id: 'browse', text: 'Browse' },
   { id: 'disagreements', text: 'Disagreements' },
   { id: 'how-it-works', text: 'How it works' },
+  { id: 'donate', text: 'Donate' },
 ] as const;
 const canonical = new URL(
   Astro.url.pathname.replace(/(\/index)?(\.html)?$/, '') || '/',
