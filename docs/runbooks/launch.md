@@ -13,7 +13,7 @@ the site was technically ready. These had to be true:
   `whatssettled.com`, set to be installed with a JavaScript snippet. The token from
   the snippet is in the launch pull request
 - In the dashboard, `whatssettled.com` has **Always Use HTTPS** on, under
-  **SSL/TLS**, **Edge Certificates**. The other two domains have it off, or they
+  **SSL/TLS**, **Edge Certificates**. The other domains have it off, or they
   would need two redirects instead of one
 - No open issue labeled `alert`, and no error report about a wrong status
 
@@ -49,7 +49,7 @@ The first command must print nothing for those days.
    wrong before going on.
 3. Mark the launch pull request ready and merge it. Merging deploys both Workers,
    and Cloudflare makes the DNS records and certificates.
-4. Watch the **Deploy** and **Redirects** workflows. Redirects passes when all six
+4. Watch the **Deploy** and **Redirects** workflows. Redirects passes when all
    addresses answer correctly over HTTP and HTTPS, which can take 20 minutes.
 5. Start the **Monitor** workflow.
 6. Open the site on a phone. Search, open a problem, follow a source link and open

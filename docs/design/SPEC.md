@@ -1479,7 +1479,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 ### 5.6 Hosting and deployment
 
 - **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, and two R2 buckets: `whatssettled-data`, private, for raw responses, and `whatssettled-downloads` for the bulk files.
-- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
+- **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com`, `whatissettled.com` and `www.whatissettled.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
 - **Previews:** each pull request that touches the site gets a Worker Preview, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.
@@ -1853,8 +1853,8 @@ Every later phase is done when its fields pass the entry gate, and its worked pa
 
 Changed 2026-12-24: the owner chose a quiet launch as soon as the site is technically ready. Seven clean data days, the ten-second test and the owner's reading of the featured explanations now come before the announcement, not before the launch. See [the launch runbook](../runbooks/launch.md).
 
-- [ ] DNS for three domains. HTTPS on all
-- [ ] Six hostnames reach the canonical one with a single 301, path kept. `http://www.whatssettled.com` takes two, because Always Use HTTPS acts first on its domain
+- [ ] DNS for four domains. HTTPS on all
+- [ ] Eight hostnames reach the canonical one with a single 301, path kept. `http://www.whatssettled.com` takes two, because Always Use HTTPS acts first on its domain
 - [ ] HSTS on after one week without trouble
 - [ ] `robots.txt`, sitemap, page titles, social preview images made from data. The images leave out the status, because other sites keep them after it changes
 - [ ] Analytics: **Cloudflare Web Analytics**, with no cookies and no consent banner. API use is counted from Worker logs
