@@ -1,0 +1,20 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "whatssettled",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // On workers.dev only, and hidden from search engines, until launch. At launch
+  // `routes` gets whatssettled.com as a custom domain.
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // Files are served without running the Worker, which is free and unmetered.
+    // The Worker gets only requests that match no file.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
