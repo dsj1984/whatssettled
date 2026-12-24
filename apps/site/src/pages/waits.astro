@@ -1,0 +1,133 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import WaitBars from '../components/WaitBars.astro';
+import WaitList from '../components/WaitList.astro';
+import { count } from '../explore/view.ts';
+import Page from '../layouts/Page.astro';
+import { siteIndex } from '../lib/site-data.ts';
+import { waitsBySubject, yearsOf } from '../lib/waits.ts';
+
+/** Fewer than this are all listed, and a chart of them would say little. */
+const ENOUGH_FOR_BARS = 20;
+const MOST_LISTED = 5;
+
+const waits = waitsBySubject(siteIndex());
+const of = (subject: string) => waits.get(subject) ?? [];
+const drugs = of('Medicine');
+const decided = drugs.filter(({ outcome }) => outcome !== 'waiting');
+const waiting = drugs.filter(({ outcome }) => outcome === 'waiting');
+const overdue = waiting.filter((wait) => wait.overdue).length;
+
+const sections = [
+  {
+    id: 'physics',
+    title: 'Physics: from puzzle to answer',
+    note: 'Puzzles that Wikipedia lists as solved, where it gives the first and the last year.',
+    waits: of('Physics'),
+  },
+  {
+    id: 'group-theory',
+    title: 'Group theory: from question to proof',
+    note: `${count(of('Group theory').length)} problems from the Kourovka Notebook, a list that mathematicians have kept since 1965. It is a list of solved problems only, so the ones still open are not counted here.`,
+    waits: of('Group theory'),
+  },
+  {
+    id: 'medicine',
+    title: 'Medicine: from early approval to a decision',
+    note: `${count(decided.length)} early approvals of a drug for one use, until the FDA confirmed the benefit or the approval was withdrawn. The ones still waiting are not counted in the bars.`,
+    waits: decided,
+  },
+].filter((section) => section.waits.length > 0);
+const longest = Math.max(
+  0,
+  ...sections
+    .filter((section) => section.waits.length >= ENOUGH_FOR_BARS)
+    .map((section) => yearsOf(section.waits[0] ?? { from: 0, to: 0 })),
+);
+
+const outcomes = [
+  {
+    outcome: 'answered',
+    status: 'approved-and-confirmed',
+    title: 'Benefit confirmed later',
+    note: null,
+  },
+  {
+    outcome: 'waiting',
+    status: 'approved-early',
+    title: 'Still waiting',
+    note: overdue > 0 ? `For ${count(overdue)}, the planned end of the trials has passed.` : null,
+  },
+  {
+    outcome: 'withdrawn',
+    status: 'approval-withdrawn',
+    title: 'Approval withdrawn',
+    note: 'The FDA’s lists do not say why.',
+  },
+].map((each) => ({ ...each, total: drugs.filter((d) => d.outcome === each.outcome).length }));
+---
+<Page
+  title="How long an answer takes | What’s Settled"
+  description="How many years questions in physics, mathematics and medicine waited for an answer."
+>
+  <section>
+    <h1>How long an answer takes</h1>
+    <p class="ask">
+      From the year a question was asked, or a drug was approved early, to the year it was answered.
+    </p>
+    <p class="dim">
+      Few sources give both years, so this covers a small part of the site. It says nothing about
+      how long an open question still has to wait.
+    </p>
+    {sections.length === 0 && <p>No source with both years has been read yet.</p>}
+  </section>
+  {
+    sections.map((section) => (
+      <section id={section.id}>
+        <h2>{section.title}</h2>
+        <p class="dim">{section.note}</p>
+        {section.id === 'medicine' && <p class="ask">{NOT_MEDICAL_ADVICE}</p>}
+        {section.waits.length < ENOUGH_FOR_BARS ? (
+          <WaitList waits={section.waits} />
+        ) : (
+          <>
+            <WaitBars waits={section.waits} longest={longest} />
+            <p class="fine dim">
+              Left to right: years waited. The higher the bar, the more waits of that length. Each chart has its own height scale.
+            </p>
+            <h3 class="mt-6 mb-2">The longest</h3>
+            <WaitList waits={section.waits.slice(0, MOST_LISTED)} />
+          </>
+        )}
+      </section>
+    ))
+  }
+  {
+    drugs.length > 0 && (
+      <section id="early-approvals">
+        <h2>Drugs approved before the proof</h2>
+        <p class="dim">
+          The FDA can approve a drug on early signs, before trials have confirmed that it helps
+          patients. Each mark is one approval of a drug for one use.
+        </p>
+        <ul class="outcomes">
+          {outcomes.map(({ outcome, status, title, note, total }) => (
+            <li>
+              <div>
+                <a class="title" href={`/browse/status/${status}`}>
+                  {title}: {count(total)}
+                </a>
+                {note && <span class="dim">{note}</span>}
+              </div>
+              <p class={`dots ${outcome}`} aria-hidden="true">
+                {Array.from({ length: total }, () => (
+                  <i />
+                ))}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Page>

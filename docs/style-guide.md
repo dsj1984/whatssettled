@@ -78,7 +78,8 @@ the logo. A new picture is lines 1.8 wide on a square of 24, and has to be clear
 
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
-- Never add marks up: no totals, percentages or progress bars.
+- Never add marks up: no totals, percentages or progress bars. The one exception, early
+  drug approvals on `/waits`, is in [SPEC 6.5](design/SPEC.md#65-pages).
 - Always show the empty ones. What is missing is information.
 - Headlines come from `packages/core`. Do not write one by hand.
 
@@ -95,6 +96,8 @@ These are in `apps/site/src/components/`.
 | `Mark`, `MarkKey` | The mark for one kind of check, and the key to all four |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
 | `DisagreementList` | Any list of disagreements |
+| `WaitList` | Lines from the year a question was asked to the year it was answered |
+| `WaitBars` | How many waits lasted each number of years |
 | `StatementDetail` | Everything on record about one part |
 | `ClaimTable` | The nine dimensions of one claim |
 | `FormalStatement` | Lean code with its source, license and version |

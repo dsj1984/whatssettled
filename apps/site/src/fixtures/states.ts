@@ -1,4 +1,4 @@
-import type { Dataset } from '@whatssettled/core';
+import type { Dataset, JsonObject } from '@whatssettled/core';
 import type { Check, DatasetBuilder, Repeat } from './builder.ts';
 import { sampleBuilder } from './sample.ts';
 
@@ -417,6 +417,7 @@ export function buildStates(): Dataset {
   addApprovals(b);
   addResults(b);
   addSettled(b);
+  addWaits(b);
   return b.build();
 }
 
@@ -813,6 +814,56 @@ function addResults(b: DatasetBuilder): void {
         repeat,
       })),
       checks,
+    });
+  });
+}
+
+/** Invented records under the names of the sources that `waits.ts` reads. */
+function addWaits(b: DatasetBuilder): void {
+  const lists = { 'solved-physics': 'physics', kourovka: 'mathematics/number-theory' } as const;
+  const drugs = 'fda-early-approvals';
+  for (const id of [...Object.keys(lists), drugs]) {
+    b.source({ id, name: `Example of ${id}`, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
+  }
+  let number = 1300;
+  const add = (source: string, field: string, title: string, value: string, fields: JsonObject) => {
+    const id = `S${number}`;
+    b.problem({
+      id: `P${number}`,
+      title: `Example: ${title}`,
+      fields: [field],
+      statements: [{ id, label: 'The question', finding: `About ${title}.` }],
+    });
+    b.position({ statement: id, source, value, word: value, url: `${EXAMPLE}/${id}`, fields });
+    number += 1;
+  };
+  for (const years of ['1916–2016', '1968–2001', '1960s–2005', null]) {
+    add('solved-physics', lists['solved-physics'], `a puzzle of ${years}`, 'solved_unspecified', {
+      years,
+    });
+  }
+  // Enough for a chart. The first answer is older than its question, and the last has no year.
+  for (let i = -1; i < 24; i++) {
+    const solution = i === 23 ? null : `A. Example, Example J., ${1965 + i * 2}`;
+    add('kourovka', lists.kourovka, `notebook problem ${i + 2}`, 'solved_unspecified', {
+      posed_in: 1965,
+      solution,
+    });
+  }
+  const approvals = [
+    ['approved_early', '2009-09-24', null, '2017-06-30', true],
+    ['approved_early', '1996-09-06', null, '2015-03-31', false],
+    ['benefit_verified', '2003-04-24', '2021-03-11', null, true],
+    ['approval_withdrawn', '2011-02-03', '2023-04-06', null, null],
+  ] as const;
+  approvals.forEach(([value, approved_on, decided_on, trials_due, sold], i) => {
+    const drug = `Waitline ${i + 1}`;
+    add(drugs, 'medicine', `${drug}, approved early`, value, {
+      drug,
+      approved_on,
+      decided_on,
+      trials_due,
+      sold,
     });
   });
 }

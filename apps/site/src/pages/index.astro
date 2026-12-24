@@ -2,6 +2,7 @@
 import { problemPath } from '@whatssettled/core';
 import DisagreementList from '../components/DisagreementList.astro';
 import SearchForm from '../components/SearchForm.astro';
+import WaitsPreview from '../components/WaitsPreview.astro';
 import { count, rowHtml, visibleFields } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { foldStaleCopies, listDisagreements } from '../lib/disagreements.ts';
@@ -76,6 +77,7 @@ const largest = Math.max(1, ...fields.map((field) => field.count));
       }
     </ul>
   </section>
+  <WaitsPreview />
   <section>
     <div class="head">
       <h2>Where sources disagree</h2>

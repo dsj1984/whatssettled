@@ -1,0 +1,28 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { siteIndex } from '../lib/site-data.ts';
+import { longestWaits } from '../lib/waits.ts';
+import WaitList from './WaitList.astro';
+
+const waits = longestWaits(siteIndex());
+const hasDrugs = waits.some(({ subject }) => subject === 'Medicine');
+---
+{
+  waits.length > 0 && (
+    <section>
+      <div class="head">
+        <h2>How long an answer takes</h2>
+        <a href="/waits">All waits</a>
+      </div>
+      <p class="dim">
+        Some of the longest waits, from the year a question was asked, or a drug was approved early.
+      </p>
+      <WaitList waits={waits} />
+      {hasDrugs && (
+        <p class="fine dim">
+          The FDA’s lists do not say why an approval was withdrawn. {NOT_MEDICAL_ADVICE}
+        </p>
+      )}
+    </section>
+  )
+}

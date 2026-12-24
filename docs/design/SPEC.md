@@ -1828,7 +1828,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** one-line statement, search box with three example links, six well-known problems as cards, the largest fields, disagreements (three), recent changes (five).
+- **Order:** one-line statement, search box with three example links, six well-known problems as cards, the largest fields, how long eight answers took, disagreements (three), recent changes (five).
 - **Empty:** if nothing changed in 14 days, "No status changes since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
@@ -1882,6 +1882,15 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 - Filters for status, field, disagreement, prize and explanation, beside a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. Scripts combine filters, sort and reach the rest.
 - A field shows how many problems it holds. A status does not, because that would be a solved total.
 - No solved totals and no league tables of labs or registries.
+
+#### How long an answer takes
+
+- **Purpose:** show progress without a score. A line runs from the year a question was asked to the year it was answered.
+- **Home:** a section with the longest waits of each kind, chosen by rule in `apps/site/src/lib/waits.ts`, so nobody keeps a list.
+- **Page `/waits`:** for each field, how long waits were and the longest ones. Then what became of the drugs that the FDA approved early.
+- **Counts:** the page counts early approvals by outcome. The owner approved this exception to "no solved totals" on 2026-12-24. The counts are decisions of one regulator, not a score for a field or a lab.
+- **Which sources:** only those that give both years: `solved-physics`, `kourovka` and `fda-early-approvals`. `flora` is left out, because it holds only some repeats, and "first repeated in" would often be wrong.
+- **Medicine:** the caution shows on both, and withdrawn approvals say that the lists give no reason.
 
 #### How it works ([mockup](mockups/how-it-works.html))
 

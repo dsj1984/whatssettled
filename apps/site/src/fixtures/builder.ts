@@ -9,6 +9,7 @@ import {
   deriveStatuses,
   type Evidence,
   emptyDataset,
+  type JsonObject,
   normalizeAlias,
   type Paper,
   type PaperProblem,
@@ -83,6 +84,8 @@ interface PositionInput {
   version?: string;
   /** The source asked for a page, and this is what it says there. */
   ownPage?: boolean;
+  /** What the source's record holds, where a page reads it. */
+  fields?: JsonObject;
 }
 
 interface StatementInput {
@@ -344,7 +347,7 @@ export class DatasetBuilder {
       snapshot_sha256: null,
       run_id: runId(input.source),
       title: null,
-      fields_json: {},
+      fields_json: input.fields ?? {},
       derived_from: null,
       derived_version: input.version ?? null,
       observed_at: this.#observedAt,

@@ -11,6 +11,7 @@ export function sitemapParts(index: SiteIndex): string[][] {
     '/',
     '/browse',
     '/disagreements',
+    '/waits',
     '/how-it-works',
     '/how-it-works/corrections',
     '/sources',
