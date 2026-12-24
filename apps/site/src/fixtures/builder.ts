@@ -46,6 +46,8 @@ export interface Repeat {
   result: 'passed' | 'partial' | 'failed' | null;
   shares_authors: boolean | null;
   got?: string;
+  /** That we decided the result by comparing numbers. The site then says so. */
+  isOurs?: boolean;
 }
 
 interface ClaimInput {
@@ -281,7 +283,8 @@ export class DatasetBuilder {
       const evidence = this.data.evidence.find((row) => row.url === url);
       const actor = slugify(repeat.by);
       this.actor(actor, repeat.by, 'team');
-      this.#check(input.id, [repeat.repeat, repeat.result, actor, url, '2021'], evidence?.id);
+      const check: Check = [repeat.repeat, repeat.result, actor, url, '2021'];
+      this.#check(input.id, check, evidence?.id, repeat.isOurs ? 'derived' : 'curated');
     }
     return row;
   }
@@ -290,6 +293,7 @@ export class DatasetBuilder {
     claimId: string,
     [dimension, value, actor, url, on]: Check,
     evidence_id: string | null = null,
+    method: 'curated' | 'derived' = 'curated',
   ): void {
     const identity = {
       claim_id: claimId,
@@ -303,7 +307,7 @@ export class DatasetBuilder {
     this.data.assertions.push({
       id: assertionId(identity),
       ...identity,
-      method: 'curated',
+      method,
       method_detail: null,
       evidence_id,
       review_id: null,

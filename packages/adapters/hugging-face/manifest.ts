@@ -6,8 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://huggingface.co/datasets/Idavidrein/gpqa',
   role: 'claimant',
   kind: 'json-api',
-  // A new source publishes nothing until it is promoted. See SPEC 4.2.
-  state: 'shadow',
+  state: 'live',
   cadence: 'daily',
   minIntervalMs: 3000,
   staleAfterHours: 72,
