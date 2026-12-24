@@ -26,6 +26,21 @@ describe('a page that rests on lists', () => {
     [['not_replicated'], 'E15', 'Tested and not found, according to Registry A.'],
     [['disputed'], 'E14', 'Listed as disputed by Registry A.'],
     [['mixed'], 'E14', 'Listed with mixed results by Registry A.'],
+    [
+      ['approved_early'],
+      'E19',
+      'Approved early. The trials that must confirm a benefit are not finished, according to Registry A.',
+    ],
+    [
+      ['benefit_verified'],
+      'E20',
+      'Approved early. The required trials later confirmed a benefit, according to Registry A.',
+    ],
+    [
+      ['approval_withdrawn'],
+      'E21',
+      'Approved early. The approval was later withdrawn, according to Registry A.',
+    ],
     [['candidate'], 'E12', 'Listed as a candidate by Registry A. Not confirmed yet.'],
     [['assessed_high'], 'E18', 'Stated with high confidence by Registry A.'],
     [

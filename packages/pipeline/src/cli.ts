@@ -16,6 +16,7 @@ import { createPaperReader } from './discover/reading.ts';
 import { discoverState } from './discover/state.ts';
 import { ingest, type SourceReport } from './ingest.ts';
 import { GitHubIssues } from './issues.ts';
+import { preview } from './preview.ts';
 import { replay } from './replay.ts';
 import {
   formatClaims,
@@ -44,6 +45,7 @@ const USAGE = `Usage:
   pnpm discover [--data dir] [--send]
   pnpm scout [--data dir]
   pnpm derive [--data dir]
+  pnpm preview --out dir [--data dir]
   pnpm queue [<id> same|variant|different] [--data dir]
   pnpm adapter:new <id> --kind git|json-api|file
 
@@ -53,6 +55,8 @@ discover looks for new papers about those problems and collects what the reader 
 With --send it only sends what waits for the reader, which costs money.
 scout looks once a month for repositories that could become a source, which costs money.
 derive computes disagreements, headlines and changes from what is saved.
+preview writes a copy where sources in shadow and closed fields have their pages, to look
+at them before they are published. Build the site from it with DATA_DIR.
 queue shows possible matches that need a person, or saves an answer.
 
 --data defaults to ./data, which is not committed here.
@@ -299,6 +303,23 @@ async function runDerive(args: string[]): Promise<void> {
   console.log(formatDerive(await derive(readDataArgs(args).store)));
 }
 
+async function runPreview(args: string[]): Promise<void> {
+  const { values } = parseArgs({
+    args,
+    options: { data: { type: 'string', default: 'data' }, out: { type: 'string' } },
+  });
+  if (!values.out) throw new Error('--out must name a new folder for the copy');
+  const report = await preview({
+    from: new RecordStore(values.data),
+    shadow: new RecordStore(path.join(values.data, 'shadow')),
+    to: new RecordStore(values.out),
+    adapters: await loadAdapters(repoRoot),
+    curation: await readCuration(repoRoot),
+    claims: await readClaimCuration(repoRoot),
+  });
+  console.log(formatResolve(report));
+}
+
 async function runQueue(args: string[]): Promise<void> {
   const { store, positionals } = readDataArgs(args);
   const [id, answer] = positionals;
@@ -320,6 +341,7 @@ try {
   else if (command === 'discover') await runDiscover(rest);
   else if (command === 'scout') await runScout(rest);
   else if (command === 'derive') await runDerive(rest);
+  else if (command === 'preview') await runPreview(rest);
   else if (command === 'queue') await runQueue(rest);
   else if (command === 'new') await runNew(rest);
   else throw new Error(USAGE);

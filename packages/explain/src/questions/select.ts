@@ -3,6 +3,23 @@ import type { CurrentVersions } from '../versions.ts';
 import type { QuestionState } from './state.ts';
 import type { Wording } from './wording.ts';
 
+/**
+ * The fields whose problems get a question. Each one costs about $0.03, and a new field
+ * can bring thousands, so a field is left out until its cost has been approved.
+ */
+const FIELDS: ReadonlySet<string> = new Set(['mathematics']);
+
+/** Problems that belong to these fields and to no other. */
+function inPaidFields(data: Pick<Dataset, 'problem_fields'>): ReadonlySet<string> {
+  const inside = new Set<string>();
+  const outside = new Set<string>();
+  for (const { problem_id, field_id } of data.problem_fields) {
+    const [top = ''] = field_id.split('/');
+    (FIELDS.has(top) ? inside : outside).add(problem_id);
+  }
+  return new Set([...inside].filter((id) => !outside.has(id)));
+}
+
 export interface QuestionCandidate {
   readonly problem_id: string;
   readonly based_on: readonly string[];
@@ -45,13 +62,14 @@ export function selectQuestions(
       .map((row) => problemOf.get(row.statement_id)),
   );
   const medical = medicalProblems(data);
+  const paid = inPaidFields(data);
   const rank = (id: string) => (written.has(id) ? 0 : disputed.has(id) ? 1 : 2);
 
   return data.problems
     .filter(({ id, lifecycle }) => {
       if (lifecycle !== 'active' || explained.has(id) || busy.has(id)) return false;
       // Nobody with medical training reads them yet, and without that none may show.
-      if (medical.has(id)) return false;
+      if (medical.has(id) || !paid.has(id)) return false;
       if (!wordings.has(id) || givenUp.get(id)?.every((each) => versions.isCurrent(each))) {
         return false;
       }

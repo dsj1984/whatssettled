@@ -209,6 +209,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/fda-early-approvals:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/adapters/flora:
     dependencies:
       '@whatssettled/adapter-kit':

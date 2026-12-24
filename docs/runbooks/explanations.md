@@ -48,8 +48,11 @@ anything.
 
 Problems without an explanation get one plain question, which lists and the top
 of the page show. The daily run writes them after the explanations, from the same
-monthly money. Problems from any source and field are included as soon as we hold
-a formal wording or an English one that we may show.
+monthly money. A problem is included as soon as we hold a formal wording or an
+English one that we may show, if its field is in `FIELDS` in
+`packages/explain/src/questions/select.ts`. That is mathematics only. A question
+costs about $0.03, so count a field's problems, and have the cost approved,
+before you add it.
 
 - **A question is wrong:** `pnpm explain questions withdraw P1000 --data
   ../whatssettled-data` takes it off the site for good.

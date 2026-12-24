@@ -17,7 +17,8 @@ it asks, why it matters, and what a solution would change.
 Live at [whatssettled.com](https://whatssettled.com), with an
 [API and downloads](https://whatssettled.com/api). Its records are updated twice a
 day in [whatssettled-data](https://github.com/dsj1984/whatssettled-data). It covers
-mathematics, psychology and the social sciences. The design is in [`docs/design/`](docs/design/SPEC.md).
+mathematics, psychology, the social sciences, and which mammals count as species.
+The design is in [`docs/design/`](docs/design/SPEC.md).
 
 ## Principles
 

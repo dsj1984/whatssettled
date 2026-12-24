@@ -7,7 +7,7 @@ export const manifest = defineManifest({
   role: 'registry',
   mode: 'lookup',
   kind: 'json-api',
-  state: 'shadow',
+  state: 'live',
   cadence: 'weekly',
   minIntervalMs: 10_000,
   staleAfterHours: 240,

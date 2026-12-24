@@ -72,5 +72,14 @@ Pages show once the field is in `OPEN_FIELDS`. Add it when the field passes the
 [entry gate](../design/SPEC.md#entry-gate-for-a-field). `pnpm resolve` prints how many
 pages it made, and why it held others back.
 
+To see the pages before that, make a copy of the data with every field open and every
+source in shadow live, and build the site from it:
+
+```sh
+pnpm preview --data ../whatssettled-data --out /tmp/preview
+```
+
+Nothing that is published reads the copy.
+
 A new status needs a group in `status-groups.ts`, its rules in `status-kinds.ts`,
 an icon in `status-icons.ts` and a row in `headline-rules.ts`, all in `apps/site/src`.
