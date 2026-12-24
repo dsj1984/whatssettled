@@ -1,4 +1,5 @@
 ---
+import ContactEmail from '../components/ContactEmail.astro';
 import Page from '../layouts/Page.astro';
 import { REPOSITORY, reportUrl } from '../lib/links.ts';
 ---
@@ -25,8 +26,8 @@ import { REPOSITORY, reportUrl } from '../lib/links.ts';
     </p>
     <h2>Contact</h2>
     <p>
-      <a href={reportUrl('/about')}>Report an error</a> or read the
-      <a href={REPOSITORY}>code</a>.
+      <a href={reportUrl('/about')}>Report an error</a> on GitHub, or write to
+      <ContactEmail />. The <a href={REPOSITORY}>code</a> is public.
     </p>
   </section>
 </Page>
