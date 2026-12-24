@@ -54,7 +54,18 @@ export const prizeInput = z.strictObject({
 });
 
 export const externalRef = z.strictObject({
-  scheme: z.enum(['lean-decl', 'erdos', 'oeis', 'palomar', 'doi', 'arxiv', 'openalex', 'url']),
+  scheme: z.enum([
+    'lean-decl',
+    'erdos',
+    'oeis',
+    'palomar',
+    'doi',
+    'arxiv',
+    'openalex',
+    /** See `animalNameKey`. */
+    'animal-name',
+    'url',
+  ]),
   value: text,
   /**
    * `same`: the source says this is the same thing.
