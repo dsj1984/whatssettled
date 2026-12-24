@@ -38,7 +38,7 @@ import {
   type PartyRole,
   partyOf,
 } from './status.ts';
-import { statusOfRule } from './status-groups.ts';
+import { statusOfRule } from './status-kinds.ts';
 import { capitalize, formatDate, joinList, type Rich } from './text.ts';
 
 export interface FormalText {

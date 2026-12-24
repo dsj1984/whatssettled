@@ -12,6 +12,7 @@ import {
   withGroups,
 } from './lists.ts';
 import { STATUS_GROUPS } from './status-groups.ts';
+import { kindOf, STATUS_KINDS } from './status-kinds.ts';
 import { states } from './testing.ts';
 
 describe('browse groups', () => {
@@ -36,7 +37,8 @@ describe('browse groups', () => {
     const rules = [...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...LISTED_HEADLINE_TABLE].map(
       (r) => r.rule,
     );
-    expect(STATUS_GROUPS.flatMap((g) => g.rules).sort()).toEqual([...rules].sort());
+    expect(STATUS_GROUPS.flatMap((g) => kindOf(g).rules).sort()).toEqual([...rules].sort());
+    expect(Object.keys(STATUS_KINDS)).toEqual(STATUS_GROUPS.map(({ slug }) => slug));
     // The catalog keeps them as the bits of a 32-bit number.
     expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32);
   });

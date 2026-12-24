@@ -8,7 +8,8 @@ import { isListed } from './listed.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
-import { STATUS_GROUPS, statusOfRule, WITH_GROUPS, type WithSlug } from './status-groups.ts';
+import { STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
+import { statusOfRule } from './status-kinds.ts';
 import { formatDate, inlineToText, withPart } from './text.ts';
 
 const RECENT_CHANGES = 5;

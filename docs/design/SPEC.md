@@ -646,6 +646,7 @@ CREATE TABLE positions (
   source_id       TEXT NOT NULL REFERENCES sources(id),
   value           TEXT NOT NULL,                  -- checked in code by tier, see 3.3 and 4.11
   original_word   TEXT NOT NULL,
+  said_by         TEXT REFERENCES actors(id),     -- set when the source passes on somebody's verdict
   match_rule      TEXT NOT NULL,
   derived_from_position TEXT REFERENCES positions(id),
   source_record_version_id TEXT REFERENCES source_record_versions(id),
@@ -1224,7 +1225,7 @@ interface ReviewRequest {
 
 ### 4.11 Beyond mathematics
 
-This section designs the growth to all fields. Field phase 2 is built and live. The rest is not, apart from the seams listed at the end. See [ADR 0013](decisions/0013-beyond-mathematics.md).
+This section designs the growth to all fields. Field phase 2 is live. The layer that all fields share is built, and the other phases are being built on it at the same time. See [ADR 0013](decisions/0013-beyond-mathematics.md).
 
 #### What a page is in other fields
 
@@ -1248,7 +1249,7 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | --- | --- | --- |
 | `formal` | As in 3.3 | The nine in 3.3 |
 | `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
-| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted` | Same |
+| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
 | `interpretive` | `argued`, `contested`, `consensus_reported` | `claimed`, `human_reviewed`, `community_accepted`, `refuted`, `superseded`, `retracted` |
 
 Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
@@ -1276,9 +1277,22 @@ Take the first matching rule.
 | E11 | The only repeats share an author with the paper | Reported. The only repeat studies we know of share an author with the paper. |
 | E9 | Otherwise | Reported. We know of no outside check. |
 
-E2 (an official catalog now lists it as refuted) and E8 (a catalog lists it as confirmed) are not built, because no source of this kind is read yet.
+These rules come first when a source with a list of its own takes a position:
 
-When independent sources take opposing positions, the disagreement sentence from 3.3 is added, as in mathematics. A source's own scale, such as GenCC's "limited" or the IPCC's "high confidence", is mapped to a position and always shown in its original words.
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says confirmed, and {B} says refuted. |
+| E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
+| E2 | Listed as `refuted` | Listed as refuted by {source}. |
+| E16 | Listed as `retracted` | Listed as retracted by {source}. |
+| E15 | Listed as `not_replicated` | Tried again and not found, according to {source}. |
+| E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
+| E18 | Rated by an assessment | Stated with high confidence by {source}. |
+| E12 | Only listed as `candidate` | Listed as a candidate by {source}. Not confirmed yet. |
+
+A source that only says `reported` leaves the page to the rules about papers above. A source can pass on the verdict of somebody else, such as an expert group. The position then names that party in `said_by`, and two parties in one source can disagree.
+
+`candidate` against `confirmed` is a disagreement, and the headline adds that one source still says candidate. When independent sources take opposing positions in mathematics, the disagreement sentence from 3.3 is added. A source's own scale, such as GenCC's "limited" or the IPCC's "high confidence", is mapped to a position and always shown in its original words.
 
 A live `expression_of_concern` on the original paper is always added as a second sentence. So is a re-run that raised problems when repeats exist. A repeat that its own source calls uninformative does not count as passed or failed, and the page still lists it. The site never pools results or says what is true.
 
@@ -1309,22 +1323,27 @@ Rule E4 gives: **"Reported, but repeat studies did not find it."** The page list
 
 #### Matching outside mathematics
 
-Two rules join A1 to A6. They accept automatically:
+Three rules join A1 to A6. They accept automatically:
 
 | Rule | Signal | What it joins |
 | --- | --- | --- |
 | `A7` | Same DOI, after normalizing | The same **paper**. Never two findings |
 | `A8` | The source itself pairs a repeat with an original | The repeat's claim to the original's statement |
+| `A9` | The same key for the thing itself, such as `exoplanet:kepler-22-b` | A record, and its claims, to the page of that thing |
 
 One paper often reports several findings, so a shared DOI does not make two findings the same. There is no text matching of findings. If a source does not name the original, the repeat stays unlinked.
 
+**How a source asks for a page (A9).** Its adapter returns `page` with a key, a title and subfields. Records with one key share one page with one statement, whatever their source. The key decides the number of the page for ever. A record with `opens: false` adds to a page and never makes one. When a page is no longer asked for, it is taken down and keeps its number. In a field of mathematics, a page whose name is the name of a problem we already list is held back and counted, because it may be the same problem.
+
+**One paper is one claim.** A source that lists papers says so in its manifest. The ID of its record is the DOI, and the claim about the paper is shared by all such sources.
+
 #### Fields and subjects
 
-The subject tree uses [OpenAlex topics](https://help.openalex.org/data/topics/): 4 domains, 26 fields and 252 subfields. OpenAlex data is [CC0](https://help.openalex.org/api/). Mathematics keeps its MSC codes below that. One tree avoids inventing and maintaining our own.
+The subject tree uses [OpenAlex topics](https://help.openalex.org/data/topics/): 4 domains, 26 fields and 252 subfields. OpenAlex data is [CC0](https://help.openalex.org/api/). Mathematics keeps its MSC codes below that. One tree avoids inventing and maintaining our own. The whole table is in `packages/core/src/fields.ts`, with a tier for each field. It also holds the few fields that OpenAlex lacks, and `OPEN_FIELDS`, the list of fields whose pages may show. Pages in any other field are held back and counted in the report of each run.
 
 #### Field phases
 
-Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has a phase, so nothing is left undecided. One phase is built at a time. Sessions are *estimates*, and later ones are less certain.
+Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has a phase, so nothing is left undecided. The owner asked on 2026-12-24 to start all of them, so they are built at the same time. Sessions are *estimates*, and later ones are less certain.
 
 | Phase | Fields | What a page asks | First adapters | Main tier | Sessions |
 | --- | --- | --- | --- | --- | --- |
@@ -1373,7 +1392,7 @@ All must be true before a field goes live:
 4. A person who works in the field has read 20 pages and found no wrong status. They are named if they agree. **This is the one new recurring ask on the owner's time**, once per field.
 5. At least 50 pages would exist on the first day.
 
-Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met.
+Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met. On the same day the owner extended this to every other field except medicine and pages about genes: conditions 3 and 4 follow later there, and the rest hold.
 
 #### Extra rules for medicine
 

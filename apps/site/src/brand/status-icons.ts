@@ -1,4 +1,5 @@
-import { STATUS_GROUPS, type StatusMark, WITH_GROUPS } from '../lib/status-groups.ts';
+import { STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
+import { kindOf, type StatusMark } from '../lib/status-kinds.ts';
 
 // One family with the logo: a glyph on a rounded tile. The glyph says what was
 // done, and the tile says who stands behind it. Shape carries both, never color.
@@ -115,6 +116,6 @@ function symbol(slug: string, mark: StatusMark): string {
  * small, and so does the code that draws it in the browser.
  */
 export const ICON_SHEET = `<svg hidden aria-hidden="true">${[
-  ...STATUS_GROUPS.map(({ slug, mark }) => symbol(slug, mark)),
+  ...STATUS_GROUPS.map((group) => symbol(group.slug, kindOf(group).mark)),
   ...WITH_GROUPS.map(({ slug }) => symbol(slug, 'claimant')),
 ].join('')}</svg>`;

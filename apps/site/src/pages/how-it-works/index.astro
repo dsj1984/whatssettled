@@ -13,11 +13,12 @@ import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_GROUPS } from '../../lib/status-groups.ts';
+import { kindOf } from '../../lib/status-kinds.ts';
 
 /** Nothing here speaks of findings before the first one has a page. */
 const hasFindings = siteIndex().data.fields.some((field) => field.tier === 'empirical');
 const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
-const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
+const groups = STATUS_GROUPS.filter((group) => hasFindings || !kindOf(group).finding);
 ---
 <Page
   title="How it works | What’s Settled"

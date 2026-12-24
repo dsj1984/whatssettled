@@ -2,7 +2,7 @@ import { factsOf, type Problem, type StatementFact } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { currentPositions, positionWord, speakerName } from './disagreements.ts';
 import { headlineOf, partyOf } from './status.ts';
-import { type StatusMark, statusOfRule } from './status-groups.ts';
+import { type StatusMark, statusOfRule } from './status-kinds.ts';
 import { capitalize, formatDate } from './text.ts';
 
 /** What one source says, in our word and in its own. */
