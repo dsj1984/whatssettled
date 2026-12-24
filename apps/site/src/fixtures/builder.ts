@@ -48,6 +48,8 @@ export interface Repeat {
   got?: string;
   /** That we decided the result by comparing numbers. The site then says so. */
   isOurs?: boolean;
+  /** What the publisher said about the study itself. */
+  notice?: { value: string; on: string; url: string };
 }
 
 interface ClaimInput {
@@ -79,6 +81,8 @@ interface PositionInput {
   on?: string;
   copies?: Position;
   version?: string;
+  /** The source asked for a page, and this is what it says there. */
+  ownPage?: boolean;
 }
 
 interface StatementInput {
@@ -86,8 +90,8 @@ interface StatementInput {
   label: string;
   role?: Statement['role'];
   lean?: { name: string; file: string; body: string; words?: string };
-  /** A finding has words and nothing formal. */
-  finding?: string;
+  /** A finding has words and nothing formal. Null when we may not copy them. */
+  finding?: string | null;
   facts?: StatementFact[];
 }
 
@@ -196,8 +200,8 @@ export class DatasetBuilder {
     this.data.statement_versions.push({
       id: formalId,
       statement_id: s.id,
-      kind: s.finding ? 'natural' : 'formal',
-      language: s.finding ? 'en' : 'lean4',
+      kind: s.finding !== undefined ? 'natural' : 'formal',
+      language: s.finding !== undefined ? 'en' : 'lean4',
       body: s.finding ?? s.lean?.body ?? null,
       norm_hash: sha256Hex(s.finding ?? s.lean?.body ?? s.id),
       lean_name: s.lean?.name ?? null,
@@ -279,7 +283,7 @@ export class DatasetBuilder {
     this.#check(input.id, ['claimed', 'asserted', speaker, input.url, input.on]);
     for (const check of input.checks ?? []) this.#check(input.id, check);
     for (const { url, repeat } of input.evidence ?? []) {
-      if (!repeat || repeat.result === null) continue;
+      if (!repeat || repeat.result === null || repeat.notice?.value === 'retracted') continue;
       const evidence = this.data.evidence.find((row) => row.url === url);
       const actor = slugify(repeat.by);
       this.actor(actor, repeat.by, 'team');
@@ -359,7 +363,7 @@ export class DatasetBuilder {
       source_id: input.source,
       value: input.value,
       original_word: input.word,
-      match_rule: input.copies ? 'A2' : 'curated',
+      match_rule: input.ownPage ? 'A9' : input.copies ? 'A2' : 'curated',
       said_by: input.saidBy ?? null,
       derived_from_position: input.copies?.id ?? null,
       source_record_version_id: recordVersionId,

@@ -18,6 +18,7 @@ export const PAGES = {
   listed: '/p/P1200-example-a-planet-that-two-lists-see-differently',
   scheme: '/p/P1102-example-a-scheme-with-a-weakness',
   period: '/p/P1108-example-a-period-dated-in-two-ways',
+  question: '/p/P1240-example-a-question-with-formulas',
   findings: '/browse/field/psychology',
   browse: '/browse',
   prize: '/browse/with/a-prize',

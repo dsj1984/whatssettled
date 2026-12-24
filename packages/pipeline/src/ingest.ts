@@ -3,6 +3,7 @@ import {
   checkGuards,
   compareShapes,
   createHttpClient,
+  doiOfEvidence,
   emitFacts,
   type FetchContext,
   type RawItem,
@@ -173,14 +174,28 @@ function inspect(
   };
 }
 
-/** What a `lookup` source is asked about: what our other entries say they are. */
-function knownRefs(tables: Tables, adapters: readonly Adapter[], scheme: string): string[] {
+/**
+ * What a `lookup` source is asked about: what our other entries say they are, and the
+ * papers that they give as evidence.
+ */
+function knownRefs(
+  tables: Tables,
+  adapters: readonly Adapter[],
+  scheme: string,
+  withPapers: boolean,
+): string[] {
   const sweeps = adapters.filter((each) => each.manifest.mode === 'sweep');
   const found = readEntries(tables, sweeps)
     .filter((entry) => !entry.gone)
-    .flatMap((entry) => entry.facts.refs)
-    .filter((ref) => ref.scheme === scheme && ref.relation === 'same');
-  return [...new Set(found.map((ref) => ref.value))].sort(compareText);
+    .flatMap(({ facts }) => [
+      ...facts.refs
+        .filter((ref) => ref.scheme === scheme && ref.relation === 'same')
+        .map((ref) => ref.value),
+      ...(withPapers && scheme === 'doi'
+        ? facts.evidence.flatMap((item) => doiOfEvidence(item) ?? [])
+        : []),
+    ]);
+  return [...new Set(found)].sort(compareText);
 }
 
 /** Lookups last, so that they also ask about what the others found in this run. */
@@ -202,7 +217,8 @@ async function ingestSource(
   const context: FetchContext = {
     http: createHttpClient({ minIntervalMs: manifest.minIntervalMs }),
     repoRoot: options.repoRoot,
-    known: (scheme) => knownRefs(tables, options.adapters ?? [], scheme),
+    known: (scheme, withEvidence = false) =>
+      knownRefs(tables, options.adapters ?? [], scheme, withEvidence),
     ...options.context?.(adapter),
   };
   const state = await readState(store.root, manifest.id);

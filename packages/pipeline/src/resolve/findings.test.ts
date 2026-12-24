@@ -54,10 +54,10 @@ beforeEach(async () => {
 });
 afterEach(() => rm(folder, { recursive: true }));
 
-function notice(type: string, on: string): string {
+function notice(type: string, on: string, doi = PAPER): string {
   const update = { type, DOI: '10.1/notice', source: 'publisher' };
   const item = {
-    DOI: PAPER,
+    DOI: doi,
     title: ['Is It Light or Dark?'],
     publisher: 'A Publisher',
     'updated-by': [{ ...update, updated: { 'date-time': `${on}T00:00:00Z` } }],
@@ -136,6 +136,33 @@ describe('findings, from the sources to the headline', () => {
     await run();
     await run();
     expect(findingOf(await run()).status?.headline_rule).toBe('E4');
+  });
+
+  it('does not count a repeat study that was retracted itself, and says so beside it', async () => {
+    await run();
+    const repeats = ({ data }: Run) => {
+      const finding = findingOf({ data } as Run);
+      const link = data.claim_statements.find((row) =>
+        row.statement_version_id.startsWith(`${finding.statement?.id}.`),
+      );
+      return data.evidence.filter((row) => row.claim_id === link?.claim_id);
+    };
+    const report = '10.1027/1864-9335/a000191';
+    answers['api.crossref.org'] = notice('retraction', '2026-02-03', report);
+    const after = await run();
+    expect(findingOf(after).status?.headline_rule).toBe('E9');
+    expect(repeats(after)[0]?.details_json.notice).toEqual({
+      value: 'retracted',
+      on: '2026-02-03',
+      url: 'https://doi.org/10.1/notice',
+    });
+    expect(after.claims.unknown).toEqual([]);
+    answers['api.crossref.org'] = JSON.stringify({ message: { items: [] } });
+    await run();
+    await run();
+    const again = await run();
+    expect(findingOf(again).status?.headline_rule).toBe('E4');
+    expect(repeats(again)[0]?.details_json).not.toHaveProperty('notice');
   });
 
   it('drops a pair that FORRT corrects', async () => {

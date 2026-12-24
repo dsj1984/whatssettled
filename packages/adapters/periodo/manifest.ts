@@ -7,7 +7,7 @@ export const manifest = defineManifest({
   // It collects what scholars wrote, and has no view of its own.
   role: 'index',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'weekly',
   minIntervalMs: 0,
   staleAfterHours: 480,

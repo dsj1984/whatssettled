@@ -37,6 +37,19 @@ describe('a page that rests on lists', () => {
     expect(buildRow(states, problemOf('P1200'))).toMatchObject({ by: null, disagreement: true });
   });
 
+  it('gives the wording of a question, or says that we may not copy it', () => {
+    expect(buildListed(states, problemOf('P1240'))).toMatchObject({
+      isQuestion: true,
+      headline: 'Open. Example list one notes a claim. We hold no record of it.',
+      says: { text: expect.stringContaining('\\begin{equation}') },
+      lines: [{ says: 'Open, with a claim noted', word: 'Claimed solved' }],
+    });
+    expect(buildListed(states, problemOf('P1241'))).toMatchObject({
+      isQuestion: true,
+      says: { text: null },
+    });
+  });
+
   it('says beside a paper what its publisher said about it later', () => {
     expect(buildListed(states, problemOf('P1203'))).toMatchObject({
       headline: 'Listed as retracted by Example list one.',

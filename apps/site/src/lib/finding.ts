@@ -16,6 +16,12 @@ const repeatSchema = z.object({
   got: z.string().nullish(),
 });
 
+/** What the publisher said about a paper after it came out. */
+export interface Notice {
+  text: string;
+  url: string;
+}
+
 export interface RepeatStudy {
   by: string;
   title: string;
@@ -26,6 +32,7 @@ export interface RepeatStudy {
   mark: Mark;
   result: string;
   sameAuthors: string;
+  notice: Notice | null;
 }
 
 /** What differs between a study of people and a result that a computer gave. */
@@ -48,7 +55,7 @@ export interface Finding {
   status: string;
   headline: string;
   /** What the publisher has said about the paper since. */
-  notice: { text: string; url: string } | null;
+  notice: Notice | null;
   /** What the paper found, in the words of the source, when it says so. */
   says: { text: string; url: string; source: string } | null;
   repeats: RepeatStudy[];
@@ -132,12 +139,29 @@ export function authorsOf(index: SiteIndex, problem: Problem): string | null {
   return paper && (partyOf(index, paper.claim.id)?.names ?? null);
 }
 
+const noticeSchema = z.object({
+  notice: z.object({ value: z.string(), on: z.string().nullable(), url: z.string() }),
+});
+
+function wordNotice(value: string, on: string | null, url: string): Notice {
+  return { text: `${NOTICES[value] ?? value}${on ? `, on ${formatDate(on)}` : ''}.`, url };
+}
+
+/** The same for a paper that is evidence for or against a claim. */
+export function evidenceNotice({ details_json }: Evidence): (Notice & { value: string }) | null {
+  const { data } = noticeSchema.safeParse(details_json);
+  if (!data) return null;
+  const { value, on, url } = data.notice;
+  return { value, ...wordNotice(value, on, url) };
+}
+
 function repeatStudy(kind: Kind, row: Evidence): RepeatStudy[] {
   const { success, data } = repeatSchema.safeParse(row.details_json);
   if (!success) return [];
   const { repeat, result, shares_authors: shares } = data;
-  const mark =
-    result === null ? 'none' : result !== 'passed' ? 'problem' : shares ? 'claimant' : 'other';
+  const notice = evidenceNotice(row);
+  const counts = result !== null && notice?.value !== 'retracted';
+  const mark = !counts ? 'none' : result !== 'passed' ? 'problem' : shares ? 'claimant' : 'other';
   return [
     {
       by: data.by,
@@ -147,17 +171,20 @@ function repeatStudy(kind: Kind, row: Evidence): RepeatStudy[] {
       got: data.got ?? null,
       mark,
       result: result === null ? 'No clear result' : RESULTS[kind][repeat][result],
+      notice: notice && {
+        text: counts || result === null ? notice.text : `${notice.text} We do not count it.`,
+        url: notice.url,
+      },
       sameAuthors: shares === null ? 'Not known' : shares ? 'Yes' : 'No',
     },
   ];
 }
 
 /** What the publisher last said about a paper, such as that it was retracted. */
-export function noticeOf(index: SiteIndex, claimId: string): Finding['notice'] {
+export function noticeOf(index: SiteIndex, claimId: string): Notice | null {
   const entry = must(index.evaluated, claimId).vector.retracted?.entries.at(-1);
   if (!entry) return null;
-  const on = entry.asserted_at ? `, on ${formatDate(entry.asserted_at)}` : '';
-  return { text: `${NOTICES[entry.value] ?? entry.value}${on}.`, url: entry.source_url };
+  return wordNotice(entry.value, entry.asserted_at, entry.source_url);
 }
 
 /** Null for a question of mathematics, which has a page of another kind. */

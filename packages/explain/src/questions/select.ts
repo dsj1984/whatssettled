@@ -20,6 +20,19 @@ function inPaidFields(data: Pick<Dataset, 'problem_fields'>): ReadonlySet<string
   return new Set([...inside].filter((id) => !outside.has(id)));
 }
 
+/**
+ * Problems that are here because a list asked for a page (rule A9), such as those in
+ * quantum information. They wait for an approval of their own, like a new field.
+ */
+function onOwnPages(data: Pick<Dataset, 'positions' | 'statements'>): ReadonlySet<string> {
+  const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
+  return new Set(
+    data.positions
+      .filter((row) => row.match_rule === 'A9')
+      .flatMap((row) => problemOf.get(row.statement_id) ?? []),
+  );
+}
+
 export interface QuestionCandidate {
   readonly problem_id: string;
   readonly based_on: readonly string[];
@@ -63,13 +76,14 @@ export function selectQuestions(
   );
   const medical = medicalProblems(data);
   const paid = inPaidFields(data);
+  const unpaid = onOwnPages(data);
   const rank = (id: string) => (written.has(id) ? 0 : disputed.has(id) ? 1 : 2);
 
   return data.problems
     .filter(({ id, lifecycle }) => {
       if (lifecycle !== 'active' || explained.has(id) || busy.has(id)) return false;
       // Nobody with medical training reads them yet, and without that none may show.
-      if (medical.has(id) || !paid.has(id)) return false;
+      if (medical.has(id) || !paid.has(id) || unpaid.has(id)) return false;
       if (!wordings.has(id) || givenUp.get(id)?.every((each) => versions.isCurrent(each))) {
         return false;
       }

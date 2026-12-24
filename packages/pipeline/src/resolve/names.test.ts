@@ -53,6 +53,7 @@ it('tells equal labels apart by their namespace', () => {
 
 describe('plainMath', () => {
   it.each([
+    ['Convex Hull in $\\R^d$', 'Convex Hull in ℝᵈ'],
     ['Digit $2$ in base $3$ representation of $2^n$', 'Digit 2 in base 3 representation of 2ⁿ'],
     [
       '$p + 2^x + 11 \\cdot 2^y$ with $p \\equiv 1 \\pmod 6$',

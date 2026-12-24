@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://chronontology.dainst.org/',
   role: 'reference',
   kind: 'json-api',
-  state: 'shadow',
+  state: 'live',
   cadence: 'monthly',
   minIntervalMs: 1000,
   staleAfterHours: 24 * 45,

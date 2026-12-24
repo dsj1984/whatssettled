@@ -7,7 +7,7 @@ export const manifest = defineManifest({
   // It reports what official documents say, and has no verdict of its own.
   role: 'index',
   kind: 'git',
-  state: 'shadow',
+  state: 'live',
   cadence: 'daily',
   minIntervalMs: 0,
   staleAfterHours: 72,

@@ -1,0 +1,488 @@
+[
+  {
+    "pair": ["open-quantum:A11", "qiqcop:op_a11fdfadc84e4379"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A12", "qiqcop:op_55be40726cdf7304"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A12", "qiqcop:op_903c729ed6eb9ce6"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A12", "qiqcop:op_af68b033a88ef934"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A12", "qiqcop:op_c509b64359fbdc2d"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A12", "qiqcop:op_d436ff9fb9cb0ce5"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A13", "qiqcop:op_94fc1874fe23df16"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A14", "qiqcop:op_7249a79e1534f6ab"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A19", "qiqcop:op_3770ad932d54692f"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A20", "qiqcop:op_95fccb9df34a08b1"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A21", "qiqcop:op_90a05e57e44c086e"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A22", "qiqcop:op_3596f8c955c66d94"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A22", "qiqcop:op_36ac6718d2c37628"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A23", "qiqcop:op_0c17d9fef967858d"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A24", "qiqcop:op_37f7b003ec78a028"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A25", "qiqcop:op_428e6c37ba03149a"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A26", "qiqcop:op_1576e5f52f7ff3b2"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A27", "qiqcop:op_9aba71db480b451a"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A27", "qiqcop:op_f271040c57d9a513"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A28", "qiqcop:op_30954594cf01ebb3"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:A28", "qiqcop:op_845158213592821f"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A49", "qiqcop:op_5ea7cb9abb281829"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A5", "qiqcop:op_61cc0e261b3889c6"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A50", "qiqcop:op_c847b635f53b0812"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A56", "qiqcop:op_bc61eaba5c332fec"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A6", "qiqcop:op_bca77ec42ddd1d5c"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A7", "qiqcop:op_0c091a6b5a55a8fd"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:B16", "qiqcop:op_e4a8ae208470f288"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C1", "qiqcop:op_25e23d6e92ebce9d"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C1", "qiqcop:op_c0b1045a614d2353"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C1", "qiqcop:op_e724615844c52297"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C1", "qiqcop:op_eba8dda5ff69d0f2"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C10", "qiqcop:op_ba39e7a80122b256"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C11", "qiqcop:op_291a943fdec5bd1d"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C11", "qiqcop:op_43d4aca67bd52554"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C11", "qiqcop:op_6690dfacb75e8dc0"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C11", "qiqcop:op_d2813fe3fcdf09ad"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C12", "qiqcop:op_69520395226dc45a"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:C13", "qiqcop:op_e490c9462b37a548"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:C17", "qiqcop:op_3cd14aef409b226b"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C2", "qiqcop:op_2beed65d248be57a"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C2", "qiqcop:op_9209e4eb15586dec"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C2", "qiqcop:op_b65cf15705065d81"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C3", "qiqcop:op_2e91f2de9c41103f"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C3", "qiqcop:op_709c2048154de463"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:C4", "qiqcop:op_38f9dbb6c3f92b0c"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:E1", "qiqcop:op_74c4ffb5b042baf2"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:E10", "qiqcop:op_ac5fa4581b04f4c2"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:E13", "qiqcop:op_42d3766b44e3a89b"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E14", "qiqcop:op_0c86d9293aba3b01"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E14", "qiqcop:op_439ae5e7e9b3b043"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E14", "qiqcop:op_7a17786328198e24"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E14", "qiqcop:op_b08ad9d4371ed0cb"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E14", "qiqcop:op_f60b9a99d7945e3b"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E16", "qiqcop:op_b952ec2dd8246a10"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:E17", "qiqcop:op_09dc815c8a194fb7"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:E19", "qiqcop:op_b063bdae4363cda8"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E2", "qiqcop:op_74c4ffb5b042baf2"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E3", "qiqcop:op_ec184fc49232a9c0"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E6", "qiqcop:op_09dc815c8a194fb7"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E9", "qiqcop:op_09dc815c8a194fb7"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E9", "qiqcop:op_0c23167deb384894"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E9", "qiqcop:op_27b7826ed57e893a"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E9", "qiqcop:op_a381e2ccd80cec9c"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:E9", "qiqcop:op_aa21ac5ebca8b888"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:F3", "qiqcop:op_c37d38eda1436c12"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:F9", "qiqcop:op_a9d8fc135ea71ca1"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N1", "qiqcop:op_308ac6c848756630"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:N1", "qiqcop:op_6ba929179cc40c0a"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N1", "qiqcop:op_ff2e80b425aebb86"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N12", "qiqcop:op_0e0ceaac739b74fd"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:N13", "qiqcop:op_b54ea1af90e24eaa"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:N14", "qiqcop:op_a34f0e2d6489068f"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N14", "qiqcop:op_ccd560469b815618"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N2", "qiqcop:op_c9c62042b15fcb06"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N3", "qiqcop:op_c9c62042b15fcb06"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N4", "qiqcop:op_b54ea1af90e24eaa"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:O10", "qiqcop:op_92fc12b81d55a704"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:O10", "qiqcop:op_eff503a05675844e"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:O6", "qiqcop:op_56578531a2c610fe"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:U4", "qiqcop:op_3ea0de34a1fe6e0b"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:U4", "qiqcop:op_54aa8f0f61ecc5b1"],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "qiqcop:op_c9c62042b15fcb06",
+      "formal-conjectures:OpenQuantumProblem13.mutuallyUnbiasedBases"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": ["qiqcop:op_308ac6c848756630", "formal-conjectures:OpenQuantumProblem23.sicPOVMs"],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "qiqcop:op_69520395226dc45a",
+      "formal-conjectures:OpenQuantumProblem38.ppt_squared_conjecture.variants.maps"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "qiqcop:op_37f7b003ec78a028",
+      "formal-conjectures:Arxiv.2106.03214.StabilizerRank.superpolynomial_stabilizer_rank"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "qiqcop:op_2a6fc2b70a85f846",
+      "formal-conjectures:Arxiv.1907.07733.QuantumMDS.quantum_mds"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "open-quantum:C12",
+      "formal-conjectures:OpenQuantumProblem38.ppt_squared_conjecture.variants.maps"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:N1", "formal-conjectures:OpenQuantumProblem23.sicPOVMs"],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "open-quantum:N2",
+      "formal-conjectures:OpenQuantumProblem13.mutuallyUnbiasedBases_dim6"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "open-quantum:E19",
+      "formal-conjectures:OpenQuantumProblem15.separability_from_spectrum"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "open-quantum:M13",
+      "formal-conjectures:LiebThirring3DConjecture.lieb_thirring_3d_conjecture"
+    ],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:M14", "formal-conjectures:OpenQuantumProblem40.refined_bmv.parts.lower"],
+    "label": "same"
+  },
+  {
+    "pair": ["open-quantum:A36", "formal-conjectures:Arxiv.quant-ph.0209106.cycle_mixing"],
+    "label": "same"
+  },
+  {
+    "pair": ["topp:57", "formal-conjectures:Erdos508.HadwigerNelsonProblem"],
+    "label": "same"
+  },
+  {
+    "pair": [
+      "qiqcop:op_01b6d53b3c2b1ef9",
+      "formal-conjectures:OpenQuantumProblem13.mutuallyUnbiasedBases"
+    ],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N3", "formal-conjectures:OpenQuantumProblem13.mutuallyUnbiasedBases"],
+    "label": "different"
+  },
+  {
+    "pair": ["open-quantum:N2", "formal-conjectures:OpenQuantumProblem13.mutuallyUnbiasedBases"],
+    "label": "different"
+  },
+  {
+    "pair": [
+      "qiqcop:op_c9c62042b15fcb06",
+      "formal-conjectures:OpenQuantumProblem13.mutuallyUnbiasedBases_dim6"
+    ],
+    "label": "different"
+  },
+  {
+    "pair": ["qiqcop:op_f60b9a99d7945e3b", "formal-conjectures:OpenQuantumProblem35.oqp_35"],
+    "label": "different"
+  },
+  {
+    "pair": ["qiqcop:op_7a17786328198e24", "formal-conjectures:OpenQuantumProblem35.oqp_35"],
+    "label": "different"
+  },
+  {
+    "pair": ["qiqcop:op_0c86d9293aba3b01", "formal-conjectures:OpenQuantumProblem35.oqp_35"],
+    "label": "different"
+  },
+  {
+    "pair": ["qiqcop:op_b08ad9d4371ed0cb", "formal-conjectures:OpenQuantumProblem35.oqp_35"],
+    "label": "different"
+  },
+  {
+    "pair": [
+      "open-quantum:A24",
+      "formal-conjectures:Arxiv.2106.03214.StabilizerRank.superpolynomial_stabilizer_rank"
+    ],
+    "label": "different"
+  },
+  {
+    "pair": [
+      "qiqcop:op_b1b41f737f9b4aeb",
+      "formal-conjectures:OpenQuantumProblem14.tough_error_models"
+    ],
+    "label": "different"
+  },
+  {
+    "pair": ["topp:58", "formal-conjectures:Erdos173.erdos_173"],
+    "label": "different"
+  },
+  {
+    "pair": ["topp:39", "formal-conjectures:Erdos89.erdos_89"],
+    "label": "different"
+  },
+  {
+    "pair": ["topp:33", "formal-conjectures:PolyTime.isPolyTime_squareRootSumTwoSided"],
+    "label": "different"
+  },
+  {
+    "pair": [
+      "qiqcop:op_7249a79e1534f6ab",
+      "formal-conjectures:GraphIsomorphism.isPolyTime_graphIsomorphic"
+    ],
+    "label": "different"
+  },
+  {
+    "pair": ["qiqcop:op_6ba929179cc40c0a", "formal-conjectures:OpenQuantumProblem23.sicPOVMs"],
+    "label": "different"
+  },
+  {
+    "pair": [
+      "qiqcop:op_b063bdae4363cda8",
+      "formal-conjectures:OpenQuantumProblem15.separability_from_spectrum"
+    ],
+    "label": "different"
+  }
+]

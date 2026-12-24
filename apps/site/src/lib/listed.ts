@@ -28,6 +28,13 @@ interface Reading {
   readonly isQuote: boolean;
 }
 const READING = {
+  formal: {
+    text: 'We pass on what each source says. “Solved” follows the rules of that source, and a claimed solution may turn out to be wrong. We have not read the proofs.',
+    anchor: 'lists',
+    link: 'How we read lists',
+    words: 'In its words',
+    isQuote: true,
+  },
   empirical: {
     text: 'We pass on what each source says. A word such as “confirmed” follows the rules of that source, and two sources can use it differently.',
     anchor: 'lists',
@@ -56,8 +63,15 @@ export interface Listed {
   /** The status group, by its slug. */
   status: string;
   headline: string;
-  /** The source is null when the wording is ours. */
-  says: { text: string; url: string | null; source: string | null } | null;
+  /** Without text when the source gives no license. Without a source when the words are ours. */
+  says: {
+    text: string | null;
+    url: string | null;
+    source: string | null;
+    license: string | null;
+  } | null;
+  /** A question of mathematics, whose wording holds formulas. */
+  isQuestion: boolean;
   lines: ListedLine[];
   facts: StatementFact[];
   papers: { title: string; by: string | null; url: string; notice: Finding['notice'] }[];
@@ -76,6 +90,9 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   not_replicated: 'problem',
   disputed: 'problem',
   mixed: 'problem',
+  proved: 'listed',
+  disproved: 'listed',
+  solved_unspecified: 'listed',
   broken: 'problem',
   partly_broken: 'problem',
   attack_reported: 'problem',
@@ -87,11 +104,25 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   argued: 'listed',
 };
 
-export function isListed(index: SiteIndex, problem: Problem): boolean {
+function tierOf(index: SiteIndex, problem: Problem): Tier | null {
   const [field] = index.fieldsByProblem.get(problem.id) ?? [];
-  const tier = field && must(index.fields, field.field_id).tier;
-  if (!tier || tier === 'formal') return false;
+  return field ? must(index.fields, field.field_id).tier : null;
+}
+
+/** The rule that puts what a source says on the page that the source asked for. */
+const OWN_PAGE = 'A9';
+
+export function isListed(index: SiteIndex, problem: Problem): boolean {
+  const tier = tierOf(index, problem);
+  if (!tier) return false;
   const statements = index.statementsByProblem.get(problem.id) ?? [];
+  if (tier === 'formal') {
+    return statements.every(
+      ({ id }) =>
+        !index.claimLinksByStatement.has(id) &&
+        (index.positionsByStatement.get(id) ?? []).some((row) => row.match_rule === OWN_PAGE),
+    );
+  }
   // A computed result with a claim shows who checked it, which says more than a list does.
   const hasOwnPage = statements.some(({ id }) => index.claimLinksByStatement.has(id));
   if (tier === 'computational' && hasOwnPage) return false;
@@ -102,25 +133,28 @@ export function isListed(index: SiteIndex, problem: Problem): boolean {
 export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const [statement] = index.statementsByProblem.get(problem.id) ?? [];
   if (!statement || !isListed(index, problem)) return null;
-  const [field] = index.fieldsByProblem.get(problem.id) ?? [];
-  const tier = field && must(index.fields, field.field_id).tier;
+  const tier = tierOf(index, problem);
   const { headline_rule, headline_text } = headlineOf(index, statement);
   const wording = (index.versionsByStatement.get(statement.id) ?? []).at(-1);
   const record = index.recordVersions.get(wording?.source_record_version_id ?? '');
   const source = index.sources.get(record?.source_record_id.split(':')[0] ?? '');
   const { url, our_words: isOurs } = wording?.context_json ?? {};
+  const isQuestion = tier === 'formal';
+  const text = wording && wording.body !== problem.title ? wording.body : null;
   return {
-    reading: tier === 'security' || tier === 'interpretive' ? READING[tier] : READING.empirical,
+    reading: tier && tier in READING ? READING[tier as keyof typeof READING] : READING.empirical,
     status: statusOfRule(headline_rule).slug,
     headline: headline_text,
     says:
-      wording?.body && wording.body !== problem.title
+      text !== null || isQuestion
         ? {
-            text: wording.body,
+            text,
             url: typeof url === 'string' ? url : null,
             source: isOurs ? null : (source?.name ?? null),
+            license: isQuestion ? (wording?.license_spdx ?? null) : null,
           }
         : null,
+    isQuestion,
     lines: currentPositions(index, statement.id).map((position) => ({
       who: speakerName(index, position),
       through: position.said_by ? must(index.sources, position.source_id).name : null,

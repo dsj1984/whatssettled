@@ -22,6 +22,7 @@ import {
   statementsByName,
   versionsFor,
 } from './links.ts';
+import { isOnlyNotice, noticesByDoi, withNotices } from './notices.ts';
 
 export interface ClaimsOptions {
   readonly store: RecordStore;
@@ -288,11 +289,22 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
     evidence: await store.readLedger('evidence'),
     review: await store.readLedger('review'),
   };
-  const { groups, unknown } = groupClaims(
-    standing,
+  const notices = noticesByDoi(standing);
+  const papers = new Set(
+    standing
+      .filter(({ facts }) => facts.claims.some(({ key }) => key === 'paper'))
+      .map((entry) => entry.record.native_id),
+  );
+  const { groups: grouped, unknown } = groupClaims(
+    // The rest of the notices are about papers that others give as evidence.
+    standing.filter((entry) => !isOnlyNotice(entry) || papers.has(entry.record.native_id)),
     curation.links,
     (ref) => ledgers.claim.find(ref) !== null,
   );
+  const groups = grouped.map((group) => ({
+    ...group,
+    members: group.members.map((member) => ({ ...member, ...withNotices(member, notices) })),
+  }));
   const found = findLinks(groups, entries, statementsByName(data));
 
   const active = new Set(

@@ -87,7 +87,7 @@ test('a root sign has a font to be drawn with', async ({ page }) => {
   await page.goto(PAGES.problem, { waitUntil: 'networkidle' });
   await expect(page.locator('msqrt').first()).toBeVisible();
   const status = await page.evaluate(
-    () => [...document.fonts].find((f) => f.family.includes('STIX Two Math Radical'))?.status,
+    () => [...document.fonts].find((f) => f.family.includes('Formulas'))?.status,
   );
   expect(status).toBe('loaded');
 });

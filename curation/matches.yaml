@@ -11,3 +11,70 @@
   statement: S4500
   answer: same
   on: "2026-12-24"
+
+# Quantum questions that Formal Conjectures states too. Claude read each pair side by side.
+
+- record: "qiqcop:op_c9c62042b15fcb06"
+  statement: S5174
+  answer: same
+  on: "2026-12-24"
+
+- record: "qiqcop:op_308ac6c848756630"
+  statement: S5200
+  answer: same
+  on: "2026-12-24"
+
+- record: "qiqcop:op_69520395226dc45a"
+  statement: S5248
+  answer: same
+  on: "2026-12-24"
+
+- record: "qiqcop:op_37f7b003ec78a028"
+  statement: S3637
+  answer: same
+  on: "2026-12-24"
+
+- record: "qiqcop:op_2a6fc2b70a85f846"
+  statement: S3627
+  answer: same
+  on: "2026-12-24"
+
+- record: "open-quantum:C12"
+  statement: S5248
+  answer: same
+  on: "2026-12-24"
+
+- record: "open-quantum:N1"
+  statement: S5200
+  answer: same
+  on: "2026-12-24"
+
+- record: "open-quantum:N2"
+  statement: S5180
+  answer: same
+  on: "2026-12-24"
+
+- record: "open-quantum:E19"
+  statement: S5186
+  answer: same
+  on: "2026-12-24"
+
+- record: "open-quantum:M13"
+  statement: S5547
+  answer: same
+  on: "2026-12-24"
+
+- record: "open-quantum:M14"
+  statement: S5253
+  answer: same
+  on: "2026-12-24"
+
+- record: "open-quantum:A36"
+  statement: S3855
+  answer: same
+  on: "2026-12-24"
+
+- record: "topp:57"
+  statement: S1485
+  answer: same
+  on: "2026-12-24"

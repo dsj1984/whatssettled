@@ -133,7 +133,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `flora` | FORRT's library of repeat studies, a CSV on Zenodo | Once a week | Findings, claims, repeats as evidence and assertions | Root |
 | `fred` | FORRT's older FReD table, a CSV on Zenodo | Once a week | Sentences that say what a paper tested | Same group as `flora` |
 | `openalex` | Works by ID, 100 a request, for the papers above | Once a week | Subjects of papers | Root |
-| `crossref` | Works by DOI, 40 a request, for the papers above | Once a week | Retractions, warnings and corrections | Root |
+| `crossref` | Works by DOI, 40 a request, for the papers above and those given as evidence | Once a week | Retractions, warnings and corrections | Root |
 | `reprodb` | ReproDB's list of papers with their badges, two JSON files | Once a day | Papers in computer science, and the check by a conference committee | Root |
 | `epoch` | Epoch AI's own test runs, one CSV | Once a day | Outside runs, compared with what was reported | Root, and is a checker |
 | `hugging-face` | The leaderboard of one test, one JSON response | Once a day | Scores that makers of open models reported | Root, and is a claimant |
@@ -1124,7 +1124,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 
 So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
-**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them until the cost of another field is approved. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
+**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them, without the pages that lists asked for (rule A9), until the cost of others is approved. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1269,7 +1269,7 @@ Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field
 | `reproduced` | `passed`, `partial`, `failed` | A non-claimant who re-ran the **same** data or code |
 | `retracted` | `corrected`, `expression_of_concern`, `retracted`, `reinstated` | A publisher, or an index reporting the publisher |
 
-Outside mathematics, `replicated` requires **new** data. `retracted` applies in every tier, and on a mathematics page it shows only when a record exists.
+Outside mathematics, `replicated` requires **new** data. `retracted` applies to the paper that a claim rests on, in every tier but `formal`. A notice about a paper that is evidence, such as a repeat study or a proof, shows beside that paper in every tier. What a retracted paper found no longer counts for or against a claim.
 
 #### Headlines outside mathematics
 
@@ -1370,7 +1370,7 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **The comparison is ours, and the page says so.** The position is stored with the method `derived`. Scores are compared before entries without a claim are dropped, because a run says nothing until it is set beside a report.
 - **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
 
-As built for cryptography and archaeology on 2026-12-24:
+As built for cryptography and archaeology on 2026-12-24. Both are live under the owner's decision for new fields, without a researcher's check or a week in shadow. The owner also accepted two shortfalls: cryptography has 85 matched pairs and not 100, because its sources share no more, and the second source of archaeology reaches only 8 of its pages.
 
 - **A page about a scheme** says who lists an attack and what agencies advise. The schemes are 119 entries of China's competition for new encryption, those in NIST's, and the methods in use today. Two teams follow the new ones, and their entries meet by the number that the competition gave.
 - **A finding counts as an attack** only if its source calls it confirmed, serious and about the design. Mistakes in code and open leads show as "smaller or unconfirmed flaws".
@@ -1445,6 +1445,15 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 #### Scope of each phase
 
 **Phase 1.** In: a weekly lookup of every DOI we hold, and problems whose statements fit the `formal` rules. Out: a page for each retracted paper. Risk: the license of each OpenFrontiers collection differs, so each is checked before use.
+
+As built for the three subjects on 2026-12-24:
+
+- Three lists open pages, each read without manual work: the QIQCOP Zoo (quantum information), Open Problems in Quantum Mechanics (quantum information and mathematical physics) and The Open Problems Project (computing theory). OpenFrontiers is not used, because it copies lists under mixed licenses.
+- From Open Problems in Quantum Mechanics, only entries marked "Sharp" get a page. The others are programs of research, which nobody can call solved. "Improved" counts as open, and "Claimed solved" as a claim.
+- The Open Problems Project has no license, so a page gives the title, the status and a link. An entry whose status is a story and not a word gets no page.
+- A page that rests on such lists looks like the pages of other fields: the headline, the question as its source wrote it, and what each source says. It has the note that no researcher has checked it. When a claim is joined to it, it becomes a page about proofs.
+- Once a week Crossref is asked about every paper that a page is about or gives as evidence, about 4,600 in December 2026. References that a source only cites are left out, because no page shows them. Papers on arXiv have no notices at Crossref.
+- The same question in two lists has one page only where Claude read both wordings and they agree. The lists link to each other far more often, but such a link can mean "related". The pairs are in `packages/adapters/open-quantum/same.ts` and `curation/matches.yaml`, and 111 labeled pairs test them. A pair that is missing costs a second page and nothing else, so nobody has to keep the list up to date.
 
 **Phase 2.** In: findings with at least one repeat. A repeat by the same authors counts for a page, and the headline says so. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.
 
@@ -1618,7 +1627,7 @@ Each is in its ADR: [data store](decisions/0001-data-store.md), [rendering](deci
 
 Latest on npm on 2026-12-23: `astro` 7.5.3, `@astrojs/cloudflare` 15.0.0, `tailwindcss` 4.3.5, `hono` 5.0.5, `drizzle-orm` 0.45.4, `zod` 4.6.7, `@biomejs/biome` 2.6.12, `vitest` 5.1.2, `@playwright/test` 1.66.1, `axe-core` 4.14.1, `pagefind` 1.6.0, `katex` 0.19.1, `yaml` 2.9.1, `@anthropic-ai/sdk` 1.25.0. Pin exact versions at milestone 1. Use the TypeScript version set by the repository's tooling.
 
-KaTeX runs at build time and ships MathML only, which every current browser draws. Pages carry no KaTeX fonts, stylesheet or script, and screen readers get the mathematics itself.
+KaTeX runs at build time and ships MathML only, which every current browser draws. Pages carry no KaTeX fonts, stylesheet or script, and screen readers get the mathematics itself. A page with a formula loads a small part of STIX Two Math, because most phones have no font for mathematics. Letters in a special style, such as ℝ, are written as their own Unicode characters, because browsers ignore the style that MathML gives them.
 
 ### 5.5 Dependency policy
 
