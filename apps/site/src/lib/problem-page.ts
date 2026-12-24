@@ -22,7 +22,7 @@ import {
   positionWord,
   speakerName,
 } from './disagreements.ts';
-import { buildFinding, type Finding } from './finding.ts';
+import { buildFinding, evidenceNotice, type Finding, type Notice } from './finding.ts';
 import { buildListed, type Listed } from './listed.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
@@ -57,6 +57,8 @@ export interface EvidenceLink {
   url: string;
   version: string | null;
   attacks: boolean;
+  /** What the publisher said about the paper after it came out. */
+  notice: Notice | null;
 }
 
 export interface ClaimDetail {
@@ -260,6 +262,7 @@ function claimDetail(index: SiteIndex, claim: Claim, tier: Tier, matchRule: stri
       url: e.url,
       version: e.version_ref,
       attacks: e.stance === 'attacks',
+      notice: evidenceNotice(e),
     })),
     axioms: [...new Set(axioms)],
     notShown: claim.not_shown,

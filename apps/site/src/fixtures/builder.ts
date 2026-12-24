@@ -48,6 +48,8 @@ export interface Repeat {
   got?: string;
   /** That we decided the result by comparing numbers. The site then says so. */
   isOurs?: boolean;
+  /** What the publisher said about the study itself. */
+  notice?: { value: string; on: string; url: string };
 }
 
 interface ClaimInput {
@@ -281,7 +283,7 @@ export class DatasetBuilder {
     this.#check(input.id, ['claimed', 'asserted', speaker, input.url, input.on]);
     for (const check of input.checks ?? []) this.#check(input.id, check);
     for (const { url, repeat } of input.evidence ?? []) {
-      if (!repeat || repeat.result === null) continue;
+      if (!repeat || repeat.result === null || repeat.notice?.value === 'retracted') continue;
       const evidence = this.data.evidence.find((row) => row.url === url);
       const actor = slugify(repeat.by);
       this.actor(actor, repeat.by, 'team');

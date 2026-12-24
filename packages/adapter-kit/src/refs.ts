@@ -1,4 +1,4 @@
-import type { ExternalRef } from './facts.ts';
+import type { EvidenceInput, ExternalRef } from './facts.ts';
 
 /** Registries whose links carry an identifier, and how to find it in the path and query. */
 const IDENTIFIERS: readonly {
@@ -47,4 +47,11 @@ export function refFromUrl(link: string, relation: ExternalRef['relation']): Ext
     if (value) return { scheme, value, relation };
   }
   return { scheme: 'url', value: link, relation };
+}
+
+/** The DOI of the paper that a piece of evidence is, or that reports it. */
+export function doiOfEvidence({ url, details_json }: Pick<EvidenceInput, 'url' | 'details_json'>) {
+  if (typeof details_json.doi === 'string') return details_json.doi;
+  const { scheme, value } = refFromUrl(url, 'same');
+  return scheme === 'doi' ? value : null;
 }

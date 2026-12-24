@@ -133,7 +133,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `flora` | FORRT's library of repeat studies, a CSV on Zenodo | Once a week | Findings, claims, repeats as evidence and assertions | Root |
 | `fred` | FORRT's older FReD table, a CSV on Zenodo | Once a week | Sentences that say what a paper tested | Same group as `flora` |
 | `openalex` | Works by ID, 100 a request, for the papers above | Once a week | Subjects of papers | Root |
-| `crossref` | Works by DOI, 40 a request, for the papers above | Once a week | Retractions, warnings and corrections | Root |
+| `crossref` | Works by DOI, 40 a request, for the papers above and those given as evidence | Once a week | Retractions, warnings and corrections | Root |
 | `reprodb` | ReproDB's list of papers with their badges, two JSON files | Once a day | Papers in computer science, and the check by a conference committee | Root |
 | `epoch` | Epoch AI's own test runs, one CSV | Once a day | Outside runs, compared with what was reported | Root, and is a checker |
 | `hugging-face` | The leaderboard of one test, one JSON response | Once a day | Scores that makers of open models reported | Root, and is a claimant |
@@ -1269,7 +1269,7 @@ Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field
 | `reproduced` | `passed`, `partial`, `failed` | A non-claimant who re-ran the **same** data or code |
 | `retracted` | `corrected`, `expression_of_concern`, `retracted`, `reinstated` | A publisher, or an index reporting the publisher |
 
-Outside mathematics, `replicated` requires **new** data. `retracted` applies in every tier, and on a mathematics page it shows only when a record exists.
+Outside mathematics, `replicated` requires **new** data. `retracted` applies to the paper that a claim rests on, in every tier but `formal`. A notice about a paper that is evidence, such as a repeat study or a proof, shows beside that paper in every tier. What a retracted paper found no longer counts for or against a claim.
 
 #### Headlines outside mathematics
 
@@ -1452,6 +1452,7 @@ As built for the three subjects on 2026-12-24:
 - From Open Problems in Quantum Mechanics, only entries marked "Sharp" get a page. The others are programs of research, which nobody can call solved. "Improved" counts as open, and "Claimed solved" as a claim.
 - The Open Problems Project has no license, so a page gives the title, the status and a link. An entry whose status is a story and not a word gets no page.
 - A page that rests on such lists looks like the pages of other fields: the headline, the question as its source wrote it, and what each source says. It has the note that no researcher has checked it. When a claim is joined to it, it becomes a page about proofs.
+- Once a week Crossref is asked about every paper that a page is about or gives as evidence, about 4,600 in December 2026. References that a source only cites are left out, because no page shows them. Papers on arXiv have no notices at Crossref.
 - The same question in two lists has one page only where Claude read both wordings and they agree. The lists link to each other far more often, but such a link can mean "related". The pairs are in `packages/adapters/open-quantum/same.ts` and `curation/matches.yaml`, and 111 labeled pairs test them. A pair that is missing costs a second page and nothing else, so nobody has to keep the list up to date.
 
 **Phase 2.** In: findings with at least one repeat. A repeat by the same authors counts for a page, and the headline says so. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.

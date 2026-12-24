@@ -47,9 +47,10 @@ export interface FetchContext {
   readonly repoRoot: string;
   /**
    * For a source in `lookup` mode: the identifiers of one kind that the entries
-   * we hold say are their own, sorted. It asks about these and nothing else.
+   * we hold say are their own, sorted. It asks about these and nothing else. With
+   * `withEvidence`, also those of the papers that entries give as evidence.
    */
-  known(scheme: ExternalRef['scheme']): readonly string[];
+  known(scheme: ExternalRef['scheme'], withEvidence?: boolean): readonly string[];
 }
 
 /** Limits outside which a run is held instead of published. */

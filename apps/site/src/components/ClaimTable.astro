@@ -57,7 +57,7 @@ const { claim, asOf } = Astro.props;
       <p class="small">
         <b>Evidence:</b>{' '}
 {claim.evidence.map((e, i) => (
-          <>{i > 0 && ', '}<a href={e.url}>{e.kind}</a>{e.attacks && ' (against)'}{e.version && ` (${shortVersion(e.version)})`}</>
+          <>{i > 0 && ', '}<a href={e.url}>{e.kind}</a>{e.attacks && ' (against)'}{e.version && ` (${shortVersion(e.version)})`}{e.notice && <> (<a href={e.notice.url}>{e.notice.text.replace(/\.$/, '')}</a>)</>}</>
         ))}
       </p>
     )
