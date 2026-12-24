@@ -34,9 +34,10 @@ export function questionCapUsd(now: Date): number {
 /**
  * A sum the owner approved for one group of problems, outside every monthly cap. `lists`
  * is $12, once, approved on 2026-12-24 for the problems that three lists brought: quantum
- * information, mathematical physics and computing theory.
+ * information, mathematical physics and computing theory. `texts` is $15, once, approved
+ * the same day for full explanations of another 100 well-known problems.
  */
-const ROUNDS_USD = { lists: 12 } as const;
+const ROUNDS_USD = { lists: 12, texts: 15 } as const;
 export type Round = keyof typeof ROUNDS_USD;
 
 /** What is left of a round's money, counting what running batches can still cost. */

@@ -5,20 +5,26 @@ import type { ExplainState } from './state.ts';
 import type { CurrentVersions } from './versions.ts';
 
 /**
- * How many problems may have an explanation. SPEC 8.1 starts with 25, plus the
- * Beck–Fiala conjecture, which was featured after those were written, and adds
- * the rest once those have been live for a week with no serious error. Raise it
- * in a pull request.
+ * How many problems may have an explanation: the first 26, and the 100 well-known
+ * ones that the owner approved on 2026-12-24. Raise it in a pull request, once the
+ * latest texts have been read and the cost of more is approved.
  */
-export const MAX_EXPLAINED = 26;
+export const MAX_EXPLAINED = 126;
 
 export interface Candidate {
   readonly problem_id: string;
   readonly based_on: readonly string[];
-  readonly reason: 'out of date' | 'featured' | 'disagreement' | 'prize' | 'article';
+  readonly reason: 'out of date' | 'featured' | 'well known' | 'disagreement' | 'prize' | 'article';
 }
 
-const REASONS = ['out of date', 'featured', 'disagreement', 'prize', 'article'] as const;
+const REASONS = [
+  'out of date',
+  'featured',
+  'well known',
+  'disagreement',
+  'prize',
+  'article',
+] as const;
 
 /** What to write next, most wanted first. SPEC 4.6, stage 1. */
 export function selectProblems(
@@ -28,6 +34,8 @@ export function selectProblems(
   extra: ExtraReading,
   promptVersion: string,
   limit = MAX_EXPLAINED,
+  /** Problem ids, best known first. */
+  wellKnown: readonly string[] = [],
 ): Candidate[] {
   const newest = new Map<string, Dataset['explanations'][number]>();
   for (const row of data.explanations) {
@@ -51,6 +59,7 @@ export function selectProblems(
   const prized = new Set(data.prizes.map((row) => problemOf.get(row.statement_id)));
 
   const medical = medicalProblems(data);
+  const fame = new Map(wellKnown.map((id, index) => [id, index]));
 
   const found: (Candidate & { readonly rank: number; readonly number: number })[] = [];
   for (const problem of data.problems) {
@@ -69,19 +78,21 @@ export function selectProblems(
       ? 'out of date'
       : problem.featured_rank !== null
         ? 'featured'
-        : disputed.has(problem.id)
-          ? 'disagreement'
-          : prized.has(problem.id)
-            ? 'prize'
-            : links.some(isArticle)
-              ? 'article'
-              : null;
+        : fame.has(problem.id)
+          ? 'well known'
+          : disputed.has(problem.id)
+            ? 'disagreement'
+            : prized.has(problem.id)
+              ? 'prize'
+              : links.some(isArticle)
+                ? 'article'
+                : null;
     if (reason === null) continue;
     found.push({
       problem_id: problem.id,
       based_on: basedOn,
       reason,
-      rank: problem.featured_rank ?? 0,
+      rank: problem.featured_rank ?? fame.get(problem.id) ?? 0,
       number: parseId('problem', problem.id) ?? 0,
     });
   }

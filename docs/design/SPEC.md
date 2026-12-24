@@ -1080,7 +1080,7 @@ Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json
 
 **Stages:** `select`, `pack`, `draft`, `check`, `publish`.
 
-1. **Select.** Featured problems, then problems with an open disagreement, then those with prizes or a Wikipedia article, up to 200. The limit in the code starts at 26 and is raised as 8.1 says.
+1. **Select.** Featured problems, then the well-known ones listed in `curation/well-known.yaml`, then problems with an open disagreement, then those with prizes or a Wikipedia article, up to 200. The limit in the code started at 26 and is 126 since 2026-12-24.
 2. **Pack.** Build the source pack: the formal statements, the file they come from, labels of all parts, and up to five reference extracts. References are Wikipedia articles and arXiv abstracts, taken from the links our sources give or from `curation/references.yaml`. All texts are input only and never republished, so what is stored is the pack's hash and each text's address, revision and hash, not the text.
 3. **Draft.** `claude-opus-5-6`, Batch API, structured output, effort `medium`. Output is the section schema below. Every factual sentence names a source in the pack.
 4. **Check.** A second request sees only the draft, the pack and the formal statement. It returns a list of problems by type: wrong statement, unsupported fact, overclaim, status leak, invented application, unclear question, reading level. An unclear question is a one-line question that needs more than school mathematics, because that line decides the ten-second test (section 6.6). Any item of a type other than reading level blocks publication; reading level is measured in code instead. The rules that code can check, such as length, citations, banned words and status words, run before this request, so a draft that breaks one is not paid for twice. Two automatic redrafts, then the item is dropped and the page shows no explanation. It is tried again only when a statement or the prompt changes.
@@ -1122,7 +1122,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 | Redraft allowance, 10% | | | $0.015 |
 | **Total** | | | **about $0.17** |
 
-So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
+So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. The round of 100 has $15 outside that cap. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
 **One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them, without the pages that lists asked for (rule A9), until the cost of others is approved. Three lists have that approval: `qiqcop`, `open-quantum` and `topp` share $12, once, outside the monthly cap. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
 
@@ -2000,7 +2000,7 @@ Each ends in something deployed and usable. A *session* is one focused block of 
 
 **Total: about 27 sessions.** Milestones 5 and 4 can run side by side, as can 6 and 7.
 
-The other 175 explanations follow in weekly batches of about 45, once the first 25 have been live for a week with no serious error.
+The owner approved the next 100 explanations on 2026-12-24, with $15 of their own (`texts` in `ROUNDS_USD`), without waiting a week. The rest of the 200 follow once those have been read against their sources and their cost is approved.
 
 #### After launch
 

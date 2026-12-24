@@ -7,7 +7,7 @@ import { Explainer } from './advance.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { createAnthropicModel } from './model.ts';
-import { MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
+import { leftInRound, MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
 import { buildPack } from './pack.ts';
 import { DRAFT_PROMPT, draftRequest, PROMPT_VERSION } from './prompts.ts';
 import { QUESTIONS_USAGE, questionsCommand } from './questions/cli.ts';
@@ -16,6 +16,7 @@ import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
 import { type ExplainState, explainState } from './state.ts';
 import { CurrentVersions } from './versions.ts';
+import { findWellKnown, readWellKnown } from './well-known.ts';
 
 const USAGE = `Usage:
   pnpm explain run [--data dir] [--limit n] [--wait minutes]
@@ -66,6 +67,7 @@ function describeStatus(state: ExplainState): string {
     state.batches.reduce((sum, batch) => sum + (batch.settled?.[key] ?? 0), 0);
   return [
     `This month: ${dollars(spentInMonth(state.batches, new Date()))} of $${MONTHLY_CAP_USD}`,
+    `Left for the 100 well-known problems: ${dollars(leftInRound(state.batches, 'texts'))}`,
     `Published: ${costs.length}${average}`,
     `Tokens so far: ${tokens('input_tokens')} in, ${tokens('output_tokens')} out`,
     `In progress: ${active.join(', ') || 'none'}`,
@@ -120,16 +122,29 @@ async function main(): Promise<void> {
   const state = await explainState.read(values.data);
   const file = await readExtraReading(path.join(repoRoot, 'curation/references.yaml'));
   const extra = new ExtraReading(file, data);
+  const names = await readWellKnown(path.join(repoRoot, 'curation/well-known.yaml'));
+  const wellKnown = findWellKnown(names, data);
   const reader = createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS }));
   const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
 
   if (command === 'plan') {
     const versions = new CurrentVersions(data);
-    for (const each of selectProblems(data, state, versions, extra, PROMPT_VERSION, limit)) {
+    const chosen = selectProblems(
+      data,
+      state,
+      versions,
+      extra,
+      PROMPT_VERSION,
+      limit,
+      wellKnown.ids,
+    );
+    for (const each of chosen) {
       const title = data.problems.find((row) => row.id === each.problem_id)?.title;
       console.log(`${each.problem_id}\t${each.reason}\t${title}`);
     }
-    for (const name of extra.unmatched) console.log(`No single problem is called "${name}"`);
+    for (const name of [...extra.unmatched, ...wellKnown.unmatched]) {
+      console.log(`No single problem is called "${name}"`);
+    }
     return;
   }
   if (command === 'pack' && subject) {
@@ -151,6 +166,8 @@ async function main(): Promise<void> {
     reader,
     model: createAnthropicModel(),
     limit,
+    wellKnown: wellKnown.ids,
+    round: 'texts',
     otherCharges: () => questionBatches,
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.

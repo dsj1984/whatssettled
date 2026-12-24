@@ -4,7 +4,7 @@ import { keepOldText } from './decide.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import { lintDraft } from './lint.ts';
 import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
-import { type Charge, MODEL, worstCost } from './money.ts';
+import { type Charge, MODEL, type Round, worstCost } from './money.ts';
 import { buildPack, type Pack } from './pack.ts';
 import {
   CHECK_PROMPT,
@@ -34,6 +34,10 @@ export interface Work {
   readonly log?: (line: string) => void;
   readonly now?: () => Date;
   readonly limit?: number;
+  /** Problems to explain right after the featured ones, best known first. */
+  readonly wellKnown?: readonly string[];
+  /** Approved money to use up before the monthly cap is touched. */
+  readonly round?: Round;
   readonly capUsd?: number;
   /** What other work has spent or promised under the same cap. */
   readonly otherCharges?: () => readonly Charge[];
@@ -203,9 +207,16 @@ export class Explainer {
   }
 
   #addNewItems(): void {
-    const { data, state, extra } = this.#work;
-    const limit = this.#work.limit ?? MAX_EXPLAINED;
-    const chosen = selectProblems(data, state, this.#versions, extra, PROMPT_VERSION, limit);
+    const { data, state, extra, limit = MAX_EXPLAINED, wellKnown } = this.#work;
+    const chosen = selectProblems(
+      data,
+      state,
+      this.#versions,
+      extra,
+      PROMPT_VERSION,
+      limit,
+      wellKnown,
+    );
     for (const { problem_id, based_on, reason } of chosen) {
       state.items.push({
         problem_id,
@@ -262,12 +273,17 @@ export class Explainer {
     const requests: ModelRequest[] = [];
     const sent: Item[] = [];
     let reserved = 0;
+    let { round } = this.#work;
     for (const item of waiting) {
       const pack = await this.#packFor(item);
       if (!pack) continue;
       const request = this.#requestFor(item, pack);
       const cost = worstCost(request.system + request.user);
-      if (!this.#batches.hasRoomFor(reserved + cost)) break;
+      // The round pays until it cannot cover one request more, even with nothing running.
+      if (round && requests.length === 0 && !this.#batches.running) {
+        if (!this.#batches.hasRoomFor(cost, round)) round = undefined;
+      }
+      if (!this.#batches.hasRoomFor(reserved + cost, round)) break;
       if (item.stage === 'draft') {
         item.pack_sha256 = pack.sha256;
         item.entries = pack.entries.map(({ text: _text, ...entry }) => entry);
@@ -276,9 +292,10 @@ export class Explainer {
       requests.push(request);
       sent.push(item);
     }
-    await this.#batches.send(requests, reserved, (batchId) => {
+    const onSent = (batchId: string) => {
       for (const item of sent) item.batch_id = batchId;
-    });
+    };
+    await this.#batches.send(requests, reserved, onSent, round);
   }
 }
 
