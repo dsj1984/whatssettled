@@ -40,6 +40,16 @@ const cursor = {
 } as const;
 
 describe('fetchJsonApi', () => {
+  it('counts pages while the source names a next one', async () => {
+    const http = fake([{ data: [1], links: { next: 'https://b.example/?page=9' } }, { data: [2] }]);
+    const paging = { style: 'page' as const, pageParam: 'page', nextAt: ['links', 'next'] };
+    expect(await all(fetchJsonApi({ ...base, paging }, http))).toHaveLength(2);
+    expect(http.urls).toEqual([
+      'https://a.example/items?sort=id',
+      'https://a.example/items?sort=id&page=2',
+    ]);
+  });
+
   it('walks an offset list by what was returned, not by what was asked for', async () => {
     const http = fake([
       { total: 3, items: [1] },

@@ -40,6 +40,12 @@ const paging = z.discriminatedUnion('style', [
     nextKey: z.string(),
     cursorParam: z.string().default('cursor'),
   }),
+  z.strictObject({
+    style: z.literal('page'),
+    pageParam: z.string().default('page'),
+    /** The keys that lead to the address of the next page. Null or absent ends the walk. */
+    nextAt: z.array(z.string()).min(1),
+  }),
 ]);
 
 const jsonApiInput = z.strictObject({
