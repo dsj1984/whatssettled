@@ -25,6 +25,10 @@ const page = (fields: object) =>
       pages: [{ title: 'Beal conjecture', extract: 'Text.', revisions: [{ revid: 7 }], ...fields }],
     },
   });
+const paper = (descriptions: object[]) =>
+  JSON.stringify({
+    data: { attributes: { titles: [{ title: "Roth's\n  theorem" }], descriptions, version: '2' } },
+  });
 const LINK = 'https://en.wikipedia.org/wiki/Beal_conjecture#History';
 
 describe('links', () => {
@@ -70,19 +74,28 @@ describe('createReferenceReader', () => {
     expect(await createReferenceReader(http(fork)).read(LINK)).toBeNull();
   });
 
-  it('reads the abstract and version of a paper', async () => {
-    const feed = `<feed><title>query</title><entry><id>http://arxiv.org/abs/2007.03528v2</id>
-      <title>Roth's
-      theorem</title><summary>We show $c&gt;0$.</summary></entry></feed>`;
-    expect(
-      await createReferenceReader(http(feed)).read('https://arxiv.org/abs/2007.03528'),
-    ).toEqual({
+  it('reads the abstract and version of a paper, from DataCite and not from arXiv', async () => {
+    const client = http(
+      paper([
+        { description: '27 pages', descriptionType: 'Other' },
+        { description: 'We show\n  $c>0$.', descriptionType: 'Abstract' },
+      ]),
+    );
+    expect(await createReferenceReader(client).read('https://arxiv.org/abs/2007.03528v1')).toEqual({
       origin: 'arxiv',
       title: "arXiv: Roth's theorem",
       url: 'https://arxiv.org/abs/2007.03528v2',
       revision: '2007.03528v2',
       text: 'We show $c>0$.',
     });
+    expect(client.urls).toEqual(['https://api.datacite.org/dois/10.48550%2Farxiv.2007.03528']);
+  });
+
+  it('finds a paper with an old number, and skips one without an abstract', async () => {
+    const client = http(paper([]));
+    const read = createReferenceReader(client).read('https://arxiv.org/abs/math.DG/0211159');
+    expect(await read).toBeNull();
+    expect(client.urls).toEqual(['https://api.datacite.org/dois/10.48550%2Farxiv.math%2F0211159']);
   });
 
   it('tells a page that is gone from a site that is down', async () => {
