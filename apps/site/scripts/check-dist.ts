@@ -22,7 +22,7 @@ export function problemsIn(page: string, html: string, known: ReadonlySet<string
     const { pathname } = new URL(link.replaceAll('&amp;', '&'), 'https://site.invalid');
     if (!known.has(decodeURIComponent(pathname))) problems.push(`${page} links to ${link}`);
   }
-  for (const [tag, attributes = ''] of html.matchAll(/<script\b([^>]*)>/g)) {
+  for (const [tag, attributes = ''] of html.matchAll(/<script\b([^>]*)>/gi)) {
     const isData = /\stype="application\/(?:ld\+)?json"/.test(attributes);
     if (!isData && !/\ssrc=/.test(attributes))
       problems.push(`${page} has an inline script: ${tag}`);
