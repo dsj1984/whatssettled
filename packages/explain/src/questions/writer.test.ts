@@ -1,0 +1,230 @@
+import type { Dataset } from '@whatssettled/core';
+import { describe, expect, it } from 'vitest';
+import type { BatchModel, ModelReply, ModelRequest } from '../model.ts';
+import { spentInMonth } from '../money.ts';
+import { ReferenceUnavailable } from '../references.ts';
+import { addVersion, fakeReader, sampleData } from '../testing.ts';
+import { emptyQuestionState, type QuestionState } from './state.ts';
+import { spread, Trial } from './trial.ts';
+import { QuestionWriter, WRITER } from './writer.ts';
+
+const NOW = new Date('2026-12-24T12:00:00Z');
+const GOOD = 'Can every even number above 2 be made by adding two prime numbers?';
+
+const answer = (json: unknown): ModelReply => ({
+  json,
+  reason: null,
+  usage: { input_tokens: 4_000, output_tokens: 500 },
+  usd: 0.013,
+});
+const issue = answer({ issues: [{ type: 'unclear_question', reason: 'What is a lattice?' }] });
+
+/** Answers from a list for each request ID, or with a good question and a clean check. */
+class FakeModel implements BatchModel {
+  readonly batches: (readonly ModelRequest[])[] = [];
+  readonly #script: Record<string, ModelReply[]>;
+
+  constructor(script: Record<string, ModelReply[]> = {}) {
+    this.#script = script;
+  }
+
+  async submit(requests: readonly ModelRequest[]): Promise<string> {
+    this.batches.push(requests);
+    return `batch_${this.batches.length}`;
+  }
+
+  async collect(batchId: string): Promise<ReadonlyMap<string, ModelReply>> {
+    return new Map(
+      (this.batches[Number(batchId.slice(6)) - 1] ?? []).map(({ id, stage }) => [
+        id,
+        this.#script[id]?.shift() ??
+          answer(stage === 'question' ? { question: GOOD } : { issues: [] }),
+      ]),
+    );
+  }
+
+  get ids(): string[] {
+    return this.batches.flat().map((request) => request.id);
+  }
+}
+
+function setup(options: {
+  data?: Dataset;
+  state?: QuestionState;
+  model?: FakeModel;
+  more?: Partial<ConstructorParameters<typeof QuestionWriter>[0]>;
+}) {
+  const { data = sampleData(), state = emptyQuestionState(), model = new FakeModel() } = options;
+  const writer = new QuestionWriter({
+    data,
+    state,
+    model,
+    reader: fakeReader(),
+    save: async () => {},
+    now: () => NOW,
+    ...options.more,
+  });
+  return { data, state, model, writer };
+}
+
+async function finish(work: { advance(): Promise<boolean> }): Promise<void> {
+  for (let turns = 0; await work.advance(); turns += 1) {
+    if (turns > 20) throw new Error('The run does not come to an end');
+  }
+}
+
+describe('QuestionWriter', () => {
+  it('writes, checks and stores one question, then has nothing left to do', async () => {
+    const { data, state, model, writer } = setup({});
+    await finish(writer);
+    await finish(writer);
+    expect(model.ids).toEqual(['P1-question-1', 'P1-question-check-1']);
+    expect(model.batches[0]?.[0]?.user).toContain('def Claim1');
+    expect(data.questions).toEqual([
+      {
+        problem_id: 'P1',
+        language: 'en',
+        text: GOOD,
+        based_on_json: ['S11.v1', 'S12.v1'],
+        state: 'ai_checked',
+        model: WRITER.model,
+        prompt_version: expect.stringMatching(/^question-[0-9a-f]{8}$/),
+        created_at: NOW.toISOString(),
+      },
+    ]);
+    expect(state.items).toEqual([]);
+  });
+
+  it('tells the writer what was wrong, and gives up after three drafts', async () => {
+    const model = new FakeModel({
+      'P1-question-1': [answer({ question: 'Is this still an open problem?' })],
+      'P1-question-check-2': [issue],
+      'P1-question-check-3': [issue],
+    });
+    const { data, state, writer } = setup({ model });
+    await finish(writer);
+    expect(model.batches[1]?.[0]?.user).toContain('says something about status');
+    expect(model.batches[3]?.[0]?.user).toContain('What is a lattice?');
+    expect(data.questions).toEqual([]);
+    expect(state.dropped[0]?.reasons).toEqual(['unclear_question: What is a lattice?']);
+    const calls = model.ids.length;
+    await finish(writer);
+    expect(model.ids).toHaveLength(calls);
+  });
+
+  it('accepts that a wording can say too little', async () => {
+    const model = new FakeModel({ 'P1-question-1': [answer({ question: '' })] });
+    const { state, writer } = setup({ model });
+    await finish(writer);
+    expect(model.ids).toHaveLength(1);
+    expect(state.dropped).toHaveLength(1);
+  });
+
+  it('replaces the question when its statement changes, and no withdrawn one', async () => {
+    const data = sampleData(2);
+    const { state, writer } = setup({ data });
+    await finish(writer);
+    const [first, second] = data.questions;
+    if (!first || !second) throw new Error('Two questions were expected');
+    second.state = 'withdrawn';
+    addVersion(data, 'S11', 2);
+    addVersion(data, 'S21', 2);
+    const model = new FakeModel({ 'P1-question-1': [answer({ question: 'Is it so?' })] });
+    await finish(setup({ data, state, model }).writer);
+    expect(data.questions).toHaveLength(2);
+    expect(first).toMatchObject({ text: 'Is it so?', state: 'ai_checked' });
+    expect(first.based_on_json).toContain('S11.v2');
+    expect(second.state).toBe('withdrawn');
+  });
+
+  it('keeps the old question when a rewrite fails', async () => {
+    const { data, state, writer } = setup({});
+    await finish(writer);
+    Object.assign(data.questions[0] ?? {}, { state: 'out_of_date' });
+    const model = new FakeModel({ 'P1-question-1': [answer({ question: '' })] });
+    await finish(setup({ data, state, model }).writer);
+    expect(data.questions[0]).toMatchObject({ text: GOOD, state: 'ai_checked' });
+  });
+
+  it('uses the words of a source when there is no formal wording', async () => {
+    const data = sampleData();
+    for (const row of data.statement_versions) {
+      Object.assign(row, { kind: 'natural', language: 'en', body: 'Willpower runs out.' });
+    }
+    const { model, writer } = setup({ data });
+    await finish(writer);
+    expect(model.batches[0]?.[0]?.user).toContain('Willpower runs out.');
+    expect(model.batches[0]?.[0]?.user).not.toContain('<file>');
+    expect(data.questions).toHaveLength(1);
+  });
+
+  it('asks nothing about a problem without a text we may read, or with an explanation', async () => {
+    const silent = sampleData();
+    for (const row of silent.statement_versions) row.body = null;
+    const first = setup({ data: silent });
+    expect(await first.writer.advance()).toBe(false);
+
+    const explained = sampleData();
+    explained.explanations.push({
+      problem_id: 'P1',
+      language: 'en',
+      state: 'ai_checked',
+    } as Dataset['explanations'][number]);
+    const second = setup({ data: explained });
+    expect(await second.writer.advance()).toBe(false);
+  });
+
+  it('waits when a file cannot be read', async () => {
+    const reader = {
+      readSourceFile: async () => {
+        throw new ReferenceUnavailable('down');
+      },
+    };
+    const { state, model, writer } = setup({ more: { reader } });
+    expect(await writer.advance()).toBe(false);
+    expect(model.batches).toEqual([]);
+    expect(state.items).toHaveLength(1);
+  });
+
+  it('stays under the cap that it shares with explanations', async () => {
+    const spent = {
+      submitted_at: '2026-12-01T00:00:00Z',
+      reserved_usd: 9.7,
+      settled: { usd: 9.7 },
+    };
+    const { state, model, writer } = setup({
+      data: sampleData(9),
+      more: { otherCharges: () => [spent] },
+    });
+    await writer.advance();
+    expect(model.ids.length).toBeGreaterThan(0);
+    expect(model.ids.length).toBeLessThan(9);
+    expect(9.7 + spentInMonth(state.batches, NOW)).toBeLessThanOrEqual(10);
+  });
+});
+
+describe('Trial', () => {
+  it('compares models on the same problems, publishes nothing and reports every cost', async () => {
+    const data = sampleData(4);
+    const model = new FakeModel();
+    let booked = 0;
+    const trial = new Trial({
+      data,
+      model,
+      reader: fakeReader(),
+      problems: spread(setup({ data }).writer.candidates(), 2),
+      writers: [WRITER, { ...WRITER, model: 'claude-haiku-5-5' }],
+      otherCharges: () => [],
+      save: async (batches) => {
+        booked = batches.length;
+      },
+    });
+    await finish(trial);
+    expect(data.questions).toEqual([]);
+    expect(booked).toBe(4);
+    const settings = model.batches.map((batch) => batch[0]?.settings?.model);
+    expect(settings.filter((name) => name === 'claude-haiku-5-5')).toHaveLength(1);
+    expect(trial.report()).toContain('claude-haiku-5-5 (low): 2 written');
+    expect(trial.report()).toContain('- P3 Problem 3');
+  });
+});

@@ -98,11 +98,28 @@ function citeProblems({ where, cites }: Passage, entries: ReadonlyMap<string, un
     .map((id) => `${where} cites "${id}", which is not in the pack.`);
 }
 
+function questionProblems(where: string, text: string): string[] {
+  const question = readable(text);
+  return [
+    ...(wordsOf(question).length > 25 ? [`${where} has more than 25 words.`] : []),
+    ...(question.trim().endsWith('?') ? [] : [`${where} must end with a question mark.`]),
+  ];
+}
+
+/** The same rules for a question that stands alone. */
+export function lintQuestion(text: string): string[] {
+  const passage = { where: 'question', text, cites: null };
+  return [
+    ...questionProblems('question', text),
+    ...markupProblems(passage),
+    ...wordProblems(passage),
+    ...(sentencesOf(readable(text)).length > 1 ? ['question has more than one sentence.'] : []),
+  ];
+}
+
 function sizeProblems(draft: Draft): string[] {
   const problems: string[] = [];
-  const question = readable(draft.one_line.text);
-  if (wordsOf(question).length > 25) problems.push('one_line has more than 25 words.');
-  if (!question.trim().endsWith('?')) problems.push('one_line must end with a question mark.');
+  problems.push(...questionProblems('one_line', draft.one_line.text));
   const sections = {
     what_is_asked: draft.what_is_asked,
     why_it_matters: draft.why_it_matters,

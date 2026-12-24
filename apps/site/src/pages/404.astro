@@ -1,8 +1,14 @@
 ---
+import { BLOCK, GRID, HOOK } from '../brand/mark.ts';
 import Page from '../layouts/Page.astro';
 ---
 <Page title="Page not found | What’s Settled" description="There is no page here." noindex>
   <section>
+    <!-- The logo without its square: a question that has nothing to rest on. -->
+    <svg class="missing" viewBox={`0 0 ${GRID} ${GRID}`} aria-hidden="true">
+      <path fill="currentColor" d={HOOK} />
+      <path d={BLOCK} fill="none" stroke="currentColor" stroke-dasharray="1 1" stroke-width=".5" />
+    </svg>
     <h1>There is no page here</h1>
     <p class="ask">The address may be mistyped, or the page may never have existed.</p>
     <p>Search above, or <a href="/browse">browse all problems</a>.</p>

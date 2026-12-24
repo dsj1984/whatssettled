@@ -7,7 +7,7 @@ function versionNumber(version: StatementVersion): number {
 }
 
 /**
- * The formal wordings that are in force. A wording is replaced by a later one
+ * The wordings that are in force. A wording is replaced by a later one
  * from the same source record. Another source's wording does not replace it.
  */
 export class CurrentVersions {
@@ -19,9 +19,8 @@ export class CurrentVersions {
     this.recordVersions = new Map(data.source_record_versions.map((row) => [row.id, row]));
     const newest = new Map<string, StatementVersion>();
     for (const version of data.statement_versions) {
-      if (version.kind !== 'formal') continue;
       const record = this.recordVersions.get(version.source_record_version_id ?? '');
-      const key = `${version.statement_id} ${record?.source_record_id ?? ''}`;
+      const key = `${version.statement_id} ${version.kind} ${version.language} ${record?.source_record_id ?? ''}`;
       const other = newest.get(key);
       if (!other || versionNumber(version) > versionNumber(other)) newest.set(key, version);
     }
@@ -36,11 +35,26 @@ export class CurrentVersions {
     return this.#current.has(versionId);
   }
 
-  /** The wording to explain: the first one recorded whose text we may show. */
+  /** The formal wording to explain: the first one recorded whose text we may show. */
   of(statementId: string): StatementVersion | null {
+    return this.#first(statementId, (version) => version.kind === 'formal');
+  }
+
+  /** For fields without formal wordings: what a source says in English, if we may show it. */
+  inWords(statementId: string): StatementVersion | null {
+    return this.#first(
+      statementId,
+      (version) => version.kind === 'natural' && version.language === 'en',
+    );
+  }
+
+  #first(
+    statementId: string,
+    wanted: (version: StatementVersion) => boolean,
+  ): StatementVersion | null {
     return (
       (this.#byStatement.get(statementId) ?? [])
-        .filter((version) => version.body !== null)
+        .filter((version) => version.body !== null && wanted(version))
         .sort((a, b) => versionNumber(a) - versionNumber(b))[0] ?? null
     );
   }

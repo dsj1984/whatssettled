@@ -1,17 +1,10 @@
 import { type Dataset, type Explanation, explanationBody } from '@whatssettled/core';
+import { Batches, MISSING } from './batches.ts';
 import { keepOldText } from './decide.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import { lintDraft } from './lint.ts';
-import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from './model.ts';
-import {
-  addUsage,
-  costOf,
-  MODEL,
-  MONTHLY_CAP_USD,
-  NO_USAGE,
-  spentInMonth,
-  worstCost,
-} from './money.ts';
+import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
+import { type Charge, MODEL, worstCost } from './money.ts';
 import { buildPack, type Pack } from './pack.ts';
 import {
   CHECK_PROMPT,
@@ -42,6 +35,8 @@ export interface Work {
   readonly now?: () => Date;
   readonly limit?: number;
   readonly capUsd?: number;
+  /** What other work has spent or promised under the same cap. */
+  readonly otherCharges?: () => readonly Charge[];
 }
 
 /**
@@ -56,8 +51,11 @@ export class Explainer {
   /** Problems whose sources did not answer. Left for the next run. */
   readonly #unavailable = new Set<string>();
 
+  readonly #batches: Batches;
+
   constructor(work: Work) {
     this.#work = work;
+    this.#batches = new Batches({ ...work, batches: work.state.batches });
     this.#versions = new CurrentVersions(work.data);
   }
 
@@ -71,31 +69,13 @@ export class Explainer {
 
   /** Returns true while a batch is running, so that calling again later will help. */
   async advance(): Promise<boolean> {
-    const { state, save } = this.#work;
-    this.#forgetLostBatches();
+    this.#batches.forgetLost();
     this.#markOutOfDate();
-    await this.#collect();
+    await this.#batches.collect((id, replies) => this.#receiveAll(id, replies));
     this.#addNewItems();
-    await save();
+    await this.#work.save();
     await this.#submit();
-    return state.batches.some((batch) => batch.settled === null);
-  }
-
-  /** A run died while creating a batch. It may be running, so its price stays on the books. */
-  #forgetLostBatches(): void {
-    const { state } = this.#work;
-    for (const batch of state.batches) {
-      if (batch.id !== null || batch.settled !== null) continue;
-      batch.settled = {
-        usd: batch.reserved_usd,
-        input_tokens: 0,
-        output_tokens: 0,
-        at: this.#now.toISOString(),
-      };
-      this.#log(
-        `Lost track of a batch. Counting its full ${batch.reserved_usd.toFixed(2)} dollars.`,
-      );
-    }
+    return this.#batches.running;
   }
 
   /** SPEC 4.6: a text is out of date when a statement it explains has been reworded. */
@@ -112,28 +92,12 @@ export class Explainer {
     state.items = state.items.filter((item) => current(item.based_on));
   }
 
-  async #collect(): Promise<void> {
-    const { state, model } = this.#work;
-    for (const batch of state.batches) {
-      if (batch.settled !== null || batch.id === null) continue;
-      const replies = await model.collect(batch.id);
-      if (replies === null) continue;
-      const usage = [...replies.values()].reduce(
-        (sum, each) => addUsage(sum, each.usage),
-        NO_USAGE,
-      );
-      batch.settled = { ...usage, usd: costOf(usage), at: this.#now.toISOString() };
-      for (const item of state.items.filter((each) => each.batch_id === batch.id)) {
-        const reply = replies.get(requestId(item)) ?? {
-          json: null,
-          reason: 'missing from the results',
-          usage: NO_USAGE,
-        };
-        item.batch_id = null;
-        item.usd += costOf(reply.usage);
-        this.#receive(item, reply);
-      }
-      this.#log(`Batch ${batch.id} cost $${batch.settled.usd.toFixed(3)}.`);
+  #receiveAll(batchId: string, replies: ReadonlyMap<string, ModelReply>): void {
+    for (const item of this.#work.state.items.filter((each) => each.batch_id === batchId)) {
+      const reply = replies.get(requestId(item)) ?? MISSING;
+      item.batch_id = null;
+      item.usd += reply.usd;
+      this.#receive(item, reply);
     }
   }
 
@@ -291,10 +255,8 @@ export class Explainer {
   }
 
   async #submit(): Promise<void> {
-    const { state, model, save } = this.#work;
-    const cap = this.#work.capUsd ?? MONTHLY_CAP_USD;
     // Finish what is started before starting more.
-    const waiting = state.items
+    const waiting = this.#work.state.items
       .filter((item) => item.batch_id === null)
       .sort((a, b) => progressOf(b) - progressOf(a));
     const requests: ModelRequest[] = [];
@@ -305,10 +267,7 @@ export class Explainer {
       if (!pack) continue;
       const request = this.#requestFor(item, pack);
       const cost = worstCost(request.system + request.user);
-      if (spentInMonth(state.batches, this.#now) + reserved + cost > cap) {
-        this.#log(`The monthly limit of $${cap} is reached. The rest waits.`);
-        break;
-      }
+      if (!this.#batches.hasRoomFor(reserved + cost)) break;
       if (item.stage === 'draft') {
         item.pack_sha256 = pack.sha256;
         item.entries = pack.entries.map(({ text: _text, ...entry }) => entry);
@@ -317,28 +276,9 @@ export class Explainer {
       requests.push(request);
       sent.push(item);
     }
-    if (requests.length === 0) return;
-
-    const batch: ExplainState['batches'][number] = {
-      id: null,
-      submitted_at: this.#now.toISOString(),
-      reserved_usd: reserved,
-      settled: null,
-    };
-    state.batches.push(batch);
-    await save();
-    try {
-      batch.id = await model.submit(requests);
-    } catch (error) {
-      if (error instanceof BatchRejected) {
-        state.batches = state.batches.filter((each) => each !== batch);
-        await save();
-      }
-      throw error;
-    }
-    for (const item of sent) item.batch_id = batch.id;
-    await save();
-    this.#log(`Batch ${batch.id}: ${requests.length} requests, at most $${reserved.toFixed(2)}.`);
+    await this.#batches.send(requests, reserved, (batchId) => {
+      for (const item of sent) item.batch_id = batchId;
+    });
   }
 }
 

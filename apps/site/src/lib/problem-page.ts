@@ -107,6 +107,8 @@ export interface ProblemPage {
   title: string;
   fields: { id: string; name: string }[];
   question: string | null;
+  /** Who wrote the question, when no explanation says so further down. */
+  questionLabel: string | null;
   claimedTitle: string;
   claimed: OverviewRow[];
   open: OverviewRow[];
@@ -149,8 +151,13 @@ export function explanationOf(index: SiteIndex, problemId: string): ExplanationB
   return currentExplanation(index, problemId)?.body_json ?? null;
 }
 
+/** The opening line of the explanation, or the question written for lists. */
 export function questionOf(index: SiteIndex, problemId: string): string | null {
-  return explanationOf(index, problemId)?.one_line.text ?? null;
+  return (
+    explanationOf(index, problemId)?.one_line.text ??
+    index.questionByProblem.get(problemId)?.text ??
+    null
+  );
 }
 
 function explanationLabel(index: SiteIndex, row: Explanation): string {
@@ -172,6 +179,15 @@ function explanationLabel(index: SiteIndex, row: Explanation): string {
     return `Written by AI and reviewed by ${actorName(index, row.reviewer_id)}.`;
   }
   return 'Written by AI and checked against the sources. Not yet reviewed by a person.';
+}
+
+/** Null when there is an explanation, whose own label covers its opening line. */
+function questionLabel(index: SiteIndex, problemId: string): string | null {
+  const row = explanationOf(index, problemId) ? undefined : index.questionByProblem.get(problemId);
+  if (!row) return null;
+  return row.state === 'out_of_date'
+    ? 'Question written by AI for an earlier version of the statement.'
+    : 'Question written by AI and checked against the statement. Not reviewed by a person.';
 }
 
 function formalTexts(index: SiteIndex, statement: Statement): FormalText[] {
@@ -471,7 +487,8 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     path: problemPath(problem),
     title: problem.title,
     fields: fields.map((f) => ({ id: f.id, name: f.name })),
-    question: explanation?.body_json.one_line.text ?? null,
+    question: questionOf(index, problem.id),
+    questionLabel: questionLabel(index, problem.id),
     claimedTitle: claimedTitle(
       lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),
     ),
