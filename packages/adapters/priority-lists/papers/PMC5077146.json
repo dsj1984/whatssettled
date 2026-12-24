@@ -1,0 +1,17 @@
+{
+  "year": "2016",
+  "doi": "10.1371/journal.pone.0162136",
+  "title": "Defining Priorities for Future Research: Results of the UK Kidney Transplant Priority Setting Partnership",
+  "authors": "Knight et al.",
+  "published": "2016-10-24",
+  "license": "CC-BY-4.0",
+  "word": "Priorities",
+  "topic": "Kidney transplants",
+  "subfield": "2747",
+  "questions": {
+    "0": "Kidney transplants: what is the best way to treat vascular or antibody-mediated acute rejection?",
+    "1": "How can immunosuppression be personalised to the individual patients to improve the results of transplantation?",
+    "4": "How can we improve transplant rates in highly sensitised patients?",
+    "5": "What are the long-term health risks to the living kidney donor?"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "year": "2022",
+  "doi": "10.1136/thoraxjnl-2021-218582",
+  "title": "Joint patient and clinician priority setting to identify 10 key research questions regarding the long-term sequelae of COVID-19",
+  "authors": "Houchen-Wolloff et al.",
+  "published": "2022-03-30",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Long COVID",
+  "subfield": "2740",
+  "questions": {
+    "0": "What are the underlying mechanisms of long COVID that drive symptoms and/or organ impairment?",
+    "1": "Long COVID: what imaging techniques or scans may be able to detect and predict the development of organ problems or wider systemic issues?",
+    "2": "Long COVID: what happens to the immune system throughout patients’ recovery from COVID-19?",
+    "3": "Long COVID: what can data at 6 and 12 months tell us about the long-term trajectory of illness?",
+    "4": "Long COVID: what blood or other laboratory tests may be able to detect and predict the development of organ problems or wider systemic issues?",
+    "5": "Long COVID: what is the impact of treatment(s) during the acute (initial) stage of COVID-19 on recovery?",
+    "7": "Long COVID: what medications, dietary changes, supplements, rehabilitation and therapies aid recovery?",
+    "8": "Long COVID: what can be done to support mental well-being during recovery?",
+    "9": "Long COVID: what is the risk of future adverse health events (eg, stroke, heart attack)?"
+  }
+}

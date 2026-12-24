@@ -1,0 +1,27 @@
+{
+  "year": "2018",
+  "doi": "10.1002/ieam.2023",
+  "title": "Toward sustainable environmental quality: Identifying priority research questions for Latin America",
+  "authors": "Furley et al.",
+  "published": "2018-02-22",
+  "license": "CC-BY-4.0",
+  "word": "priority research questions",
+  "topic": "Environmental quality in Latin America",
+  "subfield": "2310",
+  "questions": {
+    "0": "What are the levels of pollution by plastic waste and microplastics, and are toxic compounds adsorbed on the surface of the plastic?",
+    "2": "How can we better quantify contaminants (e.g., pesticides), metabolites, and degradation products in the field, and develop more robust methods for analytical determination in plant and animal tissues?",
+    "3": "How will climate change influence environmental stress factors (e.g., temperature, pH, salinity), which in turn affect the environmental fate and effects of contaminants?",
+    "6": "What new laboratory or field ecotoxicology methods and approaches can be developed to account for ecological and environmental complexity?",
+    "7": "Environmental quality in Latin America: what are the impacts of nanomaterials on ecosystems and on human health?",
+    "10": "How can environmental risk assessment tools, including alternative methods, be developed and advanced to more sustainably produce, select alternatives, and use chemicals to protect future generations of humans and ecosystems?",
+    "11": "Environmental quality in Latin America: what are the ecological and health risks and effects characterization methodologies that must necessarily be evaluated to more sustainably manage pulp and paper activities?",
+    "13": "Are current environmental regulations (e.g., for effluents, pesticide use) sufficient, and how can they be implemented and enforced in Latin America?",
+    "14": "How can Latin American countries develop, standardize, and harmonize environmental assessment approaches and ecotoxicology methods to advance more sustainable environmental management?",
+    "15": "How effective are protected areas, including terrestrial (e.g., parks, wildlife corridors), freshwater, and marine habitats, to safeguard biodiversity from the impact of environmental pollutants?",
+    "16": "Environmental quality in Latin America: how can we improve risk management approaches for solid wastes (e.g., landfill leachate, incineration) in Latin America?",
+    "17": "What is the sensitivity of regional species to contaminants that will allow us to better predict impacts on local ecosystems?",
+    "18": "Environmental quality in Latin America: which laboratory studies can we develop to contribute to the risk assessment of natural resource extraction (oil, gas, mining) in Latin American ecosystems?",
+    "19": "How can we develop, validate, and apply ecotoxicological tools useful for characterizing and classifying industrial and residential effluents in Latin America?"
+  }
+}

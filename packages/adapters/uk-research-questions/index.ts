@@ -1,5 +1,5 @@
 import { defineAdapter, listedFacts } from '@whatssettled/adapter-kit';
-import { placeOfSubfield } from '@whatssettled/core';
+import { placeOfSubfield, slugify } from '@whatssettled/core';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 import { plainQuestion, standsAlone, subfieldOf } from './questions.ts';
@@ -20,6 +20,14 @@ const pageSchema = z.object({
 
 /** A few offices never took down what they asked before then. */
 const SINCE = '2023';
+
+/** The names behind the abbreviations of the list. */
+const OFFICES: Readonly<Record<string, string>> = {
+  HMRC: 'HM Revenue and Customs',
+  HMT: 'HM Treasury',
+  MCA: 'Maritime and Coastguard Agency',
+  NCA: 'National Crime Agency',
+};
 
 const fieldsSchema = z.object({
   department: z.string(),
@@ -56,6 +64,7 @@ export const adapter = defineAdapter({
 
   emit(record) {
     const { department, published, subfield } = fieldsSchema.parse(record.fields);
+    const name = OFFICES[department] ?? department;
     const place = placeOfSubfield(subfield);
     if (!place) throw new Error(`There is no subfield ${subfield}`);
     return listedFacts({
@@ -70,7 +79,7 @@ export const adapter = defineAdapter({
       url: record.url,
       article: record.url,
       on: published,
-      facts: [{ name: 'Asked by', value: department }],
+      saidBy: { id: `uk-${slugify(name)}`, name, kind: 'organization' },
     });
   },
 

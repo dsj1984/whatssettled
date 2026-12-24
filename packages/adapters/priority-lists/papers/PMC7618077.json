@@ -1,0 +1,23 @@
+{
+  "year": "2024",
+  "doi": "10.1016/j.seizure.2024.12.008",
+  "title": "Top Ten epilepsy research priorities: A UK priority setting partnership",
+  "authors": "Norton et al.",
+  "published": "2024-12-15",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Epilepsy",
+  "subfield": "2808",
+  "questions": {
+    "0": "What are the causes and contributing factors of epilepsy-related deaths, including Sudden Unexpected Death in Epilepsy (SUDEP), and how can these deaths be prevented?",
+    "1": "What underlying mechanisms cause epilepsy in children and in adults?",
+    "2": "What impact do epilepsy, seizures and anti-seizure medication (ASMs) have on brain health - including cognition, memory, learning, behaviour and mental health?",
+    "3": "How does epilepsy and epilepsy treatment impact neurodevelopment, and can this be managed or prevented?",
+    "4": "How can targeted, personalised medicine, such as gene therapy, be used to treat and/or prevent epilepsy?",
+    "5": "How can tools, devices and biological markers be used to accurately predict and prevent seizures and the onset of epilepsy?",
+    "6": "How do hormonal changes in women throughout the lifespan (e.g. puberty, pregnancy, menopause) impact epilepsy, and how can this impact be addressed?",
+    "7": "How can quality of life be improved for people with epilepsy, their families and carers, including those bereaved by epilepsy?",
+    "8": "What causes drug-resistant (refractory) epilepsy, and how can it be best treated?",
+    "9": "How can big data analysis, through artificial intelligence (AI) and machine learning, aid the diagnosis and management of epilepsy?"
+  }
+}

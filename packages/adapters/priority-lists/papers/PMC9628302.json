@@ -1,0 +1,21 @@
+{
+  "year": "2022",
+  "doi": "10.1007/s10549-022-06756-4",
+  "title": "Identifying research priorities in breast cancer surgery: a UK priority setting partnership with the James Lind Alliance",
+  "authors": "Potter et al.",
+  "published": "2022-11-01",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Breast cancer surgery",
+  "subfield": "2746",
+  "questions": {
+    "0": "Breast cancer surgery: can complete lymph node removal (axillary clearance) be avoided in patients with spread of cancer to the armpit (axilla); what are the alternatives and the outcomes of this approach?",
+    "1": "What factors increase the risk of breast cancer returning; Is it possible to predict which patients are at higher risk to help them make a more informed decision about breast cancer surgery?",
+    "2": "Are minimally invasive, image-guided techniques (e.g. vacuum excision or freezing) to remove or destroy the breast cancer a safe and effective alternative to breast cancer surgery?",
+    "4": "What is the best management of ductal carcinoma in situ (pre-invasive breast cancer) and how is this influenced by tumour and patient characteristics (e.g. patient age, hormone receptor status)?",
+    "5": "Are there some low-risk breast cancers or lesions detected by breast screening that do not need treatment at all and how it possible to work out which ones these are?",
+    "7": "What are the outcomes of mastectomy with and without breast reconstruction; how should these be discussed with patients so that they have realistic expectations of outcomes and can make informed decisions?",
+    "8": "What is the best method of follow up imaging to detect whether the cancer has returned following breast cancer surgery and how is this influenced by tumour and patient characteristics (e.g. patient age, hormone receptor status)?",
+    "9": "What is the impact of mastectomy with or without breast reconstruction on quality of life for women at high risk of breast cancer, and when and/or at what age should surgery be performed?"
+  }
+}

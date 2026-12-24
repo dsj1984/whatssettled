@@ -510,6 +510,7 @@ Checked 2026-12-24. Wikipedia is CC BY-SA 4.0, so only the name of an entry and 
 | [Philosophical problems](https://en.wikipedia.org/wiki/List_of_philosophical_problems) | `open-questions` | About 20 questions | The article does not call each one unsolved, so the page repeats its own words, "philosophical problem" |
 | [Undeciphered writing systems](https://en.wikipedia.org/wiki/Undeciphered_writing_systems) | `open-questions` | About 20 scripts | Some are partly read, and some may not be writing |
 | [Unsolved historical mysteries](https://en.wikipedia.org/wiki/List_of_unsolved_historical_mysteries_and_proposed_explanations) | `open-questions` | About 17 questions | Rumors and crimes against people of our time are left out |
+| Lists of research priorities in 71 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `priority-lists` | 1,351 questions that patients, clinicians or scientists agreed on, in their words: most of medicine, ecology, pollution, biofilms, veterinary medicine | A copy of finished papers, so nothing needs upkeep. Questions that a stranger could not follow were left out, and ten about doses are held back. The site of the [James Lind Alliance](https://www.jla.nihr.ac.uk) itself refuses automated readers. Some papers print their list only as a picture |
 | [Areas of Research Interest](https://ari.org.uk) of UK public bodies (Open Government Licence 3.0) | `uk-research-questions` | About 500 questions in the words of who asked: justice, education, economics, environment, culture | 5,092 questions, and most are about the work of one office. Only live ones since 2023 that a stranger understands and a study could answer get a page. The rules are in `questions.ts` |
 
 An entry that its article drops loses its position on the next weekly run. A new entry waits until somebody words it, and nothing breaks until then.
@@ -519,6 +520,7 @@ An entry that its article drops loses its position on the next weekly run. A new
 - **Linguistics.** Wikipedia no longer has a list.
 - **Medicine.** Wikipedia's list names areas such as cancer and hardly any question.
 - **[NASA's gaps in what is known about health in space](https://humanresearchroadmap.nasa.gov/Gaps/).** 174 entries. Its robots.txt answers with an error, which counts as no. Most entries are tasks for engineers, and "closed" can also mean handed to another office.
+- **Dentistry, energy, engineering, chemical engineering and materials.** No list with a license that allows quoting, or fewer questions than a field needs to open.
 - **Fair division and computer science.** Mostly problems of mathematics that have a page already.
 
 ## Key solved problems of any age

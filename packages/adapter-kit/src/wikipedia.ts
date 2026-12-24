@@ -42,8 +42,14 @@ export interface ListedQuestion {
   readonly article: string;
   /** The day the source said so, where it gives one. */
   readonly on?: string | null;
+  /** Who calls it so, when the source passes on the word of somebody else. */
+  readonly saidBy?: NonNullable<FactsInput['actors']>[number];
   /** What else the list says, such as who asked it. */
-  readonly facts?: readonly { readonly name: string; readonly value: string }[];
+  readonly facts?: readonly {
+    readonly name: string;
+    readonly value: string;
+    readonly url?: string;
+  }[];
 }
 
 /** One question that a list calls settled or open, on a page of its own. */
@@ -90,7 +96,9 @@ export function listedFacts(question: ListedQuestion): FactsInput {
         source_url: url,
         // Most lists give the year of the answer, and not of the edit that says so.
         asserted_at: question.on ?? null,
+        said_by: question.saidBy?.id ?? null,
       },
     ],
+    ...(question.saidBy ? { actors: [question.saidBy] } : {}),
   };
 }

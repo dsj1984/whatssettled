@@ -1,0 +1,30 @@
+{
+  "year": "2021",
+  "doi": "10.1186/s12913-021-06056-5",
+  "title": "A multi-stakeholder approach to the co-production of the research agenda for medicines optimisation",
+  "authors": "Fellenor et al.",
+  "published": "2021-01-13",
+  "license": "CC-BY-4.0",
+  "word": "research agenda",
+  "topic": "Use of medicines",
+  "subfield": "3004",
+  "questions": {
+    "0": "To what extent are patients’ views and experiences considered during medication reviews?",
+    "1": "Is there a shared decision (with patients) about using each medicine?",
+    "2": "How are medication reviews by different healthcare professionals integrated?",
+    "3": "How can communication relevant to medication reviews be enhanced across and within sectors?",
+    "4": "Use of medicines: what information/education would patients require regarding polypharmacy to engage and take some ownership?",
+    "5": "Use of medicines: to what extent should polypharmacy involve patients’ views and preferences in shared decision making?",
+    "7": "How can we reengineer primary care to make time for medication review to be done well by the right people (since this is only going to get bigger i.e. more older people on more drugs)?",
+    "8": "Use of medicines: how do we achieve a “culture shift” to prevent polypharmacy (including engagement with public, addressing socioeconomic disparities)?",
+    "9": "Use of medicines: how should health services be redesigned to cope with polypharmacy/multimorbidity?",
+    "10": "How can we optimise the contribution of non-medical prescribers to primary care?",
+    "11": "How is deprescribing, polypharmacy, etc. undertaken by non-medical prescribers?",
+    "12": "What are the influences on deprescribing behaviour of non-medical prescribers?",
+    "15": "How can we empower patients to take a more active role in self-management and self-monitoring of multiple long-term conditions, including deprescribing?",
+    "16": "To what extent is shared decision-making incorporated into deprescribing consultations?",
+    "17": "Where are the gaps in education and training (about deprescribing) and how these can be addressed is key to ensuring deprescribing is safe and effective?",
+    "18": "Should all ‘prescribing’ guidelines include recommendations to deprescribe, and if so how?",
+    "19": "What should the core outcome set be for deprescribing interventions?"
+  }
+}

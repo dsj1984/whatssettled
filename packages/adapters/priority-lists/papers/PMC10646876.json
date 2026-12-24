@@ -1,0 +1,21 @@
+{
+  "year": "2023",
+  "doi": "10.1136/archdischild-2023-325504",
+  "title": "National priority setting partnership using a Delphi consensus process to develop neonatal research questions suitable for practice-changing randomised trials in the UK",
+  "authors": "Evans et al.",
+  "published": "2023-04-24",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Newborn babies",
+  "subfield": "2735",
+  "questions": {
+    "0": "Does routine fortification of human milk feeds improve necrotising enterocolitis and long-term neurodevelopmental outcomes in preterm babies?",
+    "1": "In preterm and term babies requiring resuscitation, does intact cord resuscitation improve survival and brain injury compared with standard resuscitation with early cord clamping?",
+    "2": "In babies diagnosed with necrotising enterocolitis, does earlier surgical intervention improve survival, brain injury and quality of life compared with standard practice?",
+    "3": "Does therapeutic hypothermia (cooling) reduce brain injury and improve general cognition in babies with mild hypoxic ischaemic encephalopathy compared with standard care?",
+    "5": "Is early breastmilk fortification or late breastmilk fortification superior with regard to outcomes such as necrotising enterocolitis in preterm babies?",
+    "6": "In preterm babies, do probiotics improve survival, sepsis and necrotising enterocolitis?",
+    "7": "Does human-derived milk fortifier rather than bovine-derived milk fortifier improve outcomes such as necrotising enterocolitis in preterm babies?",
+    "9": "In preterm infants with insufficient maternal milk available, does the use of pasteurised human milk (donor) as compared with preterm formula reduce necrotising enterocolitis requiring surgery and improve 2-year neurodevelopmental outcomes?"
+  }
+}

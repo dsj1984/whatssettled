@@ -1,0 +1,22 @@
+{
+  "year": "2020",
+  "doi": "10.1186/s40900-020-00199-1",
+  "title": "Citizen and stakeholder led priority setting for long-term care research: identifying research priorities within the Translating Research in Elder Care (TREC) Program",
+  "authors": "Chamberlain et al.",
+  "published": "2020-05-15",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Long-term care",
+  "subfield": "2911",
+  "questions": {
+    "0": "Long-term care: what is the relationship between staffing levels and staff mix with resident outcomes (e.g. responsive behaviours)?",
+    "1": "Long-term care: is there an association between engagement in quality improvement activities and resident outcomes (e.g. responsive behaviours, falls)?",
+    "2": "Long-term care: is there an association between access to medical care (e.g. physicians and nurse practitioners) and resident outcomes?",
+    "3": "Are care aides included in decision making about residents?",
+    "4": "Long-term care: is there an association between the work environment (including physical space) and resident outcomes (e.g. responsive behaviours)?",
+    "5": "Long-term care: is there an association between engagement in quality improvement activities and staff’s quality of work life and work environment?",
+    "6": "Long-term care: what resident characteristics are associated with physical restraint use?",
+    "7": "Long-term care: what resident characteristics are associated with quality of work life (e.g. burnout) and work engagement?",
+    "9": "Long-term care: is there an association between resident pain and other quality indicators?"
+  }
+}
