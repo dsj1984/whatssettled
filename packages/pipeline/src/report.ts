@@ -33,6 +33,7 @@ export function formatResolve(report: ResolveReport): string {
   const heldBack = Object.entries(report.findings.heldBack).map(
     ([why, count]) => `${count} ${why}`,
   );
+  const waiting = Object.entries(report.listed.heldBack).map(([why, count]) => `${count} ${why}`);
   const sources = new Set([...Object.keys(report.matched), ...Object.keys(report.unmatched)]);
   return [
     `${report.problems} problems with ${report.statements} statements`,
@@ -42,6 +43,7 @@ export function formatResolve(report: ResolveReport): string {
       return `  ${source}: ${matched || 'none'}, ${report.unmatched[source] ?? 0} without a problem`;
     }),
     `Findings: ${report.findings.listed} with a page. Held back: ${heldBack.join(', ') || 'none'}`,
+    `Pages from lists: ${report.listed.listed}. Held back: ${waiting.join(', ') || 'none'}`,
     `Possible matches: ${report.queued} to review, ${report.waiting} waiting behind them, ${report.discarded} too weak`,
   ].join('\n');
 }

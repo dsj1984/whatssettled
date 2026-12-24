@@ -100,6 +100,7 @@ function unmatchedEntry({ record, facts, sourceId, version }: Entry): UnmatchedE
     position: position
       ? {
           source: sourceId,
+          said_by: facts.actors.find(({ id }) => id === position.said_by)?.name ?? null,
           value: position.value,
           original_word: position.original_word,
           independent: record.derived_from === null,

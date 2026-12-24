@@ -2,7 +2,7 @@ import type { Evidence, Problem, Tier, VectorEntry } from '@whatssettled/core';
 import { z } from 'zod';
 import { must, type SiteIndex } from './dataset.ts';
 import { headlineOf, partyOf } from './status.ts';
-import { type Mark, statusOfRule } from './status-groups.ts';
+import { type Mark, statusOfRule } from './status-kinds.ts';
 import { formatDate } from './text.ts';
 
 /** What a source of repeat studies keeps about each one. */

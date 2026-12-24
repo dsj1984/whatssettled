@@ -9,18 +9,11 @@ import {
   shortHash,
 } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
-import { isPublished, readEntries } from '../resolve/entries.ts';
+import { type Entry, entryReader, isPublished } from '../resolve/entries.ts';
 import { FORMAL_ANCHOR } from '../resolve/groups.ts';
 import type { ClaimCuration } from './curation.ts';
 import { type ClaimGroup, groupClaims, type Member } from './groups.ts';
-import {
-  findingLink,
-  findLinks,
-  isFinding,
-  type Link,
-  statementsByName,
-  versionsFor,
-} from './links.ts';
+import { findLinks, type Link, pageLinks, statementsByName, versionsFor } from './links.ts';
 
 export interface ClaimsOptions {
   readonly store: RecordStore;
@@ -109,7 +102,13 @@ interface Ledgers {
 }
 
 /** Writes one claim and everything said about it. */
-function writeClaim(group: ClaimGroup, rows: Rows, ledgers: Ledgers, now: string): Assertion[] {
+function writeClaim(
+  group: ClaimGroup,
+  rows: Rows,
+  ledgers: Ledgers,
+  now: string,
+  isCorrected: (entry: Entry) => boolean,
+): Assertion[] {
   const { root, members } = group;
   const claim_id = ledgers.claim.issue(group.ref, now);
   // What was written for this site reads better than a title made from a file.
@@ -132,9 +131,9 @@ function writeClaim(group: ClaimGroup, rows: Rows, ledgers: Ledgers, now: string
   rows.remove('claim_actors', (row) => row.claim_id === claim_id);
   for (const actor_id of actor_ids) rows.put('claim_actors', { claim_id, actor_id, role });
 
-  // Which studies repeat a paper is the source's reading, and it corrects its mistakes. What
-  // it said before is in the versions of its record. Without this, a mistake would stay.
-  if (isFinding(root.entry)) rows.remove('assertions', (row) => row.claim_id === claim_id);
+  // Outside mathematics a source reads what others did, and it corrects its mistakes. What it
+  // said before is in the versions of its record. Without this, a mistake would stay.
+  if (isCorrected(root.entry)) rows.remove('assertions', (row) => row.claim_id === claim_id);
   // Any other assertion is kept for ever, and so is the evidence it names.
   const named = new Set(rows.all('assertions').map((row) => row.evidence_id));
   rows.remove('evidence', (row) => row.claim_id === claim_id && !named.has(row.id));
@@ -202,7 +201,7 @@ function writeEvidence(
   const ids = new Map<string, string>();
   for (const { key, claim_key: _, ...item } of member.evidence) {
     // One report can hold several repeats of a paper, and each has a line of its own.
-    const same = isFinding(member.entry) ? member.ref + key : `${item.stance} ${item.url}`;
+    const same = member.entry.isPaper ? member.ref + key : `${item.stance} ${item.url}`;
     const id = byUrl.get(same) ?? ledgers.evidence.issue(`${member.ref} ${key}`, now);
     ids.set(key, id);
     if (byUrl.has(same)) continue;
@@ -255,36 +254,44 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
   const { store, adapters, curation } = options;
   const now = (options.now?.() ?? new Date()).toISOString();
   const data = await store.readAll();
-  // Registries make no claims, except that one of them links to proofs.
   const sources = adapters.filter(
-    (adapter) =>
-      (adapter.manifest.role !== 'registry' || adapter.manifest.id === FORMAL_ANCHOR) &&
-      (adapter.manifest.tiers.includes('formal') || isPublished(adapter)),
+    (adapter) => adapter.manifest.tiers.includes('formal') || isPublished(adapter),
   );
-  const entries = readEntries(data, sources);
+  // Most records of a registry of mathematics make no claim, and there are many of them.
+  const read = entryReader(data, sources);
+  const entries = data.source_records.flatMap((row) => {
+    const entry = read(row);
+    return entry && (entry.facts.claims.length > 0 || entry.sourceId === FORMAL_ANCHOR)
+      ? [entry]
+      : [];
+  });
   // A repeat or a notice that its source took back no longer counts. A proof stays on record.
-  const ofFindings = new Set(
+  const corrected = new Set(
     sources
       .filter(({ manifest }) => !manifest.tiers.includes('formal'))
       .map((each) => each.manifest.id),
   );
-  const standing = entries.filter((entry) => !(entry.gone && ofFindings.has(entry.sourceId)));
-  const { groups, unknown } = groupClaims(standing, curation.links);
-  const found = findLinks(groups, entries, statementsByName(data));
-
+  const standing = entries.filter((entry) => !(entry.gone && corrected.has(entry.sourceId)));
   const ledgers = {
     claim: await store.readLedger('claim'),
     evidence: await store.readLedger('evidence'),
     review: await store.readLedger('review'),
   };
+  const { groups, unknown } = groupClaims(
+    standing,
+    curation.links,
+    (ref) => ledgers.claim.find(ref) !== null,
+  );
+  const found = findLinks(groups, entries, statementsByName(data));
+
   const statementLedger = await store.readLedger('statement');
   const active = new Set(
     data.statements.filter((row) => row.lifecycle === 'active').map((row) => row.id),
   );
-  const linksOf = (group: ClaimGroup): readonly Link[] => {
-    const finding = findingLink(group, statementLedger, active);
-    return finding ? [finding] : (found.links.get(group) ?? []);
-  };
+  const linksOf = (group: ClaimGroup): readonly Link[] => [
+    ...pageLinks(group, statementLedger, active),
+    ...(found.links.get(group) ?? []),
+  ];
   // A claim that lost its link stays on record, because its ID was published.
   const listed = groups.filter(
     (group) => linksOf(group).length > 0 || ledgers.claim.find(group.ref) !== null,
@@ -296,7 +303,9 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
   const attached = groupBy(data.claim_statements, (row) => row.claim_id);
   const byRule: Record<string, number> = {};
   for (const group of listed) {
-    const assertions = writeClaim(group, rows, ledgers, now);
+    const assertions = writeClaim(group, rows, ledgers, now, (entry) =>
+      corrected.has(entry.sourceId),
+    );
     const claim_id = ledgers.claim.issue(group.ref, now);
     const before = new Set(attached.get(claim_id)?.map((row) => row.statement_version_id));
     rows.remove('claim_statements', (row) => row.claim_id === claim_id);

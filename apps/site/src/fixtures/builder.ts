@@ -16,6 +16,7 @@ import {
   positionId,
   type Source,
   type Statement,
+  type StatementFact,
   sha256Hex,
   shortHash,
   slugify,
@@ -71,6 +72,9 @@ interface PositionInput {
   value: string;
   word: string;
   url: string;
+  /** An actor, when the source passes on what somebody else says. */
+  saidBy?: string;
+  on?: string;
   copies?: Position;
   version?: string;
 }
@@ -82,6 +86,7 @@ interface StatementInput {
   lean?: { name: string; file: string; body: string; words?: string };
   /** A finding has words and nothing formal. */
   finding?: string;
+  facts?: StatementFact[];
 }
 
 /** Writes valid rows for every table from short descriptions. */
@@ -194,7 +199,7 @@ export class DatasetBuilder {
       body: s.finding ?? s.lean?.body ?? null,
       norm_hash: sha256Hex(s.finding ?? s.lean?.body ?? s.id),
       lean_name: s.lean?.name ?? null,
-      context_json: s.lean ? { url: s.lean.file } : {},
+      context_json: s.lean ? { url: s.lean.file } : s.facts ? { facts: s.facts } : {},
       translates_id: null,
       source_record_version_id: null,
       license_spdx: s.lean ? 'Apache-2.0' : null,
@@ -351,10 +356,11 @@ export class DatasetBuilder {
       value: input.value,
       original_word: input.word,
       match_rule: input.copies ? 'A2' : 'curated',
+      said_by: input.saidBy ?? null,
       derived_from_position: input.copies?.id ?? null,
       source_record_version_id: recordVersionId,
       source_url: input.url,
-      asserted_at: null,
+      asserted_at: input.on ?? null,
       observed_at: this.#observedAt,
     };
     this.data.positions.push(row);

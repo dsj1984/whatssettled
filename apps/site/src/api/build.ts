@@ -51,6 +51,7 @@ export function positionOut(index: SiteIndex, row: PositionRow): Position {
   const version = index.recordVersions.get(row.source_record_version_id ?? '');
   return {
     source: row.source_id,
+    said_by: row.said_by && actorName(index, row.said_by),
     value: row.value,
     original_word: row.original_word,
     independent: upstream === null,

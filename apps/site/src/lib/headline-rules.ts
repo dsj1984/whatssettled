@@ -110,6 +110,42 @@ export const FINDING_HEADLINE_TABLE = [
   { rule: 'E9', say: 'Reported. We know of no outside check.', when: 'Nothing found' },
 ] as const;
 
+/** The rows of SPEC 4.11 for a page that rests on lists. They come before the table above. */
+export const LISTED_HEADLINE_TABLE = [
+  {
+    rule: 'E13',
+    say: 'Sources disagree. (Source) says confirmed, and (source) says refuted.',
+    when: 'Two lists give answers that do not go together',
+  },
+  {
+    rule: 'E8',
+    say: 'Listed as confirmed by (source).',
+    when: 'A list says so, and no list says otherwise',
+  },
+  { rule: 'E2', say: 'Listed as refuted by (source).', when: 'It turned out to be wrong' },
+  { rule: 'E16', say: 'Listed as retracted by (source).', when: 'It was taken back' },
+  {
+    rule: 'E15',
+    say: 'Tried again and not found, according to (source).',
+    when: 'The source knows of attempts that failed',
+  },
+  {
+    rule: 'E14',
+    say: 'Listed as disputed by (source).',
+    when: 'With results that differ it says “with mixed results”',
+  },
+  {
+    rule: 'E18',
+    say: 'Stated with (high, medium or low) confidence by (source).',
+    when: 'A group of experts rates how sure it is',
+  },
+  {
+    rule: 'E12',
+    say: 'Listed as a candidate by (source). Not confirmed yet.',
+    when: 'No list has confirmed it',
+  },
+] as const;
+
 /** The second table of SPEC 4.11, for results that come out of code, a test or a calculation. */
 export const COMPUTED_HEADLINE_TABLE = [
   {
@@ -149,3 +185,11 @@ export const COMPUTED_HEADLINE_TABLE = [
   },
   { rule: 'C8', say: 'Reported. We know of no outside check.', when: 'Nothing found' },
 ] as const;
+
+/** Every rule there is. A new table joins here, and the API and the tests follow. */
+export const ALL_HEADLINES = [
+  ...HEADLINE_TABLE,
+  ...LISTED_HEADLINE_TABLE,
+  ...FINDING_HEADLINE_TABLE,
+  ...COMPUTED_HEADLINE_TABLE,
+];

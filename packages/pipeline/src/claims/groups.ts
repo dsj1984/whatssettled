@@ -57,12 +57,35 @@ function membersOf(entry: Entry): Member[] {
   });
 }
 
+/** The key of the claim of the paper that a record's ID stands for. */
+const PAPER = 'paper';
+const paperRef = ({ entry }: Member) => `paper:${entry.record.native_id}`;
+
+/**
+ * One claim for each paper, however many sources list it. The one that already has an
+ * ID stays the one, because that ID was published.
+ */
+function claimsOfPapers(
+  members: readonly Member[],
+  hasId: (ref: string) => boolean,
+): Map<string, Member> {
+  const papers = new Map<string, Member>();
+  for (const member of members) {
+    if (member.claim.key !== PAPER || member.claim.same_as !== null) continue;
+    const known = papers.get(paperRef(member));
+    if (!known || (hasId(member.ref) && !hasId(known.ref))) papers.set(paperRef(member), member);
+  }
+  return papers;
+}
+
 /** Brings together what different sources say about one claim. */
 export function groupClaims(
   entries: readonly Entry[],
   curated: readonly ClaimLink[],
+  hasId: (ref: string) => boolean,
 ): GroupedClaims {
   const members = new Map(entries.flatMap(membersOf).map((member) => [member.ref, member]));
+  const papers = claimsOfPapers([...members.values()], hasId);
   const linkOf = new Map(curated.map((link) => [link.claim, link]));
   const unknown = curated.flatMap((link) =>
     members.has(link.claim) ? [] : [`curation/claims.yaml names ${link.claim}`],
@@ -74,9 +97,11 @@ export function groupClaims(
     for (;;) {
       if (seen.has(member.ref)) throw new Error(`${start.ref} is the same as itself, in a circle`);
       seen.add(member.ref);
-      const target = member.claim.same_as ?? linkOf.get(member.ref)?.same_as;
-      if (target == null) return member;
-      const next = members.get(target);
+      const paper = member.claim.key === PAPER ? papers.get(paperRef(member)) : undefined;
+      const target =
+        member.claim.same_as ?? linkOf.get(member.ref)?.same_as ?? paper?.ref ?? member.ref;
+      if (target === member.ref) return member;
+      const next = members.get(target) ?? papers.get(target);
       if (!next) {
         unknown.push(`${member.ref} is the same as ${target}`);
         return null;

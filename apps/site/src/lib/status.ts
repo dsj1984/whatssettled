@@ -10,7 +10,7 @@ import {
 } from '@whatssettled/core';
 import type { Glyph } from '../brand/status-icons.ts';
 import { must, type SiteIndex } from './dataset.ts';
-import type { Mark } from './status-groups.ts';
+import type { Mark } from './status-kinds.ts';
 import { capitalize, formatDate, formatSaid, joinList } from './text.ts';
 
 export const MARK_MEANINGS: readonly { mark: Mark; text: string }[] = [

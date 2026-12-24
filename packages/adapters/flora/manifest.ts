@@ -12,6 +12,7 @@ export const manifest = defineManifest({
   minIntervalMs: 10_000,
   staleAfterHours: 72,
   upstream: null,
+  pages: 'papers',
   tiers: ['empirical'],
   file: { url: 'https://zenodo.org/records/24461022' },
   license: {

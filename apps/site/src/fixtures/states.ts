@@ -411,6 +411,7 @@ export function buildStates(): Dataset {
   }
 
   addFindings(b);
+  addListed(b);
   addResults(b);
   return b.build();
 }
@@ -499,6 +500,68 @@ function addFindings(b: DatasetBuilder): void {
     model: 'claude-opus-5-6',
     prompt_version: 'sample',
     created_at: '2026-12-23T05:17:00Z',
+  });
+}
+
+/** Invented planets, one for each headline that rests on what lists say. */
+function addListed(b: DatasetBuilder): void {
+  b.field('physics', 'Physics and astronomy', null, null, 'empirical');
+  for (const [id, name] of [
+    ['list-one', 'Example list one'],
+    ['list-two', 'Example list two'],
+  ] as const) {
+    b.source({ id, name, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
+  }
+  b.actor('sky-group', 'Example sky group', 'team');
+  type Said = [source: 'list-one' | 'list-two', value: string, word: string, saidBy?: string];
+  const things: { name: string; said: Said[] }[] = [
+    {
+      name: 'that two lists see differently',
+      said: [
+        ['list-one', 'confirmed', 'Confirmed planet'],
+        ['list-two', 'refuted', 'False positive', 'sky-group'],
+      ],
+    },
+    { name: 'that a list confirms', said: [['list-one', 'confirmed', 'Confirmed planet']] },
+    { name: 'that was refuted', said: [['list-one', 'refuted', 'False positive']] },
+    { name: 'that was taken back', said: [['list-one', 'retracted', 'Withdrawn']] },
+    { name: 'nobody could find again', said: [['list-one', 'not_replicated', 'Not recovered']] },
+    { name: 'in dispute', said: [['list-one', 'disputed', 'Controversial']] },
+    { name: 'rated by experts', said: [['list-one', 'assessed_high', 'very high confidence']] },
+    { name: 'that waits for a check', said: [['list-one', 'candidate', 'Candidate']] },
+  ];
+  things.forEach(({ name, said }, i) => {
+    const number = 1200 + i;
+    b.problem({
+      id: `P${number}`,
+      title: `Example: a planet ${name}`,
+      fields: ['physics'],
+      statements: [
+        {
+          id: `S${number}`,
+          label: 'The planet',
+          finding: `A planet ${name} goes around an example star.`,
+          facts: [
+            { name: 'Days in its year', value: '9.64' },
+            { name: 'First paper', value: 'Example et al. (2004)', url: `${EXAMPLE}/${number}` },
+          ],
+        },
+      ],
+    });
+    const positions = said.map(([source, value, word, saidBy]) =>
+      b.position({
+        statement: `S${number}`,
+        source,
+        value,
+        word,
+        url: `${EXAMPLE}/${source}/${number}`,
+        ...(saidBy ? { saidBy, on: '2024-05-06' } : {}),
+      }),
+    );
+    const [left, right] = positions;
+    if (left && right) {
+      b.disagreement('position_conflict', `S${number}`, left, right, '2026-12-23');
+    }
   });
 }
 

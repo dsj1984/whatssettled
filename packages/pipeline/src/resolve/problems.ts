@@ -20,16 +20,7 @@ import {
 } from './groups.ts';
 import { cleanTitle, compareStatements, distinctLabels, labelOf } from './names.ts';
 import { plainMath } from './plain-math.ts';
-import { subjectOf, subjectOfTag } from './subjects.ts';
-
-const ROOT_FIELD: Row<'fields'> = {
-  id: 'mathematics',
-  parent_id: null,
-  name: 'Mathematics',
-  scheme_code: null,
-  openalex_id: null,
-  tier: 'formal',
-};
+import { fieldRow, ROOT_FIELD, subjectOf, subjectOfTag } from './subjects.ts';
 
 type ProblemTables = Pick<
   Dataset,
@@ -312,16 +303,7 @@ class ProblemBuilder {
       chosen.flatMap((subject) => (subject ? [[subject.id, subject] as const] : [])),
     );
     if (!this.#fields.has(ROOT_FIELD.id)) this.#fields.set(ROOT_FIELD.id, ROOT_FIELD);
-    for (const { id, name, code } of subjects.values()) {
-      if (this.#fields.has(id)) continue;
-      this.#fields.set(id, {
-        ...ROOT_FIELD,
-        id,
-        name,
-        parent_id: ROOT_FIELD.id,
-        scheme_code: code,
-      });
-    }
+    for (const subject of subjects.values()) this.#fields.set(subject.id, fieldRow(subject));
     const ids = subjects.size > 0 ? [...subjects.keys()] : [ROOT_FIELD.id];
     this.#fieldsOf.set(
       problemId,

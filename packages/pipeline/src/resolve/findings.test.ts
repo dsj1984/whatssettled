@@ -216,13 +216,13 @@ describe('the field of a paper', () => {
     name,
   });
   const fieldIds = (...subjects: ReturnType<typeof subject>[]) => {
-    const place = placeOf(subjects);
+    const place = placeOf(subjects, ['empirical']);
     return 'heldBack' in place ? place.heldBack : place.rows.map((row) => row.id);
   };
 
   it('is its best subject in a field that is open', () => {
-    expect(fieldIds(subject('32'))).toEqual(['psychology', 'psychology/subject-3201']);
-    expect(fieldIds(subject('12'), subject('33'))[0]).toBe('social-sciences');
+    expect(fieldIds(subject('32', '3207'))).toEqual(['psychology', 'psychology/social-psychology']);
+    expect(fieldIds(subject('12', '1202'), subject('33', '3312'))[0]).toBe('social-sciences');
   });
 
   it('is psychology for cognitive neuroscience', () => {
@@ -235,6 +235,8 @@ describe('the field of a paper', () => {
   it('is held back for health, even beside psychology', () => {
     expect(fieldIds(subject('27'), subject('32'))).toBe('health');
     expect(fieldIds(subject('22'))).toBe('another field');
+    // Statistics is open, for theorems.
+    expect(fieldIds(subject('26', '2613'))).toBe('another field');
     expect(fieldIds()).toBe('no subject known');
   });
 });
