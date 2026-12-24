@@ -7,6 +7,8 @@ import type { Draft } from './schema.ts';
 export const MAX_GRADE = 10;
 /** The prompt asks for 25. A few words over is not worth a second draft. */
 const MAX_SENTENCE_WORDS = 30;
+/** An explanation's own question sits above its text, where a long one looks wrong. */
+const MAX_ONE_LINE_WORDS = 25;
 
 /** The prompt asks for a narrower range. Outside these the page looks wrong. */
 const WORD_LIMITS = {
@@ -100,16 +102,20 @@ function citeProblems({ where, cites }: Passage, entries: ReadonlyMap<string, un
 
 function questionProblems(where: string, text: string): string[] {
   const question = readable(text);
-  return [
-    ...(wordsOf(question).length > 25 ? [`${where} has more than 25 words.`] : []),
-    ...(question.trim().endsWith('?') ? [] : [`${where} must end with a question mark.`]),
-  ];
+  return [...(question.trim().endsWith('?') ? [] : [`${where} must end with a question mark.`])];
 }
 
-/** The same rules for a question that stands alone. */
+/**
+ * The same rules for a question that stands alone. It may run as long as any other sentence:
+ * a few words over the 25 the prompt asks for are better than no question at all.
+ */
 export function lintQuestion(text: string): string[] {
   const passage = { where: 'question', text, cites: null };
+  const words = wordsOf(readable(text)).length;
   return [
+    ...(words > MAX_SENTENCE_WORDS
+      ? [`question has ${words} words. Cut it to 25 or fewer by leaving out a condition.`]
+      : []),
     ...questionProblems('question', text),
     ...markupProblems(passage),
     ...wordProblems(passage),
@@ -119,6 +125,9 @@ export function lintQuestion(text: string): string[] {
 
 function sizeProblems(draft: Draft): string[] {
   const problems: string[] = [];
+  if (wordsOf(readable(draft.one_line.text)).length > MAX_ONE_LINE_WORDS) {
+    problems.push(`one_line has more than ${MAX_ONE_LINE_WORDS} words.`);
+  }
   problems.push(...questionProblems('one_line', draft.one_line.text));
   const sections = {
     what_is_asked: draft.what_is_asked,
