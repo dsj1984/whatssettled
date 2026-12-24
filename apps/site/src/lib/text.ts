@@ -165,11 +165,12 @@ export function inlineToHtml(text: string): string {
  */
 export function paperTextToHtml(text: string): string {
   return text
-    .split(/(\$[^$]+\$)/)
-    .map((piece) => {
-      if (/^\$[^$]+\$$/.test(piece)) {
+    .split(/(\$\$[^$]+\$\$|\$[^$]+\$|\\\([\s\S]+?\\\)|\\\[[\s\S]+?\\\])/)
+    .map((piece, i) => {
+      // Every second piece is a formula, because the pattern has one group.
+      if (i % 2 === 1) {
         try {
-          return math(piece.slice(1, -1));
+          return math(withoutDelimiters(piece));
         } catch {
           return escapeHtml(piece);
         }
@@ -177,6 +178,11 @@ export function paperTextToHtml(text: string): string {
       return escapeHtml(piece.replace(/---?/g, '–').replace(/(?<!\\)~/g, ' '));
     })
     .join('');
+}
+
+/** Takes off `$`, `$$`, `\(` or `\[` and what closes it. */
+function withoutDelimiters(formula: string): string {
+  return formula.replace(/^(?:\$\$?|\\[([])|(?:\$\$?|\\[)\]])$/g, '');
 }
 
 const TEX =
@@ -190,9 +196,7 @@ export function statementToHtml(text: string): string {
   const formula = (piece: string) => {
     const isInline = /^(?:\$[^$]|\\\()/.test(piece);
     const number = /\\tag\{([^}]*)\}/.exec(piece)?.[1];
-    const source = piece
-      .replace(/\\tag\{[^}]*\}/, '')
-      .replace(/^(?:\$\$?|\\[([])|(?:\$\$?|\\[)\]])$/g, '');
+    const source = withoutDelimiters(piece.replace(/\\tag\{[^}]*\}/, ''));
     try {
       const html = texToHtml(source, !isInline);
       if (isInline) return html;
