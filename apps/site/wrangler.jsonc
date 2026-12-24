@@ -7,9 +7,9 @@
   // On workers.dev only, and hidden from search engines, until launch. At launch
   // `routes` gets whatssettled.com as a custom domain.
   "workers_dev": true,
-  "preview_urls": false,
+  "preview_urls": true,
   "observability": { "enabled": true },
-  // Pull request previews need this block. It adds nothing to the settings here.
+  // Pull request previews need this block, and `preview_urls` for an address.
   "previews": {},
   "assets": {
     "directory": "./dist",
