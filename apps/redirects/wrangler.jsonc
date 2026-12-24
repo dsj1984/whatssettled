@@ -1,7 +1,7 @@
 {
   "$schema": "../../node_modules/wrangler/config-schema.json",
-  // Sends the other domains to whatssettled.com. Not deployed until launch: a
-  // deploy creates the DNS records and certificates for the hosts below.
+  // Sends the other domains to whatssettled.com. A deploy creates the DNS records
+  // and certificates for the hosts below.
   "name": "whatssettled-redirects",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",

@@ -9,7 +9,7 @@ contains a secret value.
 | --- | --- | --- |
 | Local | `pnpm run dev` for editing, or `pnpm run build` and then `pnpm --filter @whatssettled/site run serve` for the real runtime | By you |
 | Preview | One address per pull request that touches the site or packages, hidden from search engines. The link is on the pull request, under "View deployment" | `preview.yml`, on every push |
-| Production | The Worker `whatssettled`. On its `workers.dev` address, hidden from search engines, until launch | `deploy.yml`, on every merge to `main` and after each data run |
+| Production | The Worker `whatssettled`, at `whatssettled.com`. Its `workers.dev` address shows the same, hidden from search engines | `deploy.yml`, on every merge to `main` and after each data run |
 
 Previews and production both show the head of the public data repository.
 The downloads on a preview are those of production, which it can only read.
@@ -43,7 +43,7 @@ configuration from code that is already merged.
 
 All three domains use Cloudflare's name servers.
 
-| Host | At launch |
+| Host | Answered by |
 | --- | --- |
 | `whatssettled.com` | Custom domain of the Worker `whatssettled` |
 | `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com` | Custom domains of the Worker `whatssettled-redirects`, which sends each to the same path on `whatssettled.com` |

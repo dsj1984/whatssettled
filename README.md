@@ -9,10 +9,10 @@ it asks, why it matters, and what a solution would change.
 
 ## Status
 
-Being prepared for launch. The site, the API and the downloads are built and run
-on real data, which is read again twice a day into
-[whatssettled-data](https://github.com/dsj1984/whatssettled-data). It starts with
-mathematics. The design is in [`docs/design/`](docs/design/SPEC.md).
+Live at [whatssettled.com](https://whatssettled.com), with an
+[API and downloads](https://whatssettled.com/api). Its records are updated twice a
+day in [whatssettled-data](https://github.com/dsj1984/whatssettled-data). It starts
+with mathematics. The design is in [`docs/design/`](docs/design/SPEC.md).
 
 ## Principles
 

@@ -46,6 +46,5 @@ jobs:
           --message "Rolled back by $ACTOR"
       - name: Check the live site
         env:
-          # At launch this becomes https://whatssettled.com
-          SITE: https://whatssettled.dsj1984.workers.dev
+          SITE: https://whatssettled.com
         run: node apps/site/scripts/smoke.ts "$SITE"

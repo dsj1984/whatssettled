@@ -21,13 +21,15 @@ it('reports a site that cannot be reached', async () => {
   expect(result).toBe('/: connection refused');
 });
 
-it('insists on noindex where a copy of the site must stay out of search results', async () => {
-  const ask = (headers: Record<string, string>) =>
-    failure('https://example.org', { ...check, hidden: true }, async () => {
+it('keeps copies of the site out of search results, and the site itself in them', async () => {
+  const ask = (headers: Record<string, string>, hidden = true) =>
+    failure('https://example.org', { ...check, hidden }, async () => {
       return new Response('hello', { headers: { 'Content-Type': 'text/html', ...headers } });
     });
   expect(await ask({ 'X-Robots-Tag': 'noindex' })).toBeNull();
   expect(await ask({})).toBe('/: search engines are allowed');
+  expect(await ask({}, false)).toBeNull();
+  expect(await ask({ 'X-Robots-Tag': 'noindex' }, false)).toContain('told to stay away');
 });
 
 it('reports data that is more than 36 hours old, or has no date', () => {

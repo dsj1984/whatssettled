@@ -19,8 +19,7 @@ jobs:
       contents: read
       issues: write
     env:
-      # At launch this becomes https://whatssettled.com
-      SITE: https://whatssettled.dsj1984.workers.dev
+      SITE: https://whatssettled.com
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
       TITLE: The site is not answering correctly
@@ -35,6 +34,11 @@ jobs:
           package-manager-cache: false
       - name: Ask the site
         run: node apps/site/scripts/smoke.ts "$SITE" --fresh
+      # The script reads the host list with TypeScript's own parser.
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Ask the other addresses
+        run: node apps/redirects/scripts/check-hosts.ts
       - name: Raise an alert
         if: failure()
         run: >-

@@ -6,13 +6,18 @@ request, called the launch pull request below. It stays a draft until then.
 
 ## Before the day
 
-All of these must be true. The first three need the owner.
+All of these must be true. The first four need the owner.
 
 - [ ] Five people who are not mathematicians took the ten-second test, and four
       passed ([SPEC 6.6](../design/SPEC.md#66-the-ten-second-test))
 - [ ] The owner has read the ten featured explanations, and each is
       [recorded as read](explanations.md#a-person-has-read-a-text)
-- [ ] The token for Cloudflare Web Analytics is in the launch pull request
+- [ ] In the Cloudflare dashboard, **Web Analytics** has the site
+      `whatssettled.com`, set to be installed with a JavaScript snippet. The token from
+      the snippet is in the launch pull request, which cannot merge without it
+- [ ] In the dashboard, `whatssettled.com` has **Always Use HTTPS** on, under
+      **SSL/TLS**, **Edge Certificates**. The other two domains have it off, or they
+      would need two redirects instead of one
 - [ ] Seven days in a row of clean data runs, counted with the command below
 - [ ] No open issue labeled `alert`, and no error report about a wrong status
 
@@ -36,18 +41,15 @@ The first command must print nothing for those days.
    wrong before going on.
 3. Mark the launch pull request ready and merge it. Merging deploys both Workers,
    and Cloudflare makes the DNS records and certificates.
-4. In the Cloudflare dashboard, open `whatssettled.com`, **SSL/TLS**, **Edge
-   Certificates**, and turn on **Always Use HTTPS**. Leave it off for the other two
-   domains: they would then need two redirects instead of one.
-5. Start the **Redirects** workflow again. It passes when all six addresses
-   answer correctly over HTTP and HTTPS.
-6. Start the **Monitor** workflow.
-7. Open the site on a phone. Search, open a problem, follow a source link and open
+4. Watch the **Deploy** and **Redirects** workflows. Redirects passes when all six
+   addresses answer correctly over HTTP and HTTPS, which can take 20 minutes.
+5. Start the **Monitor** workflow.
+6. Open the site on a phone. Search, open a problem, follow a source link and open
    the error form. Paste a problem's address into a chat app and look at the
    picture. Send a message to the contact address from an account outside the
    company.
-8. Post the announcement.
-9. Send the messages to the sources.
+7. Post the announcement.
+8. Send the messages to the sources.
 
 ## If it goes wrong
 

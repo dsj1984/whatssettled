@@ -4,8 +4,9 @@
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
-  // On workers.dev only, and hidden from search engines, until launch. At launch
-  // `routes` gets whatssettled.com as a custom domain.
+  // A deploy creates the DNS record and certificate for the domain.
+  "routes": [{ "pattern": "whatssettled.com", "custom_domain": true }],
+  // A second address for checks after a deploy, hidden from search engines.
   "workers_dev": true,
   "preview_urls": true,
   "observability": { "enabled": true },

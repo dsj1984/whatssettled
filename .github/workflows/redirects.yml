@@ -1,0 +1,47 @@
+# Publishes the Worker that sends the other domains to whatssettled.com, then
+# asks all of them. It changes rarely, so it is apart from the site's deploy.
+name: Redirects
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/redirects/**"
+      - ".github/workflows/redirects.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: redirects
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  redirects:
+    name: Deploy the redirects
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment:
+      name: production
+    env:
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: pnpm install --frozen-lockfile
+      - name: Deploy
+        working-directory: apps/redirects
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: pnpm exec wrangler deploy
+      # A new domain can take minutes to get its certificate, so this waits up to 20.
+      - name: Ask every address
+        run: node apps/redirects/scripts/check-hosts.ts 60

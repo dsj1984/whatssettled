@@ -10,7 +10,7 @@ export interface Check {
   status: number;
   type: string;
   contains?: string;
-  /** Whether search engines must be told to stay away. Unchecked if left out. */
+  /** Whether search engines must be told to stay away, or must not. Unchecked if left out. */
   hidden?: boolean;
 }
 
@@ -39,7 +39,8 @@ export async function failure(
     if (!actual.startsWith(type)) return `${path}: content type ${actual}, not ${type}`;
     if (contains && !body.includes(contains)) return `${path}: does not contain ${contains}`;
     const isHidden = response.headers.get('x-robots-tag')?.includes('noindex') ?? false;
-    if (hidden && !isHidden) return `${path}: search engines are allowed`;
+    if (hidden === true && !isHidden) return `${path}: search engines are allowed`;
+    if (hidden === false && isHidden) return `${path}: search engines are told to stay away`;
     return null;
   } catch (error) {
     return `${path}: ${error instanceof Error ? error.message : String(error)}`;
@@ -71,14 +72,13 @@ async function dataFailure(base: string): Promise<string | null> {
 async function main(base: string, commit: string | undefined, fresh: boolean): Promise<void> {
   // Copies on workers.dev would compete with the real site in search results.
   const hidden = new URL(base).hostname.endsWith('.workers.dev');
-  const checks = CHECKS.map((check) => ({ ...check, hidden: hidden && check.path === '/' }));
+  const checks = CHECKS.map((check) => (check.path === '/' ? { ...check, hidden } : check));
   if (commit) {
     checks.push({
       path: '/data/build.json',
       status: 200,
       type: 'application/json',
       contains: commit,
-      hidden: false,
     });
   }
   let failures: string[] = [];
