@@ -1,5 +1,5 @@
 import sharp from 'sharp';
-import { FAVICON, FULL_ICON, GRID, INK, PAPER, ROUNDED_ICON } from './mark.ts';
+import { FAVICON, FULL_ICON, GRID, INK, PAPER, PLAIN_ICON, ROUNDED_ICON } from './mark.ts';
 
 const SVG_DPI = 72;
 
@@ -48,7 +48,7 @@ const MANIFEST = {
 /** Every icon file in public/, by name. */
 export async function drawIcons(): Promise<Map<string, Buffer>> {
   const small = await Promise.all(
-    [16, 32, 48].map(async (size) => ({ size, data: await png(ROUNDED_ICON, size) })),
+    [16, 32, 48].map(async (size) => ({ size, data: await png(PLAIN_ICON, size) })),
   );
   return new Map([
     ['favicon.svg', Buffer.from(FAVICON)],

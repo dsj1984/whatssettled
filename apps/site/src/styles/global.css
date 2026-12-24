@@ -377,6 +377,19 @@ body[data-area="all"] {
     width: 1.75rem;
     height: 1.75rem;
   }
+  /* The same colors as in brand/mark.ts, which draws the logo outside the pages. */
+  .logo .math {
+    stop-color: light-dark(#2f4bd8, #8ea2ff);
+  }
+  .logo .physical {
+    stop-color: light-dark(#0096a6, #33c2cf);
+  }
+  .logo .life {
+    stop-color: light-dark(#8c1f72, #d77bc0);
+  }
+  .logo .society {
+    stop-color: light-dark(#c06a00, #f0a34a);
+  }
   /* The menu is as wide as the page, so it must not be placed by its bar. The bar's glass
      is a pane of its own, behind the links. */
   .top nav {
@@ -1378,7 +1391,7 @@ body[data-area="all"] {
   .missing {
     display: block;
     width: 7rem;
-    margin: 1rem 0 1.5rem -1.5rem;
+    margin: 1rem 0 1.5rem -0.125rem;
   }
   .cards {
     display: grid;
