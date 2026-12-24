@@ -1,9 +1,9 @@
 import { Hono } from 'hono';
 import { secureHeaders } from 'hono/secure-headers';
+import { type ApiBindings, api } from '../api/app.ts';
+import { type DownloadBindings, downloads } from '../api/downloads.ts';
 
-interface Bindings {
-  ASSETS: { fetch: typeof fetch };
-}
+type Bindings = ApiBindings & DownloadBindings;
 
 type PathIndex = Record<string, string>;
 
@@ -12,12 +12,8 @@ const app = new Hono<{ Bindings: Bindings }>();
 // Cloudflare applies public/_headers to files, but not to what a Worker returns.
 app.use(secureHeaders({ strictTransportSecurity: false, xFrameOptions: 'DENY' }));
 
-app.all('/api/*', (c) =>
-  c.json({ type: 'about:blank', title: 'Not found', status: 404 }, 404, {
-    'Content-Type': 'application/problem+json',
-    'Access-Control-Allow-Origin': '*',
-  }),
-);
+app.route('/', api);
+app.route('/', downloads);
 
 /**
  * `/p/P7`, an old slug, or a problem that was merged. The canonical page is a

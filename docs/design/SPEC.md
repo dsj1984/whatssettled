@@ -945,9 +945,9 @@ None needs more than five hops or a graph algorithm, so a graph store is not jus
 | --- | --- | --- |
 | Home, browse, disagreements, methodology, sources, problem pages | Pre-rendered | `max-age=0, must-revalidate` with ETag. Hashed CSS, JS and fonts for one year |
 | Search | Pre-rendered shell with Pagefind | Same |
-| `/api/v1/*` | Worker | `public, max-age=300`, ETag from the build ID |
+| `/api/v1/*` | Worker, except `openapi.json`, which is a file | `public, max-age=300`, ETag from the build ID |
 | `/p/P7`, old slugs, merged IDs | Worker, 301 | `max-age=3600` |
-| Bulk files | R2 on `data.whatssettled.com` | One day for `latest`, one year for dated files |
+| Bulk files, `/downloads/*` | Worker, from the R2 bucket `whatssettled-downloads` | One hour for `latest`, one year for dated files |
 
 #### API
 
@@ -972,12 +972,12 @@ Base: `https://whatssettled.com/api/v1`. JSON only, CORS open, no key.
   "ref": "WeierstrassCurve.Affine.Rat.weakBSD",
   "field": "mathematics/number-theory",
   "tier": "formal",
-  "match": { "statement": "S21", "problem": "P7", "rule": "A2" },
+  "match": { "statement": "S21", "problem": "P7", "scope": "statement", "rule": "lean_name" },
   "headline": { "rule": "H6", "text": "A proof is claimed and independently computer-checked. No named expert review yet." },
   "vector": {
-    "claimed": { "value": "asserted", "actors": ["openai"], "asserted_at": "2026-12-19" },
-    "machine_checked": { "value": "passed", "actors": ["andrew-sutherland"], "asserted_at": "2026-12-20" },
-    "replicated": { "value": "passed", "actors": ["andrew-sutherland"], "asserted_at": "2026-12-20" },
+    "claimed": { "value": "asserted", "actors": ["openai"], "by_claimant_only": true, "asserted_at": "2026-12-19" },
+    "machine_checked": { "value": "passed", "actors": ["andrew-sutherland"], "by_claimant_only": false, "asserted_at": "2026-12-20" },
+    "replicated": { "value": "passed", "actors": ["andrew-sutherland"], "by_claimant_only": false, "asserted_at": "2026-12-20" },
     "human_reviewed": null
   },
   "positions": [
@@ -985,6 +985,7 @@ Base: `https://whatssettled.com/api/v1`. JSON only, CORS open, no key.
     { "source": "left-to-solve", "value": "open", "independent": false, "derived_from": "formal-conjectures" }
   ],
   "discrepancies": ["evidence_ahead"],
+  "other_statements": [],
   "advice": "Do not treat as untouched. A checked proof claim exists.",
   "url": "https://whatssettled.com/p/P7-birch-swinnerton-dyer#S21",
   "data_as_of": "2026-12-23T17:17:00Z",
@@ -992,21 +993,25 @@ Base: `https://whatssettled.com/api/v1`. JSON only, CORS open, no key.
 }
 ```
 
-The example shows real facts from the [audit](data-source-audit.md#seed-cases). The IDs are illustrative.
+The example shows real facts from the [audit](data-source-audit.md#seed-cases). The IDs are illustrative, and some fields are left out. `/api/v1/openapi.json` has all of them.
+
+- **One statement or several.** A name, a number or a problem ID can cover statements with different status, such as the weak and the strong form of BSD. `match.scope` then says `problem`. If their headlines differ, `headline` is null and the caller has to read `other_statements`. One headline for all of them would be wrong about some.
+- **Several problems.** If an identifier can mean more than one problem, the reply is 409 with `candidates`. It never picks one.
+- **Case and punctuation.** Names ignore both. Lean names and source entries have to match in full, because `foo` and `foo'` are different theorems.
 
 - **Not found** returns 404 with `"advice": "Not in this index. That is not evidence that the problem is open."`
 - **A record we hold but have not matched** returns 200 with `match.statement: null` and the source's own position.
-- **Advice** is one of five fixed sentences chosen by headline rule. It never says "safe to work on".
+- **Advice** is one of a few fixed sentences, chosen by headline rule. It never says "safe to work on".
 - **Versioning.** Additive changes only within `v1`. A breaking change becomes `v2`, and `v1` runs for 12 more months.
 - **Pagination.** An opaque `cursor`, 50 per page, 200 at most. The cursor holds the build ID. If data has moved on, the reply is 409 and the client restarts.
 - **Errors** use RFC 9457 problem details.
-- **Rate limits.** 20 requests per 10 seconds per IP address on `/api/*`, using the [one rate-limiting rule](https://developers.cloudflare.com/waf/rate-limiting-rules/) the free plan includes. Over the limit returns 429. Bulk users are pointed to the download.
-- **Shards.** 256 files, keyed by the first byte of `sha256(norm(ref))`, mapping to problem files grouped 20 to a shard. A lookup reads two files.
+- **Rate limits.** 20 requests per 10 seconds per IP address on `/api/*`, counted at each Cloudflare location by the Worker's [rate limiting binding](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/). It is set in `wrangler.jsonc`, so it is reviewed, tested and works on `workers.dev`. Over the limit returns 429. Bulk users are pointed to the download. If abuse ever costs money, add the [rate limiting rule](https://developers.cloudflare.com/waf/rate-limiting-rules/) of the free plan, which stops requests before they reach the Worker.
+- **Shards.** 256 files, keyed by the first byte of `sha256(norm(ref))`, mapping to problem files grouped 20 to a shard. A lookup reads two files, or three for the address of an entry we have not matched. The lists are one file each and stay in memory. They, and the newest 5,000 changes, are what will outgrow this first.
 - **Writes, later.** `POST /api/v2/assertions` with a signed body. Actors register a public key. Nothing in v1 assumes anonymity.
 
 #### Bulk download
 
-Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json` holding ID, title, aliases and headline for every problem. Each has a checksum and a license file. Dated copies are kept monthly.
+Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json` holding ID, title, aliases and headline for every problem. A manifest gives the size, checksum and date of each, and a license file and credits go with them. They are at `/downloads/latest/`. The first set of each month is kept at `/downloads/{yyyy-mm}/`. A Worker path replaces the planned `data.whatssettled.com`: it needs no DNS record and works before launch. The files have a bucket of their own, so a mistake there cannot expose the raw responses, which some sources do not let us republish.
 
 ### 4.6 Plain-language pipeline
 
@@ -1327,7 +1332,7 @@ The starting point is the owner's existing production stack: TypeScript, Astro o
 | Language | TypeScript, strict | Yes |
 | Site | Astro 7, pre-rendered, no React | Yes, without React islands |
 | Styles | Tailwind 4 with tokens as CSS variables | Yes |
-| API | Hono 5 with `@hono/zod-openapi` | Yes |
+| API | Hono 5, with OpenAPI made from Zod schemas | Nearly. Zod can now write the schema itself, so `@hono/zod-openapi` is not needed |
 | Schema and queries | Drizzle and `@libsql/client` on a local file | Same tools, **no hosted database** |
 | Record | NDJSON in a public repository | **Different**, see [ADR 0001](decisions/0001-data-store.md) |
 | Search | Pagefind | **Different**, see [ADR 0009](decisions/0009-search.md) |
@@ -1382,14 +1387,14 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 
 - Exact versions, a committed lockfile, and `minimumReleaseAge` of 7 days in pnpm.
 - Install scripts are off, except for a named allow-list.
-- Runtime dependencies in the Worker: Hono and Zod only.
+- Runtime dependencies in the Worker: Hono only. Zod checks the answers when they are built.
 - At most 25 direct dependencies across the workspace. A new one needs a sentence of justification in its pull request.
 - No Azure services, no component libraries, no CSS-in-JS, no client framework.
 - Renovate opens one grouped pull request a week. Patch updates merge when checks pass.
 
 ### 5.6 Hosting and deployment
 
-- **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, one R2 bucket, `whatssettled-data`.
+- **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, and two R2 buckets: `whatssettled-data`, private, for raw responses, and `whatssettled-downloads` for the bulk files.
 - **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com` and `www.problemregistry.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested. Until launch neither Worker has a domain, and the site is on `workers.dev`, hidden from search engines.
 - **Previews:** each pull request that touches the site gets a Worker Preview, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
@@ -1753,7 +1758,7 @@ Every later phase is done when its fields pass the entry gate, and its worked pa
 
 ### 8.2 Launch checklist
 
-- [ ] DNS for three domains and `data.whatssettled.com`. HTTPS on all
+- [ ] DNS for three domains. HTTPS on all
 - [ ] Six hostnames reach the canonical one with a single 301, path kept
 - [ ] HSTS on after one week without trouble
 - [ ] `robots.txt`, sitemap, page titles, social preview images made from data

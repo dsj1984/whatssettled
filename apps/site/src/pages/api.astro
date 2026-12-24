@@ -1,6 +1,49 @@
 ---
+import { SITE_ORIGIN } from '@whatssettled/core';
+import { ADVICE } from '../api/advice.ts';
+import { ERROR_TABLE } from '../api/errors.ts';
+import { statusExample } from '../api/example.ts';
+import ContactEmail from '../components/ContactEmail.astro';
 import Page from '../layouts/Page.astro';
-import { REPOSITORY } from '../lib/links.ts';
+import { DISAGREEMENT_TYPES } from '../lib/disagreements.ts';
+import { HEADLINE_TABLE } from '../lib/headline-rules.ts';
+
+const base = `${SITE_ORIGIN}/api/v1`;
+const REFS = [
+  ['A Lean name', 'ABC.abc', 'Exactly the statement it names'],
+  ['An Erdős problem number', 'erdos:124', 'The problem with that number'],
+  ['A Palomar entry', 'palomar:PALOMAR-2026-12-09-000007', 'What the checked proof is about'],
+  ['An OpenAI manuscript family', 'openai-math:386', 'What the family claims to settle'],
+  ['A Crescent claim', 'crescent:ci-0002', 'What the claim is about'],
+  ['A Left to Solve entry', 'lts:ABC.abc', 'The statement it lists'],
+  [
+    'An OEIS sequence',
+    'oeis:A067857',
+    'A problem that mentions it, which can be a different question',
+  ],
+  ['The address of any of these', 'https://www.erdosproblems.com/124', 'The same as the entry'],
+  ['Our own ID', 'P7, S21 or C5', 'A problem, a statement or a claim'],
+  ['A full name', 'abc conjecture', 'The problem with that name. This is not a search'],
+] as const;
+const ENDPOINTS = [
+  ['/status?ref={ref}', 'What is known about one identifier'],
+  ['/problems/{id}', 'A problem with all its statements, positions and claims'],
+  ['/statements/{id}', 'One exact statement, and who said what about it'],
+  ['/claims/{id}', 'One claim, with its evidence and every check on record'],
+  ['/problems', 'All problems. Filters: field, headline'],
+  ['/discrepancies', 'Where sources disagree now. Filters: type, source'],
+  ['/changes', 'Changes of status, the newest first. Filter: since'],
+  ['/sources', 'What we read, when, and under which license'],
+  ['/openapi.json', 'The full description of every field, as OpenAPI 3.1'],
+] as const;
+const FILES = [
+  ['index.json', 'ID, title, other names and headlines of every problem. Search this one'],
+  ['whatssettled.sqlite.gz', 'Everything, as one SQLite database'],
+  ['{table}.ndjson.gz', 'One table each, with one JSON record on a line'],
+  ['manifest.json', 'Every file with its size and SHA-256, and the date of the data'],
+  ['SHA256SUMS.txt', 'The same checksums, for sha256sum --check'],
+  ['LICENSE.txt, SOURCES.md', 'The license, and credits for the sources'],
+] as const;
 ---
 <Page
   title="API and data | What’s Settled"
@@ -8,11 +51,163 @@ import { REPOSITORY } from '../lib/links.ts';
 >
   <section class="prose">
     <h1>API and data</h1>
-    <p class="ask">Everything here can be reused under CC BY 4.0, with credit.</p>
-    <p>
-      The JSON API and the bulk downloads are not live yet. They will answer lookups by our
-      identifiers, by Lean name and by the identifiers of the sources we read.
+    <p class="ask">
+      Before you or your agent start on a problem, ask whether someone has claimed it.
     </p>
-    <p><a href={REPOSITORY}>Follow the work in the code repository</a></p>
+    <p>
+      No key and no account. Answers are JSON, and any website can read them. Everything can be
+      reused under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with credit
+      to What’s Settled and a link.
+    </p>
+    <h2 id="status">Look up one problem</h2>
+    <pre tabindex="0"><code>curl "{base}/status?ref=ABC.abc"</code></pre>
+    <p>Encode the identifier as a URL parameter. It can be any of these:</p>
+  </section>
+  <section>
+    <table class="stack">
+      <caption>What ref can be</caption>
+      <thead>
+        <tr><th scope="col">Identifier</th><th scope="col">Example</th><th scope="col">The answer is about</th></tr>
+      </thead>
+      <tbody>
+        {REFS.map(([what, example, about]) => (
+          <tr><th scope="row">{what}</th><td><code>{example}</code></td><td>{about}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+  <section class="prose">
+    <h2 id="reading">Read the answer</h2>
+    <p>Shortened. The IDs are examples:</p>
+    <pre tabindex="0"><code>{JSON.stringify(statusExample, null, 2)}</code></pre>
+    <ol>
+      <li>
+        <strong>Read <code>match</code> first.</strong> With the scope <code>statement</code>, the
+        answer is about exactly the statement you named. With <code>problem</code>, your identifier
+        covers several statements. Read <code>label</code> to see which one the answer is about, and
+        <code>other_statements</code> for the rest. If their status differs, <code>headline</code> is
+        null, and you have to read each. With <code>record</code>, a source lists it and we have not
+        matched it to a problem.
+      </li>
+      <li>
+        <strong><code>headline</code> says what the evidence adds up to.</strong> It never says that
+        something is true. A disproof counts as a proof of the opposite.
+      </li>
+      <li>
+        <strong><code>vector</code> says who did what.</strong> Null means that we found no record,
+        and not that it did not happen. <code>by_claimant_only</code> is true when only the people who
+        made the claim say so.
+      </li>
+      <li>
+        <strong><code>positions</code> is what each registry says.</strong> One that is not
+        <code>independent</code> copied another, so do not count it twice.
+      </li>
+      <li>
+        <strong><code>discrepancies</code> is not empty when sources disagree.</strong> The registry
+        that says “open” can be the one that is behind.
+      </li>
+    </ol>
+    <p>
+      <strong>An open answer is not permission.</strong> We read a few sources, and someone may have
+      settled it elsewhere. If the reply is 404, we do not know the problem at all.
+    </p>
+    <p><code>advice</code> is always one of these sentences:</p>
+    <ul>{Object.values(ADVICE).map((sentence) => <li>{sentence}</li>)}</ul>
+  </section>
+  <section>
+    <h2 id="endpoints">Everything you can ask</h2>
+    <p>All addresses start with <code>{base}</code>. Nothing can be written.</p>
+    <table class="stack">
+      <caption>Endpoints</caption>
+      <thead><tr><th scope="col">Address</th><th scope="col">Answer</th></tr></thead>
+      <tbody>
+        {ENDPOINTS.map(([path, answer]) => (
+          <tr><th scope="row"><code>{path}</code></th><td>{answer}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <p>
+      A field is an ID such as <code>mathematics/number-theory</code>, and
+      <code>mathematics</code> covers all of its parts. <code>since</code> is a date.
+    </p>
+    <table class="stack">
+      <caption>Values of headline</caption>
+      <thead><tr><th scope="col">Rule</th><th scope="col">Headline</th></tr></thead>
+      <tbody>
+        {HEADLINE_TABLE.map(({ rule, say }) => (
+          <tr><th scope="row"><code>{rule}</code></th><td>{say}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <table class="stack">
+      <caption>Values of type, for disagreements</caption>
+      <thead><tr><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        {DISAGREEMENT_TYPES.map(({ id, kind }) => (
+          <tr><th scope="row"><code>{id}</code></th><td>{kind}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+  <section class="prose">
+    <h2 id="lists">Lists and limits</h2>
+    <ul>
+      <li>
+        A list gives 50 entries, or up to 200 with <code>limit</code>. Pass
+        <code>next_cursor</code> as <code>cursor</code> to get the next page. It is null on the last.
+      </li>
+      <li>You can ask 20 times in 10 seconds. After that the reply is 429. Wait 10 seconds.</li>
+      <li>The data changes about twice a day, so keep an answer for a few minutes at least.</li>
+      <li>
+        Within <code>v1</code> we add fields and never remove one or change its meaning. If a
+        <code>v2</code> comes, <code>v1</code> stays for another 12 months.
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h2 id="errors">Errors</h2>
+    <p>
+      An error is JSON too, in the form of
+      <a href="https://www.rfc-editor.org/rfc/rfc9457">RFC 9457</a>. Its <code>type</code> is a link
+      to a row of this table.
+    </p>
+    <table class="stack">
+      <caption>Errors</caption>
+      <thead><tr><th scope="col">Status</th><th scope="col">What happened</th><th scope="col">What to do</th></tr></thead>
+      <tbody>
+        {ERROR_TABLE.map(({ code, status, title, remedy }) => (
+          <tr id={`error-${code}`}><th scope="row">{status}</th><td>{title}</td><td>{remedy}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2 id="downloads">Download everything</h2>
+    <p>
+      Made again with every update. Add a file name to
+      <code>{SITE_ORIGIN}/downloads/latest/</code>:
+    </p>
+    <table class="stack">
+      <caption>Files</caption>
+      <thead><tr><th scope="col">File</th><th scope="col">Contents</th></tr></thead>
+      <tbody>
+        {FILES.map(([name, contents]) => (
+          <tr>
+            <th scope="row">
+              {/^[\w.]+$/.test(name) ? <a href={`/downloads/latest/${name}`}>{name}</a> : name}
+            </th>
+            <td>{contents}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p>
+      The first files of each month are kept, for example at
+      <code>{SITE_ORIGIN}/downloads/2026-12/</code>. The
+      <a href="https://github.com/dsj1984/whatssettled/blob/main/docs/data-dictionary.md">data dictionary</a>
+      explains the tables. The history of every record is in the
+      <a href="https://github.com/dsj1984/whatssettled-data">data repository</a>.
+    </p>
+    <p>Something missing or wrong? Write to <ContactEmail />.</p>
   </section>
 </Page>

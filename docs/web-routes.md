@@ -29,7 +29,7 @@ Lists hold 50 entries. Later pages add a number: `/browse/status/open/2`. A fiel
 reason with no entries has no page. A status always has one.
 
 `/sitemap.xml` and `/robots.txt` are also built. `/data/problem-paths.json` is
-internal to the Worker and may change.
+internal to the Worker and may change, and so is everything in `/data/api/`.
 
 ### Anchors on a problem page
 
@@ -43,8 +43,27 @@ internal to the Worker and may change.
 
 ## API
 
-_To fill in: each endpoint, its version, limits and response shape, or a link to
-the generated reference._
+`/api` is the guide for readers, and `/api/v1/openapi.json` describes every
+field. Both are made from the code in `apps/site/src/api/`.
+
+| Address | Returns |
+| --- | --- |
+| `/api/v1/status?ref=` | What is known about one identifier |
+| `/api/v1/problems/{id}`, `/statements/{id}`, `/claims/{id}` | One entry, with where each fact came from |
+| `/api/v1/problems?field=&headline=` | A list |
+| `/api/v1/discrepancies?type=&source=` | A list |
+| `/api/v1/changes?since=` | A list, newest first |
+| `/api/v1/sources` | Sources, last run, license |
+
+Within `v1`, only add fields. Error types are links to `/api#error-{code}`, so
+keep those anchors.
+
+## Downloads
+
+| Address | Returns |
+| --- | --- |
+| `/downloads/latest/{file}` | The files of the newest build. `manifest.json` lists them |
+| `/downloads/{yyyy-mm}/{file}` | The first files of that month, kept for good |
 
 ## Redirects
 

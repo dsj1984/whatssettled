@@ -13,3 +13,7 @@
 # Only the real domain belongs in search results.
 https://:worker.:account.workers.dev/*
   X-Robots-Tag: noindex
+
+# Everything else below /api/ is answered by the Worker, which allows it too.
+/api/v1/openapi.json
+  Access-Control-Allow-Origin: *

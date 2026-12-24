@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import app from './index.ts';
 
 const files: Record<string, () => Response> = {
+  '/data/api/meta.json': () => Response.json({ build: 'b' }),
   '/404': () => new Response('<h1>Page not found</h1>'),
   '/data/problem-paths.json': () =>
     Response.json({ P7: '/p/P7-a-new-slug', P9: '/p/P7-a-new-slug#from-P9' }),

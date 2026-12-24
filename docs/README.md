@@ -15,7 +15,7 @@ most are placeholders for now.
 | [`patterns.md`](patterns.md) | Code conventions to match | Placeholder |
 | [`testing-strategy.md`](testing-strategy.md) | What is tested, and at which level | Site ready, ingestion to come |
 | [`style-guide.md`](style-guide.md) | How the product looks and reads | Ready |
-| [`web-routes.md`](web-routes.md) | Public URLs and the API | Pages ready, API to come |
+| [`web-routes.md`](web-routes.md) | Public URLs and the API | Ready |
 | [`security.md`](security.md) | Security controls in force | Placeholder |
 | [`environments.md`](environments.md) | Environments, variables and domains | Ready |
 | [`operations.md`](operations.md) | How the live system is run | Placeholder |

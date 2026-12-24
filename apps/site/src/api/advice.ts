@@ -1,0 +1,41 @@
+/** The license of every answer. Texts from a source name their own. */
+export const LICENSE = 'CC-BY-4.0';
+
+/** The only advice the API gives. It never says that something is safe to work on. */
+export const ADVICE = {
+  contested: 'Do not treat as settled or as untouched. The claims conflict or are disputed.',
+  settled: 'Do not treat as untouched. It is listed as settled.',
+  checked: 'Do not treat as untouched. A checked proof claim exists.',
+  claimed: 'Do not treat as untouched. A proof is claimed, and no independent check is on record.',
+  open: 'No live claim of a full proof is on record. That is not evidence that nobody has one.',
+  mixed:
+    'This names several statements, and their status differs. Read each one in other_statements.',
+  unmatched:
+    'A source lists this, and it is not matched to a problem here. Read the entry at its source.',
+  unknown: 'Not in this index. That is not evidence that the problem is open.',
+} as const;
+
+const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
+  H1: 'contested',
+  H2: 'contested',
+  H3: 'settled',
+  H4: 'checked',
+  H5: 'checked',
+  H6: 'checked',
+  H7: 'claimed',
+  H8: 'claimed',
+  H9: 'claimed',
+  H10: 'settled',
+  H11: 'open',
+  H12: 'open',
+  H13: 'open',
+  H14: 'open',
+};
+
+export const HEADLINE_RULES: readonly string[] = Object.keys(BY_RULE);
+
+export function adviceFor(rule: string): (typeof ADVICE)[keyof typeof ADVICE] {
+  const advice = BY_RULE[rule];
+  if (!advice) throw new Error(`There is no advice for the headline rule ${rule}`);
+  return ADVICE[advice];
+}

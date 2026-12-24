@@ -32,7 +32,7 @@ flowchart LR
 | `packages/pipeline` | The steps of a run: read the sources, match, derive | `core`, `adapter-kit`, `adapters` |
 | `packages/db` | Builds the SQLite file and reads it back | `core` |
 | `packages/explain` | Writes the plain-language explanations with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
-| `apps/site` | Pages, and the Worker for what files cannot do | `core`, `db` at build time only |
+| `apps/site` | Pages, and the Worker for the API, downloads and redirects | `core`, `db`, `adapter-kit` and `pipeline`. In the Worker, only `core/hash`, `core/text` and `adapter-kit/refs` |
 | `apps/redirects` | Sends the other domains to the main one | Nothing here |
 
 ## A run
@@ -67,5 +67,14 @@ can be repeated alone. A repeat with nothing new changes no file.
 ## Serving
 
 A request that matches a file is answered by Cloudflare without running any code.
-Only the rest reaches the Worker: API paths, short or old problem addresses, and
-pages that do not exist.
+Only the rest reaches the Worker: API paths, downloads, short or old problem
+addresses, and pages that do not exist.
+
+The API computes nothing about status. `scripts/build-api.ts` writes every answer
+to small files beside the pages, and checks each against the published schema. The
+Worker finds the file that an identifier belongs to and returns part of it. Code
+and data are deployed as one version, so they always fit together. Handlers use
+the `Repository` interface, so a database can replace the files later.
+
+The bulk files are made in the same build. The deploy job puts them in an R2
+bucket of their own just before it publishes the site.

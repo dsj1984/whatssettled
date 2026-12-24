@@ -23,6 +23,10 @@ and choose **Run workflow**. It works from a phone. Leave the version empty to
 go back one, or paste a version ID from the Cloudflare dashboard, on the Worker's
 **Deployments** tab. The next deploy replaces it.
 
+A roll back does not touch the files under `/downloads/`. The next deploy replaces
+the latest ones. The copy of the month stays, so if bad data got into it, delete
+that folder in the bucket `whatssettled-downloads` and deploy again.
+
 ## Check that it worked
 
 ```sh
