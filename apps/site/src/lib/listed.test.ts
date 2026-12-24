@@ -15,7 +15,7 @@ describe('a page that rests on lists', () => {
     expect(buildListed(states, problemOf('P1200'))).toMatchObject({
       status: 'disputed-in-lists',
       headline:
-        'Sources disagree. Example list one says confirmed, and Example sky group says refuted.',
+        'Sources disagree. Example list one says “Confirmed planet”, and Example sky group says “False positive”.',
       lines: [
         { who: 'Example list one', through: null, says: 'Confirmed', word: 'Confirmed planet' },
         {

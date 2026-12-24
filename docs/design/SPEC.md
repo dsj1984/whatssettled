@@ -1285,7 +1285,7 @@ These rules come first when a source with a list of its own takes a position:
 
 | Rule | Condition | Headline |
 | --- | --- | --- |
-| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says confirmed, and {B} says refuted. |
+| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says “{its own word}”, and {B} says “{its own word}”. From three sources on, our words: {A} says confirmed, and {B} and {C} say refuted. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
@@ -1380,7 +1380,7 @@ Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has 
 | **2. People and society** | Psychology, social sciences, economics, business, decision sciences | Did it hold up when others tried it? | FORRT, SCORE | `empirical` | 6 |
 | **3. Physics and astronomy** | Particle physics, astronomy, condensed matter and the rest of physics | Is it confirmed, a candidate, or refuted? | NASA Exoplanet Archive, Particle Data Group | `empirical` | 5 |
 | **4. Computing and AI** | Computer science, AI capability claims | Do outside runs match the claimed score? | Epoch AI | `computational` | 5 |
-| **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, the cancer biology and Brazilian repeat projects, Conservation Evidence | `empirical` | 6 |
+| **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, FORRT, the Mammal Diversity Database with ITIS | `empirical` | 6 |
 | **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
 | **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | The Fifth US National Climate Assessment, and the IPCC's risk diagrams | `empirical` | 5 |
 | **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | ClinicalTrials.gov by lookup, FORRT | `empirical` | 6 |
@@ -1399,6 +1399,8 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 **Phase 4.** In: published scores that someone else has re-run on the same test. Out: opinions about which AI is best, and any leaderboard of our own. Every score shows its test version and date. The label "may be out of date" that was planned here is not needed: a page is about one fixed version of a model, and shows the date of each run.
 
 **Phase 5.** In: links between genes and diseases as judged by several expert groups, results of organized repeat projects, and tested conservation actions. GenCC suits this site best, because it already keeps each group's verdict. In December 2021, [246 genes had conflicting verdicts](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/) for the same disease and inheritance. The cancer biology project repeated 158 effects from 23 papers. Out: individual patients' variants, and any advice on testing. Gene pages follow the extra rules for medicine below.
+
+As built on 2026-12-24, in shadow: GenCC for genes and diseases, and two lists of mammals for a third kind of page, "is this animal a species of its own?". Conservation Evidence is out, because its license forbids commercial reuse. The two repeat projects cannot be read automatically, and FORRT lists many of the cancer repeats. Papers in biochemistry and genetics (field 13) stay closed until medicine opens, because many are about cancer or about genes and diseases without saying so in their subjects. A paper about ecology, organisms or neuroscience is held back when any of its subjects is medical. The [audit](data-source-audit.md#gencc) has the numbers and the sources that were turned down.
 
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
