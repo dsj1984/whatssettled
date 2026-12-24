@@ -28,8 +28,7 @@ export interface BatchesOptions<R> {
   readonly save: () => Promise<void>;
   readonly log?: (line: string) => void;
   readonly now?: () => Date;
-  /** A function when it depends on the month, which can change during a run. */
-  readonly capUsd?: number | ((now: Date) => number);
+  readonly capUsd?: number;
 }
 
 /**
@@ -97,8 +96,7 @@ export class Batches<R = ModelRequest> {
       this.#log(`The money for the round "${round}" does not cover more now. The rest waits.`);
       return false;
     }
-    const { batches, otherCharges, capUsd: cap = MONTHLY_CAP_USD } = this.#options;
-    const capUsd = typeof cap === 'number' ? cap : cap(this.#now);
+    const { batches, otherCharges, capUsd = MONTHLY_CAP_USD } = this.#options;
     const spent = spentInMonth([...batches, ...(otherCharges?.() ?? [])], this.#now);
     if (spent + usd <= capUsd) return true;
     this.#log(`The monthly limit of $${capUsd} is reached. The rest waits.`);
