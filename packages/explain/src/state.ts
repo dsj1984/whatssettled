@@ -14,7 +14,7 @@ const entry = z.strictObject({
   sha256: z.string(),
 });
 
-const batch = z.strictObject({
+export const batchSchema = z.strictObject({
   /** Null while the request to create it is on its way. */
   id: z.string().nullable(),
   submitted_at: z.iso.datetime(),
@@ -24,6 +24,8 @@ const batch = z.strictObject({
     .strictObject({ usd, input_tokens: z.int(), output_tokens: z.int(), at: z.iso.datetime() })
     .nullable(),
 });
+
+export type BatchRecord = z.infer<typeof batchSchema>;
 
 const item = z.strictObject({
   problem_id: z.string(),
@@ -46,7 +48,7 @@ const item = z.strictObject({
 export type Item = z.infer<typeof item>;
 
 const stateSchema = z.strictObject({
-  batches: z.array(batch),
+  batches: z.array(batchSchema),
   items: z.array(item),
   /** Given up on. Tried again when the statement or the prompt changes. */
   dropped: z.array(
@@ -78,24 +80,41 @@ export function emptyState(): ExplainState {
   return { batches: [], items: [], dropped: [], published: [] };
 }
 
-function fileIn(root: string): string {
-  return path.join(root, 'state', 'explanations.json');
-}
+/** One JSON file in the state folder of the data repository. */
+export class StateFile<T> {
+  readonly #name: string;
+  readonly #schema: z.ZodType<T>;
+  readonly #empty: () => T;
 
-export async function readExplainState(root: string): Promise<ExplainState> {
-  try {
-    return stateSchema.parse(JSON.parse(await readFile(fileIn(root), 'utf8')));
-  } catch (error) {
-    if (error instanceof Error && 'code' in error && error.code === 'ENOENT') return emptyState();
-    throw error;
+  constructor(name: string, schema: z.ZodType<T>, empty: () => T) {
+    this.#name = name;
+    this.#schema = schema;
+    this.#empty = empty;
+  }
+
+  #pathIn(root: string): string {
+    return path.join(root, 'state', this.#name);
+  }
+
+  async read(root: string): Promise<T> {
+    try {
+      return this.#schema.parse(JSON.parse(await readFile(this.#pathIn(root), 'utf8')));
+    } catch (error) {
+      if (error instanceof Error && 'code' in error && error.code === 'ENOENT') {
+        return this.#empty();
+      }
+      throw error;
+    }
+  }
+
+  /** Written beside the old file first, so a crash cannot lose the record of what was spent. */
+  async write(root: string, state: T): Promise<void> {
+    const file = this.#pathIn(root);
+    await mkdir(path.dirname(file), { recursive: true });
+    const text = JSON.stringify(JSON.parse(canonicalJson(this.#schema.parse(state))), null, 1);
+    await writeFile(`${file}.new`, `${text}\n`);
+    await rename(`${file}.new`, file);
   }
 }
 
-/** Written beside the old file first, so a crash cannot lose the record of what was spent. */
-export async function writeExplainState(root: string, state: ExplainState): Promise<void> {
-  const file = fileIn(root);
-  await mkdir(path.dirname(file), { recursive: true });
-  const text = JSON.stringify(JSON.parse(canonicalJson(stateSchema.parse(state))), null, 1);
-  await writeFile(`${file}.new`, `${text}\n`);
-  await rename(`${file}.new`, file);
-}
+export const explainState = new StateFile('explanations.json', stateSchema, emptyState);

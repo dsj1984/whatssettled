@@ -41,5 +41,6 @@ page shows a notice if the data is more than 48 hours old.
 
 ## Cost
 
-Only explanations cost money for each use, and they stop at $10 a month. The
+Only explanations and one-line questions cost money for each use, and together
+they stop at $10 a month. The
 other limits are in [SPEC 5.9](design/SPEC.md#59-cost-model).

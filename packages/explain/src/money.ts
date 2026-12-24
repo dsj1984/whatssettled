@@ -1,12 +1,21 @@
-export const MODEL = 'claude-opus-5-6';
+export const MODEL: ModelName = 'claude-opus-5-6';
 
-/** US dollars per million tokens in the Batch API, half the standard price. */
-export const PRICE = {
-  input: 2,
-  output: 10,
-  source: 'https://platform.claude.com/docs/en/about-claude/pricing',
-  checked_at: '2026-12-24',
+/**
+ * US dollars per million tokens in the Batch API, half the standard price.
+ * From https://platform.claude.com/docs/en/about-claude/pricing, checked 2026-12-24.
+ */
+export const PRICES = {
+  'claude-opus-5-6': { input: 2, output: 10 },
+  'claude-sonnet-5-6': { input: 1, output: 5 },
+  'claude-haiku-5-5': { input: 0.05, output: 0.25 },
 } as const;
+export type ModelName = keyof typeof PRICES;
+
+/** The price list entry for the model a reply names. An unknown one counts as the dearest. */
+export function pricedAs(name: string | undefined): ModelName {
+  const names = Object.keys(PRICES) as ModelName[];
+  return names.find((each) => name?.startsWith(each)) ?? MODEL;
+}
 
 /** The most a calendar month (UTC) may cost. The provider console has the same limit. */
 export const MONTHLY_CAP_USD = 10;
@@ -28,22 +37,30 @@ export function addUsage(a: Usage, b: Usage): Usage {
   };
 }
 
-export function costOf(usage: Usage): number {
-  return (usage.input_tokens * PRICE.input + usage.output_tokens * PRICE.output) / 1_000_000;
+export function costOf(usage: Usage, model: ModelName = MODEL): number {
+  const { input, output } = PRICES[model];
+  return (usage.input_tokens * input + usage.output_tokens * output) / 1_000_000;
 }
 
 /**
  * The most a request can cost. Text runs at three bytes a token or more, so two
  * is a safe guess, and the reply cannot be longer than its limit.
  */
-export function worstCost(promptText: string): number {
-  return costOf({
-    input_tokens: Math.ceil(Buffer.byteLength(promptText) / 2) + 1_000,
-    output_tokens: MAX_OUTPUT_TOKENS,
-  });
+export function worstCost(
+  promptText: string,
+  model: ModelName = MODEL,
+  maxOutputTokens = MAX_OUTPUT_TOKENS,
+): number {
+  return costOf(
+    {
+      input_tokens: Math.ceil(Buffer.byteLength(promptText) / 2) + 1_000,
+      output_tokens: maxOutputTokens,
+    },
+    model,
+  );
 }
 
-interface Charge {
+export interface Charge {
   readonly submitted_at: string;
   readonly reserved_usd: number;
   readonly settled: { readonly usd: number } | null;

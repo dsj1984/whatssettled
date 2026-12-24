@@ -419,6 +419,16 @@ function addRiemann(b: DatasetBuilder): void {
     body_id: null,
     source_url: CLAY,
   });
+  b.data.questions.push({
+    problem_id: 'P2',
+    language: 'en',
+    text: 'How closely do the prime numbers follow the smooth pattern that describes their average spacing?',
+    based_on_json: ['S2.v1'],
+    state: 'ai_checked',
+    model: 'claude-opus-5-6',
+    prompt_version: 'sample',
+    created_at: SAMPLE_AS_OF,
+  });
 }
 
 function addAbc(b: DatasetBuilder): void {

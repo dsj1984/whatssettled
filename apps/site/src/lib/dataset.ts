@@ -74,6 +74,11 @@ export function indexDataset(data: Dataset, info: DataInfo) {
     ),
     prizesByStatement: grouped(data.prizes, (p) => p.statement_id),
     explanationsByProblem: grouped(data.explanations, (e) => e.problem_id),
+    questionByProblem: new Map(
+      data.questions
+        .filter((q) => q.language === 'en' && q.state !== 'withdrawn')
+        .map((q) => [q.problem_id, q]),
+    ),
     correctionsBySubject: grouped(data.corrections, (c) => c.subject_ref),
     openDiscrepanciesByStatement: grouped(
       data.discrepancies.filter((d) => d.closed_at === null),

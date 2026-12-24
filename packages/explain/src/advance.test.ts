@@ -13,8 +13,13 @@ import { addVersion, fakeReader, goodDraft, sampleData, WIKIPEDIA_URL } from './
 const USAGE = { input_tokens: 14_000, output_tokens: 5_000 };
 const NOW = new Date('2026-12-24T12:00:00Z');
 
-const answer = (json: unknown): ModelReply => ({ json, reason: null, usage: USAGE });
-const silence: ModelReply = { json: null, reason: 'stopped with refusal', usage: USAGE };
+const answer = (json: unknown): ModelReply => ({ json, reason: null, usage: USAGE, usd: 0.078 });
+const silence: ModelReply = {
+  json: null,
+  reason: 'stopped with refusal',
+  usage: USAGE,
+  usd: 0.078,
+};
 const noIssues = answer({ issues: [] });
 const issue = (type: string) => answer({ issues: [{ type, quote: 'x', reason: 'It is wrong.' }] });
 

@@ -225,6 +225,20 @@ CREATE TABLE `problems` (
 	CONSTRAINT "problems_lifecycle" CHECK("problems"."lifecycle" IN ('active', 'merged', 'split', 'removed'))
 );
 
+CREATE TABLE `questions` (
+	`problem_id` text NOT NULL,
+	`language` text NOT NULL,
+	`text` text NOT NULL,
+	`based_on_json` text NOT NULL,
+	`state` text NOT NULL,
+	`model` text NOT NULL,
+	`prompt_version` text NOT NULL,
+	`created_at` text NOT NULL,
+	PRIMARY KEY(`problem_id`, `language`),
+	FOREIGN KEY (`problem_id`) REFERENCES `problems`(`id`) ON UPDATE no action ON DELETE no action,
+	CONSTRAINT "questions_state" CHECK("questions"."state" IN ('ai_checked', 'out_of_date', 'withdrawn'))
+);
+
 CREATE TABLE `relations` (
 	`from_statement` text NOT NULL,
 	`to_statement` text NOT NULL,
