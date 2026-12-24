@@ -5,10 +5,18 @@ import { parseArgs } from 'node:util';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { loadAdapters, pickAdapters } from './adapters.ts';
 import { syncAlerts } from './alerts.ts';
+import { readClaimCuration } from './claims/curation.ts';
+import { linkClaims } from './claims/index.ts';
 import { derive } from './derive.ts';
 import { ingest, type SourceReport } from './ingest.ts';
 import { replay } from './replay.ts';
-import { formatDerive, formatReport, formatResolve, formatSources } from './report.ts';
+import {
+  formatClaims,
+  formatDerive,
+  formatReport,
+  formatResolve,
+  formatSources,
+} from './report.ts';
 import { readCuration } from './resolve/curation.ts';
 import { resolve } from './resolve/index.ts';
 import { answerQueue, isAnswer, showQueue } from './resolve/show-queue.ts';
@@ -20,11 +28,13 @@ const USAGE = `Usage:
               [--accept source]... [--report file]
   pnpm replay [source...] --snapshots dir [--data dir] [--from YYYY-MM-DD]
   pnpm resolve [--data dir]
+  pnpm claims [--data dir]
   pnpm derive [--data dir]
   pnpm queue [<id> same|variant|different] [--data dir]
   pnpm adapter:new <id> --kind git|json-api|file
 
 resolve matches the saved entries of all sources and gives problems their IDs.
+claims attaches claims and the checks of them to those problems.
 derive computes disagreements, headlines and changes from what is saved.
 queue shows possible matches that need a person, or saves an answer.
 
@@ -152,6 +162,13 @@ async function runResolve(args: string[]): Promise<void> {
   console.log(formatResolve(await resolve({ store, adapters, curation })));
 }
 
+async function runClaims(args: string[]): Promise<void> {
+  const { store } = readDataArgs(args);
+  const adapters = await loadAdapters(repoRoot);
+  const curation = await readClaimCuration(repoRoot);
+  console.log(formatClaims(await linkClaims({ store, adapters, curation })));
+}
+
 async function runDerive(args: string[]): Promise<void> {
   console.log(formatDerive(await derive(readDataArgs(args).store)));
 }
@@ -173,6 +190,7 @@ try {
   if (command === 'ingest') await runIngest(rest);
   else if (command === 'replay') await runReplay(rest);
   else if (command === 'resolve') await runResolve(rest);
+  else if (command === 'claims') await runClaims(rest);
   else if (command === 'derive') await runDerive(rest);
   else if (command === 'queue') await runQueue(rest);
   else if (command === 'new') await runNew(rest);
