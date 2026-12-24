@@ -119,9 +119,8 @@ export function createBatchModel<R>(
         });
         return batch.id;
       } catch (cause) {
-        const { status } = cause instanceof Anthropic.APIError ? cause : { status: undefined };
-        if (status !== undefined && status < 500) {
-          throw new BatchRejected(`The API turned the batch down (HTTP ${status})`, { cause });
+        if (cause instanceof Anthropic.APIError && cause.status < 500) {
+          throw new BatchRejected(`The API turned the batch down: ${cause.message}`, { cause });
         }
         throw cause;
       }
