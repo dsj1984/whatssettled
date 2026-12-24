@@ -1,5 +1,6 @@
 import type { PrizeLine } from '../lib/lists.ts';
 import type { ProblemPage } from '../lib/problem-page.ts';
+import type { RelatedGroup } from '../lib/related.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
 
 // The files that the build writes and the Worker reads, to answer for any
@@ -13,6 +14,7 @@ export const PAGES_META = `${PROBLEM_PAGES}/meta.json`;
 export interface ProblemView {
   page: ProblemPage;
   prizes: PrizeLine[];
+  related: RelatedGroup[];
   /** Path of the picture shown beside a link to the page. */
   preview: string;
 }
