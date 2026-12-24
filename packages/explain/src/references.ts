@@ -37,6 +37,16 @@ const wikipediaReply = z.object({
   }),
 });
 
+const dataciteReply = z.object({
+  data: z.object({
+    attributes: z.object({
+      titles: z.array(z.object({ title: z.string() })),
+      descriptions: z.array(z.object({ description: z.string(), descriptionType: z.string() })),
+      version: z.string().nullish(),
+    }),
+  }),
+});
+
 /** The article a link names, or null for other sites and for lists of problems. */
 export function wikipediaTitle(link: string): string | null {
   const url = URL.parse(link);
@@ -68,22 +78,8 @@ export function isReadable(link: string): boolean {
   return wikipediaTitle(link) !== null || arxivId(link) !== null;
 }
 
-const ENTITIES: Readonly<Record<string, string>> = {
-  '&lt;': '<',
-  '&gt;': '>',
-  '&quot;': '"',
-  '&#39;': "'",
-  '&amp;': '&',
-};
-
-function xmlText(xml: string, tag: string): string | null {
-  const found = new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`).exec(xml)?.[1];
-  return (
-    found
-      ?.replace(/&(?:lt|gt|quot|#39|amp);/g, (entity) => ENTITIES[entity] ?? entity)
-      .replace(/\s+/g, ' ')
-      .trim() ?? null
-  );
+function oneLine(text = ''): string {
+  return text.replace(/\s+/g, ' ').trim();
 }
 
 export function createReferenceReader(http: HttpClient): ReferenceReader {
@@ -123,14 +119,24 @@ export function createReferenceReader(http: HttpClient): ReferenceReader {
     };
   }
 
+  /**
+   * arXiv's own interface for single papers is closed to robots. arXiv sends the title and
+   * abstract of every paper to DataCite, which keeps those of the newest version. So that is
+   * the version cited, even when the link names an older one.
+   */
   async function readArxiv(id: string): Promise<Reference | null> {
-    const body = await get(`https://export.arxiv.org/api/query?id_list=${encodeURIComponent(id)}`);
-    const entry = /<entry>([\s\S]*?)<\/entry>/.exec(body ?? '')?.[1];
-    if (!entry) return null;
-    const title = xmlText(entry, 'title');
-    const text = xmlText(entry, 'summary');
-    const versioned = /arxiv\.org\/abs\/(\S+?)<\/id>/.exec(entry)?.[1];
-    if (!title || !text || !versioned) return null;
+    // In a DOI, an old number has no subject class: math/0211159, not math.DG/0211159.
+    const paper = id.replace(/v\d+$/, '').replace(/\.[A-Z]{2}\//, '/');
+    const doi = encodeURIComponent(`10.48550/arxiv.${paper}`);
+    const body = await get(`https://api.datacite.org/dois/${doi}`);
+    if (body === null) return null;
+    const { titles, descriptions, version } = dataciteReply.parse(JSON.parse(body)).data.attributes;
+    const title = oneLine(titles[0]?.title);
+    const text = oneLine(
+      descriptions.find((each) => each.descriptionType === 'Abstract')?.description,
+    );
+    if (!title || !text) return null;
+    const versioned = version ? `${paper}v${version}` : paper;
     return {
       origin: 'arxiv',
       title: `arXiv: ${title}`,
