@@ -52,3 +52,10 @@
     GoldbachConjecture.goldbach: Even numbers as two primes
     TernaryGoldbachConjecture.ternaryGoldbach: Odd numbers as three primes
     GoldbachConjecture.extended_goldbach: How many ways there are
+# The example in the launch announcement.
+- problem: BeckFiala.beck_fiala_conjecture
+  title: Beck–Fiala conjecture
+  aliases: [Beck–Fiala theorem]
+  statements:
+    BeckFiala.beck_fiala_conjecture: The conjecture, with a square root
+    BeckFiala.beck_fiala_theorem: The weaker bound, proved in 1981
