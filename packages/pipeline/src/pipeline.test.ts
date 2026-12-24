@@ -1,6 +1,7 @@
 import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { gzipSync } from 'node:zlib';
 import { type Adapter, defineAdapter, defineManifest, readStatus } from '@whatssettled/adapter-kit';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -356,7 +357,7 @@ describe('replay', () => {
     const scratch = new RecordStore(path.join(dir, 'scratch'));
     const options = { store, snapshots, scratch };
     expect(await replay([withPages(demo)], options)).toEqual([
-      { sourceId: 'demo', snapshots: 2, added: [], removed: [] },
+      { sourceId: 'demo', snapshots: 2, rebuilt: 41, added: [], removed: [] },
     ]);
     expect(await scratch.read('source_record_versions')).toEqual(
       await store.read('source_record_versions'),
@@ -371,6 +372,29 @@ describe('replay', () => {
     const [report] = await replay([fixed], options);
     expect(report?.added).toHaveLength(1);
     expect(report?.removed).toHaveLength(1);
+  });
+
+  it('rebuilds records whose first response was not kept', async () => {
+    await run({ snapshots: null });
+    demo.set(
+      demo.entries((e) => (e.id === 'n0' ? { ...e, status: 'proved' } : e)),
+      'v2',
+    );
+    await run();
+    const scratch = new RecordStore(path.join(dir, 'scratch'));
+    expect(await replay([withPages(demo)], { store, snapshots, scratch })).toEqual([
+      { sourceId: 'demo', snapshots: 1, rebuilt: 40, added: [], removed: [] },
+    ]);
+  });
+
+  it('refuses a saved response that was damaged', async () => {
+    await run();
+    const [row] = await store.read('snapshots');
+    await snapshots.put(row?.r2_key as string, gzipSync('{"context":{}}\n'));
+    const scratch = new RecordStore(path.join(dir, 'scratch'));
+    await expect(replay([withPages(demo)], { store, snapshots, scratch })).rejects.toThrow(
+      'is damaged',
+    );
   });
 });
 
