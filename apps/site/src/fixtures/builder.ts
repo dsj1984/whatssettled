@@ -15,6 +15,7 @@ import {
   type PaperProblem,
   type Position,
   positionId,
+  type Run,
   type Source,
   type Statement,
   type StatementFact,
@@ -122,15 +123,23 @@ export class DatasetBuilder {
       stale_after_h: 48,
       adapter_kind: 'none',
       mode: 'sweep',
+      cadence: 'daily',
       state: 'live',
       ...row,
     });
+    this.run(row.id, 'ok');
+  }
+
+  /** A check of a source. The first one of each source comes with the source. */
+  run(source_id: string, outcome: Run['outcome']): void {
+    const earlier = this.data.runs.filter((run) => run.source_id === source_id).length;
+    const at = new Date(Date.parse(this.#observedAt) + earlier * 60_000).toISOString();
     this.data.runs.push({
-      id: runId(row.id),
-      source_id: row.id,
-      started_at: this.#observedAt,
-      finished_at: this.#observedAt,
-      outcome: 'ok',
+      id: runId(`${source_id}${earlier || ''}`),
+      source_id,
+      started_at: at,
+      finished_at: at,
+      outcome,
       upstream_version: null,
       parser_version: 'by-hand',
       counts_json: {},

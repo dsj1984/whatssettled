@@ -4,6 +4,7 @@ import { ADVICE } from '../api/advice.ts';
 import { ERROR_TABLE } from '../api/errors.ts';
 import { statusExample } from '../api/example.ts';
 import ContactEmail from '../components/ContactEmail.astro';
+import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
 import { DISAGREEMENT_TYPES } from '../lib/disagreements.ts';
 import { ALL_HEADLINES } from '../lib/headline-rules.ts';
@@ -53,21 +54,22 @@ const FILES = [
   title="API and data | What’s Settled"
   description="How to look up a status from a program, and how to download everything."
 >
-  <section class="prose">
+  <div class="band">
     <h1>API and data</h1>
     <p class="ask">
       Before you or your agent start on a problem, ask whether someone has claimed it.
     </p>
+  </div>
+  <section class="prose">
     <p>
       No key and no account. Answers are JSON, and any website can read them. Everything can be
       reused under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with credit
       to What’s Settled and a link.
     </p>
-    <h2 id="status">Look up one problem</h2>
+  </section>
+  <Section title="Look up one problem" id="status">
     <pre tabindex="0"><code>curl "{base}/status?ref=ABC.abc"</code></pre>
     <p>Encode the identifier as a URL parameter. It can be any of these:</p>
-  </section>
-  <section>
     <table class="stack" role="table">
       <caption>What ref can be</caption>
       <thead role="rowgroup">
@@ -79,9 +81,8 @@ const FILES = [
         ))}
       </tbody>
     </table>
-  </section>
-  <section class="prose">
-    <h2 id="reading">Read the answer</h2>
+  </Section>
+  <Section title="Read the answer" id="reading" prose>
     <p>Shortened. The IDs are examples:</p>
     <pre tabindex="0"><code>{JSON.stringify(statusExample, null, 2)}</code></pre>
     <ol>
@@ -133,9 +134,8 @@ const FILES = [
     </p>
     <p><code>advice</code> is always one of these sentences:</p>
     <ul>{Object.values(ADVICE).map((sentence) => <li>{sentence}</li>)}</ul>
-  </section>
-  <section>
-    <h2 id="endpoints">Everything you can ask</h2>
+  </Section>
+  <Section title="Everything you can ask" id="endpoints">
     <p>All addresses start with <code>{base}</code>. Nothing can be written.</p>
     <table class="stack" role="table">
       <caption>Endpoints</caption>
@@ -188,9 +188,8 @@ const FILES = [
         ))}
       </tbody>
     </table>
-  </section>
-  <section class="prose">
-    <h2 id="lists">Lists and limits</h2>
+  </Section>
+  <Section title="Lists and limits" id="lists" prose>
     <ul>
       <li>
         A list gives 50 entries, or up to 200 with <code>limit</code>. Pass
@@ -204,9 +203,8 @@ const FILES = [
         <code>v2</code> comes, <code>v1</code> stays for another 12 months.
       </li>
     </ul>
-  </section>
-  <section>
-    <h2 id="errors">Errors</h2>
+  </Section>
+  <Section title="Errors" id="errors">
     <p>
       An error is JSON too, in the form of
       <a href="https://www.rfc-editor.org/rfc/rfc9457">RFC 9457</a>. Its <code>type</code> is a link
@@ -221,9 +219,8 @@ const FILES = [
         ))}
       </tbody>
     </table>
-  </section>
-  <section>
-    <h2 id="downloads">Download everything</h2>
+  </Section>
+  <Section title="Download everything" id="downloads">
     <p>
       Made again with every update. Add a file name to
       <code>{SITE_ORIGIN}/downloads/latest/</code>:
@@ -250,5 +247,5 @@ const FILES = [
       <a href="https://github.com/dsj1984/whatssettled-data">data repository</a>.
     </p>
     <p>Something missing or wrong? Write to <ContactEmail />.</p>
-  </section>
+  </Section>
 </Page>

@@ -54,6 +54,7 @@ class World {
       stale_after_h: 48,
       adapter_kind: manifest.kind,
       mode: 'sweep' as const,
+      cadence: manifest.cadence,
       state: 'live' as const,
     }));
     await this.store.write('sources', rows);

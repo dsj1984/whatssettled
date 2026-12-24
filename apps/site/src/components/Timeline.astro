@@ -1,0 +1,32 @@
+---
+import type { TimelineEvent } from '../lib/problem-page.ts';
+import RichText from './RichText.astro';
+import Section from './Section.astro';
+
+interface Props {
+  events: readonly TimelineEvent[];
+}
+/** The newest say where things stand. The rest is history. */
+const MOST = 5;
+const events = Astro.props.events.toReversed();
+const groups = [events.slice(0, MOST), events.slice(MOST)].filter((group) => group.length > 0);
+---
+<Section title="Timeline" note="Newest first." id="timeline">
+  {
+    groups.map((group, i) => {
+      const list = (
+        <ol class="time" reversed>
+          {group.map((event) => (
+            <li>
+              <time class="when" datetime={event.at}>{event.date}</time>
+              <span class:list={{ struck: event.struck }}><RichText parts={event.text} /></span>
+            </li>
+          ))}
+        </ol>
+      );
+      return i === 0 ? list : (
+        <details class="more"><summary>{group.length} earlier</summary>{list}</details>
+      );
+    })
+  }
+</Section>

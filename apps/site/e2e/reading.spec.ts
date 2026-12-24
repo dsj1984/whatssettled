@@ -83,7 +83,7 @@ test('typing on a list searches inside it', async ({ page }) => {
 test('the answer is on the first screen', async ({ page, viewport }) => {
   await page.goto(PAGES.problem);
   const height = viewport?.height ?? 0;
-  for (const part of ['h1', '.ask', '.two']) {
+  for (const part of ['h1', '.ask', '.answer']) {
     const box = await page.locator(part).first().boundingBox();
     expect(box && box.y + box.height).toBeLessThanOrEqual(height);
   }
@@ -113,11 +113,41 @@ test('a problem with many parts keeps its first screen short', async ({ page }) 
   await expect(page.locator('#parts')).toBeInViewport();
 });
 
+test('the header stays in view and covers neither a linked section nor its own menus', async ({
+  page,
+}) => {
+  await page.goto(`${PAGES.problem}#explained`);
+  const header = await page.locator('.brand').boundingBox();
+  const title = await page.locator('#explained h2').first().boundingBox();
+  expect(header?.y).toBeGreaterThanOrEqual(0);
+  expect(title?.y).toBeGreaterThanOrEqual((header?.y ?? 0) + (header?.height ?? 0));
+
+  // A click fails when something lies over its target.
+  await page.goto('/');
+  await page.getByRole('searchbox').or(page.getByRole('combobox')).first().fill('example');
+  await page.locator('#suggestions a, #suggestions [role="option"]').last().click();
+  await expect(page).not.toHaveURL('/');
+});
+
+test('the parts of the header never touch', async ({ page }) => {
+  await page.goto('/about');
+  for (const width of [320, 390, 768, 900, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    const box = async (part: string) =>
+      (await page.locator(part).boundingBox()) ?? { x: 0, width: 0 };
+    const brand = await box('.brand');
+    const menu = await box('.top .pane');
+    const search = await box('.top form');
+    expect(brand.x + brand.width, `${width} px`).toBeLessThan(menu.x);
+    expect(menu.x + menu.width, `${width} px`).toBeLessThan(search.x);
+  }
+});
+
 test('one link opens every section', async ({ page }) => {
   await page.goto(PAGES.problem);
-  const total = await page.locator('details').count();
+  const total = await page.locator('main details').count();
   await page.getByRole('link', { name: 'Open all detail' }).click();
-  await expect(page.locator('details[open]')).toHaveCount(total);
+  await expect(page.locator('main details[open]')).toHaveCount(total);
 });
 
 test('a merged problem explains itself and unrelated visitors do not see it', async ({ page }) => {
@@ -194,4 +224,22 @@ test('a page about medicine says first that it is not medical advice', async ({ 
   const top = async (each: typeof title) => (await each.boundingBox())?.y ?? Number.NaN;
   expect(await top(caution)).toBeLessThan(await top(title));
   await expect(page.getByText('Does this treatment work?')).toHaveCount(0);
+});
+
+test('the sources page says what is wrong, and notices when the runs have stopped', async ({
+  page,
+}) => {
+  // The time of the sample data, so that only the source with a held run is in trouble.
+  await page.clock.setFixedTime(new Date('2026-12-23T21:00:00Z'));
+  await page.goto(PAGES.sources);
+  const summary = page.locator('#summary');
+  const row = page.getByRole('row', { name: /Example Registry/ });
+  await expect(summary).toHaveText(/^(\d+) of (?!\1 )\d+ sources are up to date$/);
+  await expect(row).toContainText('New data on hold');
+  await expect(page.getByRole('listitem').filter({ hasText: 'Example Registry.' })).toBeVisible();
+
+  await page.clock.setFixedTime(new Date('2028-01-01T00:00:00Z'));
+  await page.reload();
+  await expect(summary).toHaveText(/^0 of \d+ sources are up to date$/);
+  await expect(row).toContainText('Behind schedule');
 });

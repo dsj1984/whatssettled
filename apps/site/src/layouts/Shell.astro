@@ -16,7 +16,7 @@ export interface Props {
   title: string;
   description: string;
   /** Which menu item this page belongs to. */
-  section?: 'browse' | 'disagreements' | 'how-it-works' | 'donate';
+  section?: 'browse' | 'disagreements' | 'how-it-works' | 'sources' | 'donate';
   /** Gives the page the color and the drawing of an area. `all` has every color. */
   area?: AreaSlug | 'all' | null | undefined;
   /** False on pages that carry their own search box. */
@@ -39,6 +39,7 @@ const { asOf, sample, hasClaims, menu } = Astro.props.info;
 const links = [
   { id: 'disagreements', text: 'Disagreements' },
   { id: 'how-it-works', text: 'How it works' },
+  { id: 'sources', text: 'Sources' },
   { id: 'donate', text: 'Donate' },
 ] as const;
 const canonical = new URL(
@@ -79,6 +80,7 @@ const canonical = new URL(
       <div class="wrap">
         <a class="brand" href="/"><Logo />What’s Settled</a>
         <nav aria-label="Main">
+          <span class="pane" aria-hidden="true"></span>
           <ul>
             <li><FieldsMenu areas={menu} current={section === 'browse'} others={links} /></li>
             {

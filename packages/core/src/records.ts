@@ -36,6 +36,9 @@ export const SOURCE_STATES = [
   'hidden',
 ] as const;
 
+/** How often a source is checked. Checks happen in the scheduled runs, four times a day. */
+export const CADENCES = ['every-run', 'daily', 'weekly', 'monthly'] as const;
+
 export const source = z.strictObject({
   id: slug,
   name: text,
@@ -48,6 +51,8 @@ export const source = z.strictObject({
   stale_after_h: z.int().positive(),
   adapter_kind: z.enum(['git', 'json-api', 'file', 'tap', 'feed', 'html', 'none']),
   mode: z.enum(['sweep', 'lookup']),
+  /** Null in rows saved before the schedule was recorded. */
+  cadence: z.enum(CADENCES).nullable().default(null),
   state: z.enum(SOURCE_STATES),
 });
 

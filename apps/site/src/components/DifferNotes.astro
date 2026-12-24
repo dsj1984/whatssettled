@@ -1,6 +1,7 @@
 ---
 import type { ProblemPage } from '../lib/problem-page.ts';
 import RichText from './RichText.astro';
+import Section from './Section.astro';
 
 interface Props {
   notes: ProblemPage['differ'];
@@ -9,14 +10,14 @@ const { notes } = Astro.props;
 ---
 {
   notes.length > 0 && (
-    <div id="differ">
+    <Section title="Where sources disagree" id="differ">
+      <a slot="head" href="/disagreements">See all disagreements</a>
       <div class="differs">{notes.map((note) => (
         <div class="differ">
-          <h2><span aria-hidden="true">≠</span>{note.title}</h2>
+          <h3><span aria-hidden="true">≠</span>{note.title}</h3>
           {note.paragraphs.map((parts) => <p><RichText parts={parts} /></p>)}
         </div>
       ))}</div>
-      <p class="small"><a href="/disagreements">See all disagreements</a></p>
-    </div>
+    </Section>
   )
 }

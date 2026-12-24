@@ -365,10 +365,12 @@ CREATE TABLE `sources` (
 	`stale_after_h` integer NOT NULL,
 	`adapter_kind` text NOT NULL,
 	`mode` text NOT NULL,
+	`cadence` text,
 	`state` text NOT NULL,
 	FOREIGN KEY (`upstream_id`) REFERENCES `sources`(`id`) ON UPDATE no action ON DELETE no action,
 	CONSTRAINT "sources_kind" CHECK("sources"."kind" IN ('registry', 'claimant', 'checker', 'prize_body', 'index', 'curated', 'reference')),
 	CONSTRAINT "sources_adapter_kind" CHECK("sources"."adapter_kind" IN ('git', 'json-api', 'file', 'tap', 'feed', 'html', 'none')),
+	CONSTRAINT "sources_cadence" CHECK("sources"."cadence" IN ('every-run', 'daily', 'weekly', 'monthly')),
 	CONSTRAINT "sources_mode" CHECK("sources"."mode" IN ('sweep', 'lookup')),
 	CONSTRAINT "sources_state" CHECK("sources"."state" IN ('candidate', 'shadow', 'live', 'degraded', 'retired', 'hidden'))
 );

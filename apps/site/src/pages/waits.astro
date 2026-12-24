@@ -1,5 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import Section from '../components/Section.astro';
 import WaitBars from '../components/WaitBars.astro';
 import WaitList from '../components/WaitList.astro';
 import { count } from '../explore/view.ts';
@@ -70,11 +71,13 @@ const outcomes = [
   title="How long an answer takes | What’s Settled"
   description="How many years questions in physics, mathematics and medicine waited for an answer."
 >
-  <section>
+  <div class="band">
     <h1>How long an answer takes</h1>
     <p class="ask">
       From the year a question was asked, or a drug was approved early, to the year it was answered.
     </p>
+  </div>
+  <section class="prose">
     <p class="dim">
       Few sources give both years, so this covers a small part of the site. It says nothing about
       how long an open question still has to wait.
@@ -83,8 +86,7 @@ const outcomes = [
   </section>
   {
     sections.map((section) => (
-      <section id={section.id}>
-        <h2>{section.title}</h2>
+      <Section title={section.title} id={section.id}>
         <p class="dim">{section.note}</p>
         {section.id === 'medicine' && <p class="ask">{NOT_MEDICAL_ADVICE}</p>}
         {section.waits.length < ENOUGH_FOR_BARS ? (
@@ -99,13 +101,12 @@ const outcomes = [
             <WaitList waits={section.waits.slice(0, MOST_LISTED)} />
           </>
         )}
-      </section>
+      </Section>
     ))
   }
   {
     drugs.length > 0 && (
-      <section id="early-approvals">
-        <h2>Drugs approved before the proof</h2>
+      <Section title="Drugs approved before the proof" id="early-approvals">
         <p class="dim">
           The FDA can approve a drug on early signs, before trials have confirmed that it helps
           patients. Each mark is one approval of a drug for one use.
@@ -127,7 +128,7 @@ const outcomes = [
             </li>
           ))}
         </ul>
-      </section>
+      </Section>
     )
   }
 </Page>

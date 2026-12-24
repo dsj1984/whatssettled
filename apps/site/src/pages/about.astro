@@ -1,13 +1,16 @@
 ---
 import ContactEmail from '../components/ContactEmail.astro';
+import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
 import { INTRO_LINE } from '../lib/intro.ts';
 import { REPOSITORY, reportUrl } from '../lib/links.ts';
 ---
 <Page title="About | What’s Settled" description="Who runs What’s Settled, and what it is for.">
-  <section class="prose">
+  <div class="band">
     <h1>About</h1>
     <p class="ask">{INTRO_LINE}</p>
+  </div>
+  <section class="prose">
     <p>
       AI systems now produce mathematical claims faster than people can review them. Registries
       record these claims in different ways and on different days. What’s Settled gives each problem
@@ -26,28 +29,32 @@ import { REPOSITORY, reportUrl } from '../lib/links.ts';
       <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, which does not
       follow people from site to site.
     </p>
-    <h2>Reuse</h2>
+  </section>
+  <Section title="Reuse" prose>
     <p>
       The data and explanations are under
       <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The code is under the
       MIT license. Quoted statements keep the license of their source, shown next to the text.
     </p>
-    <h2>Support</h2>
+  </Section>
+  <Section title="Support" prose>
     <p>
       You can <a href="/donate">donate</a> toward running the site. Donations have no effect on what
       it says.
     </p>
-    <h2>Accessibility</h2>
+  </Section>
+  <Section title="Accessibility" prose>
     <p>
       We build this site to meet the
       <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines 2.2</a>, level AA,
       and test each change against them. If something does not work for you, write to the address
       below.
     </p>
-    <h2>Contact</h2>
+  </Section>
+  <Section title="Contact" prose>
     <p>
       <a href={reportUrl('/about')}>Report an error</a> on GitHub, or write to
       <ContactEmail />. The <a href={REPOSITORY}>code</a> is public.
     </p>
-  </section>
+  </Section>
 </Page>

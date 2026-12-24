@@ -90,6 +90,7 @@ export function sourceRow(manifest: SourceManifest, degraded: boolean): Row<'sou
     stale_after_h: manifest.staleAfterHours,
     adapter_kind: manifest.kind,
     mode: manifest.mode,
+    cadence: manifest.cadence,
     state: degraded && manifest.state === 'live' ? 'degraded' : manifest.state,
   };
 }
@@ -418,6 +419,8 @@ export async function ingest(
     } else if (options.force || isDue(adapter, tables.runs, now())) {
       reports.push(await ingestSource(adapter, tables, { adapters, ...options }));
     } else {
+      // The manifest can change between two checks. Only a source whose last check was good waits.
+      tables.sources.set(id, sourceRow(adapter.manifest, false));
       reports.push({
         sourceId: id,
         outcome: 'not-due',

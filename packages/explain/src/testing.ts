@@ -71,6 +71,7 @@ export function sampleData(problems = 1): Dataset {
     stale_after_h: 48,
     adapter_kind: 'git',
     mode: 'sweep',
+    cadence: 'daily',
     state: 'live',
   });
   data.fields.push({

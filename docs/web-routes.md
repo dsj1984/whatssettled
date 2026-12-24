@@ -25,7 +25,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/waits` | How long answers took, and what became of early drug approvals |
 | `/how-it-works` | Methods, marks and headline rules |
 | `/how-it-works/corrections` | Every correction, newest first |
-| `/sources` | What we read, when, and under which license |
+| `/sources` | What we read, whether each source is up to date, when it was last checked, and under which license |
 | `/api` | How to use the data from a program |
 | `/about` | Who runs the site |
 | `/donate` | What donations pay for, and a link to pay on Stripe |

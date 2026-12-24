@@ -67,6 +67,39 @@ Figtree Bold.
 - The 404 page shows it with one circle missing.
 - Link preview pictures name the problem and what it asks, and never its status.
 
+## Page layout
+
+Every page about something is built the same way, whatever its field.
+
+1. The band: area and field, any caution, the title, and the question in one line.
+2. `Answer`: "Where it stands", on glass. A reader who stops here has the answer.
+3. Links to the sections, only on a page with four or more of them.
+4. One `Section` for each thing the page has. Its name and a short note are on the left
+   and stay in view, and what it holds is on the right. On a phone the name is on top.
+5. "About this page", always last: how to cite it, where its facts are from, and how to
+   report an error.
+
+Leave out a section that has nothing to show, unless its absence is information. Keep the
+order, which is in [SPEC 6.5](design/SPEC.md#65-pages). Do not draw a section by hand.
+
+Inside a section, gray panels hold facts, white cards hold things that open, and plain text
+is for reading. A long list shows its first few lines and folds the rest.
+
+## Glass
+
+Glass is for what floats over the page: the three parts of the header, menus, search
+suggestions, and the answer card. Nothing else is glass, so that it keeps its meaning.
+
+- It is blur, a tint and a bright rim, all in `global.css` under "Glass". It has no script,
+  and it does not move.
+- The tint alone keeps text readable over whatever scrolls below. Do not make it thinner.
+- An element with `backdrop-filter` becomes what everything inside it is placed by, and
+  glass inside glass does not blur. So a bar that holds a menu has its glass on a layer.
+- It turns solid when a reader asks for less transparency, and into plain borders in
+  forced colors.
+- Bending what is behind, as real glass does, was tried and left out. It works in one family
+  of browsers only, and it made text behind the rim look broken.
+
 ## Status display
 
 | Mark | Meaning |
@@ -109,6 +142,9 @@ These are in `apps/site/src/components/`.
 | `DisagreementList` | Any list of disagreements |
 | `WaitList` | Lines from the year a question was asked to the year it was answered |
 | `WaitBars` | How many waits lasted each number of years |
+| `Section` | Every section of a page: name and note, then content |
+| `Answer` | "Where it stands", at the top of a page |
+| `Timeline` | Dated events, newest first |
 | `StatementDetail` | Everything on record about one part |
 | `ClaimTable` | The nine dimensions of one claim |
 | `FormalStatement` | Lean code with its source, license and version |
