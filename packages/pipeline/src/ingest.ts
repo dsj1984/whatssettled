@@ -110,13 +110,17 @@ function findStatusChanges(adapter: Adapter, changes: Changes): string[] {
   });
 }
 
+/** A changed parser is due at once, or its fix would wait up to a month to take effect. */
 function isDue(adapter: Adapter, runs: readonly Row<'runs'>[], now: Date): boolean {
   const last = runs
     .filter((run) => run.source_id === adapter.manifest.id)
     .filter((run) => run.outcome !== 'failed' && run.outcome !== 'held')
-    .map((run) => Date.parse(run.started_at));
+    .sort((a, b) => compareText(a.started_at, b.started_at))
+    .at(-1);
   return (
-    last.length === 0 || now.getTime() - Math.max(...last) >= DUE_AFTER_MS[adapter.manifest.cadence]
+    last === undefined ||
+    last.parser_version !== adapter.parserVersion ||
+    now.getTime() - Date.parse(last.started_at) >= DUE_AFTER_MS[adapter.manifest.cadence]
   );
 }
 
