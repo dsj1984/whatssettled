@@ -37,6 +37,19 @@ describe('a page that rests on lists', () => {
     expect(buildRow(states, problemOf('P1200'))).toMatchObject({ by: null, disagreement: true });
   });
 
+  it('says beside a paper what its publisher said about it later', () => {
+    expect(buildListed(states, problemOf('P1203'))).toMatchObject({
+      headline: 'Listed as retracted by Example list one.',
+      papers: [
+        {
+          title: 'A paper about a planet that was taken back',
+          by: 'Example sky group',
+          notice: { text: 'The paper was retracted, on May 1, 2022.' },
+        },
+      ],
+    });
+  });
+
   it('is not the page of a proof, or of a study', () => {
     expect(buildListed(states, problemOf('P900'))).toBeNull();
     expect(buildListed(states, problemOf('P941'))).toBeNull();

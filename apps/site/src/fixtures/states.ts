@@ -558,6 +558,17 @@ function addListed(b: DatasetBuilder): void {
         ...(saidBy ? { saidBy, on: '2024-05-06' } : {}),
       }),
     );
+    if (said.some(([, value]) => value === 'retracted')) {
+      b.claim({
+        id: `C${number}`,
+        title: `A paper about a planet ${name}`,
+        by: 'sky-group',
+        on: '2004',
+        url: `${EXAMPLE}/${number}`,
+        about: [{ statement: `S${number}`, effect: 'reports' }],
+        checks: [['retracted', 'retracted', 'example-journal', `${EXAMPLE}/notice`, '2022-05-01']],
+      });
+    }
     const [left, right] = positions;
     if (left && right) {
       b.disagreement('position_conflict', `S${number}`, left, right, '2026-12-23');
