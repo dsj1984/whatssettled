@@ -30,9 +30,12 @@ commands.
 | `pnpm --filter @whatssettled/db schema:generate` | Update `schema.sql` after changing `schema.ts` |
 
 `SITE_DATABASE=/absolute/path.sqlite` picks the records the site shows. Without
-it the site shows a hand-read sample, says so on every page and asks search
-engines to stay away. `SITE_FIXTURE=states` adds invented problems that cover
-every kind of page, and `pnpm run e2e` builds the site that way first. Before
+it, or until it holds a problem, the site shows a hand-read sample, says so on
+every page and asks search engines to stay away. `SITE_FIXTURE=states` adds
+invented problems that cover every kind of page, and `pnpm run e2e` builds the
+site that way first.
+
+Before
 the first `pnpm run e2e`, run
 `pnpm --filter @whatssettled/site exec playwright install chromium`, or set
 `CHROMIUM_PATH` to a browser you have.

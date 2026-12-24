@@ -1,0 +1,93 @@
+# A working copy of the site for each pull request, built from the latest data.
+# Not a required check: a problem at Cloudflare should not block a merge.
+name: Preview
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "apps/site/**"
+      - "packages/**"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/build-site.yml"
+      - ".github/workflows/preview.yml"
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # Pull requests from forks get no secrets, so they get no preview.
+  ready:
+    name: Is the token there
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      token: ${{ steps.check.outputs.token }}
+    steps:
+      - id: check
+        env:
+          TOKEN_SET: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          echo "token=$TOKEN_SET" >> "$GITHUB_OUTPUT"
+          test "$TOKEN_SET" = true ||
+            echo "::warning::No preview: this pull request has no access to the Cloudflare secrets. See docs/environments.md"
+
+  build:
+    needs: ready
+    if: needs.ready.outputs.token == 'true'
+    uses: ./.github/workflows/build-site.yml
+    permissions:
+      contents: read
+    with:
+      code_ref: ${{ github.sha }}
+
+  preview:
+    name: Preview
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: preview
+      url: ${{ steps.preview.outputs.url }}
+    env:
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      # The base branch, not the pull request: this job holds the token, so it
+      # runs only code and dependencies that were already merged.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: apps/site/deploy
+      - name: Configure
+        run: node apps/site/scripts/deploy-config.ts apps/site/deploy
+      - name: Deploy the preview
+        id: preview
+        working-directory: apps/site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NAME: pr-${{ github.event.pull_request.number }}
+          WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/wrangler.ndjson
+        run: |
+          pnpm exec wrangler preview --config deploy/wrangler.json --name "$NAME"
+          url="$(jq -er 'select(.type == "preview") | .preview_urls[0]' "$WRANGLER_OUTPUT_FILE_PATH")"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "Preview: $url" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the preview
+        env:
+          URL: ${{ steps.preview.outputs.url }}
+          COMMIT: ${{ needs.build.outputs.code_commit }}
+        run: node apps/site/scripts/smoke.ts "$URL" "$COMMIT"

@@ -1,39 +1,51 @@
 # Architecture
 
-> **Placeholder.** Nothing here is decided yet. Until it is filled in, use
-> `docs/design/SPEC.md`.
-
 This document owns how the system is structured: its parts, how data moves
-between them, and where the boundaries are.
-
-The stack inventory is in [`tech-stack.md`](tech-stack.md) and the reasons are
-in [`decisions.md`](decisions.md).
+between them, and where the boundaries are. The stack inventory is in
+[`tech-stack.md`](tech-stack.md) and the reasons are in
+[`decisions.md`](decisions.md). Parts that are designed but not built yet are
+described in [SPEC section 4](design/SPEC.md#4-architecture).
 
 ## Overview
 
-_To fill in: one paragraph on what the running system does and who uses it._
+A scheduled job reads public sources and writes what it finds, as text files, to
+a public data repository. Each change there, and each merge here, rebuilds the
+whole site from those files. Readers get plain files from Cloudflare. There is
+no database server and nothing to log in to.
 
-## System map
-
-_To fill in: the deployed parts and the data flow from source to page._
+```mermaid
+flowchart LR
+  S[Public sources] -->|ingestion| R[(whatssettled-data, NDJSON)]
+  R -->|build:db| D[(SQLite file)]
+  D -->|Astro| P[HTML pages]
+  P --> C[Cloudflare]
+  W[Worker: redirects, API] --> C
+```
 
 ## Module map
 
-_To fill in: each top-level directory and its responsibility._
+| Folder | Responsibility | May import |
+| --- | --- | --- |
+| `packages/core` | Row types, status words, IDs, headline rules, reading and writing the record | Nothing here |
+| `packages/db` | Builds the SQLite file and reads it back | `core` |
+| `apps/site` | Pages, and the Worker for what files cannot do | `core`, `db` at build time only |
+| `apps/redirects` | Sends the other domains to the main one | Nothing here |
 
-## Ingestion
+Ingestion, in `packages/adapter-kit`, `packages/adapters` and
+`packages/pipeline`, is being built. It uses `core` and never `db`.
 
-_To fill in: the connector interface, scheduling, snapshots and replay._
+## Boundaries that matter
 
-## Identity resolution
-
-_To fill in: how source records become canonical problems._
+- **The files are the truth.** SQLite and the site can be deleted and rebuilt.
+- **Rows are checked at the edge.** `RecordStore` validates every row it reads or
+  writes, so the code behind it can trust what it gets. References between rows
+  and words that depend on the field are checked when the database is built.
+- **Status is computed in one place.** `deriveStatuses` in `packages/core` turns
+  evidence into headlines. Pages and the API show the result and decide nothing.
+- **Secrets stay out of builds.** See [`environments.md`](environments.md).
 
 ## Serving
 
-_To fill in: how each page and API response is rendered and cached._
-
-## Extension points
-
-_To fill in: what changes when adding a field, a source, a verification method,
-a status dimension or a language._
+A request that matches a file is answered by Cloudflare without running any code.
+Only the rest reaches the Worker: API paths, short or old problem addresses, and
+pages that do not exist.
