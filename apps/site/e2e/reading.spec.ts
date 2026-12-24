@@ -167,3 +167,9 @@ test.describe('without scripts', () => {
     ).toBeVisible();
   });
 });
+
+test('a finding says that no researcher has checked its page', async ({ page }) => {
+  await page.goto(PAGES.finding);
+  await expect(page.getByText('No researcher of this field has checked this page')).toBeVisible();
+  await expect(page.getByRole('row', { name: /Did not find it/ })).toBeVisible();
+});

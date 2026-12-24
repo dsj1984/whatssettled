@@ -1216,7 +1216,7 @@ interface ReviewRequest {
 
 ### 4.11 Beyond mathematics
 
-This section designs the growth to all fields. Field phase 2 is built and in shadow. The rest is not, apart from the seams listed at the end. See [ADR 0013](decisions/0013-beyond-mathematics.md).
+This section designs the growth to all fields. Field phase 2 is built and live. The rest is not, apart from the seams listed at the end. See [ADR 0013](decisions/0013-beyond-mathematics.md).
 
 #### What a page is in other fields
 
@@ -1364,6 +1364,8 @@ All must be true before a field goes live:
 3. One worked page passes the ten-second test with 4 of 5 people.
 4. A person who works in the field has read 20 pages and found no wrong status. They are named if they agree. **This is the one new recurring ask on the owner's time**, once per field.
 5. At least 50 pages would exist on the first day.
+
+Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met.
 
 #### Extra rules for medicine
 
