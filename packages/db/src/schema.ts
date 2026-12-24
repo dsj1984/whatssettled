@@ -430,6 +430,44 @@ export const prizes = sqliteTable('prizes', {
   source_url: text().notNull(),
 });
 
+export const papers = sqliteTable('papers', {
+  id: text().primaryKey(),
+  source_id: text()
+    .notNull()
+    .references(() => sources.id),
+  title: text().notNull(),
+  authors_json: text({ mode: 'json' }).$type<string[]>().notNull(),
+  url: text().notNull(),
+  version_date: text().notNull(),
+  withdrawn: integer({ mode: 'boolean' }).notNull(),
+  found_at: text().notNull(),
+});
+
+export const paper_problems = sqliteTable(
+  'paper_problems',
+  {
+    paper_id: text()
+      .notNull()
+      .references(() => papers.id),
+    problem_id: text()
+      .notNull()
+      .references(() => problems.id),
+    match_rule: words(core.paperProblem.shape.match_rule.options).notNull(),
+    says: words(core.PAPER_SAYS),
+    conditional: integer({ mode: 'boolean' }).notNull(),
+    statement_ids_json: text({ mode: 'json' }).$type<string[]>().notNull(),
+    quote: text(),
+    read_by: text(),
+    read_at: text(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.paper_id, t.problem_id] }),
+    index('ix_pp_problem').on(t.problem_id),
+    oneOf('paper_problems_rule', t.match_rule, core.paperProblem.shape.match_rule.options),
+    oneOf('paper_problems_says', t.says, core.PAPER_SAYS),
+  ],
+);
+
 export const explanations = sqliteTable(
   'explanations',
   {
@@ -551,6 +589,8 @@ export const tables = {
   relations,
   match_decisions,
   prizes,
+  papers,
+  paper_problems,
   explanations,
   questions,
   corrections,

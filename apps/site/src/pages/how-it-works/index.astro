@@ -1,8 +1,8 @@
 ---
 import { HEADLINE_RULE_VERSION } from '@whatssettled/core';
 import ContactEmail from '../../components/ContactEmail.astro';
-import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
+import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
 import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
@@ -50,18 +50,19 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
     <MarkKey />
     <h3>The status in a list</h3>
     <p>
-      A problem with several parts can show more than one. A ring
-      with a dot appears only in lists: a source calls the problem settled, and we hold no proof record.
+      A problem with several parts can show more than one. The picture says what was done, and the
+      tile still says who did it. A bookmark appears only here: a source calls the problem settled,
+      and we hold no proof record.
     </p>
-    <table class="stack">
+    <table class="stack" role="table">
       <caption>Status words, strongest disagreement first</caption>
-      <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
-      <tbody>
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
+      <tbody role="rowgroup">
         {
           groups.map((group) => (
-            <tr>
-              <th scope="row"><span class="cell"><Mark mark={group.mark} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
-              <td>{group.note}</td>
+            <tr role="row">
+              <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
+              <td role="cell">{group.note}</td>
             </tr>
           ))
         }
@@ -71,11 +72,11 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
   <section>
     <h2>The sentence at the top of each problem</h2>
     <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
-    <table class="stack">
+    <table class="stack" role="table">
       <caption>Headline rules, version {HEADLINE_RULE_VERSION}</caption>
-      <thead><tr><th scope="col">We say</th><th scope="col">When</th></tr></thead>
-      <tbody>
-        {HEADLINE_TABLE.map(({ say, when }) => <tr><th scope="row">{say}</th><td>{when}</td></tr>)}
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+      <tbody role="rowgroup">
+        {HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
       </tbody>
     </table>
     <p class="small dim">If a claim is a disproof, the sentence says so. When a source is behind, a second sentence
@@ -97,11 +98,11 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
           as an outside check. Papers about health are left out for now.
         </p>
       </div>
-      <table class="stack">
+      <table class="stack" role="table">
         <caption>The sentence on a finding. The first row that fits is used</caption>
-        <thead><tr><th scope="col">We say</th><th scope="col">When</th></tr></thead>
-        <tbody>
-          {FINDING_HEADLINE_TABLE.map(({ say, when }) => <tr><th scope="row">{say}</th><td>{when}</td></tr>)}
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {FINDING_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
     </section>
@@ -112,6 +113,21 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
       Only exact identifiers and direct links can join two records automatically. Similar titles are
       never enough, because “the BSD conjecture” can mean at least four different statements.
       Possible matches wait for a person.
+    </p>
+  </section>
+  <section class="prose" id="papers">
+    <h2>How we find new papers</h2>
+    <p>
+      Several times a day a program goes through the new mathematics papers on arXiv. It looks for
+      the number of an Erdős problem, or for the name of a problem we list. An AI model then reads
+      the abstract and copies the sentence that says what the paper does. When that sentence claims
+      a result, a second pass tries to prove the reading wrong, and the more careful of the two
+      counts.
+    </p>
+    <p>
+      This is a way to hear of a result early, and not a check of it. A paper found this way never
+      turns an open problem into a settled one here. That takes a source that records the claim. We
+      miss papers that describe a problem without naming it.
     </p>
   </section>
   <section class="prose">

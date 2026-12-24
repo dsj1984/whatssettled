@@ -76,7 +76,7 @@ async function run() {
     store,
     snapshots: null,
     repoRoot: REPO_ROOT,
-    clientFor: () => http,
+    context: () => ({ http }),
     accept: new Set(IDS),
     now,
   });
@@ -137,11 +137,9 @@ describe('findings, from the sources to the headline', () => {
 
   it('drops a pair that FORRT corrects', async () => {
     await run();
-    const lines = (answers['flora.csv'] ?? '').split('\n');
-    const changed = lines.map((line) =>
-      line.includes(PAPER) ? line.replace(',failed,', ',successful,') : line,
-    );
-    answers['flora.csv'] = changed.join('\n');
+    const list = answers['flora.csv'] ?? '';
+    const row = list.indexOf(PAPER);
+    answers['flora.csv'] = list.slice(0, row) + list.slice(row).replace(',failed,', ',successful,');
     const after = await run();
     expect(findingOf(after).status?.headline_rule).toBe('E5');
   });

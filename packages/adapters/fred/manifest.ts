@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://forrt.org/replication-hub/',
   role: 'reference',
   kind: 'file',
-  state: 'live',
+  state: 'shadow',
   cadence: 'daily',
   minIntervalMs: 10_000,
   staleAfterHours: 72,

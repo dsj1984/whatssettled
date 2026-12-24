@@ -10,7 +10,7 @@ import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 2;
+export const HEADLINE_RULE_VERSION = 3;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -21,6 +21,8 @@ export interface HeadlineInput {
   readonly settled_by: readonly string[];
   /** Names of independent sources that note a claim and still list the statement as open. */
   readonly claimed_by: readonly string[];
+  /** A paper says it settles the statement. Only an automatic reader has looked at it. */
+  readonly has_paper: boolean;
   /** For each open disagreement, the word of a source that is behind. One per source. */
   readonly dissent: readonly string[];
 }
@@ -141,6 +143,10 @@ export function formalHeadline(input: HeadlineInput): Headline {
   if (past[0]) {
     return { rule: 'H11', text: `Open. An earlier claim was ${past[0].state}.`, best_claim: null };
   }
+  if (input.has_paper) {
+    const text = 'Open. A paper says it settles this. We know of no check of it.';
+    return { rule: 'H15', text, best_claim: null };
+  }
   if (input.has_partial_claim) {
     return { rule: 'H12', text: 'Open. Partial results are claimed.', best_claim: null };
   }
@@ -150,6 +156,31 @@ export function formalHeadline(input: HeadlineInput): Headline {
     return { rule: 'H14', text, best_claim: null };
   }
   return { rule: 'H13', text: 'Open. We know of no claimed proof.', best_claim: null };
+}
+
+/** Statements that a paper on record says it settles, without an unproved assumption. */
+export function settledInPapers(
+  dataset: Pick<Dataset, 'papers' | 'paper_problems'>,
+): Map<string, { at: string; url: string }> {
+  const papers = new Map(dataset.papers.map((paper) => [paper.id, paper]));
+  const found = new Map<string, { at: string; url: string }>();
+  for (const {
+    paper_id,
+    says,
+    conditional,
+    statement_ids_json,
+    read_at,
+  } of dataset.paper_problems) {
+    const paper = papers.get(paper_id);
+    if (says !== 'settles' || conditional || !paper || paper.withdrawn || !read_at) continue;
+    for (const id of statement_ids_json) {
+      const known = found.get(id);
+      if (!known || compareText(known.at, read_at) < 0) {
+        found.set(id, { at: read_at, url: paper.url });
+      }
+    }
+  }
+  return found;
 }
 
 /** The rule table for each tier. A new tier needs its own before its first field. */
@@ -188,6 +219,8 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
   const settledBy = namesFor('settled');
   const claimedBy = namesFor('claimed');
 
+  const inPapers = settledInPapers(dataset);
+
   const behind = new Map<string, Map<string, string>>();
   for (const discrepancy of dataset.discrepancies) {
     if (discrepancy.closed_at !== null) continue;
@@ -214,6 +247,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
         has_partial_claim: partial.has(statement.id),
         settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),
         claimed_by: [...(claimedBy.get(statement.id) ?? [])].sort(compareText),
+        has_paper: inPapers.has(statement.id),
         dissent: [...(behind.get(statement.id)?.values() ?? [])],
       });
       return {

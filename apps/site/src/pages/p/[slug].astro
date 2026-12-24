@@ -1,14 +1,17 @@
 ---
 import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
 import type { GetStaticPaths } from 'astro';
+import DifferNotes from '../../components/DifferNotes.astro';
 import Explanation from '../../components/Explanation.astro';
 import Finding from '../../components/Finding.astro';
 import FormalStatement from '../../components/FormalStatement.astro';
 import Inline from '../../components/Inline.astro';
 import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
+import NewPapers from '../../components/NewPapers.astro';
 import RichText from '../../components/RichText.astro';
 import StatementDetail from '../../components/StatementDetail.astro';
+import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
 import { reportUrl } from '../../lib/links.ts';
 import { activeProblems, prizesOf } from '../../lib/lists.ts';
@@ -81,7 +84,7 @@ const columns = [
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
 
-    {finding && <Finding finding={finding} question={page.question} />}
+    {finding && <Finding finding={finding} question={page.question} id={page.statements[0]?.id} />}
     {!finding && (
     <div class="two" class:list={{ 'mt-4': !page.question }}>
       {
@@ -94,7 +97,7 @@ const columns = [
               <ul>
                 {rows.slice(0, rows.length > MOST_ROWS + 1 ? MOST_ROWS : rows.length).map((row) => (
                   <li>
-                    <Mark mark={row.mark} />
+                    <StatusIcon slug={row.status} />
                     <span>
                       {row.label && <b>{row.label}. </b>}
                       <RichText parts={row.text} />
@@ -119,6 +122,7 @@ const columns = [
     }
 
     <div class="flex flex-col">
+      {page.contested && <DifferNotes notes={page.differ} />}
       {
         page.glance && !finding && (
           <div class="glance">
@@ -126,7 +130,7 @@ const columns = [
             <ul class="marks">
               {page.glance.items.map((mark) => (
                 <li class:list={{ none: mark.mark === 'none' }}>
-                  <Mark mark={mark.mark} />
+                  <Mark mark={mark.mark} icon={mark.icon} />
                   <span><b>{mark.label}<span class="vh">: </span></b><span>{mark.detail}</span></span>
                 </li>
               ))}
@@ -135,19 +139,7 @@ const columns = [
           </div>
         )
       }
-      {
-        page.differ.length > 0 && (
-          <div id="differ" class:list={{ '-order-1': page.contested }}>
-            <div class="differs">{page.differ.map((note) => (
-              <div class="differ">
-                <h2>{note.title}</h2>
-                {note.paragraphs.map((parts) => <p><RichText parts={parts} /></p>)}
-              </div>
-            ))}</div>
-            <p class="small"><a href="/disagreements">See all disagreements</a></p>
-          </div>
-        )
-      }
+      {!page.contested && <DifferNotes notes={page.differ} />}
     </div>
 
     {
@@ -165,6 +157,8 @@ const columns = [
       )
     }
 
+    {page.papers.length > 0 && <NewPapers papers={page.papers} />}
+
     <section id="expert">
       {!finding && <>
       <div class="head">
@@ -180,7 +174,7 @@ const columns = [
             several ? (
               <details class="part" id={s.id}>
                 <summary>
-                  <Mark mark={s.mark} />
+                  <StatusIcon slug={s.status} />
                   <span class="grow">
                     <b>{s.label}</b>
                     {s.plain && <span class="block dim"><Inline text={s.plain} /></span>}

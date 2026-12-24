@@ -46,6 +46,44 @@
   src: url(fonts/stix-two-math-radical.woff2) format("woff2");
   font-display: swap;
 }
+/* Drawn until the real fonts arrive, and stretched to their size so that no line moves.
+   Made from the letter widths of each pair, weighted by how often English uses them. */
+@font-face {
+  font-family: "Interface Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Roboto");
+  font-weight: 200 500;
+  size-adjust: 99.6%;
+  ascent-override: 98.8%;
+  descent-override: 31.7%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Interface Fallback";
+  src: local("Arial Bold"), local("Liberation Sans Bold"), local("Roboto Bold");
+  font-weight: 501 800;
+  size-adjust: 97.3%;
+  ascent-override: 101.1%;
+  descent-override: 32.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Title Fallback";
+  src: local("Times New Roman"), local("Liberation Serif");
+  font-weight: 400;
+  size-adjust: 105.3%;
+  ascent-override: 72.4%;
+  descent-override: 22.6%;
+  line-gap-override: 23.8%;
+}
+@font-face {
+  font-family: "Title Fallback";
+  src: local("Times New Roman Bold"), local("Liberation Serif Bold");
+  font-weight: 600;
+  size-adjust: 105.5%;
+  ascent-override: 72.2%;
+  descent-override: 22.6%;
+  line-gap-override: 23.7%;
+}
 
 :root {
   color-scheme: light dark;
@@ -57,8 +95,8 @@
   --link: light-dark(#0b5394, #8cc4f5);
   --differ: light-dark(#8a3b00, #ffb37a);
   --differ-bg: light-dark(#fff3e8, #33241a);
-  --ui: "Atkinson Hyperlegible Next", system-ui, sans-serif;
-  --math: "STIX Two Text", "STIX Two Math", Georgia, serif;
+  --ui: "Atkinson Hyperlegible Next", "Interface Fallback", system-ui, sans-serif;
+  --math: "STIX Two Text", "STIX Two Math", "Title Fallback", Georgia, serif;
   --code: ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
 }
 
@@ -115,7 +153,7 @@
     text-decoration-line: underline;
     text-underline-offset: 0.2em;
     text-decoration-thickness: 1px;
-    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+    text-decoration-color: color-mix(in srgb, currentColor 65%, transparent);
   }
   a:hover {
     text-decoration-color: currentColor;
@@ -408,13 +446,11 @@
     height: 1.25rem;
     flex: none;
     display: block;
-    fill: none;
-    stroke: var(--ink);
-    stroke-width: 2;
+    color: var(--ink);
   }
-  .mk .f {
-    fill: var(--ink);
-    stroke: none;
+  .mk .on,
+  symbol .on {
+    stroke: var(--paper);
   }
   .marks {
     display: grid;
@@ -432,8 +468,8 @@
     line-height: 1.35;
   }
   .marks .mk {
-    width: 1.625rem;
-    height: 1.625rem;
+    width: 2.25rem;
+    height: 2.25rem;
     margin-bottom: 0.625rem;
   }
   .marks b {
@@ -449,7 +485,7 @@
     font-weight: 400;
   }
   .none .mk {
-    stroke: var(--ink-2);
+    color: var(--ink-2);
   }
   .key {
     display: flex;
@@ -469,8 +505,8 @@
   .state .mk,
   .states .mk,
   .facet .mk {
-    width: 0.9375rem;
-    height: 0.9375rem;
+    width: 1.125rem;
+    height: 1.125rem;
   }
   .state,
   .states li {
@@ -486,9 +522,8 @@
     color: var(--differ);
     font-weight: 600;
   }
-  .kind > span {
-    width: 0.9375rem;
-    text-align: center;
+  .kind .mk {
+    color: inherit;
   }
 
   /* problem page */
@@ -533,9 +568,9 @@
     line-height: 1.5;
   }
   .two li .mk {
-    width: 1rem;
-    height: 1rem;
-    margin-top: 0.25rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.125rem;
   }
   .two li + li {
     margin-top: 0.625rem;
@@ -565,6 +600,13 @@
   }
   .differ p:last-child {
     margin: 0;
+  }
+  .papers {
+    display: grid;
+    gap: 1.25rem;
+    margin-block: 1.25rem;
+    padding: 0;
+    list-style: none;
   }
   .glance {
     margin-top: 1.75rem;
@@ -676,15 +718,15 @@
     padding-block: 1rem;
   }
   .part > summary > .mk {
-    width: 1.125rem;
-    height: 1.125rem;
-    margin-top: 0.15rem;
+    width: 1.375rem;
+    height: 1.375rem;
+    margin-top: 0.05rem;
   }
   .part > summary::after {
     margin-top: 0.4rem;
   }
   .part > div {
-    padding-left: 1.875rem;
+    padding-left: 2.125rem;
   }
   .part > div > p {
     margin: 0.75rem 0 0;
@@ -734,9 +776,9 @@
     gap: 0.5rem;
   }
   .cell .mk {
-    width: 1.0625rem;
-    height: 1.0625rem;
-    margin-top: 0.15rem;
+    width: 1.1875rem;
+    height: 1.1875rem;
+    margin-top: 0.1rem;
   }
   .time li {
     display: grid;
@@ -930,6 +972,12 @@
   .explore[aria-busy] .rows {
     opacity: 0.5;
   }
+  /* Room for results that are still loading, so the end of the page does not jump. */
+  @media (scripting: enabled) {
+    .explore:not([data-ready]) .rows:empty {
+      min-height: 100vh;
+    }
+  }
   .explore-top {
     grid-column: 1 / -1;
   }
@@ -1049,7 +1097,7 @@
     font: inherit;
     color: var(--ink);
     background: var(--paper);
-    border: 1px solid var(--line);
+    border: 1px solid var(--ink-2);
     border-radius: 8px;
     padding: 0.25rem 0.5rem;
     min-height: 2.25rem;
@@ -1188,7 +1236,7 @@
       gap: 0.5rem;
     }
     .two li .mk {
-      margin-top: 0.15rem;
+      margin-top: 0.0625rem;
     }
     .two li + li {
       margin-top: 0.375rem;
@@ -1226,6 +1274,12 @@
     }
     .time li {
       grid-template-columns: minmax(0, 1fr);
+    }
+    /* The roles in the markup keep these tables for screen readers. */
+    .stack,
+    .stack caption,
+    .stack tbody {
+      display: block;
     }
     .stack thead {
       display: none;
@@ -1275,6 +1329,36 @@
   }
   .struck {
     text-decoration: line-through;
+  }
+  /* High contrast themes replace colors, and drop the backgrounds that mark a choice. */
+  @media (forced-colors: active) {
+    .mk,
+    .none .mk,
+    .kind .mk {
+      color: CanvasText;
+    }
+    .mk .on,
+    symbol .on {
+      stroke: Canvas;
+    }
+    .facet [aria-current],
+    .pager [aria-current="page"],
+    #suggestions [aria-selected="true"] {
+      outline: 2px solid Highlight;
+      outline-offset: -2px;
+    }
+    .top nav [aria-current="page"] {
+      text-decoration: underline;
+    }
+    .differ,
+    .two > div,
+    .sides p,
+    .bar {
+      border: 1px solid;
+    }
+    .find button {
+      border: 1px solid;
+    }
   }
   @media print {
     .top form,

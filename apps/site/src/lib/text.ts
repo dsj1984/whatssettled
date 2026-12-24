@@ -104,6 +104,26 @@ export function inlineToHtml(text: string): string {
     .join('');
 }
 
+/**
+ * A title or a sentence from a paper. Its authors wrote for TeX, so what our own
+ * rules would refuse is shown as they typed it.
+ */
+export function paperTextToHtml(text: string): string {
+  return text
+    .split(/(\$[^$]+\$)/)
+    .map((piece) => {
+      if (/^\$[^$]+\$$/.test(piece)) {
+        try {
+          return math(piece.slice(1, -1));
+        } catch {
+          return escapeHtml(piece);
+        }
+      }
+      return escapeHtml(piece.replace(/---?/g, '–').replace(/(?<!\\)~/g, ' '));
+    })
+    .join('');
+}
+
 const NORMAL = '0123456789nkxyz';
 const RAISED = '⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵏˣʸᶻ';
 

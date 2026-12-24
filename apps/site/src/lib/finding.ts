@@ -2,7 +2,7 @@ import type { Evidence, Problem, VectorEntry } from '@whatssettled/core';
 import { z } from 'zod';
 import { must, type SiteIndex } from './dataset.ts';
 import { headlineOf, partyOf } from './status.ts';
-import { type Mark, type StatusMark, statusOfRule } from './status-groups.ts';
+import { type Mark, statusOfRule } from './status-groups.ts';
 import { formatDate } from './text.ts';
 
 /** What a source of repeat studies keeps about each one. */
@@ -27,7 +27,8 @@ export interface RepeatStudy {
 
 export interface Finding {
   paper: { by: string; url: string };
-  mark: StatusMark;
+  /** The status group, by its slug. */
+  status: string;
   headline: string;
   /** What the publisher has said about the paper since. */
   notice: { text: string; url: string } | null;
@@ -109,7 +110,7 @@ export function buildFinding(index: SiteIndex, problem: Problem): Finding | null
   const isDescribed = wording?.context_json.basis === 'description';
   return {
     paper: { by: authorsOf(index, problem) ?? 'The authors', url: claim.source_url },
-    mark: statusOfRule(headline_rule).mark,
+    status: statusOfRule(headline_rule).slug,
     headline: headline_text,
     notice: notice ? { text: noticeText(notice), url: notice.source_url } : null,
     says:

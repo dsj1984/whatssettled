@@ -7,6 +7,8 @@ export const ADVICE = {
   settled: 'Do not treat as untouched. It is listed as settled.',
   checked: 'Do not treat as untouched. A checked proof claim exists.',
   claimed: 'Do not treat as untouched. A proof is claimed, and no independent check is on record.',
+  paper:
+    'Do not treat as untouched. A paper says it settles this. Only an automatic reader has looked at it.',
   open: 'No live claim of a full proof is on record. That is not evidence that nobody has one.',
   reported:
     'This is a finding and not a proof. Read what later studies found before you rely on it.',
@@ -33,6 +35,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   H12: 'open',
   H13: 'open',
   H14: 'open',
+  H15: 'paper',
   E1: 'retracted',
   E3: 'reported',
   E4: 'reported',

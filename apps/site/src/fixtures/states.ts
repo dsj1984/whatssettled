@@ -238,7 +238,10 @@ export function buildStates(): Dataset {
       { statement: 'S930', effect: 'proves' },
       { statement: 'S931', effect: 'proves' },
     ],
-    evidence: [{ kind: 'lean_proof', url: `${EXAMPLE}/registered.lean` }],
+    evidence: [
+      { kind: 'lean_proof', url: `${EXAMPLE}/registered.lean` },
+      { kind: 'paper', url: 'https://arxiv.org/pdf/2612.90005v2' },
+    ],
     checks: [
       ['formalized', 'full_proof', 'other-lab', `${EXAMPLE}/registered`, '2026-12-04'],
       ['machine_checked', 'passed', 'other-lab', `${EXAMPLE}/registered/log`, '2026-12-04'],
@@ -320,6 +323,40 @@ export function buildStates(): Dataset {
     });
   });
 
+  b.source({ id: 'arxiv', name: 'arXiv', home_url: 'https://arxiv.org', kind: 'index' });
+  b.problem({
+    id: 'P930',
+    title: 'Example: new papers, and no claim on record',
+    fields: ['mathematics/number-theory'],
+    statements: [
+      { id: 'S980', label: 'The whole question' },
+      { id: 'S981', label: 'Variant: larger numbers', role: 'variant' },
+    ],
+  });
+  const problem_id = 'P930';
+  b.paper('2612.90001', 'A paper that gives the number', { problem_id, match_rule: 'number' });
+  b.paper('2612.90002', 'A proof for $n \\ge 3$ -- and <b>more</b>', {
+    problem_id,
+    says: 'settles',
+    statement_ids_json: ['S980'],
+    quote: 'We prove the conjecture for $\\undefinedmacro{n}$.',
+  });
+  b.paper(
+    '2612.90003',
+    'A paper that was withdrawn',
+    { problem_id, says: 'settles', statement_ids_json: ['S981'], quote: 'We prove it.' },
+    { withdrawn: true },
+  );
+  b.paper('2612.90004', 'A proof under an assumption', {
+    problem_id,
+    says: 'settles',
+    conditional: true,
+    statement_ids_json: ['S981'],
+    quote: 'Assuming more, we prove it.',
+  });
+  // Already the evidence of a claim, so its page does not call it new.
+  b.paper('2612.90005', 'An accepted proof', { problem_id: 'P921', says: 'about', quote: 'x' });
+
   // Enough stale copies to be folded into one line, and enough problems for two pages.
   for (let i = 0; i < 60; i += 1) {
     const statement = `S${1000 + i}`;
@@ -396,7 +433,7 @@ function addFindings(b: DatasetBuilder): void {
     },
   ];
   findings.forEach(({ name, repeats, checks = [] }, i) => {
-    const number = 930 + i;
+    const number = 940 + i;
     const author = `Example et al. (${2000 + i})`;
     b.actor(`study-${number}`, author, 'team');
     b.problem({

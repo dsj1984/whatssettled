@@ -107,7 +107,7 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Open',
     note: 'No live claim of a full proof',
     mark: 'none',
-    rules: ['H11', 'H12', 'H14', 'H13'],
+    rules: ['H11', 'H15', 'H12', 'H14', 'H13'],
   },
   {
     slug: 'retracted',
@@ -164,8 +164,16 @@ export function statusOfRule(rule: string): StatusGroup {
 
 /** Yes-or-no filters that work beside a field and a status. */
 export const WITH_GROUPS = [
-  { slug: 'a-disagreement', name: 'Sources disagree', note: 'At least two sources differ' },
-  { slug: 'a-prize', name: 'Has a prize', note: 'Someone has offered money for an answer' },
+  {
+    slug: 'a-disagreement',
+    name: 'Sources disagree',
+    note: 'At least two sources differ',
+  },
+  {
+    slug: 'a-prize',
+    name: 'Has a prize',
+    note: 'Someone has offered money for an answer',
+  },
   {
     slug: 'an-explanation',
     name: 'Explained in plain words',

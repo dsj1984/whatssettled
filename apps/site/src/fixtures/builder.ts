@@ -10,6 +10,8 @@ import {
   type Evidence,
   emptyDataset,
   normalizeAlias,
+  type Paper,
+  type PaperProblem,
   type Position,
   positionId,
   type Source,
@@ -373,6 +375,39 @@ export class DatasetBuilder {
       first_seen: `${since}T00:00:00Z`,
       closed_at: null,
       rule_version: 1,
+    });
+  }
+
+  paper(
+    number: string,
+    title: string,
+    link: Pick<PaperProblem, 'problem_id'> & Partial<PaperProblem>,
+    more: Partial<Paper> = {},
+  ): void {
+    const id = `arxiv:${number}`;
+    this.data.papers.push({
+      id,
+      source_id: 'arxiv',
+      title,
+      authors_json: ['Ada Example', 'Ben Example'],
+      url: `https://arxiv.org/abs/${number}`,
+      version_date: '2026-12-20',
+      withdrawn: false,
+      found_at: this.#observedAt,
+      ...more,
+    });
+    const read = link.says ? { read_by: 'example-model', read_at: this.#observedAt } : null;
+    this.data.paper_problems.push({
+      paper_id: id,
+      match_rule: 'name',
+      says: null,
+      conditional: false,
+      statement_ids_json: [],
+      quote: null,
+      read_by: null,
+      read_at: null,
+      ...read,
+      ...link,
     });
   }
 

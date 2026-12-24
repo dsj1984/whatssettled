@@ -107,7 +107,10 @@ async function show(url: URL): Promise<void> {
     status.textContent = '';
     failed.hidden = false;
   } finally {
-    if (turn === newest) root.removeAttribute('aria-busy');
+    if (turn === newest) {
+      root.removeAttribute('aria-busy');
+      root.dataset.ready = '';
+    }
   }
 }
 
@@ -168,5 +171,10 @@ title.tabIndex = -1;
 sort.closest('label')?.removeAttribute('hidden');
 input.value = new URLSearchParams(location.search).get('q') ?? '';
 // The file of a list already shows what a plain address asks for.
-if (location.search) void show(new URL(location.href));
-else if (location.pathname === '/search') input.focus();
+if (location.search) {
+  // It holds another list than the address asks for, so do not show that one meanwhile.
+  rows.replaceChildren();
+  pager.replaceChildren();
+  status.textContent = '';
+  void show(new URL(location.href));
+} else if (location.pathname === '/search') input.focus();

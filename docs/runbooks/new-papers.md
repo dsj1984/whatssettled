@@ -1,0 +1,55 @@
+# New papers
+
+Use this when a paper on a problem page is wrong, when one is missing, or when
+the search or the reader stopped.
+
+Every run of the pipeline goes through what arXiv announced since the last one.
+How papers are matched and read is in
+[SPEC 4.12](../design/SPEC.md#412-finding-new-results). None of this needs a
+person. The commands run from a checkout of this repository, with the data
+repository beside it.
+
+## A paper does not belong on the page
+
+1. Take its line out of `records/paper_problems/` in the data repository. It does
+   not come back unless the authors change the title, the abstract or the comments.
+2. If the same mistake could happen again, fix it where it was made, with a test:
+   the matcher in `packages/pipeline/src/discover/match.ts`, or the prompts in
+   `packages/pipeline/prompts/`.
+
+Do not change the data while a run is in progress.
+
+## A paper is missing
+
+- **It names the problem in words we do not know.** Add the name to
+  `curation/matches.yaml`, as in [Matches](matches.md). From then on new papers are found by it. To find older
+  ones too, set the day in `cursors` of `state/discover.json` back.
+- **It describes the problem and names nothing.** The search cannot see it. It
+  arrives when a source that we read records it.
+- **It is a name match that was not read yet.** The newest papers are read first,
+  up to the monthly limit.
+
+## The alert names `arxiv`
+
+arXiv did not answer, or its format changed. The next run goes on from the last
+day that was read, so nothing is lost. If the format changed, repair
+`packages/pipeline/src/discover/oai.ts` and refresh its fixture.
+
+## The alert names `paper-reader`
+
+The model could not be reached, or turned the requests down. Look at the message:
+the usual causes are an expired key and the limit of the workspace in the
+Anthropic console. Papers wait in `state/discover.json` until it works again, and
+those that give an Erdős number are listed meanwhile as not read yet.
+
+"The monthly limit is reached" in the log is not a fault. Reading goes on next
+month. The limit is `READING_CAP_USD` in `packages/pipeline/src/discover/reader.ts`.
+Raising it is the owner's decision.
+
+## Search another feed
+
+A feed is any source that lists what is new. Another OAI-PMH server, or another
+subject on arXiv, needs one more manifest beside `arxiv.ts` and one more entry in
+`FEEDS`. Another format needs a reader like `oai.ts`. If the field has no Erdős
+numbers and few famous names, think first about what in a paper would tell which
+problem it is about.

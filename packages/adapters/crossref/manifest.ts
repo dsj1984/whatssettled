@@ -7,7 +7,7 @@ export const manifest = defineManifest({
   role: 'index',
   mode: 'lookup',
   kind: 'json-api',
-  state: 'live',
+  state: 'shadow',
   cadence: 'weekly',
   // One request at a time and one a second is the limit for lists.
   minIntervalMs: 1500,

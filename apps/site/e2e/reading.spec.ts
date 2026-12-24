@@ -22,7 +22,10 @@ test('a reader finds a problem, opens the detail and reaches the source', async 
 
 test('the search box offers problems and the keyboard can open one', async ({ page }) => {
   await page.goto('/how-it-works');
+  // A single character must not be a shortcut (WCAG 2.1.4).
   await page.keyboard.press('/');
+  await expect(page.getByRole('combobox')).not.toBeFocused();
+  await page.keyboard.press('Control+k');
   await page.keyboard.type('birch and swin');
   await expect(page.getByRole('option').first()).toContainText('Birch and Swinnerton-Dyer');
   await page.keyboard.press('ArrowDown');
@@ -69,6 +72,14 @@ test('the answer is on the first screen', async ({ page, viewport }) => {
     const box = await page.locator(part).first().boundingBox();
     expect(box && box.y + box.height).toBeLessThanOrEqual(height);
   }
+});
+
+test('pointing at a link fetches its page ahead of the click', async ({ page, viewport }) => {
+  test.skip(viewport?.width !== 1280, 'A phone has no pointer to rest on a link');
+  await page.goto('/browse');
+  const ahead = page.waitForRequest((request) => request.headers()['sec-purpose'] === 'prefetch');
+  await page.locator('#explore-rows a').first().hover();
+  expect(new URL((await ahead).url()).pathname).toMatch(/^\/p\//);
 });
 
 // Without its own font the sign vanishes on many phones, and √2 reads as 2.

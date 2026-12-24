@@ -49,8 +49,9 @@ export interface IngestOptions {
   readonly accept?: ReadonlySet<string>;
   /** Reads and compares, and writes nothing. */
   readonly dryRun?: boolean;
-  readonly context?: (adapter: Adapter) => FetchContext;
-  /** Every adapter, for lookups, when only some of them run. */
+  /** For tests, which reach no site. */
+  readonly context?: (adapter: Adapter) => Partial<FetchContext>;
+  /** Every adapter, for lookups, when only some of them run. Default: those that run. */
   readonly adapters?: readonly Adapter[];
 }
 
@@ -198,10 +199,11 @@ async function ingestSource(
   const now = options.now ?? (() => new Date());
   const startedAt = now();
   const runId = ulid(startedAt);
-  const context = options.context?.(adapter) ?? {
+  const context: FetchContext = {
     http: createHttpClient({ minIntervalMs: manifest.minIntervalMs }),
     repoRoot: options.repoRoot,
-    known: (scheme) => knownRefs(tables, options.adapters ?? [adapter], scheme),
+    known: (scheme) => knownRefs(tables, options.adapters ?? [], scheme),
+    ...options.context?.(adapter),
   };
   const state = await readState(store.root, manifest.id);
   let version: string | null = null;
@@ -385,7 +387,7 @@ export async function ingest(
     if (state === 'retired' || state === 'hidden') {
       tables.sources.set(id, sourceRow(adapter.manifest, false));
     } else if (options.force || isDue(adapter, tables.runs, now())) {
-      reports.push(await ingestSource(adapter, tables, options));
+      reports.push(await ingestSource(adapter, tables, { adapters, ...options }));
     } else {
       reports.push({
         sourceId: id,

@@ -2,21 +2,24 @@
 import type { Finding } from '../lib/finding.ts';
 import Mark from './Mark.astro';
 import MarkKey from './MarkKey.astro';
+import StatusIcon from './StatusIcon.astro';
 
 interface Props {
   finding: Finding;
   question: string | null;
+  /** What links to the statement lead to. */
+  id: string | undefined;
 }
-const { finding, question } = Astro.props;
+const { finding, question, id } = Astro.props;
 const { paper, notice, says, repeats } = finding;
 ---
 <p class:list={[question ? 'mt-3' : 'ask']}>
   Reported by <a href={paper.url}>{paper.by}</a>.
 </p>
-<div class="glance">
+<div class="glance" id={id}>
   <h2>What happened next</h2>
   <ul class="marks">
-    <li><Mark mark={finding.mark} /><span>{finding.headline}</span></li>
+    <li><StatusIcon slug={finding.status} /><span>{finding.headline}</span></li>
   </ul>
   {notice && <p class="bar">{notice.text} <a href={notice.url}>Read the notice</a></p>}
   <MarkKey />
@@ -32,27 +35,27 @@ const { paper, notice, says, repeats } = finding;
 }
 <section>
   <h2>Studies that tried it again</h2>
-  <table class="stack">
+  <table class="stack" role="table">
     <caption>Each study on record, and what it found</caption>
-    <thead>
-      <tr>
-        <th scope="col">Study</th>
-        <th scope="col">Result</th>
-        <th scope="col">Data</th>
-        <th scope="col">Shares an author with the paper</th>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">Study</th>
+        <th role="columnheader" scope="col">Result</th>
+        <th role="columnheader" scope="col">Data</th>
+        <th role="columnheader" scope="col">Shares an author with the paper</th>
       </tr>
     </thead>
-    <tbody>
+    <tbody role="rowgroup">
       {
         repeats.map((study) => (
-          <tr>
-            <th scope="row">
+          <tr role="row">
+            <th role="rowheader" scope="row">
               <a href={study.url}>{study.by}</a>
               <span class="block small dim">{study.title}</span>
             </th>
-            <td data-l="Result"><span class="cell"><Mark mark={study.mark} /><span>{study.result}</span></span></td>
-            <td data-l="Data">{study.data}</td>
-            <td data-l="Shares an author">{study.sameAuthors}</td>
+            <td role="cell" data-l="Result"><span class="cell"><Mark mark={study.mark} /><span>{study.result}</span></span></td>
+            <td role="cell" data-l="Data">{study.data}</td>
+            <td role="cell" data-l="Shares an author">{study.sameAuthors}</td>
           </tr>
         ))
       }

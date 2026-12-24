@@ -13,6 +13,7 @@ import { manifest } from './manifest.ts';
 const API = 'https://api.crossref.org/works';
 /** Longer lists take Crossref more than ten seconds each. */
 const PER_REQUEST = 40;
+const LISTABLE = /^10\.\d{4,9}\/[^\s,]+$/;
 
 const updateSchema = z.object({
   type: z.string(),
@@ -58,8 +59,8 @@ const WEIGHT: Record<Value, number> = {
 };
 
 async function* fetchWorks(http: HttpClient, dois: readonly string[]): AsyncIterable<RawItem> {
-  // A comma separates filters, so a DOI that holds one can not be asked about in a list.
-  const listed = dois.filter((doi) => !doi.includes(','));
+  // One value that is not a DOI makes Crossref refuse the whole list, and so does a comma.
+  const listed = dois.filter((doi) => LISTABLE.test(doi));
   for (let from = 0; from < listed.length; from += PER_REQUEST) {
     const url = new URL(API);
     const batch = listed.slice(from, from + PER_REQUEST);

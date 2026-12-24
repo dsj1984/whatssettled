@@ -1,10 +1,13 @@
 ---
+import { ICON_SHEET } from '../brand/status-icons.ts';
 import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import { ANALYTICS_TOKEN, REPOSITORY, reportUrl } from '../lib/links.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { formatDateTime } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
+import uiFont from '../styles/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
+import titleFont from '../styles/fonts/stix-two-text-latin-600-normal.woff2?url';
 import '../styles/global.css';
 
 interface Props {
@@ -61,10 +64,17 @@ const canonical = new URL(
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     {(noindex || sample) && <meta name="robots" content="noindex" />}
+    {/* Every page draws its first screen with these two. */}
+    {
+      [uiFont, titleFont].map((href) => (
+        <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
+      ))
+    }
     <slot name="head" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <Fragment set:html={ICON_SHEET} />
     <header class="top">
       <div class="wrap">
         <a class="brand" href="/"><Logo />What’s Settled</a>
