@@ -1,10 +1,10 @@
-# Checks the live site every six hours. If it is down, opens an issue, which
+# Checks the live site. If it is down, opens an issue, which
 # GitHub emails to the owner, and closes it when the site is back.
 name: Monitor
 
+# The six-hourly schedule is added after the first deploy: until then there is
+# no site, and every run would raise a false alert.
 on:
-  schedule:
-    - cron: "41 */6 * * *"
   workflow_dispatch:
 
 permissions:
