@@ -31,6 +31,24 @@ export function questionCapUsd(now: Date): number {
   return MONTHLY_CAP_USD + (EXTRA_FOR_QUESTIONS_USD[monthOf(now)] ?? 0);
 }
 
+/**
+ * A sum the owner approved for one group of problems, outside every monthly cap. `lists`
+ * is $12, once, approved on 2026-12-24 for the problems that three lists brought: quantum
+ * information, mathematical physics and computing theory.
+ */
+const ROUNDS_USD = { lists: 12 } as const;
+export type Round = keyof typeof ROUNDS_USD;
+
+/** What is left of a round's money, counting what running batches can still cost. */
+export function leftInRound(charges: readonly Charge[], round: Round): number {
+  return charges
+    .filter((charge) => charge.round === round)
+    .reduce(
+      (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
+      ROUNDS_USD[round] as number,
+    );
+}
+
 function monthOf(now: Date): string {
   return now.toISOString().slice(0, 7);
 }
@@ -79,12 +97,17 @@ export interface Charge {
   readonly submitted_at: string;
   readonly reserved_usd: number;
   readonly settled: { readonly usd: number } | null;
+  /** Set when a round of its own paid for it, and no monthly cap. */
+  readonly round?: Round | undefined;
 }
 
-/** Spent and promised in the month of `now`. A batch counts in the month it was sent. */
+/**
+ * Spent and promised under the cap of the month of `now`, so without the rounds that have
+ * money of their own. A batch counts in the month it was sent.
+ */
 export function spentInMonth(charges: readonly Charge[], now: Date): number {
   const month = monthOf(now);
   return charges
-    .filter((charge) => charge.submitted_at.startsWith(month))
+    .filter((charge) => !charge.round && charge.submitted_at.startsWith(month))
     .reduce((sum, charge) => sum + (charge.settled?.usd ?? charge.reserved_usd), 0);
 }

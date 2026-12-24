@@ -73,6 +73,24 @@ async function finish(work: { advance(): Promise<boolean> }): Promise<void> {
   }
 }
 
+function listedBy(source: string, data: Dataset, problem: number): Dataset['positions'][number] {
+  const statement = data.statements.find((row) => row.problem_id === `P${problem}`);
+  return {
+    id: `v_${problem}`,
+    statement_id: statement?.id ?? '',
+    source_id: source,
+    value: 'open',
+    original_word: 'Open',
+    said_by: null,
+    source_url: 'https://example.org/1',
+    asserted_at: null,
+    observed_at: NOW.toISOString(),
+    source_record_version_id: null,
+    derived_from_position: null,
+    match_rule: 'A9',
+  };
+}
+
 describe('QuestionWriter', () => {
   it('writes, checks and stores one question, then has nothing left to do', async () => {
     const { data, state, model, writer } = setup({});
@@ -195,24 +213,38 @@ describe('QuestionWriter', () => {
     expect(data.questions).toHaveLength(1);
   });
 
-  it('leaves out a problem that has a page because a list asked for one', async () => {
+  it('leaves out a problem that a list brought, until its cost is approved', () => {
     const data = sampleData(2);
-    data.positions.push({
-      id: 'v_1',
-      statement_id: data.statements[0]?.id ?? '',
-      source_id: 'a-list',
-      value: 'open',
-      original_word: 'Open',
-      said_by: null,
-      source_url: 'https://example.org/1',
-      asserted_at: null,
-      observed_at: '2026-12-24T00:00:00.000Z',
-      source_record_version_id: null,
-      derived_from_position: null,
-      match_rule: 'A9',
-    });
+    data.positions.push(listedBy('a-list', data, 1));
     const { writer } = setup({ data });
     expect(writer.candidates().map((each) => each.problem_id)).toEqual(['P2']);
+  });
+
+  it('pays for the problems of approved lists from their own round', async () => {
+    const data = sampleData(3);
+    data.positions.push(listedBy('qiqcop', data, 1), listedBy('topp', data, 2));
+    const { state, writer } = setup({ data });
+    await finish(writer);
+    expect(data.questions.map((row) => row.problem_id).sort()).toEqual(['P1', 'P2', 'P3']);
+    const inRound = state.batches.filter((batch) => batch.round === 'lists');
+    expect(inRound.length).toBeGreaterThan(0);
+    expect(spentInMonth(inRound, NOW)).toBe(0);
+  });
+
+  it('stops when the round is spent, and goes on with other problems', async () => {
+    const at = NOW.toISOString();
+    const spent = {
+      id: 'batch_old',
+      submitted_at: at,
+      reserved_usd: 12,
+      settled: { usd: 12, input_tokens: 1, output_tokens: 1, at },
+      round: 'lists' as const,
+    };
+    const data = sampleData(3);
+    data.positions.push(listedBy('qiqcop', data, 1));
+    const { writer } = setup({ data, state: { ...emptyQuestionState(), batches: [spent] } });
+    await finish(writer);
+    expect(data.questions.map((row) => row.problem_id).sort()).toEqual(['P2', 'P3']);
   });
 
   it('leaves out a field until its cost is approved, also when a problem is in two', async () => {
