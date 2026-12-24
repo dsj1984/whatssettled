@@ -169,6 +169,20 @@ describe('QuestionWriter', () => {
     expect(second.recheck()).toBe(0);
   });
 
+  it('says whether a leading negation records an answer or is claimed', async () => {
+    const data = sampleData();
+    for (const row of data.statement_versions) row.context_json.negated = true;
+    expect(await setup({ data }).writer.describe('P1')).toContain(
+      'part of what the problem claims',
+    );
+    data.positions.push({
+      statement_id: 'S11',
+      value: 'disproved',
+    } as Dataset['positions'][number]);
+    const text = await setup({ data }).writer.describe('P1');
+    expect(text.split('only records an answer')).toHaveLength(2);
+  });
+
   it('uses the words of a source when there is no formal wording', async () => {
     const data = sampleData();
     for (const row of data.statement_versions) {

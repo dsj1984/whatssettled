@@ -24,9 +24,9 @@ or about what they share.
   "disproved" next to your line, so a question the other way round tells readers
   the opposite of the truth. If the statement says that something never ends, ask
   whether it goes on forever, not whether it ever stops. If it says that a number
-  is irrational, ask whether it is impossible to write as a fraction. One
-  exception: a "not" (`¬`) in front of the whole statement only records an
-  answer. Leave it out, and ask about what follows it.
+  is irrational, ask whether it is impossible to write as a fraction. Where a note
+  says that the `¬` in front only records an answer, leave the `¬` out, and ask
+  about what follows it.
 - Ask it openly, so that both yes and no could be the answer, even if the
   statement says which one it is. If the statement asks for a number or a
   formula, ask for that.
