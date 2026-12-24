@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { lintDraft } from './lint.ts';
+import { lintDraft, lintQuestion } from './lint.ts';
 import type { Draft } from './schema.ts';
 import { goodDraft } from './testing.ts';
 
@@ -104,5 +104,25 @@ describe('lintDraft', () => {
       'Establishing cohomological compatibility necessitates sophisticated representational machinery, fundamentally generalizing arithmetical correspondences. ';
     hard.what_is_asked = [{ text: text.repeat(7), cites: ['wikipedia'] }];
     expect(lint(hard).join()).toContain('reads at school grade');
+  });
+});
+
+describe('lintQuestion', () => {
+  const ofLength = (words: number) => `${'can '.repeat(words - 1)}it?`;
+
+  it('allows a few words over the 25 the prompt asks for', () => {
+    expect(lintQuestion(ofLength(30))).toEqual([]);
+  });
+
+  it('says how long a question is that runs further over', () => {
+    expect(lintQuestion(ofLength(31)).join()).toContain('question has 31 words');
+  });
+});
+
+describe('the one_line of an explanation', () => {
+  it('stays at 25 words', () => {
+    const draft = goodDraft();
+    const one_line = { ...draft.one_line, text: `${'can '.repeat(25)}it?` };
+    expect(lint({ ...draft, one_line }).join()).toContain('one_line has more than 25 words');
   });
 });

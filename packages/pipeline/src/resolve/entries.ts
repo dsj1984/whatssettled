@@ -14,11 +14,14 @@ export interface Entry {
   readonly curated: boolean;
 }
 
-/** The newest version of every record of the sources that have an adapter. */
-export function readEntries(
+/**
+ * Reads the newest version of one record, or null when its source has no adapter.
+ * All entries together take a lot of memory, so read them one by one where you can.
+ */
+export function entryReader(
   data: Pick<Dataset, 'source_records' | 'source_record_versions'>,
   adapters: readonly Adapter[],
-): Entry[] {
+): (row: Row<'source_records'>) => Entry | null {
   const adapterOf = new Map(adapters.map((adapter) => [adapter.manifest.id, adapter]));
   const newest = new Map<string, Row<'source_record_versions'>>();
   for (const version of data.source_record_versions) {
@@ -27,17 +30,17 @@ export function readEntries(
       newest.set(version.source_record_id, version);
     }
   }
-  return data.source_records.flatMap((row) => {
+  return (row) => {
     const adapter = adapterOf.get(row.source_id);
     const version = newest.get(row.id);
-    if (!adapter || !version) return [];
+    if (!adapter || !version) return null;
     const record = toStoredRecord(row, version);
     let facts: Facts;
     try {
       facts = emitFacts(adapter, record);
     } catch (cause) {
       // A record that left its source keeps the shape an older parser gave it.
-      if (row.gone_at !== null) return [];
+      if (row.gone_at !== null) return null;
       throw new Error(`${row.id} can not be read by the current adapter`, { cause });
     }
     if (facts.statements.length > 1 || facts.positions.length > 1) {
@@ -45,8 +48,17 @@ export function readEntries(
     }
     const gone = row.gone_at !== null;
     const curated = ['curated', 'prize_body'].includes(adapter.manifest.role);
-    return [{ id: row.id, sourceId: row.source_id, version, record, facts, gone, curated }];
-  });
+    return { id: row.id, sourceId: row.source_id, version, record, facts, gone, curated };
+  };
+}
+
+/** The newest version of every record of the sources that have an adapter. */
+export function readEntries(
+  data: Pick<Dataset, 'source_records' | 'source_record_versions'>,
+  adapters: readonly Adapter[],
+): Entry[] {
+  const read = entryReader(data, adapters);
+  return data.source_records.flatMap((row) => read(row) ?? []);
 }
 
 export function sameRef(entry: Entry, scheme: string): string | null {

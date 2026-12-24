@@ -1,13 +1,12 @@
+import { type Assets, readAsset, readFromPack } from '../packs/read.ts';
 import type { ProblemOut } from './contract.ts';
-import { problemFile, refKey, refShard } from './refs.ts';
-import {
-  API_FILES,
-  type ListFiles,
-  type Meta,
-  type ProblemFile,
-  type RefFile,
-  type Target,
-} from './stored.ts';
+import { bitsFile, ROWS_PER_FILE, rowsFile, select } from './lists.ts';
+import type { PageRequest } from './pages.ts';
+import { refKey } from './refs.ts';
+import { API_FILES, type LongLists, type Meta, type ShortLists, type Target } from './stored.ts';
+
+/** What a request filters a list by. A null filter was not given. */
+export type Filters = Readonly<Record<string, string | null>>;
 
 /** Where answers come from. A database would replace this and nothing else. See ADR 0005. */
 export interface Repository {
@@ -15,11 +14,13 @@ export interface Repository {
   /** Everything a canonical identifier could stand for. */
   targets(canonical: string): Promise<Target[]>;
   problem(id: string): Promise<ProblemOut>;
-  list<K extends keyof ListFiles>(name: K): Promise<ListFiles[K]>;
-}
-
-export interface Assets {
-  fetch: typeof fetch;
+  list<K extends keyof ShortLists>(name: K): Promise<ShortLists[K]>;
+  /** One page of a long list, which can hold fewer entries than asked for. */
+  page<K extends keyof LongLists>(
+    name: K,
+    filters: Filters,
+    request: PageRequest,
+  ): Promise<{ items: LongLists[K][]; total: number; next_cursor: string | null }>;
 }
 
 /** Identifiers decide first, then the same in another case, and names only after both. */
@@ -42,10 +43,12 @@ export class AssetRepository implements Repository {
   }
 
   async #read<T>(name: string): Promise<T> {
-    // The host is ignored: only the path selects a file.
-    const response = await this.#assets.fetch(new URL(`${API_FILES}/${name}`, 'https://assets'));
-    if (!response.ok) throw new Error(`The API file ${name} is missing: ${response.status}`);
-    return (await response.json()) as T;
+    return (await readAsset(this.#assets, `${API_FILES}/${name}`)).json() as Promise<T>;
+  }
+
+  async #fromPack<T>(name: keyof Meta['packs'], key: string): Promise<T | null> {
+    const { packs } = await this.meta();
+    return readFromPack<T>(this.#assets, `${API_FILES}/${name}`, packs[name], key);
   }
 
   #keep<T>(name: string): Promise<T> {
@@ -63,8 +66,34 @@ export class AssetRepository implements Repository {
     return this.#keep('meta.json');
   }
 
-  list<K extends keyof ListFiles>(name: K): Promise<ListFiles[K]> {
+  list<K extends keyof ShortLists>(name: K): Promise<ShortLists[K]> {
     return this.#keep(`${name}.json`);
+  }
+
+  async page<K extends keyof LongLists>(name: K, filters: Filters, request: PageRequest) {
+    const list = (await this.meta()).lists[name];
+    const given = Object.entries(filters).flatMap(([filter, value]) =>
+      value === null ? [] : [bitsFile(name, filter, list.filters[filter]?.indexOf(value) ?? -1)],
+    );
+    const bits = await Promise.all(
+      given.map(async (file) => {
+        const response = await readAsset(this.#assets, `${API_FILES}/${file}`);
+        return new Uint8Array(await response.arrayBuffer());
+      }),
+    );
+    const { rows, total, next } = select(list, bits, request.start, request.limit);
+    const files = [...new Set(rows.map((row) => Math.floor(row / ROWS_PER_FILE)))];
+    const read = new Map(
+      await Promise.all(
+        files.map(
+          async (file) => [file, await this.#read<LongLists[K][]>(rowsFile(name, file))] as const,
+        ),
+      ),
+    );
+    const items = rows.flatMap(
+      (row) => read.get(Math.floor(row / ROWS_PER_FILE))?.[row % ROWS_PER_FILE] ?? [],
+    );
+    return { items, total, next_cursor: request.cursorAt(next) };
   }
 
   async targets(canonical: string): Promise<Target[]> {
@@ -78,14 +107,11 @@ export class AssetRepository implements Repository {
   }
 
   async #lookUp(canonical: string): Promise<Target[]> {
-    const key = refKey(canonical);
-    const file = await this.#read<RefFile>(`refs/${refShard(key)}.json`);
-    return pick(Object.hasOwn(file, key) ? (file[key] ?? []) : [], canonical);
+    return pick((await this.#fromPack<Target[]>('refs', refKey(canonical))) ?? [], canonical);
   }
 
   async problem(id: string): Promise<ProblemOut> {
-    const file = await this.#read<ProblemFile>(`problems/${problemFile(id)}.json`);
-    const problem = Object.hasOwn(file, id) ? file[id] : undefined;
+    const problem = await this.#fromPack<ProblemOut>('problems', id);
     if (!problem) throw new Error(`${id} is in the index and not in its file`);
     return problem;
   }

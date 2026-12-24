@@ -18,3 +18,4 @@ Each record is short: context, options, decision, consequences. The owner approv
 | [0012](0012-adapter-platform.md) | One adapter kit. New sources are a manifest and two functions, and start in shadow |
 | [0013](0013-beyond-mathematics.md) | One model for all fields, with its own words and rules for each tier |
 | [0014](0014-catalog-files.md) | Search and filters read index files in the browser. Replaces 0009 for people |
+| [0015](0015-pages-on-demand.md) | Most problem pages render on demand, from data in packs. Changes 0002 and 0005 |

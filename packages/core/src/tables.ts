@@ -113,9 +113,9 @@ export const TABLES = {
     schema: records.statementStatus,
     key: ['statement_id'],
     kind: 'derived',
-    partition: 'single',
+    partition: 'hash',
   },
-  changes: { schema: records.change, key: ['id'], kind: 'derived', partition: 'single' },
+  changes: { schema: records.change, key: ['id'], kind: 'derived', partition: 'hash' },
 } as const satisfies Record<string, TableDefinition>;
 
 export type TableName = keyof typeof TABLES;

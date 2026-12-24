@@ -1,11 +1,4 @@
-import type {
-  ChangeItem,
-  DiscrepancyItem,
-  Position,
-  ProblemItem,
-  ProblemOut,
-  SourceItem,
-} from './contract.ts';
+import type { ChangeItem, DiscrepancyItem, Position, ProblemItem, SourceItem } from './contract.ts';
 
 // The files that the build writes and the Worker reads. They are not public API
 // and can change with any deploy, because both sides are deployed together.
@@ -13,14 +6,19 @@ import type {
 /** Below the site root. */
 export const API_FILES = '/data/api';
 
+/** A list that is cut into files, and the values its filters know. See lists.ts. */
+export interface ListMeta {
+  total: number;
+  filters: Readonly<Record<string, readonly string[]>>;
+}
+
 export interface Meta {
   /** Changes when any answer does. */
   build: string;
   data_as_of: string;
-  /** Every field ID, to tell a wrong filter from one that finds nothing. */
-  fields: string[];
-  sources: string[];
-  discrepancy_types: string[];
+  /** How many packs hold the problems, and the identifiers. See packs.ts. */
+  packs: { problems: number; refs: number };
+  lists: { problems: ListMeta; discrepancies: ListMeta };
 }
 
 /** An entry that is not matched to any statement. */
@@ -46,11 +44,13 @@ export interface Target {
   entry?: UnmatchedEntry;
 }
 
-export type RefFile = Record<string, Target[]>;
-export type ProblemFile = Record<string, ProblemOut>;
-export interface ListFiles {
-  problems: ProblemItem[];
-  discrepancies: DiscrepancyItem[];
+/** Lists that are cut into files. */
+export interface LongLists {
+  problems: ProblemItem;
+  discrepancies: DiscrepancyItem;
+}
+/** Lists in one file each. */
+export interface ShortLists {
   changes: ChangeItem[];
   sources: SourceItem[];
 }

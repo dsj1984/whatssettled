@@ -4,6 +4,7 @@ import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.t
 import type { FieldCount, Row } from '../explore/view.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import { authorsOf, buildFinding } from './finding.ts';
+import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
 import { STATUS_GROUPS, statusOfRule, WITH_GROUPS, type WithSlug } from './status-groups.ts';
@@ -55,24 +56,17 @@ export function buildRow(index: SiteIndex, problem: Problem): Row {
 /** Numbers inside a title count as numbers, so 9 comes before 10. */
 const byTitle = new Intl.Collator('en', { numeric: true });
 
-const activeByIndex = new WeakMap<SiteIndex, Problem[]>();
-
 /** The order "Suggested": featured problems, then explained ones, then those with a question, then by title. */
-export function activeProblems(index: SiteIndex): Problem[] {
-  let active = activeByIndex.get(index);
-  if (!active) {
-    const rank = (p: Problem) =>
-      p.featured_rank ??
-      Number.MAX_SAFE_INTEGER - (explanationOf(index, p.id) ? 2 : questionOf(index, p.id) ? 1 : 0);
-    active = index.data.problems
-      .filter((p) => p.lifecycle === 'active')
-      .map((problem) => ({ problem, rank: rank(problem) }))
-      .sort((a, b) => a.rank - b.rank || byTitle.compare(a.problem.title, b.problem.title))
-      .map(({ problem }) => problem);
-    activeByIndex.set(index, active);
-  }
-  return active;
-}
+export const activeProblems = perIndex((index): Problem[] => {
+  const rank = (p: Problem) =>
+    p.featured_rank ??
+    Number.MAX_SAFE_INTEGER - (explanationOf(index, p.id) ? 2 : questionOf(index, p.id) ? 1 : 0);
+  return index.data.problems
+    .filter((p) => p.lifecycle === 'active')
+    .map((problem) => ({ problem, rank: rank(problem) }))
+    .sort((a, b) => a.rank - b.rank || byTitle.compare(a.problem.title, b.problem.title))
+    .map(({ problem }) => problem);
+});
 
 export interface BrowseGroup {
   /** Path below /browse, such as "field/mathematics/number-theory". */
@@ -96,7 +90,7 @@ export function fieldsWithParents(index: SiteIndex, problem: Problem): Set<strin
 }
 
 /** Fields with at least one problem, largest first. A field includes the ones below it. */
-export function fieldGroups(index: SiteIndex): BrowseGroup[] {
+export const fieldGroups = perIndex((index): BrowseGroup[] => {
   const problems = new Map<string, Problem[]>();
   for (const problem of activeProblems(index)) {
     for (const id of fieldsWithParents(index, problem)) {
@@ -114,17 +108,17 @@ export function fieldGroups(index: SiteIndex): BrowseGroup[] {
       problems: list,
     }))
     .toSorted((a, b) => b.problems.length - a.problems.length || a.name.localeCompare(b.name));
-}
+});
 
-export function fieldCounts(index: SiteIndex): FieldCount[] {
+export const fieldCounts = perIndex((index): FieldCount[] => {
   return fieldGroups(index).map(({ filter, name, problems }) => {
     const id = filter.field ?? '';
     return { id, name, parent: must(index.fields, id).parent_id, count: problems.length };
   });
-}
+});
 
 /** Every group is kept, even an empty one, because its page explains what the words mean. */
-export function statusGroups(index: SiteIndex): BrowseGroup[] {
+export const statusGroups = perIndex((index): BrowseGroup[] => {
   const problems = activeProblems(index).map((problem) => ({
     problem,
     statuses: statusesOf(index, problem),
@@ -136,7 +130,7 @@ export function statusGroups(index: SiteIndex): BrowseGroup[] {
     filter: { status: group.slug },
     problems: problems.filter(({ statuses }) => statuses.includes(i)).map((p) => p.problem),
   }));
-}
+});
 
 function having(index: SiteIndex, problem: Problem, slug: WithSlug): boolean {
   if (slug === 'a-disagreement') return isDisputedBySources(index, problem);
@@ -145,7 +139,7 @@ function having(index: SiteIndex, problem: Problem, slug: WithSlug): boolean {
   return statements.some((s) => index.prizesByStatement.has(s.id));
 }
 
-export function withGroups(index: SiteIndex): BrowseGroup[] {
+export const withGroups = perIndex((index): BrowseGroup[] => {
   return WITH_GROUPS.map(({ slug, name, note }) => ({
     path: `with/${slug}`,
     name,
@@ -153,7 +147,7 @@ export function withGroups(index: SiteIndex): BrowseGroup[] {
     filter: { with: [slug] },
     problems: activeProblems(index).filter((p) => having(index, p, slug)),
   }));
-}
+});
 
 /** Everything a reader might search or filter by, in the order "Suggested". */
 export function catalogEntries(

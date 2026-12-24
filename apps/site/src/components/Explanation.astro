@@ -4,10 +4,11 @@ import Inline from './Inline.astro';
 
 interface Props {
   body: ExplanationBody;
-  citations: ReadonlyMap<string, Citation>;
+  citations: readonly Citation[];
   label: string;
 }
-const { body, citations, label } = Astro.props;
+const { body, label } = Astro.props;
+const citations = new Map(Astro.props.citations.map((citation) => [citation.id, citation]));
 type Cited = ExplanationBody['one_line'];
 
 const USE = {

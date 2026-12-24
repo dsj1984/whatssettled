@@ -12,6 +12,7 @@ Newest first. The owner approved the design on 2026-12-23.
 
 | ADR | Decision | Status | Date |
 | --- | --- | --- | --- |
+| [0015](design/decisions/0015-pages-on-demand.md) | Most problem pages render on demand, from data in packs | Accepted | 2026-12-24 |
 | [0014](design/decisions/0014-catalog-files.md) | Search and filters read index files in the browser | Accepted | 2026-12-24 |
 | [0013](design/decisions/0013-beyond-mathematics.md) | One model for all fields, with its own words and rules for each tier | Accepted | 2026-12-23 |
 | [0012](design/decisions/0012-adapter-platform.md) | One adapter kit. New sources are a manifest and two functions, and start in shadow | Accepted | 2026-12-23 |

@@ -31,7 +31,7 @@ export interface CatalogEntry {
 
 /** A file of words above this many characters is split by the third letter. */
 const LARGE_WORD_FILE = 200_000;
-const NAMES_PER_FILE = 500;
+const NAMES_PER_FILE = 2000;
 const DAY_MS = 86_400_000;
 
 function buildWords(entries: readonly CatalogEntry[]): Map<string, [number[], number[]]> {

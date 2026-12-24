@@ -105,6 +105,7 @@ export interface OverviewRow {
   text: Rich;
 }
 
+/** Saved as JSON for the Worker to render, so it holds no Map, Set or Date. */
 export interface ProblemPage {
   id: string;
   path: string;
@@ -126,7 +127,7 @@ export interface ProblemPage {
   explanation: {
     label: string;
     body: ExplanationBody;
-    citations: ReadonlyMap<string, Citation>;
+    citations: readonly Citation[];
   } | null;
   statements: StatementDetail[];
   /** Found by a computer and checked by nobody. */
@@ -136,7 +137,6 @@ export interface ProblemPage {
   unreachable: string[];
   mergedFrom: string[];
   credits: string;
-  asOf: string;
 }
 
 const EVIDENCE_WORDS: Record<string, string> = {
@@ -519,7 +519,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       ? {
           label: explanationLabel(index, explanation),
           body: explanation.body_json,
-          citations: new Map(explanation.citations_json.map((c) => [c.id, c])),
+          citations: explanation.citations_json,
         }
       : null,
     statements: details,
@@ -529,6 +529,5 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     unreachable: unreachableSources(index, statements),
     mergedFrom: (index.mergedInto.get(problem.id) ?? []).map((p) => p.id),
     credits: joinList([...credits]),
-    asOf: index.asOf,
   };
 }

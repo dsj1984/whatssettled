@@ -1,5 +1,4 @@
 import { refFromUrl } from '@whatssettled/adapter-kit/refs';
-import { sha256Hex } from '@whatssettled/core/hash';
 import { normalizeAlias } from '@whatssettled/core/text';
 
 // How an identifier is written down before it is looked up. The build and the
@@ -62,15 +61,4 @@ export function canonicalRef(input: string): string {
 /** What entries are grouped by. Looser than an identifier, so a match is checked again. */
 export function refKey(canonical: string): string {
   return normalizeAlias(canonical) || canonical.toLowerCase();
-}
-
-/** 256 files, by the first byte of the key's SHA-256. */
-export function refShard(key: string): string {
-  return sha256Hex(key).slice(0, 2);
-}
-
-const PROBLEMS_PER_FILE = 20;
-
-export function problemFile(problemId: string): number {
-  return Math.floor((Number(problemId.slice(1)) - 1) / PROBLEMS_PER_FILE);
 }
