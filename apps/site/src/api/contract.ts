@@ -71,6 +71,10 @@ const nullableByDimension = <T extends z.ZodType>(cell: T) =>
     >,
   );
 
+const caution = text
+  .nullable()
+  .describe('Set for anything about medicine or health. Show it above what you take from here');
+
 const claimState = z.enum(['live', 'withdrawn', 'refuted', 'superseded']);
 const level = z
   .int()
@@ -168,6 +172,7 @@ export const status = z.strictObject({
     .describe('How the sources disagree about any of the statements you asked about'),
   other_statements: z.array(statementLink).describe('The rest of the problem'),
   advice: z.enum(Object.values(ADVICE)),
+  caution,
   url,
   ...stamp,
 });
@@ -252,6 +257,7 @@ const problemLink = z.strictObject({ id: problemId, title: text, url });
 export const problemItem = problemLink.extend({
   fields: z.array(text),
   tier: z.enum(TIERS),
+  caution,
   headlines: z
     .array(z.strictObject({ statement: statementId, label: text, ...headline.shape }))
     .describe('One for each main statement'),

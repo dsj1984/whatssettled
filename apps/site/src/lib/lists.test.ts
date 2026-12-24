@@ -49,9 +49,11 @@ describe('browse groups', () => {
   it('count a problem in every field above its own', () => {
     const [all, first] = fieldGroups(states);
     expect(all).toMatchObject({ name: 'Mathematics' });
-    const findings = fieldGroups(states).find(({ name }) => name === 'Psychology');
-    const both = [...(all?.problems ?? []), ...(findings?.problems ?? [])];
-    expect(new Set(both)).toEqual(new Set(activeProblems(states)));
+    const others = fieldGroups(states).filter(({ name }) =>
+      ['Psychology', 'Medicine'].includes(name),
+    );
+    const every = [all, ...others].flatMap((group) => group?.problems ?? []);
+    expect(new Set(every)).toEqual(new Set(activeProblems(states)));
     expect(first?.name).toBe('Number theory');
   });
 });

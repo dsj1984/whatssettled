@@ -173,3 +173,13 @@ test('a finding says that no researcher has checked its page', async ({ page }) 
   await expect(page.getByText('No researcher of this field has checked this page')).toBeVisible();
   await expect(page.getByRole('row', { name: /Did not find it/ })).toBeVisible();
 });
+
+test('a page about medicine says first that it is not medical advice', async ({ page }) => {
+  await page.goto(PAGES.medical);
+  const caution = page.getByText('This is not medical advice');
+  await expect(caution).toBeVisible();
+  const title = page.getByRole('heading', { level: 1 });
+  const top = async (each: typeof title) => (await each.boundingBox())?.y ?? Number.NaN;
+  expect(await top(caution)).toBeLessThan(await top(title));
+  await expect(page.getByText('Does this treatment work?')).toHaveCount(0);
+});

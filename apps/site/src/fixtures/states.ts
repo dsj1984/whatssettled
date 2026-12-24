@@ -399,6 +399,7 @@ export function buildStates(): Dataset {
 function addFindings(b: DatasetBuilder): void {
   b.field('psychology', 'Psychology', null, null, 'empirical');
   b.field('psychology/social-psychology', 'Social psychology', null, 'psychology', 'empirical');
+  b.field('medicine', 'Medicine', null, null, 'empirical', 'fields/27');
   const study = (by: string, result: Repeat['result'], more: Partial<Repeat> = {}): Repeat => ({
     repeat: 'replicated',
     by,
@@ -408,7 +409,7 @@ function addFindings(b: DatasetBuilder): void {
     ...more,
   });
   const same = { repeat: 'reproduced' } as const;
-  const findings: { name: string; repeats: Repeat[]; checks?: Check[] }[] = [
+  const findings: { name: string; repeats: Repeat[]; checks?: Check[]; field?: string }[] = [
     {
       name: 'taken back by its publisher',
       repeats: [study('Lee (2021)', 'failed')],
@@ -434,15 +435,20 @@ function addFindings(b: DatasetBuilder): void {
       name: 'without a clear result',
       repeats: [study('Weber (2021)', null, { shares_authors: null })],
     },
+    {
+      name: 'about health',
+      repeats: [study('Mori (2021)', 'failed')],
+      field: 'medicine',
+    },
   ];
-  findings.forEach(({ name, repeats, checks = [] }, i) => {
+  findings.forEach(({ name, repeats, checks = [], field = 'psychology/social-psychology' }, i) => {
     const number = 940 + i;
     const author = `Example et al. (${2000 + i})`;
     b.actor(`study-${number}`, author, 'team');
     b.problem({
       id: `P${number}`,
       title: `Example: a finding ${name}`,
-      fields: ['psychology/social-psychology'],
+      fields: [field],
       aliases: [[author, 'name']],
       statements: [
         { id: `S${number}`, label: 'The finding', finding: `People do something ${name}.` },
@@ -462,5 +468,16 @@ function addFindings(b: DatasetBuilder): void {
       })),
       checks,
     });
+  });
+  // Nothing writes one for medicine. If something ever does, it must not show.
+  b.data.questions.push({
+    problem_id: 'P949',
+    language: 'en',
+    text: 'Does this treatment work?',
+    based_on_json: ['S949.v1'],
+    state: 'ai_checked',
+    model: 'claude-opus-5-6',
+    prompt_version: 'sample',
+    created_at: '2026-12-23T05:17:00Z',
   });
 }
