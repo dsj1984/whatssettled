@@ -342,6 +342,10 @@ describe('ingest', () => {
       });
     expect((await at(0))[0]?.outcome).toBe('ok');
     expect((await at(12))[0]?.outcome).toBe('not-due');
+    // What the manifest says is saved without waiting for the next check.
+    const weekly = { ...daily, manifest: { ...daily.manifest, cadence: 'weekly' as const } };
+    expect((await at(13, weekly))[0]?.outcome).toBe('not-due');
+    expect(await store.read('sources')).toMatchObject([{ cadence: 'weekly', state: 'live' }]);
     // A new parser does not wait, and does not ask twice either.
     const fixed = { ...daily, parserVersion: '2' };
     expect((await at(1, fixed))[0]?.outcome).toBe('unchanged');

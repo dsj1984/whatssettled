@@ -166,6 +166,7 @@ export class World {
         stale_after_h: 48,
         adapter_kind: 'git',
         mode: 'sweep',
+        cadence: 'daily',
         state: state as 'live',
       });
     }

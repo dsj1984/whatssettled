@@ -38,8 +38,8 @@ owner. Each cause has one issue, and it closes by itself when the cause is gone.
 A failed workflow is also emailed by GitHub. Errors in the Worker are in the
 Cloudflare dashboard, on the Worker's **Observability** tab.
 
-Readers see the state too: `/sources` says when each source was last read, and every
-page shows a notice if the data is more than 48 hours old.
+Readers see the state too: `/sources` shows the health, the last good check and the
+schedule of each source, and every page shows a notice if the data is more than 48 hours old.
 
 ## Cost
 

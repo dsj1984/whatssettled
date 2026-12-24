@@ -16,6 +16,7 @@ export function buildStates(): Dataset {
     kind: 'registry',
     state: 'degraded',
   });
+  b.run('example-registry', 'held');
   b.actor('example-lab', 'Example Lab', 'organization');
   b.actor('other-lab', 'Other Lab', 'organization');
   b.actor('example-expert', 'Ada Example', 'person');

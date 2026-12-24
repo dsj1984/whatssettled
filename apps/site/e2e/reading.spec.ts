@@ -225,3 +225,21 @@ test('a page about medicine says first that it is not medical advice', async ({ 
   expect(await top(caution)).toBeLessThan(await top(title));
   await expect(page.getByText('Does this treatment work?')).toHaveCount(0);
 });
+
+test('the sources page says what is wrong, and notices when the runs have stopped', async ({
+  page,
+}) => {
+  // The time of the sample data, so that only the source with a held run is in trouble.
+  await page.clock.setFixedTime(new Date('2026-12-23T21:00:00Z'));
+  await page.goto(PAGES.sources);
+  const summary = page.locator('#summary');
+  const row = page.getByRole('row', { name: /Example Registry/ });
+  await expect(summary).toHaveText(/^(\d+) of (?!\1 )\d+ sources are up to date$/);
+  await expect(row).toContainText('New data on hold');
+  await expect(page.getByRole('listitem').filter({ hasText: 'Example Registry.' })).toBeVisible();
+
+  await page.clock.setFixedTime(new Date('2028-01-01T00:00:00Z'));
+  await page.reload();
+  await expect(summary).toHaveText(/^0 of \d+ sources are up to date$/);
+  await expect(row).toContainText('Behind schedule');
+});

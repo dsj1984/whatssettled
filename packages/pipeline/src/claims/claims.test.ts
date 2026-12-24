@@ -197,6 +197,7 @@ class World {
         stale_after_h: 48,
         adapter_kind: manifest.kind,
         mode: manifest.mode,
+        cadence: manifest.cadence,
         state: 'live' as const,
       })),
     );
