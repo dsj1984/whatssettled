@@ -998,12 +998,14 @@ Base: `https://whatssettled.com/api/v1`. JSON only, CORS open, no key.
 The example shows real facts from the [audit](data-source-audit.md#seed-cases). The IDs are illustrative, and some fields are left out. `/api/v1/openapi.json` has all of them.
 
 - **One statement or several.** A name, a number or a problem ID can cover statements with different status, such as the weak and the strong form of BSD. `match.scope` then says `problem`. If their headlines differ, `headline` is null and the caller has to read `other_statements`. One headline for all of them would be wrong about some.
+- **Every claim.** `vector` is about the claim with the strongest evidence. `claims` lists all of them for the statements asked about, with who made them, the checks, partial reviews and known limits. Without it, a caller would credit one claimant and miss the rest.
+- **No false agreement.** When `headline` is null, `positions` is null too and each entry of `other_statements` has its own. `discrepancies` then covers all statements asked about. An empty list would read as "the sources agree".
 - **Several problems.** If an identifier can mean more than one problem, the reply is 409 with `candidates`. It never picks one.
 - **Case and punctuation.** Names ignore both. Lean names and source entries have to match in full, because `foo` and `foo'` are different theorems.
 
 - **Not found** returns 404 with `"advice": "Not in this index. That is not evidence that the problem is open."`
 - **A record we hold but have not matched** returns 200 with `match.statement: null` and the source's own position.
-- **Advice** is one of a few fixed sentences, chosen by headline rule. It never says "safe to work on".
+- **Advice** is one of a few fixed sentences, chosen by headline rule. Statements with the same rule get its sentence even if a detail of their headlines differs. It never says "safe to work on".
 - **Versioning.** Additive changes only within `v1`. A breaking change becomes `v2`, and `v1` runs for 12 more months.
 - **Pagination.** An opaque `cursor`, 50 per page, 200 at most. The cursor holds the build ID. If data has moved on, the reply is 409 and the client restarts.
 - **Errors** use RFC 9457 problem details.

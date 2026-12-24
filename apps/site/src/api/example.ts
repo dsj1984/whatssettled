@@ -16,6 +16,19 @@ export const statusExample = {
     machine_checked: { value: 'passed', actors: ['some-person'], by_claimant_only: false },
     human_reviewed: null,
   },
+  claims: [
+    {
+      claim: 'C5',
+      actors: [{ name: 'Some Lab', role: 'claimant' }],
+      statements: [{ statement: 'S21', effect: 'proves' }],
+      state: 'live',
+      level: 4,
+      disputed: false,
+      not_shown: null,
+      checks: [{ dimension: 'machine_checked', value: 'passed', actor_name: 'Some Person' }],
+      reviews: [],
+    },
+  ],
   positions: [
     { source: 'formal-conjectures', value: 'open', independent: true },
     { source: 'left-to-solve', value: 'open', independent: false },

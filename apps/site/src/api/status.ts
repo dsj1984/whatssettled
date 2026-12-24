@@ -1,5 +1,5 @@
 import { ADVICE, adviceFor } from './advice.ts';
-import type { ProblemOut, StatementOut, Status } from './contract.ts';
+import type { ClaimOut, ProblemOut, StatementOut, Status } from './contract.ts';
 import type { Target, UnmatchedEntry } from './stored.ts';
 
 type Unstamped = Omit<Status, 'data_as_of' | 'license'>;
@@ -32,6 +32,57 @@ function vectorOf(statement: StatementOut): Status['vector'] {
   return Object.fromEntries(cells) as Status['vector'];
 }
 
+/** Claims about any of the statements, the strongest first. */
+function claimsOn(problem: ProblemOut, statements: readonly StatementOut[]): Status['claims'] {
+  const ids = new Set(statements.map(({ id }) => id));
+  const coversOne = (claim: ClaimOut) =>
+    claim.statements.some(({ statement, effect }) => ids.has(statement) && effect !== 'partial');
+  return problem.claims
+    .filter((claim) => claim.statements.some(({ statement }) => ids.has(statement)))
+    .toSorted(
+      (a, b) =>
+        Number(b.state === 'live') - Number(a.state === 'live') ||
+        Number(coversOne(b)) - Number(coversOne(a)) ||
+        b.level - a.level ||
+        (a.claimed_at ?? '').localeCompare(b.claimed_at ?? ''),
+    )
+    .map((claim) => ({
+      claim: claim.id,
+      title: claim.title,
+      statements: claim.statements
+        .filter(({ statement }) => ids.has(statement))
+        .map(({ statement, effect }) => ({ statement, effect })),
+      actors: claim.actors.map(({ name, role }) => ({ name, role })),
+      state: claim.state,
+      level: claim.level,
+      disputed: claim.disputed,
+      not_shown: claim.not_shown,
+      checks: claim.assertions
+        .filter(({ dimension }) => dimension !== 'claimed')
+        .map(({ dimension, value, actor_name }) => ({ dimension, value, actor_name })),
+      reviews: claim.reviews.map(({ reviewer_name, scope }) => ({ reviewer_name, scope })),
+      source_url: claim.source_url,
+    }));
+}
+
+function linkTo(statement: StatementOut): Status['other_statements'][number] {
+  const { id, role, label, headline, discrepancies, url } = statement;
+  return {
+    statement: id,
+    role,
+    label,
+    lean_names: [...new Set(statement.versions.flatMap(({ lean_name }) => lean_name ?? []))],
+    headline,
+    positions: statement.positions.map(({ source, value, independent }) => ({
+      source,
+      value,
+      independent,
+    })),
+    discrepancies,
+    url,
+  };
+}
+
 /** The answer when every target belongs to one problem. */
 export function matchedStatus(
   ref: string,
@@ -50,6 +101,7 @@ export function matchedStatus(
   // One headline for several statements would be wrong about some of them.
   const agrees = meant.every(({ headline }) => headline.text === first.headline.text);
   const statement = agrees ? first : null;
+  const sameRule = meant.every(({ headline }) => headline.rule === first.headline.rule);
   const target = targets.find((each) => each.statement === first.id) ?? targets[0];
   const isExact =
     ordered.length === 1 ||
@@ -70,12 +122,12 @@ export function matchedStatus(
     },
     headline: statement?.headline ?? null,
     vector: statement ? vectorOf(statement) : null,
-    positions: statement?.positions ?? [],
-    discrepancies: statement?.discrepancies ?? [],
-    other_statements: ordered
-      .filter((each) => each !== statement)
-      .map(({ id, role, label, headline, url }) => ({ statement: id, role, label, headline, url })),
-    advice: statement ? adviceFor(statement.headline.rule) : ADVICE.mixed,
+    claims: claimsOn(problem, meant),
+    positions: statement?.positions ?? null,
+    discrepancies: [...new Set(meant.flatMap(({ discrepancies }) => discrepancies))].sort(),
+    other_statements: ordered.filter((each) => each !== statement).map(linkTo),
+    // Headlines can differ in a detail, such as which source is behind, and need the same advice.
+    advice: sameRule ? adviceFor(first.headline.rule) : ADVICE.mixed,
     url: statement?.url ?? problem.url,
   };
 }
@@ -98,6 +150,7 @@ export function unmatchedStatus(ref: string, record: string, entry: UnmatchedEnt
     },
     headline: null,
     vector: null,
+    claims: [],
     positions: entry.position ? [entry.position] : [],
     discrepancies: [],
     other_statements: [],
