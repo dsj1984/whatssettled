@@ -2,7 +2,7 @@ import { type EvaluatedClaim, evaluateClaims } from './evaluate-claim.ts';
 import type { StatementVersion } from './records.ts';
 import type { Dataset } from './tables.ts';
 
-export type ClaimResult = 'proves' | 'disproves' | 'independent';
+export type ClaimResult = 'proves' | 'disproves' | 'independent' | 'reports';
 
 export interface StatementClaim extends EvaluatedClaim {
   readonly result: ClaimResult;
@@ -17,9 +17,10 @@ export interface ClaimsOnStatements {
   readonly partial: ReadonlySet<string>;
 }
 
-const RESULTS: readonly string[] = ['proves', 'disproves', 'independent'];
+const RESULTS: readonly string[] = ['proves', 'disproves', 'independent', 'reports'];
 
-function versionNumber(version: StatementVersion): number {
+/** Rows are not stored in this order, so whoever wants the newest wording has to compare. */
+export function versionNumber(version: Pick<StatementVersion, 'id'>): number {
   return Number(version.id.slice(version.id.indexOf('.v') + 2));
 }
 

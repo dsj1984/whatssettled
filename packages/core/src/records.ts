@@ -24,8 +24,8 @@ const sha256 = z.string().regex(/^[0-9a-f]{64}$/);
 const webUrl = z.url({ protocol: /^https?$/ });
 /** When we did something. Always known, always UTC. */
 const timestamp = z.iso.datetime();
-/** When a source says something happened. Often only a day. */
-const sourceDate = z.union([z.iso.date(), z.iso.datetime()]);
+/** When a source says something happened. Often only a day, and for a paper only a year. */
+const sourceDate = z.union([z.iso.date(), z.iso.datetime(), z.string().regex(/^\d{4}$/)]);
 
 export const SOURCE_STATES = [
   'candidate',
@@ -153,7 +153,7 @@ export const statementVersion = z.strictObject({
 export const actor = z.strictObject({
   id: slug,
   name: text,
-  kind: z.enum(['person', 'organization', 'ai_system', 'tool', 'site']),
+  kind: z.enum(['person', 'team', 'organization', 'ai_system', 'tool', 'site']),
   url: webUrl.nullable(),
   operator_id: slug.nullable(),
 });
@@ -425,7 +425,13 @@ export const vectorEntry = z.strictObject({
 /** The combined value to show, and everyone behind it. Null means no record. */
 export const vectorCell = z.strictObject({ value: text, entries: z.array(vectorEntry).min(1) });
 
-export const statusVector = z.record(z.enum(DIMENSION_NAMES), vectorCell.nullable());
+const NO_CELLS = Object.fromEntries(DIMENSION_NAMES.map((dimension) => [dimension, null]));
+
+/** A row saved before a dimension existed has no record of it. */
+export const statusVector = z.preprocess(
+  (cells) => (typeof cells === 'object' ? { ...NO_CELLS, ...cells } : cells),
+  z.record(z.enum(DIMENSION_NAMES), vectorCell.nullable()),
+);
 
 export const statementStatus = z.strictObject({
   statement_id: statementId,

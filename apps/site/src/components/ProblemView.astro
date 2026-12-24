@@ -7,6 +7,7 @@ import { formatDate, inlineToText } from '../lib/text.ts';
 import type { ProblemView } from '../problem-pages/stored.ts';
 import DifferNotes from './DifferNotes.astro';
 import Explanation from './Explanation.astro';
+import Finding from './Finding.astro';
 import FormalStatement from './FormalStatement.astro';
 import Inline from './Inline.astro';
 import Mark from './Mark.astro';
@@ -23,10 +24,13 @@ interface Props {
 // The Worker renders this too, and it has no database. Everything comes in through the props.
 const { info, view } = Astro.props;
 const { page, prizes, preview } = view;
+const { finding } = page;
 const several = page.statements.length > 1;
 const description = page.question
   ? inlineToText(page.question)
-  : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
+  : finding
+    ? `“${page.title}”, ${finding.paper.by}: ${finding.headline}`
+    : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
 /** More than this in one column would push the other answers off the first screen. */
 const MOST_ROWS = 4;
 const columns = [
@@ -57,7 +61,7 @@ const columns = [
     <p class="crumb">
       <a href="/browse">Browse</a>
       {page.fields.map((field) => <a href={`/browse/field/${field.id}`}>{field.name}</a>)}
-      <span>Problem {page.id}</span>
+      <span>{finding ? 'Finding' : 'Problem'} {page.id}</span>
       {
         prizes.map((prize) => (
           <a href={prize.url}>{prize.amount && `${prize.amount}, `}{prize.name}</a>
@@ -75,6 +79,8 @@ const columns = [
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
 
+    {finding && <Finding finding={finding} question={page.question} id={page.statements[0]?.id} />}
+    {!finding && (
     <div class="two" class:list={{ 'mt-4': !page.question }}>
       {
         columns.map(({ title, rows, empty }) => (
@@ -102,6 +108,7 @@ const columns = [
         ))
       }
     </div>
+    )}
 
     {
       page.unreachable.map((note) => (
@@ -112,7 +119,7 @@ const columns = [
     <div class="flex flex-col">
       {page.contested && <DifferNotes notes={page.differ} />}
       {
-        page.glance && (
+        page.glance && !finding && (
           <div class="glance">
             <h2>{page.glance.title}</h2>
             <ul class="marks">
@@ -133,7 +140,7 @@ const columns = [
     {
       page.explanation ? (
         <Explanation {...page.explanation} />
-      ) : (
+      ) : finding ? null : (
         <section>
           <h2>The exact statement</h2>
           <p>We have not written a plain-language explanation yet.</p>
@@ -148,6 +155,7 @@ const columns = [
     {page.papers.length > 0 && <NewPapers papers={page.papers} />}
 
     <section id="expert">
+      {!finding && <>
       <div class="head">
         <h2>{several ? 'Each part, in detail' : 'In detail'}</h2>
         <p id="all">
@@ -176,8 +184,9 @@ const columns = [
           )
         }
       </div>
+      </>}
       {
-        page.timeline.length > 0 && (
+        page.timeline.length > 0 && !finding && (
           <div class="stmt">
             <h3>Timeline</h3>
             <ol class="time">

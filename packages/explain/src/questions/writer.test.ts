@@ -158,6 +158,17 @@ describe('QuestionWriter', () => {
     expect(data.questions).toHaveLength(1);
   });
 
+  it('asks nothing about a finding known only by the title of its paper', async () => {
+    const data = sampleData();
+    for (const row of data.statement_versions) {
+      const context_json = { basis: 'title' };
+      Object.assign(row, { kind: 'natural', language: 'en', body: 'A title.', context_json });
+    }
+    const { model, writer } = setup({ data });
+    await finish(writer);
+    expect(model.batches).toHaveLength(0);
+  });
+
   it('asks nothing about a problem without a text we may read, or with an explanation', async () => {
     const silent = sampleData();
     for (const row of silent.statement_versions) row.body = null;
@@ -186,20 +197,32 @@ describe('QuestionWriter', () => {
     expect(state.items).toHaveLength(1);
   });
 
+  it('may spend more in the month of the first round, and not after it', async () => {
+    const spentIn = async (now: Date) => {
+      const others = [{ submitted_at: now.toISOString(), reserved_usd: 20, settled: { usd: 20 } }];
+      const { model, writer } = setup({ more: { now: () => now, otherCharges: () => others } });
+      await finish(writer);
+      return model.batches.length;
+    };
+    expect(await spentIn(NOW)).toBeGreaterThan(0);
+    expect(await spentIn(new Date('2027-01-01T00:00:00Z'))).toBe(0);
+  });
+
   it('stays under the cap that it shares with explanations', async () => {
+    const now = new Date('2027-01-10T00:00:00Z');
     const spent = {
-      submitted_at: '2026-12-01T00:00:00Z',
+      submitted_at: '2027-01-01T00:00:00Z',
       reserved_usd: 9.7,
       settled: { usd: 9.7 },
     };
     const { state, model, writer } = setup({
       data: sampleData(9),
-      more: { otherCharges: () => [spent] },
+      more: { now: () => now, otherCharges: () => [spent] },
     });
     await writer.advance();
     expect(model.ids.length).toBeGreaterThan(0);
     expect(model.ids.length).toBeLessThan(9);
-    expect(9.7 + spentInMonth(state.batches, NOW)).toBeLessThanOrEqual(10);
+    expect(9.7 + spentInMonth(state.batches, now)).toBeLessThanOrEqual(10);
   });
 });
 

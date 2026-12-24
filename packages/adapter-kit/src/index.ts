@@ -1,4 +1,5 @@
 export * from './actors.ts';
+export * from './csv.ts';
 export * from './define.ts';
 export * from './drift.ts';
 export * from './facts.ts';
@@ -8,6 +9,8 @@ export * from './html.ts';
 export * from './http.ts';
 export * from './json-api.ts';
 export * from './manifest.ts';
+export * from './papers.ts';
 export * from './record.ts';
 export * from './refs.ts';
 export * from './types.ts';
+export * from './zenodo.ts';

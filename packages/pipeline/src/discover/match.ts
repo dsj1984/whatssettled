@@ -82,9 +82,18 @@ export class Matcher {
   readonly #byName = new Map<string, string[]>();
   readonly #names: RegExp | null;
 
-  constructor(data: Pick<Dataset, 'problems' | 'aliases'>) {
+  constructor(data: Pick<Dataset, 'problems' | 'aliases' | 'fields' | 'problem_fields'>) {
+    // The titles of findings are titles of papers. "The bystander problem" names no conjecture.
+    const empirical = new Set(
+      data.fields.filter((row) => row.tier === 'empirical').map((row) => row.id),
+    );
+    const findings = new Set(
+      data.problem_fields.filter((row) => empirical.has(row.field_id)).map((row) => row.problem_id),
+    );
     const active = new Set(
-      data.problems.filter((row) => row.lifecycle === 'active').map((row) => row.id),
+      data.problems
+        .filter((row) => row.lifecycle === 'active' && !findings.has(row.id))
+        .map((row) => row.id),
     );
     const add = (problemId: string, title: string) => {
       for (const name of namesIn(title)) {

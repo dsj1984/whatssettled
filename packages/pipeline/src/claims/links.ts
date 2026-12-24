@@ -1,15 +1,17 @@
+import type { IdLedger } from '@whatssettled/core';
 import { compareText, type Dataset, type Row } from '@whatssettled/core';
 import type { Entry } from '../resolve/entries.ts';
+import { FINDINGS_ANCHOR, findingKey } from '../resolve/findings.ts';
 import { FORMAL_ANCHOR } from '../resolve/groups.ts';
 import type { ClaimGroup } from './groups.ts';
 
-export type Effect = 'proves' | 'disproves' | 'partial' | 'independent';
+export type Effect = 'proves' | 'disproves' | 'partial' | 'independent' | 'reports';
 
 /** One claim about one statement, and the rule that says so. SPEC 3.6. */
 export interface Link {
   readonly statementId: string;
   readonly effect: Effect;
-  readonly rule: 'A5' | 'curated';
+  readonly rule: 'A5' | 'A8' | 'curated';
 }
 
 export interface FoundLinks {
@@ -34,6 +36,23 @@ export function statementsByName(
     names.set(lean_name.replace(/[«»]/g, ''), statement_id);
   }
   return names;
+}
+
+/** The statement of a finding, for a claim that a paper makes about it. Rule A8. */
+export function findingLink(
+  { root }: ClaimGroup,
+  ledger: IdLedger,
+  active: ReadonlySet<string>,
+): Link | null {
+  if (!isFinding(root.entry)) return null;
+  const statementId = ledger.find(findingKey(root.entry));
+  return statementId !== null && active.has(statementId)
+    ? { statementId, effect: 'reports', rule: 'A8' }
+    : null;
+}
+
+export function isFinding(entry: Entry): boolean {
+  return entry.sourceId === FINDINGS_ANCHOR;
 }
 
 /** A file on GitHub at any version, or null for a link to anything else. */

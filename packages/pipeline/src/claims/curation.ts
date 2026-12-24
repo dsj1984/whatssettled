@@ -26,7 +26,7 @@ export type ClaimLink = z.output<typeof claimLink>;
 
 const actor = z.strictObject({
   name: z.string().min(1),
-  kind: z.enum(['person', 'organization', 'ai_system', 'tool', 'site']),
+  kind: z.enum(['person', 'team', 'organization', 'ai_system', 'tool', 'site']),
   url: z.url({ protocol: /^https$/ }).optional(),
   /** The name of whoever runs it. */
   operator: z.string().min(1).optional(),

@@ -1,10 +1,12 @@
 import { DIMENSION_NAMES } from './dimensions.ts';
+import { empiricalHeadline } from './empirical-headline.ts';
 import { CHECKS } from './evaluate-claim.ts';
 import { compareText } from './json.ts';
 import { currentPositions, type Verdict, verdictOf } from './positions.ts';
 import type { Paper, StatementStatus, StatusVector } from './records.ts';
 import { claimsOnStatements, type StatementClaim } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
+import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
@@ -26,18 +28,20 @@ export interface HeadlineInput {
 }
 
 export interface Headline {
-  readonly rule: `H${number}`;
+  readonly rule: `H${number}` | `E${number}`;
   readonly text: string;
   readonly best_claim: StatementClaim | null;
 }
 
 /** The article is part of the name, because "independence proof" takes "An". */
 const CLAIMED = {
+  reports: 'A finding',
   proves: 'A proof',
   disproves: 'A disproof',
   independent: 'An independence proof',
 };
 const ACCEPTED = {
+  reports: 'Confirmed',
   proves: 'Proved',
   disproves: 'Disproved',
   independent: 'Shown to be independent',
@@ -196,7 +200,10 @@ export function settledInPapers(
 }
 
 /** The rule table for each tier. A new tier needs its own before its first field. */
-const RULES = { formal: formalHeadline } as const;
+const RULES: Partial<Record<Tier, (input: HeadlineInput) => Headline>> = {
+  formal: formalHeadline,
+  empirical: empiricalHeadline,
+};
 
 const NO_RECORD = Object.fromEntries(
   DIMENSION_NAMES.map((dimension) => [dimension, null]),
@@ -245,12 +252,13 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
     .filter((statement) => statement.lifecycle === 'active')
     .map((statement) => {
       const tier = tiers.get(statement.problem_id);
-      if (tier !== 'formal') {
+      const rules = tier && RULES[tier];
+      if (!rules) {
         throw new Error(
           `${statement.id} is in the ${tier ?? 'unknown'} tier, which has no headline rules`,
         );
       }
-      const { rule, text, best_claim } = RULES[tier]({
+      const { rule, text, best_claim } = rules({
         claims: whole.get(statement.id) ?? [],
         has_partial_claim: partial.has(statement.id),
         settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),

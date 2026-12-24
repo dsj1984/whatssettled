@@ -4,9 +4,14 @@ import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
-import { HEADLINE_TABLE } from '../../lib/headline-rules.ts';
+import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
+import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_GROUPS } from '../../lib/status-groups.ts';
+
+/** Nothing here speaks of findings before the first one has a page. */
+const hasFindings = siteIndex().data.fields.some((field) => field.tier === 'empirical');
+const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
 ---
 <Page
   title="How it works | What’s Settled"
@@ -38,7 +43,7 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
     <h2>Why “solved” is not one thing</h2>
     <p>
       A computer can check every step of a proof and still be checking the wrong statement. An
-      expert can read a proof and miss a gap. So we keep nine separate records for each claim, and
+      expert can read a proof and miss a gap. So we keep a separate record of each kind of check, and
       show you which are empty.
     </p>
     <h3 id="marks">The marks</h3>
@@ -54,7 +59,7 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
       <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
       <tbody role="rowgroup">
         {
-          STATUS_GROUPS.map((group) => (
+          groups.map((group) => (
             <tr role="row">
               <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
               <td role="cell">{group.note}</td>
@@ -77,6 +82,31 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
     <p class="small dim">If a claim is a disproof, the sentence says so. When a source is behind, a second sentence
       says how many still list it as open.</p>
   </section>
+  {hasFindings && (
+    <section id="findings">
+      <div class="prose">
+        <h2>Findings in psychology and social science</h2>
+        <p>
+          Nobody can prove that people behave in a certain way. Other people can repeat the study and
+          see whether they find the same. So a page about a finding lists the studies that tried it
+          again, with new data or with the same data, and what each one found.
+        </p>
+        <p>
+          Which studies repeat a paper, and how each one turned out, comes from FORRT, a group of
+          researchers who read and code them. Retractions and other notices come from Crossref and
+          Retraction Watch. A repeat by some of the paper’s own authors is shown, and does not count
+          as an outside check. Papers about health are left out for now.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a finding. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {FINDING_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
   <section class="prose">
     <h2>How we match problems across sites</h2>
     <p>

@@ -42,5 +42,6 @@ page shows a notice if the data is more than 48 hours old.
 
 ## Cost
 
-Explanations and one-line questions together stop at $10 a month. Reading new
-papers stops at $5. Nothing else costs money for each use. The other limits are in [SPEC 5.9](design/SPEC.md#59-cost-model).
+Explanations and one-line questions together stop at $10 a month. In December
+2026 questions may go on to $87, for their first round. Reading new papers stops
+at $5. Nothing else costs money for each use. The other limits are in [SPEC 5.9](design/SPEC.md#59-cost-model).

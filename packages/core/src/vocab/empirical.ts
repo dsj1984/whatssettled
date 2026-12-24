@@ -1,0 +1,16 @@
+/** Words for fields where a finding is tested by repeating the study. See SPEC 4.11. */
+export const empirical = {
+  /** What a source with a verdict of its own can say about a finding. */
+  positions: [
+    'candidate',
+    'reported',
+    'confirmed',
+    'mixed',
+    'not_replicated',
+    'disputed',
+    'refuted',
+    'retracted',
+  ],
+  /** A paper reports a finding. A repeat of it is a check of that claim, not a claim of its own. */
+  effects: ['reports'],
+} as const;

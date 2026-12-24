@@ -3,6 +3,7 @@ import type { CatalogEntry } from '../explore/build.ts';
 import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
 import type { FieldCount, Row } from '../explore/view.ts';
 import { must, type SiteIndex } from './dataset.ts';
+import { authorsOf, buildFinding } from './finding.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
@@ -30,18 +31,23 @@ function isDisputedBySources(index: SiteIndex, problem: Problem): boolean {
 export function buildRow(index: SiteIndex, problem: Problem): Row {
   const aliases = index.aliasesByProblem.get(problem.id) ?? [];
   const question = questionOf(index, problem.id);
+  const by = authorsOf(index, problem);
   return {
     id: problem.id,
     path: problemPath(problem),
     title: inlineToText(problem.title),
     question: question && inlineToText(question),
+    by,
     statuses: statusesOf(index, problem),
     disagreement: isDisputedBySources(index, problem),
     fields: (index.fieldsByProblem.get(problem.id) ?? []).map(
       (f) => must(index.fields, f.field_id).name,
     ),
     alsoCalled: aliases
-      .filter((a) => ['name', 'abbreviation'].includes(a.kind) && a.alias !== problem.title)
+      .filter(
+        (a) =>
+          ['name', 'abbreviation'].includes(a.kind) && a.alias !== problem.title && a.alias !== by,
+      )
       .map((a) => a.alias)
       .slice(0, MOST_NAMES),
   };
@@ -273,7 +279,7 @@ function sharedEndings(index: SiteIndex): Set<string> {
   return shared;
 }
 
-/** Its parts, its fields, who claimed or checked it, and the explanation. */
+/** Its parts, its fields, who claimed or checked it, the explanation, and its repeats. */
 function searchText(index: SiteIndex, problem: Problem): string {
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   const claims = statements.flatMap((s) => index.claimLinksByStatement.get(s.id) ?? []);
@@ -287,7 +293,11 @@ function searchText(index: SiteIndex, problem: Problem): string {
     : [];
   const question = questionOf(index, problem.id);
   if (question) written.unshift(question);
+  // Papers seldom name an effect as readers know it, and the studies that repeat them do.
+  const finding = buildFinding(index, problem);
   return [
+    finding?.says?.text ?? '',
+    ...(finding?.repeats ?? []).map((study) => study.title),
     ...statements.map((s) => s.label),
     ...(index.fieldsByProblem.get(problem.id) ?? []).map(
       (f) => must(index.fields, f.field_id).name,

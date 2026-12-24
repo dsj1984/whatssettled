@@ -13,7 +13,14 @@ import { readEntries } from '../resolve/entries.ts';
 import { FORMAL_ANCHOR } from '../resolve/groups.ts';
 import type { ClaimCuration } from './curation.ts';
 import { type ClaimGroup, groupClaims, type Member } from './groups.ts';
-import { findLinks, type Link, statementsByName, versionsFor } from './links.ts';
+import {
+  findingLink,
+  findLinks,
+  isFinding,
+  type Link,
+  statementsByName,
+  versionsFor,
+} from './links.ts';
 
 export interface ClaimsOptions {
   readonly store: RecordStore;
@@ -125,7 +132,10 @@ function writeClaim(group: ClaimGroup, rows: Rows, ledgers: Ledgers, now: string
   rows.remove('claim_actors', (row) => row.claim_id === claim_id);
   for (const actor_id of actor_ids) rows.put('claim_actors', { claim_id, actor_id, role });
 
-  // An assertion is kept for ever, and so is the evidence it names.
+  // Which studies repeat a paper is the source's reading, and it corrects its mistakes. What
+  // it said before is in the versions of its record. Without this, a mistake would stay.
+  if (isFinding(root.entry)) rows.remove('assertions', (row) => row.claim_id === claim_id);
+  // Any other assertion is kept for ever, and so is the evidence it names.
   const named = new Set(rows.all('assertions').map((row) => row.evidence_id));
   rows.remove('evidence', (row) => row.claim_id === claim_id && !named.has(row.id));
   rows.remove('reviews', (row) => row.claim_id === claim_id);
@@ -191,7 +201,8 @@ function writeEvidence(
 ): Map<string, string> {
   const ids = new Map<string, string>();
   for (const { key, claim_key: _, ...item } of member.evidence) {
-    const same = `${item.stance} ${item.url}`;
+    // One report can hold several repeats of a paper, and each has a line of its own.
+    const same = isFinding(member.entry) ? member.ref + key : `${item.stance} ${item.url}`;
     const id = byUrl.get(same) ?? ledgers.evidence.issue(`${member.ref} ${key}`, now);
     ids.set(key, id);
     if (byUrl.has(same)) continue;
@@ -249,7 +260,14 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
     ({ manifest }) => manifest.role !== 'registry' || manifest.id === FORMAL_ANCHOR,
   );
   const entries = readEntries(data, sources);
-  const { groups, unknown } = groupClaims(entries, curation.links);
+  // A repeat or a notice that its source took back no longer counts. A proof stays on record.
+  const ofFindings = new Set(
+    sources
+      .filter(({ manifest }) => !manifest.tiers.includes('formal'))
+      .map((each) => each.manifest.id),
+  );
+  const standing = entries.filter((entry) => !(entry.gone && ofFindings.has(entry.sourceId)));
+  const { groups, unknown } = groupClaims(standing, curation.links);
   const found = findLinks(groups, entries, statementsByName(data));
 
   const ledgers = {
@@ -257,7 +275,14 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
     evidence: await store.readLedger('evidence'),
     review: await store.readLedger('review'),
   };
-  const linksOf = (group: ClaimGroup): readonly Link[] => found.links.get(group) ?? [];
+  const statementLedger = await store.readLedger('statement');
+  const active = new Set(
+    data.statements.filter((row) => row.lifecycle === 'active').map((row) => row.id),
+  );
+  const linksOf = (group: ClaimGroup): readonly Link[] => {
+    const finding = findingLink(group, statementLedger, active);
+    return finding ? [finding] : (found.links.get(group) ?? []);
+  };
   // A claim that lost its link stays on record, because its ID was published.
   const listed = groups.filter(
     (group) => linksOf(group).length > 0 || ledgers.claim.find(group.ref) !== null,

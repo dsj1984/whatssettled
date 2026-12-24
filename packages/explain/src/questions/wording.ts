@@ -28,7 +28,8 @@ export function wordingsByProblem(
     if (statement.lifecycle !== 'active') continue;
     if (statement.role !== 'main' && statement.role !== 'part') continue;
     const version = versions.of(statement.id) ?? versions.inWords(statement.id);
-    if (!version) continue;
+    // The title of a paper does not say what was tested, and we do not guess.
+    if (!version || version.context_json.basis === 'title') continue;
     const list = found.get(statement.problem_id);
     if (list) list.push({ statement, version });
     else found.set(statement.problem_id, [{ statement, version }]);

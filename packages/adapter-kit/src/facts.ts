@@ -16,7 +16,7 @@ import { z } from 'zod';
 
 const text = z.string().min(1);
 const webUrl = z.url({ protocol: /^https?$/ });
-const sourceDate = z.union([z.iso.date(), z.iso.datetime()]);
+const sourceDate = z.union([z.iso.date(), z.iso.datetime(), z.string().regex(/^\d{4}$/)]);
 
 export const statementInput = z.strictObject({
   /** Names the statement within this record, so a position can point at it. */
@@ -54,7 +54,7 @@ export const prizeInput = z.strictObject({
 });
 
 export const externalRef = z.strictObject({
-  scheme: z.enum(['lean-decl', 'erdos', 'oeis', 'palomar', 'doi', 'arxiv', 'url']),
+  scheme: z.enum(['lean-decl', 'erdos', 'oeis', 'palomar', 'doi', 'arxiv', 'openalex', 'url']),
   value: text,
   /**
    * `same`: the source says this is the same thing.
@@ -68,7 +68,7 @@ export const externalRef = z.strictObject({
 export const actorInput = z.strictObject({
   id: z.string().regex(ID_PATTERNS.slug),
   name: text,
-  kind: z.enum(['person', 'organization', 'ai_system', 'tool', 'site']),
+  kind: z.enum(['person', 'team', 'organization', 'ai_system', 'tool', 'site']),
   url: webUrl.nullable().default(null),
   /** Who runs an AI system or tool. It then never counts as independent of them. */
   operator_id: z.string().regex(ID_PATTERNS.slug).nullable().default(null),

@@ -42,5 +42,5 @@ in December 2026, and nothing here needs it yet.
 | Vendor | Plan | What would force a change |
 | --- | --- | --- |
 | Cloudflare | Being confirmed. Everything here is built to fit the free plan | On the free plan, 100,000 Worker requests a day, or 20,000 files in a deployment. The build stops at 19,000 files |
-| Anthropic | Pay per use, capped at $10 a month | More than about 60 explanations a month, or the first round of one-line questions |
+| Anthropic | Pay per use, capped at $10 a month | More than about 60 explanations a month |
 | GitHub | Free, public repositories | None expected |

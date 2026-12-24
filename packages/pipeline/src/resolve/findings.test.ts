@@ -1,0 +1,209 @@
+import { readFileSync } from 'node:fs';
+import { mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import type { Adapter } from '@whatssettled/adapter-kit';
+import { versionNumber } from '@whatssettled/core';
+import { RecordStore } from '@whatssettled/core/record-store';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { loadAdapters } from '../adapters.ts';
+import { linkClaims } from '../claims/index.ts';
+import { derive } from '../derive.ts';
+import { ingest } from '../ingest.ts';
+import { placeOf } from './findings.ts';
+import { resolve } from './index.ts';
+
+const REPO_ROOT = path.resolve(import.meta.dirname, '../../../..');
+const IDS = ['crossref', 'flora', 'fred', 'openalex'];
+const all = (await loadAdapters(REPO_ROOT)).filter(({ manifest }) => IDS.includes(manifest.id));
+const fixture = (name: string) =>
+  readFileSync(path.join(REPO_ROOT, 'packages/adapters', name), 'utf8');
+
+/** A paper of social psychology that a retraction, a warning or a change can be tried on. */
+const PAPER = '10.1177/0956797611432497';
+
+let folder: string;
+let store: RecordStore;
+let day: number;
+let answers: Record<string, string>;
+
+/** Stands in for the four sites. */
+const http = {
+  get: async (url: string) => {
+    const { host, pathname } = new URL(url);
+    const deposit = pathname.split('/').at(-1);
+    const body =
+      host === 'zenodo.org' && !pathname.includes('/files/')
+        ? `<link rel="canonical" href="https://zenodo.org/records/${Number(deposit) + day}">`
+        : answers[pathname.split('/').at(-2) ?? ''] || answers[host];
+    if (body === undefined) throw new Error(`Nobody expected ${url}`);
+    return { status: 200, body, etag: null };
+  },
+};
+
+beforeEach(async () => {
+  folder = await mkdtemp(path.join(tmpdir(), 'findings-'));
+  store = new RecordStore(folder);
+  day = 0;
+  answers = {
+    'flora.csv': fixture('flora/fixtures/flora.csv'),
+    'fred.csv': fixture('fred/fixtures/fred.csv'),
+    'api.openalex.org': fixture('openalex/fixtures/works.json'),
+    'api.crossref.org': JSON.stringify({ message: { items: [] } }),
+  };
+});
+afterEach(() => rm(folder, { recursive: true }));
+
+function notice(type: string, on: string): string {
+  const update = { type, DOI: '10.1/notice', source: 'publisher' };
+  const item = {
+    DOI: PAPER,
+    title: ['Is It Light or Dark?'],
+    publisher: 'A Publisher',
+    'updated-by': [{ ...update, updated: { 'date-time': `${on}T00:00:00Z` } }],
+  };
+  return JSON.stringify({ message: { items: [item] } });
+}
+
+/** One whole run of the pipeline, a week after the last. */
+async function run() {
+  day += 7;
+  const now = () => new Date(Date.UTC(2027, 0, 1 + day, 6));
+  const adapters: Adapter[] = all.map((adapter) => ({
+    ...adapter,
+    manifest: { ...adapter.manifest, state: 'live' as const },
+  }));
+  const reports = await ingest(adapters, {
+    store,
+    snapshots: null,
+    repoRoot: REPO_ROOT,
+    context: () => ({ http }),
+    accept: new Set(IDS),
+    now,
+  });
+  expect(reports.map(({ outcome }) => outcome)).not.toContain('failed');
+  const resolved = await resolve({ store, adapters, curation: { featured: [], answers: [] }, now });
+  const claims = await linkClaims({ store, adapters, curation: { actors: [], links: [] }, now });
+  await derive(store, now());
+  return { resolved, claims, data: await store.readAll() };
+}
+type Run = Awaited<ReturnType<typeof run>>;
+
+function findingOf({ data }: Run, doi = PAPER) {
+  const alias = data.aliases.find((row) => row.alias === doi);
+  const problem = data.problems.find((row) => row.id === alias?.problem_id);
+  const statement = data.statements.find((row) => row.problem_id === problem?.id);
+  const wordings = data.statement_versions
+    .filter((row) => row.statement_id === statement?.id)
+    .sort((a, b) => versionNumber(a) - versionNumber(b));
+  const status = data.statement_status.find((row) => row.statement_id === statement?.id);
+  return { problem, statement, wordings, status };
+}
+
+describe('findings, from the sources to the headline', () => {
+  it('gives a repeated paper a page with its repeats, and changes nothing the second time', async () => {
+    const first = await run();
+    const { problem, wordings, status } = findingOf(first);
+    expect(problem?.title).toMatch(/^Is It Light or Dark/);
+    expect(wordings).toHaveLength(1);
+    expect(status).toMatchObject({
+      headline_rule: 'E4',
+      headline_text: 'Reported, but a repeat study did not find it.',
+    });
+    expect(first.claims.byRule).toEqual({ A8: first.resolved.findings.listed });
+
+    const second = await run();
+    for (const table of ['problems', 'statements', 'statement_versions', 'evidence'] as const) {
+      expect(second.data[table]).toEqual(first.data[table]);
+    }
+    expect(second.data.assertions).toEqual(first.data.assertions);
+  });
+
+  it('holds back papers about health, and says how many', async () => {
+    const { resolved, data } = await run();
+    expect(resolved.findings.heldBack.health).toBeGreaterThan(0);
+    expect(data.fields.some((row) => /medicine|health/i.test(row.id))).toBe(false);
+    expect(data.fields.every((row) => row.tier === 'empirical')).toBe(true);
+  });
+
+  it('follows a warning, a retraction and a notice that was taken back', async () => {
+    answers['api.crossref.org'] = notice('expression_of_concern', '2025-02-03');
+    expect(findingOf(await run()).status?.headline_text).toContain('warned readers');
+    answers['api.crossref.org'] = notice('retraction', '2026-02-03');
+    expect(findingOf(await run()).status?.headline_rule).toBe('E1');
+    answers['api.crossref.org'] = JSON.stringify({ message: { items: [] } });
+    // A source has to leave something out twice before it counts as gone.
+    await run();
+    await run();
+    expect(findingOf(await run()).status?.headline_rule).toBe('E4');
+  });
+
+  it('drops a pair that FORRT corrects', async () => {
+    await run();
+    const list = answers['flora.csv'] ?? '';
+    const row = list.indexOf(PAPER);
+    answers['flora.csv'] = list.slice(0, row) + list.slice(row).replace(',failed,', ',successful,');
+    const after = await run();
+    expect(findingOf(after).status?.headline_rule).toBe('E5');
+  });
+
+  it('goes back to the words it had when FORRT takes a description away', async () => {
+    const doi = '10.1177/0956797620939054';
+    const list = answers['fred.csv'] ?? '';
+    const words = async () => findingOf(await run(), doi).wordings;
+    answers['fred.csv'] = list.replaceAll(doi, '10.1/another');
+    const [title] = await words();
+    answers['fred.csv'] = list;
+    expect((await words()).at(-1)?.context_json.basis).toBe('description');
+    answers['fred.csv'] = list.replaceAll(doi, '10.1/another');
+    // It has to be missing twice.
+    await run();
+    const after = await words();
+    expect(after.map((row) => row.id.split('.')[1])).toEqual(['v2', 'v3']);
+    expect(after.at(-1)?.body).toBe(title?.body);
+    expect(new Set(after.map((row) => row.norm_hash)).size).toBe(after.length);
+  });
+
+  it('keeps the number of a page that is taken down, and brings it back', async () => {
+    const before = findingOf(await run());
+    const works = answers['api.openalex.org'] ?? '';
+    // OpenAlex moves everything to medicine.
+    answers['api.openalex.org'] = works.replaceAll(/fields\/\d+/g, 'fields/27');
+    expect(findingOf(await run()).problem).toMatchObject({
+      id: before.problem?.id,
+      lifecycle: 'removed',
+    });
+    answers['api.openalex.org'] = works;
+    expect(findingOf(await run()).problem).toEqual(before.problem);
+  });
+});
+
+describe('the field of a paper', () => {
+  const subject = (field: string, subfield = `${field}01`, name = `Subject ${subfield}`) => ({
+    field,
+    subfield,
+    name,
+  });
+  const fieldIds = (...subjects: ReturnType<typeof subject>[]) => {
+    const place = placeOf(subjects);
+    return 'heldBack' in place ? place.heldBack : place.rows.map((row) => row.id);
+  };
+
+  it('is its best subject in a field that is open', () => {
+    expect(fieldIds(subject('32'))).toEqual(['psychology', 'psychology/subject-3201']);
+    expect(fieldIds(subject('12'), subject('33'))[0]).toBe('social-sciences');
+  });
+
+  it('is psychology for cognitive neuroscience', () => {
+    expect(fieldIds(subject('28', '2805', 'Cognitive Neuroscience'))).toEqual([
+      'psychology',
+      'psychology/cognitive-neuroscience',
+    ]);
+  });
+
+  it('is held back for health, even beside psychology', () => {
+    expect(fieldIds(subject('27'), subject('32'))).toBe('health');
+    expect(fieldIds(subject('22'))).toBe('another field');
+    expect(fieldIds()).toBe('no subject known');
+  });
+});

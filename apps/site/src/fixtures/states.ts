@@ -1,5 +1,5 @@
 import type { Dataset } from '@whatssettled/core';
-import type { Check } from './builder.ts';
+import type { Check, DatasetBuilder, Repeat } from './builder.ts';
 import { sampleBuilder } from './sample.ts';
 
 // Invented problems, one for each state that the real sample does not reach.
@@ -410,5 +410,76 @@ export function buildStates(): Dataset {
     b.disagreement('stale_copy', statement, copy, upstream, '2026-12-01');
   }
 
+  addFindings(b);
   return b.build();
+}
+
+/** Invented studies, one for each headline a finding can have. */
+function addFindings(b: DatasetBuilder): void {
+  b.field('psychology', 'Psychology', null, null, 'empirical');
+  b.field('psychology/social-psychology', 'Social psychology', null, 'psychology', 'empirical');
+  const study = (by: string, result: Repeat['result'], more: Partial<Repeat> = {}): Repeat => ({
+    repeat: 'replicated',
+    by,
+    title: `Another look, by ${by}`,
+    result,
+    shares_authors: false,
+    ...more,
+  });
+  const same = { repeat: 'reproduced' } as const;
+  const findings: { name: string; repeats: Repeat[]; checks?: Check[] }[] = [
+    {
+      name: 'taken back by its publisher',
+      repeats: [study('Lee (2021)', 'failed')],
+      checks: [['retracted', 'retracted', 'example-journal', `${EXAMPLE}/notice`, '2022-05-01']],
+    },
+    {
+      name: 'with repeats that differ',
+      repeats: [study('Ito (2021)', 'passed'), study('Roy (2021)', 'failed')],
+    },
+    {
+      name: 'that was not found again',
+      repeats: [study('Diaz (2021)', 'failed', { title: 'No trace of the awe effect' })],
+    },
+    { name: 'that was found again', repeats: [study('Khan (2021)', 'passed')] },
+    { name: 'found again in part', repeats: [study('Olsen (2021)', 'partial')] },
+    { name: 'with problems in the data', repeats: [study('Novak (2021)', 'partial', same)] },
+    { name: 'whose data holds up', repeats: [study('Silva (2021)', 'passed', same)] },
+    {
+      name: 'repeated by its own authors',
+      repeats: [study('Example (2021)', 'passed', { shares_authors: true })],
+    },
+    {
+      name: 'without a clear result',
+      repeats: [study('Weber (2021)', null, { shares_authors: null })],
+    },
+  ];
+  findings.forEach(({ name, repeats, checks = [] }, i) => {
+    const number = 940 + i;
+    const author = `Example et al. (${2000 + i})`;
+    b.actor(`study-${number}`, author, 'team');
+    b.problem({
+      id: `P${number}`,
+      title: `Example: a finding ${name}`,
+      fields: ['psychology/social-psychology'],
+      aliases: [[author, 'name']],
+      statements: [
+        { id: `S${number}`, label: 'The finding', finding: `People do something ${name}.` },
+      ],
+    });
+    b.claim({
+      id: `C${number}`,
+      title: `A finding ${name}`,
+      by: `study-${number}`,
+      on: String(2000 + i),
+      url: `${EXAMPLE}/${number}`,
+      about: [{ statement: `S${number}`, effect: 'reports' }],
+      evidence: repeats.map((repeat, n) => ({
+        kind: 'paper',
+        url: `${EXAMPLE}/${number}/repeat-${n + 1}`,
+        repeat,
+      })),
+      checks,
+    });
+  });
 }

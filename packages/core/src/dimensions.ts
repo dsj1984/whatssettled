@@ -29,6 +29,11 @@ export const DIMENSIONS = {
     values: ['passed', 'partial', 'failed'],
     tiers: ['formal', 'computational', 'empirical'],
   },
+  reproduced: {
+    label: 'Same data run again',
+    values: ['passed', 'partial', 'failed'],
+    tiers: ['computational', 'empirical'],
+  },
   agent_reviewed: {
     label: 'Reviewed by an AI system',
     values: ['no_issue_found', 'issue_found', 'inconclusive'],
@@ -46,6 +51,11 @@ export const DIMENSIONS = {
   },
   refuted: { label: 'Refuted', values: ['disputed', 'refuted', 'rebutted'], tiers: EVERY_TIER },
   superseded: { label: 'Superseded', values: ['superseded'], tiers: EVERY_TIER },
+  retracted: {
+    label: "The publisher's notice",
+    values: ['corrected', 'expression_of_concern', 'retracted', 'reinstated'],
+    tiers: ['computational', 'empirical', 'interpretive'],
+  },
 } as const satisfies Record<string, DimensionDefinition>;
 
 export type Dimension = keyof typeof DIMENSIONS;

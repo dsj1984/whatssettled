@@ -6,6 +6,8 @@ import { STATUS_GROUPS, type StatusMark, WITH_GROUPS } from '../lib/status-group
 
 /** Drawn as lines on a square of 24, inside a tile that leaves 5 free on each side. */
 const GLYPHS = {
+  again:
+    '<path d="M7.5 11a4.7 4.7 0 0 1 8.3-2.2M16 6.6v2.6h-2.6M16.5 13a4.7 4.7 0 0 1-8.3 2.2M8 17.4v-2.6h2.6"/>',
   alert: '<path d="M12 7v6M12 16.6v.4"/>',
   ask: '<path d="M9.3 9.6a2.7 2.7 0 1 1 4 2.4c-.9.5-1.3.9-1.3 1.7M12 16.6v.4"/>',
   book: '<path d="M12 8.8c-1.5-1.1-3.2-1.3-5.5-1.3v8c2.3 0 4 .2 5.5 1.3 1.5-1.1 3.2-1.3 5.5-1.3v-8c-2.3 0-4 .2-5.5 1.3zv8"/>',
@@ -13,14 +15,18 @@ const GLYPHS = {
   check: '<path d="M7.5 12.5l3 3 6-6.5"/>',
   clash: '<path d="M6 12h4.5M8.2 9.5l2.3 2.5-2.3 2.5M18 12h-4.5M15.8 9.5L13.5 12l2.3 2.5"/>',
   claim: '<path d="M7 8.5h10v6h-5l-3 2.7v-2.7H7z"/>',
+  cross: '<path d="M8.5 8.5l7 7M15.5 8.5l-7 7"/>',
   differ: '<path d="M7.5 10h9M7.5 14h9M14 7l-4 10"/>',
   double: '<path d="M5.5 12.5l3 3L14 9M12 15l.5.5 6-6.5"/>',
   eye: '<path d="M5.5 12C7.1 9.3 9.3 8 12 8s4.9 1.3 6.5 4c-1.6 2.7-3.8 4-6.5 4s-4.9-1.3-6.5-4z"/><circle cx="12" cy="12" r="1.2"/>',
   hall: '<path d="M6.5 10L12 6.8l5.5 3.2zM8.2 12v3.5M12 12v3.5M15.8 12v3.5M6.5 17.5h11"/>',
   lock: '<path d="M8 11.5h8V17H8zM9.7 11.5V9.3a2.3 2.3 0 0 1 4.6 0v2.2"/>',
   paper: '<path d="M8.5 6.5H13l3 3v8H8.5zM12.6 6.8V10h3.2"/>',
+  person: '<circle cx="12" cy="9.3" r="2.5"/><path d="M7 17c.6-2.7 2.4-4 5-4s4.4 1.3 5 4"/>',
   prize: '<circle cx="12" cy="9.8" r="3.2"/><path d="M10.2 12.8l-.7 4.7L12 16l2.5 1.5-.7-4.7"/>',
   screen: '<path d="M6 7h12v8H6zM9 18h6"/>',
+  undo: '<path d="M9.5 7L6.5 10l3 3M6.5 10h7a3.3 3.3 0 0 1 0 6.6H9"/>',
+  waves: '<path d="M6.5 10c1.8-2 3.7-2 5.5 0s3.7 2 5.5 0M6.5 14.5c1.8-2 3.7-2 5.5 0s3.7 2 5.5 0"/>',
 } as const;
 export type Glyph = keyof typeof GLYPHS;
 
@@ -78,6 +84,11 @@ const ABOUT: Record<string, Glyph> = {
   'not-public': 'lock',
   'settled-elsewhere': 'bookmark',
   open: 'ask',
+  retracted: 'undo',
+  'mixed-results': 'waves',
+  'not-found-again': 'cross',
+  'found-again': 'again',
+  'no-outside-repeat': 'person',
   'a-disagreement': 'differ',
   'a-prize': 'prize',
   'an-explanation': 'book',
