@@ -17,7 +17,7 @@ export interface Preview {
 
 export const SITE_PREVIEW: Preview = {
   title: 'What has been proved, what has only been claimed, and who checked.',
-  line: 'One page for each problem in mathematics, in plain words.',
+  line: 'One page for each problem, in plain words.',
 };
 
 export function problemPreview(index: SiteIndex, problem: Problem): Preview {

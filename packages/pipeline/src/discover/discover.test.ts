@@ -3,7 +3,7 @@ import type { HttpClient } from '@whatssettled/adapter-kit';
 import { type Dataset, deriveChanges, deriveStatuses, emptyDataset } from '@whatssettled/core';
 import { type BatchModel, BatchRejected, NO_USAGE } from '@whatssettled/explain';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { discover, forgetUnlinkedPapers } from './index.ts';
+import { discover, FEEDS, forgetUnlinkedPapers } from './index.ts';
 import { erdosNumbersIn, Matcher, namesIn } from './match.ts';
 import { parseOaiPage } from './oai.ts';
 import { PaperReader, READING_CAP_USD } from './reader.ts';
@@ -78,7 +78,7 @@ function sample(): Dataset {
 }
 
 function emptyState(): DiscoverState {
-  return { cursors: {}, leads: [], seen: {}, batches: [] };
+  return { cursors: {}, leads: [], visited: {}, seen: {}, batches: [] };
 }
 
 /** Answers with these pages in turn and keeps the addresses that were asked for. */
@@ -206,6 +206,7 @@ describe('discover', () => {
     discover({
       data,
       state,
+      feeds: FEEDS.slice(0, 1),
       http: () => http,
       now: () => new Date(more.now ?? NOW),
       ...(more.maxPages ? { maxPages: more.maxPages } : {}),
@@ -316,7 +317,7 @@ describe('reading papers', () => {
     data = sample();
     state = emptyState();
     const http = () => new FakeHttp(lastPage);
-    await discover({ data, state, http, now: () => new Date(NOW) });
+    await discover({ data, state, http, feeds: FEEDS.slice(0, 1), now: () => new Date(NOW) });
   });
   const readerWith = (model: BatchModel<ReadRequest>) =>
     new PaperReader({

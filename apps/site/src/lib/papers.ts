@@ -18,11 +18,20 @@ export interface FoundPaper {
   readonly link: PaperProblem;
 }
 
-const SAYS: Record<NonNullable<PaperProblem['says']>, string> = {
-  settles: 'Says it settles',
-  partial: 'Says it makes progress on this',
-  about: 'Studies this question',
-  mentions: 'Mentions this problem',
+const SAYS: Record<Paper['kind'], Record<NonNullable<PaperProblem['says']>, string>> = {
+  paper: {
+    settles: 'Says it settles',
+    partial: 'Says it makes progress on this',
+    about: 'Studies this question',
+    mentions: 'Mentions this problem',
+  },
+  // A post often reports what somebody else has proved.
+  post: {
+    settles: 'Reports a proof or a disproof of',
+    partial: 'Reports progress on this',
+    about: 'Discusses this question',
+    mentions: 'Mentions this problem',
+  },
 };
 const ORDER = ['settles', 'partial', 'about', null, 'mentions'];
 const MOST_AUTHORS = 4;
@@ -31,7 +40,7 @@ function arxivNumber(url: string): string | null {
   return /arxiv\.org\/(?:abs|pdf|html)\/(\d{4}\.\d{4,5})/.exec(url)?.[1] ?? null;
 }
 
-/** Papers found for a problem, except those that a claim on the page already rests on. */
+/** Papers and posts found for a problem, except those that a claim on the page already rests on. */
 export function papersOf(index: SiteIndex, problemId: string): FoundPaper[] {
   const found = index.papersByProblem.get(problemId);
   if (!found) return [];
@@ -64,7 +73,8 @@ function saysOf(index: SiteIndex, { paper, link }: FoundPaper): string {
   const labels = link.statement_ids_json.flatMap((id) => index.statements.get(id)?.label ?? []);
   const several = (index.statementsByProblem.get(link.problem_id) ?? []).length > 1;
   const what = several && labels.length > 0 ? joinList(labels.map((l) => `“${l}”`)) : 'this';
-  const says = link.says === 'settles' ? `${SAYS.settles} ${what}` : SAYS[link.says];
+  const words = SAYS[paper.kind];
+  const says = link.says === 'settles' ? `${words.settles} ${what}` : words[link.says];
   return link.conditional ? `${says}, if something else unproved is true` : says;
 }
 

@@ -25,7 +25,7 @@ The build writes a **catalog**: small files that the browser reads as it needs t
 - `rows/` holds what a list shows, 64 problems to a file.
 - `words/` maps each word to its problems, in files by the first two letters. A large file is split by the third.
 - `exact/` maps whole names, numbers and identifiers.
-- `columns.gz` holds status, fields and the other filters for every problem, a few bytes each. Only filters and sorting load it.
+- `columns-2.gz` holds status, fields and the other filters for every problem, a few bytes each. Only filters and sorting load it.
 
 The folder is named after its content, so a page that is open during a deploy never mixes two catalogs. The same functions draw a list in the build and in the browser (`apps/site/src/explore/view.ts`).
 

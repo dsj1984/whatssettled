@@ -52,6 +52,14 @@ export function entryReader(
   };
 }
 
+/**
+ * False for a source that must not show, such as one that asked us to stop. Its records stay,
+ * and the pages of findings that rest on it go with the next run.
+ */
+export function isPublished({ manifest }: Adapter): boolean {
+  return manifest.state === 'live' || manifest.state === 'degraded';
+}
+
 /** The newest version of every record of the sources that have an adapter. */
 export function readEntries(
   data: Pick<Dataset, 'source_records' | 'source_record_versions'>,

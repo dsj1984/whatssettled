@@ -8,7 +8,7 @@ export const ADVICE = {
   checked: 'Do not treat as untouched. A checked proof claim exists.',
   claimed: 'Do not treat as untouched. A proof is claimed, and no independent check is on record.',
   paper:
-    'Do not treat as untouched. A paper says it settles this. Only an automatic reader has looked at it.',
+    'Do not treat as untouched. A paper or a post says this is settled. Only an automatic reader has looked at it.',
   open: 'No live claim of a full proof is on record. That is not evidence that nobody has one.',
   reported:
     'This is a finding and not a proof. Read what later checks found before you rely on it.',

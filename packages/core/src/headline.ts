@@ -4,14 +4,14 @@ import { empiricalHeadline } from './empirical-headline.ts';
 import { CHECKS } from './evaluate-claim.ts';
 import { compareText } from './json.ts';
 import { currentPositions, type Verdict, verdictOf } from './positions.ts';
-import type { StatementStatus, StatusVector } from './records.ts';
+import type { Paper, StatementStatus, StatusVector } from './records.ts';
 import { claimsOnStatements, type StatementClaim } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
 import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 3;
+export const HEADLINE_RULE_VERSION = 4;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -22,8 +22,8 @@ export interface HeadlineInput {
   readonly settled_by: readonly string[];
   /** Names of independent sources that note a claim and still list the statement as open. */
   readonly claimed_by: readonly string[];
-  /** A paper says it settles the statement. Only an automatic reader has looked at it. */
-  readonly has_paper: boolean;
+  /** What says that the statement is settled, when only an automatic reader has looked at it. */
+  readonly found: Paper['kind'] | null;
   /** For each open disagreement, the word of a source that is behind. One per source. */
   readonly dissent: readonly string[];
 }
@@ -57,6 +57,12 @@ export function byStrength(a: StatementClaim, b: StatementClaim): number {
     Number(a.id.slice(1)) - Number(b.id.slice(1))
   );
 }
+
+/** What a paper or a post says, when all we have is an automatic reading of it. */
+export const FOUND = {
+  paper: 'A paper says this is settled',
+  post: 'A post says this is settled',
+} as const satisfies Record<Paper['kind'], string>;
 
 function listNames(names: readonly string[]): string {
   return new Intl.ListFormat('en', { type: 'conjunction' }).format(names);
@@ -144,8 +150,8 @@ export function formalHeadline(input: HeadlineInput): Headline {
   if (past[0]) {
     return { rule: 'H11', text: `Open. An earlier claim was ${past[0].state}.`, best_claim: null };
   }
-  if (input.has_paper) {
-    const text = 'Open. A paper says it settles this. We know of no check of it.';
+  if (input.found) {
+    const text = `Open. ${FOUND[input.found]}. We know of no check of it.`;
     return { rule: 'H15', text, best_claim: null };
   }
   if (input.has_partial_claim) {
@@ -159,12 +165,21 @@ export function formalHeadline(input: HeadlineInput): Headline {
   return { rule: 'H13', text: 'Open. We know of no claimed proof.', best_claim: null };
 }
 
-/** Statements that a paper on record says it settles, without an unproved assumption. */
+export interface FoundSettled {
+  readonly at: string;
+  readonly url: string;
+  readonly kind: Paper['kind'];
+}
+
+/**
+ * Statements that a paper or post on record says are settled, without an unproved
+ * assumption. A paper counts before a post, and then the newest.
+ */
 export function settledInPapers(
   dataset: Pick<Dataset, 'papers' | 'paper_problems'>,
-): Map<string, { at: string; url: string }> {
+): Map<string, FoundSettled> {
   const papers = new Map(dataset.papers.map((paper) => [paper.id, paper]));
-  const found = new Map<string, { at: string; url: string }>();
+  const found = new Map<string, FoundSettled>();
   for (const {
     paper_id,
     says,
@@ -176,9 +191,10 @@ export function settledInPapers(
     if (says !== 'settles' || conditional || !paper || paper.withdrawn || !read_at) continue;
     for (const id of statement_ids_json) {
       const known = found.get(id);
-      if (!known || compareText(known.at, read_at) < 0) {
-        found.set(id, { at: read_at, url: paper.url });
-      }
+      const better =
+        !known ||
+        (known.kind === paper.kind ? compareText(known.at, read_at) < 0 : paper.kind === 'paper');
+      if (better) found.set(id, { at: read_at, url: paper.url, kind: paper.kind });
     }
   }
   return found;
@@ -249,7 +265,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
         has_partial_claim: partial.has(statement.id),
         settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),
         claimed_by: [...(claimedBy.get(statement.id) ?? [])].sort(compareText),
-        has_paper: inPapers.has(statement.id),
+        found: inPapers.get(statement.id)?.kind ?? null,
         dissent: [...(behind.get(statement.id)?.values() ?? [])],
       });
       return {

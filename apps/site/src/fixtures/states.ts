@@ -331,6 +331,7 @@ export function buildStates(): Dataset {
     statements: [
       { id: 'S980', label: 'The whole question' },
       { id: 'S981', label: 'Variant: larger numbers', role: 'variant' },
+      { id: 'S982', label: 'Variant: finite graphs', role: 'variant' },
     ],
   });
   const problem_id = 'P930';
@@ -354,6 +355,24 @@ export function buildStates(): Dataset {
     statement_ids_json: ['S981'],
     quote: 'Assuming more, we prove it.',
   });
+  b.source({
+    id: 'example-blog',
+    name: 'Example blog',
+    home_url: 'https://example.org/blog',
+    kind: 'reference',
+  });
+  b.paper(
+    '2612.90006',
+    'What happened this week',
+    { problem_id, says: 'settles', statement_ids_json: ['S982'], quote: 'They proved it.' },
+    {
+      kind: 'post',
+      source_id: 'example-blog',
+      authors_json: ['Example blog'],
+      url: 'https://example.org/blog/this-week',
+      version_date: '2026-12-18',
+    },
+  );
   // Already the evidence of a claim, so its page does not call it new.
   b.paper('2612.90005', 'An accepted proof', { problem_id: 'P921', says: 'about', quote: 'x' });
 

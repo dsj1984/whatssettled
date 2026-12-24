@@ -135,7 +135,7 @@ export class PaperReader {
     const ids = wordings.map(({ statement }) => `${statement.id}: ${statement.label}`);
     return [
       `<problem>\n${about}\n\nIdentifiers of the statements, in the same order:\n${ids.join('\n') || 'none'}\n</problem>`,
-      `<paper>\nTitle: ${lead.title}\n\nAbstract: ${lead.abstract}\n\nComments: ${lead.comments || 'none'}\n</paper>`,
+      `<paper kind="${data.papers.find((row) => row.id === lead.paper_id)?.kind ?? 'paper'}">\nTitle: ${lead.title}\n\nAbstract: ${lead.abstract}\n\nComments: ${lead.comments || 'none'}\n</paper>`,
       ...(lead.reading
         ? [
             `<first_reading>\n${lead.reading.verdict} ${lead.reading.statement_ids.join(' ')}\n${lead.reading.quote}\n</first_reading>`,
@@ -177,10 +177,12 @@ export class PaperReader {
     const isRow = (row: PaperProblem) =>
       row.paper_id === lead.paper_id && row.problem_id === lead.problem_id;
     const others = data.paper_problems.filter((row) => !isRow(row));
-    const numbered = lead.rule === 'number';
+    // The number in a paper leaves no doubt. In a post it can be a passing remark.
+    const kind = data.papers.find((row) => row.id === lead.paper_id)?.kind ?? 'paper';
+    const listed = lead.rule === 'number' && kind === 'paper';
     // A name that belongs to something else, or is only mentioned, was a false lead.
     const off = !reading || reading.verdict === 'different' || reading.verdict === 'mentions';
-    if (!numbered && off) {
+    if (!listed && off) {
       data.paper_problems = others;
       return;
     }
