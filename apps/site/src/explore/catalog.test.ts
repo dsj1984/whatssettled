@@ -8,12 +8,13 @@ import {
   statusGroups,
   withGroups,
 } from '../lib/lists.ts';
+import { allShares, ringFiles, settledShares } from '../lib/settled-share.ts';
 import { STATUS_GROUPS } from '../lib/status-groups.ts';
 import { states } from '../lib/testing.ts';
 import { buildCatalogFiles, type CatalogEntry } from './build.ts';
 import { Catalog } from './catalog.ts';
 import { COLUMNS, unpackColumns } from './files.ts';
-import { EVERYTHING, type ExploreState, PAGE_SIZE } from './state.ts';
+import { EVERYTHING, type ExploreState, PAGE_SIZE, parseState } from './state.ts';
 
 const fields = fieldCounts(states).map(({ count, ...field }) => field);
 
@@ -37,7 +38,9 @@ it('keeps every one of the 32 statuses there is room for', () => {
   expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32);
 });
 
-const catalog = await serve(buildCatalogFiles(catalogEntries(states, fields), fields));
+const entries = catalogEntries(states, fields);
+const rings = ringFiles(states, new Map(entries.map(({ row }, i) => [row.id, i])));
+const catalog = await serve(buildCatalogFiles(entries, fields, rings));
 const view = (change: Partial<ExploreState>) => catalog.explore({ ...EVERYTHING, ...change });
 const find = async (q: string) => (await view({ q })).rows.map((row) => row.id);
 
@@ -140,5 +143,32 @@ describe('a very large word list', () => {
     expect(Array.from(await large.search('prime 4321'))).toEqual([4321]);
     expect(Array.from(await large.search('P59999'))).toEqual([59_999]);
     expect(await large.search('pr')).toHaveLength(60_000);
+  });
+});
+
+describe('the parts of a ring', () => {
+  const ids = new Set(fields.map(({ id }) => id));
+  const open = (href: string) =>
+    catalog.explore(parseState(new URL(href, 'https://site.invalid'), ids));
+  const shares = [...settledShares(states), ...allShares(states).areas.flatMap((a) => a.shares)];
+
+  it.each(shares.map((share) => [share.unit, share.area, share] as const))(
+    '%s in %s open as many problems as they count',
+    async (_, __, share) => {
+      for (const { text, href } of share.parts) {
+        const counted = Number(text.split(' ')[0]?.replaceAll(',', ''));
+        if (!href) continue;
+        const { total, heading } = await open(href);
+        // Entries without a page are counted in the note above the list.
+        const elsewhere = Number(/(\d+) more have no page/.exec(heading.text)?.[1] ?? 0);
+        expect([text, total + elsewhere]).toEqual([text, counted]);
+      }
+    },
+  );
+
+  it('ignores a ring that does not exist', async () => {
+    for (const ring of ['x', 'erdos.x', 'constructor', 'erdos.constructor']) {
+      expect((await view({ ring })).total).toBe((await view({})).total);
+    }
   });
 });

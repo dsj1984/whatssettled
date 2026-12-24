@@ -253,3 +253,27 @@ test('the rings of a field leave when another filter joins, and come back', asyn
   await page.goBack();
   await expect(rings.first()).toBeVisible();
 });
+
+test('a ring, its parts and its key open the problems they count', async ({ page }) => {
+  await page.goto('/browse/field/physics');
+  const panel = page.locator('#explore-settled');
+  const ring = await panel.locator('.share .done').boundingBox();
+  if (!ring) throw new Error('The ring has no settled part');
+  await page.mouse.click(ring.x + ring.width * 0.08, ring.y + ring.height / 2);
+  await expect(page).toHaveURL(/ring=planets\.earlier$/);
+  await expect(page.locator('#explore-title')).toHaveText('Reported planets, settled earlier');
+  await expect(page.locator('#explore-note')).toContainText('have no page here');
+  await page.goBack();
+  await panel.getByRole('link', { name: /recently settled/ }).press('Enter');
+  await expect(page).toHaveURL(/ring=planets\.recent$/);
+
+  await page.goto('/');
+  const card = page.locator('.ring-card').first();
+  // The link of the card lies above its title.
+  await card.locator('h3').click({ force: true });
+  await expect(page).toHaveURL(/ring=erdos\.all\.math$/);
+  await expect(page.locator('#explore-count')).toHaveText('7 problems');
+  await page.goBack();
+  await card.locator('.fields a').first().click();
+  await expect(page).toHaveURL(/browse\/field\/mathematics$/);
+});

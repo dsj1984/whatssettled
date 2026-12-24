@@ -8,6 +8,7 @@ import {
   type ExactFile,
   exactFile,
   packColumns,
+  type RingFile,
   ROWS_PER_FILE,
   toGaps,
   type WordFile,
@@ -94,6 +95,7 @@ function exactFiles(entries: readonly CatalogEntry[]): ExactFile[] {
 export function buildCatalogFiles(
   entries: readonly CatalogEntry[],
   fields: CatalogMeta['fields'],
+  rings: readonly { slug: string; file: RingFile }[] = [],
 ): Map<string, string | Uint8Array> {
   const files = new Map<string, string | Uint8Array>();
   for (let n = 0; n * ROWS_PER_FILE < entries.length; n++) {
@@ -107,6 +109,8 @@ export function buildCatalogFiles(
   exact.forEach((file, i) => {
     files.set(`exact/${i}.json`, JSON.stringify(file));
   });
+
+  for (const { slug, file } of rings) files.set(`rings/${slug}.json`, JSON.stringify(file));
 
   const { compare } = new Intl.Collator('en', { numeric: true });
   const byName = new Int32Array(entries.length);
@@ -151,6 +155,7 @@ export function buildCatalogFiles(
       ...Object.entries(FAMILY_NOTES).map(([slug, note]) => [`group/${slug}`, note]),
     ]),
     exactFiles: exact.length,
+    rings: rings.map(({ slug }) => slug),
     split: words.split,
   };
   return new Map<string, string | Uint8Array>([

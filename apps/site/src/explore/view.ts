@@ -51,6 +51,8 @@ export function escapeHtml(text: string): string {
 
 export const count = (n: number): string => n.toLocaleString('en-US');
 
+export const resultsFor = (q: string) => `Results for “${q}”`;
+
 /** The icon of a status or a yes-or-no filter. Page.astro puts the drawings in every page. */
 export function iconSvg(slug: string): string {
   return `<svg class="mk" width="20" height="20" aria-hidden="true"><use href="#i-${slug}"/></svg>`;
@@ -196,7 +198,11 @@ export function crumbHtml(state: ExploreState, fields: readonly FieldCount[]): s
 }
 
 /** The filters that are on, each a link that takes it off. */
-export function chipsHtml(state: ExploreState, fields: readonly FieldCount[]): string {
+export function chipsHtml(
+  state: ExploreState,
+  fields: readonly FieldCount[],
+  ring?: string,
+): string {
   const chips: [string, ExploreState][] = [];
   const field = fields.find((f) => f.id === state.field);
   if (field) chips.push([field.name, { ...state, field: null, page: 1 }]);
@@ -207,14 +213,23 @@ export function chipsHtml(state: ExploreState, fields: readonly FieldCount[]): s
   for (const { slug, name } of WITH_GROUPS.filter((g) => state.with.includes(g.slug))) {
     chips.push([name, { ...state, with: state.with.filter((s) => s !== slug), page: 1 }]);
   }
+  if (ring) chips.push([ring, { ...state, ring: null, page: 1 }]);
   // The title already names a single one, and the filters above it can take it off.
-  if (chips.length === 1 && !state.q) return '';
+  if (chips.length === 1 && !state.q && !ring) return '';
   const html = chips.map(
     ([name, without]) =>
       `<li><a class="chip" href="${escapeHtml(hrefOf(without))}"><span class="vh">Remove filter: </span>${escapeHtml(name)}<span aria-hidden="true">×</span></a></li>`,
   );
   if (chips.length > 1) {
-    const clear = { ...state, field: null, group: null, status: null, with: [], page: 1 };
+    const clear = {
+      ...state,
+      field: null,
+      group: null,
+      status: null,
+      with: [],
+      ring: null,
+      page: 1,
+    };
     html.push(`<li><a href="${escapeHtml(hrefOf(clear))}">Clear all</a></li>`);
   }
   return html.join('');

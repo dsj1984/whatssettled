@@ -1,6 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
-import { settledShares, whatARingIs } from '../lib/settled-share.ts';
+import { percentSettled, settledShares } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import Ring from './Ring.astro';
@@ -9,49 +9,33 @@ import RingParts from './RingParts.astro';
 interface Props {
   areas: readonly AreaMenu[];
 }
-const MOST_FIELDS = 3;
-
 const shares = settledShares(siteIndex());
 const cards = Astro.props.areas.map((area) => ({
   ...area,
   share: shares.find((share) => share.area === area.slug),
-  parts: [area.fields.slice(0, MOST_FIELDS), area.fields.slice(MOST_FIELDS)] as const,
 }));
 ---
 <section>
   <h2 class="vh">Fields, and how much is settled</h2>
-  {shares[0] && <p class="areas-lead">{whatARingIs(shares[0].period)}</p>}
   <ul class="areas">
     {
-      cards.map(({ slug, name, share, parts: [first, rest] }) => (
-        <li data-area={slug}>
+      cards.map(({ slug, name, share, fields }) => (
+        <li data-area={slug} class="ring-card">
           <h3>{name}</h3>
           {share && (
             <>
               <Ring share={share} id={slug} />
               <div class="says">
-                <p>{share.of}</p>
+                <p><a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% </span>{share.of}</a></p>
                 <RingParts share={share} />
               </div>
             </>
           )}
-          <div class="fields">
-            <ul>
-              {first.map((field) => (
-                <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
-              ))}
-            </ul>
-            {rest.length > 0 && (
-              <details>
-                <summary>{rest.length} more</summary>
-                <ul>
-                  {rest.map((field) => (
-                    <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
-                  ))}
-                </ul>
-              </details>
-            )}
-          </div>
+          <ul class="fields">
+            {fields.map((field) => (
+              <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
+            ))}
+          </ul>
         </li>
       ))
     }
@@ -60,7 +44,8 @@ const cards = Astro.props.areas.map((area) => ({
     shares.length > 0 && (
       <div class="areas-note">
         <p>
-          Each ring is one list, not the whole area. Settled can mean yes or no.
+          Each ring is one list, not the whole area. Settled can mean yes or no, and
+          recently means {shares[0]?.period}.
           <a href="/settled">All fields</a>, <a href="/how-it-works#how-much-is-settled">how we count</a>.
           {shares.some(({ medical }) => medical) && ` ${NOT_MEDICAL_ADVICE}`}
         </p>

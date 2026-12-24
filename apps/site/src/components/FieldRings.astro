@@ -25,11 +25,11 @@ const isMedical = shares.some(({ medical }) => medical);
 ---
 {
   shares.length === 1 && only && (
-    <section class="settled one">
+    <section class="settled one ring-card">
       <Ring small share={only} id={only.field} />
       <div>
         <h2>How much is settled here?</h2>
-        <p>{percentSettled(only)}% {only.of} are settled.</p>
+        <p><a class="ring-all" href={only.href}>{percentSettled(only)}% {only.of} are settled</a></p>
         <RingParts share={only} />
         <p class="dim">
           Recently means {only.period}. <a href="/how-it-works#how-much-is-settled">How we count</a>

@@ -7,11 +7,11 @@ import {
   familyFacets,
   fieldFacets,
   pagerHtml,
+  resultsFor,
   rowHtml,
   statusFacets,
   withFacets,
 } from '../explore/view.ts';
-import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
 
 // Turns the lists into one place to search and filter. The page arrives with its
 // list in place, so nothing loads until the reader asks for something else.
@@ -54,25 +54,6 @@ function open(): Promise<Catalog> {
   return catalog;
 }
 
-const resultsFor = (q: string) => `Results for “${q}”`;
-
-function headingOf(state: ExploreState, { fields, notes }: Catalog['meta']) {
-  if (state.q) return { name: resultsFor(state.q), text: '' };
-  const group =
-    STATUS_GROUPS.find((g) => g.slug === state.status) ??
-    STATUS_FAMILIES.find((f) => f.slug === state.group);
-  const names = [
-    fields.find((f) => f.id === state.field)?.name,
-    group?.name,
-    ...WITH_GROUPS.filter((g) => state.with.includes(g.slug)).map((g) => g.name),
-  ].filter((name) => name !== undefined);
-  // Two filters make no good title. The chips below name them.
-  if (names.length > 1) return { name: 'Problems', text: '' };
-  const having = WITH_GROUPS.find((g) => state.with.includes(g.slug));
-  const text = (group && notes[state.group ? `group/${group.slug}` : group.slug]) ?? having?.note;
-  return { name: names[0] ?? 'All problems', text: text ? `${text}.` : '' };
-}
-
 async function show(url: URL): Promise<void> {
   const turn = ++newest;
   root.setAttribute('aria-busy', 'true');
@@ -92,7 +73,7 @@ async function show(url: URL): Promise<void> {
     // A newer question replaced this one.
     if (turn !== newest) return;
     state = { ...state, page: result.page };
-    const { name, text } = headingOf(state, all.meta);
+    const { name, text } = result.heading;
     title.textContent = name;
     settled.replaceChildren(...rings);
     note.textContent = text;
@@ -102,7 +83,7 @@ async function show(url: URL): Promise<void> {
       result.total === 0 && state.q
         ? `No problem matches “${state.q}”. That does not mean it is open or unknown.`
         : `${count(result.total)} ${result.total === 1 ? 'problem' : 'problems'}`;
-    chips.innerHTML = chipsHtml(state, result.fields);
+    chips.innerHTML = chipsHtml(state, result.fields, result.ring);
     rows.innerHTML = result.rows.map(rowHtml).join('');
     const pages = pagerHtml(result.page, result.pages, (page) => hrefOf({ ...state, page }));
     pager.innerHTML = pages && `<nav aria-label="Pages">${pages}</nav>`;
@@ -150,16 +131,19 @@ async function go(change: Partial<ExploreState>, replace = false): Promise<void>
 
 root.addEventListener('click', (event) => {
   const link = event.target instanceof Element ? event.target.closest('a') : null;
+  // A link in a drawing has no address as text, so read what the page says.
+  const href = link?.getAttribute('href') ?? '';
   const plain = event.button === 0 && !(event.metaKey || event.ctrlKey || event.shiftKey);
-  if (!link || !plain || !/^\/(browse|search)([/?]|$)/.test(link.getAttribute('href') ?? '')) {
+  if (!link || !plain || !/^\/(browse|search)([/?]|$)/.test(href)) {
     return;
   }
   event.preventDefault();
   const facet = link.closest<HTMLElement>('[id^="facet-"]');
   const place = facet ? [...facet.querySelectorAll('a')].indexOf(link) : -1;
-  history.pushState(null, '', link.href);
-  input.value = new URL(link.href).searchParams.get('q') ?? '';
-  void show(new URL(link.href)).then(() => {
+  history.pushState(null, '', href);
+  const url = new URL(location.href);
+  input.value = url.searchParams.get('q') ?? '';
+  void show(url).then(() => {
     // The list was drawn again, so give the keyboard its place back.
     if (facet) facet.querySelectorAll('a')[place]?.focus({ preventScroll: true });
     else if (pager.contains(link) || !document.contains(link)) {

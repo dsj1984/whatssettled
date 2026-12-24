@@ -25,6 +25,8 @@ export interface CatalogMeta {
   /** What each status means, by its slug, and each family, by `group/` and its slug. */
   notes: Record<string, string>;
   exactFiles: number;
+  /** The lists that have a `RingFile`. */
+  rings: string[];
   /** Two-letter starts with so many words that they are split by the third letter. */
   split: string[];
 }
@@ -33,6 +35,35 @@ export interface CatalogMeta {
 export type WordFile = Record<string, [title: number[], other: number[]]>;
 /** Whole name, number or identifier to problems. */
 export type ExactFile = Record<string, number[]>;
+
+/**
+ * The problems behind the rings of one list. Each has a number: 0 for not settled, 1 for
+ * settled earlier, 2 for settled in the longer period, and 3 for the shorter one too.
+ */
+export interface RingFile {
+  unit: string;
+  /** Places of the problems, as gaps. */
+  rows: number[];
+  /** One digit for each of `rows`. */
+  codes: string;
+  /** The longer period and the shorter one, in words. */
+  periods: { text: string; before: string }[];
+  /** How many entries have no page here, for each number. */
+  missing: number[];
+  /** Where those are. */
+  elsewhere: string | null;
+}
+
+/** The numbers of a part. A name that ends in 90 means the shorter period. */
+export const RING_PARTS: Readonly<Record<string, string>> = {
+  all: '0123',
+  open: '0',
+  settled: '123',
+  earlier: '1',
+  recent: '23',
+  earlier90: '12',
+  recent90: '3',
+};
 
 /** One entry per problem in each column, in the order "Suggested". */
 export interface Columns {
