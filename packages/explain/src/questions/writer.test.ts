@@ -195,6 +195,14 @@ describe('QuestionWriter', () => {
     expect(data.questions).toHaveLength(1);
   });
 
+  it('leaves out a field until its cost is approved, also when a problem is in two', async () => {
+    const data = sampleData(3);
+    data.problem_fields.splice(1, 1, { problem_id: 'P2', field_id: 'physics/optics' });
+    data.problem_fields.push({ problem_id: 'P3', field_id: 'physics' });
+    const { writer } = setup({ data });
+    expect(writer.candidates().map((each) => each.problem_id)).toEqual(['P1']);
+  });
+
   it('asks nothing about a finding known only by the title of its paper', async () => {
     const data = sampleData();
     for (const row of data.statement_versions) {
