@@ -10,6 +10,8 @@ export interface Entry {
   readonly record: StoredRecord;
   readonly facts: Facts;
   readonly gone: boolean;
+  /** Listed by hand for this site, so what it refers to was checked by a person. */
+  readonly curated: boolean;
 }
 
 /** The newest version of every record of the sources that have an adapter. */
@@ -38,8 +40,12 @@ export function readEntries(
       if (row.gone_at !== null) return [];
       throw new Error(`${row.id} can not be read by the current adapter`, { cause });
     }
+    if (facts.statements.length > 1 || facts.positions.length > 1) {
+      throw new Error(`${row.id} is about more than one statement. Give each its own record.`);
+    }
     const gone = row.gone_at !== null;
-    return [{ id: row.id, sourceId: row.source_id, version, record, facts, gone }];
+    const curated = ['curated', 'prize_body'].includes(adapter.manifest.role);
+    return [{ id: row.id, sourceId: row.source_id, version, record, facts, gone, curated }];
   });
 }
 

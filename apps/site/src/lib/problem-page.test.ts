@@ -108,3 +108,16 @@ describe('the rest of the page', () => {
     expect(pageOf('P7').explanation?.label).toContain('Not yet reviewed by a person');
   });
 });
+
+describe('what only a source tells us', () => {
+  it('links the headline to a source that says the same', () => {
+    const page = pageOf('P905');
+    const link = page.claimed[0]?.text.find((part) => typeof part !== 'string' && part.href);
+    expect(link).toMatchObject({ text: 'Source: Formal Conjectures' });
+  });
+
+  it('does not say that nothing is open when a variant is', () => {
+    expect(pageOf('P905')).toMatchObject({ open: [], openElsewhere: true });
+    expect(pageOf('P903').openElsewhere).toBe(false);
+  });
+});

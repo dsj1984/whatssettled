@@ -1,4 +1,4 @@
-import type { Claim, Statement } from '@whatssettled/core';
+import { type Claim, type Statement, verdictOf } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import {
   actorName,
@@ -127,9 +127,12 @@ export function overviewSentence(index: SiteIndex, statement: Statement): Rich {
     ];
   }
 
-  const independent = (index.positionsByStatement.get(statement.id) ?? []).find(
+  // The link goes to a source that says what the headline says.
+  const own = (index.positionsByStatement.get(statement.id) ?? []).filter(
     (p) => p.derived_from_position === null,
   );
+  const verdict = { H10: 'settled', H14: 'claimed' }[status.headline_rule] ?? 'open';
+  const independent = own.find((p) => verdictOf(p.value) === verdict) ?? own[0];
   if (!independent) return [status.headline_text];
   const source = must(index.sources, independent.source_id);
   return [

@@ -83,7 +83,7 @@ export interface Disagreement {
 
 const POSITION_WORDS: Record<string, string> = {
   open: 'open',
-  claimed: 'claimed',
+  claimed: 'open, with a claim noted',
   proved: 'proved',
   disproved: 'disproved',
   solved_unspecified: 'solved',
@@ -117,6 +117,11 @@ function sourceLink(index: SiteIndex, position: Position): RichPart {
   return { text: sourceOf(index, position).name, href: position.source_url };
 }
 
+/** A full commit hash is too long to read, and its start is enough to find it. */
+function shortVersion(version: string): string {
+  return /^[0-9a-f]{40}$/.test(version) ? version.slice(0, 7) : version;
+}
+
 function positionSentence(index: SiteIndex, position: Position): Rich {
   const copies = copiesOf(index, position);
   const parts: RichPart[] = [sourceLink(index, position)];
@@ -137,7 +142,9 @@ function positionSentence(index: SiteIndex, position: Position): Rich {
     const upstream = index.positions.get(position.derived_from_position);
     if (upstream) {
       parts.push(` It copied ${sourceOf(index, upstream).name}`);
-      parts.push(record?.derived_version ? ` at version ${record.derived_version}.` : '.');
+      parts.push(
+        record?.derived_version ? ` at version ${shortVersion(record.derived_version)}.` : '.',
+      );
     }
   }
   return parts;
@@ -216,6 +223,8 @@ export function listDisagreements(index: SiteIndex): Disagreement[] {
     return must(index.problems, problem_id).featured_rank ?? Number.POSITIVE_INFINITY;
   };
   const typeRank = (type: string) => DISAGREEMENT_TYPES.findIndex((t) => t.id === type);
+  // A question people know by name says more than one of its variants.
+  const isMain = (statementId: string) => must(index.statements, statementId).role === 'main';
   return index.data.discrepancies
     .filter((d) => d.closed_at === null)
     .toSorted(
@@ -223,6 +232,7 @@ export function listDisagreements(index: SiteIndex): Disagreement[] {
         Number(featured(b.statement_id) !== Number.POSITIVE_INFINITY) -
           Number(featured(a.statement_id) !== Number.POSITIVE_INFINITY) ||
         typeRank(a.type) - typeRank(b.type) ||
+        Number(isMain(b.statement_id)) - Number(isMain(a.statement_id)) ||
         b.first_seen.localeCompare(a.first_seen) ||
         a.id.localeCompare(b.id),
     )

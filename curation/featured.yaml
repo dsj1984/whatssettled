@@ -1,19 +1,34 @@
 # The problems shown first, in this order. `problem` is a Lean name, or `erdos:`
 # and a number. `title` replaces the title of the source. These also come first
-# for explanations and for possible matches that need an answer.
+# for explanations and for possible matches that need an answer. `statements`
+# gives readers' names to Lean names, in the order of the page.
 
 - problem: WeierstrassCurve.Affine.Rat.weakBSD
   title: Birch and Swinnerton-Dyer conjecture
   aliases: [BSD, weak BSD, strong BSD]
+  statements:
+    WeierstrassCurve.Affine.Rat.weakBSD: Counting part, for ordinary fractions
+    WeierstrassCurve.Affine.Rat.strongBSD: Full formula, for ordinary fractions
+    WeierstrassCurve.Affine.NumberField.weakBSD: Counting part, for larger number systems
+    WeierstrassCurve.Affine.NumberField.strongBSD: Full formula, for larger number systems
 - problem: RiemannHypothesis.riemannHypothesis
   title: Riemann hypothesis
   aliases: [RH, generalized Riemann hypothesis, extended Riemann hypothesis]
+  statements:
+    RiemannHypothesis.riemannHypothesis: The original hypothesis
+    GRH.generalized_riemann_hypothesis: Generalized, for Dirichlet L-functions
+    ERH.extended_riemann_hypothesis: Extended, for number fields
 - problem: ComplexityTheory.P_ne_NP
   title: P versus NP
   aliases: [P = NP, P vs NP]
 - problem: NavierStokes.navier_stokes_existence_and_smoothness_R3
   title: Navier–Stokes existence and smoothness
   aliases: [Navier–Stokes equations]
+  statements:
+    NavierStokes.navier_stokes_existence_and_smoothness_R3: Smooth solutions, in all of space
+    NavierStokes.navier_stokes_existence_and_smoothness_periodic: Smooth solutions, in a repeating box
+    NavierStokes.navier_stokes_breakdown_R3: Breakdown with an outside force, in all of space
+    NavierStokes.navier_stokes_breakdown_periodic: Breakdown with an outside force, in a repeating box
 - problem: ABC.abc
   title: abc conjecture
   aliases: [Oesterlé–Masser conjecture]
@@ -22,6 +37,9 @@
 - problem: JacobianConjecture.jacobian_conjecture
   title: Jacobian conjecture
   aliases: [Keller's problem]
+  statements:
+    JacobianConjecture.jacobian_conjecture: Any number of variables
+    JacobianConjecture.jacobian_conjecture_two_variables: Two variables
 - problem: PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four
   title: Poincaré conjecture and its smooth versions
   aliases: [smooth Poincaré conjecture, exotic 4-sphere]
@@ -30,3 +48,7 @@
 - problem: GoldbachConjecture.goldbach
   title: Goldbach's conjecture
   aliases: [Goldbach conjecture]
+  statements:
+    GoldbachConjecture.goldbach: Even numbers as two primes
+    TernaryGoldbachConjecture.ternaryGoldbach: Odd numbers as three primes
+    GoldbachConjecture.extended_goldbach: How many ways there are

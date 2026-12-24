@@ -52,5 +52,10 @@ export const HEADLINE_TABLE = [
     say: 'Open. Partial results are claimed.',
     when: 'A claim covers only part of the statement',
   },
+  {
+    rule: 'H14',
+    say: 'Open. (Source) notes a claim. We hold no record of it.',
+    when: 'A source we track mentions a claim that we have not recorded',
+  },
   { rule: 'H13', say: 'Open. We know of no claimed proof.', when: 'Nothing found' },
 ] as const;

@@ -9,6 +9,7 @@ defined. The definitions themselves are in code, so they cannot drift from it.
 | ID formats, and what happens when problems merge or split | [SPEC 3.2](design/SPEC.md#32-canonical-identifiers), `packages/core/src/ids.ts` |
 | Status dimensions, their values and labels | `packages/core/src/dimensions.ts` |
 | What a source can say, and what a claim can do | `packages/core/src/vocab/` |
+| What makes two sources disagree | [SPEC 3.7](design/SPEC.md#37-discrepancies), `packages/core/src/discrepancy.ts` |
 | Every table: fields, types and allowed values | `packages/core/src/records.ts` |
 | Keys, and how each table is split into files | `packages/core/src/tables.ts` |
 | Foreign keys, constraints and indexes | `packages/db/src/schema.ts` |

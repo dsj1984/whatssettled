@@ -1,7 +1,7 @@
 import { DIMENSION_NAMES } from './dimensions.ts';
 import { CHECKS } from './evaluate-claim.ts';
 import { compareText } from './json.ts';
-import { currentPositions, verdictOf } from './positions.ts';
+import { currentPositions, type Verdict, verdictOf } from './positions.ts';
 import type { StatementStatus, StatusVector } from './records.ts';
 import { claimsOnStatements, type StatementClaim } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
@@ -17,6 +17,8 @@ export interface HeadlineInput {
   readonly has_partial_claim: boolean;
   /** Names of independent sources that list the statement as settled. */
   readonly settled_by: readonly string[];
+  /** Names of independent sources that note a claim and still list the statement as open. */
+  readonly claimed_by: readonly string[];
   /** For each open disagreement, the word of a source that is behind. One per source. */
   readonly dissent: readonly string[];
 }
@@ -138,6 +140,11 @@ export function formalHeadline(input: HeadlineInput): Headline {
   if (input.has_partial_claim) {
     return { rule: 'H12', text: 'Open. Partial results are claimed.', best_claim: null };
   }
+  if (input.claimed_by.length > 0) {
+    const notes = input.claimed_by.length === 1 ? 'notes' : 'note';
+    const text = `Open. ${listNames(input.claimed_by)} ${notes} a claim. We hold no record of it.`;
+    return { rule: 'H14', text, best_claim: null };
+  }
   return { rule: 'H13', text: 'Open. We know of no claimed proof.', best_claim: null };
 }
 
@@ -158,15 +165,21 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
   const sourceName = new Map(dataset.sources.map((source) => [source.id, source.name]));
   const current = currentPositions(dataset);
   const currentById = new Map(current.map((position) => [position.id, position]));
-  const settledBy = new Map<string, Set<string>>();
-  for (const position of current) {
-    // A copy is the same opinion as the original, so it is not named as a source.
-    if (position.derived_from_position !== null || verdictOf(position.value) !== 'settled')
-      continue;
-    const names = settledBy.get(position.statement_id) ?? new Set();
-    names.add(sourceName.get(position.source_id) ?? position.source_id);
-    settledBy.set(position.statement_id, names);
-  }
+  const namesFor = (verdict: Verdict): Map<string, Set<string>> => {
+    const byStatement = new Map<string, Set<string>>();
+    for (const position of current) {
+      // A copy is the same opinion as the original, so it is not named as a source.
+      if (position.derived_from_position !== null || verdictOf(position.value) !== verdict) {
+        continue;
+      }
+      const names = byStatement.get(position.statement_id) ?? new Set();
+      names.add(sourceName.get(position.source_id) ?? position.source_id);
+      byStatement.set(position.statement_id, names);
+    }
+    return byStatement;
+  };
+  const settledBy = namesFor('settled');
+  const claimedBy = namesFor('claimed');
 
   const behind = new Map<string, Map<string, string>>();
   for (const discrepancy of dataset.discrepancies) {
@@ -192,6 +205,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
         claims: whole.get(statement.id) ?? [],
         has_partial_claim: partial.has(statement.id),
         settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),
+        claimed_by: [...(claimedBy.get(statement.id) ?? [])].sort(compareText),
         dissent: [...(behind.get(statement.id)?.values() ?? [])],
       });
       return {

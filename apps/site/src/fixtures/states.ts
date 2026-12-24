@@ -128,6 +128,38 @@ export function buildStates(): Dataset {
     statements: [],
   });
 
+  b.problem({
+    id: 'P905',
+    title: 'Example: a proof that one source counts and another has yet to read',
+    fields: ['mathematics/number-theory'],
+    statements: [
+      { id: 'S905', label: 'The whole question' },
+      { id: 'S906', label: 'Variant: larger numbers', role: 'variant' },
+    ],
+  });
+  const unread = b.position({
+    statement: 'S905',
+    source: 'example-registry',
+    value: 'claimed',
+    word: 'open (Lean)',
+    url: `${EXAMPLE}/905`,
+  });
+  const counted = b.position({
+    statement: 'S905',
+    source: 'formal-conjectures',
+    value: 'proved',
+    word: 'research solved',
+    url: `${EXAMPLE}/fc/905`,
+  });
+  b.disagreement('review_pending', 'S905', unread, counted, '2026-12-02');
+  b.position({
+    statement: 'S906',
+    source: 'example-registry',
+    value: 'claimed',
+    word: 'open (Lean)',
+    url: `${EXAMPLE}/906`,
+  });
+
   // One claim for each step of evidence that the examples above leave out.
   const log = `${EXAMPLE}/log`;
   const outside: Check[] = [['replicated', 'passed', 'other-lab', log, '2026-11-02']];

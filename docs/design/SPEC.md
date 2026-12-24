@@ -56,7 +56,7 @@ The MVP is limited to those three. Anything that repeats a claim tracker is cut.
 | --- | --- | --- |
 | Scheduled, idempotent ingestion with raw snapshots | **In** | Everything depends on it |
 | Identity resolution with a review queue | **In**, queue capped at 25 | An uncapped queue becomes the owner's second job |
-| Cross-registry disagreement index | **In** | The headline feature. 165 stale copies and 82 Erdős mismatches already measured |
+| Cross-registry disagreement index | **In** | The headline feature. 258 statements at the first run, of which 26 were [checked by hand](disagreement-check.md) |
 | Problem pages with status, provenance and timeline | **In** | The core surface |
 | Plain-language explanations for about 200 problems | **In**, in two steps | 25 at launch, the rest over the following month. Quality before count |
 | Search and browse without an account | **In** | |
@@ -90,7 +90,7 @@ Measured 90 days after launch.
 
 **Rule:** continue if at least two of the first four rows reach "Continue" and neither of the last two is at "Park". Expand if three of the first four reach "Expand". Otherwise park: stop explanations, leave ingestion running, put a notice on the site, and keep the data downloadable.
 
-**Early stop before launch.** At the end of milestone 3, if the disagreement index has fewer than 25 entries that survive a manual check, the main premise is wrong. Stop and rethink.
+**Early stop before launch.** At the end of milestone 3, if the disagreement index has fewer than 25 entries that survive a manual check, the main premise is wrong. Stop and rethink. **Done on 2026-12-24: 26 survived, so the plan goes on.** See [the check](disagreement-check.md).
 
 ### 1.6 Roadmap after the MVP
 
@@ -224,14 +224,15 @@ A source's own verdict is stored as a position with one of these values: `open`,
 | Formal Conjectures `research open` | `open` |
 | Formal Conjectures `research solved`, tagged as a yes-or-no question | `disproved` when the statement is a negation, otherwise `proved`. The repository [negates the statement](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md) when the answer is no |
 | Formal Conjectures `research solved`, anything else | `disproved` when it negates a `∀`, otherwise `solved_unspecified`. A negated `∃` can be the conjecture itself |
-| Left to Solve `open` with `claimed: true` | `claimed` |
+| Left to Solve `open` with `claimed: true` | `claimed`. The site knows of a public claim and still lists the problem as open |
 | Left to Solve `open` or `unformalized` | `open` |
 | Left to Solve `known`, or any entry with `solved: true` | `solved_unspecified` |
 | Left to Solve `warmup` | None. It is a practice problem |
-| Erdős `open`, `falsifiable`, `verifiable` | `open` |
+| Erdős `open`, `falsifiable`, `verifiable`, `decidable` | `open`, keeping the original word on display |
+| The same words followed by `(Lean)` | `claimed`. The database's guide says that a proof has passed Lean and that no person has yet read it |
 | Erdős `proved`, `disproved`, `solved` | `proved`, `disproved`, `solved_unspecified` |
-| Erdős `independent`, `not provable`, `not disprovable` | `independent` |
-| Erdős `decidable` | `open`, keeping the original word on display |
+| Erdős `independent` | `independent` |
+| Erdős `not provable`, `not disprovable` | `open`. The guide says these are open in general, with one direction ruled out |
 
 #### Transitions
 
@@ -276,9 +277,10 @@ Then take the first matching rule, using the claim with the highest level:
 | H10 | No live claim, a position of `proved`, `disproved` or `solved_unspecified` | Listed as settled by {source}. We hold no proof record. |
 | H11 | No live claim, a past claim was withdrawn or refuted | Open. An earlier claim was {withdrawn or refuted}. |
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
+| H14 | A source has the position `claimed`, and we hold no claim | Open. {source} notes a claim. We hold no record of it. |
 | H13 | Otherwise | Open. We know of no claimed proof. |
 
-If a discrepancy is open, append: "{N} source(s) still say {value}."
+If a discrepancy is open, append: "{N} source(s) still say {value}." For `claimed`, the value reads "open, with a proof claimed".
 
 Details the table leaves open, as built:
 
@@ -288,7 +290,8 @@ Details the table leaves open, as built:
 - **H1.** If the two claims were not both checked by computer, say "Each has passed a check."
 - **Partial claims.** "No live claim" in H10 and H11 means no live claim about the whole statement, so a partial result never hides that a source lists the statement as settled.
 - **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
-- **H10** names only sources that are `live` or `degraded`, and never a copy.
+- **H14** exists because "We know of no claimed proof" is false when a source we read knows of one.
+- **H10** and **H14** name only sources that are `live` or `degraded`, and never a copy.
 
 The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
 
@@ -340,7 +343,17 @@ Rules run in order. The first match wins and its name is stored as provenance.
 | `A5` | A `formal_proof` link in the declaration points at the evidence URL or Palomar ID | 0.99 |
 | `A6` | Same external ID (DOI, arXiv ID with the same theorem label, Palomar ID) | 0.98 |
 
-Expected precision is an *estimate*, to be measured at milestone 3 on a labeled sample of 200.
+Expected precision is an *estimate*. Measured on 2026-12-24 on 200 pairs of real entries: none of the 73 pairs that must stay apart was joined, and 115 of the 127 that belong together were. The other 12 share only a title, which is never enough. Claude labeled the pairs, and no mathematician has checked the labels, so this measures the rules and not the sources.
+
+As built:
+
+- **A problem is one Formal Conjectures file or one Erdős number.** The declaration `erdos_N` in the file of number N is the whole problem, and everything else there is a part or a variant. A file with no such declaration still gets a statement for the whole, so the number has something to attach to.
+- **IDs survive change.** They come from the ledgers and from where earlier runs attached each entry. A declaration that disappears while another with the same text appears in its file is a rename and keeps its ID. An entry that leaves every source is `removed`, never deleted.
+- **A3, A5 and A6 are not built.** They match evidence, and arrive with the evidence sources of milestone 5.
+- **A person's reference counts.** An entry of a hand-written source (`curated` or `prize_body`) attaches by an exact Lean name.
+- **One record is about one statement.** A source that covers two gives each its own record. The run stops otherwise.
+- **A wrong match is taken back whole.** Positions are otherwise only ever added. An entry that no longer matches loses its positions, and the disagreements that rested on them go too, because the mistake was ours and not the source's.
+- **Copy or own opinion.** An entry with an upstream is a copy while it repeats something the upstream says or once said, or while it says `open`. Any other answer is that site's own, and it stays so after the upstream comes to agree. This matters: Left to Solve copies its list from Formal Conjectures, and marks its own solutions on it.
 
 #### Signals that only propose
 
@@ -357,6 +370,8 @@ A proposal gets a score from 0 to 1. It is the sum of the weights that apply, ca
 | Model comparison says "same statement" | 0.20 |
 | Model comparison says "variant" | Relation set to `variant`, not `same` |
 
+Not built yet: the subject code and the two model comparisons. So far the queue is far from needing them.
+
 - **0.50 or more:** goes to the review queue.
 - **Below 0.50:** discarded, but counted.
 - **No score is ever accepted automatically.** Only rules A1 to A6 accept. Section 4.11 adds A7 and A8 for other fields.
@@ -369,9 +384,10 @@ Example: Formal Conjectures [proves in Lean](https://github.com/google-deepmind/
 
 #### Review queue
 
-- One file, `queue.ndjson`, shown by `pnpm queue` in the terminal. No admin site.
-- Each item shows both statements side by side, the signals, and the effect of accepting.
-- The owner answers `same`, `variant`, `different` or `skip`. The answer is committed as a curated record with their name and is never asked again.
+- The table `match_decisions`, shown by `pnpm queue --data <data repository>`. No admin site.
+- Each item shows the entry beside the statement, with the signals.
+- `pnpm queue <id> same|variant|different` adds the answer to `curation/matches.yaml`. It takes effect once merged and is never asked again. To skip an item, leave it.
+- Nothing depends on the queue being answered. An unanswered item is a missed comparison and never a wrong one.
 - Ranked by impact: featured problem 100, would change a headline 50, would close a disagreement 20, plus 10 times the score.
 - **Hard cap of 25.** Lower-ranked items wait unseen. Items unanswered for 60 days are dropped and return only on a new signal.
 
@@ -395,13 +411,21 @@ Computed on every run for each statement. A record keeps its `first_seen` date w
 | `variant_mismatch` | A source attaches a claim to a statement that our claim record does not list, and the two are related | "{A} and {B} are talking about different versions." |
 | `prize_lag` | The actor is a prize body and the headline level is 4 or more | "The prize process has its own rules and timetable." |
 | `position_conflict` | Two independent positions differ between `open` and a settled value, or between `proved` and `disproved` | "{A} and {B} disagree." |
+| `review_pending` | One independent position is `claimed` and another is settled | "{A} counts a proof that {B} has not accepted yet." |
 | `evidence_ahead` | An independent position is `open` or `claimed`, and a claim has level 4 or more | "A checked proof is on record that {A} does not reflect yet." |
 | `internal_conflict` | One source has two records of the same statement with different values | "{A} lists this twice, with different answers." |
 | `claim_disputed` | A live claim has an unresolved `disputed` | "The proof itself is disputed." |
 
+As built:
+
+- **Yes against no.** `proved` and `disproved` depend on how a question was put. They are compared only when both sources are known to use the same wording, so never when a position was matched by number (A4). The four such pairs we read were the same fact asked the other way round, different parts, or unclear.
+- **`review_pending` is a difference in policy.** The Erdős database links a Lean proof and keeps "open" until a person has read it. It is kept apart so that it does not inflate the disagreements.
+- **`variant_mismatch`** needs claims, and comes with milestone 5. So do real cases of `evidence_ahead`, `prize_lag` and `claim_disputed`, whose rules exist.
+- **A disagreement keeps its ID** while the same two sources disagree about the same statement, even if their words change. When it ends it is closed and kept.
+
 Tone matters: "does not reflect yet" describes a difference and does not say the source is wrong. Waiting for review is a legitimate policy.
 
-**Ranking on the index page:** featured problems first, then `position_conflict`, `evidence_ahead`, `variant_mismatch`, `claim_disputed`, `prize_lag`, `internal_conflict`, `stale_copy`, then newest first. Stale copies are grouped by source, so 165 rows do not bury the rest.
+**Ranking on the index page:** featured problems first, then `position_conflict`, `review_pending`, `evidence_ahead`, `variant_mismatch`, `claim_disputed`, `prize_lag`, `internal_conflict`, `stale_copy`. Within a type, main statements come before parts and variants, then newest first. Stale copies are grouped by source when there are more than five, so they do not bury the rest.
 
 ### 3.8 Schema
 
@@ -1698,7 +1722,7 @@ Each ends in something deployed and usable. A *session* is one focused block of 
 | **0** | Spec approved | Open decisions answered or defaults accepted | 1 | Owner | None |
 | **1** | Skeleton live | Both repositories exist. Checks pass. A placeholder page is on a preview URL. Redirects tested. Restore from R2 tested | 2 | Owner creates the data repository and Cloudflare token | Account access |
 | **2** | Adapter kit and three sources | Formal Conjectures, Erdős and Left to Solve run on schedule through the kit. A second run changes no record. Guards and drift detection proven by feeding a broken fixture. Counts within 2% of the audit method on the same day | 6 | 1 | Lean parsing edge cases, and a kit designed before its uses are known |
-| **3** | Identity and disagreements | 200-pair golden set passes with no false merge. Disagreement index generated. **Stop-or-go check: 25 real entries** | 4 | 2 | Too few real disagreements |
+| **3** | Identity and disagreements | 200-pair golden set passes with no false merge. Disagreement index generated. **Stop-or-go check: 25 real entries** (passed, [26](disagreement-check.md)) | 4 | 2 | Too few real disagreements |
 | **4** | Problem pages | All page types match the mockups. Accessibility checks pass. Ten-second test passes with 4 of 5 people | 4 | 3 | The first screen fails the test |
 | **5** | Evidence sources | openai/math, Palomar, Crescent and curated checks. The last two adapters need no change to the kit. All seven seed cases match the audit or have a dated reason not to | 3 | 3 | Linking lab claims |
 | **6** | API and downloads | All endpoints match their OpenAPI schema. An agent given only the API guide answers correctly for the seven seed cases | 2 | 5 | |
