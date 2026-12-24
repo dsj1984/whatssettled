@@ -19,7 +19,7 @@ Content changes twice a day. Pages must be fast, cheap, crawlable and usable wit
 
 ## Decision
 
-Astro 7 pre-renders every page. One Worker handles only what files cannot: `/api/v1/*`, short IDs, old slugs and merged-problem redirects. The Cloudflare adapter runs with `prerenderEnvironment: 'node'`, so pages can read the SQLite file at build time.
+Astro 7 pre-renders every page. One Worker handles only what files cannot: `/api/v1/*`, short IDs, old slugs and merged-problem redirects. Astro builds plain files in Node, so pages can read the SQLite file, and the Worker is a separate small program. As built, this needs no Cloudflare adapter for Astro.
 
 No React. Interactive parts use native HTML (`details`, `dialog`, forms) and a few small scripts.
 

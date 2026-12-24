@@ -1,0 +1,14 @@
+# Applied by Cloudflare to files. Responses from the Worker set their own.
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), geolocation=(), microphone=()
+
+# File names here contain a hash of the content.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Only the real domain belongs in search results.
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex

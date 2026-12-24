@@ -31,3 +31,11 @@ allowBuilds:
   core-js: false
   esbuild: true
   mandrel: true
+  # Works from its optional binary package without the script.
+  workerd: false
+
+# Security fixes that a dependency has not picked up yet. Remove each one when
+# `pnpm why` shows the parent asks for a fixed version itself.
+overrides:
+  # GHSA-42h4-gpjh-8xhf and GHSA-67qx-9g9r-35qr, through astro > svgo > css-select.
+  domutils: 4.1.2

@@ -63,6 +63,27 @@ jobs:
           git diff --quiet HEAD^1 HEAD -- pnpm-lock.yaml ||
             pnpm audit --audit-level high
 
+  site:
+    name: Build and browser tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Build
+        run: pnpm run build
+      - name: Install the browser
+        run: pnpm --filter @whatssettled/site exec playwright install --with-deps --only-shell chromium
+      - name: Browser and accessibility tests
+        run: pnpm run e2e
+
   security:
     name: Secrets and workflows
     runs-on: ubuntu-24.04
@@ -90,7 +111,7 @@ jobs:
 
   ci-required:
     name: ci-required
-    needs: [checks, security]
+    needs: [checks, site, security]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 5

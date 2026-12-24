@@ -36,7 +36,8 @@ whether it is filled in yet.
 ## Commands and checks
 
 `pnpm run check` runs everything CI runs on code: lint, typecheck and tests.
-Run it before you push. `pnpm run lint:fix` fixes most lint and format errors.
+Run it before you push. `pnpm run build` and `pnpm run e2e` build the site and
+test it in a browser. `pnpm run lint:fix` fixes most lint and format errors.
 [CONTRIBUTING.md](CONTRIBUTING.md) has setup, the other commands and the CI
 rules.
 
