@@ -12,10 +12,11 @@ function finding(name: string) {
 
 describe('the page of a finding', () => {
   it('names the paper and lists what each repeat found', () => {
-    const { paper, headline, status, repeats } = finding('with repeats that differ');
+    const { paper, headline, status, repeats, basis } = finding('with repeats that differ');
     expect(paper).toMatchObject({ by: 'Example et al. (2001)' });
     expect(headline).toBe('Repeat studies of this paper had different results.');
     expect(status).toBe('mixed-results');
+    expect(basis).toBe('The results are those that the source gives.');
     expect(repeats).toMatchObject([
       { by: 'Ito (2021)', data: 'New data', result: 'Found it again', mark: 'other' },
       { by: 'Roy (2021)', data: 'New data', result: 'Did not find it', mark: 'problem' },
@@ -59,6 +60,7 @@ describe('the page of a computed result', () => {
       status: 'not-found-again',
       headline: 'Reported, but an outside check did not get the same result.',
       words: { heading: 'Who checked it' },
+      basis: 'We compared the two numbers ourselves, and allowed for chance.',
       repeats: [
         {
           result: 'Got another result',

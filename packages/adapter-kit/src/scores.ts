@@ -81,11 +81,17 @@ export function isPlainSetup(notes: string | null | undefined): boolean {
 
 /** What a source says when it passes on a score that the makers of a model reported. */
 export function reportedScoreFacts(reported: ReportedScore, spdx: string | null): FactsInput {
-  const { test, model, organization, score, link, reported_at } = reported;
+  const { test, model, model_key, organization, score, link, reported_at } = reported;
   const { name } = SCORE_TESTS[test];
   const maker = nameActor(organization, 'organization');
   const text = `${model} answers ${percent(score)} of the questions in ${name} correctly, as ${organization} reported.`;
   return {
+    page: {
+      key: `benchmark:${test}/${model_key}`,
+      title: `${model} on the ${name} test`,
+      label: 'The score',
+      subfields: ['1702'],
+    },
     statements: [
       {
         key: 'score',
