@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { MAX_LIST_PAGES } from '../explore/state.ts';
-import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from './headline-rules.ts';
+import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE, LISTED_HEADLINE_TABLE } from './headline-rules.ts';
 import {
   activeProblems,
   buildRow,
@@ -33,10 +33,12 @@ describe('browse groups', () => {
   });
 
   it('cover each headline rule exactly once', () => {
-    const rules = [...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE].map((r) => r.rule);
+    const rules = [...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...LISTED_HEADLINE_TABLE].map(
+      (r) => r.rule,
+    );
     expect(STATUS_GROUPS.flatMap((g) => g.rules).sort()).toEqual([...rules].sort());
-    // The catalog keeps them as the bits of a 16-bit number.
-    expect(STATUS_GROUPS.length).toBeLessThanOrEqual(16);
+    // The catalog keeps them as the bits of a 32-bit number.
+    expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32);
   });
 
   it('name a prize once for a problem, however many parts it covers', () => {
@@ -49,9 +51,11 @@ describe('browse groups', () => {
   it('count a problem in every field above its own', () => {
     const [all, first] = fieldGroups(states);
     expect(all).toMatchObject({ name: 'Mathematics' });
-    const findings = fieldGroups(states).find(({ name }) => name === 'Psychology');
-    const both = [...(all?.problems ?? []), ...(findings?.problems ?? [])];
-    expect(new Set(both)).toEqual(new Set(activeProblems(states)));
+    const others = fieldGroups(states).filter(({ name }) =>
+      ['Psychology', 'Physics and astronomy'].includes(name),
+    );
+    const every = [all, ...others].flatMap((group) => group?.problems ?? []);
+    expect(new Set(every)).toEqual(new Set(activeProblems(states)));
     expect(first?.name).toBe('Number theory');
   });
 });
@@ -93,10 +97,10 @@ describe('the published headline table', () => {
       `^${say
         .replace(/\([^)]*\)/g, '§')
         .replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-        .replace('§', '.+')}`,
+        .replaceAll('§', '.+')}`,
     );
 
-  it.each([...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE])(
+  it.each([...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...LISTED_HEADLINE_TABLE])(
     '$rule reads as the rule writes it',
     ({ rule, say }) => {
       const headlines = states.data.statement_status.filter((s) => s.headline_rule === rule);

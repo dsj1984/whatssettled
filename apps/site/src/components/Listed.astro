@@ -1,0 +1,103 @@
+---
+import type { Listed } from '../lib/listed.ts';
+import Mark from './Mark.astro';
+import StatusIcon from './StatusIcon.astro';
+
+interface Props {
+  listed: Listed;
+  question: string | null;
+  /** What links to the statement lead to. */
+  id: string | undefined;
+}
+const { listed, question, id } = Astro.props;
+const { says, lines, facts, papers } = listed;
+---
+{
+  says && (
+    <>
+      <p class:list={[question ? 'mt-3' : 'ask']}>{says.text}</p>
+      <p class="small dim">
+        As written by {says.url ? <a href={says.url}>{says.source}</a> : says.source}.
+      </p>
+    </>
+  )
+}
+<div class="glance" id={id}>
+  <h2>Where it stands</h2>
+  <p class="verdict"><StatusIcon slug={listed.status} /><span>{listed.headline}</span></p>
+  <p class="small dim mt-3">
+    No researcher of this field has checked this page yet. Follow the links before you rely on it.
+  </p>
+</div>
+<section>
+  <h2>What each source says</h2>
+  <table class="stack" role="table">
+    <caption>Every source on record, with its own word</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">Who</th>
+        <th role="columnheader" scope="col">It says</th>
+        <th role="columnheader" scope="col">In its words</th>
+        <th role="columnheader" scope="col">When</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      {
+        lines.map((line) => (
+          <tr role="row">
+            <th role="rowheader" scope="row">
+              <a href={line.url}>{line.who}</a>
+              {line.through && <span class="block small dim font-normal">Listed by {line.through}</span>}
+            </th>
+            <td role="cell" data-l="It says"><span class="cell"><Mark mark={line.mark} /><span>{line.says}</span></span></td>
+            <td role="cell" data-l="In its words">“{line.word}”</td>
+            <td role="cell" data-l="When">{line.when}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</section>
+{
+  facts.length > 0 && (
+    <section>
+      <h2>Details</h2>
+      <table class="stack" role="table">
+        <caption>As given by {says?.source ?? 'the source'}</caption>
+        <thead role="rowgroup">
+          <tr role="row">
+            <th role="columnheader" scope="col">Detail</th>
+            <th role="columnheader" scope="col">Value</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          {facts.map((fact) => (
+            <tr role="row">
+              <th role="rowheader" scope="row">{fact.name}</th>
+              <td role="cell" data-l="Value">{fact.url ? <a href={fact.url}>{fact.value}</a> : fact.value}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  )
+}
+{
+  papers.length > 0 && (
+    <section class="prose">
+      <h2>Papers about it</h2>
+      <ul>
+        {papers.map((paper) => (
+          <li><a href={paper.url}>{paper.title}</a>{paper.by && `, ${paper.by}`}</li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+<section class="prose">
+  <h2>How to read this</h2>
+  <p>
+    We pass on what each source says. A word such as “confirmed” follows the rules of that source,
+    and two sources can use it differently. <a href="/how-it-works#lists">How we read lists</a>
+  </p>
+</section>

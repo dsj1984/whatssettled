@@ -4,6 +4,7 @@ import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.t
 import type { FieldCount, Row } from '../explore/view.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import { authorsOf, buildFinding } from './finding.ts';
+import { isListed } from './listed.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
@@ -31,7 +32,7 @@ function isDisputedBySources(index: SiteIndex, problem: Problem): boolean {
 export function buildRow(index: SiteIndex, problem: Problem): Row {
   const aliases = index.aliasesByProblem.get(problem.id) ?? [];
   const question = questionOf(index, problem.id);
-  const by = authorsOf(index, problem);
+  const by = isListed(index, problem) ? null : authorsOf(index, problem);
   return {
     id: problem.id,
     path: problemPath(problem),

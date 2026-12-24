@@ -12,6 +12,8 @@ export interface Entry {
   readonly gone: boolean;
   /** Listed by hand for this site, so what it refers to was checked by a person. */
   readonly curated: boolean;
+  /** One paper of a source that lists tested papers. Its ID is the paper's. */
+  readonly isPaper: boolean;
 }
 
 /**
@@ -48,7 +50,8 @@ export function entryReader(
     }
     const gone = row.gone_at !== null;
     const curated = ['curated', 'prize_body'].includes(adapter.manifest.role);
-    return { id: row.id, sourceId: row.source_id, version, record, facts, gone, curated };
+    const isPaper = adapter.manifest.pages === 'papers';
+    return { id: row.id, sourceId: row.source_id, version, record, facts, gone, curated, isPaper };
   };
 }
 

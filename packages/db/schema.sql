@@ -212,6 +212,7 @@ CREATE TABLE `positions` (
 	`value` text NOT NULL,
 	`original_word` text NOT NULL,
 	`match_rule` text NOT NULL,
+	`said_by` text,
 	`derived_from_position` text,
 	`source_record_version_id` text,
 	`source_url` text NOT NULL,
@@ -219,6 +220,7 @@ CREATE TABLE `positions` (
 	`observed_at` text NOT NULL,
 	FOREIGN KEY (`statement_id`) REFERENCES `statements`(`id`) ON UPDATE no action ON DELETE no action,
 	FOREIGN KEY (`source_id`) REFERENCES `sources`(`id`) ON UPDATE no action ON DELETE no action,
+	FOREIGN KEY (`said_by`) REFERENCES `actors`(`id`) ON UPDATE no action ON DELETE no action,
 	FOREIGN KEY (`derived_from_position`) REFERENCES `positions`(`id`) ON UPDATE no action ON DELETE no action,
 	FOREIGN KEY (`source_record_version_id`) REFERENCES `source_record_versions`(`id`) ON UPDATE no action ON DELETE no action
 );

@@ -205,8 +205,8 @@ describe('the field of a paper', () => {
   };
 
   it('is its best subject in a field that is open', () => {
-    expect(fieldIds(subject('32'))).toEqual(['psychology', 'psychology/subject-3201']);
-    expect(fieldIds(subject('12'), subject('33'))[0]).toBe('social-sciences');
+    expect(fieldIds(subject('32', '3207'))).toEqual(['psychology', 'psychology/social-psychology']);
+    expect(fieldIds(subject('12', '1202'), subject('33', '3312'))[0]).toBe('social-sciences');
   });
 
   it('is psychology for cognitive neuroscience', () => {

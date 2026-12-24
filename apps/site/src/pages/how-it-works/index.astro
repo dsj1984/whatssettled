@@ -4,13 +4,19 @@ import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
-import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from '../../lib/headline-rules.ts';
+import {
+  FINDING_HEADLINE_TABLE,
+  HEADLINE_TABLE,
+  LISTED_HEADLINE_TABLE,
+} from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
+import { isListed } from '../../lib/listed.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_GROUPS } from '../../lib/status-groups.ts';
 
 /** Nothing here speaks of findings before the first one has a page. */
 const hasFindings = siteIndex().data.fields.some((field) => field.tier === 'empirical');
+const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
 const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
 ---
 <Page
@@ -108,6 +114,29 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
         <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
         <tbody role="rowgroup">
           {FINDING_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
+  {hasLists && (
+    <section id="lists">
+      <div class="prose">
+        <h2>Pages that rest on lists</h2>
+        <p>
+          In some fields, groups of specialists keep a list of what is known, such as the planets
+          found around other stars. For these we show what each list says, in our word and in its own,
+          with a link and a date. When two lists differ, the page says so and takes no side.
+        </p>
+        <p>
+          No researcher of these fields has checked the pages yet, and each page says so. The
+          sentence on a page is made by the rules below, and no person or AI writes it.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a page that rests on lists. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {LISTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
     </section>

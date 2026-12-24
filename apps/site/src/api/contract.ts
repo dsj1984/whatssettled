@@ -50,6 +50,7 @@ export const headline = z
 export const positionOut = z
   .strictObject({
     source: text,
+    said_by: text.nullable().describe('Who said it, when the source passes it on'),
     value: position.shape.value,
     original_word: text.describe("The source's own word"),
     independent: z.boolean().describe('False when the source copied another one'),

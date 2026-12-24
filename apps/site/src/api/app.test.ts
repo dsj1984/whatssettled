@@ -36,6 +36,7 @@ function unmatched(nativeId: string, sequence?: string) {
       derived_version: null,
     },
     facts: {
+      actors: [],
       positions: [{ value: 'open', original_word: 'unsolved', source_url: url, asserted_at: null }],
       refs: sequence ? [{ scheme: 'oeis', value: sequence, relation: 'cites' }] : [],
     },
@@ -302,7 +303,8 @@ describe('lists', () => {
     const findings = await answer('/problems?field=psychology', contract.problemList);
     expect(findings.items[0]?.headlines[0]?.rule).toMatch(/^E/);
     const { total } = await answer('/problems', contract.problemList);
-    expect(all.total + findings.total).toBe(total);
+    const listed = await answer('/problems?field=physics', contract.problemList);
+    expect(all.total + findings.total + listed.total).toBe(total);
     const disputed = await answer('/discrepancies?type=evidence_ahead', contract.discrepancyList);
     expect(disputed.items.length).toBeGreaterThan(0);
     expect(disputed.items.every(({ type }) => type === 'evidence_ahead')).toBe(true);

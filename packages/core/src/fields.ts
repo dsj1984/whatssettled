@@ -1,0 +1,518 @@
+import type { Field } from './records.ts';
+import { slugify } from './text.ts';
+import type { Tier } from './vocab/index.ts';
+
+/**
+ * Every field and subfield of OpenAlex (https://api.openalex.org/subfields, CC0,
+ * read 2026-12-24), so that no source needs a subject list of its own. IDs are in
+ * addresses of pages: add to this table, and do not rename. See SPEC 4.11.
+ */
+const FIELDS: Readonly<
+  Record<
+    string,
+    { id: string; name: string; tier: Tier; subfields: Readonly<Record<string, string>> }
+  >
+> = {
+  '11': {
+    id: 'agriculture-and-biology',
+    name: 'Agriculture and organisms',
+    tier: 'empirical',
+    subfields: {
+      '1100': 'General Agricultural and Biological Sciences',
+      '1102': 'Agronomy and Crop Science',
+      '1103': 'Animal Science and Zoology',
+      '1104': 'Aquatic Science',
+      '1105': 'Ecology, Evolution, Behavior and Systematics',
+      '1106': 'Food Science',
+      '1107': 'Forestry',
+      '1108': 'Horticulture',
+      '1109': 'Insect Science',
+      '1110': 'Plant Science',
+      '1111': 'Soil Science',
+    },
+  },
+  '12': {
+    id: 'arts-and-humanities',
+    name: 'Arts and humanities',
+    tier: 'interpretive',
+    subfields: {
+      '1200': 'General Arts and Humanities',
+      '1202': 'History',
+      '1203': 'Language and Linguistics',
+      '1204': 'Archeology (arts and humanities)',
+      '1205': 'Classics',
+      '1206': 'Conservation',
+      '1207': 'History and Philosophy of Science',
+      '1208': 'Literature and Literary Theory',
+      '1209': 'Museology',
+      '1210': 'Music',
+      '1211': 'Philosophy',
+      '1212': 'Religious studies',
+      '1213': 'Visual Arts and Performing Arts',
+    },
+  },
+  '13': {
+    id: 'biology',
+    name: 'Genetics and molecular biology',
+    tier: 'empirical',
+    subfields: {
+      '1302': 'Aging',
+      '1303': 'Biochemistry',
+      '1304': 'Biophysics',
+      '1305': 'Biotechnology',
+      '1306': 'Cancer Research',
+      '1307': 'Cell Biology',
+      '1308': 'Clinical Biochemistry',
+      '1309': 'Developmental Biology',
+      '1310': 'Endocrinology',
+      '1311': 'Genetics',
+      '1312': 'Molecular Biology',
+      '1313': 'Molecular Medicine',
+      '1314': 'Physiology',
+      '1315': 'Structural Biology',
+    },
+  },
+  '14': {
+    id: 'business',
+    name: 'Business and management',
+    tier: 'empirical',
+    subfields: {
+      '1402': 'Accounting',
+      '1403': 'Business and International Management',
+      '1404': 'Management Information Systems',
+      '1405': 'Management of Technology and Innovation',
+      '1406': 'Marketing',
+      '1407': 'Organizational Behavior and Human Resource Management',
+      '1408': 'Strategy and Management',
+      '1409': 'Tourism, Leisure and Hospitality Management',
+      '1410': 'Industrial relations',
+    },
+  },
+  '15': {
+    id: 'chemical-engineering',
+    name: 'Chemical engineering',
+    tier: 'empirical',
+    subfields: {
+      '1502': 'Bioengineering',
+      '1503': 'Catalysis',
+      '1504': 'Chemical Health and Safety',
+      '1506': 'Filtration and Separation',
+      '1507': 'Fluid Flow and Transfer Processes',
+      '1508': 'Process Chemistry and Technology',
+    },
+  },
+  '16': {
+    id: 'chemistry',
+    name: 'Chemistry',
+    tier: 'empirical',
+    subfields: {
+      '1602': 'Analytical Chemistry',
+      '1603': 'Electrochemistry',
+      '1604': 'Inorganic Chemistry',
+      '1605': 'Organic Chemistry',
+      '1606': 'Physical and Theoretical Chemistry',
+      '1607': 'Spectroscopy',
+    },
+  },
+  '17': {
+    id: 'computer-science',
+    name: 'Computer science',
+    tier: 'computational',
+    subfields: {
+      '1702': 'Artificial Intelligence',
+      '1703': 'Computational Theory and Mathematics',
+      '1704': 'Computer Graphics and Computer-Aided Design',
+      '1705': 'Computer Networks and Communications',
+      '1706': 'Computer Science Applications',
+      '1707': 'Computer Vision and Pattern Recognition',
+      '1708': 'Hardware and Architecture',
+      '1709': 'Human-Computer Interaction',
+      '1710': 'Information Systems',
+      '1711': 'Signal Processing',
+      '1712': 'Software',
+    },
+  },
+  '18': {
+    id: 'decision-sciences',
+    name: 'Decision sciences',
+    tier: 'empirical',
+    subfields: {
+      '1800': 'General Decision Sciences',
+      '1802': 'Information Systems and Management',
+      '1803': 'Management Science and Operations Research',
+      '1804': 'Statistics, Probability and Uncertainty',
+    },
+  },
+  '19': {
+    id: 'earth-science',
+    name: 'Earth and planetary science',
+    tier: 'empirical',
+    subfields: {
+      '1902': 'Atmospheric Science',
+      '1904': 'Earth-Surface Processes',
+      '1906': 'Geochemistry and Petrology',
+      '1907': 'Geology',
+      '1908': 'Geophysics',
+      '1910': 'Oceanography',
+      '1911': 'Paleontology',
+      '1912': 'Space and Planetary Science',
+    },
+  },
+  '20': {
+    id: 'economics',
+    name: 'Economics and finance',
+    tier: 'empirical',
+    subfields: {
+      '2000': 'General Economics, Econometrics and Finance',
+      '2002': 'Economics and Econometrics',
+      '2003': 'Finance',
+    },
+  },
+  '21': {
+    id: 'energy',
+    name: 'Energy',
+    tier: 'empirical',
+    subfields: {
+      '2100': 'General Energy',
+      '2102': 'Energy Engineering and Power Technology',
+      '2103': 'Fuel Technology',
+      '2104': 'Nuclear Energy and Engineering',
+      '2105': 'Renewable Energy, Sustainability and the Environment',
+    },
+  },
+  '22': {
+    id: 'engineering',
+    name: 'Engineering',
+    tier: 'empirical',
+    subfields: {
+      '2200': 'General Engineering',
+      '2202': 'Aerospace Engineering',
+      '2203': 'Automotive Engineering',
+      '2204': 'Biomedical Engineering',
+      '2205': 'Civil and Structural Engineering',
+      '2206': 'Computational Mechanics',
+      '2207': 'Control and Systems Engineering',
+      '2208': 'Electrical and Electronic Engineering',
+      '2209': 'Industrial and Manufacturing Engineering',
+      '2210': 'Mechanical Engineering',
+      '2211': 'Mechanics of Materials',
+      '2212': 'Ocean Engineering',
+      '2213': 'Safety, Risk, Reliability and Quality',
+      '2214': 'Media Technology',
+      '2215': 'Building and Construction',
+      '2216': 'Architecture',
+    },
+  },
+  '23': {
+    id: 'environment',
+    name: 'Environmental science',
+    tier: 'empirical',
+    subfields: {
+      '2302': 'Ecological Modeling',
+      '2303': 'Ecology',
+      '2304': 'Environmental Chemistry',
+      '2305': 'Environmental Engineering',
+      '2306': 'Global and Planetary Change',
+      '2307': 'Health, Toxicology and Mutagenesis',
+      '2308': 'Management, Monitoring, Policy and Law',
+      '2309': 'Nature and Landscape Conservation',
+      '2310': 'Pollution',
+      '2311': 'Waste Management and Disposal',
+      '2312': 'Water Science and Technology',
+    },
+  },
+  '24': {
+    id: 'immunology-and-microbiology',
+    name: 'Immunology and microbiology',
+    tier: 'empirical',
+    subfields: {
+      '2402': 'Applied Microbiology and Biotechnology',
+      '2403': 'Immunology',
+      '2404': 'Microbiology',
+      '2405': 'Parasitology',
+      '2406': 'Virology',
+    },
+  },
+  '25': {
+    id: 'materials',
+    name: 'Materials science',
+    tier: 'empirical',
+    subfields: {
+      '2500': 'General Materials Science',
+      '2502': 'Biomaterials',
+      '2503': 'Ceramics and Composites',
+      '2504': 'Electronic, Optical and Magnetic Materials',
+      '2505': 'Materials Chemistry',
+      '2506': 'Metals and Alloys',
+      '2507': 'Polymers and Plastics',
+      '2508': 'Surfaces, Coatings and Films',
+    },
+  },
+  '26': {
+    id: 'mathematics',
+    name: 'Mathematics',
+    tier: 'formal',
+    subfields: {
+      '2602': 'Algebra and Number Theory',
+      '2604': 'Applied Mathematics',
+      '2605': 'Computational Mathematics',
+      '2607': 'Discrete Mathematics and Combinatorics',
+      '2608': 'Geometry and Topology',
+      '2610': 'Mathematical Physics',
+      '2611': 'Modeling and Simulation',
+      '2612': 'Numerical Analysis',
+      '2613': 'Statistics and Probability',
+      '2614': 'Theoretical Computer Science',
+    },
+  },
+  '27': {
+    id: 'medicine',
+    name: 'Medicine',
+    tier: 'empirical',
+    subfields: {
+      '2702': 'Anatomy',
+      '2703': 'Anesthesiology and Pain Medicine',
+      '2704': 'Biochemistry (medical)',
+      '2705': 'Cardiology and Cardiovascular Medicine',
+      '2706': 'Critical Care and Intensive Care Medicine',
+      '2707': 'Complementary and alternative medicine',
+      '2708': 'Dermatology',
+      '2711': 'Emergency Medicine',
+      '2712': 'Endocrinology, Diabetes and Metabolism',
+      '2713': 'Epidemiology',
+      '2714': 'Family Practice',
+      '2715': 'Gastroenterology',
+      '2716': 'Genetics (clinical)',
+      '2717': 'Geriatrics and Gerontology',
+      '2718': 'Health Informatics',
+      '2720': 'Hematology',
+      '2721': 'Hepatology',
+      '2723': 'Immunology and Allergy',
+      '2724': 'Internal Medicine',
+      '2725': 'Infectious Diseases',
+      '2726': 'Microbiology (medical)',
+      '2727': 'Nephrology',
+      '2728': 'Clinical Neurology',
+      '2729': 'Obstetrics and Gynecology',
+      '2730': 'Oncology',
+      '2731': 'Ophthalmology',
+      '2732': 'Orthopedics and Sports Medicine',
+      '2733': 'Otorhinolaryngology',
+      '2734': 'Pathology and Forensic Medicine',
+      '2735': 'Pediatrics, Perinatology and Child Health',
+      '2736': 'Pharmacology (medical)',
+      '2737': 'Physiology (medical)',
+      '2738': 'Psychiatry and Mental health',
+      '2739': 'Public Health, Environmental and Occupational Health',
+      '2740': 'Pulmonary and Respiratory Medicine',
+      '2741': 'Radiology, Nuclear Medicine and Imaging',
+      '2742': 'Rehabilitation',
+      '2743': 'Reproductive Medicine',
+      '2745': 'Rheumatology',
+      '2746': 'Surgery',
+      '2747': 'Transplantation',
+      '2748': 'Urology',
+    },
+  },
+  '28': {
+    id: 'neuroscience',
+    name: 'Neuroscience',
+    tier: 'empirical',
+    subfields: {
+      '2802': 'Behavioral Neuroscience',
+      '2803': 'Biological Psychiatry',
+      '2804': 'Cellular and Molecular Neuroscience',
+      '2805': 'Cognitive Neuroscience',
+      '2806': 'Developmental Neuroscience',
+      '2807': 'Endocrine and Autonomic Systems',
+      '2808': 'Neurology',
+      '2809': 'Sensory Systems',
+    },
+  },
+  '29': {
+    id: 'nursing',
+    name: 'Nursing',
+    tier: 'empirical',
+    subfields: {
+      '2910': 'Issues, ethics and legal aspects',
+      '2911': 'Leadership and Management',
+      '2916': 'Nutrition and Dietetics',
+      '2922': 'Research and Theory',
+    },
+  },
+  '30': {
+    id: 'pharmacology',
+    name: 'Pharmacology and toxicology',
+    tier: 'empirical',
+    subfields: {
+      '3002': 'Drug Discovery',
+      '3003': 'Pharmaceutical Science',
+      '3004': 'Pharmacology',
+      '3005': 'Toxicology',
+    },
+  },
+  '31': {
+    id: 'physics',
+    name: 'Physics and astronomy',
+    tier: 'empirical',
+    subfields: {
+      '3102': 'Acoustics and Ultrasonics',
+      '3103': 'Astronomy and Astrophysics',
+      '3104': 'Condensed Matter Physics',
+      '3105': 'Instrumentation',
+      '3106': 'Nuclear and High Energy Physics',
+      '3107': 'Atomic and Molecular Physics, and Optics',
+      '3108': 'Radiation',
+      '3109': 'Statistical and Nonlinear Physics',
+    },
+  },
+  '32': {
+    id: 'psychology',
+    name: 'Psychology',
+    tier: 'empirical',
+    subfields: {
+      '3200': 'General Psychology',
+      '3202': 'Applied Psychology',
+      '3203': 'Clinical Psychology',
+      '3204': 'Developmental and Educational Psychology',
+      '3205': 'Experimental and Cognitive Psychology',
+      '3206': 'Neuropsychology and Physiological Psychology',
+      '3207': 'Social Psychology',
+    },
+  },
+  '33': {
+    id: 'social-sciences',
+    name: 'Social sciences',
+    tier: 'empirical',
+    subfields: {
+      '3300': 'General Social Sciences',
+      '3302': 'Archeology',
+      '3303': 'Development',
+      '3304': 'Education',
+      '3305': 'Geography, Planning and Development',
+      '3306': 'Health',
+      '3307': 'Human Factors and Ergonomics',
+      '3308': 'Law',
+      '3309': 'Library and Information Sciences',
+      '3310': 'Linguistics and Language',
+      '3311': 'Safety Research',
+      '3312': 'Sociology and Political Science',
+      '3313': 'Transportation',
+      '3314': 'Anthropology',
+      '3315': 'Communication',
+      '3316': 'Cultural Studies',
+      '3317': 'Demography',
+      '3318': 'Gender Studies',
+      '3319': 'Life-span and Life-course Studies',
+      '3320': 'Political Science and International Relations',
+      '3321': 'Public Administration',
+      '3322': 'Urban Studies',
+    },
+  },
+  '34': {
+    id: 'veterinary-medicine',
+    name: 'Veterinary medicine',
+    tier: 'empirical',
+    subfields: {
+      '3402': 'Equine',
+      '3404': 'Small Animals',
+    },
+  },
+  '35': {
+    id: 'dentistry',
+    name: 'Dentistry',
+    tier: 'empirical',
+    subfields: {
+      '3500': 'General Dentistry',
+      '3504': 'Oral Surgery',
+      '3505': 'Orthodontics',
+      '3506': 'Periodontics',
+    },
+  },
+  '36': {
+    id: 'health-professions',
+    name: 'Health professions',
+    tier: 'empirical',
+    subfields: {
+      '3600': 'General Health Professions',
+      '3603': 'Complementary and Manual Therapy',
+      '3604': 'Emergency Medical Services',
+      '3605': 'Health Information Management',
+      '3607': 'Medical Laboratory Technology',
+      '3608': 'Medical Terminology',
+      '3609': 'Occupational Therapy',
+      '3611': 'Pharmacy',
+      '3612': 'Physical Therapy, Sports Therapy and Rehabilitation',
+      '3614': 'Radiological and Ultrasound Technology',
+      '3616': 'Speech and Hearing',
+    },
+  },
+};
+
+/** Subjects that OpenAlex does not have, by their ID. Add one only when nothing above fits. */
+const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
+  'verified-software': { name: 'Verified software', tier: 'formal' },
+};
+
+/**
+ * Fields whose pages may show, by number, or by ID for our own. A field joins when it
+ * has passed the entry gate of SPEC 4.11. Until then resolve holds its pages back and
+ * counts them.
+ */
+export const OPEN_FIELDS: ReadonlySet<string> = new Set([
+  '14', // Business
+  '18', // Decision sciences
+  '20', // Economics
+  '26', // Mathematics
+  '32', // Psychology
+  '33', // Social sciences
+]);
+
+export interface Place {
+  /** What OPEN_FIELDS knows the field by. */
+  readonly field: string;
+  readonly tier: Tier;
+  /** The field, and then its part where it has one. The page belongs to the last. */
+  readonly rows: readonly [Field, ...Field[]];
+}
+
+/** A whole field such as `31`, or null when there is none with that number. */
+export function fieldByNumber(number: string): Field | null {
+  const field = FIELDS[number];
+  if (!field) return null;
+  const { id, name, tier } = field;
+  return {
+    id,
+    parent_id: null,
+    name,
+    scheme_code: null,
+    openalex_id: `fields/${number}`,
+    tier,
+  };
+}
+
+/** Where a subfield such as `3103` belongs, or null when OpenAlex has no such number. */
+export function placeOfSubfield(subfield: string): Place | null {
+  for (const [number, { subfields }] of Object.entries(FIELDS)) {
+    const name = subfields[subfield];
+    const parent = fieldByNumber(number);
+    if (name === undefined || !parent) continue;
+    const part: Field = {
+      ...parent,
+      id: `${parent.id}/${slugify(name)}`,
+      parent_id: parent.id,
+      name,
+      openalex_id: `subfields/${subfield}`,
+    };
+    return { field: number, tier: parent.tier, rows: [parent, part] };
+  }
+  return null;
+}
+
+/** One of the fields that OpenAlex does not have, or null. */
+export function placeOfOwnField(id: string): Place | null {
+  const own = OWN_FIELDS[id];
+  if (!own) return null;
+  const row = { id, parent_id: null, scheme_code: null, openalex_id: null, ...own };
+  return { field: id, tier: own.tier, rows: [row] };
+}

@@ -1,0 +1,44 @@
+import { describe, expect, it } from 'vitest';
+import { buildListed } from './listed.ts';
+import { buildRow } from './lists.ts';
+import { buildProblemPage } from './problem-page.ts';
+import { states } from './testing.ts';
+
+function problemOf(id: string) {
+  const problem = states.data.problems.find((row) => row.id === id);
+  if (!problem) throw new Error(`${id} is missing`);
+  return problem;
+}
+
+describe('a page that rests on lists', () => {
+  it('names who says what, and the list that passes it on', () => {
+    expect(buildListed(states, problemOf('P1200'))).toMatchObject({
+      status: 'disputed-in-lists',
+      headline:
+        'Sources disagree. Example list one says confirmed, and Example sky group says refuted.',
+      lines: [
+        { who: 'Example list one', through: null, says: 'Confirmed', word: 'Confirmed planet' },
+        {
+          who: 'Example sky group',
+          through: 'Example list two',
+          says: 'Refuted',
+          word: 'False positive',
+          mark: 'problem',
+          when: 'May 6, 2024',
+        },
+      ],
+      facts: [{ name: 'Days in its year', value: '9.64' }, { name: 'First paper' }],
+    });
+  });
+
+  it('has no second box about the disagreement, and still counts as one', () => {
+    const page = buildProblemPage(states, problemOf('P1200'));
+    expect(page).toMatchObject({ finding: null, differ: [] });
+    expect(buildRow(states, problemOf('P1200'))).toMatchObject({ by: null, disagreement: true });
+  });
+
+  it('is not the page of a proof, or of a study', () => {
+    expect(buildListed(states, problemOf('P900'))).toBeNull();
+    expect(buildListed(states, problemOf('P941'))).toBeNull();
+  });
+});

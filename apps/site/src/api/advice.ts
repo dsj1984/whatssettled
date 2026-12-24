@@ -12,6 +12,7 @@ export const ADVICE = {
   open: 'No live claim of a full proof is on record. That is not evidence that nobody has one.',
   reported:
     'This is a finding and not a proof. Read what later studies found before you rely on it.',
+  listed: 'This is what lists say. It is not a proof. Follow the links before you rely on it.',
   retracted: 'Do not rely on this. The paper behind it has been retracted.',
   mixed:
     'This names several statements, and their status differs. Read each one in other_statements.',
@@ -45,6 +46,14 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   E9: 'reported',
   E10: 'reported',
   E11: 'reported',
+  E2: 'listed',
+  E8: 'listed',
+  E12: 'listed',
+  E13: 'listed',
+  E14: 'listed',
+  E15: 'listed',
+  E16: 'listed',
+  E18: 'listed',
 };
 
 export const HEADLINE_RULES: readonly string[] = Object.keys(BY_RULE);
