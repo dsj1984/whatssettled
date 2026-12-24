@@ -1,0 +1,450 @@
+{
+  "GWTC-1-confident": {
+    "events": {
+      "GW170817-v3": {
+        "commonName": "GW170817",
+        "version": 3,
+        "catalog.shortName": "GWTC-1-confident",
+        "GPS": 1187008882.4,
+        "p_astro": 1.0,
+        "far": 1e-7
+      },
+      "GW170104-v2": {
+        "commonName": "GW170104",
+        "version": 2,
+        "catalog.shortName": "GWTC-1-confident",
+        "GPS": 1167559936.6,
+        "p_astro": 1.0,
+        "far": 1e-7
+      },
+      "GW151226-v2": {
+        "commonName": "GW151226",
+        "version": 2,
+        "catalog.shortName": "GWTC-1-confident",
+        "GPS": 1135136350.6,
+        "p_astro": 1.0,
+        "far": 1e-7
+      },
+      "GW150914-v3": {
+        "commonName": "GW150914",
+        "version": 3,
+        "catalog.shortName": "GWTC-1-confident",
+        "GPS": 1126259462.4,
+        "p_astro": 1.0,
+        "far": 1e-7
+      }
+    }
+  },
+  "GWTC-1-marginal": {
+    "events": {
+      "151008-v1": {
+        "commonName": "151008",
+        "version": 1,
+        "catalog.shortName": "GWTC-1-marginal",
+        "GPS": 1128348574.5,
+        "p_astro": null,
+        "far": 10.17
+      }
+    }
+  },
+  "GWTC-2": {
+    "events": {
+      "GW190929_012149-v1": {
+        "commonName": "GW190929_012149",
+        "version": 1,
+        "catalog.shortName": "GWTC-2",
+        "GPS": 1253755327.5,
+        "p_astro": 0.995693,
+        "far": 0.020161443585491597
+      },
+      "GW190909_114149-v1": {
+        "commonName": "GW190909_114149",
+        "version": 1,
+        "catalog.shortName": "GWTC-2",
+        "GPS": 1252064527.7,
+        "p_astro": 0.886704,
+        "far": 1.1112276612026477
+      },
+      "GW190814-v2": {
+        "commonName": "GW190814",
+        "version": 2,
+        "catalog.shortName": "GWTC-2",
+        "GPS": 1249852257.0,
+        "p_astro": 1.0,
+        "far": 1e-5
+      },
+      "GW190521-v3": {
+        "commonName": "GW190521",
+        "version": 3,
+        "catalog.shortName": "GWTC-2",
+        "GPS": 1242442967.4,
+        "p_astro": 0.999624,
+        "far": 0.0002039635028
+      },
+      "GW190425-v2": {
+        "commonName": "GW190425",
+        "version": 2,
+        "catalog.shortName": "GWTC-2",
+        "GPS": 1240215503.0,
+        "p_astro": null,
+        "far": 0.000751854698112682
+      },
+      "GW190424_180648-v1": {
+        "commonName": "GW190424_180648",
+        "version": 1,
+        "catalog.shortName": "GWTC-2",
+        "GPS": 1240164426.1,
+        "p_astro": 0.906492,
+        "far": 0.7822864941910456
+      },
+      "GW190412-v3": {
+        "commonName": "GW190412",
+        "version": 3,
+        "catalog.shortName": "GWTC-2",
+        "GPS": 1239082262.2,
+        "p_astro": 1.0,
+        "far": 1e-5
+      }
+    }
+  },
+  "GWTC-2.1-auxiliary": {
+    "events": {
+      "GW190909_114149-v2": {
+        "commonName": "GW190909_114149",
+        "version": 2,
+        "catalog.shortName": "GWTC-2.1-auxiliary",
+        "GPS": 1252064527.7,
+        "p_astro": 0.1525430959725358,
+        "far": 26.1830194416
+      },
+      "GW190424_180648-v2": {
+        "commonName": "GW190424_180648",
+        "version": 2,
+        "catalog.shortName": "GWTC-2.1-auxiliary",
+        "GPS": 1240164426.1,
+        "p_astro": 0.12110151519463319,
+        "far": 9.038785546924121
+      }
+    }
+  },
+  "GWTC-2.1-confident": {
+    "events": {
+      "GW190929_012149-v2": {
+        "commonName": "GW190929_012149",
+        "version": 2,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1253755327.4,
+        "p_astro": 0.87042,
+        "far": 0.16
+      },
+      "GW190916_200658-v1": {
+        "commonName": "GW190916_200658",
+        "version": 1,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1252699636.9,
+        "p_astro": 0.65727,
+        "far": 4.7
+      },
+      "GW190814_211039-v3": {
+        "commonName": "GW190814",
+        "version": 3,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1249852257.0,
+        "p_astro": 1.0,
+        "far": 1e-5
+      },
+      "GW190521_030229-v4": {
+        "commonName": "GW190521",
+        "version": 4,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1242442967.4,
+        "p_astro": 0.99989,
+        "far": 0.0013
+      },
+      "GW190425_081805-v3": {
+        "commonName": "GW190425",
+        "version": 3,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1240215503.0,
+        "p_astro": 0.78349,
+        "far": 0.034
+      },
+      "GW190412_053044-v4": {
+        "commonName": "GW190412",
+        "version": 4,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1239082262.1,
+        "p_astro": 1.0,
+        "far": 1e-5
+      },
+      "GW190403_051519-v1": {
+        "commonName": "GW190403_051519",
+        "version": 1,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1238303737.2,
+        "p_astro": 0.60924,
+        "far": 7.7
+      },
+      "GW170104-v3": {
+        "commonName": "GW170104",
+        "version": 3,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1167559936.6,
+        "p_astro": null,
+        "far": null
+      },
+      "GW151226-v3": {
+        "commonName": "GW151226",
+        "version": 3,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1135136350.6,
+        "p_astro": null,
+        "far": null
+      },
+      "GW150914-v4": {
+        "commonName": "GW150914",
+        "version": 4,
+        "catalog.shortName": "GWTC-2.1-confident",
+        "GPS": 1126259462.4,
+        "p_astro": null,
+        "far": null
+      }
+    }
+  },
+  "GWTC-3-confident": {
+    "events": {
+      "GW200115_042309-v2": {
+        "commonName": "GW200115_042309",
+        "version": 2,
+        "catalog.shortName": "GWTC-3-confident",
+        "GPS": 1263097407.7,
+        "p_astro": 0.99,
+        "far": 1e-5
+      }
+    }
+  },
+  "GWTC-3-marginal": {
+    "events": {
+      "200121_031748-v1": {
+        "commonName": "200121_031748",
+        "version": 1,
+        "catalog.shortName": "GWTC-3-marginal",
+        "GPS": 1263611886.9,
+        "p_astro": 0.23,
+        "far": 1.1
+      }
+    }
+  },
+  "GWTC-4.0": {
+    "events": {
+      "GW230902_224555-v1": {
+        "commonName": "GW230902_224555",
+        "version": 1,
+        "catalog.shortName": "GWTC-4.0",
+        "GPS": 1377729973.7,
+        "p_astro": 0.52,
+        "far": 51.0
+      },
+      "GW230529_181500-v2": {
+        "commonName": "GW230529_181500",
+        "version": 2,
+        "catalog.shortName": "GWTC-4.0",
+        "GPS": 1369419318.7,
+        "p_astro": 0.99,
+        "far": 0.00022
+      }
+    }
+  },
+  "GWTC-4.1": {
+    "events": {
+      "GW230902_224555-v2": {
+        "commonName": "GW230902_224555",
+        "version": 2,
+        "catalog.shortName": "GWTC-4.1",
+        "GPS": 1377729973.7,
+        "p_astro": 0.51,
+        "far": 14.0
+      },
+      "GW230529_181500-v3": {
+        "commonName": "GW230529_181500",
+        "version": 3,
+        "catalog.shortName": "GWTC-4.1",
+        "GPS": 1369419318.7,
+        "p_astro": 0.99,
+        "far": 0.00022
+      },
+      "GW230528_145129-v1": {
+        "commonName": "GW230528_145129",
+        "version": 1,
+        "catalog.shortName": "GWTC-4.1",
+        "GPS": 1369320707.7,
+        "p_astro": 0.5,
+        "far": 14.0
+      }
+    }
+  },
+  "GWTC-5.0": {
+    "events": {
+      "GW250105_134047-v1": {
+        "commonName": "GW250105_134047",
+        "version": 1,
+        "catalog.shortName": "GWTC-5.0",
+        "GPS": 1420119665.7,
+        "p_astro": 0.51,
+        "far": 10.0
+      },
+      "GW241129_140416-v1": {
+        "commonName": "GW241129_140416",
+        "version": 1,
+        "catalog.shortName": "GWTC-5.0",
+        "GPS": 1416924274.7,
+        "p_astro": 0.51,
+        "far": 16.0
+      },
+      "GW240701_011640-v1": {
+        "commonName": "GW240701_011640",
+        "version": 1,
+        "catalog.shortName": "GWTC-5.0",
+        "GPS": 1403831818.5,
+        "p_astro": 0.51,
+        "far": 12.0
+      }
+    }
+  },
+  "GWTC-6.0": {
+    "events": {
+      "GW251117_213833-v1": {
+        "commonName": "GW251117_213833",
+        "version": 1,
+        "catalog.shortName": "GWTC-6.0",
+        "GPS": 1447450731.1,
+        "p_astro": 0.99,
+        "far": 1e-5
+      }
+    }
+  },
+  "O1_O2-Preliminary": {
+    "events": {
+      "GW170817-v1": {
+        "commonName": "GW170817",
+        "version": 1,
+        "catalog.shortName": "O1_O2-Preliminary",
+        "GPS": 1187008882.4,
+        "p_astro": null,
+        "far": null
+      },
+      "GW170817-v2": {
+        "commonName": "GW170817",
+        "version": 2,
+        "catalog.shortName": "O1_O2-Preliminary",
+        "GPS": 1187008882.4,
+        "p_astro": null,
+        "far": null
+      },
+      "GW170104-v1": {
+        "commonName": "GW170104",
+        "version": 1,
+        "catalog.shortName": "O1_O2-Preliminary",
+        "GPS": 1167559936.6,
+        "p_astro": null,
+        "far": null
+      },
+      "GW151226-v1": {
+        "commonName": "GW151226",
+        "version": 1,
+        "catalog.shortName": "O1_O2-Preliminary",
+        "GPS": 1135136350.6,
+        "p_astro": null,
+        "far": null
+      },
+      "GW150914-v1": {
+        "commonName": "GW150914",
+        "version": 1,
+        "catalog.shortName": "O1_O2-Preliminary",
+        "GPS": 1126259462.4,
+        "p_astro": null,
+        "far": null
+      },
+      "GW150914-v2": {
+        "commonName": "GW150914",
+        "version": 2,
+        "catalog.shortName": "O1_O2-Preliminary",
+        "GPS": 1126259462.4,
+        "p_astro": null,
+        "far": null
+      }
+    }
+  },
+  "O3_Discovery_Papers": {
+    "events": {
+      "GW200115-v1": {
+        "commonName": "GW200115_042309",
+        "version": 1,
+        "catalog.shortName": "O3_Discovery_Papers",
+        "GPS": 1263097407.7,
+        "p_astro": null,
+        "far": 1e-5
+      },
+      "GW190814-v1": {
+        "commonName": "GW190814",
+        "version": 1,
+        "catalog.shortName": "O3_Discovery_Papers",
+        "GPS": 1249852257.0,
+        "p_astro": null,
+        "far": null
+      },
+      "GW190521-v1": {
+        "commonName": "GW190521",
+        "version": 1,
+        "catalog.shortName": "O3_Discovery_Papers",
+        "GPS": 1242442967.4,
+        "p_astro": null,
+        "far": null
+      },
+      "GW190521-v2": {
+        "commonName": "GW190521",
+        "version": 2,
+        "catalog.shortName": "O3_Discovery_Papers",
+        "GPS": 1242442967.4,
+        "p_astro": null,
+        "far": null
+      },
+      "GW190425-v1": {
+        "commonName": "GW190425",
+        "version": 1,
+        "catalog.shortName": "O3_Discovery_Papers",
+        "GPS": 1240215503.0,
+        "p_astro": null,
+        "far": null
+      },
+      "GW190412-v1": {
+        "commonName": "GW190412",
+        "version": 1,
+        "catalog.shortName": "O3_Discovery_Papers",
+        "GPS": 1239082262.2,
+        "p_astro": null,
+        "far": null
+      },
+      "GW190412-v2": {
+        "commonName": "GW190412",
+        "version": 2,
+        "catalog.shortName": "O3_Discovery_Papers",
+        "GPS": 1239082262.2,
+        "p_astro": null,
+        "far": null
+      }
+    }
+  },
+  "O4_Discovery_Papers": {
+    "events": {
+      "GW230529_181500-v1": {
+        "commonName": "GW230529_181500",
+        "version": 1,
+        "catalog.shortName": "O4_Discovery_Papers",
+        "GPS": 1369419318.7,
+        "p_astro": null,
+        "far": 0.001
+      }
+    }
+  }
+}

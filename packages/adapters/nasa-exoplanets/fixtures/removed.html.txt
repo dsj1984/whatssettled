@@ -1,0 +1,71 @@
+<a name="refuted"></a>
+<div style="float: right; border:0;"><a href="#">Top</a>
+</div>
+<h2>Planets with Published Refutations</h2>
+      <p>The following is a list of planets that were removed from the Exoplanet Archive based on a published refutation prior to July 2022. Their data are no longer available in the archive.
+<p><strong>Note:</strong> Archive staff are in the process of restoring data for objects with published refutations that were removed from the archive prior to July 22, 2022. They will be moved from this section to the <strong>False Positive Planets </strong>section (also on this page) once they're added back to the archive and dispositioned as FPPs.</a>
+<ul>
+<li>HD 74156 d (<a href="https://scixplorer.org/abs/2011ApJ...727..117M/abstract" target="_blank">Meschiari et al. 2010</a>; <a href="https://scixplorer.org/abs/2009ApJS..182...97W/abstract" target="_blank">Wittenmeyer et al. 2009</a>)</li>
+<li>KOI-126.01 / Kepler-469 (<a href="https://scixplorer.org/abs/2011Sci...331..562C/abstract" target="_blank">2011Sci...331..562C</a> and <a href="https://scixplorer.org/abs/2011ApJ...740L..25F/abstract" target="_blank" >2011ApJ...740L..25F</a>) </li>
+<li>HD 41248 b (<a href="https://scixplorer.org/abs/2014ApJ...793L..24R/abstract" target="_blank">2014A&amp;A...566A..35S</a>)</li>
+<li>HD 41248 c (<a href="https://scixplorer.org/abs/2014A%26A...566A..35S/abstract" target="_blank">2014A&amp;A...566A..35S</a>)</li>
+<li>HD 40307 e (<a href="https://scixplorer.org/abs/2016A%26A...585A.134D/abstract" target="_blank">Diaz et al. 2016</a>)</li>
+<li>HD 7449 c (<a href="https://scixplorer.org/abs/2016ApJ...818..106R/abstract" target="_blank">2016ApJ...818..106R</a>)</li>
+<li>HD 99492 c (<a href="https://scixplorer.org/abs/2016ApJ...820L...5K/abstract" target="_blank">Kane et al. 2016</a>)</li>
+<li>K2-78 b, K2-82 b, K2-92 b (<a href="https://scixplorer.org/abs/2017A%26A...606A..75C/abstract" target="_blank">Cabrera et al. 2017</a>)</li>
+</ul>
+<a name="false_pos"></a>
+<div style="float: right; border:0;"><a href="#">Top</a></div>
+<h2>False Positive Planets</h2>
+<ul>
+<li><a href="/overview/HD%20149382">HD 149382 b</a> (<a href="https://scixplorer.org/abs/2009ApJ...702L..96G/abstract" target="_blank">Geier et al. 2009</a>)</li>  
+<li><a href="/overview/GJ%20581">GJ 581 d</a> (GI 581 d) (<a href="https://scixplorer.org/abs/2014Sci...345..440R/abstract" target="_blank">Robertson et al. 2014</a>)</li>  
+  <li><a href="/overview/KOI-205%20b">KOI-205 b</a> (Kepler-492 b) (<a href="https://scixplorer.org/abs/2013A%26A...551L...9D/abstract" target="_blank">D&iacute;az et al. 2013</a>)</li>
+  <li><a href="/overview/KOI-189">KOI-189 b</a> (Kepler-486 b) (<a href="https://scixplorer.org/abs/2014A%26A...572A.109D/abstract" target="_blank">D&iacute;az et al. 2014</a>)</li>
+  <li><a href="/overview/Kepler-503">Kepler-503 b</a> (<a href="https://scixplorer.org/abs/2018ApJ...861L...4C/abstract" target="_blank">Ca&ntilde;as et al. 2018</a>)</li>
+  <li><a href="/overview/HD%2073256">HD 73256 b</a> (<a href="https://scixplorer.org/abs/2018AJ....156..213M/abstract" target="_blank">Ment et al. 2018</a>)</li>
+  <li><a href="/overview/alpha%20Cen">alpha Cen B b</a> (<a href="https://scixplorer.org/abs/2016MNRAS.456L...6R/abstract" target="_blank">Rajpaul, Aigrain &amp; Roberts 2016</a>)</li>
+  <li><a href="/overview/HD%20114762">HD 114762 b</a> (<a href="https://scixplorer.org/abs/2019A%26A...632L...9K/abstract" target="_blank">Kiefer 2019</a>)</li>
+  <li><a href="/overview/Fomalhaut">Fomalhaut b</a> (<a href="https://scixplorer.org/abs/2020arXiv200408736G/abstract" target="_blank">Gaspar &amp; Rieke 2020</a>)</li>
+  <li><a href="/overview/CI%20Tau">CI Tau b</a> (<a href="https://scixplorer.org/abs/2020MNRAS.491.5660D/abstract" target="_blank">Donati et al. 2020</a>)</li>
+  <li><a href="/overview/HD%20131664">HD 131664 b</a> (<a href="https://scixplorer.org/abs/2021MNRAS.507.2856F/abstract" target="_blank">Feng et al. 2021</a>)</li>
+  <li><a href="/overview/GJ%201151">GJ 1151 b</a> (<a href="https://scixplorer.org/abs/2021A%26A...649L..12P/abstract" target="_blank">Perger et al. 2021</a>)</li>
+  <li><a href="/overview/HD%2092987">HD 92987 b</a> (<a href="https://scixplorer.org/abs/2021AJ....162...12V/abstract" target="_blank">Venner, Vanderburg, &amp; Pearce 2021</a>)</li>
+  <li><a href="/overview/kepler-699">Kepler-699 b</a>, <a href="/overview/kepler-840">Kepler-840 b</a>, <a href="/overview/kepler-854">Kepler-854 b</a> (<a href="https://scixplorer.org/abs/2022AJ....163..172N/abstract" target="_blank">Niraula et al. 2022</a>)</li>
+  <li><a href="/overview/GJ%209066">GJ 9066 b</a> (<a href="https://scixplorer.org/abs/2022A%26A...663A..48Q/abstract" target="_blank">Quirrenbach et al. 2022</a>)</li>
+  <li><a href="/overview/GJ%20832">GJ 832 c</a> (<a href="https://scixplorer.org/abs/2022A%26A...664A..64G/abstract" target="_blank">Gorrini et al. 2022</a>)</li>
+  <li><a href="/overview/2MASS%20J21402931+1625183%20A">2MASS J21402931+1625183 A b</a> (<a href="https://scixplorer.org/abs/2017ApJS..231...15D/abstract" target="_blank">Dupuy &amp; Liu 2022</a>)</li>
+  <li><a href="/overview/K2-120">K2-120 b</a> (<a href="https://scixplorer.org/abs/2022MNRAS.509.1075C/abstract" target="_blank">Castro-Gonz&aacute;lez et al. 2022</a>)</li>
+  <li><a href="/overview/TOI-561">TOI-561 f</a> (<a href="https://scixplorer.org/abs/2022MNRAS.511.4551L/abstract" target="_blank">Lacedelli et al. 2023</a>)</li>
+  <li><a href="/overview/KOI-219">KOI-219 b</a>, <a href="/overview/KOI-129">KOI-129 b</a>, <a href="/overview/KOI-631">KOI-631 b</a>, <a href="/overview/KOI-855">KOI-855 b</a>, and <a href="/overview/KOI-1288">KOI-1288 b</a> (<a href="https://scixplorer.org/abs/2023ApJS..265...50C/abstract" target="_blank">Ca&ntilde;as et al. 2023</a>)</li>
+  <li><a href="/overview/HD%2085512">HD 85512 b</a> &amp; <a href="/overview/HD%20114613">HD 114613 b</a> <a href="https://scixplorer.org/abs/2023AJ....165..176L/abstract" target="_blank">(Laliotis et al. 2023)</a></li>
+  <li><a href="/overview/kapteyn">Kapteyn b</a> (<a href="https://scixplorer.org/abs/2015ApJ...805L..22R/abstract" target="_blank">Robertson, Roy &amp; Mahadevan 2015</a>)</li>
+<li><a href="/overview/NGC%202682%20Sand%20364">NGC 2682 Sand 364</a> (<a href="https://scixplorer.org/abs/2023AJ....166..160Z/abstract" target="_blank">Zhou et al. 2023</a>)</li>
+  <li><a href="/overview/K2-256">K2-256 b</a> (<a href="https://scixplorer.org/abs/2024OJAp....7E..33L/abstract" target="_blank">Lehmann &amp; Vanderburg 2024</a>)</li>
+  <li><a href="/overview/KIC%205951458">KIC 5951458 b</a> (<a href="https://scixplorer.org/abs/2024ApJS..271...16D/abstract" target="_blank">Dalba et al. 2024</a>)</li>
+  <li><a href="/overview/Kepler-488">Kepler-488 b</a> (<a href="https://scixplorer.org/abs/2024AJ....167..245L/abstract" target="_blank">Li &amp; Shporer 2024</a>)</li>
+  <li><a href="/overview/K2-399">K2-399 b</a> (<a href="https://scixplorer.org/abs/2024arXiv240811732L/abstract" target="_blank">Lilo-Box et al. 2024</a>)</li>
+  <li><a href="/overview/HD%2020794">HD 20794 c</a> <a href="https://scixplorer.org/abs/2025arXiv250117092N/abstract" target="_blank">(Nari et al. 2025)</a></li>
+  <li><a href="/overview/42%20Dra">42 Dra b</a> (<a href="https://scixplorer.org/abs/2025arXiv250505260H/abstract" target="_blank">Hatzes et al. 2025</a>)</li>
+  <li><a href="/overview/yses%202">YSES 2 b</a> <a href="https://scixplorer.org/abs/2025A%26A...701A.104K/abstract" target="_blank"> (Kenworthy et al. 2025)</a></li>
+  <li><a href="/overview/30%20Ari">30 Ari B b</a> (<a href="https://scixplorer.org/abs/2021A%26A...645A...7K/abstract" target="_blank">Kiefer et al. 2021</a>) </li>  
+<li><a href="/overview/hw%20vir">HW Vir b &amp; c</a> (<a href="https://scixplorer.org/abs/2009AJ....137.3181L/abstract" target="_blank">Lee et al. 2009</a>;  
+<a href="https://scixplorer.org/abs/2012MNRAS.427.2812H/abstract" target="_blank">Homer et al. 2012</a>)</li>
+<li><a href="/overview/k2-51">K2-51 b</a>, <a href="/overview/k2-67">K2-67 b</a>, &amp; <a href="/overview/k2-76">K2-76 b</a> (<a href="https://scixplorer.org/abs/2017ApJ...847L..18S/abstract" target="_blank">Shporer et al. 2017</a>)</li>  
+<li><a href="/overview/kepler-1658">Kepler-1658 b</a>  (<a href="https://iopscience.iop.org/article/10.3847/PSJ/ae21db/pdf" target="_blank">Winn &amp; Stef&aacute;nsson 2025</a>)</li>  
+<li><a href="/overview/tau%20cet">HD 10700 e</a> (a.k.a. tau Cet e) &amp; <a href="/overview/HD%20102365">HD 102365 b</a> <a href="https://scixplorer.org/abs/2025A%26A...700A.174F/abstract" target="_blank">(Figueira et al. 2025)</a></li> 
+<li><a href="/overview/rho%20CrB">rho CrB d</a> <a href="https://scixplorer.org/abs/2026ApJS..282...71Z/abstract" target="_blank">(Zhao et al. 2026)</a></li>  
+<li><a href="/overview/wasp-18">WASP-18 c</a> <a href="https://scixplorer.org/abs/2026arXiv260602473S/abstract" target="_blank">(Salguneswaran et al. 2026)</a></li>
+<li><a href="/overview/TOI-1272">TOI-1272 c</a> (<a href="https://scixplorer.org/abs/2026arXiv260621625M/abstract" target="_blank">Mancini et al. 2026)</a> </li>
+  <li><a href="/overview/ups%20and">ups And e</a> (<a href="https://scixplorer.org/abs/2014ApJ...795...41M/abstract" target="_blank">McArthur et al. 2014</a>)</li>  
+  <li><a href="/overview/NGC%204349%20127">NGC 4349 127 b</a> (<a href="https://scixplorer.org/?#abs/2018A%26A...619A...2M" target="_blank">Delgado Mena et al. 2019</a>)</li> 
+  <li><a href="/overview/HIP%2013044">HIP 13044 b</a> (<a href="https://scixplorer.org/abs/2014A%26A...562A.129J/abstract" target="_blank">Jones &amp; Jenkins 2014</a>)</li> 
+  <li><a href="/overview/VB%2010">VB 10 b</a> (<a href="https://scixplorer.org/abs/2011A%26A...527A..25L/abstract" target="_blank">Lazorenko et al. 2011</a>)</li>
+  <li><a href="/overview/HD%20204313">HD 204313 d</a> (<a href="https://scixplorer.org/abs/2016A%26A...585A.134D/abstract" target="_blank">Diaz et al. 2016</a>)</li>
+  <li><a href="/overview/GJ%20667C">GJ 667C d</a> (<a href="https://scixplorer.org/abs/2014ApJ...793L..24R/abstract" target="_blank">Robertson &amp; Mahadevan 2014</a>)</li>  
+  <li><a href="/overview/BD+1790">BD+20 1790 b</a> (<a href="https://scixplorer.org/abs/2018A%26A...613A..50C/abstract" target="_blank">Carleo et al. 2018</a>)</li>  
+  <li><a href="/overview/OGLE%202013-BLG-0723L">OGLE 2013-BLG-0723L B b</a> (<a href="https://scixplorer.org/abs/2016ApJ...825....8H/abstract" target="_blank">Han et al. 2016)</a></li>  
+  <li><a href="/overview/HD%20131399">HD 131399 A b</a> (<a href="https://scixplorer.org/abs/2017AJ....154..218N/abstract" target="_blank">Nielsen et al. 2017</a>)</li>
+  <li><a href="/overview/Gl%2048">Gl 48 b</a> (<a href="https://scixplorer.org/abs/2026OEJV..273....1C/abstract" target="_blank">Conzo, Moriconi, &amp; Correa 2026</a> (same as discovery paper; withdrawn)</li>
+  <li><a href="/overview/Kepler-1541">Kepler-1541 b</a> (<a href="https://scixplorer.org/abs/2026arXiv261206171G/abstract" target="_blank">Gaia Collaboration 2026)</a></li>  
+</ul>

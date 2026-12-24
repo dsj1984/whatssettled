@@ -9,6 +9,14 @@ export const statementFact = z.strictObject({
 });
 export type StatementFact = z.infer<typeof statementFact>;
 
+/**
+ * A list often gives a name and a verdict, and no sentence. An adapter that words the
+ * statement itself sets `our_words`, so that the page does not credit the source with it.
+ */
+export function isOurWording(context: Readonly<Record<string, unknown>>): boolean {
+  return context.our_words === true;
+}
+
 /** Kept as `facts` in the context of a wording, and printed as a table on the page. */
 export function factsOf(context: Readonly<Record<string, unknown>>): StatementFact[] {
   return z.array(statementFact).parse(context.facts ?? []);

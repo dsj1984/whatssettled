@@ -1413,6 +1413,8 @@ One paper often reports several findings, so a shared DOI does not make two find
 
 **How a source asks for a page (A9).** Its adapter returns `page` with a key, a title and subfields. Records with one key share one page with one statement, whatever their source. The key decides the number of the page for ever. A record with `opens: false` adds to a page and never makes one, and one with `opens: 'alone'` makes one only while no other record does. When a page is no longer asked for, it is taken down and keeps its number. In a field of mathematics, a page whose name is the name of a problem we already list is held back and counted, because it may be the same problem.
 
+**Who worded it.** Most lists give a name and a verdict and no sentence. An adapter that words the statement itself sets `our_words` beside the details, and the page then credits no source with them. Such a page gets no AI-written question, because its sentence is plain already.
+
 **When sources name a thing differently.** A record can carry more keys in `also`, such as the names a planet has in other catalogs. They count only for a record that has no page by its own key and does not open one with `opens: true`. It joins the one page that fits. If two fit, or if its source already has a record there, it joins none. `agrees` holds measured values, such as the length of a planet's year. When two records give the same one and differ by more than 1.5 times, they are not about the same thing, even under the same key. Every record kept off a page is counted in the report of the run, because a missing record does less harm than a verdict on something else.
 
 **One paper is one claim.** A source that lists papers says so in its manifest. The ID of its record is the DOI, and the claim about the paper is shared by all such sources.
@@ -1430,7 +1432,7 @@ Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has 
 | **0. Launch** | Mathematics | Is it proved, and who checked? | The six in section 2 | `formal` | 27 |
 | **1. Shared layer and neighbors** | Retractions for papers in all fields. Theoretical computer science, quantum information, mathematical physics | Same, plus: was the paper withdrawn? | Crossref with Retraction Watch. OpenFrontiers as a seed list | `formal` | 6 |
 | **2. People and society** | Psychology, social sciences, economics, business, decision sciences | Did it hold up when others tried it? | FORRT, SCORE | `empirical` | 6 |
-| **3. Physics and astronomy** | Particle physics, astronomy, condensed matter and the rest of physics | Is it confirmed, a candidate, or refuted? | NASA Exoplanet Archive, Particle Data Group | `empirical` | 5 |
+| **3. Physics and astronomy** | Particle physics, astronomy, condensed matter and the rest of physics | Is it confirmed, a candidate, or refuted? | NASA Exoplanet Archive, exoplanet.eu, Particle Data Group, gravitational-wave catalogs | `empirical` | 5 |
 | **4. Computing and AI** | Computer science, AI capability claims | Do outside runs match the claimed score? | Epoch AI | `computational` | 5 |
 | **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, FORRT, the Mammal Diversity Database with ITIS | `empirical` | 6 |
 | **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
@@ -1446,7 +1448,16 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 2.** In: findings with at least one repeat. A repeat by the same authors counts for a page, and the headline says so. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.
 
-**Phase 3.** In: objects and measurements with an official status, including planets later refuted, and widely tested claims such as [LK-99](https://physicsworld.com/a/room-temperature-superconductor-lk-99-fails-replication-tests/), the supposed room-temperature superconductor. Out: a page for each of thousands of routine measurements. Condensed matter has no registry, so it uses the retraction layer and at most 20 curated entries. Risk: few disagreements, since most lists have one official keeper.
+**Phase 3.** In: planets of other stars, particles and gravitational waves, each with the verdict of the lists that keep them, including planets later refuted. Out: a page for each of thousands of routine measurements.
+
+As built on 2026-12-24:
+
+- **Planets.** The NASA Exoplanet Archive opens a page for each planet it lists or has removed, about 6,560. exoplanet.eu adds its own verdict to those. It opens a page only for a planet that it calls unconfirmed, controversial or retracted, about 110. Its other 5,500 entries are routine candidates and get no page.
+- **Particles.** The Particle Data Group rates 416. It is the only list of its kind, so these pages have one source.
+- **Gravitational waves.** The LIGO, Virgo and KAGRA teams list 521 signals, and an outside group searched the same data and lists 42. Their "confident" only means that the signal is more likely real than not. We therefore say `confirmed` only at 99% or more, and `candidate` below that. That line is ours, and the page shows the chance that the teams give.
+- **Condensed matter is left out.** It has no registry, and curated entries such as [LK-99](https://physicsworld.com/a/room-temperature-superconductor-lk-99-fails-replication-tests/), the supposed room-temperature superconductor, would each need a new check every 90 days. The retraction layer covers its papers.
+
+New results arrive without manual work: the planet catalogs are read every day, the list of the gravitational-wave teams every week, and the slower lists every month.
 
 **Phase 4.** In: published scores that someone else has re-run on the same test. Out: opinions about which AI is best, and any leaderboard of our own. Every score shows its test version and date. The label "may be out of date" that was planned here is not needed: a page is about one fixed version of a model, and shows the date of each run.
 

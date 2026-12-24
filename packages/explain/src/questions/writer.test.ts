@@ -214,6 +214,17 @@ describe('QuestionWriter', () => {
     expect(model.batches).toHaveLength(0);
   });
 
+  it('asks nothing about a list entry that we worded ourselves', async () => {
+    const data = sampleData();
+    for (const row of data.statement_versions) {
+      const context_json = { our_words: true };
+      Object.assign(row, { kind: 'natural', language: 'en', body: 'A title.', context_json });
+    }
+    const { model, writer } = setup({ data });
+    await finish(writer);
+    expect(model.batches).toHaveLength(0);
+  });
+
   it('asks nothing about a problem without a text we may read, or with an explanation', async () => {
     const silent = sampleData();
     for (const row of silent.statement_versions) row.body = null;
