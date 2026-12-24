@@ -64,7 +64,7 @@ const fields = fieldCounts(index);
     <h2 class="vh">Problems</h2>
     <ul id="explore-rows" class="rows" set:html={(slice?.items ?? []).map((p) => rowHtml(buildRow(index, p))).join('')} />
     <p id="explore-empty" class="nothing" hidden={!slice || slice.items.length > 0}>No problems here right now.</p>
-    <p id="explore-failed" class="bar" hidden>
+    <p id="explore-failed" class="bar" role="alert" hidden>
       Search and filters could not load. <a href="/browse">Browse the lists instead</a>
     </p>
     <noscript>

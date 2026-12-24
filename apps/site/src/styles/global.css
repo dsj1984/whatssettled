@@ -46,6 +46,44 @@
   src: url(fonts/stix-two-math-radical.woff2) format("woff2");
   font-display: swap;
 }
+/* Drawn until the real fonts arrive, and stretched to their size so that no line moves.
+   Made from the letter widths of each pair, weighted by how often English uses them. */
+@font-face {
+  font-family: "Interface Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Roboto");
+  font-weight: 200 500;
+  size-adjust: 99.6%;
+  ascent-override: 98.8%;
+  descent-override: 31.7%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Interface Fallback";
+  src: local("Arial Bold"), local("Liberation Sans Bold"), local("Roboto Bold");
+  font-weight: 501 800;
+  size-adjust: 97.3%;
+  ascent-override: 101.1%;
+  descent-override: 32.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Title Fallback";
+  src: local("Times New Roman"), local("Liberation Serif");
+  font-weight: 400;
+  size-adjust: 105.3%;
+  ascent-override: 72.4%;
+  descent-override: 22.6%;
+  line-gap-override: 23.8%;
+}
+@font-face {
+  font-family: "Title Fallback";
+  src: local("Times New Roman Bold"), local("Liberation Serif Bold");
+  font-weight: 600;
+  size-adjust: 105.5%;
+  ascent-override: 72.2%;
+  descent-override: 22.6%;
+  line-gap-override: 23.7%;
+}
 
 :root {
   color-scheme: light dark;
@@ -57,8 +95,8 @@
   --link: light-dark(#0b5394, #8cc4f5);
   --differ: light-dark(#8a3b00, #ffb37a);
   --differ-bg: light-dark(#fff3e8, #33241a);
-  --ui: "Atkinson Hyperlegible Next", system-ui, sans-serif;
-  --math: "STIX Two Text", "STIX Two Math", Georgia, serif;
+  --ui: "Atkinson Hyperlegible Next", "Interface Fallback", system-ui, sans-serif;
+  --math: "STIX Two Text", "STIX Two Math", "Title Fallback", Georgia, serif;
   --code: ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
 }
 
@@ -115,7 +153,7 @@
     text-decoration-line: underline;
     text-underline-offset: 0.2em;
     text-decoration-thickness: 1px;
-    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+    text-decoration-color: color-mix(in srgb, currentColor 65%, transparent);
   }
   a:hover {
     text-decoration-color: currentColor;
@@ -930,6 +968,12 @@
   .explore[aria-busy] .rows {
     opacity: 0.5;
   }
+  /* Room for results that are still loading, so the end of the page does not jump. */
+  @media (scripting: enabled) {
+    .explore:not([data-ready]) .rows:empty {
+      min-height: 100vh;
+    }
+  }
   .explore-top {
     grid-column: 1 / -1;
   }
@@ -1049,7 +1093,7 @@
     font: inherit;
     color: var(--ink);
     background: var(--paper);
-    border: 1px solid var(--line);
+    border: 1px solid var(--ink-2);
     border-radius: 8px;
     padding: 0.25rem 0.5rem;
     min-height: 2.25rem;
@@ -1227,6 +1271,12 @@
     .time li {
       grid-template-columns: minmax(0, 1fr);
     }
+    /* The roles in the markup keep these tables for screen readers. */
+    .stack,
+    .stack caption,
+    .stack tbody {
+      display: block;
+    }
     .stack thead {
       display: none;
     }
@@ -1275,6 +1325,33 @@
   }
   .struck {
     text-decoration: line-through;
+  }
+  /* High contrast themes replace colors, and drop the backgrounds that mark a choice. */
+  @media (forced-colors: active) {
+    .mk {
+      stroke: CanvasText;
+    }
+    .mk .f {
+      fill: CanvasText;
+    }
+    .facet [aria-current],
+    .pager [aria-current="page"],
+    #suggestions [aria-selected="true"] {
+      outline: 2px solid Highlight;
+      outline-offset: -2px;
+    }
+    .top nav [aria-current="page"] {
+      text-decoration: underline;
+    }
+    .differ,
+    .two > div,
+    .sides p,
+    .bar {
+      border: 1px solid;
+    }
+    .find button {
+      border: 1px solid;
+    }
   }
   @media print {
     .top form,
