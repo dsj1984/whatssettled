@@ -1356,7 +1356,7 @@ As built for psychology and the social sciences on 2026-12-24:
 - **"Computational issues"** in FORRT becomes `reproduced: partial`, the milder reading. Its original words are shown.
 - **The authors of a study count as one actor** of the kind `team`, named "Hagger et al. (2016)". The site has no page about a person.
 - **Assertions about a finding are replaced on every run**, unlike in mathematics. FORRT corrects its own reading, and a mistake must not stay. The versions of its records keep what it said before.
-- **A paper about health has no page**, even when psychology is its second subject. Health needs the extra rules below. Papers whose subjects are in no open field, or are unknown, wait as well. Each run reports how many.
+- **A paper about health** follows the extra rules for medicine below. Papers whose subjects are in no open field, or are unknown, wait. Each run reports how many.
 - **Dates can be a year only**, because that is all FORRT gives.
 
 As built for computer science on 2026-12-24, and live from that day under the owner's decision for new fields, without a researcher's check or a week in shadow:
@@ -1528,7 +1528,7 @@ As built on 2026-12-24, in `packages/core/src/medical.ts`:
 - **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
 - **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
-- **Publishing** a medical field needs the owner's explicit yes. Until then its pages are held back.
+- **Publishing** a medical field needs the owner's explicit yes. The owner gave it on 2026-12-24 for medicine and for genes, after seeing pictures of the pages. Conditions 3 and 4 of the entry gate and the seven days in shadow were not met. The note on every page says that no researcher has checked it.
 
 #### What must be true at launch
 
