@@ -938,7 +938,13 @@ Response text is untrusted input. The repair agent has no secrets and no network
 
 #### Finding new sources
 
-From platform step A, a monthly job asks which outside references appear most often in our records and reader reports, and searches for registries in the next planned field. It writes at most five scorecards into one issue. It never writes code or contacts anyone.
+`pnpm scout` runs with every pipeline run and searches once in 30 days. Built 2026-12-24.
+
+1. It takes the GitHub repositories that our own records link to at least three times, and the results of eight searches: five for mathematics, one each for physics, computer science and repeat studies. Forks, archived repositories, those without a change for a year and those we read already are left out.
+2. A model reads the description, the file names and the start of the README of at most 20 new ones, and fills in the scorecard. Each repository is judged once a year at most.
+3. The next run writes the best five into one issue labeled `new-source` in the data repository, which closes the issue of the month before. A repository is proposed when it covers many problems and scores 7 or more. A month without one opens no issue.
+
+It costs about 20 cents a month, inside the $5 for reading in 4.12. It never adds a source, writes code or contacts anyone, and the issue needs no answer. Websites outside GitHub, reader reports and data portals such as Zenodo are not searched yet.
 
 #### Running them
 
@@ -1411,7 +1417,7 @@ Only titles and aliases that contain a real name are used, about 300 of them. A 
 
 **Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$5 a month** in code. That limit was set by the owner on 2026-12-24 and is separate from the $10 for explanations. Requests of one run are answered in the next.
 
-**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is next in line.
+**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is there to shorten that list.
 
 ## 5. Technical stack
 
@@ -1875,7 +1881,7 @@ Changed 2026-12-24: the owner chose a quiet launch as soon as the site is techni
 
 ### 8.3 Maintenance
 
-**Runs by itself:** ingestion, the search for new papers, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
+**Runs by itself:** ingestion, the search for new papers and new sources, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
 
 #### Needs the owner
 
