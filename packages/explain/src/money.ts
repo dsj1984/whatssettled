@@ -70,6 +70,14 @@ export function addUsage(a: Usage, b: Usage): Usage {
   };
 }
 
+/**
+ * What the region adds to every token price. Work kept in the US costs 1.1 times the list
+ * price, and the provider's workspace can ask for that without our requests saying so.
+ */
+export function regionFactor(region: string | null | undefined): number {
+  return region === 'us' ? 1.1 : 1;
+}
+
 export function costOf(usage: Usage, model: ModelName = MODEL): number {
   const { input, output } = PRICES[model];
   return (usage.input_tokens * input + usage.output_tokens * output) / 1_000_000;
@@ -77,20 +85,22 @@ export function costOf(usage: Usage, model: ModelName = MODEL): number {
 
 /**
  * The most a request can cost. Text runs at three bytes a token or more, so two
- * is a safe guess, and the reply cannot be longer than its limit.
+ * is a safe guess, and the reply cannot be longer than its limit. The region is
+ * only known from the reply, so the dearer one counts.
  */
 export function worstCost(
   promptText: string,
   model: ModelName = MODEL,
   maxOutputTokens = MAX_OUTPUT_TOKENS,
 ): number {
-  return costOf(
+  const listed = costOf(
     {
       input_tokens: Math.ceil(Buffer.byteLength(promptText) / 2) + 1_000,
       output_tokens: maxOutputTokens,
     },
     model,
   );
+  return listed * regionFactor('us');
 }
 
 export interface Charge {

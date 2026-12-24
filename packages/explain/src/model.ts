@@ -7,6 +7,7 @@ import {
   type ModelName,
   NO_USAGE,
   pricedAs,
+  regionFactor,
   type Usage,
 } from './money.ts';
 import { questionCheckSchema, questionDraftSchema } from './questions/schema.ts';
@@ -41,6 +42,8 @@ export interface ModelReply {
   readonly reason: string | null;
   readonly usage: Usage;
   readonly usd: number;
+  /** Where the provider says it ran. It can change the price. */
+  readonly region?: string | undefined;
 }
 
 export interface BatchModel<R = ModelRequest> {
@@ -88,16 +91,17 @@ export function readMessage(message: Anthropic.Message): ModelReply {
       (usage.cache_read_input_tokens ?? 0),
     output_tokens: usage.output_tokens,
   };
-  const usd = costOf(spent, pricedAs(message.model));
+  const region = usage.inference_geo ?? undefined;
+  const usd = costOf(spent, pricedAs(message.model)) * regionFactor(region);
   // A refusal, a cut-off or `schema_enforcement_failed` can leave JSON that parses but is not whole.
   if (message.stop_reason !== 'end_turn') {
-    return { json: null, reason: `stopped with ${message.stop_reason}`, usage: spent, usd };
+    return { json: null, reason: `stopped with ${message.stop_reason}`, usage: spent, usd, region };
   }
   const text = message.content.findLast((block) => block.type === 'text')?.text ?? '';
   try {
-    return { json: JSON.parse(text), reason: null, usage: spent, usd };
+    return { json: JSON.parse(text), reason: null, usage: spent, usd, region };
   } catch {
-    return { json: null, reason: 'the reply was not JSON', usage: spent, usd };
+    return { json: null, reason: 'the reply was not JSON', usage: spent, usd, region };
   }
 }
 

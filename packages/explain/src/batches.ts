@@ -84,7 +84,9 @@ export class Batches<R = ModelRequest> {
       const usd = all.reduce((sum, each) => sum + each.usd, 0);
       batch.settled = { ...usage, usd, at: this.#now.toISOString() };
       receive(batch.id, replies);
-      this.#log(`Batch ${batch.id} cost $${usd.toFixed(3)}.`);
+      const regions = [...new Set(all.flatMap((each) => each.region ?? []))].join(', ');
+      const where = regions && ` (region: ${regions})`;
+      this.#log(`Batch ${batch.id} cost $${usd.toFixed(3)}${where}.`);
     }
   }
 
