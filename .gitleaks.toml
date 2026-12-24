@@ -1,0 +1,9 @@
+# All of the default rules stay on.
+[extend]
+useDefault = true
+
+# The Cloudflare Web Analytics token is public: every page of the site carries it.
+[[allowlists]]
+description = "Public Web Analytics token"
+regexTarget = "secret"
+regexes = ['''^6fd2218de1804a889a2cc955eeca4de6$''']
