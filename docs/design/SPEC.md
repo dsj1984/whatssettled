@@ -1935,8 +1935,9 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Page `/settled`:** every ring by area, and the fields without a fair number with the reason.
 - **No ring:** computing, cryptography, chemistry, materials, climate, species and archaeology have no such list yet. Their pages show a dotted ring and say why.
 - **Filters:** the rings belong to a plain field list. Any other filter hides them, and the script takes them from the page of the field.
-- **What is new:** one line per ring with what this year added, where the list gives dates. The dates of `erdos-db` also move for edits, so it shows what waits for a reader instead.
-- **Words:** the list is named beside the number, and "How we count" leads to How it works. Rings of different lists are never ranked.
+- **What is new:** the striped part. The owner asked on 2026-12-24 for progress in place of the split into yes and no. It covers this calendar year, or last year too until this one is 90 days old. A period of days would work for one list only, because `exoplanet-eu` and `flora` give years.
+- **Lists without dates:** `erdos-db`, `particle-data-group` and `gencc` have no stripe. The dates of `erdos-db` also move for edits. For the first two, what we see change will date the answers once we have read them for a whole year. The problems that only passed a computer check are not settled, so they are named in words and never striped.
+- **Words:** each ring has its own key beside it, with the number of entries in each part. The list is named beside the number, and "How we count" leads to How it works. Rings of different lists are never ranked.
 
 #### How long an answer takes
 

@@ -25,7 +25,7 @@ const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
 const hasFindings = tiers.has('empirical');
 const hasResults = tiers.has('computational');
 const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
-const hasShares = settledShares(siteIndex()).length > 0;
+const shares = settledShares(siteIndex());
 const groups = STATUS_GROUPS.filter((group) => {
   const { finding, tier } = kindOf(group);
   return tier ? tiers.has(tier) : hasFindings || hasResults || !finding;
@@ -103,7 +103,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       }
     </table>
   </Section>
-  {hasShares && (
+  {shares.length > 0 && (
     <Section title="How much is settled" id="how-much-is-settled" prose>
       <p>
         <a href="/settled">The rings</a> do not say how much of a science is settled.
@@ -116,8 +116,8 @@ const families = STATUS_FAMILIES.map((family) => ({
           <strong>Mathematics:</strong> the problems of Paul Erdős, as the
           <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a> lists them.
           Some are marked as solved without saying which way, and a few cannot be proved or
-          disproved. Both count with the ones that held up. A proof that only a computer has
-          checked does not count yet.
+          disproved. Both count as solved. A problem whose proof only a computer has checked is
+          still open there, so it does not count yet.
         </li>
         <li>
           <strong>Physical world:</strong> every planet around another star in the
@@ -142,6 +142,17 @@ const families = STATUS_FAMILIES.map((family) => ({
           is enough, and it can be wrong too.
         </li>
       </ul>
+      <p>
+        The striped part is what this year added. Until the end of March it covers last year too. For
+        planets that means found this year and already confirmed, and for studies that the first
+        repeat with a clear answer is from this year. A stripe too thin to see is drawn a little
+        wider, and the number beside it is exact. The lists of Erdős problems, particles and genes do
+        not say well enough when an entry was settled, so their rings have no stripes.
+      </p>
+      <p>
+        Settled can mean yes or no. On the home page:{' '}
+        {shares.map(({ unit, split }) => `${unit}, ${split}`).join('; ')}.
+      </p>
       <p>
         On the home page, one list stands in for each area. Computing, cryptography, chemistry, materials, climate, species and archaeology have no
         ring. Each list we read there holds almost only settled entries, only open ones, or

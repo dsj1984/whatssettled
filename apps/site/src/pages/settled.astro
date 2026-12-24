@@ -1,11 +1,10 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
 import NoRing from '../components/NoRing.astro';
-import RingKey from '../components/RingKey.astro';
 import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
-import { allShares, LEAST_ENTRIES } from '../lib/settled-share.ts';
+import { allShares, LEAST_ENTRIES, WHAT_A_RING_IS } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 const index = siteIndex();
@@ -20,13 +19,13 @@ const { areas, without, tooFew } = allShares(index);
     <p class="ask">The share with a clear answer, wherever a list can tell us.</p>
   </div>
   <section class="prose">
+    {areas.length > 0 ? <p>{WHAT_A_RING_IS} A list without dates has no stripes.</p> : <p>No list that can say this has been read yet.</p>}
     <p class="dim">
-      Each ring is about one list, and not about a whole field. A list counts only when it keeps its
+      A list does not stand for a whole field. A list counts only when it keeps its
       open entries beside its settled ones, and has at least {LEAST_ENTRIES} of them in that field.
       Rings of different lists cannot be compared.
       <a href="/how-it-works#how-much-is-settled">How we count</a>.
     </p>
-    {areas.length > 0 ? <RingKey /> : <p>No list that can say this has been read yet.</p>}
   </section>
   {
     areas.map(({ slug, name, shares }) => (

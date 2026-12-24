@@ -1,11 +1,17 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
 import { REPOSITORY } from '../lib/links.ts';
-import { fieldShares, LEAST_ENTRIES, percentSettled, whyNoShare } from '../lib/settled-share.ts';
+import {
+  fieldShares,
+  LEAST_ENTRIES,
+  percentSettled,
+  WHAT_A_RING_IS,
+  whyNoShare,
+} from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import NoRing from './NoRing.astro';
 import Ring from './Ring.astro';
-import RingKey from './RingKey.astro';
+import RingParts from './RingParts.astro';
 import RingRow from './RingRow.astro';
 
 interface Props {
@@ -24,8 +30,9 @@ const isMedical = shares.some(({ medical }) => medical);
       <div>
         <h2>How much is settled here?</h2>
         <p>{percentSettled(only)}% {only.of}.</p>
+        <RingParts share={only} />
         <p class="dim">
-          {only.split}. {only.news && `${only.news}. `}
+          {only.split}. {only.next && `${only.next}. `}
           <a href="/how-it-works#how-much-is-settled">How we count</a>
         </p>
         {isMedical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
@@ -40,8 +47,8 @@ const isMedical = shares.some(({ medical }) => medical);
         <h2>How much is settled here?</h2>
         <a href="/how-it-works#how-much-is-settled">How we count</a>
       </div>
+      <p class="dim">{WHAT_A_RING_IS} A list without dates has no stripes.</p>
       <RingRow shares={shares} />
-      <RingKey />
       <p class="fine dim">
         A part with fewer than {LEAST_ENTRIES} entries on a list gets no ring, because its percentage would mislead.
         {isMedical && ` ${NOT_MEDICAL_ADVICE}`}

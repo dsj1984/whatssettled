@@ -1424,10 +1424,14 @@ body[data-area="all"] {
     font-size: 0.9375rem;
     line-height: 1.4;
   }
-  .areas p span {
-    display: block;
-    margin-top: 0.25rem;
+  .areas .says .small {
+    margin-top: 0.375rem;
     font-size: 0.875rem;
+  }
+  .areas-lead {
+    max-width: none;
+    margin: -1rem 0 0.875rem;
+    font-size: 0.9375rem;
     color: var(--ink-2);
   }
   .areas .fields {
@@ -1542,13 +1546,13 @@ body[data-area="all"] {
   .share .rest {
     stroke: color-mix(in srgb, var(--area) 14%, var(--card));
   }
-  .share .held {
+  .share .done {
     stroke: var(--area);
   }
-  .fell-ground {
+  .fresh-ground {
     fill: color-mix(in srgb, var(--area) 22%, var(--card));
   }
-  .fell-line {
+  .fresh-line {
     fill: var(--area);
   }
   .share text {
@@ -1602,8 +1606,10 @@ body[data-area="all"] {
   .settled h2 {
     font-size: 1.25rem;
   }
-  .settled .key {
-    margin-top: 1.5rem;
+  .settled .head + p {
+    max-width: none;
+    margin: -0.5rem 0 1.25rem;
+    font-size: 0.9375rem;
   }
   .settled .fine {
     max-width: none;
@@ -1625,18 +1631,37 @@ body[data-area="all"] {
   .settled.one .dim {
     font-size: 0.9375rem;
   }
-  .ring-key {
-    width: 1rem;
-    height: 1rem;
-    fill: var(--panel);
-    stroke: var(--edge);
+  /* The key of one ring, beside it, in the color of its area. */
+  .ring-parts {
+    margin: 0.375rem 0 0;
+    padding: 0;
+    font-size: 0.875rem;
+    line-height: 1.35;
+    color: var(--ink);
   }
-  .ring-key .held {
-    fill: var(--ink-2);
-    stroke: var(--ink-2);
+  .ring-parts li {
+    display: flex;
+    gap: 0.4375rem;
+    margin: 0.125rem 0 0;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
   }
-  .ring-key path {
-    stroke: var(--ink-2);
+  .ring-parts svg {
+    flex: none;
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-top: 0.15rem;
+    stroke: var(--area);
+  }
+  .ring-parts .done {
+    fill: var(--area);
+  }
+  .ring-parts .fresh,
+  .ring-parts .rest {
+    fill: color-mix(in srgb, var(--area) 16%, var(--card));
+  }
+  .ring-parts path {
     stroke-width: 2;
   }
 
@@ -2223,7 +2248,7 @@ body[data-area="all"] {
       align-self: center;
       margin: 0;
     }
-    .areas > li > p {
+    .areas > li > .says {
       align-self: center;
     }
     .areas .fields {

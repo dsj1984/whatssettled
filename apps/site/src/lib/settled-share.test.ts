@@ -15,13 +15,18 @@ const at = (area: string, index = states) =>
   settledShares(index).find((share) => share.area === area) ?? expect.fail(`no ${area}`);
 
 it('counts yes and no as settled, and a proof nobody has read as open', () => {
-  expect(at('math')).toMatchObject({ held: 2, fell: 1, total: 7 });
-  expect(at('math').news).toBe('1 more is checked by computer and waits for a reader');
+  expect(at('math')).toMatchObject({ settled: 3, fresh: 0, total: 7 });
+  expect(at('math').next).toBe('1 open one passed a computer check');
+  expect(at('math').parts.map(({ text }) => text)).toEqual(['3 solved', '4 still open']);
 });
 
 it('counts planets that have no page', () => {
-  expect(at('physical')).toMatchObject({ held: 53, fell: 1, total: 55 });
-  expect(at('physical').news).toBe('2 confirmed planets found in 2026');
+  expect(at('physical')).toMatchObject({ settled: 54, fresh: 2, total: 55 });
+  expect(at('physical').parts).toEqual([
+    { part: 'done', text: '52 settled before 2026' },
+    { part: 'fresh', text: '2 new in 2026' },
+    { part: 'rest', text: '1 not confirmed yet' },
+  ]);
 });
 
 it('reads only the latest version of an entry, and none that left the list', () => {
@@ -37,31 +42,33 @@ it('reads only the latest version of an entry, and none that left the list', () 
     observed_at: '2099-01-01T00:00:00Z',
   });
   const index = indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true });
-  expect(at('physical', index)).toMatchObject({ held: 51, fell: 2, total: 54 });
+  expect(at('physical', index)).toMatchObject({ settled: 53, total: 54 });
 });
 
 it('counts early approvals with a decision', () => {
-  expect(at('life')).toMatchObject({ held: 1, fell: 1, total: 4, news: null });
+  expect(at('life')).toMatchObject({ settled: 2, fresh: 0, total: 4, next: null });
 });
 
 it('counts a study as settled only when repeats by others agree', () => {
-  expect(at('society')).toMatchObject({ held: 1, fell: 1 });
+  expect(at('society')).toMatchObject({ settled: 2, fresh: 0 });
   expect(at('society').total).toBeGreaterThan(5);
-  expect(at('society').news).toBeNull();
 });
 
-it('still shows last year when a new year has nothing yet', () => {
+it('keeps last year as new until the new one is 90 days old', () => {
   const january = indexDataset(buildStates(), { asOf: '2027-01-02T00:00:00Z', sample: true });
-  expect(at('physical', january).news).toBe('2 confirmed planets found in 2026');
-  const later = indexDataset(buildStates(), { asOf: '2028-01-02T00:00:00Z', sample: true });
-  expect(at('physical', later).news).toBeNull();
+  expect(at('physical', january).parts[1]?.text).toBe('2 new since January 2026');
+  const later = indexDataset(buildStates(), { asOf: '2027-05-02T00:00:00Z', sample: true });
+  expect(at('physical', later).parts.map(({ text }) => text)).toEqual([
+    '54 settled',
+    '1 not confirmed yet',
+  ]);
 });
 
 it('never rounds up to everything or down to nothing', () => {
-  expect(percentSettled({ held: 999, fell: 0, total: 1000 })).toBe(99);
-  expect(percentSettled({ held: 1, fell: 0, total: 1000 })).toBe(1);
-  expect(percentSettled({ held: 0, fell: 0, total: 9 })).toBe(0);
-  expect(percentSettled({ held: 5, fell: 4, total: 9 })).toBe(100);
+  expect(percentSettled({ settled: 999, total: 1000 })).toBe(99);
+  expect(percentSettled({ settled: 1, total: 1000 })).toBe(1);
+  expect(percentSettled({ settled: 0, total: 9 })).toBe(0);
+  expect(percentSettled({ settled: 9, total: 9 })).toBe(100);
 });
 
 it('gives a field a ring only when a list has enough entries in it', () => {
@@ -94,4 +101,16 @@ it('puts every field either under its area or under those without a number', () 
 
 it('leaves out computed results, whose list keeps almost only those that passed', () => {
   expect(fieldShares(states, 'computer-science', 1)).toEqual([]);
+});
+
+it('dates a list without dates by what we saw change, once a whole year is on record', () => {
+  const data = buildStates();
+  const solved = data.positions.find((p) => p.source_id === 'erdos-db' && p.value === 'proved');
+  if (!solved) expect.fail('no solved problem');
+  data.positions.push({ ...solved, id: 'earlier', value: 'open' });
+  solved.observed_at = '2027-04-20T00:00:00Z';
+  const on = (asOf: string) => at('math', indexDataset(data, { asOf, sample: true })).fresh;
+  // In its first year we saw only a part of what changed.
+  expect(on('2026-12-31T00:00:00Z')).toBe(0);
+  expect(on('2027-05-02T00:00:00Z')).toBe(1);
 });
