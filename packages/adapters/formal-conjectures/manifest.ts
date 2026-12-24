@@ -33,6 +33,7 @@ export const manifest = defineManifest({
     'category',
     'collection',
     'file',
+    'independent',
     'lean_name',
     'negated',
     'proofs',

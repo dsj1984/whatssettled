@@ -32,6 +32,8 @@ export interface LeanDeclaration {
   readonly variables: readonly string[];
   /** True when the whole conclusion is a negation. */
   readonly negated: boolean;
+  /** The declaration's own docstring, or an empty string. */
+  readonly doc: string;
   /** First word of each attribute, for drift detection. */
   readonly attributes: readonly string[];
   readonly line: number;
@@ -55,6 +57,8 @@ interface Masked {
   /** Only comments blanked. */
   readonly text: string;
   readonly moduleDocs: readonly string[];
+  /** Declaration docstrings, by the offset where each one ends. */
+  readonly docs: ReadonlyMap<number, string>;
 }
 
 function blank(source: string): string {
@@ -66,6 +70,7 @@ function mask(source: string): Masked {
   const code: string[] = [];
   const text: string[] = [];
   const moduleDocs: string[] = [];
+  const docs = new Map<number, string>();
   const token = /\/-|--|r#*"|"|'(?:\\.|[^\\'\n])'|«[^»\n]*»/g;
   let at = 0;
 
@@ -89,6 +94,7 @@ function mask(source: string): Masked {
     if (found === '/-') {
       end = blockCommentEnd(source, start);
       if (source.startsWith('/-!', start)) moduleDocs.push(source.slice(start + 3, end - 2));
+      if (source.startsWith('/--', start)) docs.set(end, source.slice(start + 3, end - 2).trim());
     } else if (found === '--') {
       const newline = source.indexOf('\n', start);
       end = newline === -1 ? source.length : newline;
@@ -104,7 +110,7 @@ function mask(source: string): Masked {
     token.lastIndex = end;
   }
   copy(source.length);
-  return { code: code.join(''), text: text.join(''), moduleDocs };
+  return { code: code.join(''), text: text.join(''), moduleDocs, docs };
 }
 
 /** Lean block comments nest. */
@@ -255,7 +261,8 @@ const DECLARATION = new RegExp(
 );
 
 export function parseLeanFile(source: string): LeanFile {
-  const { code, text, moduleDocs } = mask(source.replaceAll('\r\n', '\n'));
+  const normalized = source.replaceAll('\r\n', '\n');
+  const { code, text, moduleDocs, docs: declarationDocs } = mask(normalized);
   const scopes: Scope[] = [{ name: '', namespace: false, variables: [] }];
   const declarations: LeanDeclaration[] = [];
   let localVariables: string[] = [];
@@ -290,6 +297,7 @@ export function parseLeanFile(source: string): LeanFile {
           statement: tidy(text.slice(nameEnd, proofStart)),
           variables: [...scopes.flatMap((scope) => scope.variables), ...localVariables],
           negated: isNegated(signature),
+          doc: declarationDocs.get(normalized.slice(0, match.index).trimEnd().length) ?? '',
           attributes: splitAttributes(attributeCode).map(
             (part) => part.replace(/^conditional\s+/, '').split(/\s+/)[0] as string,
           ),
