@@ -9,8 +9,10 @@ it asks, why it matters, and what a solution would change.
 
 ## Status
 
-In design. There is no application yet. The build specification is being written
-under `docs/design/`, and building starts once it is approved.
+Being prepared for launch. The site, the API and the downloads are built and run
+on real data, which is read again twice a day into
+[whatssettled-data](https://github.com/dsj1984/whatssettled-data). It starts with
+mathematics. The design is in [`docs/design/`](docs/design/SPEC.md).
 
 ## Principles
 
@@ -39,5 +41,6 @@ AI-agent workflow framework that supplies the `.agents/` directory.
 
 ## License
 
-Code is [MIT licensed](LICENSE). The license for the published data is not
-decided yet.
+Code is [MIT licensed](LICENSE). The data and explanations are under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted statements keep
+the license of their source.

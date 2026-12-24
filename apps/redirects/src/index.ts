@@ -1,4 +1,4 @@
-const CANONICAL_HOST = 'whatssettled.com';
+export const CANONICAL_HOST = 'whatssettled.com';
 
 /** One permanent redirect, keeping the path and query. */
 export default {

@@ -1,4 +1,4 @@
-# Checks the live site every six hours. If it is down, opens an issue, which
+# Checks the live site every six hours. If it is down or its data is old, opens an issue, which
 # GitHub emails to the owner, and closes it when the site is back.
 name: Monitor
 
@@ -34,12 +34,12 @@ jobs:
           node-version-file: .nvmrc
           package-manager-cache: false
       - name: Ask the site
-        run: node apps/site/scripts/smoke.ts "$SITE"
+        run: node apps/site/scripts/smoke.ts "$SITE" --fresh
       - name: Raise an alert
         if: failure()
         run: >-
           scripts/ci/alert.sh raise "$TITLE"
-          "$SITE failed its checks. [What failed]($RUN). To go back a version, see docs/runbooks/deploy-and-roll-back.md. This issue closes itself when the site is back."
+          "$SITE failed its checks. [What failed]($RUN). To go back a version, see docs/runbooks/deploy-and-roll-back.md. If the data is old, look at the runs of the data repository. This issue closes itself when the site is back."
       - name: Clear the alert
         if: success()
         run: scripts/ci/alert.sh clear "$TITLE"

@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { type Check, failure } from './smoke.ts';
+import { type Check, failure, staleness } from './smoke.ts';
 
 const check: Check = { path: '/', status: 200, type: 'text/html', contains: 'hello' };
 const answer = (body: string, status = 200, type = 'text/html; charset=utf-8') =>
@@ -28,4 +28,11 @@ it('insists on noindex where a copy of the site must stay out of search results'
     });
   expect(await ask({ 'X-Robots-Tag': 'noindex' })).toBeNull();
   expect(await ask({})).toBe('/: search engines are allowed');
+});
+
+it('reports data that is more than 36 hours old, or has no date', () => {
+  const now = new Date('2026-12-25T12:00:00Z');
+  expect(staleness('2026-12-24T01:00:00Z', now)).toBeNull();
+  expect(staleness('2026-12-23T23:00:00Z', now)).toContain('more than 36 hours ago');
+  expect(staleness('an unknown date', now)).toContain('an unknown date');
 });

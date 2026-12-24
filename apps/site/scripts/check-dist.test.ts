@@ -21,3 +21,11 @@ it('reports broken links and inline scripts', () => {
     'index.html has an inline script: <script>',
   ]);
 });
+
+it('reports a social preview that does not exist', () => {
+  const html = '<meta property="og:image" content="https://example.org/social/P7.png">';
+  expect(problemsIn('a.html', html, new Set(['/social/P7.png']))).toEqual([]);
+  expect(problemsIn('a.html', html, known)).toEqual([
+    'a.html has no picture at https://example.org/social/P7.png',
+  ]);
+});

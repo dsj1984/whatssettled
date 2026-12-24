@@ -28,7 +28,9 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 Lists hold 50 entries. Later pages add a number: `/browse/status/open/2`. A field or
 reason with no entries has no page. A status always has one.
 
-`/sitemap.xml` and `/robots.txt` are also built. `/data/problem-paths.json` is
+`/sitemap.xml` and `/robots.txt` are also built, and so is a picture for each problem
+at `/social/{id}.png`, which other sites show beside a link. It never says a status,
+because they keep it after the status has changed. `/data/problem-paths.json` is
 internal to the Worker and may change, and so is everything in `/data/api/`.
 
 ### Anchors on a problem page
