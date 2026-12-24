@@ -19,7 +19,8 @@ export interface ClaimsOnStatements {
 
 const RESULTS: readonly string[] = ['proves', 'disproves', 'independent', 'reports'];
 
-function versionNumber(version: StatementVersion): number {
+/** Rows are not stored in this order, so whoever wants the newest wording has to compare. */
+export function versionNumber(version: Pick<StatementVersion, 'id'>): number {
   return Number(version.id.slice(version.id.indexOf('.v') + 2));
 }
 

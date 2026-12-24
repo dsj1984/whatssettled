@@ -66,15 +66,15 @@ describe('crossref', () => {
     });
   });
 
-  it('counts a notice once when the publisher and Retraction Watch both report it', () => {
+  it('counts a notice once, with the date of Retraction Watch, when the publisher has it too', () => {
     const [record] = readItem(
       adapter,
       answer([
-        { type: 'retraction', on: '2020-02-02' },
-        { type: 'retraction', on: '2020-01-01', by: 'retraction-watch' },
+        { type: 'retraction', on: '2020-02-02', by: 'retraction-watch' },
+        { type: 'retraction', on: '2013-01-01' },
       ]),
     );
-    expect(record?.fields.notices).toMatchObject([{ type: 'retraction', on: '2020-01-01' }]);
+    expect(record?.fields.notices).toMatchObject([{ type: 'retraction', on: '2020-02-02' }]);
   });
 
   it('lets a later correction stand beside a retraction without undoing it', () => {

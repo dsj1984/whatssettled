@@ -6,6 +6,7 @@ import {
   type Row,
   rowKey,
   slugify,
+  versionNumber,
 } from '@whatssettled/core';
 import { z } from 'zod';
 import { type Entry, sameRef } from './entries.ts';
@@ -173,8 +174,7 @@ export function resolveFindings(
 
     const described = descriptions.get(doi ?? '') ?? entry;
     const versions = versionsOf.get(statement_id) ?? [];
-    const version = wordingOf(described, statement_id, versions);
-    if (version) versionsOf.set(statement_id, [...versions, version]);
+    versionsOf.set(statement_id, withWording(described, statement_id, versions));
   }
 
   // A paper that left the list, or that turned out to belong elsewhere, keeps its number.
@@ -201,17 +201,22 @@ export function resolveFindings(
   };
 }
 
-/** The next wording of a statement, or null if the newest one still stands. */
-function wordingOf(
+/**
+ * The wordings of a statement, with the one it has now as the newest. A source can go back
+ * to an earlier text. That gets a new number, and the row it had goes, since each text has one.
+ */
+function withWording(
   entry: Entry,
   statement_id: string,
   versions: readonly Row<'statement_versions'>[],
-): Row<'statement_versions'> | null {
+): Row<'statement_versions'>[] {
   const [input] = entry.facts.statements;
   const norm_hash = wordingHash(entry);
-  if (!input || versions.at(-1)?.norm_hash === norm_hash) return null;
-  return {
-    id: `${statement_id}.v${versions.length + 1}`,
+  const byAge = versions.toSorted((a, b) => versionNumber(a) - versionNumber(b));
+  const newest = byAge.at(-1);
+  if (!input || newest?.norm_hash === norm_hash) return byAge;
+  const version: Row<'statement_versions'> = {
+    id: `${statement_id}.v${newest ? versionNumber(newest) + 1 : 1}`,
     statement_id,
     kind: input.kind,
     language: input.language,
@@ -224,4 +229,5 @@ function wordingOf(
     license_spdx: input.license_spdx,
     created_at: entry.version.observed_at,
   };
+  return [...byAge.filter((row) => row.norm_hash !== norm_hash), version];
 }

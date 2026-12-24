@@ -45,6 +45,10 @@ describe('search', () => {
     expect(await find('sutherland')).toContain('P7');
   });
 
+  it('finds a paper by the name that a study of it uses', async () => {
+    expect(await find('awe effect')).toEqual(['P942']);
+  });
+
   it('needs every word', async () => {
     expect(await find('birch zzzz')).toEqual([]);
     expect(await find('zzzz')).toEqual([]);

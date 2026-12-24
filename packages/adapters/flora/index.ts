@@ -80,6 +80,15 @@ function cleanTitle(title: string): string {
     .trim();
 }
 
+/** SCORE names its reports like files: "Harper_covid_qKdb - Berry - Reproduction (…) - 1974". */
+function repeatTitle(title: string): string {
+  const parts = title.split(' - ');
+  const kind = parts.at(-2);
+  return parts.length >= 4 && parts[0]?.includes('_') && kind
+    ? `${cleanTitle(kind)}, SCORE project`
+    : cleanTitle(title);
+}
+
 function yearOf(value: string | undefined): string | null {
   return /^\d{4}$/.test(known(value) ?? '') ? (known(value) as string) : null;
 }
@@ -100,7 +109,7 @@ function repeatOf(row: Row): Repeat {
     id,
     type: row.type ?? '',
     authors: authorsOf(known(row.bibtex_ref_r), row.apa_ref_r ?? ''),
-    title: cleanTitle(row.title_r ?? ''),
+    title: repeatTitle(row.title_r ?? ''),
     year: yearOf(row.year_r),
     // One report can hold a hundred repeats. The page of this one says more.
     url: own ?? (doi ? doiUrl(normalizeDoi(doi)) : manifest.homeUrl),

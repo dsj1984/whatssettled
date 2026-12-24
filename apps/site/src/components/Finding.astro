@@ -18,11 +18,8 @@ const { paper, notice, says, repeats } = finding;
 </p>
 <div class="glance" id={id}>
   <h2>What happened next</h2>
-  <ul class="marks">
-    <li><StatusIcon slug={finding.status} /><span>{finding.headline}</span></li>
-  </ul>
+  <p class="verdict"><StatusIcon slug={finding.status} /><span>{finding.headline}</span></p>
   {notice && <p class="bar">{notice.text} <a href={notice.url}>Read the notice</a></p>}
-  <MarkKey />
 </div>
 {
   says && (
@@ -51,7 +48,7 @@ const { paper, notice, says, repeats } = finding;
           <tr role="row">
             <th role="rowheader" scope="row">
               <a href={study.url}>{study.by}</a>
-              <span class="block small dim">{study.title}</span>
+              <span class="block small dim font-normal">{study.title}</span>
             </th>
             <td role="cell" data-l="Result"><span class="cell"><Mark mark={study.mark} /><span>{study.result}</span></span></td>
             <td role="cell" data-l="Data">{study.data}</td>
@@ -61,6 +58,7 @@ const { paper, notice, says, repeats } = finding;
       }
     </tbody>
   </table>
+  <MarkKey />
 </section>
 <section class="prose">
   <h2>How to read this</h2>

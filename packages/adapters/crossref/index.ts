@@ -72,19 +72,23 @@ async function* fetchWorks(http: HttpClient, dois: readonly string[]): AsyncIter
   }
 }
 
-/** The publisher and Retraction Watch often report the same notice. It counts once. */
+/**
+ * The publisher and Retraction Watch often report the same notice. It counts once, with the
+ * date of Retraction Watch: some publishers give the date of the paper as that of the notice.
+ */
 function noticesOf(updates: readonly z.output<typeof updateSchema>[], paper: string): Notice[] {
   const notices = new Map<string, Notice>();
-  for (const { type, DOI, updated } of updates) {
+  const watchLast = updates.toSorted(
+    (a, b) => Number(a.source === 'retraction-watch') - Number(b.source === 'retraction-watch'),
+  );
+  for (const { type, DOI, updated } of watchLast) {
     if (Object.hasOwn(NOTICES, type) && NOTICES[type as keyof typeof NOTICES] === null) continue;
     const notice = {
       type,
       on: updated['date-time'].slice(0, 10),
       url: doiUrl(normalizeDoi(DOI ?? paper)),
     };
-    const key = `${type} ${notice.url}`;
-    const known = notices.get(key);
-    if (!known || notice.on < known.on) notices.set(key, notice);
+    notices.set(`${type} ${notice.url}`, notice);
   }
   return [...notices.values()].sort((a, b) =>
     a.on === b.on ? (a.type < b.type ? -1 : 1) : a.on < b.on ? -1 : 1,

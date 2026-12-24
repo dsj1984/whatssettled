@@ -76,6 +76,19 @@ describe('flora', () => {
     );
   });
 
+  it('reads what kind of study it is from a report of SCORE that is named like a file', () => {
+    const body = [
+      'id,title_o,doi_o,title_r',
+      'FLORA-1,A paper,10.1/a,de Langhe_JournConsRes_2014_RJb - Ludvig - New Data Replication - 6m4k',
+      'FLORA-2,A paper,10.1/a,Awe - and humility - a repeat - in Japan',
+    ].join('\n');
+    const [record] = readItem(adapter, { ...item, body });
+    expect(record?.fields.repeats).toMatchObject([
+      { title: 'New Data Replication, SCORE project' },
+      { title: 'Awe - and humility - a repeat - in Japan' },
+    ]);
+  });
+
   it('knows a paper without a DOI by its number in OpenAlex or here', () => {
     const others = records.filter((each) => !each.native_id.startsWith('10.'));
     expect(others.map((each) => each.native_id)).toEqual(['W2274935972', 'FLORA-000075']);

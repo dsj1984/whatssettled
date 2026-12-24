@@ -418,7 +418,10 @@ function addFindings(b: DatasetBuilder): void {
       name: 'with repeats that differ',
       repeats: [study('Ito (2021)', 'passed'), study('Roy (2021)', 'failed')],
     },
-    { name: 'that was not found again', repeats: [study('Diaz (2021)', 'failed')] },
+    {
+      name: 'that was not found again',
+      repeats: [study('Diaz (2021)', 'failed', { title: 'No trace of the awe effect' })],
+    },
     { name: 'that was found again', repeats: [study('Khan (2021)', 'passed')] },
     { name: 'found again in part', repeats: [study('Olsen (2021)', 'partial')] },
     { name: 'with problems in the data', repeats: [study('Novak (2021)', 'partial', same)] },

@@ -3,6 +3,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import type { Adapter } from '@whatssettled/adapter-kit';
+import { versionNumber } from '@whatssettled/core';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { loadAdapters } from '../adapters.ts';
@@ -92,7 +93,9 @@ function findingOf({ data }: Run, doi = PAPER) {
   const alias = data.aliases.find((row) => row.alias === doi);
   const problem = data.problems.find((row) => row.id === alias?.problem_id);
   const statement = data.statements.find((row) => row.problem_id === problem?.id);
-  const wordings = data.statement_versions.filter((row) => row.statement_id === statement?.id);
+  const wordings = data.statement_versions
+    .filter((row) => row.statement_id === statement?.id)
+    .sort((a, b) => versionNumber(a) - versionNumber(b));
   const status = data.statement_status.find((row) => row.statement_id === statement?.id);
   return { problem, statement, wordings, status };
 }
@@ -142,6 +145,23 @@ describe('findings, from the sources to the headline', () => {
     answers['flora.csv'] = list.slice(0, row) + list.slice(row).replace(',failed,', ',successful,');
     const after = await run();
     expect(findingOf(after).status?.headline_rule).toBe('E5');
+  });
+
+  it('goes back to the words it had when FORRT takes a description away', async () => {
+    const doi = '10.1177/0956797620939054';
+    const list = answers['fred.csv'] ?? '';
+    const words = async () => findingOf(await run(), doi).wordings;
+    answers['fred.csv'] = list.replaceAll(doi, '10.1/another');
+    const [title] = await words();
+    answers['fred.csv'] = list;
+    expect((await words()).at(-1)?.context_json.basis).toBe('description');
+    answers['fred.csv'] = list.replaceAll(doi, '10.1/another');
+    // It has to be missing twice.
+    await run();
+    const after = await words();
+    expect(after.map((row) => row.id.split('.')[1])).toEqual(['v2', 'v3']);
+    expect(after.at(-1)?.body).toBe(title?.body);
+    expect(new Set(after.map((row) => row.norm_hash)).size).toBe(after.length);
   });
 
   it('keeps the number of a page that is taken down, and brings it back', async () => {
