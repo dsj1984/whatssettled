@@ -21,6 +21,7 @@ const ENTITIES: Readonly<Record<string, string>> = {
   oslash: 'ø',
   Oslash: 'Ø',
   quot: '"',
+  shy: '',
   szlig: 'ß',
 };
 /** `&eacute;` is an e and a mark, so every letter with a mark follows from these. */
@@ -49,4 +50,20 @@ export function decodeEntities(text: string): string {
     const code = dec ? Number(dec) : Number.parseInt(hex, 16);
     return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : whole;
   });
+}
+
+/** The words of a piece of HTML, on one line. A footnote mark is not one of them. */
+export function htmlToText(html: string): string {
+  const withoutNotes = html.replace(/<(sup|fn)\b[^>]*>.*?<\/\1>/gis, '');
+  const spaced = withoutNotes.replace(/<\/?(?:br|p|li|ul|ol|div)\b[^>]*>/gi, ' ');
+  return decodeEntities(stripTags(spaced)).replace(/\s+/g, ' ').trim();
+}
+
+/** The cells of the first table of a page, the head included. Merged cells are not supported. */
+export function firstTable(html: string): string[][] {
+  const table = /<table\b.*?<\/table>/is.exec(html)?.[0] ?? '';
+  if (/\b(?:row|col)span="(?!1")/i.test(table)) throw new Error('The table has merged cells');
+  return [...table.matchAll(/<tr\b.*?<\/tr>/gis)].map(([row]) =>
+    [...row.matchAll(/<(t[hd])\b[^>]*>(.*?)<\/\1>/gis)].map(([, , cell = '']) => cell),
+  );
 }

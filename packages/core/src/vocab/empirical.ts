@@ -14,6 +14,10 @@ export const empirical = {
     'assessed_high',
     'assessed_medium',
     'assessed_low',
+    // A regulator let a drug be sold before the trials that must confirm its benefit were done.
+    'approved_early',
+    'benefit_verified',
+    'approval_withdrawn',
   ],
   /** A paper reports a finding. A repeat of it is a check of that claim, not a claim of its own. */
   effects: ['reports'],

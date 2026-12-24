@@ -3,7 +3,6 @@ import {
   fieldByNumber,
   isDimensionValue,
   isMedicalSubject,
-  OPEN_FIELDS,
   type Place,
   placeOfSubfield,
   type Tier,
@@ -12,6 +11,7 @@ import { z } from 'zod';
 import { type Entry, sameRef } from './entries.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
+import { type IsOpen, isOpenField } from './subjects.ts';
 
 /** Says in plain words what some of the papers found. */
 const DESCRIPTIONS = 'fred';
@@ -52,10 +52,11 @@ type Subject = z.output<typeof subjectsSchema>[number];
 export function placeOf(
   subjects: readonly Subject[],
   tiers: readonly Tier[],
+  isOpen: IsOpen = isOpenField,
 ): Place | { readonly heldBack: string } {
   const [first] = subjects;
   if (!first) return { heldBack: 'no subject known' };
-  if (HEALTH.includes(first.field)) return { heldBack: 'health' };
+  if (HEALTH.includes(first.field) && !isOpen(first.field)) return { heldBack: 'health' };
   const isMedical = subjects.some(
     ({ field, subfield }) =>
       isMedicalSubject(`fields/${field}`) || isMedicalSubject(`subfields/${subfield}`),
@@ -65,7 +66,7 @@ export function placeOf(
     const mind = subfield === COGNITIVE_NEUROSCIENCE ? fieldByNumber(PSYCHOLOGY) : null;
     const [parent, part] = mind ? [mind, place?.rows[1]] : (place?.rows ?? []);
     if (!parent || !part || !tiers.includes(parent.tier)) continue;
-    if (!OPEN_FIELDS.has(mind ? PSYCHOLOGY : field)) continue;
+    if (!isOpen(mind ? PSYCHOLOGY : field)) continue;
     if (!mind && isMedical && NEAR_HEALTH.includes(field)) continue;
     const id = `${parent.id}/${part.id.split('/').at(-1)}`;
     return {
@@ -98,7 +99,10 @@ function isChecked(entry: Entry): boolean {
  * The page of every tested paper of an open field. The ID of the paper, nearly always
  * its DOI, is its identity, so nothing is matched by its words.
  */
-export function pagesOfFindings(entries: readonly Entry[]): {
+export function pagesOfFindings(
+  entries: readonly Entry[],
+  isOpen: IsOpen = isOpenField,
+): {
   readonly pages: readonly Page[];
   readonly report: FindingsReport;
 } {
@@ -115,7 +119,11 @@ export function pagesOfFindings(entries: readonly Entry[]): {
     // Another source lists it too. The page is there, and the claim is shared.
     if (pages.has(key)) continue;
     const work = subjects.get(sameRef(entry, 'openalex') ?? '');
-    const place = placeOf(subjectsSchema.parse(work?.record.fields.subjects ?? []), entry.tiers);
+    const place = placeOf(
+      subjectsSchema.parse(work?.record.fields.subjects ?? []),
+      entry.tiers,
+      isOpen,
+    );
     const doi = sameRef(entry, 'doi');
     const described = descriptions.get(doi ?? '') ?? entry;
     const reason =

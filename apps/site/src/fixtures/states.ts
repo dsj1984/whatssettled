@@ -412,6 +412,7 @@ export function buildStates(): Dataset {
 
   addFindings(b);
   addListed(b);
+  addApprovals(b);
   addResults(b);
   return b.build();
 }
@@ -562,6 +563,48 @@ function addListed(b: DatasetBuilder): void {
     if (left && right) {
       b.disagreement('position_conflict', `S${number}`, left, right, '2026-12-23');
     }
+  });
+}
+
+/** Invented drugs, one for each thing a regulator can say about an early approval. */
+function addApprovals(b: DatasetBuilder): void {
+  b.source({
+    id: 'regulator',
+    name: 'Example regulator',
+    home_url: `${EXAMPLE}/drugs`,
+    kind: 'registry',
+  });
+  const drugs = [
+    ['approved_early', 'Ongoing', 'Planned end of the required trials', '2029-06-30'],
+    ['benefit_verified', 'Verified', 'Full approval', '2024-03-01'],
+    ['approval_withdrawn', 'Withdrawn', 'Withdrawn', '2024-03-01'],
+  ] as const;
+  drugs.forEach(([value, word, name, date], i) => {
+    const number = 1220 + i;
+    b.problem({
+      id: `P${number}`,
+      title: `Exampline ${i + 1}, approved early in 2021: “an example disease”`,
+      fields: ['medicine'],
+      statements: [
+        {
+          id: `S${number}`,
+          label: 'The approval',
+          finding: `The regulator approved Exampline ${i + 1} early for this use: “an example disease in adults”`,
+          facts: [
+            { name: 'Early approval', value: '2021-02-03' },
+            { name, value: date },
+          ],
+        },
+      ],
+    });
+    b.position({
+      statement: `S${number}`,
+      source: 'regulator',
+      value,
+      word,
+      url: `${EXAMPLE}/drugs/${number}`,
+      on: value === 'approved_early' ? '2021-02-03' : date,
+    });
   });
 }
 

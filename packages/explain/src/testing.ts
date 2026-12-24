@@ -72,7 +72,16 @@ export function sampleData(problems = 1): Dataset {
     mode: 'sweep',
     state: 'live',
   });
+  data.fields.push({
+    id: 'mathematics',
+    parent_id: null,
+    name: 'Mathematics',
+    scheme_code: null,
+    openalex_id: null,
+    tier: 'formal',
+  });
   for (let n = 1; n <= problems; n += 1) {
+    data.problem_fields.push({ problem_id: `P${n}`, field_id: 'mathematics' });
     data.problems.push({
       id: `P${n}`,
       slug: `problem-${n}`,

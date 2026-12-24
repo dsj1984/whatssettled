@@ -33,6 +33,8 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   assessed_high: 'listed',
   assessed_medium: 'listed',
   assessed_low: 'listed',
+  benefit_verified: 'listed',
+  approval_withdrawn: 'problem',
   refuted: 'problem',
   retracted: 'problem',
   not_replicated: 'problem',
