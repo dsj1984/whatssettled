@@ -64,7 +64,10 @@ describe('fda-early-approvals', () => {
       { name: 'Early approval', value: '2020-06-15' },
       { name: 'Withdrawn', value: '2026-09-30' },
       { name: 'Reason', value: 'The list does not give one' },
-      { name: 'Brand still sold in the US', value: expect.any(String) },
+      {
+        name: 'Brand still sold in the US',
+        value: 'Not marked as discontinued on the FDA’s list of products, which can be out of date',
+      },
     ]);
     expect(byId('leqembi-2023-01-06').facts.positions[0]?.value).toBe('benefit_verified');
     expect(byId('folotyn-2009-09-24').facts).toMatchObject({
