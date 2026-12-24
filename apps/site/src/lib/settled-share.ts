@@ -344,16 +344,18 @@ export function fieldShares(index: SiteIndex, field: string, least = LEAST_ENTRI
   return [...own.toSorted(largestFirst), ...parts];
 }
 
+const NOT_BOTH = 'No list we read holds both open and settled questions.';
+
 /** Why a whole field has no ring. */
 const REASONS: Readonly<Record<string, string>> = {
   'computer-science': 'The lists we read hold almost only results that passed.',
   cryptography: 'A scheme can be broken, but it is never settled as safe.',
-  chemistry: 'The lists we read do not keep their open questions.',
-  materials: 'The lists we read do not keep their open questions.',
+  chemistry: NOT_BOTH,
+  materials: NOT_BOTH,
   'earth-science': 'Assessments say how sure they are, and close no question.',
   environment: 'Assessments say how sure they are, and close no question.',
-  'agriculture-and-biology': 'The lists of species do not keep their open questions.',
-  'arts-and-humanities': 'The lists we read do not keep their open questions.',
+  'agriculture-and-biology': NOT_BOTH,
+  'arts-and-humanities': NOT_BOTH,
 };
 
 const TOO_FEW = 'The lists we read have too few entries here.';
