@@ -8,9 +8,13 @@ import type { RawItem } from './types.ts';
 type FileInput = Extract<SourceManifest, { kind: 'file' }>['file'];
 
 async function read(file: FileInput, http: HttpClient, repoRoot: string): Promise<RawItem[]> {
-  if ('url' in file) {
-    const name = path.posix.basename(new URL(file.url).pathname) || 'download';
-    return [{ name, url: file.url, body: (await http.get(file.url)).body, context: {} }];
+  if ('url' in file || 'urls' in file) {
+    const items: RawItem[] = [];
+    for (const url of 'url' in file ? [file.url] : file.urls) {
+      const name = path.posix.basename(new URL(url).pathname) || 'download';
+      items.push({ name, url, body: (await http.get(url)).body, context: {} });
+    }
+    return items;
   }
   const dir = path.join(repoRoot, file.dir);
   const names = (await readdir(dir, { recursive: true }))

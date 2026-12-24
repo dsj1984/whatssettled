@@ -306,8 +306,10 @@ describe('pages that sources ask for', () => {
       const [before] = (await run()).active;
       expect(before?.title).toBe('KOI-1');
       one = kept;
-      const { active } = await run();
+      const { active, data } = await run();
       expect(active).toMatchObject([{ id: before?.id, title: 'Kepler-1 b' }]);
+      // Readers can still search for the name it had.
+      expect(data.aliases).toMatchObject([{ problem_id: before?.id, alias: 'KOI-1' }]);
       expect((await run()).active).toEqual(active);
     });
   });

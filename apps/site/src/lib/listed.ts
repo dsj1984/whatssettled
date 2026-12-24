@@ -103,6 +103,7 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   disproved: 'listed',
   solved_unspecified: 'listed',
   discarded: 'listed',
+  awarded: 'other',
   broken: 'problem',
   partly_broken: 'problem',
   attack_reported: 'problem',

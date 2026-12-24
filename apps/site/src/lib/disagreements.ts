@@ -105,6 +105,7 @@ const POSITION_WORDS: Record<string, string> = {
   refuted: 'refuted',
   retracted: 'retracted',
   discarded: 'discarded',
+  awarded: 'awarded',
   not_replicated: 'not found',
   mixed: 'mixed results',
   disputed: 'disputed',

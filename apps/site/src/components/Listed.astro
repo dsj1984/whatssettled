@@ -40,7 +40,13 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
         <>
           <Fragment set:html={statementToHtml(says.text)} />
           <p class="small dim">
-            As written by {says.url ? <a href={says.url}>{says.source}</a> : (says.source ?? 'the source')}{says.license && `, ${says.license.replaceAll('-', ' ')}`}.
+            {says.source ? (
+              <>
+                As written by {says.url ? <a href={says.url}>{says.source}</a> : says.source}{says.license && `, ${says.license.replaceAll('-', ' ')}`}.
+              </>
+            ) : (
+              'In our own words. The sources below have the exact question.'
+            )}
           </p>
         </>
       ) : (

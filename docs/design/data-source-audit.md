@@ -476,7 +476,24 @@ Checked 2026-12-24. Wikipedia, CC BY-SA 4.0, so only names, people, years and li
 - **Economics, business, decision sciences, social sciences, environment, agriculture, materials, neuroscience and pharmacology.** No list of settled questions was found. Their pages keep the status that repeat studies, assessments and registries give.
 - **Cryptography.** Its pages already say what is broken or approved.
 - **[Common misconceptions](https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics).** Each entry is a sentence without a name, and its text may not be copied under our license.
-- **Lists of prizes, such as the Nobel Prize.** A prize honors work and does not say that a question is settled.
+
+## Key solved problems of any age
+
+Checked 2026-12-24. Whoever solved them, and whenever.
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [Kourovka Notebook](https://arxiv.org/abs/1401.0300), as data in [UnsolvedMath](https://huggingface.co/datasets/ulamai/UnsolvedMath) (CC BY 4.0) | `kourovka` | 629 problems in group theory from its archive of solved ones, with who posed and who solved them | The notebook itself has no license for reuse, so its wording is not stored. 176 more are confirmed by its editors, many of them preprints from this year, and are left out |
+| Wikipedia on [Hilbert's](https://en.wikipedia.org/wiki/Hilbert's_problems), [Smale's](https://en.wikipedia.org/wiki/Smale's_problems), [Thurston's](https://en.wikipedia.org/wiki/Thurston's_24_questions) and [Simon's](https://en.wikipedia.org/wiki/Simon_problems) problems (facts only) | `famous-lists` | 41 solved entries, with a question in our words | Entries for 2026 are recent claims, so nothing after 2023 counts |
+| [Nobel Prize in Physics](https://www.nobelprize.org/about/developer-zone-2/) (CC0) | `nobel-physics` | 101 discoveries and theories since 1901, with a question in our words | A prize honors work and does not say that a question is settled, so it has a headline of its own. The prize for 1938 names new elements that were not |
+
+**Read, and not used:**
+
+- **The rest of UnsolvedMath**, from workshops of AIM and Oberwolfach and from lists by single authors: about 850 entries it calls solved. Its own notes on some of them still say open. Its solved Erdős problems are the ones we already read at their source.
+- **[Open Problem Garden](http://www.openproblemgarden.org).** Of 31 solved entries, about a third are one author's questions about their own theory.
+- **UnsolvedPhysics.** Open questions that a model drew from papers, and almost none solved.
+- **Milestones atlas.** Most of it comes from Formal Conjectures and the Erdős problems, which we read at their source.
+- **[Timeline of fundamental physics discoveries](https://en.wikipedia.org/wiki/Timeline_of_fundamental_physics_discoveries) and list of experiments.** Discoveries stand beside inventions, proposals and models that were given up.
 
 ## Read, and not used
 

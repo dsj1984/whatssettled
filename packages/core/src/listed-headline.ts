@@ -103,6 +103,9 @@ export function listedHeadline({
       return headline(rule, `${settled}, according to ${listNames(by(value))}.`);
     }
   }
+  if (by('awarded').length > 0) {
+    return headline('E24', `Recognized with the ${listNames(by('awarded'))}.`);
+  }
   const [doubt] = doubts;
   if (said.includes('confirmed')) {
     return headline('E8', `Listed as confirmed by ${listNames(by('confirmed'))}.`);

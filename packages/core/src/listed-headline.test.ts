@@ -41,6 +41,9 @@ describe('a page that rests on lists', () => {
       'E21',
       'Approved early. The approval was later withdrawn, according to Registry A.',
     ],
+    [['solved_unspecified'], 'E22', 'Settled, according to Registry A.'],
+    [['discarded'], 'E23', 'Discarded by science, according to Registry A.'],
+    [['awarded'], 'E24', 'Recognized with the Registry A.'],
     [['candidate'], 'E12', 'Listed as a candidate by Registry A. Not confirmed yet.'],
     [['assessed_high'], 'E18', 'Stated with high confidence by Registry A.'],
     [

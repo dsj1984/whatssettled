@@ -35,7 +35,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   accepted: {
     mark: 'other',
     note: 'A journal, academy or prize body has accepted it',
-    rules: ['H3'],
+    rules: ['H3', 'E24'],
   },
   'checked-and-read': {
     mark: 'other',

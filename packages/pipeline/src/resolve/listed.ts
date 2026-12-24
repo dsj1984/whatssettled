@@ -41,6 +41,19 @@ function takenNames(
   ]);
 }
 
+/** What a source that joined a page calls the thing, such as "Hilbert's tenth problem". */
+function guestNames(
+  opener: Entry,
+  group: readonly Entry[],
+  taken: ReadonlySet<string>,
+): readonly string[] {
+  return group.flatMap(({ facts: { page } }) =>
+    page?.opens === 'alone' && page !== opener.facts.page
+      ? [page.title, ...page.names].filter((name) => !taken.has(normalizeAlias(name)))
+      : [],
+  );
+}
+
 /**
  * The pages that sources ask for, one for each key, and the records about each. The key
  * is an identifier that a source wrote down, so nothing is matched by its words. Sources
@@ -110,11 +123,13 @@ export function pagesOfLists(
       // Elsewhere a dollar sign is money.
       title: tier === 'formal' ? plainMath(page.title) : page.title,
       label: page.label,
-      names: page.names.map((alias) => ({
-        alias,
-        // Readers search by DOI, and it is not another name for the paper.
-        kind: /^10\.\d{4,}\//.test(alias) ? 'external_id' : 'name',
-      })),
+      names: [...page.names, ...(tier === 'formal' ? guestNames(opener, group, taken) : [])].map(
+        (alias) => ({
+          alias,
+          // Readers search by DOI, and it is not another name for the paper.
+          kind: /^10\.\d{4,}\//.test(alias) ? 'external_id' : 'name',
+        }),
+      ),
       places,
       wording: opener,
     });

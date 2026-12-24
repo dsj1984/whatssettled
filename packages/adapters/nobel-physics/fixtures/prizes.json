@@ -1,0 +1,2822 @@
+{
+  "nobelPrizes": [
+    {
+      "awardYear": "1901",
+      "dateAwarded": "1901-11-12",
+      "laureates": [
+        {
+          "id": "1",
+          "knownName": {
+            "en": "Wilhelm Conrad Röntgen"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1902",
+      "dateAwarded": "1902-11-11",
+      "laureates": [
+        {
+          "id": "2",
+          "knownName": {
+            "en": "Hendrik A. Lorentz"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary service they rendered by their researches into the influence of magnetism upon radiation phenomena"
+          }
+        },
+        {
+          "id": "3",
+          "knownName": {
+            "en": "Pieter Zeeman"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary service they rendered by their researches into the influence of magnetism upon radiation phenomena"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1903",
+      "dateAwarded": "1903-11-12",
+      "laureates": [
+        {
+          "id": "4",
+          "knownName": {
+            "en": "Henri Becquerel"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary services he has rendered by his discovery of spontaneous radioactivity"
+          }
+        },
+        {
+          "id": "5",
+          "knownName": {
+            "en": "Pierre Curie"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel"
+          }
+        },
+        {
+          "id": "6",
+          "knownName": {
+            "en": "Marie Curie"
+          },
+          "motivation": {
+            "en": "in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1904",
+      "dateAwarded": "1904-11-08",
+      "laureates": [
+        {
+          "id": "8",
+          "knownName": {
+            "en": "Lord Rayleigh"
+          },
+          "motivation": {
+            "en": "for his investigations of the densities of the most important gases and for his discovery of argon in connection with these studies"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1905",
+      "dateAwarded": "1905-11-09",
+      "laureates": [
+        {
+          "id": "9",
+          "knownName": {
+            "en": "Philipp Lenard"
+          },
+          "motivation": {
+            "en": "for his work on cathode rays"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1906",
+      "dateAwarded": "1906-11-12",
+      "laureates": [
+        {
+          "id": "10",
+          "knownName": {
+            "en": "J.J. Thomson"
+          },
+          "motivation": {
+            "en": "in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1907",
+      "dateAwarded": "1907-11-12",
+      "laureates": [
+        {
+          "id": "11",
+          "knownName": {
+            "en": "Albert A. Michelson"
+          },
+          "motivation": {
+            "en": "for his optical precision instruments and the spectroscopic and metrological investigations carried out with their aid"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1908",
+      "dateAwarded": "1908-11-10",
+      "laureates": [
+        {
+          "id": "12",
+          "knownName": {
+            "en": "Gabriel Lippmann"
+          },
+          "motivation": {
+            "en": "for his method of reproducing colours photographically based on the phenomenon of interference"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1909",
+      "dateAwarded": "1909-11-09",
+      "laureates": [
+        {
+          "id": "13",
+          "knownName": {
+            "en": "Guglielmo Marconi"
+          },
+          "motivation": {
+            "en": "in recognition of their contributions to the development of wireless telegraphy"
+          }
+        },
+        {
+          "id": "14",
+          "knownName": {
+            "en": "Ferdinand Braun"
+          },
+          "motivation": {
+            "en": "in recognition of their contributions to the development of wireless telegraphy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1910",
+      "dateAwarded": "1910-11-05",
+      "laureates": [
+        {
+          "id": "15",
+          "knownName": {
+            "en": "Johannes Diderik van der Waals"
+          },
+          "motivation": {
+            "en": "for his work on the equation of state for gases and liquids"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1911",
+      "dateAwarded": "1911-11-07",
+      "laureates": [
+        {
+          "id": "16",
+          "knownName": {
+            "en": "Wilhelm Wien"
+          },
+          "motivation": {
+            "en": "for his discoveries regarding the laws governing the radiation of heat"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1912",
+      "dateAwarded": "1912-11-12",
+      "laureates": [
+        {
+          "id": "17",
+          "knownName": {
+            "en": "Gustaf Dalén"
+          },
+          "motivation": {
+            "en": "for his invention of automatic regulators for use in conjunction with gas accumulators for illuminating lighthouses and buoys"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1913",
+      "dateAwarded": "1913-11-11",
+      "laureates": [
+        {
+          "id": "18",
+          "knownName": {
+            "en": "Heike Kamerlingh Onnes"
+          },
+          "motivation": {
+            "en": "for his investigations on the properties of matter at low temperatures which led, inter alia, to the production of liquid helium"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1914",
+      "dateAwarded": "1915-11-11",
+      "laureates": [
+        {
+          "id": "19",
+          "knownName": {
+            "en": "Max von Laue"
+          },
+          "motivation": {
+            "en": "for his discovery of the diffraction of X-rays by crystals"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1915",
+      "dateAwarded": "1915-11-12",
+      "laureates": [
+        {
+          "id": "20",
+          "knownName": {
+            "en": "William Bragg"
+          },
+          "motivation": {
+            "en": "for their services in the analysis of crystal structure by means of X-rays"
+          }
+        },
+        {
+          "id": "21",
+          "knownName": {
+            "en": "Lawrence Bragg"
+          },
+          "motivation": {
+            "en": "for their services in the analysis of crystal structure by means of X-rays"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1916",
+      "dateAwarded": "1916-10-01"
+    },
+    {
+      "awardYear": "1917",
+      "dateAwarded": "1918-11-12",
+      "laureates": [
+        {
+          "id": "22",
+          "knownName": {
+            "en": "Charles Glover Barkla"
+          },
+          "motivation": {
+            "en": "for his discovery of the characteristic R&ouml;ntgen radiation of the elements"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1918",
+      "dateAwarded": "1919-11-13",
+      "laureates": [
+        {
+          "id": "23",
+          "knownName": {
+            "en": "Max Planck"
+          },
+          "motivation": {
+            "en": "in recognition of the services he rendered to the advancement of Physics by his discovery of energy quanta"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1919",
+      "dateAwarded": "1919-11-13",
+      "laureates": [
+        {
+          "id": "24",
+          "knownName": {
+            "en": "Johannes Stark"
+          },
+          "motivation": {
+            "en": "for his discovery of the Doppler effect in canal rays and the splitting of spectral lines in electric fields"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1920",
+      "dateAwarded": "1920-11-11",
+      "laureates": [
+        {
+          "id": "25",
+          "knownName": {
+            "en": "Charles Edouard Guillaume"
+          },
+          "motivation": {
+            "en": "in recognition of the service he has rendered to precision measurements in Physics by his discovery of anomalies in nickel steel alloys"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1921",
+      "dateAwarded": "1922-11-09",
+      "laureates": [
+        {
+          "id": "26",
+          "knownName": {
+            "en": "Albert Einstein"
+          },
+          "motivation": {
+            "en": "for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1922",
+      "dateAwarded": "1922-11-09",
+      "laureates": [
+        {
+          "id": "27",
+          "knownName": {
+            "en": "Niels Bohr"
+          },
+          "motivation": {
+            "en": "for his services in the investigation of the structure of atoms and of the radiation emanating from them"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1923",
+      "dateAwarded": "1923-11-13",
+      "laureates": [
+        {
+          "id": "28",
+          "knownName": {
+            "en": "Robert A. Millikan"
+          },
+          "motivation": {
+            "en": "for his work on the elementary charge of electricity and on the photoelectric effect"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1924",
+      "dateAwarded": "1925-11-12",
+      "laureates": [
+        {
+          "id": "29",
+          "knownName": {
+            "en": "Manne Siegbahn"
+          },
+          "motivation": {
+            "en": "for his discoveries and research in the field of X-ray spectroscopy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1925",
+      "dateAwarded": "1926-11-11",
+      "laureates": [
+        {
+          "id": "30",
+          "knownName": {
+            "en": "James Franck"
+          },
+          "motivation": {
+            "en": "for their discovery of the laws governing the impact of an electron upon an atom"
+          }
+        },
+        {
+          "id": "31",
+          "knownName": {
+            "en": "Gustav Hertz"
+          },
+          "motivation": {
+            "en": "for their discovery of the laws governing the impact of an electron upon an atom"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1926",
+      "dateAwarded": "1926-11-11",
+      "laureates": [
+        {
+          "id": "32",
+          "knownName": {
+            "en": "Jean Baptiste Perrin"
+          },
+          "motivation": {
+            "en": "for his work on the discontinuous structure of matter, and especially for his discovery of sedimentation equilibrium"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1927",
+      "dateAwarded": "1927-11-10",
+      "laureates": [
+        {
+          "id": "33",
+          "knownName": {
+            "en": "Arthur H. Compton"
+          },
+          "motivation": {
+            "en": "for his discovery of the effect named after him"
+          }
+        },
+        {
+          "id": "34",
+          "knownName": {
+            "en": "C.T.R. Wilson"
+          },
+          "motivation": {
+            "en": "for his method of making the paths of electrically charged particles visible by condensation of vapour"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1928",
+      "dateAwarded": "1929-11-12",
+      "laureates": [
+        {
+          "id": "35",
+          "knownName": {
+            "en": "Owen Willans Richardson"
+          },
+          "motivation": {
+            "en": "for his work on the thermionic phenomenon and especially for the discovery of the law named after him"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1929",
+      "dateAwarded": "1929-11-12",
+      "laureates": [
+        {
+          "id": "36",
+          "knownName": {
+            "en": "Louis de Broglie"
+          },
+          "motivation": {
+            "en": "for his discovery of the wave nature of electrons"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1930",
+      "dateAwarded": "1930-11-13",
+      "laureates": [
+        {
+          "id": "37",
+          "knownName": {
+            "en": "Sir Chandrasekhara Venkata Raman"
+          },
+          "motivation": {
+            "en": "for his work on the scattering of light and for the discovery of the effect named after him"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1931"
+    },
+    {
+      "awardYear": "1932",
+      "dateAwarded": "1933-11-09",
+      "laureates": [
+        {
+          "id": "38",
+          "knownName": {
+            "en": "Werner Heisenberg"
+          },
+          "motivation": {
+            "en": "for the creation of quantum mechanics, the application of which has, inter alia, led to the discovery of the allotropic forms of hydrogen"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1933",
+      "dateAwarded": "1933-11-09",
+      "laureates": [
+        {
+          "id": "39",
+          "knownName": {
+            "en": "Erwin Schrödinger"
+          },
+          "motivation": {
+            "en": "for the discovery of new productive forms of atomic theory"
+          }
+        },
+        {
+          "id": "40",
+          "knownName": {
+            "en": "Paul A.M. Dirac"
+          },
+          "motivation": {
+            "en": "for the discovery of new productive forms of atomic theory"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1934"
+    },
+    {
+      "awardYear": "1935",
+      "dateAwarded": "1935-11-14",
+      "laureates": [
+        {
+          "id": "41",
+          "knownName": {
+            "en": "James Chadwick"
+          },
+          "motivation": {
+            "en": "for the discovery of the neutron"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1936",
+      "dateAwarded": "1936-11-12",
+      "laureates": [
+        {
+          "id": "42",
+          "knownName": {
+            "en": "Victor F. Hess"
+          },
+          "motivation": {
+            "en": "for his discovery of cosmic radiation"
+          }
+        },
+        {
+          "id": "43",
+          "knownName": {
+            "en": "Carl D. Anderson"
+          },
+          "motivation": {
+            "en": "for his discovery of the positron"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1937",
+      "dateAwarded": "1937-11-11",
+      "laureates": [
+        {
+          "id": "44",
+          "knownName": {
+            "en": "Clinton Davisson"
+          },
+          "motivation": {
+            "en": "for their experimental discovery of the diffraction of electrons by crystals"
+          }
+        },
+        {
+          "id": "45",
+          "knownName": {
+            "en": "George Paget Thomson"
+          },
+          "motivation": {
+            "en": "for their experimental discovery of the diffraction of electrons by crystals"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1938",
+      "dateAwarded": "1938-11-10",
+      "laureates": [
+        {
+          "id": "46",
+          "knownName": {
+            "en": "Enrico Fermi"
+          },
+          "motivation": {
+            "en": "for his demonstrations of the existence of new radioactive elements produced by neutron irradiation, and for his related discovery of nuclear reactions brought about by slow neutrons"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1939",
+      "dateAwarded": "1939-11-09",
+      "laureates": [
+        {
+          "id": "47",
+          "knownName": {
+            "en": "Ernest Lawrence"
+          },
+          "motivation": {
+            "en": "for the invention and development of the cyclotron and for results obtained with it, especially with regard to artificial radioactive elements"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1940"
+    },
+    {
+      "awardYear": "1941"
+    },
+    {
+      "awardYear": "1942"
+    },
+    {
+      "awardYear": "1943",
+      "dateAwarded": "1944-11-09",
+      "laureates": [
+        {
+          "id": "48",
+          "knownName": {
+            "en": "Otto Stern"
+          },
+          "motivation": {
+            "en": "for his contribution to the development of the molecular ray method and his discovery of the magnetic moment of the proton"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1944",
+      "dateAwarded": "1944-11-09",
+      "laureates": [
+        {
+          "id": "49",
+          "knownName": {
+            "en": "Isidor Isaac Rabi"
+          },
+          "motivation": {
+            "en": "for his resonance method for recording the magnetic properties of atomic nuclei"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1945",
+      "dateAwarded": "1945-11-15",
+      "laureates": [
+        {
+          "id": "50",
+          "knownName": {
+            "en": "Wolfgang Pauli"
+          },
+          "motivation": {
+            "en": "for the discovery of the Exclusion Principle, also called the Pauli Principle"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1946",
+      "dateAwarded": "1946-11-14",
+      "laureates": [
+        {
+          "id": "51",
+          "knownName": {
+            "en": "Percy W. Bridgman"
+          },
+          "motivation": {
+            "en": "for the invention of an apparatus to produce extremely high pressures, and for the discoveries he made therewith in the field of high pressure physics"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1947",
+      "dateAwarded": "1947-11-13",
+      "laureates": [
+        {
+          "id": "52",
+          "knownName": {
+            "en": "Edward V. Appleton"
+          },
+          "motivation": {
+            "en": "for his investigations of the physics of the upper atmosphere especially for the discovery of the so-called Appleton layer"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1948",
+      "dateAwarded": "1948-11-04",
+      "laureates": [
+        {
+          "id": "53",
+          "knownName": {
+            "en": "Patrick M.S. Blackett"
+          },
+          "motivation": {
+            "en": "for his development of the Wilson cloud chamber method, and his discoveries therewith in the fields of nuclear physics and cosmic radiation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1949",
+      "dateAwarded": "1949-11-03",
+      "laureates": [
+        {
+          "id": "54",
+          "knownName": {
+            "en": "Hideki Yukawa"
+          },
+          "motivation": {
+            "en": "for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1950",
+      "dateAwarded": "1950-11-10",
+      "laureates": [
+        {
+          "id": "55",
+          "knownName": {
+            "en": "Cecil Powell"
+          },
+          "motivation": {
+            "en": "for his development of the photographic method of studying nuclear processes and his discoveries regarding mesons made with this method"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1951",
+      "dateAwarded": "1951-11-15",
+      "laureates": [
+        {
+          "id": "56",
+          "knownName": {
+            "en": "John Cockcroft"
+          },
+          "motivation": {
+            "en": "for their pioneer work on the transmutation of atomic nuclei by artificially accelerated atomic particles"
+          }
+        },
+        {
+          "id": "57",
+          "knownName": {
+            "en": "Ernest T.S. Walton"
+          },
+          "motivation": {
+            "en": "for their pioneer work on the transmutation of atomic nuclei by artificially accelerated atomic particles"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1952",
+      "dateAwarded": "1952-11-06",
+      "laureates": [
+        {
+          "id": "58",
+          "knownName": {
+            "en": "Felix Bloch"
+          },
+          "motivation": {
+            "en": "for their development of new methods for nuclear magnetic precision measurements and discoveries in connection therewith"
+          }
+        },
+        {
+          "id": "59",
+          "knownName": {
+            "en": "E. M. Purcell"
+          },
+          "motivation": {
+            "en": "for their development of new methods for nuclear magnetic precision measurements and discoveries in connection therewith"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1953",
+      "dateAwarded": "1953-11-04",
+      "laureates": [
+        {
+          "id": "60",
+          "knownName": {
+            "en": "Frits Zernike"
+          },
+          "motivation": {
+            "en": "for his demonstration of the phase contrast method, especially for his invention of the phase contrast microscope"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1954",
+      "dateAwarded": "1954-11-03",
+      "laureates": [
+        {
+          "id": "61",
+          "knownName": {
+            "en": "Max Born"
+          },
+          "motivation": {
+            "en": "for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction"
+          }
+        },
+        {
+          "id": "62",
+          "knownName": {
+            "en": "Walther Bothe"
+          },
+          "motivation": {
+            "en": "for the coincidence method and his discoveries made therewith"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1955",
+      "dateAwarded": "1955-11-02",
+      "laureates": [
+        {
+          "id": "63",
+          "knownName": {
+            "en": "Willis E. Lamb"
+          },
+          "motivation": {
+            "en": "for his discoveries concerning the fine structure of the hydrogen spectrum"
+          }
+        },
+        {
+          "id": "64",
+          "knownName": {
+            "en": "Polykarp Kusch"
+          },
+          "motivation": {
+            "en": "for his precision determination of the magnetic moment of the electron"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1956",
+      "dateAwarded": "1956-11-01",
+      "laureates": [
+        {
+          "id": "65",
+          "knownName": {
+            "en": "William B. Shockley"
+          },
+          "motivation": {
+            "en": "for their researches on semiconductors and their discovery of the transistor effect"
+          }
+        },
+        {
+          "id": "66",
+          "knownName": {
+            "en": "John Bardeen"
+          },
+          "motivation": {
+            "en": "for their researches on semiconductors and their discovery of the transistor effect"
+          }
+        },
+        {
+          "id": "67",
+          "knownName": {
+            "en": "Walter H. Brattain"
+          },
+          "motivation": {
+            "en": "for their researches on semiconductors and their discovery of the transistor effect"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1957",
+      "dateAwarded": "1957-10-31",
+      "laureates": [
+        {
+          "id": "68",
+          "knownName": {
+            "en": "Chen Ning Yang"
+          },
+          "motivation": {
+            "en": "for their penetrating investigation of the so-called parity laws which has led to important discoveries regarding the elementary particles"
+          }
+        },
+        {
+          "id": "69",
+          "knownName": {
+            "en": "Tsung-Dao Lee"
+          },
+          "motivation": {
+            "en": "for their penetrating investigation of the so-called parity laws which has led to important discoveries regarding the elementary particles"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1958",
+      "dateAwarded": "1958-10-28",
+      "laureates": [
+        {
+          "id": "70",
+          "knownName": {
+            "en": "Pavel A. Cherenkov"
+          },
+          "motivation": {
+            "en": "for the discovery and the interpretation of the Cherenkov effect"
+          }
+        },
+        {
+          "id": "721",
+          "knownName": {
+            "en": "Il´ja M. Frank"
+          },
+          "motivation": {
+            "en": "for the discovery and the interpretation of the Cherenkov effect"
+          }
+        },
+        {
+          "id": "71",
+          "knownName": {
+            "en": "Igor Y. Tamm"
+          },
+          "motivation": {
+            "en": "for the discovery and the interpretation of the Cherenkov effect"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1959",
+      "dateAwarded": "1959-10-26",
+      "laureates": [
+        {
+          "id": "72",
+          "knownName": {
+            "en": "Emilio Segrè"
+          },
+          "motivation": {
+            "en": "for their discovery of the antiproton"
+          }
+        },
+        {
+          "id": "73",
+          "knownName": {
+            "en": "Owen Chamberlain"
+          },
+          "motivation": {
+            "en": "for their discovery of the antiproton"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1960",
+      "dateAwarded": "1960-11-03",
+      "laureates": [
+        {
+          "id": "74",
+          "knownName": {
+            "en": "Donald A. Glaser"
+          },
+          "motivation": {
+            "en": "for the invention of the bubble chamber"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1961",
+      "dateAwarded": "1961-11-02",
+      "laureates": [
+        {
+          "id": "75",
+          "knownName": {
+            "en": "Robert Hofstadter"
+          },
+          "motivation": {
+            "en": "for his pioneering studies of electron scattering in atomic nuclei and for his thereby achieved discoveries concerning the structure of the nucleons"
+          }
+        },
+        {
+          "id": "76",
+          "knownName": {
+            "en": "Rudolf Mössbauer"
+          },
+          "motivation": {
+            "en": "for his researches concerning the resonance absorption of gamma radiation and his discovery in this connection of the effect which bears his name"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1962",
+      "dateAwarded": "1962-11-01",
+      "laureates": [
+        {
+          "id": "77",
+          "knownName": {
+            "en": "Lev Landau"
+          },
+          "motivation": {
+            "en": "for his pioneering theories for condensed matter, especially liquid helium"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1963",
+      "dateAwarded": "1963-11-05",
+      "laureates": [
+        {
+          "id": "78",
+          "knownName": {
+            "en": "Eugene Wigner"
+          },
+          "motivation": {
+            "en": "for his contributions to the theory of the atomic nucleus and the elementary particles, particularly through the discovery and application of fundamental symmetry principles"
+          }
+        },
+        {
+          "id": "79",
+          "knownName": {
+            "en": "Maria Goeppert Mayer"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning nuclear shell structure"
+          }
+        },
+        {
+          "id": "80",
+          "knownName": {
+            "en": "J. Hans D. Jensen"
+          },
+          "motivation": {
+            "en": "for their discoveries concerning nuclear shell structure"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1964",
+      "dateAwarded": "1964-10-29",
+      "laureates": [
+        {
+          "id": "81",
+          "knownName": {
+            "en": "Charles H. Townes"
+          },
+          "motivation": {
+            "en": "for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle"
+          }
+        },
+        {
+          "id": "82",
+          "knownName": {
+            "en": "Nicolay G. Basov"
+          },
+          "motivation": {
+            "en": "for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle"
+          }
+        },
+        {
+          "id": "83",
+          "knownName": {
+            "en": "Aleksandr M. Prokhorov"
+          },
+          "motivation": {
+            "en": "for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1965",
+      "dateAwarded": "1965-10-21",
+      "laureates": [
+        {
+          "id": "84",
+          "knownName": {
+            "en": "Sin-Itiro Tomonaga"
+          },
+          "motivation": {
+            "en": "for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles"
+          }
+        },
+        {
+          "id": "85",
+          "knownName": {
+            "en": "Julian Schwinger"
+          },
+          "motivation": {
+            "en": "for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles"
+          }
+        },
+        {
+          "id": "86",
+          "knownName": {
+            "en": "Richard P. Feynman"
+          },
+          "motivation": {
+            "en": "for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1966",
+      "dateAwarded": "1966-11-03",
+      "laureates": [
+        {
+          "id": "87",
+          "knownName": {
+            "en": "Alfred Kastler"
+          },
+          "motivation": {
+            "en": "for the discovery and development of optical methods for studying Hertzian resonances in atoms"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1967",
+      "dateAwarded": "1967-10-30",
+      "laureates": [
+        {
+          "id": "88",
+          "knownName": {
+            "en": "Hans Bethe"
+          },
+          "motivation": {
+            "en": "for his contributions to the theory of nuclear reactions, especially his discoveries concerning the energy production in stars"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1968",
+      "dateAwarded": "1968-10-30",
+      "laureates": [
+        {
+          "id": "89",
+          "knownName": {
+            "en": "Luis Alvarez"
+          },
+          "motivation": {
+            "en": "for his decisive contributions to elementary particle physics, in particular the discovery of a large number of resonance states, made possible through his development of the technique of using hydrogen bubble chamber and data analysis"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1969",
+      "dateAwarded": "1969-10-30",
+      "laureates": [
+        {
+          "id": "90",
+          "knownName": {
+            "en": "Murray Gell-Mann"
+          },
+          "motivation": {
+            "en": "for his contributions and discoveries concerning the classification of elementary particles and their interactions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1970",
+      "dateAwarded": "1970-10-27",
+      "laureates": [
+        {
+          "id": "91",
+          "knownName": {
+            "en": "Hannes Alfvén"
+          },
+          "motivation": {
+            "en": "for fundamental work and discoveries in magnetohydro-dynamics with fruitful applications in different parts of plasma physics"
+          }
+        },
+        {
+          "id": "92",
+          "knownName": {
+            "en": "Louis Néel"
+          },
+          "motivation": {
+            "en": "for fundamental work and discoveries concerning antiferromagnetism and ferrimagnetism which have led to important applications in solid state physics"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1971",
+      "dateAwarded": "1971-11-02",
+      "laureates": [
+        {
+          "id": "93",
+          "knownName": {
+            "en": "Dennis Gabor"
+          },
+          "motivation": {
+            "en": "for his invention and development of the holographic method"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1972",
+      "dateAwarded": "1972-10-20",
+      "laureates": [
+        {
+          "id": "66",
+          "knownName": {
+            "en": "John Bardeen"
+          },
+          "motivation": {
+            "en": "for their jointly developed theory of superconductivity, usually called the BCS-theory"
+          }
+        },
+        {
+          "id": "95",
+          "knownName": {
+            "en": "Leon N. Cooper"
+          },
+          "motivation": {
+            "en": "for their jointly developed theory of superconductivity, usually called the BCS-theory"
+          }
+        },
+        {
+          "id": "96",
+          "knownName": {
+            "en": "Robert Schrieffer"
+          },
+          "motivation": {
+            "en": "for their jointly developed theory of superconductivity, usually called the BCS-theory"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1973",
+      "dateAwarded": "1973-10-23",
+      "laureates": [
+        {
+          "id": "97",
+          "knownName": {
+            "en": "Leo Esaki"
+          },
+          "motivation": {
+            "en": "for their experimental discoveries regarding tunneling phenomena in semiconductors and superconductors, respectively"
+          }
+        },
+        {
+          "id": "98",
+          "knownName": {
+            "en": "Ivar Giaever"
+          },
+          "motivation": {
+            "en": "for their experimental discoveries regarding tunneling phenomena in semiconductors and superconductors, respectively"
+          }
+        },
+        {
+          "id": "99",
+          "knownName": {
+            "en": "Brian D. Josephson"
+          },
+          "motivation": {
+            "en": "for his theoretical predictions of the properties of a supercurrent through a tunnel barrier, in particular those phenomena which are generally known as the Josephson effects"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1974",
+      "dateAwarded": "1974-10-15",
+      "laureates": [
+        {
+          "id": "100",
+          "knownName": {
+            "en": "Martin Ryle"
+          },
+          "motivation": {
+            "en": "for their pioneering research in radio astrophysics: Ryle for his observations and inventions, in particular of the aperture synthesis technique, and Hewish for his decisive role in the discovery of pulsars"
+          }
+        },
+        {
+          "id": "101",
+          "knownName": {
+            "en": "Antony Hewish"
+          },
+          "motivation": {
+            "en": "for their pioneering research in radio astrophysics: Ryle for his observations and inventions, in particular of the aperture synthesis technique, and Hewish for his decisive role in the discovery of pulsars"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1975",
+      "dateAwarded": "1975-10-17",
+      "laureates": [
+        {
+          "id": "102",
+          "knownName": {
+            "en": "Aage N. Bohr"
+          },
+          "motivation": {
+            "en": "for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection"
+          }
+        },
+        {
+          "id": "103",
+          "knownName": {
+            "en": "Ben R. Mottelson"
+          },
+          "motivation": {
+            "en": "for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection"
+          }
+        },
+        {
+          "id": "104",
+          "knownName": {
+            "en": "James Rainwater"
+          },
+          "motivation": {
+            "en": "for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1976",
+      "dateAwarded": "1976-10-18",
+      "laureates": [
+        {
+          "id": "105",
+          "knownName": {
+            "en": "Burton Richter"
+          },
+          "motivation": {
+            "en": "for their pioneering work in the discovery of a heavy elementary particle of a new kind"
+          }
+        },
+        {
+          "id": "106",
+          "knownName": {
+            "en": "Samuel C.C. Ting"
+          },
+          "motivation": {
+            "en": "for their pioneering work in the discovery of a heavy elementary particle of a new kind"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1977",
+      "dateAwarded": "1977-10-11",
+      "laureates": [
+        {
+          "id": "107",
+          "knownName": {
+            "en": "Philip W. Anderson"
+          },
+          "motivation": {
+            "en": "for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems"
+          }
+        },
+        {
+          "id": "108",
+          "knownName": {
+            "en": "Sir Nevill F. Mott"
+          },
+          "motivation": {
+            "en": "for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems"
+          }
+        },
+        {
+          "id": "109",
+          "knownName": {
+            "en": "John H. Van Vleck"
+          },
+          "motivation": {
+            "en": "for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1978",
+      "dateAwarded": "1978-10-17",
+      "laureates": [
+        {
+          "id": "110",
+          "knownName": {
+            "en": "Pyotr Kapitsa"
+          },
+          "motivation": {
+            "en": "for his basic inventions and discoveries in the area of low-temperature physics"
+          }
+        },
+        {
+          "id": "111",
+          "knownName": {
+            "en": "Arno Penzias"
+          },
+          "motivation": {
+            "en": "for their discovery of cosmic microwave background radiation"
+          }
+        },
+        {
+          "id": "112",
+          "knownName": {
+            "en": "Robert Woodrow Wilson"
+          },
+          "motivation": {
+            "en": "for their discovery of cosmic microwave background radiation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1979",
+      "dateAwarded": "1979-10-15",
+      "laureates": [
+        {
+          "id": "113",
+          "knownName": {
+            "en": "Sheldon Glashow"
+          },
+          "motivation": {
+            "en": "for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including, inter alia, the prediction of the weak neutral current"
+          }
+        },
+        {
+          "id": "114",
+          "knownName": {
+            "en": "Abdus Salam"
+          },
+          "motivation": {
+            "en": "for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including, inter alia, the prediction of the weak neutral current"
+          }
+        },
+        {
+          "id": "115",
+          "knownName": {
+            "en": "Steven Weinberg"
+          },
+          "motivation": {
+            "en": "for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including, inter alia, the prediction of the weak neutral current"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1980",
+      "dateAwarded": "1980-10-14",
+      "laureates": [
+        {
+          "id": "116",
+          "knownName": {
+            "en": "James Cronin"
+          },
+          "motivation": {
+            "en": "for the discovery of violations of fundamental symmetry principles in the decay of neutral K-mesons"
+          }
+        },
+        {
+          "id": "117",
+          "knownName": {
+            "en": "Val Fitch"
+          },
+          "motivation": {
+            "en": "for the discovery of violations of fundamental symmetry principles in the decay of neutral K-mesons"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1981",
+      "dateAwarded": "1981-10-19",
+      "laureates": [
+        {
+          "id": "118",
+          "knownName": {
+            "en": "Nicolaas Bloembergen"
+          },
+          "motivation": {
+            "en": "for their contribution to the development of laser spectroscopy"
+          }
+        },
+        {
+          "id": "119",
+          "knownName": {
+            "en": "Arthur L. Schawlow"
+          },
+          "motivation": {
+            "en": "for their contribution to the development of laser spectroscopy"
+          }
+        },
+        {
+          "id": "120",
+          "knownName": {
+            "en": "Kai M. Siegbahn"
+          },
+          "motivation": {
+            "en": "for his contribution to the development of high-resolution electron spectroscopy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1982",
+      "dateAwarded": "1982-10-18",
+      "laureates": [
+        {
+          "id": "121",
+          "knownName": {
+            "en": "Kenneth G. Wilson"
+          },
+          "motivation": {
+            "en": "for his theory for critical phenomena in connection with phase transitions"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1983",
+      "dateAwarded": "1983-10-19",
+      "laureates": [
+        {
+          "id": "122",
+          "knownName": {
+            "en": "Subrahmanyan Chandrasekhar"
+          },
+          "motivation": {
+            "en": "for his theoretical studies of the physical processes of importance to the structure and evolution of the stars"
+          }
+        },
+        {
+          "id": "123",
+          "knownName": {
+            "en": "William A. Fowler"
+          },
+          "motivation": {
+            "en": "for his theoretical and experimental studies of the nuclear reactions of importance in the formation of the chemical elements in the universe"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1984",
+      "dateAwarded": "1984-10-17",
+      "laureates": [
+        {
+          "id": "124",
+          "knownName": {
+            "en": "Carlo Rubbia"
+          },
+          "motivation": {
+            "en": "for their decisive contributions to the large project, which led to the discovery of the field particles W and Z, communicators of weak interaction"
+          }
+        },
+        {
+          "id": "125",
+          "knownName": {
+            "en": "Simon van der Meer"
+          },
+          "motivation": {
+            "en": "for their decisive contributions to the large project, which led to the discovery of the field particles W and Z, communicators of weak interaction"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1985",
+      "dateAwarded": "1985-10-16",
+      "laureates": [
+        {
+          "id": "126",
+          "knownName": {
+            "en": "Klaus von Klitzing"
+          },
+          "motivation": {
+            "en": "for the discovery of the quantized Hall effect"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1986",
+      "dateAwarded": "1986-10-15",
+      "laureates": [
+        {
+          "id": "127",
+          "knownName": {
+            "en": "Ernst Ruska"
+          },
+          "motivation": {
+            "en": "for his fundamental work in electron optics, and for the design of the first electron microscope"
+          }
+        },
+        {
+          "id": "128",
+          "knownName": {
+            "en": "Gerd Binnig"
+          },
+          "motivation": {
+            "en": "for their design of the scanning tunneling microscope"
+          }
+        },
+        {
+          "id": "129",
+          "knownName": {
+            "en": "Heinrich Rohrer"
+          },
+          "motivation": {
+            "en": "for their design of the scanning tunneling microscope"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1987",
+      "dateAwarded": "1987-10-14",
+      "laureates": [
+        {
+          "id": "130",
+          "knownName": {
+            "en": "J. Georg Bednorz"
+          },
+          "motivation": {
+            "en": "for their important break-through in the discovery of superconductivity in ceramic materials"
+          }
+        },
+        {
+          "id": "131",
+          "knownName": {
+            "en": "K. Alex Müller"
+          },
+          "motivation": {
+            "en": "for their important break-through in the discovery of superconductivity in ceramic materials"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1988",
+      "dateAwarded": "1988-10-19",
+      "laureates": [
+        {
+          "id": "132",
+          "knownName": {
+            "en": "Leon M. Lederman"
+          },
+          "motivation": {
+            "en": "for the neutrino beam method and the demonstration of the doublet structure of the leptons through the discovery of the muon neutrino"
+          }
+        },
+        {
+          "id": "133",
+          "knownName": {
+            "en": "Melvin Schwartz"
+          },
+          "motivation": {
+            "en": "for the neutrino beam method and the demonstration of the doublet structure of the leptons through the discovery of the muon neutrino"
+          }
+        },
+        {
+          "id": "134",
+          "knownName": {
+            "en": "Jack Steinberger"
+          },
+          "motivation": {
+            "en": "for the neutrino beam method and the demonstration of the doublet structure of the leptons through the discovery of the muon neutrino"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1989",
+      "dateAwarded": "1989-10-12",
+      "laureates": [
+        {
+          "id": "135",
+          "knownName": {
+            "en": "Norman F. Ramsey"
+          },
+          "motivation": {
+            "en": "for the invention of the separated oscillatory fields method and its use in the hydrogen maser and other atomic clocks"
+          }
+        },
+        {
+          "id": "136",
+          "knownName": {
+            "en": "Hans G. Dehmelt"
+          },
+          "motivation": {
+            "en": "for the development of the ion trap technique"
+          }
+        },
+        {
+          "id": "137",
+          "knownName": {
+            "en": "Wolfgang Paul"
+          },
+          "motivation": {
+            "en": "for the development of the ion trap technique"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1990",
+      "dateAwarded": "1990-10-17",
+      "laureates": [
+        {
+          "id": "138",
+          "knownName": {
+            "en": "Jerome I. Friedman"
+          },
+          "motivation": {
+            "en": "for their pioneering investigations concerning deep inelastic scattering of electrons on protons and bound neutrons, which have been of essential importance for the development of the quark model in particle physics"
+          }
+        },
+        {
+          "id": "139",
+          "knownName": {
+            "en": "Henry W. Kendall"
+          },
+          "motivation": {
+            "en": "for their pioneering investigations concerning deep inelastic scattering of electrons on protons and bound neutrons, which have been of essential importance for the development of the quark model in particle physics"
+          }
+        },
+        {
+          "id": "140",
+          "knownName": {
+            "en": "Richard E. Taylor"
+          },
+          "motivation": {
+            "en": "for their pioneering investigations concerning deep inelastic scattering of electrons on protons and bound neutrons, which have been of essential importance for the development of the quark model in particle physics"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1991",
+      "dateAwarded": "1991-10-16",
+      "laureates": [
+        {
+          "id": "141",
+          "knownName": {
+            "en": "Pierre-Gilles de Gennes"
+          },
+          "motivation": {
+            "en": "for discovering that methods developed for studying order phenomena in simple systems can be generalized to more complex forms of matter, in particular to liquid crystals and polymers"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1992",
+      "dateAwarded": "1992-10-14",
+      "laureates": [
+        {
+          "id": "142",
+          "knownName": {
+            "en": "Georges Charpak"
+          },
+          "motivation": {
+            "en": "for his invention and development of particle detectors, in particular the multiwire proportional chamber"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1993",
+      "dateAwarded": "1993-10-13",
+      "laureates": [
+        {
+          "id": "143",
+          "knownName": {
+            "en": "Russell A. Hulse"
+          },
+          "motivation": {
+            "en": "for the discovery of a new type of pulsar, a discovery that has opened up new possibilities for the study of gravitation"
+          }
+        },
+        {
+          "id": "144",
+          "knownName": {
+            "en": "Joseph H. Taylor Jr."
+          },
+          "motivation": {
+            "en": "for the discovery of a new type of pulsar, a discovery that has opened up new possibilities for the study of gravitation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1994",
+      "dateAwarded": "1994-10-12",
+      "laureates": [
+        {
+          "id": "145",
+          "knownName": {
+            "en": "Bertram N. Brockhouse"
+          },
+          "motivation": {
+            "en": "for the development of neutron spectroscopy"
+          }
+        },
+        {
+          "id": "146",
+          "knownName": {
+            "en": "Clifford G. Shull"
+          },
+          "motivation": {
+            "en": "for the development of the neutron diffraction technique"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1995",
+      "dateAwarded": "1995-10-11",
+      "laureates": [
+        {
+          "id": "147",
+          "knownName": {
+            "en": "Martin L. Perl"
+          },
+          "motivation": {
+            "en": "for the discovery of the tau lepton"
+          }
+        },
+        {
+          "id": "148",
+          "knownName": {
+            "en": "Frederick Reines"
+          },
+          "motivation": {
+            "en": "for the detection of the neutrino"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1996",
+      "dateAwarded": "1996-10-09",
+      "laureates": [
+        {
+          "id": "149",
+          "knownName": {
+            "en": "David M. Lee"
+          },
+          "motivation": {
+            "en": "for their discovery of superfluidity in helium-3"
+          }
+        },
+        {
+          "id": "150",
+          "knownName": {
+            "en": "Douglas D. Osheroff"
+          },
+          "motivation": {
+            "en": "for their discovery of superfluidity in helium-3"
+          }
+        },
+        {
+          "id": "151",
+          "knownName": {
+            "en": "Robert C. Richardson"
+          },
+          "motivation": {
+            "en": "for their discovery of superfluidity in helium-3"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1997",
+      "dateAwarded": "1997-10-15",
+      "laureates": [
+        {
+          "id": "152",
+          "knownName": {
+            "en": "Steven Chu"
+          },
+          "motivation": {
+            "en": "for development of methods to cool and trap atoms with laser light"
+          }
+        },
+        {
+          "id": "153",
+          "knownName": {
+            "en": "Claude Cohen-Tannoudji"
+          },
+          "motivation": {
+            "en": "for development of methods to cool and trap atoms with laser light"
+          }
+        },
+        {
+          "id": "154",
+          "knownName": {
+            "en": "William D. Phillips"
+          },
+          "motivation": {
+            "en": "for development of methods to cool and trap atoms with laser light"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1998",
+      "dateAwarded": "1998-10-13",
+      "laureates": [
+        {
+          "id": "155",
+          "knownName": {
+            "en": "Robert B. Laughlin"
+          },
+          "motivation": {
+            "en": "for their discovery of a new form of quantum fluid with fractionally charged excitations"
+          }
+        },
+        {
+          "id": "156",
+          "knownName": {
+            "en": "Horst L. Störmer"
+          },
+          "motivation": {
+            "en": "for their discovery of a new form of quantum fluid with fractionally charged excitations"
+          }
+        },
+        {
+          "id": "157",
+          "knownName": {
+            "en": "Daniel C. Tsui"
+          },
+          "motivation": {
+            "en": "for their discovery of a new form of quantum fluid with fractionally charged excitations"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "1999",
+      "dateAwarded": "1999-10-12",
+      "laureates": [
+        {
+          "id": "158",
+          "knownName": {
+            "en": "Gerardus 't Hooft"
+          },
+          "motivation": {
+            "en": "for elucidating the quantum structure of electroweak interactions in physics"
+          }
+        },
+        {
+          "id": "159",
+          "knownName": {
+            "en": "Martinus J.G. Veltman"
+          },
+          "motivation": {
+            "en": "for elucidating the quantum structure of electroweak interactions in physics"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2000",
+      "dateAwarded": "2000-10-10",
+      "laureates": [
+        {
+          "id": "726",
+          "knownName": {
+            "en": "Zhores Alferov"
+          },
+          "motivation": {
+            "en": "for developing semiconductor heterostructures used in high-speed- and opto-electronics"
+          }
+        },
+        {
+          "id": "727",
+          "knownName": {
+            "en": "Herbert Kroemer"
+          },
+          "motivation": {
+            "en": "for developing semiconductor heterostructures used in high-speed- and opto-electronics"
+          }
+        },
+        {
+          "id": "728",
+          "knownName": {
+            "en": "Jack Kilby"
+          },
+          "motivation": {
+            "en": "for his part in the invention of the integrated circuit"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2001",
+      "dateAwarded": "2001-10-09",
+      "laureates": [
+        {
+          "id": "738",
+          "knownName": {
+            "en": "Eric Cornell"
+          },
+          "motivation": {
+            "en": "for the achievement of Bose-Einstein condensation in dilute gases of alkali atoms, and for early fundamental studies of the properties of the condensates"
+          }
+        },
+        {
+          "id": "739",
+          "knownName": {
+            "en": "Wolfgang Ketterle"
+          },
+          "motivation": {
+            "en": "for the achievement of Bose-Einstein condensation in dilute gases of alkali atoms, and for early fundamental studies of the properties of the condensates"
+          }
+        },
+        {
+          "id": "740",
+          "knownName": {
+            "en": "Carl Wieman"
+          },
+          "motivation": {
+            "en": "for the achievement of Bose-Einstein condensation in dilute gases of alkali atoms, and for early fundamental studies of the properties of the condensates"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2002",
+      "dateAwarded": "2002-10-08",
+      "laureates": [
+        {
+          "id": "753",
+          "knownName": {
+            "en": "Raymond Davis Jr."
+          },
+          "motivation": {
+            "en": "for pioneering contributions to astrophysics, in particular for the detection of cosmic neutrinos"
+          }
+        },
+        {
+          "id": "754",
+          "knownName": {
+            "en": "Masatoshi Koshiba"
+          },
+          "motivation": {
+            "en": "for pioneering contributions to astrophysics, in particular for the detection of cosmic neutrinos"
+          }
+        },
+        {
+          "id": "755",
+          "knownName": {
+            "en": "Riccardo Giacconi"
+          },
+          "motivation": {
+            "en": "for pioneering contributions to astrophysics, which have led to the discovery of cosmic X-ray sources"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2003",
+      "dateAwarded": "2003-10-07",
+      "laureates": [
+        {
+          "id": "766",
+          "knownName": {
+            "en": "Alexei Abrikosov"
+          },
+          "motivation": {
+            "en": "for pioneering contributions to the theory of superconductors and superfluids"
+          }
+        },
+        {
+          "id": "767",
+          "knownName": {
+            "en": "Vitaly L. Ginzburg"
+          },
+          "motivation": {
+            "en": "for pioneering contributions to the theory of superconductors and superfluids"
+          }
+        },
+        {
+          "id": "768",
+          "knownName": {
+            "en": "Anthony J. Leggett"
+          },
+          "motivation": {
+            "en": "for pioneering contributions to the theory of superconductors and superfluids"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2004",
+      "dateAwarded": "2004-10-05",
+      "laureates": [
+        {
+          "id": "776",
+          "knownName": {
+            "en": "David J. Gross"
+          },
+          "motivation": {
+            "en": "for the discovery of asymptotic freedom in the theory of the strong interaction"
+          }
+        },
+        {
+          "id": "777",
+          "knownName": {
+            "en": "H. David Politzer"
+          },
+          "motivation": {
+            "en": "for the discovery of asymptotic freedom in the theory of the strong interaction"
+          }
+        },
+        {
+          "id": "778",
+          "knownName": {
+            "en": "Frank Wilczek"
+          },
+          "motivation": {
+            "en": "for the discovery of asymptotic freedom in the theory of the strong interaction"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2005",
+      "dateAwarded": "2005-10-04",
+      "laureates": [
+        {
+          "id": "791",
+          "knownName": {
+            "en": "Roy J. Glauber"
+          },
+          "motivation": {
+            "en": "for his contribution to the quantum theory of optical coherence"
+          }
+        },
+        {
+          "id": "792",
+          "knownName": {
+            "en": "John L. Hall"
+          },
+          "motivation": {
+            "en": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique"
+          }
+        },
+        {
+          "id": "793",
+          "knownName": {
+            "en": "Theodor W. Hänsch"
+          },
+          "motivation": {
+            "en": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2006",
+      "dateAwarded": "2006-10-03",
+      "laureates": [
+        {
+          "id": "804",
+          "knownName": {
+            "en": "John C. Mather"
+          },
+          "motivation": {
+            "en": "for their discovery of the blackbody form and anisotropy of the cosmic microwave background radiation"
+          }
+        },
+        {
+          "id": "805",
+          "knownName": {
+            "en": "George F. Smoot"
+          },
+          "motivation": {
+            "en": "for their discovery of the blackbody form and anisotropy of the cosmic microwave background radiation"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2007",
+      "dateAwarded": "2007-10-09",
+      "laureates": [
+        {
+          "id": "814",
+          "knownName": {
+            "en": "Albert Fert"
+          },
+          "motivation": {
+            "en": "for the discovery of Giant Magnetoresistance"
+          }
+        },
+        {
+          "id": "815",
+          "knownName": {
+            "en": "Peter Grünberg"
+          },
+          "motivation": {
+            "en": "for the discovery of Giant Magnetoresistance"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2008",
+      "dateAwarded": "2008-10-07",
+      "laureates": [
+        {
+          "id": "826",
+          "knownName": {
+            "en": "Yoichiro Nambu"
+          },
+          "motivation": {
+            "en": "for the discovery of the mechanism of spontaneous broken symmetry in subatomic physics"
+          }
+        },
+        {
+          "id": "827",
+          "knownName": {
+            "en": "Makoto Kobayashi"
+          },
+          "motivation": {
+            "en": "for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature"
+          }
+        },
+        {
+          "id": "828",
+          "knownName": {
+            "en": "Toshihide Maskawa"
+          },
+          "motivation": {
+            "en": "for the discovery of the origin of the broken symmetry which predicts the existence of at least three families of quarks in nature"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2009",
+      "dateAwarded": "2009-10-06",
+      "laureates": [
+        {
+          "id": "838",
+          "knownName": {
+            "en": "Charles K. Kao"
+          },
+          "motivation": {
+            "en": "for groundbreaking achievements concerning the transmission of light in fibers for optical communication"
+          }
+        },
+        {
+          "id": "839",
+          "knownName": {
+            "en": "Willard S. Boyle"
+          },
+          "motivation": {
+            "en": "for the invention of an imaging semiconductor circuit - the CCD sensor"
+          }
+        },
+        {
+          "id": "840",
+          "knownName": {
+            "en": "George E. Smith"
+          },
+          "motivation": {
+            "en": "for the invention of an imaging semiconductor circuit - the CCD sensor"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2010",
+      "dateAwarded": "2010-10-05",
+      "laureates": [
+        {
+          "id": "849",
+          "knownName": {
+            "en": "Andre Geim"
+          },
+          "motivation": {
+            "en": "for groundbreaking experiments regarding the two-dimensional material graphene"
+          }
+        },
+        {
+          "id": "850",
+          "knownName": {
+            "en": "Konstantin Novoselov"
+          },
+          "motivation": {
+            "en": "for groundbreaking experiments regarding the two-dimensional material graphene"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2011",
+      "dateAwarded": "2011-10-04",
+      "laureates": [
+        {
+          "id": "864",
+          "knownName": {
+            "en": "Saul Perlmutter"
+          },
+          "motivation": {
+            "en": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae"
+          }
+        },
+        {
+          "id": "865",
+          "knownName": {
+            "en": "Brian P. Schmidt"
+          },
+          "motivation": {
+            "en": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae"
+          }
+        },
+        {
+          "id": "866",
+          "knownName": {
+            "en": "Adam G. Riess"
+          },
+          "motivation": {
+            "en": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2012",
+      "dateAwarded": "2012-10-09",
+      "laureates": [
+        {
+          "id": "876",
+          "knownName": {
+            "en": "Serge Haroche"
+          },
+          "motivation": {
+            "en": "for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems"
+          }
+        },
+        {
+          "id": "877",
+          "knownName": {
+            "en": "David J. Wineland"
+          },
+          "motivation": {
+            "en": "for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2013",
+      "dateAwarded": "2013-10-08",
+      "laureates": [
+        {
+          "id": "887",
+          "knownName": {
+            "en": "François Englert"
+          },
+          "motivation": {
+            "en": "for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles, and which recently was confirmed through the discovery of the predicted fundamental particle, by the ATLAS and CMS experiments at CERN's Large Hadron Collider"
+          }
+        },
+        {
+          "id": "888",
+          "knownName": {
+            "en": "Peter Higgs"
+          },
+          "motivation": {
+            "en": "for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles, and which recently was confirmed through the discovery of the predicted fundamental particle, by the ATLAS and CMS experiments at CERN's Large Hadron Collider"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2014",
+      "dateAwarded": "2014-10-07",
+      "laureates": [
+        {
+          "id": "906",
+          "knownName": {
+            "en": "Isamu Akasaki"
+          },
+          "motivation": {
+            "en": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources"
+          }
+        },
+        {
+          "id": "907",
+          "knownName": {
+            "en": "Hiroshi Amano"
+          },
+          "motivation": {
+            "en": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources"
+          }
+        },
+        {
+          "id": "908",
+          "knownName": {
+            "en": "Shuji Nakamura"
+          },
+          "motivation": {
+            "en": "for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2015",
+      "dateAwarded": "2015-10-06",
+      "laureates": [
+        {
+          "id": "919",
+          "knownName": {
+            "en": "Takaaki Kajita"
+          },
+          "motivation": {
+            "en": "for the discovery of neutrino oscillations, which shows that neutrinos have mass"
+          }
+        },
+        {
+          "id": "920",
+          "knownName": {
+            "en": "Arthur B. McDonald"
+          },
+          "motivation": {
+            "en": "for the discovery of neutrino oscillations, which shows that neutrinos have mass"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2016",
+      "dateAwarded": "2016-10-04",
+      "laureates": [
+        {
+          "id": "928",
+          "knownName": {
+            "en": "David J. Thouless"
+          },
+          "motivation": {
+            "en": "for theoretical discoveries of topological phase transitions and topological phases of matter"
+          }
+        },
+        {
+          "id": "929",
+          "knownName": {
+            "en": "F. Duncan M. Haldane"
+          },
+          "motivation": {
+            "en": "for theoretical discoveries of topological phase transitions and topological phases of matter"
+          }
+        },
+        {
+          "id": "930",
+          "knownName": {
+            "en": "J. Michael Kosterlitz"
+          },
+          "motivation": {
+            "en": "for theoretical discoveries of topological phase transitions and topological phases of matter"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2017",
+      "dateAwarded": "2017-10-03",
+      "laureates": [
+        {
+          "id": "941",
+          "knownName": {
+            "en": "Rainer Weiss"
+          },
+          "motivation": {
+            "en": "for decisive contributions to the LIGO detector and the observation of gravitational waves"
+          }
+        },
+        {
+          "id": "942",
+          "knownName": {
+            "en": "Barry C. Barish"
+          },
+          "motivation": {
+            "en": "for decisive contributions to the LIGO detector and the observation of gravitational waves"
+          }
+        },
+        {
+          "id": "943",
+          "knownName": {
+            "en": "Kip S. Thorne"
+          },
+          "motivation": {
+            "en": "for decisive contributions to the LIGO detector and the observation of gravitational waves"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2018",
+      "dateAwarded": "2018-10-02",
+      "laureates": [
+        {
+          "id": "960",
+          "knownName": {
+            "en": "Arthur Ashkin"
+          },
+          "motivation": {
+            "en": "for the optical tweezers and their application to biological systems"
+          }
+        },
+        {
+          "id": "961",
+          "knownName": {
+            "en": "Gérard Mourou"
+          },
+          "motivation": {
+            "en": "for their method of generating high-intensity, ultra-short optical pulses"
+          }
+        },
+        {
+          "id": "962",
+          "knownName": {
+            "en": "Donna Strickland"
+          },
+          "motivation": {
+            "en": "for their method of generating high-intensity, ultra-short optical pulses"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2019",
+      "dateAwarded": "2019-10-08",
+      "laureates": [
+        {
+          "id": "973",
+          "knownName": {
+            "en": "James Peebles"
+          },
+          "motivation": {
+            "en": "for theoretical discoveries in physical cosmology"
+          }
+        },
+        {
+          "id": "974",
+          "knownName": {
+            "en": "Michel Mayor"
+          },
+          "motivation": {
+            "en": "for the discovery of an exoplanet orbiting a solar-type star"
+          }
+        },
+        {
+          "id": "975",
+          "knownName": {
+            "en": "Didier Queloz"
+          },
+          "motivation": {
+            "en": "for the discovery of an exoplanet orbiting a solar-type star"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2020",
+      "dateAwarded": "2020-10-06",
+      "laureates": [
+        {
+          "id": "988",
+          "knownName": {
+            "en": "Roger Penrose"
+          },
+          "motivation": {
+            "en": "for the discovery that black hole formation is a robust prediction of the general theory of relativity"
+          }
+        },
+        {
+          "id": "989",
+          "knownName": {
+            "en": "Reinhard Genzel"
+          },
+          "motivation": {
+            "en": "for the discovery of a supermassive compact object at the centre of our galaxy"
+          }
+        },
+        {
+          "id": "990",
+          "knownName": {
+            "en": "Andrea Ghez"
+          },
+          "motivation": {
+            "en": "for the discovery of a supermassive compact object at the centre of our galaxy"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2021",
+      "dateAwarded": "2021-10-05",
+      "laureates": [
+        {
+          "id": "999",
+          "knownName": {
+            "en": "Syukuro Manabe"
+          },
+          "motivation": {
+            "en": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming"
+          }
+        },
+        {
+          "id": "1000",
+          "knownName": {
+            "en": "Klaus Hasselmann"
+          },
+          "motivation": {
+            "en": "for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming"
+          }
+        },
+        {
+          "id": "1001",
+          "knownName": {
+            "en": "Giorgio Parisi"
+          },
+          "motivation": {
+            "en": "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2022",
+      "dateAwarded": "2022-10-04",
+      "laureates": [
+        {
+          "id": "1012",
+          "knownName": {
+            "en": "Alain Aspect"
+          },
+          "motivation": {
+            "en": "for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science"
+          }
+        },
+        {
+          "id": "1013",
+          "knownName": {
+            "en": "John Clauser"
+          },
+          "motivation": {
+            "en": "for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science"
+          }
+        },
+        {
+          "id": "1014",
+          "knownName": {
+            "en": "Anton Zeilinger"
+          },
+          "motivation": {
+            "en": "for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2023",
+      "dateAwarded": "2023-10-03",
+      "laureates": [
+        {
+          "id": "1026",
+          "knownName": {
+            "en": "Pierre Agostini"
+          },
+          "motivation": {
+            "en": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter"
+          }
+        },
+        {
+          "id": "1027",
+          "knownName": {
+            "en": "Ferenc Krausz"
+          },
+          "motivation": {
+            "en": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter"
+          }
+        },
+        {
+          "id": "1028",
+          "knownName": {
+            "en": "Anne L’Huillier"
+          },
+          "motivation": {
+            "en": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2024",
+      "dateAwarded": "2024-10-08",
+      "laureates": [
+        {
+          "id": "1037",
+          "knownName": {
+            "en": "John J. Hopfield"
+          },
+          "motivation": {
+            "en": "for foundational discoveries and inventions that enable machine learning with artificial neural networks"
+          }
+        },
+        {
+          "id": "1038",
+          "knownName": {
+            "en": "Geoffrey Hinton"
+          },
+          "motivation": {
+            "en": "for foundational discoveries and inventions that enable machine learning with artificial neural networks"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2025",
+      "dateAwarded": "2025-10-07",
+      "laureates": [
+        {
+          "id": "1050",
+          "knownName": {
+            "en": "John Clarke"
+          },
+          "motivation": {
+            "en": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit"
+          }
+        },
+        {
+          "id": "1051",
+          "knownName": {
+            "en": "Michel H. Devoret"
+          },
+          "motivation": {
+            "en": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit"
+          }
+        },
+        {
+          "id": "1052",
+          "knownName": {
+            "en": "John M. Martinis"
+          },
+          "motivation": {
+            "en": "for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit"
+          }
+        }
+      ]
+    },
+    {
+      "awardYear": "2026",
+      "dateAwarded": "2026-10-06",
+      "laureates": [
+        {
+          "id": "1064",
+          "knownName": {
+            "en": "Francis Halzen"
+          },
+          "motivation": {
+            "en": "for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin"
+          }
+        }
+      ]
+    }
+  ]
+}
