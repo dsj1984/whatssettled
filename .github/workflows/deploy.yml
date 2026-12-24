@@ -43,10 +43,6 @@ jobs:
     uses: ./.github/workflows/build-site.yml
     permissions:
       contents: read
-    with:
-      # Always the head, so when two deploys finish close together the later one
-      # is still right.
-      code_ref: main
 
   deploy:
     name: Deploy

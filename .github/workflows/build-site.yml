@@ -5,11 +5,6 @@ name: Build site
 
 on:
   workflow_call:
-    inputs:
-      code_ref:
-        description: The commit or branch of the code to build
-        required: true
-        type: string
     outputs:
       code_commit:
         description: The commit that was built
@@ -30,7 +25,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dsj1984/whatssettled
-          ref: ${{ inputs.code_ref }}
+          # A pull request builds its own code. Everything else publishes, so it
+          # builds the head of main: when two deploys finish close together, the
+          # later one is still right. This is decided here and not by the caller,
+          # so no caller can publish other code.
+          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
