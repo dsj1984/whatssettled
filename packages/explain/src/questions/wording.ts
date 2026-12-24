@@ -86,11 +86,24 @@ export function excerpt(file: string, line: number, limit = FILE_CHARS): string 
   return cut + shorten(file.slice(from), limit);
 }
 
+export interface ProblemNames {
+  readonly aliases: readonly string[];
+  readonly fields: readonly string[];
+}
+
+export function headOf(problem: Problem, names: ProblemNames): string[] {
+  return [
+    `Problem: ${problem.title}`,
+    ...(names.aliases.length > 0 ? [`Also called: ${names.aliases.join('; ')}`] : []),
+    `Field: ${names.fields.join(', ') || 'not known'}`,
+  ];
+}
+
 /** Everything the model gets about one problem. Read once, and never stored. */
 export async function describeProblem(
   problem: Problem,
   wordings: readonly Wording[],
-  names: { readonly aliases: readonly string[]; readonly fields: readonly string[] },
+  names: ProblemNames,
   reader: Pick<ReferenceReader, 'readSourceFile'>,
 ): Promise<string> {
   const main = wordings[0]?.version;
@@ -101,9 +114,7 @@ export async function describeProblem(
       ? await reader.readSourceFile(url, typeof commit === 'string' ? commit : null)
       : null;
   return [
-    `Problem: ${problem.title}`,
-    ...(names.aliases.length > 0 ? [`Also called: ${names.aliases.join('; ')}`] : []),
-    `Field: ${names.fields.join(', ') || 'not known'}`,
+    ...headOf(problem, names),
     `<statements>\n${wordings.map(textOf).join('\n\n')}\n</statements>`,
     ...(file ? [`<file>\n${excerpt(file, typeof line === 'number' ? line : 0)}\n</file>`] : []),
   ].join('\n\n');

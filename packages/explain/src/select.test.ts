@@ -3,7 +3,6 @@ import { describe, expect, it } from 'vitest';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { selectQuestions } from './questions/select.ts';
 import { emptyQuestionState } from './questions/state.ts';
-import { wordingsByProblem } from './questions/wording.ts';
 import { selectProblems } from './select.ts';
 import { emptyState } from './state.ts';
 import { sampleData } from './testing.ts';
@@ -76,8 +75,8 @@ describe('selectProblems', () => {
     data.problem_fields.push({ problem_id: 'P1', field_id: 'medicine' });
     expect(select(data).map(([id]) => id)).toEqual(['P2']);
     const versions = new CurrentVersions(data);
-    const wordings = wordingsByProblem(data, versions);
-    const questions = selectQuestions(data, emptyQuestionState(), wordings, versions, 'v1');
+    const basis = new Map(['P1', 'P2'].map((id) => [id, []]));
+    const questions = selectQuestions(data, emptyQuestionState(), basis, versions, 'v1');
     expect(questions.map((each) => each.problem_id)).toEqual(['P2']);
   });
 

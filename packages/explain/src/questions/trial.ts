@@ -1,15 +1,14 @@
 import type { Dataset } from '@whatssettled/core';
 import type { BatchModel, ModelSettings } from '../model.ts';
 import { type Charge, type ModelName, PRICES } from '../money.ts';
-import type { ReferenceReader } from '../references.ts';
 import type { BatchRecord } from '../state.ts';
 import type { QuestionCandidate } from './select.ts';
 import { emptyQuestionState, type QuestionState } from './state.ts';
-import { QuestionWriter, WRITER } from './writer.ts';
+import { type QuestionReader, QuestionWriter, WRITER } from './writer.ts';
 
 export interface TrialWork {
   readonly data: Dataset;
-  readonly reader: Pick<ReferenceReader, 'readSourceFile'>;
+  readonly reader: QuestionReader;
   readonly model: BatchModel;
   readonly problems: readonly QuestionCandidate[];
   readonly writers: readonly ModelSettings[];
