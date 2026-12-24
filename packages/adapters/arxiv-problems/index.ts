@@ -1,5 +1,4 @@
 import {
-  decodeEntities,
   defineAdapter,
   type HttpClient,
   mathSubfields,
@@ -11,6 +10,8 @@ import { manifest } from './manifest.ts';
 import { openProblemIn, tidyTex } from './says.ts';
 
 const PER_REQUEST = 100;
+/** arXiv registers one of these for each paper. */
+const DOI_PREFIX = '10.48550/arxiv.';
 /** Longer lists of authors end in "and others". */
 const MOST_AUTHORS = 5;
 
@@ -23,11 +24,50 @@ const fieldsSchema = z.object({
   says: z.string().min(1),
 });
 
-function textsOf(xml: string, element: string): string[] {
-  const pattern = new RegExp(`<${element}(?:\\s[^>]*)?>([^<]*)</${element}>`, 'g');
-  return [...xml.matchAll(pattern)].map(([, text = '']) =>
-    decodeEntities(text).replace(/\s+/g, ' ').trim(),
-  );
+const answerSchema = z.object({
+  data: z.array(
+    z.object({
+      attributes: z.object({
+        doi: z.string(),
+        titles: z.array(z.object({ title: z.string() })).min(1),
+        creators: z.array(
+          z.object({
+            name: z.string(),
+            givenName: z.string().nullish(),
+            familyName: z.string().nullish(),
+          }),
+        ),
+        subjects: z.array(z.object({ subject: z.string(), subjectScheme: z.string().nullish() })),
+        dates: z.array(
+          z.object({
+            date: z.string(),
+            dateType: z.string(),
+            dateInformation: z.string().nullish(),
+          }),
+        ),
+        descriptions: z.array(z.object({ description: z.string(), descriptionType: z.string() })),
+      }),
+    }),
+  ),
+});
+type Paper = z.infer<typeof answerSchema>['data'][number]['attributes'];
+
+/** DataCite writes "Tao, Terence". */
+function authorOf({ name, givenName, familyName }: Paper['creators'][number]): string {
+  return givenName && familyName ? `${givenName} ${familyName}` : name;
+}
+
+/** The first area is the main one: "Combinatorics (math.CO)". */
+function areaOf({ subjects }: Paper): string | undefined {
+  const areas = subjects.filter((each) => each.subjectScheme === 'arXiv');
+  return /\(([\w.-]+)\)$/.exec(areas[0]?.subject ?? '')?.[1];
+}
+
+function textOf({ descriptions }: Paper, type: string): string {
+  return descriptions
+    .filter((each) => each.descriptionType === type)
+    .map((each) => each.description)
+    .join(' ');
 }
 
 function namesOf(authors: readonly string[]): string {
@@ -39,10 +79,16 @@ function namesOf(authors: readonly string[]): string {
 async function* fetchPapers(http: HttpClient, papers: readonly string[]): AsyncIterable<RawItem> {
   for (let from = 0; from < papers.length; from += PER_REQUEST) {
     const url = new URL(manifest.api.path, manifest.api.baseUrl);
-    url.searchParams.set('id_list', papers.slice(from, from + PER_REQUEST).join(','));
-    url.searchParams.set('max_results', String(PER_REQUEST));
+    const dois = papers.slice(from, from + PER_REQUEST).map((paper) => DOI_PREFIX + paper);
+    url.searchParams.set('ids', dois.join(','));
+    url.searchParams.set('page[size]', String(PER_REQUEST));
     const { body } = await http.get(url.href);
-    yield { name: `papers-${String(from).padStart(5, '0')}.xml`, url: url.href, body, context: {} };
+    yield {
+      name: `papers-${String(from).padStart(5, '0')}.json`,
+      url: url.href,
+      body,
+      context: {},
+    };
   }
 }
 
@@ -54,26 +100,32 @@ export const adapter = defineAdapter({
   fetch: ({ http, asked }) => fetchPapers(http, asked('arxiv-problem')),
 
   parse(item) {
-    const entries = item.body.split('<entry>').slice(1);
-    if (entries.length === 0) throw new Error(`${item.url} answered without papers`);
-    return entries.flatMap((entry) => {
-      const [id = ''] = textsOf(entry, 'id');
-      const number = /^https?:\/\/arxiv\.org\/abs\/(\d{4}\.\d{4,5})(?:v\d+)?$/.exec(id)?.[1];
-      const [title] = textsOf(entry, 'title');
-      const [abstract] = textsOf(entry, 'summary');
-      const [published = ''] = textsOf(entry, 'published');
-      const area = /<arxiv:primary_category[^>]*\bterm="([^"]+)"/.exec(entry)?.[1];
-      if (!number || !title || !abstract || !area) throw new Error(`Not a paper: ${id}`);
-      const [comment = ''] = textsOf(entry, 'arxiv:comment');
-      if (/\bwithdrawn\b/i.test(`${comment} ${abstract.slice(0, 80)}`)) return [];
+    const { data } = answerSchema.parse(JSON.parse(item.body));
+    if (data.length === 0) throw new Error(`${item.url} answered without papers`);
+    return data.flatMap(({ attributes: paper }) => {
+      const number = paper.doi.toLowerCase().replace(DOI_PREFIX, '');
+      const posted = paper.dates.find(
+        (each) => each.dateType === 'Submitted' && each.dateInformation === 'v1',
+      );
+      const area = areaOf(paper);
+      const abstract = textOf(paper, 'Abstract').replace(/\s+/g, ' ').trim();
+      if (!/^\d{4}\.\d{4,5}$/.test(number) || !posted || !area || !abstract) {
+        throw new Error(`Not a paper: ${paper.doi}`);
+      }
+      if (/\bwithdrawn\b/i.test(`${textOf(paper, 'Other')} ${abstract.slice(0, 80)}`)) return [];
       const says = openProblemIn(abstract);
       if (says === null) return [];
       return [
         {
           native_id: number,
           url: `https://arxiv.org/abs/${number}`,
-          title: tidyTex(title),
-          fields: { authors: textsOf(entry, 'name'), posted: published.slice(0, 10), area, says },
+          title: tidyTex(paper.titles[0]?.title ?? ''),
+          fields: {
+            authors: paper.creators.map(authorOf),
+            posted: posted.date.slice(0, 10),
+            area,
+            says,
+          },
         },
       ];
     });

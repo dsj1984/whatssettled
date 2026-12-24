@@ -64,8 +64,8 @@ export const HEADLINE_TABLE = [
   },
   {
     rule: 'H14',
-    say: 'Open. (Source) notes a claim. We hold no record of it.',
-    when: 'A source we track mentions a claim that we have not recorded',
+    say: '(Source) notes a claim. We hold no record of it.',
+    when: 'A source we track mentions a claim that we have not recorded. Begins with “Open.” if another source lists it as open',
   },
   {
     rule: 'H17',

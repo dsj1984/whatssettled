@@ -3,6 +3,9 @@ const MAX_LENGTH = 700;
 
 /** What a full stop can follow without ending a sentence: an initial, or a shortened word. */
 const SHORTENED = String.raw`\b(?:\p{Lu}|al|cf|vs|resp|etc|e\.g|i\.e|[Nn]os?|pp|[Vv]ol|St|Dr|Prof|Acad|Adv|Alg|Amer|Ann|Appl|Bull|Combin|Comm|Discrete|Duke|Invent|Lett|Math|Phys|Proc|Rev|Sci|Soc|Theor|Trans|Univ)\.`;
+/** What TeX writes for marks that a reader knows. Inside a formula they mean something else. */
+const PUNCTUATION: Record<string, string> = { '``': '“', "''": '”', '---': '—', '--': '–' };
+
 const SENTENCE_END = new RegExp(String.raw`(?<=[.?!])(?<!${SHORTENED})\s+(?=[\p{Lu}$(])`, 'u');
 
 const OPEN_WORDS = 'open|unsolved|unresolved|unknown';
@@ -43,6 +46,7 @@ export function tidyTex(text: string): string {
     .replace(/~?\\cite[a-z]*\*?(?:\[[^\]]*\])*\{[^{}]*\}/g, '')
     .replace(/\\(?:emph|textit|textbf|textrm|textsc)\{([^{}]*)\}/g, '$1')
     .replace(/\{\\(?:em|it|bf|rm|sc|sl)\s+([^{}]*)\}/g, '$1')
+    .replace(/(\$+)[^$]*\1|``|''|---?/g, (found) => PUNCTUATION[found] ?? found)
     .replace(/\s+/g, ' ')
     .trim();
 }

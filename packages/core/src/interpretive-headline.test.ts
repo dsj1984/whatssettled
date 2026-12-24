@@ -9,6 +9,7 @@ const headline = (words: readonly string[], ofList: readonly string[] = []) => {
     settled_by: [],
     claimed_by: [],
     stated_open_by: [],
+    listed_open: false,
     found: null,
     dissent: [],
     listed: [

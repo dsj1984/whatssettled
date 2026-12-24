@@ -30,6 +30,8 @@ export interface HeadlineInput {
    * as soon as one source keeps track and lists it as open.
    */
   readonly stated_open_by: readonly string[];
+  /** Whether a source lists it as open today. Without one, "open" would be our own finding. */
+  readonly listed_open: boolean;
   /** What says that the statement is settled, when only an automatic reader has looked at it. */
   readonly found: Paper['kind'] | null;
   /** What each independent source says, by its name, for tiers whose rules read lists. */
@@ -165,7 +167,8 @@ export function formalHeadline(input: HeadlineInput): Headline {
   }
   if (input.claimed_by.length > 0) {
     const notes = input.claimed_by.length === 1 ? 'notes' : 'note';
-    const text = `Open. ${listNames(input.claimed_by)} ${notes} a claim. We hold no record of it.`;
+    const says = `${listNames(input.claimed_by)} ${notes} a claim. We hold no record of it.`;
+    const text = input.listed_open ? `Open. ${says}` : says;
     return { rule: 'H14', text, best_claim: null };
   }
   if (input.stated_open_by.length > 0) {
@@ -299,6 +302,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
         settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),
         claimed_by: [...(claimedBy.get(statement.id) ?? [])].sort(compareText),
         stated_open_by: [...(statedOpenBy.get(statement.id) ?? [])].sort(compareText),
+        listed_open: statedOpenBy.get(statement.id) === null,
         found: inPapers.get(statement.id)?.kind ?? null,
         listed: listed.get(statement.id) ?? [],
         dissent: [...(behind.get(statement.id)?.values() ?? [])],

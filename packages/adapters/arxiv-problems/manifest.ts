@@ -10,23 +10,24 @@ export const manifest = defineManifest({
   mode: 'lookup',
   state: 'live',
   cadence: 'weekly',
-  // arXiv asks for one request at a time and three seconds between them.
-  minIntervalMs: 3000,
+  // DataCite allows 500 requests in five minutes, and this takes about 34.
+  minIntervalMs: 2000,
   staleAfterHours: 24 * 16,
   upstream: null,
   tiers: ['formal'],
-  // The answer is an Atom feed. `fetch` in index.ts asks for the papers by their numbers.
-  api: { baseUrl: 'https://export.arxiv.org', path: '/api/query', paging: { style: 'none' } },
+  // arXiv's own interface for single papers is closed to robots. arXiv sends title, authors and
+  // abstract of every paper to DataCite, which registers its DOI and gives them to anyone.
+  api: { baseUrl: 'https://api.datacite.org', path: '/dois', paging: { style: 'none' } },
   license: {
     spdx: 'CC0-1.0',
     note: 'Covers titles, authors and abstracts. Each paper has a license of its own, and we link to it',
     checkedAt: '2026-12-24',
   },
   access: {
-    termsUrl: 'https://info.arxiv.org/help/api/tou.html',
+    termsUrl: 'https://support.datacite.org/docs/datacite-data-file-use-policy',
     robotsAllowed: true,
     checkedAt: '2026-12-24',
   },
-  attribution: 'arXiv',
+  attribution: 'arXiv, through DataCite',
   stores: ['title', 'authors', 'posted', 'area', 'says'],
 });

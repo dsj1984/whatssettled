@@ -7,9 +7,9 @@ import { adapter } from './index.ts';
 import { openProblemIn, tidyTex } from './says.ts';
 
 const item = {
-  name: 'papers-00000.xml',
-  url: 'https://export.arxiv.org/api/query',
-  body: readFileSync(path.join(import.meta.dirname, 'fixtures/papers.xml'), 'utf8'),
+  name: 'papers-00000.json',
+  url: 'https://api.datacite.org/dois',
+  body: readFileSync(path.join(import.meta.dirname, 'fixtures/papers.json'), 'utf8'),
   context: {},
 };
 const records = readItem(adapter, item);
@@ -32,10 +32,11 @@ it('quotes the problem from the abstract, and credits the paper', () => {
 });
 
 it('leaves out a paper that has been withdrawn', () => {
-  const body = item.body.replace(
-    '</summary>',
-    '</summary><arxiv:comment>This paper has been withdrawn by the author</arxiv:comment>',
-  );
+  const answer = JSON.parse(item.body);
+  const paper = answer.data.find((each: { id: string }) => each.id.endsWith('1911.08742'));
+  const description = 'This paper has been withdrawn by the author';
+  paper.attributes.descriptions.push({ description, descriptionType: 'Other' });
+  const body = JSON.stringify(answer);
   expect(readItem(adapter, { ...item, body })).toHaveLength(records.length - 1);
 });
 
@@ -66,6 +67,10 @@ it('writes every formula between dollar signs, and drops commands for style', ()
   );
 });
 
+it('writes quotation marks and dashes as such, but not inside a formula', () => {
+  expect(tidyTex("Atiyah--Singer, ``small'' $f''(x)$")).toBe("Atiyah–Singer, “small” $f''(x)$");
+});
+
 it('asks for the papers that other sources list, a hundred at a time', async () => {
   const urls: URL[] = [];
   const http = {
@@ -77,6 +82,6 @@ it('asks for the papers that other sources list, a hundred at a time', async () 
   const asked = (scheme: string) =>
     scheme === 'arxiv-problem' ? Array.from({ length: 101 }, (_, i) => `2601.${10_000 + i}`) : [];
   for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [], asked }));
-  const sizes = urls.map((url) => url.searchParams.get('id_list')?.split(',').length);
+  const sizes = urls.map((url) => url.searchParams.get('ids')?.split(',').length);
   expect(sizes).toEqual([100, 1]);
 });
