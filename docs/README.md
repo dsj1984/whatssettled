@@ -19,7 +19,7 @@ most are placeholders for now.
 | [`security.md`](security.md) | Security controls in force | Placeholder |
 | [`environments.md`](environments.md) | Environments, variables and domains | Ready |
 | [`operations.md`](operations.md) | How the live system is run | Placeholder |
-| [`runbooks/`](runbooks/README.md) | Step-by-step procedures | Deploy and roll back |
+| [`runbooks/`](runbooks/README.md) | Step-by-step procedures | Started |
 | [`personas.md`](personas.md) | Who the product is for | Draft |
 | [`glossary.md`](glossary.md) | What the project's terms mean | Draft |
 

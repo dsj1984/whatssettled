@@ -44,7 +44,7 @@ Three findings shape the design:
 | Caching | `s-maxage=15` on items and stats, `max-age=60` on lists. No ETag or Last-Modified, so change detection needs our own content hash [live] |
 | robots.txt | Allows `/`. Disallows `/api/desk/`, `/api/verdict`, `/a/*?` [live] |
 | Cadence | Continuous for proofs. The Formal Conjectures copy is pinned at [`9097e2f`](https://github.com/google-deepmind/formal-conjectures/commit/9097e2f90e66d2f6244209cb1c07f7120d17ec53), dated 2026-11-24, 29 days old at the check [repo] |
-| Identifiers | Formal Conjectures declaration names, or slugs prefixed `wp-`, `mo-`, `mse-`, `oeis-a`, `arxiv-`, `opg-`. Steps are `<id>.R<n>.H<k>` |
+| Identifiers | Formal Conjectures declaration names without Lean's `«»` quotes, or slugs prefixed `wp-`, `mo-`, `mse-`, `oeis-a`, `arxiv-`, `opg-`. Steps are `<id>.R<n>.H<k>` |
 | Status | `kind` (`open`, `known`, `warmup`, `unformalized`) with `solved`, `claimed` and `pending`. **No timestamp on a status** |
 | License | Apache-2.0 for code, Lean and statement files. OEIS, MathOverflow and MSE text is CC BY-SA 4.0. Other descriptions stay their authors' property, per the repository NOTICE [repo] |
 
@@ -69,7 +69,7 @@ Three findings shape the design:
 | Formal proofs | 2,345 solved declarations link a formal proof. The files hold 1,369 Palomar links (568 distinct IDs) and 106 openai/math links [measured] |
 | Cadence | 45 to 65 commits on many days in December [repo] |
 | Identifiers | Lean declaration names. Good but not permanent, since files are renamed |
-| Status | `@[category research open]` or `research solved` on the declaration. **"Solved" does not say proved or disproved.** That must be read from the statement (`answer(False)`, a negation, or prose) |
+| Status | `@[category research open]` or `research solved` on the declaration. **"Solved" does not say proved or disproved.** For a statement tagged `question`, a leading `¬` means the answer was no. The older `answer(False)` form is [no longer used](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md) (checked 2026-12-23) |
 | License | Apache-2.0 for software, CC BY 4.0 for other material. Text from Wikipedia, MathOverflow and OEIS is CC BY-SA 4.0 [repo] |
 | Rate limits | None of its own. Ordinary GitHub git access |
 

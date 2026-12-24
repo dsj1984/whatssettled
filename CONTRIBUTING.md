@@ -28,6 +28,10 @@ commands.
 | `pnpm run e2e` | Browser and accessibility tests on the built site, in Cloudflare's runtime |
 | `pnpm build:db <data> <out>` | Build the SQLite file from a data repository checkout |
 | `pnpm --filter @whatssettled/db schema:generate` | Update `schema.sql` after changing `schema.ts` |
+| `pnpm ingest --dry-run` | Read every source and print what would change |
+| `pnpm ingest` | The same, and write the records to `data/` |
+| `pnpm replay --snapshots <dir>` | Rebuild records from saved responses with the current parsers |
+| `pnpm adapter:new <id> --kind json-api` | Start a new source |
 
 `SITE_DATABASE=/absolute/path.sqlite` picks the records the site shows. Before
 the first `pnpm run e2e`, run
