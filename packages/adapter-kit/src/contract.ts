@@ -11,6 +11,8 @@ export interface ContractOptions {
   readonly fixtures: readonly RawItem[];
   /** One of the fixtures, changed to carry a status word that does not exist. */
   readonly unknownStatus: RawItem;
+  /** Set when the fixtures are the whole source and it has fewer than 20 records. */
+  readonly complete?: boolean;
   readonly now?: Date;
 }
 
@@ -39,9 +41,10 @@ export function describeAdapterContract(adapter: Adapter, options: ContractOptio
       }
     });
 
-    it('reads at least 20 records from the fixtures, each with its own ID', () => {
+    const minimum = options.complete ? guards.minRecords : 20;
+    it(`reads at least ${minimum} records from the fixtures, each with its own ID`, () => {
       const ids = read().map((record) => record.native_id);
-      expect(ids.length).toBeGreaterThanOrEqual(20);
+      expect(ids.length).toBeGreaterThanOrEqual(minimum);
       expect(new Set(ids).size).toBe(ids.length);
     });
 

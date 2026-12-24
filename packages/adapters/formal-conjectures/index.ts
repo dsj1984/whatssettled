@@ -81,7 +81,10 @@ function roleOf(name: string): 'main' | 'part' | 'variant' {
 function refsOf(record: StoredRecord, fields: Fields): ExternalRef[] {
   const refs: ExternalRef[] = [
     { scheme: 'lean-decl', value: record.native_id, relation: 'same' },
-    ...fields.proofs.map((proof) => refFromUrl(proof.url, 'formal_proof')),
+    // A proof that assumes something unproved does not prove this statement.
+    ...fields.proofs.map((proof) =>
+      refFromUrl(proof.url, proof.conditional ? 'cites' : 'formal_proof'),
+    ),
     ...fields.references.map((url) => refFromUrl(url, 'cites')),
   ];
   const erdos = /\/ErdosProblems\/(\d+)\.lean$/.exec(fields.file)?.[1];
@@ -101,7 +104,7 @@ function refsOf(record: StoredRecord, fields: Fields): ExternalRef[] {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
     const file = parseLeanFile(item.body);

@@ -1,0 +1,983 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "abbreviated": false,
+      "abstract": "A Lean 4 / Mathlib proof of Beal's conjecture in its gcd form: if A, B, C are po",
+      "authors": [
+        {
+          "name": "Mark Prizmic"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.NT"],
+        "msc2020": ["11D41", "11D61"]
+      },
+      "formalization": {
+        "theorem_names": ["BealConjecture.beal_conjecture"]
+      },
+      "id": "PALOMAR-2026-12-19-000279",
+      "path": "entries/PALOMAR-2026-12-19-000279-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "b983dc20cfa993e97a8c79e54010049a09a25ea3",
+            "fork_repository": "PalomarArchive/markprizmic1-source--beal-palomar--159908a2ba76",
+            "source_repository": "markprizmic1-source/beal-palomar"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "451e7334018d0644c6fdae0ecf379a84d33ab16f35a7c22825df4aecb108a327",
+        "version": 1
+      },
+      "published_at": "2026-12-19T20:34:10Z",
+      "source": {
+        "commit": "b983dc20cfa993e97a8c79e54010049a09a25ea3",
+        "project_path": null,
+        "repository": "markprizmic1-source/beal-palomar"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Beal's conjecture (port of the OpenAI Lean formalization to Lean v4.35.0)",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "A Lean 4 formalisation of the correctness, success probability and running time ",
+      "authors": [
+        {
+          "name": "Serge Gaspers"
+        }
+      ],
+      "classification": {
+        "arxiv": ["cs.DS", "cs.DM"],
+        "msc2020": ["68Q27", "05C85", "68R10", "68W20", "68Q25", "68V20"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "SubexpDeletion.Main.afd_correct_and_time",
+          "SubexpDeletion.Main.afdAdmissible_exists"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000008",
+      "path": "entries/PALOMAR-2026-12-24-000008-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "c46864bec1b8807544395ddf67842c07ae87c68f",
+            "fork_repository": "PalomarArchive/serggasp--subexp-forest-deletion--50aac75c95a5",
+            "source_repository": "serggasp/subexp-forest-deletion"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "650dbb4f560c654d47c4a7cded4af48695dfac65000e94c2087693b6c44ba498",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:24:43Z",
+      "source": {
+        "commit": "c46864bec1b8807544395ddf67842c07ae87c68f",
+        "project_path": null,
+        "repository": "serggasp/subexp-forest-deletion"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Subexponential parameterized algorithms for Pseudoforest Deletion, Almost Forest Deletion, Feedback Vertex Set and r-Path Vertex Cover",
+      "trust": {
+        "level": "qualified"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "On any finite simple graph with arbitrary signed real edge weights, the algorith",
+      "authors": [
+        {
+          "name": "Tobias Mömke"
+        }
+      ],
+      "classification": {
+        "arxiv": ["cs.DS", "math.CO"],
+        "msc2020": ["90C27", "05C85", "03B35"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "TriangleFreePublication.exact_bounded_incumbent_cone",
+          "TriangleFreePublication.exact_real_incumbent_cone",
+          "TriangleFreePublication.short_integral_prices",
+          "TriangleFreePublication.exact_optimization_with_real_prices"
+        ]
+      },
+      "id": "PALOMAR-2026-12-19-000131",
+      "path": "entries/PALOMAR-2026-12-19-000131-v2.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "341f3b2552e00b1f947ebc34538823625f095c9d",
+            "fork_repository": "PalomarArchive/tmoemke--trianglefree-lean--c9620ba98b1f",
+            "source_repository": "tmoemke/trianglefree-lean"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "59ca116e29004e515a56ce7c267ceceadc9954eb09adb72403a2fdc2ac0399d7",
+        "version": 2
+      },
+      "published_at": "2026-12-23T16:52:01Z",
+      "source": {
+        "commit": "341f3b2552e00b1f947ebc34538823625f095c9d",
+        "project_path": null,
+        "repository": "tmoemke/trianglefree-lean"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Weighted triangle-free 2-matchings and 2-factors in Lean",
+      "trust": {
+        "level": "qualified"
+      },
+      "version": 2,
+      "versions": 2
+    },
+    {
+      "abbreviated": true,
+      "abstract": "For a rational number n, E_n is the elliptic curve y^2 = x^3 - n^2 x over the ra",
+      "authors": [
+        {
+          "name": "Joel Cruz Cabrera"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.NT"],
+        "msc2020": ["11G05", "11D25", "14H52"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "CongruentNumberCurves.isOfFinAddOrder_iff",
+          "CongruentNumberCurves.isOfFinAddOrder_some_iff",
+          "CongruentNumberCurves.congruentNumber_iff_rank",
+          "CongruentNumberCurves.two_le_rank_E34"
+        ]
+      },
+      "id": "PALOMAR-2026-12-04-000045",
+      "path": "entries/PALOMAR-2026-12-04-000045-v5.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "1df51cbed468d4c884ca07779ecfafe8ecf04754",
+            "fork_repository": "PalomarArchive/joelcanary--congruent-number-curves-lean--4e70dcfc4e1c",
+            "source_repository": "joelcanary/congruent-number-curves-lean"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "77c70cfc46bb1fb49ab1b9e76f7ffdeb6e9519aacb5ed9749f8efb114d1b608a",
+        "version": 5
+      },
+      "published_at": "2026-12-23T19:48:21Z",
+      "source": {
+        "commit": "1df51cbed468d4c884ca07779ecfafe8ecf04754",
+        "project_path": null,
+        "repository": "joelcanary/congruent-number-curves-lean"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Congruent-number curves: torsion, the rank criterion, and exact ranks 2 and 3",
+      "trust": {
+        "level": "high"
+      },
+      "version": 5,
+      "versions": 5
+    },
+    {
+      "abbreviated": false,
+      "abstract": "The first floor(10n/ln n) cyclic correlations of two independent uniform binary ",
+      "authors": [
+        {
+          "name": "yxchen-leo"
+        }
+      ],
+      "classification": {
+        "arxiv": ["cs.IT", "cs.DS"],
+        "msc2020": ["94A17", "60B20", "11H06", "68Q17"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "CirculantClaim.conditional_bound",
+          "CirculantClaim.matrix_exists",
+          "CirculantClaim.matrix_average",
+          "CirculantClaim.correlation"
+        ]
+      },
+      "id": "PALOMAR-2026-12-18-000181",
+      "path": "entries/PALOMAR-2026-12-18-000181-v3.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "cd294aa83e6dede1c6262e3e4cac56de816612f3",
+            "fork_repository": "PalomarArchive/yxchen-leo--circulant-entropy--960a31534c8a",
+            "source_repository": "yxchen-leo/circulant-entropy"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "8f34ba4a636b9cb58ae20b00baaab4d9c07d351aeb05ac3d8d5846f0de8eb081",
+        "version": 3
+      },
+      "published_at": "2026-12-23T16:43:43Z",
+      "source": {
+        "commit": "cd294aa83e6dede1c6262e3e4cac56de816612f3",
+        "project_path": "lean",
+        "repository": "yxchen-leo/circulant-entropy"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Entropy of partial circulant products and binary Toeplitz matrices",
+      "trust": {
+        "level": "high"
+      },
+      "version": 3,
+      "versions": 3
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Unconditional Lean 4 + Mathlib formalization (zero sorry and zero native_decide ",
+      "authors": [
+        {
+          "name": "Tyler B. Hughes"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.NT"],
+        "msc2020": ["11A63", "11B37"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "LychrelBase6.infinite_lychrel6",
+          "LychrelBase6.xValue_lychrel",
+          "LychrelBase6.xValue_step12",
+          "LychrelBase6.xValue_strictMono"
+        ]
+      },
+      "id": "PALOMAR-2026-11-22-000028",
+      "path": "entries/PALOMAR-2026-11-22-000028-v4.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "80f9b57369d50a56c554c70c24634c3afd33266c",
+            "fork_repository": "PalomarArchive/mathdiscoveries--lychrel-base6--df9a6b794a34",
+            "source_repository": "mathdiscoveries/lychrel-base6"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "fbdd676dee0fa96389784628ee40ea9a531d6970da7007414ca6194fb4b65586",
+        "version": 4
+      },
+      "published_at": "2026-12-23T05:45:49Z",
+      "source": {
+        "commit": "80f9b57369d50a56c554c70c24634c3afd33266c",
+        "project_path": null,
+        "repository": "mathdiscoveries/lychrel-base6"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Two infinite families of base-6 Lychrel numbers",
+      "trust": {
+        "level": "high"
+      },
+      "version": 4,
+      "versions": 4
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Two compared theorems on the Anderson Hamiltonian H = H_0 + lambda V on l^2(Z^d)",
+      "authors": [
+        {
+          "name": "Dave Goel"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math-ph", "math.PR", "math.SP"],
+        "msc2020": ["82B44", "81Q10", "60H25", "82C70"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "AndersonDiffusion.theorem_1_1",
+          "AndersonDiffusion.theorem_1_2_corollary_6_1"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000009",
+      "path": "entries/PALOMAR-2026-12-24-000009-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "1d96bbc455373e3233e2e5838fe1a37364af9c8b",
+            "fork_repository": "PalomarArchive/david44hello--paper_anderson-quantum-diffusion-no-time-limit--baa324362adf",
+            "source_repository": "david44hello/paper_anderson-quantum-diffusion-no-time-limit"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "f5970d880e1e8833f9501b0afc44d2f4e2b1c339b5f25e2a957e7d41e8673c97",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:28:30Z",
+      "source": {
+        "commit": "1d96bbc455373e3233e2e5838fe1a37364af9c8b",
+        "project_path": "lean",
+        "repository": "david44hello/paper_anderson-quantum-diffusion-no-time-limit"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Quantum diffusion in the Anderson model at weak disorder, with no upper limit on the time",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "A Lean 4 and Mathlib proof of an art gallery theorem: every polygon with h holes",
+      "authors": [
+        {
+          "name": "Nicholas Amirsoleimani"
+        }
+      ],
+      "classification": {
+        "arxiv": ["cs.CG", "math.CO"],
+        "msc2020": ["68U05", "05C10", "05C15", "52C99"]
+      },
+      "formalization": {
+        "theorem_names": ["shermer_conjecture_orthogonal"]
+      },
+      "id": "PALOMAR-2026-12-24-000007",
+      "path": "entries/PALOMAR-2026-12-24-000007-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "ef2b274f337d26cc9b72b147fbf4c7d1db659dc2",
+            "fork_repository": "PalomarArchive/Nicholas-Amirsoleimani--shermer-conjecture-orthogonal--6dcac304da53",
+            "source_repository": "Nicholas-Amirsoleimani/shermer-conjecture-orthogonal"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "3bdaed1a0a2aaa8370e80b5ab22f7f7913a281f75c54764a29d21836eceb6cce",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:21:18Z",
+      "source": {
+        "commit": "ef2b274f337d26cc9b72b147fbf4c7d1db659dc2",
+        "project_path": "lean",
+        "repository": "Nicholas-Amirsoleimani/shermer-conjecture-orthogonal"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Shermer's conjecture for orthogonal polygons with holes: floor((n+h)/4) vertex guards",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Unconditional Lean 4 formalization of the upper bound cprank(T) ≤ 2n - 1 for eve",
+      "authors": [
+        {
+          "name": "A. Person <a.person@example.org>"
+        }
+      ],
+      "classification": {
+        "arxiv": ["cs.LO", "math.AC", "math.RA"],
+        "msc2020": ["03B35", "15A69", "15A21"]
+      },
+      "formalization": {
+        "theorem_names": ["TensorRankChallenge.cprank_le_of_three_slices"]
+      },
+      "id": "PALOMAR-2026-12-19-000098",
+      "path": "entries/PALOMAR-2026-12-19-000098-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "dec780451a401f7bc7b92788fc0cccdab88d2298",
+            "fork_repository": "PalomarArchive/pusulurikrishna--AIAssistedLeanTensorRank_neuro--30df354e2442",
+            "source_repository": "pusulurikrishna/AIAssistedLeanTensorRank_neuro"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "9cbf71e916211b43c7a4871804b5b7397037dad0d4f96596a48e397d4eee8134",
+        "version": 1
+      },
+      "published_at": "2026-12-19T08:36:41Z",
+      "source": {
+        "commit": "dec780451a401f7bc7b92788fc0cccdab88d2298",
+        "project_path": null,
+        "repository": "pusulurikrishna/AIAssistedLeanTensorRank_neuro"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "AIAssistedLeanTensorRank_neuro",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Self-contained, pure-Mathlib Lean 4 formalization of Erdős Problem #843 (JSP-000",
+      "authors": [
+        {
+          "name": "haoruilee"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.CO", "math.NT"],
+        "msc2020": ["11B13", "11P05", "05D10", "68V20"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "JSP000699Palomar.ambient_erdos_843_pure_mathlib",
+          "JSP000699Palomar.ambient_erdos_843_roots_pure_mathlib"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000011",
+      "path": "entries/PALOMAR-2026-12-24-000011-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "353dc66f0829d743642c466618d570cf2efe1517",
+            "fork_repository": "PalomarArchive/haoruilee--jsp-000699-lean--5951898ebdf1",
+            "source_repository": "haoruilee/jsp-000699-lean"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "e314b79f80b5c038630e91f5a4dde81ce1513ff51a4505724dcb38139c5db5cf",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:35:11Z",
+      "source": {
+        "commit": "353dc66f0829d743642c466618d570cf2efe1517",
+        "project_path": null,
+        "repository": "haoruilee/jsp-000699-lean"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "JSP-000699: The Squares Are Ramsey 2-Complete (Erdős #843)",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "The differential branch number of a map between spaces of binary words is the le",
+      "authors": [
+        {
+          "name": "Sai Arun Gunuganti"
+        }
+      ],
+      "classification": {
+        "arxiv": ["cs.IT", "math.CO", "cs.CR"],
+        "msc2020": ["94D10", "05B15", "94A60", "94B65"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "Branch.openProblem1",
+          "Branch.theorem1",
+          "Branch.theorem2",
+          "Branch.threshold"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000010",
+      "path": "entries/PALOMAR-2026-12-24-000010-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "576be77794dd962686451ba3889e797622eebc35",
+            "fork_repository": "PalomarArchive/saiarung27--branch-number-separation--408a0e442e8f",
+            "source_repository": "saiarung27/branch-number-separation"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "ec90f5e497173b1726b232e449c6767b48e82a2cf9de696c64faaaaf5ab12a51",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:31:50Z",
+      "source": {
+        "commit": "576be77794dd962686451ba3889e797622eebc35",
+        "project_path": null,
+        "repository": "saiarung27/branch-number-separation"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "A separation of linear and differential branch numbers",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Every integer from 0 through 93,209,219,297,258,917,314,350,907,124 is a sum of ",
+      "authors": [
+        {
+          "name": "Adam Henriksson"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.NT"],
+        "msc2020": ["11P05", "11Y50"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "Pollock.PositiveDraft.Tiles.Checked.four",
+          "Pollock.PositiveDraft.Tiles.Checked.positive",
+          "Pollock.PositiveDraft.Tiles.Checked.nonnegative",
+          "Pollock.PositiveDraft.Tiles.Checked.classified"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000006",
+      "path": "entries/PALOMAR-2026-12-24-000006-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "d4a9160aa69c40658ab8a9f279651183e2006ae5",
+            "fork_repository": "PalomarArchive/ad-he-nx--pollock-octahedral-lean--32d8ae695b07",
+            "source_repository": "ad-he-nx/pollock-octahedral-lean"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "e05eb8cb2d106736280422a6d4af3d0c6b992d9f173b24b18dbc5217548ef996",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:17:33Z",
+      "source": {
+        "commit": "d4a9160aa69c40658ab8a9f279651183e2006ae5",
+        "project_path": null,
+        "repository": "ad-he-nx/pollock-octahedral-lean"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "A finite verification of Pollock’s conjecture on octahedral numbers",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "For two independent normal samples with a common mean and unknown positive varia",
+      "authors": [
+        {
+          "name": "Adam Henriksson"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.ST", "stat.TH"],
+        "msc2020": ["62C15", "62F10"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "GraybillPalomar.graybillDeal_inadmissible",
+          "GraybillPalomar.improvedEstimator_dominates"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000005",
+      "path": "entries/PALOMAR-2026-12-24-000005-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "c19eaee41dcac0522be013d9a8c65192f37aa9c4",
+            "fork_repository": "PalomarArchive/ad-he-nx--graybill-deal-lean--18b0cb652912",
+            "source_repository": "ad-he-nx/graybill-deal-lean"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "e1a56d669c845332751214aa0abeba5d51be14725971b97e8a5f5ec726a5610c",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:14:19Z",
+      "source": {
+        "commit": "c19eaee41dcac0522be013d9a8c65192f37aa9c4",
+        "project_path": null,
+        "repository": "ad-he-nx/graybill-deal-lean"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "An Explicit Improvement on the Graybill–Deal Estimator for All Sample Sizes",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Let n(d,3) be the largest order of a finite simple graph of maximum degree at mo",
+      "authors": [
+        {
+          "name": "Adam Henriksson"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.CO"],
+        "msc2020": ["05C12", "05C35", "05C50"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "Moore.theorem_one",
+          "Moore.extremal_cutoff_bound",
+          "Moore.cutoff_bound",
+          "Moore.eventual_bound"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000004",
+      "path": "entries/PALOMAR-2026-12-24-000004-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "fa07334822696282285f016b03ac063c1478fd45",
+            "fork_repository": "PalomarArchive/ad-he-nx--moore-bound-lean--a35d712258d7",
+            "source_repository": "ad-he-nx/palomar"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "393a7bee7e31e864e20607937fd99a1b9adf90fd1bd1906a3323cee038e728a9",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:10:55Z",
+      "source": {
+        "commit": "fa07334822696282285f016b03ac063c1478fd45",
+        "project_path": "moore-bound",
+        "repository": "ad-he-nx/palomar"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Lowering the Moore bound for diameter three by order √d",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "For sums of n sines with arbitrary positive real frequencies, a terminating Lean",
+      "authors": [
+        {
+          "name": "Jia Chiyue"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.CA", "math.NT"],
+        "msc2020": ["42A05", "11J13", "68V20"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "SinSum.integer_minmax",
+          "SinSum.sublevels_and_gaps",
+          "SinSum.sublevel_transfer",
+          "SinSum.exceptional_directions"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000003",
+      "path": "entries/PALOMAR-2026-12-24-000003-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "ac73c9aee4e75915cdd826d57e8f04995811bf52",
+            "fork_repository": "PalomarArchive/jcy13220675751-png--extremal-sine-sums--f4991b921ebe",
+            "source_repository": "jcy13220675751-png/extremal-sine-sums"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "06f1db6483e7c08fc4083100fefad0020cbbec2cb98469da56dd8f45ba65d321",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:07:31Z",
+      "source": {
+        "commit": "ac73c9aee4e75915cdd826d57e8f04995811bf52",
+        "project_path": null,
+        "repository": "jcy13220675751-png/extremal-sine-sums"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Extremal Sine Sums: Exact Search, Descent and Stabilization",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Erdős Problem #302 asks to estimate f(N), the maximum cardinality of a subset A ",
+      "authors": [
+        {
+          "name": "Nicolas Fernando Martini"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.NT"],
+        "msc2020": ["11D68", "11B75", "68V20"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "Erdos302.upper_0_8429742",
+          "Erdos302.limsup_le_0_8429742",
+          "Erdos302.upper_0_842975",
+          "Erdos302.erdos_302.variants.upper_0_8461739827964010"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000002",
+      "path": "entries/PALOMAR-2026-12-24-000002-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "442e12d0cd4b5f60880d09384b912491c15bd3d8",
+            "fork_repository": "PalomarArchive/rolottr--erdos-302-sum-free-upper--c9a24b0eecbf",
+            "source_repository": "rolottr/erdos-302-sum-free-upper"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "19757f79e687a349fe7e6259178f2d296883557c0cfc6d6d1e0421710c7262dc",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:04:02Z",
+      "source": {
+        "commit": "442e12d0cd4b5f60880d09384b912491c15bd3d8",
+        "project_path": null,
+        "repository": "rolottr/erdos-302-sum-free-upper"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Erdős Problem #302 (Unit-Fraction Triple-Free Subsets): Pure-Kernel Lean 4 Asymptotic Upper Bound 0.8429742",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "The ordinary multipliers outside the orbit of the tensor shear form a countable ",
+      "authors": [
+        {
+          "name": "Michael J Reale"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math.RA"],
+        "msc2020": ["15A03", "20K30"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "Graviterra.Reconstruction.ExchangeData.gaussian_exchange",
+          "Graviterra.Dyadic.padic_coordinates",
+          "Graviterra.Reconstruction.ExchangeData.exterior_tensor",
+          "Graviterra.Reconstruction.ExchangeData.lift_correspondence"
+        ]
+      },
+      "id": "PALOMAR-2026-12-24-000001",
+      "path": "entries/PALOMAR-2026-12-24-000001-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+            "fork_repository": "PalomarArchive/graviterra--reconstruction-proofs--50c4448e7aa9",
+            "source_repository": "graviterra/reconstruction-proofs"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "36052786087819beb0e568a6d18df16c8de4e991cc3b2a4f0332c19a998885ba",
+        "version": 1
+      },
+      "published_at": "2026-12-24T00:00:23Z",
+      "source": {
+        "commit": "654c1c689c39da5369dfa3bb295b27db235e8499",
+        "project_path": "01-exchange",
+        "repository": "graviterra/reconstruction-proofs"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Scalar exchange on the seven-reading Gaussian quotient",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Fifteen compared theorems on the ground states of the repulsive Hubbard model an",
+      "authors": [
+        {
+          "name": "Dave Goel"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math-ph", "cond-mat.str-el"],
+        "msc2020": ["82B10", "82B20", "82D40", "81V74"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "HubbardCoexistence.theorem_1_1_local_coexistence_iterated",
+          "HubbardCoexistence.theorem_1_1_local_coexistence_joint",
+          "HubbardCoexistence.theorem_1_2_uniform_comparison",
+          "HubbardCoexistence.theorem_1_2_crossover_bounds"
+        ]
+      },
+      "id": "PALOMAR-2026-12-22-000105",
+      "path": "entries/PALOMAR-2026-12-22-000105-v2.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "c8d3e8acb76a00c53499b09a586db263a65c5f9b",
+            "fork_repository": "PalomarArchive/david44hello--paper_doped-hubbard-magnetic-coexistence-hole-binding--749e641eed12",
+            "source_repository": "david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "9330dfc66b346bef31ba4c320e1ecbb4fe2bb631b0fae5328a5d9b9015a070f4",
+        "version": 2
+      },
+      "published_at": "2026-12-23T21:49:31Z",
+      "source": {
+        "commit": "c8d3e8acb76a00c53499b09a586db263a65c5f9b",
+        "project_path": "lean",
+        "repository": "david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Magnetic phase coexistence and two-hole binding in the strongly repulsive Hubbard model",
+      "trust": {
+        "level": "high"
+      },
+      "version": 2,
+      "versions": 2
+    },
+    {
+      "abbreviated": false,
+      "abstract": "Machine-checked algebraic and combinatorial bounds (23 theorems across four pill",
+      "authors": [
+        {
+          "name": "Christopher Taylor"
+        }
+      ],
+      "classification": {
+        "arxiv": ["cs.IT", "math.CO"],
+        "msc2020": ["94B05", "15A15", "12E20", "05D05", "68P30"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "ServalV2Bounds.rateless_constant_read_mds_bound",
+          "ServalV2Bounds.rateless_constant_read_mds_div_bound",
+          "ServalV2Bounds.rateless_constant_read_nonlinear_mds_bound",
+          "ServalV2Bounds.rateless_mds_ceiling_k1024_m1144_d6"
+        ]
+      },
+      "id": "PALOMAR-2026-12-18-000117",
+      "path": "entries/PALOMAR-2026-12-18-000117-v2.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "ec9d0a397c173985fb9c805cb8680b7eb2e3e4e7",
+            "fork_repository": "PalomarArchive/catid--serval--66ac998765ed",
+            "source_repository": "catid/serval"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "96ad0e2db4d770295bc04e213f48329c2054c163aa61960f5fb0ee9486b5d9b5",
+        "version": 2
+      },
+      "published_at": "2026-12-23T20:59:38Z",
+      "source": {
+        "commit": "ec9d0a397c173985fb9c805cb8680b7eb2e3e4e7",
+        "project_path": null,
+        "repository": "catid/serval"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "ServalV2Bounds",
+      "trust": {
+        "level": "high"
+      },
+      "version": 2,
+      "versions": 2
+    },
+    {
+      "abbreviated": false,
+      "abstract": "20 compared statements on the integral operators and channels of the source pape",
+      "authors": [
+        {
+          "name": "Dave Goel"
+        }
+      ],
+      "classification": {
+        "arxiv": ["math-ph", "math.FA", "cs.IT"],
+        "msc2020": ["47B06", "78A45", "94A40", "35J05"]
+      },
+      "formalization": {
+        "theorem_names": [
+          "MaxwellCapacity.theorem1",
+          "MaxwellCapacity.theorem2",
+          "MaxwellCapacity.theorem3",
+          "MaxwellCapacity.theorem4"
+        ]
+      },
+      "id": "PALOMAR-2026-12-18-000029",
+      "path": "entries/PALOMAR-2026-12-18-000029-v2.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "799d3466221d940c84f282ba633f27c03fae1375",
+            "fork_repository": "PalomarArchive/david44hello--paper_inversive-distance-maxwell-capacity--ae8b8a30afbd",
+            "source_repository": "david44hello/paper_inversive-distance-maxwell-capacity"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "03cbca8ed43e4662b7c3f024f6cf8f49e9ffb1a0c623b1b72756350bea4da1b3",
+        "version": 2
+      },
+      "published_at": "2026-12-23T20:18:49Z",
+      "source": {
+        "commit": "799d3466221d940c84f282ba633f27c03fae1375",
+        "project_path": "lean",
+        "repository": "david44hello/paper_inversive-distance-maxwell-capacity"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Inversive distance and the capacity of Maxwell channels, passive relays and gravity",
+      "trust": {
+        "level": "high"
+      },
+      "version": 2,
+      "versions": 2
+    }
+  ],
+  "next": null
+}

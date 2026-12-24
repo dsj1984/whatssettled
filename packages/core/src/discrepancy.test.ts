@@ -90,6 +90,15 @@ describe('claims', () => {
     expect(types()).toEqual(['evidence_ahead']);
   });
 
+  it('put a source behind once, however many checked proofs there are', () => {
+    world.position('a', 'open');
+    world.claim('C1');
+    world.claim('C2');
+    check();
+    world.assert('C2', 'machine_checked', 'passed', 'outsider');
+    expect(types()).toEqual(['evidence_ahead']);
+  });
+
   it('are a matter of timetable for a prize body', () => {
     world.position('a', 'prize_undecided', { kind: 'prize_body' });
     world.claim('C1');

@@ -1,0 +1,25 @@
+# People and organizations that sources name, where the name alone does not say
+# enough. A name that is not here counts as a person. `operator` is who runs an AI
+# system or tool, which then never counts as independent of them.
+
+- { name: Anthropic, kind: organization, url: "https://www.anthropic.com" }
+- { name: Axiom Math, kind: organization, url: "https://github.com/AxiomMath" }
+- { name: Google DeepMind, kind: organization, url: "https://deepmind.google" }
+- { name: Google Research, kind: organization, url: "https://research.google" }
+- {
+    name: Lean FRO and Mathlib Initiative,
+    kind: organization,
+    url: "https://leanprover-community.github.io",
+  }
+- { name: Left to Solve, kind: site, url: "https://lefttosolve.com" }
+- { name: Molecule.one, kind: organization }
+- { name: OpenAI, kind: organization, url: "https://openai.com" }
+- {
+    name: Yang-Mills shepherding committee,
+    kind: organization,
+    url: "https://github.com/yang-mills-group",
+  }
+- { name: "Alexander Bastounis, Fabian Circelli and Anders C. Hansen", kind: organization }
+- { name: Andrew Sutherland, kind: person, url: "https://math.mit.edu/~drew/" }
+- { name: Levent Alpöge, kind: person, url: "https://alpo.ge" }
+- { name: Luke Sernau, kind: person, url: "https://github.com/lsernau" }

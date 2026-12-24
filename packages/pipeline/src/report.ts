@@ -1,4 +1,5 @@
 import type { SourceManifest } from '@whatssettled/adapter-kit';
+import type { ClaimsReport } from './claims/index.ts';
 import type { DeriveReport } from './derive.ts';
 import type { SourceReport } from './ingest.ts';
 import type { ResolveReport } from './resolve/index.ts';
@@ -38,6 +39,18 @@ export function formatResolve(report: ResolveReport): string {
       return `  ${source}: ${matched || 'none'}, ${report.unmatched[source] ?? 0} without a problem`;
     }),
     `Possible matches: ${report.queued} to review, ${report.waiting} waiting behind them, ${report.discarded} too weak`,
+  ].join('\n');
+}
+
+export function formatClaims(report: ClaimsReport): string {
+  const rules = Object.entries(report.byRule).map(([rule, count]) => `${count} by ${rule}`);
+  return [
+    `${report.linked} claims about statements we list. Links: ${rules.join(', ') || 'none'}`,
+    ...Object.entries(report.unlinked).map(
+      ([source, count]) => `  ${source}: ${count} claims about nothing we list`,
+    ),
+    ...list('Curated links that point at nothing', report.unknown),
+    ...list('Proof links that fit more than one claim', report.ambiguous),
   ].join('\n');
 }
 

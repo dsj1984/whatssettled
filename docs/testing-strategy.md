@@ -55,6 +55,15 @@ one readable line for each. When a rule changes on purpose, update it with
 difference in the pull request. Each rule has its own cases in
 `packages/core/src/discrepancy.test.ts`.
 
+## Seed cases
+
+`packages/pipeline/src/claims/fixtures/seed-cases/` holds the real entries of
+every source about the seven problems of the
+[audit](design/data-source-audit.md#seed-cases), saved on 2026-12-24.
+`seed-cases.test.ts` runs matching, claims and disagreements on them and says in
+words what each page must tell a reader. How claims are joined, in small invented
+cases, is in `claims.test.ts` beside it.
+
 ## Accessibility
 
 Automated: axe on every page type, at both sizes, in light and dark, with every

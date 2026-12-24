@@ -1,0 +1,32 @@
+import { defineManifest } from '@whatssettled/adapter-kit';
+
+export const manifest = defineManifest({
+  id: 'curated',
+  name: "What's Settled curation",
+  homeUrl: 'https://github.com/dsj1984/whatssettled/tree/main/curation/evidence',
+  role: 'curated',
+  kind: 'file',
+  state: 'live',
+  cadence: 'every-run',
+  minIntervalMs: 0,
+  staleAfterHours: 48,
+  upstream: null,
+  tiers: ['formal'],
+  file: { dir: 'curation/evidence', extensions: ['.yaml'] },
+  license: { spdx: 'CC-BY-4.0', note: 'Written for this site', checkedAt: '2026-12-24' },
+  access: { termsUrl: null, robotsAllowed: true, checkedAt: '2026-12-24' },
+  attribution: "What's Settled, from the pages each entry links to",
+  stores: [
+    'title',
+    'about',
+    'by',
+    'claimed_on',
+    'evidence',
+    'findings',
+    'not_shown',
+    'read_on',
+    'recheck_after',
+    'role',
+    'same_as',
+  ],
+});

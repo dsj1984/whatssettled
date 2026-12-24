@@ -45,6 +45,14 @@ describe('the first screen of a problem page', () => {
     expect(page.contested).toBe(true);
   });
 
+  it('does not call a check of one part a check of the proof', () => {
+    const page = pageOf('P906');
+    expect(sentences(page.claimed)[0]).toContain('Other Lab checked part of it by computer');
+    expect(page.glance?.items.map((item) => item.detail)).toContain(
+      'Other Lab, Nov 29, 2026 (only in part)',
+    );
+  });
+
   it('leaves the marks out when there is no claim', () => {
     const page = pageOf('P903');
     expect(page.claimed).toEqual([]);

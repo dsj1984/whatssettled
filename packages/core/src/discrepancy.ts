@@ -1,4 +1,5 @@
 import { shortHash } from './hash.ts';
+import { byStrength } from './headline.ts';
 import { compareText } from './json.ts';
 import { currentPositions, verdictOf } from './positions.ts';
 import type { Discrepancy, Position } from './records.ts';
@@ -6,7 +7,7 @@ import { claimsOnStatements } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
 
 /** Raise this when a rule changes. It is stored with every disagreement. */
-export const DISCREPANCY_RULE_VERSION = 1;
+export const DISCREPANCY_RULE_VERSION = 2;
 
 type DiscrepancyType = Discrepancy['type'];
 
@@ -123,24 +124,27 @@ function* aboutClaims(
         parties: [claim.id],
       };
     }
-    if (claim.level < CHECKED_LEVEL) continue;
-    for (const position of positions) {
-      if (position.derived_from_position !== null) continue;
-      const verdict = verdictOf(position.value);
-      const waiting = verdict === 'open' || verdict === 'claimed';
-      let type: DiscrepancyType | null = waiting ? 'evidence_ahead' : null;
-      if (kindOf.get(position.source_id) === 'prize_body') {
-        type = waiting || position.value === 'prize_undecided' ? 'prize_lag' : null;
-      }
-      if (type === null) continue;
-      yield {
-        statement_id: statementId,
-        type,
-        left_position: position.id,
-        right_ref: claim.id,
-        parties: [position.source_id, claim.id],
-      };
+  }
+
+  // Several checked proofs of one statement are one reason to look again, not many.
+  const [strongest] = live.filter((claim) => claim.level >= CHECKED_LEVEL).sort(byStrength);
+  if (!strongest) return;
+  for (const position of positions) {
+    if (position.derived_from_position !== null) continue;
+    const verdict = verdictOf(position.value);
+    const waiting = verdict === 'open' || verdict === 'claimed';
+    let type: DiscrepancyType | null = waiting ? 'evidence_ahead' : null;
+    if (kindOf.get(position.source_id) === 'prize_body') {
+      type = waiting || position.value === 'prize_undecided' ? 'prize_lag' : null;
     }
+    if (type === null) continue;
+    yield {
+      statement_id: statementId,
+      type,
+      left_position: position.id,
+      right_ref: strongest.id,
+      parties: [position.source_id],
+    };
   }
 }
 

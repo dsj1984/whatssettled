@@ -6,3 +6,8 @@
 #   statement: S6123
 #   answer: same
 #   on: '2026-12-24'
+
+- record: "left-to-solve:opg-smooth-4-dimensional-poincare-conjecture"
+  statement: S4500
+  answer: same
+  on: "2026-12-24"

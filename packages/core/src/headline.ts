@@ -42,7 +42,7 @@ const ACCEPTED = {
 };
 
 /** Highest level first. At the same level an undisputed claim, then an earlier one. */
-function byStrength(a: StatementClaim, b: StatementClaim): number {
+export function byStrength(a: StatementClaim, b: StatementClaim): number {
   return (
     b.level - a.level ||
     Number(a.disputed) - Number(b.disputed) ||

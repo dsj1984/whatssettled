@@ -1,4 +1,11 @@
-import { isPositionValue, jsonObject, TIERS } from '@whatssettled/core';
+import {
+  DIMENSION_NAMES,
+  ID_PATTERNS,
+  isDimensionValue,
+  isPositionValue,
+  jsonObject,
+  TIERS,
+} from '@whatssettled/core';
 import { z } from 'zod';
 
 /**
@@ -57,7 +64,24 @@ export const externalRef = z.strictObject({
   relation: z.enum(['same', 'formal_proof', 'cites']),
 });
 
+/** A person, organization or tool that a record names. IDs come from `nameActor`. */
+export const actorInput = z.strictObject({
+  id: z.string().regex(ID_PATTERNS.slug),
+  name: text,
+  kind: z.enum(['person', 'organization', 'ai_system', 'tool', 'site']),
+  url: webUrl.nullable().default(null),
+  /** Who runs an AI system or tool. It then never counts as independent of them. */
+  operator_id: z.string().regex(ID_PATTERNS.slug).nullable().default(null),
+});
+
+/** What a claim says about a statement, for a source that names the statement itself. */
+export const claimSubject = z.strictObject({
+  lean_name: text,
+  effect: z.enum(['proves', 'disproves', 'partial', 'independent']),
+});
+
 export const claimInput = z.strictObject({
+  /** Names the claim within this record. Others refer to it as `{record ID}#{key}`. */
   key: text,
   kind: z.enum(['result', 'fidelity', 'relation']),
   title: text,
@@ -65,6 +89,11 @@ export const claimInput = z.strictObject({
   not_shown: text.nullable(),
   source_url: webUrl,
   actor_ids: z.array(text).min(1),
+  /** What the actors did. A registry often names who submitted a proof, not whose result it is. */
+  actor_role: z.enum(['claimant', 'formalizer', 'submitter']).default('claimant'),
+  /** Set when this is another record's claim, as `{record ID}#{key}`. What follows is added to it. */
+  same_as: text.nullable().default(null),
+  about: z.array(claimSubject).default([]),
 });
 
 export const evidenceInput = z.strictObject({
@@ -80,7 +109,7 @@ export const evidenceInput = z.strictObject({
 
 export const assertionInput = z.strictObject({
   claim_key: text,
-  dimension: text,
+  dimension: z.enum(DIMENSION_NAMES),
   value: text,
   actor_id: text,
   method: z.enum(['reported', 'ran_checker', 'read', 'extracted_by_model', 'curated', 'derived']),
@@ -90,26 +119,53 @@ export const assertionInput = z.strictObject({
   asserted_at: sourceDate.nullable(),
 });
 
+/** Someone read all or part of it. What they concluded, if they said, is an assertion. */
+export const reviewInput = z.strictObject({
+  claim_key: text,
+  reviewer_id: text,
+  scope: text,
+  url: webUrl,
+  reviewed_at: sourceDate.nullable(),
+});
+
 export const factsSchema = z
   .strictObject({
     statements: z.array(statementInput).default([]),
     positions: z.array(positionInput).default([]),
     prizes: z.array(prizeInput).default([]),
+    actors: z.array(actorInput).default([]),
     claims: z.array(claimInput).default([]),
     evidence: z.array(evidenceInput).default([]),
     assertions: z.array(assertionInput).default([]),
+    reviews: z.array(reviewInput).default([]),
     refs: z.array(externalRef).default([]),
   })
   .superRefine((facts, context) => {
     const statements = new Set(facts.statements.map((statement) => statement.key));
     const claims = new Set(facts.claims.map((claim) => claim.key));
+    const actors = new Set(facts.actors.map((actor) => actor.id));
+    const evidence = new Set(facts.evidence.map((item) => `${item.claim_key} ${item.key}`));
     const problem = (message: string) => context.addIssue({ code: 'custom', message });
 
     for (const { statement_key } of [...facts.positions, ...facts.prizes]) {
       if (!statements.has(statement_key)) problem(`no statement has the key ${statement_key}`);
     }
-    for (const { claim_key } of [...facts.evidence, ...facts.assertions]) {
+    for (const { claim_key } of [...facts.evidence, ...facts.assertions, ...facts.reviews]) {
       if (!claims.has(claim_key)) problem(`no claim has the key ${claim_key}`);
+    }
+    const named = [
+      ...facts.claims.flatMap((claim) => claim.actor_ids),
+      ...facts.assertions.map((assertion) => assertion.actor_id),
+      ...facts.reviews.map((review) => review.reviewer_id),
+    ];
+    for (const id of new Set(named)) {
+      if (!actors.has(id)) problem(`no actor has the ID ${id}`);
+    }
+    for (const { claim_key, dimension, value, evidence_key } of facts.assertions) {
+      if (!isDimensionValue(dimension, value)) problem(`${value} is not a value of ${dimension}`);
+      if (evidence_key !== null && !evidence.has(`${claim_key} ${evidence_key}`)) {
+        problem(`no evidence of ${claim_key} has the key ${evidence_key}`);
+      }
     }
     for (const { tier, value } of facts.positions) {
       if (!isPositionValue(tier, value)) problem(`${value} is not a ${tier} position`);
@@ -122,6 +178,8 @@ export type StatementInput = z.output<typeof statementInput>;
 export type PositionInput = z.output<typeof positionInput>;
 export type PrizeInput = z.output<typeof prizeInput>;
 export type ExternalRef = z.output<typeof externalRef>;
+export type ActorInput = z.output<typeof actorInput>;
+export type ReviewInput = z.output<typeof reviewInput>;
 export type ClaimInput = z.output<typeof claimInput>;
 export type EvidenceInput = z.output<typeof evidenceInput>;
 export type AssertionInput = z.output<typeof assertionInput>;

@@ -1,3 +1,4 @@
+export * from './actors.ts';
 export * from './define.ts';
 export * from './drift.ts';
 export * from './facts.ts';

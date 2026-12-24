@@ -1,0 +1,26 @@
+# Links that no rule can find: a claim in one source that is another source's claim,
+# or the statements a claim is about. A claim is `{source}:{entry}#{claim}`, and a
+# statement goes by its Lean name. Made once, when a source first lists the claim.
+# A claim that is not listed here or matched by a rule is kept and shown nowhere.
+
+- claim: crescent:ci-0029#claim
+  same_as: openai-math:384#lean:ExtendedRiemannHypothesis
+- claim: crescent:ci-0030#claim
+  same_as: openai-math:382#lean:Schanuel
+- claim: crescent:ci-0031#claim
+  same_as: openai-math:383#lean:ClassicalABC
+- claim: crescent:ci-0033#claim
+  same_as: openai-math:385#lean:Beal
+
+- claim: crescent:ci-0008#claim
+  about:
+    - { lean_name: InvariantSubspaceProblem.Invariant_subspace_problem, effect: disproves }
+- claim: crescent:ci-0014#claim
+  about:
+    - { lean_name: ERH.extended_riemann_hypothesis, effect: partial }
+
+# The formal theorem is worded differently from Erdős problem 20, so only the
+# manuscript is linked. The checks of the formal proof do not carry over.
+- claim: openai-math:379#paper:An-exponential-bound-for-sunflowers-November-24-2026
+  about:
+    - { lean_name: Erdos20.erdos_20, effect: proves }
