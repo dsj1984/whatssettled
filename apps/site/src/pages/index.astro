@@ -1,6 +1,7 @@
 ---
 import DisagreementList from '../components/DisagreementList.astro';
 import SearchForm from '../components/SearchForm.astro';
+import SettledRings from '../components/SettledRings.astro';
 import WaitsPreview from '../components/WaitsPreview.astro';
 import { cardHtml, count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
@@ -69,6 +70,7 @@ const changes = recentChanges(index);
       ))
     }
   </section>
+  <SettledRings />
   <section>
     <div class="head">
       <h2>Start with one of these</h2>

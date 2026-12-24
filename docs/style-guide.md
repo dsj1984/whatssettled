@@ -120,8 +120,11 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   shows its exact status. A new status needs a group.
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
-- Never add marks up: no totals, percentages or progress bars. The one exception, early
-  drug approvals on `/waits`, is in [SPEC 6.5](design/SPEC.md#65-pages).
+- Never add marks up: no totals, percentages or progress bars. The two exceptions, the
+  rings and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
+- A ring (`Ring`) shows how much of one list is settled. It needs a list that keeps its
+  open entries, and words beside it that name the list. A field without such a list gets
+  no ring. The solid part held up, the striped part did not, and the color is the area.
 - Always show the empty ones. What is missing is information.
 - Headlines come from `packages/core`. Do not write one by hand.
 

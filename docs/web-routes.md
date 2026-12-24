@@ -11,7 +11,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 
 | Address | Shows |
 | --- | --- |
-| `/` | Search, well-known problems, fields, long waits, disagreements, recent changes |
+| `/` | Search, well-known problems, fields, how much is settled, long waits, disagreements, recent changes |
 | `/search?q=` | Search results, with the filters below. Needs JavaScript; links to `/browse` without it |
 | `/p/{id}-{slug}` | One problem, all levels of detail |
 | `/browse` | Every problem, with filters |

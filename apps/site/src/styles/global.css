@@ -1429,6 +1429,86 @@ body[data-area="all"] {
     border-radius: 1.5rem;
   }
 
+  /* rings: how much of one list is settled */
+  .rings {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.25rem;
+  }
+  .rings > li {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 1.75rem;
+    background: var(--card);
+  }
+  .rings h3 {
+    min-height: 2.6em;
+    margin-bottom: 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.3;
+    color: var(--area-ink);
+  }
+  .rings p {
+    margin: 0.875rem 0 0;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+  .rings p + p {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.875rem;
+  }
+  .share {
+    display: block;
+    width: 100%;
+    max-width: 13rem;
+    margin-inline: auto;
+  }
+  .share circle {
+    fill: none;
+    stroke-width: 30;
+  }
+  .share .rest {
+    stroke: color-mix(in srgb, var(--area) 14%, var(--card));
+  }
+  .share .held {
+    stroke: var(--area);
+  }
+  .fell-ground {
+    fill: color-mix(in srgb, var(--area) 22%, var(--card));
+  }
+  .fell-line {
+    fill: var(--area);
+  }
+  .share text {
+    fill: var(--ink);
+    font-size: 2.75rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+  }
+  .ring-key {
+    width: 1rem;
+    height: 1rem;
+    fill: var(--panel);
+    stroke: var(--edge);
+  }
+  .rings + .key + p {
+    margin-top: 1rem;
+  }
+  .ring-key .held {
+    fill: var(--ink-2);
+    stroke: var(--ink-2);
+  }
+  .ring-key path {
+    stroke: var(--ink-2);
+    stroke-width: 2;
+  }
+
   /* waits: a line from the question to its answer */
   .waits li,
   .waits-axis {
@@ -1829,6 +1909,7 @@ body[data-area="all"] {
       grid-column: 1;
     }
     .cards,
+    .rings,
     .ways {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1976,6 +2057,35 @@ body[data-area="all"] {
     }
     .ways {
       gap: 0.625rem;
+    }
+    .rings {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.625rem;
+    }
+    /* The ring on the left, and what it says beside it. */
+    .rings > li {
+      display: grid;
+      grid-template-columns: 7.5rem minmax(0, 1fr);
+      gap: 0 1rem;
+      padding: 1rem 1.125rem;
+      border-radius: 1.375rem;
+    }
+    .rings h3 {
+      grid-column: 1 / -1;
+      min-height: 0;
+    }
+    .rings .share {
+      grid-row: 2 / 4;
+      align-self: center;
+    }
+    .rings p {
+      align-self: end;
+      margin: 0;
+    }
+    .rings p + p {
+      align-self: start;
+      margin-top: 0.5rem;
+      padding-top: 0.5rem;
     }
     .way {
       padding: 1rem;

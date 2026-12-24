@@ -418,6 +418,7 @@ export function buildStates(): Dataset {
   addResults(b);
   addSettled(b);
   addWaits(b);
+  addShares(b);
   return b.build();
 }
 
@@ -865,5 +866,33 @@ function addWaits(b: DatasetBuilder): void {
       trials_due,
       sold,
     });
+  });
+}
+
+/** Two lists that keep their open entries, for the rings on the home page. */
+function addShares(b: DatasetBuilder): void {
+  for (const id of ['erdos-db', 'exoplanet-eu']) {
+    b.source({ id, name: `Example of ${id}`, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
+  }
+  const values = ['proved', 'solved_unspecified', 'disproved', 'claimed', 'open', 'open', 'open'];
+  values.forEach((value, i) => {
+    const id = `S${1350 + i}`;
+    b.problem({
+      id: `P${1350 + i}`,
+      title: `Example: problem ${i + 1} of a list that keeps its open ones`,
+      fields: ['mathematics/number-theory'],
+      statements: [{ id, label: 'The question' }],
+    });
+    b.position({ statement: id, source: 'erdos-db', value, word: value, url: `${EXAMPLE}/${id}` });
+  });
+  const planets = [
+    { status: 'Confirmed', year: '2026' },
+    { status: 'Confirmed', year: '2026' },
+    { status: 'Confirmed', year: '2001' },
+    { status: 'Retracted', year: '2026' },
+    { status: 'Candidate', year: '2026' },
+  ];
+  planets.forEach((fields, i) => {
+    b.record('exoplanet-eu', `Example ${i + 1} b`, `${EXAMPLE}/planet/${i}`, fields);
   });
 }

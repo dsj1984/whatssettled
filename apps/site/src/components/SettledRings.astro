@@ -1,0 +1,56 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { AREA_NAMES } from '../lib/area-names.ts';
+import { settledShares } from '../lib/settled-share.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import Ring from './Ring.astro';
+
+const shares = settledShares(siteIndex());
+const hasDrugs = shares.some(({ area }) => area === 'life');
+const KEY = [
+  ['held', 'Settled, and it held up'],
+  ['fell', 'Settled, and it did not'],
+  ['rest', 'Not settled'],
+] as const;
+---
+{
+  shares.length > 0 && (
+    <section>
+      <div class="head">
+        <h2>How much is settled?</h2>
+        <a href="/how-it-works#how-much-is-settled">How we count</a>
+      </div>
+      <p class="dim">
+        Settled does not mean true. Some answers held up, and some did not.
+      </p>
+      <ul class="rings">
+        {shares.map((share) => (
+          <li data-area={share.area}>
+            <h3>{AREA_NAMES[share.area]}</h3>
+            <Ring share={share} />
+            <p>{share.of}</p>
+            <p class="dim">
+              {share.split}
+              {share.news && <span class="block">{share.news}</span>}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <ul class="key" aria-label="What the parts of a ring mean">
+        {KEY.map(([part, text]) => (
+          <li>
+            <svg class="ring-key" viewBox="0 0 16 16" aria-hidden="true">
+              <rect class={part} x="1" y="1" width="14" height="14" rx="4" />
+              {part === 'fell' && <path d="M3 13 13 3M2 8 8 2M8 14l6-6" />}
+            </svg>
+            {text}
+          </li>
+        ))}
+      </ul>
+      <p class="fine dim">
+        One well-kept list stands in for each area. The number is about that list, and not about the whole field.
+        {hasDrugs && ` ${NOT_MEDICAL_ADVICE}`}
+      </p>
+    </section>
+  )
+}
