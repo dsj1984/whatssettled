@@ -1868,9 +1868,12 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that nobody has checked them
 7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
 8. **Timeline**, newest first, with older events folded
-9. **About this page:** citation, where the facts are from, report an error
+9. **Related:** up to six other problems in up to three groups, each headed by its reason, with status and question. The rules are below
+10. **About this page:** citation, where the facts are from, report an error
 
-Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
+Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, related, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
+
+**Related problems.** `apps/site/src/lib/related.ts` works them out in the build, for every kind of page and without AI, so nobody keeps a list. Two problems are related when they share something a source records, such as a star, a gene, a genus, a tag or a prize winner (`lib/connections.ts`), when the same small claim or the same repeat study covers both, or when their titles and questions share rare words. Something shared by few counts for more. With fewer than three links, the page adds problems from its field that have a plain question. A source that is missing from `connections.ts` still gets the last two kinds. The heading says what the two have in common and never that one follows from the other. That needs a row in `relations`, which shows in the same section under its own heading.
 
 | State | Behaviour |
 | --- | --- |

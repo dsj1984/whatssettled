@@ -76,7 +76,8 @@ Every page about something is built the same way, whatever its field.
 3. Links to the sections, only on a page with four or more of them.
 4. One `Section` for each thing the page has. Its name and a short note are on the left
    and stay in view, and what it holds is on the right. On a phone the name is on top.
-5. "About this page", always last: how to cite it, where its facts are from, and how to
+5. `Related`: up to six other problems, each under the reason that it is there.
+6. "About this page", always last: how to cite it, where its facts are from, and how to
    report an error.
 
 Leave out a section that has nothing to show, unless its absence is information. Keep the
@@ -147,6 +148,7 @@ These are in `apps/site/src/components/`.
 | `WaitBars` | How many waits lasted each number of years |
 | `Section` | Every section of a page: name and note, then content |
 | `Answer` | "Where it stands", at the top of a page |
+| `Related` | The last links of a page: problems worth reading next, grouped by the reason |
 | `Timeline` | Dated events, newest first |
 | `StatementDetail` | Everything on record about one part |
 | `ClaimTable` | The nine dimensions of one claim |

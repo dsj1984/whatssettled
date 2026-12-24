@@ -4,6 +4,7 @@ import { activeProblems, prizesOf } from '../lib/lists.ts';
 import { perIndex } from '../lib/per-index.ts';
 import { buildProblemPage } from '../lib/problem-page.ts';
 import { survivorOf } from '../lib/problem-paths.ts';
+import { relatedProblems } from '../lib/related.ts';
 import { siteInfo } from '../lib/site-info.ts';
 import { buildPacks, packsFor } from '../packs/build.ts';
 import { DEFAULT_PREVIEW, problemPreviewPath } from '../social/paths.ts';
@@ -40,6 +41,7 @@ export function problemView(index: SiteIndex, problem: Problem): ProblemView {
   return {
     page: buildProblemPage(index, problem),
     prizes: prizesOf(index, problem),
+    related: relatedProblems(index, problem),
     preview: pictured(index).has(problem) ? problemPreviewPath(problem.id) : DEFAULT_PREVIEW,
   };
 }

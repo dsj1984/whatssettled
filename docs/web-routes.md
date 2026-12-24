@@ -51,6 +51,7 @@ is internal and may change.
 | `#parts` | The parts |
 | `#all` | The detail, with every section open |
 | `#expert` | The detail, with sections closed |
+| `#related` | Related problems |
 | `#from-P90` | A line saying that P90 was merged into this problem |
 
 ## API

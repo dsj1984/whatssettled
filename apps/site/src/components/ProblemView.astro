@@ -16,6 +16,7 @@ import Listed from './Listed.astro';
 import Mark from './Mark.astro';
 import MarkKey from './MarkKey.astro';
 import NewPapers from './NewPapers.astro';
+import Related from './Related.astro';
 import RichText from './RichText.astro';
 import Section from './Section.astro';
 import StatementDetail from './StatementDetail.astro';
@@ -28,7 +29,8 @@ interface Props {
 }
 // The Worker renders this too, and it has no database. Everything comes in through the props.
 const { info, view } = Astro.props;
-const { page, prizes, preview } = view;
+const { page, prizes, preview, related } = view;
+const hasRelated = related.length > 0 || page.related.length > 0;
 const { finding, listed } = page;
 /** Neither kind of page has parts about proofs. */
 const isProof = !finding && !listed;
@@ -73,6 +75,7 @@ const jumps = [
   { id: 'papers', text: 'New papers', on: page.papers.length > 0 },
   { id: 'expert', text: 'Every detail', on: isProof },
   { id: 'timeline', text: 'Timeline', on: isProof && page.timeline.length > 0 },
+  { id: 'related', text: 'Related', on: hasRelated },
 ].filter(({ on }) => on);
 const ENOUGH_TO_JUMP = 4;
 ---
@@ -228,13 +231,7 @@ const ENOUGH_TO_JUMP = 4;
       </Section>
     )}
     {isProof && page.timeline.length > 0 && <Timeline events={page.timeline} />}
-    {
-      page.related.length > 0 && (
-        <Section title="Related statements" prose>
-          <ul>{page.related.map((parts) => <li><RichText parts={parts} /></li>)}</ul>
-        </Section>
-      )
-    }
+    {hasRelated && <Related groups={related} statements={page.related} />}
     <Section title="About this page" id="about">
       <dl class="about">
         <div>
