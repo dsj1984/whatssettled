@@ -53,6 +53,8 @@ can be repeated alone. A repeat with nothing new changes no file.
 
 6. `pnpm discover --send` hands new finds to the model. It comes last, so that a run
    that fails before has spent nothing.
+7. `pnpm scout` looks once a month for repositories that could become a source, and
+   proposes them in an issue ([SPEC 4.2](design/SPEC.md#42-ingestion-the-adapter-platform)).
 
 ## Boundaries that matter
 
