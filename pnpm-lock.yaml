@@ -218,6 +218,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/ipcc-embers:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/itis:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -246,6 +255,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/mammal-diversity:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/nca5:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*

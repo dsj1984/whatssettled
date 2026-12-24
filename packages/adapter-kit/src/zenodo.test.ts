@@ -1,33 +1,41 @@
 import { describe, expect, it } from 'vitest';
+import type { HttpClient } from './http.ts';
 import { zenodoFile } from './zenodo.ts';
 
-const page = (...files: string[]) =>
-  `<link rel="canonical" href="https://zenodo.org/records/12">${files
-    .map((file) => `<a href="/records/12/files/${file}?download=1">x</a>`)
-    .join('')}`;
+const PAGE = `<link rel="canonical" href="https://zenodo.org/records/22">
+  <a href="/records/22/files/data_1.1.json?download=1">data_1.1.json</a>
+  <a href="/records/22/files/data_1.1.json?preview=1">Preview</a>
+  <a href="/records/22/files/readme.md?download=1">readme.md</a>
+  <a href="/records/11/files/data_1.0.json">An older version</a>`;
 
-async function download(html: string, file: string | RegExp) {
-  const asked: string[] = [];
-  const http = {
-    get: async (url: string) => {
-      asked.push(url);
-      return { status: 200, body: asked.length === 1 ? html : 'a,b', etag: null };
-    },
-  };
-  for await (const _ of zenodoFile('10', file).fetch({ http }));
-  return asked.at(-1);
+const http: HttpClient = {
+  get: (url) => {
+    const body = url.endsWith('/content') ? `body of ${url}` : PAGE;
+    return Promise.resolve({ status: 200, body, etag: null });
+  },
+};
+
+async function read(wanted: string | RegExp) {
+  const items = [];
+  for await (const item of zenodoFile('10', wanted).fetch({ http })) items.push(item);
+  return items;
 }
 
 describe('zenodoFile', () => {
-  it('finds a file whose name holds the version', async () => {
-    const html = page('list_v2.5.csv', 'list_v2.5.csv', 'notes.csv');
-    expect(await download(html, /^list_v[\d.]+\.csv$/)).toBe(
-      'https://zenodo.org/api/records/12/files/list_v2.5.csv/content',
-    );
+  it('reads the file from the newest version', async () => {
+    expect(await zenodoFile('10', 'data.json').probe({ http })).toBe('22');
+    expect(await read(/^data_[\d.]+\.json$/)).toEqual([
+      {
+        name: 'data_1.1.json',
+        url: 'https://zenodo.org/records/22',
+        body: 'body of https://zenodo.org/api/records/22/files/data_1.1.json/content',
+        context: { commit: '22' },
+      },
+    ]);
   });
 
-  it('stops when no file fits, or more than one', async () => {
-    await expect(download(page('notes.csv'), /^list/)).rejects.toThrow('0 files');
-    await expect(download(page('list_1.csv', 'list_2.csv'), /^list/)).rejects.toThrow('2 files');
+  it('stops when no file, or more than one, has such a name', async () => {
+    await expect(read(/\.csv$/)).rejects.toThrow('0 files');
+    await expect(read(/./)).rejects.toThrow('2 files');
   });
 });

@@ -1,0 +1,2125 @@
+{
+  "embers": [
+    {
+      "id": 193,
+      "longname": "Reasons for concern - TAR: 1. Unique and threatened systems",
+      "mainfigure_id": 32,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC1",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": [],
+          "levels": {
+            "min": 0.11,
+            "max": 0.63
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 1.25,
+            "max": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "longname": "Reasons for concern - TAR: 2. Extreme climate events",
+      "mainfigure_id": 32,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC2",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": [],
+          "levels": {
+            "min": 0.11,
+            "max": 0.63
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 1.25,
+            "max": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "longname": "Reasons for concern - Smith et al. 2009 (AR4): 1 Unique and threatened systems",
+      "mainfigure_id": 28,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC1",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": [],
+          "levels": {
+            "min": 0.27,
+            "max": 0.6
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 0.65,
+            "max": 1.75
+          }
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "longname": "Reasons for concern - Smith et al. 2009 (AR4): 2. Extreme weather events",
+      "mainfigure_id": 28,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC2",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": [],
+          "levels": {
+            "min": 0.2,
+            "max": 0.6
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 0.76,
+            "max": 1.85
+          }
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "longname": "Risks for marine species due to acidification only",
+      "mainfigure_id": 29,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "CO2_conc",
+      "keywords": "ecosystems, ocean, acidification, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": [],
+          "levels": {
+            "min": 360.0,
+            "max": 380.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 380.0,
+            "max": 520.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": [],
+          "levels": {
+            "min": 650.0,
+            "max": 700.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "longname": "Terrestrial and freshwater species / rate of warming: global average",
+      "mainfigure_id": 29,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT_rate",
+      "keywords": "ecosystems, land, RKR-B.T",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": [],
+          "levels": {
+            "min": 0.0,
+            "max": 0.003
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 0.033,
+            "max": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "longname": "Reasons for concern - AR5: 1. Unique and threatened systems",
+      "mainfigure_id": 26,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC1",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.31,
+            "max": 0.61
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 0.91,
+            "max": 1.71
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 2.26,
+            "max": 2.91
+          }
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "longname": "Reasons for concern - AR5: 2. Extreme weather events",
+      "mainfigure_id": 26,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC2",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.61,
+            "max": 0.96
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.11,
+            "max": 1.83
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": [],
+          "levels": {
+            "min": 4.61,
+            "max": 6.61
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "longname": "Mangroves",
+      "mainfigure_id": 2,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, coast, RKR-A",
+      "inclusion_level": -1,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.3,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": [],
+          "levels": {
+            "min": 2.5,
+            "max": 2.7
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "longname": "Marine organisms: pteropods (high-latitude)",
+      "mainfigure_id": 2,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, coast, animal, ocean, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["L"],
+          "levels": {
+            "min": 0.7,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.8,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "longname": "Krill (high-latitude)",
+      "mainfigure_id": 2,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, ocean, animal, open-ocean, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.7,
+            "max": 0.9
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 1.0,
+            "max": 1.6
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 1.8,
+            "max": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "longname": "Fin-fish",
+      "mainfigure_id": 2,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, ocean, animal, RKR-B.O, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.1,
+            "max": 1.3
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.4,
+            "max": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "longname": "Recreational services from coral reefs",
+      "mainfigure_id": 2,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "tourism, ecosystem services, coast, ocean, RKR-A",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.0,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.0,
+            "max": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "longname": "Bivalve fisheries and aquaculture (mid-latitude)",
+      "mainfigure_id": 2,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "food, ecosystem services, fishery, RKR-F, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.1,
+            "max": 1.3
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.7,
+            "max": 1.9
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": [],
+          "levels": {
+            "min": 2.8,
+            "max": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "longname": "Terrestrial ecosystems",
+      "mainfigure_id": 3,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, land, RKR-B.T",
+      "inclusion_level": 1,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.3,
+            "max": 0.5
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.5,
+            "max": 1.8
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": [],
+          "levels": {
+            "min": 2.0,
+            "max": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "longname": "Crop Yields",
+      "mainfigure_id": 3,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "food, land, ecosystem services, agriculture, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.5,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "longname": "Tourism",
+      "mainfigure_id": 3,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "tourism, RKR-D, RKR-X",
+      "inclusion_level": 1,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.0,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.5,
+            "max": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "longname": "Reasons for concern - SR1.5°C: 1. Unique and threatened systems",
+      "mainfigure_id": 4,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC1",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.3,
+            "max": 0.5
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.1,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "longname": "Reasons for concern - SR1.5°C: 2. Extreme weather events",
+      "mainfigure_id": 4,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC2",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.0,
+            "max": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "longname": "Warm water corals",
+      "mainfigure_id": 8,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, coast, ocean, RKR-B.O, RKR-A",
+      "inclusion_level": 1,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.2,
+            "max": 0.4
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.6,
+            "max": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "longname": "Open ocean: Eastern boundary upwelling systems",
+      "mainfigure_id": 8,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, ocean, acidification, deoxygenation, food, RKR-B.O, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["L"],
+          "levels": {
+            "min": 0.8,
+            "max": 2.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 2.1,
+            "max": 3.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 3.1,
+            "max": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "longname": "Open ocean: seamounts, canyons, slopes",
+      "mainfigure_id": 8,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, ocean, open-ocean, acidification, deoxygenation, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["L"],
+          "levels": {
+            "min": 0.9,
+            "max": 1.3
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 1.4,
+            "max": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "longname": "Open ocean: abyssal plains",
+      "mainfigure_id": 8,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, ocean, open ocean, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.0,
+            "max": 2.5
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.7,
+            "max": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "longname": "Kelp forests",
+      "mainfigure_id": 8,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMSST",
+      "keywords": "ecosystems, coast, ocean, RKR-B.O, RKR-A",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.6,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.2,
+            "max": 1.8
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 2.2,
+            "max": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "longname": "Tropical crop yield decline",
+      "mainfigure_id": 5,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "food, land, ecosystem services, agriculture, low-latitudes, tropical, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.2,
+            "max": 2.2
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 3.0,
+            "max": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "longname": "Vegetation loss",
+      "mainfigure_id": 5,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, land, forests, CO_2 fertilisation, RKR-B.T",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.7,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.6,
+            "max": 2.6
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.6,
+            "max": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "longname": "Soil erosion",
+      "mainfigure_id": 5,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystem services, land, food, extremes, RKR-D, RKR-B.T, RKR-X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.8,
+            "max": 1.2
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 2.0,
+            "max": 3.5
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 4.0,
+            "max": 6.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "longname": "Water scarcity and desertification in drylands - SSP1",
+      "mainfigure_id": 6,
+      "scenariogroup_id": 8,
+      "scenario_id": 3,
+      "haz_name_std": "GMT",
+      "keywords": "humans, ecosystems, food, land, water, ecosystem services, health, SSP, SSP1, RKR-G",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.7,
+            "max": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "longname": "Water scarcity and desertification in drylands - SSP3",
+      "mainfigure_id": 6,
+      "scenariogroup_id": 8,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "humans, ecosystems, food, land, water, ecosystem services, health, SSP, SSP3, RKR-G",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.7,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.2,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "longname": "Land degradation - SSP1",
+      "mainfigure_id": 6,
+      "scenariogroup_id": 9,
+      "scenario_id": 3,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystem services, humans, ecosystems, food, flood, feedback, health, land, SSP, RKR-B.T, RKR-X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.7,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 1.8,
+            "max": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "longname": "Land degradation - SSP3",
+      "mainfigure_id": 6,
+      "scenariogroup_id": 9,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystem services, humans, ecosystems, food, flood, feedback, health, land, SSP, RKR-B.T, RKR-X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.7,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.4,
+            "max": 2.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.2,
+            "max": 2.8
+          }
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "longname": "Risk due to bioenergy deployment - SSP1",
+      "mainfigure_id": 7,
+      "scenariogroup_id": 11,
+      "scenario_id": null,
+      "haz_name_std": "AREA",
+      "keywords": "mitigation risks, food, ecosystems, RKR-F, RKR-B.T, RKR-X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.0,
+            "max": 4.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 6.0,
+            "max": 8.7
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 8.8,
+            "max": 20.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "longname": "Risk due to bioenergy deployment - SSP3",
+      "mainfigure_id": 7,
+      "scenariogroup_id": 11,
+      "scenario_id": null,
+      "haz_name_std": "AREA",
+      "keywords": "mitigation risks, food, ecosystems, RKR-F, RKR-B.T, RKR-X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.5,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 1.5,
+            "max": 3.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 4.0,
+            "max": 8.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "longname": "Terrestrial and freshwater biodiversity loss",
+      "mainfigure_id": 9,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, land, freshwater, RKR-B.T",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.6,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.875,
+            "max": 2.025
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.6,
+            "max": 2.55
+          }
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "longname": "Terrestrial ecosystems carbon loss",
+      "mainfigure_id": 9,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, land, feedback, ecosystem services, RKR-B.T",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.6,
+            "median": 0.75,
+            "max": 0.9
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.5,
+            "median": 2.0,
+            "max": 3.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 3.0,
+            "median": 4.0,
+            "max": 5.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "longname": "Heat morbidity and mortality - limited adaptation",
+      "mainfigure_id": 25,
+      "scenariogroup_id": 54,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "Health, heat, SSP3, RKR-E",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.5,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.2,
+            "max": 1.8
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.3,
+            "max": 3.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "longname": "Heat morbidity and mortality - Incomplete adaptation",
+      "mainfigure_id": 25,
+      "scenariogroup_id": 54,
+      "scenario_id": 2,
+      "haz_name_std": "GMT",
+      "keywords": "Health, heat, SSP2, RKR-E",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.5,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "longname": "Malaria - limited adaptation",
+      "mainfigure_id": 25,
+      "scenariogroup_id": 56,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "RKR-E  ",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 1.0,
+            "max": 1.3
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 2.5,
+            "max": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "longname": "Africa: biodiversity loss and ecosystem disruption",
+      "mainfigure_id": 11,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, land, RKR-B.X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.5,
+            "median": 0.6,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.1,
+            "median": 1.5,
+            "max": 1.8
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.9,
+            "median": 2.1,
+            "max": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "longname": "Africa: reduced food production from crops, fisheries and livestock",
+      "mainfigure_id": 11,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "food, ecosystem services, agriculture, fisheries, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.6,
+            "median": 0.8,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.3,
+            "median": 1.5,
+            "max": 2.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 2.0,
+            "median": 3.0,
+            "max": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "longname": "Australia: coral reefs - low adaptation",
+      "mainfigure_id": 12,
+      "scenariogroup_id": 22,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, coastal, ocean, RKR-B.O, RKR-A",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.2,
+            "max": 0.4
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.9,
+            "max": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "longname": "Australia: coral reefs - moderate adaptation",
+      "mainfigure_id": 12,
+      "scenariogroup_id": 22,
+      "scenario_id": 2,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, coastal, ocean, RKR-B.O, RKR-A",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.2,
+            "max": 0.4
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.1,
+            "max": 1.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "longname": "Southern and eastern Australia: agricultural production - low adaptation",
+      "mainfigure_id": 12,
+      "scenariogroup_id": 27,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystem services, food, agriculture, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.2,
+            "max": 0.4
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.8,
+            "max": 2.2
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.3,
+            "max": 2.7
+          }
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "longname": "Southern and eastern Australia: agricultural production - moderate adaptation",
+      "mainfigure_id": 12,
+      "scenariogroup_id": 27,
+      "scenario_id": 2,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystem services, food, agriculture, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.2,
+            "max": 0.4
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.3,
+            "max": 2.7
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 2.8,
+            "max": 3.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "longname": "Australia and New Zealand: cities and settlements - low adaptation",
+      "mainfigure_id": 12,
+      "scenariogroup_id": 29,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "cities, settlements, infrastructure, RKR-C, RKR-D, RKR-X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.0,
+            "max": 1.2
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "longname": "Australia and New Zealand: cities and settlements - moderate adaptation",
+      "mainfigure_id": 12,
+      "scenariogroup_id": 29,
+      "scenario_id": 2,
+      "haz_name_std": "GMT",
+      "keywords": "cities, settlements, infrastructure, RKR-C, RKR-D, RKR-X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.2,
+            "max": 1.4
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 2.0,
+            "max": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "longname": "Europe: losses in crop production - current/medium adaptation",
+      "mainfigure_id": 18,
+      "scenariogroup_id": 42,
+      "scenario_id": 4,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystem services, food, agriculture, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.8,
+            "max": 1.1
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.5,
+            "max": 3.0
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 3.8,
+            "max": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "longname": "Europe: losses in crop production - high adaptation",
+      "mainfigure_id": 18,
+      "scenariogroup_id": 42,
+      "scenario_id": 3,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystem services, food, agriculture, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.8,
+            "max": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "longname": "Southern Europe: people at risk of water scarcity - no/low adaptation",
+      "mainfigure_id": 19,
+      "scenariogroup_id": 43,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "water scarcity, humans, RKR-G",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.7,
+            "max": 1.1
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.3,
+            "max": 1.7
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 2.5,
+            "max": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "longname": "Southern Europe: people at risk of water scarcity - high adaptation",
+      "mainfigure_id": 19,
+      "scenariogroup_id": 43,
+      "scenario_id": 3,
+      "haz_name_std": "GMT",
+      "keywords": "water scarcity, humans, RKR-G",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.9,
+            "max": 1.3
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.8,
+            "max": 2.2
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["L"],
+          "levels": {
+            "min": 2.8,
+            "max": 3.8
+          }
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "longname": "North America: agriculture",
+      "mainfigure_id": 24,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "food, RKR-F",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["L"],
+          "levels": {
+            "min": 0.0,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.0,
+            "max": 1.6
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 4.2,
+            "max": 6.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "longname": "North America: construction",
+      "mainfigure_id": 24,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "economy, RKR-D",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["M"],
+          "levels": {
+            "min": 0.0,
+            "max": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "longname": "Reasons for concern - AR6: 1. Unique and threatened systems",
+      "mainfigure_id": 14,
+      "scenariogroup_id": null,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC1",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.4,
+            "median": 0.5,
+            "max": 0.7
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.7,
+            "median": 0.9,
+            "max": 1.2
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.2,
+            "median": 1.5,
+            "max": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "longname": "Reasons for concern - AR6: 2. Extreme weather events",
+      "mainfigure_id": 14,
+      "scenariogroup_id": null,
+      "scenario_id": 1,
+      "haz_name_std": "GMT",
+      "keywords": "RFC, RFC2",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["VH"],
+          "levels": {
+            "min": 0.5,
+            "median": 0.5,
+            "max": 0.7
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.0,
+            "median": 1.2,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.8,
+            "median": 2.0,
+            "max": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "longname": "Mediterranean region: marine ecosystems",
+      "mainfigure_id": 15,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, ocean, mediterranean, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.5,
+            "max": 1.0
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.0,
+            "max": 1.5
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "longname": "Arctic: sea-ice ecosystems",
+      "mainfigure_id": 16,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, polar regions, arctic, cryosphere, ocean, RKR-B.X",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.5,
+            "max": 0.8
+          }
+        },
+        {
+          "name": "moderate to high",
+          "confidence": ["H"],
+          "levels": {
+            "min": 0.8,
+            "max": 1.1
+          }
+        },
+        {
+          "name": "high to very high",
+          "confidence": ["M"],
+          "levels": {
+            "min": 1.5,
+            "max": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "longname": "Antarctic: marine mammals",
+      "mainfigure_id": 16,
+      "scenariogroup_id": null,
+      "scenario_id": null,
+      "haz_name_std": "GMT",
+      "keywords": "ecosystems, polar regions, antarctic, ocean, RKR-B.O",
+      "inclusion_level": 2,
+      "transitions": [
+        {
+          "name": "undetectable to moderate",
+          "confidence": ["L"],
+          "levels": {
+            "min": 1.3,
+            "max": 2.5
+          }
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": 32,
+      "biblioreference_cite_key": "TAR-WGII-Chapter19"
+    },
+    {
+      "id": 28,
+      "biblioreference_cite_key": "Smith09"
+    },
+    {
+      "id": 29,
+      "biblioreference_cite_key": "AR5-SYR"
+    },
+    {
+      "id": 26,
+      "biblioreference_cite_key": "AR5-WGII-Chapter19"
+    },
+    {
+      "id": 2,
+      "biblioreference_cite_key": "SR1.5-Chapter3"
+    },
+    {
+      "id": 3,
+      "biblioreference_cite_key": "SR1.5-Chapter3"
+    },
+    {
+      "id": 4,
+      "biblioreference_cite_key": "SR1.5-Chapter3"
+    },
+    {
+      "id": 8,
+      "biblioreference_cite_key": "SROCC-Chapter5"
+    },
+    {
+      "id": 30,
+      "biblioreference_cite_key": "SRCCL-Chapter7-SM"
+    },
+    {
+      "id": 5,
+      "biblioreference_cite_key": "SRCCL-Chapter7"
+    },
+    {
+      "id": 6,
+      "biblioreference_cite_key": "SRCCL-Chapter7"
+    },
+    {
+      "id": 7,
+      "biblioreference_cite_key": "SRCCL-Chapter7"
+    },
+    {
+      "id": 9,
+      "biblioreference_cite_key": "AR6-WGII-Chapter2"
+    },
+    {
+      "id": 25,
+      "biblioreference_cite_key": "AR6-WGII-Chapter7"
+    },
+    {
+      "id": 11,
+      "biblioreference_cite_key": "AR6-WGII-Chapter9"
+    },
+    {
+      "id": 12,
+      "biblioreference_cite_key": "AR6-WGII-Chapter11"
+    },
+    {
+      "id": 21,
+      "biblioreference_cite_key": "AR6-WGII-Chapter13"
+    },
+    {
+      "id": 17,
+      "biblioreference_cite_key": "AR6-WGII-Chapter13"
+    },
+    {
+      "id": 18,
+      "biblioreference_cite_key": "AR6-WGII-Chapter13"
+    },
+    {
+      "id": 19,
+      "biblioreference_cite_key": "AR6-WGII-Chapter13"
+    },
+    {
+      "id": 20,
+      "biblioreference_cite_key": "AR6-WGII-Chapter13"
+    },
+    {
+      "id": 24,
+      "biblioreference_cite_key": "AR6-WGII-Chapter14"
+    },
+    {
+      "id": 22,
+      "biblioreference_cite_key": "AR6-WGII-Chapter14"
+    },
+    {
+      "id": 23,
+      "biblioreference_cite_key": "AR6-WGII-Chapter14"
+    },
+    {
+      "id": 14,
+      "biblioreference_cite_key": "AR6-WGII-Chapter16"
+    },
+    {
+      "id": 15,
+      "biblioreference_cite_key": "AR6-WGII-CCP4"
+    },
+    {
+      "id": 16,
+      "biblioreference_cite_key": "AR6-WGII-CCP6"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": 1,
+      "name": "Low adaptation"
+    },
+    {
+      "id": 4,
+      "name": "Low to medium adaptation"
+    },
+    {
+      "id": 2,
+      "name": "Medium adaptation"
+    },
+    {
+      "id": 3,
+      "name": "High adaptation"
+    }
+  ],
+  "biblioreferences": [
+    {
+      "cite_key": "AR5-WGII-Chapter19",
+      "year": "2014"
+    },
+    {
+      "cite_key": "SROCC",
+      "year": "2019"
+    },
+    {
+      "cite_key": "TAR",
+      "year": "2001"
+    },
+    {
+      "cite_key": "Smith09",
+      "year": "2009"
+    },
+    {
+      "cite_key": "SRCCL",
+      "year": "2019"
+    },
+    {
+      "cite_key": "AR6-WGII-Chapter14",
+      "year": "2022"
+    },
+    {
+      "cite_key": "TAR-WGII-Chapter19",
+      "year": "2001"
+    },
+    {
+      "cite_key": "SRCCL-Chapter7",
+      "year": "2019"
+    },
+    {
+      "cite_key": "AR6-WGII-Chapter13",
+      "year": "2022"
+    },
+    {
+      "cite_key": "SR1.5",
+      "year": "2018"
+    },
+    {
+      "cite_key": "AR6-WGII-Chapter7",
+      "year": "2022"
+    },
+    {
+      "cite_key": "SRCCL-Chapter7-SM",
+      "year": "2019"
+    },
+    {
+      "cite_key": "AR6-WGII-CCP4",
+      "year": "2022"
+    },
+    {
+      "cite_key": "AR6-WGII-CCP6",
+      "year": "2022"
+    },
+    {
+      "cite_key": "AR6-WGII-Chapter16",
+      "year": "2022"
+    },
+    {
+      "cite_key": "AR6-WGII-Chapter9",
+      "year": "2022"
+    },
+    {
+      "cite_key": "AR6-WGII-Chapter11",
+      "year": "2022"
+    },
+    {
+      "cite_key": "AR6-WGII",
+      "year": "2022"
+    },
+    {
+      "cite_key": "SROCC-Chapter5",
+      "year": "2019"
+    },
+    {
+      "cite_key": "SR1.5-Chapter3",
+      "year": "2018"
+    },
+    {
+      "cite_key": "AR5-SYR",
+      "year": "2014"
+    },
+    {
+      "cite_key": "AR5-WGII",
+      "year": "2014"
+    },
+    {
+      "cite_key": "AR6-WGII-Chapter2",
+      "year": "2022"
+    }
+  ]
+}

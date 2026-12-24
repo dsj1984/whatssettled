@@ -98,6 +98,8 @@ const leanSubject = z.strictObject({
 const pageSubject = z.strictObject({ page: text, effect: text });
 export const claimSubject = z.union([leanSubject, pageSubject]);
 
+const pageKeyInput = z.string().regex(/^[a-z][a-z0-9-]*:\S(?:.*\S)?$/);
+
 /**
  * Asks for a page with one statement about the thing this record lists. Leave it out
  * for a source that only says something about problems that others list.
@@ -108,7 +110,7 @@ export const pageInput = z.strictObject({
    * `exoplanet:kepler-22-b`. Records with the same key share a page, whatever their
    * source. It decides the number of the page, so it must never change.
    */
-  key: z.string().regex(/^[a-z][a-z0-9-]*:\S(?:.*\S)?$/),
+  key: pageKeyInput,
   title: text,
   /** Other names that readers may search for. */
   names: z.array(text).default([]),
@@ -120,8 +122,21 @@ export const pageInput = z.strictObject({
    * not have, such as `own:verified-software`. The tables are in core/src/fields.ts.
    */
   subfields: z.array(z.string().regex(/^(?:\d{4}|msc:\d{2}[A-Z]?|own:[a-z-]+)$/)).min(1),
-  /** False for a record that adds to a page and is no reason to have one. */
-  opens: z.boolean().default(true),
+  /**
+   * False for a record that adds to a page and is no reason to have one. With `alone` it
+   * is a reason only while no other record opens the page, whose title then stands.
+   */
+  opens: z.union([z.boolean(), z.literal('alone')]).default(true),
+  /**
+   * Keys that the thing may have elsewhere, for sources that name it differently. They
+   * count only when no page has the record's own key and exactly one page fits.
+   */
+  also: z.array(pageKeyInput).default([]),
+  /**
+   * Measured values that show two records are about one thing, such as `period_days`. A
+   * record stays off a page when both give a value and one is over 1.5 times the other.
+   */
+  agrees: z.record(z.string(), z.number().positive()).default({}),
 });
 
 export const claimInput = z.strictObject({

@@ -52,7 +52,12 @@ page: {
   use `msc:68`, and for a field that OpenAlex lacks `own:verified-software`. The
   tables are in `packages/core/src/fields.ts`.
 - **`opens: false`** is for a record that adds to a page and is no reason to
-  have one.
+  have one. With `'alone'` it opens a page only while no other record does.
+- **`also`** lists keys that other sources may use for the same thing. Only a
+  record with `opens: false` or `'alone'` goes by them, and only when exactly one
+  page fits.
+- **`agrees`** holds measured values, such as `{ period_days: 289.9 }`. A record
+  stays off a page when the same value differs by more than 1.5 times.
 - Return one statement with it. Put details such as a size or a year in its
   `context_json.facts`, as `{ name, value, url? }`. The page prints them.
 - Give a position a `said_by` when the source passes on the verdict of somebody
