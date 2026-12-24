@@ -1,10 +1,12 @@
 import type { Dataset, Question } from '@whatssettled/core';
+import type { ArticleReader } from '../article.ts';
 import { Batches, MISSING } from '../batches.ts';
 import { lintQuestion } from '../lint.ts';
 import type { BatchModel, ModelReply, ModelRequest, ModelSettings } from '../model.ts';
 import { type Charge, type Round, worstCost } from '../money.ts';
 import { type ReferenceReader, ReferenceUnavailable } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
+import { describeNamed, type NamedProblem, namedByProblem } from './named.ts';
 import {
   checkRequest,
   QUESTION_CHECK_PROMPT,
@@ -32,10 +34,13 @@ export const CHECKER: ModelSettings = {
   maxOutputTokens: 6_000,
 };
 
+/** What the writer and the checker read about a problem. */
+export type QuestionReader = Pick<ReferenceReader, 'readSourceFile'> & ArticleReader;
+
 export interface QuestionWork {
   readonly data: Dataset;
   readonly state: QuestionState;
-  readonly reader: Pick<ReferenceReader, 'readSourceFile'>;
+  readonly reader: QuestionReader;
   readonly model: BatchModel;
   /** Writes questions and state to disk. Called before and after anything that costs money. */
   readonly save: () => Promise<void>;
@@ -57,6 +62,8 @@ export class QuestionWriter {
   readonly #work: QuestionWork;
   readonly #versions: CurrentVersions;
   readonly #wordings: ReadonlyMap<string, readonly Wording[]>;
+  /** Those that we know only by name. */
+  readonly #named: ReadonlyMap<string, NamedProblem>;
   readonly #batches: Batches;
   readonly #listed: ReadonlyMap<string, Round | null>;
   readonly #names: (problemId: string) => { aliases: string[]; fields: string[] };
@@ -67,6 +74,7 @@ export class QuestionWriter {
     this.#work = work;
     this.#versions = new CurrentVersions(work.data);
     this.#wordings = wordingsByProblem(work.data, this.#versions);
+    this.#named = namedByProblem(work.data, this.#versions);
     this.#listed = listedProblems(work.data);
     this.#batches = new Batches({ ...work, batches: work.state.batches });
     this.#names = namesOf(work.data);
@@ -96,12 +104,26 @@ export class QuestionWriter {
     return this.#batches.running;
   }
 
+  /** The versions that a question about each problem rests on. */
+  get #basis(): ReadonlyMap<string, readonly string[]> {
+    const basis = new Map<string, readonly string[]>();
+    for (const [id, { version }] of this.#named) basis.set(id, [version.id]);
+    // Last, so that a wording comes before a name.
+    for (const [id, list] of this.#wordings) {
+      basis.set(
+        id,
+        list.map((wording) => wording.version.id),
+      );
+    }
+    return basis;
+  }
+
   candidates(): QuestionCandidate[] {
     const { data, state, only } = this.#work;
     const chosen = selectQuestions(
       data,
       state,
-      this.#wordings,
+      this.#basis,
       this.#versions,
       QUESTION_PROMPT_VERSION,
     );
@@ -121,7 +143,7 @@ export class QuestionWriter {
       (row) =>
         row.state === 'ai_checked' &&
         row.prompt_version !== QUESTION_PROMPT_VERSION &&
-        this.#wordings.has(row.problem_id) &&
+        (this.#wordings.has(row.problem_id) || this.#named.has(row.problem_id)) &&
         !busy.has(row.problem_id),
     );
     for (const row of old) {
@@ -140,12 +162,16 @@ export class QuestionWriter {
     return old.length;
   }
 
-  /** The text the model gets about a problem. */
-  async describe(problemId: string): Promise<string> {
+  /** The text the model gets about a problem, or null when its article does not exist. */
+  async describe(problemId: string): Promise<string | null> {
     const problem = this.#work.data.problems.find((row) => row.id === problemId);
     const wordings = this.#wordings.get(problemId);
-    if (!problem || !wordings) throw new Error(`${problemId} has no wording to ask about`);
-    return describeProblem(problem, wordings, this.#names(problemId), this.#work.reader);
+    const named = this.#named.get(problemId);
+    const names = this.#names(problemId);
+    const { reader } = this.#work;
+    if (problem && wordings) return describeProblem(problem, wordings, names, reader);
+    if (problem && named) return describeNamed(problem, named, names, reader);
+    throw new Error(`${problemId} has no wording to ask about`);
   }
 
   #markOutOfDate(): void {
@@ -261,13 +287,17 @@ export class QuestionWriter {
 
   async #requestFor(item: QuestionItem): Promise<ModelRequest | null> {
     if (this.#unavailable.has(item.problem_id)) return null;
-    let description: string;
+    let description: string | null;
     try {
       description = await this.describe(item.problem_id);
     } catch (error) {
       if (!(error instanceof ReferenceUnavailable)) throw error;
       this.#unavailable.add(item.problem_id);
       this.#log(`${item.problem_id} waits for the next run. ${error.message}.`);
+      return null;
+    }
+    if (description === null) {
+      this.#drop(item, ['there is no article to read']);
       return null;
     }
     const checking = item.stage === 'question-check';
@@ -285,6 +315,7 @@ export class QuestionWriter {
   async #submit(): Promise<void> {
     await this.#submitFor(undefined);
     await this.#submitFor('lists');
+    await this.#submitFor('settled');
   }
 
   /** One batch for the problems that this round pays for, or that the monthly cap covers. */

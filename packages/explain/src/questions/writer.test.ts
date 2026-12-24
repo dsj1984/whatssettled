@@ -198,7 +198,7 @@ describe('QuestionWriter', () => {
       value: 'disproved',
     } as Dataset['positions'][number]);
     const text = await setup({ data }).writer.describe('P1');
-    expect(text.split('only records an answer')).toHaveLength(2);
+    expect(text?.split('only records an answer')).toHaveLength(2);
   });
 
   it('uses the words of a source when there is no formal wording', async () => {
@@ -229,6 +229,51 @@ describe('QuestionWriter', () => {
     const inRound = state.batches.filter((batch) => batch.round === 'lists');
     expect(inRound.length).toBeGreaterThan(0);
     expect(spentInMonth(inRound, NOW)).toBe(0);
+  });
+
+  /** Turns a problem into an entry of a list that gives a name and no wording. */
+  function onlyNamed(data: Dataset, problem: number, source: string, url: string): void {
+    for (const row of data.statement_versions) {
+      if (!row.statement_id.startsWith(`S${problem}`)) continue;
+      Object.assign(row, { kind: 'natural', language: 'en', body: null, context_json: { url } });
+    }
+    data.positions.push(listedBy(source, data, problem));
+  }
+
+  it('reads the article about a settled problem that a list only names', async () => {
+    const data = sampleData(3);
+    // Another field, which the monthly money does not cover.
+    data.problem_fields.splice(0, 1, { problem_id: 'P1', field_id: 'physics' });
+    onlyNamed(data, 1, 'discarded-theories', 'https://en.wikipedia.org/wiki/Neptunism');
+    onlyNamed(data, 2, 'kourovka', 'https://en.wikipedia.org/wiki/Kourovka_Notebook');
+    const read: string[] = [];
+    const readArticle = async (url: string) => {
+      read.push(url);
+      return 'Rocks formed from water.';
+    };
+    const { state, model, writer } = setup({
+      data,
+      more: { reader: fakeReader({ readArticle }) },
+    });
+    await finish(writer);
+    expect(data.questions.map((row) => row.problem_id).sort()).toEqual(['P1', 'P3']);
+    expect(new Set(read)).toEqual(new Set(['https://en.wikipedia.org/wiki/Neptunism']));
+    const request = model.batches.flat().find((each) => each.id === 'P1-question-1');
+    expect(request?.user).toContain('<article>\nRocks formed from water.');
+    expect(state.batches.filter((batch) => batch.round === 'settled')).toHaveLength(2);
+  });
+
+  it('asks nothing when the list has no article, or the article is gone', async () => {
+    const data = sampleData(2);
+    const list = 'https://en.wikipedia.org/wiki/Superseded_theories_in_science';
+    onlyNamed(data, 1, 'discarded-theories', list);
+    for (const row of data.positions) row.source_url = `${list}#Discarded`;
+    onlyNamed(data, 2, 'solved-physics', 'https://en.wikipedia.org/wiki/Gone');
+    const reader = fakeReader({ readArticle: async () => null });
+    const { state, model, writer } = setup({ data, more: { reader } });
+    await finish(writer);
+    expect(model.batches).toEqual([]);
+    expect(state.dropped.map((each) => each.problem_id)).toEqual(['P2']);
   });
 
   it('stops when the round is spent, and goes on with other problems', async () => {
@@ -295,6 +340,7 @@ describe('QuestionWriter', () => {
 
   it('waits when a file cannot be read', async () => {
     const reader = {
+      ...fakeReader(),
       readSourceFile: async () => {
         throw new ReferenceUnavailable('down');
       },

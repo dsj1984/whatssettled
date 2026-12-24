@@ -55,7 +55,9 @@ English one that we may show, if its field is in `FIELDS` in
 `packages/explain/src/questions/select.ts`. That is mathematics only,
 without the problems that lists of open questions brought (rule A9). Those of
 `qiqcop`, `open-quantum` and `topp` have $12 of their own, once, in `ROUNDS_USD` in
-`packages/explain/src/money.ts`. When it is spent, the rest get none. A question
+`packages/explain/src/money.ts`. When it is spent, the rest get none. Settled problems that
+`NAME_LISTS` in `questions/named.ts` brought have $50, once, as `settled`. We hold only
+their names, so the model reads their Wikipedia article. A question
 costs about $0.03, so count a field's problems, and have the cost approved,
 before you add it.
 

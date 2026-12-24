@@ -24,7 +24,7 @@ export const batchSchema = z.strictObject({
     .strictObject({ usd, input_tokens: z.int(), output_tokens: z.int(), at: z.iso.datetime() })
     .nullable(),
   /** Left out for a batch that the monthly cap covers. */
-  round: z.enum(['lists', 'texts']).optional(),
+  round: z.enum(['lists', 'texts', 'settled']).optional(),
 });
 
 export type BatchRecord = z.infer<typeof batchSchema>;

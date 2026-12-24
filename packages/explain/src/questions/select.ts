@@ -1,8 +1,8 @@
 import { type Dataset, medicalProblems, parseId } from '@whatssettled/core';
 import type { Round } from '../money.ts';
 import type { CurrentVersions } from '../versions.ts';
+import { NAME_LISTS } from './named.ts';
 import type { QuestionState } from './state.ts';
-import type { Wording } from './wording.ts';
 
 /**
  * The fields whose problems get a question. Each one costs about $0.03, and a new field
@@ -22,7 +22,12 @@ function inPaidFields(data: Pick<Dataset, 'problem_fields'>): ReadonlySet<string
 }
 
 /** The lists whose problems have a round of their own to pay for their questions. */
-const LISTS: ReadonlySet<string> = new Set(['qiqcop', 'open-quantum', 'topp']);
+const LISTS: ReadonlyMap<string, Round> = new Map([
+  ['qiqcop', 'lists'],
+  ['open-quantum', 'lists'],
+  ['topp', 'lists'],
+  ...NAME_LISTS.map((id) => [id, 'settled'] as const),
+]);
 
 /**
  * Problems that are here because a list asked for a page (rule A9). The value is the round
@@ -36,8 +41,8 @@ export function listedProblems(
   for (const { match_rule, source_id, statement_id } of data.positions) {
     const problem = problemOf.get(statement_id);
     if (match_rule !== 'A9' || !problem) continue;
-    const paid = LISTS.has(source_id) && listed.get(problem) !== null;
-    listed.set(problem, paid ? 'lists' : null);
+    const paid = listed.get(problem) === null ? null : LISTS.get(source_id);
+    listed.set(problem, paid ?? null);
   }
   return listed;
 }
@@ -45,10 +50,6 @@ export function listedProblems(
 export interface QuestionCandidate {
   readonly problem_id: string;
   readonly based_on: readonly string[];
-}
-
-export function versionIds(wordings: readonly Wording[]): string[] {
-  return wordings.map((wording) => wording.version.id);
 }
 
 /**
@@ -59,7 +60,7 @@ export function versionIds(wordings: readonly Wording[]): string[] {
 export function selectQuestions(
   data: Dataset,
   state: Pick<QuestionState, 'items' | 'dropped'>,
-  wordings: ReadonlyMap<string, readonly Wording[]>,
+  basis: ReadonlyMap<string, readonly string[]>,
   versions: CurrentVersions,
   promptVersion: string,
 ): QuestionCandidate[] {
@@ -92,8 +93,10 @@ export function selectQuestions(
     .filter(({ id, lifecycle }) => {
       if (lifecycle !== 'active' || explained.has(id) || busy.has(id)) return false;
       // Nobody with medical training reads them yet, and without that none may show.
-      if (medical.has(id) || !paid.has(id) || listed.get(id) === null) return false;
-      if (!wordings.has(id) || givenUp.get(id)?.every((each) => versions.isCurrent(each))) {
+      if (medical.has(id) || listed.get(id) === null) return false;
+      // The round for settled problems was approved for its lists, whatever their field.
+      if (!paid.has(id) && listed.get(id) !== 'settled') return false;
+      if (!basis.has(id) || givenUp.get(id)?.every((each) => versions.isCurrent(each))) {
         return false;
       }
       const row = written.get(id);
@@ -102,5 +105,5 @@ export function selectQuestions(
     })
     .map(({ id }) => ({ id, rank: rank(id), number: parseId('problem', id) ?? 0 }))
     .sort((a, b) => a.rank - b.rank || a.number - b.number)
-    .map(({ id }) => ({ problem_id: id, based_on: versionIds(wordings.get(id) ?? []) }));
+    .map(({ id }) => ({ problem_id: id, based_on: basis.get(id) ?? [] }));
 }

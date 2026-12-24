@@ -36,6 +36,12 @@ export class CurrentVersions {
     return this.#first(statementId, (version) => version.kind === 'formal');
   }
 
+  /** An entry of a list that gives a name and no text. */
+  nameOnly(statementId: string): StatementVersion | null {
+    const all = this.#byStatement.get(statementId) ?? [];
+    return all.every((version) => version.body === null) ? (all[0] ?? null) : null;
+  }
+
   /** For fields without formal wordings: what a source says in English, if we may show it. */
   inWords(statementId: string): StatementVersion | null {
     return this.#first(

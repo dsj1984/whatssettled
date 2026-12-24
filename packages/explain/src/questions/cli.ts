@@ -2,11 +2,10 @@ import { type Dataset, parseId } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { createAnthropicModel } from '../model.ts';
 import { type Charge, leftInRound, MONTHLY_CAP_USD, spentInMonth } from '../money.ts';
-import type { ReferenceReader } from '../references.ts';
 import { QUESTION_PROMPT, writeRequest } from './prompts.ts';
 import { type QuestionState, questionState } from './state.ts';
 import { parseWriters, spread, Trial } from './trial.ts';
-import { QuestionWriter } from './writer.ts';
+import { type QuestionReader, QuestionWriter } from './writer.ts';
 
 export const QUESTIONS_USAGE = `  pnpm explain questions run [--limit n] [--wait minutes]   at most n problems in this run
   pnpm explain questions plan                      how many are to be written, and the next ones
@@ -23,7 +22,7 @@ const SHOWN = 20;
 interface Context {
   readonly store: RecordStore;
   readonly root: string;
-  readonly reader: ReferenceReader;
+  readonly reader: QuestionReader;
   readonly limit: number | null;
   readonly writers: string | undefined;
   /** What explanations spent under the same cap. */
@@ -33,15 +32,17 @@ interface Context {
 }
 
 /** Parts of one file belong to several problems, and each problem is asked about twice or more. */
-function readOnce(reader: ReferenceReader): Pick<ReferenceReader, 'readSourceFile'> {
-  const files = new Map<string, Promise<string | null>>();
+function readOnce(reader: QuestionReader): QuestionReader {
+  const texts = new Map<string, Promise<string | null>>();
+  const once = (key: string, read: () => Promise<string | null>) => {
+    const text = texts.get(key) ?? read();
+    texts.set(key, text);
+    return text;
+  };
   return {
-    readSourceFile(url, commit) {
-      const key = `${url} ${commit}`;
-      const file = files.get(key) ?? reader.readSourceFile(url, commit);
-      files.set(key, file);
-      return file;
-    },
+    readSourceFile: (url, commit) =>
+      once(`${url} ${commit}`, () => reader.readSourceFile(url, commit)),
+    readArticle: (url) => once(url, () => reader.readArticle(url)),
   };
 }
 
@@ -52,6 +53,7 @@ function describeStatus(data: Dataset, state: QuestionState, others: readonly Ch
   return [
     `This month, explanations included: $${spent.toFixed(3)} of $${MONTHLY_CAP_USD}`,
     `Left of the money for problems that lists brought: $${leftInRound(state.batches, 'lists').toFixed(3)}`,
+    `Left of the money for settled problems: $${leftInRound(state.batches, 'settled').toFixed(3)}`,
     `Questions written: ${data.questions.length}, for $${mine.toFixed(3)} since the start`,
     `In progress: ${state.items.length}`,
     `Given up on: ${state.dropped.length}`,
@@ -109,9 +111,9 @@ export async function questionsCommand(
     return;
   }
   if (command === 'pack' && subject) {
-    console.log(
-      `${QUESTION_PROMPT}\n-----\n${writeRequest(await free.describe(subject), null, [])}`,
-    );
+    const description = await free.describe(subject);
+    if (description === null) throw new Error(`${subject} has no article to read`);
+    console.log(`${QUESTION_PROMPT}\n-----\n${writeRequest(description, null, [])}`);
     return;
   }
   if (command === 'trial' && context.writers && limit) {

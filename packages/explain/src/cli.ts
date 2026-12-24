@@ -4,6 +4,7 @@ import { parseArgs } from 'node:util';
 import { createHttpClient } from '@whatssettled/adapter-kit';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { Explainer } from './advance.ts';
+import { createArticleReader } from './article.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { createAnthropicModel } from './model.ts';
@@ -36,6 +37,7 @@ const POLL_MS = 60_000;
 const REFERENCE_INTERVAL_MS = 2_000;
 /** Questions read only files on GitHub, thousands of them. */
 const FILE_INTERVAL_MS = 300;
+const ARTICLE_INTERVAL_MS = 1_000;
 
 const repoRoot = path.resolve(import.meta.dirname, '../../..');
 
@@ -88,7 +90,10 @@ async function main(): Promise<void> {
     await questionsCommand(subject, third, {
       store,
       root: values.data,
-      reader: createReferenceReader(createHttpClient({ minIntervalMs: FILE_INTERVAL_MS })),
+      reader: {
+        ...createReferenceReader(createHttpClient({ minIntervalMs: FILE_INTERVAL_MS })),
+        ...createArticleReader(createHttpClient({ minIntervalMs: ARTICLE_INTERVAL_MS })),
+      },
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
       writers: values.writers,
       otherCharges: () => batches,

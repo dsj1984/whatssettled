@@ -1,4 +1,5 @@
 import { type Dataset, emptyDataset } from '@whatssettled/core';
+import type { ArticleReader } from './article.ts';
 import type { Reference, ReferenceReader } from './references.ts';
 import type { Draft } from './schema.ts';
 
@@ -181,10 +182,13 @@ export const ARTICLE: Reference = {
   text: 'An article about elliptic curves.',
 };
 
-export function fakeReader(changes: Partial<ReferenceReader> = {}): ReferenceReader {
+export function fakeReader(
+  changes: Partial<ReferenceReader & ArticleReader> = {},
+): ReferenceReader & ArticleReader {
   return {
     read: async () => ARTICLE,
     readSourceFile: async () => 'def Claim1 := True',
+    readArticle: async () => 'An article about elliptic curves.',
     ...changes,
   };
 }
