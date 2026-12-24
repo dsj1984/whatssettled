@@ -31,6 +31,7 @@ export const PAGES = {
   settled: '/settled',
   rings: '/browse/field/physics',
   waits: '/waits',
+  changes: '/changes',
   search: '/search?q=conjecture',
   howItWorks: '/how-it-works',
   corrections: '/how-it-works/corrections',

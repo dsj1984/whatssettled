@@ -74,14 +74,6 @@ function statesHtml(row: Row): string {
 const titleHtml = (row: Row) =>
   `<h3><a href="${escapeHtml(row.path)}">${escapeHtml(row.title)}</a></h3>`;
 
-/** One problem as a card, for the few that stand on their own. */
-export function cardHtml(row: Row): string {
-  const line = row.question ?? (row.by ? `Reported by ${row.by}` : '');
-  return `<li class="card"><p class="meta">${areaDot(row.area)}${escapeHtml(row.fields[0] ?? '')}</p>${titleHtml(row)}${
-    line ? `<p>${escapeHtml(line)}</p>` : ''
-  }${statesHtml(row)}</li>`;
-}
-
 export function rowHtml(row: Row): string {
   const also = row.alsoCalled.length > 0 ? [`Also called ${row.alsoCalled.join(', ')}`] : [];
   const meta = [row.by ?? '', row.fields.join(', '), row.id, ...also]

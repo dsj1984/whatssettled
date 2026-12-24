@@ -1,0 +1,71 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { settledShares } from '../lib/settled-share.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import type { AreaMenu } from '../lib/site-info.ts';
+import Ring from './Ring.astro';
+import RingKey from './RingKey.astro';
+
+interface Props {
+  areas: readonly AreaMenu[];
+}
+const MOST_FIELDS = 3;
+
+const shares = settledShares(siteIndex());
+const cards = Astro.props.areas.map((area) => ({
+  ...area,
+  share: shares.find((share) => share.area === area.slug),
+  parts: [area.fields.slice(0, MOST_FIELDS), area.fields.slice(MOST_FIELDS)] as const,
+}));
+---
+<section>
+  <h2 class="vh">Fields, and how much is settled</h2>
+  <ul class="areas">
+    {
+      cards.map(({ slug, name, share, parts: [first, rest] }) => (
+        <li data-area={slug}>
+          <h3>{name}</h3>
+          {share && (
+            <>
+              <Ring share={share} id={slug} />
+              <p>
+                {share.of}
+                <span>{share.split}</span>
+                {share.news && <span>{share.news}</span>}
+              </p>
+            </>
+          )}
+          <div class="fields">
+            <ul>
+              {first.map((field) => (
+                <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
+              ))}
+            </ul>
+            {rest.length > 0 && (
+              <details>
+                <summary>{rest.length} more</summary>
+                <ul>
+                  {rest.map((field) => (
+                    <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
+                  ))}
+                </ul>
+              </details>
+            )}
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+  {
+    shares.length > 0 && (
+      <div class="areas-note">
+        <RingKey />
+        <p>
+          Settled does not mean true. Each number is about one well-kept list, and not about the whole area.
+          <a href="/settled">All fields</a>, <a href="/how-it-works#how-much-is-settled">how we count</a>.
+          {shares.some(({ medical }) => medical) && ` ${NOT_MEDICAL_ADVICE}`}
+        </p>
+      </div>
+    )
+  }
+</section>

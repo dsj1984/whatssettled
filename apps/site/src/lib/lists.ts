@@ -13,7 +13,6 @@ import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './st
 import { FAMILY_NOTES, kindOf, statusOfRule } from './status-kinds.ts';
 import { formatDate, inlineToText, withPart } from './text.ts';
 
-const RECENT_CHANGES = 5;
 /** Other names that a row shows. Search knows them all. */
 const MOST_NAMES = 2;
 const QUIET_AFTER_DAYS = 14;
@@ -242,13 +241,16 @@ export interface ChangeItem {
   url: string;
 }
 
-export function recentChanges(index: SiteIndex): {
+export function recentChanges(
+  index: SiteIndex,
+  most: number,
+): {
   items: ChangeItem[];
   quietSince: string | null;
 } {
   const items = index.data.changes
     .toSorted((a, b) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id))
-    .slice(0, RECENT_CHANGES)
+    .slice(0, most)
     .map((change) => {
       const statement = must(index.statements, change.statement_id);
       const problem = must(index.problems, statement.problem_id);

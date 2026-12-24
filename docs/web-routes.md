@@ -11,7 +11,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 
 | Address | Shows |
 | --- | --- |
-| `/` | Search, well-known problems, fields, how much is settled, long waits, disagreements, recent changes |
+| `/` | Search, the four areas with their fields and how much is settled, and links to three other pages |
 | `/search?q=` | Search results, with the filters below. Needs JavaScript; links to `/browse` without it |
 | `/p/{id}-{slug}` | One problem, all levels of detail |
 | `/browse` | Every problem, with filters |
@@ -24,6 +24,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/disagreements/source/{source}` | The same, for one source |
 | `/settled` | How much is settled: a ring for each field and part of one that a list can speak for |
 | `/waits` | How long answers took, and what became of early drug approvals |
+| `/changes` | The latest changes of status, newest first |
 | `/how-it-works` | Methods, marks and headline rules |
 | `/how-it-works/corrections` | Every correction, newest first |
 | `/sources` | What we read, whether each source is up to date, when it was last checked, and under which license |
