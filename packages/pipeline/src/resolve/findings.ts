@@ -35,8 +35,6 @@ export interface FindingsReport {
 /** OpenAlex files the study of the mind through the brain under neuroscience. */
 const COGNITIVE_NEUROSCIENCE = '2805';
 const PSYCHOLOGY = '32';
-/** Pages about health need rules of their own first: immunology to veterinary medicine. */
-const HEALTH: readonly string[] = ['24', '27', '29', '30', '34', '35', '36'];
 /** Fields where a second subject that is medical makes the paper medical too. */
 const NEAR_HEALTH: readonly string[] = ['11', '15', '16', '23', '25'];
 
@@ -54,9 +52,7 @@ export function placeOf(
   tiers: readonly Tier[],
   isOpen: IsOpen = isOpenField,
 ): Place | { readonly heldBack: string } {
-  const [first] = subjects;
-  if (!first) return { heldBack: 'no subject known' };
-  if (HEALTH.includes(first.field) && !isOpen(first.field)) return { heldBack: 'health' };
+  if (subjects.length === 0) return { heldBack: 'no subject known' };
   const isMedical = subjects.some(
     ({ field, subfield }) =>
       isMedicalSubject(`fields/${field}`) || isMedicalSubject(`subfields/${subfield}`),

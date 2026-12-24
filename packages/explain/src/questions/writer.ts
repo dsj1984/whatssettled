@@ -2,7 +2,7 @@ import type { Dataset, Question } from '@whatssettled/core';
 import { Batches, MISSING } from '../batches.ts';
 import { lintQuestion } from '../lint.ts';
 import type { BatchModel, ModelReply, ModelRequest, ModelSettings } from '../model.ts';
-import { type Charge, questionCapUsd, worstCost } from '../money.ts';
+import { type Charge, questionCapUsd, type Round, worstCost } from '../money.ts';
 import { type ReferenceReader, ReferenceUnavailable } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
 import {
@@ -13,7 +13,7 @@ import {
   writeRequest,
 } from './prompts.ts';
 import { questionCheckSchema, questionDraftSchema } from './schema.ts';
-import { type QuestionCandidate, selectQuestions } from './select.ts';
+import { listedProblems, type QuestionCandidate, selectQuestions } from './select.ts';
 import type { QuestionItem, QuestionState } from './state.ts';
 import { describeProblem, type Wording, wordingsByProblem } from './wording.ts';
 
@@ -58,6 +58,7 @@ export class QuestionWriter {
   readonly #versions: CurrentVersions;
   readonly #wordings: ReadonlyMap<string, readonly Wording[]>;
   readonly #batches: Batches;
+  readonly #listed: ReadonlyMap<string, Round | null>;
   readonly #names: (problemId: string) => { aliases: string[]; fields: string[] };
   /** Problems whose source did not answer. Left for the next run. */
   readonly #unavailable = new Set<string>();
@@ -66,6 +67,7 @@ export class QuestionWriter {
     this.#work = work;
     this.#versions = new CurrentVersions(work.data);
     this.#wordings = wordingsByProblem(work.data, this.#versions);
+    this.#listed = listedProblems(work.data);
     this.#batches = new Batches({
       ...work,
       batches: work.state.batches,
@@ -285,9 +287,16 @@ export class QuestionWriter {
   }
 
   async #submit(): Promise<void> {
+    await this.#submitFor(undefined);
+    await this.#submitFor('lists');
+  }
+
+  /** One batch for the problems that this round pays for, or that the monthly cap covers. */
+  async #submitFor(round: Round | undefined): Promise<void> {
     // Finish what is started before starting more.
     const waiting = this.#work.state.items
       .filter((item) => item.batch_id === null)
+      .filter((item) => (this.#listed.get(item.problem_id) ?? undefined) === round)
       .sort((a, b) => progressOf(b) - progressOf(a));
     const requests: ModelRequest[] = [];
     const sent: QuestionItem[] = [];
@@ -297,14 +306,19 @@ export class QuestionWriter {
       if (!request) continue;
       const { model, maxOutputTokens } = request.settings ?? WRITER;
       const cost = worstCost(request.system + request.user, model, maxOutputTokens);
-      if (!this.#batches.hasRoomFor(reserved + cost)) break;
+      if (!this.#batches.hasRoomFor(reserved + cost, round)) break;
       reserved += cost;
       requests.push(request);
       sent.push(item);
     }
-    await this.#batches.send(requests, reserved, (batchId) => {
-      for (const item of sent) item.batch_id = batchId;
-    });
+    await this.#batches.send(
+      requests,
+      reserved,
+      (batchId) => {
+        for (const item of sent) item.batch_id = batchId;
+      },
+      round,
+    );
   }
 }
 

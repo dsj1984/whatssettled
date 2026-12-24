@@ -1,4 +1,5 @@
 import { type Dataset, medicalProblems, parseId } from '@whatssettled/core';
+import type { Round } from '../money.ts';
 import type { CurrentVersions } from '../versions.ts';
 import type { QuestionState } from './state.ts';
 import type { Wording } from './wording.ts';
@@ -20,17 +21,25 @@ function inPaidFields(data: Pick<Dataset, 'problem_fields'>): ReadonlySet<string
   return new Set([...inside].filter((id) => !outside.has(id)));
 }
 
+/** The lists whose problems have a round of their own to pay for their questions. */
+const LISTS: ReadonlySet<string> = new Set(['qiqcop', 'open-quantum', 'topp']);
+
 /**
- * Problems that are here because a list asked for a page (rule A9), such as those in
- * quantum information. They wait for an approval of their own, like a new field.
+ * Problems that are here because a list asked for a page (rule A9). The value is the round
+ * that pays for their questions, or null while nobody has approved the cost.
  */
-function onOwnPages(data: Pick<Dataset, 'positions' | 'statements'>): ReadonlySet<string> {
+export function listedProblems(
+  data: Pick<Dataset, 'positions' | 'statements'>,
+): ReadonlyMap<string, Round | null> {
   const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
-  return new Set(
-    data.positions
-      .filter((row) => row.match_rule === 'A9')
-      .flatMap((row) => problemOf.get(row.statement_id) ?? []),
-  );
+  const listed = new Map<string, Round | null>();
+  for (const { match_rule, source_id, statement_id } of data.positions) {
+    const problem = problemOf.get(statement_id);
+    if (match_rule !== 'A9' || !problem) continue;
+    const paid = LISTS.has(source_id) && listed.get(problem) !== null;
+    listed.set(problem, paid ? 'lists' : null);
+  }
+  return listed;
 }
 
 export interface QuestionCandidate {
@@ -76,14 +85,14 @@ export function selectQuestions(
   );
   const medical = medicalProblems(data);
   const paid = inPaidFields(data);
-  const unpaid = onOwnPages(data);
+  const listed = listedProblems(data);
   const rank = (id: string) => (written.has(id) ? 0 : disputed.has(id) ? 1 : 2);
 
   return data.problems
     .filter(({ id, lifecycle }) => {
       if (lifecycle !== 'active' || explained.has(id) || busy.has(id)) return false;
       // Nobody with medical training reads them yet, and without that none may show.
-      if (medical.has(id) || !paid.has(id) || unpaid.has(id)) return false;
+      if (medical.has(id) || !paid.has(id) || listed.get(id) === null) return false;
       if (!wordings.has(id) || givenUp.get(id)?.every((each) => versions.isCurrent(each))) {
         return false;
       }

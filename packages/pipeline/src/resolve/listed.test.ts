@@ -213,7 +213,7 @@ describe('pages that sources ask for', () => {
   });
 
   it('wait for their field to open', async () => {
-    one = [{ id: 'a', key: 'x:a', value: 'reported', subfields: ['2713'], tier: 'empirical' }];
+    one = [{ id: 'a', key: 'x:a', value: 'reported', subfields: ['2102'], tier: 'empirical' }];
     const { active, listed } = await run();
     expect(active).toEqual([]);
     expect(listed.heldBack).toEqual({ 'a field that is not open': 1 });

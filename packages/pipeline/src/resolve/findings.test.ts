@@ -119,10 +119,9 @@ describe('findings, from the sources to the headline', () => {
     expect(second.data.assertions).toEqual(first.data.assertions);
   });
 
-  it('holds back papers about health, and says how many', async () => {
-    const { resolved, data } = await run();
-    expect(resolved.findings.heldBack.health).toBeGreaterThan(0);
-    expect(data.fields.some((row) => /medicine|health/i.test(row.id))).toBe(false);
+  it('gives papers about health a page too', async () => {
+    const { data } = await run();
+    expect(data.fields.some((row) => row.id === 'medicine')).toBe(true);
     expect(data.fields.every((row) => row.tier === 'empirical')).toBe(true);
   });
 
@@ -140,18 +139,21 @@ describe('findings, from the sources to the headline', () => {
 
   it('does not count a repeat study that was retracted itself, and says so beside it', async () => {
     await run();
-    const repeats = ({ data }: Run) => {
+    const repeatOf = ({ data }: Run) => {
       const finding = findingOf({ data } as Run);
       const link = data.claim_statements.find((row) =>
         row.statement_version_id.startsWith(`${finding.statement?.id}.`),
       );
-      return data.evidence.filter((row) => row.claim_id === link?.claim_id);
+      // The paper itself is evidence for the claim too.
+      return data.evidence.find(
+        (row) => row.claim_id === link?.claim_id && row.details_json.repeat !== undefined,
+      );
     };
     const report = '10.1027/1864-9335/a000191';
     answers['api.crossref.org'] = notice('retraction', '2026-02-03', report);
     const after = await run();
     expect(findingOf(after).status?.headline_rule).toBe('E9');
-    expect(repeats(after)[0]?.details_json.notice).toEqual({
+    expect(repeatOf(after)?.details_json.notice).toEqual({
       value: 'retracted',
       on: '2026-02-03',
       url: 'https://doi.org/10.1/notice',
@@ -162,7 +164,7 @@ describe('findings, from the sources to the headline', () => {
     await run();
     const again = await run();
     expect(findingOf(again).status?.headline_rule).toBe('E4');
-    expect(repeats(again)[0]?.details_json).not.toHaveProperty('notice');
+    expect(repeatOf(again)?.details_json).not.toHaveProperty('notice');
   });
 
   it('drops a pair that FORRT corrects', async () => {
@@ -271,8 +273,11 @@ describe('the field of a paper', () => {
     ]);
   });
 
-  it('is held back for health, even beside psychology', () => {
-    expect(fieldIds(subject('27'), subject('32'))).toBe('health');
+  it('is medicine when that comes first, even beside psychology', () => {
+    expect(fieldIds(subject('27', '2738'), subject('32', '3207'))[0]).toBe('medicine');
+  });
+
+  it('is held back in a field that is not open', () => {
     expect(fieldIds(subject('22'))).toBe('another field');
     // Statistics is open, for theorems.
     expect(fieldIds(subject('26', '2613'))).toBe('another field');

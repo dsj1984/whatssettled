@@ -23,6 +23,8 @@ export const batchSchema = z.strictObject({
   settled: z
     .strictObject({ usd, input_tokens: z.int(), output_tokens: z.int(), at: z.iso.datetime() })
     .nullable(),
+  /** Left out for a batch that the monthly cap covers. */
+  round: z.literal('lists').optional(),
 });
 
 export type BatchRecord = z.infer<typeof batchSchema>;
