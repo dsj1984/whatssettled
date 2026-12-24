@@ -5,7 +5,7 @@ import {
   fieldShares,
   LEAST_ENTRIES,
   percentSettled,
-  WHAT_A_RING_IS,
+  whatARingIs,
   whyNoShare,
 } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
@@ -32,7 +32,7 @@ const isMedical = shares.some(({ medical }) => medical);
         <p>{percentSettled(only)}% {only.of} are settled.</p>
         <RingParts share={only} />
         <p class="dim">
-          <a href="/how-it-works#how-much-is-settled">How we count</a>
+          Recently means {only.period}. <a href="/how-it-works#how-much-is-settled">How we count</a>
         </p>
         {isMedical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
       </div>
@@ -40,13 +40,13 @@ const isMedical = shares.some(({ medical }) => medical);
   )
 }
 {
-  shares.length > 1 && (
+  shares.length > 1 && only && (
     <section class="settled">
       <div class="head">
         <h2>How much is settled here?</h2>
         <a href="/how-it-works#how-much-is-settled">How we count</a>
       </div>
-      <p class="dim">{WHAT_A_RING_IS}</p>
+      <p class="dim">{whatARingIs(only.period)}</p>
       <RingRow shares={shares} />
       <p class="fine dim">
         A part with fewer than {LEAST_ENTRIES} entries on a list gets no ring, because its percentage would mislead.

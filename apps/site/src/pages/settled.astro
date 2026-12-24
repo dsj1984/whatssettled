@@ -4,11 +4,11 @@ import NoRing from '../components/NoRing.astro';
 import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
-import { allShares, LEAST_ENTRIES, WHAT_A_RING_IS } from '../lib/settled-share.ts';
+import { allShares, LEAST_ENTRIES, whatARingIs } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 const index = siteIndex();
-const { areas, without, tooFew } = allShares(index);
+const { period, areas, without, tooFew } = allShares(index);
 ---
 <Page
   title="How much is settled? | What’s Settled"
@@ -19,7 +19,7 @@ const { areas, without, tooFew } = allShares(index);
     <p class="ask">The share with a clear answer, wherever a list can tell us.</p>
   </div>
   <section class="prose">
-    {areas.length > 0 ? <p>{WHAT_A_RING_IS}</p> : <p>No list that can say this has been read yet.</p>}
+    {areas.length > 0 ? <p>{whatARingIs(period)}</p> : <p>No list that can say this has been read yet.</p>}
     <p class="dim">
       A list does not stand for a whole field. A list counts only when it keeps its
       open entries beside its settled ones, and has at least {LEAST_ENTRIES} of them in that field.

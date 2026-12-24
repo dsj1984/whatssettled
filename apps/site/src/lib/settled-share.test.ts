@@ -22,7 +22,7 @@ it('counts planets that have no page', () => {
   expect(at('physical')).toMatchObject({ settled: 54, fresh: 2, total: 55 });
   expect(at('physical').parts).toEqual([
     { part: 'done', text: '52 settled earlier' },
-    { part: 'fresh', text: '2 new in 2026' },
+    { part: 'fresh', text: '2 recently settled' },
     { part: 'rest', text: '1 not settled' },
   ]);
 });
@@ -52,15 +52,11 @@ it('counts a study as settled only when repeats by others agree', () => {
   expect(at('society').total).toBeGreaterThan(5);
 });
 
-it('keeps last year as new until the new one is 90 days old', () => {
+it('keeps last year as recent until the new one is 90 days old', () => {
   const january = indexDataset(buildStates(), { asOf: '2027-01-02T00:00:00Z', sample: true });
-  expect(at('physical', january).parts[1]?.text).toBe('2 new since January 2026');
+  expect(at('physical', january)).toMatchObject({ fresh: 2, period: 'since January 2026' });
   const later = indexDataset(buildStates(), { asOf: '2027-05-02T00:00:00Z', sample: true });
-  expect(at('physical', later).parts.map(({ text }) => text)).toEqual([
-    '54 settled earlier',
-    '0 new in 2027',
-    '1 not settled',
-  ]);
+  expect(at('physical', later)).toMatchObject({ fresh: 0, period: 'in 2027' });
 });
 
 it('never rounds up to everything or down to nothing', () => {
@@ -102,28 +98,27 @@ it('leaves out computed results, whose list keeps almost only those that passed'
   expect(fieldShares(states, 'computer-science', 1)).toEqual([]);
 });
 
-it('uses the same three lines for every list', () => {
-  for (const { parts } of settledShares(states)) {
+it('uses the same three lines and one period for every list', () => {
+  const shares = settledShares(states);
+  for (const { parts } of shares) {
     expect(parts.map(({ text }) => text.replace(/^[\d,]+ /, ''))).toEqual([
       'settled earlier',
-      expect.stringMatching(/^new (in|since) /),
+      'recently settled',
       'not settled',
     ]);
   }
+  expect(new Set(shares.map(({ period }) => period)).size).toBe(1);
 });
 
-it('counts what we saw change on a list without dates, from the day we first read it', () => {
+it('takes 90 days when enough was settled in them, and the year otherwise', () => {
   const data = buildStates();
-  const solved = data.positions.find((p) => p.source_id === 'erdos-db' && p.value === 'proved');
-  if (!solved) expect.fail('no solved problem');
-  data.runs = data.runs.filter((run) => run.source_id !== 'erdos-db');
-  const on = (asOf: string) => {
-    const share = at('math', indexDataset(data, { asOf, sample: true }));
-    return share.parts.find(({ part }) => part === 'fresh')?.text;
+  const solved = data.positions.filter((p) => p.source_id === 'erdos-db' && p.value !== 'open');
+  const on = (date: string) => {
+    for (const position of solved) position.asserted_at = date;
+    const index = indexDataset(data, { asOf: '2026-12-24T00:00:00Z', sample: true });
+    return fieldShares(index, 'mathematics', 5)[0];
   };
-  // A first import is not news.
-  expect(on('2026-12-24T12:00:00Z')).toBe('0 new since Dec 24');
-  data.positions.push({ ...solved, id: 'earlier', value: 'open' });
-  solved.observed_at = '2099-01-01T00:00:00Z';
-  expect(on('2026-12-24T12:00:00Z')).toBe('1 new since Dec 24');
+  expect(on('2026-12-01')).toMatchObject({ fresh: 3, period: 'in the last 90 days' });
+  expect(on('2026-03-01')).toMatchObject({ fresh: 3, period: 'in 2026' });
+  expect(on('2025-12-31')).toMatchObject({ fresh: 0, period: 'in 2026' });
 });
