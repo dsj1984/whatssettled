@@ -1,0 +1,61 @@
+import { readFile } from 'node:fs/promises';
+import { type Dataset, normalizeAlias } from '@whatssettled/core';
+import { parse } from 'yaml';
+import { z } from 'zod';
+import { isReadable } from './references.ts';
+
+const fileSchema = z.array(
+  z.strictObject({
+    problem: z.string().min(1),
+    read: z
+      .array(z.url().refine(isReadable, { error: 'Only Wikipedia articles and arXiv papers' }))
+      .min(1),
+  }),
+);
+export type ExtraReadingFile = z.infer<typeof fileSchema>;
+
+export async function readExtraReading(path: string): Promise<ExtraReadingFile> {
+  return fileSchema.parse(parse(await readFile(path, 'utf8')));
+}
+
+/**
+ * Links chosen by hand. A problem is found by its Lean name, title or alias,
+ * because its number is not known in advance.
+ */
+export class ExtraReading {
+  readonly #byProblem = new Map<string, readonly string[]>();
+  /** Names that fit no problem, or more than one. */
+  readonly unmatched: readonly string[];
+
+  constructor(
+    file: ExtraReadingFile,
+    data: Pick<Dataset, 'problems' | 'aliases' | 'statements' | 'statement_versions'>,
+  ) {
+    const active = new Set(
+      data.problems.filter((row) => row.lifecycle === 'active').map((row) => row.id),
+    );
+    const names = new Map<string, Set<string>>();
+    const add = (norm: string, id: string) => {
+      if (active.has(id)) names.set(norm, (names.get(norm) ?? new Set()).add(id));
+    };
+    for (const problem of data.problems) add(normalizeAlias(problem.title), problem.id);
+    for (const alias of data.aliases) add(alias.norm, alias.problem_id);
+    const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
+    for (const { lean_name, statement_id } of data.statement_versions) {
+      const id = problemOf.get(statement_id);
+      if (lean_name && id) add(normalizeAlias(lean_name), id);
+    }
+
+    const unmatched: string[] = [];
+    for (const { problem, read } of file) {
+      const [id, ...others] = names.get(normalizeAlias(problem)) ?? [];
+      if (id === undefined || others.length > 0) unmatched.push(problem);
+      else this.#byProblem.set(id, read);
+    }
+    this.unmatched = unmatched;
+  }
+
+  linksFor(problemId: string): readonly string[] {
+    return this.#byProblem.get(problemId) ?? [];
+  }
+}

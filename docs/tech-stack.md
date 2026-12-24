@@ -23,6 +23,7 @@ are in [`decisions.md`](decisions.md).
 | Search | Pagefind (not built yet) |
 | Ingestion | TypeScript on scheduled GitHub Actions (being built) |
 | Raw source snapshots | Cloudflare R2 (being built) |
+| Explanations | Claude Opus 5.6 through Anthropic's Batch API, with its TypeScript SDK |
 | Hosting | Cloudflare Workers with static assets |
 | Checks | Biome, markdownlint, TypeScript, Vitest, Playwright, axe |
 
@@ -41,4 +42,5 @@ in December 2026, and nothing here needs it yet.
 | Vendor | Plan | What would force a change |
 | --- | --- | --- |
 | Cloudflare | Being confirmed. Everything here is built to fit the free plan | On the free plan, 20,000 files in a deployment or 100,000 Worker requests a day. The build stops at 18,000 files |
+| Anthropic | Pay per use, capped at $10 a month | More than about 60 explanations a month |
 | GitHub | Free, public repositories | None expected |

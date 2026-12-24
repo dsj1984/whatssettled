@@ -1,0 +1,222 @@
+import {
+  canonicalJson,
+  compareText,
+  type Dataset,
+  normalizeAlias,
+  type Problem,
+  type Statement,
+  type StatementVersion,
+  sha256Hex,
+} from '@whatssettled/core';
+import type { ExtraReading } from './extra-reading.ts';
+import { isReadable, type ReferenceReader, wikipediaTitle } from './references.ts';
+import type { CurrentVersions } from './versions.ts';
+
+/** More parts than this would not fit on a page a person reads. */
+export const MAX_PARTS = 8;
+const MAX_REFERENCES = 5;
+/** The first text is normally about the problem itself. The others add one point each. */
+const FIRST_TEXT_CHARS = 18_000;
+const OTHER_TEXT_CHARS = 7_000;
+const SOURCE_FILE_CHARS = 20_000;
+
+export interface PackEntry {
+  /** What `cites` refers to. */
+  readonly id: string;
+  readonly kind: 'formal' | 'reference';
+  readonly title: string;
+  readonly url: string;
+  readonly revision: string | null;
+  readonly sha256: string;
+}
+
+export interface PackPart {
+  readonly statement: Statement;
+  readonly version: StatementVersion;
+}
+
+/** Everything the model may use. The texts are read once and never stored. */
+export interface Pack {
+  readonly problem: Problem;
+  readonly names: readonly string[];
+  readonly parts: readonly PackPart[];
+  readonly entries: readonly (PackEntry & { readonly text: string })[];
+  readonly sha256: string;
+}
+
+/** The main statements and parts that have a formal wording. Variants are left to the page. */
+export function partsOf(
+  problemId: string,
+  data: Pick<Dataset, 'statements'>,
+  versions: CurrentVersions,
+): PackPart[] {
+  return data.statements
+    .filter(
+      (statement) =>
+        statement.problem_id === problemId &&
+        statement.lifecycle === 'active' &&
+        (statement.role === 'main' || statement.role === 'part'),
+    )
+    .sort((a, b) => a.sort - b.sort || compareText(a.id, b.id))
+    .flatMap((statement) => {
+      const version = versions.of(statement.id);
+      return version ? [{ statement, version }] : [];
+    })
+    .slice(0, MAX_PARTS);
+}
+
+/**
+ * Links the sources give for a problem, as far as we can read them. Articles
+ * come first, and the one named most like the problem leads, because it gets
+ * the most room.
+ */
+export function linksOf(
+  title: string,
+  parts: readonly PackPart[],
+  versions: CurrentVersions,
+): string[] {
+  const links = new Set<string>();
+  for (const { version } of parts) {
+    const record = versions.recordVersions.get(version.source_record_version_id ?? '');
+    const references = record?.fields_json.references;
+    if (!Array.isArray(references)) continue;
+    for (const link of references) {
+      if (typeof link === 'string' && isReadable(link)) links.add(link);
+    }
+  }
+  const wanted = new Set(normalizeAlias(title).split(' '));
+  const likeness = (link: string) => {
+    const article = wikipediaTitle(link);
+    if (article === null) return -1;
+    const words = normalizeAlias(article).split(' ');
+    return words.filter((word) => wanted.has(word)).length / words.length;
+  };
+  return [...links].sort((a, b) => likeness(b) - likeness(a));
+}
+
+export function isArticle(link: string): boolean {
+  return wikipediaTitle(link) !== null;
+}
+
+function shorten(text: string, limit: number): string {
+  if (text.length <= limit) return text;
+  const cut = text.slice(0, limit);
+  return `${cut.slice(0, Math.max(cut.lastIndexOf('\n'), limit / 2))}\n[The rest is left out.]`;
+}
+
+function textOf(part: PackPart): string {
+  const { context_json: context, lean_name, body } = part.version;
+  const variables = Array.isArray(context.variables) ? context.variables.map(String) : [];
+  return [
+    `Statement ${part.statement.id}: ${part.statement.label}`,
+    ...variables.map((line) => `variable ${line}`),
+    `${lean_name ?? ''} ${body ?? ''}`.trim(),
+  ].join('\n');
+}
+
+/** Statements from one page are one entry, so that a paragraph does not cite it three times. */
+async function formalEntries(
+  parts: readonly PackPart[],
+  data: Pick<Dataset, 'sources' | 'source_records'>,
+  versions: CurrentVersions,
+  reader: ReferenceReader,
+): Promise<(PackEntry & { text: string })[]> {
+  const records = new Map(data.source_records.map((row) => [row.id, row]));
+  const sources = new Map(data.sources.map((row) => [row.id, row]));
+  const byUrl = new Map<string, { name: string; commit: string | null; parts: PackPart[] }>();
+  for (const part of parts) {
+    const version = versions.recordVersions.get(part.version.source_record_version_id ?? '');
+    const record = records.get(version?.source_record_id ?? '');
+    if (!record) throw new Error(`${part.version.id} has no source record to cite`);
+    const { commit } = part.version.context_json;
+    const group = byUrl.get(record.url) ?? {
+      name: sources.get(record.source_id)?.name ?? record.source_id,
+      commit: typeof commit === 'string' ? commit : null,
+      parts: [],
+    };
+    group.parts.push(part);
+    byUrl.set(record.url, group);
+  }
+  const entries: (PackEntry & { text: string })[] = [];
+  for (const [url, group] of byUrl) {
+    // The file holds the definitions, without which a line of Lean says little.
+    const file = await reader.readSourceFile(url, group.commit);
+    const text = [
+      group.parts.map(textOf).join('\n\n'),
+      ...(file ? [`The whole file:\n${shorten(file, SOURCE_FILE_CHARS)}`] : []),
+    ].join('\n\n');
+    entries.push({
+      id: numbered('formal', entries.length),
+      kind: 'formal',
+      title: group.name,
+      url,
+      revision: group.commit,
+      sha256: sha256Hex(text),
+      text,
+    });
+  }
+  return entries;
+}
+
+function numbered(name: string, before: number): string {
+  return before === 0 ? name : `${name}-${before + 1}`;
+}
+
+async function referenceEntries(
+  links: readonly string[],
+  reader: ReferenceReader,
+): Promise<(PackEntry & { text: string })[]> {
+  const entries: (PackEntry & { text: string })[] = [];
+  for (const link of links) {
+    if (entries.length === MAX_REFERENCES) break;
+    const reference = await reader.read(link);
+    // Two links can lead to one page, through redirects or different sections.
+    if (!reference || entries.some((entry) => entry.url === reference.url)) continue;
+    const text = shorten(
+      reference.text,
+      entries.length === 0 ? FIRST_TEXT_CHARS : OTHER_TEXT_CHARS,
+    );
+    const before = entries.filter((entry) => entry.id.startsWith(reference.origin)).length;
+    entries.push({
+      id: numbered(reference.origin, before),
+      kind: 'reference',
+      title: reference.title,
+      url: reference.url,
+      revision: reference.revision,
+      sha256: sha256Hex(text),
+      text,
+    });
+  }
+  return entries;
+}
+
+export async function buildPack(
+  problem: Problem,
+  data: Dataset,
+  versions: CurrentVersions,
+  extra: ExtraReading,
+  reader: ReferenceReader,
+): Promise<Pack> {
+  const parts = partsOf(problem.id, data, versions);
+  if (parts.length === 0) throw new Error(`${problem.id} has no formal statement to explain`);
+  const names = data.aliases
+    .filter((alias) => alias.problem_id === problem.id)
+    .filter((alias) => alias.kind === 'name' || alias.kind === 'abbreviation')
+    .map((alias) => alias.alias)
+    .sort(compareText);
+  const links = new Set([
+    ...extra.linksFor(problem.id),
+    ...linksOf(problem.title, parts, versions),
+  ]);
+  const entries = [
+    ...(await formalEntries(parts, data, versions, reader)),
+    ...(await referenceEntries([...links], reader)),
+  ];
+  return {
+    problem,
+    names,
+    parts,
+    entries,
+    sha256: sha256Hex(canonicalJson(entries.map(({ id, url, sha256 }) => [id, url, sha256]))),
+  };
+}

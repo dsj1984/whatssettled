@@ -1,0 +1,39 @@
+# Explanations
+
+Use this when a plain-language text is wrong, when a person has read one, or
+when a problem that should have one does not.
+
+`explain.yml` in the data repository writes them every day. It stops by itself
+when every chosen problem has a text or the month's $10 is spent. The commands
+below run from a checkout of this repository, with the data repository beside
+it. Commit what they change in the data repository, then run its deploy.
+
+## A text is wrong
+
+1. `pnpm explain withdraw P7.en.v1 --data ../whatssettled-data` takes it off the
+   page. The problem gets no new text by itself.
+2. Add a row to `corrections` that says what was wrong.
+3. If the same mistake could happen again, change a prompt or a rule in
+   `packages/explain`, with a test for a rule.
+
+## A person has read a text
+
+`pnpm explain review P7.en.v1 --by <actor> --data ../whatssettled-data`
+
+The actor must be a person in the `actors` table. The label on the page then
+names them. A later version starts again as unreviewed.
+
+## A problem has no text
+
+`pnpm explain status` lists what was given up on and why, what is in progress,
+and what was spent. `pnpm explain plan` lists what comes next. Neither costs
+anything.
+
+- **Given up on:** the second draft failed too. It is tried again when the
+  statement or a prompt changes. If the draft lacked facts, add reading to
+  `curation/references.yaml`. `pnpm explain pack P7` shows what the model gets.
+- **Not in the plan:** it has no formal statement, or it is past the limit
+  `MAX_EXPLAINED` in `packages/explain/src/select.ts`.
+- **"The monthly limit is reached":** it goes on next month. The limit is
+  `MONTHLY_CAP_USD` in `packages/explain/src/money.ts`, and the same limit is set
+  on the workspace in the Anthropic console.

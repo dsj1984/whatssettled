@@ -21,6 +21,7 @@
     "test:watch": "vitest",
     "ingest": "node packages/pipeline/src/cli.ts ingest",
     "replay": "node packages/pipeline/src/cli.ts replay",
+    "explain": "node packages/explain/src/cli.ts",
     "adapter:new": "node packages/pipeline/src/cli.ts new",
     "adapter:check": "vitest run --dir packages/adapters",
     "sync:commands": "node .agents/scripts/sync-claude-commands.js",

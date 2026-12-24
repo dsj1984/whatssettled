@@ -30,6 +30,7 @@ commands.
 | `pnpm --filter @whatssettled/db schema:generate` | Update `schema.sql` after changing `schema.ts` |
 | `pnpm ingest --dry-run` | Read every source and print what would change |
 | `pnpm ingest` | The same, and write the records to `data/` |
+| `pnpm explain plan` | List the explanations that would be written next. Costs nothing |
 | `pnpm replay --snapshots <dir>` | Rebuild records from saved responses with the current parsers |
 | `pnpm adapter:new <id> --kind json-api` | Start a new source |
 

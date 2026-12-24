@@ -1,0 +1,169 @@
+import { explanationBody } from '@whatssettled/core';
+import katex from 'katex';
+import type { PackEntry } from './pack.ts';
+import { readingGrade, sentencesOf, wordsOf } from './reading-level.ts';
+import type { Draft } from './schema.ts';
+
+export const MAX_GRADE = 10;
+/** The prompt asks for 25. A few words over is not worth a second draft. */
+const MAX_SENTENCE_WORDS = 30;
+
+/** The prompt asks for a narrower range. Outside these the page looks wrong. */
+const WORD_LIMITS = {
+  what_is_asked: [60, 180],
+  why_it_matters: [45, 145],
+  real_world: [25, 120],
+} as const;
+
+const BANNED =
+  /\b(?:simply|obviously|just|trivial(?:ly)?|(?:un)?solved|(?:un)?proven|breakthroughs?|revolutionary|finally)\b/giu;
+
+/** Wording that would become false when a proof is accepted. The checker looks for the rest. */
+const STATUS =
+  /\b(?:(?:still|remains?) (?:an? )?(?:open|unknown|unproved|a mystery)|unproved|unresolved|open (?:problem|question)s?|(?:nobody|no one|no-one) (?:has|knows|yet|can)|yet to be|not yet|to this day|proof (?:is|was|has been) (?:claimed|announced|found)|claim(?:s|ed)? (?:a|to have a) proof)\b/giu;
+
+interface Passage {
+  readonly where: string;
+  readonly text: string;
+  readonly cites: readonly string[] | null;
+}
+
+function passagesOf(draft: Draft): Passage[] {
+  const list = (where: string, items: Draft['what_is_asked']) =>
+    items.map((item, index) => ({ where: `${where}[${index}]`, ...item }));
+  return [
+    { where: 'one_line', ...draft.one_line },
+    ...list('what_is_asked', draft.what_is_asked),
+    ...list('why_it_matters', draft.why_it_matters),
+    ...list('real_world', draft.real_world.text),
+    ...draft.parts.map((part) => ({ where: `parts ${part.statement_id}`, ...part.plain })),
+    ...draft.terms.map(({ term, meaning }) => ({
+      where: `terms "${term}"`,
+      text: `${term}: ${meaning}`,
+      cites: null,
+    })),
+  ];
+}
+
+/** Mathematics reads as one short word, and the markup is not read at all. */
+function readable(text: string): string {
+  return text.replace(/\$[^$]*\$/g, 'x').replace(/[*`]/g, '');
+}
+
+function markupProblems({ where, text }: Passage): string[] {
+  const problems: string[] = [];
+  if (/<\/?[a-z]|https?:|\]\(|^\s*[-#]\s/imu.test(text)) {
+    problems.push(`${where} has markup that is not allowed. Use only $...$, ** and *.`);
+  }
+  const pieces = text.split('$');
+  if (pieces.length % 2 === 0) {
+    return [...problems, `${where} has a dollar sign without a partner. Write money in words.`];
+  }
+  for (const source of pieces.filter((_, index) => index % 2 === 1)) {
+    // Two prices in one sentence look like a formula with words in it.
+    const words = source.replace(/\\[a-z]+(?:\{[^}]*\})?/gi, ' ');
+    if (source.trim() === '' || /[a-z]{2,}\s+[a-z]{2,}/i.test(words)) {
+      problems.push(`${where} has words between dollar signs: "${source}".`);
+      continue;
+    }
+    try {
+      // The site renders with the same settings, and stops the build on an error.
+      katex.renderToString(source, { output: 'mathml', throwOnError: true, strict: 'error' });
+    } catch {
+      problems.push(`${where} has mathematics that KaTeX cannot read: "${source}".`);
+    }
+  }
+  return problems;
+}
+
+function wordProblems({ where, text }: Passage): string[] {
+  const plain = readable(text);
+  const banned = [...new Set((plain.match(BANNED) ?? []).map((word) => word.toLowerCase()))];
+  const status = plain.match(STATUS) ?? [];
+  return [
+    ...banned.map((word) => `${where} uses the word "${word}", which is not allowed.`),
+    ...status.map((words) => `${where} says something about status: "${words}".`),
+    ...(plain.includes('!') ? [`${where} has an exclamation mark.`] : []),
+    ...sentencesOf(plain)
+      .filter((sentence) => wordsOf(sentence).length > MAX_SENTENCE_WORDS)
+      .map((sentence) => `${where} has a sentence that is too long: "${sentence}"`),
+  ];
+}
+
+function citeProblems({ where, cites }: Passage, entries: ReadonlyMap<string, unknown>): string[] {
+  if (cites === null) return [];
+  if (cites.length === 0) return [`${where} cites nothing.`];
+  return cites
+    .filter((id) => !entries.has(id))
+    .map((id) => `${where} cites "${id}", which is not in the pack.`);
+}
+
+function sizeProblems(draft: Draft): string[] {
+  const problems: string[] = [];
+  const question = readable(draft.one_line.text);
+  if (wordsOf(question).length > 25) problems.push('one_line has more than 25 words.');
+  if (!question.trim().endsWith('?')) problems.push('one_line must end with a question mark.');
+  const sections = {
+    what_is_asked: draft.what_is_asked,
+    why_it_matters: draft.why_it_matters,
+    real_world: draft.real_world.text,
+  };
+  for (const [name, [min, max]] of Object.entries(WORD_LIMITS)) {
+    const text = sections[name as keyof typeof sections].map((item) => item.text).join(' ');
+    const count = wordsOf(readable(text)).length;
+    if (count < min || count > max) {
+      problems.push(`${name} has ${count} words. It needs ${min} to ${max}.`);
+    }
+  }
+  if (draft.terms.length > 6) problems.push('terms has more than 6 entries.');
+  return problems;
+}
+
+/** The rules of SPEC 4.6 and 6.7 that code can check. Each problem is written for the writer. */
+export function lintDraft(
+  draft: Draft,
+  entries: readonly Pick<PackEntry, 'id' | 'kind'>[],
+  statementIds: readonly string[],
+): string[] {
+  const passages = passagesOf(draft);
+  const byId = new Map(entries.map((entry) => [entry.id, entry]));
+  const problems = [
+    ...sizeProblems(draft),
+    ...passages.flatMap((passage) => [
+      ...citeProblems(passage, byId),
+      ...markupProblems(passage),
+      ...wordProblems(passage),
+    ]),
+  ];
+
+  const described = draft.parts.map((part) => part.statement_id);
+  const wanted = [...statementIds].sort().join(', ');
+  if ([...described].sort().join(', ') !== wanted) {
+    problems.push(`parts must describe each of these once: ${wanted}.`);
+  }
+
+  const { kind, text } = draft.real_world;
+  const citesReference = text.some(({ cites }) =>
+    cites.some((id) => byId.get(id)?.kind === 'reference'),
+  );
+  if (kind !== 'none_known' && !citesReference) {
+    problems.push(`real_world says "${kind}" but cites no reference text for it.`);
+  }
+
+  const grade = readingGrade(
+    passages.map((passage) => readable(passage.text)).join(' '),
+    draft.terms.map((entry) => entry.term),
+  );
+  if (grade > MAX_GRADE) {
+    problems.push(
+      `The text reads at school grade ${grade.toFixed(1)}. It must be ${MAX_GRADE} or lower: use shorter sentences and words.`,
+    );
+  }
+
+  // Last, because the messages above say more about the same fault.
+  if (problems.length === 0) {
+    const stored = explanationBody.safeParse(draft);
+    if (!stored.success) problems.push(...stored.error.issues.map((issue) => issue.message));
+  }
+  return problems;
+}
