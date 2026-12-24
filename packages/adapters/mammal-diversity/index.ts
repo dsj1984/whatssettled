@@ -26,10 +26,13 @@ const fieldsSchema = z.object({
 });
 type Fields = z.output<typeof fieldsSchema>;
 
-/** Everything in the list is a species to its editors. Some they mark as questionable. */
+/**
+ * Everything in the list is a species to its editors. Some they mark as questionable,
+ * often because of the genus. That is weaker support, and does not deny the species.
+ */
 const FLAGS = {
   '0': { value: 'confirmed', word: 'Species' },
-  '1': { value: 'disputed', word: 'Species, flagged as questionable' },
+  '1': { value: 'reported', word: 'Species, flagged as questionable' },
 } as const;
 
 /** The words the editors use when an animal was part of another species before. */

@@ -38,7 +38,7 @@ describe('mammal-diversity', () => {
     if (!record) throw new Error('The red wolf is missing');
     const facts = emitFacts(adapter, record);
     expect(facts.page?.title).toBe('Is the Red Wolf a species of its own?');
-    expect(facts.positions[0]?.value).toMatch(/^(?:confirmed|disputed)$/);
+    expect(facts.positions[0]?.value).toMatch(/^(?:confirmed|reported)$/);
     expect(JSON.stringify(facts.statements[0]?.context_json)).toContain('https://doi.org/10.');
   });
 });

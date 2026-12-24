@@ -288,6 +288,42 @@ Checked on 2026-12-24.
 | NCBI Taxonomy | `robots.txt` on its file server closes everything |
 | [Open Tree of Life](https://tree.opentreeoflife.org/) | Its site answered 503. **Not checked** |
 
+## ReproDB
+
+Checked 2026-12-24.
+
+- **What it is:** a list of papers in security and systems research whose code was examined by the artifact evaluation committee of the conference, with the badges they got. It gathers the results pages of [secartifacts](https://secartifacts.github.io) and [sysartifacts](https://sysartifacts.github.io), which state no license.
+- **Access:** two JSON files, [artifacts.json](https://reprodb.github.io/assets/data/artifacts.json) with 3,455 papers and `paper_authors_map.json` with the authors of 2,165. Updated about once a month.
+- **License:** Apache-2.0. The names of authors come from DBLP.
+- **Values:** 1,470 papers carry `reproduced`, which says that the committee ran the work and got the main results. Other badges are about the code.
+- **Traps:** badges are spelled in many ways. The `doi` field is that of the code, not of the paper. Some addresses of papers are cut off. Names of authors are missing for 584 papers, mostly of 2026.
+- **Use:** claims, and `reproduced: passed` by the committee. A missing badge is never read as a failure.
+
+## Epoch AI
+
+Checked 2026-12-24.
+
+- **Access:** [benchmarks.csv](https://epoch.ai/data/benchmarks.csv), 2,223 runs, updated daily. This file holds only Epoch's own runs. What it collected from others is in other files, under their own licenses, and is not read.
+- **License:** CC BY 4.0.
+- **Values:** a score between 0 and 1 with its standard error, the setting for thinking, the date and a link to the log.
+- **Traps:** the setting is part of the model's name, as in `gpt-5_high`. A few rows are chains of several models. Tests on programming use a selection of tasks and Epoch's own tools, so only GPQA Diamond is compared, with 260 models.
+- **Use:** `reproduced` assertions. We make the comparison, and the page says so.
+
+## Hugging Face and LLM Stats
+
+Checked 2026-12-24.
+
+- **What they are:** where the makers of models report scores. Hugging Face has a [public API](https://huggingface.co/docs/hub/leaderboard-data-guide) for the scores that model cards state. [LLM Stats](https://github.com/JonathanChavezTamales/llm-leaderboard) lists what companies wrote about models without a card, with links. Its open data ends in October 2025.
+- **License:** none stated for the numbers on Hugging Face, so only names, scores and links are stored, which are facts. LLM Stats is CC BY 4.0.
+- **Traps on Hugging Face:** many entries copy another card, a paper or an outside run. Only an entry whose source is the model's own card counts, which leaves 72 of 138. Some scores are majority votes over many tries.
+- **Traps in LLM Stats:** it often does not say which of the three GPQA sets was used, and then the score is left out. A page about a new model repeats older ones without their version. One such line put a newer GPT-4o's score on the version of August 2024.
+- **Use:** claims by the makers. 39 models have both a reported score and a run by Epoch: 33 agree, 6 do not.
+- **Gap:** no open source lists what companies reported about closed models after October 2025.
+
+## Read, and not used
+
+[ReScience C](https://rescience.github.io) publishes repeats of computational papers. Of its 66 articles, 17 have metadata that does not parse and many carry the unfilled template, which names the wrong paper. About 20 are usable, few of them in computer science.
+
 ## Additional sources found
 
 None of these is added to MVP scope except where stated.
