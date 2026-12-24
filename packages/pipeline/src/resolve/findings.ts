@@ -36,7 +36,7 @@ export interface FindingsReport {
 const COGNITIVE_NEUROSCIENCE = '2805';
 const PSYCHOLOGY = '32';
 /** Fields where a second subject that is medical makes the paper medical too. */
-const NEAR_HEALTH: readonly string[] = ['11', '13', '15', '16', '23', '25', '28'];
+const NEAR_HEALTH: readonly string[] = ['11', '15', '16', '23', '25'];
 
 const subjectsSchema = z.array(
   z.object({ field: z.string(), subfield: z.string(), name: z.string() }),
