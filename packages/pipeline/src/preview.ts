@@ -35,8 +35,19 @@ export async function preview(options: PreviewOptions): Promise<ResolveReport> {
   );
   if (isThere) throw new Error(`${to.root} is there already. Name a new folder.`);
 
+  // A source that went live leaves its old records in shadow, and those are out of date.
+  const inShadow = new Set(
+    options.adapters.flatMap(({ manifest }) => (manifest.state === 'shadow' ? manifest.id : [])),
+  );
+  const isWanted = (row: object) => {
+    if ('source_id' in row) return inShadow.has(String(row.source_id));
+    if ('source_record_id' in row) {
+      return inShadow.has(String(row.source_record_id).split(':', 1)[0] ?? '');
+    }
+    return 'id' in row && inShadow.has(String(row.id));
+  };
   const copy = async <T extends TableName>(table: T) =>
-    to.write(table, [...(await from.read(table)), ...(await shadow.read(table))]);
+    to.write(table, [...(await from.read(table)), ...(await shadow.read(table)).filter(isWanted)]);
   for (const table of TABLE_NAMES) await copy(table);
   for (const entity of Object.keys(NUMBERED_ENTITIES) as NumberedEntity[]) {
     await to.writeLedger(await from.readLedger(entity));
