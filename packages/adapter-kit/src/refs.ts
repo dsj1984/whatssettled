@@ -1,19 +1,50 @@
 import type { ExternalRef } from './facts.ts';
 
+/** Registries whose links carry an identifier, and how to find it in the path and query. */
+const IDENTIFIERS: readonly {
+  readonly scheme: ExternalRef['scheme'];
+  readonly host: string;
+  readonly find: (url: URL) => string | undefined;
+}[] = [
+  {
+    scheme: 'palomar',
+    host: 'palomar-registry.org',
+    find: (url) => /PALOMAR-\d{4}-\d{2}-\d{2}-\d{6}/.exec(url.pathname + url.search)?.[0],
+  },
+  {
+    scheme: 'doi',
+    host: 'doi.org',
+    find: (url) => /^\/(10\.\d{4,9}\/.+)$/.exec(decode(url.pathname))?.[1]?.toLowerCase(),
+  },
+  {
+    scheme: 'arxiv',
+    host: 'arxiv.org',
+    find: (url) =>
+      /^\/(?:abs|pdf|html)\/([a-z-]+(?:\.[A-Z]{2})?\/\d{7}|\d{4}\.\d{4,5})/.exec(url.pathname)?.[1],
+  },
+  { scheme: 'oeis', host: 'oeis.org', find: (url) => /^\/(A\d{6})/.exec(url.pathname)?.[1] },
+  {
+    scheme: 'erdos',
+    host: 'erdosproblems.com',
+    find: (url) => /^\/(\d+)/.exec(url.pathname)?.[1],
+  },
+];
+
+function decode(path: string): string {
+  try {
+    return decodeURIComponent(path);
+  } catch {
+    return path;
+  }
+}
+
 /** Turns a link into the most specific identifier it contains. */
-export function refFromUrl(url: string, relation: ExternalRef['relation']): ExternalRef {
-  const found = (scheme: ExternalRef['scheme'], value: string) => ({ scheme, value, relation });
-  const palomar = /palomar-registry\.org\/.*?(PALOMAR-\d{4}-\d{2}-\d{2}-\d{6})/.exec(url)?.[1];
-  if (palomar) return found('palomar', palomar);
-  const doi = /doi\.org\/(10\.\d{4,9}\/[^\s?#]+)/.exec(url)?.[1];
-  if (doi) return found('doi', decodeURIComponent(doi).toLowerCase());
-  const arxiv = /arxiv\.org\/(?:abs|pdf|html)\/([a-z-]+(?:\.[A-Z]{2})?\/\d{7}|\d{4}\.\d{4,5})/.exec(
-    url,
-  )?.[1];
-  if (arxiv) return found('arxiv', arxiv);
-  const oeis = /oeis\.org\/(A\d{6})/.exec(url)?.[1];
-  if (oeis) return found('oeis', oeis);
-  const erdos = /erdosproblems\.com\/(\d+)/.exec(url)?.[1];
-  if (erdos) return found('erdos', erdos);
-  return found('url', url);
+export function refFromUrl(link: string, relation: ExternalRef['relation']): ExternalRef {
+  const url = URL.parse(link);
+  for (const { scheme, host, find } of IDENTIFIERS) {
+    if (url?.hostname !== host && !url?.hostname.endsWith(`.${host}`)) continue;
+    const value = find(url);
+    if (value) return { scheme, value, relation };
+  }
+  return { scheme: 'url', value: link, relation };
 }
