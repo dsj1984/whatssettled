@@ -1,4 +1,5 @@
 import { type Dataset, type Explanation, explanationBody } from '@whatssettled/core';
+import { keepOldText } from './decide.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import { lintDraft } from './lint.ts';
 import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from './model.ts';
@@ -184,6 +185,7 @@ export class Explainer {
   }
 
   #drop(item: Item, reasons: string[]): void {
+    keepOldText(this.#work.data, item.problem_id, item.based_on);
     const { state } = this.#work;
     const { problem_id, based_on, prompt_version, usd } = item;
     state.items = state.items.filter((each) => each !== item);
