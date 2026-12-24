@@ -67,10 +67,17 @@ every source about the seven problems of the
 words what each page must tell a reader. How claims are joined, in small invented
 cases, is in `claims.test.ts` beside it.
 
+## Speed
+
+`budget.spec.ts` counts the bytes of a first visit. `speed.spec.ts` opens the main
+pages on a slowed phone and measures the time to the main content and how much the
+page moves. The limits are in [SPEC 5.8](design/SPEC.md#58-performance-budgets).
+
 ## Accessibility
 
 Automated: axe on every page type, at both sizes, in light and dark, with every
-section open. Any finding fails. Tests also cover the skip link, opening a
+section open. Any finding fails. At phone size, nothing may scroll sideways at 320
+pixels or with wider text spacing. Tests also cover the skip link, opening a
 section from the keyboard, and reading without JavaScript.
 
 Manual: a screen reader pass, and the ten-second test with five people

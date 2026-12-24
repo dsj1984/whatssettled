@@ -5,7 +5,7 @@ import { spentInMonth } from '../money.ts';
 import { ReferenceUnavailable } from '../references.ts';
 import { addVersion, fakeReader, sampleData } from '../testing.ts';
 import { emptyQuestionState, type QuestionState } from './state.ts';
-import { spread, Trial } from './trial.ts';
+import { parseWriters, spread, Trial } from './trial.ts';
 import { QuestionWriter, WRITER } from './writer.ts';
 
 const NOW = new Date('2026-12-24T12:00:00Z');
@@ -226,5 +226,16 @@ describe('Trial', () => {
     expect(settings.filter((name) => name === 'claude-haiku-5-5')).toHaveLength(1);
     expect(trial.report()).toContain('claude-haiku-5-5 (low): 2 written');
     expect(trial.report()).toContain('- P3 Problem 3');
+  });
+
+  it('reads which models to compare', () => {
+    const writers = parseWriters('opus,sonnet:medium,haiku:high');
+    expect(writers.map(({ model, effort }) => `${model} ${effort}`)).toEqual([
+      'claude-opus-5-6 low',
+      'claude-sonnet-5-6 medium',
+      'claude-haiku-5-5 high',
+    ]);
+    expect(() => parseWriters('gemma')).toThrow('no model "gemma"');
+    expect(() => parseWriters('opus:lots')).toThrow('no effort "lots"');
   });
 });
