@@ -2,7 +2,7 @@ import type { Dataset, Question } from '@whatssettled/core';
 import { Batches, MISSING } from '../batches.ts';
 import { lintQuestion } from '../lint.ts';
 import type { BatchModel, ModelReply, ModelRequest, ModelSettings } from '../model.ts';
-import { type Charge, worstCost } from '../money.ts';
+import { type Charge, questionCapUsd, worstCost } from '../money.ts';
 import { type ReferenceReader, ReferenceUnavailable } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
 import {
@@ -66,7 +66,11 @@ export class QuestionWriter {
     this.#work = work;
     this.#versions = new CurrentVersions(work.data);
     this.#wordings = wordingsByProblem(work.data, this.#versions);
-    this.#batches = new Batches({ ...work, batches: work.state.batches });
+    this.#batches = new Batches({
+      ...work,
+      batches: work.state.batches,
+      capUsd: work.capUsd ?? questionCapUsd,
+    });
     this.#names = namesOf(work.data);
   }
 

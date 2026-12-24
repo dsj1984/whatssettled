@@ -20,7 +20,8 @@ export interface BatchesOptions<R> {
   readonly save: () => Promise<void>;
   readonly log?: (line: string) => void;
   readonly now?: () => Date;
-  readonly capUsd?: number;
+  /** A function when it depends on the month, which can change during a run. */
+  readonly capUsd?: number | ((now: Date) => number);
 }
 
 /**
@@ -81,7 +82,8 @@ export class Batches<R = ModelRequest> {
 
   /** Whether this much more is sure to stay under the cap. */
   hasRoomFor(usd: number): boolean {
-    const { batches, otherCharges, capUsd = MONTHLY_CAP_USD } = this.#options;
+    const { batches, otherCharges, capUsd: cap = MONTHLY_CAP_USD } = this.#options;
+    const capUsd = typeof cap === 'number' ? cap : cap(this.#now);
     const spent = spentInMonth([...batches, ...(otherCharges?.() ?? [])], this.#now);
     if (spent + usd <= capUsd) return true;
     this.#log(`The monthly limit of $${capUsd} is reached. The rest waits.`);
