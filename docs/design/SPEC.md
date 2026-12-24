@@ -138,6 +138,11 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `epoch` | Epoch AI's own test runs, one CSV | Once a day | Outside runs, compared with what was reported | Root, and is a checker |
 | `hugging-face` | The leaderboard of one test, one JSON response | Once a day | Scores that makers of open models reported | Root, and is a claimant |
 | `llm-stats` | Git, scores of companies' models until October 2025 | Once a month | Scores that companies reported | Root |
+| `crypto-status` | Git, one JSON file | Once a day | What eight security agencies say about encryption methods in use | Root |
+| `pqc-zoo` | Git, one YAML file for each scheme | Once a day | Attacks on new signature and key exchange schemes | Root |
+| `ngcc-dev` | Two pages of ngcc.dev | Once a day | Findings about the same schemes, by another team | Root |
+| `periodo` | PeriodO's dataset, one JSON file | Once a week | Dates that scholars give for a historical period | Root, and passes on what others wrote |
+| `chronontology` | The API of the German Archaeological Institute | Once a month | The same, from a handful of handbooks | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
@@ -526,7 +531,7 @@ CREATE TABLE fields (
   name            TEXT NOT NULL,
   scheme_code     TEXT,                           -- MSC code such as '11'
   openalex_id     TEXT,                           -- subject in the shared tree
-  tier            TEXT NOT NULL CHECK (tier IN ('formal','computational','empirical','interpretive'))
+  tier            TEXT NOT NULL CHECK (tier IN ('formal','computational','empirical','interpretive','security'))
 );
 CREATE TABLE problems (
   id              TEXT PRIMARY KEY,               -- 'P7'
@@ -1119,7 +1124,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 
 So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
-**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. An explanation's `one_line` replaces it. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
+**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them until the cost of another field is approved. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1254,7 +1259,8 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | `formal` | As in 3.3 | The nine in 3.3 |
 | `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
 | `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
-| `interpretive` | `argued`, `contested`, `consensus_reported` | `claimed`, `human_reviewed`, `community_accepted`, `refuted`, `superseded`, `retracted` |
+| `interpretive` | `argued` | None yet |
+| `security` | `broken`, `partly_broken`, `attack_reported`, `quantum_broken`, `flaws_reported`, `no_attack_listed`, `approved`, `approved_with_limits`, `being_retired`, `not_approved` | None yet |
 
 Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
 
@@ -1285,7 +1291,10 @@ These rules come first when a source with a list of its own takes a position:
 
 | Rule | Condition | Headline |
 | --- | --- | --- |
-| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says confirmed, and {B} says refuted. |
+| E21 | An early approval is `approval_withdrawn` | Approved early. The approval was later withdrawn, according to {source}. |
+| E20 | `benefit_verified` | Approved early. The required trials later confirmed a benefit, according to {source}. |
+| E19 | `approved_early` | Approved early. The trials that must confirm a benefit are not finished, according to {source}. |
+| E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says “{its own word}”, and {B} says “{its own word}”. From three sources on, our words: {A} says confirmed, and {B} and {C} say refuted. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
@@ -1311,6 +1320,32 @@ The `computational` tier has a table of its own. Here `reproduced` means that so
 | C7 | The only checks are by the people who reported it | Reported. The only checks we know of are by the people who reported it. |
 | C8 | Otherwise | Reported. We know of no outside check. |
 
+The `security` tier is about schemes that keep data safe. No source can show that one is safe, so no headline says so.
+
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| K1 | Listed as `broken` | Listed as broken by {source}. |
+| K2 | Listed as `partly_broken` | Listed as broken in some versions by {source}. |
+| K3 | `attack_reported` | A serious weakness is reported by {source}. |
+| K4 | `quantum_broken` | A large quantum computer would break it. |
+| K5 | Agencies give different advice | Agencies differ. {Each advice, and who gives it} |
+| K6 | Agencies give the same advice | Approved by {agencies}. |
+| K7 | `flaws_reported` | No confirmed serious attack on the design is listed. Smaller or unconfirmed flaws are reported by {source}. |
+| K8 | Otherwise | No attack is listed. That does not show that it is safe. |
+
+K1 to K3 add the names of sources that do not list an attack. K1 to K4 add the advice of agencies.
+
+The `interpretive` tier compares the dates that scholars give. It says how far they are apart, and never who is right.
+
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| I1 | A start or an end differs by more than five years | {n} sources differ. They put its start from {year} to {year}. |
+| I2 | At least two sources, and no such difference | {n} sources give the same dates. |
+| I3 | One source | One source dates this. |
+| I4 | A view that is not about dates | Scholars have views on this. |
+
+Dates that a list gives in its own name are not counted when a named author gives exactly the same, because the list most likely took them from there.
+
 A live `expression_of_concern` on the original paper is always added as a second sentence. So is a re-run that raised problems when repeats exist. A repeat that its own source calls uninformative does not count as passed or failed, and the page still lists it. The site never pools results or says what is true.
 
 As built for psychology and the social sciences on 2026-12-24:
@@ -1324,14 +1359,31 @@ As built for psychology and the social sciences on 2026-12-24:
 - **A paper about health has no page**, even when psychology is its second subject. Health needs the extra rules below. Papers whose subjects are in no open field, or are unknown, wait as well. Each run reports how many.
 - **Dates can be a year only**, because that is all FORRT gives.
 
-As built for computer science on 2026-12-24. The four sources are in `shadow`, so nothing shows until they go live:
+As built for computer science on 2026-12-24, and live from that day under the owner's decision for new fields, without a researcher's check or a week in shadow:
 
 - **Two kinds of page.** One is about a paper whose results the artifact evaluation committee of its conference got again. The other is about the score that the makers of an AI model reported on a public test, and that Epoch AI ran too.
 - **Only a badge that says "reproduced" counts.** Other badges are about the code. A paper without a badge has no page, because most authors never ask for one and that says nothing about their results.
 - **A score needs both halves.** A reported score without an outside run gets no page, and neither does a run without a report. So the site never says that nobody checked a model only because a name did not match.
 - **"The same" has a margin.** The best outside run may lie below the reported score by twice its own standard error. A lower score counts as "not the same" only if the model was not told to think briefly, and if it did better than guessing. Otherwise there is no page. The page shows both numbers and the margin.
 - **One test so far,** GPQA Diamond. It has one fixed set of questions and one way to count. Scores on programming tests depend on the tools around the model, so they do not compare.
+- **The field has two parts of its own,** "Security and privacy" and "Computer systems". OpenAlex has no such subjects, and ReproDB sorts its conferences this way.
+- **The comparison is ours, and the page says so.** The position is stored with the method `derived`. Scores are compared before entries without a claim are dropped, because a run says nothing until it is set beside a report.
 - **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
+
+As built for cryptography and archaeology on 2026-12-24:
+
+- **A page about a scheme** says who lists an attack and what agencies advise. The schemes are 119 entries of China's competition for new encryption, those in NIST's, and the methods in use today. Two teams follow the new ones, and their entries meet by the number that the competition gave.
+- **A finding counts as an attack** only if its source calls it confirmed, serious and about the design. Mistakes in code and open leads show as "smaller or unconfirmed flaws".
+- **A page about a period** asks when it began and ended in one area. It exists only when at least two independent authors date it and their dates overlap. Two books by one author are one view. Names are compared as written, so "Bronze Age" and "Bronzezeit" do not meet.
+- **"Phase 2" and the like get no page**, because the name means something else at each site.
+- **A date with a forgotten minus sign is left out.** It shows when another author has nearly the same year before Christ.
+- **ChronOntology adds to pages and opens none.** It names 8 of the 244 periods in the same way as PeriodO. That is thin for a second source. The comparison itself does not rest on it, because PeriodO holds the views of many authors.
+
+**What has no source.** Nothing is filled in by hand for these:
+
+- **History of science.** No open list of its questions or disputes was found in a form that a program can read. Wikipedia has lists of disputed discoveries, as text and under a license we do not copy.
+- **The other humanities.** The same. A page needs two named views on one question, and only the dating of periods is recorded that way.
+- **Verified software.** The [Archive of Formal Proofs](https://www.isa-afp.org) is open and could be read. It holds finished proofs that a computer has checked, and no second source says anything about the same ones. Every page would say the same thing and compare nothing.
 
 #### Worked example: ego depletion
 
@@ -1380,17 +1432,25 @@ Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has 
 | **2. People and society** | Psychology, social sciences, economics, business, decision sciences | Did it hold up when others tried it? | FORRT, SCORE | `empirical` | 6 |
 | **3. Physics and astronomy** | Particle physics, astronomy, condensed matter and the rest of physics | Is it confirmed, a candidate, or refuted? | NASA Exoplanet Archive, Particle Data Group | `empirical` | 5 |
 | **4. Computing and AI** | Computer science, AI capability claims | Do outside runs match the claimed score? | Epoch AI | `computational` | 5 |
-| **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, the cancer biology and Brazilian repeat projects, Conservation Evidence | `empirical` | 6 |
+| **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, FORRT, the Mammal Diversity Database with ITIS | `empirical` | 6 |
 | **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
-| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | IPCC statements through ClimateX. A second source is needed | `empirical` | 5 |
-| **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | ClinicalTrials.gov by lookup, FORRT | `empirical` | 6 |
-| **9. Humanities and nearby areas** | Arts and humanities, starting with archaeology and history of science. Cryptography and verified software | Who argues what, on which evidence? | None found. Needs partners | `interpretive` | 5 |
+| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | The Fifth US National Climate Assessment, and the IPCC's risk diagrams | `empirical` | 5 |
+| **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | FDA lists of accelerated approvals, FORRT | `empirical` | 6 |
+| **9. Humanities and nearby areas** | Archaeology and cryptography. Nothing to read for history of science, the other humanities and verified software | When was it, according to whom? Is this scheme broken? | PeriodO, ChronOntology. PQShield's zoo, ngcc.dev, crypto-status | `interpretive` and `security` | 5 |
 
 Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 2 on 2026-12-23 (decision 6 in 8.5), and asked for all fields to be scoped. Later phases can swap without changing the design. Medicine waits because errors there can hurt people. Humanities wait because their tier is the hardest to state fairly.
 
 #### Scope of each phase
 
 **Phase 1.** In: a weekly lookup of every DOI we hold, and problems whose statements fit the `formal` rules. Out: a page for each retracted paper. Risk: the license of each OpenFrontiers collection differs, so each is checked before use.
+
+As built for the three subjects on 2026-12-24:
+
+- Three lists open pages, each read without manual work: the QIQCOP Zoo (quantum information), Open Problems in Quantum Mechanics (quantum information and mathematical physics) and The Open Problems Project (computing theory). OpenFrontiers is not used, because it copies lists under mixed licenses.
+- From Open Problems in Quantum Mechanics, only entries marked "Sharp" get a page. The others are programs of research, which nobody can call solved. "Improved" counts as open, and "Claimed solved" as a claim.
+- The Open Problems Project has no license, so a page gives the title, the status and a link. An entry whose status is a story and not a word gets no page.
+- A page that rests on such lists looks like the pages of other fields: the headline, the question as its source wrote it, and what each source says. It has the note that no researcher has checked it. When a claim is joined to it, it becomes a page about proofs.
+- The same question in two lists has one page only where Claude read both wordings and they agree. The lists link to each other far more often, but such a link can mean "related". The pairs are in `packages/adapters/open-quantum/same.ts` and `curation/matches.yaml`, and 111 labeled pairs test them. A pair that is missing costs a second page and nothing else, so nobody has to keep the list up to date.
 
 **Phase 2.** In: findings with at least one repeat. A repeat by the same authors counts for a page, and the headline says so. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.
 
@@ -1400,13 +1460,22 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 5.** In: links between genes and diseases as judged by several expert groups, results of organized repeat projects, and tested conservation actions. GenCC suits this site best, because it already keeps each group's verdict. In December 2021, [246 genes had conflicting verdicts](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/) for the same disease and inheritance. The cancer biology project repeated 158 effects from 23 papers. Out: individual patients' variants, and any advice on testing. Gene pages follow the extra rules for medicine below.
 
+As built on 2026-12-24: two lists of mammals for a third kind of page, "is this animal a species of its own?", and GenCC for genes and diseases. The species pages and the papers about organisms and ecology (field 11) are open. GenCC stays in shadow until the maintainer approves gene pages. Conservation Evidence is out, because its license forbids commercial reuse. The two repeat projects cannot be read automatically, and FORRT lists many of the cancer repeats. Papers in biochemistry and genetics (field 13) stay closed until medicine opens, because many are about cancer or about genes and diseases without saying so in their subjects. Neuroscience (field 28) stays closed for the same reason: of its 14 papers, several link genes to depression or panic disorder and no subject says so. A paper about ecology or organisms is held back when any of its subjects is medical. The [audit](data-source-audit.md#gencc) has the numbers and the sources that were turned down.
+
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
-**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Risk: only one source is known, so the gate is not met today.
+**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Two sources are built: 70 statements of the [Fifth US National Climate Assessment](https://nca5.climate.us/) and 98 climate risks from the [IPCC's risk diagrams](https://climrisk.org/cree/), of which five show how five reports in a row rated them. Both are finished reports, so nothing needs regular attention. Next: the European Commission's [evidence library on farming](https://www.nature.com/articles/s41597-024-03682-6), whose site is closed until January 2027. Rules:
 
-**Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply.
+- An assessment's rating is not a check. It gets positions of its own, by low, medium or high confidence, and never `confirmed`. The page shows the original words.
+- A statement with several ratings counts as its least sure part.
+- The page of a climate risk is about the step from moderate to high risk. It takes the rating of the newest report and lists the older ones.
+- Statements about health wait for the rules of medicine. Statements about society, energy and policy are not read.
+- The US statements were picked once, by reading every rated sentence in 20 chapters. A key message is written as a paragraph, and most of its sentences make no sense alone.
+- The text of the IPCC is not stored, because its [terms](https://www.ipcc.ch/copyright/) allow only short excerpts. This rules out ClimateX, which copies 8,094 statements.
 
-**Phase 9.** In: dated questions with physical or documentary evidence, and "is this scheme broken?" for cryptography. Out: matters of taste, faith or politics. Cryptography may move earlier if a partner appears, since its tier is `formal` or `computational`.
+**Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply. ClinicalTrials.gov forbids automated use of its API, so the first new source is the FDA's lists of drugs that were approved early, on the condition that later trials confirm a benefit. They answer the same question in the words of the regulator. Papers about health that FORRT lists come beside them.
+
+**Phase 9.** In: the dates of historical periods, and "is this scheme broken?" for cryptography. Out: matters of taste, faith or politics, and advice on what to use. Risk: a reader takes "no attack is listed" for "safe", so the page says that it is not.
 
 **Left out of every phase:** politics and news fact-checking, legal questions, personal health advice, and forecasts. They have no agreed way to check a claim, other groups serve them, or an error could directly harm someone.
 
@@ -1422,6 +1491,8 @@ All must be true before a field goes live:
 
 Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met. On the same day the owner extended this to every other field except medicine and pages about genes: conditions 3 and 4 follow later there, and the rest hold.
 
+Agriculture, earth science and environmental science opened on the same day. Their two climate assessments went live without the seven days in shadow, because both are finished reports that no longer change.
+
 #### Extra rules for medicine
 
 - Every page says it is not medical advice, above the first fact.
@@ -1431,7 +1502,7 @@ Psychology and the social sciences went live on 2026-12-24 without conditions 3 
 
 As built on 2026-12-24, in `packages/core/src/medical.ts`:
 
-- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and seven subfields that OpenAlex files elsewhere, such as genetics and clinical psychology. One such subject is enough.
+- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and eight subfields that OpenAlex files elsewhere, such as genetics, toxicology and clinical psychology. One such subject is enough.
 - **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
 - **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
@@ -1534,7 +1605,7 @@ Each is in its ADR: [data store](decisions/0001-data-store.md), [rendering](deci
 
 Latest on npm on 2026-12-23: `astro` 7.5.3, `@astrojs/cloudflare` 15.0.0, `tailwindcss` 4.3.5, `hono` 5.0.5, `drizzle-orm` 0.45.4, `zod` 4.6.7, `@biomejs/biome` 2.6.12, `vitest` 5.1.2, `@playwright/test` 1.66.1, `axe-core` 4.14.1, `pagefind` 1.6.0, `katex` 0.19.1, `yaml` 2.9.1, `@anthropic-ai/sdk` 1.25.0. Pin exact versions at milestone 1. Use the TypeScript version set by the repository's tooling.
 
-KaTeX runs at build time and ships MathML only, which every current browser draws. Pages carry no KaTeX fonts, stylesheet or script, and screen readers get the mathematics itself.
+KaTeX runs at build time and ships MathML only, which every current browser draws. Pages carry no KaTeX fonts, stylesheet or script, and screen readers get the mathematics itself. A page with a formula loads a small part of STIX Two Math, because most phones have no font for mathematics. Letters in a special style, such as ℝ, are written as their own Unicode characters, because browsers ignore the style that MathML gives them.
 
 ### 5.5 Dependency policy
 
@@ -1858,6 +1929,9 @@ What each source's terms allow us to do:
 | Palomar | Everything (CC0) | With credit anyway | |
 | Crescent | Everything (CC BY 4.0) | With credit | |
 | OEIS | A-numbers | Links | Copy names or terms |
+| crypto-status, PeriodO | Everything (CC0 and public domain) | With credit anyway | |
+| ChronOntology | Names, places and dates (CC BY 4.0) | With credit | |
+| PQShield's zoo, ngcc.dev | Names, counts, dates and severity | The same, with a link | Copy the text of an entry or a finding (CC BY-SA, and no license) |
 
 **Attribution** appears in three places: a link next to each fact, a credit line on each problem page naming the sources used, and `SOURCES.md` in every download. Each exported record has a `license_spdx` field.
 

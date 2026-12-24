@@ -254,6 +254,69 @@ Checked 2026-12-24.
 - **Traps:** one value that is not a DOI makes the whole list fail.
 - **Use:** `retracted` assertions about papers that we already list. A retraction alone never creates a page.
 
+## GenCC
+
+Read on 2026-12-24. The [Gene Curation Coalition](https://thegencc.org/) collects what expert groups say about links between a gene and a disease.
+
+- **Access:** one [CSV](https://thegencc.org/download) of 28 MB, made for programs, with a limit of 20 downloads a day. Its `robots.txt` allows readers other than the AI and SEO crawlers it names, with a delay of 10 seconds. It names Anthropic's crawlers, so only our own reader fetches it. We read it once a week.
+- **License:** CC0. It asks for credit to GenCC and its groups. It says that the data is not for diagnosis or medical decisions.
+- **Content** [measured]: 31,860 verdicts from 19 groups on 16,348 links, where a link is a gene, a disease and a way of inheritance. At least two groups judged 6,329 links. Of those, 24 have a group that calls the evidence definitive, strong or moderate beside one that disputes, refutes or finds none.
+- **What we keep:** 22,075 verdicts on 6,569 links: those that two groups judged, or that one disputes or refutes. The notes of the groups are not kept.
+- **Traps:** a few dates are typing errors, such as 1930. The older format of the file ended on 2026-09-30.
+
+## Mammal Diversity Database and ITIS
+
+Read on 2026-12-24. Both say which mammals are species of their own. A page asks that question for one animal.
+
+- **[Mammal Diversity Database](https://www.mammaldiversity.org/):** [CSV on Zenodo](https://doi.org/10.5281/zenodo.4139722), CC BY 4.0, version 2.5 with 6,904 species. The editors note why they treat an animal as they do and cite the papers. The name of the file holds the version, so it is found on the record's page. Its copy of the IUCN Red List status is not kept, because the Red List has terms of its own.
+- **[ITIS](https://www.itis.gov/):** run by United States agencies and partners. A [search service for programs](https://www.itis.gov/solr_documentation.html), CC0, no key. One request gives all 25,306 names of mammals (17 MB, 12 seconds). The service has no `robots.txt`.
+- **How they are matched** [measured]: by the last word of the name, its first author, its year and the family. Zoological naming never changes the first three when an animal is moved. Nothing is matched by likeness. A name is left out when two animals in one list share all four parts, or when ITIS leads to two species. 100 pairs drawn at random were read, and all were the same animal. Claude read them, not a zoologist.
+- **Which get a page** [measured]: 1,016 species that the editors flag as questionable or say were split from another. ITIS has 839 of them, and treats 269 as part of another species.
+
+### Sources for biology that we do not read
+
+Checked on 2026-12-24.
+
+| Source | Why not |
+| --- | --- |
+| [Conservation Evidence](https://www.conservationevidence.com/content/page/83) | CC BY-NC, which does not fit our CC BY data. Its `robots.txt` also turns away AI readers |
+| [Paleobiology Database](https://paleobiodb.org/) | A very good fit: every published opinion on whether an extinct animal is valid. But `robots.txt` closes `/data1.2/`, its API. **Worth asking its team** |
+| [ReproSci](https://reprosci.epfl.ch/workspaces/3tebs5), claims on the immunity of flies | Its page says the data cannot be reused in a publication without the authors' agreement. **Worth asking** |
+| Cancer biology repeat project | OSF answers automated readers with 403. FORRT already lists many of its repeats |
+| Brazilian Reproducibility Initiative | [Data](https://doi.org/10.7910/DVN/ZJRDIV) is CC BY 4.0, but Harvard Dataverse and OSF answer with 403 |
+| World bird lists (AviList, IOC, Clements) | Their sites turn away automated readers |
+| NCBI Taxonomy | `robots.txt` on its file server closes everything |
+| [Open Tree of Life](https://tree.opentreeoflife.org/) | Its site answered 503. **Not checked** |
+
+## Climate assessments: NCA5 and the IPCC's risk diagrams
+
+Checked 2026-12-24.
+
+### Fifth US National Climate Assessment (NCA5, 2023)
+
+- **Access:** web pages, one for each chapter. The government closed its own site in 2025. The former Climate.gov team hosts an unchanged copy at [nca5.climate.us](https://nca5.climate.us/), and its `robots.txt` allows everything.
+- **License:** CC0. [Appendix 1](https://nca5.climate.us/chapter/appendix-1) says that the authors gave up all rights to the content. Figures can belong to others and are not read.
+- **Values:** `low`, `medium`, `high` and `very high confidence`, often with a likelihood such as `very likely`. The ratings stand inside the sentences, in marked elements. A few statements are called `unequivocal` instead.
+- **Traps:** chapter 18 writes its ratings as plain text, and one rating in chapter 24 is misspelled. Neither place is used.
+- **Checked:** all 70 statements and their ratings are the same in the PDF chapters of the report.
+
+### Risk diagrams of the IPCC ("burning embers")
+
+- **Access:** one JSON file on Zenodo, [12626977](https://doi.org/10.5281/zenodo.12626977), with 178 diagrams from the reports of 2001 to 2022. The version is part of the file's name.
+- **License:** CC BY 4.0. Its authors [say](https://climrisk.org/cree/ember/31/) that the IPCC confirmed the data may be shared. The descriptions in the file quote the IPCC and are not stored.
+- **Values:** `L`, `M`, `MH`, `H` and `VH` for each step between two levels of risk. Older reports leave some out.
+- **Traps:** diagrams for the ocean count the warming of the sea surface, and a few count sea level, carbon dioxide or land use. The last three are not read. Some names have spelling mistakes, which are kept.
+- **Checked:** the range and rating of all 98 risks are the same on the project's own web pages.
+
+### Climate sources that cannot be used
+
+- **ClimateX** and other copies of IPCC statements: the dataset says CC BY 4.0, but the [IPCC's terms](https://www.ipcc.ch/copyright/) allow only short excerpts and no derived collections.
+- **Data service of the US Global Change Research Program**: offline.
+
+### Farming practices, waiting
+
+- **[Farming practices library](https://data.europa.eu/89h/4e3c371a-be72-4ea0-aa0b-45f8cdda2064)** of the European Commission's Joint Research Centre: which farming practices help or harm soil, water, climate and harvests, according to published meta-analyses. Its sites are closed until 3 January 2027, so neither the file nor its license could be read.
+
 ## ReproDB
 
 Checked 2026-12-24.
@@ -286,7 +349,92 @@ Checked 2026-12-24.
 - **Use:** claims by the makers. 39 models have both a reported score and a run by Epoch: 33 agree, 6 do not.
 - **Gap:** no open source lists what companies reported about closed models after October 2025.
 
+## Lists of attacks on encryption: PQShield's zoo and ngcc.dev
+
+Checked 2026-12-24.
+
+- **What they are:** two teams that follow new schemes meant to withstand quantum computers. PQShield's [Signatures Zoo](https://github.com/PQShield/nist-sigs-zoo) has 134 schemes. [ngcc.dev](https://ngcc.dev), by Markku-Juhani Saarinen, has 119 entries of China's competition and 9 of NIST's.
+- **Access:** YAML files in git, and two HTML pages. Both change almost every day.
+- **License:** the zoo's data is CC BY-SA 4.0 and ngcc.dev states none. Only facts are stored: names, numbers, dates, counts and severity. The text of a finding is never stored.
+- **Values:** the zoo marks broken parameter sets and warnings. ngcc.dev gives each finding a severity, a scope and a status, such as `confirmed`, `lead` or `withdrawn`.
+- **Traps:** a name can stand for two schemes, such as the UVW signature and the UVW key exchange. The competition's number tells them apart.
+- **Use:** positions. 85 schemes are in at least two of our sources. In 14 cases ngcc.dev lists a confirmed serious finding and the zoo does not.
+
+## crypto-status
+
+Checked 2026-12-24.
+
+- **What it is:** [what eight agencies say](https://github.com/quacktheplanet/crypto-status) about 34 encryption methods in 17 official documents, among them NIST, NSA, BSI and ANSSI.
+- **License:** CC0. **Access:** one JSON file in git.
+- **Traps:** an agency can approve a method for one use and refuse it for another, or set a last year. The page shows all of its words.
+- **Use:** one position for each agency and method.
+
+## PeriodO
+
+Checked 2026-12-24.
+
+- **What it is:** a [gazetteer](https://perio.do/en/) of how scholars and institutions define historical periods. 508 publications, 9,537 definitions.
+- **License:** public domain. **Access:** [one JSON file](https://data.perio.do/d.json), always sent with zstd compression, which Node 26 reads and Node 22 does not.
+- **Traps:** some editors typed 2670 BC as the ISO year -2670, which is 2671 BC, so a plain year in the author's own label wins. A few minus signs are missing. Two dynasties can share a name.
+- **Use:** positions, for the 244 periods that at least two authors date in the same area.
+
+## ChronOntology
+
+Checked 2026-12-24.
+
+- **What it is:** [a list of periods](https://chronontology.dainst.org) by the German Archaeological Institute, with dates taken from handbooks. 1,423 entries are its own. The rest are copies of PeriodO and the Getty's list, and are not read.
+- **License:** CC BY 4.0. Its descriptions are not stored.
+- **Traps:** long answers are cut off in the middle, so it is read ten entries at a time, and one at a time when that fails. Places are numbers in a second service. 478 entries have an English name, a place and both dates. Of the 29 names and areas it shares with all of PeriodO, 17 repeat dates that PeriodO has from the same book.
+- **Use:** positions, on pages that PeriodO opens.
+
+## FDA lists of accelerated approvals
+
+Checked 2026-12-24.
+
+- **What it is:** [eleven web pages](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program) of the U.S. Food and Drug Administration with one table each. They list drugs that were approved before the trials that must confirm a benefit were done. Each approval is on a list of ongoing, verified or withdrawn ones.
+- **License:** public domain, by the [website policies](https://www.fda.gov/about-fda/about-website/website-policies) of the FDA. Its `robots.txt` allows the pages and asks for 30 seconds between requests, so a read takes about six minutes. It runs once a week.
+- **Count:** 349 approvals. Trials are ongoing for 99, a benefit is verified for 200, and 50 were withdrawn.
+- **Identity:** the FDA gives no numbers. The drug and the day of its approval name one. Only where several uses were approved on one day does the text of the use tell them apart.
+- **Traps:** a row for each required trial, so an approval can have several. The lists do not say why an approval was withdrawn, so no page says that a trial failed. They also keep drugs that are no longer sold, such as Oxbryta, which its maker [took off the market over safety](https://www.fda.gov/drugs/drug-safety-and-availability/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due), and do not say so. An approval can be on two lists while the FDA moves it.
+- **Still sold?** The FDA's [list of products](https://open.fda.gov/apis/drug/drugsfda) says which brands are discontinued, through a public API without a key. The page of such a brand says so above the headline. Vaccines and many biologics are not on that list, and there the page says that it is not known.
+- **Left out:** a twelfth list of cancer approvals for new doses and forms, because medicine has no pages about doses.
+
+## QIQCOP Zoo
+
+Checked 2026-12-24.
+
+- **What it is:** [266 questions](https://qiqc-op.com) in quantum information, 218 unsolved and 48 solved. One [JSON file](https://qiqc-op.com/api/index.json) holds them all, with a permanent ID for each.
+- **License:** CC BY 4.0 for contributions. robots.txt allows all but random pages.
+- **Trap:** it says "Solved" and not which way, so we do not say either.
+
+## Open Problems in Quantum Mechanics
+
+Checked 2026-12-24.
+
+- **What it is:** [280 entries](https://openquantumproblems.com) by Jean-Philippe Bruneton, on quantum information and mathematical physics. One HTML page each, and a sitemap with the date of the last edit.
+- **License:** CC BY 4.0. robots.txt allows all but its API, so the pages are read and the API is not.
+- **Traps:** half of the sharp questions are "Claimed solved", which means announced and not checked. Links to the QIQCOP Zoo mean "related": of 84 links, 21 lead to the same question.
+
+## The Open Problems Project
+
+Checked 2026-12-24.
+
+- **What it is:** [78 problems](https://topp.openproblem.net) in computational geometry, kept since 2001 by Demaine, Mitchell and O'Rourke, and still edited.
+- **License:** none, so only titles, status words and links are stored.
+- **Trap:** the status is prose. It is read only when it opens with "Open", "Solved" or "Settled".
+
 ## Read, and not used
+
+For quantum information, computing theory and mathematical physics, checked 2026-12-24:
+
+- [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) (Vienna): closed on 2026-12-14, no license, and lists settled problems as open.
+- [sublinear.info](https://sublinear.info): its list of unsolved problems is from 2019 and wrong for at least two.
+- [Open Problem Garden](http://www.openproblemgarden.org): 13 problems in computing theory among much spam.
+- OpenFrontiers: copies of other lists, under mixed licenses.
+
+For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no license and has not been updated for long. The [Archive of Formal Proofs](https://www.isa-afp.org) (1,076 entries, 544 in computer science) has no second source beside it: the [Rocq package index](https://github.com/rocq-prover/opam) records no result of a check. Wikidata's query service and article pages disallow automated reading in `robots.txt`. No list of open questions in the history of science was found.
+
+**ClinicalTrials.gov** has the results of trials, and its `robots.txt` forbids automated readers to use its API. **PubMed's** API host (eutils) forbids them everything. By the rule in [Add a source](../runbooks/add-a-source.md) neither gets an adapter. Checked 2026-12-24.
 
 [ReScience C](https://rescience.github.io) publishes repeats of computational papers. Of its 66 articles, 17 have metadata that does not parse and many carry the unfilled template, which names the wrong paper. About 20 are usable, few of them in computer science.
 
@@ -320,10 +468,10 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | [GenCC](https://thegencc.org/terms.html) | Genetics | Public database | CC0 1.0 | Definitive, strong, moderate, limited, disputed, refuted, from each expert group separately. In December 2021 it held [15,241 verdicts from 12 groups](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/), and 246 genes had verdicts that conflict for the same disease and inheritance | Download format, current counts |
 | [Cancer biology repeat project](https://www.elifesciences.org/articles/71601) | Biology | Data on OSF (10.17605/osf.io/e5nvr) | None stated on the page | 158 effects from 23 papers, each judged on five criteria. Finished, so it is a one-time import | License of the data |
 | [Brazilian Reproducibility Initiative](https://sciety.org/articles/activity/10.7554/elife.111001.1) | Biology | Not found | Not found | 56 labs, 143 repeats of 56 experiments, 90 judged valid. 20% to 44% repeated, depending on the measure | Where the data is. The paper itself could not be opened |
-| [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known** |
+| [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known.** Checked since: [not usable](#sources-for-biology-that-we-do-not-read) |
 | [Materials Project](https://legacy.materialsproject.org/terms) | Materials, chemistry | API. Scraping is forbidden, and large downloads need an email first | CC BY 4.0, except the [GNoME set](https://docs.materialsproject.org/llms-full.txt), which is non-commercial | A `theoretical` flag: no known experimental structure matches | Whether a key is needed, request limits |
 | [NREL solar cell records](https://www.nrel.gov/pv/cell-efficiency.html) | Energy | [Spreadsheet](https://nrel.gov/pv/insights/posts/full-record-of-pv-cell-efficiency-data-now-publicly-available.html) of records since 1976 | Chart may be reused with credit. Data terms not stated | A record must be confirmed by a recognized test lab | Record count, data terms |
-| [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Paper is CC BY 4.0. Dataset license not checked | 8,094 IPCC statements, each rated low to very high confidence | Dataset license, IPCC's own terms for reuse |
+| [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Says CC BY 4.0, but the IPCC's terms do not allow it. **Not used** | 8,094 IPCC statements, each rated low to very high confidence | |
 | ClinicalTrials.gov | Medicine | REST API v2, no key needed. 603,967 studies on 2026-09-22, according to a [third-party guide](https://intuitionlabs.ai/pdfs/clinicaltrials-gov-api-v2-pipeline.pdf) | Not read | Registration and results status, not whether a finding held up | Terms, request limits |
 | [OpenAlex](https://help.openalex.org/api/) | All, for subjects | API, free without a key for basic use | CC0 | None. Used for the [subject tree](https://help.openalex.org/data/topics/) | The daily limits |
 | [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Dataset files were not opened |
@@ -333,10 +481,10 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | Project | What it is | Consequence |
 | --- | --- | --- |
 | [Scientific Challenge Atlas](https://micde.umich.edu/?p=50569), University of Michigan | A public registry of scientific problems that machines could attempt. Four theoretical physics entries at the check | Nearest in purpose. Possible partner. No API or license found |
-| [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) | A long-running list of problems in quantum information | Closed to updates since 2026-12-14. At most a one-time import |
+| [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) | A long-running list of problems in quantum information | Closed to updates since 2026-12-14. Not used |
 | [Nanopublications](https://knowledgepixels.com/nanopub-ecosystem-paper/) | A network of small, signed, permanent statements with provenance. 79,672 stored on 2026-05-04 | Study its format before designing the federation feed. It has not been tested against hostile users |
 
-**What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science, condensed matter physics or cryptography. The search was brief, so one may exist.
+**What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science or condensed matter physics. The search was brief, so one may exist. For cryptography a second search found lists of attacks, described above.
 
 ## How well records match across sources
 

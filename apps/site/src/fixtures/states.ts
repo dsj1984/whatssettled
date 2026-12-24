@@ -411,7 +411,10 @@ export function buildStates(): Dataset {
   }
 
   addFindings(b);
+  addViews(b);
   addListed(b);
+  addQuestions(b);
+  addApprovals(b);
   addResults(b);
   return b.build();
 }
@@ -503,6 +506,69 @@ function addFindings(b: DatasetBuilder): void {
   });
 }
 
+/** Invented schemes and periods, one for each headline that rests on what sources say. */
+function addViews(b: DatasetBuilder): void {
+  b.field('cryptography', 'Cryptography', null, null, 'security');
+  b.field('archeology', 'Archeology', null, null, 'interpretive');
+  const sources = {
+    zoo: 'Example attack list',
+    lab: 'Example lab',
+    north: 'Northern agency',
+    south: 'Southern agency',
+    first: 'Example (1998)',
+    second: 'Sample (2011)',
+  };
+  for (const [id, name] of Object.entries(sources)) {
+    b.source({ id: `example-${id}`, name, home_url: `${EXAMPLE}/${id}`, kind: 'index' });
+  }
+  type View = [source: keyof typeof sources, value: string, word: string];
+  const schemes: [name: string, ...View[]][] = [
+    ['that is broken', ['zoo', 'broken', 'broken'], ['lab', 'no_attack_listed', 'no finding']],
+    ['broken in part', ['zoo', 'partly_broken', 'broken for 2 of 6 parameter sets']],
+    ['with a weakness', ['lab', 'attack_reported', '1 confirmed design finding']],
+    ['from before quantum computers', ['zoo', 'quantum_broken', 'not safe']],
+    [
+      'on which agencies differ',
+      ['north', 'approved', 'approved'],
+      ['south', 'not_approved', 'no'],
+    ],
+    ['that agencies approve', ['north', 'approved', 'approved'], ['south', 'approved', 'yes']],
+    ['with mistakes in its code', ['lab', 'flaws_reported', '3 findings']],
+    ['without a known attack', ['zoo', 'no_attack_listed', 'no security flag']],
+  ];
+  const periods: [name: string, ...View[]][] = [
+    [
+      'dated in two ways',
+      ['first', 'argued', '2670 BC to 2181 BC'],
+      ['second', 'argued', '2575 BC to 2134 BC'],
+    ],
+    [
+      'dated in one way',
+      ['first', 'argued', 'AD 265 to AD 316'],
+      ['second', 'argued', 'AD 265 to AD 316'],
+    ],
+    ['that one source dates', ['first', 'argued', '1450 BC to 1400 BC']],
+    ['with a view and no dates', ['first', 'argued', 'trade and not conquest']],
+  ];
+  const pages = [
+    ...schemes.map((entry) => ['cryptography', 'a scheme', entry] as const),
+    ...periods.map((entry) => ['archeology', 'a period', entry] as const),
+  ];
+  pages.forEach(([field, kind, [name, ...views]], i) => {
+    const id = 1100 + i;
+    b.problem({
+      id: `P${id}`,
+      title: `Example: ${kind} ${name}`,
+      fields: [field],
+      statements: [{ id: `S${id}`, label: 'The question', finding: `About ${kind} ${name}.` }],
+    });
+    for (const [source, value, word] of views) {
+      const url = `${EXAMPLE}/${source}/${id}`;
+      b.position({ statement: `S${id}`, source: `example-${source}`, value, word, url });
+    }
+  });
+}
+
 /** Invented planets, one for each headline that rests on what lists say. */
 function addListed(b: DatasetBuilder): void {
   b.field('physics', 'Physics and astronomy', null, null, 'empirical');
@@ -565,6 +631,84 @@ function addListed(b: DatasetBuilder): void {
   });
 }
 
+/** Invented drugs, one for each thing a regulator can say about an early approval. */
+function addApprovals(b: DatasetBuilder): void {
+  b.source({
+    id: 'regulator',
+    name: 'Example regulator',
+    home_url: `${EXAMPLE}/drugs`,
+    kind: 'registry',
+  });
+  const drugs = [
+    ['approved_early', 'Ongoing', 'Planned end of the required trials', '2029-06-30'],
+    ['benefit_verified', 'Verified', 'Full approval', '2024-03-01'],
+    ['approval_withdrawn', 'Withdrawn', 'Withdrawn', '2024-03-01'],
+  ] as const;
+  drugs.forEach(([value, word, name, date], i) => {
+    const number = 1220 + i;
+    b.problem({
+      id: `P${number}`,
+      title: `Exampline ${i + 1}, approved early in 2021: “an example disease”`,
+      fields: ['medicine'],
+      statements: [
+        {
+          id: `S${number}`,
+          label: 'The approval',
+          finding: `The regulator approved Exampline ${i + 1} early for this use: “an example disease in adults”`,
+          facts: [
+            { name: 'Early approval', value: '2021-02-03' },
+            { name, value: date },
+          ],
+        },
+      ],
+    });
+    b.position({
+      statement: `S${number}`,
+      source: 'regulator',
+      value,
+      word,
+      url: `${EXAMPLE}/drugs/${number}`,
+      on: value === 'approved_early' ? '2021-02-03' : date,
+    });
+  });
+}
+
+/** Invented questions from lists that open a page of their own, with formulas and without. */
+function addQuestions(b: DatasetBuilder): void {
+  const questions = [
+    {
+      number: 1240,
+      name: 'a question with formulas',
+      finding:
+        'Is every $x \\in \\mathbb{R}$ the root of an example? Let\n\n \\begin{equation}\n \\mathcal N(x) := \\sum_{n\\ge1} \\frac{\\sqrt{x}}{n^2}.\n\\tag{1}\n\\end{equation} \nEq. (1) is where to start.',
+    },
+    { number: 1241, name: 'a question that we may not copy', finding: null },
+  ];
+  for (const { number, name, finding } of questions) {
+    b.problem({
+      id: `P${number}`,
+      title: `Example: ${name}`,
+      fields: ['mathematics/number-theory'],
+      statements: [
+        {
+          id: `S${number}`,
+          label: 'The question',
+          finding,
+          facts: [{ name: 'Last edited there', value: '2026-12-01' }],
+        },
+      ],
+    });
+    b.position({
+      statement: `S${number}`,
+      source: 'list-one',
+      value: number === 1240 ? 'claimed' : 'open',
+      word: number === 1240 ? 'Claimed solved' : 'Open',
+      url: `${EXAMPLE}/list-one/${number}`,
+      ownPage: true,
+    });
+  }
+}
+
 /** Invented scores and papers, one for each headline that a computed result can have. */
 function addResults(b: DatasetBuilder): void {
   b.field('computer-science', 'Computer science', null, null, 'computational');
@@ -588,7 +732,9 @@ function addResults(b: DatasetBuilder): void {
     },
     {
       name: 'that came out lower',
-      repeats: [check('Test lab three', 'failed', { got: 'Scored 61.2%. Reported: 70.3%.' })],
+      repeats: [
+        check('Test lab three', 'failed', { got: 'Scored 61.2%. Reported: 70.3%.', isOurs: true }),
+      ],
     },
     {
       name: 'that others rebuilt',

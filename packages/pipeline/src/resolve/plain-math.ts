@@ -55,7 +55,7 @@ const LETTERS: Readonly<Record<string, string>> = {
 };
 
 const RAISED = new Map(
-  [...'0123456789+-=()nijkmxy'].map((c, i) => [c, [...'⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱʲᵏᵐˣʸ'][i]]),
+  [...'0123456789+-=()nijkmxyd'].map((c, i) => [c, [...'⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱʲᵏᵐˣʸᵈ'][i]]),
 );
 const LOWERED = new Map(
   [...'0123456789+-=()nijkmp'].map((c, i) => [c, [...'₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₙᵢⱼₖₘₚ'][i]]),

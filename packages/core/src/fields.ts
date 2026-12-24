@@ -451,7 +451,14 @@ const FIELDS: Readonly<
 
 /** Subjects that OpenAlex does not have, by their ID. Add one only when nothing above fits. */
 const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
+  cryptography: { name: 'Cryptography', tier: 'security' },
   'verified-software': { name: 'Verified software', tier: 'formal' },
+};
+
+/** Parts that OpenAlex lacks of fields that it has, by their ID, with the number of the field. */
+const OWN_PARTS: Readonly<Record<string, { name: string; field: string }>> = {
+  security: { name: 'Security and privacy', field: '17' },
+  systems: { name: 'Computer systems', field: '17' },
 };
 
 /**
@@ -460,9 +467,13 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
  * counts them.
  */
 export const OPEN_FIELDS: ReadonlySet<string> = new Set([
+  '11', // Agriculture and organisms
   '14', // Business
+  '17', // Computer science
   '18', // Decision sciences
+  '19', // Earth and planetary science
   '20', // Economics
+  '23', // Environmental science
   '26', // Mathematics
   '32', // Psychology
   '33', // Social sciences
@@ -509,8 +520,14 @@ export function placeOfSubfield(subfield: string): Place | null {
   return null;
 }
 
-/** One of the fields that OpenAlex does not have, or null. */
+/** One of the fields that OpenAlex does not have, or a part that it lacks, or null. */
 export function placeOfOwnField(id: string): Place | null {
+  const part = OWN_PARTS[id];
+  const parent = part ? fieldByNumber(part.field) : null;
+  if (part && parent) {
+    const row = { ...parent, id: `${parent.id}/${id}`, parent_id: parent.id, name: part.name };
+    return { field: part.field, tier: parent.tier, rows: [parent, { ...row, openalex_id: null }] };
+  }
   const own = OWN_FIELDS[id];
   if (!own) return null;
   const row = { id, parent_id: null, scheme_code: null, openalex_id: null, ...own };

@@ -1,0 +1,9 @@
+name: ECDH
+website: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Ar3.pdf
+category: Pre-Quantum
+broken: classical
+parametersets:
+  - name: X25519
+  - name: X448
+  - name: P-256
+  - name: P-384

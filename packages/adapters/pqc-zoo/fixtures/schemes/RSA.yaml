@@ -1,0 +1,11 @@
+name: RSA
+website: https://web.archive.org/web/20230127011251/http://people.csail.mit.edu/rivest/Rsapaper.pdf
+category: Pre-Quantum
+versions:
+  - version: initial
+    date: "2024-10-01"
+    parametersets:
+      - name: "2048"
+      - name: "3072"
+      - name: "4096"
+    broken: classical

@@ -1,0 +1,3690 @@
+[
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0dg76fmp49",
+      "url": "https://n2t.net/ark:/99152/p0dg76fmp49",
+      "title": "Cypro-Classical",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "year": "2014",
+        "work": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "span": "474 BC to 312 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "q7HTjRio2jh5",
+      "url": "https://chronontology.dainst.org/period/q7HTjRio2jh5",
+      "title": "Cypro-Classical",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "475 BC to 330 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ckt9xcjv2",
+      "url": "https://n2t.net/ark:/99152/p0ckt9xcjv2",
+      "title": "Cypro-Archaic",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Ilan Sharon",
+        "year": "2013",
+        "work": "Levantine Chronology",
+        "span": "730 BC/700 BC to 475 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "Eruomadr9HCg",
+      "url": "https://chronontology.dainst.org/period/Eruomadr9HCg",
+      "title": "Cypro-Archaic",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "730 BC/700 BC to 475 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ckt9x5xmg",
+      "url": "https://n2t.net/ark:/99152/p0ckt9x5xmg",
+      "title": "Middle Cypriot",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Ilan Sharon",
+        "year": "2013",
+        "work": "Levantine Chronology",
+        "span": "2000 BC/1900 BC to 1800 BC/1700 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "PF7xYowU4Yu0",
+      "url": "https://chronontology.dainst.org/period/PF7xYowU4Yu0",
+      "title": "MIddle Cypriot",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "2000 BC to 1700 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ckt9xh3k6",
+      "url": "https://n2t.net/ark:/99152/p0ckt9xh3k6",
+      "title": "Chalcolithic",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Ilan Sharon",
+        "year": "2013",
+        "work": "Levantine Chronology",
+        "span": "3900 BC/3700 BC to 2500 BC/2300 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "U2tLV4i9BhSG",
+      "url": "https://chronontology.dainst.org/period/U2tLV4i9BhSG",
+      "title": "Chalcolithic",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "4000 BC/3900 BC to 2500 BC/2400 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ckt9x8b5v",
+      "url": "https://n2t.net/ark:/99152/p0ckt9x8b5v",
+      "title": "Ceramic Neolithic",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Ilan Sharon",
+        "year": "2013",
+        "work": "Levantine Chronology",
+        "span": "5500 BC to 3900 BC/3700 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "34BjTKmpEiVr",
+      "url": "https://chronontology.dainst.org/period/34BjTKmpEiVr",
+      "title": "Ceramic Neolithic",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "5200 BC/5000 BC to 4500 BC/4000 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njfkpf",
+      "url": "https://n2t.net/ark:/99152/p0m63njfkpf",
+      "title": "Cypro Geometric III",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "900 BC to 750 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "JsbT5NaTzgwC",
+      "url": "https://chronontology.dainst.org/period/JsbT5NaTzgwC",
+      "title": "Cypro-Geometric III",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "1000 BC/900 BC to 730 BC/700 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njcrhq",
+      "url": "https://n2t.net/ark:/99152/p0m63njcrhq",
+      "title": "Early Cypriot",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "2300 BC to 1950 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "tfp3nJxTdkO2",
+      "url": "https://chronontology.dainst.org/period/tfp3nJxTdkO2",
+      "title": "Early Cypriot",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "2400 BC to 2000 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63nj4skv",
+      "url": "https://n2t.net/ark:/99152/p0m63nj4skv",
+      "title": "Cypro Geometric I",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "1050 BC to 950 BC"
+      }
+    },
+    "b": {
+      "source": "chronontology",
+      "native_id": "VQgacu3qdzwB",
+      "url": "https://chronontology.dainst.org/period/VQgacu3qdzwB",
+      "title": "Cypro-Geometric I",
+      "fields": {
+        "places": ["Cyprus"],
+        "span": "1050 BC to 1000 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p09xsbnfxsx",
+      "url": "https://n2t.net/ark:/99152/p09xsbnfxsx",
+      "title": "Archaic",
+      "fields": {
+        "places": ["Greece", "Turkey"],
+        "area": null,
+        "by": "Pedley",
+        "year": "2007",
+        "work": "Greek art and archaeology John Griffiths Pedley.",
+        "span": "800 BC to 500 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p083p5r3hqw",
+      "url": "https://n2t.net/ark:/99152/p083p5r3hqw",
+      "title": "Archaic",
+      "fields": {
+        "places": ["Greece", "Turkey"],
+        "area": null,
+        "by": "Gates",
+        "year": "2003",
+        "work": "Ancient cities : the archaeology of urban life in the Ancient Near East and Egypt, Greece and Rome",
+        "span": "600 BC to 479 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p06vx8jrgjt",
+      "url": "https://n2t.net/ark:/99152/p06vx8jrgjt",
+      "title": "Evul Mediu",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "Bogdan Șandric",
+        "year": "2023",
+        "work": "Institutul Național al Patrimoniului periodizare",
+        "span": "AD 500/AD 699 to AD 1500/AD 1600"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66dc2g",
+      "url": "https://n2t.net/ark:/99152/p0qhb66dc2g",
+      "title": "Evul Mediu",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "AD 800 to AD 1820"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0jk2gfmnkv",
+      "url": "https://n2t.net/ark:/99152/p0jk2gfmnkv",
+      "title": "Palaeolithic",
+      "fields": {
+        "places": ["Poland"],
+        "area": null,
+        "by": "Iwona Zych and others",
+        "year": "2016",
+        "work": "The past societies : polish lands from the first evidence of human presence to the early middle ages. 1, 500 000 - 5500 BC",
+        "span": "498000 BC to 9550 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0zj6g8ccr2",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8ccr2",
+      "title": "Palaeolithic",
+      "fields": {
+        "places": ["Poland"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "14000 BC to 8200 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wv5c3f",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv5c3f",
+      "title": "Eastern Jin Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 317 to AD 420"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hp665",
+      "url": "https://n2t.net/ark:/99152/p08m57hp665",
+      "title": "Eastern Jin dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 317 to AD 419"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvrjpj",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvrjpj",
+      "title": "Tang Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 618 to AD 907"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hp3mw",
+      "url": "https://n2t.net/ark:/99152/p08m57hp3mw",
+      "title": "Tang dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 618 to AD 906"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0kh9ds3qf4",
+      "url": "https://n2t.net/ark:/99152/p0kh9ds3qf4",
+      "title": "Early Anglo-Saxon",
+      "fields": {
+        "places": ["England"],
+        "area": null,
+        "by": "Historic England",
+        "year": "2014",
+        "work": "Historic England Periods",
+        "span": "AD 410 to AD 660"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hv329",
+      "url": "https://n2t.net/ark:/99152/p08m57hv329",
+      "title": "Early Anglo-Saxon",
+      "fields": {
+        "places": ["England"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 401/AD 500 to AD 633/AD 666"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0xpzfs93jn",
+      "url": "https://n2t.net/ark:/99152/p0xpzfs93jn",
+      "title": "Período de Desarrollos Regionales/Inka",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle de Hualfín, Catamarca, Argentina",
+        "by": "Balesta Bárbara and others",
+        "year": "2011",
+        "work": "La configuración del paisaje Belén (valle de Hualfín, Catamarca).",
+        "span": "AD 1000 to AD 1536"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0g8nm6m956",
+      "url": "https://n2t.net/ark:/99152/p0g8nm6m956",
+      "title": "Período de Desarrollos Regionales/Inka",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle de Hualfín, Catamarca, Argentina",
+        "by": "Flores Marina",
+        "year": "2010",
+        "work": "Actividades vinculadas a la tecnología lítica en la localidad de La Ciénaga durante el Período de Desarrollos Regionales/lnka. ",
+        "span": "AD 1000 to AD 1535"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvvrz5",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvvrz5",
+      "title": "Yuan Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 1206 to AD 1388"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hvmgq",
+      "url": "https://n2t.net/ark:/99152/p08m57hvmgq",
+      "title": "Yuan dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 1279 to AD 1368"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj8jfc",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj8jfc",
+      "title": "Late Minoan I",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1700 BC/1675 BC to 1470 BC/1460 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hk6kq",
+      "url": "https://n2t.net/ark:/99152/p08m57hk6kq",
+      "title": "Late Minoan I",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1600 BC to 1450 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvjnjs",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvjnjs",
+      "title": "Western Wei Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 535 to AD 556"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hmb72",
+      "url": "https://n2t.net/ark:/99152/p08m57hmb72",
+      "title": "Western Wei dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 535 to AD 557"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjnwfd",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjnwfd",
+      "title": "Middle Corinthian",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "580 BC to 555 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h7472",
+      "url": "https://n2t.net/ark:/99152/p08m57h7472",
+      "title": "Middle Corinthian",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "595 BC/590 BC to 570 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj56qg",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj56qg",
+      "title": "Late Minoan III",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1420 BC/1410 BC to 1075 BC/1050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h39mp",
+      "url": "https://n2t.net/ark:/99152/p08m57h39mp",
+      "title": "Late Minoan III",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1400 BC to 1060 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fbfthbsr3",
+      "url": "https://n2t.net/ark:/99152/p0fbfthbsr3",
+      "title": "Heisei era",
+      "fields": {
+        "places": ["Japan"],
+        "area": null,
+        "by": "Rebekah Harmon and Peter Yanase",
+        "year": "2022",
+        "work": "Style Manual for English Texts: General Conventions",
+        "span": "AD 1989 to AD 2019"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hnz3q",
+      "url": "https://n2t.net/ark:/99152/p08m57hnz3q",
+      "title": "Heisei Era",
+      "fields": {
+        "places": ["Japan"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 1989 to AD 2015"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p02chr42bc7",
+      "url": "https://n2t.net/ark:/99152/p02chr42bc7",
+      "title": "Chalcolithique",
+      "fields": {
+        "places": ["France"],
+        "area": null,
+        "by": "INRAP",
+        "year": "2021",
+        "work": "PACTOLS chronology periods used in DOLIA data",
+        "span": "3000 BC to 2201 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66dwsk",
+      "url": "https://n2t.net/ark:/99152/p0qhb66dwsk",
+      "title": "Chalcolithique",
+      "fields": {
+        "places": ["France"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "3000 BC to 2202 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0zj6g8rbvk",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8rbvk",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "2500 BC to 700 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0gjgrs6qb2",
+      "url": "https://n2t.net/ark:/99152/p0gjgrs6qb2",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "Portable Antiquities Scheme",
+        "year": "2003",
+        "work": "Periods used on the database",
+        "span": "2350 BC to 801 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wv847g",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv847g",
+      "title": "Wei Kingdom",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 220 to AD 265"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hxtd5",
+      "url": "https://n2t.net/ark:/99152/p08m57hxtd5",
+      "title": "Wei Kingdom",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 220 to AD 265"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p02chr4zng7",
+      "url": "https://n2t.net/ark:/99152/p02chr4zng7",
+      "title": "République romaine",
+      "fields": {
+        "places": ["France"],
+        "area": null,
+        "by": "INRAP",
+        "year": "2021",
+        "work": "PACTOLS chronology periods used in DOLIA data",
+        "span": "509 BC to 27 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66s5gw",
+      "url": "https://n2t.net/ark:/99152/p0qhb66s5gw",
+      "title": "République romaine",
+      "fields": {
+        "places": ["France"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "51 BC to 29 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjvfn5",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjvfn5",
+      "title": "Early Minoan III",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2200 BC to 2100 BC/2050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hf5r3",
+      "url": "https://n2t.net/ark:/99152/p08m57hf5r3",
+      "title": "Early Minoan III",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "2300 BC to 2000 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0h9ttqdnzk",
+      "url": "https://n2t.net/ark:/99152/p0h9ttqdnzk",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["Europe", "Asia"],
+        "area": "Eurasia",
+        "by": "Centro Nacional de Investigación sobre la Evolución Humana",
+        "year": "2021",
+        "work": "Centro Nacional de Investigación sobre la Evolución Humana, CENIEH",
+        "span": "1851 BC to 1151 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0s2rwkwbsz",
+      "url": "https://n2t.net/ark:/99152/p0s2rwkwbsz",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["Europe", "Asia"],
+        "area": "Eurasia",
+        "by": "The Role of Culture in Early Expansions of Humans (ROCEEH) research center",
+        "year": "2020",
+        "work": "ROCEEH Out of Africa Database (ROAD)",
+        "span": "3300 BC to 1501 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0p53xqfhhw",
+      "url": "https://n2t.net/ark:/99152/p0p53xqfhhw",
+      "title": "Medieval",
+      "fields": {
+        "places": ["Iceland"],
+        "area": null,
+        "by": "Gunnar Karlsson",
+        "year": "2007",
+        "work": "Inngangur að miðöldum",
+        "span": "AD 870 to AD 1550"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0zj6g8m7nn",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8m7nn",
+      "title": "Medieval",
+      "fields": {
+        "places": ["Iceland"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "AD 1100 to AD 1600"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0dg76fk4pn",
+      "url": "https://n2t.net/ark:/99152/p0dg76fk4pn",
+      "title": "Late Cypriot",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "year": "2014",
+        "work": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "span": "1650 BC to 1050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hgrmh",
+      "url": "https://n2t.net/ark:/99152/p08m57hgrmh",
+      "title": "Late Cypriot",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1650 BC to 1050 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjghsd",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjghsd",
+      "title": "High Classical",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "450 BC to 400 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p083p5rbj32",
+      "url": "https://n2t.net/ark:/99152/p083p5rbj32",
+      "title": "High Classical",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "Gates",
+        "year": "2003",
+        "work": "Ancient cities : the archaeology of urban life in the Ancient Near East and Egypt, Greece and Rome",
+        "span": "450 BC to 400 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p02vgtbb6rj",
+      "url": "https://n2t.net/ark:/99152/p02vgtbb6rj",
+      "title": "Período de Integración Regional",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Sierra de el Alto-Ancasti",
+        "by": "Zuccarelli Verónica Natalia",
+        "year": "2014",
+        "work": "Primeras aproximaciones al paisaje agrario del norte de la sierra el Alto-Ancasti: Un análisis multi-escalar",
+        "span": "AD 600 to AD 1200"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qjkhcztg3",
+      "url": "https://n2t.net/ark:/99152/p0qjkhcztg3",
+      "title": "Período de Integración Regional",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Sierra de el Alto-Ancasti",
+        "by": "Nazar Domingo Carlos and others",
+        "year": null,
+        "work": "Avances en la documentación del sitio La Tunita (Catamarca, Argentina).",
+        "span": "AD 201/AD 300 to AD 1001/AD 1100"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj5m2x",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj5m2x",
+      "title": "Late Helladic IIIC",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1200 BC/1190 BC to 1075 BC/1050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h7mn7",
+      "url": "https://n2t.net/ark:/99152/p08m57h7mn7",
+      "title": "Late Helladic IIIC",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1200 BC to 1060 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvvdvn",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvvdvn",
+      "title": "Southern Qi Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 479 to AD 502"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h562m",
+      "url": "https://n2t.net/ark:/99152/p08m57h562m",
+      "title": "Southern Qi dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 479 to AD 502"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fkrd87hnv",
+      "url": "https://n2t.net/ark:/99152/p0fkrd87hnv",
+      "title": "Desarrollos Regionales",
+      "fields": {
+        "places": ["La Rioja"],
+        "area": "La Rioja, Argentina",
+        "by": "Carosio Sebastián",
+        "year": "2017",
+        "work": "Cadena operativa y tradición tecnológica cerámica durante Desarrollos Regionales en el extremo sur del Noroeste Argentino (ca. 1200-1470 AD). Un aporte desde el estilo tecnológico Sanagasta/Angualasto del sitio Tambería de Guandacol (Provincia de La Rioja).",
+        "span": "AD 1200 to AD 1470"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0wc7j7fm5m",
+      "url": "https://n2t.net/ark:/99152/p0wc7j7fm5m",
+      "title": "Desarrollos Regionales",
+      "fields": {
+        "places": ["La Rioja"],
+        "area": "La Rioja, Argentina",
+        "by": "Raviña María Gabriela and Callegari Adriana",
+        "year": "1988",
+        "work": "Mapa arqueológico de la provincia de La Rioja",
+        "span": "AD 1000 to AD 1470"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0dg76fgb4s",
+      "url": "https://n2t.net/ark:/99152/p0dg76fgb4s",
+      "title": "Late Cypriot II",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "year": "2014",
+        "work": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "span": "1450 BC to 1200 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p083p5rwd4b",
+      "url": "https://n2t.net/ark:/99152/p083p5rwd4b",
+      "title": "Late Cypriot II",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Gates",
+        "year": "2003",
+        "work": "Ancient cities : the archaeology of urban life in the Ancient Near East and Egypt, Greece and Rome",
+        "span": "1475 BC to 1225 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj49wh",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj49wh",
+      "title": "Post-palatial period",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1390 BC to 1070 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p083p5rqgfm",
+      "url": "https://n2t.net/ark:/99152/p083p5rqgfm",
+      "title": "Post-Palatial",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "Gates",
+        "year": "2003",
+        "work": "Ancient cities : the archaeology of urban life in the Ancient Near East and Egypt, Greece and Rome",
+        "span": "1425 BC to 1050 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0kh9ds8htw",
+      "url": "https://n2t.net/ark:/99152/p0kh9ds8htw",
+      "title": "Anglo-Saxon",
+      "fields": {
+        "places": ["England"],
+        "area": null,
+        "by": "Historic England",
+        "year": "2014",
+        "work": "Historic England Periods",
+        "span": "AD 410 to AD 1066"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hqxg6",
+      "url": "https://n2t.net/ark:/99152/p08m57hqxg6",
+      "title": "Anglo-Saxon",
+      "fields": {
+        "places": ["England"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 401/AD 500 to AD 1050/AD 1100"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvzjdh",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvzjdh",
+      "title": "Western Han Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "206 BC to AD 23"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hq6vz",
+      "url": "https://n2t.net/ark:/99152/p08m57hq6vz",
+      "title": "Western Han dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "206 BC to AD 9"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66crw7",
+      "url": "https://n2t.net/ark:/99152/p0qhb66crw7",
+      "title": "Förromersk järnålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "501 BC to 2 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vn2frnrrg",
+      "url": "https://n2t.net/ark:/99152/p0vn2frnrrg",
+      "title": "Förromersk järnålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "Historiska museet",
+        "year": "2011",
+        "work": "Sök i samlingarna (beta)",
+        "span": "500 BC to 1 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjb6nz",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjb6nz",
+      "title": "Late Minoan IIIA",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1420 BC/1410 BC to 1330 BC/1315 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hs2c8",
+      "url": "https://n2t.net/ark:/99152/p08m57hs2c8",
+      "title": "Late Minoan IIIA",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1400 BC to 1300 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njncbv",
+      "url": "https://n2t.net/ark:/99152/p0m63njncbv",
+      "title": "Early Bronze Age",
+      "fields": {
+        "places": ["Turkey"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "3000 BC to 2000 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vhct4x7qr",
+      "url": "https://n2t.net/ark:/99152/p0vhct4x7qr",
+      "title": "Early Bronze Age",
+      "fields": {
+        "places": ["Turkey"],
+        "area": null,
+        "by": "Kealhofer",
+        "year": "2005",
+        "work": "The archaeology of Midas and the Phrygians : recent work at Gordion",
+        "span": "2500 BC to 2000 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0h9ttq45q4",
+      "url": "https://n2t.net/ark:/99152/p0h9ttq45q4",
+      "title": "Solutrean",
+      "fields": {
+        "places": ["Europe"],
+        "area": null,
+        "by": "Centro Nacional de Investigación sobre la Evolución Humana",
+        "year": "2021",
+        "work": "Centro Nacional de Investigación sobre la Evolución Humana, CENIEH",
+        "span": "20000 BC to 15050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0s2rwkp72n",
+      "url": "https://n2t.net/ark:/99152/p0s2rwkp72n",
+      "title": "Solutrean",
+      "fields": {
+        "places": ["Europe"],
+        "area": null,
+        "by": "The Role of Culture in Early Expansions of Humans (ROCEEH) research center",
+        "year": "2020",
+        "work": "ROCEEH Out of Africa Database (ROAD)",
+        "span": "22000 BC to 16000 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0bd664xzrb",
+      "url": "https://n2t.net/ark:/99152/p0bd664xzrb",
+      "title": "Mycenaean",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "Freeman",
+        "year": "2004",
+        "work": "Egypt, Greece and Rome",
+        "span": "2200 BC to 1100 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h97b5",
+      "url": "https://n2t.net/ark:/99152/p08m57h97b5",
+      "title": "Mycenaean",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1600 BC to 1060 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0pfk97655p",
+      "url": "https://n2t.net/ark:/99152/p0pfk97655p",
+      "title": "Período de Desarrollos Regionales",
+      "fields": {
+        "places": ["Salta"],
+        "area": "Valles Calchaquíes Sur, Salta",
+        "by": "Cardozo Rodrigo Sebastián",
+        "year": "2023",
+        "work": "Nuevos aportes a la interpretación de la cerámica santamariana Valle Arriba (Salta, Argentina)",
+        "span": "AD 901/AD 1000 to AD 1401/AD 1500"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0rhzrkx3zv",
+      "url": "https://n2t.net/ark:/99152/p0rhzrkx3zv",
+      "title": "Período de Desarrollos Regionales",
+      "fields": {
+        "places": ["Salta"],
+        "area": "Valles Calchaquíes Sur, Salta",
+        "by": "Ledesma Rossana",
+        "year": "2015",
+        "work": "La figura humana en el arte rupestre en el sur del valle Calchaquí (Salta, Argentina)",
+        "span": "AD 1000 to AD 1460"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjh3bn",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjh3bn",
+      "title": "Early Minoan II",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2650 BC to 2200 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h9pqr",
+      "url": "https://n2t.net/ark:/99152/p08m57h9pqr",
+      "title": "Early Minoan II",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "2900 BC to 2300 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0zj6g8pr5x",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8pr5x",
+      "title": "Roman",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "AD 106 to AD 602"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p06v8w4xzmz",
+      "url": "https://n2t.net/ark:/99152/p06v8w4xzmz",
+      "title": "Roman Period",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "AIAC and L - P",
+        "year": "2004",
+        "work": "FASTI - Home",
+        "span": "2 BC to AD 300"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0tk2hvt7wf",
+      "url": "https://n2t.net/ark:/99152/p0tk2hvt7wf",
+      "title": "Período de Desarrollos Regionales",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle del Bolsón, Catamarca, Argentina",
+        "by": "Meléndez Ana Soledad and others",
+        "year": "2018",
+        "work": "Cambios en el paisaje en un valle del oeste catamarqueño durante el Holoceno tardío. Integrando arqueología, palinología y geomorfología",
+        "span": "AD 950 to AD 1470"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0jhtb5n5jd",
+      "url": "https://n2t.net/ark:/99152/p0jhtb5n5jd",
+      "title": "Período de Desarrollos Regionales",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle del Bolsón, Catamarca, Argentina",
+        "by": "Mariana Maloberti and others",
+        "year": null,
+        "work": "Historizando la producción de quinua en el Valle de El Bolsón (Departamento Belén, provincia de Catamarca)",
+        "span": "AD 1000 to AD 1400"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p06vx8j9txs",
+      "url": "https://n2t.net/ark:/99152/p06vx8j9txs",
+      "title": "Epoca contemporana",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "Bogdan Șandric",
+        "year": "2023",
+        "work": "Institutul Național al Patrimoniului periodizare",
+        "span": "AD 1919 to AD 2024"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66ht5d",
+      "url": "https://n2t.net/ark:/99152/p0qhb66ht5d",
+      "title": "Epoca Contemporană",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "AD 1878 to AD 2000"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p05vqk64fxm",
+      "url": "https://n2t.net/ark:/99152/p05vqk64fxm",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Roldán Jimena and others",
+        "year": "2016",
+        "work": "Suelos antrópicos vs. Naturales: La Costa 2 (Valle de Tafí, Tucumán)",
+        "span": "360 BC to AD 1000"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0963rntdxp",
+      "url": "https://n2t.net/ark:/99152/p0963rntdxp",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Franco Salvi Valeria Leticia and Salazar Julián",
+        "year": null,
+        "work": "Llama offerings in an early village landscape: new data from northwestern Argentina (200 b.c.–a.d. 800)",
+        "span": "200 BC to AD 800"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0vb4rnfxhk",
+      "url": "https://n2t.net/ark:/99152/p0vb4rnfxhk",
+      "title": "Cultura Tafí",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Roldán Jimena and others",
+        "year": "2008",
+        "work": "Efectos antrópicos de uso de suelos durante el formativo en el Valle de Tafí (Tucumán-Argentina)",
+        "span": "AD 1/AD 100 to AD 801/AD 900"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0bfdfvf7wz",
+      "url": "https://n2t.net/ark:/99152/p0bfdfvf7wz",
+      "title": "Cultura Tafí",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Sampietro Vattuone María Marta",
+        "year": null,
+        "work": "Geoambientes y sitios arqueológicos formativos en el valle de Tafí (Noroeste-República. Argentina)",
+        "span": "51 BC to AD 950"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njnjsp",
+      "url": "https://n2t.net/ark:/99152/p0m63njnjsp",
+      "title": "Hellenistic II",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "150 BC to 30 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0jtbzww6pr",
+      "url": "https://n2t.net/ark:/99152/p0jtbzww6pr",
+      "title": "Hellenistic II",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrew Jamieson",
+        "year": "2007",
+        "work": "Cypriot antiquities text panels",
+        "span": "150 BC to 50 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjqbxt",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjqbxt",
+      "title": "Middle Minoan IA",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2100 BC/2050 BC to 1925 BC/1900 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hjgvx",
+      "url": "https://n2t.net/ark:/99152/p08m57hjgvx",
+      "title": "Middle Minoan IA",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "2000 BC to 1950 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66xsxb",
+      "url": "https://n2t.net/ark:/99152/p0qhb66xsxb",
+      "title": "Folkvandringstid",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "AD 400 to AD 550"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vn2frhrrf",
+      "url": "https://n2t.net/ark:/99152/p0vn2frhrrf",
+      "title": "Folkvandringstid",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "Historiska museet",
+        "year": "2011",
+        "work": "Sök i samlingarna (beta)",
+        "span": "AD 400 to AD 550"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wv99g3",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv99g3",
+      "title": "Eastern Wei Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 534 to AD 550"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hk78b",
+      "url": "https://n2t.net/ark:/99152/p08m57hk78b",
+      "title": "Eastern Wei dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 534 to AD 550"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0zj6g8wxtb",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8wxtb",
+      "title": "Early Medieval",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "AD 410 to AD 1066"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0gjgrshhcw",
+      "url": "https://n2t.net/ark:/99152/p0gjgrshhcw",
+      "title": "Early Medieval",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "Portable Antiquities Scheme",
+        "year": "2003",
+        "work": "Periods used on the database",
+        "span": "AD 410 to AD 1066"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njdf2z",
+      "url": "https://n2t.net/ark:/99152/p0m63njdf2z",
+      "title": "Hellenistic Period",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "332 BC to 31 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h7bzs",
+      "url": "https://n2t.net/ark:/99152/p08m57h7bzs",
+      "title": "Hellenistic",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "323 BC to 31 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66nc3b",
+      "url": "https://n2t.net/ark:/99152/p0qhb66nc3b",
+      "title": "Äldre bronsålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "1801 BC to 1101 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vn2frn6dd",
+      "url": "https://n2t.net/ark:/99152/p0vn2frn6dd",
+      "title": "Äldre bronsålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "Historiska museet",
+        "year": "2011",
+        "work": "Sök i samlingarna (beta)",
+        "span": "1700 BC to 1100 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjq6gx",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjq6gx",
+      "title": "Late Helladic II",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1635 BC/1600 BC to 1420 BC/1410 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h5k43",
+      "url": "https://n2t.net/ark:/99152/p08m57h5k43",
+      "title": "Late Helladic II",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1500 BC to 1400 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p06c6g38gk5",
+      "url": "https://n2t.net/ark:/99152/p06c6g38gk5",
+      "title": "Civil War, 1861-1865",
+      "fields": {
+        "places": ["Virginia"],
+        "area": null,
+        "by": "Library of Congress",
+        "year": "2015",
+        "work": "Library of Congress Subject Headings",
+        "span": "AD 1861 to AD 1865"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p086kj9jn9k",
+      "url": "https://n2t.net/ark:/99152/p086kj9jn9k",
+      "title": "Civil War (1861 - 1865)",
+      "fields": {
+        "places": ["Virginia"],
+        "area": null,
+        "by": "David G. Anderson and others",
+        "year": "2012",
+        "work": "Digital Index of North American Archaeology (DINAA)",
+        "span": "AD 1861 to AD 1865"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p03cbkt2977",
+      "url": "https://n2t.net/ark:/99152/p03cbkt2977",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle de Santa María, Catamarca, Argentina",
+        "by": "Scattolin María Cristina",
+        "year": "2006",
+        "work": "Contornos y confines del universo iconográfico precalchaquí del valle de Santa María",
+        "span": "600 BC to AD 900"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p03pztjfwp5",
+      "url": "https://n2t.net/ark:/99152/p03pztjfwp5",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle de Santa María, Catamarca, Argentina",
+        "by": "Petrucci Natalia Silvana and López María Laura",
+        "year": null,
+        "work": "Interpretación de posibles modalidades de procesamiento en restos carbonizados del género<i>Chenopodium</i>recuperados del sitio de Soria 2, Catamarca, Argentina",
+        "span": "600 BC to AD 600"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p05vqk68pgg",
+      "url": "https://n2t.net/ark:/99152/p05vqk68pgg",
+      "title": "Período Tardío",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Roldán Jimena and others",
+        "year": "2016",
+        "work": "Suelos antrópicos vs. Naturales: La Costa 2 (Valle de Tafí, Tucumán)",
+        "span": "AD 1000 to AD 1500"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0pkw2gsbkv",
+      "url": "https://n2t.net/ark:/99152/p0pkw2gsbkv",
+      "title": "Período Tardío",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Páez María Cecilia",
+        "year": null,
+        "work": "Desafiando esencialismos. Las vasijas globulares negro sobre rojo del Valle de Tafí (Tucumán, Argentina)",
+        "span": "AD 900 to AD 1430"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njzdfh",
+      "url": "https://n2t.net/ark:/99152/p0m63njzdfh",
+      "title": "Late Cypriot III",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "1200 BC to 1050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p083p5r5wgc",
+      "url": "https://n2t.net/ark:/99152/p083p5r5wgc",
+      "title": "Late Cypriot III",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Gates",
+        "year": "2003",
+        "work": "Ancient cities : the archaeology of urban life in the Ancient Near East and Egypt, Greece and Rome",
+        "span": "1225 BC to 1050 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0p6gx22mph",
+      "url": "https://n2t.net/ark:/99152/p0p6gx22mph",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["Poland"],
+        "area": null,
+        "by": "Urszula Bugaj and Przemysław Urbańczyk",
+        "year": "2017",
+        "work": "The past societies : Polish lands from the first evidence of human presence to the Early Middle Ages. 3, 2000 - 500 BC",
+        "span": "2000 BC to 750 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0zj6g8wft6",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8wft6",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["Poland"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "1800 BC to 400 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njqgqx",
+      "url": "https://n2t.net/ark:/99152/p0m63njqgqx",
+      "title": "Old Kingdom",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "2663 BC to 2181 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qk76z92f9",
+      "url": "https://n2t.net/ark:/99152/p0qk76z92f9",
+      "title": "Old Kingdom",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "Willeke Wendrich",
+        "year": null,
+        "work": "UCLA Encyclopedia of Egyptology",
+        "span": "2670 BC to 2168 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0sc24rf8nh",
+      "url": "https://n2t.net/ark:/99152/p0sc24rf8nh",
+      "title": "Formativo",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Puna Meridional, Catamarca, Argentina",
+        "by": "Tchilinguirian Pablo and others",
+        "year": "2018",
+        "work": "Contexto paleoambiental para la ocupación arqueológica en Corral Grande (Antofagasta de la Sierra, Catamarca, Argentina).",
+        "span": "1051 BC to AD 450"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0nd8nktwps",
+      "url": "https://n2t.net/ark:/99152/p0nd8nktwps",
+      "title": "Formativo",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Puna Meridional, Catamarca, Argentina",
+        "by": "Elías Alejandra Mercedes and Cohen María Lorena",
+        "year": "2015",
+        "work": "Cambia, ¿Todo cambia?: Una mirada desde Peñas Coloradas hacia la diversidad de técnicas líticas en Antofagasta de la Sierra Luego de CA. 1.100 AP. ",
+        "span": "1051 BC to AD 850"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0zj6g8ttsk",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8ttsk",
+      "title": "Mesolithic",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "10000 BC to 7000 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p06v8w4d47b",
+      "url": "https://n2t.net/ark:/99152/p06v8w4d47b",
+      "title": "Mesolithic",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "AIAC and L - P",
+        "year": "2004",
+        "work": "FASTI - Home",
+        "span": "10000 BC to 6300 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wv23z4",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv23z4",
+      "title": "Later Han Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 947 to AD 950"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hvcbq",
+      "url": "https://n2t.net/ark:/99152/p08m57hvcbq",
+      "title": "Later Han Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 948 to AD 951"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjrk5c",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjrk5c",
+      "title": "Middle Neolithic",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "5900 BC/5800 BC to 5500 BC/4750 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08h8hstvzv",
+      "url": "https://n2t.net/ark:/99152/p08h8hstvzv",
+      "title": "Middle Neolithic",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "Jean-Paul Demoule and Catherine Perlès",
+        "year": "1993",
+        "work": "The Greek Neolithic: A New Review",
+        "span": "5800 BC to 5300 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0h9ttq34s7",
+      "url": "https://n2t.net/ark:/99152/p0h9ttq34s7",
+      "title": "Neolithic",
+      "fields": {
+        "places": ["Europe", "Asia"],
+        "area": "Eurasia",
+        "by": "Centro Nacional de Investigación sobre la Evolución Humana",
+        "year": "2021",
+        "work": "Centro Nacional de Investigación sobre la Evolución Humana, CENIEH",
+        "span": "5550 BC to 3050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0s2rwkkkxz",
+      "url": "https://n2t.net/ark:/99152/p0s2rwkkkxz",
+      "title": "Neolithic",
+      "fields": {
+        "places": ["Europe", "Asia"],
+        "area": "Eurasia",
+        "by": "The Role of Culture in Early Expansions of Humans (ROCEEH) research center",
+        "year": "2020",
+        "work": "ROCEEH Out of Africa Database (ROAD)",
+        "span": "9500 BC to 3000 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0zj6g8jw9f",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8jw9f",
+      "title": "Post Medieval",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "AD 1540 to AD 1901"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0gjgrs6sgx",
+      "url": "https://n2t.net/ark:/99152/p0gjgrs6sgx",
+      "title": "Post-Medieval",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "Portable Antiquities Scheme",
+        "year": "2003",
+        "work": "Periods used on the database",
+        "span": "AD 1500 to AD 1900"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p06vx8jsmqk",
+      "url": "https://n2t.net/ark:/99152/p06vx8jsmqk",
+      "title": "Eneolitic dezvoltat",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "Bogdan Șandric",
+        "year": "2023",
+        "work": "Institutul Național al Patrimoniului periodizare",
+        "span": "4500 BC to 3700 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66ns52",
+      "url": "https://n2t.net/ark:/99152/p0qhb66ns52",
+      "title": "Eneolitic Dezvoltat",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "4600 BC to 3800 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p09d63mk2tf",
+      "url": "https://n2t.net/ark:/99152/p09d63mk2tf",
+      "title": "Período de Desarrollos Regionales",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Santa María, Tucumán",
+        "by": "Lefebvre María Gisela and others",
+        "year": "2020",
+        "work": "Análisis fitolítico del sitio arquelógico yasyamayo (Santa María - Tucumán - Argentina): Procesos antrópicos y paleoambientales",
+        "span": "AD 950 to AD 1350"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qd6s2v8x4",
+      "url": "https://n2t.net/ark:/99152/p0qd6s2v8x4",
+      "title": "Período de Desarrollos Regionales",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Santa María, Tucumán",
+        "by": "Cornell Per and Johansson Nils",
+        "year": "1993",
+        "work": "Desarrollo del asentamiento del sitio STucTav 5 (El Pichao), provincia de Tucumán, comentarios sobre dataciones de 14C y luminiscencia",
+        "span": "AD 1000 to AD 1500"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjm95d",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjm95d",
+      "title": "Middle Minoan",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2100 BC/2050 BC to 1700 BC/1675 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h4g7x",
+      "url": "https://n2t.net/ark:/99152/p08m57h4g7x",
+      "title": "Middle Minoan",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "2000 BC to 1600 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjkkqz",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjkkqz",
+      "title": "Late Minoan IIIC",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1200 BC/1190 BC to 1075 BC/1050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h74q6",
+      "url": "https://n2t.net/ark:/99152/p08m57h74q6",
+      "title": "Late Minoan IIIC",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1200 BC to 1060 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66skwk",
+      "url": "https://n2t.net/ark:/99152/p0qhb66skwk",
+      "title": "Stenålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "8200 BC to 1801 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vn2frcz8h",
+      "url": "https://n2t.net/ark:/99152/p0vn2frcz8h",
+      "title": "Stenålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "Historiska museet",
+        "year": "2011",
+        "work": "Sök i samlingarna (beta)",
+        "span": "12000 BC to 1700 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0h9ttq36z7",
+      "url": "https://n2t.net/ark:/99152/p0h9ttq36z7",
+      "title": "Holocene",
+      "fields": {
+        "places": ["Europe", "Asia"],
+        "area": "Eurasia",
+        "by": "Centro Nacional de Investigación sobre la Evolución Humana",
+        "year": "2021",
+        "work": "Centro Nacional de Investigación sobre la Evolución Humana, CENIEH",
+        "span": "9050 BC to AD 2021"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0s2rwkvtvz",
+      "url": "https://n2t.net/ark:/99152/p0s2rwkvtvz",
+      "title": "Holocene",
+      "fields": {
+        "places": ["Europe", "Asia"],
+        "area": "Eurasia",
+        "by": "The Role of Culture in Early Expansions of Humans (ROCEEH) research center",
+        "year": "2020",
+        "work": "ROCEEH Out of Africa Database (ROAD)",
+        "span": "9700 BC to AD 2000"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p07fthdqd8t",
+      "url": "https://n2t.net/ark:/99152/p07fthdqd8t",
+      "title": "Paleoindian period",
+      "fields": {
+        "places": ["Texas"],
+        "area": "Central Texas",
+        "by": "Michael B. Collins",
+        "year": "2004",
+        "work": "Archeology in Central Texas",
+        "span": "9550 BC to 6850 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qkjhbvhv4",
+      "url": "https://n2t.net/ark:/99152/p0qkjhbvhv4",
+      "title": "Paleoindian",
+      "fields": {
+        "places": ["Texas"],
+        "area": "Central Texas",
+        "by": "Elton Prewitt",
+        "year": "1983",
+        "work": "From Circleville to Toyah: comments on Central Texas chronology",
+        "span": "9050 BC to 6050 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p07fthdvbjk",
+      "url": "https://n2t.net/ark:/99152/p07fthdvbjk",
+      "title": "Historic Period",
+      "fields": {
+        "places": ["Texas"],
+        "area": "Central Texas",
+        "by": "Michael B. Collins",
+        "year": "2004",
+        "work": "Archeology in Central Texas",
+        "span": "AD 1690 to AD 1950"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qkjhb8cps",
+      "url": "https://n2t.net/ark:/99152/p0qkjhb8cps",
+      "title": "Historic",
+      "fields": {
+        "places": ["Texas"],
+        "area": "Central Texas",
+        "by": "Elton Prewitt",
+        "year": "1983",
+        "work": "From Circleville to Toyah: comments on Central Texas chronology",
+        "span": "AD 1750 to AD 1950"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0zj6g82kq5",
+      "url": "https://n2t.net/ark:/99152/p0zj6g82kq5",
+      "title": "Modern",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "AD 1821 to AD 1918"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p06v8w4j6g9",
+      "url": "https://n2t.net/ark:/99152/p06v8w4j6g9",
+      "title": "Modern Period",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "AIAC and L - P",
+        "year": "2004",
+        "work": "FASTI - Home",
+        "span": "AD 1800 to AD 1918"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj3txg",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj3txg",
+      "title": "Middle Minoan II",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1875 BC/1850 BC to 1750 BC/1700 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hkf96",
+      "url": "https://n2t.net/ark:/99152/p08m57hkf96",
+      "title": "Middle Minoan II",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1850 BC to 1700 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p05j3fwzm9c",
+      "url": "https://n2t.net/ark:/99152/p05j3fwzm9c",
+      "title": "Formative Period",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Sampietro Vattuone María Marta and others",
+        "year": null,
+        "work": "Human‐driven geomorphological processes and soil degradation in Northwest Argentina: A geoarchaeological view",
+        "span": "500 BC to AD 1000"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p04n2885tjv",
+      "url": "https://n2t.net/ark:/99152/p04n2885tjv",
+      "title": "Formative Period",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Salazar Julián and Kuijt Ian",
+        "year": null,
+        "work": "Dynamic places, durable structures: Early Formative agropastoral settlements of the southern Andes, Argentina",
+        "span": "200 BC to AD 850"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p06vx8j82tz",
+      "url": "https://n2t.net/ark:/99152/p06vx8j82tz",
+      "title": "Epoca Bronzului",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "Bogdan Șandric",
+        "year": "2023",
+        "work": "Institutul Național al Patrimoniului periodizare",
+        "span": "3800 BC/3400 BC to 1100 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66tmdw",
+      "url": "https://n2t.net/ark:/99152/p0qhb66tmdw",
+      "title": "Epoca Bronzului",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "3500 BC to 1052 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0zj6g8g23s",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8g23s",
+      "title": "Mesolithic",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "10000 BC to 4000 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0gjgrs45g4",
+      "url": "https://n2t.net/ark:/99152/p0gjgrs45g4",
+      "title": "Mesolithic",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "Portable Antiquities Scheme",
+        "year": "2003",
+        "work": "Periods used on the database",
+        "span": "10000 BC to 4001 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj3t4n",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj3t4n",
+      "title": "Early Helladic I",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "3100 BC to 2700 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hkc46",
+      "url": "https://n2t.net/ark:/99152/p08m57hkc46",
+      "title": "Early Helladic I",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "3200 BC to 2900 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj7xjv",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj7xjv",
+      "title": "Late Helladic IIIB",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1330 BC/1315 BC to 1200 BC/1190 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h2x2d",
+      "url": "https://n2t.net/ark:/99152/p08m57h2x2d",
+      "title": "Late Helladic IIIB",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1300 BC to 1200 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66w9kh",
+      "url": "https://n2t.net/ark:/99152/p0qhb66w9kh",
+      "title": "Vendeltid",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "AD 550 to AD 800"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vn2fr9whq",
+      "url": "https://n2t.net/ark:/99152/p0vn2fr9whq",
+      "title": "Vendeltid",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "Historiska museet",
+        "year": "2011",
+        "work": "Sök i samlingarna (beta)",
+        "span": "AD 550 to AD 800"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66px7v",
+      "url": "https://n2t.net/ark:/99152/p0qhb66px7v",
+      "title": "Tidig medeltid",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "AD 1050 to AD 1200"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vn2frc8n8",
+      "url": "https://n2t.net/ark:/99152/p0vn2frc8n8",
+      "title": "Tidig medeltid",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "Historiska museet",
+        "year": "2011",
+        "work": "Sök i samlingarna (beta)",
+        "span": "AD 1100 to AD 1250"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjd4td",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjd4td",
+      "title": "Late Helladic IIA",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1635 BC/1600 BC to 1480 BC/1470 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h9kpp",
+      "url": "https://n2t.net/ark:/99152/p08m57h9kpp",
+      "title": "Late Helladic IIA",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1500 BC to 1450 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjzv9x",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjzv9x",
+      "title": "Early Minoan IIA",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2650 BC to 2450 BC/2400 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h6k8g",
+      "url": "https://n2t.net/ark:/99152/p08m57h6k8g",
+      "title": "Early Minoan IIA",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "2900 BC to 2500 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0vm8tz2kqk",
+      "url": "https://n2t.net/ark:/99152/p0vm8tz2kqk",
+      "title": "Late Roman",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "Archaeology Data Service",
+        "year": "2014",
+        "work": "Romanian distinct periods",
+        "span": "AD 301/AD 400 to AD 601/AD 700"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p06v8w4mbjn",
+      "url": "https://n2t.net/ark:/99152/p06v8w4mbjn",
+      "title": "Late Roman Period",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "AIAC and L - P",
+        "year": "2004",
+        "work": "FASTI - Home",
+        "span": "AD 400 to AD 700"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0332h3s5sw",
+      "url": "https://n2t.net/ark:/99152/p0332h3s5sw",
+      "title": "Período Tardío",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Santa María, Tucumán",
+        "by": "Maldonado Mario Gabriel and others",
+        "year": "2014",
+        "work": "Distribución espacial de los asentamientos de los Períodos de Desarrollos Regionales e Inca en el tercio central de la Sierra de Quilmes (Valle de Yocavil-Tucumán",
+        "span": "AD 900 to AD 1480"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0wzjdvxkq7",
+      "url": "https://n2t.net/ark:/99152/p0wzjdvxkq7",
+      "title": "Período Tardío",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Santa María, Tucumán",
+        "by": "Gómez Augier Julián Patricio and Caria Mario Alejandro",
+        "year": null,
+        "work": "Análisis multitemporal de las formas de ocupación del espacio prehispánico en el Sector Occidental de las Cumbres Calchaquíes de la provincia de Tucumán (Argentina)",
+        "span": "AD 750 to AD 1500"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66v3wd",
+      "url": "https://n2t.net/ark:/99152/p0qhb66v3wd",
+      "title": "Äldre järnålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "501 BC to AD 400"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0vn2frs9vn",
+      "url": "https://n2t.net/ark:/99152/p0vn2frs9vn",
+      "title": "Äldre järnålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "Historiska museet",
+        "year": "2011",
+        "work": "Sök i samlingarna (beta)",
+        "span": "500 BC to AD 400"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0kh9dscbcf",
+      "url": "https://n2t.net/ark:/99152/p0kh9dscbcf",
+      "title": "Late Anglo-Saxon",
+      "fields": {
+        "places": ["England"],
+        "area": null,
+        "by": "Historic England",
+        "year": "2014",
+        "work": "Historic England Periods",
+        "span": "AD 899 to AD 1066"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57hfhdp",
+      "url": "https://n2t.net/ark:/99152/p08m57hfhdp",
+      "title": "Late Anglo-Saxon",
+      "fields": {
+        "places": ["England"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 833/AD 866 to AD 1067/AD 1100"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p07drqzwgbm",
+      "url": "https://n2t.net/ark:/99152/p07drqzwgbm",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Santa María, Tucumán",
+        "by": "Maldonado Mario Gabriel",
+        "year": "2016",
+        "work": "Cambios en la apropiación del espacio durante el período agroalfarero prehispánico en la vertiente oriental de la sierra de Quilmes (Tucumán, Argentina)",
+        "span": "AD 100 to AD 1000"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0wzjdv656z",
+      "url": "https://n2t.net/ark:/99152/p0wzjdv656z",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Santa María, Tucumán",
+        "by": "Gómez Augier Julián Patricio and Caria Mario Alejandro",
+        "year": null,
+        "work": "Análisis multitemporal de las formas de ocupación del espacio prehispánico en el Sector Occidental de las Cumbres Calchaquíes de la provincia de Tucumán (Argentina)",
+        "span": "551 BC to AD 750"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p06m4n4jcs5",
+      "url": "https://n2t.net/ark:/99152/p06m4n4jcs5",
+      "title": "Roman period",
+      "fields": {
+        "places": ["Jordan"],
+        "area": "Petra",
+        "by": "Martha Sharp Joukowsky",
+        "year": "2017",
+        "work": "Petra Great Temple. Volume III, Brown University excavations 1993-2008 : architecture and material culture",
+        "span": "AD 106 to AD 325"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p072r4qhb8z",
+      "url": "https://n2t.net/ark:/99152/p072r4qhb8z",
+      "title": "Roman",
+      "fields": {
+        "places": ["Jordan"],
+        "area": "Petra",
+        "by": "Alex R. Knodell and others",
+        "year": "2017",
+        "work": "The Brown University Petra Archaeological Project: Landscape Archaeology in the Northern Hinterland of Petra, Jordan",
+        "span": "50 BC to AD 450"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0dg76f6zd3",
+      "url": "https://n2t.net/ark:/99152/p0dg76f6zd3",
+      "title": "Iron Age",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "year": "2014",
+        "work": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "span": "1050 BC to 312 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0jtbzw9jwb",
+      "url": "https://n2t.net/ark:/99152/p0jtbzw9jwb",
+      "title": "Iron Age",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrew Jamieson",
+        "year": "2007",
+        "work": "Cypriot antiquities text panels",
+        "span": "1050 BC to AD 250"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjw3hk",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjw3hk",
+      "title": "Late Helladic IIIA2",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1390 BC/1370 BC to 1330 BC/1315 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h837z",
+      "url": "https://n2t.net/ark:/99152/p08m57h837z",
+      "title": "Late Helladic IIIA2",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "1375 BC to 1300 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wv8kjh",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv8kjh",
+      "title": "Northern Qi Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 550 to AD 577"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57h9x5t",
+      "url": "https://n2t.net/ark:/99152/p08m57h9x5t",
+      "title": "Northern Qi dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "AD 550 to AD 577"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjztzb",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjztzb",
+      "title": "Middle Helladic",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2000 BC to 1600 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p08m57htg8p",
+      "url": "https://n2t.net/ark:/99152/p08m57htg8p",
+      "title": "Middle Helladic",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British Museum",
+        "year": null,
+        "work": "British Museum",
+        "span": "2000 BC to 1600 BC"
+      }
+    }
+  },
+  {
+    "same": true,
+    "a": {
+      "source": "periodo",
+      "native_id": "p02chr4ws55",
+      "url": "https://n2t.net/ark:/99152/p02chr4ws55",
+      "title": "Antiquité",
+      "fields": {
+        "places": ["France"],
+        "area": null,
+        "by": "INRAP",
+        "year": "2021",
+        "work": "PACTOLS chronology periods used in DOLIA data",
+        "span": "600 BC to AD 499"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66qj4c",
+      "url": "https://n2t.net/ark:/99152/p0qhb66qj4c",
+      "title": "Antiquité",
+      "fields": {
+        "places": ["France"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "601 BC to AD 499"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njqgqx",
+      "url": "https://n2t.net/ark:/99152/p0m63njqgqx",
+      "title": "Old Kingdom",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "2663 BC to 2181 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0m64td7h8h",
+      "url": "https://n2t.net/ark:/99152/p0m64td7h8h",
+      "title": "Middle Kingdom",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "University of Oxford and University of Southampton",
+        "year": "2021",
+        "work": "EAMENA Database",
+        "span": "2050 BC to 1650 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m64tdjrq6",
+      "url": "https://n2t.net/ark:/99152/p0m64tdjrq6",
+      "title": "First Intermediate",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "University of Oxford and University of Southampton",
+        "year": "2021",
+        "work": "EAMENA Database",
+        "span": "2150 BC to 2050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0m63nj3t8w",
+      "url": "https://n2t.net/ark:/99152/p0m63nj3t8w",
+      "title": "Second Intermediate Period",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "1782 BC to 1570 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvkr75",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvkr75",
+      "title": "Western Jin Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 265 to AD 316"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0fp7wv5c3f",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv5c3f",
+      "title": "Eastern Jin Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 317 to AD 420"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvzjdh",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvzjdh",
+      "title": "Western Han Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "206 BC to AD 23"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0fp7wv23z4",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv23z4",
+      "title": "Later Han Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 947 to AD 950"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0fp7wvjnjs",
+      "url": "https://n2t.net/ark:/99152/p0fp7wvjnjs",
+      "title": "Western Wei Dynasty",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 535 to AD 556"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0fp7wv847g",
+      "url": "https://n2t.net/ark:/99152/p0fp7wv847g",
+      "title": "Wei Kingdom",
+      "fields": {
+        "places": ["China"],
+        "area": null,
+        "by": "Merrick Lex Berman",
+        "year": "2015",
+        "work": "CHGIS: Major Chinese Periods Chronology",
+        "span": "AD 220 to AD 265"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj8jfc",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj8jfc",
+      "title": "Late Minoan I",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1700 BC/1675 BC to 1470 BC/1460 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0ds9qjkvdd",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjkvdd",
+      "title": "Late Minoan II",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1470 BC/1460 BC to 1420 BC/1410 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qj56qg",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj56qg",
+      "title": "Late Minoan III",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1420 BC/1410 BC to 1075 BC/1050 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0ds9qjb6nz",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjb6nz",
+      "title": "Late Minoan IIIA",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1420 BC/1410 BC to 1330 BC/1315 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjgpdf",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjgpdf",
+      "title": "Late Minoan IIIA1",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1420 BC/1410 BC to 1390 BC/1370 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0ds9qj535x",
+      "url": "https://n2t.net/ark:/99152/p0ds9qj535x",
+      "title": "Late Minoan IIIA2",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "1390 BC/1370 BC to 1330 BC/1315 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0ds9qjztzb",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjztzb",
+      "title": "Middle Helladic",
+      "fields": {
+        "places": ["Greece"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2000 BC to 1600 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0ds9qjm95d",
+      "url": "https://n2t.net/ark:/99152/p0ds9qjm95d",
+      "title": "Middle Minoan",
+      "fields": {
+        "places": ["Crete"],
+        "area": null,
+        "by": "British School at Athens",
+        "year": "2022",
+        "work": "The British School at Athens: archaeological periods of Greece",
+        "span": "2100 BC/2050 BC to 1700 BC/1675 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0p6gx22mph",
+      "url": "https://n2t.net/ark:/99152/p0p6gx22mph",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["Poland"],
+        "area": null,
+        "by": "Urszula Bugaj and Przemysław Urbańczyk",
+        "year": "2017",
+        "work": "The past societies : Polish lands from the first evidence of human presence to the Early Middle Ages. 3, 2000 - 500 BC",
+        "span": "2000 BC to 750 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0dg76fgnjp",
+      "url": "https://n2t.net/ark:/99152/p0dg76fgnjp",
+      "title": "Bronze Age",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "year": "2014",
+        "work": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "span": "2500 BC to 1000 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0dg76f6zd3",
+      "url": "https://n2t.net/ark:/99152/p0dg76f6zd3",
+      "title": "Iron Age",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "year": "2014",
+        "work": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+        "span": "1050 BC to 312 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0zj6g8vsz7",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8vsz7",
+      "title": "Iron Age",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "800 BC to AD 43"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m64tdmkzd",
+      "url": "https://n2t.net/ark:/99152/p0m64tdmkzd",
+      "title": "Neolithic",
+      "fields": {
+        "places": ["Egypt"],
+        "area": null,
+        "by": "University of Oxford and University of Southampton",
+        "year": "2021",
+        "work": "EAMENA Database",
+        "span": "7000 BC to 4400 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0zj6g8gdr4",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8gdr4",
+      "title": "Neolithic",
+      "fields": {
+        "places": ["Romania"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "7000 BC to 3200 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0kh9dsctsj",
+      "url": "https://n2t.net/ark:/99152/p0kh9dsctsj",
+      "title": "Post Medieval",
+      "fields": {
+        "places": ["England"],
+        "area": null,
+        "by": "Historic England",
+        "year": "2014",
+        "work": "Historic England Periods",
+        "span": "AD 1540 to AD 1901"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0zj6g8jw9f",
+      "url": "https://n2t.net/ark:/99152/p0zj6g8jw9f",
+      "title": "Post Medieval",
+      "fields": {
+        "places": ["United Kingdom"],
+        "area": null,
+        "by": "ADS and Stewart Waller",
+        "year": "2004",
+        "work": "ARENA - The ARENA Portal",
+        "span": "AD 1540 to AD 1901"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p05vqk68pgg",
+      "url": "https://n2t.net/ark:/99152/p05vqk68pgg",
+      "title": "Período Tardío",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Tafí, Tucumán",
+        "by": "Roldán Jimena and others",
+        "year": "2016",
+        "work": "Suelos antrópicos vs. Naturales: La Costa 2 (Valle de Tafí, Tucumán)",
+        "span": "AD 1000 to AD 1500"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0332h3s5sw",
+      "url": "https://n2t.net/ark:/99152/p0332h3s5sw",
+      "title": "Período Tardío",
+      "fields": {
+        "places": ["Tucumán"],
+        "area": "Valle de Santa María, Tucumán",
+        "by": "Maldonado Mario Gabriel and others",
+        "year": "2014",
+        "work": "Distribución espacial de los asentamientos de los Períodos de Desarrollos Regionales e Inca en el tercio central de la Sierra de Quilmes (Valle de Yocavil-Tucumán",
+        "span": "AD 900 to AD 1480"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p029w7xf7qx",
+      "url": "https://n2t.net/ark:/99152/p029w7xf7qx",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle de Hualfín, Catamarca, Argentina",
+        "by": "Sempé María Carlota and Baldini Marta Inés",
+        "year": "2002",
+        "work": "Contextos temáticos y ordenamientos funerarios en el cementerio Aguada orilla norte.",
+        "span": "200 BC to AD 650"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p03cbkt2977",
+      "url": "https://n2t.net/ark:/99152/p03cbkt2977",
+      "title": "Período Formativo",
+      "fields": {
+        "places": ["Catamarca"],
+        "area": "Valle de Santa María, Catamarca, Argentina",
+        "by": "Scattolin María Cristina",
+        "year": "2006",
+        "work": "Contornos y confines del universo iconográfico precalchaquí del valle de Santa María",
+        "span": "600 BC to AD 900"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njp6pz",
+      "url": "https://n2t.net/ark:/99152/p0m63njp6pz",
+      "title": "Cypro Archaic I",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "750 BC to 600 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0m63njs34j",
+      "url": "https://n2t.net/ark:/99152/p0m63njs34j",
+      "title": "Cypro Archaic II",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "600 BC to 480 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0m63njj46p",
+      "url": "https://n2t.net/ark:/99152/p0m63njj46p",
+      "title": "Hellenistic I",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "310 BC to 150 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0m63njnjsp",
+      "url": "https://n2t.net/ark:/99152/p0m63njnjsp",
+      "title": "Hellenistic II",
+      "fields": {
+        "places": ["Cyprus"],
+        "area": null,
+        "by": "Andrea Berlin",
+        "year": "2012",
+        "work": "The Levantine Ceramics Project",
+        "span": "150 BC to 30 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66nc3b",
+      "url": "https://n2t.net/ark:/99152/p0qhb66nc3b",
+      "title": "Äldre bronsålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "1801 BC to 1101 BC"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66bjm3",
+      "url": "https://n2t.net/ark:/99152/p0qhb66bjm3",
+      "title": "Yngre bronsålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "1101 BC to 501 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0qhb66v3wd",
+      "url": "https://n2t.net/ark:/99152/p0qhb66v3wd",
+      "title": "Äldre järnålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "501 BC to AD 400"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0qhb66jfkb",
+      "url": "https://n2t.net/ark:/99152/p0qhb66jfkb",
+      "title": "Äldre stenålder",
+      "fields": {
+        "places": ["Sweden"],
+        "area": null,
+        "by": "ARIADNE Consortium",
+        "year": "2015",
+        "work": "ARIADNE Data Collection",
+        "span": "8200 BC to 4200 BC"
+      }
+    }
+  },
+  {
+    "same": false,
+    "a": {
+      "source": "periodo",
+      "native_id": "p0k8dqxpqq5",
+      "url": "https://n2t.net/ark:/99152/p0k8dqxpqq5",
+      "title": "Período Tardío",
+      "fields": {
+        "places": ["La Rioja"],
+        "area": "La Rioja, Argentina",
+        "by": "Iniesta María Lourdes and Rojas Facundo",
+        "year": "2017",
+        "work": "Modelo de distribución potencial de locaciones arqueológicas para el periodo Tardío (1200-1500 DC) en el valle de Guandacol (oeste de la provincia de La Rioja).",
+        "span": "AD 1300 to AD 1500"
+      }
+    },
+    "b": {
+      "source": "periodo",
+      "native_id": "p0fkrd87hnv",
+      "url": "https://n2t.net/ark:/99152/p0fkrd87hnv",
+      "title": "Desarrollos Regionales",
+      "fields": {
+        "places": ["La Rioja"],
+        "area": "La Rioja, Argentina",
+        "by": "Carosio Sebastián",
+        "year": "2017",
+        "work": "Cadena operativa y tradición tecnológica cerámica durante Desarrollos Regionales en el extremo sur del Noroeste Argentino (ca. 1200-1470 AD). Un aporte desde el estilo tecnológico Sanagasta/Angualasto del sitio Tambería de Guandacol (Provincia de La Rioja).",
+        "span": "AD 1200 to AD 1470"
+      }
+    }
+  }
+]

@@ -36,11 +36,12 @@ budget, `fonttools` cut four files down:
 - the two `latin-ext` files to `U+0100-017F,U+0218-021B`
 - the italic to `U+0020-007E,U+2013,U+2014,U+2019,U+201C,U+201D`
 
-`stix-two-math.woff2` is STIX Two Math cut to digits, italic, script and blackboard
-letters, Greek, and the signs that our sources use most, with `--layout-features=''`.
-Most phones have no font for mathematics. Without one a root sign is missing, limits
-land in the wrong place and ℂ reads as C. It loads only on pages with a formula.
-A sign it lacks comes from the device.
+Three files hold part of STIX Two Math: `stix-two-math.woff2` the letters and signs of
+most formulas, and `-signs` and `-letters` the rarer ones. The `unicode-range` of each in
+`global.css` is what it was cut to, with `--layout-features='' --no-hinting` and without
+the tables GPOS, GSUB, GDEF and DSIG. Most phones have no font for mathematics. Without
+one a root sign is missing, limits land in the wrong place and ℂ reads as C. A page
+loads only the files that its formulas need. A sign that none has comes from the device.
 
 ## Logo
 

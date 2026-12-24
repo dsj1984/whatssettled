@@ -1,0 +1,526 @@
+{
+  "feedVersion": "0.1.0",
+  "sources": [
+    {
+      "id": "anssi-pa-079",
+      "title": "Guide de s\u00e9lection d'algorithmes cryptographiques (ANSSI-PA-079)",
+      "publisher": "Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information (ANSSI), France",
+      "published": "2021-03-08",
+      "url": "https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-selection_crypto-1.0.pdf"
+    },
+    {
+      "id": "anssi-pg-083",
+      "title": "R\u00e8gles et recommandations concernant le choix et le dimensionnement des m\u00e9canismes cryptographiques (ANSSI-PG-083)",
+      "publisher": "Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information (ANSSI), France",
+      "published": "2026-03-20",
+      "url": "https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-mecanismes-crypto-3.00.pdf"
+    },
+    {
+      "id": "asd-ism-cryptography",
+      "title": "Information Security Manual (ISM): Guidelines for cryptography",
+      "publisher": "Australian Signals Directorate (ASD), Australia",
+      "published": "2026-12-03",
+      "url": "https://www.cyber.gov.au/ism/2026-12/guidelines-for-cryptography"
+    },
+    {
+      "id": "bsi-tr-02102-1",
+      "title": "Cryptographic Mechanisms: Recommendations and Key Lengths (BSI TR-02102-1)",
+      "publisher": "Federal Office for Information Security (BSI), Germany",
+      "published": "2026-01-23",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-1.pdf?__blob=publicationFile"
+    },
+    {
+      "id": "bsi-tr-02102-2",
+      "title": "Cryptographic Mechanisms: Recommendations and Key Lengths, Part 2: Use of TLS (BSI TR-02102-2)",
+      "publisher": "Federal Office for Information Security (BSI), Germany",
+      "published": "2026-01-27",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-2.pdf?__blob=publicationFile"
+    },
+    {
+      "id": "bsi-tr-02102-3",
+      "title": "Cryptographic Mechanisms: Recommendations and Key Lengths, Part 3: Use of Internet Protocol Security (IPsec) and Internet Key Exchange (IKEv2) (BSI TR-02102-3)",
+      "publisher": "Federal Office for Information Security (BSI), Germany",
+      "published": "2026-01-27",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-3.pdf?__blob=publicationFile"
+    },
+    {
+      "id": "bsi-tr-02102-4",
+      "title": "Cryptographic Mechanisms: Recommendations and Key Lengths, Part 4: Use of Secure Shell (SSH) (BSI TR-02102-4)",
+      "publisher": "Federal Office for Information Security (BSI), Germany",
+      "published": "2026-01-27",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-4.pdf?__blob=publicationFile"
+    },
+    {
+      "id": "cccs-itsm-40-001",
+      "title": "Roadmap for the migration to post-quantum cryptography for the Government of Canada (CCCS ITSM.40.001)",
+      "publisher": "Canadian Centre for Cyber Security (Cyber Centre), Canada",
+      "published": "2025-06-23",
+      "url": "https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001"
+    },
+    {
+      "id": "cccs-itsp-40-062",
+      "title": "Guidance on securely configuring network protocols (CCCS ITSP.40.062)",
+      "publisher": "Canadian Centre for Cyber Security (Cyber Centre), Canada",
+      "published": "2025-02-20",
+      "url": "https://www.cyber.gc.ca/en/guidance/guidance-securely-configuring-network-protocols-itsp40062"
+    },
+    {
+      "id": "cccs-itsp-40-111",
+      "title": "Cryptographic algorithms for UNCLASSIFIED, PROTECTED A, and PROTECTED B information (CCCS ITSP.40.111)",
+      "publisher": "Canadian Centre for Cyber Security (Cyber Centre), Canada",
+      "published": "2026-05-29",
+      "url": "https://www.cyber.gc.ca/en/guidance/cryptographic-algorithms-unclassified-protected-protected-b-information-itsp40111"
+    },
+    {
+      "id": "eu-pqc-roadmap",
+      "title": "A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography, Part 1 (EU NIS Cooperation Group)",
+      "publisher": "NIS Cooperation Group PQC work stream (EU Member States, supported by the European Commission)",
+      "published": "2025-06-23",
+      "url": "https://ec.europa.eu/newsroom/dae/redirection/document/117507"
+    },
+    {
+      "id": "ncsc-pqc-next-steps",
+      "title": "Next steps in preparing for post-quantum cryptography (NCSC white paper)",
+      "publisher": "National Cyber Security Centre (NCSC), United Kingdom",
+      "published": "2024-08-14",
+      "url": "https://www.ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography"
+    },
+    {
+      "id": "ncsc-pqc-timelines",
+      "title": "Timelines for migration to post-quantum cryptography (NCSC guidance)",
+      "publisher": "National Cyber Security Centre (NCSC), United Kingdom",
+      "published": "2025-03-20",
+      "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+    },
+    {
+      "id": "ncsc-tls-guidance",
+      "title": "Using TLS to protect data (NCSC guidance)",
+      "publisher": "National Cyber Security Centre (NCSC), United Kingdom",
+      "published": "2026-10-15",
+      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data"
+    },
+    {
+      "id": "nist-ir-8547",
+      "title": "Transition to Post-Quantum Cryptography Standards (NIST IR 8547)",
+      "publisher": "U.S. National Institute of Standards and Technology",
+      "published": "2026-10-27",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    },
+    {
+      "id": "nsa-cnsa-2.0",
+      "title": "Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)",
+      "publisher": "U.S. National Security Agency",
+      "published": "2025-03-01",
+      "url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_v2.2.PDF"
+    },
+    {
+      "id": "nsa-pp-26-4956",
+      "title": "Immediate Actions to Push Toward Post-Quantum",
+      "publisher": "U.S. National Security Agency",
+      "published": "2026-12-01",
+      "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF"
+    }
+  ],
+  "algorithms": [
+    {
+      "id": "aes-128",
+      "name": "AES-128",
+      "functions": ["encryption"],
+      "quantumVulnerable": false,
+      "aliases": ["AES-128", "aes128", "AES_128_GCM"],
+      "positions": [
+        {
+          "source": "nsa-cnsa-2.0",
+          "status": "not-approved"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "approved"
+        },
+        {
+          "source": "bsi-tr-02102-1",
+          "status": "approved"
+        },
+        {
+          "source": "ncsc-pqc-next-steps",
+          "status": "approved"
+        },
+        {
+          "source": "anssi-pg-083",
+          "status": "approved"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "approved"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "approved",
+          "scope": "up to SECRET"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "not-approved",
+          "start": "2031-01-01"
+        },
+        {
+          "source": "bsi-tr-02102-4",
+          "status": "approved",
+          "scope": "SSH encryption"
+        },
+        {
+          "source": "cccs-itsp-40-062",
+          "status": "approved",
+          "scope": "TLS and SSH encryption"
+        },
+        {
+          "source": "bsi-tr-02102-3",
+          "status": "approved",
+          "scope": "IPsec and IKEv2"
+        },
+        {
+          "source": "anssi-pa-079",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "ml-kem-1024",
+      "name": "ML-KEM-1024",
+      "functions": ["key-establishment"],
+      "quantumVulnerable": false,
+      "aliases": ["ML-KEM-1024", "mlkem1024"],
+      "positions": [
+        {
+          "source": "nsa-cnsa-2.0",
+          "status": "approved"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "approved"
+        },
+        {
+          "source": "bsi-tr-02102-1",
+          "status": "restricted",
+          "scope": "hybrid with a classical key agreement"
+        },
+        {
+          "source": "ncsc-pqc-next-steps",
+          "status": "approved"
+        },
+        {
+          "source": "ncsc-tls-guidance",
+          "status": "approved",
+          "scope": "TLS 1.3 key exchange"
+        },
+        {
+          "source": "anssi-pg-083",
+          "status": "restricted",
+          "scope": "hybrid with a classical mechanism"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "approved"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "ml-kem-768",
+      "name": "ML-KEM-768",
+      "functions": ["key-establishment"],
+      "quantumVulnerable": false,
+      "aliases": ["ML-KEM-768", "mlkem768"],
+      "positions": [
+        {
+          "source": "nsa-cnsa-2.0",
+          "status": "not-approved"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "approved"
+        },
+        {
+          "source": "bsi-tr-02102-1",
+          "status": "restricted",
+          "scope": "hybrid with a classical key agreement"
+        },
+        {
+          "source": "ncsc-pqc-next-steps",
+          "status": "approved"
+        },
+        {
+          "source": "ncsc-tls-guidance",
+          "status": "approved",
+          "scope": "TLS 1.3 key exchange"
+        },
+        {
+          "source": "anssi-pg-083",
+          "status": "restricted",
+          "scope": "hybrid with a classical mechanism"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "approved"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "approved"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "not-approved",
+          "start": "2031-01-01"
+        }
+      ]
+    },
+    {
+      "id": "rsa-2048",
+      "name": "RSA, 2048-bit",
+      "functions": ["signature", "key-establishment"],
+      "quantumVulnerable": true,
+      "aliases": ["RSA-2048", "rsa2048"],
+      "positions": [
+        {
+          "source": "nsa-pp-26-4956",
+          "status": "flagged"
+        },
+        {
+          "source": "nsa-pp-26-4956",
+          "status": "interim",
+          "scope": "roots of trust, legacy support only"
+        },
+        {
+          "source": "nsa-cnsa-2.0",
+          "status": "not-approved"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "deprecated",
+          "start": "2031-01-01"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "disallowed",
+          "start": "2036-01-01"
+        },
+        {
+          "source": "bsi-tr-02102-1",
+          "status": "not-approved"
+        },
+        {
+          "source": "bsi-tr-02102-2",
+          "status": "not-approved",
+          "scope": "TLS"
+        },
+        {
+          "source": "ncsc-tls-guidance",
+          "status": "approved",
+          "scope": "TLS authentication and certificates"
+        },
+        {
+          "source": "anssi-pg-083",
+          "status": "approved"
+        },
+        {
+          "source": "anssi-pg-083",
+          "status": "not-approved",
+          "start": "2031-01-01"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "approved"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "not-approved",
+          "start": "2031-01-01"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "approved",
+          "scope": "up to PROTECTED"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "not-approved",
+          "start": "2031-01-01"
+        },
+        {
+          "source": "bsi-tr-02102-4",
+          "status": "not-approved",
+          "scope": "SSH"
+        },
+        {
+          "source": "cccs-itsp-40-062",
+          "status": "approved",
+          "scope": "TLS and SSH signatures"
+        },
+        {
+          "source": "cccs-itsp-40-062",
+          "status": "deprecated",
+          "scope": "TLS and SSH key transport"
+        },
+        {
+          "source": "bsi-tr-02102-3",
+          "status": "not-approved",
+          "scope": "IKEv2"
+        },
+        {
+          "source": "anssi-pa-079",
+          "status": "deprecated"
+        }
+      ]
+    },
+    {
+      "id": "sha-1",
+      "name": "SHA-1",
+      "functions": ["hashing"],
+      "quantumVulnerable": false,
+      "aliases": ["SHA-1", "sha1", "SHA1"],
+      "positions": [
+        {
+          "source": "nsa-cnsa-2.0",
+          "status": "not-approved"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "deprecated"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "disallowed",
+          "scope": "FIPS 140 validated modules",
+          "start": "2031-01-01"
+        },
+        {
+          "source": "bsi-tr-02102-1",
+          "status": "not-approved"
+        },
+        {
+          "source": "anssi-pg-083",
+          "status": "not-approved"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "not-approved"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "not-approved"
+        },
+        {
+          "source": "bsi-tr-02102-4",
+          "status": "not-approved",
+          "scope": "SSH"
+        },
+        {
+          "source": "cccs-itsp-40-062",
+          "status": "deprecated",
+          "scope": "TLS and SSH"
+        },
+        {
+          "source": "bsi-tr-02102-3",
+          "status": "not-approved",
+          "scope": "IPsec and IKEv2"
+        },
+        {
+          "source": "anssi-pa-079",
+          "status": "deprecated",
+          "scope": "HMAC-SHA-1"
+        }
+      ]
+    },
+    {
+      "id": "slh-dsa",
+      "name": "SLH-DSA (all parameter sets)",
+      "functions": ["signature"],
+      "quantumVulnerable": false,
+      "aliases": ["SLH-DSA", "SPHINCS+"],
+      "positions": [
+        {
+          "source": "nsa-cnsa-2.0",
+          "status": "not-approved"
+        },
+        {
+          "source": "nist-ir-8547",
+          "status": "approved"
+        },
+        {
+          "source": "bsi-tr-02102-1",
+          "status": "restricted",
+          "scope": "192- and 256-bit parameter sets, hedged variant"
+        },
+        {
+          "source": "ncsc-pqc-next-steps",
+          "status": "restricted",
+          "scope": "use cases such as signing firmware and software"
+        },
+        {
+          "source": "anssi-pg-083",
+          "status": "approved"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "approved"
+        },
+        {
+          "source": "asd-ism-cryptography",
+          "status": "not-approved"
+        }
+      ]
+    },
+    {
+      "id": "x25519",
+      "name": "X25519 (ECDH on Curve25519)",
+      "functions": ["key-establishment"],
+      "quantumVulnerable": true,
+      "aliases": ["Curve25519", "X25519", "ecdh-x25519", "curve25519-sha256"],
+      "positions": [
+        {
+          "source": "nsa-pp-26-4956",
+          "status": "flagged"
+        },
+        {
+          "source": "nsa-cnsa-2.0",
+          "status": "not-approved"
+        },
+        {
+          "source": "bsi-tr-02102-1",
+          "status": "not-approved"
+        },
+        {
+          "source": "bsi-tr-02102-2",
+          "status": "not-approved",
+          "scope": "TLS"
+        },
+        {
+          "source": "cccs-itsp-40-111",
+          "status": "not-approved"
+        },
+        {
+          "source": "bsi-tr-02102-4",
+          "status": "not-approved",
+          "scope": "SSH"
+        },
+        {
+          "source": "cccs-itsp-40-062",
+          "status": "not-approved",
+          "scope": "TLS and SSH"
+        },
+        {
+          "source": "bsi-tr-02102-3",
+          "status": "not-approved",
+          "scope": "IKEv2"
+        },
+        {
+          "source": "anssi-pa-079",
+          "status": "approved"
+        }
+      ]
+    }
+  ]
+}

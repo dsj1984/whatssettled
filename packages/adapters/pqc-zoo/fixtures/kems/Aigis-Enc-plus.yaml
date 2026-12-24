@@ -1,0 +1,11 @@
+name: Aigis-Enc+
+website: https://www.niccs.org.cn/niccs/Round1Additional/pc/content/content_2101560842975268864.html
+category: Lattices
+programmes:
+  china-ngcc: round-1
+parametersets:
+  - name: Aigis-Enc+-I
+  - name: Aigis-Enc+-II
+  - name: Aigis-Enc+-III
+findings_url: https://ngcc.dev/reports/kem-01.html
+implementation: Note left out <a href="https://ngcc.dev/reports/kem-01.html#kem-01-1-ineffective-implicit-rejection-breaks-ind-cca-security">link</a>

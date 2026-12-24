@@ -1,0 +1,802 @@
+[
+  {
+    "claim": "reprodb:acsac-2023-detection-of-anomalies-in-electric-vehicle-charging-sessions",
+    "subject": "Detection of Anomalies in Electric Vehicle Charging Sessions",
+    "by": "ACSAC 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:acsac-2023-poisoning-network-flow-classifiers",
+    "subject": "Poisoning Network Flow Classifiers",
+    "by": "ACSAC 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:atc-2022-investigating-managed-language-runtime-performance-why-javascript-and-python-are",
+    "subject": "Investigating Managed Language Runtime Performance: Why JavaScript and Python are 8x and 29x slower than C++, yet Java and Go can be Faster?",
+    "by": "USENIX ATC 2022 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:atc-2022-zero-change-object-transmission-for-distributed-big-data-analytics",
+    "subject": "Zero-Change Object Transmission for Distributed Big Data Analytics",
+    "by": "USENIX ATC 2022 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:atc-2024-a-tale-of-two-paths-toward-a-hybrid-data-plane-for-efficient-far-memory-applicat",
+    "subject": "A Tale of Two Paths: Toward a Hybrid Data Plane for Efficient Far-Memory Applications",
+    "by": "USENIX ATC 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:atc-2024-evaluating-chiplet-based-large-scale-interconnection-networks-via-cycle-accurate",
+    "subject": "Evaluating Chiplet-based Large-Scale Interconnection Networks via Cycle-Accurate Packet-Parallel Simulation",
+    "by": "USENIX ATC 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:atc-2024-power-aware-deep-learning-model-serving-with-serve",
+    "subject": "Power-aware Deep Learning Model Serving with μ-Serve",
+    "by": "USENIX ATC 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:atc-2025-gpreempt-gpu-preemptive-scheduling-made-general-and-efficient",
+    "subject": "GPREEMPT: GPU Preemptive Scheduling Made General and Efficient",
+    "by": "USENIX ATC 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:cais-2026-improving-coherence-and-persistence-in-agentic-ai-for-system-optimization",
+    "subject": "Improving Coherence and Persistence in Agentic AI for System Optimization",
+    "by": "CAIS 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:eurosys-2021-characterizing-exploiting-and-detecting-dma-code-injection-vulnerabilities-in-th",
+    "subject": "Characterizing, Exploiting, and Detecting DMA Code Injection Vulnerabilities in the Presence of an IOMMU",
+    "by": "EuroSys 2021 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:eurosys-2022-building-an-efficient-key-value-store-in-a-flexible-address-space",
+    "subject": "Building an Efficient Key-Value Store in a Flexible Address Space",
+    "by": "EuroSys 2022 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:eurosys-2025-mist-efficient-distributed-training-of-large-language-models-via-memory-parallel",
+    "subject": "Mist: Efficient Distributed Training of Large Language Models via Memory-Parallelism Co-Optimization",
+    "by": "EuroSys 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:eurosys-2025-occamy-a-preemptive-buffer-management-for-on-chip-shared-memory-switches",
+    "subject": "Occamy: A Preemptive Buffer Management for On-chip Shared-memory Switches",
+    "by": "EuroSys 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:eurosys-2026-gedes-gpu-driven-discrete-event-network-simulator",
+    "subject": "GeDES: GPU-Driven Discrete Event Network Simulator",
+    "by": "EuroSys 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:eurosys-2026-swiftfl-enabling-speculative-training-for-on-device-federated-deep-learning",
+    "subject": "SwiftFL: Enabling Speculative Training for On-Device Federated Deep Learning",
+    "by": "EuroSys 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:fast-2024-baleen-ml-admission-prefetching-for-flash-caches",
+    "subject": "Baleen: ML Admission & Prefetching for Flash Caches",
+    "by": "FAST 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:fast-2024-elect-enabling-erasure-coding-tiering-for-lsm-tree-based-storage",
+    "subject": "ELECT: Enabling Erasure Coding Tiering for LSM-tree-based Storage",
+    "by": "FAST 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:ndss-2024-compromising-industrial-processes-using-web-based-programmable-logic-controller",
+    "subject": "Compromising Industrial Processes using Web-Based Programmable Logic Controller Malware",
+    "by": "NDSS 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:ndss-2024-heir-a-unified-representation-for-cross-scheme-compilation-of-fully-homomorphic",
+    "subject": "HEIR: A Unified Representation for Cross-Scheme Compilation of Fully Homomorphic Computation",
+    "by": "NDSS 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:ndss-2026-transparent-taint-style-vulnerability-detection-of-generic-single-page-applicati",
+    "subject": "TranSPArent: Taint-style Vulnerability Detection of Generic Single-Page Applications through Automated Framework Abstraction",
+    "by": "NDSS 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:osdi-2021-mage-nearly-zero-cost-virtual-memory-for-secure-computation",
+    "subject": "MAGE: Nearly Zero-Cost Virtual Memory for Secure Computation",
+    "by": "OSDI 2021 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:osdi-2022-demystifying-and-checking-silent-semantic-violations-in-large-distributed-system",
+    "subject": "Demystifying and Checking Silent Semantic Violations in Large Distributed Systems",
+    "by": "OSDI 2022 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:osdi-2023-lvmt-an-efficient-authenticated-storage-for-blockchain",
+    "subject": "LVMT: An Efficient Authenticated Storage for Blockchain",
+    "by": "OSDI 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:osdi-2024-automatic-and-efficient-customization-of-neural-networks-for-ml-applications",
+    "subject": "Automatic and Efficient Customization of Neural Networks for ML Applications",
+    "by": "OSDI 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:osdi-2024-flock-a-framework-for-deploying-on-demand-distributed-trust",
+    "subject": "Flock: A Framework for Deploying On-Demand Distributed Trust",
+    "by": "OSDI 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:osdi-2024-performance-interfaces-for-hardware-accelerators",
+    "subject": "Performance Interfaces for Hardware Accelerators",
+    "by": "OSDI 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:osdi-2024-what-will-it-take-for-johnny-to-know-when-his-cloud-job-will-finish-towards-prov",
+    "subject": "What will it take for Johnny to know when his Cloud job will finish? Towards providing reliable job completion time predictions using PCS",
+    "by": "OSDI 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:pets-2025-teems-a-trusted-execution-environment-based-metadata-protected-messaging-system",
+    "subject": "TEEMS: A Trusted Execution Environment based Metadata-protected Messaging System",
+    "by": "PETS 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:pets-2026-more-space-less-privacy-measuring-the-effectiveness-of-ip-based-website-fingerpr",
+    "subject": "More Space, Less Privacy? Measuring the Effectiveness of IP-based Website Fingerprinting in IPv6",
+    "by": "PETS 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:pets-2027-sok-reconstruction-attacks-on-synthetic-tabular-data-insights-from-winning-the-n",
+    "subject": "SoK: Reconstruction Attacks on Synthetic Tabular Data (Insights from Winning the NIST CRC)",
+    "by": "PETS 2027 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:sc-2021-characterization-and-prediction-of-deep-learning-workloads-in-large-scale-gpu-da",
+    "subject": "Characterization and Prediction of Deep Learning Workloads in Large-Scale GPU Datacenters",
+    "by": "SC 2021 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:sc-2021-the-hidden-cost-of-the-edge-a-performance-comparison-ofedge-and-cloud-latencies",
+    "subject": "The Hidden cost of the Edge: A Performance Comparison ofEdge and Cloud Latencies",
+    "by": "SC 2021 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:sosp-2021-linefs-efficient-smartnic-offload-of-a-distributed-file-system-with-pipeline-par",
+    "subject": "LineFS: Efficient SmartNIC Offload of a Distributed File System with Pipeline Parallelism",
+    "by": "SOSP 2021 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:sosp-2024-autobahn-seamless-high-speed-bft",
+    "subject": "Autobahn: Seamless high speed BFT",
+    "by": "SOSP 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:sosp-2026-anchor-mitigating-shallow-disruptions-with-decoupled-memory",
+    "subject": "Anchor: Mitigating Shallow Disruptions with Decoupled Memory",
+    "by": "SOSP 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:sosp-2026-testing-custom-control-planes-without-the-cluster",
+    "subject": "Testing Custom Control Planes Without the Cluster",
+    "by": "SOSP 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2022-polynomial-commitment-with-a-one-to-many-prover-and-applications",
+    "subject": "Polynomial Commitment with a One-to-Many Prover and Applications",
+    "by": "USENIX Security 2022 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2023-acfa-secure-runtime-auditing-guaranteed-device-healing-via-active-control-flow-a",
+    "subject": "ACFA: Secure Runtime Auditing & Guaranteed Device Healing via Active Control Flow Attestation",
+    "by": "USENIX Security 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2023-auditory-eyesight-demystifying-s-precision-keystroke-tracking-attacks-on-unconst",
+    "subject": "Auditory Eyesight: Demystifying μs-Precision Keystroke Tracking Attacks on Unconstrained Keyboard Inputs",
+    "by": "USENIX Security 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2023-capstone-a-capability-based-foundation-for-trustless-secure-memory-access",
+    "subject": "Capstone: A Capability-based Foundation for Trustless Secure Memory Access",
+    "by": "USENIX Security 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2023-greenhouse-single-service-rehosting-of-linux-based-firmware-binaries-in-user-spa",
+    "subject": "Greenhouse: Single-Service Rehosting of Linux-Based Firmware Binaries in User-Space Emulation",
+    "by": "USENIX Security 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2023-is-your-wallet-snitching-on-you-an-analysis-on-the-privacy-implications-of-web3",
+    "subject": "Is Your Wallet Snitching On You? An Analysis on the Privacy Implications of Web3",
+    "by": "USENIX Security 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2023-reassembly-is-hard-a-reflection-on-challenges-and-strategies",
+    "subject": "Reassembly is Hard: A Reflection on Challenges and Strategies",
+    "by": "USENIX Security 2023 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2024-operation-mango-scalable-discovery-of-taint-style-vulnerabilities-in-binary-firm",
+    "subject": "Operation Mango: Scalable Discovery of Taint-Style Vulnerabilities in Binary Firmware Services",
+    "by": "USENIX Security 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2024-pixelmod-improving-soft-moderation-of-visual-misleading-information-on-twitter",
+    "subject": "PIXELMOD: Improving Soft Moderation of Visual Misleading Information on Twitter",
+    "by": "USENIX Security 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2024-verisimplepir-verifiability-in-simplepir-at-no-online-cost-for-honest-servers",
+    "subject": "VeriSimplePIR: Verifiability in SimplePIR at No Online Cost for Honest Servers",
+    "by": "USENIX Security 2024 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-found-in-translation-a-generative-language-modeling-approach-to-memory-access-pa",
+    "subject": "Found in Translation: A Generative Language Modeling Approach to Memory Access Pattern Attacks",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-lets-move2evm",
+    "subject": "Lets Move2EVM",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-my-zip-isnt-your-zip-identifying-and-exploiting-semantic-gaps-between-zip-parser",
+    "subject": "My ZIP isn’t your ZIP: Identifying and Exploiting Semantic Gaps Between ZIP Parsers",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-oblivious-digital-tokens",
+    "subject": "Oblivious Digital Tokens",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-system-register-hijacking-compromising-kernel-integrity-by-turning-system-regist",
+    "subject": "System Register Hijacking: Compromising Kernel Integrity By Turning System Registers Against the System",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-voluntary-investment-mandatory-minimums-or-cyber-insurance-what-minimizes-losses",
+    "subject": "Voluntary Investment, Mandatory Minimums, or Cyber Insurance: What minimizes losses?",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-when-good-kernel-defenses-go-bad-reliable-and-stable-kernel-exploits-via-defense",
+    "subject": "When Good Kernel Defenses Go Bad: Reliable and Stable Kernel Exploits via Defense-Amplified TLB Side-Channel Leaks",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2025-x-509dos-exploiting-and-detecting-denial-of-service-vulnerabilities-in-cryptogra",
+    "subject": "X.509DoS: Exploiting and Detecting Denial-of-Service Vulnerabilities in Cryptographic Libraries using Crafted X.509 Certificates",
+    "by": "USENIX Security 2025 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2026-bridging-bitcoin-to-second-layers-via-bitvm2",
+    "subject": "Bridging Bitcoin to Second Layers via BitVM2",
+    "by": "USENIX Security 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2026-do-you-need-a-receipt-anonymous-credential-revocation-at-continental-scale-via-p",
+    "subject": "Do You Need a Receipt? Anonymous Credential Revocation at Continental Scale via Private Record Certification",
+    "by": "USENIX Security 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2026-floss-fast-linear-online-secret-shared-shuffling",
+    "subject": "FLOSS: Fast Linear Online Secret-Shared Shuffling",
+    "by": "USENIX Security 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2026-ksfs-repurposing-a-microkernel-like-interface-for-fast-and-secure-in-kernel-linu",
+    "subject": "kSFS: Repurposing a Microkernel-like Interface for Fast and Secure In-Kernel Linux File Systems",
+    "by": "USENIX Security 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2026-loongleak-architectural-cross-privilege-boundary-data-leakage-on-loongarch-cpus",
+    "subject": "LoongLeak: Architectural Cross-Privilege-Boundary Data Leakage on LoongArch CPUs",
+    "by": "USENIX Security 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2026-melting-the-flesh-of-phps-memory-hardening",
+    "subject": "Melting the Flesh of PHPs Memory Hardening",
+    "by": "USENIX Security 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "reprodb:usenixsec-2026-shred-to-shine-metamorphosis-of-distributed-polynomial-commitments",
+    "subject": "Shred-to-Shine Metamorphosis of (Distributed) Polynomial Commitments",
+    "by": "USENIX Security 2026 artifact evaluation committee",
+    "got": null,
+    "result": "passed",
+    "model": null
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/Qwen/Qwen4-35B-A3B",
+    "subject": "Qwen4-35B-A3B answers 86.9%",
+    "by": "Epoch AI",
+    "got": "88%",
+    "result": "passed",
+    "model": "Qwen4-35B-A3B"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/Qwen/Qwen3.8-27B",
+    "subject": "Qwen3.8-27B answers 89.2%",
+    "by": "Epoch AI",
+    "got": "89.2%",
+    "result": "passed",
+    "model": "qwen3.8-27b"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/meta-models/Muse-Spark-Open-816B-A42B",
+    "subject": "Muse-Spark-Open-816B-A42B answers 89%",
+    "by": "Epoch AI",
+    "got": "88.6%",
+    "result": "passed",
+    "model": "Muse-Spark-Open-816B-A42B"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/deepseek-ai/DeepSeek-V4.1-Flash",
+    "subject": "DeepSeek-V4.1-Flash answers 90.9%",
+    "by": "Epoch AI",
+    "got": "89.8%",
+    "result": "passed",
+    "model": "deepseek-v4.1-flash"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/zai-org/GLM-4.7-Flash",
+    "subject": "GLM-4.7-Flash answers 75.2%",
+    "by": "Epoch AI",
+    "got": "60.5%",
+    "result": "failed",
+    "model": "glm-4.7-flash"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/Qwen/Qwen3-4B-Instruct-2507",
+    "subject": "Qwen3-4B-Instruct-2507 answers 62%",
+    "by": "Epoch AI",
+    "got": "45.8%",
+    "result": "failed",
+    "model": "qwen3-4b-instruct-2507"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gemma-3-1b-it",
+    "subject": "Gemma 3 1B answers 19.2%",
+    "by": "Epoch AI",
+    "got": "19.9%",
+    "result": "passed",
+    "model": "gemma-3-1b-it"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gemma-3-12b-it",
+    "subject": "Gemma 3 12B answers 40.9%",
+    "by": "Epoch AI",
+    "got": "39.5%",
+    "result": "passed",
+    "model": "gemma-3-12b-it"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/deepseek-r1-distill-qwen-32b",
+    "subject": "DeepSeek R1 Distill Qwen 32B answers 62.1%",
+    "by": "Epoch AI",
+    "got": "64.1%",
+    "result": "passed",
+    "model": "DeepSeek-R1-Distill-Qwen-32B"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/deepseek-r1-distill-qwen-1.5b",
+    "subject": "DeepSeek R1 Distill Qwen 1.5B answers 33.8%",
+    "by": "Epoch AI",
+    "got": "33.6%",
+    "result": "passed",
+    "model": "DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gemma-3-27b-it",
+    "subject": "Gemma 3 27B answers 42.4%",
+    "by": "Epoch AI",
+    "got": "47.7%",
+    "result": "passed",
+    "model": "gemma-3-27b-it"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/thinkingmachines/Inkling-Small",
+    "subject": "Inkling-Small answers 89.5%",
+    "by": "Epoch AI",
+    "got": "88.5%",
+    "result": "passed",
+    "model": "inkling-small"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/zai-org/GLM-5.2",
+    "subject": "GLM-5.2 answers 91.2%",
+    "by": "Epoch AI",
+    "got": "91.9%",
+    "result": "passed",
+    "model": "glm-5.2"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/zai-org/GLM-5.1",
+    "subject": "GLM-5.1 answers 86.2%",
+    "by": "Epoch AI",
+    "got": "89.9%",
+    "result": "passed",
+    "model": "glm-5.1"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/moonshotai/Kimi-K3",
+    "subject": "Kimi-K3 answers 93.5%",
+    "by": "Epoch AI",
+    "got": "93.1%",
+    "result": "passed",
+    "model": "kimi-k3"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/o3-2025-04-16",
+    "subject": "o3 answers 83.3%",
+    "by": "Epoch AI",
+    "got": "81.8%",
+    "result": "passed",
+    "model": "o3-2025-04-16"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/o4-mini",
+    "subject": "o4-mini answers 81.4%",
+    "by": "Epoch AI",
+    "got": "79.6%",
+    "result": "passed",
+    "model": "o4-mini-2025-04-16"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/Qwen/Qwen3.6-27B",
+    "subject": "Qwen3.6-27B answers 87.8%",
+    "by": "Epoch AI",
+    "got": "85.9%",
+    "result": "passed",
+    "model": "qwen3.6-27b"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/Qwen/Qwen3.5-397B-A17B",
+    "subject": "Qwen3.5-397B-A17B answers 88.4%",
+    "by": "Epoch AI",
+    "got": "86.4%",
+    "result": "passed",
+    "model": "qwen3.5-397b-a17b"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/Qwen/Qwen3.6-35B-A3B",
+    "subject": "Qwen3.6-35B-A3B answers 86%",
+    "by": "Epoch AI",
+    "got": "84.8%",
+    "result": "passed",
+    "model": "qwen3.6-35b-a3b"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gpt-5-mini-2025-08-07",
+    "subject": "GPT-5 mini answers 82.3%",
+    "by": "Epoch AI",
+    "got": "75%",
+    "result": "failed",
+    "model": "gpt-5-mini-2025-08-07"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/deepseek-ai/DeepSeek-V4-Pro",
+    "subject": "DeepSeek-V4-Pro answers 90.1%",
+    "by": "Epoch AI",
+    "got": "90.9%",
+    "result": "passed",
+    "model": "deepseek-v4-pro"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/magistral-small-2506",
+    "subject": "Magistral Small 2506 answers 68.2%",
+    "by": "Epoch AI",
+    "got": "56.1%",
+    "result": "failed",
+    "model": "magistral-small-2506"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/thinkingmachines/Inkling",
+    "subject": "Inkling answers 87.2%",
+    "by": "Epoch AI",
+    "got": "88.3%",
+    "result": "passed",
+    "model": "Inkling"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gpt-5-2025-08-07",
+    "subject": "GPT-5 answers 85.7%",
+    "by": "Epoch AI",
+    "got": "86.2%",
+    "result": "passed",
+    "model": "gpt-5-2025-08-07"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gpt-5-nano-2025-08-07",
+    "subject": "GPT-5 nano answers 71.2%",
+    "by": "Epoch AI",
+    "got": "69.4%",
+    "result": "passed",
+    "model": "gpt-5-nano-2025-08-07"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/moonshotai/Kimi-K2.6",
+    "subject": "Kimi-K2.6 answers 90.5%",
+    "by": "Epoch AI",
+    "got": "90.8%",
+    "result": "passed",
+    "model": "kimi-k2.6"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/zai-org/GLM-5",
+    "subject": "GLM-5 answers 86%",
+    "by": "Epoch AI",
+    "got": "87.8%",
+    "result": "passed",
+    "model": "glm-5"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/zai-org/GLM-4.7",
+    "subject": "GLM-4.7 answers 85.7%",
+    "by": "Epoch AI",
+    "got": "83.3%",
+    "result": "passed",
+    "model": "glm-4.7"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/claude-opus-4-1-20250805",
+    "subject": "Claude Opus 4.1 answers 80.9%",
+    "by": "Epoch AI",
+    "got": "77.3%",
+    "result": "passed",
+    "model": "claude-opus-4-1-20250805"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gemini-2.5-pro-preview-06-05",
+    "subject": "Gemini 2.5 Pro Preview 06-05 answers 86.4%",
+    "by": "Epoch AI",
+    "got": "84.8%",
+    "result": "passed",
+    "model": "gemini-2.5-pro-preview-06-05"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/claude-3-7-sonnet-20250219",
+    "subject": "Claude 3.7 Sonnet answers 84.8%",
+    "by": "Epoch AI",
+    "got": "79.7%",
+    "result": "passed",
+    "model": "claude-3-7-sonnet-20250219"
+  },
+  {
+    "claim": "hugging-face:gpqa-diamond/deepseek-ai/DeepSeek-R1",
+    "subject": "DeepSeek-R1 answers 71.5%",
+    "by": "Epoch AI",
+    "got": "71.7%",
+    "result": "passed",
+    "model": "DeepSeek-R1"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/gpt-4.1-nano-2025-04-14",
+    "subject": "GPT-4.1 nano answers 50.3%",
+    "by": "Epoch AI",
+    "got": "48.9%",
+    "result": "passed",
+    "model": "gpt-4.1-nano-2025-04-14"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/deepseek-r1-distill-qwen-14b",
+    "subject": "DeepSeek R1 Distill Qwen 14B answers 59.1%",
+    "by": "Epoch AI",
+    "got": "44.7%",
+    "result": "failed",
+    "model": "DeepSeek-R1-Distill-Qwen-14B"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/deepseek-r1-distill-llama-70b",
+    "subject": "DeepSeek R1 Distill Llama 70B answers 65.2%",
+    "by": "Epoch AI",
+    "got": "55.7%",
+    "result": "failed",
+    "model": "DeepSeek-R1-Distill-Llama-70B"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/o1-mini",
+    "subject": "o1-mini answers 60%",
+    "by": "Epoch AI",
+    "got": "62.4%",
+    "result": "passed",
+    "model": "o1-mini-2024-09-12"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/claude-3-opus-20240229",
+    "subject": "Claude 3 Opus answers 50.4%",
+    "by": "Epoch AI",
+    "got": "47.2%",
+    "result": "passed",
+    "model": "claude-3-opus-20240229"
+  },
+  {
+    "claim": "llm-stats:gpqa-diamond/claude-3-sonnet-20240229",
+    "subject": "Claude 3 Sonnet answers 40.4%",
+    "by": "Epoch AI",
+    "got": "40.6%",
+    "result": "passed",
+    "model": "claude-3-sonnet-20240229"
+  }
+]

@@ -46,6 +46,23 @@
   font-family: "Formulas";
   src: url(fonts/stix-two-math.woff2) format("woff2");
   font-display: swap;
+  unicode-range:
+    U+0020-007E, U+00A0, U+00B1, U+00D7, U+2026, U+2032, U+210E, U+2192, U+2208, U+2209, U+2211, U+2212, U+221A, U+221E, U+2223, U+2260, U+2261, U+2264, U+2265, U+22C5, U+22EF, U+1D434-1D467;
+}
+@font-face {
+  font-family: "Formulas";
+  src: url(fonts/stix-two-math-signs.woff2) format("woff2");
+  font-display: swap;
+  unicode-range:
+    U+0393-03A9, U+1D6FC-1D71B, U+2016, U+2190, U+2191, U+2193, U+2194, U+21A6, U+21D2, U+21D4, U+2200-2205, U+220F, U+2218, U+2225, U+2229-222B, U+223C, U+2243-2248, U+2254, U+226A, U+226B, U+227A, U+227B, U+2282-2286, U+2295, U+2297, U+22A5, U+2308-230B, U+27E8, U+27E9, U+2AAF, U+2AB0;
+}
+@font-face {
+  font-family: "Formulas";
+  src: url(fonts/stix-two-math-letters.woff2) format("woff2");
+  font-display: swap;
+  unicode-range:
+    U+2102, U+210B-210D, U+2110-2115, U+2119-211D, U+2124, U+212C, U+2130-2133, U+1D49C-1D4B5,
+    U+1D538-1D551, U+1D7D9;
 }
 /* Drawn until the real fonts arrive, and stretched to their size so that no line moves.
    Made from the letter widths of each pair, weighted by how often English uses them. */

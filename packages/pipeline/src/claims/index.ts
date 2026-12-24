@@ -11,6 +11,7 @@ import {
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { type Entry, entryReader, isPublished } from '../resolve/entries.ts';
 import { FORMAL_ANCHOR } from '../resolve/groups.ts';
+import { isOfScores, withComparedScores } from '../resolve/scores.ts';
 import type { ClaimCuration } from './curation.ts';
 import { type ClaimGroup, groupClaims, type Member } from './groups.ts';
 import {
@@ -268,13 +269,13 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
   const read = entryReader(data, sources);
   const statementLedger = await store.readLedger('statement');
   const pages = new ListedPages(data, statementLedger);
-  const entries = data.source_records.flatMap((row) => {
+  const says = (entry: Entry) => entry.facts.claims.length > 0 || entry.sourceId === FORMAL_ANCHOR;
+  const relevant = data.source_records.flatMap((row) => {
     const entry = read(row);
     if (entry) pages.add(entry);
-    return entry && (entry.facts.claims.length > 0 || entry.sourceId === FORMAL_ANCHOR)
-      ? [entry]
-      : [];
+    return entry && (says(entry) || isOfScores(entry)) ? [entry] : [];
   });
+  const entries = withComparedScores(relevant).filter(says);
   // A repeat or a notice that its source took back no longer counts. A proof stays on record.
   const corrected = new Set(
     sources

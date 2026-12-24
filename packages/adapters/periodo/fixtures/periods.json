@@ -1,0 +1,3028 @@
+{
+  "authorities": {
+    "p0f65r2": {
+      "source": {
+        "partOf": {
+          "title": "Life in biblical Israel",
+          "yearPublished": 2001,
+          "creators": [
+            {
+              "name": "King, Philip J.",
+              "id": "http://experiment.worldcat.org/entity/work/data/2672493#Person/king_philip_j"
+            },
+            {
+              "name": "Stager, Lawrence E.",
+              "id": "http://experiment.worldcat.org/entity/work/data/2672493#Person/stager_lawrence_e"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p0f65r239z2": {
+          "id": "p0f65r239z2",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-8499"
+            },
+            "label": "8500 B.C.E."
+          },
+          "stop": {
+            "in": {
+              "year": "-4499"
+            },
+            "label": "4500 B.C.E."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q801",
+              "label": "Israel"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q810",
+              "label": "Jordan"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q822",
+              "label": "Lebanon"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q858",
+              "label": "Syria"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q229",
+              "label": "Cyprus"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q43",
+              "label": "Turkey"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q796",
+              "label": "Iraq"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q794",
+              "label": "Iran"
+            }
+          ],
+          "spatialCoverageDescription": "Levant"
+        }
+      }
+    },
+    "p0qk76z": {
+      "source": {
+        "title": "UCLA Encyclopedia of Egyptology",
+        "creators": [
+          {
+            "name": "Willeke Wendrich"
+          }
+        ]
+      },
+      "periods": {
+        "p0qk76z92f9": {
+          "id": "p0qk76z92f9",
+          "label": "Old Kingdom",
+          "start": {
+            "in": {
+              "year": "-2669"
+            },
+            "label": "2670 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-2167"
+            },
+            "label": "2168 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ]
+        },
+        "p0qk76zw52w": {
+          "id": "p0qk76zw52w",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-5999"
+            },
+            "label": "6000 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-4499"
+            },
+            "label": "4500 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ]
+        },
+        "p0qk76zqqr2": {
+          "id": "p0qk76zqqr2",
+          "label": "First Intermediate Period",
+          "start": {
+            "in": {
+              "year": "-2167"
+            },
+            "label": "2168 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-2039"
+            },
+            "label": "2040 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ]
+        },
+        "p0qk76zkb23": {
+          "id": "p0qk76zkb23",
+          "label": "Middle Kingdom",
+          "start": {
+            "in": {
+              "year": "-2039"
+            },
+            "label": "2040 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-1639"
+            },
+            "label": "1640 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ]
+        }
+      }
+    },
+    "p06v8w4": {
+      "source": {
+        "title": "FASTI - Home",
+        "yearPublished": 2004,
+        "creators": [
+          {
+            "name": "AIAC"
+          },
+          {
+            "name": "L - P : Archaeology"
+          }
+        ]
+      },
+      "periods": {
+        "p06v8w4swtc": {
+          "id": "p06v8w4swtc",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-6300"
+            },
+            "label": "8300"
+          },
+          "stop": {
+            "in": {
+              "year": "-4900"
+            },
+            "label": "6900"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q219",
+              "label": "Bulgaria"
+            }
+          ],
+          "spatialCoverageDescription": "Bulgaria"
+        },
+        "p06v8w4g9dz": {
+          "id": "p06v8w4g9dz",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0579"
+            },
+            "label": "2579"
+          },
+          "stop": {
+            "in": {
+              "year": "-0481"
+            },
+            "label": "2481"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q38",
+              "label": "Italy"
+            }
+          ],
+          "spatialCoverageDescription": "Italy"
+        },
+        "p06v8w4br8g": {
+          "id": "p06v8w4br8g",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4100"
+            },
+            "label": "6100"
+          },
+          "stop": {
+            "in": {
+              "year": "-3060"
+            },
+            "label": "5060"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q403",
+              "label": "Serbia"
+            }
+          ],
+          "spatialCoverageDescription": "Serbia"
+        },
+        "p06v8w4z7h2": {
+          "id": "p06v8w4z7h2",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4999"
+            },
+            "label": "6999"
+          },
+          "stop": {
+            "in": {
+              "year": "-3301"
+            },
+            "label": "5301"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q215",
+              "label": "Slovenia"
+            }
+          ],
+          "spatialCoverageDescription": "Slovenia"
+        },
+        "p06v8w4r43k": {
+          "id": "p06v8w4r43k",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-6400"
+            },
+            "label": "8400"
+          },
+          "stop": {
+            "in": {
+              "year": "-4500"
+            },
+            "label": "6500"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q221",
+              "label": "Macedonia"
+            }
+          ],
+          "spatialCoverageDescription": "Macedonia"
+        },
+        "p06v8w4bm9m": {
+          "id": "p06v8w4bm9m",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4999"
+            },
+            "label": "6999"
+          },
+          "stop": {
+            "in": {
+              "year": "-3301"
+            },
+            "label": "5301"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q38",
+              "label": "Italy"
+            }
+          ],
+          "spatialCoverageDescription": "Italy"
+        },
+        "p06v8w49z2z": {
+          "id": "p06v8w49z2z",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4100"
+            },
+            "label": "6100"
+          },
+          "stop": {
+            "in": {
+              "year": "-3060"
+            },
+            "label": "5060"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1246",
+              "label": "Kosovo"
+            }
+          ],
+          "spatialCoverageDescription": "Kosovo"
+        },
+        "p06v8w4c45d": {
+          "id": "p06v8w4c45d",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-6300"
+            },
+            "label": "8300"
+          },
+          "stop": {
+            "in": {
+              "year": "-4900"
+            },
+            "label": "6900"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q218",
+              "label": "Romania"
+            }
+          ],
+          "spatialCoverageDescription": "Romania"
+        }
+      }
+    },
+    "p0kh9ds": {
+      "source": {
+        "title": "Historic England Periods",
+        "yearPublished": 2014,
+        "creators": [
+          {
+            "name": "Historic England"
+          }
+        ],
+        "contributors": []
+      },
+      "periods": {
+        "p0kh9dsbz2g": {
+          "id": "p0kh9dsbz2g",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-3999"
+            },
+            "label": "4000 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-2199"
+            },
+            "label": "2200 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q21",
+              "label": "England"
+            }
+          ],
+          "spatialCoverageDescription": "England"
+        }
+      }
+    },
+    "p05krdx": {
+      "source": {
+        "title": "Sandy Pylos : an archaeological history from Nestor to Navarino",
+        "yearPublished": 1998,
+        "contributors": [
+          {
+            "name": "Alcock, Susan E.",
+            "id": "http://viaf.org/viaf/14872681"
+          },
+          {
+            "name": "Davis, Jack L.",
+            "id": "http://viaf.org/viaf/34515705"
+          }
+        ]
+      },
+      "periods": {
+        "p05krdxb9jd": {
+          "id": "p05krdxb9jd",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-5999"
+            },
+            "label": "ca. 6000 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-3099"
+            },
+            "label": "3100 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1247159",
+              "label": "Messenia"
+            }
+          ],
+          "spatialCoverageDescription": "ancient Pylos"
+        }
+      }
+    },
+    "p0qhb66": {
+      "source": {
+        "title": "ARIADNE Data Collection",
+        "citation": "ARIADNE Consortium. \"ARIADNE Data Collection\". 2015. http://www.ariadne-infrastructure.eu/Resources/PeriodO/documentation.",
+        "yearPublished": "2015",
+        "creators": [
+          {
+            "name": "ARIADNE Consortium"
+          }
+        ],
+        "contributors": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      "periods": {
+        "p0qhb664686": {
+          "id": "p0qhb664686",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-3900"
+            },
+            "label": "5900 BP (2000)"
+          },
+          "stop": {
+            "in": {
+              "year": "-1701"
+            },
+            "label": "3701 BP (2000)"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q35",
+              "label": "Denmark"
+            }
+          ],
+          "spatialCoverageDescription": "Denmark",
+          "derivedFrom": ["p0zj6g8zpn4"]
+        },
+        "p0qhb666vcf": {
+          "id": "p0qhb666vcf",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4600"
+            },
+            "label": "6600 BP (2000)"
+          },
+          "stop": {
+            "in": {
+              "year": "-4001"
+            },
+            "label": "6001 BP (2000)"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q229",
+              "label": "Cyprus"
+            }
+          ],
+          "spatialCoverageDescription": "Cyprus",
+          "derivedFrom": ["p0jtbzwxgdq"]
+        },
+        "p0qhb6685qn": {
+          "id": "p0qhb6685qn",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4000"
+            },
+            "label": "6000 BP (2000)"
+          },
+          "stop": {
+            "in": {
+              "year": "-2601"
+            },
+            "label": "4601 BP (2000)"
+          },
+          "spatialCoverageDescription": "Britain",
+          "derivedFrom": ["p0kh9dsbz2g"]
+        },
+        "p0qhb66jmxk": {
+          "id": "p0qhb66jmxk",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4000"
+            },
+            "label": "6000 BP (2000)"
+          },
+          "stop": {
+            "in": {
+              "year": "-1801"
+            },
+            "label": "3801 BP (2000)"
+          },
+          "spatialCoverageDescription": "Norway",
+          "derivedFrom": ["p0zj6g8p8bg"]
+        },
+        "p0qhb66sx95": {
+          "id": "p0qhb66sx95",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4500"
+            },
+            "label": "6500 BP (2000)"
+          },
+          "stop": {
+            "in": {
+              "year": "-1801"
+            },
+            "label": "3801 BP (2000)"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q36",
+              "label": "Poland"
+            }
+          ],
+          "spatialCoverageDescription": "Poland",
+          "derivedFrom": ["p0zj6g86jn7"]
+        },
+        "p0qhb66w9kh": {
+          "id": "p0qhb66w9kh",
+          "label": "Vendeltid",
+          "start": {
+            "in": {
+              "year": "0550"
+            },
+            "label": "1450 BP"
+          },
+          "stop": {
+            "in": {
+              "year": "0800"
+            },
+            "label": "1200 BP (2000)"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q34",
+              "label": "Sweden"
+            }
+          ],
+          "spatialCoverageDescription": "Sweden"
+        },
+        "p0qhb66v935": {
+          "id": "p0qhb66v935",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0580"
+            },
+            "label": "2580 BP (2000)"
+          },
+          "stop": {
+            "in": {
+              "year": "-0481"
+            },
+            "label": "2481 BP (2000)"
+          },
+          "spatialCoverageDescription": "Tuscany, Umbria",
+          "derivedFrom": ["p06v8w4g9dz"]
+        },
+        "p0qhb66hhn7": {
+          "id": "p0qhb66hhn7",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-5000"
+            },
+            "label": "7000 BP (2000)"
+          },
+          "stop": {
+            "in": {
+              "year": "-3301"
+            },
+            "label": "5301 BP (2000)"
+          },
+          "spatialCoverageDescription": "Tuscany, Umbria",
+          "derivedFrom": ["p06v8w4bm9m"]
+        }
+      }
+    },
+    "p077pzf": {
+      "source": {
+        "title": "The Romans, from village to empire",
+        "yearPublished": 2004,
+        "creators": [
+          {
+            "name": "Boatwright, Mary Taliaferro.",
+            "id": "http://viaf.org/viaf/32169827"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Talbert, Richard J. A., 1947-",
+            "id": "http://experiment.worldcat.org/entity/work/data/661328#Person/talbert_richard_j_a_1947"
+          },
+          {
+            "name": "Gargola, Daniel J.",
+            "id": "http://viaf.org/viaf/12455452"
+          }
+        ]
+      },
+      "periods": {
+        "p077pzf5t94": {
+          "id": "p077pzf5t94",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0579"
+            },
+            "label": "580 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-0479"
+            },
+            "label": "480 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q38",
+              "label": "Italy"
+            }
+          ],
+          "spatialCoverageDescription": "Roman Empire"
+        }
+      }
+    },
+    "p0dhmkc": {
+      "source": {
+        "partOf": {
+          "title": "The Corinthian, Attic, and Lakonian pottery from Sardis",
+          "yearPublished": 1997,
+          "creators": [
+            {
+              "name": "Schaeffer, Judith Snyder, 1937-",
+              "id": "http://viaf.org/viaf/2614945"
+            }
+          ],
+          "contributors": [
+            {
+              "name": "Ramage, Nancy H., 1942-",
+              "id": "http://viaf.org/viaf/268834893"
+            },
+            {
+              "name": "Greenewalt, Crawford H. (Crawford Hallock), 1937-2012.",
+              "id": "http://viaf.org/viaf/84756187"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p0dhmkc7dmm": {
+          "id": "p0dhmkc7dmm",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0679"
+            },
+            "label": "680 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-0546"
+            },
+            "label": "547 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q43",
+              "label": "Turkey"
+            }
+          ]
+        }
+      }
+    },
+    "p09xsbn": {
+      "source": {
+        "partOf": {
+          "title": "Greek art and archaeology John Griffiths Pedley.",
+          "yearPublished": 2007,
+          "creators": [
+            {
+              "name": "Pedley, John Griffiths.",
+              "id": "http://viaf.org/viaf/51702265"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p09xsbnfxsx": {
+          "id": "p09xsbnfxsx",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0799"
+            },
+            "label": "800 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-0499"
+            },
+            "label": "500 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q41",
+              "label": "Greece"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q43",
+              "label": "Turkey"
+            }
+          ],
+          "spatialCoverageDescription": "Greece"
+        }
+      }
+    },
+    "p0bd664": {
+      "source": {
+        "title": "Egypt, Greece and Rome",
+        "yearPublished": 2004,
+        "creators": [
+          {
+            "name": "Freeman, Charles.",
+            "id": "http://viaf.org/viaf/97824134"
+          }
+        ]
+      },
+      "periods": {
+        "p0bd66487b6": {
+          "id": "p0bd66487b6",
+          "label": "Old Kingdom",
+          "start": {
+            "in": {
+              "year": "-2599"
+            },
+            "label": "2600 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-2129"
+            },
+            "label": "2130 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ]
+        },
+        "p0bd664mq9k": {
+          "id": "p0bd664mq9k",
+          "label": "Middle Kingdom",
+          "start": {
+            "in": {
+              "year": "-2039"
+            },
+            "label": "2040 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-1639"
+            },
+            "label": "1640 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ]
+        },
+        "p0bd66485rk": {
+          "id": "p0bd66485rk",
+          "label": "First Intermediate Period",
+          "start": {
+            "in": {
+              "year": "-2129"
+            },
+            "label": "2130 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-2039"
+            },
+            "label": "2040 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ]
+        }
+      }
+    },
+    "p0qp9rs": {
+      "source": {
+        "title": "The Cambridge companion to the Aegean Bronze Age",
+        "yearPublished": 2008,
+        "contributors": [
+          {
+            "name": "Shelmerdine, Cynthia W.",
+            "id": "http://viaf.org/viaf/4946039"
+          }
+        ]
+      },
+      "periods": {
+        "p0qp9rsd5rt": {
+          "id": "p0qp9rsd5rt",
+          "label": "Late Minoan II",
+          "start": {
+            "in": {
+              "year": "-1424"
+            },
+            "label": "1425 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-1389"
+            },
+            "label": "1390 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q41",
+              "label": "Greece"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q43",
+              "label": "Turkey"
+            }
+          ],
+          "spatialCoverageDescription": "Aegean"
+        }
+      }
+    },
+    "p0m63nj": {
+      "source": {
+        "title": "The Levantine Ceramics Project",
+        "yearPublished": 2012,
+        "creators": [
+          {
+            "name": "Andrea Berlin"
+          }
+        ]
+      },
+      "periods": {
+        "p0m63nj4dkm": {
+          "id": "p0m63nj4dkm",
+          "label": "Middle Kingdom",
+          "start": {
+            "in": {
+              "year": "-2040"
+            },
+            "label": "-2040"
+          },
+          "stop": {
+            "in": {
+              "year": "-1782"
+            },
+            "label": "-1782"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        },
+        "p0m63njqgqx": {
+          "id": "p0m63njqgqx",
+          "label": "Old Kingdom",
+          "start": {
+            "in": {
+              "year": "-2663"
+            },
+            "label": "-2663"
+          },
+          "stop": {
+            "in": {
+              "year": "-2181"
+            },
+            "label": "-2181"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        },
+        "p0m63nj2pms": {
+          "id": "p0m63nj2pms",
+          "label": "First Intermediate Period",
+          "start": {
+            "in": {
+              "year": "-2181"
+            },
+            "label": "-2181"
+          },
+          "stop": {
+            "in": {
+              "year": "-2040"
+            },
+            "label": "-2040"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        }
+      }
+    },
+    "p086kj9": {
+      "source": {
+        "title": "Digital Index of North American Archaeology (DINAA)",
+        "yearPublished": 2012,
+        "creators": [
+          {
+            "name": "David G. Anderson"
+          },
+          {
+            "name": "Joshua Wells"
+          },
+          {
+            "name": "Eric C. Kansa"
+          },
+          {
+            "name": "Sephen Yerka"
+          },
+          {
+            "name": "Sarah W. Kansa"
+          },
+          {
+            "name": "Kelsey Noack Myers"
+          },
+          {
+            "name": "R Carl DeMuth"
+          },
+          {
+            "name": "Thaddeus Bissett"
+          }
+        ]
+      },
+      "periods": {
+        "p086kj9cxbz": {
+          "id": "p086kj9cxbz",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-8000"
+            },
+            "label": "-8000"
+          },
+          "stop": {
+            "in": {
+              "year": "-1000"
+            },
+            "label": "-1000"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1204",
+              "label": "Illinois"
+            }
+          ],
+          "spatialCoverageDescription": "Illinois"
+        },
+        "p086kj9gt6j": {
+          "id": "p086kj9gt6j",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-7000"
+            },
+            "label": "-7000"
+          },
+          "stop": {
+            "in": {
+              "year": "-1000"
+            },
+            "label": "-1000"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1581",
+              "label": "Missouri"
+            }
+          ],
+          "spatialCoverageDescription": "Missouri"
+        },
+        "p086kj9km57": {
+          "id": "p086kj9km57",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-8000"
+            },
+            "label": "-8000"
+          },
+          "stop": {
+            "in": {
+              "year": "-0700"
+            },
+            "label": "-700"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1415",
+              "label": "Indiana"
+            }
+          ],
+          "spatialCoverageDescription": "Indiana"
+        }
+      }
+    },
+    "p08tf6p": {
+      "source": {
+        "title": "Handbook to life in ancient Mesopotamia",
+        "yearPublished": 2003,
+        "creators": [
+          {
+            "name": "Bertman, Stephen.",
+            "id": "http://viaf.org/viaf/264192834"
+          }
+        ]
+      },
+      "periods": {
+        "p08tf6pfmr9": {
+          "id": "p08tf6pfmr9",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-6999"
+            },
+            "label": "7000 B.C.E."
+          },
+          "stop": {
+            "in": {
+              "year": "-5799"
+            },
+            "label": "5800 B.C.E."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q858",
+              "label": "Syria"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q43",
+              "label": "Turkey"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q796",
+              "label": "Iraq"
+            }
+          ],
+          "spatialCoverageDescription": "Ancient Mesopotamia"
+        }
+      }
+    },
+    "p0pk6sc": {
+      "source": {
+        "partOf": {
+          "title": "Greek Trade in Iberia: The Extent of Interaction",
+          "yearPublished": 1998,
+          "creators": [
+            {
+              "name": "Paloma Cabrera",
+              "id": "http://id.crossref.org/contributor/paloma-cabrera-2n9ibv8zw4vsd"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p0pk6scfcf7": {
+          "id": "p0pk6scfcf7",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0629"
+            },
+            "label": "630 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-0499"
+            },
+            "label": "500 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q29",
+              "label": "Spain"
+            }
+          ],
+          "spatialCoverageDescription": "Iberia"
+        }
+      }
+    },
+    "p0cp447": {
+      "source": {
+        "title": "The art of ancient Egypt",
+        "yearPublished": 2000,
+        "creators": [
+          {
+            "name": "Robins, Gay.",
+            "id": "http://viaf.org/viaf/79081320"
+          }
+        ]
+      },
+      "periods": {
+        "p0cp447jts9": {
+          "id": "p0cp447jts9",
+          "label": "First Intermediate Period",
+          "start": {
+            "in": {
+              "year": "-2133"
+            },
+            "label": "2134 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-2039"
+            },
+            "label": "2040 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Ancient Egypt"
+        },
+        "p0cp447b435": {
+          "id": "p0cp447b435",
+          "label": "Middle Kingdom",
+          "start": {
+            "in": {
+              "year": "-2039"
+            },
+            "label": "2040 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-1639"
+            },
+            "label": "1640 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Ancient Egypt"
+        },
+        "p0cp447cfpq": {
+          "id": "p0cp447cfpq",
+          "label": "Old Kingdom",
+          "start": {
+            "in": {
+              "year": "-2648"
+            },
+            "label": "2649 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-2133"
+            },
+            "label": "2134 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Ancient Egypt"
+        }
+      }
+    },
+    "p0dg76f": {
+      "source": {
+        "partOf": {
+          "title": "Pyla-Koutsopetria I : archaeological survey of an ancient coastal town",
+          "yearPublished": "2014",
+          "creators": [],
+          "contributors": []
+        }
+      },
+      "periods": {
+        "p0dg76fwn27": {
+          "id": "p0dg76fwn27",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0749"
+            },
+            "label": "750 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-0474"
+            },
+            "label": "475 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q229",
+              "label": "Cyprus"
+            }
+          ],
+          "spatialCoverageDescription": "Cyprus"
+        }
+      }
+    },
+    "p0gjgrs": {
+      "source": {
+        "title": "Periods used on the database",
+        "yearPublished": 2003,
+        "creators": [
+          {
+            "name": "Portable Antiquities Scheme"
+          }
+        ]
+      },
+      "periods": {
+        "p0gjgrs3d38": {
+          "id": "p0gjgrs3d38",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-3999"
+            },
+            "label": "4000 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-2350"
+            },
+            "label": "2351 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q145",
+              "label": "United Kingdom"
+            }
+          ],
+          "spatialCoverageDescription": "United Kingdom"
+        }
+      }
+    },
+    "p06ptzs": {
+      "source": {
+        "partOf": {
+          "title": "Western Phoenicians at Lepcis Magna",
+          "yearPublished": 1965,
+          "creators": [
+            {
+              "name": "Theresa Howard Carter",
+              "id": "http://id.crossref.org/contributor/theresa-howard-carter-oac3d5l2pcsg"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p06ptzsnj58": {
+          "id": "p06ptzsnj58",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0649"
+            },
+            "label": "650 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-0499"
+            },
+            "label": "500 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1016",
+              "label": "Libya"
+            }
+          ],
+          "spatialCoverageDescription": "Lepcis Magna"
+        }
+      }
+    },
+    "p0k7ktv": {
+      "source": {
+        "partOf": {
+          "title": "Cathage Bir Massouda",
+          "yearPublished": 2006,
+          "creators": [
+            {
+              "name": "Birgit TAVERNIERS",
+              "id": "http://id.crossref.org/contributor/birgit-taverniers-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Suzanne FREY-KUPPER",
+              "id": "http://id.crossref.org/contributor/suzanne-frey-kupper-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Hans KOENS",
+              "id": "http://id.crossref.org/contributor/hans-koens-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Fethi CHELBI",
+              "id": "http://id.crossref.org/contributor/fethi-chelbi-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Boutheina MARAOUI TELMINI",
+              "id": "http://id.crossref.org/contributor/boutheina-maraoui-telmini-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Roald F. DOCTER",
+              "id": "http://id.crossref.org/contributor/roald-f-docter-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Alain DE WULF",
+              "id": "http://id.crossref.org/contributor/alain-de-wulf-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Karen RYCKBOSCH",
+              "id": "http://id.crossref.org/contributor/karen-ryckbosch-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Eline DEWEIRDT",
+              "id": "http://id.crossref.org/contributor/eline-deweirdt-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Julie VAN KERCKHOVE",
+              "id": "http://id.crossref.org/contributor/julie-van-kerckhove-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Hamden BEN ROMDHANE",
+              "id": "http://id.crossref.org/contributor/hamden-ben-romdhane-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Lieven VERDONCK",
+              "id": "http://id.crossref.org/contributor/lieven-verdonck-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Sihem ROUDESLI CHEBBI",
+              "id": "http://id.crossref.org/contributor/sihem-roudesli-chebbi-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Babette BECHTOLD",
+              "id": "http://id.crossref.org/contributor/babette-bechtold-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Lamia FERSI",
+              "id": "http://id.crossref.org/contributor/lamia-fersi-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Soumaya GARSALLAH",
+              "id": "http://id.crossref.org/contributor/soumaya-garsallah-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Jalel MABROUK",
+              "id": "http://id.crossref.org/contributor/jalel-mabrouk-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Karin SCHMIDT",
+              "id": "http://id.crossref.org/contributor/karin-schmidt-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Tijs DE SCHACHT",
+              "id": "http://id.crossref.org/contributor/tijs-de-schacht-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Taoufik REDISSI",
+              "id": "http://id.crossref.org/contributor/taoufik-redissi-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Vanessa DECLERCQ",
+              "id": "http://id.crossref.org/contributor/vanessa-declercq-2o4vg0tf3iklb"
+            },
+            {
+              "name": "Ineke JOOSTEN",
+              "id": "http://id.crossref.org/contributor/ineke-joosten-2o4vg0tf3iklb"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p0k7ktvkb43": {
+          "id": "p0k7ktvkb43",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "latestYear": "-0700",
+              "earliestYear": "-0799"
+            },
+            "label": "8th c. BC"
+          },
+          "stop": {
+            "in": {
+              "latestYear": "-0500",
+              "earliestYear": "-0599"
+            },
+            "label": "6th c. BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q2429397",
+              "label": "Carthage"
+            }
+          ],
+          "spatialCoverageDescription": "Carthage"
+        }
+      }
+    },
+    "p083p5r": {
+      "source": {
+        "title": "Ancient cities : the archaeology of urban life in the Ancient Near East and Egypt, Greece and Rome",
+        "yearPublished": 2003,
+        "creators": [
+          {
+            "name": "Gates, Charles, 1950-",
+            "id": "http://viaf.org/viaf/54434741"
+          }
+        ]
+      },
+      "periods": {
+        "p083p5r44kk": {
+          "id": "p083p5r44kk",
+          "label": "Middle Kingdom",
+          "start": {
+            "in": {
+              "year": "-2059"
+            },
+            "label": "ca. 2060 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-1794"
+            },
+            "label": "1795 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        },
+        "p083p5rdhcw": {
+          "id": "p083p5rdhcw",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-8549"
+            },
+            "label": "ca. 8550 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-4999"
+            },
+            "label": "5000 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q858",
+              "label": "Syria"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q822",
+              "label": "Lebanon"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q801",
+              "label": "Israel"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q810",
+              "label": "Jordan"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q39760",
+              "label": "Gaza"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q36678",
+              "label": "West Bank"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q43",
+              "label": "Turkey"
+            }
+          ],
+          "spatialCoverageDescription": "Near East"
+        },
+        "p083p5r3hqw": {
+          "id": "p083p5r3hqw",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0599"
+            },
+            "label": "ca. 600 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-0478"
+            },
+            "label": "479 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q41",
+              "label": "Greece"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q43",
+              "label": "Turkey"
+            }
+          ],
+          "spatialCoverageDescription": "Greece"
+        },
+        "p083p5rgw32": {
+          "id": "p083p5rgw32",
+          "label": "Late Minoan II",
+          "start": {
+            "in": {
+              "year": "-1449"
+            },
+            "label": "ca. 1450 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-1399"
+            },
+            "label": "1400 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q34374",
+              "label": "Crete"
+            }
+          ],
+          "spatialCoverageDescription": "Crete"
+        },
+        "p083p5r9q68": {
+          "id": "p083p5r9q68",
+          "label": "Old Kingdom",
+          "start": {
+            "in": {
+              "year": "-2674"
+            },
+            "label": "ca. 2675 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-2189"
+            },
+            "label": "2190 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        }
+      }
+    },
+    "p0jtbzw": {
+      "source": {
+        "partOf": {
+          "title": "Cypriot antiquities text panels",
+          "yearPublished": 2007,
+          "creators": [
+            {
+              "name": "Andrew Jamieson"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p0jtbzwxgdq": {
+          "id": "p0jtbzwxgdq",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "latestYear": "-6499",
+              "earliestYear": "-6999"
+            },
+            "label": "c. 7000/6500 BCE"
+          },
+          "stop": {
+            "in": {
+              "latestYear": "-5499",
+              "earliestYear": "-5699"
+            },
+            "label": "5700/5500 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q229",
+              "label": "Cyprus"
+            }
+          ],
+          "spatialCoverageDescription": "Cyprus"
+        }
+      }
+    },
+    "p0wf3wd": {
+      "source": {
+        "partOf": {
+          "title": "Archaeology and history in Sardinia from the Stone Age to the Middle Ages : shepherds, sailors, and conquerors",
+          "yearPublished": 2007,
+          "creators": [
+            {
+              "name": "Dyson, Stephen L.",
+              "id": "http://experiment.worldcat.org/entity/work/data/1104412448#Person/dyson_stephen_l"
+            }
+          ],
+          "contributors": [
+            {
+              "name": "Rowland, Robert J., 1938-",
+              "id": "http://experiment.worldcat.org/entity/work/data/1104412448#Person/rowland_robert_j_1938"
+            }
+          ]
+        }
+      },
+      "periods": {
+        "p0wf3wdq7bb": {
+          "id": "p0wf3wdq7bb",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0579"
+            },
+            "label": "580 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-0509"
+            },
+            "label": "510 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1462",
+              "label": "Sardinia"
+            }
+          ]
+        }
+      }
+    },
+    "p0vn2fr": {
+      "source": {
+        "title": "Sök i samlingarna (beta)",
+        "yearPublished": 2011,
+        "creators": [
+          {
+            "name": "Historiska museet"
+          }
+        ]
+      },
+      "periods": {
+        "p0vn2fr9whq": {
+          "id": "p0vn2fr9whq",
+          "label": "Vendeltid",
+          "start": {
+            "in": {
+              "year": "0550"
+            },
+            "label": "550 AD"
+          },
+          "stop": {
+            "in": {
+              "year": "0800"
+            },
+            "label": "800 AD"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q34",
+              "label": "Sweden"
+            }
+          ],
+          "spatialCoverageDescription": "Sweden"
+        }
+      }
+    },
+    "p0zj6g8": {
+      "source": {
+        "title": "ARENA - The ARENA Portal",
+        "yearPublished": 2004,
+        "creators": [
+          {
+            "name": "ADS"
+          },
+          {
+            "name": "Stewart Waller"
+          }
+        ]
+      },
+      "periods": {
+        "p0zj6g8p8bg": {
+          "id": "p0zj6g8p8bg",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4000"
+            },
+            "label": "-4000"
+          },
+          "stop": {
+            "in": {
+              "year": "-1800"
+            },
+            "label": "-1800"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q20",
+              "label": "Norway"
+            }
+          ],
+          "spatialCoverageDescription": "Norway"
+        },
+        "p0zj6g8zpn4": {
+          "id": "p0zj6g8zpn4",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-3900"
+            },
+            "label": "-3900"
+          },
+          "stop": {
+            "in": {
+              "year": "-1700"
+            },
+            "label": "-1700"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q35",
+              "label": "Denmark"
+            }
+          ],
+          "spatialCoverageDescription": "Denmark"
+        },
+        "p0zj6g8gdr4": {
+          "id": "p0zj6g8gdr4",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-7000"
+            },
+            "label": "-7000"
+          },
+          "stop": {
+            "in": {
+              "year": "-3200"
+            },
+            "label": "-3200"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q218",
+              "label": "Romania"
+            }
+          ],
+          "spatialCoverageDescription": "Romania"
+        },
+        "p0zj6g8tckq": {
+          "id": "p0zj6g8tckq",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4000"
+            },
+            "label": "-4000"
+          },
+          "stop": {
+            "in": {
+              "year": "-2200"
+            },
+            "label": "-2200"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q145",
+              "label": "United Kingdom"
+            }
+          ],
+          "spatialCoverageDescription": "United Kingdom"
+        },
+        "p0zj6g86jn7": {
+          "id": "p0zj6g86jn7",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4500"
+            },
+            "label": "-4500"
+          },
+          "stop": {
+            "in": {
+              "year": "-1800"
+            },
+            "label": "-1800"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q36",
+              "label": "Poland"
+            }
+          ],
+          "spatialCoverageDescription": "Poland"
+        }
+      }
+    },
+    "p0fp7wv": {
+      "source": {
+        "title": "CHGIS: Major Chinese Periods Chronology",
+        "citation": "CHGIS: Major Chinese Periods Chronology. Ed. Merrick Lex Berman. 2015.",
+        "yearPublished": "2015",
+        "creators": [
+          {
+            "name": "Merrick Lex Berman"
+          }
+        ],
+        "contributors": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      "periods": {
+        "p0fp7wvmghn": {
+          "id": "p0fp7wvmghn",
+          "label": "Jin Dynasty",
+          "start": {
+            "in": {
+              "year": "1115"
+            },
+            "label": "1115"
+          },
+          "stop": {
+            "in": {
+              "year": "1234"
+            },
+            "label": "1234"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q148",
+              "label": "China"
+            }
+          ],
+          "spatialCoverageDescription": "China"
+        },
+        "p0fp7wvk97r": {
+          "id": "p0fp7wvk97r",
+          "label": "Jin Dynasty",
+          "start": {
+            "in": {
+              "year": "0265"
+            },
+            "label": "265"
+          },
+          "stop": {
+            "in": {
+              "year": "0420"
+            },
+            "label": "420"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q148",
+              "label": "China"
+            }
+          ],
+          "spatialCoverageDescription": "China"
+        }
+      }
+    },
+    "p0wnvm4": {
+      "source": {
+        "title": "Colonial encounters in ancient Iberia Phoenician, Greek, and indigenous relations",
+        "yearPublished": 2009,
+        "contributors": [
+          {
+            "name": "López-Ruiz, Carolina.",
+            "id": "http://viaf.org/viaf/61333875"
+          },
+          {
+            "name": "Dietler, Michael.",
+            "id": "http://viaf.org/viaf/172230025"
+          }
+        ]
+      },
+      "periods": {
+        "p0wnvm4rqg9": {
+          "id": "p0wnvm4rqg9",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0899"
+            },
+            "label": "900 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-0699"
+            },
+            "label": "700 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q29",
+              "label": "Spain"
+            }
+          ]
+        }
+      }
+    },
+    "p08m57h": {
+      "source": {
+        "title": "British Museum"
+      },
+      "periods": {
+        "p08m57h4b3q": {
+          "id": "p08m57h4b3q",
+          "label": "Jin dynasty",
+          "start": {
+            "in": {
+              "year": "1115"
+            },
+            "label": "1115"
+          },
+          "stop": {
+            "in": {
+              "year": "1234"
+            },
+            "label": "1234"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q148",
+              "label": "China"
+            }
+          ]
+        },
+        "p08m57hg3vn": {
+          "id": "p08m57hg3vn",
+          "label": "Late Minoan II",
+          "start": {
+            "in": {
+              "year": "-1449"
+            },
+            "label": "1450 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-1399"
+            },
+            "label": "1400 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q34374",
+              "label": "Crete"
+            }
+          ]
+        }
+      }
+    },
+    "p072r4q": {
+      "source": {
+        "title": "The Brown University Petra Archaeological Project: Landscape Archaeology in the Northern Hinterland of Petra, Jordan",
+        "citation": "The Brown University Petra Archaeological Project: Landscape Archaeology in the Northern Hinterland of Petra, Jordan. By Alex R. Knodell, Susan E. Alcock, Christopher A. Tuttle, Christian F. Cloke, Tali Erickson-Gini, Ceceilia Feldman, Gary O. Rollefson, Micaela Sinibaldi, Thomas M. Urban, and Clive Vella. American Journal of Archaeology Vol. 121, No. 4 (October 2017), pp. 621–683. DOI: 10.3764/aja.121.4.0621",
+        "yearPublished": "2017",
+        "creators": [
+          {
+            "name": "Alex R. Knodell"
+          },
+          {
+            "name": "Susan E. Alcock"
+          },
+          {
+            "name": "Christopher A. Tuttle"
+          },
+          {
+            "name": "Christian F. Cloke"
+          },
+          {
+            "name": "Tali Erickson-Gini"
+          },
+          {
+            "name": "Ceceilia Feldman"
+          },
+          {
+            "name": "Gary O. Rollefson"
+          },
+          {
+            "name": "Micaela Sinibaldi"
+          },
+          {
+            "name": "Thomas M. Urban"
+          },
+          {
+            "name": "Clive Vella"
+          }
+        ],
+        "contributors": []
+      },
+      "periods": {
+        "p072r4qxd4z": {
+          "id": "p072r4qxd4z",
+          "label": "Neolithic",
+          "start": {
+            "label": "10000 B.C.E.",
+            "in": {
+              "year": "-9999"
+            }
+          },
+          "stop": {
+            "label": "5500 B.C.E.",
+            "in": {
+              "year": "-5499"
+            }
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q810",
+              "label": "Jordan"
+            }
+          ],
+          "spatialCoverageDescription": "Petra"
+        }
+      }
+    },
+    "p02kbfn": {
+      "source": {
+        "title": "Romanian Dobruja Periodization for ARIADNEplus",
+        "citation": "Institute of Archaeology \"Vasile Pârvan\". Romanian Dobruja periodization for ARIADNEplus. 2020.",
+        "yearPublished": "2020",
+        "creators": [
+          {
+            "name": "Institute of Archaeology \"Vasile Pârvan\""
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Iulian Bîrzescu"
+          },
+          {
+            "name": "Cătălin Nicolae"
+          },
+          {
+            "name": "Tiberiu Vasilescu"
+          }
+        ]
+      },
+      "periods": {
+        "p02kbfn665m": {
+          "id": "p02kbfn665m",
+          "label": "Archaic",
+          "start": {
+            "label": "650/640 BC",
+            "in": {
+              "earliestYear": "-0649",
+              "latestYear": "-0639"
+            }
+          },
+          "stop": {
+            "label": "494/480 BC",
+            "in": {
+              "earliestYear": "-0493",
+              "latestYear": "-0479"
+            }
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q218",
+              "label": "Romania"
+            }
+          ],
+          "spatialCoverageDescription": "Dobruja",
+          "derivedFrom": ["p093ht32pb9"]
+        }
+      }
+    },
+    "p0qkjhb": {
+      "source": {
+        "title": "From Circleville to Toyah: comments on Central Texas chronology",
+        "citation": "Prewitt, E. 1983. “From Circleville to Toyah: comments on Central Texas chronology.” Bulletin of the Texas Archaeological Society 54: 201–238. https://texashistory.unt.edu/ark:/67531/metapth1013859/.",
+        "yearPublished": "1983",
+        "creators": [
+          {
+            "name": "Elton Prewitt"
+          }
+        ]
+      },
+      "periods": {
+        "p0qkjhbrq6c": {
+          "id": "p0qkjhbrq6c",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-6550"
+            },
+            "label": "8500 B.P."
+          },
+          "stop": {
+            "in": {
+              "year": "0700"
+            },
+            "label": "1250 B.P."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1439",
+              "label": "Texas"
+            }
+          ],
+          "spatialCoverageDescription": "Central Texas",
+          "derivedFrom": ["p0bw9m85g3f"]
+        }
+      }
+    },
+    "p05ggg5": {
+      "source": {
+        "title": "Tell el-Daba Chronology",
+        "citation": "M. Bietak, E. Aspöck, K. Burkhart, K. Kopetzky, and J. Posch. 2020. Tell el-Daba Chronology.",
+        "yearPublished": "2020",
+        "creators": [
+          {
+            "name": "Manfred Bietak"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Edeltraud Aspöck"
+          },
+          {
+            "name": "Karl Burkhart"
+          },
+          {
+            "name": "Karin Kopetzky"
+          },
+          {
+            "name": "Julian Posch"
+          }
+        ]
+      },
+      "periods": {
+        "p05ggg53kp5": {
+          "id": "p05ggg53kp5",
+          "label": "Middle Kingdom",
+          "start": {
+            "in": {
+              "year": "-1995"
+            },
+            "label": "1996 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-1813"
+            },
+            "label": "1814 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q11768",
+              "label": "Ancient Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        }
+      }
+    },
+    "p07fthd": {
+      "source": {
+        "title": "Archeology in Central Texas",
+        "citation": "Collins, M.B. 2004. “Archeology in Central Texas.” In The Prehistory of Texas, edited by Timothy K. Perttula, 101–126. Texas A&M Anthropology Series 9. College Station, TX: Texas A&M University Press.",
+        "yearPublished": "2004",
+        "creators": [
+          {
+            "name": "Michael B. Collins"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Timothy K. Perttula"
+          }
+        ]
+      },
+      "periods": {
+        "p07fthdxxsh": {
+          "id": "p07fthdxxsh",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-6850"
+            },
+            "label": "ca. 8800 B.P."
+          },
+          "stop": {
+            "label": "1300 B.P. or 1200 B.P.",
+            "in": {
+              "earliestYear": "0650",
+              "latestYear": "0750"
+            }
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q1439",
+              "label": "Texas"
+            }
+          ],
+          "spatialCoverageDescription": "Central Texas",
+          "derivedFrom": ["p0t3585kxnj"]
+        }
+      }
+    },
+    "p0s2rwk": {
+      "source": {
+        "title": "ROCEEH Out of Africa Database (ROAD)",
+        "citation": "The Role of Culture in Early Expansions of Humans (ROCEEH) research center. \"ROCEEH Out of Africa Database (ROAD).\" 2020.",
+        "yearPublished": "2020",
+        "creators": [
+          {
+            "name": "The Role of Culture in Early Expansions of Humans (ROCEEH) research center"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Andrew Kandel"
+          },
+          {
+            "name": "Sarah Wurz"
+          }
+        ]
+      },
+      "periods": {
+        "p0s2rwkkkxz": {
+          "id": "p0s2rwkkkxz",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-9500"
+            },
+            "label": "11500 BP2000"
+          },
+          "stop": {
+            "in": {
+              "year": "-3000"
+            },
+            "label": "5000 BP2000"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q46",
+              "label": "Europe"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q48",
+              "label": "Asia"
+            }
+          ],
+          "spatialCoverageDescription": "Eurasia"
+        }
+      }
+    },
+    "p0cwscs": {
+      "source": {
+        "title": "DB-HERITAGE historical periods",
+        "citation": "DB-HERITAGE historical periods. 2021",
+        "yearPublished": "2021",
+        "creators": [
+          {
+            "name": "DB-HERITAGE project"
+          }
+        ]
+      },
+      "periods": {
+        "p0cwscsjj9h": {
+          "id": "p0cwscsjj9h",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4999"
+            },
+            "label": "5000 B.C."
+          },
+          "stop": {
+            "in": {
+              "year": "-2999"
+            },
+            "label": "3000 B.C."
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q45",
+              "label": "Portugal"
+            }
+          ],
+          "spatialCoverageDescription": "Portugal"
+        }
+      }
+    },
+    "p0h9ttq": {
+      "source": {
+        "title": "Centro Nacional de Investigación sobre la Evolución Humana, CENIEH",
+        "citation": "Centro Nacional de Investigación sobre la Evolución Humana, CENIEH",
+        "yearPublished": "2021",
+        "creators": [
+          {
+            "name": "Centro Nacional de Investigación sobre la Evolución Humana, CENIEH"
+          }
+        ]
+      },
+      "periods": {
+        "p0h9ttq34s7": {
+          "id": "p0h9ttq34s7",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-5550"
+            },
+            "label": "ca. 7500 BP"
+          },
+          "stop": {
+            "in": {
+              "year": "-3050"
+            },
+            "label": "5000 BP"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q46",
+              "label": "Europe"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q48",
+              "label": "Asia"
+            }
+          ],
+          "spatialCoverageDescription": "Eurasia"
+        }
+      }
+    },
+    "p06hps8": {
+      "source": {
+        "title": "Archaeological periods for the island of Ireland",
+        "citation": "Archaeological periods for the island of Ireland",
+        "yearPublished": "2022",
+        "creators": [
+          {
+            "name": "Carlin, Neil"
+          },
+          {
+            "name": "Hannah, Emma"
+          },
+          {
+            "name": "Corns, Anthony"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Northern Ireland SMR"
+          }
+        ]
+      },
+      "periods": {
+        "p06hps84bgf": {
+          "id": "p06hps84bgf",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-3999"
+            },
+            "label": "4000 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-2500"
+            },
+            "label": "2501 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q22890",
+              "label": "Ireland"
+            }
+          ],
+          "spatialCoverageDescription": "Island of Ireland"
+        }
+      }
+    },
+    "p0xxt6t": {
+      "source": {
+        "title": "Scottish Archaeological Periods & Ages (ScAPA)",
+        "citation": "Scottish Archaeological Periods & Ages (ScAPA)",
+        "yearPublished": "2018",
+        "creators": [
+          {
+            "name": "Historic Environment Scotland"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Aberdeenshire HER"
+          },
+          {
+            "name": "Dumfries & Galloway HER"
+          },
+          {
+            "name": "East & Midlothian HER"
+          },
+          {
+            "name": "Highlands HER"
+          },
+          {
+            "name": "Perth & Kinross HER"
+          },
+          {
+            "name": "Shetland HER"
+          },
+          {
+            "name": "Stirling HER"
+          }
+        ]
+      },
+      "periods": {
+        "p0xxt6tprqq": {
+          "id": "p0xxt6tprqq",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-4300"
+            },
+            "label": "-4300"
+          },
+          "stop": {
+            "in": {
+              "year": "-2500"
+            },
+            "label": "-2500"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q22",
+              "label": "Scotland"
+            }
+          ],
+          "spatialCoverageDescription": "Scotland"
+        }
+      }
+    },
+    "p0ckt9x": {
+      "source": {
+        "title": "Levantine Chronology",
+        "citation": "Sharon, I. 2013. “The Chronological Framework.” In A. E. Killebrew and M. Steiner (eds.) The Oxford Handbook for the Archaeology of the Levant Oxford: Oxford University Press.",
+        "yearPublished": "2013",
+        "creators": [
+          {
+            "name": "Ilan Sharon"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Sveta Matskevich"
+          }
+        ]
+      },
+      "periods": {
+        "p0ckt9xjf45": {
+          "id": "p0ckt9xjf45",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-9749"
+            },
+            "label": "9750 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-5499"
+            },
+            "label": "5500 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q81483",
+              "label": "Levant"
+            }
+          ],
+          "spatialCoverageDescription": "Levant"
+        }
+      }
+    },
+    "p0ds9qj": {
+      "source": {
+        "title": "The British School at Athens: archaeological periods of Greece",
+        "yearPublished": "2022",
+        "creators": [
+          {
+            "name": "British School at Athens"
+          }
+        ]
+      },
+      "periods": {
+        "p0ds9qj3x2t": {
+          "id": "p0ds9qj3x2t",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-6499"
+            },
+            "label": "6500 BC"
+          },
+          "stop": {
+            "in": {
+              "earliestYear": "-3199",
+              "latestYear": "-2999"
+            },
+            "label": "3200/3000 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q41",
+              "label": "Greece"
+            }
+          ],
+          "spatialCoverageDescription": "Greece"
+        },
+        "p0ds9qjkvdd": {
+          "id": "p0ds9qjkvdd",
+          "label": "Late Minoan II",
+          "start": {
+            "in": {
+              "earliestYear": "-1469",
+              "latestYear": "-1459"
+            },
+            "label": "1470/1460 BC"
+          },
+          "stop": {
+            "in": {
+              "earliestYear": "-1419",
+              "latestYear": "-1409"
+            },
+            "label": "1420/1410 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q34374",
+              "label": "Crete"
+            }
+          ],
+          "spatialCoverageDescription": "Crete"
+        },
+        "p0ds9qjwzmx": {
+          "id": "p0ds9qjwzmx",
+          "label": "Archaic",
+          "start": {
+            "in": {
+              "year": "-0699"
+            },
+            "label": "700 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-0479"
+            },
+            "label": "480 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q41",
+              "label": "Greece"
+            }
+          ],
+          "spatialCoverageDescription": "Greece"
+        }
+      }
+    },
+    "p03gwtv": {
+      "source": {
+        "title": "Die Entstehung komplexer Siedlungen im Zentraloman Archäologische Untersuchungen zur Siedlungsgeschichte von Al-Khashbah",
+        "yearPublished": "2021",
+        "creators": [
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/kluge_jonas",
+            "name": "Conrad Schmidt"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/kirchhoff_nick",
+            "name": "Stephanie Döpper"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/dopper_stephanie_1986",
+            "name": "Jonas Kluge"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/petrella_samantha",
+            "name": "Samantha Petrella"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/ochs_ullrich",
+            "name": "Ullrich Ochs"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/schmidt_conrad_1976",
+            "name": "Nick Kirchhoff"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/maier_susanne",
+            "name": "Susanne Maier"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/12014740644#Person/walter_mona",
+            "name": "Mona Walter"
+          }
+        ]
+      },
+      "periods": {
+        "p03gwtvfzkr": {
+          "id": "p03gwtvfzkr",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-8499"
+            },
+            "label": "8500 BCE"
+          },
+          "stop": {
+            "in": {
+              "year": "-3099"
+            },
+            "label": "3100 BCE"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q842",
+              "label": "Oman"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q878",
+              "label": "United Arab Emirates"
+            }
+          ],
+          "spatialCoverageDescription": "Eastern Arabia"
+        }
+      }
+    },
+    "p0m64td": {
+      "source": {
+        "title": "EAMENA Database",
+        "citation": "University of Oxford, University of Southampton. (2023). EAMENA Database. Retrieved from https://database.eamena.org (Accessed: 2023-10-01).",
+        "yearPublished": "2021",
+        "creators": [
+          {
+            "name": "University of Oxford"
+          },
+          {
+            "name": "University of Southampton"
+          }
+        ]
+      },
+      "periods": {
+        "p0m64td7h8h": {
+          "id": "p0m64td7h8h",
+          "label": "Middle Kingdom",
+          "start": {
+            "in": {
+              "year": "-2050"
+            },
+            "label": "-2050"
+          },
+          "stop": {
+            "in": {
+              "year": "-1650"
+            },
+            "label": "-1650"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        },
+        "p0m64tdzg97": {
+          "id": "p0m64tdzg97",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-6500"
+            },
+            "label": "-6500"
+          },
+          "stop": {
+            "in": {
+              "year": "-3000"
+            },
+            "label": "-3000"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q398",
+              "label": "Bahrain"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q842",
+              "label": "Oman"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q846",
+              "label": "Qatar"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q851",
+              "label": "Saudi Arabia"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q878",
+              "label": "United Arab Emirates"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q805",
+              "label": "Yemen"
+            }
+          ],
+          "spatialCoverageDescription": "Arabia"
+        },
+        "p0m64tdmkzd": {
+          "id": "p0m64tdmkzd",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-7000"
+            },
+            "label": "-7000"
+          },
+          "stop": {
+            "in": {
+              "year": "-4400"
+            },
+            "label": "-4400"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        },
+        "p0m64tdp3pt": {
+          "id": "p0m64tdp3pt",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-8500"
+            },
+            "label": "-8500"
+          },
+          "stop": {
+            "in": {
+              "year": "-5000"
+            },
+            "label": "-5000"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q794",
+              "label": "Iran"
+            }
+          ],
+          "spatialCoverageDescription": "Iran"
+        },
+        "p0m64tdbthk": {
+          "id": "p0m64tdbthk",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-10000"
+            },
+            "label": "-10000"
+          },
+          "stop": {
+            "in": {
+              "year": "-5000"
+            },
+            "label": "-5000"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q801",
+              "label": "Israel"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q810",
+              "label": "Jordan"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q822",
+              "label": "Lebanon"
+            },
+            {
+              "label": "Palestine",
+              "id": "http://www.wikidata.org/entity/Q219060"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q858",
+              "label": "Syria"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q796",
+              "label": "Iraq"
+            },
+            {
+              "label": "Kuwait",
+              "id": "http://www.wikidata.org/entity/Q817"
+            }
+          ],
+          "spatialCoverageDescription": "Levant/Mesopotamia"
+        },
+        "p0m64tdsmn4": {
+          "id": "p0m64tdsmn4",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-7000"
+            },
+            "label": "-7000"
+          },
+          "stop": {
+            "in": {
+              "year": "-1000"
+            },
+            "label": "-1000"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q262",
+              "label": "Algeria"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q1016",
+              "label": "Libya"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q1025",
+              "label": "Mauritania"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q1028",
+              "label": "Morocco"
+            },
+            {
+              "id": "http://www.wikidata.org/entity/Q948",
+              "label": "Tunisia"
+            },
+            {
+              "label": "Western Sahara",
+              "id": "http://www.wikidata.org/entity/Q6250"
+            }
+          ],
+          "spatialCoverageDescription": "Maghreb"
+        },
+        "p0m64tdjsnt": {
+          "id": "p0m64tdjsnt",
+          "label": "Old Kingdom",
+          "start": {
+            "in": {
+              "year": "-2700"
+            },
+            "label": "-2700"
+          },
+          "stop": {
+            "in": {
+              "year": "2150"
+            },
+            "label": "2150"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q79",
+              "label": "Egypt"
+            }
+          ],
+          "spatialCoverageDescription": "Egypt"
+        }
+      }
+    },
+    "p0sxhfq": {
+      "source": {
+        "title": "The past societies : polish lands from the first evidence of human presence to the early middle ages. 2, 5500-2000 BC",
+        "yearPublished": "2017",
+        "contributors": [
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/4660750387#Person/zagorski_pawel_wit",
+            "name": "Paweł Wit Zagórski"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/4660750387#Person/bugaj_urszula",
+            "name": "Urszula Bugaj"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/4660750387#Person/wlodarczak_piotr",
+            "name": "Piotr Włodarczak"
+          },
+          {
+            "id": "http://experiment.worldcat.org/entity/work/data/4660750387#Person/urbanczyk_przemyslaw_1951",
+            "name": "Przemysław Urbańczyk"
+          }
+        ]
+      },
+      "periods": {
+        "p0sxhfqfc8s": {
+          "id": "p0sxhfqfc8s",
+          "label": "Neolithic",
+          "start": {
+            "in": {
+              "year": "-5499"
+            },
+            "label": "5500 BC"
+          },
+          "stop": {
+            "in": {
+              "year": "-1999"
+            },
+            "label": "2000 BC"
+          },
+          "spatialCoverage": [
+            {
+              "id": "http://www.wikidata.org/entity/Q36",
+              "label": "Poland"
+            }
+          ],
+          "spatialCoverageDescription": "Poland"
+        }
+      }
+    }
+  }
+}

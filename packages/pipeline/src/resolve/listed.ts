@@ -1,11 +1,11 @@
-import { type IdLedger, normalizeAlias, OPEN_FIELDS } from '@whatssettled/core';
+import { type IdLedger, normalizeAlias } from '@whatssettled/core';
 import type { Entry } from './entries.ts';
 import { joinByOtherNames } from './joins.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
 import { plainMath } from './plain-math.ts';
 import type { ResolvedProblems } from './problems.ts';
-import { placeOfCode } from './subjects.ts';
+import { type IsOpen, isOpenField, placeOfCode } from './subjects.ts';
 
 const PREFIX = 'page:';
 
@@ -50,6 +50,7 @@ export function pagesOfLists(
   entries: readonly Entry[],
   known: Pick<ResolvedProblems, 'problems' | 'aliases'>,
   ledger: IdLedger,
+  isOpen: IsOpen = isOpenField,
 ): {
   readonly pages: readonly Page[];
   readonly members: ReadonlyMap<string, readonly Entry[]>;
@@ -84,7 +85,7 @@ export function pagesOfLists(
       ...group.flatMap((entry) => entry.facts.positions.map((position) => position.tier)),
     ].find((each) => each !== tier);
     if (wrong) throw new Error(`${opener.id} is in the ${tier} tier, and ${key} also has ${wrong}`);
-    if (!OPEN_FIELDS.has(field)) {
+    if (!isOpen(field)) {
       hold('a field that is not open');
       continue;
     }
@@ -109,7 +110,11 @@ export function pagesOfLists(
       // Elsewhere a dollar sign is money.
       title: tier === 'formal' ? plainMath(page.title) : page.title,
       label: page.label,
-      names: page.names.map((alias) => ({ alias, kind: 'name' })),
+      names: page.names.map((alias) => ({
+        alias,
+        // Readers search by DOI, and it is not another name for the paper.
+        kind: /^10\.\d{4,}\//.test(alias) ? 'external_id' : 'name',
+      })),
       places,
       wording: opener,
     });

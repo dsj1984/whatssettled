@@ -112,6 +112,36 @@ export class QuestionWriter {
     return chosen.filter((each) => wanted.has(each.problem_id));
   }
 
+  /**
+   * Puts every published question that an older prompt wrote through today's check,
+   * without writing it again. One that fails is taken off the site and rewritten.
+   */
+  recheck(): number {
+    const { data, state } = this.#work;
+    const busy = new Set(state.items.map((item) => item.problem_id));
+    const old = data.questions.filter(
+      (row) =>
+        row.state === 'ai_checked' &&
+        row.prompt_version !== QUESTION_PROMPT_VERSION &&
+        this.#wordings.has(row.problem_id) &&
+        !busy.has(row.problem_id),
+    );
+    for (const row of old) {
+      state.items.push({
+        problem_id: row.problem_id,
+        based_on: [...row.based_on_json],
+        prompt_version: QUESTION_PROMPT_VERSION,
+        stage: 'question-check',
+        attempt: 1,
+        retried: false,
+        batch_id: null,
+        draft: row.text,
+        issues: [],
+      });
+    }
+    return old.length;
+  }
+
   /** The text the model gets about a problem. */
   async describe(problemId: string): Promise<string> {
     const problem = this.#work.data.problems.find((row) => row.id === problemId);
@@ -155,9 +185,19 @@ export class QuestionWriter {
     else if ('question' in answer.data) this.#receiveDraft(item, answer.data.question.trim());
     else {
       const issues = answer.data.issues.map(({ type, reason }) => `${type}: ${reason}`);
-      if (issues.length > 0) this.#sendBack(item, issues);
-      else this.#publish(item);
+      if (issues.length > 0) {
+        this.#takeDown(item);
+        this.#sendBack(item, issues);
+      } else this.#publish(item);
     }
+  }
+
+  /** The site must not go on showing a question that has now failed its check. */
+  #takeDown(item: QuestionItem): void {
+    const shown = this.#work.data.questions.find(
+      (row) => row.problem_id === item.problem_id && row.text === item.draft,
+    );
+    if (shown) shown.state = 'withdrawn';
   }
 
   #receiveDraft(item: QuestionItem, question: string): void {

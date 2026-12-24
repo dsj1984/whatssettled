@@ -15,7 +15,7 @@ describe('a page that rests on lists', () => {
     expect(buildListed(states, problemOf('P1200'))).toMatchObject({
       status: 'disputed-in-lists',
       headline:
-        'Sources disagree. Example list one says confirmed, and Example sky group says refuted.',
+        'Sources disagree. Example list one says “Confirmed planet”, and Example sky group says “False positive”.',
       lines: [
         { who: 'Example list one', through: null, says: 'Confirmed', word: 'Confirmed planet' },
         {
@@ -35,6 +35,19 @@ describe('a page that rests on lists', () => {
     const page = buildProblemPage(states, problemOf('P1200'));
     expect(page).toMatchObject({ finding: null, differ: [] });
     expect(buildRow(states, problemOf('P1200'))).toMatchObject({ by: null, disagreement: true });
+  });
+
+  it('gives the wording of a question, or says that we may not copy it', () => {
+    expect(buildListed(states, problemOf('P1240'))).toMatchObject({
+      isQuestion: true,
+      headline: 'Open. Example list one notes a claim. We hold no record of it.',
+      says: { text: expect.stringContaining('\\begin{equation}') },
+      lines: [{ says: 'Open, with a claim noted', word: 'Claimed solved' }],
+    });
+    expect(buildListed(states, problemOf('P1241'))).toMatchObject({
+      isQuestion: true,
+      says: { text: null },
+    });
   });
 
   it('is not the page of a proof, or of a study', () => {

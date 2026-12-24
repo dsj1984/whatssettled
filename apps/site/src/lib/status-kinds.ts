@@ -1,3 +1,4 @@
+import type { Tier } from '@whatssettled/core';
 import { STATUS_GROUPS, type StatusGroup } from './status-groups.ts';
 
 /** Who stands behind a value. Shown as a shape, so it survives print and color blindness. */
@@ -8,35 +9,173 @@ export type StatusMark = Mark | 'listed';
 
 interface StatusKind {
   mark: StatusMark;
+  /** What the status means. Browsers get it with the catalog, and not with the code. */
+  note: string;
   /** The headline rules that lead to this status. */
   rules: readonly string[];
   /** Set for a status that only a finding can have, and never a proof. */
   finding?: true;
+  /** Set for a status that only one kind of field has. */
+  tier?: Tier;
 }
 
 /** What the build knows about each group in STATUS_GROUPS, by its slug. */
 export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
-  conflicting: { mark: 'problem', rules: ['H1'] },
-  disputed: { mark: 'problem', rules: ['H2'] },
-  accepted: { mark: 'other', rules: ['H3'] },
-  'checked-and-read': { mark: 'other', rules: ['H4'] },
-  'read-by-an-expert': { mark: 'other', rules: ['H5'] },
-  'independently-checked': { mark: 'other', rules: ['H6'] },
-  'checked-by-its-authors': { mark: 'claimant', rules: ['H7'] },
-  'not-checked': { mark: 'claimant', rules: ['H8'] },
-  'not-public': { mark: 'claimant', rules: ['H9'] },
-  'settled-elsewhere': { mark: 'listed', rules: ['H10'] },
-  open: { mark: 'none', rules: ['H11', 'H15', 'H12', 'H14', 'H13'] },
-  retracted: { mark: 'problem', rules: ['E1', 'E16', 'C1'], finding: true },
-  'mixed-results': { mark: 'problem', rules: ['E3', 'E10', 'E6', 'C2', 'C6'], finding: true },
-  'not-found-again': { mark: 'problem', rules: ['E4', 'E15', 'C3'], finding: true },
-  'found-again': { mark: 'other', rules: ['E5', 'C4', 'C5'], finding: true },
-  'no-outside-repeat': { mark: 'claimant', rules: ['E7', 'E11', 'E9', 'C7', 'C8'], finding: true },
-  'disputed-in-lists': { mark: 'problem', rules: ['E13', 'E14'], finding: true },
-  'listed-as-refuted': { mark: 'problem', rules: ['E2'], finding: true },
-  'listed-as-confirmed': { mark: 'listed', rules: ['E8'], finding: true },
-  candidate: { mark: 'none', rules: ['E12'], finding: true },
-  rated: { mark: 'listed', rules: ['E18'], finding: true },
+  conflicting: { mark: 'problem', note: 'Two checked claims with opposite results', rules: ['H1'] },
+  disputed: {
+    mark: 'problem',
+    note: 'Someone has raised a problem that is not resolved',
+    rules: ['H2'],
+  },
+  accepted: {
+    mark: 'other',
+    note: 'A journal, academy or prize body has accepted it',
+    rules: ['H3'],
+  },
+  'checked-and-read': {
+    mark: 'other',
+    note: 'Independent computer check and a named expert',
+    rules: ['H4'],
+  },
+  'read-by-an-expert': {
+    mark: 'other',
+    note: 'No independent computer check on record',
+    rules: ['H5'],
+  },
+  'independently-checked': {
+    mark: 'other',
+    note: 'No named expert review on record',
+    rules: ['H6'],
+  },
+  'checked-by-its-authors': { mark: 'claimant', note: 'No outside check on record', rules: ['H7'] },
+  'not-checked': { mark: 'claimant', note: 'The proof is public', rules: ['H8'] },
+  'not-public': { mark: 'claimant', note: 'There is nothing to check yet', rules: ['H9'] },
+  'settled-elsewhere': { mark: 'listed', note: 'We hold no proof record', rules: ['H10'] },
+  open: {
+    mark: 'none',
+    note: 'No live claim of a full proof',
+    rules: ['H11', 'H15', 'H12', 'H14', 'H13'],
+  },
+  retracted: {
+    mark: 'problem',
+    note: 'The publisher took the paper back',
+    rules: ['E1', 'E16', 'C1'],
+    finding: true,
+  },
+  'mixed-results': {
+    mark: 'problem',
+    note: 'Later checks differ, found only part of it, or had problems with the data',
+    rules: ['E3', 'E10', 'E6', 'C2', 'C6'],
+    finding: true,
+  },
+  'not-found-again': {
+    mark: 'problem',
+    note: 'Other people tried it and did not get the same result',
+    rules: ['E4', 'E15', 'C3'],
+    finding: true,
+  },
+  'found-again': {
+    mark: 'other',
+    note: 'Other people tried it and got the same result',
+    rules: ['E5', 'C4', 'C5'],
+    finding: true,
+  },
+  'no-outside-repeat': {
+    mark: 'claimant',
+    note: 'We know of no other people who tried it for themselves',
+    rules: ['E7', 'E11', 'E9', 'C7', 'C8'],
+    finding: true,
+  },
+  'disputed-in-lists': {
+    mark: 'problem',
+    note: 'Lists give different answers, or one of them calls it disputed',
+    rules: ['E13', 'E14'],
+    finding: true,
+  },
+  'listed-as-refuted': {
+    mark: 'problem',
+    note: 'A list says it turned out to be wrong',
+    rules: ['E2'],
+    finding: true,
+  },
+  'listed-as-confirmed': {
+    mark: 'listed',
+    note: 'A list that specialists keep says so, and no list says otherwise',
+    rules: ['E8'],
+    finding: true,
+  },
+  candidate: {
+    mark: 'none',
+    note: 'A list has it, and it is not confirmed yet',
+    rules: ['E12'],
+    finding: true,
+  },
+  rated: {
+    mark: 'listed',
+    note: 'A group of experts says how sure it is',
+    rules: ['E18'],
+    finding: true,
+  },
+  broken: {
+    mark: 'problem',
+    note: 'Somebody who tracks attacks lists a serious one',
+    rules: ['K1', 'K2', 'K3'],
+    tier: 'security',
+  },
+  'quantum-breakable': {
+    mark: 'problem',
+    note: 'Safe only until somebody has a large quantum computer',
+    rules: ['K4'],
+    tier: 'security',
+  },
+  'agencies-differ': {
+    mark: 'problem',
+    note: 'They do not give the same advice about using it',
+    rules: ['K5'],
+    tier: 'security',
+  },
+  'agencies-agree': {
+    mark: 'listed',
+    note: 'All that we track give the same advice',
+    rules: ['K6'],
+    tier: 'security',
+  },
+  'no-serious-attack': {
+    mark: 'none',
+    note: 'That does not show that it is safe',
+    rules: ['K7', 'K8'],
+    tier: 'security',
+  },
+  'sources-differ': {
+    mark: 'problem',
+    note: 'Sources are more than five years apart',
+    rules: ['I1'],
+    tier: 'interpretive',
+  },
+  'no-difference': {
+    mark: 'listed',
+    note: 'Sources give the same dates, or only one gives any',
+    rules: ['I2', 'I3', 'I4'],
+    tier: 'interpretive',
+  },
+  'approval-withdrawn': {
+    mark: 'problem',
+    note: 'The approval for this use was taken back. The list does not say why',
+    rules: ['E21'],
+    finding: true,
+  },
+  'approved-and-confirmed': {
+    mark: 'listed',
+    note: 'The regulator says that later trials confirmed a benefit',
+    rules: ['E20'],
+    finding: true,
+  },
+  'approved-early': {
+    mark: 'none',
+    note: 'The trials that must confirm a benefit are still to come',
+    rules: ['E19'],
+    finding: true,
+  },
 };
 
 export function kindOf({ slug }: StatusGroup): StatusKind {

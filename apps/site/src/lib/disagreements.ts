@@ -113,6 +113,20 @@ const POSITION_WORDS: Record<string, string> = {
   assessed_high: 'high confidence',
   assessed_medium: 'medium confidence',
   assessed_low: 'low confidence',
+  approved_early: 'approved early, trials not finished',
+  benefit_verified: 'approved early, benefit confirmed',
+  approval_withdrawn: 'approval withdrawn',
+  broken: 'broken',
+  partly_broken: 'broken in some versions',
+  attack_reported: 'a serious weakness',
+  quantum_broken: 'breakable by a quantum computer',
+  flaws_reported: 'smaller or unconfirmed flaws',
+  no_attack_listed: 'no attack listed',
+  approved: 'approved',
+  approved_with_limits: 'approved for some uses',
+  being_retired: 'being phased out',
+  not_approved: 'not approved',
+  argued: 'gives dates',
 };
 
 export function positionWord(position: Position): string {

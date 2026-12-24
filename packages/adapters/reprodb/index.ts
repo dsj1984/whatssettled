@@ -71,6 +71,8 @@ const SITES = {
   systems: 'https://sysartifacts.github.io',
 } as const;
 
+const SUBJECTS = { security: 'own:security', systems: 'own:systems' } as const;
+
 const CONFERENCES: Readonly<Record<string, string>> = {
   ATC: 'USENIX ATC',
   EUROSYS: 'EuroSys',
@@ -211,6 +213,14 @@ export const adapter = defineAdapter({
     const value = badges.map((badge) => readStatus(BADGES, badge)).find((each) => each !== null);
     const key = 'results';
     return {
+      page: {
+        key: `artifact:${record.native_id}`,
+        title,
+        // Readers search for a paper by its authors and by its DOI.
+        names: [label(authors, venue, year), ...(doi ? [doi] : [])],
+        label: 'The results',
+        subfields: [readStatus(SUBJECTS, category)],
+      },
       statements: [
         {
           key: 'result',
@@ -238,16 +248,21 @@ export const adapter = defineAdapter({
         },
       ],
       evidence: [
-        {
-          key: 'paper',
-          claim_key: key,
-          kind: 'paper',
-          url: record.url,
-          version_ref: null,
-          external_id: doi,
-          details_json: {},
-          stance: 'supports',
-        },
+        // Without an address of its own, a paper is linked to the page that lists its badge.
+        ...(record.url === checkUrl
+          ? []
+          : [
+              {
+                key: 'paper',
+                claim_key: key,
+                kind: 'paper',
+                url: record.url,
+                version_ref: null,
+                external_id: doi,
+                details_json: {},
+                stance: 'supports',
+              } as const,
+            ]),
         {
           key: 'badge',
           claim_key: key,

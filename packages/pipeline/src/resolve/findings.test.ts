@@ -239,4 +239,10 @@ describe('the field of a paper', () => {
     expect(fieldIds(subject('26', '2613'))).toBe('another field');
     expect(fieldIds()).toBe('no subject known');
   });
+
+  it('is held back when a paper on farming or the environment is about health too', () => {
+    expect(fieldIds(subject('23', '2303', 'Ecology'))[0]).toBe('environment');
+    expect(fieldIds(subject('23', '2303', 'Ecology'), subject('23', '2307'))).toBe('another field');
+    expect(fieldIds(subject('11', '1102'), subject('27'))).toBe('another field');
+  });
 });

@@ -8,7 +8,9 @@ import {
   COMPUTED_HEADLINE_TABLE,
   FINDING_HEADLINE_TABLE,
   HEADLINE_TABLE,
+  INTERPRETIVE_HEADLINE_TABLE,
   LISTED_HEADLINE_TABLE,
+  SECURITY_HEADLINE_TABLE,
 } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
@@ -21,7 +23,10 @@ const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
 const hasFindings = tiers.has('empirical');
 const hasResults = tiers.has('computational');
 const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
-const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kindOf(group).finding);
+const groups = STATUS_GROUPS.filter((group) => {
+  const { finding, tier } = kindOf(group);
+  return tier ? tiers.has(tier) : hasFindings || hasResults || !finding;
+});
 ---
 <Page
   title="How it works | What’s Settled"
@@ -72,7 +77,7 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
           groups.map((group) => (
             <tr role="row">
               <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
-              <td role="cell">{group.note}</td>
+              <td role="cell">{kindOf(group).note}</td>
             </tr>
           ))
         }
@@ -122,7 +127,7 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
       </table>
     </section>
   )}
-  {hasLists && (
+  {hasFindings && hasLists && (
     <section id="lists">
       <div class="prose">
         <h2>Pages that rest on lists</h2>
@@ -130,6 +135,12 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
           In some fields, groups of specialists keep a list of what is known, such as the planets
           found around other stars. For these we show what each list says, in our word and in its own,
           with a link and a date. When two lists differ, the page says so and takes no side.
+        </p>
+        <p>
+          For climate we show what two large assessments say, and how sure each one says it is. These
+          are the Fifth US National Climate Assessment and the risk diagrams of the Intergovernmental
+          Panel on Climate Change. We picked the US statements from its key messages. When a statement
+          has several ratings, we use the least sure one.
         </p>
         <p>
           No researcher of these fields has checked the pages yet, and each page says so. The
@@ -158,12 +169,79 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
           description alone shows more, so the two are kept apart. Checks by the people who
           reported the result are shown, and do not count as outside checks.
         </p>
+        <p>
+          Papers come from ReproDB, which collects the results of the committees that rerun code for
+          conferences on security and computer systems. Most authors never ask for that, so a paper
+          without a page here is not in doubt.
+        </p>
+        <p>
+          For AI models we take the score that the makers reported and the score that Epoch AI got
+          on the same test. We compare the two numbers ourselves. A score counts as lower only when
+          it is further below than chance explains. If nobody outside ran the test, or we cannot
+          tell which model it was, there is no page.
+        </p>
+        <p>
+          These pages started in December 2026. No researcher of these fields has checked them yet,
+          and each page says so. The sentence on a page is made by the rules below, and no person or
+          AI writes it.
+        </p>
       </div>
       <table class="stack" role="table">
         <caption>The sentence on a computed result. The first row that fits is used</caption>
         <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
         <tbody role="rowgroup">
           {COMPUTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
+  {tiers.has('security') && (
+    <section id="security">
+      <div class="prose">
+        <h2>Cryptography</h2>
+        <p>
+          Nobody can prove that a cipher or a signature scheme is safe. What people can do is try to
+          break it, and list what they found. So a page about a scheme says who lists an attack, who
+          does not, and what national agencies tell people to use.
+        </p>
+        <p>
+          The attacks come from the Signatures Zoo by PQShield and from ngcc.dev. The advice of the
+          agencies comes from crypto-status, which reads their official documents. We never say that
+          something is safe. A flaw in the design counts as serious only when its source confirms it
+          and calls it high or critical. A mistake in the submitted code is not an attack on the
+          design. No researcher of this field has checked these pages yet.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a scheme or algorithm. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {SECURITY_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
+  {tiers.has('interpretive') && (
+    <section id="periods">
+      <div class="prose">
+        <h2>Dates in archaeology</h2>
+        <p>
+          Scholars often mean different years by the same name, such as “Old Kingdom” or “Late
+          Bronze Age”. A page about a period lists the dates that each of them gives, and says how
+          far apart they are. It never says who is right.
+        </p>
+        <p>
+          The definitions come from PeriodO, which collects them from books and databases, and from
+          ChronOntology of the German Archaeological Institute. We compare only entries with the
+          same name for the same area, and count each author once. No archaeologist has checked these
+          pages yet.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a period. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {INTERPRETIVE_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
     </section>

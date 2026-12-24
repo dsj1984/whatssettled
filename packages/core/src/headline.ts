@@ -2,17 +2,19 @@ import { computationalHeadline } from './computational-headline.ts';
 import { DIMENSION_NAMES } from './dimensions.ts';
 import { empiricalHeadline } from './empirical-headline.ts';
 import { CHECKS } from './evaluate-claim.ts';
+import { interpretiveHeadline } from './interpretive-headline.ts';
 import { compareText } from './json.ts';
 import { dissentSentence, listNames } from './names.ts';
 import { currentPositions, speakerOf, type Verdict, verdictOf } from './positions.ts';
 import type { Paper, Position, StatementStatus, StatusVector } from './records.ts';
+import { securityHeadline } from './security-headline.ts';
 import { claimsOnStatements, type StatementClaim } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
 import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 4;
+export const HEADLINE_RULE_VERSION = 5;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -36,10 +38,12 @@ export interface Listed {
   readonly value: string;
   /** The word the source uses itself. */
   readonly word: string;
+  /** The list says it in its own name, and not in the name of somebody else. */
+  readonly by_list: boolean;
 }
 
 export interface Headline {
-  readonly rule: `H${number}` | `E${number}` | `C${number}`;
+  readonly rule: `H${number}` | `E${number}` | `C${number}` | `I${number}` | `K${number}`;
   readonly text: string;
   readonly best_claim: StatementClaim | null;
 }
@@ -194,11 +198,13 @@ export function settledInPapers(
   return found;
 }
 
-/** The rule table for each tier. A new tier needs its own before its first field. */
-const RULES: Partial<Record<Tier, (input: HeadlineInput) => Headline>> = {
+/** The rule table for each tier. */
+const RULES: Record<Tier, (input: HeadlineInput) => Headline> = {
   formal: formalHeadline,
   computational: computationalHeadline,
   empirical: empiricalHeadline,
+  interpretive: interpretiveHeadline,
+  security: securityHeadline,
 };
 
 const NO_RECORD = Object.fromEntries(
@@ -236,7 +242,12 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
   const listed = new Map<string, Listed[]>();
   for (const position of current) {
     if (position.derived_from_position !== null) continue;
-    const row = { name: nameOf(position), value: position.value, word: position.original_word };
+    const row = {
+      name: nameOf(position),
+      value: position.value,
+      word: position.original_word,
+      by_list: position.said_by === null,
+    };
     listed.set(position.statement_id, [...(listed.get(position.statement_id) ?? []), row]);
   }
   const settledBy = namesFor('settled');
@@ -259,13 +270,8 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
     .filter((statement) => statement.lifecycle === 'active')
     .map((statement) => {
       const tier = tiers.get(statement.problem_id);
-      const rules = tier && RULES[tier];
-      if (!rules) {
-        throw new Error(
-          `${statement.id} is in the ${tier ?? 'unknown'} tier, which has no headline rules`,
-        );
-      }
-      const { rule, text, best_claim } = rules({
+      if (!tier) throw new Error(`${statement.id} is in no field, so it has no headline rules`);
+      const { rule, text, best_claim } = RULES[tier]({
         claims: whole.get(statement.id) ?? [],
         has_partial_claim: partial.has(statement.id),
         settled_by: [...(settledBy.get(statement.id) ?? [])].sort(compareText),

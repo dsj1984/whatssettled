@@ -19,8 +19,30 @@ const CONFIDENCE = {
   assessed_low: 'low',
 } as const;
 
+/** What a regulator did with an early approval. None of them says that a drug works or fails. */
+const APPROVALS = [
+  ['approval_withdrawn', 'E21', 'The approval was later withdrawn'],
+  ['benefit_verified', 'E20', 'The required trials later confirmed a benefit'],
+  ['approved_early', 'E19', 'The trials that must confirm a benefit are not finished'],
+] as const;
+
 function namesFor(listed: readonly Listed[], value: string): string[] {
   return [...new Set(listed.filter((each) => each.value === value).map(({ name }) => name))].sort();
+}
+
+/** Longer words of a source would make the sentence hard to read. */
+const LONGEST_QUOTE = 60;
+
+/**
+ * Two sources, each in its own words. Ours can mislead: a list of animals does not
+ * refute one, it calls it a subspecies. Null when it takes more than two short quotes.
+ */
+function inOwnWords(listed: readonly Listed[], order: readonly string[]): string | null {
+  if (listed.length !== 2 || listed.some(({ word }) => word.length > LONGEST_QUOTE)) return null;
+  const quotes = listed
+    .toSorted((a, b) => order.indexOf(a.value) - order.indexOf(b.value))
+    .map(({ name, word }) => `${name} says “${word}”`);
+  return `Sources disagree. ${quotes.join(', and ')}.`;
 }
 
 /**
@@ -38,6 +60,12 @@ export function listedHeadline({
     best_claim: null,
   });
 
+  for (const [value, rule, then] of APPROVALS) {
+    if (by(value).length > 0) {
+      return headline(rule, `Approved early. ${then}, according to ${listNames(by(value))}.`);
+    }
+  }
+
   const said = (Object.keys(SAYS) as Word[]).filter((word) => by(word).length > 0);
   const doubts = said.filter((word) => word !== 'confirmed' && word !== 'reported');
   // A report nobody could repeat is no disagreement between lists. A denied one is.
@@ -46,6 +74,8 @@ export function listedHeadline({
     ? doubts.length > 0
     : said.includes('reported') && denied;
   if (isOpposed) {
+    const quoted = inOwnWords(listed, said);
+    if (quoted) return { rule: 'E13', text: quoted, best_claim: null };
     const parts = said.map((word) => {
       const names = by(word);
       return `${listNames(names)} ${names.length === 1 ? 'says' : 'say'} ${SAYS[word]}`;

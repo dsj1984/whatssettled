@@ -46,6 +46,8 @@ export interface Repeat {
   result: 'passed' | 'partial' | 'failed' | null;
   shares_authors: boolean | null;
   got?: string;
+  /** That we decided the result by comparing numbers. The site then says so. */
+  isOurs?: boolean;
 }
 
 interface ClaimInput {
@@ -77,6 +79,8 @@ interface PositionInput {
   on?: string;
   copies?: Position;
   version?: string;
+  /** The source asked for a page, and this is what it says there. */
+  ownPage?: boolean;
 }
 
 interface StatementInput {
@@ -84,8 +88,8 @@ interface StatementInput {
   label: string;
   role?: Statement['role'];
   lean?: { name: string; file: string; body: string; words?: string };
-  /** A finding has words and nothing formal. */
-  finding?: string;
+  /** A finding has words and nothing formal. Null when we may not copy them. */
+  finding?: string | null;
   facts?: StatementFact[];
 }
 
@@ -194,8 +198,8 @@ export class DatasetBuilder {
     this.data.statement_versions.push({
       id: formalId,
       statement_id: s.id,
-      kind: s.finding ? 'natural' : 'formal',
-      language: s.finding ? 'en' : 'lean4',
+      kind: s.finding !== undefined ? 'natural' : 'formal',
+      language: s.finding !== undefined ? 'en' : 'lean4',
       body: s.finding ?? s.lean?.body ?? null,
       norm_hash: sha256Hex(s.finding ?? s.lean?.body ?? s.id),
       lean_name: s.lean?.name ?? null,
@@ -281,7 +285,8 @@ export class DatasetBuilder {
       const evidence = this.data.evidence.find((row) => row.url === url);
       const actor = slugify(repeat.by);
       this.actor(actor, repeat.by, 'team');
-      this.#check(input.id, [repeat.repeat, repeat.result, actor, url, '2021'], evidence?.id);
+      const check: Check = [repeat.repeat, repeat.result, actor, url, '2021'];
+      this.#check(input.id, check, evidence?.id, repeat.isOurs ? 'derived' : 'curated');
     }
     return row;
   }
@@ -290,6 +295,7 @@ export class DatasetBuilder {
     claimId: string,
     [dimension, value, actor, url, on]: Check,
     evidence_id: string | null = null,
+    method: 'curated' | 'derived' = 'curated',
   ): void {
     const identity = {
       claim_id: claimId,
@@ -303,7 +309,7 @@ export class DatasetBuilder {
     this.data.assertions.push({
       id: assertionId(identity),
       ...identity,
-      method: 'curated',
+      method,
       method_detail: null,
       evidence_id,
       review_id: null,
@@ -355,7 +361,7 @@ export class DatasetBuilder {
       source_id: input.source,
       value: input.value,
       original_word: input.word,
-      match_rule: input.copies ? 'A2' : 'curated',
+      match_rule: input.ownPage ? 'A9' : input.copies ? 'A2' : 'curated',
       said_by: input.saidBy ?? null,
       derived_from_position: input.copies?.id ?? null,
       source_record_version_id: recordVersionId,
