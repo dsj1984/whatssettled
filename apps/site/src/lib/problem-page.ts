@@ -212,9 +212,15 @@ function explanationLabel(index: SiteIndex, row: Explanation): string {
 function questionLabel(index: SiteIndex, problemId: string): string | null {
   const row = explanationOf(index, problemId) ? null : writtenQuestion(index, problemId);
   if (!row) return null;
-  return row.state === 'out_of_date'
-    ? 'Question written by AI for an earlier version of the statement.'
-    : 'Question written by AI and checked against the statement. Not reviewed by a person.';
+  if (row.state === 'out_of_date') {
+    return 'Question written by AI for an earlier version of the statement.';
+  }
+  // Where a list gives only a name, the writer read the article instead.
+  const isNameOnly = row.based_on_json.every(
+    (id) => index.statementVersions.get(id)?.body === null,
+  );
+  const read = isNameOnly ? 'the Wikipedia article' : 'the statement';
+  return `Question written by AI and checked against ${read}. Not reviewed by a person.`;
 }
 
 function formalTexts(index: SiteIndex, statement: Statement): FormalText[] {
