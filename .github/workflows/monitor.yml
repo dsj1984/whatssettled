@@ -1,0 +1,45 @@
+# Checks the live site every six hours. If it is down, opens an issue, which
+# GitHub emails to the owner, and closes it when the site is back.
+name: Monitor
+
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    name: Check the live site
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    env:
+      # At launch this becomes https://whatssettled.com
+      SITE: https://whatssettled.dsj1984.workers.dev
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: The site is not answering correctly
+      RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Ask the site
+        run: node apps/site/scripts/smoke.ts "$SITE"
+      - name: Raise an alert
+        if: failure()
+        run: >-
+          scripts/ci/alert.sh raise "$TITLE"
+          "$SITE failed its checks. [What failed]($RUN). To go back a version, see docs/runbooks/deploy-and-roll-back.md. This issue closes itself when the site is back."
+      - name: Clear the alert
+        if: success()
+        run: scripts/ci/alert.sh clear "$TITLE"

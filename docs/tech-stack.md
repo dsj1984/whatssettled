@@ -40,5 +40,5 @@ in December 2026, and nothing here needs it yet.
 
 | Vendor | Plan | What would force a change |
 | --- | --- | --- |
-| Cloudflare | Free | 20,000 files in a deployment, or 100,000 Worker requests a day. The build stops at 18,000 files |
+| Cloudflare | Being confirmed. Everything here is built to fit the free plan | On the free plan, 20,000 files in a deployment or 100,000 Worker requests a day. The build stops at 18,000 files |
 | GitHub | Free, public repositories | None expected |
