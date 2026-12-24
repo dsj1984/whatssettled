@@ -413,6 +413,7 @@ export function buildStates(): Dataset {
   addFindings(b);
   addViews(b);
   addListed(b);
+  addQuestions(b);
   addApprovals(b);
   addResults(b);
   return b.build();
@@ -681,6 +682,42 @@ function addApprovals(b: DatasetBuilder): void {
       on: value === 'approved_early' ? '2021-02-03' : date,
     });
   });
+}
+
+/** Invented questions from lists that open a page of their own, with formulas and without. */
+function addQuestions(b: DatasetBuilder): void {
+  const questions = [
+    {
+      number: 1240,
+      name: 'a question with formulas',
+      finding:
+        'Is every $x \\in \\mathbb{R}$ the root of an example? Let\n\n \\begin{equation}\n \\mathcal N(x) := \\sum_{n\\ge1} \\frac{\\sqrt{x}}{n^2}.\n\\tag{1}\n\\end{equation} \nEq. (1) is where to start.',
+    },
+    { number: 1241, name: 'a question that we may not copy', finding: null },
+  ];
+  for (const { number, name, finding } of questions) {
+    b.problem({
+      id: `P${number}`,
+      title: `Example: ${name}`,
+      fields: ['mathematics/number-theory'],
+      statements: [
+        {
+          id: `S${number}`,
+          label: 'The question',
+          finding,
+          facts: [{ name: 'Last edited there', value: '2026-12-01' }],
+        },
+      ],
+    });
+    b.position({
+      statement: `S${number}`,
+      source: 'list-one',
+      value: number === 1240 ? 'claimed' : 'open',
+      word: number === 1240 ? 'Claimed solved' : 'Open',
+      url: `${EXAMPLE}/list-one/${number}`,
+      ownPage: true,
+    });
+  }
 }
 
 /** Invented scores and papers, one for each headline that a computed result can have. */

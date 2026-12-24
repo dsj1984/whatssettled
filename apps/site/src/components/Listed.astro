@@ -1,5 +1,6 @@
 ---
 import type { Listed } from '../lib/listed.ts';
+import { statementToHtml } from '../lib/text.ts';
 import Mark from './Mark.astro';
 import StatusIcon from './StatusIcon.astro';
 
@@ -10,10 +11,10 @@ interface Props {
   id: string | undefined;
 }
 const { listed, question, id } = Astro.props;
-const { says, lines, facts, papers, reading } = listed;
+const { says, lines, facts, papers, reading, isQuestion } = listed;
 ---
 {
-  says && (
+  says && !isQuestion && (
     <>
       <p class:list={[question ? 'mt-3' : 'ask']}>{says.text}</p>
       {says.source && (
@@ -31,6 +32,26 @@ const { says, lines, facts, papers, reading } = listed;
     No researcher of this field has checked this page yet. Follow the links before you rely on it.
   </p>
 </div>
+{
+  says && isQuestion && (
+    <section class="prose">
+      <h2>The question</h2>
+      {says.text ? (
+        <>
+          <Fragment set:html={statementToHtml(says.text)} />
+          <p class="small dim">
+            As written by {says.url ? <a href={says.url}>{says.source}</a> : (says.source ?? 'the source')}{says.license && `, ${says.license.replaceAll('-', ' ')}`}.
+          </p>
+        </>
+      ) : (
+        <p>
+          {says.source ?? 'The source'} gives no license to copy its wording.
+          {says.url && <a href={says.url}>Read the question there</a>}
+        </p>
+      )}
+    </section>
+  )
+}
 <section>
   <h2>What each source says</h2>
   <table class="stack" role="table">

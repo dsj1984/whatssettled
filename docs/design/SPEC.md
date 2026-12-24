@@ -1446,6 +1446,14 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 1.** In: a weekly lookup of every DOI we hold, and problems whose statements fit the `formal` rules. Out: a page for each retracted paper. Risk: the license of each OpenFrontiers collection differs, so each is checked before use.
 
+As built for the three subjects on 2026-12-24:
+
+- Three lists open pages, each read without manual work: the QIQCOP Zoo (quantum information), Open Problems in Quantum Mechanics (quantum information and mathematical physics) and The Open Problems Project (computing theory). OpenFrontiers is not used, because it copies lists under mixed licenses.
+- From Open Problems in Quantum Mechanics, only entries marked "Sharp" get a page. The others are programs of research, which nobody can call solved. "Improved" counts as open, and "Claimed solved" as a claim.
+- The Open Problems Project has no license, so a page gives the title, the status and a link. An entry whose status is a story and not a word gets no page.
+- A page that rests on such lists looks like the pages of other fields: the headline, the question as its source wrote it, and what each source says. It has the note that no researcher has checked it. When a claim is joined to it, it becomes a page about proofs.
+- The same question in two lists has one page only where Claude read both wordings and they agree. The lists link to each other far more often, but such a link can mean "related". The pairs are in `packages/adapters/open-quantum/same.ts` and `curation/matches.yaml`, and 111 labeled pairs test them. A pair that is missing costs a second page and nothing else, so nobody has to keep the list up to date.
+
 **Phase 2.** In: findings with at least one repeat. A repeat by the same authors counts for a page, and the headline says so. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.
 
 **Phase 3.** In: planets of other stars, particles and gravitational waves, each with the verdict of the lists that keep them, including planets later refuted. Out: a page for each of thousands of routine measurements.
@@ -1618,7 +1626,7 @@ Each is in its ADR: [data store](decisions/0001-data-store.md), [rendering](deci
 
 Latest on npm on 2026-12-23: `astro` 7.5.3, `@astrojs/cloudflare` 15.0.0, `tailwindcss` 4.3.5, `hono` 5.0.5, `drizzle-orm` 0.45.4, `zod` 4.6.7, `@biomejs/biome` 2.6.12, `vitest` 5.1.2, `@playwright/test` 1.66.1, `axe-core` 4.14.1, `pagefind` 1.6.0, `katex` 0.19.1, `yaml` 2.9.1, `@anthropic-ai/sdk` 1.25.0. Pin exact versions at milestone 1. Use the TypeScript version set by the repository's tooling.
 
-KaTeX runs at build time and ships MathML only, which every current browser draws. Pages carry no KaTeX fonts, stylesheet or script, and screen readers get the mathematics itself.
+KaTeX runs at build time and ships MathML only, which every current browser draws. Pages carry no KaTeX fonts, stylesheet or script, and screen readers get the mathematics itself. A page with a formula loads a small part of STIX Two Math, because most phones have no font for mathematics. Letters in a special style, such as ℝ, are written as their own Unicode characters, because browsers ignore the style that MathML gives them.
 
 ### 5.5 Dependency policy
 

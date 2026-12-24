@@ -6,6 +6,7 @@ import {
   inlineToText,
   joinList,
   paperTextToHtml,
+  statementToHtml,
 } from './text.ts';
 
 describe('text from papers', () => {
@@ -62,4 +63,27 @@ describe('dates', () => {
 it('joins names without a serial comma', () => {
   expect(joinList(['A'])).toBe('A');
   expect(joinList(['A', 'B', 'C'])).toBe('A, B and C');
+});
+
+describe('statementToHtml', () => {
+  it('gives a formula a line and its number, and keeps the paragraph around it', () => {
+    const html = statementToHtml(
+      'Let $x$ be\n\n \\begin{equation}\n x=1.\n\\tag{2}\n\\end{equation} \nas in Eq. (2).\n\nNext <b>one</b>.',
+    );
+    expect(html).toMatch(/^<p>Let <math.*<p><span class="formula".*<span>\(2\)<\/span><\/span>/s);
+    expect(html).toContain('display="block"');
+    expect(html).toMatch(/as in Eq\. \(2\)\.<\/p><p>Next &lt;b&gt;one&lt;\/b&gt;\.<\/p>$/);
+  });
+
+  it('draws the letters that browsers would show without their style', () => {
+    const html = statementToHtml(
+      '$\\mathbb{R}, \\mathbb{E}, \\mathcal{N}, \\mathcal{L}, \\mathbf{v}$',
+    );
+    for (const letter of ['ℝ', '𝔼', '𝒩', 'ℒ', '𝐯']) expect(html).toContain(`>${letter}</mi>`);
+  });
+
+  it('reads every way to write a formula, and shows what it can not read', () => {
+    expect(statementToHtml('\\(a\\) and \\[b\\] and $$c$$').match(/<math/g)).toHaveLength(3);
+    expect(statementToHtml('$\\nosuch{<x>}$')).toBe('<p><code>$\\nosuch{&lt;x&gt;}$</code></p>');
+  });
 });

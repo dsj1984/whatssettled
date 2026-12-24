@@ -419,7 +419,38 @@ Checked 2026-12-24.
 - **Still sold?** The FDA's [list of products](https://open.fda.gov/apis/drug/drugsfda) says which brands are discontinued, through a public API without a key. The page of such a brand says so above the headline. Vaccines and many biologics are not on that list, and there the page says that it is not known.
 - **Left out:** a twelfth list of cancer approvals for new doses and forms, because medicine has no pages about doses.
 
+## QIQCOP Zoo
+
+Checked 2026-12-24.
+
+- **What it is:** [266 questions](https://qiqc-op.com) in quantum information, 218 unsolved and 48 solved. One [JSON file](https://qiqc-op.com/api/index.json) holds them all, with a permanent ID for each.
+- **License:** CC BY 4.0 for contributions. robots.txt allows all but random pages.
+- **Trap:** it says "Solved" and not which way, so we do not say either.
+
+## Open Problems in Quantum Mechanics
+
+Checked 2026-12-24.
+
+- **What it is:** [280 entries](https://openquantumproblems.com) by Jean-Philippe Bruneton, on quantum information and mathematical physics. One HTML page each, and a sitemap with the date of the last edit.
+- **License:** CC BY 4.0. robots.txt allows all but its API, so the pages are read and the API is not.
+- **Traps:** half of the sharp questions are "Claimed solved", which means announced and not checked. Links to the QIQCOP Zoo mean "related": of 84 links, 21 lead to the same question.
+
+## The Open Problems Project
+
+Checked 2026-12-24.
+
+- **What it is:** [78 problems](https://topp.openproblem.net) in computational geometry, kept since 2001 by Demaine, Mitchell and O'Rourke, and still edited.
+- **License:** none, so only titles, status words and links are stored.
+- **Trap:** the status is prose. It is read only when it opens with "Open", "Solved" or "Settled".
+
 ## Read, and not used
+
+For quantum information, computing theory and mathematical physics, checked 2026-12-24:
+
+- [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) (Vienna): closed on 2026-12-14, no license, and lists settled problems as open.
+- [sublinear.info](https://sublinear.info): its list of unsolved problems is from 2019 and wrong for at least two.
+- [Open Problem Garden](http://www.openproblemgarden.org): 13 problems in computing theory among much spam.
+- OpenFrontiers: copies of other lists, under mixed licenses.
 
 For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no license and has not been updated for long. The [Archive of Formal Proofs](https://www.isa-afp.org) (1,076 entries, 544 in computer science) has no second source beside it: the [Rocq package index](https://github.com/rocq-prover/opam) records no result of a check. Wikidata's query service and article pages disallow automated reading in `robots.txt`. No list of open questions in the history of science was found.
 
@@ -492,7 +523,7 @@ The four papers are finished, so their tables are files in this repository and n
 | Project | What it is | Consequence |
 | --- | --- | --- |
 | [Scientific Challenge Atlas](https://micde.umich.edu/?p=50569), University of Michigan | A public registry of scientific problems that machines could attempt. Four theoretical physics entries at the check | Nearest in purpose. Possible partner. No API or license found |
-| [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) | A long-running list of problems in quantum information | Closed to updates since 2026-12-14. At most a one-time import |
+| [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) | A long-running list of problems in quantum information | Closed to updates since 2026-12-14. Not used |
 | [Nanopublications](https://knowledgepixels.com/nanopub-ecosystem-paper/) | A network of small, signed, permanent statements with provenance. 79,672 stored on 2026-05-04 | Study its format before designing the federation feed. It has not been tested against hostile users |
 
 **What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science or condensed matter physics. The search was brief, so one may exist. For cryptography a second search found lists of attacks, described above.
