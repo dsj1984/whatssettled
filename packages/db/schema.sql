@@ -5,7 +5,7 @@ CREATE TABLE `actors` (
 	`url` text,
 	`operator_id` text,
 	FOREIGN KEY (`operator_id`) REFERENCES `actors`(`id`) ON UPDATE no action ON DELETE no action,
-	CONSTRAINT "actors_kind" CHECK("actors"."kind" IN ('person', 'organization', 'ai_system', 'tool', 'site'))
+	CONSTRAINT "actors_kind" CHECK("actors"."kind" IN ('person', 'team', 'organization', 'ai_system', 'tool', 'site'))
 );
 
 CREATE TABLE `aliases` (
