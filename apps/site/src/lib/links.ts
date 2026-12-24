@@ -3,7 +3,7 @@ export const REPOSITORY = 'https://github.com/dsj1984/whatssettled';
 /** For readers without a GitHub account. */
 export const CONTACT_EMAIL = 'dan@areacodetechnologies.com';
 
-/** The company's Stripe payment link, where a reader picks an amount. */
+/** The Stripe payment link, where a reader picks an amount. */
 export const DONATE_URL = 'https://donate.stripe.com/fZudR90oI63d1ggeu8cbC00';
 
 /**

@@ -1669,7 +1669,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 
 ### 5.6 Hosting and deployment
 
-- **Account:** Area Code Technologies on Cloudflare. One Worker, `whatssettled`, and two R2 buckets: `whatssettled-data`, private, for raw responses, and `whatssettled-downloads` for the bulk files.
+- **Account:** the owner's, on Cloudflare. One Worker, `whatssettled`, and two R2 buckets: `whatssettled-data`, private, for raw responses, and `whatssettled-downloads` for the bulk files.
 - **Canonical host:** `whatssettled.com`. A 301 keeping path and query from `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com`, `whatissettled.com` and `www.whatissettled.com`, made by a second Worker, `apps/redirects`. It replaces the Single Redirects first planned: Cloudflare creates the DNS records and certificates from its configuration, so nothing is set up by hand and the rule is tested.
 - **Previews:** each pull request that touches the site gets a Worker Preview, built from the latest data, with `X-Robots-Tag: noindex`.
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
@@ -2107,7 +2107,7 @@ The owner settled all six on 2026-12-23. The table keeps the options that were w
 | 1 | **Go ahead, given that claim trackers now exist?** Crescent, Mathfell and ProofSearch did not feature in the brief | (a) Build as scoped here: by problem, disagreements, plain language. (b) Offer the disagreement index to Crescent as a joint feature. (c) Stop | **Decided 2026-12-23: (a)** | Settled |
 | 2 | **Data license** | CC BY 4.0, CC0, or CC BY-SA 4.0 | **Decided 2026-12-23: CC BY 4.0.** See [ADR 0010](decisions/0010-licensing.md) | Settled |
 | 3 | **Publish explanations no person has read?** | (a) Yes, labeled, with featured ones read by you. (b) Only ones you have read, about 10 at launch | **Decided 2026-12-23: (a)** | Settled |
-| 4 | **Whose name is on it?** | (a) Area Code Technologies, with you named as maintainer. (b) Company only | **Decided 2026-12-23: (a).** Trust needs a person | Settled |
+| 4 | **Whose name is on it?** | (a) A company, with you named as maintainer. (b) Company only. (c) You only | (a) was decided on 2026-12-23. **Changed 2026-12-24: (c).** The company's branding does not match the site | Settled |
 | 5 | **Contact sources before launch?** The messages would come from you | (a) Yes, 7 days ahead. (b) Launch first | (a) was recommended. **Decided 2026-12-23: (b).** Launch first, then the owner sends the messages | Settled |
 | 6 | **Which big field comes first after mathematics?** | (a) Psychology and social science: widest interest, open data, hardest change to the wording. (b) Astronomy and particle physics: cleanest data, fewer disagreements. (c) AI capability claims: same audience, goes out of date fastest | **Decided 2026-12-23: (a).** Nothing before launch depends on it | Settled |
 
