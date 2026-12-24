@@ -1,0 +1,65 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { REPOSITORY } from '../lib/links.ts';
+import { fieldShares, LEAST_ENTRIES, percentSettled, whyNoShare } from '../lib/settled-share.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import NoRing from './NoRing.astro';
+import Ring from './Ring.astro';
+import RingKey from './RingKey.astro';
+import RingRow from './RingRow.astro';
+
+interface Props {
+  field: string;
+}
+const { field } = Astro.props;
+const shares = fieldShares(siteIndex(), field);
+const [only] = shares;
+const why = whyNoShare(siteIndex(), field);
+const isMedical = shares.some(({ medical }) => medical);
+---
+{
+  shares.length === 1 && only && (
+    <section class="settled one">
+      <Ring small share={only} id={only.field} />
+      <div>
+        <h2>How much is settled here?</h2>
+        <p>{percentSettled(only)}% {only.of}.</p>
+        <p class="dim">
+          {only.split}. {only.news && `${only.news}. `}
+          <a href="/how-it-works#how-much-is-settled">How we count</a>
+        </p>
+        {isMedical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
+      </div>
+    </section>
+  )
+}
+{
+  shares.length > 1 && (
+    <section class="settled">
+      <div class="head">
+        <h2>How much is settled here?</h2>
+        <a href="/how-it-works#how-much-is-settled">How we count</a>
+      </div>
+      <RingRow shares={shares} />
+      <RingKey />
+      <p class="fine dim">
+        A part with fewer than {LEAST_ENTRIES} entries on a list gets no ring, because its percentage would mislead.
+        {isMedical && ` ${NOT_MEDICAL_ADVICE}`}
+      </p>
+    </section>
+  )
+}
+{
+  why && (
+    <section class="settled one">
+      <NoRing />
+      <div>
+        <h2>How much is settled here?</h2>
+        <p>There is no fair number yet. {why}</p>
+        <p class="dim">
+          It takes a list with open questions beside the settled ones. <a href={`${REPOSITORY}/issues/new/choose`}>Do you know one?</a>
+        </p>
+      </div>
+    </section>
+  )
+}

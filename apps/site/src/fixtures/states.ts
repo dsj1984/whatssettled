@@ -892,6 +892,8 @@ function addShares(b: DatasetBuilder): void {
     { status: 'Confirmed', year: '2001' },
     { status: 'Retracted', year: '2026' },
     { status: 'Candidate', year: '2026' },
+    // Enough for a ring of the field.
+    ...Array.from({ length: 50 }, () => ({ status: 'Confirmed', year: '2002' })),
   ];
   planets.forEach((fields, i) => {
     b.record('exoplanet-eu', `Example ${i + 1} b`, `${EXAMPLE}/planet/${i}`, fields);

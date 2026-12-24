@@ -124,8 +124,9 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
 - Never add marks up: no totals, percentages or progress bars. The two exceptions, the
   rings and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how much of one list is settled. It needs a list that keeps its
-  open entries, and words beside it that name the list. A field without such a list gets
-  no ring. The solid part held up, the striped part did not, and the color is the area.
+  open entries, at least 50 of them in that field, and words beside it that name the list.
+  A whole field without one shows the dotted ring (`NoRing`) and the reason. The solid
+  part held up, the striped part did not, and the color is the area.
 - Always show the empty ones. What is missing is information.
 - Headlines come from `packages/core`. Do not write one by hand.
 

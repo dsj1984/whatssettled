@@ -35,6 +35,7 @@ const rows = element('explore-rows');
 const empty = element('explore-empty');
 const failed = element('explore-failed');
 const pager = element('explore-pages');
+const settled = element('explore-settled');
 
 /** On a phone the families are one row that scrolls, so bring the chosen one into it. */
 function showChosen(): void {
@@ -87,11 +88,13 @@ async function show(url: URL): Promise<void> {
       all = await open();
       result = await all.explore(state);
     }
+    const rings = await all.rings(state, settled.id);
     // A newer question replaced this one.
     if (turn !== newest) return;
     state = { ...state, page: result.page };
     const { name, text } = headingOf(state, all.meta);
     title.textContent = name;
+    settled.replaceChildren(...rings);
     note.textContent = text;
     note.hidden = !text;
     document.title = `${name} | What’s Settled`;
@@ -198,6 +201,7 @@ if (location.search) {
   if (input.value) title.textContent = resultsFor(input.value);
   rows.replaceChildren();
   pager.replaceChildren();
+  settled.replaceChildren();
   status.textContent = '';
   void show(new URL(location.href));
 } else if (location.pathname === '/search') input.focus();

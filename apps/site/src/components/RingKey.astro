@@ -1,0 +1,20 @@
+---
+const KEY = [
+  ['held', 'Settled, and it held up'],
+  ['fell', 'Settled, and it did not'],
+  ['rest', 'Not settled'],
+] as const;
+---
+<ul class="key" aria-label="What the parts of a ring mean">
+  {
+    KEY.map(([part, text]) => (
+      <li>
+        <svg class="ring-key" viewBox="0 0 16 16" aria-hidden="true">
+          <rect class={part} x="1" y="1" width="14" height="14" rx="4" />
+          {part === 'fell' && <path d="M3 13 13 3M2 8 8 2M8 14l6-6" />}
+        </svg>
+        {text}
+      </li>
+    ))
+  }
+</ul>

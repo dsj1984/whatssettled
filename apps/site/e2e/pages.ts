@@ -28,6 +28,8 @@ export const PAGES = {
   family: '/browse/group/disputed',
   disagreements: '/disagreements',
   reason: '/disagreements/reason/different-versions',
+  settled: '/settled',
+  rings: '/browse/field/physics',
   waits: '/waits',
   search: '/search?q=conjecture',
   howItWorks: '/how-it-works',

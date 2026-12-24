@@ -13,7 +13,7 @@ import {
   wordFile,
   wordsOf,
 } from './files.ts';
-import { type ExploreState, PAGE_SIZE } from './state.ts';
+import { type ExploreState, hrefOf, PAGE_SIZE } from './state.ts';
 import type { FieldCount, Row } from './view.ts';
 
 export interface ExploreResult {
@@ -137,6 +137,21 @@ export class Catalog {
         return row;
       }),
     );
+  }
+
+  /** The rings of a field are drawn in its own page, so take them from there. */
+  async rings(state: ExploreState, id: string): Promise<Node[]> {
+    const path = hrefOf(state);
+    if (!state.field || state.page > 1 || !path.startsWith('/browse/field/')) return [];
+    try {
+      const response = await fetch(path);
+      if (!response.ok) return [];
+      const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+      return [...(page.getElementById(id)?.childNodes ?? [])];
+    } catch {
+      // The list is still useful without them.
+      return [];
+    }
   }
 
   async explore(state: ExploreState): Promise<ExploreResult> {
