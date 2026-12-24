@@ -38,7 +38,7 @@ export const HEADLINE_TABLE = [
   {
     rule: 'H8',
     say: 'A proof is claimed. No check is on record yet.',
-    when: 'The proof is public',
+    when: 'The proof is public. With a failed or partial check it says “No passed check”',
   },
   { rule: 'H9', say: 'A proof is claimed, but it is not public.', when: 'Nothing to check' },
   {

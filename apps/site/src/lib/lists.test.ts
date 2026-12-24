@@ -77,7 +77,10 @@ describe('the published headline table', () => {
     const headlines = states.data.statement_status.filter((s) => s.headline_rule === rule);
     expect(headlines.length).toBeGreaterThan(0);
     for (const { headline_text } of headlines) {
-      expect(headline_text.replace('A disproof', 'A proof')).toMatch(pattern(say));
+      const text = headline_text
+        .replace('A disproof', 'A proof')
+        .replace('No passed check', 'No check');
+      expect(text).toMatch(pattern(say));
     }
   });
 });

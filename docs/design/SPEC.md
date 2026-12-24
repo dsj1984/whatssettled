@@ -287,7 +287,7 @@ Details the table leaves open, as built:
 
 - **Who is independent.** An AI system or tool counts with whoever runs it. A lab's own system cannot confirm the lab's claim.
 - **Disputes.** The claimants' own rebuttal is shown, but it does not settle a dispute that someone else raised.
-- **Failed checks.** When any check failed or found an issue, append: "A check has reported a problem." H8 then says "No passed check", and H6 leaves out "No named expert review yet" if a person has reviewed it.
+- **Failed checks.** When any check failed or found an issue, append: "A check has reported a problem." H8 then says "No passed check", as it does when the only check covers a part. H6 leaves out "No named expert review yet" if a person has reviewed it.
 - **H1.** If the two claims were not both checked by computer, say "Each has passed a check."
 - **Partial claims.** "No live claim" in H10 and H11 means no live claim about the whole statement, so a partial result never hides that a source lists the statement as settled.
 - **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
@@ -425,7 +425,7 @@ As built:
 
 - **Yes against no.** `proved` and `disproved` depend on how a question was put. They are compared only when both sources are known to use the same wording, so never when a position was matched by number (A4). The four such pairs we read were the same fact asked the other way round, different parts, or unclear.
 - **`review_pending` is a difference in policy.** The Erdős database links a Lean proof and keeps "open" until a person has read it. It is kept apart so that it does not inflate the disagreements.
-- **`variant_mismatch` is not raised.** No source we read says which claim its "claimed" is about. The nearest rule, a "claimed" beside a sibling statement that has a claim, was tried on live data on 2026-12-24: it found 28 cases, all of them ordinary variants of Erdős problems and the like. It waits for a source that names the claim.
+- **`variant_mismatch` is not raised.** No source we read says which claim its "claimed" is about. The nearest rule, a "claimed" beside a sibling statement that has a claim, was tried on live data on 2026-12-24: it found 32 cases, mostly an easier variant or one part of an Erdős problem, and nothing to show that a source had mixed two up. It waits for a source that names the claim.
 - **A source is behind once.** When several checked proofs exist, `evidence_ahead` and `prize_lag` name the strongest.
 - **A disagreement keeps its ID** while the same two sources disagree about the same statement, even if their words change. When it ends it is closed and kept.
 
