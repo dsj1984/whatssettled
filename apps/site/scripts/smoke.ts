@@ -8,6 +8,7 @@ import { parseArgs } from 'node:util';
 export interface Check {
   path: string;
   status: number;
+  /** What the content type starts with. Empty for an answer without content. */
   type: string;
   contains?: string;
   /** Whether search engines must be told to stay away, or must not. Unchecked if left out. */
@@ -16,7 +17,8 @@ export interface Check {
 
 const CHECKS: Check[] = [
   { path: '/', status: 200, type: 'text/html', contains: '<title>What’s Settled</title>' },
-  { path: '/data/problem-paths.json', status: 200, type: 'application/json' },
+  // The first problem that got an ID. IDs are permanent, so this always redirects.
+  { path: '/p/P1', status: 301, type: '' },
   { path: '/p/P999999999', status: 404, type: 'text/html', contains: '</html>' },
   { path: '/api/v1/problems?limit=1', status: 200, type: 'application/json', contains: '"P' },
   { path: '/api/v1/openapi.json', status: 200, type: 'application/json', contains: '/status' },
