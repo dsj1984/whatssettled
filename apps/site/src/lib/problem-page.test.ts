@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { must } from './dataset.ts';
+import { buildProblemPage } from './problem-page.ts';
 import { buildCell } from './status.ts';
 import { pageOf, states } from './testing.ts';
 import { richToText } from './text.ts';
@@ -191,6 +193,16 @@ describe('the rest of the page', () => {
 
   it('labels an explanation no person has read', () => {
     expect(pageOf('P7').explanation?.label).toContain('Not yet reviewed by a person');
+  });
+
+  it('names the article when the question does not rest on a statement', () => {
+    const version = states.statementVersions.get('S2.v1');
+    if (!version) throw new Error('The sample has no S2.v1');
+    const versions = new Map(states.statementVersions).set(version.id, { ...version, body: null });
+    const index = { ...states, statementVersions: versions };
+    const page = buildProblemPage(index, must(index.problems, 'P2'));
+    expect(page.questionLabel).toContain('checked against the Wikipedia article');
+    expect(pageOf('P2').questionLabel).toContain('checked against the statement');
   });
 
   it('says once who wrote the question', () => {
