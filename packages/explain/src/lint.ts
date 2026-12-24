@@ -61,7 +61,7 @@ function markupProblems({ where, text }: Passage): string[] {
   }
   for (const source of pieces.filter((_, index) => index % 2 === 1)) {
     // Two prices in one sentence look like a formula with words in it.
-    const words = source.replace(/\\[a-z]+(?:\{[^}]*\})?/gi, ' ');
+    const words = source.replace(/\\[a-z]+(?:\{[^{}]*\})?/gi, ' ');
     if (source.trim() === '' || /[a-z]{2,}\s+[a-z]{2,}/i.test(words)) {
       problems.push(`${where} has words between dollar signs: "${source}".`);
       continue;

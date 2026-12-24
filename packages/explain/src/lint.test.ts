@@ -59,6 +59,17 @@ describe('lintDraft', () => {
     expect(lint(withSentence(text)).join()).toContain(message);
   });
 
+  it('allows words inside nested mathematics', () => {
+    const text = 'Here $\\frac{\\text{sum of all}}{2}$ appears.';
+    expect(lint(withSentence(text)).join()).not.toContain('words between dollar signs');
+  });
+
+  it('stays fast on mathematics with many open braces', () => {
+    // Time that grew with the square of the length would run past the limit of this test.
+    const text = `Here $${'\\a{{'.repeat(40_000)}$ appears.`;
+    expect(lint(withSentence(text)).join()).toContain('KaTeX cannot read');
+  }, 3_000);
+
   it('refuses facts without a source and sources that do not exist', () => {
     const draft = goodDraft();
     draft.one_line.cites = [];
