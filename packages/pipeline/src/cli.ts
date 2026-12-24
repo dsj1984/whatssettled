@@ -2,12 +2,18 @@ import { mkdtemp, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
+import { createHttpClient } from '@whatssettled/adapter-kit';
 import { RecordStore } from '@whatssettled/core/record-store';
+import { createReferenceReader, spentInMonth } from '@whatssettled/explain';
 import { loadAdapters, pickAdapters } from './adapters.ts';
 import { syncAlerts } from './alerts.ts';
 import { readClaimCuration } from './claims/curation.ts';
 import { linkClaims } from './claims/index.ts';
 import { derive } from './derive.ts';
+import { discover, FEEDS, forgetUnlinkedPapers } from './discover/index.ts';
+import { PaperReader, READING_CAP_USD } from './discover/reader.ts';
+import { createPaperReader } from './discover/reading.ts';
+import { discoverState } from './discover/state.ts';
 import { ingest, type SourceReport } from './ingest.ts';
 import { replay } from './replay.ts';
 import {
@@ -29,12 +35,15 @@ const USAGE = `Usage:
   pnpm replay [source...] --snapshots dir [--data dir] [--from YYYY-MM-DD]
   pnpm resolve [--data dir]
   pnpm claims [--data dir]
+  pnpm discover [--data dir] [--send]
   pnpm derive [--data dir]
   pnpm queue [<id> same|variant|different] [--data dir]
   pnpm adapter:new <id> --kind git|json-api|file
 
 resolve matches the saved entries of all sources and gives problems their IDs.
 claims attaches claims and the checks of them to those problems.
+discover looks for new papers about those problems and collects what the reader said.
+With --send it only sends what waits for the reader, which costs money.
 derive computes disagreements, headlines and changes from what is saved.
 queue shows possible matches that need a person, or saves an answer.
 
@@ -43,6 +52,19 @@ queue shows possible matches that need a person, or saves an answer.
 --accept publishes a run its guards would hold. Look at the report first.`;
 
 const repoRoot = path.resolve(import.meta.dirname, '../../..');
+
+/** Opens and closes issues in the data repository. Does nothing outside of a scheduled run. */
+async function alert(reports: readonly SourceReport[]): Promise<void> {
+  const { GITHUB_REPOSITORY, GITHUB_RUN_ID, ALERTS_TOKEN } = process.env;
+  if (!ALERTS_TOKEN || !GITHUB_REPOSITORY) return;
+  await syncAlerts(reports, {
+    repository: GITHUB_REPOSITORY,
+    token: ALERTS_TOKEN,
+    runUrl: GITHUB_RUN_ID
+      ? `https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}`
+      : null,
+  });
+}
 
 async function runIngest(args: string[]): Promise<void> {
   const { values, positionals } = parseArgs({
@@ -84,21 +106,15 @@ async function runIngest(args: string[]): Promise<void> {
   }
   console.log(formatReport(reports));
   if (!values['dry-run']) {
-    const sources = formatSources(all.map((adapter) => adapter.manifest));
+    const sources = formatSources([
+      ...all.map((adapter) => adapter.manifest),
+      ...FEEDS.map((feed) => feed.manifest),
+    ]);
     await writeFile(path.join(values.data, 'SOURCES.md'), sources);
   }
   if (values.report) await writeFile(values.report, JSON.stringify(reports, null, 2));
 
-  const { GITHUB_REPOSITORY, GITHUB_RUN_ID, ALERTS_TOKEN } = process.env;
-  if (ALERTS_TOKEN && GITHUB_REPOSITORY && !values['dry-run']) {
-    await syncAlerts(reports, {
-      repository: GITHUB_REPOSITORY,
-      token: ALERTS_TOKEN,
-      runUrl: GITHUB_RUN_ID
-        ? `https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}`
-        : null,
-    });
-  }
+  if (!values['dry-run']) await alert(reports);
   // One broken source is an alert. Every source broken is a broken pipeline.
   const ran = reports.filter((report) => report.outcome !== 'not-due');
   if (ran.length > 0 && ran.every((report) => report.outcome === 'failed')) process.exitCode = 1;
@@ -169,6 +185,65 @@ async function runClaims(args: string[]): Promise<void> {
   console.log(formatClaims(await linkClaims({ store, adapters, curation })));
 }
 
+/** The reader is an outside service like any source: when it fails, that is an alert. */
+async function askReader(work: () => Promise<number>, unit: string): Promise<SourceReport> {
+  const base = { sourceId: 'paper-reader', notes: [], statusChanges: [], degraded: false };
+  try {
+    return { ...base, outcome: 'ok', counts: { [unit]: await work() }, problems: [] };
+  } catch (error) {
+    const problem = error instanceof Error ? error.message : String(error);
+    return { ...base, outcome: 'failed', counts: {}, problems: [problem] };
+  }
+}
+
+async function runDiscover(args: string[]): Promise<void> {
+  const { values } = parseArgs({
+    args,
+    options: {
+      data: { type: 'string', default: 'data' },
+      send: { type: 'boolean', default: false },
+    },
+  });
+  const store = new RecordStore(values.data);
+  const data = await store.readAll();
+  const state = await discoverState.read(store.root);
+  const save = async () => {
+    forgetUnlinkedPapers(data, state);
+    await store.write('sources', data.sources);
+    await store.write('papers', data.papers);
+    await store.write('paper_problems', data.paper_problems);
+    await store.write('runs', data.runs);
+    await discoverState.write(store.root, state);
+  };
+
+  const reports: SourceReport[] = [];
+  if (!values.send) {
+    reports.push(...(await discover({ data, state })));
+    await save();
+  }
+  if (process.env.ANTHROPIC_API_KEY) {
+    const reader = new PaperReader({
+      data,
+      state,
+      save,
+      model: createPaperReader(),
+      files: createReferenceReader(createHttpClient({ minIntervalMs: 100 })),
+      log: console.log,
+    });
+    reports.push(
+      values.send
+        ? await askReader(() => reader.send(), 'sent')
+        : await askReader(() => reader.collect(), 'read'),
+    );
+  } else console.log('ANTHROPIC_API_KEY is not set, so no paper is read.');
+  console.log(formatReport(reports));
+  const spent = spentInMonth(state.batches, new Date());
+  console.log(
+    `${data.paper_problems.length} links to papers, ${state.leads.length} waiting to be read. Reading cost $${spent.toFixed(3)} of $${READING_CAP_USD} this month.`,
+  );
+  await alert(reports);
+}
+
 async function runDerive(args: string[]): Promise<void> {
   console.log(formatDerive(await derive(readDataArgs(args).store)));
 }
@@ -191,6 +266,7 @@ try {
   else if (command === 'replay') await runReplay(rest);
   else if (command === 'resolve') await runResolve(rest);
   else if (command === 'claims') await runClaims(rest);
+  else if (command === 'discover') await runDiscover(rest);
   else if (command === 'derive') await runDerive(rest);
   else if (command === 'queue') await runQueue(rest);
   else if (command === 'new') await runNew(rest);

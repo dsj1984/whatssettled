@@ -29,7 +29,7 @@ flowchart LR
 | `packages/core` | Row types, status words, IDs, headline rules, reading and writing the record | Nothing here |
 | `packages/adapter-kit` | What every source adapter is built from: fetching, manifests, facts, guards | `core` |
 | `packages/adapters` | One folder for each source | `adapter-kit`, `core` |
-| `packages/pipeline` | The steps of a run: read the sources, match, derive | `core`, `adapter-kit`, `adapters` |
+| `packages/pipeline` | The steps of a run: read the sources, match, find new papers, derive | `core`, `adapter-kit`, `adapters`, and `explain` for its model client and spending books |
 | `packages/db` | Builds the SQLite file and reads it back | `core` |
 | `packages/explain` | Writes the plain-language explanations and one-line questions with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
 | `apps/site` | Pages, and the Worker for the API, downloads and redirects | `core`, `db`, `adapter-kit` and `pipeline`. In the Worker, only `core/hash`, `core/text` and `adapter-kit/refs` |
@@ -46,8 +46,13 @@ can be repeated alone. A repeat with nothing new changes no file.
    fetches nothing. The rules are in [SPEC 3.6](design/SPEC.md#36-identity-resolution).
 3. `pnpm claims` attaches each claim, and the checks of it, to the statements it is
    about. It changes nothing that `resolve` wrote.
-4. `pnpm derive` computes the disagreements, then the headlines, then what
+4. `pnpm discover` looks through new arXiv papers for those that name a listed problem,
+   and takes in what a model read in the earlier ones ([SPEC 4.12](design/SPEC.md#412-finding-new-results)).
+5. `pnpm derive` computes the disagreements, then the headlines, then what
    changed since the last run ([SPEC 3.7](design/SPEC.md#37-discrepancies)).
+
+6. `pnpm discover --send` hands new finds to the model. It comes last, so that a run
+   that fails before has spent nothing.
 
 ## Boundaries that matter
 
@@ -59,6 +64,8 @@ can be repeated alone. A repeat with nothing new changes no file.
   is a question for a person, in a queue of at most 25 that may stay unanswered.
 - **Status is computed in one place.** `deriveStatuses` in `packages/core` turns
   evidence into headlines, and `deriveDiscrepancies` finds the disagreements. Pages and the API show the result and decide nothing.
+- **A paper is a lead.** What `discover` finds is shown apart from the evidence and never
+  moves a statement out of "open".
 - **Explanations hold no status.** `packages/explain` never puts it in the text,
   so a new proof cannot make a text false. Its texts are data like any other: the
   site does not know how they were made.

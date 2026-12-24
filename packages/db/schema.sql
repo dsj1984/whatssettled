@@ -174,6 +174,36 @@ CREATE TABLE `match_decisions` (
 	CONSTRAINT "match_decisions_state" CHECK("match_decisions"."state" IN ('queued', 'same', 'variant', 'different', 'expired'))
 );
 
+CREATE TABLE `paper_problems` (
+	`paper_id` text NOT NULL,
+	`problem_id` text NOT NULL,
+	`match_rule` text NOT NULL,
+	`says` text,
+	`conditional` integer NOT NULL,
+	`statement_ids_json` text NOT NULL,
+	`quote` text,
+	`read_by` text,
+	`read_at` text,
+	PRIMARY KEY(`paper_id`, `problem_id`),
+	FOREIGN KEY (`paper_id`) REFERENCES `papers`(`id`) ON UPDATE no action ON DELETE no action,
+	FOREIGN KEY (`problem_id`) REFERENCES `problems`(`id`) ON UPDATE no action ON DELETE no action,
+	CONSTRAINT "paper_problems_rule" CHECK("paper_problems"."match_rule" IN ('number', 'name')),
+	CONSTRAINT "paper_problems_says" CHECK("paper_problems"."says" IN ('settles', 'partial', 'about', 'mentions'))
+);
+
+CREATE INDEX `ix_pp_problem` ON `paper_problems` (`problem_id`);
+CREATE TABLE `papers` (
+	`id` text PRIMARY KEY NOT NULL,
+	`source_id` text NOT NULL,
+	`title` text NOT NULL,
+	`authors_json` text NOT NULL,
+	`url` text NOT NULL,
+	`version_date` text NOT NULL,
+	`withdrawn` integer NOT NULL,
+	`found_at` text NOT NULL,
+	FOREIGN KEY (`source_id`) REFERENCES `sources`(`id`) ON UPDATE no action ON DELETE no action
+);
+
 CREATE TABLE `positions` (
 	`id` text PRIMARY KEY NOT NULL,
 	`statement_id` text NOT NULL,

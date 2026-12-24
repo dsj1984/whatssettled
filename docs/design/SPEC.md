@@ -128,6 +128,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `clay` | The Millennium Prize page | Once a day | Positions, prizes | Root, and is a prize body |
 | `sutherland` | Pages linked from the news on Andrew Sutherland's home page | Once a day, about 14 pages | Independent checks | Root |
 | `curated` | Files in `curation/evidence/` of the code repository | On change | Claims, evidence and independent checks | Root |
+| `arxiv` | OAI-PMH, titles and abstracts of new mathematics papers | Every run | Leads only: papers that name a listed problem, see 4.12 | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
@@ -278,6 +279,7 @@ Then take the first matching rule, using the claim with the highest level:
 | H9 | Level 1 | A proof is claimed, but it is not public. |
 | H10 | No live claim, a position of `proved`, `disproved` or `solved_unspecified` | Listed as settled by {source}. We hold no proof record. |
 | H11 | No live claim, a past claim was withdrawn or refuted | Open. An earlier claim was {withdrawn or refuted}. |
+| H15 | An automatic reader found a paper that says it settles the statement, see 4.12 | Open. A paper says it settles this. We know of no check of it. |
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
 | H14 | A source has the position `claimed`, and we hold no claim | Open. {source} notes a claim. We hold no record of it. |
 | H13 | Otherwise | Open. We know of no claimed proof. |
@@ -293,6 +295,7 @@ Details the table leaves open, as built:
 - **Partial claims.** "No live claim" in H10 and H11 means no live claim about the whole statement, so a partial result never hides that a source lists the statement as settled.
 - **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
 - **H14** exists because "We know of no claimed proof" is false when a source we read knows of one.
+- **H15** says "open" because an unread paper is no evidence. It needs a paper that is not withdrawn and rests on no unproved assumption.
 - **H10** and **H14** name only sources that are `live` or `degraded`, and never a copy.
 
 The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
@@ -675,6 +678,28 @@ CREATE TABLE prizes (
   body_id         TEXT REFERENCES actors(id),
   source_url      TEXT NOT NULL
 );
+CREATE TABLE papers (                             -- found by a feed, see 4.12
+  id              TEXT PRIMARY KEY,               -- 'arxiv:2612.34365'
+  source_id       TEXT NOT NULL REFERENCES sources(id),
+  title           TEXT NOT NULL,
+  authors_json    TEXT NOT NULL,
+  url             TEXT NOT NULL,
+  version_date    TEXT NOT NULL,
+  withdrawn       INTEGER NOT NULL,
+  found_at        TEXT NOT NULL
+);
+CREATE TABLE paper_problems (
+  paper_id        TEXT NOT NULL REFERENCES papers(id),
+  problem_id      TEXT NOT NULL REFERENCES problems(id),
+  match_rule      TEXT NOT NULL CHECK (match_rule IN ('number','name')),
+  says            TEXT CHECK (says IN ('settles','partial','about','mentions')),  -- NULL until read
+  conditional     INTEGER NOT NULL,
+  statement_ids_json TEXT NOT NULL,               -- what it says it settles
+  quote           TEXT,                           -- the authors' words, verbatim
+  read_by         TEXT,                           -- model and prompt version
+  read_at         TEXT,
+  PRIMARY KEY (paper_id, problem_id)
+);
 CREATE TABLE explanations (
   id              TEXT PRIMARY KEY,               -- 'P7.en.v3'
   problem_id      TEXT NOT NULL REFERENCES problems(id),
@@ -861,10 +886,10 @@ export const manifest = defineManifest({
 | `json-api` | Paging, ETag, back-off, incremental reads | Left to Solve, Palomar, Crescent | Crossref, OpenAlex, Particle Data Group |
 | `file` | Local or downloaded CSV, JSON and YAML, checksum as version | `curated` | FORRT on Zenodo, Epoch AI |
 | `tap` | Astronomy's standard table queries | None | NASA Exoplanet Archive |
-| `feed` | RSS, Atom and OAI-PMH, with a cursor | None | arXiv, society journals |
+| `feed` | OAI-PMH, with a cursor. RSS and Atom when a source needs them. Read by `pnpm discover`, not by an adapter | arXiv | Society journals, lab news |
 | `html` | One polite fetch per page, text only | None | Sites with permission and no data format |
 
-`git`, `json-api` and `file` are built for the MVP. The others are built with the first source that needs one. `html` is the last resort. If a model extracts from such a page, the rules in 4.3 apply.
+`git`, `json-api` and `file` are built for the MVP, and `feed` since 2026-12-24. The others are built with the first source that needs one. `html` is the last resort. If a model extracts from such a page, the rules in 4.3 apply.
 
 **Sweep or lookup.** A sweep reads a whole source. A lookup sends only the identifiers we already hold, such as DOIs, in batches. Very large sources must use lookup. ClinicalTrials.gov had 603,967 studies in September 2026, and copying them all would add cost and no value.
 
@@ -913,7 +938,7 @@ From platform step A, a monthly job asks which outside references appear most of
 
 | Topic | MVP | Extension path | Trigger |
 | --- | --- | --- | --- |
-| Scheduling | GitHub Actions at 05:17 and 17:17 UTC, all due adapters in one job | A matrix with one job per adapter, then Cloudflare Workflows | A run takes over 60 minutes, or a source needs hourly data |
+| Scheduling | GitHub Actions at 05:17, 11:17, 17:17 and 23:17 UTC, all due adapters in one job | A matrix with one job per adapter, then Cloudflare Workflows | A run takes over 60 minutes, or a source needs hourly data |
 | Idempotency | Content hashes. A second run with no upstream change touches only the run log (`records/runs/`) and the pipeline's memory (`state/`) | Same | None |
 | Backfill | `pnpm ingest --force`, and `pnpm replay` from snapshots | Parallel by source | More than 1 million records |
 | Snapshots | R2, see 3.4 | Same | None |
@@ -932,7 +957,7 @@ From platform step A, a monthly job asks which outside references appear most of
 | --- | --- | --- | --- |
 | Structured sources | Parsers | Same | |
 | openai/math | Deterministic parser for families, manuscripts, comparator theorems and withdrawals. One claim for each comparator challenge and each manuscript, because one family often proves several results. `not_shown` is taken from the Lean scope file and curated for featured problems only | A model reads each scope file and proposes claims | Platform step A |
-| Papers and web pages | Curated by hand, capped at 100 | A model extracts atomic claims from arXiv papers | 10 or more requests for missing papers |
+| Papers and web pages | Curated by hand, capped at 100. New arXiv papers are found and read as leads, see 4.12 | A model extracts atomic claims from whole papers | 10 or more requests for missing papers |
 
 **Extraction contract for later.** The model returns `{statement_quote, statement_location, effect, scope_limits, confidence}` for each claim. The quote must be found verbatim in the document, or the item is rejected. A second pass tries to refute it. Survivors are stored with `method = extracted_by_model`, and **cannot raise a level above 1** until a deterministic rule or a person links them.
 
@@ -1166,6 +1191,7 @@ interface ReviewRequest {
 | A lab rewrites its repository history | Broken links | Links carry commit hashes. Snapshots hold what we saw |
 | Spam and gaming, once submissions open | False claims look official | Unverified submissions stay at level 1 and out of lists. See 7.5 |
 | Explanation states something false | Reader misled | Cited sentences, second pass, label, one-click report, withdrawn within a day |
+| A paper is misread as settling a problem | A false hope on a page | It never leaves the open column. Two readers must agree, the quote must be in the paper, and the page says that nobody checked it |
 | Cost runs away | Unwanted bill | No metered service without a cap. See 5.9 |
 | The owner is away for a month | Queue grows | Queue is capped. Everything else runs by itself |
 
@@ -1338,6 +1364,29 @@ These seams are in the MVP so that nothing is rebuilt later:
 - `headline.ts` picks its rule table by tier.
 - The API returns `field` and `tier` with every status.
 
+### 4.12 Finding new results
+
+Registries record a result days or months after it appears. This step hears of it on the day. Built 2026-12-24.
+
+**Where it looks.** arXiv's OAI-PMH interface, which is meant for harvesting and gives titles and abstracts away under CC0. `pnpm discover` reads every mathematics paper announced or changed since the last run, about 650 a day, in three or four requests. No key is needed. It keeps a cursor in `state/discover.json`, starts each run with the newest day again, and handles a paper once until its text changes. Raw responses are not kept, because arXiv serves the same records at any time.
+
+**Which papers concern us.** Measured on 49,544 papers from October to December 2026:
+
+| Rule | A paper matches when | Found | What happens |
+| --- | --- | --- | --- |
+| `number` | It gives the number of an Erdős problem | 23 | Listed at once, then read |
+| `name` | Its title uses the name of a listed problem, or a sentence of the abstract does that speaks of a result and not of an assumption | About 3 a day | A lead. Listed only if the reader agrees that it is the same question |
+
+Only titles and aliases that contain a real name are used, about 300 of them. A longer name is not taken for a shorter one: the Bermond–Thomassen conjecture is not Thomassen's. Papers count from 2026-01-01 for numbers and from 2026-10-01 for names.
+
+**What the paper says.** A model reads the title and abstract beside our statements and answers with one of `settles`, `partial`, `about`, `mentions` or `different`, the statements that are settled in full, whether the result rests on something unproved, and one quote. Code rejects a quote that is not in the paper word for word. When the answer is `settles` or `partial`, a second request looks for the reason why it could be wrong. The weaker of the two answers counts, and only the statements that both name.
+
+**What it can change.** The page lists the paper with its own words, and says that nobody has checked it. An open statement gets headline H15, which shows up in the list of recent changes. Nothing else moves: a paper found here is no claim, has no level, takes no part in disagreements, and never moves a statement out of "Still open". That takes a source that records it, as in 3.6. A paper that a claim already rests on is not repeated.
+
+**Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$5 a month** in code. That limit was set by the owner on 2026-12-24 and is separate from the $10 for explanations. Requests of one run are answered in the next.
+
+**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. Next in line are the news feeds of AI labs and the monthly look for new sources in 4.2.
+
 ## 5. Technical stack
 
 ### 5.1 Summary
@@ -1370,7 +1419,7 @@ packages/core/        dimensions.ts, vocab/, headline.ts, discrepancy.ts, ids.ts
 packages/adapter-kit/ fetchers by kind, manifest schema, contract tests, drift, adapter:new
 packages/db/          Drizzle schema, build-db, queries, Repository interface
 packages/adapters/    one folder per source, each with a manifest and fixtures/
-packages/pipeline/    run steps, resolve, assert, queue, replay
+packages/pipeline/    run steps, resolve, assert, discover, queue, replay, prompts/
 packages/explain/     select, pack, draft, check, publish, prompts/
 curation/             curated records, featured list, aliases (YAML)
 docs/design/          this specification
@@ -1459,7 +1508,8 @@ Prices checked on 2026-12-23. Domains are already owned and are left out.
 | R2 | $0, under 10 GB | About $1 | About $5 |
 | GitHub Actions, public repository | $0 | $0 | $0, or a paid runner |
 | Explanations | $30 once, then under $2 | Up to $10, capped | Up to $50, by choice |
-| **Monthly total** | **$0 to $2** | **$6 to $16** | **$15 to $85** |
+| Reading new papers | About $3, capped at $5 | $5, capped | $5, capped |
+| **Monthly total** | **$3 to $7** | **$11 to $21** | **$20 to $90** |
 
 #### What more fields cost
 
@@ -1539,16 +1589,18 @@ A row of marks, one per dimension, each with its name written out. Shape carries
 
 | Mark | Meaning |
 | --- | --- |
-| Filled circle | Yes, by someone other than the claimant |
-| Half-filled circle | Yes, but only by the claimant |
-| Empty circle | No record |
-| Circle with a cross | A problem was reported |
-| Ring with a dot | In lists only: a source calls it settled, and we hold no proof record |
+| Filled tile | Yes, by someone other than the claimant |
+| Outlined tile | Yes, but only by the claimant |
+| Dotted tile | No record |
+| Outlined tile with "!" | A problem was reported |
+| Outlined tile with a bookmark | In lists only: a source calls it settled, and we hold no proof record |
+
+A picture inside the tile says what was done, such as an eye for read by an expert.
 
 - **At a glance**, a reader sees six rows in everyday words: Claimed, Proof is public, Checked by computer, Re-checked by someone else, Read by a named expert, Accepted by the field.
 - **In detail**, all nine dimensions appear with value, who, when, method and link.
 - Marks are never added up. No "7 out of 9", no percentages, no progress bars, because the dimensions are not equal steps.
-- Empty circles are always shown. What is missing is information.
+- Dotted tiles are always shown. What is missing is information.
 
 "Proof is public" is not a dimension. It is computed from whether public evidence exists.
 
@@ -1590,8 +1642,9 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 3. **Status at a glance:** six marks for the leading claim
 4. **Where sources differ**, if they do
 5. **Explanation:** what is asked, why it matters, what it changes in the real world, words used. With its label
-6. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", source positions, timeline
-7. **Citation, JSON link, report an error**
+6. **New papers**, if a feed found any: title, authors, what the paper says it does and its own words for it. A line above says that nobody has checked them
+7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", source positions, timeline
+8. **Citation, JSON link, report an error**
 
 | State | Behaviour |
 | --- | --- |
@@ -1796,7 +1849,7 @@ Changed 2026-12-24: the owner chose a quiet launch as soon as the site is techni
 
 ### 8.3 Maintenance
 
-**Runs by itself:** ingestion, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
+**Runs by itself:** ingestion, the search for new papers, matching by rule, headlines, disagreements, pages, downloads, freshness page, alerts, weekly dependency updates, monthly explanation batch.
 
 #### Needs the owner
 

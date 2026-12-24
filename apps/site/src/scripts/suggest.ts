@@ -1,5 +1,5 @@
 import type { Catalog } from '../explore/catalog.ts';
-import { markSvg } from '../explore/view.ts';
+import { iconSvg } from '../explore/view.ts';
 import { STATUS_GROUPS } from '../lib/status-groups.ts';
 
 // Offers problems below the search box while the reader types.
@@ -33,7 +33,7 @@ function option(text: string, path: string, statuses: number[]): HTMLLIElement {
   if (group) {
     const state = document.createElement('span');
     state.className = 'state';
-    state.innerHTML = markSvg(group.mark);
+    state.innerHTML = iconSvg(group.slug);
     state.append(statuses.length > 1 ? `${group.short}, in part` : group.short);
     item.append(state);
   }

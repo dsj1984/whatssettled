@@ -166,6 +166,21 @@ describe('status', () => {
     expect(byTitle.match.statement).toBe('S21');
   });
 
+  it('gives new papers as leads, and the advice says who read them', async () => {
+    const { papers } = await answer('/problems/P930', contract.problemAnswer);
+    expect(papers).toHaveLength(4);
+    expect(papers[0]).toMatchObject({
+      says: 'settles',
+      statements: ['S980'],
+      read_by: 'example-model',
+      withdrawn: false,
+    });
+    const status = await statusOf('S980');
+    expect(status.headline?.rule).toBe('H15');
+    expect(status.advice).toBe(ADVICE.paper);
+    expect(status.claims).toEqual([]);
+  });
+
   it('lists every claim, and not only the strongest one', async () => {
     const { claims } = await statusOf('S900');
     expect(claims.map(({ claim }) => claim).sort()).toEqual(['C900', 'C901']);

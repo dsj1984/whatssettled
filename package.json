@@ -22,6 +22,7 @@
     "ingest": "node packages/pipeline/src/cli.ts ingest",
     "resolve": "node packages/pipeline/src/cli.ts resolve",
     "claims": "node packages/pipeline/src/cli.ts claims",
+    "discover": "node packages/pipeline/src/cli.ts discover",
     "derive": "node packages/pipeline/src/cli.ts derive",
     "queue": "node packages/pipeline/src/cli.ts queue",
     "replay": "node packages/pipeline/src/cli.ts replay",

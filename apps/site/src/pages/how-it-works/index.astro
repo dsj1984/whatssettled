@@ -1,8 +1,8 @@
 ---
 import { HEADLINE_RULE_VERSION } from '@whatssettled/core';
 import ContactEmail from '../../components/ContactEmail.astro';
-import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
+import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
 import { HEADLINE_TABLE } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
@@ -45,8 +45,9 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
     <MarkKey />
     <h3>The status in a list</h3>
     <p>
-      A problem with several parts can show more than one. A ring
-      with a dot appears only in lists: a source calls the problem settled, and we hold no proof record.
+      A problem with several parts can show more than one. The picture says what was done, and the
+      tile still says who did it. A bookmark appears only here: a source calls the problem settled,
+      and we hold no proof record.
     </p>
     <table class="stack" role="table">
       <caption>Status words, strongest disagreement first</caption>
@@ -55,7 +56,7 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
         {
           STATUS_GROUPS.map((group) => (
             <tr role="row">
-              <th role="rowheader" scope="row"><span class="cell"><Mark mark={group.mark} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
+              <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
               <td role="cell">{group.note}</td>
             </tr>
           ))
@@ -82,6 +83,21 @@ import { STATUS_GROUPS } from '../../lib/status-groups.ts';
       Only exact identifiers and direct links can join two records automatically. Similar titles are
       never enough, because “the BSD conjecture” can mean at least four different statements.
       Possible matches wait for a person.
+    </p>
+  </section>
+  <section class="prose" id="papers">
+    <h2>How we find new papers</h2>
+    <p>
+      Several times a day a program goes through the new mathematics papers on arXiv. It looks for
+      the number of an Erdős problem, or for the name of a problem we list. An AI model then reads
+      the abstract and copies the sentence that says what the paper does. When that sentence claims
+      a result, a second pass tries to prove the reading wrong, and the more careful of the two
+      counts.
+    </p>
+    <p>
+      This is a way to hear of a result early, and not a check of it. A paper found this way never
+      turns an open problem into a settled one here. That takes a source that records the claim. We
+      miss papers that describe a problem without naming it.
     </p>
   </section>
   <section class="prose">

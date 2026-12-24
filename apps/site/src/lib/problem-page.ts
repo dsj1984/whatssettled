@@ -19,6 +19,7 @@ import {
   groupRows,
   positionWord,
 } from './disagreements.ts';
+import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import {
   actorName,
@@ -32,7 +33,7 @@ import {
   type PartyRole,
   partyOf,
 } from './status.ts';
-import { type StatusMark, statusOfRule } from './status-groups.ts';
+import { statusOfRule } from './status-groups.ts';
 import { capitalize, formatDate, joinList, type Rich } from './text.ts';
 
 export interface FormalText {
@@ -82,7 +83,8 @@ export interface StatementDetail {
   /** What this part asks, in plain words. */
   plain: string | null;
   headline: string;
-  mark: StatusMark;
+  /** Slug of the status group, which names its icon. */
+  status: string;
   formal: FormalText[];
   claims: ClaimDetail[];
   positions: PositionLine[];
@@ -97,7 +99,8 @@ export interface TimelineEvent {
 
 export interface OverviewRow {
   label: string | null;
-  mark: StatusMark;
+  /** Slug of the status group, which names its icon. */
+  status: string;
   text: Rich;
 }
 
@@ -123,6 +126,8 @@ export interface ProblemPage {
     citations: ReadonlyMap<string, Citation>;
   } | null;
   statements: StatementDetail[];
+  /** Found by a computer and checked by nobody. */
+  papers: PaperLine[];
   timeline: TimelineEvent[];
   related: Rich[];
   unreachable: string[];
@@ -433,13 +438,13 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     explanation?.body_json.parts.map((p) => [p.statement_id, p.plain.text] as const),
   );
 
-  const markOf = (s: Statement) => statusOfRule(headlineOf(index, s).headline_rule).mark;
+  const groupOf = (s: Statement) => statusOfRule(headlineOf(index, s).headline_rule).slug;
   const column = (open: boolean) =>
     lead
       .filter((s) => isOpen(headlineOf(index, s).headline_rule) === open)
       .map((s) => ({
         label: labelled ? s.label : null,
-        mark: markOf(s),
+        status: groupOf(s),
         text: overviewSentence(index, s),
       }));
 
@@ -462,7 +467,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       label: s.label,
       plain: plain.get(s.id) ?? null,
       headline: headlineOf(index, s).headline_text,
-      mark: markOf(s),
+      status: groupOf(s),
       formal: formalTexts(index, s),
       claims: links.map((l) => {
         const claim = must(index.claims, l.claim_id);
@@ -514,6 +519,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
         }
       : null,
     statements: details,
+    papers: papersOf(index, problem.id).map((found) => paperLine(index, found)),
     timeline: timeline(index, problem, [...claims.values()]),
     related: relatedStatements(index, problem),
     unreachable: unreachableSources(index, statements),

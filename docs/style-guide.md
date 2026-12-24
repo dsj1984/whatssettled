@@ -51,7 +51,8 @@ A question mark that comes to rest on a solid square, the sign that ends a proof
   files it writes.
 - `docs/brand/` has the logo with the name, for use outside the site.
 - One color, ink or white. Do not tilt, outline or animate it.
-- It never stands for a status, and no status mark looks like it.
+- It never stands for a status. Status marks share its rounded tile and never its
+  question mark with a square.
 - The 404 page shows it with a dotted, empty square: a question with nothing to
   rest on.
 - Link preview pictures name the problem and what it asks, and never its status.
@@ -60,11 +61,17 @@ A question mark that comes to rest on a solid square, the sign that ends a proof
 
 | Mark | Meaning |
 | --- | --- |
-| Filled circle | Yes, by someone other than the claimant |
-| Half-filled circle | Yes, by the claimant only |
-| Dotted circle | No record found |
-| Circle with a cross | A problem was reported |
-| Ring with a dot | In lists only: a source calls it settled, and we hold no proof record |
+| Filled tile | Yes, by someone other than the claimant |
+| Outlined tile | Yes, by the claimant only |
+| Dotted tile | No record found |
+| Outlined tile with "!" | A problem was reported |
+| Outlined tile with a bookmark | In lists only: a source calls it settled, and we hold no proof record |
+
+The tile says who stands behind it, and the picture inside says what was done:
+an eye for read by an expert, a screen for checked by computer, a hall for accepted
+by the field. `apps/site/src/brand/status-icons.ts` holds the pictures, in one family with
+the logo. A new picture is lines 1.8 wide on a square of 24, and has to be clear at
+18 pixels.
 
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
@@ -81,7 +88,8 @@ These are in `apps/site/src/components/`.
 | `RichText` | A sentence with links to its sources |
 | `Inline` | Stored text that holds mathematics or code |
 | `Logo` | The site's own mark. Hidden from screen readers, so the name goes beside it |
-| `Mark`, `MarkKey` | A status mark, and the key to all four |
+| `StatusIcon` | The icon of a status, as lists show it |
+| `Mark`, `MarkKey` | The mark for one kind of check, and the key to all four |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
 | `DisagreementList` | Any list of disagreements |
 | `StatementDetail` | Everything on record about one part |

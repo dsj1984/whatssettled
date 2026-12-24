@@ -88,6 +88,13 @@ export const TABLES = {
     partition: 'single',
   },
   prizes: { schema: records.prize, key: ['id'], kind: 'record', partition: 'single' },
+  papers: { schema: records.paper, key: ['id'], kind: 'record', partition: 'source' },
+  paper_problems: {
+    schema: records.paperProblem,
+    key: ['paper_id', 'problem_id'],
+    kind: 'record',
+    partition: 'single',
+  },
   explanations: { schema: records.explanation, key: ['id'], kind: 'record', partition: 'hash' },
   questions: {
     schema: records.question,

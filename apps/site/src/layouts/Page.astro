@@ -1,4 +1,5 @@
 ---
+import { ICON_SHEET } from '../brand/status-icons.ts';
 import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import { ANALYTICS_TOKEN, REPOSITORY, reportUrl } from '../lib/links.ts';
@@ -73,6 +74,7 @@ const canonical = new URL(
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <Fragment set:html={ICON_SHEET} />
     <header class="top">
       <div class="wrap">
         <a class="brand" href="/"><Logo />What’s Settled</a>
