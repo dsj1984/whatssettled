@@ -2,6 +2,7 @@ import {
   alias,
   assertion,
   change,
+  claimActor,
   DIMENSION_NAMES,
   DISCREPANCY_TYPES,
   evidence,
@@ -66,12 +67,54 @@ const nullableByDimension = <T extends z.ZodType>(cell: T) =>
     >,
   );
 
+const claimState = z.enum(['live', 'withdrawn', 'refuted', 'superseded']);
+const level = z
+  .int()
+  .min(1)
+  .max(6)
+  .describe(
+    'How strong the evidence for this claim is, whatever the claim covers. 1: claimed, nothing public. 2: the evidence is public. 3: only the claimant ran a computer check that passed. 4: somebody else did. 5: a named expert read it and found no issue. 6: a journal, academy or prize body accepted it',
+  );
+const notShown = text
+  .nullable()
+  .describe('Known limits: what the claim leaves out, or what nobody has confirmed');
+
 const statementLink = z.strictObject({
   statement: statementId,
   role: statement.shape.role,
   label: text,
+  lean_names: z.array(text).describe('Ask again with one of these to get exactly this statement'),
   headline,
+  positions: z
+    .array(positionOut.pick({ source: true, value: true, independent: true }))
+    .describe('Shortened. `/statements/{id}` has them in full'),
+  discrepancies: z.array(discrepancyType),
   url,
+});
+
+const claimSummary = z.strictObject({
+  claim: claimId,
+  title: text,
+  statements: z
+    .array(z.strictObject({ statement: statementId, effect: text }))
+    .min(1)
+    .describe('Which of the statements you asked about it covers, and what it says about each'),
+  actors: z
+    .array(z.strictObject({ name: text, role: claimActor.shape.role }))
+    .describe('Who made it. A `submitter` registered a proof, which can be the work of others'),
+  state: claimState,
+  level,
+  disputed: z.boolean(),
+  not_shown: notShown,
+  checks: z
+    .array(z.strictObject({ dimension: z.enum(DIMENSION_NAMES), value: text, actor_name: text }))
+    .describe('Everything on record about it besides the claim itself'),
+  reviews: z
+    .array(z.strictObject({ reviewer_name: text, scope: text }))
+    .describe(
+      'What named people have read. One that covers only a part does not count as `human_reviewed`',
+    ),
+  source_url: url,
 });
 
 export const status = z.strictObject({
@@ -92,7 +135,9 @@ export const status = z.strictObject({
     record: text.nullable().describe('The source entry it names'),
     redirected_from: text.nullable().describe('The ID you used, when it was merged into another'),
   }),
-  headline: headline.nullable(),
+  headline: headline
+    .nullable()
+    .describe('Null when the statements you asked about have different headlines'),
   vector: nullableByDimension(
     z.strictObject({
       value: text,
@@ -102,9 +147,21 @@ export const status = z.strictObject({
     }),
   )
     .nullable()
-    .describe('Null in a cell means that we found no record'),
-  positions: z.array(positionOut),
-  discrepancies: z.array(discrepancyType),
+    .describe(
+      'About the claim with the strongest evidence. `claims` has the others. Null in a cell means that we found no record',
+    ),
+  claims: z
+    .array(claimSummary)
+    .describe(
+      'Every claim about the statements you asked about. Live ones come first, then those that cover a whole statement, then the strongest',
+    ),
+  positions: z
+    .array(positionOut)
+    .nullable()
+    .describe('Null when `headline` is null. Read those in `other_statements`'),
+  discrepancies: z
+    .array(discrepancyType)
+    .describe('How the sources disagree about any of the statements you asked about'),
   other_statements: z.array(statementLink).describe('The rest of the problem'),
   advice: z.enum(Object.values(ADVICE)),
   url,
@@ -150,12 +207,12 @@ export const claimOut = z.strictObject({
   title: text,
   url,
   claimed_at: day.nullable(),
-  not_shown: text.nullable().describe('What the claimants say they do not show'),
+  not_shown: notShown,
   source_url: url,
-  state: z.enum(['live', 'withdrawn', 'refuted', 'superseded']),
-  level: z.int().min(1).max(6).describe('How strong the evidence is, from 1 to 6'),
+  state: claimState,
+  level,
   disputed: z.boolean(),
-  actors: z.array(z.strictObject({ id: text, name: text, role: text })),
+  actors: z.array(z.strictObject({ id: text, name: text, role: claimActor.shape.role })),
   statements: z.array(
     z.strictObject({ statement: statementId, version: text, effect: text, match_rule: text }),
   ),

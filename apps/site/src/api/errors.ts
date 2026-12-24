@@ -9,7 +9,8 @@ const ERRORS = {
   'not-found': {
     status: 404,
     title: 'Not found',
-    remedy: 'Check the spelling. For a status, it means only that we do not list it.',
+    remedy:
+      'Check the spelling. For a status, it means only that no identifier or full name matches. Search the titles in downloads/latest/index.json.',
   },
   ambiguous: {
     status: 409,

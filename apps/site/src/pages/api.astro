@@ -7,6 +7,7 @@ import ContactEmail from '../components/ContactEmail.astro';
 import Page from '../layouts/Page.astro';
 import { DISAGREEMENT_TYPES } from '../lib/disagreements.ts';
 import { HEADLINE_TABLE } from '../lib/headline-rules.ts';
+import { DIMENSION_TABLE, POSITION_TABLE } from '../lib/value-tables.ts';
 
 const base = `${SITE_ORIGIN}/api/v1`;
 const REFS = [
@@ -27,7 +28,7 @@ const REFS = [
 ] as const;
 const ENDPOINTS = [
   ['/status?ref={ref}', 'What is known about one identifier'],
-  ['/problems/{id}', 'A problem with all its statements, positions and claims'],
+  ['/problems/{id}', 'Everything about a problem in one answer: statements, positions, claims'],
   ['/statements/{id}', 'One exact statement, and who said what about it'],
   ['/claims/{id}', 'One claim, with its evidence and every check on record'],
   ['/problems', 'All problems. Filters: field, headline'],
@@ -85,22 +86,34 @@ const FILES = [
         <strong>Read <code>match</code> first.</strong> With the scope <code>statement</code>, the
         answer is about exactly the statement you named. With <code>problem</code>, your identifier
         covers several statements. Read <code>label</code> to see which one the answer is about, and
-        <code>other_statements</code> for the rest. If their status differs, <code>headline</code> is
-        null, and you have to read each. With <code>record</code>, a source lists it and we have not
+        <code>other_statements</code> for the rest. If their headlines differ, <code>headline</code>
+        is null, and you have to read each. With <code>record</code>, a source lists it and we have not
         matched it to a problem.
       </li>
       <li>
         <strong><code>headline</code> says what the evidence adds up to.</strong> It never says that
-        something is true. A disproof counts as a proof of the opposite.
+        something is true. A disproof counts as a proof of the opposite. A last sentence such as “1 source
+        still says open” counts the registries that have not caught up. “Listed as settled” does not
+        say which way: read <code>value</code> in <code>positions</code>.
       </li>
       <li>
-        <strong><code>vector</code> says who did what.</strong> Null means that we found no record,
+        <strong><code>vector</code> says who did what</strong>, for the claim with the strongest
+        evidence. Null means that we found no record,
         and not that it did not happen. <code>by_claimant_only</code> is true when only the people who
-        made the claim say so.
+        made the claim say so. One person's check can appear both as <code>machine_checked</code> and
+        as <code>replicated</code>. That is one check, not two.
+      </li>
+      <li>
+        <strong><code>claims</code> lists every claim, the strongest first.</strong> There can be
+        several, by different people, and some cover only a part: see <code>effect</code>. Read
+        <code>not_shown</code> before you rely on one. It holds the known limits.
+        <code>reviews</code> says what named people have read. If they read only a part,
+        <code>human_reviewed</code> stays null and the headline says “No named expert review yet”.
       </li>
       <li>
         <strong><code>positions</code> is what each registry says.</strong> One that is not
-        <code>independent</code> copied another, so do not count it twice.
+        <code>independent</code> copied another, so do not count it twice. It is null when
+        <code>headline</code> is null. Then each of <code>other_statements</code> has its own.
       </li>
       <li>
         <strong><code>discrepancies</code> is not empty when sources disagree.</strong> The registry
@@ -136,6 +149,26 @@ const FILES = [
       <tbody>
         {HEADLINE_TABLE.map(({ rule, say }) => (
           <tr><th scope="row"><code>{rule}</code></th><td>{say}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <table class="stack">
+      <caption>Parts of vector, and their values</caption>
+      <thead>
+        <tr><th scope="col">Part</th><th scope="col">Meaning</th><th scope="col">Values</th></tr>
+      </thead>
+      <tbody>
+        {DIMENSION_TABLE.map(({ id, say, values }) => (
+          <tr><th scope="row"><code>{id}</code></th><td>{say}</td><td>{values.join(', ')}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <table class="stack">
+      <caption>Values of positions</caption>
+      <thead><tr><th scope="col">Value</th><th scope="col">What the source says</th></tr></thead>
+      <tbody>
+        {POSITION_TABLE.map(({ id, say }) => (
+          <tr><th scope="row"><code>{id}</code></th><td>{say}</td></tr>
         ))}
       </tbody>
     </table>

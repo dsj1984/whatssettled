@@ -166,6 +166,40 @@ describe('status', () => {
     expect(byTitle.match.statement).toBe('S21');
   });
 
+  it('lists every claim, and not only the strongest one', async () => {
+    const { claims } = await statusOf('S900');
+    expect(claims.map(({ claim }) => claim).sort()).toEqual(['C900', 'C901']);
+    const claim = claims.find((each) => each.claim === 'C900');
+    expect(claim?.statements).toEqual([{ statement: 'S900', effect: 'proves' }]);
+    expect(claim?.checks.map(({ actor_name }) => actor_name)).toContain('Ada Example');
+    expect(claim?.checks.map(({ dimension }) => dimension)).not.toContain('claimed');
+    const levels = claims.map(({ level }) => level);
+    expect(levels).toEqual(levels.toSorted((a, b) => b - a));
+  });
+
+  it('does not look like agreement when it covers several statements', async () => {
+    const body = await statusOf('P7');
+    expect(body.positions).toBeNull();
+    const each = body.other_statements.flatMap(({ discrepancies }) => discrepancies);
+    expect(each.length).toBeGreaterThan(0);
+    expect(body.discrepancies).toEqual([...new Set(each)].sort());
+    expect(body.other_statements.some(({ positions }) => positions.length > 0)).toBe(true);
+    expect(body.claims.length).toBeGreaterThan(0);
+  });
+
+  it('gives the advice of the rule when only the details of the headlines differ', async () => {
+    const whole = await answer('/problems/P7', contract.problemOut.loose());
+    const statements = whole.statements.map((statement, i) => ({
+      ...statement,
+      role: 'main' as const,
+      headline: { rule: 'H6', text: `A proof is claimed. Detail ${i}.` },
+    }));
+    const target = { text: null, rule: 'title', problem: 'P7' };
+    const body = matchedStatus('BSD conjecture', [target], { ...whole, statements });
+    expect(body.headline).toBeNull();
+    expect(body.advice).toBe(ADVICE.checked);
+  });
+
   it('follows a merge, and says so', async () => {
     const { match } = await statusOf('P904');
     expect(match).toMatchObject({ problem: 'P903', redirected_from: 'P904' });

@@ -116,10 +116,14 @@ api.get('/status', async (c) => {
       throw new ApiError('removed', `${ref} was removed, and nothing replaced it.`, { ref });
     }
     if (entries.length === 0) {
-      throw new ApiError('not-found', 'No identifier or name here matches it.', {
-        ref,
-        advice: ADVICE.unknown,
-      });
+      throw new ApiError(
+        'not-found',
+        'No identifier or full name here matches it. To search, use https://whatssettled.com/downloads/latest/index.json',
+        {
+          ref,
+          advice: ADVICE.unknown,
+        },
+      );
     }
   }
   const found = await Promise.all(
