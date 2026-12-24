@@ -40,9 +40,11 @@ describe('curated', () => {
   });
 
   it('turns a repeated check into a check and a repeat by the person who ran it', () => {
-    const bsd = records.find((record) => record.native_id === 'sutherland-openai-bsd');
-    expect(bsd && emitFacts(adapter, bsd)).toMatchObject({
-      claims: [{ same_as: 'openai-math:386#lean:BSD', about: [{ effect: 'proves' }] }],
+    const sphere = records.find((record) => record.native_id === 'sutherland-openai-exotic-sphere');
+    expect(sphere && emitFacts(adapter, sphere)).toMatchObject({
+      claims: [
+        { same_as: 'openai-math:381#lean:SmoothPoincare', about: [{ effect: 'disproves' }] },
+      ],
       assertions: [
         { dimension: 'machine_checked', value: 'passed', actor_id: 'andrew-sutherland' },
         { dimension: 'replicated', value: 'passed', actor_id: 'andrew-sutherland' },

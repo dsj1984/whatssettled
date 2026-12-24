@@ -24,3 +24,29 @@
 - claim: openai-math:379#paper:An-exponential-bound-for-sunflowers-November-24-2026
   about:
     - { lean_name: Erdos20.erdos_20, effect: proves }
+
+# What to call OpenAI's proofs, which have only file names. Which statements they are
+# about comes from the adapter `sutherland`, except for the first.
+- claim: openai-math:386#lean:BSD
+  title: OpenAI's proof of the rank part of the Birch and Swinnerton-Dyer conjecture
+  not_shown: The leading coefficient, which is the other half of the full conjecture, is left open by the authors' own account.
+  about:
+    - { lean_name: WeierstrassCurve.Affine.Rat.weakBSD, effect: proves }
+- claim: openai-math:383#lean:ClassicalABC
+  title: OpenAI's proof of the abc conjecture for integers
+- claim: openai-math:385#lean:Beal
+  title: OpenAI's proof of Beal's conjecture
+- claim: openai-math:384#lean:ExtendedRiemannHypothesis
+  title: OpenAI's proof of the extended Riemann hypothesis
+- claim: openai-math:382#lean:Schanuel
+  title: OpenAI's proof of Schanuel's conjecture
+- claim: openai-math:382#lean:AlgebraicIndependenceEPi
+  title: OpenAI's proof that e and π are algebraically independent
+- claim: openai-math:382#lean:TranscendentalExpExp
+  title: OpenAI's proof that e to the power e is transcendental
+- claim: openai-math:382#lean:FourExponentials
+  title: OpenAI's proof of the four exponentials conjecture
+- claim: openai-math:382#lean:ZagierMZV
+  title: OpenAI's proof of Zagier's conjecture on multiple zeta values
+- claim: openai-math:382#lean:RiemannZetaValues
+  title: OpenAI's proof that zeta values at odd numbers are irrational

@@ -107,11 +107,14 @@ function writeClaim(group: ClaimGroup, rows: Rows, ledgers: Ledgers, now: string
   const claim_id = ledgers.claim.issue(group.ref, now);
   // What was written for this site reads better than a title made from a file.
   const curated = members.filter((member) => member.entry.curated);
-  const notShown = [...curated, root].map((member) => member.claim.not_shown);
+  const notShown = [
+    group.curated?.not_shown ?? null,
+    ...[...curated, root].map((member) => member.claim.not_shown),
+  ];
   rows.put('claims', {
     id: claim_id,
     kind: root.claim.kind,
-    title: curated[0]?.claim.title ?? root.claim.title,
+    title: group.curated?.title ?? curated[0]?.claim.title ?? root.claim.title,
     claimed_at: root.claim.claimed_at,
     not_shown: notShown.find((text) => text !== null) ?? null,
     source_url: root.claim.source_url,
@@ -142,7 +145,7 @@ function writeClaim(group: ClaimGroup, rows: Rows, ledgers: Ledgers, now: string
         value: said.value,
         actor_id: said.actor_id,
         source_url: said.source_url,
-        asserted_at: said.asserted_at,
+        asserted_at: said.date_moves ? firstDate(rows, claim_id, said) : said.asserted_at,
       };
       const row: Assertion = {
         id: assertionId(identity),
@@ -158,6 +161,23 @@ function writeClaim(group: ClaimGroup, rows: Rows, ledgers: Ledgers, now: string
       return row;
     });
   });
+}
+
+/** When a check was first reported, for a source whose date moves with every edit. */
+function firstDate(rows: Rows, claim_id: string, said: Member['assertions'][number]) {
+  const known = rows
+    .all('assertions')
+    .filter(
+      (row) =>
+        row.claim_id === claim_id &&
+        row.dimension === said.dimension &&
+        row.value === said.value &&
+        row.actor_id === said.actor_id &&
+        row.source_url === said.source_url &&
+        row.method_detail === said.method_detail,
+    )
+    .flatMap((row) => row.asserted_at ?? []);
+  return [...known, ...(said.asserted_at === null ? [] : [said.asserted_at])].sort()[0] ?? null;
 }
 
 /** Two sources often link to the same page. It counts once. */

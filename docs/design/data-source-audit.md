@@ -178,6 +178,23 @@ A nightly link check on OEIS is not needed. The A-number format is validated by 
 
 **Use:** ingest as evidence events with credit. Propose cooperation after launch.
 
+## Andrew Sutherland's re-checks
+
+- **Site:** <https://math.mit.edu/~drew/>. Audited on 2026-12-24.
+
+| Item | Finding |
+| --- | --- |
+| What it is | Pages where Andrew Sutherland (MIT) runs published Lean proofs again with Comparator and several independent kernels, using Claude Code |
+| Access | HTML. [`robots.txt`](https://math.mit.edu/robots.txt) allows it and asks for 5 seconds between requests, which we keep. No terms of use found |
+| Counts | 14 pages linked from his news. 8 are about openai/math and share a table of challenges and results, with 34 challenges by OpenAI. 6 are each laid out differently |
+| Identifiers | The family and challenge names of openai/math |
+| Status | "every check passes" or "all 8 checks pass", with the date the page was updated |
+| License | None stated. We keep names, results, dates and links |
+
+**Data quality.** He names the Formal Conjectures declarations whose text is the same as the statement checked, and says that whether a statement matches the paper is a separate question. The date moves with any edit of a page, so the first date for a commit counts.
+
+**Use:** independent checks of OpenAI's proofs. The six other pages stay in `curation/evidence/`. A new page of that kind appears in the data as a record without facts.
+
 ## Additional sources found
 
 None of these is added to MVP scope except where stated.

@@ -30,6 +30,8 @@ export interface ClaimGroup {
   /** The root first. */
   readonly members: readonly Member[];
   readonly about: ClaimInput['about'];
+  /** What `curation/claims.yaml` says about the claim itself. */
+  readonly curated: ClaimLink | null;
 }
 
 export interface GroupedClaims {
@@ -95,6 +97,7 @@ export function groupClaims(
     key: root.claim.key,
     root,
     members: all,
+    curated: linkOf.get(root.ref) ?? null,
     about: all.flatMap((member) => [
       ...(linkOf.get(member.ref)?.about ?? []),
       ...member.claim.about,
