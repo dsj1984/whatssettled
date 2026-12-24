@@ -158,6 +158,22 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
           description alone shows more, so the two are kept apart. Checks by the people who
           reported the result are shown, and do not count as outside checks.
         </p>
+        <p>
+          Papers come from ReproDB, which collects the results of the committees that rerun code for
+          conferences on security and computer systems. Most authors never ask for that, so a paper
+          without a page here is not in doubt.
+        </p>
+        <p>
+          For AI models we take the score that the makers reported and the score that Epoch AI got
+          on the same test. We compare the two numbers ourselves. A score counts as lower only when
+          it is further below than chance explains. If nobody outside ran the test, or we cannot
+          tell which model it was, there is no page.
+        </p>
+        <p>
+          These pages started in December 2026. No researcher of these fields has checked them yet,
+          and each page says so. The sentence on a page is made by the rules below, and no person or
+          AI writes it.
+        </p>
       </div>
       <table class="stack" role="table">
         <caption>The sentence on a computed result. The first row that fits is used</caption>
