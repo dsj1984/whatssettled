@@ -86,12 +86,25 @@ describe('each headline rule', () => {
     expect(world.headline).toEqual(['H9', 'A proof is claimed, but it is not public.']);
   });
 
-  it('H10: only a source says so', () => {
+  it('H16: sources say so, and none differs', () => {
     world.position('a', 'solved_unspecified');
     world.position('b', 'proved');
+    expect(world.headline).toEqual(['H16', 'Settled, according to Registry A and Registry B.']);
+  });
+
+  it('H16: a proof on record says more, because a list can be quick to count it', () => {
+    world.position('a', 'proved');
+    world.claim('C1');
+    expect(world.headline[0]).toBe('H8');
+  });
+
+  it('H10: another source still says open', () => {
+    const a = world.position('a', 'proved');
+    const b = world.position('b', 'open');
+    world.disagreement(a, b);
     expect(world.headline).toEqual([
       'H10',
-      'Listed as settled by Registry A and Registry B. We hold no proof record.',
+      'Listed as settled by Registry A. We hold no proof record. 1 source still says open.',
     ]);
   });
 

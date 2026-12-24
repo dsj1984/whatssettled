@@ -14,7 +14,7 @@ import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 5;
+export const HEADLINE_RULE_VERSION = 6;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -134,6 +134,9 @@ export function formalHeadline(input: HeadlineInput): Headline {
 
   if (input.settled_by.length > 0) {
     const sources = listNames(input.settled_by);
+    if (input.dissent.length === 0) {
+      return { rule: 'H16', text: `Settled, according to ${sources}.`, best_claim: null };
+    }
     return {
       rule: 'H10',
       text: `Listed as settled by ${sources}. We hold no proof record.${dissent}`,

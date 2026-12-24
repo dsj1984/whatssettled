@@ -45,7 +45,7 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
         </>
       ) : (
         <p>
-          {says.source ?? 'The source'} gives no license to copy its wording.
+          The wording of {says.source ?? 'the source'} is not copied here.
           {says.url && <a href={says.url}>Read the question there</a>}
         </p>
       )}

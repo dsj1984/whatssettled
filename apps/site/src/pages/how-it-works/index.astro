@@ -66,11 +66,14 @@ const groups = STATUS_GROUPS.filter((group) => {
     <h3>The status in a list</h3>
     <p>
       A problem with several parts can show more than one. The picture says what was done, and the
-      tile still says who did it. A bookmark appears only here: a source calls the problem settled,
-      and we hold no proof record.
+      tile still says who did it. A bookmark or a flag appears only here, for what a source says.
+    </p>
+    <p>
+      <strong>Settled</strong> means that a source we name lists the problem as proved, disproved or
+      solved, and that no source we read says otherwise. We repeat its word and do not judge the proof.
     </p>
     <table class="stack" role="table">
-      <caption>Status words, strongest disagreement first</caption>
+      <caption>Status words, settled first and then the strongest disagreement</caption>
       <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
       <tbody role="rowgroup">
         {

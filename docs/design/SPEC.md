@@ -143,7 +143,16 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `ngcc-dev` | Two pages of ngcc.dev | Once a day | Findings about the same schemes, by another team | Root |
 | `periodo` | PeriodO's dataset, one JSON file | Once a week | Dates that scholars give for a historical period | Root, and passes on what others wrote |
 | `chronontology` | The API of the German Archaeological Institute | Once a month | The same, from a handful of handbooks | Root |
+| `thousand-theorems` | Git, one short file for each theorem | Once a day | Pages for proved theorems, positions | Root |
+| `solved-conjectures` | Wikipedia's list of conjectures, one page | Once a week | Pages for conjectures that were proved or disproved, positions | Root |
 | `oeis` | None | Never fetched | Links only | None |
+
+**Settled mathematics.** Lists of open problems name few results that are long proved, so two reference works add them. They open pages like the lists of 4.11, and a page has a name, who proved it and when, and links. Four rules keep them honest:
+
+- A proof that Wikipedia dates after 2023 is left out. Wikipedia adds announced proofs within days, and for a new one we wait for a source that records who checked it. The list of disproved conjectures gives no years, so it is read whole.
+- Wikipedia's other lists, such as "Problems solved since 2020", are not read, for the same reason.
+- Theorems of physics, economics and engineering are left out unless they have a formal proof, because they rest on a model of the world.
+- The paper search of 4.12 does not look for these names, because each paper read costs money.
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 
@@ -291,7 +300,8 @@ Then take the first matching rule, using the claim with the highest level:
 | H7 | Level 3 | A proof is claimed. Only the authors' own computer check is on record. |
 | H8 | Level 2 | A proof is claimed. No check is on record yet. |
 | H9 | Level 1 | A proof is claimed, but it is not public. |
-| H10 | No live claim, a position of `proved`, `disproved` or `solved_unspecified` | Listed as settled by {source}. We hold no proof record. |
+| H16 | No live claim, a position of `proved`, `disproved`, `solved_unspecified` or `independent`, and no source that differs | Settled, according to {source}. |
+| H10 | The same, and another source differs | Listed as settled by {source}. We hold no proof record. |
 | H11 | No live claim, a past claim was withdrawn or refuted | Open. An earlier claim was {withdrawn or refuted}. |
 | H15 | An automatic reader found a paper or a post that says the statement is settled, see 4.12 | Open. (A paper or a post) says this is settled. We know of no check of it. |
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
@@ -310,7 +320,8 @@ Details the table leaves open, as built:
 - **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
 - **H14** exists because "We know of no claimed proof" is false when a source we read knows of one.
 - **H15** says "open" because an unread paper is no evidence, and a post even less. It needs one that is not withdrawn and rests on no unproved assumption.
-- **H10** and **H14** name only sources that are `live` or `degraded`, and never a copy.
+- **H16** comes after claims. A list can count a proof within days, and then the record of who checked it says more. In lists of problems its status is "Settled".
+- **H10**, **H14** and **H16** name only sources that are `live` or `degraded`, and never a copy.
 
 The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
 

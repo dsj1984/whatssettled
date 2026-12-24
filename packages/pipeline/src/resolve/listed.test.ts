@@ -230,7 +230,7 @@ describe('pages that sources ask for', () => {
     one = [{ id: 'a', key: 'planet:a', value: 'proved', saidBy: 'Ada Example' }];
     const { data, status } = await run();
     expect(data.positions).toMatchObject([{ said_by: 'ada-example' }]);
-    expect(status?.headline_text).toContain('Listed as settled by Ada Example.');
+    expect(status?.headline_text).toContain('Settled, according to Ada Example.');
   });
 
   it('get the claim of a paper once, however many lists have the paper', async () => {
