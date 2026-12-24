@@ -173,6 +173,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/exoplanet-eu:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/flora:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -209,6 +218,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/gwosc:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/hugging-face:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -217,6 +232,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/ias-gravitational-waves:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/ipcc-embers:
     dependencies:
@@ -263,6 +284,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/nasa-exoplanets:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/nca5:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -291,6 +321,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/palomar:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/particle-data-group:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*

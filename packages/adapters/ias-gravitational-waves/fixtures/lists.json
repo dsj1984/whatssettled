@@ -1,0 +1,342 @@
+{
+  "IAS-O3a": {
+    "events": {
+      "GW190930_133541-v3": {
+        "commonName": "GW190930_133541",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1253885759.2,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190929_012149-v3": {
+        "commonName": "GW190929_012149",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1253755327.5,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190926_050336-v2": {
+        "commonName": "GW190926_050336",
+        "version": 2,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1253509434.1,
+        "p_astro": 0.96,
+        "far": 0.04
+      },
+      "GW190920_113516-v1": {
+        "commonName": "GW190920_113516",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1253014534.7,
+        "p_astro": 0.57,
+        "far": 1.7999999999999998
+      },
+      "GW190916_200658-v2": {
+        "commonName": "GW190916_200658",
+        "version": 2,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1252699636.9,
+        "p_astro": 0.93,
+        "far": 0.048
+      },
+      "GW190915_235702-v3": {
+        "commonName": "GW190915_235702",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1252627040.7,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190910_012619-v1": {
+        "commonName": "GW190910_012619",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1252113997.2,
+        "p_astro": 0.58,
+        "far": 1.5
+      },
+      "GW190909_114149-v3": {
+        "commonName": "GW190909_114149",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1252064527.7,
+        "p_astro": 0.52,
+        "far": 2.2
+      },
+      "GW190906_054335-v1": {
+        "commonName": "GW190906_054335",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1251783833.5,
+        "p_astro": 0.61,
+        "far": 1.4
+      },
+      "GW190828_065509-v3": {
+        "commonName": "GW190828_065509",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1251010527.8,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190828_063405-v3": {
+        "commonName": "GW190828_063405",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1251009263.7,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190821_124821-v1": {
+        "commonName": "GW190821_124821",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1250426919.9,
+        "p_astro": 0.6,
+        "far": 1.4
+      },
+      "GW190818_232544-v1": {
+        "commonName": "GW190818_232544",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1250205962.3,
+        "p_astro": 0.81,
+        "far": 0.29
+      },
+      "GW190814_192009-v1": {
+        "commonName": "GW190814_192009",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1249845627.6,
+        "p_astro": 0.64,
+        "far": 1.5
+      },
+      "GW190805_211137-v2": {
+        "commonName": "GW190805_211137",
+        "version": 2,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1249074715.3,
+        "p_astro": 0.81,
+        "far": 0.3
+      },
+      "GW190803_022701-v3": {
+        "commonName": "GW190803_022701",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1248834439.9,
+        "p_astro": 0.94,
+        "far": 0.064
+      },
+      "GW190731_140936-v3": {
+        "commonName": "GW190731_140936",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1248617394.6,
+        "p_astro": 0.76,
+        "far": 0.49
+      },
+      "GW190728_064510-v3": {
+        "commonName": "GW190728_064510",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1248331528.5,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190727_060333-v3": {
+        "commonName": "GW190727_060333",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1248242632.0,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190725_174728-v2": {
+        "commonName": "GW190725_174728",
+        "version": 2,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1248112066.4,
+        "p_astro": 0.96,
+        "far": 0.029000000000000005
+      },
+      "GW190720_000836-v3": {
+        "commonName": "GW190720_000836",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1247616534.6,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190719_215514-v3": {
+        "commonName": "GW190719_215514",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1247608532.9,
+        "p_astro": 0.9,
+        "far": 0.12
+      },
+      "GW190718_160159-v1": {
+        "commonName": "GW190718_160159",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1247500937.3,
+        "p_astro": 0.53,
+        "far": 2.1
+      },
+      "GW190711_030756-v1": {
+        "commonName": "GW190711_030756",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1246849694.6,
+        "p_astro": 0.93,
+        "far": 0.09
+      },
+      "GW190707_093326-v3": {
+        "commonName": "GW190707_093326",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1246527224.1,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190707_083226-v1": {
+        "commonName": "GW190707_083226",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1246523564.9,
+        "p_astro": 0.94,
+        "far": 0.043
+      },
+      "GW190706_222641-v3": {
+        "commonName": "GW190706_222641",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1246487219.3,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190704_104834-v1": {
+        "commonName": "GW190704_104834",
+        "version": 1,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1246272532.7,
+        "p_astro": 0.81,
+        "far": 0.35
+      },
+      "GW190602_175927-v3": {
+        "commonName": "GW190602_175927",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1243533585.1,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190527_092055-v3": {
+        "commonName": "GW190527_092055",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1242984073.8,
+        "p_astro": 0.92,
+        "far": 0.093
+      },
+      "GW190521_074359-v3": {
+        "commonName": "GW190521_074359",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1242459857.4,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190519_153544-v3": {
+        "commonName": "GW190519_153544",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1242315362.4,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190517_055101-v3": {
+        "commonName": "GW190517_055101",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1242107479.8,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190514_065416-v3": {
+        "commonName": "GW190514_065416",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1241852074.8,
+        "p_astro": 0.98,
+        "far": 0.0034
+      },
+      "GW190513_205428-v3": {
+        "commonName": "GW190513_205428",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1241816086.7,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190512_180714-v3": {
+        "commonName": "GW190512_180714",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1241719652.4,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190503_185404-v3": {
+        "commonName": "GW190503_185404",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1240944862.3,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190421_213856-v3": {
+        "commonName": "GW190421_213856",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1239917954.2,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190413_134308-v3": {
+        "commonName": "GW190413_134308",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1239198206.7,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190413_052954-v3": {
+        "commonName": "GW190413_052954",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1239168612.5,
+        "p_astro": 0.83,
+        "far": 0.24
+      },
+      "GW190412-v5": {
+        "commonName": "GW190412",
+        "version": 5,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1239082262.1,
+        "p_astro": 1.0,
+        "far": 0.001
+      },
+      "GW190408_181802-v3": {
+        "commonName": "GW190408_181802",
+        "version": 3,
+        "catalog.shortName": "IAS-O3a",
+        "GPS": 1238782700.3,
+        "p_astro": 1.0,
+        "far": 0.001
+      }
+    }
+  }
+}

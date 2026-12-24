@@ -61,6 +61,8 @@ page: {
   stays off a page when the same value differs by more than 1.5 times.
 - Return one statement with it. Put details such as a size or a year in its
   `context_json.facts`, as `{ name, value, url? }`. The page prints them.
+- Set `our_words: true` beside `facts` when the source has no such sentence and
+  the adapter words it. `original_word` must always be the source's own.
 - Give a position a `said_by` when the source passes on the verdict of somebody
   else. It is the ID of an actor in the same record.
 - A claim in the record is about that page. To be about another page, use

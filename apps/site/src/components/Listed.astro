@@ -18,7 +18,8 @@ const { says, lines, facts, papers } = listed;
       <p class:list={[question ? 'mt-3' : 'ask']}>{says.text}</p>
       {says.source && (
         <p class="small dim">
-          As written by {says.url ? <a href={says.url}>{says.source}</a> : says.source}.
+          {says.isOurs ? 'In our words, from the data of' : 'As written by'}{' '}
+          {says.url ? <a href={says.url}>{says.source}</a> : says.source}.
         </p>
       )}
     </>

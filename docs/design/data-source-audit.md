@@ -349,6 +349,26 @@ Checked 2026-12-24.
 - **Use:** claims by the makers. 39 models have both a reported score and a run by Epoch: 33 agree, 6 do not.
 - **Gap:** no open source lists what companies reported about closed models after October 2025.
 
+## NASA Exoplanet Archive
+
+Checked and added on 2026-12-24. The archive serves its tables through [TAP](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html), and three requests a day read everything: the planets, how many papers measured each, and the page of [removed planets](https://exoplanetarchive.ipac.caltech.edu/docs/removed_targets.html), which names the papers that refute them. It gave 6,557 planets. It asks for an [acknowledgement](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html) and sets no other condition that we found. Its robots.txt allows us and says `ai-train=no`, which is not what we do.
+
+## exoplanet.eu
+
+Checked and added on 2026-12-24. [The catalog](https://exoplanet.eu/catalog/) can be downloaded as one CSV file, under CC BY 4.0 according to the foot of its pages. It gave 11,921 entries. Without an empty `query_f` in the address it leaves out everything that is not confirmed. There is no robots.txt. Connections from our build machine were often cut off, so a run may need its retries.
+
+**Matching with NASA.** 6,243 planets are in both. Many have different names, so names alone are not trusted: a pair is refused when the length of the year differs by more than 1.5 times, which happened 58 times. Some of those are planets of one star whose letters the two catalogs swap. The golden set holds 100 pairs drawn by place in the sky and length of the year. 94 are joined, 6 are kept apart and none is wrong.
+
+**Real disagreements.** NASA lists 10 planets as false positives that exoplanet.eu lists as confirmed.
+
+## Particle Data Group
+
+Checked and added on 2026-12-24. The ratings of particles are on about 20 pages of [pdgLive](https://pdglive.lbl.gov/), and the *Review* is under CC BY 4.0. Its [API](https://pdgapi.lbl.gov/doc/) is meant for occasional use, so we read the pages once a month, slowly. They gave 416 particles. Baryons have one to four stars, and mesons a dot or none. The names are in LaTeX, and an unknown command stops the page instead of showing a wrong name.
+
+## Gravitational Wave Open Science Center
+
+Checked and added on 2026-12-24. [The event API](https://gwosc.org/eventapi/) gives all lists as JSON, under CC BY 4.0. It is read as two sources, because the lists have two authors. The teams of LIGO, Virgo and KAGRA have 521 signals. The [IAS-O3a list](https://gwosc.org/IAS-O3a/) is by an outside group that searched the same data, and has 42. An event is named after the second it came, so the two match exactly. The lists of the first detectors are left out, because one of their signals was a planted test.
+
 ## Read, and not used
 
 [ReScience C](https://rescience.github.io) publishes repeats of computational papers. Of its 66 articles, 17 have metadata that does not parse and many carry the unfilled template, which names the wrong paper. About 20 are usable, few of them in computer science.

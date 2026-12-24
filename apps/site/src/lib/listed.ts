@@ -1,4 +1,4 @@
-import { factsOf, type Problem, type StatementFact } from '@whatssettled/core';
+import { factsOf, isOurWording, type Problem, type StatementFact } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { currentPositions, positionWord, speakerName } from './disagreements.ts';
 import { headlineOf, partyOf } from './status.ts';
@@ -22,7 +22,7 @@ export interface Listed {
   /** The status group, by its slug. */
   status: string;
   headline: string;
-  says: { text: string; url: string | null; source: string | null } | null;
+  says: { text: string; url: string | null; source: string | null; isOurs: boolean } | null;
   lines: ListedLine[];
   facts: StatementFact[];
   papers: { title: string; by: string | null; url: string }[];
@@ -69,6 +69,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
             text: wording.body,
             url: typeof url === 'string' ? url : null,
             source: source?.name ?? null,
+            isOurs: isOurWording(wording?.context_json ?? {}),
           }
         : null,
     lines: currentPositions(index, statement.id).map((position) => ({
