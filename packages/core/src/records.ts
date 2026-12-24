@@ -293,6 +293,39 @@ export const prize = z.strictObject({
   source_url: webUrl,
 });
 
+/** A paper found by a feed. It is a lead: nobody we read has vouched for it. SPEC 4.12. */
+export const paper = z.strictObject({
+  id: sourceRecordIdText,
+  source_id: slug,
+  title: text,
+  authors_json: z.array(text),
+  url: webUrl,
+  /** Date of the version we read last. arXiv does not give the first one in its feed. */
+  version_date: z.iso.date(),
+  withdrawn: z.boolean(),
+  found_at: timestamp,
+});
+
+/** What an automatic reader took from the abstract. It never counts as a check. */
+export const PAPER_SAYS = ['settles', 'partial', 'about', 'mentions'] as const;
+
+export const paperProblem = z.strictObject({
+  paper_id: sourceRecordIdText,
+  problem_id: problemId,
+  /** `number`: it gives the number of the problem. `name`: it uses its name, and a model agreed. */
+  match_rule: z.enum(['number', 'name']),
+  /** Null until it has been read. */
+  says: z.enum(PAPER_SAYS).nullable(),
+  /** It settles or advances the question only if something else unproved is true. */
+  conditional: z.boolean(),
+  /** The statements it says it settles. */
+  statement_ids_json: z.array(statementId),
+  /** The authors' own words, copied from the title or the abstract. */
+  quote: text.nullable(),
+  read_by: text.nullable(),
+  read_at: timestamp.nullable(),
+});
+
 const cited = z.strictObject({ text, cites: z.array(text) });
 
 /** There is deliberately no field for status: pages render it from data. See SPEC 4.6. */
@@ -431,6 +464,8 @@ export type Position = z.infer<typeof position>;
 export type Relation = z.infer<typeof relation>;
 export type MatchDecision = z.infer<typeof matchDecision>;
 export type Prize = z.infer<typeof prize>;
+export type Paper = z.infer<typeof paper>;
+export type PaperProblem = z.infer<typeof paperProblem>;
 export type ExplanationBody = z.infer<typeof explanationBody>;
 export type Citation = z.infer<typeof citation>;
 export type Explanation = z.infer<typeof explanation>;

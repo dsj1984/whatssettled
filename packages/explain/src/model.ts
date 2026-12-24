@@ -43,8 +43,8 @@ export interface ModelReply {
   readonly usd: number;
 }
 
-export interface BatchModel {
-  submit(requests: readonly ModelRequest[]): Promise<string>;
+export interface BatchModel<R = ModelRequest> {
+  submit(requests: readonly R[]): Promise<string>;
   /** Null while the batch is still running. */
   collect(batchId: string): Promise<ReadonlyMap<string, ModelReply> | null>;
 }
@@ -101,13 +101,21 @@ export function readMessage(message: Anthropic.Message): ModelReply {
   }
 }
 
-/** Reads the key from ANTHROPIC_API_KEY. */
-export function createAnthropicModel(client = new Anthropic()): BatchModel {
+/** Reads the key from ANTHROPIC_API_KEY, as every client here does. */
+export function createAnthropicModel(client?: Anthropic): BatchModel {
+  return createBatchModel(toBatchRequest, client);
+}
+
+/** For another kind of request. `toRequest` sets the `custom_id` that its answer comes back under. */
+export function createBatchModel<R>(
+  toRequest: (request: R) => Anthropic.Messages.BatchCreateParams.Request,
+  client = new Anthropic(),
+): BatchModel<R> {
   return {
     async submit(requests) {
       try {
         const batch = await client.messages.batches.create({
-          requests: requests.map(toBatchRequest),
+          requests: requests.map(toRequest),
         });
         return batch.id;
       } catch (cause) {

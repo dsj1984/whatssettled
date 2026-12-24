@@ -19,6 +19,7 @@ import {
   groupRows,
   positionWord,
 } from './disagreements.ts';
+import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import {
   actorName,
@@ -123,6 +124,8 @@ export interface ProblemPage {
     citations: ReadonlyMap<string, Citation>;
   } | null;
   statements: StatementDetail[];
+  /** Found by a computer and checked by nobody. */
+  papers: PaperLine[];
   timeline: TimelineEvent[];
   related: Rich[];
   unreachable: string[];
@@ -514,6 +517,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
         }
       : null,
     statements: details,
+    papers: papersOf(index, problem.id).map((found) => paperLine(index, found)),
     timeline: timeline(index, problem, [...claims.values()]),
     related: relatedStatements(index, problem),
     unreachable: unreachableSources(index, statements),

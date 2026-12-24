@@ -7,6 +7,7 @@ import FormalStatement from '../../components/FormalStatement.astro';
 import Inline from '../../components/Inline.astro';
 import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
+import NewPapers from '../../components/NewPapers.astro';
 import RichText from '../../components/RichText.astro';
 import StatementDetail from '../../components/StatementDetail.astro';
 import Page from '../../layouts/Page.astro';
@@ -147,6 +148,8 @@ const columns = [
         </section>
       )
     }
+
+    {page.papers.length > 0 && <NewPapers papers={page.papers} />}
 
     <section id="expert">
       <div class="head">

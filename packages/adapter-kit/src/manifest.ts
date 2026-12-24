@@ -60,6 +60,17 @@ const fileInput = z.strictObject({
   ]),
 });
 
+/** New records since a date. Read by `pnpm discover`, and not by an adapter. */
+const feedInput = z.strictObject({
+  kind: z.literal('feed'),
+  feed: z.strictObject({
+    protocol: z.literal('oai-pmh'),
+    url: httpsUrl,
+    metadataPrefix: z.string(),
+    set: z.string(),
+  }),
+});
+
 const common = z.strictObject({
   id: z.string().regex(/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/),
   name: z.string().min(1),
@@ -93,12 +104,15 @@ export const sourceManifestSchema = z.discriminatedUnion('kind', [
   common.extend(gitInput.shape),
   common.extend(jsonApiInput.shape),
   common.extend(fileInput.shape),
+  common.extend(feedInput.shape),
 ]);
 
 export type SourceManifest = z.output<typeof sourceManifestSchema>;
 export type SourceManifestInput = z.input<typeof sourceManifestSchema>;
 
 /** Checks a manifest and fills in its defaults. Unknown keys are errors. */
-export function defineManifest(input: SourceManifestInput): SourceManifest {
-  return sourceManifestSchema.parse(input);
+export function defineManifest<K extends SourceManifest['kind']>(
+  input: Extract<SourceManifestInput, { kind: K }>,
+): Extract<SourceManifest, { kind: K }> {
+  return sourceManifestSchema.parse(input) as Extract<SourceManifest, { kind: K }>;
 }

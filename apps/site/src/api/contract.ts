@@ -7,6 +7,8 @@ import {
   DISCREPANCY_TYPES,
   evidence,
   ID_PATTERNS,
+  paper,
+  paperProblem,
   position,
   prize,
   relation,
@@ -225,6 +227,24 @@ export const claimOut = z.strictObject({
   reviews: z.array(review.omit({ claim_id: true }).extend({ reviewer_name: text })),
 });
 
+export const paperOut = z
+  .strictObject({
+    ...paper.pick({ title: true, url: true, version_date: true, withdrawn: true }).shape,
+    authors: z.array(text),
+    ...paperProblem.pick({
+      match_rule: true,
+      says: true,
+      conditional: true,
+      quote: true,
+      read_by: true,
+      read_at: true,
+    }).shape,
+    statements: z.array(statementId).describe('What it says it settles'),
+  })
+  .describe(
+    'A new paper that names the problem. A computer found it and a model read the abstract. Nobody has checked it, so it is a lead and not evidence',
+  );
+
 const problemLink = z.strictObject({ id: problemId, title: text, url });
 
 export const problemItem = problemLink.extend({
@@ -241,6 +261,7 @@ export const problemOut = problemItem.omit({ statements: true }).extend({
   aliases: z.array(alias.pick({ alias: true, kind: true })),
   statements: z.array(statementOut),
   claims: z.array(claimOut),
+  papers: z.array(paperOut),
 });
 
 const redirected = { redirected_from: text.nullable() };

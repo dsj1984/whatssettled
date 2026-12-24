@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-12-24T12:43:04Z</responseDate>
+                <request verb="ListRecords" metadataPrefix="arXiv" from="2026-10-05" set="math">http://oaipmh.arxiv.org/oai</request>
+
+
+    <ListRecords>
+                    <record>
+                <header>
+        <identifier>oai:arXiv.org:2612.34365</identifier>
+        <datestamp>2026-12-22</datestamp>
+            <setSpec>math:math:CO</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2612.34365</id>
+        <created>2026-12-21</created>
+            <updated>2026-12-22</updated>
+        <authors>
+                <author>
+                    <keyname>He</keyname>
+                        <forenames>Jiafu</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Yanbo</forenames>
+                </author>
+        </authors>
+        <title>A short proof of Erdős Problem 550</title>
+            <categories>math.CO</categories>
+            <comments>9 pages</comments>
+            <msc-class>05C55, 05D10</msc-class>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>For graphs $G$ and $H$, the Ramsey number $R(G,H)$ is the least integer $N$ such that every red-blue edge-coloring of $K_N$ contains a red copy of $G$ or a blue copy of $H$. Write $K(m_1,\ldots,m_s)$ for the complete multipartite graph with part sizes $m_1,\ldots,m_s$. We give a short proof of Erdős Problem 550: for fixed integers $s\ge 2$ and $1\le m_1\le\cdots\le m_s$, every sufficiently large tree $T_n$ on $n$ vertices satisfies $R(K(m_1,\ldots,m_s),T_n)\le (s-1)(R(K(m_1,m_2),T_n)-1)+m_1$.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.16157</identifier>
+        <datestamp>2026-11-17</datestamp>
+            <setSpec>math:math:PR</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.16157</id>
+        <created>2026-11-15</created>
+            <updated>2026-11-17</updated>
+        <authors>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Zengjing</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Xiaodong</forenames>
+                </author>
+                <author>
+                    <keyname>Peng</keyname>
+                        <forenames>Jie</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Hanchao</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Mingjian</forenames>
+                </author>
+        </authors>
+        <title>The limit point set of real roots of random polynomials: a resolution of erdős problem 521</title>
+            <categories>math.PR</categories>
+            <comments>49 pages, no figure</comments>
+            <msc-class>Primary 60F15, Secondary 60G15, 26C10</msc-class>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We resolve Erdős Problem~521 by proving that the normalized real-root count $N_n/\log n$ of Rademacher polynomials almost surely has no limit. More generally, consider the Kac polynomials \[ P_n(x)=\sum_{j=0}^{n}ξ_jx^j \] with i.i.d.\ real coefficients of mean zero, variance one, and a finite absolute exponential moment. Let $N_n$ denote the number of distinct real roots of $P_n$. We prove that, almost surely, \[ \liminf_{n\to\infty}\frac{N_n}{\log n}=\frac1π, \qquad \limsup_{n\to\infty}\frac{N_n}{\log n}=\frac1π+C_*, \] and the set of subsequential limits is exactly \[ \left[\frac1π,\;\frac1π+C_*\right]. \] Here $C_*&gt;1/π$ is a constant uniquely determined by an equation. The lower-limit identity remains valid under the weaker assumption that $\mathbb{E}|ξ_0|^{2+δ}&lt;\infty$ for some $δ&gt;0$.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2612.33470</identifier>
+        <datestamp>2026-12-22</datestamp>
+            <setSpec>math:math:CO</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2612.33470</id>
+        <created>2026-12-20</created>
+            <updated>2026-12-22</updated>
+        <authors>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Hongyang</forenames>
+                </author>
+        </authors>
+        <title>A proof of the Borodin--Kostochka conjecture</title>
+            <categories>math.CO</categories>
+            <msc-class>05C15</msc-class>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $Δ\ge9$ with no clique of order $Δ$ is $(Δ-1)$-colorable. We prove this conjecture.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2610.11517</identifier>
+        <datestamp>2026-10-09</datestamp>
+            <setSpec>math:math:CO</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2610.11517</id>
+        <created>2026-10-08</created>
+            <updated>2026-10-09</updated>
+        <authors>
+                <author>
+                    <keyname>Bang-Jensen</keyname>
+                        <forenames>Jørgen</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Guanghui</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Yun</forenames>
+                </author>
+        </authors>
+        <title>An asymptotic bound for the Bermond--Thomassen Conjecture</title>
+            <categories>math.CO</categories>
+            <comments>14 pages</comments>
+            <msc-class>05C20, 05C35, 05C38, 05D40</msc-class>
+            <acm-class>G.2.2</acm-class>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>The Bermond--Thomassen Conjecture asserts that every digraph with minimum out-degree at least $2k-1$ contains $k$ disjoint directed cycles; it remains open in general. We asymptotically resolve it: there exist an absolute constant $K$ and a function $g(k)=o(k)$, independent of $n$, such that every $n$-vertex finite simple loopless digraph with minimum out-degree at least $2k+g(k)$ contains $k$ disjoint directed cycles for all integers $k\ge K$ and $n\ge1$. In fact we obtain the explicit error term $g(k)=O(k^{3/4}\sqrt{\log k})$.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2605.00455</identifier>
+        <datestamp>2026-10-07</datestamp>
+            <setSpec>stat:stat:ME</setSpec>
+            <setSpec>math:math:ST</setSpec>
+            <setSpec>stat:stat:TH</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2605.00455</id>
+        <created>2026-10-06</created>
+            <updated>2026-10-07</updated>
+        <authors>
+                <author>
+                    <keyname>Frazier</keyname>
+                        <forenames>David T.</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Hui</forenames>
+                </author>
+        </authors>
+        <title>Concentration and Calibration in Predictive Bayesian Inference</title>
+            <categories>stat.ME math.ST stat.ML stat.TH</categories>
+            <comments>This paper has been withdrawn because its primary results have been integrated into a new, expanded study with different methodology, authors, focus and experiments. Please see https://arxiv.org/pdf/2609.30622 for the updated work</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Predictive Bayesian inference (PBI) represents a model-and prior-agnostic approach to standard Bayesian inference which allows users to quantify uncertainty for a functional of interest only by specifying a forward predictive model for future unobserved data. The flexibility and generality of this framework have led to a host of novel algorithms for implementing this approach, and many empirical applications, yet the reliability of the resulting inferences for the underlying statistical functional of interest remains unclear. Herein, we demonstrate that when using PBI for a population functional of interest, the resulting posterior concentrates onto a well-defined quantity that explicitly depends on the forward predictive model used to implement the predictive recursion underlying the method. Furthermore, the forward predictive model entirely determines the uncertainty quantification produced in PBI. Consequently, our results show that if the predictive model does not capture all relevant features of the data, and, even in very simple examples, the coverage of predictive Bayes credible sets for the population value of the functional of interest can be arbitrarily close to zero. We carefully explain why this occurs, and show that this behavior is directly tied to the inaccuracy of the forward predictive model used to produce future observations within the PBI framework. As a consequence, our results imply that in order for PBI to deliver calibrated posterior inferences, the resulting predictive engine used to generate posterior samples must contain, in a well-defined sense, the true DGP, else inferences generated under this framework will not be calibrated.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<resumptionToken expirationDate='2026-12-25T00:00:00Z'>verb%3DListRecords%26metadataPrefix%3DarXiv%26from%3D2026-10-05%26set%3Dmath%26skip%3D52</resumptionToken>
+</ListRecords>
+</OAI-PMH>

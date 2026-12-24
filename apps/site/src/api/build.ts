@@ -17,6 +17,7 @@ import type { Entry } from '@whatssettled/pipeline';
 import { must, type SiteIndex } from '../lib/dataset.ts';
 import { currentPositions, listDisagreements } from '../lib/disagreements.ts';
 import { activeProblems } from '../lib/lists.ts';
+import { papersOf } from '../lib/papers.ts';
 import { headlineOf, leadStatements } from '../lib/status.ts';
 import { buildRefs } from './build-refs.ts';
 import type {
@@ -199,6 +200,20 @@ function problemOut(index: SiteIndex, problem: Problem): ProblemOut {
     claims: [...firstStatement].map(([claimId, statementId]) =>
       claimOut(index, must(index.claims, claimId), statementUrl(problem, statementId)),
     ),
+    papers: papersOf(index, problem.id).map(({ paper, link }) => ({
+      title: paper.title,
+      url: paper.url,
+      version_date: paper.version_date,
+      withdrawn: paper.withdrawn,
+      authors: paper.authors_json,
+      match_rule: link.match_rule,
+      says: link.says,
+      conditional: link.conditional,
+      quote: link.quote,
+      read_by: link.read_by,
+      read_at: link.read_at,
+      statements: link.statement_ids_json,
+    })),
   };
 }
 

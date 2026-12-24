@@ -10,12 +10,12 @@ export const MISSING: ModelReply = {
   usd: 0,
 };
 
-export interface BatchesOptions {
+export interface BatchesOptions<R> {
   /** The record of what was sent and spent. Changed in place. */
   readonly batches: BatchRecord[];
   /** What other work has spent or promised under the same cap. */
   readonly otherCharges?: () => readonly Charge[];
-  readonly model: BatchModel;
+  readonly model: BatchModel<R>;
   /** Writes the record to disk. Called before and after anything that costs money. */
   readonly save: () => Promise<void>;
   readonly log?: (line: string) => void;
@@ -27,10 +27,10 @@ export interface BatchesOptions {
  * Sends batches and keeps the books. The most a batch can cost counts against
  * the monthly cap before it is sent, and the real cost replaces it afterwards.
  */
-export class Batches {
-  readonly #options: BatchesOptions;
+export class Batches<R = ModelRequest> {
+  readonly #options: BatchesOptions<R>;
 
-  constructor(options: BatchesOptions) {
+  constructor(options: BatchesOptions<R>) {
     this.#options = options;
   }
 
@@ -89,7 +89,7 @@ export class Batches {
   }
 
   async send(
-    requests: readonly ModelRequest[],
+    requests: readonly R[],
     reservedUsd: number,
     onSent: (batchId: string) => void,
   ): Promise<void> {

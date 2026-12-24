@@ -233,7 +233,7 @@ export function buildGlance(index: SiteIndex, claim: Claim): GlanceItem[] {
 }
 
 /** Headline rules that mean no live claim covers the whole statement. See SPEC 3.3. */
-const OPEN_RULES = new Set(['H11', 'H12', 'H13', 'H14']);
+const OPEN_RULES = new Set(['H11', 'H12', 'H13', 'H14', 'H15']);
 
 export function isOpen(rule: string): boolean {
   return OPEN_RULES.has(rule);
