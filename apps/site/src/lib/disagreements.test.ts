@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { foldStaleCopies, listDisagreements } from './disagreements.ts';
 import { lookalikes } from './not-disagreements.ts';
-import { states } from './testing.ts';
+import { pageOf, states } from './testing.ts';
 import { richToText } from './text.ts';
 
 const all = listDisagreements(states);
@@ -19,8 +19,9 @@ describe('the disagreement list', () => {
       'prize_lag',
       'stale_copy',
     ]);
-    expect(all[7]?.type.id).toBe('review_pending');
-    expect(all[8]?.problemId).toMatch(/^P10/);
+    expect(all[7]?.type.id).toBe('position_conflict');
+    expect(all[8]?.type.id).toBe('review_pending');
+    expect(all[9]?.problemId).toMatch(/^P10/);
   });
 
   it('names the original and its copy as one side', () => {
@@ -30,6 +31,18 @@ describe('the disagreement list', () => {
     );
     expect(bsd?.kind).toContain('two registries');
     expect(bsd?.sourceIds).toEqual(['formal-conjectures', 'left-to-solve']);
+  });
+
+  it('counts two sources against a third as one disagreement', () => {
+    const same = all.filter((d) => d.problemId === 'P920');
+    expect(same).toHaveLength(1);
+    expect(richToText(same[0]?.left ?? [])).toBe(
+      'Example Registry and Formal Conjectures say open.',
+    );
+    expect(richToText(same[0]?.right ?? [])).toBe('Left to Solve says solved.');
+    expect(same[0]?.since).toBe('Dec 3, 2026');
+    expect(same[0]?.sourceIds).toHaveLength(3);
+    expect(pageOf('P920').differ).toHaveLength(1);
   });
 
   it('says that a claim is about another version', () => {

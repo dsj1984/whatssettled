@@ -14,9 +14,9 @@ import {
 import { must, type SiteIndex } from './dataset.ts';
 import {
   buildDifferNote,
-  buildDisagreement,
   currentPositions,
   type DifferNote,
+  groupRows,
   positionWord,
 } from './disagreements.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
@@ -178,7 +178,8 @@ function formalTexts(index: SiteIndex, statement: Statement): FormalText[] {
       const url = v.context_json.url;
       return {
         versionId: v.id,
-        body: v.body,
+        // Lean separates a theorem's name from its statement with a colon.
+        body: v.body?.replace(/^\s*:(?!=)\s*/, '') ?? null,
         leanName: v.lean_name,
         license: v.license_spdx,
         sourceName: sourceId ? (index.sources.get(sourceId)?.name ?? null) : null,
@@ -447,7 +448,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
           }
         : null,
     contested: statements.some((s) => ['H1', 'H2'].includes(headlineOf(index, s).headline_rule)),
-    differ: discrepancies.map((row) => buildDifferNote(index, buildDisagreement(index, row), row)),
+    differ: groupRows(index, discrepancies).map((rows) => buildDifferNote(index, rows)),
     explanation: explanation
       ? {
           label: explanationLabel(index, explanation),

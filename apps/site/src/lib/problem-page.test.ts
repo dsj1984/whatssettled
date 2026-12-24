@@ -112,6 +112,10 @@ describe('the rest of the page', () => {
     expect(pageOf('P903').mergedFrom).toEqual(['P904']);
   });
 
+  it('shows a Lean statement without the colon that follows its name', () => {
+    expect(pageOf('P920').statements[0]?.formal[0]?.body).toBe('1 < 2');
+  });
+
   it('labels an explanation no person has read', () => {
     expect(pageOf('P7').explanation?.label).toContain('Not yet reviewed by a person');
   });

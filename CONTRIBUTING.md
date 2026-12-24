@@ -35,8 +35,8 @@ commands.
 | `pnpm adapter:new <id> --kind json-api` | Start a new source |
 
 `SITE_DATABASE=/absolute/path.sqlite` picks the records the site shows. Without
-it, or until it holds a problem, the site shows a hand-read sample, says so on
-every page and asks search engines to stay away. `SITE_FIXTURE=states` adds
+it the site shows a hand-read sample, says so on every page and asks search
+engines to stay away. `SITE_FIXTURE=states` adds
 invented problems that cover every kind of page, and `pnpm run e2e` builds the
 site that way first.
 

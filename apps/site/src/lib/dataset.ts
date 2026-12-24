@@ -37,6 +37,8 @@ export function indexDataset(data: Dataset, info: DataInfo) {
   return {
     data,
     ...info,
+    /** False until a source that records claimed proofs has been read. */
+    hasClaims: data.claims.length > 0,
     sources: keyed(data.sources, (s) => s.id),
     fields: keyed(data.fields, (f) => f.id),
     actors: keyed(data.actors, (a) => a.id),

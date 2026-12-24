@@ -27,6 +27,12 @@ test('the answer is on the first screen', async ({ page, viewport }) => {
   }
 });
 
+test('a problem with many parts keeps its first screen short', async ({ page }) => {
+  await page.goto(PAGES.manyParts);
+  await page.getByRole('link', { name: '2 more parts are listed below' }).click();
+  await expect(page.locator('#parts')).toBeInViewport();
+});
+
 test('one link opens every section', async ({ page }) => {
   await page.goto(PAGES.problem);
   const total = await page.locator('details').count();

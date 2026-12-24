@@ -16,7 +16,7 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, section, search = true, noindex = false } = Astro.props;
-const { asOf, sample } = siteIndex();
+const { asOf, sample, hasClaims } = siteIndex();
 const menu = [
   { id: 'browse', text: 'Browse' },
   { id: 'disagreements', text: 'Disagreements' },
@@ -70,6 +70,16 @@ const canonical = new URL(
         <aside class="bg-panel" aria-label="About this data">
           <p class="wrap fine py-2 mb-0 max-w-[70rem]">
             Preview with sample data, read by hand on Dec 23, 2026. Identifiers may change.
+          </p>
+        </aside>
+      )
+    }
+    {
+      !hasClaims && (
+        <aside class="bg-panel" aria-label="About this data">
+          <p class="wrap fine py-2 mb-0 max-w-[70rem]">
+            Preview. We have not added the sources that record claimed proofs yet, so a problem shown
+            as open may already have a claim.
           </p>
         </aside>
       )
