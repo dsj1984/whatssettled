@@ -1431,6 +1431,8 @@ All must be true before a field goes live:
 
 Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met. On the same day the owner extended this to every other field except medicine and pages about genes: conditions 3 and 4 follow later there, and the rest hold.
 
+Agriculture, earth science and environmental science opened on the same day. Their two climate assessments went live without the seven days in shadow, because both are finished reports that no longer change.
+
 #### Extra rules for medicine
 
 - Every page says it is not medical advice, above the first fact.
@@ -1440,7 +1442,7 @@ Psychology and the social sciences went live on 2026-12-24 without conditions 3 
 
 As built on 2026-12-24, in `packages/core/src/medical.ts`:
 
-- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and seven subfields that OpenAlex files elsewhere, such as genetics and clinical psychology. One such subject is enough.
+- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and eight subfields that OpenAlex files elsewhere, such as genetics, toxicology and clinical psychology. One such subject is enough.
 - **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
 - **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.

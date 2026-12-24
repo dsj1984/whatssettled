@@ -8,7 +8,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://nca5.climate.us/',
   role: 'reference',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   // A finished report. It is read again only to notice a correction, or that it moved.
   cadence: 'monthly',
   minIntervalMs: 3000,
