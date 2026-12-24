@@ -16,10 +16,16 @@ function texOf(attribute: string): string | null {
   }
 }
 
+/** Style sheets stand in the middle of paragraphs, and their rules are not prose. */
+function withoutStyles(html: string): string {
+  const [first = '', ...rest] = html.split('<style');
+  return first + rest.map((part) => part.slice(part.indexOf('</style>') + 8)).join('');
+}
+
 /** The paragraphs, headings and lists of an article, with its formulas in LaTeX. */
 export function articleText(html: string): string | null {
   if (/dmbox-disambig|id="disambigbox"/.test(html)) return null;
-  const body = html
+  const body = withoutStyles(html)
     // First, because the values of this attribute hold tags.
     .replace(/ data-mw='([^']*)'/g, (_, value: string) => {
       const tex = texOf(value);
@@ -29,7 +35,6 @@ export function articleText(html: string): string | null {
       const tex = /data-tex="([^"]*)"/.exec(attributes)?.[1];
       return tex ? `$${decodeURIComponent(tex).replace(/[<>&]/g, escaped)}$` : whole;
     })
-    .replace(/<style\b[^>]*>.*?<\/style>/gs, '')
     .replace(/<sup\b[^>]*\breference\b[^>]*>.*?<\/sup>/gs, '')
     .replace(/<(su[bp])\b[^>]*>(.*?)<\/\1>/gs, (_, tag, inner) => {
       return `${tag === 'sup' ? '^' : '_'}{${inner}}`;

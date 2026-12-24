@@ -9,7 +9,7 @@ const math = (tex: string) =>
 const PAGE = `
 <ul><li>Part of a series</li></ul>
 <table data-mw='{"parts":["<p>A box</p>"]}'><tr><td>Box</td></tr></table>
-<p id="a">The <b>theorem</b> says that ${math('a < b^2')} holds for x<sup>2</sup> &amp; y<sub>i</sub>.<sup class="mw-ref reference"><a>[1]</a></sup></p>
+<p id="a">The <style data-x="1">.a > b{color:red}</style><b>theorem</b> says that ${math('a < b^2')} holds for x<sup>2</sup> &amp; y<sub>i</sub>.<sup class="mw-ref reference"><a>[1]</a></sup></p>
 <h2 id="Statement">Statement</h2>
 <ul><li>First case</li></ul>
 <h2 id="References">References</h2><ul><li>A book</li></ul>`;
