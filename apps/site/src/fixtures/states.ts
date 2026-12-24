@@ -651,13 +651,14 @@ function addListed(b: DatasetBuilder): void {
   });
 }
 
-/** Invented questions outside mathematics that a reference work calls settled. */
+/** Invented questions outside mathematics that a reference work calls settled, or a prize honors. */
 function addSettled(b: DatasetBuilder): void {
   const questions = [
     ['physics', 'a puzzle that was solved', 'solved_unspecified', 'solved, 1968–2001'],
     ['physics', 'a theory that was given up', 'discarded', 'discarded'],
     ['computer-science', 'a solved game', 'solved_unspecified', 'strongly solved, 1995'],
     ['archeology', 'a script that was read', 'solved_unspecified', 'deciphered, 1952'],
+    ['physics', 'a discovery with a prize', 'awarded', 'for the discovery of an example'],
   ] as const;
   questions.forEach(([field, name, value, word], i) => {
     const id = `S${1260 + i}`;

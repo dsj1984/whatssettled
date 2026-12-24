@@ -1321,6 +1321,7 @@ These rules come first when a source with a list of its own takes a position:
 | E13 | One says `confirmed` and another gives a doubt, or one says `reported` and another `refuted` or `disputed` | Sources disagree. {A} says “{its own word}”, and {B} says “{its own word}”. From three sources on, our words: {A} says confirmed, and {B} and {C} say refuted. |
 | E23 | Listed as `discarded` | Discarded by science, according to {source}. |
 | E22 | Listed as `solved_unspecified` | Settled, according to {source}. |
+| E24 | `awarded` | Recognized with the {prize}. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |

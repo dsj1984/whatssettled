@@ -13,6 +13,8 @@ export const empirical = {
     // A reference work says that a puzzle was solved, or that science gave up a theory.
     'solved_unspecified',
     'discarded',
+    // It earned a prize, which honors the work and does not say that the answer is final.
+    'awarded',
     // An official assessment rates how sure it is. It confirms nothing.
     'assessed_high',
     'assessed_medium',

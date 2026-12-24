@@ -23,8 +23,10 @@ export function wikiArticle(html: string): string | null {
 }
 
 export interface SettledQuestion {
-  /** Names the page for good, such as `script:linear-b`. */
+  /** Names the question for good, such as `script:linear-b`. */
   readonly key: string;
+  /** The page, when another source has one for the same question. Otherwise the key. */
+  readonly page?: string;
   readonly title: string;
   readonly names?: readonly string[];
   readonly label: string;
@@ -32,20 +34,36 @@ export interface SettledQuestion {
   readonly question: string | null;
   readonly subfield: string;
   readonly tier: Tier;
-  readonly value: 'solved_unspecified' | 'discarded';
+  readonly value: 'solved_unspecified' | 'discarded' | 'awarded';
   /** What the list says, such as "strongly solved, 1995". */
   readonly word: string;
   readonly url: string;
   /** The article about it. The same as the list when it has none. */
   readonly article: string;
+  /** The day the source said so, where it gives one. */
+  readonly on?: string | null;
+  /** What else the list says, such as who asked it. */
+  readonly facts?: readonly { readonly name: string; readonly value: string }[];
 }
 
 /** One question that a list calls settled, on a page of its own. */
 export function settledFacts(question: SettledQuestion): FactsInput {
-  const { key, title, names = [], label, tier, value, word, url } = question;
-  const isArticle = question.article !== url.split('#')[0];
+  const { key, page = key, title, names = [], label, tier, value, word, url } = question;
+  const facts = [
+    ...(question.facts ?? []),
+    ...(question.article === url.split('#')[0]
+      ? []
+      : [{ name: 'More about it', value: 'Wikipedia', url: question.article }]),
+  ];
   return {
-    page: { key, title, names: [...names], subfields: [question.subfield] },
+    page: {
+      key: page,
+      title,
+      names: [...names],
+      subfields: [question.subfield],
+      // The other source named its page, and that name stays.
+      ...(page === key ? {} : { opens: 'alone' as const }),
+    },
     statements: [
       {
         key,
@@ -58,16 +76,21 @@ export function settledFacts(question: SettledQuestion): FactsInput {
         lean_name: null,
         context_json: {
           ...(question.question ? { our_words: true } : {}),
-          ...(isArticle
-            ? { facts: [{ name: 'More about it', value: 'Wikipedia', url: question.article }] }
-            : {}),
+          ...(facts.length > 0 ? { facts } : {}),
         },
         license_spdx: null,
       },
     ],
     positions: [
-      // The list gives the year of the answer, and not of the edit that says so.
-      { statement_key: key, tier, value, original_word: word, source_url: url, asserted_at: null },
+      {
+        statement_key: key,
+        tier,
+        value,
+        original_word: word,
+        source_url: url,
+        // Most lists give the year of the answer, and not of the edit that says so.
+        asserted_at: question.on ?? null,
+      },
     ],
   };
 }

@@ -78,6 +78,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   E21: 'listed',
   E22: 'settled',
   E23: 'settled',
+  E24: 'listed',
   C1: 'retracted',
   C2: 'reported',
   C3: 'reported',

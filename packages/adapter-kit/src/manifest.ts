@@ -56,6 +56,8 @@ const fileInput = z.strictObject({
   kind: z.literal('file'),
   file: z.union([
     z.strictObject({ url: httpsUrl }),
+    /** Pages that make one source together. Each needs a file name of its own. */
+    z.strictObject({ urls: z.array(httpsUrl).min(2) }),
     /** Folder in this repository, and the extensions to read. */
     z.strictObject({ dir: z.string(), extensions: z.array(z.string().startsWith('.')).min(1) }),
   ]),

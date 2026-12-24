@@ -1,0 +1,405 @@
+{
+  "rows": [
+    {
+      "row": {
+        "problem_number": "KOU-1.1",
+        "status": "solved",
+        "proposed_by": "Yu. A. Bogan",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.1.\n\nProposed by: Yu. A. Bogan\n\nPublished resolution:\nYes, such groups do exist (V. S. Guba, *Math.\nUSSR--Izv.*, **29** (1987), 233--277)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.2",
+        "status": "solved",
+        "proposed_by": "L. A. Bokut'",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.2.\n\nProposed by: L. A. Bokut'\n\nPublished resolution:\nYes, such groups do exist (S. D. Brodskiĭ, Dep. no. 2214-80,\nVINITI, Moscow, 1980 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.4",
+        "status": "solved",
+        "proposed_by": "L. A. Bokut'",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.4.\n\nProposed by: L. A. Bokut'\n\nPublished resolution:\nYes, such groups do exist (L. A. Bokut', *Soviet Math. Dokl.*, **8**\n(1967), 901--904; \\ A. Bowtell, *J. Algebra*, **7** (1967),\n126--139; \\ A. Klein, *J. Algebra*, **7** (1967),\n100--125)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.9",
+        "status": "solved",
+        "proposed_by": "Yu. M. Gorchakov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.9.\n\nProposed by: Yu. M. Gorchakov\n\nPublished resolution:\nYes, it can (Yu. M. Gorchakov, *Algebra and Logic*, **15**\n(1976), 386--390)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.10",
+        "status": "solved",
+        "proposed_by": "Yu. M. Gorchakov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.10.\n\nProposed by: Yu. M. Gorchakov\n\nPublished resolution:\nYes, it is (E. I. Khukhro, *Algebra and Logic*, **17**\n(1978), 402--406) and even without the regularity condition on the\nautomorphism (E. I. Khukhro, *Algebra and Logic*,\n**19** (1980), 77--84)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.11",
+        "status": "solved",
+        "proposed_by": "M. D. Greendlinger",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.11.\n\nProposed by: M. D. Greendlinger\n\nPublished resolution:\nThe solution is affirmative (G. S. Makanin, *Soviet Math.\nDokl.*, **9** (1968), 1156--1157; \\ F. A. Garside, *Quart.\nJ. Math.*, **20** (1969), 235--254)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.13",
+        "status": "solved",
+        "proposed_by": "M. D. Greendlinger",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.13.\n\nProposed by: M. D. Greendlinger\n\nPublished resolution:\nNo, not always\n(S. V. Ivanov, *Invent. Math.*, **165**, no. 3 (2006),\n525--549)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.14",
+        "status": "solved",
+        "proposed_by": "M. D. Greendlinger",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.14.\n\nProposed by: M. D. Greendlinger\n\nPublished resolution:\nYes, such groups do exist (G. Higman, *Finitely presented infinite\nsimple groups $($Notes on Pure Mathematics, no. $8)$* Dept. of\nMath., Inst. Adv. Studies Austral. National Univ., Canberra,\n1974), where there is also a reference to R. Thompson."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.17",
+        "status": "solved",
+        "proposed_by": "M. D. Greendlinger",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.17.\n\nProposed by: M. D. Greendlinger\n\nPublished resolution:\nThis was done (M. K. Valiev, *Soviet Math. Dokl.*, **14**\n(1973), 987--991)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.18",
+        "status": "solved",
+        "proposed_by": "Yu. L. Ershov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.18.\n\nProposed by: Yu. L. Ershov\n\nPublished resolution:\n{a)} Yes, there does (G. S. Makanin, *Math. USSR--Izv.*, **21** (1982), 546--582; **25** (1985), 75--88).\n\n{b)} This was described (A. A. Razborov, *Math.\nUSSR--Izv.*, **25** (1984), 115--162)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.19",
+        "status": "solved",
+        "proposed_by": "Yu. L. Ershov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.19.\n\nProposed by: Yu. L. Ershov\n\nPublished resolution:\nAll definable (and relatively elementarily definable) sets are described; in particular, a subgroup is relatively elementarily definable if and only if it is cyclic (O. Kharlampovich, A. Myasnikov, *Int. J. Algebra Comput.*, **23**, no. 1 (2013), 91--110)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.21",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.21.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nYes, modulo CFSG, see, for example, (G. A. Jones, *J. Austral.\nMath. Soc.*, **17** (1974), 162--173)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.23",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.23.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nNo (V. P. Shunkov, *Algebra and Logic*, **10** (1971),\n127--142)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.24",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.24.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nNo (P. S. Novikov, S. I. Adian, *Math. USSR--Izv.*, **2** (1968), 1131--1144)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.25",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.25.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\na) No (A. M. Slobodskoi, *Algebra and Logic*, **20** (1981),\n139--156). \\\n\nb) No (O. G. Kharlampovich, *Math. Notes*, **33** (1983),\n254--263)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.26",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.26.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nNo (B. I. Zil'ber, *Algebra and Logic*, **10** (1971), 192--197)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.29",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.29.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nYes, it is\n(O. Kharlampovich, A. Myasnikov, *J. Algebra*, **302**,\nno. 2 (2006), 451--552)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.30",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.30.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nNo (O. G. Kharlampovich, *Math. USSR--Izv.*, **19**\n(1982), 151--169)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.32",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.32.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nYes, it is (V. P. Platonov, *Soviet Math. Dokl.*, **7**\n(1966), 1557--1560)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.34",
+        "status": "solved",
+        "proposed_by": "M. I. Kargapolov",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.34.\n\nProposed by: M. I. Kargapolov\n\nPublished resolution:\nYes, it has (L. Auslander, *Ann. Math. (2)*, **86** (1967),\n112--117; \\ R. G. Swan, *Proc. Amer. Math. Soc.*, **18**\n(1967), 573--574)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.36",
+        "status": "solved",
+        "proposed_by": "Sh. S. Kemkhadze",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.36.\n\nProposed by: Sh. S. Kemkhadze\n\nPublished resolution:\nNot always (Ya. P. Sysak, *Products of infinite groups*,\nMath. Inst. Akad. Nauk Ukrain. SSR, Kiev, 1982 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.37",
+        "status": "solved",
+        "proposed_by": "Sh. S. Kemkhadze",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.37.\n\nProposed by: Sh. S. Kemkhadze\n\nPublished resolution:\nNo, not always; for example, in the inductive limit of Sylow $p$-subgroups of symmetric groups of degrees $p^i$, $i=1,2,\\dots$. (V. I. Sushchanskiĭ, *Abstracts of 15th All-USSR Algebraic Conf.*, Krasnoyarsk, 1979, 154 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.38",
+        "status": "solved",
+        "proposed_by": "Sh. S. Kemkhadze",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.38.\n\nProposed by: Sh. S. Kemkhadze\n\nPublished resolution:\nNo. Every group $G$ with a central system $\\left\\{\nH_i\\right\\}$ is an $N^0$-group, since for any $g\\in G$ the system\n$\\left\\{ \\left< g,H_i\\right> \\right\\}$ refined by the trivial\nsubgroup and the intersections of\nall the subsystems is a normal system of $G$ containing $\\left<\ng\\right>$. Free groups have central systems but\nare not $\\widetilde N$-groups. (Yu. I. Merzlyakov, 1973.)"
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.39",
+        "status": "solved",
+        "proposed_by": "Sh. S. Kemkhadze",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.39.\n\nProposed by: Sh. S. Kemkhadze\n\nPublished resolution:\nNo, not always (A. I. Sozutov, *Algebra and Logic*, **30**, no. 1 (1991), 70--72)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.41",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.41.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNecessary and sufficient conditions are given in (A.I. Kokorin,\nV. M. Kopytov, *Fully ordered groups*, John Wiley, New\nYork, 1974)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.42",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.42.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (A. I. Kokorin, V. M. Kopytov, *Fully\nordered groups*, John Wiley, New York, 1974)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.43",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.43.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (A. I. Kokorin, V. M. Kopytov, *Siberian\nMath. J.*, **9** (1968), 622--626)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.44",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.44.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (D. M. Smirnov, *Algebra i Logika*, **5**,\nno. 6 (1966), 41--60 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.45",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.45.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (D. M. Smirnov, *Algebra i Logika*, **5**,\nno. 6 (1966), 41--60 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.47",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.47.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nYes, such groups do exist (V. V. Bludov, *Algebra and Logic*, **13**\n(1974), 343--360)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.48",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.48.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (M. I. Kargapolov, A. I. Kokorin, V. M. Kopytov,\n*Algebra i Logika*, **4**, no. 6 (1965), 21--27 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.49",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.49.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (V. V. Bludov, *Algebra and Logic*, **11** (1972), 341--349)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.50",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.50.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (D. M. Smirnov, *Algebra i Logika*, **5**,\nno. 6 (1966), 41--60 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.52",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.52.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nThis was done (V. V. Bludov, *Algebra and Logic*, **13**\n(1974), 343--360)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.53",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.53.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nThis was done (V. F. Kleimenov, in: *Algebra, Logic and\nApplications*, Irkutsk, 1994, 22--27 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.56",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.56.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nNot always (M. I. Kargapolov, A. I. Kokorin, V. M. Kopytov,\n*Algebra i Logika*, **4**, no. 6 (1965), 21--27 (Russian))."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.60",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.60.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nYes, it can (V. V. Bludov, N. Ya. Medvedev, *Algebra and\nLogic*, **13** (1974), 207--209)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.61",
+        "status": "solved",
+        "proposed_by": "A. I. Kokorin",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.61.\n\nProposed by: A. I. Kokorin\n\nPublished resolution:\nYes, it can, in both cases (S. A. Gurchenkov, *Math. Notes*,\n**51**, no. 2 (1992), 129--132)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.63",
+        "status": "solved",
+        "proposed_by": "P. G. Kontorovich",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.63.\n\nProposed by: P. G. Kontorovich\n\nPublished resolution:\na) Yes, such groups do exist; b) Not necessarily (S. I. Adian, *Math.\nUSSR--Izv.*, **5** (1971), 475--484)."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row": {
+        "problem_number": "KOU-1.64",
+        "status": "solved",
+        "proposed_by": "P. G. Kontorovich",
+        "proposed_year": 1965,
+        "background": "Source: The Kourovka Notebook (Unsolved Problems in Group Theory), Archive of Solved Problems, 1st issue (1965). Original problem number: 1.64.\n\nProposed by: P. G. Kontorovich\n\nPublished resolution:\nNo (S. J. Pride, J. Wiegold, *Bull. London Math. Soc.*, **9**\n(1977),\n36--37)."
+      },
+      "truncated_cells": []
+    }
+  ],
+  "num_rows_total": 629
+}
