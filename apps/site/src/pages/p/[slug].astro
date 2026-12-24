@@ -15,6 +15,7 @@ import { buildProblemPage } from '../../lib/problem-page.ts';
 import type { SearchItem } from '../../lib/search-rank.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { formatDate, inlineToText } from '../../lib/text.ts';
+import { problemPreviewPath } from '../../social/paths.ts';
 
 export const getStaticPaths = (() =>
   activeProblems(siteIndex()).map((problem) => ({
@@ -56,7 +57,12 @@ const searchItem: SearchItem = {
   featured: problem.featured_rank !== null,
 };
 ---
-<Page title={`${page.title} | What’s Settled`} description={description} section="browse">
+<Page
+  title={`${page.title} | What’s Settled`}
+  description={description}
+  section="browse"
+  preview={problemPreviewPath(problem.id)}
+>
   <article data-pagefind-body>
     <p class="crumb" data-pagefind-ignore>
       {

@@ -1,7 +1,9 @@
 import { setTimeout as wait } from 'node:timers/promises';
+import { parseArgs } from 'node:util';
 
-// Asks a deployed site the few questions that show it works. With a second
-// argument, also waits until the site serves the build of that code commit.
+// Asks a deployed site the few questions that show it works. With a code commit,
+// also waits until the site serves the build of that commit. With --fresh, also
+// checks that the data runs have not stopped, which nothing else would notice.
 
 export interface Check {
   path: string;
@@ -44,7 +46,29 @@ export async function failure(
   }
 }
 
-async function main(base: string, commit: string | undefined): Promise<void> {
+/** The sources are read every 12 hours, so this allows two missed runs. */
+const STALE_AFTER_HOURS = 36;
+
+export function staleness(dataAsOf: string, now: Date): string | null {
+  const hours = (now.getTime() - Date.parse(dataAsOf)) / 3_600_000;
+  // Written this way round so that a date that cannot be read also fails.
+  if (hours <= STALE_AFTER_HOURS) return null;
+  return `the data is from ${dataAsOf}, more than ${STALE_AFTER_HOURS} hours ago`;
+}
+
+async function dataFailure(base: string): Promise<string | null> {
+  try {
+    const response = await fetch(new URL('/data/build.json', base), {
+      signal: AbortSignal.timeout(10_000),
+    });
+    const { data_as_of } = (await response.json()) as { data_as_of?: string };
+    return staleness(data_as_of ?? 'an unknown date', new Date());
+  } catch (error) {
+    return `/data/build.json: ${error instanceof Error ? error.message : String(error)}`;
+  }
+}
+
+async function main(base: string, commit: string | undefined, fresh: boolean): Promise<void> {
   // Copies on workers.dev would compete with the real site in search results.
   const hidden = new URL(base).hostname.endsWith('.workers.dev');
   const checks = CHECKS.map((check) => ({ ...check, hidden: hidden && check.path === '/' }));
@@ -60,10 +84,13 @@ async function main(base: string, commit: string | undefined): Promise<void> {
   let failures: string[] = [];
   // A new address or version can take a little while to reach every location.
   for (let attempt = 1; attempt <= 10; attempt += 1) {
-    const results = await Promise.all(checks.map((check) => failure(base, check)));
+    const results = await Promise.all([
+      ...checks.map((check) => failure(base, check)),
+      ...(fresh ? [dataFailure(base)] : []),
+    ]);
     failures = results.filter((result) => result !== null);
     if (failures.length === 0) {
-      console.log(`${base} works: ${checks.length} checks passed`);
+      console.log(`${base} works: ${results.length} checks passed`);
       return;
     }
     console.log(`Attempt ${attempt}: ${failures.join('; ')}`);
@@ -74,10 +101,14 @@ async function main(base: string, commit: string | undefined): Promise<void> {
 }
 
 if (import.meta.main) {
-  const [base, commit] = process.argv.slice(2);
+  const { values, positionals } = parseArgs({
+    options: { fresh: { type: 'boolean', default: false } },
+    allowPositionals: true,
+  });
+  const [base, commit] = positionals;
   if (base === undefined) {
-    console.error('Usage: node scripts/smoke.ts <site address> [code commit]');
+    console.error('Usage: node scripts/smoke.ts <site address> [code commit] [--fresh]');
     process.exit(1);
   }
-  await main(base, commit);
+  await main(base, commit, values.fresh);
 }

@@ -1,8 +1,7 @@
 # Documentation index
 
-`docs/design/` holds the design specification and is the authority until the
-product is built. The documents below describe the system as it is built, so
-most are placeholders for now.
+`docs/design/` holds the design specification. The documents below describe the
+system as it is built.
 
 | Document | Owns | State |
 | --- | --- | --- |
@@ -16,9 +15,9 @@ most are placeholders for now.
 | [`testing-strategy.md`](testing-strategy.md) | What is tested, and at which level | Site ready, ingestion to come |
 | [`style-guide.md`](style-guide.md) | How the product looks and reads | Ready |
 | [`web-routes.md`](web-routes.md) | Public URLs and the API | Ready |
-| [`security.md`](security.md) | Security controls in force | Placeholder |
+| [`security.md`](security.md) | Security controls in force | Ready |
 | [`environments.md`](environments.md) | Environments, variables and domains | Ready |
-| [`operations.md`](operations.md) | How the live system is run | Placeholder |
+| [`operations.md`](operations.md) | How the live system is run | Ready |
 | [`runbooks/`](runbooks/README.md) | Step-by-step procedures | Started |
 | [`personas.md`](personas.md) | Who the product is for | Draft |
 | [`glossary.md`](glossary.md) | What the project's terms mean | Draft |

@@ -3,6 +3,7 @@ import SearchForm from '../components/SearchForm.astro';
 import { REPOSITORY, reportUrl } from '../lib/links.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { formatDateTime } from '../lib/text.ts';
+import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
 import '../styles/global.css';
 
 interface Props {
@@ -14,8 +15,17 @@ interface Props {
   search?: boolean;
   /** Keep the page out of search engines and out of our own index. */
   noindex?: boolean;
+  /** Path of the picture shown beside a link to the page. */
+  preview?: string;
 }
-const { title, description, section, search = true, noindex = false } = Astro.props;
+const {
+  title,
+  description,
+  section,
+  search = true,
+  noindex = false,
+  preview = DEFAULT_PREVIEW,
+} = Astro.props;
 const { asOf, sample, hasClaims } = siteIndex();
 const menu = [
   { id: 'browse', text: 'Browse' },
@@ -40,6 +50,10 @@ const canonical = new URL(
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="What’s Settled" />
+    <meta property="og:image" content={new URL(preview, Astro.site)} />
+    <meta property="og:image:width" content={String(PREVIEW_SIZE.width)} />
+    <meta property="og:image:height" content={String(PREVIEW_SIZE.height)} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {(noindex || sample) && <meta name="robots" content="noindex" />}
     <slot name="head" />

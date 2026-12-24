@@ -3,7 +3,7 @@ import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Fails the build on what would only show up after a deploy: too many files,
-// links that lead nowhere, and scripts the security policy blocks.
+// links and pictures that lead nowhere, and scripts the security policy blocks.
 
 /** Cloudflare's free plan takes 20,000 files. See ADR 0002. */
 const MAX_FILES = 18_000;
@@ -25,6 +25,10 @@ export function problemsIn(page: string, html: string, known: ReadonlySet<string
     const { pathname } = new URL(link.replaceAll('&amp;', '&'), 'https://site.invalid');
     if (pathname.startsWith(DOWNLOADS)) continue;
     if (!known.has(decodeURIComponent(pathname))) problems.push(`${page} links to ${link}`);
+  }
+  // The picture is named by its full address, so the check above does not see it.
+  for (const [, image = ''] of html.matchAll(/<meta property="og:image" content="([^"]*)"/g)) {
+    if (!known.has(new URL(image).pathname)) problems.push(`${page} has no picture at ${image}`);
   }
   for (const [tag, attributes = ''] of html.matchAll(/<script\b([^>]*)>/gi)) {
     const isData = /\stype="application\/(?:ld\+)?json"/.test(attributes);
