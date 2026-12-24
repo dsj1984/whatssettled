@@ -129,6 +129,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `sutherland` | Pages linked from the news on Andrew Sutherland's home page | Once a day, about 14 pages | Independent checks | Root |
 | `curated` | Files in `curation/evidence/` of the code repository | On change | Claims, evidence and independent checks | Root |
 | `arxiv` | OAI-PMH, titles and abstracts of new mathematics papers | Every run | Leads only: papers that name a listed problem, see 4.12 | Root |
+| Nine websites | RSS feeds and sitemaps of AI labs and mathematics blogs | Every run | Leads only: posts that name a listed problem, see 4.12 | Root |
 | `flora` | FORRT's library of repeat studies, a CSV on Zenodo | Once a week | Findings, claims, repeats as evidence and assertions | Root |
 | `fred` | FORRT's older FReD table, a CSV on Zenodo | Once a week | Sentences that say what a paper tested | Same group as `flora` |
 | `openalex` | Works by ID, 100 a request, for the papers above | Once a week | Subjects of papers | Root |
@@ -283,7 +284,7 @@ Then take the first matching rule, using the claim with the highest level:
 | H9 | Level 1 | A proof is claimed, but it is not public. |
 | H10 | No live claim, a position of `proved`, `disproved` or `solved_unspecified` | Listed as settled by {source}. We hold no proof record. |
 | H11 | No live claim, a past claim was withdrawn or refuted | Open. An earlier claim was {withdrawn or refuted}. |
-| H15 | An automatic reader found a paper that says it settles the statement, see 4.12 | Open. A paper says it settles this. We know of no check of it. |
+| H15 | An automatic reader found a paper or a post that says the statement is settled, see 4.12 | Open. (A paper or a post) says this is settled. We know of no check of it. |
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
 | H14 | A source has the position `claimed`, and we hold no claim | Open. {source} notes a claim. We hold no record of it. |
 | H13 | Otherwise | Open. We know of no claimed proof. |
@@ -299,7 +300,7 @@ Details the table leaves open, as built:
 - **Partial claims.** "No live claim" in H10 and H11 means no live claim about the whole statement, so a partial result never hides that a source lists the statement as settled.
 - **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
 - **H14** exists because "We know of no claimed proof" is false when a source we read knows of one.
-- **H15** says "open" because an unread paper is no evidence. It needs a paper that is not withdrawn and rests on no unproved assumption.
+- **H15** says "open" because an unread paper is no evidence, and a post even less. It needs one that is not withdrawn and rests on no unproved assumption.
 - **H10** and **H14** name only sources that are `live` or `degraded`, and never a copy.
 
 The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
@@ -685,6 +686,7 @@ CREATE TABLE prizes (
 CREATE TABLE papers (                             -- found by a feed, see 4.12
   id              TEXT PRIMARY KEY,               -- 'arxiv:2612.34365'
   source_id       TEXT NOT NULL REFERENCES sources(id),
+  kind            TEXT NOT NULL,                  -- paper | post
   title           TEXT NOT NULL,
   authors_json    TEXT NOT NULL,
   url             TEXT NOT NULL,
@@ -890,7 +892,7 @@ export const manifest = defineManifest({
 | `json-api` | Paging, ETag, back-off, incremental reads | Left to Solve, Palomar, Crescent | Crossref, OpenAlex, Particle Data Group |
 | `file` | Local or downloaded CSV, JSON and YAML, checksum as version | `curated` | FORRT on Zenodo, Epoch AI |
 | `tap` | Astronomy's standard table queries | None | NASA Exoplanet Archive |
-| `feed` | OAI-PMH, with a cursor. RSS and Atom when a source needs them. Read by `pnpm discover`, not by an adapter | arXiv | Society journals, lab news |
+| `feed` | OAI-PMH with a cursor, RSS, or the sitemap of a website. Read by `pnpm discover`, not by an adapter | arXiv, nine websites | Society journals |
 | `html` | One polite fetch per page, text only | None | Sites with permission and no data format |
 
 `git`, `json-api` and `file` are built for the MVP, and `feed` since 2026-12-24. The others are built with the first source that needs one. `html` is the last resort. If a model extracts from such a page, the rules in 4.3 apply.
@@ -1390,6 +1392,10 @@ Registries record a result days or months after it appears. This step hears of i
 
 **Where it looks.** arXiv's OAI-PMH interface, which is meant for harvesting and gives titles and abstracts away under CC0. `pnpm discover` reads every mathematics paper announced or changed since the last run, about 650 a day, in three or four requests. No key is needed. It keeps a cursor in `state/discover.json`, starts each run with the newest day again, and handles a paper once until its text changes. Raw responses are not kept, because arXiv serves the same records at any time.
 
+**Websites.** Some results are announced on a website first, and some never become a paper. So the same step reads the posts of five labs (OpenAI, Google DeepMind, Google Research, Harmonic, Axiom) and four blogs (Terence Tao, Gil Kalai, the Xena Project, the Lean community). They come from an RSS feed or, where there is none, from the sitemap. Each post from 2026-10-01 on is opened once, and only the passages that name a problem go to the reader, at most 3,000 characters. Every match is a lead, a number too, because a post can give one in passing. Of 174 posts read on 2026-12-24, 14 named a listed problem. One of them was the only sign we had of a claim: Google Research's of a proof of the three-dimensional Bochner–Riesz conjecture.
+
+Left out: Anthropic and Quanta Magazine, whose terms do not allow programs to read their pages, and Math, Inc., whose sitemap has no dates. For OpenAI only the summaries in the feed are read. Its manuscripts are a source of their own.
+
 **Which papers concern us.** Measured on 49,544 papers from October to December 2026:
 
 | Rule | A paper matches when | Found | What happens |
@@ -1405,7 +1411,7 @@ Only titles and aliases that contain a real name are used, about 300 of them. A 
 
 **Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$5 a month** in code. That limit was set by the owner on 2026-12-24 and is separate from the $10 for explanations. Requests of one run are answered in the next.
 
-**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. Next in line are the news feeds of AI labs and the monthly look for new sources in 4.2.
+**What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is next in line.
 
 ## 5. Technical stack
 
@@ -1662,7 +1668,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 3. **Status at a glance:** six marks for the leading claim
 4. **Where sources differ**, if they do
 5. **Explanation:** what is asked, why it matters, what it changes in the real world, words used. With its label
-6. **New papers**, if a feed found any: title, authors, what the paper says it does and its own words for it. A line above says that nobody has checked them
+6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A line above says that nobody has checked them
 7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", source positions, timeline
 8. **Citation, JSON link, report an error**
 

@@ -195,6 +195,7 @@ CREATE INDEX `ix_pp_problem` ON `paper_problems` (`problem_id`);
 CREATE TABLE `papers` (
 	`id` text PRIMARY KEY NOT NULL,
 	`source_id` text NOT NULL,
+	`kind` text NOT NULL,
 	`title` text NOT NULL,
 	`authors_json` text NOT NULL,
 	`url` text NOT NULL,

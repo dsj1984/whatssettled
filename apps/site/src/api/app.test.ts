@@ -170,7 +170,7 @@ describe('status', () => {
 
   it('gives new papers as leads, and the advice says who read them', async () => {
     const { papers } = await answer('/problems/P930', contract.problemAnswer);
-    expect(papers).toHaveLength(4);
+    expect(papers).toHaveLength(5);
     expect(papers[0]).toMatchObject({
       says: 'settles',
       statements: ['S980'],

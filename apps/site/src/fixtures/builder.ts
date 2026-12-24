@@ -388,6 +388,7 @@ export class DatasetBuilder {
     this.data.papers.push({
       id,
       source_id: 'arxiv',
+      kind: 'paper',
       title,
       authors_json: ['Ada Example', 'Ben Example'],
       url: `https://arxiv.org/abs/${number}`,

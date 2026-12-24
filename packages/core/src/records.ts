@@ -293,10 +293,14 @@ export const prize = z.strictObject({
   source_url: webUrl,
 });
 
-/** A paper found by a feed. It is a lead: nobody we read has vouched for it. SPEC 4.12. */
+/** `paper`: from a server for papers. `post`: from the website of an AI lab or a mathematician. */
+export const PAPER_KINDS = ['paper', 'post'] as const;
+
+/** A paper or post found by a feed. It is a lead: nobody we read has vouched for it. SPEC 4.12. */
 export const paper = z.strictObject({
   id: sourceRecordIdText,
   source_id: slug,
+  kind: z.enum(PAPER_KINDS).default('paper'),
   title: text,
   authors_json: z.array(text),
   url: webUrl,

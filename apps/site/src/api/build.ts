@@ -202,6 +202,7 @@ function problemOut(index: SiteIndex, problem: Problem): ProblemOut {
     ),
     papers: papersOf(index, problem.id).map(({ paper, link }) => ({
       title: paper.title,
+      kind: paper.kind,
       url: paper.url,
       version_date: paper.version_date,
       withdrawn: paper.withdrawn,
