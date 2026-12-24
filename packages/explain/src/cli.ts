@@ -1,0 +1,140 @@
+import path from 'node:path';
+import { setTimeout as sleep } from 'node:timers/promises';
+import { parseArgs } from 'node:util';
+import { createHttpClient } from '@whatssettled/adapter-kit';
+import { RecordStore } from '@whatssettled/core/record-store';
+import { Explainer } from './advance.ts';
+import { markReviewed, withdraw } from './decide.ts';
+import { ExtraReading, readExtraReading } from './extra-reading.ts';
+import { createAnthropicModel } from './model.ts';
+import { MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
+import { buildPack } from './pack.ts';
+import { DRAFT_PROMPT, draftRequest, PROMPT_VERSION } from './prompts.ts';
+import { createReferenceReader } from './references.ts';
+import { MAX_EXPLAINED, selectProblems } from './select.ts';
+import { type ExplainState, readExplainState, writeExplainState } from './state.ts';
+import { CurrentVersions } from './versions.ts';
+
+const USAGE = `Usage:
+  pnpm explain run [--data dir] [--limit n] [--wait minutes]
+  pnpm explain plan [--data dir] [--limit n]       what would be written next. Costs nothing
+  pnpm explain pack <problem> [--data dir]         prints the first request. Costs nothing
+  pnpm explain status [--data dir]                 what was spent, and what was given up on
+  pnpm explain review <explanation> --by <actor>   a named person has read it
+  pnpm explain withdraw <explanation>              takes it off its page
+
+--data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
+$${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.`;
+
+const POLL_MS = 60_000;
+/** Wikimedia asks unregistered tools to go slowly and one at a time. */
+const REFERENCE_INTERVAL_MS = 2_000;
+
+const repoRoot = path.resolve(import.meta.dirname, '../../..');
+
+const { values, positionals } = parseArgs({
+  allowPositionals: true,
+  options: {
+    data: { type: 'string', default: 'data' },
+    limit: { type: 'string' },
+    wait: { type: 'string', default: '0' },
+    by: { type: 'string' },
+  },
+});
+const [command, subject] = positionals;
+
+function wholeNumber(text: string, name: string): number {
+  if (!/^\d+$/.test(text)) throw new Error(`--${name} must be a whole number`);
+  return Number(text);
+}
+
+const dollars = (usd: number) => `$${usd.toFixed(3)}`;
+
+function describeStatus(state: ExplainState): string {
+  const costs = state.published.map((each) => each.usd);
+  const total = costs.reduce((sum, usd) => sum + usd, 0);
+  const average = costs.length > 0 ? `, ${dollars(total / costs.length)} each on average` : '';
+  const active = state.items.map((item) => `${item.problem_id} (${item.stage} ${item.attempt})`);
+  const tokens = (key: 'input_tokens' | 'output_tokens') =>
+    state.batches.reduce((sum, batch) => sum + (batch.settled?.[key] ?? 0), 0);
+  return [
+    `This month: ${dollars(spentInMonth(state.batches, new Date()))} of $${MONTHLY_CAP_USD}`,
+    `Published: ${costs.length}${average}`,
+    `Tokens so far: ${tokens('input_tokens')} in, ${tokens('output_tokens')} out`,
+    `In progress: ${active.join(', ') || 'none'}`,
+    `Given up on: ${state.dropped.length}`,
+    ...state.dropped.map((each) => `  ${each.problem_id}: ${each.reasons.join(' | ')}`),
+  ].join('\n');
+}
+
+async function main(): Promise<void> {
+  const store = new RecordStore(values.data);
+  if (command === 'status') {
+    console.log(describeStatus(await readExplainState(values.data)));
+    return;
+  }
+
+  const data = await store.readAll();
+  if (command === 'review' && subject && values.by) {
+    markReviewed(data, subject, values.by);
+    await store.write('explanations', data.explanations);
+    return;
+  }
+  if (command === 'withdraw' && subject) {
+    const withdrawn = withdraw(data, subject);
+    await store.write('explanations', data.explanations);
+    console.log(`Withdrawn: ${withdrawn.join(', ')}`);
+    return;
+  }
+
+  const state = await readExplainState(values.data);
+  const file = await readExtraReading(path.join(repoRoot, 'curation/references.yaml'));
+  const extra = new ExtraReading(file, data);
+  const reader = createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS }));
+  const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
+
+  if (command === 'plan') {
+    const versions = new CurrentVersions(data);
+    for (const each of selectProblems(data, state, versions, extra, PROMPT_VERSION, limit)) {
+      const title = data.problems.find((row) => row.id === each.problem_id)?.title;
+      console.log(`${each.problem_id}\t${each.reason}\t${title}`);
+    }
+    for (const name of extra.unmatched) console.log(`No single problem is called "${name}"`);
+    return;
+  }
+  if (command === 'pack' && subject) {
+    const problem = data.problems.find((row) => row.id === subject);
+    if (!problem) throw new Error(`There is no problem ${subject}`);
+    const pack = await buildPack(problem, data, new CurrentVersions(data), extra, reader);
+    const user = draftRequest(pack);
+    console.log(`${DRAFT_PROMPT}\n-----\n${user}`);
+    console.error(`At most ${dollars(worstCost(DRAFT_PROMPT + user))}, normally about a third.`);
+    return;
+  }
+  if (command !== 'run') throw new Error(USAGE);
+
+  const explainer = new Explainer({
+    data,
+    state,
+    extra,
+    reader,
+    model: createAnthropicModel(),
+    limit,
+    log: console.log,
+    // Explanations first: writing one twice is better than losing one that was paid for.
+    save: async () => {
+      await store.write('explanations', data.explanations);
+      await writeExplainState(values.data, state);
+    },
+  });
+  const deadline = Date.now() + wholeNumber(values.wait, 'wait') * 60_000;
+  while ((await explainer.advance()) && Date.now() + POLL_MS < deadline) await sleep(POLL_MS);
+  console.log(describeStatus(state));
+}
+
+try {
+  await main();
+} catch (error) {
+  console.error(error instanceof Error ? error.message : error);
+  process.exitCode = 1;
+}

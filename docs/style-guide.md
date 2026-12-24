@@ -69,8 +69,10 @@ it out, so wording is tested without a browser.
 
 ## Plain-language explanations
 
-_To fill in: the structure of an explanation, how uncertainty is worded, and how
-to say a problem has no known application._
+The rules are in [SPEC 6.7](design/SPEC.md#67-rules-for-plain-language-text).
+`packages/explain/prompts/` puts them to the model, and
+`packages/explain/src/lint.ts` enforces the ones that code can check. Change all
+three together.
 
 ## Accessibility
 

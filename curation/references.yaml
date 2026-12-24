@@ -1,0 +1,42 @@
+# Extra reading for explanations, where the sources link to nothing we can read
+# or say nothing about practical use. Only Wikipedia articles and arXiv papers.
+# `problem` is a Lean name, title or alias. An entry that fits no problem does nothing.
+# Nothing here goes out of date, so it needs no upkeep.
+
+- problem: WeierstrassCurve.Affine.Rat.weakBSD
+  read:
+    - https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture
+    - https://en.wikipedia.org/wiki/Elliptic_curve
+    - https://en.wikipedia.org/wiki/Congruent_number
+    - https://en.wikipedia.org/wiki/Elliptic-curve_cryptography
+
+- problem: RiemannHypothesis.riemannHypothesis
+  read:
+    - https://en.wikipedia.org/wiki/Riemann_hypothesis
+    - https://en.wikipedia.org/wiki/Prime_number_theorem
+    - https://en.wikipedia.org/wiki/Prime_number
+
+- problem: ABC.abc
+  read:
+    - https://en.wikipedia.org/wiki/Abc_conjecture
+    - https://en.wikipedia.org/wiki/Radical_of_an_integer
+
+- problem: BealConjecture.beal_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Beal_conjecture
+    - https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem
+
+- problem: NavierStokes.navier_stokes_existence_and_smoothness_R3
+  read:
+    - https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness
+    - https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations
+
+- problem: JacobianConjecture.jacobian_conjecture
+  read:
+    - https://en.wikipedia.org/wiki/Jacobian_conjecture
+    - https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant
+
+- problem: PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four
+  read:
+    - https://en.wikipedia.org/wiki/Generalized_Poincar%C3%A9_conjecture
+    - https://en.wikipedia.org/wiki/Exotic_sphere

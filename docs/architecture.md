@@ -28,6 +28,7 @@ flowchart LR
 | --- | --- | --- |
 | `packages/core` | Row types, status words, IDs, headline rules, reading and writing the record | Nothing here |
 | `packages/db` | Builds the SQLite file and reads it back | `core` |
+| `packages/explain` | Writes the plain-language explanations with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
 | `apps/site` | Pages, and the Worker for what files cannot do | `core`, `db` at build time only |
 | `apps/redirects` | Sends the other domains to the main one | Nothing here |
 
@@ -42,6 +43,9 @@ Ingestion, in `packages/adapter-kit`, `packages/adapters` and
   and words that depend on the field are checked when the database is built.
 - **Status is computed in one place.** `deriveStatuses` in `packages/core` turns
   evidence into headlines. Pages and the API show the result and decide nothing.
+- **Explanations hold no status.** `packages/explain` never puts it in the text,
+  so a new proof cannot make a text false. Its texts are data like any other: the
+  site does not know how they were made.
 - **Secrets stay out of builds.** See [`environments.md`](environments.md).
 
 ## Serving

@@ -25,6 +25,6 @@ Option 3.
 
 ## Consequences
 
-- About $0.17 per problem and $34 for 200, with a hard monthly cap of $10 after launch.
+- About $0.17 per problem and $34 for 200, with a hard monthly cap of $10.
 - Text is regenerated only when a statement changes or an error is reported.
 - The model needs 30-day data retention at the provider. All inputs are public, so this is acceptable.

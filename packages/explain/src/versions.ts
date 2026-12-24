@@ -1,0 +1,47 @@
+import type { Dataset, Row, StatementVersion } from '@whatssettled/core';
+
+type Records = Pick<Dataset, 'statement_versions' | 'source_record_versions'>;
+
+function versionNumber(version: StatementVersion): number {
+  return Number(version.id.slice(version.id.indexOf('.v') + 2));
+}
+
+/**
+ * The formal wordings that are in force. A wording is replaced by a later one
+ * from the same source record. Another source's wording does not replace it.
+ */
+export class CurrentVersions {
+  readonly #byStatement = new Map<string, StatementVersion[]>();
+  readonly #current = new Set<string>();
+  readonly recordVersions: ReadonlyMap<string, Row<'source_record_versions'>>;
+
+  constructor(data: Records) {
+    this.recordVersions = new Map(data.source_record_versions.map((row) => [row.id, row]));
+    const newest = new Map<string, StatementVersion>();
+    for (const version of data.statement_versions) {
+      if (version.kind !== 'formal') continue;
+      const record = this.recordVersions.get(version.source_record_version_id ?? '');
+      const key = `${version.statement_id} ${record?.source_record_id ?? ''}`;
+      const other = newest.get(key);
+      if (!other || versionNumber(version) > versionNumber(other)) newest.set(key, version);
+    }
+    for (const version of newest.values()) {
+      this.#current.add(version.id);
+      const list = this.#byStatement.get(version.statement_id) ?? [];
+      this.#byStatement.set(version.statement_id, [...list, version]);
+    }
+  }
+
+  isCurrent(versionId: string): boolean {
+    return this.#current.has(versionId);
+  }
+
+  /** The wording to explain: the first one recorded whose text we may show. */
+  of(statementId: string): StatementVersion | null {
+    return (
+      (this.#byStatement.get(statementId) ?? [])
+        .filter((version) => version.body !== null)
+        .sort((a, b) => versionNumber(a) - versionNumber(b))[0] ?? null
+    );
+  }
+}

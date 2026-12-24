@@ -982,10 +982,10 @@ Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json
 
 **Stages:** `select`, `pack`, `draft`, `check`, `publish`.
 
-1. **Select.** Featured problems, then problems with an open disagreement, then those with prizes or a Wikipedia article, up to 200.
-2. **Pack.** Build the source pack: formal statement, docstring where the license allows, labels of all parts, and up to five reference extracts used as input and never republished. The pack is hashed and stored.
+1. **Select.** Featured problems, then problems with an open disagreement, then those with prizes or a Wikipedia article, up to 200. The limit in the code starts at 25 and is raised as 8.1 says.
+2. **Pack.** Build the source pack: the formal statements, the file they come from, labels of all parts, and up to five reference extracts. References are Wikipedia articles and arXiv abstracts, taken from the links our sources give or from `curation/references.yaml`. All texts are input only and never republished, so what is stored is the pack's hash and each text's address, revision and hash, not the text.
 3. **Draft.** `claude-opus-5-6`, Batch API, structured output, effort `medium`. Output is the section schema below. Every factual sentence names a source in the pack.
-4. **Check.** A second request sees only the draft, the pack and the formal statement. It returns a list of problems by type: wrong statement, unsupported fact, overclaim, status leak, reading level, invented application. Any item in the first four types blocks publication. One automatic redraft, then the item is dropped and the page shows no explanation.
+4. **Check.** A second request sees only the draft, the pack and the formal statement. It returns a list of problems by type: wrong statement, unsupported fact, overclaim, status leak, invented application, reading level. Any item of a type other than reading level blocks publication; reading level is measured in code instead. The rules that code can check, such as length, citations, banned words and status words, run before this request, so a draft that breaks one is not paid for twice. One automatic redraft, then the item is dropped and the page shows no explanation. It is tried again only when a statement or the prompt changes.
 5. **Publish** as `ai_checked`, or `human_reviewed` once a named person has read it.
 
 Handle `refusal` and `schema_enforcement_failed` stop reasons as "no draft", and retry once.
@@ -1015,7 +1015,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 - No banned words (section 6.7).
 - The owner reads all featured explanations before launch.
 
-**Cost per problem.** Batch prices are taken as $2 per million input tokens and $10 per million output tokens, half the standard $4 and $20. The copy of the [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) read for this spec shows those batch figures for Opus 5.5. Opus 5.6 is priced the same in Anthropic's developer reference of 2026-12-10, so confirm before the first batch. Token counts are *estimates*, to be measured on the first 25.
+**Cost per problem.** Batch prices are $2 per million input tokens and $10 per million output tokens, half the standard $4 and $20, confirmed for Opus 5.6 on the [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) on 2026-12-24. Token counts are *estimates*, to be measured on the first 25.
 
 | Step | Input | Output | Cost |
 | --- | --- | --- | --- |
@@ -1024,7 +1024,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 | Redraft allowance, 10% | | | $0.015 |
 | **Total** | | | **about $0.17** |
 
-So 200 problems cost about **$34**, once. Redoing 10 a month costs about $1.70. A hard cap of **$10 a month** is set in the provider console and in code.
+So 200 problems cost about **$34**, once. Redoing 10 a month costs about $1.70. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1319,7 +1319,7 @@ packages/adapter-kit/ fetchers by kind, manifest schema, contract tests, drift, 
 packages/db/          Drizzle schema, build-db, queries, Repository interface
 packages/adapters/    one folder per source, each with a manifest and fixtures/
 packages/pipeline/    run steps, resolve, assert, queue, replay
-packages/explain/     pack, draft, check, prompts/
+packages/explain/     select, pack, draft, check, publish, prompts/
 curation/             curated records, featured list, aliases (YAML)
 docs/design/          this specification
 ```

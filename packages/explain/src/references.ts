@@ -1,0 +1,160 @@
+import { type HttpClient, HttpError } from '@whatssettled/adapter-kit';
+import { z } from 'zod';
+
+/** A text the model may read and cite. Only its address and hash are ever stored. */
+export interface Reference {
+  readonly origin: 'wikipedia' | 'arxiv';
+  readonly title: string;
+  readonly url: string;
+  /** Which edition was read, so that it can be found again. */
+  readonly revision: string;
+  readonly text: string;
+}
+
+/** The source did not answer. Worth another try later, unlike a page that does not exist. */
+export class ReferenceUnavailable extends Error {
+  override readonly name = 'ReferenceUnavailable';
+}
+
+export interface ReferenceReader {
+  /** Null when we cannot read links of this kind, or nothing is there. */
+  read(url: string): Promise<Reference | null>;
+  /** The file behind a GitHub link, at a commit. Null when it is gone. */
+  readSourceFile(url: string, commit: string | null): Promise<string | null>;
+}
+
+const wikipediaReply = z.object({
+  query: z.object({
+    pages: z.array(
+      z.object({
+        title: z.string(),
+        missing: z.boolean().optional(),
+        extract: z.string().optional(),
+        pageprops: z.object({ disambiguation: z.string().optional() }).optional(),
+        revisions: z.array(z.object({ revid: z.int() })).optional(),
+      }),
+    ),
+  }),
+});
+
+/** The article a link names, or null for other sites and for lists of problems. */
+export function wikipediaTitle(link: string): string | null {
+  const url = URL.parse(link);
+  if (url?.hostname !== 'en.wikipedia.org' && url?.hostname !== 'wikipedia.org') return null;
+  let title = /^\/wiki\/(.+)$/.exec(url.pathname)?.[1];
+  if (!title) return null;
+  try {
+    title = decodeURIComponent(title);
+  } catch {
+    return null;
+  }
+  title = title.replaceAll('_', ' ');
+  if (/^(?:List of|Category:|Talk:|User:|File:)/i.test(title)) return null;
+  // Links copied out of Markdown often lose a closing bracket.
+  return title.includes('(') && !title.includes(')') ? `${title})` : title;
+}
+
+export function arxivId(link: string): string | null {
+  const url = URL.parse(link);
+  if (url?.hostname !== 'arxiv.org' && url?.hostname !== 'www.arxiv.org') return null;
+  return (
+    /^\/(?:abs|pdf|html)\/((?:[a-z-]+(?:\.[A-Z]{2})?\/\d{7}|\d{4}\.\d{4,5})(?:v\d+)?)/.exec(
+      url.pathname,
+    )?.[1] ?? null
+  );
+}
+
+export function isReadable(link: string): boolean {
+  return wikipediaTitle(link) !== null || arxivId(link) !== null;
+}
+
+const ENTITIES: Readonly<Record<string, string>> = {
+  '&lt;': '<',
+  '&gt;': '>',
+  '&quot;': '"',
+  '&#39;': "'",
+  '&amp;': '&',
+};
+
+function xmlText(xml: string, tag: string): string | null {
+  const found = new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`).exec(xml)?.[1];
+  return (
+    found
+      ?.replace(/&(?:lt|gt|quot|#39|amp);/g, (entity) => ENTITIES[entity] ?? entity)
+      .replace(/\s+/g, ' ')
+      .trim() ?? null
+  );
+}
+
+export function createReferenceReader(http: HttpClient): ReferenceReader {
+  async function get(url: string): Promise<string | null> {
+    try {
+      return (await http.get(url)).body;
+    } catch (cause) {
+      if (cause instanceof HttpError && (cause.status === 404 || cause.status === 410)) return null;
+      throw new ReferenceUnavailable(`Could not read ${url}`, { cause });
+    }
+  }
+
+  async function readWikipedia(title: string): Promise<Reference | null> {
+    const query = new URLSearchParams({
+      action: 'query',
+      format: 'json',
+      formatversion: '2',
+      prop: 'extracts|revisions|pageprops',
+      rvprop: 'ids',
+      ppprop: 'disambiguation',
+      explaintext: '1',
+      redirects: '1',
+      titles: title,
+    });
+    const body = await get(`https://en.wikipedia.org/w/api.php?${query}`);
+    if (body === null) return null;
+    const page = wikipediaReply.parse(JSON.parse(body)).query.pages[0];
+    const revision = page?.revisions?.[0]?.revid;
+    if (!page?.extract || page.missing || page.pageprops || revision === undefined) return null;
+    const path = encodeURIComponent(page.title.replaceAll(' ', '_')).replaceAll('%2C', ',');
+    return {
+      origin: 'wikipedia',
+      title: `Wikipedia: ${page.title}`,
+      url: `https://en.wikipedia.org/wiki/${path}`,
+      revision: String(revision),
+      text: page.extract,
+    };
+  }
+
+  async function readArxiv(id: string): Promise<Reference | null> {
+    const body = await get(`https://export.arxiv.org/api/query?id_list=${encodeURIComponent(id)}`);
+    const entry = /<entry>([\s\S]*?)<\/entry>/.exec(body ?? '')?.[1];
+    if (!entry) return null;
+    const title = xmlText(entry, 'title');
+    const text = xmlText(entry, 'summary');
+    const versioned = /arxiv\.org\/abs\/(\S+?)<\/id>/.exec(entry)?.[1];
+    if (!title || !text || !versioned) return null;
+    return {
+      origin: 'arxiv',
+      title: `arXiv: ${title}`,
+      url: `https://arxiv.org/abs/${versioned}`,
+      revision: versioned,
+      text,
+    };
+  }
+
+  return {
+    async read(url) {
+      const title = wikipediaTitle(url);
+      if (title) return readWikipedia(title);
+      const id = arxivId(url);
+      return id ? readArxiv(id) : null;
+    },
+
+    async readSourceFile(url, commit) {
+      const match = /^https:\/\/github\.com\/([^/]+\/[^/]+)\/blob\/([^/]+)\/(.+?)(?:#.*)?$/.exec(
+        url,
+      );
+      if (!match) return null;
+      const [, repository, branch, path] = match;
+      return get(`https://raw.githubusercontent.com/${repository}/${commit ?? branch}/${path}`);
+    },
+  };
+}
