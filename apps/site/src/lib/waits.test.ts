@@ -20,11 +20,9 @@ it('lets a drug without a decision wait until the day of the data', () => {
   expect(waiting.map(yearsOf)).toEqual([30, 17]);
 });
 
-it('picks the longest of each kind, oldest question first', () => {
+it('picks the longest answered wait of each subject, oldest question first', () => {
   const picked = longestWaits(states);
-  expect(picked.map(({ from }) => Math.floor(from))).toEqual([1916, 1965, 1968, 2003, 2009, 2011]);
-  // A drug known to be off sale has waited longer, and is not shown as waiting.
-  expect(picked.map(({ title }) => title)).not.toContain('Waitline 2');
+  expect(picked.map(({ from }) => Math.floor(from))).toEqual([1916, 1965, 2003]);
 });
 
 it('finds the middle and the shape of a list of waits', () => {

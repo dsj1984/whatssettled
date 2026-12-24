@@ -1,0 +1,43 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { AREA_NAMES } from '../lib/area-names.ts';
+import { settledShares } from '../lib/settled-share.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import Ring from './Ring.astro';
+import RingKey from './RingKey.astro';
+
+const shares = settledShares(siteIndex());
+const hasDrugs = shares.some(({ area }) => area === 'life');
+---
+{
+  shares.length > 0 && (
+    <section>
+      <div class="head">
+        <h2>How much is settled?</h2>
+        <a href="/settled">All fields</a>
+      </div>
+      <p class="dim">
+        Settled does not mean true. Some answers held up, and some did not.
+      </p>
+      <ul class="rings">
+        {shares.map((share) => (
+          <li data-area={share.area}>
+            <h3>{AREA_NAMES[share.area]}</h3>
+            <Ring share={share} id={share.area} />
+            <p>{share.of}</p>
+            <p class="dim">
+              {share.split}
+              {share.news && <span class="block">{share.news}</span>}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <RingKey />
+      <p class="fine dim">
+        One well-kept list stands in for each area. The number is about that list, and not about the whole field.
+        <a href="/how-it-works#how-much-is-settled">How we count</a>.
+        {hasDrugs && ` ${NOT_MEDICAL_ADVICE}`}
+      </p>
+    </section>
+  )
+}

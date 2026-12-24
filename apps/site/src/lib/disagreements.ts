@@ -92,7 +92,7 @@ export interface Disagreement {
 
 const POSITION_WORDS: Record<string, string> = {
   open: 'open',
-  stated_open: 'open when it was asked',
+  stated_open: 'open when it was listed',
   claimed: 'open, with a claim noted',
   proved: 'proved',
   disproved: 'disproved',

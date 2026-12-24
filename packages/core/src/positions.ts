@@ -11,7 +11,6 @@ export type Verdict = 'open' | 'claimed' | 'settled';
  */
 const VERDICTS: Readonly<Record<string, Verdict>> = {
   open: 'open',
-  stated_open: 'open',
   claimed: 'claimed',
   proved: 'settled',
   disproved: 'settled',

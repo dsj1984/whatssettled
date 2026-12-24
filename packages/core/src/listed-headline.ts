@@ -58,6 +58,14 @@ export function settledByLists(listed: readonly Listed[], rule: Headline['rule']
   return { rule, text: `Settled, according to ${listNames(names)}.`, best_claim: null };
 }
 
+/** Null when no list names it as an open question. */
+export function openByLists(listed: readonly Listed[], rule: Headline['rule']): Headline | null {
+  const names = namesFor(listed, 'stated_open');
+  if (names.length === 0) return null;
+  const text = `Listed as open by ${listNames(names)}. We have not checked whether it still is.`;
+  return { rule, text, best_claim: null };
+}
+
 /**
  * Applies the first matching rule for a page that rests on what lists say, and not on
  * a paper of our own. SPEC 4.11. Null when no list gives a verdict.
@@ -138,5 +146,6 @@ export function listedHeadline({
     return { rule: 'E12', text, best_claim: null };
   }
   // They only report it, and the paper itself may have more to say.
-  return null;
+  if (said.length > 0) return null;
+  return openByLists(listed, 'E25');
 }

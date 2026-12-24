@@ -1,0 +1,50 @@
+---
+import type { RelatedGroup } from '../lib/related.ts';
+import type { Rich } from '../lib/text.ts';
+import Inline from './Inline.astro';
+import RichText from './RichText.astro';
+import Section from './Section.astro';
+import StatusIcon from './StatusIcon.astro';
+
+interface Props {
+  groups: readonly RelatedGroup[];
+  /** What a source says about how one statement follows from another. */
+  statements: readonly Rich[];
+}
+const { groups, statements } = Astro.props;
+---
+<Section
+  title="Related"
+  id="related"
+  note={groups.length > 0
+    ? 'Picked by a computer from what these pages have in common. It does not mean that one answer follows from another.'
+    : undefined}
+>
+  {
+    statements.length > 0 && (
+      <div class="kin">
+        <h3>How the statements connect</h3>
+        <ul>{statements.map((parts) => <li><span><RichText parts={parts} /></span></li>)}</ul>
+      </div>
+    )
+  }
+  {
+    groups.map(({ why, links }) => (
+      <div class="kin">
+        <h3>{why}</h3>
+        <ul>
+          {links.map(({ title, path, status, note }) => (
+            <li>
+              <StatusIcon slug={status.slug} />
+              <span>
+                <a href={path}>{title}</a>
+                {note && <span class="block"><Inline text={note} /></span>}
+                <span class="block small dim">{status.name}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))
+  }
+</Section>

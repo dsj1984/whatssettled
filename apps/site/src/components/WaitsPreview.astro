@@ -15,13 +15,11 @@ const hasDrugs = waits.some(({ subject }) => subject === 'Medicine');
         <a href="/waits">All waits</a>
       </div>
       <p class="dim">
-        Some of the longest waits, from the year a question was asked, or a drug was approved early.
+        The longest waits on record, from question or early approval to answer.
       </p>
       <WaitList waits={waits} />
       {hasDrugs && (
-        <p class="fine dim">
-          The FDA’s lists do not say why an approval was withdrawn. {NOT_MEDICAL_ADVICE}
-        </p>
+<p class="fine dim">{NOT_MEDICAL_ADVICE}</p>
       )}
     </section>
   )

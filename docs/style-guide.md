@@ -76,7 +76,8 @@ Every page about something is built the same way, whatever its field.
 3. Links to the sections, only on a page with four or more of them.
 4. One `Section` for each thing the page has. Its name and a short note are on the left
    and stay in view, and what it holds is on the right. On a phone the name is on top.
-5. "About this page", always last: how to cite it, where its facts are from, and how to
+5. `Related`: up to six other problems, each under the reason that it is there.
+6. "About this page", always last: how to cite it, where its facts are from, and how to
    report an error.
 
 Leave out a section that has nothing to show, unless its absence is information. Keep the
@@ -120,8 +121,12 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   shows its exact status. A new status needs a group.
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
-- Never add marks up: no totals, percentages or progress bars. The one exception, early
-  drug approvals on `/waits`, is in [SPEC 6.5](design/SPEC.md#65-pages).
+- Never add marks up: no totals, percentages or progress bars. The two exceptions, the
+  rings and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
+- A ring (`Ring`) shows how much of one list is settled. It needs a list that keeps its
+  open entries, at least 50 of them in that field, and words beside it that name the list.
+  A whole field without one shows the dotted ring (`NoRing`) and the reason. The solid
+  part held up, the striped part did not, and the color is the area.
 - Always show the empty ones. What is missing is information.
 - Headlines come from `packages/core`. Do not write one by hand.
 
@@ -144,6 +149,7 @@ These are in `apps/site/src/components/`.
 | `WaitBars` | How many waits lasted each number of years |
 | `Section` | Every section of a page: name and note, then content |
 | `Answer` | "Where it stands", at the top of a page |
+| `Related` | The last links of a page: problems worth reading next, grouped by the reason |
 | `Timeline` | Dated events, newest first |
 | `StatementDetail` | Everything on record about one part |
 | `ClaimTable` | The nine dimensions of one claim |

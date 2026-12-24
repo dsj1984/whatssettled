@@ -15,6 +15,7 @@ import {
 } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
+import { LEAST_ENTRIES, settledShares } from '../../lib/settled-share.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS } from '../../lib/status-groups.ts';
 import { FAMILY_NOTES, kindOf } from '../../lib/status-kinds.ts';
@@ -24,6 +25,7 @@ const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
 const hasFindings = tiers.has('empirical');
 const hasResults = tiers.has('computational');
 const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
+const hasShares = settledShares(siteIndex()).length > 0;
 const groups = STATUS_GROUPS.filter((group) => {
   const { finding, tier } = kindOf(group);
   return tier ? tiers.has(tier) : hasFindings || hasResults || !finding;
@@ -101,6 +103,52 @@ const families = STATUS_FAMILIES.map((family) => ({
       }
     </table>
   </Section>
+  {hasShares && (
+    <Section title="How much is settled" id="how-much-is-settled" prose>
+      <p>
+        <a href="/settled">The rings</a> do not say how much of a science is settled.
+        Nobody can count that. Each one takes a single list that keeps its open entries beside its
+        settled ones, and shows the share with a clear answer, yes or no. A field gets a ring when at
+        least {LEAST_ENTRIES} entries of a list belong to it.
+      </p>
+      <ul>
+        <li>
+          <strong>Mathematics:</strong> the problems of Paul Erdős, as the
+          <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a> lists them.
+          Some are marked as solved without saying which way, and a few cannot be proved or
+          disproved. Both count with the ones that held up. A proof that only a computer has
+          checked does not count yet.
+        </li>
+        <li>
+          <strong>Physical world:</strong> every planet around another star in the
+          <a href="https://exoplanet.eu/home/">Extrasolar Planets Encyclopaedia</a>. Settled means
+          confirmed or withdrawn. Most of them have no page here. The page on physics adds the
+          particles that the <a href="https://pdg.lbl.gov/">Particle Data Group</a> lists. Settled
+          means that it calls them established.
+        </li>
+        <li>
+          <strong>Life and health:</strong> drugs that the
+          <a href="https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program">FDA</a>
+          approved early, each for one use. Settled means that the benefit was confirmed or the
+          approval was withdrawn. The lists do not say why one was withdrawn. The pages on genetics
+          use the links between a gene and a disease that several groups judged, or that one
+          doubts, from <a href="https://thegencc.org/">GenCC</a>. Settled means that a group calls
+          the evidence strong and none objects, or that all reject the link.
+        </li>
+        <li>
+          <strong>Mind and society:</strong> studies that somebody tried to repeat, from the
+          <a href="https://forrt.org/replication-hub/flora/">FORRT library of repeat studies</a>.
+          Settled means that repeats by other people all found the same, or all did not. One repeat
+          is enough, and it can be wrong too.
+        </li>
+      </ul>
+      <p>
+        On the home page, one list stands in for each area. Computing, cryptography, chemistry, materials, climate, species and archaeology have no
+        ring. The lists we read there hold mostly settled entries, or none that are ever closed, so
+        a percentage would describe the list and not what is known.
+      </p>
+    </Section>
+  )}
   <Section title="The sentence at the top of each problem">
     <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
     <table class="stack" role="table">

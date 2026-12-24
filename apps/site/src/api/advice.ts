@@ -10,6 +10,8 @@ export const ADVICE = {
   paper:
     'Do not treat as untouched. A paper or a post says this is settled. Only an automatic reader has looked at it.',
   open: 'No live claim of a full proof is on record. That is not evidence that nobody has one.',
+  question:
+    'A list calls this open. We have not looked for an answer since. That is not evidence that nobody has one.',
   reported:
     'This is a finding and not a proof. Read what later checks found before you rely on it.',
   listed: 'This is what lists say. It is not a proof. Follow the links before you rely on it.',
@@ -66,6 +68,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   I3: 'views',
   I4: 'views',
   I5: 'settled',
+  I6: 'question',
   E2: 'listed',
   E8: 'listed',
   E12: 'listed',
@@ -80,6 +83,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   E22: 'settled',
   E23: 'settled',
   E24: 'listed',
+  E25: 'question',
   C1: 'retracted',
   C2: 'reported',
   C3: 'reported',
@@ -89,6 +93,7 @@ const BY_RULE: Readonly<Record<string, keyof typeof ADVICE>> = {
   C7: 'reported',
   C8: 'reported',
   C9: 'settled',
+  C10: 'question',
 };
 
 export const HEADLINE_RULES: readonly string[] = Object.keys(BY_RULE);

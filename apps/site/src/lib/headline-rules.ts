@@ -172,6 +172,11 @@ export const INTERPRETIVE_HEADLINE_TABLE = [
     when: 'A reference work lists it as solved, such as how to read a script',
   },
   {
+    rule: 'I6',
+    say: 'Listed as open by (source). We have not checked whether it still is.',
+    when: 'A list names it as an open question',
+  },
+  {
     rule: 'I1',
     say: '(Number) sources differ. They put its (start or end) from (year) to (year)',
     when: 'Two of them are more than five years apart',
@@ -253,6 +258,11 @@ export const LISTED_HEADLINE_TABLE = [
     say: 'Listed as a candidate by (source). Not confirmed yet.',
     when: 'No list has confirmed it',
   },
+  {
+    rule: 'E25',
+    say: 'Listed as open by (source). We have not checked whether it still is.',
+    when: 'A list names it as an open question, and no list says anything else',
+  },
 ] as const;
 
 /** The second table of SPEC 4.11, for results that come out of code, a test or a calculation. */
@@ -296,6 +306,11 @@ export const COMPUTED_HEADLINE_TABLE = [
     rule: 'C9',
     say: 'Settled, according to (source).',
     when: 'A reference work lists it as solved, and we hold no report of our own',
+  },
+  {
+    rule: 'C10',
+    say: 'Listed as open by (source). We have not checked whether it still is.',
+    when: 'A list names it as an open question, and we hold no report of our own',
   },
   { rule: 'C8', say: 'Reported. We know of no outside check.', when: 'Nothing found' },
 ] as const;

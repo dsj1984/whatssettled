@@ -332,6 +332,33 @@ export class DatasetBuilder {
     });
   }
 
+  /** An entry of a list that has no page here. */
+  record(source_id: string, native_id: string, url: string, fields_json: JsonObject): void {
+    const id = sourceRecordId(source_id, native_id);
+    const content_hash = sha256Hex(JSON.stringify(fields_json));
+    this.data.source_records.push({
+      id,
+      source_id,
+      native_id,
+      url,
+      first_seen: this.#observedAt,
+      last_seen: this.#observedAt,
+      gone_at: null,
+    });
+    this.data.source_record_versions.push({
+      id: sourceRecordVersionId(id, content_hash),
+      source_record_id: id,
+      content_hash,
+      snapshot_sha256: null,
+      run_id: runId(source_id),
+      title: null,
+      fields_json,
+      derived_from: null,
+      derived_version: null,
+      observed_at: this.#observedAt,
+    });
+  }
+
   position(input: PositionInput): Position {
     // One record for each statement, as every adapter does.
     const nativeId = `${new URL(input.url).pathname}#${input.statement}`;

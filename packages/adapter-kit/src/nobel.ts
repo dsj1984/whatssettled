@@ -3,7 +3,7 @@ import { defineAdapter } from './define.ts';
 import { decodeEntities, stripTags } from './html.ts';
 import { defineManifest } from './manifest.ts';
 import type { Adapter } from './types.ts';
-import { settledFacts } from './wikipedia.ts';
+import { listedFacts } from './wikipedia.ts';
 
 /** What the readers of the Nobel Prizes share. A prize honors work, and gets its own headline. */
 
@@ -139,7 +139,7 @@ export function nobelAdapter(options: NobelOptions): Adapter {
     emit(record) {
       const { laureates, motivation, on, year } = fieldsSchema.parse(record.fields);
       const entry = entries[record.native_id];
-      return settledFacts({
+      return listedFacts({
         key: `${source}:${record.native_id}`,
         title: record.title ?? record.native_id,
         label: entry?.question ? 'The question' : 'The discovery',

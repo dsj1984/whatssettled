@@ -1289,6 +1289,8 @@ Mathematics has lists of open problems. Other sciences mostly do not. [OpenFront
 
 **Which findings get a page.** Only one with a check or an event on record: an independent repeat, a re-run, a change of official status, a verdict from an expert group or assessment body, or a retraction of a paper we already hold. A paper alone never creates a page. This rule keeps the site from becoming a copy of the literature.
 
+**Open questions are the exception.** Since 2026-12-24 a question also gets a page when a reference work, a public body or a published priority list calls it open. The headline names who says so, and that we did not check. A paper that merely ends with "more research is needed" is not such a list.
+
 #### Status words by tier
 
 Allowed values live in `packages/core/src/vocab/<tier>.ts`.
@@ -1296,9 +1298,9 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | Tier | Positions a source can take | Dimensions that apply |
 | --- | --- | --- |
 | `formal` | As in 3.3 | The nine in 3.3 |
-| `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded`, `solved_unspecified` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
-| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `solved_unspecified`, `discarded`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
-| `interpretive` | `argued`, and `solved_unspecified` for a puzzle such as an unread script | None yet |
+| `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded`, `solved_unspecified`, `stated_open` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
+| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `solved_unspecified`, `stated_open`, `discarded`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
+| `interpretive` | `argued`, and `solved_unspecified` or `stated_open` for a puzzle such as an unread script | None yet |
 | `security` | `broken`, `partly_broken`, `attack_reported`, `quantum_broken`, `flaws_reported`, `no_attack_listed`, `approved`, `approved_with_limits`, `being_retired`, `not_approved` | None yet |
 
 Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
@@ -1343,7 +1345,8 @@ These rules come first when a source with a list of its own takes a position:
 | E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
-| E12 | Only listed as `candidate` | Listed as a candidate by {source}. Not confirmed yet. |
+| E12 | Listed as `candidate`, and nothing above | Listed as a candidate by {source}. Not confirmed yet. |
+| E25 | Only listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
 
 A source that only says `reported` leaves the page to the rules about papers above. A source can pass on the verdict of somebody else, such as an expert group. The position then names that party in `said_by`, and two parties in one source can disagree.
 
@@ -1361,6 +1364,7 @@ The `computational` tier has a table of its own. Here `reproduced` means that so
 | C6 | Every outside check is `partial` | Reported, and an outside check got only part of the result. |
 | C7 | The only checks are by the people who reported it | Reported. The only checks we know of are by the people who reported it. |
 | C9 | No report of our own, and listed as `solved_unspecified` | Settled, according to {source}. |
+| C10 | No report of our own, and listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
 | C8 | Otherwise | Reported. We know of no outside check. |
 
 The `security` tier is about schemes that keep data safe. No source can show that one is safe, so no headline says so.
@@ -1383,6 +1387,7 @@ The `interpretive` tier compares the dates that scholars give. It says how far t
 | Rule | Condition | Headline |
 | --- | --- | --- |
 | I5 | Listed as `solved_unspecified` | Settled, according to {source}. |
+| I6 | Listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
 | I1 | A start or an end differs by more than five years | {n} sources differ. They put its start from {year} to {year}. |
 | I2 | At least two sources, and no such difference | {n} sources give the same dates. |
 | I3 | One source | One source dates this. |
@@ -1856,7 +1861,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box, the four areas with their largest fields, six problems from different areas as cards, how long eight answers took, disagreements (three), recent changes (five).
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, the four areas with their largest fields, how much is settled in each, six problems from different areas as cards, how long three answers took, disagreements (three), recent changes (five).
 - **Empty:** if nothing changed in 14 days, "No status changes since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
@@ -1882,9 +1887,12 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that nobody has checked them
 7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
 8. **Timeline**, newest first, with older events folded
-9. **About this page:** citation, where the facts are from, report an error
+9. **Related:** up to six other problems in up to three groups, each headed by its reason, with status and question. The rules are below
+10. **About this page:** citation, where the facts are from, report an error
 
-Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
+Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, related, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
+
+**Related problems.** `apps/site/src/lib/related.ts` works them out in the build, for every kind of page and without AI, so nobody keeps a list. Two problems are related when they share something a source records, such as a star, a gene, a genus, a tag or a prize winner (`lib/connections.ts`), when the same small claim or the same repeat study covers both, or when their titles and questions share rare words. Something shared by few counts for more. With fewer than three links, the page adds problems from its field that have a plain question. A source that is missing from `connections.ts` still gets the last two kinds. The heading says what the two have in common and never that one follows from the other. That needs a row in `relations`, which shows in the same section under its own heading.
 
 | State | Behaviour |
 | --- | --- |
@@ -1912,14 +1920,28 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 - Filters for status, field, disagreement, prize and explanation, above a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. Scripts combine filters, sort and reach the rest.
 - A field shows how many problems it holds. A status does not, because that would be a solved total.
-- No solved totals and no league tables of labs or registries.
+- No solved totals and no league tables of labs or registries. The rings below are the exception.
+
+#### How much is settled
+
+- **Purpose:** show at a glance that science settles things, and that settled can also mean "no". The owner asked for percentages on 2026-12-24 and picked rings, which ends the rule against them for this one use.
+- **Home:** four rings after the areas, computed in `apps/site/src/lib/settled-share.ts` with every update.
+- **What the number is:** the share of one list that has a clear answer, yes or no. It is never a share of our pages, because that would mostly show which lists we read.
+- **Which lists:** a list needs its open entries beside its settled ones, keeps an entry once it is settled, is read whole, and says in its own words what is settled. Today: `erdos-db`, `exoplanet-eu`, `fda-early-approvals`, and the repeat studies of `flora`.
+- **Field pages:** the first page of a field shows its own ring and one for each of its parts. A part shows only its own. These also use `particle-data-group` and `gencc`. The owner picked this on 2026-12-24.
+- **At least 50 entries:** a field with fewer on a list gets no ring from it, because the percentage would mislead.
+- **Page `/settled`:** every ring by area, and the fields without a fair number with the reason.
+- **No ring:** computing, cryptography, chemistry, materials, climate, species and archaeology have no such list yet. Their pages show a dotted ring and say why.
+- **Filters:** the rings belong to a plain field list. Any other filter hides them, and the script takes them from the page of the field.
+- **What is new:** one line per ring with what this year added, where the list gives dates. The dates of `erdos-db` also move for edits, so it shows what waits for a reader instead.
+- **Words:** the list is named beside the number, and "How we count" leads to How it works. Rings of different lists are never ranked.
 
 #### How long an answer takes
 
 - **Purpose:** show progress without a score. A line runs from the year a question was asked to the year it was answered.
-- **Home:** a section with the longest waits of each kind, chosen by rule in `apps/site/src/lib/waits.ts`, so nobody keeps a list.
+- **Home:** a section with the longest answered wait of each subject, chosen by rule in `apps/site/src/lib/waits.ts`, so nobody keeps a list.
 - **Page `/waits`:** for each field, how long waits were and the longest ones. Then what became of the drugs that the FDA approved early.
-- **Counts:** the page counts early approvals by outcome. The owner approved this exception to "no solved totals" on 2026-12-24. The counts are decisions of one regulator, not a score for a field or a lab.
+- **Counts:** the page counts early approvals by outcome. The owner approved this as the first exception to "no solved totals" on 2026-12-24. The counts are decisions of one regulator, not a score for a field or a lab.
 - **Which sources:** only those that give both years: `solved-physics`, `kourovka` and `fda-early-approvals`. `flora` is left out, because it holds only some repeats, and "first repeated in" would often be wrong.
 - **Medicine:** the caution shows on both, and withdrawn approvals say that the lists give no reason.
 

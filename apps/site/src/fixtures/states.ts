@@ -419,6 +419,7 @@ export function buildStates(): Dataset {
   addResults(b);
   addSettled(b);
   addWaits(b);
+  addShares(b);
   return b.build();
 }
 
@@ -653,7 +654,7 @@ function addListed(b: DatasetBuilder): void {
   });
 }
 
-/** Invented questions outside mathematics that a reference work calls settled, or a prize honors. */
+/** Invented questions outside mathematics that a reference work calls settled or open, or a prize honors. */
 function addSettled(b: DatasetBuilder): void {
   const questions = [
     ['physics', 'a puzzle that was solved', 'solved_unspecified', 'solved, 1968–2001'],
@@ -661,6 +662,9 @@ function addSettled(b: DatasetBuilder): void {
     ['computer-science', 'a solved game', 'solved_unspecified', 'strongly solved, 1995'],
     ['archeology', 'a script that was read', 'solved_unspecified', 'deciphered, 1952'],
     ['physics', 'a discovery with a prize', 'awarded', 'for the discovery of an example'],
+    ['physics', 'an unsolved puzzle', 'stated_open', 'unsolved'],
+    ['computer-science', 'a game nobody has solved', 'stated_open', 'unsolved'],
+    ['archeology', 'a script that nobody can read', 'stated_open', 'undeciphered'],
   ] as const;
   questions.forEach(([field, name, value, word], i) => {
     const id = `S${1260 + i}`;
@@ -866,5 +870,35 @@ function addWaits(b: DatasetBuilder): void {
       trials_due,
       sold,
     });
+  });
+}
+
+/** Two lists that keep their open entries, for the rings on the home page. */
+function addShares(b: DatasetBuilder): void {
+  for (const id of ['erdos-db', 'exoplanet-eu']) {
+    b.source({ id, name: `Example of ${id}`, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
+  }
+  const values = ['proved', 'solved_unspecified', 'disproved', 'claimed', 'open', 'open', 'open'];
+  values.forEach((value, i) => {
+    const id = `S${1350 + i}`;
+    b.problem({
+      id: `P${1350 + i}`,
+      title: `Example: problem ${i + 1} of a list that keeps its open ones`,
+      fields: ['mathematics/number-theory'],
+      statements: [{ id, label: 'The question' }],
+    });
+    b.position({ statement: id, source: 'erdos-db', value, word: value, url: `${EXAMPLE}/${id}` });
+  });
+  const planets = [
+    { status: 'Confirmed', year: '2026' },
+    { status: 'Confirmed', year: '2026' },
+    { status: 'Confirmed', year: '2001' },
+    { status: 'Retracted', year: '2026' },
+    { status: 'Candidate', year: '2026' },
+    // Enough for a ring of the field.
+    ...Array.from({ length: 50 }, () => ({ status: 'Confirmed', year: '2002' })),
+  ];
+  planets.forEach((fields, i) => {
+    b.record('exoplanet-eu', `Example ${i + 1} b`, `${EXAMPLE}/planet/${i}`, fields);
   });
 }

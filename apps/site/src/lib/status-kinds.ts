@@ -62,8 +62,8 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   },
   open: {
     mark: 'none',
-    note: 'No live claim of a full proof',
-    rules: ['H11', 'H15', 'H12', 'H14', 'H17', 'H13'],
+    note: 'We know of no live claim of a full answer. Some lists only say that it was open when they were written',
+    rules: ['H11', 'H15', 'H12', 'H14', 'H17', 'H13', 'E25', 'C10', 'I6'],
   },
   retracted: {
     mark: 'problem',
@@ -192,7 +192,7 @@ export const FAMILY_NOTES: Readonly<Record<string, string>> = {
   settled: 'A source we name lists it as settled, or the field has accepted it',
   'held-up':
     'Others checked it, or repeated it and got the same result, or lists of specialists agree',
-  open: 'No live claim of a full proof',
+  open: 'We know of no live claim of a full answer',
   waiting: 'Someone reported it, and we know of no outside check yet',
   disputed: 'Later checks or sources give different answers',
   'did-not-hold-up': 'Others did not find it again, or it was refuted, broken or taken back',

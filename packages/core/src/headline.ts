@@ -14,7 +14,7 @@ import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 9;
+export const HEADLINE_RULE_VERSION = 11;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -268,10 +268,11 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
   /** Null for a statement that a source lists as open today. */
   const statedOpenBy = new Map<string, Set<string> | null>();
   for (const position of current) {
-    if (verdictOf(position.value) !== 'open') continue;
-    const names = statedOpenBy.get(position.statement_id);
-    if (position.value !== 'stated_open') statedOpenBy.set(position.statement_id, null);
-    else if (names !== null) {
+    if (verdictOf(position.value) === 'open') {
+      statedOpenBy.set(position.statement_id, null);
+    } else if (position.value === 'stated_open') {
+      const names = statedOpenBy.get(position.statement_id);
+      if (names === null) continue;
       statedOpenBy.set(position.statement_id, new Set(names).add(nameOf(position)));
     }
   }

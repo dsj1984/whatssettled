@@ -15,6 +15,7 @@ describe('vocabulary', () => {
       'argued',
       // About a puzzle, such as how to read a script, and never about a view.
       'solved_unspecified',
+      'stated_open',
     ]);
     expect(isPositionValue('security', 'safe')).toBe(false);
     expect(isPositionValue('security', 'proved')).toBe(false);

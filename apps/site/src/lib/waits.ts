@@ -21,8 +21,6 @@ export interface Wait {
   outcome: Outcome;
   /** The planned end of the required trials has passed. */
   overdue: boolean;
-  /** False when the brand is known to be off sale, or nobody says. */
-  sold: boolean;
 }
 
 type Dated = Pick<Wait, 'from' | 'to' | 'outcome'> & Partial<Wait>;
@@ -40,7 +38,6 @@ const approval = z.object({
   approved_on: z.iso.date(),
   decided_on: z.iso.date().nullable(),
   trials_due: z.iso.date().nullable(),
-  sold: z.boolean().nullable(),
 });
 
 const SOLVED_IN = /\b(\d{4})$/;
@@ -82,7 +79,7 @@ const GROUPS: readonly Group[] = [
     source: 'fda-early-approvals',
     subject: 'Medicine',
     read(fields, value, asOf) {
-      const { drug, approved_on, decided_on, trials_due, sold } = approval.parse(fields);
+      const { drug, approved_on, decided_on, trials_due } = approval.parse(fields);
       const outcome = DECIDED[value];
       const end = outcome === 'waiting' ? asOf : decided_on;
       if (!outcome || !end) return null;
@@ -92,7 +89,6 @@ const GROUPS: readonly Group[] = [
         to: yearOf(end),
         outcome,
         overdue: outcome === 'waiting' && trials_due !== null && trials_due < asOf.slice(0, 10),
-        sold: sold === true,
       };
     },
   },
@@ -123,7 +119,6 @@ export const waitsBySubject = perIndex((index): Map<string, Wait[]> => {
         path: problemPath(problem),
         subject: group.subject,
         overdue: false,
-        sold: false,
         ...dated,
       });
     }
@@ -134,18 +129,11 @@ export const waitsBySubject = perIndex((index): Map<string, Wait[]> => {
 
 const oldestFirst = (a: Wait, b: Wait) => a.from - b.from;
 
-/** The longest waits of each kind, so that nobody has to choose them by hand. */
+/** The longest wait of each subject that got its answer, so that nobody has to choose them. */
 export function longestWaits(index: SiteIndex): Wait[] {
-  const waits = waitsBySubject(index);
-  const drugs = waits.get('Medicine') ?? [];
-  const longest = (outcome: Outcome) =>
-    // A drug that left the market is not waiting for an answer in any useful sense.
-    drugs.find((wait) => wait.outcome === outcome && (outcome !== 'waiting' || wait.sold));
-  return [
-    ...(waits.get('Physics') ?? []).slice(0, 4),
-    ...(waits.get('Group theory') ?? []).slice(0, 1),
-    ...(['answered', 'withdrawn', 'waiting'] as const).flatMap((each) => longest(each) ?? []),
-  ].sort(oldestFirst);
+  return [...waitsBySubject(index).values()]
+    .flatMap((waits) => waits.find(({ outcome }) => outcome === 'answered') ?? [])
+    .sort(oldestFirst);
 }
 
 /** The number that half of the waits stay under. */
