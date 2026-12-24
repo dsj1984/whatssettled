@@ -1,4 +1,14 @@
-import { type Field, type Place, placeOfOwnField, placeOfSubfield } from '@whatssettled/core';
+import {
+  type Field,
+  OPEN_FIELDS,
+  type Place,
+  placeOfOwnField,
+  placeOfSubfield,
+} from '@whatssettled/core';
+
+/** Whether a field, by its number, may have pages. */
+export type IsOpen = (field: string) => boolean;
+export const isOpenField: IsOpen = (field) => OPEN_FIELDS.has(field);
 
 /** Classes with a page of their own published before they were renamed keep that address. */
 const OLD_NAMES: Readonly<Record<string, string>> = { '68': 'Computer science' };

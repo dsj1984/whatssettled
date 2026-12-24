@@ -286,7 +286,20 @@ Checked 2026-12-24.
 - **Use:** claims by the makers. 39 models have both a reported score and a run by Epoch: 33 agree, 6 do not.
 - **Gap:** no open source lists what companies reported about closed models after October 2025.
 
+## FDA lists of accelerated approvals
+
+Checked 2026-12-24.
+
+- **What it is:** [eleven web pages](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program) of the U.S. Food and Drug Administration with one table each. They list drugs that were approved before the trials that must confirm a benefit were done. Each approval is on a list of ongoing, verified or withdrawn ones.
+- **License:** public domain, by the [website policies](https://www.fda.gov/about-fda/about-website/website-policies) of the FDA. Its `robots.txt` allows the pages and asks for 30 seconds between requests, so a read takes about six minutes. It runs once a week.
+- **Count:** 349 approvals. Trials are ongoing for 99, a benefit is verified for 200, and 50 were withdrawn.
+- **Identity:** the FDA gives no numbers. The drug and the day of its approval name one. Only where several uses were approved on one day does the text of the use tell them apart.
+- **Traps:** a row for each required trial, so an approval can have several. The lists do not say why an approval was withdrawn, so no page says that a trial failed. An approval can be on two lists while the FDA moves it.
+- **Left out:** a twelfth list of cancer approvals for new doses and forms, because medicine has no pages about doses.
+
 ## Read, and not used
+
+**ClinicalTrials.gov** has the results of trials, and its `robots.txt` forbids automated readers to use its API. **PubMed's** API host (eutils) forbids them everything. By the rule in [Add a source](../runbooks/add-a-source.md) neither gets an adapter. Checked 2026-12-24.
 
 [ReScience C](https://rescience.github.io) publishes repeats of computational papers. Of its 66 articles, 17 have metadata that does not parse and many carry the unfilled template, which names the wrong paper. About 20 are usable, few of them in computer science.
 

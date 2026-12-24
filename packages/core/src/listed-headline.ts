@@ -19,6 +19,13 @@ const CONFIDENCE = {
   assessed_low: 'low',
 } as const;
 
+/** What a regulator did with an early approval. None of them says that a drug works or fails. */
+const APPROVALS = [
+  ['approval_withdrawn', 'E21', 'The approval was later withdrawn'],
+  ['benefit_verified', 'E20', 'The required trials later confirmed a benefit'],
+  ['approved_early', 'E19', 'The trials that must confirm a benefit are not finished'],
+] as const;
+
 function namesFor(listed: readonly Listed[], value: string): string[] {
   return [...new Set(listed.filter((each) => each.value === value).map(({ name }) => name))].sort();
 }
@@ -37,6 +44,12 @@ export function listedHeadline({
     text: `${text}${dissentSentence(dissent)}`,
     best_claim: null,
   });
+
+  for (const [value, rule, then] of APPROVALS) {
+    if (by(value).length > 0) {
+      return headline(rule, `Approved early. ${then}, according to ${listNames(by(value))}.`);
+    }
+  }
 
   const said = (Object.keys(SAYS) as Word[]).filter((word) => by(word).length > 0);
   const doubts = said.filter((word) => word !== 'confirmed' && word !== 'reported');

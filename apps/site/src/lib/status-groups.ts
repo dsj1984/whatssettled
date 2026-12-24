@@ -138,6 +138,24 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Rated by confidence',
     note: 'A group of experts says how sure it is',
   },
+  {
+    slug: 'approval-withdrawn',
+    name: 'Approved early, then withdrawn',
+    short: 'Approval withdrawn',
+    note: 'The approval for this use was taken back. The list does not say why',
+  },
+  {
+    slug: 'approved-and-confirmed',
+    name: 'Approved early, benefit confirmed',
+    short: 'Benefit confirmed',
+    note: 'The regulator says that later trials confirmed a benefit',
+  },
+  {
+    slug: 'approved-early',
+    name: 'Approved early, trials not finished',
+    short: 'Trials not finished',
+    note: 'The trials that must confirm a benefit are still to come',
+  },
 ];
 
 /** Yes-or-no filters that work beside a field and a status. */

@@ -25,6 +25,7 @@
     "discover": "node packages/pipeline/src/cli.ts discover",
     "scout": "node packages/pipeline/src/cli.ts scout",
     "derive": "node packages/pipeline/src/cli.ts derive",
+    "preview": "node packages/pipeline/src/cli.ts preview",
     "queue": "node packages/pipeline/src/cli.ts queue",
     "replay": "node packages/pipeline/src/cli.ts replay",
     "explain": "node packages/explain/src/cli.ts",

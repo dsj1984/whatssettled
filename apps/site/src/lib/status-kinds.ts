@@ -37,6 +37,9 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   'listed-as-confirmed': { mark: 'listed', rules: ['E8'], finding: true },
   candidate: { mark: 'none', rules: ['E12'], finding: true },
   rated: { mark: 'listed', rules: ['E18'], finding: true },
+  'approval-withdrawn': { mark: 'problem', rules: ['E21'], finding: true },
+  'approved-and-confirmed': { mark: 'listed', rules: ['E20'], finding: true },
+  'approved-early': { mark: 'none', rules: ['E19'], finding: true },
 };
 
 export function kindOf({ slug }: StatusGroup): StatusKind {

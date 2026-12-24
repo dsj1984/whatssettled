@@ -1,9 +1,9 @@
-import { type IdLedger, normalizeAlias, OPEN_FIELDS } from '@whatssettled/core';
+import { type IdLedger, normalizeAlias } from '@whatssettled/core';
 import type { Entry } from './entries.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
 import type { ResolvedProblems } from './problems.ts';
-import { placeOfCode } from './subjects.ts';
+import { type IsOpen, isOpenField, placeOfCode } from './subjects.ts';
 
 const PREFIX = 'page:';
 
@@ -47,6 +47,7 @@ export function pagesOfLists(
   entries: readonly Entry[],
   known: Pick<ResolvedProblems, 'problems' | 'aliases'>,
   ledger: IdLedger,
+  isOpen: IsOpen = isOpenField,
 ): {
   readonly pages: readonly Page[];
   readonly members: ReadonlyMap<string, readonly Entry[]>;
@@ -82,7 +83,7 @@ export function pagesOfLists(
       ...group.flatMap((entry) => entry.facts.positions.map((position) => position.tier)),
     ].find((each) => each !== tier);
     if (wrong) throw new Error(`${opener.id} is in the ${tier} tier, and ${key} also has ${wrong}`);
-    if (!OPEN_FIELDS.has(field)) {
+    if (!isOpen(field)) {
       hold('a field that is not open');
       continue;
     }
