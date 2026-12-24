@@ -121,7 +121,7 @@ const ENOUGH_TO_JUMP = 4;
     )}
     {listed?.says?.source && !listed.isQuestion && (
       <p class="small dim">
-        As written by {listed.says.url ? <a href={listed.says.url}>{listed.says.source}</a> : listed.says.source}.
+        Quoted from {listed.says.url ? <a href={listed.says.url}>{listed.says.source}</a> : listed.says.source}.
       </p>
     )}
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}

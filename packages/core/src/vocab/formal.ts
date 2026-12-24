@@ -3,6 +3,7 @@ export const formal = {
   /** What a source can say about a statement. */
   positions: [
     'open',
+    'stated_open',
     'claimed',
     'proved',
     'disproved',

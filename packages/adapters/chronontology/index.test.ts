@@ -25,7 +25,7 @@ async function fetchFrom(answers: (url: string) => string): Promise<RawItem[]> {
   const http = {
     get: (url: string) => Promise.resolve({ status: 200, etag: null, body: answers(url) }),
   };
-  const pages = adapter.fetch({ http, repoRoot: '', known: () => [] } as never);
+  const pages = adapter.fetch({ http, repoRoot: '', known: () => [], asked: () => [] } as never);
   for await (const page of pages) items.push(page);
   return items;
 }

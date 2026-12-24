@@ -1,4 +1,4 @@
-import { type Problem, problemPath, statementPath } from '@whatssettled/core';
+import { minorProblems, type Problem, problemPath, statementPath } from '@whatssettled/core';
 import type { CatalogEntry } from '../explore/build.ts';
 import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
 import type { FieldCount, Row } from '../explore/view.ts';
@@ -72,10 +72,13 @@ function isWellKnown(index: SiteIndex, problem: Problem): boolean {
 
 /**
  * The order "Suggested": featured problems, then explained ones, then famous conjectures
- * that are settled, then those with a question, then by title.
+ * that are settled, then those with a question, then by title. Questions that few people
+ * know come after everything else.
  */
 export const activeProblems = perIndex((index): Problem[] => {
+  const minor = minorProblems(index.data);
   const interest = (p: Problem) => {
+    if (minor.has(p.id)) return -1;
     if (explanationOf(index, p.id)) return 3;
     if (isWellKnown(index, p)) return 2;
     return questionOf(index, p.id) ? 1 : 0;

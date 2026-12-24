@@ -66,6 +66,10 @@ async function walk(api: Api, http: HttpClient): Promise<RawItem[]> {
       if (next === null || next === undefined) return items;
       if (typeof next !== 'string') throw new Error(`${url}: the next cursor is not text`);
       params = { [paging.cursorParam]: next };
+    } else if (paging.style === 'page') {
+      // The address itself is not followed, because a source could point it anywhere.
+      if (!valueAt(page, paging.nextAt)) return items;
+      params = { [paging.pageParam]: String(items.length + 1) };
     } else {
       const rows = page[paging.itemsKey];
       const total = page[paging.totalKey];
@@ -81,4 +85,11 @@ async function walk(api: Api, http: HttpClient): Promise<RawItem[]> {
     }
   }
   throw new Error(`${api.baseUrl}${api.path}: more than ${MAX_PAGES} pages`);
+}
+
+function valueAt(value: unknown, keys: readonly string[]): unknown {
+  return keys.reduce<unknown>(
+    (part, key) => (part instanceof Object ? (part as Record<string, unknown>)[key] : undefined),
+    value,
+  );
 }

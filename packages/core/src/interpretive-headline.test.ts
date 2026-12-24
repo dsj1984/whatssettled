@@ -8,6 +8,8 @@ const headline = (words: readonly string[], ofList: readonly string[] = []) => {
     has_partial_claim: false,
     settled_by: [],
     claimed_by: [],
+    stated_open_by: [],
+    listed_open: false,
     found: null,
     dissent: [],
     listed: [

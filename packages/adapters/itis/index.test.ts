@@ -73,7 +73,12 @@ describe('itis', () => {
       }),
     };
     const run = async () => {
-      for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [] }));
+      for await (const _ of adapter.fetch({
+        http,
+        repoRoot: '',
+        known: () => [],
+        asked: () => [],
+      }));
     };
     await expect(run()).rejects.toThrow('of 90000 names');
   });

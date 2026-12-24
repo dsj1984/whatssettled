@@ -76,7 +76,12 @@ describe('gwosc', () => {
       },
     };
     const items = [];
-    for await (const each of adapter.fetch({ http, repoRoot: '', known: () => [] }))
+    for await (const each of adapter.fetch({
+      http,
+      repoRoot: '',
+      known: () => [],
+      asked: () => [],
+    }))
       items.push(each);
     expect(asked).toEqual(['', 'GWTC-7.0/']);
     expect(items[0]?.body).toBe('{"GWTC-7.0":{"events":{}}}');

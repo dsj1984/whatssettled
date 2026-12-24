@@ -1,0 +1,225 @@
+{
+  "data": [
+    {
+      "questionId": 953734,
+      "url": "https://ari.org.uk/aris/953734",
+      "question": "2.1d What are the risk factors for the development of food allergies?",
+      "isArchived": false,
+      "department": "Food Standards Agency",
+      "publicationDate": "2025-09-10 00:00:00"
+    },
+    {
+      "questionId": 1169079,
+      "url": "https://ari.org.uk/aris/1169079",
+      "question": "6.9c What is the impact of sensationalism and clickbait on audiences' perceived trust of the news and the wider media?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 871085,
+      "url": "https://ari.org.uk/aris/871085",
+      "question": "How do offshore renewables impact protected species, habitats or the wider \nenvironment?",
+      "isArchived": false,
+      "department": "Scottish Government Marine Directorate",
+      "publicationDate": "2025-08-20 00:00:00"
+    },
+    {
+      "questionId": 1113916,
+      "url": "https://ari.org.uk/aris/1113916",
+      "question": "1.4b. Is there a relationship between young people’s levels of access to vocational education while in custody and their reoffending rates?",
+      "isArchived": false,
+      "department": "Ofsted",
+      "publicationDate": "2026-04-10 00:00:00"
+    },
+    {
+      "questionId": 346885,
+      "url": "https://ari.org.uk/aris/346885",
+      "question": "What are the opportunities to influence global digital standards?",
+      "isArchived": false,
+      "department": "Department for Science, Innovation & Technology",
+      "publicationDate": "2024-02-26 00:00:00"
+    },
+    {
+      "questionId": 1169260,
+      "url": "https://ari.org.uk/aris/1169260",
+      "question": "7.7d How effective and scalable are incentive-based mechanisms for promoting physical activity?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 719333,
+      "url": "https://ari.org.uk/aris/719333",
+      "question": "What is the evidence required to best understand who will take responsibility for 'risk' in a workplace and what is the outcome in an increasingly complex landscape?",
+      "isArchived": true,
+      "department": "Health and Safety Executive",
+      "publicationDate": "2025-12-17 00:00:00"
+    },
+    {
+      "questionId": 1234855,
+      "url": "https://ari.org.uk/aris/1234855",
+      "question": "12. How do the journey patterns, trip-chaining behaviours, caring responsibilities and mobility needs of women and girls influence the design requirements of active travel networks and public realm?",
+      "isArchived": false,
+      "department": "Active Travel England",
+      "publicationDate": "2026-12-02 00:00:00"
+    },
+    {
+      "questionId": 1170499,
+      "url": "https://ari.org.uk/aris/1170499",
+      "question": "21. What are the environmental impacts of aviation and maritime non CO₂ emissions and what are the most effective mitigation measures, including the use of low-carbon fuels?",
+      "isArchived": false,
+      "department": "Department for Transport",
+      "publicationDate": "2026-07-22 00:00:00"
+    },
+    {
+      "questionId": 1170489,
+      "url": "https://ari.org.uk/aris/1170489",
+      "question": "16. How can the people’s perceptions and experiences of the safety of different travel choices be improved, including by designing systems to reduce violence against women and girls?",
+      "isArchived": false,
+      "department": "Department for Transport",
+      "publicationDate": "2026-07-22 00:00:00"
+    },
+    {
+      "questionId": 1170485,
+      "url": "https://ari.org.uk/aris/1170485",
+      "question": "14. How can transport interventions better meet the needs of young people and students for access to education, training and work?",
+      "isArchived": false,
+      "department": "Department for Transport",
+      "publicationDate": "2026-07-22 00:00:00"
+    },
+    {
+      "questionId": 1169383,
+      "url": "https://ari.org.uk/aris/1169383",
+      "question": "8.2v How effective are current interventions in increasing recruitment and retention across heritage sectors?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169333,
+      "url": "https://ari.org.uk/aris/1169333",
+      "question": "8.1x What is the impact of visitor economy sectors on climate change and contribution to net zero objectives?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169257,
+      "url": "https://ari.org.uk/aris/1169257",
+      "question": "7.7c How effective are physical activity interventions delivered within or alongside health and social care services in improving physical activity and health outcomes?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169234,
+      "url": "https://ari.org.uk/aris/1169234",
+      "question": "7.3b How are volunteering trends at major sporting events changing, and what are the implications for workforce capacity and event delivery?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169231,
+      "url": "https://ari.org.uk/aris/1169231",
+      "question": "7.3a What are the long-term economic and social impacts of large-scale sporting events on host locations?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169101,
+      "url": "https://ari.org.uk/aris/1169101",
+      "question": "6.10e What is the role and impact of radio in helping to tackle loneliness and mitigate the effects of social isolation?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169091,
+      "url": "https://ari.org.uk/aris/1169091",
+      "question": "6.9i How do audiences navigate complex online information environments and assess the credibility of news and content, particularly during periods of crisis, conflict or major national events?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169085,
+      "url": "https://ari.org.uk/aris/1169085",
+      "question": "6.9f Does mis- and disinformation have an impact on information-seeking behaviours among demographic groups?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1169034,
+      "url": "https://ari.org.uk/aris/1169034",
+      "question": "6.4a What is known about low digital skills audiences and their use of media in the context of an increasing technological environment?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1168460,
+      "url": "https://ari.org.uk/aris/1168460",
+      "question": "2.4a What forms of funding and non-financial support are most effective in improving the resilience and impact of civil society organisations?",
+      "isArchived": false,
+      "department": "Department for Culture, Media & Sport",
+      "publicationDate": "2026-05-26 00:00:00"
+    },
+    {
+      "questionId": 1113995,
+      "url": "https://ari.org.uk/aris/1113995",
+      "question": "What will the impact of Artificial Intelligence be on the labour market, including for different groups?",
+      "isArchived": false,
+      "department": "Department for Work and Pensions",
+      "publicationDate": "2026-06-19 00:00:00"
+    },
+    {
+      "questionId": 1114089,
+      "url": "https://ari.org.uk/aris/1114089",
+      "question": "How effective are policies designed to reduce homelessness and the use of temporary accommodation?",
+      "isArchived": false,
+      "department": "Department for Work and Pensions",
+      "publicationDate": "2026-06-19 00:00:00"
+    },
+    {
+      "questionId": 1127588,
+      "url": "https://ari.org.uk/aris/1127588",
+      "question": "10.1e What are the current and emerging national security issues related to cyber and emerging technology?",
+      "isArchived": false,
+      "department": "Foreign, Commonwealth & Development Office",
+      "publicationDate": "2026-05-11 00:00:00"
+    },
+    {
+      "questionId": 1127489,
+      "url": "https://ari.org.uk/aris/1127489",
+      "question": "5.3b What are the interactions between international security developments, goals and policies with respect to the global net zero transition?",
+      "isArchived": false,
+      "department": "Foreign, Commonwealth & Development Office",
+      "publicationDate": "2026-05-11 00:00:00"
+    },
+    {
+      "questionId": 1127425,
+      "url": "https://ari.org.uk/aris/1127425",
+      "question": "4.2c How can resilient livelihoods for farmers and pastoralists in protracted crises and climate change be supported?",
+      "isArchived": false,
+      "department": "Foreign, Commonwealth & Development Office",
+      "publicationDate": "2026-05-11 00:00:00"
+    },
+    {
+      "questionId": 1127310,
+      "url": "https://ari.org.uk/aris/1127310",
+      "question": "1.3c What practices reduce biodiversity loss and environmental degradation, and how can \ndecisions for sustainable growth be made more inclusive?",
+      "isArchived": false,
+      "department": "Foreign, Commonwealth & Development Office",
+      "publicationDate": "2026-05-11 00:00:00"
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "links": {}
+    }
+  }
+}

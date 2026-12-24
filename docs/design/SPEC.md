@@ -64,7 +64,7 @@ The MVP is limited to those three. Anything that repeats a claim tracker is cut.
 | Methodology page and error reporting | **In** | Needed for trust from day one |
 | Bulk data download | **In** | Costs nothing with this design |
 | Free-text search in the API | **Deferred** | Needs a database. Download the index meanwhile |
-| Page per Left to Solve record | **Cut** | 62,850 records, mostly thin. They answer in the API and have no page |
+| Page per Left to Solve record | **In part**, since 2026-12-24 | Problems that arXiv papers pose, and well-regarded MathOverflow questions, about 4,800 of its 63,800 records. See "Problems that Left to Solve lists" in section 2. The rest, such as small conjectures about number sequences, are thin and would bury the known problems |
 | Mathfell, ProofSearch and other trackers as sources | **Deferred** | Add when one of them has evidence the current sources lack |
 | Adapter kit: manifests, contract tests, shadow runs, drift detection | **In** | The product depends on adding sources cheaply. See 4.2 |
 | Agent-drafted repairs and source discovery | **Deferred** to platform step A | Needs real failures to learn from |
@@ -149,6 +149,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `discarded-theories` | Wikipedia's list of superseded theories, one page | Once a week | Pages for theories that science gave up, in eight subjects, positions | Root |
 | `deciphered-scripts` | Wikipedia's article on decipherment, one table | Once a week | Pages for ancient scripts that can be read again, positions | Root |
 | `solved-games` | Wikipedia's article on solved games, two sections | Once a week | Pages for games whose best play is known, positions | Root |
+| `arxiv-problems` | The API of DataCite, which holds arXiv's descriptions, 100 papers a request, for the papers that Left to Solve lists | Once a week | Pages for the problems those papers pose | Root |
+| `mathoverflow` | The API of Stack Exchange, about 50 requests, for the questions that Left to Solve lists | Once a week | Pages for well-regarded questions | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
 **Settled mathematics.** Lists of open problems name few results that are long proved, so two reference works add them. They open pages like the lists of 4.11, and a page has a name, who proved it and when, and links. Four rules keep them honest:
@@ -166,6 +168,15 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 - A theory about health follows the rules for medicine in 4.11.
 
 The other fields have no such list that a program can read. The [audit](data-source-audit.md#settled-questions-outside-mathematics) says what was looked at.
+
+**Problems that Left to Solve lists.** Since 2026-12-24 they get pages from two of its collections, about 3,100 from arXiv and 1,600 from MathOverflow. Left to Solve gives the status. The page itself comes from the paper or the question, and links to it.
+
+- **arXiv.** The abstract has to say in words that something is open. The page quotes those sentences and names the paper and its authors. A withdrawn paper, or an abstract without such a sentence, gets no page.
+- **MathOverflow.** A question needs 10 votes and no answer that earned a vote, or 25 votes and no accepted answer. Closed questions are left out, and so are those tagged as advice or as a request for a list. Left to Solve marks some as too vague to state formally, and they are left out too. The page shows the title, who asked, when and the votes in steps, so that a single vote changes nothing. It never shows the text of the question, see the table of terms in 7.3.
+- **"Open" is not our finding.** Left to Solve repeats what an author once wrote, and about one in five of its open entries turned out to be solved elsewhere. Its word is therefore stored as `stated_open`, and rule H17 names it as the source.
+- **No second page.** An entry gives way when it has the name of a problem we list, names one, or is the source of a Lean statement we list.
+- **They come last** in lists that sort by "Suggested", and among search results that match equally well. `MINOR_SOURCES` in `packages/core/src/minor.ts` names the sources this holds for.
+- **They cost nothing.** No model writes about them, and the paper search of 4.12 does not look for their names.
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 
@@ -256,7 +267,7 @@ Every assertion has a dimension, a value, a subject and an actor.
 
 #### Positions
 
-A source's own verdict is stored as a position with one of these values: `open`, `claimed`, `proved`, `disproved`, `solved_unspecified`, `independent`, `prize_undecided`, `prize_awarded`. The source's original word is kept beside it. Mapping:
+A source's own verdict is stored as a position with one of these values: `open`, `stated_open`, `claimed`, `proved`, `disproved`, `solved_unspecified`, `independent`, `prize_undecided`, `prize_awarded`. The source's original word is kept beside it. Mapping:
 
 | Source says | Position |
 | --- | --- |
@@ -265,6 +276,8 @@ A source's own verdict is stored as a position with one of these values: `open`,
 | Formal Conjectures `research solved`, anything else | `disproved` when it negates a `∀`, otherwise `solved_unspecified`. A negated `∃` can be the conjecture itself |
 | Left to Solve `open` with `claimed: true` | `claimed`. The site knows of a public claim and still lists the problem as open |
 | Left to Solve `open` or `unformalized` | `open` |
+| Left to Solve `open`, for a problem from arXiv or MathOverflow | `stated_open`. It was open when somebody asked, and nobody says that they looked again |
+| Left to Solve `solved: true`, for the same problems | `claimed`. It means that a proof was sent to the site |
 | Left to Solve `known`, or any entry with `solved: true` | `solved_unspecified` |
 | Left to Solve `warmup` | None. It is a practice problem |
 | Erdős `open`, `falsifiable`, `verifiable`, `decidable` | `open`, keeping the original word on display |
@@ -318,7 +331,8 @@ Then take the first matching rule, using the claim with the highest level:
 | H11 | No live claim, a past claim was withdrawn or refuted | Open. An earlier claim was {withdrawn or refuted}. |
 | H15 | An automatic reader found a paper or a post that says the statement is settled, see 4.12 | Open. (A paper or a post) says this is settled. We know of no check of it. |
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
-| H14 | A source has the position `claimed`, and we hold no claim | Open. {source} notes a claim. We hold no record of it. |
+| H14 | A source has the position `claimed`, and we hold no claim | {source} notes a claim. We hold no record of it. |
+| H17 | A source has the position `stated_open`, and none has `open` | Listed as open by {source}. We have not checked whether it still is. |
 | H13 | Otherwise | Open. We know of no claimed proof. |
 
 If a discrepancy is open, append: "{N} source(s) still say {value}." For `claimed`, the value reads "open, with a proof claimed".
@@ -331,10 +345,10 @@ Details the table leaves open, as built:
 - **H1.** If the two claims were not both checked by computer, say "Each has passed a check."
 - **Partial claims.** "No live claim" in H10 and H11 means no live claim about the whole statement, so a partial result never hides that a source lists the statement as settled.
 - **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
-- **H14** exists because "We know of no claimed proof" is false when a source we read knows of one.
+- **H14** exists because "We know of no claimed proof" is false when a source we read knows of one. It begins with "Open." only if a source has the position `open`. Otherwise the word would be our own finding.
 - **H15** says "open" because an unread paper is no evidence, and a post even less. It needs one that is not withdrawn and rests on no unproved assumption.
 - **H16** comes after claims. A list can count a proof within days, and then the record of who checked it says more. In lists of problems its status is "Settled".
-- **H10**, **H14** and **H16** name only sources that are `live` or `degraded`, and never a copy.
+- **H10**, **H14**, **H16** and **H17** name only sources that are `live` or `degraded`, and never a copy.
 
 The table lives in one file, `packages/core/src/headline.ts`, carries a version number, and is printed on the methodology page. The word "solved" never appears in a headline.
 
@@ -1692,7 +1706,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 | Adapter contract | One shared suite run on every adapter: pure parse, stable hashes, guards present, license and access checked within a year, nothing emitted outside `stores`, unknown status word holds the run | Every pull request |
 | Source drift | A weekly live fetch of three records per source, checked against the schema | Opens an issue |
 | Identity resolution | `matches.golden.yaml`: 200 labeled pairs, at least 60 of them variants that must *not* match | **Any false merge fails.** Recall may not drop by more than 2 points |
-| Headlines | Table test with one case per rule, H1 to H13, plus the seven seed cases | Every pull request |
+| Headlines | Table test with one case per rule, H1 to H17, plus the seven seed cases | Every pull request |
 | Disagreements | Snapshot test over a frozen dataset holding the seed cases | A changed snapshot must be approved in review |
 | Idempotency | Run the pipeline twice on fixtures. The second commit is empty | Every pull request |
 | Replay | Rebuild from fixture snapshots and compare hashes | Every pull request |
@@ -2025,6 +2039,8 @@ What each source's terms allow us to do:
 | --- | --- | --- | --- |
 | Formal Conjectures | Facts, Lean text, docstrings under Apache-2.0 or CC BY | The same, with credit | Copy text marked CC BY-SA. Link to it |
 | Left to Solve | IDs, titles, status, hashes | Status and link | Republish descriptions, which stay with their authors |
+| arXiv | Titles, authors and abstracts (CC0) | The same, with a link to the paper | Copy the paper itself, or call `export.arxiv.org`, which is closed to robots |
+| MathOverflow | Titles, names, dates, votes, tags | Title, who asked and when, with a link to the question and to the asker | Copy the text of a question or an answer (CC BY-SA), or fetch the website |
 | Erdős database | All YAML facts | With credit to its contributors | Fetch or quote the website |
 | openai/math | Facts, theorem statements | With license notice | Mirror manuscripts |
 | Palomar | Everything (CC0) | With credit anyway | |

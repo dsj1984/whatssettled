@@ -12,6 +12,7 @@ export * from './http.ts';
 export * from './json-api.ts';
 export * from './manifest.ts';
 export * from './materials.ts';
+export * from './math-subjects.ts';
 export * from './nobel.ts';
 export * from './papers.ts';
 export * from './periods.ts';
