@@ -1,0 +1,11 @@
+name: YuanYang.KEM
+website: https://www.niccs.org.cn/niccs/Round1Additional/pc/content/content_2101560890442207232.html
+category: Lattices
+programmes:
+  china-ngcc: round-1
+parametersets:
+  - name: yuanyang-512
+  - name: yuanyang-1024
+  - name: yuanyang-2048
+    implementation: Note left out <a href="https://ngcc.dev/reports/kem-40.html#kem-40-5-truncated-encryption-seed-permits-a-2440-challenge-key-distinguisher-at-the-512-bit-level">link</a>
+findings_url: https://ngcc.dev/reports/kem-40.html

@@ -258,7 +258,12 @@ it('gives no status to a statement that was merged away', () => {
   expect(deriveStatuses(world.data).map((row) => row.statement_id)).toEqual(['S1']);
 });
 
-it('refuses a tier without rules instead of borrowing the ones for proofs', () => {
-  for (const field of world.data.fields) field.tier = 'interpretive';
-  expect(() => deriveStatuses(world.data)).toThrow('interpretive');
+it('refuses a statement without a field instead of borrowing the rules for proofs', () => {
+  world.data.problem_fields.length = 0;
+  expect(() => deriveStatuses(world.data)).toThrow('no field');
+});
+
+it('uses the rules of the tier', () => {
+  for (const field of world.data.fields) field.tier = 'security';
+  expect(deriveStatuses(world.data)[0]?.headline_rule).toBe('K8');
 });

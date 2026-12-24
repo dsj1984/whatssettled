@@ -1,0 +1,11 @@
+name: HARE
+website: https://www.niccs.org.cn/niccs/Round1Additional/pc/content/content_2101560844942397440.html
+category: Code-based
+programmes:
+  china-ngcc: round-1
+parametersets:
+  - name: HARE-128-kr
+  - name: HARE-256-kr
+  - name: HARE-384-kr
+  - name: HARE-512-kr
+findings_url: https://ngcc.dev/reports/kem-16.html

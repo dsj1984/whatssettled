@@ -158,7 +158,7 @@ CREATE TABLE `fields` (
 	`openalex_id` text,
 	`tier` text NOT NULL,
 	FOREIGN KEY (`parent_id`) REFERENCES `fields`(`id`) ON UPDATE no action ON DELETE no action,
-	CONSTRAINT "fields_tier" CHECK("fields"."tier" IN ('formal', 'computational', 'empirical', 'interpretive'))
+	CONSTRAINT "fields_tier" CHECK("fields"."tier" IN ('formal', 'computational', 'empirical', 'interpretive', 'security'))
 );
 
 CREATE TABLE `match_decisions` (

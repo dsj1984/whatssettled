@@ -1,3 +1,4 @@
+import type { Tier } from '@whatssettled/core';
 import { STATUS_GROUPS, type StatusGroup } from './status-groups.ts';
 
 /** Who stands behind a value. Shown as a shape, so it survives print and color blindness. */
@@ -12,6 +13,8 @@ interface StatusKind {
   rules: readonly string[];
   /** Set for a status that only a finding can have, and never a proof. */
   finding?: true;
+  /** Set for a status that only one kind of field has. */
+  tier?: Tier;
 }
 
 /** What the build knows about each group in STATUS_GROUPS, by its slug. */
@@ -37,6 +40,13 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   'listed-as-confirmed': { mark: 'listed', rules: ['E8'], finding: true },
   candidate: { mark: 'none', rules: ['E12'], finding: true },
   rated: { mark: 'listed', rules: ['E18'], finding: true },
+  broken: { mark: 'problem', rules: ['K1', 'K2', 'K3'], tier: 'security' },
+  'quantum-breakable': { mark: 'problem', rules: ['K4'], tier: 'security' },
+  'agencies-differ': { mark: 'problem', rules: ['K5'], tier: 'security' },
+  'agencies-agree': { mark: 'listed', rules: ['K6'], tier: 'security' },
+  'no-serious-attack': { mark: 'none', rules: ['K7', 'K8'], tier: 'security' },
+  'sources-differ': { mark: 'problem', rules: ['I1'], tier: 'interpretive' },
+  'no-difference': { mark: 'listed', rules: ['I2', 'I3', 'I4'], tier: 'interpretive' },
 };
 
 export function kindOf({ slug }: StatusGroup): StatusKind {

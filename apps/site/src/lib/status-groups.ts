@@ -138,6 +138,48 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Rated by confidence',
     note: 'A group of experts says how sure it is',
   },
+  {
+    slug: 'broken',
+    name: 'Listed as broken or weakened',
+    short: 'Broken or weakened',
+    note: 'Somebody who tracks attacks lists a serious one',
+  },
+  {
+    slug: 'quantum-breakable',
+    name: 'Breakable by a quantum computer',
+    short: 'Quantum computer breaks it',
+    note: 'Safe only until somebody has a large quantum computer',
+  },
+  {
+    slug: 'agencies-differ',
+    name: 'National agencies differ',
+    short: 'Agencies differ',
+    note: 'They do not give the same advice about using it',
+  },
+  {
+    slug: 'agencies-agree',
+    name: 'National agencies agree',
+    short: 'Agencies agree',
+    note: 'All that we track give the same advice',
+  },
+  {
+    slug: 'no-serious-attack',
+    name: 'No serious attack listed',
+    short: 'No serious attack listed',
+    note: 'That does not show that it is safe',
+  },
+  {
+    slug: 'sources-differ',
+    name: 'Scholars give different dates',
+    short: 'Dates differ',
+    note: 'Sources are more than five years apart',
+  },
+  {
+    slug: 'no-difference',
+    name: 'Scholars do not differ on dates',
+    short: 'Dates do not differ',
+    note: 'Sources give the same dates, or only one gives any',
+  },
 ];
 
 /** Yes-or-no filters that work beside a field and a status. */

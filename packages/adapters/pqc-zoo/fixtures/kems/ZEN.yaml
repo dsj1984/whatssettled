@@ -1,0 +1,15 @@
+name: ZEN
+website: https://www.niccs.org.cn/niccs/Round1Additional/pc/content/content_2101560890563842048.html
+category: Lattices
+programmes:
+  china-ngcc: round-1
+parametersets:
+  - name: ZEN_128
+    implementation: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/MDKAVOLOV5VMHHZXAWCWGQTOBIQUB7B7/">link</a>
+  - name: ZEN_256
+    implementation: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/MDKAVOLOV5VMHHZXAWCWGQTOBIQUB7B7/">link</a>
+  - name: ZEN_512
+    implementation: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/MDKAVOLOV5VMHHZXAWCWGQTOBIQUB7B7/">link</a>
+  - name: ZEN-256-backup
+  - name: ZEN-512-backup
+findings_url: https://ngcc.dev/reports/kem-41.html

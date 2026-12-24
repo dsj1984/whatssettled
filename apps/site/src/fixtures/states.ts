@@ -411,6 +411,7 @@ export function buildStates(): Dataset {
   }
 
   addFindings(b);
+  addViews(b);
   addListed(b);
   addResults(b);
   return b.build();
@@ -500,6 +501,69 @@ function addFindings(b: DatasetBuilder): void {
     model: 'claude-opus-5-6',
     prompt_version: 'sample',
     created_at: '2026-12-23T05:17:00Z',
+  });
+}
+
+/** Invented schemes and periods, one for each headline that rests on what sources say. */
+function addViews(b: DatasetBuilder): void {
+  b.field('cryptography', 'Cryptography', null, null, 'security');
+  b.field('archeology', 'Archeology', null, null, 'interpretive');
+  const sources = {
+    zoo: 'Example attack list',
+    lab: 'Example lab',
+    north: 'Northern agency',
+    south: 'Southern agency',
+    first: 'Example (1998)',
+    second: 'Sample (2011)',
+  };
+  for (const [id, name] of Object.entries(sources)) {
+    b.source({ id: `example-${id}`, name, home_url: `${EXAMPLE}/${id}`, kind: 'index' });
+  }
+  type View = [source: keyof typeof sources, value: string, word: string];
+  const schemes: [name: string, ...View[]][] = [
+    ['that is broken', ['zoo', 'broken', 'broken'], ['lab', 'no_attack_listed', 'no finding']],
+    ['broken in part', ['zoo', 'partly_broken', 'broken for 2 of 6 parameter sets']],
+    ['with a weakness', ['lab', 'attack_reported', '1 confirmed design finding']],
+    ['from before quantum computers', ['zoo', 'quantum_broken', 'not safe']],
+    [
+      'on which agencies differ',
+      ['north', 'approved', 'approved'],
+      ['south', 'not_approved', 'no'],
+    ],
+    ['that agencies approve', ['north', 'approved', 'approved'], ['south', 'approved', 'yes']],
+    ['with mistakes in its code', ['lab', 'flaws_reported', '3 findings']],
+    ['without a known attack', ['zoo', 'no_attack_listed', 'no security flag']],
+  ];
+  const periods: [name: string, ...View[]][] = [
+    [
+      'dated in two ways',
+      ['first', 'argued', '2670 BC to 2181 BC'],
+      ['second', 'argued', '2575 BC to 2134 BC'],
+    ],
+    [
+      'dated in one way',
+      ['first', 'argued', 'AD 265 to AD 316'],
+      ['second', 'argued', 'AD 265 to AD 316'],
+    ],
+    ['that one source dates', ['first', 'argued', '1450 BC to 1400 BC']],
+    ['with a view and no dates', ['first', 'argued', 'trade and not conquest']],
+  ];
+  const pages = [
+    ...schemes.map((entry) => ['cryptography', 'a scheme', entry] as const),
+    ...periods.map((entry) => ['archeology', 'a period', entry] as const),
+  ];
+  pages.forEach(([field, kind, [name, ...views]], i) => {
+    const id = 1100 + i;
+    b.problem({
+      id: `P${id}`,
+      title: `Example: ${kind} ${name}`,
+      fields: [field],
+      statements: [{ id: `S${id}`, label: 'The question', finding: `About ${kind} ${name}.` }],
+    });
+    for (const [source, value, word] of views) {
+      const url = `${EXAMPLE}/${source}/${id}`;
+      b.position({ statement: `S${id}`, source: `example-${source}`, value, word, url });
+    }
   });
 }
 
