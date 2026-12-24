@@ -27,14 +27,19 @@ welcome when they pass that test.
 
 # Fields
 
-- `one_line`: the problem as one question of at most 25 words, ending in a
-  question mark. Many readers see only this line, so it must make sense to
+- `one_line`: the problem as one question of at most 20 words, ending in a
+  question mark. It is the first thing on the page and gives the gist, not the
+  full statement: someone who reads it once, quickly, should be able to say what
+  the problem is about. Many readers see only this line, so it must make sense to
   someone who remembers no more than school arithmetic and simple equations.
   Name no idea they would have to look up, not even one you explain further
   down: say what it does, or ask about a concrete example. Not "Is every planar
   graph 4-colorable?" but "Can the countries on any map be colored with four
-  colors so that neighbors always differ?" It may leave out details that
-  `what_is_asked` adds, but it must not ask a different question.
+  colors so that neighbors always differ?" Do not pack definitions, symbols or
+  conditions into it. Those belong in `what_is_asked`. Two more good ones: "Can
+  simple counting tell you how many fraction solutions an equation like
+  $y^2 = x^3 - x + 1$ has?" and "Do pairs of prime numbers that are 2 apart, like
+  11 and 13, ever stop appearing?"
 - `what_is_asked`: 80 to 150 words in total, in two or three short paragraphs.
   Give a concrete example within the first 60 words, with small numbers a reader
   can check. Work the arithmetic out before you write it down.

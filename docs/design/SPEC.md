@@ -1021,7 +1021,7 @@ Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json
 
 **Stages:** `select`, `pack`, `draft`, `check`, `publish`.
 
-1. **Select.** Featured problems, then problems with an open disagreement, then those with prizes or a Wikipedia article, up to 200. The limit in the code starts at 25 and is raised as 8.1 says.
+1. **Select.** Featured problems, then problems with an open disagreement, then those with prizes or a Wikipedia article, up to 200. The limit in the code starts at 26 and is raised as 8.1 says.
 2. **Pack.** Build the source pack: the formal statements, the file they come from, labels of all parts, and up to five reference extracts. References are Wikipedia articles and arXiv abstracts, taken from the links our sources give or from `curation/references.yaml`. All texts are input only and never republished, so what is stored is the pack's hash and each text's address, revision and hash, not the text.
 3. **Draft.** `claude-opus-5-6`, Batch API, structured output, effort `medium`. Output is the section schema below. Every factual sentence names a source in the pack.
 4. **Check.** A second request sees only the draft, the pack and the formal statement. It returns a list of problems by type: wrong statement, unsupported fact, overclaim, status leak, invented application, unclear question, reading level. An unclear question is a one-line question that needs more than school mathematics, because that line decides the ten-second test (section 6.6). Any item of a type other than reading level blocks publication; reading level is measured in code instead. The rules that code can check, such as length, citations, banned words and status words, run before this request, so a draft that breaks one is not paid for twice. Two automatic redrafts, then the item is dropped and the page shows no explanation. It is tried again only when a statement or the prompt changes.
@@ -1031,7 +1031,7 @@ Handle `refusal` and `schema_enforcement_failed` stop reasons as "no draft", and
 
 ```ts
 type Explanation = {
-  one_line: Cited;            // max 25 words, a question
+  one_line: Cited;            // aim for 20 words, max 25, a question
   what_is_asked: Cited[];     // 80 to 150 words
   why_it_matters: Cited[];    // 60 to 120 words
   real_world: {
@@ -1054,7 +1054,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 - No banned words (section 6.7).
 - The owner reads all featured explanations before launch.
 
-**Cost per problem.** Batch prices are $2 per million input tokens and $10 per million output tokens, half the standard $4 and $20, confirmed for Opus 5.6 on the [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) on 2026-12-24. Token counts are *estimates*, to be measured on the first 25.
+**Cost per problem.** Batch prices are $2 per million input tokens and $10 per million output tokens, half the standard $4 and $20, confirmed for Opus 5.6 on the [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) on 2026-12-24. The table is the *estimate* made before the first run. Measured on the first 25: **$0.15 per published text**, $3.73 in all, including one text given up on and one rewritten. Of the 26 versions published, 20 needed at least one redraft.
 
 | Step | Input | Output | Cost |
 | --- | --- | --- | --- |
@@ -1063,7 +1063,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 | Redraft allowance, 10% | | | $0.015 |
 | **Total** | | | **about $0.17** |
 
-So 200 problems cost about **$34**, once. Redoing 10 a month costs about $1.70. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
+So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1445,14 +1445,14 @@ Prices checked on 2026-12-23. Domains are already owned and are left out.
 | Database | $0, none | $0 on D1, or in the $5 plan | About $5 to $25 *(estimate)* |
 | R2 | $0, under 10 GB | About $1 | About $5 |
 | GitHub Actions, public repository | $0 | $0 | $0, or a paid runner |
-| Explanations | $34 once, then under $2 | Up to $10, capped | Up to $50, by choice |
+| Explanations | $30 once, then under $2 | Up to $10, capped | Up to $50, by choice |
 | **Monthly total** | **$0 to $2** | **$6 to $16** | **$15 to $85** |
 
 #### What more fields cost
 
 Fields add records, not much traffic, so the columns above still apply. As an *estimate*, all phases in 4.11 fit the "10 times" column, because a page needs a check on record and very large sources are read by lookup. Two things change:
 
-- **Explanations** cost about $0.17 each, the same as in mathematics. Two hundred per field is about $34, once, and the $10 monthly cap spreads it over four months.
+- **Explanations** cost about $0.15 each, the same as in mathematics. Two hundred per field is about $30, once, and the $10 monthly cap spreads it over four months.
 - **Repairs drafted by an agent** have not been measured. They share the same $10 cap, so they can delay explanations but cannot raise the bill.
 
 #### Where the cliffs are
