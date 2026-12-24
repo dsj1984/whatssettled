@@ -51,7 +51,9 @@ of the page show. The daily run writes them after the explanations, from the sam
 monthly money. A problem is included as soon as we hold a formal wording or an
 English one that we may show, if its field is in `FIELDS` in
 `packages/explain/src/questions/select.ts`. That is mathematics only,
-without the problems that lists of open questions brought (rule A9). A question
+without the problems that lists of open questions brought (rule A9). Those of
+`qiqcop`, `open-quantum` and `topp` have $12 of their own, once, in `ROUNDS_USD` in
+`packages/explain/src/money.ts`. When it is spent, the rest get none. A question
 costs about $0.03, so count a field's problems, and have the cost approved,
 before you add it.
 
