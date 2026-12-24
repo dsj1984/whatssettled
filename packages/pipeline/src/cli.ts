@@ -14,10 +14,11 @@ import { SnapshotFolder } from './snapshot.ts';
 const USAGE = `Usage:
   pnpm ingest [source...] [--data dir] [--snapshots dir] [--dry-run] [--force]
               [--accept source]... [--report file]
-  pnpm replay [source...] [--data dir] [--snapshots dir] [--from YYYY-MM-DD]
+  pnpm replay [source...] --snapshots dir [--data dir] [--from YYYY-MM-DD]
   pnpm adapter:new <id> --kind git|json-api|file
 
---data defaults to ./data and --snapshots to ./snapshots. Neither is committed here.
+--data defaults to ./data, which is not committed here.
+--snapshots keeps every raw response, which a later replay needs.
 --accept publishes a run its guards would hold. Look at the report first.`;
 
 const repoRoot = path.resolve(import.meta.dirname, '../../..');
@@ -28,7 +29,7 @@ async function runIngest(args: string[]): Promise<void> {
     allowPositionals: true,
     options: {
       data: { type: 'string', default: 'data' },
-      snapshots: { type: 'string', default: 'snapshots' },
+      snapshots: { type: 'string' },
       'dry-run': { type: 'boolean', default: false },
       force: { type: 'boolean', default: false },
       accept: { type: 'string', multiple: true, default: [] },
@@ -52,7 +53,7 @@ async function runIngest(args: string[]): Promise<void> {
     reports.push(
       ...(await ingest(members, {
         store: new RecordStore(root),
-        snapshots: new SnapshotFolder(values.snapshots),
+        snapshots: values.snapshots ? new SnapshotFolder(values.snapshots) : null,
         repoRoot,
         force: values.force,
         accept,
@@ -88,10 +89,11 @@ async function runReplay(args: string[]): Promise<void> {
     allowPositionals: true,
     options: {
       data: { type: 'string', default: 'data' },
-      snapshots: { type: 'string', default: 'snapshots' },
+      snapshots: { type: 'string' },
       from: { type: 'string' },
     },
   });
+  if (!values.snapshots) throw new Error('--snapshots must name the folder of saved responses');
   const scratch = await mkdtemp(path.join(tmpdir(), 'whatssettled-replay-'));
   const reports = await replay(pickAdapters(await loadAdapters(repoRoot), positionals), {
     store: new RecordStore(values.data),
