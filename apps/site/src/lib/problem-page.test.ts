@@ -204,6 +204,19 @@ describe('the rest of the page', () => {
   });
 });
 
+describe('a page about medicine', () => {
+  it('says that it is not medical advice, and shows no text by AI', () => {
+    expect(states.data.questions.some((row) => row.problem_id === 'P949')).toBe(true);
+    expect(pageOf('P949')).toMatchObject({
+      caution: expect.stringContaining('not medical advice'),
+      question: null,
+      questionLabel: null,
+      explanation: null,
+    });
+    expect(pageOf('P941').caution).toBeNull();
+  });
+});
+
 describe('what only a source tells us', () => {
   it('links the headline to a source that says the same', () => {
     const page = pageOf('P905');

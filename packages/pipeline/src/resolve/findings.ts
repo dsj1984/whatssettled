@@ -1,7 +1,9 @@
 import {
+  asksWhatToTake,
   compareText,
   type Dataset,
   isDimensionValue,
+  isMedicalSubject,
   normalizeAlias,
   type Row,
   rowKey,
@@ -95,6 +97,18 @@ function isChecked(entry: Entry): boolean {
   );
 }
 
+/** Medicine has no page about these, in the title or in the words that say what was found. */
+function isAboutTaking(place: readonly Row<'fields'>[], entries: readonly Entry[]): boolean {
+  return (
+    place.some((field) => isMedicalSubject(field.openalex_id)) &&
+    entries.some(({ record, facts }) =>
+      [record.title, ...facts.statements.map((statement) => statement.body)].some((text) =>
+        asksWhatToTake(text ?? ''),
+      ),
+    )
+  );
+}
+
 /**
  * Gives every repeated paper of an open field a page with one statement. The DOI
  * of the paper is its identity, so nothing is matched by its words. It goes over
@@ -131,7 +145,16 @@ export function resolveFindings(
   for (const entry of papers) {
     const work = subjects.get(sameRef(entry, 'openalex') ?? '');
     const place = placeOf(subjectsSchema.parse(work?.record.fields.subjects ?? []));
-    const reason = 'heldBack' in place ? place.heldBack : isChecked(entry) ? null : 'no result';
+    const doi = sameRef(entry, 'doi');
+    const described = descriptions.get(doi ?? '') ?? entry;
+    const reason =
+      'heldBack' in place
+        ? place.heldBack
+        : !isChecked(entry)
+          ? 'no result'
+          : isAboutTaking(place.rows, [entry, described])
+            ? 'doses, or what to take'
+            : null;
     if ('heldBack' in place || reason !== null) {
       heldBack[reason ?? ''] = (heldBack[reason ?? ''] ?? 0) + 1;
       continue;
@@ -139,7 +162,6 @@ export function resolveFindings(
     const key = findingKey(entry);
     const problem_id = ledgers.problem.issue(key, now);
     const statement_id = ledgers.statement.issue(key, now);
-    const doi = sameRef(entry, 'doi');
     const label = entry.facts.actors[0]?.name ?? '';
     const title = entry.record.title || label;
     live.add(problem_id);
@@ -172,7 +194,6 @@ export function resolveFindings(
     for (const row of place.rows) fields.set(row.id, row);
     placed.set(problem_id, place.rows.at(-1)?.id ?? '');
 
-    const described = descriptions.get(doi ?? '') ?? entry;
     const versions = versionsOf.get(statement_id) ?? [];
     versionsOf.set(statement_id, withWording(described, statement_id, versions));
   }

@@ -1,4 +1,4 @@
-import { compareText, type Dataset, parseId } from '@whatssettled/core';
+import { compareText, type Dataset, medicalProblems, parseId } from '@whatssettled/core';
 import type { ExtraReading } from './extra-reading.ts';
 import { isArticle, linksOf, partsOf } from './pack.ts';
 import type { ExplainState } from './state.ts';
@@ -50,10 +50,14 @@ export function selectProblems(
   );
   const prized = new Set(data.prizes.map((row) => problemOf.get(row.statement_id)));
 
+  const medical = medicalProblems(data);
+
   const found: (Candidate & { readonly rank: number; readonly number: number })[] = [];
   for (const problem of data.problems) {
     const written = newest.get(problem.id);
     if (problem.lifecycle !== 'active' || busy.has(problem.id)) continue;
+    // Nobody with medical training reads them yet, and without that none may show.
+    if (medical.has(problem.id)) continue;
     // A withdrawn text stays withdrawn until someone decides otherwise.
     if (written && written.state !== 'out_of_date') continue;
     const parts = partsOf(problem.id, data, versions);

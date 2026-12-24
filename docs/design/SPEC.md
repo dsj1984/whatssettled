@@ -1376,6 +1376,14 @@ Psychology and the social sciences went live on 2026-12-24 without conditions 3 
 - No AI-written explanation appears until a person with medical training has read it. This is stricter than the rule for other fields.
 - No page is created for a question about doses, or about what a reader should take.
 
+As built on 2026-12-24, in `packages/core/src/medical.ts`:
+
+- **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and seven subfields that OpenAlex files elsewhere, such as genetics and clinical psychology. One such subject is enough.
+- **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
+- **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
+- **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
+- **Publishing** a medical field needs the owner's explicit yes. Until then its pages are held back.
+
 #### What must be true at launch
 
 These seams are in the MVP so that nothing is rebuilt later:
