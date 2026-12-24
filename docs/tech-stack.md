@@ -1,17 +1,14 @@
 # Tech stack
 
-> **Placeholder.** The stack is not final. Until this is filled in, use
-> `docs/design/SPEC.md` and its decision records.
-
 This document owns the inventory of what the project is built with. The reasons
 are in [`decisions.md`](decisions.md).
 
-## Constraints already set
+## Constraints
 
-- Astro, TypeScript and Tailwind on Cloudflare is the default. A different
-choice
+- Astro, TypeScript and Tailwind on Cloudflare is the default. A different choice
   needs a recorded reason.
-- Dependencies are few and pinned.
+- Dependencies are few and pinned: at most 25 direct ones, each justified in the
+  pull request that adds it.
 - No Azure.
 - Running cost stays near zero at MVP scale.
 
@@ -19,18 +16,29 @@ choice
 
 | Area | Choice |
 | --- | --- |
-| Framework and rendering | Pending the spec |
-| Data store | Pending the spec |
-| Search | Pending the spec |
-| Ingestion runtime | Pending the spec |
-| API | Pending the spec |
-| Hosting | Pending the spec |
+| Pages | Astro, built to plain files, with Tailwind |
+| What files cannot do | One small Worker with Hono |
+| The record | NDJSON files in `whatssettled-data`, checked with Zod |
+| Queries at build time | SQLite, built on every run, through Drizzle and libSQL |
+| Search | Pagefind (not built yet) |
+| Ingestion | TypeScript on scheduled GitHub Actions (being built) |
+| Raw source snapshots | Cloudflare R2 (being built) |
+| Hosting | Cloudflare Workers with static assets |
+| Checks | Biome, markdownlint, TypeScript, Vitest, Playwright, axe |
 
 ## Versions and configuration
 
-_To fill in: where each version is pinned and each tool is configured._
+Each package's `package.json` pins its own dependencies. Node is in `.nvmrc` and
+pnpm in the root `package.json`. Install rules and security overrides are in
+`pnpm-workspace.yaml`, updates in `renovate.json`, and each Worker's settings in
+its `wrangler.jsonc`.
+
+Wrangler, not Cloudflare's newer `cf` tool, does the deploys: `cf` reached 1.0
+in December 2026, and nothing here needs it yet.
 
 ## Vendor plans
 
-_To fill in: which plan each vendor account is on, and what would force an
-upgrade._
+| Vendor | Plan | What would force a change |
+| --- | --- | --- |
+| Cloudflare | Free | 20,000 files in a deployment, or 100,000 Worker requests a day. The build stops at 18,000 files |
+| GitHub | Free, public repositories | None expected |
