@@ -146,6 +146,43 @@ describe('QuestionWriter', () => {
     expect(data.questions[0]).toMatchObject({ text: GOOD, state: 'ai_checked' });
   });
 
+  it('checks the questions of an older prompt again, and replaces one that fails', async () => {
+    const data = sampleData(2);
+    const { state, writer } = setup({ data });
+    await finish(writer);
+    for (const row of data.questions) row.prompt_version = 'question-old';
+    const reversed = answer({ issues: [{ type: 'reversed', reason: 'Yes would mean no.' }] });
+    const model = new FakeModel({
+      'P1-question-check-1': [reversed],
+      'P1-question-2': [answer({ question: 'Is it so?' })],
+    });
+    const second = setup({ data, state, model }).writer;
+    expect(second.recheck()).toBe(2);
+    expect(second.recheck()).toBe(0);
+    await second.advance();
+    await second.advance();
+    expect(data.questions.map((row) => row.state)).toEqual(['withdrawn', 'ai_checked']);
+    await finish(second);
+    expect(data.questions.map((row) => row.text)).toEqual(['Is it so?', GOOD]);
+    expect(data.questions.every((row) => row.state === 'ai_checked')).toBe(true);
+    expect(model.ids).not.toContain('P2-question-1');
+    expect(second.recheck()).toBe(0);
+  });
+
+  it('says whether a leading negation records an answer or is claimed', async () => {
+    const data = sampleData();
+    for (const row of data.statement_versions) row.context_json.negated = true;
+    expect(await setup({ data }).writer.describe('P1')).toContain(
+      'part of what the problem claims',
+    );
+    data.positions.push({
+      statement_id: 'S11',
+      value: 'disproved',
+    } as Dataset['positions'][number]);
+    const text = await setup({ data }).writer.describe('P1');
+    expect(text.split('only records an answer')).toHaveLength(2);
+  });
+
   it('uses the words of a source when there is no formal wording', async () => {
     const data = sampleData();
     for (const row of data.statement_versions) {

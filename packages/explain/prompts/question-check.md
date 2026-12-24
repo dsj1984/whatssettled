@@ -17,6 +17,11 @@ is one of these:
   all" into "for some"; its example is wrong or does not fit; or what it leaves
   out makes the answer plainly yes or no for a reason that has nothing to do with
   the problem.
+- `reversed`: answering "yes" would mean that the statement is false. The page may
+  say "proved" or "disproved" next to the question, so this misleads. Where
+  a note says that the `¬` in front only records an answer, "yes" must agree with
+  what follows the `¬`. This does not apply to a question that cannot be answered
+  with yes or no.
 - `status_leak`: it says or hints that the problem is open or settled, or gives
   the answer away.
 - `unclear_question`: this reader could not say what it is about after reading it
