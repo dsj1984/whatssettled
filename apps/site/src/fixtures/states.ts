@@ -464,6 +464,14 @@ function addFindings(b: DatasetBuilder): void {
       repeats: [study('Mori (2021)', 'failed')],
       field: 'medicine',
     },
+    {
+      name: 'whose repeat was retracted',
+      repeats: [
+        study('Vogel (2021)', 'failed', {
+          notice: { value: 'retracted', on: '2024-03-04', url: `${EXAMPLE}/notice` },
+        }),
+      ],
+    },
   ];
   findings.forEach(({ name, repeats, checks = [], field = 'psychology/social-psychology' }, i) => {
     const number = 940 + i;

@@ -110,10 +110,10 @@ function standing(notices: readonly Notice[]): { notice: Notice; value: Value } 
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   probe: async () => null,
-  fetch: ({ http, known }) => fetchWorks(http, known('doi')),
+  fetch: ({ http, known }) => fetchWorks(http, known('doi', true)),
 
   parse(item) {
     return pageSchema.parse(JSON.parse(item.body)).message.items.flatMap((work) => {

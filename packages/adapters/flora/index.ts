@@ -25,6 +25,8 @@ const repeatSchema = z.object({
   url: z.string(),
   /** What stands for the study when two repeats could share an address. */
   key: z.string(),
+  /** Of the paper that reports it, when the link above leads elsewhere. */
+  doi: z.string().optional(),
   /** Null when the names were not available to compare. */
   shares_authors: z.boolean().nullable(),
   outcome: z.string().nullable(),
@@ -114,6 +116,7 @@ function repeatOf(row: Row): Repeat {
     // One report can hold a hundred repeats. The page of this one says more.
     url: own ?? (doi ? doiUrl(normalizeDoi(doi)) : manifest.homeUrl),
     key: doi && !own ? normalizeDoi(doi) : id,
+    ...(doi && own ? { doi: normalizeDoi(doi) } : {}),
     shares_authors: overlap === null ? null : Number(overlap) > 0,
     outcome: known(row.outcome),
     computation: known(row.outcome_computation),
@@ -183,7 +186,7 @@ const withYear = (authors: string, year: string | null) =>
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   ...zenodoFile('24461022', 'flora.csv'),
   parse: parsePapers,
 
@@ -245,6 +248,7 @@ export const adapter = defineAdapter({
           result: value,
           words: wordsOf(repeat),
           shares_authors: repeat.shares_authors,
+          ...(repeat.doi ? { doi: repeat.doi } : {}),
         },
         stance: value === 'failed' ? 'attacks' : 'supports',
       });

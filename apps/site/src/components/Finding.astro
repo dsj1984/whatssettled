@@ -52,6 +52,7 @@ const { words, paper, notice, says, repeats } = finding;
             <th role="rowheader" scope="row">
               <a href={study.url}>{study.by}</a>
               <span class="block small dim font-normal">{study.title}</span>
+              {study.notice && <span class="block small font-normal">{study.notice.text} <a href={study.notice.url}>Read the notice</a></span>}
             </th>
             <td role="cell" data-l="Result"><span class="cell"><Mark mark={study.mark} /><span>{study.result}{study.got && <span class="block small dim">{study.got}</span>}</span></span></td>
             <td role="cell" data-l={words.data}>{study.data}</td>

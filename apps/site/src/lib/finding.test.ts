@@ -36,6 +36,18 @@ describe('the page of a finding', () => {
     expect(headline).toBe('Reported. We know of no outside check.');
   });
 
+  it('says that a repeat study was retracted, and does not count it', () => {
+    const { repeats, headline } = finding('whose repeat was retracted');
+    expect(repeats).toMatchObject([
+      {
+        mark: 'none',
+        result: 'Did not find it',
+        notice: { text: 'The paper was retracted, on Mar 4, 2024. We do not count it.' },
+      },
+    ]);
+    expect(headline).toBe('Reported. We know of no outside check.');
+  });
+
   it('links to the notice of a retraction', () => {
     expect(finding('taken back by its publisher').notice).toEqual({
       text: 'The paper was retracted, on May 1, 2022.',
