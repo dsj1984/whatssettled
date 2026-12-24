@@ -44,6 +44,23 @@ export function githubFile(link: string): string | null {
   return parts?.[1] && parts[2] ? `${parts[1]}/${parts[2]}`.toLowerCase() : null;
 }
 
+/** The statement a source names by its file and the end of its name, if there is just one. */
+function statementsInFile(
+  entries: readonly Entry[],
+  statementOf: ReadonlyMap<string, string>,
+): (file: string, name: string) => string | undefined {
+  const byFile = new Map<string, string[]>();
+  for (const { sourceId, gone, record } of entries) {
+    const { file } = record.fields;
+    if (sourceId !== FORMAL_ANCHOR || gone || typeof file !== 'string') continue;
+    byFile.set(file, [...(byFile.get(file) ?? []), record.native_id]);
+  }
+  return (file, name) => {
+    const found = byFile.get(file)?.filter((each) => each === name || each.endsWith(`.${name}`));
+    return found?.length === 1 ? statementOf.get(found[0] ?? '') : undefined;
+  };
+}
+
 function keysOfClaim(group: ClaimGroup): Set<string> {
   const keys = new Set<string>();
   const add = (link: unknown) => {
@@ -81,9 +98,10 @@ export function findLinks(
   const unknown: string[] = [];
   /** How curated links read a statement, for one that the registry negated or left unsaid. */
   const reading = new Map<string, Effect>();
+  const inFile = statementsInFile(entries, statementOf);
   for (const group of groups) {
-    for (const { lean_name, effect } of group.about) {
-      const statementId = statementOf.get(lean_name);
+    for (const { lean_name, file, effect } of group.about) {
+      const statementId = file === null ? statementOf.get(lean_name) : inFile(file, lean_name);
       if (statementId === undefined) {
         unknown.push(`${group.ref} is about ${lean_name}`);
         continue;

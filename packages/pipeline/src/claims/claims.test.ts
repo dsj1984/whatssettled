@@ -8,7 +8,7 @@ import {
   type FactsInput,
   nameActor,
 } from '@whatssettled/adapter-kit';
-import { sha256Hex, sourceRecordVersionId } from '@whatssettled/core';
+import { type Dataset, sha256Hex, sourceRecordVersionId } from '@whatssettled/core';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { derive } from '../derive.ts';
@@ -379,6 +379,49 @@ describe('curated links', () => {
     expect(again.data.assertions.filter((row) => row.dimension === 'machine_checked')).toHaveLength(
       2,
     );
+  });
+
+  it('finds a statement by its file and the end of its name, when there is just one', async () => {
+    await world.statement('Demo.main');
+    await world.save('lab', '1', lab);
+    const file = 'FormalConjectures/Wikipedia/Demo.main.lean';
+    const named = (lean_name: string) =>
+      check({ same_as: 'lab:1#c', about: [{ lean_name, file, effect: 'proves' }] });
+    await world.save('curated', 'check', named('main'));
+    const found = await world.run();
+    expect(found.data.claim_statements).toMatchObject([{ statement_version_id: 'S1.v1' }]);
+    world.later();
+    await world.save('curated', 'check', named('ain'));
+    expect((await world.run()).report.unknown).toHaveLength(1);
+  });
+
+  it('takes a title for readers from the curated link', async () => {
+    world.curation = parseClaimCuration([{ claim: 'lab:1#c', about, title: 'The proof' }], []);
+    await world.statement('Demo.main');
+    await world.save('lab', '1', lab);
+    expect((await world.run()).data.claims[0]?.title).toBe('The proof');
+  });
+
+  it('is not a new check when only the date of the page moved', async () => {
+    const dated = (on: string, how: string) =>
+      check({ same_as: 'lab:1#c', about }, [
+        { ...passed(on), method_detail: how, date_moves: true },
+      ]);
+    const dates = (data: Dataset) =>
+      data.assertions
+        .filter((row) => row.dimension === 'machine_checked')
+        .map((row) => row.asserted_at)
+        .sort();
+    await world.statement('Demo.main');
+    await world.save('lab', '1', lab);
+    await world.save('curated', 'check', dated('2026-12-05', 'at commit a'));
+    await world.run();
+    world.later();
+    await world.save('curated', 'check', dated('2026-12-09', 'at commit a'));
+    expect(dates((await world.run()).data)).toEqual(['2026-12-05']);
+    world.later();
+    await world.save('curated', 'check', dated('2026-12-11', 'at commit b'));
+    expect(dates((await world.run()).data)).toEqual(['2026-12-05', '2026-12-11']);
   });
 
   it('changes nothing in a second run', async () => {

@@ -15,9 +15,12 @@ const claimLink = z
       .regex(/^[a-z0-9-]+:.+#.+$/)
       .optional(),
     about: z.array(claimSubject).default([]),
+    /** A title for readers, when the source has only the name of a file. */
+    title: z.string().min(1).optional(),
+    not_shown: z.string().min(1).optional(),
   })
-  .refine((link) => link.same_as !== undefined || link.about.length > 0, {
-    error: 'A link says which claim this is, or what it is about',
+  .refine(({ claim: _, about, ...rest }) => about.length > 0 || Object.keys(rest).length > 0, {
+    error: 'A link says which claim this is, what it is about, or what to call it',
   });
 export type ClaimLink = z.output<typeof claimLink>;
 

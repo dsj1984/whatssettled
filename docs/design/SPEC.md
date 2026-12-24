@@ -126,10 +126,11 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `openai-math` | Blobless git clone, five kinds of file | Every run | Claims, evidence, withdrawals | Root, and is a claimant |
 | `crescent` | `claim-index.json` with ETag | Every run | Claims, assertions | Root |
 | `clay` | The Millennium Prize page | Once a day | Positions, prizes | Root, and is a prize body |
+| `sutherland` | Pages linked from the news on Andrew Sutherland's home page | Once a day, about 14 pages | Independent checks | Root |
 | `curated` | Files in `curation/evidence/` of the code repository | On change | Claims, evidence and independent checks | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
-The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. Andrew Sutherland's pages of re-checks fill most of the first 20 and are uniform, so they are the likely next adapter. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
+The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 
 ## 3. Domain model
 
@@ -352,6 +353,7 @@ As built:
 - **IDs survive change.** They come from the ledgers and from where earlier runs attached each entry. A declaration that disappears while another with the same text appears in its file is a rename and keeps its ID. An entry that leaves every source is `removed`, never deleted.
 - **A5 attaches a claim.** It joins a claim to a statement when the declaration links to its Palomar entry, or to a file on GitHub that holds its proof, at any commit. A link to a whole repository says too little and joins nothing. When one file proves several claims, none is joined and the run reports it.
 - **A3 and A6 are not built.** Nothing has needed them.
+- **A source can name the statement itself.** `sutherland` gives a file in Formal Conjectures and the end of a declaration's name, where the text is the same. It must fit exactly one declaration.
 - **A claim's direction** comes from what Formal Conjectures says about the statement, unless a curated link states it. A curated link wins.
 - **A claim about nothing we list gets no ID.** It is counted and waits in the source's records. A claim that once had an ID keeps it.
 - **A claim stays with the wording it was made about.** When a formal statement changes, the page says the claim is about an earlier wording, until a newer check covers the new one.

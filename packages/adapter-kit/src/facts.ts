@@ -77,6 +77,8 @@ export const actorInput = z.strictObject({
 /** What a claim says about a statement, for a source that names the statement itself. */
 export const claimSubject = z.strictObject({
   lean_name: text,
+  /** The file in Formal Conjectures, when the source gives the name without its namespace. */
+  file: text.nullable().default(null),
   effect: z.enum(['proves', 'disproves', 'partial', 'independent']),
 });
 
@@ -117,6 +119,11 @@ export const assertionInput = z.strictObject({
   evidence_key: text.nullable(),
   source_url: webUrl,
   asserted_at: sourceDate.nullable(),
+  /**
+   * The date is a page's, and any edit moves it. As long as `method_detail` is the
+   * same, the check is the one already on record, and its first date stands.
+   */
+  date_moves: z.boolean().default(false),
 });
 
 /** Someone read all or part of it. What they concluded, if they said, is an assertion. */
