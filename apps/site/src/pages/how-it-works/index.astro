@@ -4,14 +4,20 @@ import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
-import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from '../../lib/headline-rules.ts';
+import {
+  COMPUTED_HEADLINE_TABLE,
+  FINDING_HEADLINE_TABLE,
+  HEADLINE_TABLE,
+} from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_GROUPS } from '../../lib/status-groups.ts';
 
 /** Nothing here speaks of findings before the first one has a page. */
-const hasFindings = siteIndex().data.fields.some((field) => field.tier === 'empirical');
-const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
+const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
+const hasFindings = tiers.has('empirical');
+const hasResults = tiers.has('computational');
+const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !group.finding);
 ---
 <Page
   title="How it works | What’s Settled"
@@ -108,6 +114,29 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
         <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
         <tbody role="rowgroup">
           {FINDING_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
+  {hasResults && (
+    <section id="results">
+      <div class="prose">
+        <h2>Results in computing and AI</h2>
+        <p>
+          Code and tests can be run again. So a page about a computed result says who reported it,
+          who else ran it, and what came out. We never rank systems or say which one is best.
+        </p>
+        <p>
+          Running the same code shows that it does what the paper says. Rebuilding it from the
+          description alone shows more, so the two are kept apart. Checks by the people who
+          reported the result are shown, and do not count as outside checks.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a computed result. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {COMPUTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
     </section>

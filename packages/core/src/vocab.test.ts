@@ -11,7 +11,7 @@ describe('vocabulary', () => {
   });
 
   it('refuses a tier that has no words yet, instead of accepting anything', () => {
-    expect(() => vocabularyFor('computational')).toThrow('computational');
+    expect(() => vocabularyFor('interpretive')).toThrow('interpretive');
   });
 });
 
@@ -25,6 +25,12 @@ describe('dimensions', () => {
     expect(isClaimEffect('empirical', 'reports')).toBe(true);
     expect(isClaimEffect('empirical', 'proves')).toBe(false);
     expect(isPositionValue('empirical', 'not_replicated')).toBe(true);
+  });
+
+  it('has words for computed results', () => {
+    expect(isClaimEffect('computational', 'reports')).toBe(true);
+    expect(isPositionValue('computational', 'not_reproduced')).toBe(true);
+    expect(isPositionValue('computational', 'not_replicated')).toBe(false);
   });
 
   it('leaves proof-only dimensions out of other tiers', () => {

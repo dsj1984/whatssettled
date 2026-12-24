@@ -1278,6 +1278,19 @@ Take the first matching rule.
 
 E2 (an official catalog now lists it as refuted) and E8 (a catalog lists it as confirmed) are not built, because no source of this kind is read yet.
 
+The `computational` tier has a table of its own. Here `reproduced` means that somebody else ran the same code, test or steps, and `replicated` that they got there in their own way, which counts for more.
+
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| C1 | The newest notice about the paper is `retracted: retracted` | The paper behind this has been retracted. |
+| C2 | Outside checks have different results | Reported. Outside checks had different results. |
+| C3 | Every outside check is `failed` | Reported, but an outside check did not get the same result. |
+| C4 | `replicated: passed`, and nothing against it | Reported, and an independent attempt got the same result. |
+| C5 | `reproduced: passed`, and nothing against it | Reported, and somebody else ran the same thing and got the same result. |
+| C6 | Every outside check is `partial` | Reported, and an outside check got only part of the result. |
+| C7 | The only checks are by the people who reported it | Reported. The only checks we know of are by the people who reported it. |
+| C8 | Otherwise | Reported. We know of no outside check. |
+
 When independent sources take opposing positions, the disagreement sentence from 3.3 is added, as in mathematics. A source's own scale, such as GenCC's "limited" or the IPCC's "high confidence", is mapped to a position and always shown in its original words.
 
 A live `expression_of_concern` on the original paper is always added as a second sentence. So is a re-run that raised problems when repeats exist. A repeat that its own source calls uninformative does not count as passed or failed, and the page still lists it. The site never pools results or says what is true.

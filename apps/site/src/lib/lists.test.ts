@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { MAX_LIST_PAGES } from '../explore/state.ts';
-import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from './headline-rules.ts';
+import {
+  COMPUTED_HEADLINE_TABLE,
+  FINDING_HEADLINE_TABLE,
+  HEADLINE_TABLE,
+} from './headline-rules.ts';
 import {
   activeProblems,
   buildRow,
@@ -33,7 +37,9 @@ describe('browse groups', () => {
   });
 
   it('cover each headline rule exactly once', () => {
-    const rules = [...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE].map((r) => r.rule);
+    const rules = [...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...COMPUTED_HEADLINE_TABLE].map(
+      (r) => r.rule,
+    );
     expect(STATUS_GROUPS.flatMap((g) => g.rules).sort()).toEqual([...rules].sort());
     // The catalog keeps them as the bits of a 16-bit number.
     expect(STATUS_GROUPS.length).toBeLessThanOrEqual(16);
@@ -50,7 +56,7 @@ describe('browse groups', () => {
     const [all, first] = fieldGroups(states);
     expect(all).toMatchObject({ name: 'Mathematics' });
     const others = fieldGroups(states).filter(({ name }) =>
-      ['Psychology', 'Medicine'].includes(name),
+      ['Psychology', 'Medicine', 'Computer science'].includes(name),
     );
     const every = [all, ...others].flatMap((group) => group?.problems ?? []);
     expect(new Set(every)).toEqual(new Set(activeProblems(states)));
@@ -98,7 +104,7 @@ describe('the published headline table', () => {
         .replace('§', '.+')}`,
     );
 
-  it.each([...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE])(
+  it.each([...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...COMPUTED_HEADLINE_TABLE])(
     '$rule reads as the rule writes it',
     ({ rule, say }) => {
       const headlines = states.data.statement_status.filter((s) => s.headline_rule === rule);

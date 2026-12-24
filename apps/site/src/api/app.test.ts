@@ -307,9 +307,11 @@ describe('lists', () => {
     const all = await answer('/problems?field=mathematics', contract.problemList);
     const findings = await answer('/problems?field=psychology', contract.problemList);
     expect(findings.items[0]?.headlines[0]?.rule).toMatch(/^E/);
+    const results = await answer('/problems?field=computer-science', contract.problemList);
+    expect(results.items[0]?.headlines[0]?.rule).toMatch(/^C/);
     const health = await answer('/problems?field=medicine', contract.problemList);
     const { total } = await answer('/problems', contract.problemList);
-    expect(all.total + findings.total + health.total).toBe(total);
+    expect(all.total + findings.total + results.total + health.total).toBe(total);
     const disputed = await answer('/discrepancies?type=evidence_ahead', contract.discrepancyList);
     expect(disputed.items.length).toBeGreaterThan(0);
     expect(disputed.items.every(({ type }) => type === 'evidence_ahead')).toBe(true);
