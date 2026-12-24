@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://www.mammaldiversity.org/',
   role: 'registry',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'weekly',
   // The crawl delay that Zenodo asks for.
   minIntervalMs: 10_000,
