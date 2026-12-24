@@ -31,7 +31,8 @@ function factsOf(id: string) {
 
 describe('nca5', () => {
   it('takes the rating out of a sentence and keeps its words', () => {
-    const { page, positions, statements } = factsOf('9.1.2');
+    const facts = factsOf('9.1.2');
+    const { positions, statements } = facts;
     expect(statements[0]?.body).toBe(
       'Over the next 30 years (2020–2050), coastal sea levels along the contiguous US coasts are expected to rise about 11 inches (28 cm), or as much as the observed rise over the last 100 years.',
     );
@@ -43,7 +44,7 @@ describe('nca5', () => {
         asserted_at: '2023-11-14',
       },
     ]);
-    expect(page?.subfields).toEqual(['1910', '2306']);
+    expect(facts).toMatchObject({ page: { subfields: ['1910', '2306'] } });
   });
 
   it('keeps a likelihood that is part of the sentence', () => {

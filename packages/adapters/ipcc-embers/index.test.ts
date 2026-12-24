@@ -25,9 +25,10 @@ function factsOf(id: string) {
 
 describe('ipcc-embers', () => {
   it('puts what every report says about a reason for concern on one page', () => {
-    const { page, positions, statements } = factsOf('rfc-2');
+    const facts = factsOf('rfc-2');
+    const { positions, statements } = facts;
     // The first reports called it "Extreme climate events".
-    expect(page?.title).toBe('Climate risk: Extreme weather events');
+    expect(facts).toMatchObject({ page: { title: 'Climate risk: Extreme weather events' } });
     const rows = statements[0]?.context_json.facts as { name: string; value: string }[];
     expect(rows.map(({ name }) => name)).toEqual([
       'Third Assessment Report (2001)',
