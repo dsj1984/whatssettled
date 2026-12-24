@@ -32,7 +32,6 @@ const cards = Astro.props.areas.map((area) => ({
               <div class="says">
                 <p>{share.of}</p>
                 <RingParts share={share} />
-                {share.next && <p class="small dim">{share.next}</p>}
               </div>
             </>
           )}
