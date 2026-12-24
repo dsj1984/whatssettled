@@ -94,6 +94,7 @@ describe('a very large word list', () => {
         statuses: [10],
         disagreement: false,
         fields: [],
+        by: null,
         alsoCalled: [],
       },
       names: [`P${n}`],

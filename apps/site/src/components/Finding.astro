@@ -1,0 +1,72 @@
+---
+import type { Finding } from '../lib/finding.ts';
+import Mark from './Mark.astro';
+import MarkKey from './MarkKey.astro';
+
+interface Props {
+  finding: Finding;
+  question: string | null;
+}
+const { finding, question } = Astro.props;
+const { paper, notice, says, repeats } = finding;
+---
+<p class:list={[question ? 'mt-3' : 'ask']}>
+  Reported by <a href={paper.url}>{paper.by}</a>.
+</p>
+<div class="glance">
+  <h2>What happened next</h2>
+  <ul class="marks">
+    <li><Mark mark={finding.mark} /><span>{finding.headline}</span></li>
+  </ul>
+  {notice && <p class="bar">{notice.text} <a href={notice.url}>Read the notice</a></p>}
+  <MarkKey />
+</div>
+{
+  says && (
+    <section class="prose">
+      <h2>What was tested</h2>
+      <p>{says.text}</p>
+      <p class="small dim">As described by the <a href={says.url}>{says.source}</a>.</p>
+    </section>
+  )
+}
+<section>
+  <h2>Studies that tried it again</h2>
+  <table class="stack">
+    <caption>Each study on record, and what it found</caption>
+    <thead>
+      <tr>
+        <th scope="col">Study</th>
+        <th scope="col">Result</th>
+        <th scope="col">Data</th>
+        <th scope="col">Shares an author with the paper</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        repeats.map((study) => (
+          <tr>
+            <th scope="row">
+              <a href={study.url}>{study.by}</a>
+              <span class="block small dim">{study.title}</span>
+            </th>
+            <td data-l="Result"><span class="cell"><Mark mark={study.mark} /><span>{study.result}</span></span></td>
+            <td data-l="Data">{study.data}</td>
+            <td data-l="Shares an author">{study.sameAuthors}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</section>
+<section class="prose">
+  <h2>How to read this</h2>
+  <p>
+    A paper often reports several findings, and a later study may test only one of them. A study
+    that did not find the effect does not prove that there is none: its people, place or methods
+    can differ. A study that did find it does not prove the explanation behind it.
+  </p>
+  <p>
+    The results are those that the source gives. <a href="/how-it-works#findings">How we record findings</a>
+  </p>
+</section>

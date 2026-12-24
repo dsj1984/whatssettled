@@ -2,6 +2,7 @@
 import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
 import type { GetStaticPaths } from 'astro';
 import Explanation from '../../components/Explanation.astro';
+import Finding from '../../components/Finding.astro';
 import FormalStatement from '../../components/FormalStatement.astro';
 import Inline from '../../components/Inline.astro';
 import Mark from '../../components/Mark.astro';
@@ -25,11 +26,14 @@ export const getStaticPaths = (() =>
 const { problem } = Astro.props;
 const index = siteIndex();
 const page = buildProblemPage(index, problem);
+const { finding } = page;
 const prizes = prizesOf(index, problem);
 const several = page.statements.length > 1;
 const description = page.question
   ? inlineToText(page.question)
-  : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
+  : finding
+    ? `“${page.title}”, ${finding.paper.by}: ${finding.headline}`
+    : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
 /** More than this in one column would push the other answers off the first screen. */
 const MOST_ROWS = 4;
 const columns = [
@@ -59,7 +63,7 @@ const columns = [
     <p class="crumb">
       <a href="/browse">Browse</a>
       {page.fields.map((field) => <a href={`/browse/field/${field.id}`}>{field.name}</a>)}
-      <span>Problem {page.id}</span>
+      <span>{finding ? 'Finding' : 'Problem'} {page.id}</span>
       {
         prizes.map((prize) => (
           <a href={prize.url}>{prize.amount && `${prize.amount}, `}{prize.name}</a>
@@ -77,6 +81,8 @@ const columns = [
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
 
+    {finding && <Finding finding={finding} question={page.question} />}
+    {!finding && (
     <div class="two" class:list={{ 'mt-4': !page.question }}>
       {
         columns.map(({ title, rows, empty }) => (
@@ -104,6 +110,7 @@ const columns = [
         ))
       }
     </div>
+    )}
 
     {
       page.unreachable.map((note) => (
@@ -113,7 +120,7 @@ const columns = [
 
     <div class="flex flex-col">
       {
-        page.glance && (
+        page.glance && !finding && (
           <div class="glance">
             <h2>{page.glance.title}</h2>
             <ul class="marks">
@@ -146,7 +153,7 @@ const columns = [
     {
       page.explanation ? (
         <Explanation {...page.explanation} />
-      ) : (
+      ) : finding ? null : (
         <section>
           <h2>The exact statement</h2>
           <p>We have not written a plain-language explanation yet.</p>
@@ -159,6 +166,7 @@ const columns = [
     }
 
     <section id="expert">
+      {!finding && <>
       <div class="head">
         <h2>{several ? 'Each part, in detail' : 'In detail'}</h2>
         <p id="all">
@@ -187,8 +195,9 @@ const columns = [
           )
         }
       </div>
+      </>}
       {
-        page.timeline.length > 0 && (
+        page.timeline.length > 0 && !finding && (
           <div class="stmt">
             <h3>Timeline</h3>
             <ol class="time">

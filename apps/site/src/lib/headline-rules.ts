@@ -59,3 +59,48 @@ export const HEADLINE_TABLE = [
   },
   { rule: 'H13', say: 'Open. We know of no claimed proof.', when: 'Nothing found' },
 ] as const;
+
+/** The table of SPEC 4.11, for findings that a study reports. */
+export const FINDING_HEADLINE_TABLE = [
+  {
+    rule: 'E1',
+    say: 'The paper behind this has been retracted.',
+    when: 'The publisher or Retraction Watch lists a retraction',
+  },
+  {
+    rule: 'E3',
+    say: 'Repeat studies of this paper had different results.',
+    when: 'Studies by other people, with new data, do not agree',
+  },
+  {
+    rule: 'E4',
+    say: 'Reported, but a repeat study did not find it.',
+    when: 'Every study by other people with new data came out the other way',
+  },
+  {
+    rule: 'E5',
+    say: 'Reported, and found again by a repeat study.',
+    when: 'Every study by other people with new data agrees',
+  },
+  {
+    rule: 'E10',
+    say: 'Reported, and only partly found again by a repeat study.',
+    when: 'Some of what was tested came out the same, and some did not',
+  },
+  {
+    rule: 'E6',
+    say: 'Reported, but running the same data again raised problems.',
+    when: 'No repeat with new data, and the numbers did not hold up in full',
+  },
+  {
+    rule: 'E7',
+    say: 'Reported. The same data gives the same result. We know of no repeat with new data.',
+    when: 'Someone else ran the analysis again',
+  },
+  {
+    rule: 'E11',
+    say: 'Reported. The only repeat studies we know of share an author with the paper.',
+    when: 'Nobody else has a study on record',
+  },
+  { rule: 'E9', say: 'Reported. We know of no outside check.', when: 'Nothing found' },
+] as const;

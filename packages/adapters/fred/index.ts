@@ -16,6 +16,22 @@ const MOST_DESCRIPTIONS = 3;
 /** Shorter ones are labels such as "interaction". */
 const SHORTEST = 25;
 
+/** Notes about the repeat study, and not about what the paper found. */
+const ABOUT_THE_REPEAT = /\b(?:replicat\w*|reproduc\w*|original (?:study|condition)|SCORE)\b/i;
+
+/**
+ * What the paper found, or null when the text does not say. A note in brackets
+ * about the repeat study is left out. A title says nothing new.
+ */
+function findingIn(description: string, title: string): string | null {
+  const text = description
+    .replace(/\s*\([^()]*\)/g, (note) => (ABOUT_THE_REPEAT.test(note) ? '' : note))
+    .trim();
+  const letters = (value: string) => value.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  if (text.length < SHORTEST || ABOUT_THE_REPEAT.test(text)) return null;
+  return letters(title).startsWith(letters(text)) ? null : sentence(text);
+}
+
 /** One sentence, with a capital letter and a full stop. */
 function sentence(text: string): string {
   const clean = stripTags(text)
@@ -34,11 +50,11 @@ export const adapter = defineAdapter({
   parse(item) {
     const papers = new Map<string, { title: string; descriptions: Set<string> }>();
     for (const row of parseCsv(item.body)) {
-      const text = row.description?.trim() ?? '';
-      if (!row.doi_o || row.doi_o === 'NA' || text.length < SHORTEST) continue;
+      const text = findingIn(row.description ?? '', row.title_o ?? '');
+      if (!row.doi_o || row.doi_o === 'NA' || text === null) continue;
       const doi = normalizeDoi(row.doi_o);
       const paper = papers.get(doi) ?? { title: row.title_o ?? '', descriptions: new Set() };
-      paper.descriptions.add(sentence(text));
+      paper.descriptions.add(text);
       papers.set(doi, paper);
     }
     return [...papers].map(([doi, { title, descriptions }]) => ({

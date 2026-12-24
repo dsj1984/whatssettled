@@ -37,6 +37,10 @@ const VALUE_WORDS: Record<string, string> = {
   refuted: 'Refuted',
   rebutted: 'Raised, then rebutted',
   superseded: 'Superseded',
+  corrected: 'Corrected',
+  expression_of_concern: 'Readers warned',
+  retracted: 'Retracted',
+  reinstated: 'Reinstated',
 };
 
 const METHOD_WORDS: Record<VectorEntry['method'], string> = {
@@ -57,9 +61,11 @@ const PROBLEMS = new Set([
   'disputed',
   'refuted',
   'superseded',
+  'expression_of_concern',
+  'retracted',
 ]);
 /** On record, but neither a pass nor a problem. */
-const NEUTRAL = new Set(['statement_only', 'inconclusive', 'rebutted']);
+const NEUTRAL = new Set(['statement_only', 'inconclusive', 'rebutted', 'corrected', 'reinstated']);
 /** A pass that leaves something out, which the page has to say. */
 const IN_PART = new Set(['partial', 'partial_proof']);
 

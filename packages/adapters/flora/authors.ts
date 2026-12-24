@@ -8,7 +8,7 @@ const ACCENTS: Readonly<Record<string, string>> = {
   v: '\u030C',
 };
 
-/** Turns `J{\"a}ger` into "Jäger". */
+/** Turns `J{\"a}ger` into "Jäger", and leaves out what is not part of a name. */
 function plain(latex: string): string {
   return latex
     .replace(/\{?\\ss\}?/g, 'ß')
@@ -16,7 +16,10 @@ function plain(latex: string): string {
     .replace(/\\(["'`^~]|[cv](?=\{))\{?\\?([a-zA-Zı])\}?/g, (_, accent: string, letter: string) =>
       `${letter}${ACCENTS[accent]}`.normalize('NFC'),
     )
-    .replace(/[{}\\]/g, '')
+    .replace(/[{}\\\u00AD]/g, '')
+    .replace(/\[.*?\]/g, '')
+    .replace(/^\((.*)\)$/, '$1')
+    .replaceAll('\u2010', '-')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -35,14 +38,23 @@ function authorField(bibtex: string): string | null {
   return null;
 }
 
+/** Some journals print names as "HULSTIJN". */
+function withoutCapitals(name: string): string {
+  if (name.length < 3 || name !== name.toUpperCase()) return name;
+  return name
+    .toLowerCase()
+    .replace(/(?<![\p{L}'’])\p{L}|(?<=^o['’])\p{L}/gu, (letter) => letter.toUpperCase());
+}
+
 function familyNames(bibtex: string): string[] {
   return (authorField(bibtex) ?? '')
     .split(/\s+and\s+/)
     .map((name) => {
+      const [family = '', given] = name.replace(/^\s*\{(.*)\}\s*$/, '$1').split(',');
+      if (given !== undefined) return withoutCapitals(plain(family));
       // An organization stands in braces of its own, and has no first name.
-      if (/^\{.*\}$/.test(name.trim())) return plain(name);
-      const [family = '', given] = name.split(',');
-      return plain(given === undefined ? (name.trim().split(/\s+/).at(-1) ?? '') : family);
+      const isWhole = name.trim().startsWith('{');
+      return plain(isWhole ? family : (family.trim().split(/\s+/).at(-1) ?? ''));
     })
     .filter((name) => name !== '' && name !== 'others');
 }
@@ -50,17 +62,16 @@ function familyNames(bibtex: string): string[] {
 /** Family names from "Bem, D. J., & Hogg, T. (2011). Title". */
 function namesInReference(reference: string): string[] {
   const list = reference.split(/\s*\((?:\d{4}|n\.d\.)/)[0] ?? '';
-  const names = [...list.matchAll(/([^,&]+?),?\s+(?:\p{Lu}\.[\s-]?)+/gu)].map(([, name = '']) =>
-    name.trim(),
+  return [...list.matchAll(/([^,&]+?),?\s+(?:\p{Lu}\.[\s-]?)+/gu)].map(([, name = '']) =>
+    plain(name),
   );
-  return names.length > 0 ? names : [list.trim()].filter(Boolean);
 }
 
 /** "Bem", "Bem and Hogg" or "Bem et al.", as readers would cite it. */
 export function authorsOf(bibtex: string | null, reference: string): string {
   const parsed = bibtex === null ? [] : familyNames(bibtex);
   const names = parsed.length > 0 ? parsed : namesInReference(reference);
-  const [first = 'Unnamed authors', second] = names;
+  const [first = 'Authors not listed', second] = names;
   if (names.length === 1 || second === undefined) return first;
   return names.length === 2 ? `${first} and ${second}` : `${first} et al.`;
 }

@@ -17,7 +17,7 @@ import { manifest } from './manifest.ts';
 
 const repeatSchema = z.object({
   /** FORRT's own number, which it never changes or gives to another record. */
-  id: z.string().regex(/^FLORA-\d+/),
+  id: z.string().regex(/^[A-Z]+-\d+$/),
   type: z.string(),
   authors: z.string(),
   title: z.string(),
@@ -160,6 +160,15 @@ function wordsOf({ outcome, computation, robustness }: Repeat): string {
   return checked.filter((word) => word && !word.endsWith('not checked')).join('; ');
 }
 
+/** What one study found, from every row about it. */
+interface Result {
+  readonly said: Omit<NonNullable<FactsInput['assertions']>[number], 'value' | 'method_detail'>;
+  readonly values: Set<string>;
+  readonly words: string[];
+}
+
+const inQuotes = (title: string) => `“${title.replaceAll('“', '‘').replaceAll('”', '’')}”`;
+
 const withYear = (authors: string, year: string | null) =>
   year ? `${authors} (${year})` : authors;
 
@@ -172,8 +181,10 @@ export const adapter = defineAdapter({
   emit(record): FactsInput {
     const { authors, year, doi, openalex, link, repeats } = fieldsSchema.parse(record.fields);
     const key = 'paper';
-    const title = record.title || withYear(authors, year);
-    const team = teamActor(record.native_id, withYear(authors, year), link);
+    const label = withYear(authors, year);
+    const title = record.title || label;
+    const finding = `The finding reported in ${inQuotes(title)}, ${label}.`;
+    const team = teamActor(record.native_id, label, link);
     const actors = new Map([[team.id, team]]);
     const evidence: NonNullable<FactsInput['evidence']> = [
       {
@@ -200,6 +211,8 @@ export const adapter = defineAdapter({
         asserted_at: year,
       },
     ];
+    // One report can hold several tries at the same paper. Together they are one study.
+    const results = new Map<string, Result>();
     for (const repeat of repeats) {
       const dimension = readStatus(TYPES, repeat.type);
       const value =
@@ -227,16 +240,27 @@ export const adapter = defineAdapter({
         stance: value === 'failed' ? 'attacks' : 'supports',
       });
       if (value === null) continue;
-      assertions.push({
+      const said = {
         claim_key: key,
         dimension,
-        value,
         actor_id: actor.id,
         method: 'reported',
-        method_detail: `${repeat.id}, recorded by FORRT as “${wordsOf(repeat)}”`,
         evidence_key: repeat.id,
         source_url: repeat.url,
         asserted_at: repeat.year,
+      } as const;
+      const study = `${dimension} ${actor.id}`;
+      const result: Result = results.get(study) ?? { said, values: new Set(), words: [] };
+      result.values.add(value);
+      result.words.push(`${repeat.id} “${wordsOf(repeat)}”`);
+      results.set(study, result);
+    }
+    for (const { said, values, words } of results.values()) {
+      const [value = 'partial'] = values;
+      assertions.push({
+        ...said,
+        value: values.size === 1 ? value : 'partial',
+        method_detail: `Recorded by FORRT as ${words.join(', ')}`,
       });
     }
     return {
@@ -247,8 +271,8 @@ export const adapter = defineAdapter({
           label: 'The finding',
           kind: 'natural',
           language: 'en',
-          body: title,
-          identity_text: title,
+          body: finding,
+          identity_text: finding,
           lean_name: null,
           context_json: { basis: 'title' },
           license_spdx: manifest.license.spdx,

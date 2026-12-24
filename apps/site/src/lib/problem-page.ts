@@ -19,6 +19,7 @@ import {
   groupRows,
   positionWord,
 } from './disagreements.ts';
+import { buildFinding, type Finding } from './finding.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import {
   actorName,
@@ -109,6 +110,8 @@ export interface ProblemPage {
   question: string | null;
   /** Who wrote the question, when no explanation says so further down. */
   questionLabel: string | null;
+  /** Set for a finding of a study. The parts of the page about proofs then do not apply. */
+  finding: Finding | null;
   claimedTitle: string;
   claimed: OverviewRow[];
   open: OverviewRow[];
@@ -489,6 +492,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     fields: fields.map((f) => ({ id: f.id, name: f.name })),
     question: questionOf(index, problem.id),
     questionLabel: questionLabel(index, problem.id),
+    finding: buildFinding(index, problem),
     claimedTitle: claimedTitle(
       lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),
     ),

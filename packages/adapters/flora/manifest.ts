@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://forrt.org/replication-hub/flora/',
   role: 'index',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'daily',
   // The crawl delay that Zenodo asks for.
   minIntervalMs: 10_000,

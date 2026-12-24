@@ -3,6 +3,7 @@ import type { CatalogEntry } from '../explore/build.ts';
 import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
 import type { FieldCount, Row } from '../explore/view.ts';
 import { must, type SiteIndex } from './dataset.ts';
+import { authorsOf } from './finding.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
 import { STATUS_GROUPS, statusOfRule, WITH_GROUPS, type WithSlug } from './status-groups.ts';
@@ -29,18 +30,23 @@ function isDisputedBySources(index: SiteIndex, problem: Problem): boolean {
 export function buildRow(index: SiteIndex, problem: Problem): Row {
   const aliases = index.aliasesByProblem.get(problem.id) ?? [];
   const question = questionOf(index, problem.id);
+  const by = authorsOf(index, problem);
   return {
     id: problem.id,
     path: problemPath(problem),
     title: inlineToText(problem.title),
     question: question && inlineToText(question),
+    by,
     statuses: statusesOf(index, problem),
     disagreement: isDisputedBySources(index, problem),
     fields: (index.fieldsByProblem.get(problem.id) ?? []).map(
       (f) => must(index.fields, f.field_id).name,
     ),
     alsoCalled: aliases
-      .filter((a) => ['name', 'abbreviation'].includes(a.kind) && a.alias !== problem.title)
+      .filter(
+        (a) =>
+          ['name', 'abbreviation'].includes(a.kind) && a.alias !== problem.title && a.alias !== by,
+      )
       .map((a) => a.alias)
       .slice(0, MOST_NAMES),
   };

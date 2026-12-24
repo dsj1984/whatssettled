@@ -15,6 +15,8 @@ export interface Row {
   path: string;
   title: string;
   question: string | null;
+  /** Who reported a finding, and when. Null for a question that nobody owns. */
+  by: string | null;
   /** Places in STATUS_GROUPS. A problem with several parts can have several. */
   statuses: number[];
   disagreement: boolean;
@@ -62,7 +64,9 @@ export function rowHtml(row: Row): string {
     return group ? [`<li>${markSvg(group.mark)}${escapeHtml(group.short)}</li>`] : [];
   });
   const also = row.alsoCalled.length > 0 ? [`Also called ${row.alsoCalled.join(', ')}`] : [];
-  const meta = [row.fields.join(', '), row.id, ...also].filter(Boolean).map(escapeHtml);
+  const meta = [row.by ?? '', row.fields.join(', '), row.id, ...also]
+    .filter(Boolean)
+    .map(escapeHtml);
   return `<li class="row"><div><h3><a href="${escapeHtml(row.path)}">${escapeHtml(row.title)}</a></h3>${
     row.question ? `<p>${escapeHtml(row.question)}</p>` : ''
   }<p class="meta">${meta.join('<span class="dot"> · </span>')}</p></div><ul class="states" aria-label="Status">${statuses.join('')}${

@@ -12,9 +12,14 @@ export interface StatusGroup {
   note: string;
   mark: StatusMark;
   rules: readonly string[];
+  /** Set for a status that only a finding can have, and never a proof. */
+  finding?: true;
 }
 
-/** One group per kind of evidence on record, strongest disagreement first. */
+/**
+ * One group per kind of evidence on record, strongest disagreement first. The
+ * catalog keeps one bit for each in 16, so there is no room for another.
+ */
 export const STATUS_GROUPS: readonly StatusGroup[] = [
   {
     slug: 'conflicting',
@@ -103,6 +108,51 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     note: 'No live claim of a full proof',
     mark: 'none',
     rules: ['H11', 'H12', 'H14', 'H13'],
+  },
+  {
+    slug: 'retracted',
+    name: 'Retracted',
+    short: 'Retracted',
+    note: 'The publisher took the paper back',
+    mark: 'problem',
+    rules: ['E1'],
+    finding: true,
+  },
+  {
+    slug: 'mixed-results',
+    name: 'Reported, with mixed results since',
+    short: 'Mixed results',
+    note: 'Later studies differ, found only part of it, or had problems with the data',
+    mark: 'problem',
+    rules: ['E3', 'E10', 'E6'],
+    finding: true,
+  },
+  {
+    slug: 'not-found-again',
+    name: 'Reported, not found again',
+    short: 'Not found again',
+    note: 'Studies by other people looked for it with new data, and did not find it',
+    mark: 'problem',
+    rules: ['E4'],
+    finding: true,
+  },
+  {
+    slug: 'found-again',
+    name: 'Reported and found again',
+    short: 'Found again',
+    note: 'Studies by other people found it with new data',
+    mark: 'other',
+    rules: ['E5'],
+    finding: true,
+  },
+  {
+    slug: 'no-outside-repeat',
+    name: 'Reported, no outside repeat',
+    short: 'No outside repeat',
+    note: 'We know of no other people who tried it with new data',
+    mark: 'claimant',
+    rules: ['E7', 'E11', 'E9'],
+    finding: true,
   },
 ];
 
