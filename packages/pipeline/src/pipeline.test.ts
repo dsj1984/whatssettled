@@ -333,8 +333,8 @@ describe('ingest', () => {
 
   it('waits for a daily source to be due', async () => {
     const daily = { ...withPages(demo), manifest: { ...manifest, cadence: 'daily' as const } };
-    const at = (hours: number) =>
-      ingest([daily], {
+    const at = (hours: number, adapter: Adapter = daily) =>
+      ingest([adapter], {
         store,
         snapshots,
         repoRoot: REPO_ROOT,
@@ -342,7 +342,11 @@ describe('ingest', () => {
       });
     expect((await at(0))[0]?.outcome).toBe('ok');
     expect((await at(12))[0]?.outcome).toBe('not-due');
-    expect((await at(23.5))[0]?.outcome).toBe('unchanged');
+    // A new parser does not wait, and does not ask twice either.
+    const fixed = { ...daily, parserVersion: '2' };
+    expect((await at(1, fixed))[0]?.outcome).toBe('unchanged');
+    expect((await at(2, fixed))[0]?.outcome).toBe('not-due');
+    expect((await at(23.5, fixed))[0]?.outcome).toBe('unchanged');
   });
 });
 

@@ -46,7 +46,8 @@ Check what the fix does to old data before merging:
 pnpm replay <id> --data <checkout> --snapshots <copy of the raw snapshots>
 ```
 
-It writes to a scratch folder and lists the versions that would differ.
+It writes to a scratch folder and lists the versions that would differ. Once merged
+with a raised `parserVersion`, the next run reads the source again, due or not.
 
 The raw responses are in a private bucket. To run this without copying them,
 start the **Replay** workflow in the data repository. It reads the bucket, uses
