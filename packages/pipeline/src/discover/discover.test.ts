@@ -371,6 +371,11 @@ describe('reading papers', () => {
     expect(change?.source_url).toBe('https://arxiv.org/abs/2612.34365');
     expect(state.leads).toEqual([]);
 
+    // New rules are not news for S3, but the papers that came in with them are.
+    const older = before.map((row) => ({ ...row, rule_version: 1, headline_text: 'Old words.' }));
+    const reported = deriveChanges({ ...data, statement_status: older }, deriveStatuses(data), NOW);
+    expect(reported.map((row) => row.statement_id)).toEqual(['S1', 'S2']);
+
     for (const paper of data.papers) paper.withdrawn = true;
     expect(headlineOf('S2')).toBe('H13');
   });

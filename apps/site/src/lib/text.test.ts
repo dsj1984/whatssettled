@@ -16,6 +16,12 @@ describe('text from papers', () => {
     );
   });
 
+  it('reads every way to mark a formula in TeX', () => {
+    for (const formula of ['\\(n > 3\\)', '\\[n > 3\\]', '$$n > 3$$']) {
+      expect(paperTextToHtml(`For ${formula}, yes`)).toMatch(/^For <math[^$\\]*<\/math>, yes$/);
+    }
+  });
+
   it('shows what it cannot set as it was typed', () => {
     expect(paperTextToHtml('$\\nosuch{<x>}$')).toBe('$\\nosuch{&lt;x&gt;}$');
     expect(paperTextToHtml('costs $5')).toBe('costs $5');
