@@ -1,7 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import type { Problem } from '@whatssettled/core';
 import sharp, { type CreateRaw } from 'sharp';
-import { BLOCK, GRID, HOOK, INK, PAPER } from '../brand/mark.ts';
+import { DARK, drawMark, drawPlainMark, GRID, INK, PAPER } from '../brand/mark.ts';
 import type { AreaSlug } from '../lib/area-names.ts';
 import { areaOf } from '../lib/areas.ts';
 import { must, type SiteIndex } from '../lib/dataset.ts';
@@ -53,16 +53,16 @@ const font = (file: string) => fileURLToPath(new URL(`fonts/${file}`, import.met
 const TITLE = { font: 'Figtree Bold', fontfile: font('figtree-700.ttf') };
 const BODY = { font: 'Figtree', fontfile: font('figtree-400.ttf') };
 
-const MARK_HEIGHT = 560;
+const MARK_HEIGHT = 230;
 
 /** The name of the site at the top, and its mark on a panel to the right. */
-const frame = (panel: string) =>
+const frame = (panel: string, mark: string) =>
   Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${PREVIEW_SIZE.width}" height="${PREVIEW_SIZE.height}">
   <rect width="100%" height="100%" fill="${PAPER}"/>
   <rect x="${PREVIEW_SIZE.width - PANEL}" width="${PANEL}" height="100%" fill="${panel}"/>
   <g transform="translate(${PREVIEW_SIZE.width - PANEL / 2 - MARK_HEIGHT / 2} ${(PREVIEW_SIZE.height - MARK_HEIGHT) / 2}) scale(${MARK_HEIGHT / GRID})">
-    <path d="${HOOK}${BLOCK}" fill="${PAPER}"/>
+    ${mark}
   </g>
 </svg>`,
   );
@@ -98,9 +98,9 @@ async function drawText(
 /** The same on every picture of an area, so each is drawn once. */
 const backgrounds = new Map<string, Promise<Buffer>>();
 
-async function drawBackground(panel: string): Promise<Buffer> {
+async function drawBackground(panel: string, mark: string): Promise<Buffer> {
   const brand = await drawText('What’s Settled', TITLE, 38, INK);
-  return sharp(frame(panel))
+  return sharp(frame(panel, mark))
     .composite([{ ...brand, left: MARGIN, top: 72 }])
     .png()
     .toBuffer();
@@ -109,20 +109,25 @@ async function drawBackground(panel: string): Promise<Buffer> {
 /** Draws at the largest size at which everything fits. */
 export async function drawPreview({ title, line, area }: Preview): Promise<Buffer> {
   const panel = area ? AREA_COLORS[area] : INK;
-  const background = backgrounds.get(panel) ?? drawBackground(panel);
+  const background =
+    backgrounds.get(panel) ??
+    drawBackground(panel, area ? drawPlainMark(PAPER) : drawMark(DARK, 'm'));
   backgrounds.set(panel, background);
   for (const size of [80, 68, 56, 46, 38]) {
     const heading = await drawText(title, TITLE, size, INK);
     const body = line ? await drawText(line, BODY, Math.min(40, size * 0.7), INK_2) : null;
     const height = heading.height + (body ? GAP + body.height : 0);
     if (height > TEXT_BOTTOM - TEXT_TOP) continue;
-    return sharp(await background)
-      .composite([
-        { ...heading, left: MARGIN, top: TEXT_TOP },
-        ...(body ? [{ ...body, left: MARGIN, top: TEXT_TOP + heading.height + GAP }] : []),
-      ])
-      .png({ palette: true, colours: 32 })
-      .toBuffer();
+    return (
+      sharp(await background)
+        .composite([
+          { ...heading, left: MARGIN, top: TEXT_TOP },
+          ...(body ? [{ ...body, left: MARGIN, top: TEXT_TOP + heading.height + GAP }] : []),
+        ])
+        // The mark has all four colors only on the picture of the site itself.
+        .png({ palette: true, colours: area ? 32 : 256 })
+        .toBuffer()
+    );
   }
   throw new Error(`The text of a social preview is too long: ${title}`);
 }
