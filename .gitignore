@@ -38,3 +38,7 @@ coverage/
 playwright-report/
 test-results/
 *.tsbuildinfo
+
+# Local pipeline runs. The records live in their own repository.
+/data/
+/snapshots/

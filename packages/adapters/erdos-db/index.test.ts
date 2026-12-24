@@ -1,0 +1,52 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { emitFacts, readItem } from '@whatssettled/adapter-kit';
+import { describeAdapterContract } from '@whatssettled/adapter-kit/contract';
+import { describe, expect, it } from 'vitest';
+import { adapter } from './index.ts';
+
+const item = {
+  name: 'data/problems.yaml',
+  url: adapter.manifest.homeUrl,
+  body: readFileSync(path.join(import.meta.dirname, 'fixtures/problems.yaml'), 'utf8'),
+  context: { commit: '8ab563c18716080451da6900f0b2dc22d0f805b0' },
+};
+
+describeAdapterContract(adapter, {
+  fixtures: [item],
+  unknownStatus: { ...item, body: item.body.replace('state: "falsifiable"', 'state: "doubtful"') },
+});
+
+const facts = new Map(
+  readItem(adapter, item).map((record) => [record.native_id, emitFacts(adapter, record)]),
+);
+
+describe('erdos-db', () => {
+  it('reads a disproved problem with its date, prize and sequence', () => {
+    expect(facts.get('1')).toMatchObject({
+      positions: [
+        { value: 'disproved', original_word: 'disproved (Lean)', asserted_at: '2025-08-31' },
+      ],
+      prizes: [{ amount: 500, currency: 'USD' }],
+      refs: [
+        { scheme: 'erdos', value: '1', relation: 'same' },
+        { scheme: 'oeis', value: 'A276661', relation: 'cites' },
+      ],
+    });
+  });
+
+  it('keeps a problem open when only a Lean proof is on record, and links the proof', () => {
+    const third = facts.get('3');
+    expect(third?.positions[0]).toMatchObject({ value: 'open', original_word: 'open (Lean)' });
+    expect(third?.refs.filter((ref) => ref.relation === 'formal_proof')).toHaveLength(1);
+  });
+
+  it('knows the other currencies', () => {
+    const currencies = [...facts.values()].flatMap((each) => each.prizes.map((p) => p.currency));
+    expect(new Set(currencies)).toEqual(new Set(['USD', 'GBP', 'INR']));
+  });
+
+  it('stores no wording, because the database has none to give', () => {
+    for (const { statements } of facts.values()) expect(statements[0]?.body).toBeNull();
+  });
+});

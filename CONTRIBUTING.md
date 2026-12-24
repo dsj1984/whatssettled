@@ -25,6 +25,10 @@ commands.
 | `pnpm run test:watch` | Vitest, re-running on change |
 | `pnpm build:db <data> <out>` | Build the SQLite file from a data repository checkout |
 | `pnpm --filter @whatssettled/db schema:generate` | Update `schema.sql` after changing `schema.ts` |
+| `pnpm ingest --dry-run` | Read every source and print what would change |
+| `pnpm ingest` | The same, and write the records to `data/` |
+| `pnpm replay` | Rebuild records from saved responses with the current parsers |
+| `pnpm adapter:new <id> --kind json-api` | Start a new source |
 
 Tests are named `*.test.ts` and live beside the code or in `tests/`.
 

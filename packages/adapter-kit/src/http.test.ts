@@ -1,0 +1,68 @@
+import { describe, expect, it, vi } from 'vitest';
+import { createHttpClient, HttpError, parseRetryAfter, USER_AGENT } from './http.ts';
+
+function client(responses: (Response | Error)[], minIntervalMs = 0) {
+  let clock = 0;
+  const waits: number[] = [];
+  const fetch = vi.fn(async () => {
+    const next = responses.shift();
+    if (!next) throw new Error('no more responses');
+    if (next instanceof Error) throw next;
+    return next;
+  });
+  const http = createHttpClient({
+    minIntervalMs,
+    fetch: fetch as unknown as typeof globalThis.fetch,
+    now: () => clock,
+    sleep: async (ms) => {
+      waits.push(ms);
+      clock += ms;
+    },
+  });
+  return { http, fetch, waits };
+}
+const status = (code: number, headers = {}) => new Response('x', { status: code, headers });
+const URL_A = 'https://a.example/list';
+
+describe('createHttpClient', () => {
+  it('names itself, and spaces requests out', async () => {
+    const { http, fetch, waits } = client([status(200), status(200)], 3000);
+    await http.get(URL_A);
+    await http.get(URL_A);
+    expect(waits).toEqual([3000]);
+    expect(fetch.mock.calls[0]).toMatchObject([URL_A, { headers: { 'user-agent': USER_AGENT } }]);
+  });
+
+  it('retries network and server errors three times, then gives up', async () => {
+    const { http, waits } = client([new TypeError('reset'), status(500), status(503), status(502)]);
+    await expect(http.get(URL_A)).rejects.toThrow('HTTP 502');
+    expect(waits).toEqual([5000, 30_000, 120_000]);
+  });
+
+  it('waits as long as the server asks, within reason', async () => {
+    const polite = client([status(429, { 'retry-after': '60' }), status(200)]);
+    await polite.http.get(URL_A);
+    expect(polite.waits).toEqual([60_000]);
+    const endless = client([status(429, { 'retry-after': '86400' })]);
+    await expect(endless.http.get(URL_A)).rejects.toThrow('HTTP 429');
+  });
+
+  it('does not retry a refusal', async () => {
+    const { http, fetch } = client([status(403)]);
+    await expect(http.get(URL_A)).rejects.toBeInstanceOf(HttpError);
+    expect(fetch).toHaveBeenCalledTimes(1);
+  });
+
+  it('refuses a redirect to another host', async () => {
+    const moved = status(200);
+    Object.defineProperty(moved, 'url', { value: 'https://b.example/list' });
+    await expect(client([moved]).http.get(URL_A)).rejects.toThrow('redirected to another host');
+  });
+});
+
+it('parseRetryAfter reads seconds and dates', () => {
+  expect(parseRetryAfter('5', 0)).toBe(5000);
+  expect(parseRetryAfter('Thu, 01 Jan 1970 00:00:09 GMT', 4000)).toBe(5000);
+  expect(parseRetryAfter('soon', 0)).toBeNull();
+  expect(parseRetryAfter(null, 0)).toBeNull();
+});

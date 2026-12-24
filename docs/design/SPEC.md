@@ -222,10 +222,12 @@ A source's own verdict is stored as a position with one of these values: `open`,
 | Source says | Position |
 | --- | --- |
 | Formal Conjectures `research open` | `open` |
-| Formal Conjectures `research solved` | `solved_unspecified`, upgraded to `proved` or `disproved` when the statement contains `answer(True)` or `answer(False)`, or is a negation |
+| Formal Conjectures `research solved`, tagged as a yes-or-no question | `disproved` when the statement is a negation, otherwise `proved`. The repository [negates the statement](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md) when the answer is no |
+| Formal Conjectures `research solved`, anything else | `disproved` when it negates a `∀`, otherwise `solved_unspecified`. A negated `∃` can be the conjecture itself |
 | Left to Solve `open` with `claimed: true` | `claimed` |
-| Left to Solve `open` | `open` |
-| Left to Solve `known`, or HTTP 410 | `solved_unspecified` |
+| Left to Solve `open` or `unformalized` | `open` |
+| Left to Solve `known`, or any entry with `solved: true` | `solved_unspecified` |
+| Left to Solve `warmup` | None. It is a practice problem |
 | Erdős `open`, `falsifiable`, `verifiable` | `open` |
 | Erdős `proved`, `disproved`, `solved` | `proved`, `disproved`, `solved_unspecified` |
 | Erdős `independent`, `not provable`, `not disprovable` | `independent` |
@@ -309,9 +311,9 @@ Every assertion and position must carry:
 
 A missing `asserted_at` displays as "seen on {observed_at}", never as if the source gave the date. Left to Solve has no status dates, so this is common.
 
-**Snapshots and replay.** Each fetch stores the raw bytes, gzipped, in R2 at `raw/{source}/{yyyy}/{mm}/{dd}/{run_id}/{name}.gz` with a SHA-256. For git sources the snapshot is the commit hash plus the files the parser read. Rules:
+**Snapshots and replay.** Each fetch stores the raw bytes, gzipped, in R2 at `raw/{source}/{yyyy}/{mm}/{dd}/{run_id}/items.ndjson.gz` with a SHA-256. One run makes one file, holding every page or file that was read. For git sources that includes the commit hash. Rules:
 
-- Identical bytes are stored once, by hash.
+- Identical bytes are stored once, by hash. A run that changes no record stores nothing.
 - Keep every snapshot for 90 days, then the first of each month for ever.
 - `pnpm replay --from 2027-01-01` rebuilds the records from snapshots with the current parsers, writes to a scratch directory and prints a diff. This is how a parser fix reaches old data.
 
@@ -752,59 +754,58 @@ Sources are read by **adapters**. They are a core part of the product, not setup
 
 #### What an adapter is
 
-A folder in `packages/adapters/<id>/` with four things: `manifest.ts`, `parse.ts`, `emit.ts` and `fixtures/`. The interface is:
+A folder in `packages/adapters/<id>/` with three things: `manifest.ts`, `index.ts` with the two functions `parse` and `emit`, and `fixtures/`. The types are in `packages/adapter-kit/src/types.ts`. In short:
 
 ```ts
-export interface Adapter<Raw, Parsed> {
-  readonly source: SourceManifest;      // see below
-  readonly parserVersion: string;       // bump on any parsing change
+export interface Adapter {
+  readonly manifest: SourceManifest;    // see below
+  readonly parserVersion: string;       // bump on any change to parse or emit
 
   /** Cheap check. Return the upstream version, or null if it cannot tell. Supplied by the kit for each kind. */
-  probe(ctx: FetchContext): Promise<string | null>;
+  probe(context: FetchContext): Promise<string | null>;
 
   /** Yields raw items. Supplied by the kit for each kind. Override only for odd APIs. */
-  fetch(ctx: FetchContext, since: string | null): AsyncIterable<RawItem<Raw>>;
+  fetch(context: FetchContext): AsyncIterable<RawItem>;
 
   /** Pure. No network, no clock. */
-  parse(raw: RawItem<Raw>): Parsed[];
+  parse(item: RawItem): ParsedRecord[];
 
-  /** Pure. Turns a parsed record into facts, without deciding identity. */
-  emit(parsed: Parsed): {
-    record: SourceRecordInput;
-    statements: StatementInput[];
-    positions: PositionInput[];
-    claims: ClaimInput[];
-    evidence: EvidenceInput[];
-    assertions: AssertionInput[];
-    refs: ExternalRef[];                // used by identity resolution
-  };
+  /** Pure. Turns a saved record into facts, without deciding identity: statements,
+   *  positions, prizes, claims, evidence, assertions, and refs for identity resolution. */
+  emit(record: StoredRecord): Facts;
+
+  /** The values whose field names and types are watched for drift. */
+  shapeOf(item: RawItem): unknown[];
 
   /** Limits outside which a run is held instead of published. */
   readonly guards: { minRecords: number; maxChangePct: number; maxGonePct: number };
 }
 ```
 
+`emit` sees only what was saved, so facts can be rebuilt from the data repository alone, without fetching anything.
+
 The manifest is data, checked with Zod:
 
 ```ts
-export const manifest = {
+export const manifest = defineManifest({
   id: 'left-to-solve',
   name: 'Left to Solve',
   homeUrl: 'https://lefttosolve.com',
-  kind: 'json-api',                     // see the table of kinds
+  role: 'registry',                     // what its word is worth: `sources.kind`
+  kind: 'json-api',                     // see the table of kinds: `sources.adapter_kind`
+  state: 'live',                        // see the life of an adapter
   mode: 'sweep',                        // 'sweep' reads everything, 'lookup' asks only about records we hold
-  endpoints: { list: '/api/problems' },
+  api: { baseUrl: 'https://lefttosolve.com', path: '/api/problems', paging: { style: 'offset', itemsKey: 'items', totalKey: 'total', pageSize: 200 } },
   cadence: 'daily',                     // 'every-run' | 'daily' | 'weekly' | 'monthly'
-  minIntervalMs: 1000,
+  minIntervalMs: 3000,
   staleAfterHours: 48,
   upstream: 'formal-conjectures',       // lineage, or null
   tiers: ['formal'],
   license: { spdx: null, note: 'No license stated. Facts and links only', checkedAt: '2026-12-23' },
   access: { termsUrl: null, robotsAllowed: true, checkedAt: '2026-12-23' },
   attribution: 'Left to Solve',
-  stores: ['title', 'status', 'url'],   // fields we may keep. Anything else is dropped before saving
-  statusMap: { open: 'open', known: 'solved_unspecified' },
-} satisfies SourceManifest;
+  stores: ['title', 'kind', 'solved', 'claimed', 'collection', 'subjects', 'prize'], // fields we may keep. Anything else is dropped before saving
+});
 ```
 
 `stores` is enforced by the kit. A field that is not listed never reaches the data repository, which is how source licenses are respected by construction. An unknown status word is an error that holds the run. It is never guessed.
@@ -839,6 +840,8 @@ export const manifest = {
 
 **Scorecard for candidates**, two points each: stable record IDs; explicit status words; a machine format; updated within a year; independent of sources we already have. Two checks are pass or fail and are never outvoted: terms and `robots.txt` allow automated reading, and the license lets us keep facts and links.
 
+The first three sources (Formal Conjectures, Erdős, Left to Solve) start `live`, because the site is not public yet and their counts were checked against the audit. Seven clean days are required of them before launch instead.
+
 #### Adding one
 
 1. `pnpm adapter:new <id> --kind json-api` writes the folder, a manifest with blanks, and tests that fail.
@@ -854,7 +857,7 @@ export const manifest = {
 Each run compares the shape of the responses with the last good run: field names, types, status words and counts. A difference is **drift**.
 
 - Added fields are logged. Nothing stops.
-- Missing fields, changed types or new status words hold the run and open one issue containing the difference and saved sample responses.
+- Missing fields, changed types or new status words hold the run and open one issue containing the difference.
 - From platform step A, that issue starts an agent that updates the fixtures and parser and opens a pull request. It cannot merge, and it cannot loosen a guard. It gets three attempts a month per source, inside the model spend cap in 5.9.
 
 Response text is untrusted input. The repair agent has no secrets and no network beyond the saved samples, so instructions hidden in a source's data have nothing to reach.
@@ -868,15 +871,15 @@ From platform step A, a monthly job asks which outside references appear most of
 | Topic | MVP | Extension path | Trigger |
 | --- | --- | --- | --- |
 | Scheduling | GitHub Actions at 05:17 and 17:17 UTC, all due adapters in one job | A matrix with one job per adapter, then Cloudflare Workflows | A run takes over 60 minutes, or a source needs hourly data |
-| Idempotency | Content hashes. A second run with no upstream change makes no commit | Same | None |
-| Backfill | `fetch(since = null)`, and `pnpm replay` from snapshots | Parallel by source | More than 1 million records |
+| Idempotency | Content hashes. A second run with no upstream change touches only the run log (`records/runs/`) and the pipeline's memory (`state/`) | Same | None |
+| Backfill | `pnpm ingest --force`, and `pnpm replay` from snapshots | Parallel by source | More than 1 million records |
 | Snapshots | R2, see 3.4 | Same | None |
 
 **Failure handling.**
 
 - Sources run separately. If one fails, the others publish, and the failed one keeps its last data with a visible "last checked" date.
-- Retry network errors three times, waiting 5, 30 and 120 seconds. Obey `Retry-After`. HTTP 409 from Palomar restarts the walk, twice at most. HTTP 410 from Left to Solve is data.
-- **Guards.** If a source returns fewer records than `minRecords`, or more than `maxChangePct` of statuses change (default 5%), the run is `held`: nothing publishes from it and an issue opens. This stops a format change from rewriting hundreds of statuses.
+- Retry network errors three times, waiting 5, 30 and 120 seconds. Obey `Retry-After`. HTTP 409 from Palomar restarts the walk, twice at most.
+- **Guards.** If a source returns fewer records than `minRecords`, or more than `maxChangePct` of statuses change (default 5%), the run is `held`: nothing publishes from it and an issue opens. This stops a format change from rewriting hundreds of statuses. Ten changes are always allowed, so a small source is not held for one. When a person has looked and the change is real, `pnpm ingest --accept <id>` publishes it.
 - A record missing from a full sweep is marked `gone_at` after two sweeps in a row. Its history stays.
 - The client identifies itself as `whatssettled-bot` with the site address, and sends no personal contact details.
 
@@ -1326,6 +1329,8 @@ Data repository `whatssettled-data` (CC BY 4.0), created at milestone 1:
 records/<table>/*.ndjson      split by source and first hex digit, sorted by key
 ids/*.ndjson                  identifier ledgers
 derived/<table>/*.ndjson      disagreements, statuses, changes
+state/*.json                  what the pipeline remembers between runs
+shadow/                       the same layout, for sources not yet live
 .github/workflows/run.yml     the scheduled pipeline
 LICENSE, SOURCES.md           license and credits
 ```
@@ -1689,7 +1694,7 @@ Each ends in something deployed and usable. A *session* is one focused block of 
 | --- | --- | --- | --- | --- | --- |
 | **0** | Spec approved | Open decisions answered or defaults accepted | 1 | Owner | None |
 | **1** | Skeleton live | Both repositories exist. Checks pass. A placeholder page is on a preview URL. Redirects tested. Restore from R2 tested | 2 | Owner creates the data repository and Cloudflare token | Account access |
-| **2** | Adapter kit and three sources | Formal Conjectures, Erdős and Left to Solve run on schedule through the kit. A second run makes no commit. Guards and drift detection proven by feeding a broken fixture. Counts within 2% of the audit method on the same day | 6 | 1 | Lean parsing edge cases, and a kit designed before its uses are known |
+| **2** | Adapter kit and three sources | Formal Conjectures, Erdős and Left to Solve run on schedule through the kit. A second run changes no record. Guards and drift detection proven by feeding a broken fixture. Counts within 2% of the audit method on the same day | 6 | 1 | Lean parsing edge cases, and a kit designed before its uses are known |
 | **3** | Identity and disagreements | 200-pair golden set passes with no false merge. Disagreement index generated. **Stop-or-go check: 25 real entries** | 4 | 2 | Too few real disagreements |
 | **4** | Problem pages | All page types match the mockups. Accessibility checks pass. Ten-second test passes with 4 of 5 people | 4 | 3 | The first screen fails the test |
 | **5** | Evidence sources | openai/math, Palomar, Crescent and curated checks. The last two adapters need no change to the kit. All seven seed cases match the audit or have a dated reason not to | 3 | 3 | Linking lab claims |

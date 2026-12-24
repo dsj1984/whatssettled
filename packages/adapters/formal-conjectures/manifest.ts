@@ -1,0 +1,45 @@
+import { defineManifest } from '@whatssettled/adapter-kit';
+
+export const manifest = defineManifest({
+  id: 'formal-conjectures',
+  name: 'Formal Conjectures',
+  homeUrl: 'https://github.com/google-deepmind/formal-conjectures',
+  role: 'registry',
+  kind: 'git',
+  state: 'live',
+  cadence: 'every-run',
+  minIntervalMs: 0,
+  staleAfterHours: 48,
+  upstream: null,
+  tiers: ['formal'],
+  git: {
+    url: 'https://github.com/google-deepmind/formal-conjectures.git',
+    include: ['/FormalConjectures/**/*.lean'],
+    context: ['lean-toolchain', 'lake-manifest.json'],
+  },
+  license: {
+    spdx: 'Apache-2.0',
+    note: 'Lean code is Apache-2.0. Docstrings are CC BY 4.0, some CC BY-SA 4.0, and are not stored',
+    checkedAt: '2026-12-23',
+  },
+  access: {
+    termsUrl: 'https://github.com/google-deepmind/formal-conjectures/blob/main/README.md#licensing',
+    robotsAllowed: true,
+    checkedAt: '2026-12-23',
+  },
+  attribution: 'The Formal Conjectures Authors',
+  stores: [
+    'title',
+    'category',
+    'collection',
+    'file',
+    'lean_name',
+    'negated',
+    'proofs',
+    'question',
+    'references',
+    'statement',
+    'subjects',
+    'variables',
+  ],
+});

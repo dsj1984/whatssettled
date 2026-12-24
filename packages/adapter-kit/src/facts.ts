@@ -1,0 +1,127 @@
+import { isPositionValue, jsonObject, TIERS } from '@whatssettled/core';
+import { z } from 'zod';
+
+/**
+ * What an adapter says about one record. Nothing here has one of our IDs:
+ * deciding which problem a statement belongs to is the resolver's job, and it
+ * works from `refs`. Names match the columns in packages/core/src/records.ts.
+ */
+
+const text = z.string().min(1);
+const webUrl = z.url({ protocol: /^https?$/ });
+const sourceDate = z.union([z.iso.date(), z.iso.datetime()]);
+
+export const statementInput = z.strictObject({
+  /** Names the statement within this record, so a position can point at it. */
+  key: text,
+  /** A hint. The resolver may decide otherwise once it sees the whole problem. */
+  role: z.enum(['main', 'part', 'variant', 'special_case', 'generalization']),
+  label: text,
+  kind: z.enum(['formal', 'natural']),
+  language: text,
+  /** Null when we may not store the text. */
+  body: text.nullable(),
+  /** The text that identifies the wording. Hashed after white space is collapsed. */
+  identity_text: text,
+  lean_name: text.nullable(),
+  context_json: jsonObject,
+  license_spdx: text.nullable(),
+});
+
+export const positionInput = z.strictObject({
+  statement_key: text,
+  tier: z.enum(TIERS),
+  value: text,
+  /** The source's own word, shown to readers beside ours. */
+  original_word: text,
+  source_url: webUrl,
+  asserted_at: sourceDate.nullable(),
+});
+
+export const prizeInput = z.strictObject({
+  statement_key: text,
+  name: text,
+  amount: z.int().positive(),
+  currency: z.string().regex(/^[A-Z]{3}$/),
+  source_url: webUrl,
+});
+
+export const externalRef = z.strictObject({
+  scheme: z.enum(['lean-decl', 'erdos', 'oeis', 'palomar', 'doi', 'arxiv', 'url']),
+  value: text,
+  /**
+   * `same`: the source says this is the same thing.
+   * `formal_proof`: a proof of the statement is said to be there.
+   * `cites`: background reading.
+   */
+  relation: z.enum(['same', 'formal_proof', 'cites']),
+});
+
+export const claimInput = z.strictObject({
+  key: text,
+  kind: z.enum(['result', 'fidelity', 'relation']),
+  title: text,
+  claimed_at: sourceDate.nullable(),
+  not_shown: text.nullable(),
+  source_url: webUrl,
+  actor_ids: z.array(text).min(1),
+});
+
+export const evidenceInput = z.strictObject({
+  key: text,
+  claim_key: text,
+  kind: z.enum(['paper', 'lean_proof', 'checker_log', 'computation', 'dataset', 'web_page']),
+  url: webUrl,
+  version_ref: text.nullable(),
+  external_id: text.nullable(),
+  details_json: jsonObject,
+  stance: z.enum(['supports', 'attacks']),
+});
+
+export const assertionInput = z.strictObject({
+  claim_key: text,
+  dimension: text,
+  value: text,
+  actor_id: text,
+  method: z.enum(['reported', 'ran_checker', 'read', 'extracted_by_model', 'curated', 'derived']),
+  method_detail: text.nullable(),
+  evidence_key: text.nullable(),
+  source_url: webUrl,
+  asserted_at: sourceDate.nullable(),
+});
+
+export const factsSchema = z
+  .strictObject({
+    statements: z.array(statementInput).default([]),
+    positions: z.array(positionInput).default([]),
+    prizes: z.array(prizeInput).default([]),
+    claims: z.array(claimInput).default([]),
+    evidence: z.array(evidenceInput).default([]),
+    assertions: z.array(assertionInput).default([]),
+    refs: z.array(externalRef).default([]),
+  })
+  .superRefine((facts, context) => {
+    const statements = new Set(facts.statements.map((statement) => statement.key));
+    const claims = new Set(facts.claims.map((claim) => claim.key));
+    const problem = (message: string) => context.addIssue({ code: 'custom', message });
+
+    for (const { statement_key } of [...facts.positions, ...facts.prizes]) {
+      if (!statements.has(statement_key)) problem(`no statement has the key ${statement_key}`);
+    }
+    for (const { claim_key } of [...facts.evidence, ...facts.assertions]) {
+      if (!claims.has(claim_key)) problem(`no claim has the key ${claim_key}`);
+    }
+    for (const { tier, value } of facts.positions) {
+      if (!isPositionValue(tier, value)) problem(`${value} is not a ${tier} position`);
+    }
+  });
+
+export type Facts = z.output<typeof factsSchema>;
+export type FactsInput = z.input<typeof factsSchema>;
+export type StatementInput = z.output<typeof statementInput>;
+export type PositionInput = z.output<typeof positionInput>;
+export type PrizeInput = z.output<typeof prizeInput>;
+export type ExternalRef = z.output<typeof externalRef>;
+export type ClaimInput = z.output<typeof claimInput>;
+export type EvidenceInput = z.output<typeof evidenceInput>;
+export type AssertionInput = z.output<typeof assertionInput>;
