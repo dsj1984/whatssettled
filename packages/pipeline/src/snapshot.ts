@@ -36,10 +36,14 @@ export function packItems(items: readonly RawItem[]): Bundle {
   return { sha256: sha256Hex(content), bytes: content.length, compressed: gzipSync(content) };
 }
 
-export function unpackItems(compressed: Uint8Array): RawItem[] {
+/** Fails when the file is not the one that was saved. */
+export function unpackItems(compressed: Uint8Array, sha256: string): RawItem[] {
+  const content = gunzipSync(compressed);
+  const found = sha256Hex(content);
+  if (found !== sha256) throw new Error(`Snapshot ${sha256} is damaged: its hash is ${found}`);
   const items: RawItem[] = [];
   let context: Record<string, string> = {};
-  for (const text of gunzipSync(compressed).toString('utf8').split('\n')) {
+  for (const text of content.toString('utf8').split('\n')) {
     if (text === '') continue;
     const parsed = line.parse(JSON.parse(text));
     if ('context' in parsed) context = parsed.context;
