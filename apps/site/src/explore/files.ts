@@ -1,0 +1,116 @@
+import { normalizeAlias } from '@whatssettled/core/text';
+
+// The catalog is a set of files that lets a browser search and filter every
+// problem without a server. This module is the format, shared by the code that
+// writes it (build.ts) and the code that reads it (catalog.ts). See ADR 0009.
+
+/** Names the newest catalog. Every other file is in a folder named after its content. */
+export const CATALOG = '/data/catalog/latest.json';
+
+/** Problems in one file of rows. */
+export const ROWS_PER_FILE = 64;
+
+export interface CatalogMeta {
+  /** The folder of the other files. */
+  base: string;
+  total: number;
+  fields: { id: string; name: string; parent: string | null }[];
+  exactFiles: number;
+  /** Two-letter starts with so many words that they are split by the third letter. */
+  split: string[];
+}
+
+/** Word to problems: those with it in the title, then those with it elsewhere. */
+export type WordFile = Record<string, [title: number[], other: number[]]>;
+/** Whole name, number or identifier to problems. */
+export type ExactFile = Record<string, number[]>;
+
+/** One entry per problem in each column, in the order "Suggested". */
+export interface Columns {
+  /** One bit for each of STATUS_GROUPS. */
+  statuses: Uint16Array;
+  /** One bit for each of WITH_GROUPS. */
+  having: Uint8Array;
+  /** Days since 1970 of the last status change, or 0. */
+  changed: Uint16Array;
+  /** Place in the order "Name". */
+  byName: Int32Array;
+  /** Where the fields of each problem start in `fields`. One entry more than problems. */
+  fieldStart: Uint32Array;
+  /** Places in `CatalogMeta.fields`, with the fields above each one. */
+  fields: Uint16Array;
+}
+
+/** Slowly rising numbers become small ones, which compress well. */
+export function toGaps(numbers: ArrayLike<number>): number[] {
+  return Array.from(numbers, (n, i) => n - (i > 0 ? (numbers[i - 1] ?? 0) : 0));
+}
+
+function fromGaps<T extends Int32Array | Uint32Array>(gaps: T): T {
+  for (let i = 1; i < gaps.length; i++) gaps[i] = (gaps[i] ?? 0) + (gaps[i - 1] ?? 0);
+  return gaps;
+}
+
+/** The wide columns come first, so each one starts at a multiple of its width. */
+export function packColumns(c: Columns): Uint8Array {
+  const parts = [
+    Int32Array.from(toGaps(c.byName)),
+    Uint32Array.from(toGaps(c.fieldStart)),
+    c.statuses,
+    c.changed,
+    c.fields,
+    c.having,
+  ];
+  const bytes = new Uint8Array(parts.reduce((sum, part) => sum + part.byteLength, 0));
+  let at = 0;
+  for (const part of parts) {
+    bytes.set(new Uint8Array(part.buffer, part.byteOffset, part.byteLength), at);
+    at += part.byteLength;
+  }
+  return bytes;
+}
+
+export function unpackColumns(buffer: ArrayBuffer, total: number): Columns {
+  let at = 0;
+  const take = (bytes: number) => {
+    at += bytes;
+    return at - bytes;
+  };
+  const byName = fromGaps(new Int32Array(buffer, take(4 * total), total));
+  const fieldStart = fromGaps(new Uint32Array(buffer, take(4 * (total + 1)), total + 1));
+  const statuses = new Uint16Array(buffer, take(2 * total), total);
+  const changed = new Uint16Array(buffer, take(2 * total), total);
+  const fieldTotal = fieldStart[total] ?? 0;
+  const fields = new Uint16Array(buffer, take(2 * fieldTotal), fieldTotal);
+  const having = new Uint8Array(buffer, take(total), total);
+  return { statuses, having, changed, byName, fieldStart, fields };
+}
+
+/** Too common to tell problems apart. */
+const SKIPPED = new Set(
+  'a an and are as at by for from in is it of on or that the to with'.split(' '),
+);
+
+export function wordsOf(text: string): string[] {
+  const words = normalizeAlias(text).split(' ').filter(Boolean);
+  const kept = words.filter((word) => !SKIPPED.has(word));
+  return kept.length > 0 ? kept : words;
+}
+
+/** File names must be safe on every system, and words can have letters of any script. */
+export function wordFile(word: string, split: ReadonlySet<string>): string {
+  const letters = [...word];
+  const start = letters.slice(0, 2).join('');
+  const name = split.has(start) ? letters.slice(0, 3) : [start];
+  return Array.from(name.join(''), (c) =>
+    /[a-z0-9]/.test(c) ? c : `-${c.codePointAt(0)?.toString(16)}`,
+  ).join('');
+}
+
+export function exactFile(name: string, files: number): number {
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < name.length; i++) {
+    hash = Math.imul(hash ^ name.charCodeAt(i), 0x01000193);
+  }
+  return (hash >>> 0) % files;
+}

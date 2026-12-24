@@ -11,6 +11,8 @@ export const PAGES = {
   unnamed: '/p/P921-example-a-checked-proof-with-no-named-author',
   submitted: '/p/P922-example-a-proof-registered-by-a-submitter',
   browse: '/browse',
+  prize: '/browse/with/a-prize',
+  combined: '/browse?field=mathematics/number-theory&status=open',
   field: '/browse/field/mathematics/number-theory/2',
   status: '/browse/status/disputed',
   disagreements: '/disagreements',

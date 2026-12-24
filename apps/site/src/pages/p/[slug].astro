@@ -1,18 +1,17 @@
 ---
 import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
 import type { GetStaticPaths } from 'astro';
-import ClaimTable from '../../components/ClaimTable.astro';
 import Explanation from '../../components/Explanation.astro';
 import FormalStatement from '../../components/FormalStatement.astro';
 import Inline from '../../components/Inline.astro';
 import Mark from '../../components/Mark.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import RichText from '../../components/RichText.astro';
+import StatementDetail from '../../components/StatementDetail.astro';
 import Page from '../../layouts/Page.astro';
 import { reportUrl } from '../../lib/links.ts';
-import { activeProblems, buildProblemItem, searchTerms } from '../../lib/lists.ts';
+import { activeProblems, prizesOf } from '../../lib/lists.ts';
 import { buildProblemPage } from '../../lib/problem-page.ts';
-import type { SearchItem } from '../../lib/search-rank.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { formatDate, inlineToText } from '../../lib/text.ts';
 import { problemPreviewPath } from '../../social/paths.ts';
@@ -26,7 +25,7 @@ export const getStaticPaths = (() =>
 const { problem } = Astro.props;
 const index = siteIndex();
 const page = buildProblemPage(index, problem);
-const item = buildProblemItem(index, problem);
+const prizes = prizesOf(index, problem);
 const several = page.statements.length > 1;
 const description = page.question
   ? inlineToText(page.question)
@@ -49,13 +48,6 @@ const columns = [
       : 'No part that we list is open.',
   },
 ];
-const terms = searchTerms(index, problem);
-const searchItem: SearchItem = {
-  ...item,
-  question: item.question && inlineToText(item.question),
-  terms,
-  featured: problem.featured_rank !== null,
-};
 ---
 <Page
   title={`${page.title} | What’s Settled`}
@@ -63,25 +55,26 @@ const searchItem: SearchItem = {
   section="browse"
   preview={problemPreviewPath(problem.id)}
 >
-  <article data-pagefind-body>
-    <p class="crumb" data-pagefind-ignore>
+  <article>
+    <p class="crumb">
+      <a href="/browse">Browse</a>
+      {page.fields.map((field) => <a href={`/browse/field/${field.id}`}>{field.name}</a>)}
+      <span>Problem {page.id}</span>
       {
-        page.fields.map((field, i) => (
-          <>{i > 0 && ', '}<a href={`/browse/field/${field.id}`}>{field.name}</a></>
+        prizes.map((prize) => (
+          <a href={prize.url}>{prize.amount && `${prize.amount}, `}{prize.name}</a>
         ))
-      }{page.fields.length > 0 && '. '}Problem {page.id}
+      }
     </p>
     {
       page.mergedFrom.map((id) => (
-        <p class="bar from mb-3" id={`from-${id}`} data-pagefind-ignore>
+        <p class="bar from mb-3" id={`from-${id}`}>
           You followed a link to {id}, which is the same problem as this one.
         </p>
       ))
     }
-    <h1 data-pagefind-weight="8">{page.title}</h1>
+    <h1>{page.title}</h1>
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
-    <p hidden data-pagefind-weight="10">{terms.join(', ')}</p>
-    <span hidden data-pagefind-meta="item">{JSON.stringify(searchItem)}</span>
 
     <div class="two" class:list={{ 'mt-4': !page.question }}>
       {
@@ -94,8 +87,11 @@ const searchItem: SearchItem = {
               <ul>
                 {rows.slice(0, rows.length > MOST_ROWS + 1 ? MOST_ROWS : rows.length).map((row) => (
                   <li>
-                    {row.label && <b>{row.label}. </b>}
-                    <RichText parts={row.text} />
+                    <Mark mark={row.mark} />
+                    <span>
+                      {row.label && <b>{row.label}. </b>}
+                      <RichText parts={row.text} />
+                    </span>
                   </li>
                 ))}
                 {rows.length > MOST_ROWS + 1 && (
@@ -110,11 +106,11 @@ const searchItem: SearchItem = {
 
     {
       page.unreachable.map((note) => (
-        <p class="bar mt-4" data-pagefind-ignore>{note}</p>
+        <p class="bar mt-4">{note}</p>
       ))
     }
 
-    <div class="flex flex-col" data-pagefind-ignore>
+    <div class="flex flex-col">
       {
         page.glance && (
           <div class="glance">
@@ -134,12 +130,12 @@ const searchItem: SearchItem = {
       {
         page.differ.length > 0 && (
           <div id="differ" class:list={{ '-order-1': page.contested }}>
-            {page.differ.map((note) => (
+            <div class="differs">{page.differ.map((note) => (
               <div class="differ">
                 <h2>{note.title}</h2>
                 {note.paragraphs.map((parts) => <p><RichText parts={parts} /></p>)}
               </div>
-            ))}
+            ))}</div>
             <p class="small"><a href="/disagreements">See all disagreements</a></p>
           </div>
         )
@@ -161,83 +157,35 @@ const searchItem: SearchItem = {
       )
     }
 
-    {
-      several && (
-        <section id="parts">
-          <h2>Each part of the problem</h2>
-          <ul class="parts">
-            {page.parts.map((part) => (
-              <li>
-                <span>
-                  <b>{part.label}</b>
-                  {part.plain && <span class="block small dim"><Inline text={part.plain} /></span>}
-                </span>
-                <span>{part.headline} <a class="small whitespace-nowrap" href={`#${part.id}`} aria-label={`Detail on ${part.label}`}>Detail</a></span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )
-    }
-
-    <section id="expert" data-pagefind-ignore>
-      <h2>Expert detail</h2>
-      <p id="all">
-        <a class="open" href="#all">Open all detail</a>
-        <a class="close" href="#expert">Close all detail</a>
-      </p>
-      {
-        page.statements.map((s) => (
-          <div class="stmt" id={s.id}>
-            <h3>{s.id}: {s.label}</h3>
-            <p class="small">{s.headline}</p>
-            <details>
-              <summary>Formal statement<span class="vh">, {s.id}</span></summary>
-              <div>
-                {s.formal.map((formal) => <FormalStatement formal={formal} />)}
-                {s.formal.length === 0 && <p>We hold no exact statement for this part yet.</p>}
-              </div>
-            </details>
-            <details>
-              <summary>Claims and checks<span class="vh">, {s.id}</span> ({s.claims.length})</summary>
-              <div>
-                {s.claims.map((claim) => <ClaimTable claim={claim} asOf={page.asOf} />)}
-                {s.claims.length === 0 && <p>We know of no claim about this part.</p>}
-              </div>
-            </details>
-            <details>
-              <summary>What each source says<span class="vh">, {s.id}</span> ({s.positions.length})</summary>
-              <div>
-                {s.positions.length === 0 ? (
-                  <p>No source we track has a view on this part.</p>
-                ) : (
-                  <table class="stack">
-                    <caption>Positions on {formatDate(page.asOf)}</caption>
-                    <thead>
-                      <tr>
-                        <th scope="col">Source</th>
-                        <th scope="col">It says</th>
-                        <th scope="col">When</th>
-                        <th scope="col">Notes</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {s.positions.map((p) => (
-                        <tr>
-                          <th scope="row"><a href={p.url}>{p.source}</a></th>
-                          <td data-l="It says">{p.says}. In its words: “{p.original}”</td>
-                          <td data-l="When">{p.when}</td>
-                          <td data-l="Notes">{p.notes}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                )}
-              </div>
-            </details>
-          </div>
-        ))
-      }
+    <section id="expert">
+      <div class="head">
+        <h2>{several ? 'Each part, in detail' : 'In detail'}</h2>
+        <p id="all">
+          <a class="open" href="#all">Open all detail</a>
+          <a class="close" href="#expert">Close all detail</a>
+        </p>
+      </div>
+      <div id="parts">
+        {
+          page.statements.map((s) =>
+            several ? (
+              <details class="part" id={s.id}>
+                <summary>
+                  <Mark mark={s.mark} />
+                  <span class="grow">
+                    <b>{s.label}</b>
+                    {s.plain && <span class="block dim"><Inline text={s.plain} /></span>}
+                    <span class="block small dim">{s.headline}</span>
+                  </span>
+                </summary>
+                <div><StatementDetail statement={s} asOf={page.asOf} /></div>
+              </details>
+            ) : (
+              <div class="part" id={s.id}><StatementDetail statement={s} asOf={page.asOf} /></div>
+            ),
+          )
+        }
+      </div>
       {
         page.timeline.length > 0 && (
           <div class="stmt">

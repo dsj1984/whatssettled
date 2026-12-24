@@ -1,17 +1,15 @@
 import { describe, expect, it } from 'vitest';
+import { MAX_LIST_PAGES } from '../explore/state.ts';
 import { HEADLINE_TABLE } from './headline-rules.ts';
 import {
   activeProblems,
-  buildProblemItem,
   fieldGroups,
   paginate,
-  prizeGroups,
+  prizesOf,
   recentChanges,
-  STATUS_GROUPS,
-  searchTerms,
   statusGroups,
 } from './lists.ts';
-import { rankResults, type SearchItem } from './search-rank.ts';
+import { STATUS_GROUPS } from './status-groups.ts';
 import { states } from './testing.ts';
 
 describe('browse groups', () => {
@@ -28,14 +26,18 @@ describe('browse groups', () => {
     expect(STATUS_GROUPS.flatMap((g) => g.rules)).toEqual(HEADLINE_TABLE.map((r) => r.rule));
   });
 
-  it('list a problem once under a prize', () => {
-    const [prize] = prizeGroups(states);
-    expect(prize).toMatchObject({ name: 'Millennium Prize Problems', amount: '$1,000,000' });
-    expect(prize?.problems).toHaveLength(3);
+  it('name a prize once for a problem, however many parts it covers', () => {
+    const problem = states.data.problems.find((p) => p.id === 'P7');
+    expect(problem && prizesOf(states, problem)).toMatchObject([
+      { name: 'Millennium Prize Problems', amount: '$1,000,000' },
+    ]);
   });
 
-  it('start with the largest field', () => {
-    expect(fieldGroups(states)[0]?.name).toBe('Number theory');
+  it('count a problem in every field above its own', () => {
+    const [all, first] = fieldGroups(states);
+    expect(all).toMatchObject({ name: 'Mathematics' });
+    expect(all?.problems).toHaveLength(activeProblems(states).length);
+    expect(first?.name).toBe('Number theory');
   });
 });
 
@@ -47,6 +49,12 @@ describe('pages of a list', () => {
   it('keep one page for an empty list, so the page can say so', () => {
     expect(paginate([])).toEqual([{ items: [], page: 1, pages: 1 }]);
   });
+});
+
+it('a list stops at the page limit and still says how long it is', () => {
+  const slices = paginate(Array.from({ length: 1000 }), 2);
+  expect(slices).toHaveLength(MAX_LIST_PAGES);
+  expect(slices.at(-1)?.pages).toBe(500);
 });
 
 describe('recent changes', () => {
@@ -82,27 +90,5 @@ describe('the published headline table', () => {
         .replace('No passed check', 'No check');
       expect(text).toMatch(pattern(say));
     }
-  });
-});
-
-describe('search ranking', () => {
-  const items = activeProblems(states).map(
-    (p): SearchItem => ({
-      ...buildProblemItem(states, p),
-      terms: searchTerms(states, p),
-      featured: p.featured_rank !== null,
-    }),
-  );
-  const first = (query: string) => rankResults(items.toReversed(), query)[0]?.id;
-
-  it.each([
-    ['bsd', 'P7'],
-    ['weakbsd', 'P7'],
-    ['weierstrasscurve affine rat weakbsd', 'P7'],
-    ['p3', 'P3'],
-    ['navier stokes', 'P5'],
-    ['jacobian', 'P6'],
-  ])('puts the exact name %j first', (query, id) => {
-    expect(first(query)).toBe(id);
   });
 });

@@ -27,4 +27,4 @@ No React. Interactive parts use native HTML (`details`, `dialog`, forms) and a f
 
 - Page views cost nothing at any volume.
 - A page can be up to 12 hours behind its sources. Each page prints the time of its data.
-- File budget at 5,000 problems: about 5,000 pages, 5,000 search fragments and 1,000 other files. The build fails at 18,000. Beyond that, take the paid plan (100,000 files) or render the least-read pages on demand.
+- File budget at 5,000 problems: about 5,000 pages, 5,000 preview pictures and 1,500 other files. The build fails at 18,000. Beyond that, take the paid plan (100,000 files) or render the least-read pages on demand.

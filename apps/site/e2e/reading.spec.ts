@@ -3,18 +3,62 @@ import { PAGES } from './pages.ts';
 
 test('a reader finds a problem, opens the detail and reaches the source', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('searchbox').fill('BSD');
+  await page.getByRole('combobox', { name: 'Search problems' }).fill('BSD');
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/\/search\?q=BSD$/);
   await page.getByRole('link', { name: 'Birch and Swinnerton-Dyer conjecture' }).click();
   await expect(page).toHaveURL(PAGES.problem);
 
+  const part = page.locator('.part > summary').first();
+  await part.focus();
+  await page.keyboard.press('Enter');
   const claims = page.locator('summary', { hasText: 'Claims and checks' }).first();
   await claims.focus();
   await page.keyboard.press('Enter');
   const table = claims.locator('xpath=..');
   await expect(table).toHaveAttribute('open', '');
   await expect(table.locator('a[href^="https://"]').first()).toBeVisible();
+});
+
+test('the search box offers problems and the keyboard can open one', async ({ page }) => {
+  await page.goto('/how-it-works');
+  await page.keyboard.press('/');
+  await page.keyboard.type('birch and swin');
+  await expect(page.getByRole('option').first()).toContainText('Birch and Swinnerton-Dyer');
+  await page.keyboard.press('ArrowDown');
+  await expect(page.getByRole('combobox')).toHaveAttribute('aria-activedescendant', 'suggestion-0');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(PAGES.problem);
+});
+
+test('filters combine, share an address, and come off again', async ({ page }) => {
+  await page.goto('/browse/field/mathematics/number-theory');
+  const status = page.getByRole('status').first();
+  const before = await status.textContent();
+  const filters = page.locator('#filters');
+  if (!(await filters.getAttribute('open').then((open) => open !== null))) {
+    await filters.locator('> summary').click();
+  }
+  await filters.getByRole('link', { name: 'Disputed' }).click();
+  await expect(page).toHaveURL('/browse?field=mathematics/number-theory&status=disputed');
+  await expect(status).not.toHaveText(before ?? '');
+  const both = (await status.textContent()) ?? '';
+
+  await page.reload();
+  await expect(status).toHaveText(both);
+  await page.getByRole('link', { name: 'Remove filter: Number theory' }).click();
+  await expect(page).toHaveURL('/browse/status/disputed');
+  await page.goBack();
+  await expect(status).toHaveText(both);
+});
+
+test('typing on a list searches inside it', async ({ page }) => {
+  await page.goto('/browse/field/mathematics/number-theory');
+  await page.getByRole('searchbox').fill('riemann');
+  await expect(page).toHaveURL('/search?q=riemann&field=mathematics/number-theory');
+  await expect(page.locator('#explore-rows h3').first()).toContainText('Riemann');
+  await page.getByRole('searchbox').fill('');
+  await expect(page).toHaveURL('/browse/field/mathematics/number-theory');
 });
 
 // SPEC 6.6: what the problem is, what is claimed, who checked it and what is open.
@@ -88,7 +132,18 @@ test.describe('without scripts', () => {
     await page.goto(PAGES.problem);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await page.getByRole('link', { name: 'Open all detail' }).click();
-    await expect(page.locator('details table').first()).toBeVisible();
+    await expect(page.locator('details details table').first()).toBeVisible();
+  });
+
+  test('each filter is a page of its own', async ({ page }) => {
+    await page.goto('/browse');
+    const filters = page.locator('#filters');
+    if (!(await filters.getByRole('link').first().isVisible())) {
+      await filters.locator('> summary').click();
+    }
+    await filters.getByRole('link', { name: 'Has a prize' }).click();
+    await expect(page).toHaveURL('/browse/with/a-prize');
+    await expect(page.locator('#explore-rows li')).not.toHaveCount(0);
   });
 
   test('search offers another way in', async ({ page }) => {

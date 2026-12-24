@@ -2,11 +2,17 @@
 
 This document owns how the product looks and reads. The reasons are in
 [SPEC 6](design/SPEC.md#6-interface), and the mockups in `design/mockups/` show
-the intended result.
+the first design. The live site is the current one.
 
 ## Design language
 
 A well-kept public record: calm, exact, readable. Nothing moves.
+
+- Show a status as a mark with two or three words. Keep sentences for the problem's
+  own page.
+- Titles in lists, filters and menus are in ink. The link color is for links inside
+  text, which are also underlined.
+- Group with space first, then a thin line, then a panel. No heavy borders.
 
 Colors, fonts and widths are variables at the top of
 `apps/site/src/styles/global.css`, with light and dark values. Use the variables
@@ -38,6 +44,7 @@ pages with a root.
 | Half-filled circle | Yes, by the claimant only |
 | Dotted circle | No record found |
 | Circle with a cross | A problem was reported |
+| Ring with a dot | In lists only: a source calls it settled, and we hold no proof record |
 
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
@@ -54,7 +61,9 @@ These are in `apps/site/src/components/`.
 | `RichText` | A sentence with links to its sources |
 | `Inline` | Stored text that holds mathematics or code |
 | `Mark`, `MarkKey` | A status mark, and the key to all four |
-| `ProblemList`, `DisagreementList` | Any list of problems or disagreements |
+| `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
+| `DisagreementList` | Any list of disagreements |
+| `StatementDetail` | Everything on record about one part |
 | `ClaimTable` | The nine dimensions of one claim |
 | `FormalStatement` | Lean code with its source, license and version |
 | `Explanation` | A plain-language explanation with its label |

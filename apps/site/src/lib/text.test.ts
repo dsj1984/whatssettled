@@ -24,6 +24,7 @@ describe('inline markup', () => {
 
   it('has a plain form for search results', () => {
     expect(inlineToText('**Is** $y^2 = x^{10} - 1$ `ok`?')).toBe('Is y² = x¹⁰ − 1 ok?');
+    expect(inlineToText('$A^x + B^{2n}$')).toBe('Aˣ + B²ⁿ');
   });
 });
 

@@ -15,6 +15,9 @@ gates is in [SPEC 5.7](design/SPEC.md#57-testing).
 Browser tests run on the built site in Cloudflare's own runtime, at 390 by 844
 and 1280 by 800.
 
+`catalog.test.ts` holds search and filters in the browser to the static lists, because
+two pieces of code decide what is in them.
+
 ### Site test data
 
 `apps/site/src/fixtures/` holds typed records that go through the same rules as

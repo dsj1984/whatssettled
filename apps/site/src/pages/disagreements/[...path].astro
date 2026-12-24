@@ -3,6 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import DisagreementList from '../../components/DisagreementList.astro';
 import Pagination from '../../components/Pagination.astro';
 import RichText from '../../components/RichText.astro';
+import { MAX_LIST_PAGES } from '../../explore/state.ts';
 import Page from '../../layouts/Page.astro';
 import {
   DISAGREEMENT_TYPES,
@@ -74,41 +75,53 @@ const alike = first ? lookalikes(index) : [];
   description="The same problem can be open on one site and solved on another. Each case, with the reason."
   section="disagreements"
 >
-  <section>
-    <h1>{heading}</h1>
-    <p class="ask">
-      The same problem can be “open” on one site and “solved” on another. Here is each case, and the
-      reason.
-    </p>
-    {
-      [
-        { label: 'Filter by reason', links: reasons },
-        { label: 'Filter by source', links: sources },
-      ].map(({ label, links }) => (
-        <nav aria-label={label}>
-          <ul class="filter mb-2">
-            {links.map((link) => (
-              <li>
-                <a href={href(link.path)} aria-current={link.path === view.path ? 'page' : undefined}>
-                  {link.name}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      ))
-    }
-    <h2 class="vh">Disagreements</h2>
-    <div class="mt-4">
+  <section class="explore">
+    <div class="explore-top">
+      <h1>{heading}</h1>
+      <p class="dim">
+        The same problem can be “open” on one site and “solved” on another. Here is each case, and
+        the reason.
+      </p>
+    </div>
+    <details class="rail" id="filters">
+      <summary>Filters</summary>
+      <div>
+        {
+          [
+            { label: 'Reason', links: reasons },
+            { label: 'Source', links: sources },
+          ].map(({ label, links }) => (
+            <nav aria-label={`Filter by ${label.toLowerCase()}`}>
+              <h2>{label}</h2>
+              <ul class="facet">
+                {links.map((link) => (
+                  <li>
+                    <a href={href(link.path)} aria-current={link.path === view.path ? 'page' : undefined}>
+                      {link.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))
+        }
+      </div>
+    </details>
+    <div class="found">
+      <h2 class="vh">Disagreements</h2>
       {
         slice.items.length > 0 ? (
           <DisagreementList items={slice.items} />
         ) : (
-          <p>No open disagreements of this type.</p>
+          <p class="nothing">No open disagreements of this type.</p>
         )
       }
+      <Pagination
+        page={slice.page}
+        pages={Math.min(slice.pages, MAX_LIST_PAGES)}
+        href={(n) => (n === 1 ? href(view.path) : `${href(view.path)}/${n}`)}
+      />
     </div>
-    <Pagination base={href(view.path)} page={slice.page} pages={slice.pages} />
   </section>
   {
     first && groups.length > 0 && (
@@ -137,4 +150,5 @@ const alike = first ? lookalikes(index) : [];
       </section>
     )
   }
+  <script src="../../scripts/filters.ts"></script>
 </Page>

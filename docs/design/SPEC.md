@@ -946,7 +946,7 @@ None needs more than five hops or a graph algorithm, so a graph store is not jus
 | Surface | Rendering | Cache |
 | --- | --- | --- |
 | Home, browse, disagreements, methodology, sources, problem pages | Pre-rendered | `max-age=0, must-revalidate` with ETag. Hashed CSS, JS and fonts for one year |
-| Search | Pre-rendered shell with Pagefind | Same |
+| Search and filters | Files of the catalog, read by the browser ([ADR 0014](decisions/0014-catalog-files.md)) | One year. The folder is named after its content |
 | `/api/v1/*` | Worker, except `openapi.json`, which is a file | `public, max-age=300`, ETag from the build ID |
 | `/p/P7`, old slugs, merged IDs | Worker, 301 | `max-age=3600` |
 | Bulk files, `/downloads/*` | Worker, from the R2 bucket `whatssettled-downloads` | One hour for `latest`, one year for dated files |
@@ -1339,7 +1339,7 @@ The starting point is the owner's existing production stack: TypeScript, Astro o
 | API | Hono 5, with OpenAPI made from Zod schemas | Nearly. Zod can now write the schema itself, so `@hono/zod-openapi` is not needed |
 | Schema and queries | Drizzle and `@libsql/client` on a local file | Same tools, **no hosted database** |
 | Record | NDJSON in a public repository | **Different**, see [ADR 0001](decisions/0001-data-store.md) |
-| Search | Pagefind | **Different**, see [ADR 0009](decisions/0009-search.md) |
+| Search | Our own index files, read by the browser | **Different**, see [ADR 0014](decisions/0014-catalog-files.md) |
 | Ingestion | GitHub Actions | **Different**, see [ADR 0008](decisions/0008-ingestion-runtime.md) |
 | Hosting | Cloudflare Workers with static assets, and R2 | Yes. **Workers, not Pages** |
 | Accounts, email, error tracking | None | Left out. Nothing to log in to |
@@ -1404,7 +1404,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 - **Deploy:** merging to `main`, and each data run, call one reusable workflow. A concurrency group stops overlap within a repository. Both build from the heads of both repositories, so if two finish close together the later one is still correct.
 - **Rollback:** redeploy the previous version from the dashboard or the CLI. For bad data, `git revert` in the data repository, then run the workflow.
 - **Secrets:** a Cloudflare token limited to this account's Workers and R2 and its three zones, held only by the job that uploads, and an Anthropic key used only by the explanation workflow. Neither is available to pull requests from forks.
-- **Headers:** a content security policy with `default-src 'self'` and no inline script or style (`'wasm-unsafe-eval'` is allowed so that Pagefind can start, and Cloudflare's visit counter so that visits are counted), HSTS, `nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`.
+- **Headers:** a content security policy with `default-src 'self'` and no inline script or style (Cloudflare's visit counter is allowed, so that visits are counted), HSTS, `nosniff`, and `Referrer-Policy: strict-origin-when-cross-origin`.
 
 ### 5.7 Testing
 
@@ -1428,7 +1428,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 
 - Problem page: 100 KB or less compressed on first load, fonts included. 10 KB or less of script.
 - Largest Contentful Paint of 1.5 seconds or less on a mid-range phone over 4G.
-- Search results within 200 ms of typing, after the index loads.
+- Search results within 200 ms of typing, after the index loads. With 300,000 problems and a processor slowed four times, a filter takes under half a second and a search under one.
 - 18,000 files per deployment. Build time of 10 minutes.
 
 ### 5.9 Cost model
@@ -1457,7 +1457,7 @@ Fields add records, not much traffic, so the columns above still apply. As an *e
 
 #### Where the cliffs are
 
-1. **20,000 files in one deployment** on the free plan, reached at about 9,000 problems. The paid plan is $5 a month and allows 100,000. This is the first cliff, and the cheapest to climb.
+1. **20,000 files in one deployment** on the free plan, reached at about 8,000 problems, with two files for each and the catalog. The paid plan is $5 a month and allows 100,000. This is the first cliff, and the cheapest to climb.
 2. **100,000 Worker requests a day** on the free plan. One badly behaved agent can reach it. Past the limit the API fails while pages keep working. Same $5 fix.
 3. **100,000 files**, at about 45,000 problems. Pages for rarely read problems must then render on demand.
 4. **500 MB per free D1 database, and 10 GB on paid.** Matters only after the growth move.
@@ -1473,10 +1473,10 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
 ```text
 /                         Home
-/search?q=                Search results
+/search?q=                Search results, with the same filters as /browse
 /p/{id}-{slug}            Problem page, all levels of detail on one page
 /disagreements            Where registries disagree
-/browse                   By field, by status, by prize
+/browse                   Every problem, with filters
 /how-it-works             Methodology and trust
 /how-it-works/corrections Every correction, newest first
 /sources                  Sources, freshness, licenses
@@ -1486,11 +1486,13 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
 Lists have their own addresses under `/browse` and `/disagreements`. The full set is in [web-routes.md](../web-routes.md).
 
-Header: name, search box, then Browse, Disagreements, How it works. Footer: Sources, API and data, Corrections, About, license, data time. No menus inside menus. On a phone the search box gets its own row.
+Header: name, search box, then Browse, Disagreements, How it works. Footer: Sources, API and data, Corrections, About, license, data time. No menus inside menus. On a phone the search box gets its own row. The box offers problems while the reader types, and `/` reaches it from any page.
+
+**Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and three yes-or-no filters combine, and the address holds the choice. With one science the filter lists its fields. With several it lists the sciences, and opens the chosen one.
 
 ### 6.2 Design language
 
-The feel is a well-kept public record: calm, exact, readable. Nothing moves and nothing competes with the words.
+The feel is a well-kept public record: calm, exact, readable. Nothing moves and nothing competes with the words. Marks, cards and space carry what words do not have to: a list shows a mark and two or three words where it used to show a sentence.
 
 **Type.** Two families, self-hosted, both under the SIL Open Font License.
 
@@ -1500,7 +1502,7 @@ The feel is a well-kept public record: calm, exact, readable. Nothing moves and 
 | Problem titles and mathematics | STIX Two Text | Made for scientific publishing. Marks what is mathematics and what is our commentary |
 | Lean code | System monospace | No download |
 
-Body text is 18 px on 1.6 line height, at most 68 characters wide. Sizes: 14, 16, 18, 22, 28, 40.
+Body text is 17 px on 1.6 line height, at most 66 characters wide. Titles in lists are in ink and not in the link color, so a page of 50 is not a page of blue.
 
 **Color.** One ink, one accent, one signal.
 
@@ -1527,6 +1529,7 @@ A row of marks, one per dimension, each with its name written out. Shape carries
 | Half-filled circle | Yes, but only by the claimant |
 | Empty circle | No record |
 | Circle with a cross | A problem was reported |
+| Ring with a dot | In lists only: a source calls it settled, and we hold no proof record |
 
 - **At a glance**, a reader sees six rows in everyday words: Claimed, Proof is public, Checked by computer, Re-checked by someone else, Read by a named expert, Accepted by the field.
 - **In detail**, all nine dimensions appear with value, who, when, method and link.
@@ -1545,24 +1548,24 @@ A row of marks, one per dimension, each with its name written out. Shape carries
 
 ### 6.5 Pages
 
-Every page has a mockup. Error, empty, loading and contested states are in [states](mockups/states.html). All must work without JavaScript, apart from live search.
+Every page has a mockup. The mockups show the first design. On 2026-12-24 the owner asked for a cleaner one that also works at a much larger size, and the text below describes that. Error, empty, loading and contested states are in [states](mockups/states.html). All must work without JavaScript, apart from live search.
 
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** one-line statement, search box with three example links, latest disagreements (three), recent changes (six), browse links.
+- **Order:** one-line statement, search box with three example links, six well-known problems as cards, the largest fields, disagreements (three), recent changes (five).
 - **Empty:** if nothing changed in 14 days, "No status changes since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
 #### Search ([mockup](mockups/search.html))
 
 - **Purpose:** find the right problem, and separate problems with similar names.
-- **Each result:** title, one-line question, headline of up to three parts, field. Disagreement note if any.
+- **Each result:** title, one-line question, field, and the status of its main parts as marks with words. Disagreement note if any.
 - **Order:** exact alias, then title, then text. Featured problems win ties.
-- **Loading:** the box works at once, and results say "Loading the index" on slow links.
+- **Loading:** the box works at once, and the old list fades until the new one is there.
 - **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." Then links to browse, and to report a missing problem.
 - **No JavaScript:** a message and a link to browse.
-- **Error:** "Search could not load. Browse by field instead."
+- **Error:** "Search and filters could not load. Browse the lists instead."
 
 #### Problem page ([overview](mockups/problem-bsd.html), [expert detail open](mockups/problem-bsd-expert.html), [on a phone](mockups/mobile.html))
 
@@ -1573,9 +1576,8 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 3. **Status at a glance:** six marks for the leading claim
 4. **Where sources differ**, if they do
 5. **Explanation:** what is asked, why it matters, what it changes in the real world, words used. With its label
-6. **What is still open**, rendered from headlines
-7. **Expert detail**, in native `details` elements: each statement with formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", source positions, timeline
-8. **Citation, JSON link, report an error**
+6. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", source positions, timeline
+7. **Citation, JSON link, report an error**
 
 | State | Behaviour |
 | --- | --- |
@@ -1601,7 +1603,8 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 
 #### Browse ([mockup](mockups/browse.html))
 
-- By field, by headline, with a prize, with a disagreement. Static pages of 50.
+- Filters for status, field, disagreement, prize and explanation, beside a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. Scripts combine filters, sort and reach the rest.
+- A field shows how many problems it holds. A status does not, because that would be a solved total.
 - No solved totals and no league tables of labs or registries.
 
 #### How it works ([mockup](mockups/how-it-works.html))

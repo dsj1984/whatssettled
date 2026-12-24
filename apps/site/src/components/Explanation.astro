@@ -24,16 +24,21 @@ const sections: { title: string; lead?: string; paragraphs: Cited[] }[] = [
     paragraphs: body.real_world.text,
   },
 ];
-const cited = (paragraph: Cited) =>
-  paragraph.cites.map((id) => {
-    const citation = citations.get(id);
-    if (!citation) throw new Error(`The explanation cites ${id}, which it does not list.`);
-    return citation;
-  });
+/** Numbered in the order a reader meets them. */
+const used = [
+  ...new Set(sections.flatMap((s) => s.paragraphs.flatMap((paragraph) => paragraph.cites))),
+].map((id) => {
+  const citation = citations.get(id);
+  if (!citation) throw new Error(`The explanation cites ${id}, which it does not list.`);
+  return citation;
+});
+const numbered = (paragraph: Cited) =>
+  paragraph.cites
+    .map((id) => ({ n: used.findIndex((c) => c.id === id) + 1, citation: citations.get(id) }))
+    .toSorted((a, b) => a.n - b.n);
 ---
 <section class="read" aria-label="Explanation">
   <div class="prose">
-    <p class="tag">{label}</p>
     {
       sections.map(({ title, lead, paragraphs }) => (
         <>
@@ -42,26 +47,35 @@ const cited = (paragraph: Cited) =>
             <p>
               {i === 0 && lead && <b>{lead} </b>}
               <Inline text={paragraph.text} />{' '}
-              <cite>[{cited(paragraph).map((c, n) => <>{n > 0 && ', '}<a href={c.url}>{c.title}</a></>)}]</cite>
+              <span class="refs">{numbered(paragraph).map(({ n, citation }) => (
+                <a href={citation?.url} title={citation?.title}><span class="vh">Source </span>{n}</a>
+              ))}</span>
             </p>
           ))}
         </>
       ))
     }
+    <p class="tag">{label}</p>
   </div>
-  {
-    body.terms.length > 0 && (
-      <aside aria-label="Words used here">
-        <h3>Words used here</h3>
-        <dl>
-          {body.terms.map(({ term, meaning }) => (
-            <>
-              <dt>{term}</dt>
-              <dd><Inline text={meaning} /></dd>
-            </>
-          ))}
-        </dl>
-      </aside>
-    )
-  }
+  <aside aria-label="Words and sources">
+    {
+      body.terms.length > 0 && (
+        <>
+          <h3>Words used here</h3>
+          <dl>
+            {body.terms.map(({ term, meaning }) => (
+              <>
+                <dt>{term}</dt>
+                <dd><Inline text={meaning} /></dd>
+              </>
+            ))}
+          </dl>
+        </>
+      )
+    }
+    <h3>Sources</h3>
+    <ol class="sources">
+      {used.map((citation) => <li><a href={citation.url}>{citation.title}</a></li>)}
+    </ol>
+  </aside>
 </section>

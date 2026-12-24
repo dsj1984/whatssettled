@@ -32,14 +32,8 @@ import {
   type PartyRole,
   partyOf,
 } from './status.ts';
+import { type StatusMark, statusOfRule } from './status-groups.ts';
 import { capitalize, formatDate, joinList, type Rich } from './text.ts';
-
-export interface PartRow {
-  id: string;
-  label: string;
-  plain: string | null;
-  headline: string;
-}
 
 export interface FormalText {
   versionId: string;
@@ -85,7 +79,10 @@ export interface PositionLine {
 export interface StatementDetail {
   id: string;
   label: string;
+  /** What this part asks, in plain words. */
+  plain: string | null;
   headline: string;
+  mark: StatusMark;
   formal: FormalText[];
   claims: ClaimDetail[];
   positions: PositionLine[];
@@ -98,6 +95,12 @@ export interface TimelineEvent {
   struck: boolean;
 }
 
+export interface OverviewRow {
+  label: string | null;
+  mark: StatusMark;
+  text: Rich;
+}
+
 export interface ProblemPage {
   id: string;
   path: string;
@@ -105,8 +108,8 @@ export interface ProblemPage {
   fields: { id: string; name: string }[];
   question: string | null;
   claimedTitle: string;
-  claimed: { label: string | null; text: Rich }[];
-  open: { label: string | null; text: Rich }[];
+  claimed: OverviewRow[];
+  open: OverviewRow[];
   /** A variant or part that the first screen leaves out is open. */
   openElsewhere: boolean;
   glance: { title: string; items: GlanceItem[] } | null;
@@ -117,7 +120,6 @@ export interface ProblemPage {
     body: ExplanationBody;
     citations: ReadonlyMap<string, Citation>;
   } | null;
-  parts: PartRow[];
   statements: StatementDetail[];
   timeline: TimelineEvent[];
   related: Rich[];
@@ -143,8 +145,12 @@ function currentExplanation(index: SiteIndex, problemId: string): Explanation | 
   return usable[0] ?? null;
 }
 
+export function explanationOf(index: SiteIndex, problemId: string): ExplanationBody | null {
+  return currentExplanation(index, problemId)?.body_json ?? null;
+}
+
 export function questionOf(index: SiteIndex, problemId: string): string | null {
-  return currentExplanation(index, problemId)?.body_json.one_line.text ?? null;
+  return explanationOf(index, problemId)?.one_line.text ?? null;
 }
 
 function explanationLabel(index: SiteIndex, row: Explanation): string {
@@ -411,10 +417,15 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     explanation?.body_json.parts.map((p) => [p.statement_id, p.plain.text] as const),
   );
 
+  const markOf = (s: Statement) => statusOfRule(headlineOf(index, s).headline_rule).mark;
   const column = (open: boolean) =>
     lead
       .filter((s) => isOpen(headlineOf(index, s).headline_rule) === open)
-      .map((s) => ({ label: labelled ? s.label : null, text: overviewSentence(index, s) }));
+      .map((s) => ({
+        label: labelled ? s.label : null,
+        mark: markOf(s),
+        text: overviewSentence(index, s),
+      }));
 
   const shown = lead.find((s) => {
     const status = headlineOf(index, s);
@@ -433,7 +444,9 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     return {
       id: s.id,
       label: s.label,
+      plain: plain.get(s.id) ?? null,
       headline: headlineOf(index, s).headline_text,
+      mark: markOf(s),
       formal: formalTexts(index, s),
       claims: links.map((l) => {
         const claim = must(index.claims, l.claim_id);
@@ -483,12 +496,6 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
           citations: new Map(explanation.citations_json.map((c) => [c.id, c])),
         }
       : null,
-    parts: statements.map((s) => ({
-      id: s.id,
-      label: s.label,
-      plain: plain.get(s.id) ?? null,
-      headline: headlineOf(index, s).headline_text,
-    })),
     statements: details,
     timeline: timeline(index, problem, [...claims.values()]),
     related: relatedStatements(index, problem),

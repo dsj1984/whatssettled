@@ -2,20 +2,25 @@
 import { problemPath } from '@whatssettled/core';
 import DisagreementList from '../components/DisagreementList.astro';
 import SearchForm from '../components/SearchForm.astro';
+import { count, rowHtml, visibleFields } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { foldStaleCopies, listDisagreements } from '../lib/disagreements.ts';
-import { activeProblems, recentChanges } from '../lib/lists.ts';
+import { activeProblems, buildRow, fieldCounts, recentChanges } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
+const MOST_FIELDS = 12;
+
 const index = siteIndex();
-const featured = activeProblems(index)
-  .filter((p) => p.featured_rank !== null)
-  .slice(0, 3);
+const problems = activeProblems(index);
+const featured = problems.filter((p) => p.featured_rank !== null).slice(0, 6);
 const seen = new Set<string>();
 const disagreements = foldStaleCopies(index, listDisagreements(index))
   .shown.filter((d) => !seen.has(d.problemId) && seen.add(d.problemId))
   .slice(0, 3);
 const changes = recentChanges(index);
+const all = visibleFields(fieldCounts(index), null).map(({ field }) => field);
+const fields = all.slice(0, MOST_FIELDS);
+const largest = Math.max(1, ...fields.map((field) => field.count));
 ---
 <Page
   title="What’s Settled"
@@ -24,24 +29,55 @@ const changes = recentChanges(index);
 >
   <div class="hero">
     <h1>What has been proved, what has only been claimed, and who checked.</h1>
-    <p>
-      One page for each unsolved, claimed or settled problem in mathematics, in plain words. Every
-      fact links to where it came from.
-    </p>
     <SearchForm big />
     {
       featured.length > 0 && (
-        <p class="small">
+        <p class="small dim">
           Try{' '}
-          {featured.map((p, i) => (
-            <>{i > 0 && (i === featured.length - 1 ? ' or ' : ', ')}<a href={problemPath(p)}>{p.title}</a></>
+          {featured.slice(0, 3).map((p, i, shown) => (
+            <>{i > 0 && (i === shown.length - 1 ? ' or ' : ', ')}<a href={problemPath(p)}>{p.title}</a></>
           ))}
         </p>
       )
     }
   </div>
+  {
+    featured.length > 0 && (
+      <section>
+        <div class="head">
+          <h2>Start with a famous one</h2>
+          <a href="/browse/with/an-explanation">All explained problems</a>
+        </div>
+        <ul class="cards" set:html={featured.map((p) => rowHtml(buildRow(index, p))).join('')} />
+      </section>
+    )
+  }
   <section>
-    <h2>Where sources disagree right now</h2>
+    <div class="head">
+      <h2>Explore by field</h2>
+      <a href="/browse">All {count(problems.length)} problems</a>
+    </div>
+    <ul class="fields">
+      {
+        fields.map((field) => (
+          <li>
+            <a href={`/browse/field/${field.id}`}>
+              <span>{field.name}</span>
+              <span class="n">{count(field.count)}<span class="vh"> problems</span></span>
+              <svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true">
+                <rect width={Math.max(1, (100 * field.count) / largest)} height="1" />
+              </svg>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+  <section>
+    <div class="head">
+      <h2>Where sources disagree</h2>
+      <a href="/disagreements">All disagreements</a>
+    </div>
     {
       disagreements.length > 0 ? (
         <DisagreementList items={disagreements} />
@@ -49,10 +85,9 @@ const changes = recentChanges(index);
         <p>No open disagreements.</p>
       )
     }
-    <p class="mt-4"><a href="/disagreements">All disagreements</a></p>
   </section>
   <section>
-    <h2>Recent changes</h2>
+    <div class="head"><h2>Recent changes</h2></div>
     {changes.quietSince && <p>No status changes since {changes.quietSince}.</p>}
     {changes.items.length === 0 && <p>No status changes on record yet.</p>}
     <ol class="time">
@@ -61,20 +96,12 @@ const changes = recentChanges(index);
           <li>
             <time datetime={change.iso}>{change.date}</time>
             <span>
-              <a href={change.path}>{change.title}</a>. {change.text} <a href={change.url}>Source</a>
+              <a class="title" href={change.path}>{change.title}</a>
+              <span class="dim">{change.text} <a href={change.url}>Source</a></span>
             </span>
           </li>
         ))
       }
     </ol>
-  </section>
-  <section>
-    <h2>Browse</h2>
-    <ul class="cols">
-      <li><a href="/browse#field">By field</a></li>
-      <li><a href="/browse#status">By status</a></li>
-      <li><a href="/browse#prize">With a prize</a></li>
-      <li><a href="/disagreements">With a disagreement</a></li>
-    </ul>
   </section>
 </Page>

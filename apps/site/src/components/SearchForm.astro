@@ -1,17 +1,24 @@
 ---
 interface Props {
   big?: boolean;
+  /** Offers problems below the box while the reader types. */
+  suggest?: boolean;
 }
-const { big = false } = Astro.props;
+const { big = false, suggest = true } = Astro.props;
 ---
 <form class:list={['find', { big }]} role="search" action="/search">
   <label class="vh" for="q">Search problems</label>
+  <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+    <circle cx="8.5" cy="8.5" r="5.5" /><path d="M12.8 12.8L17 17" />
+  </svg>
   <input
     id="q"
     name="q"
     type="search"
-    placeholder="Problem, number or Lean name"
+    placeholder="Search by name, topic or number"
     autocomplete="off"
+    spellcheck="false"
   />
-  <button>Search</button>
+  <button><span class="vh">Search</span><span aria-hidden="true">→</span></button>
+  {suggest && <ul id="suggestions" role="listbox" aria-label="Problems" hidden></ul>}
 </form>

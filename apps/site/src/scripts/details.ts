@@ -10,7 +10,7 @@ function reveal(event?: HashChangeEvent): void {
   if (id === 'all') setAll(true);
   else if (id === 'expert' && event?.oldURL.endsWith('#all')) setAll(false);
   const target = id ? document.getElementById(id) : null;
-  for (let up = target?.parentElement; up; up = up.parentElement) {
+  for (let up = target; up; up = up.parentElement) {
     if (up instanceof HTMLDetailsElement) up.open = true;
   }
   target?.scrollIntoView();
