@@ -20,6 +20,13 @@ or about what they share.
 - It must still be this problem. Do not swap in an easier or better-known one, do
   not turn "for all" into "for some", and do not ask about "how many" when the
   statement is about "whether".
+- "Yes" must mean that the statement holds. The page may say "proved" or
+  "disproved" next to your line, so a question the other way round tells readers
+  the opposite of the truth. If the statement says that something never ends, ask
+  whether it goes on forever, not whether it ever stops. If it says that a number
+  is irrational, ask whether it is impossible to write as a fraction. One
+  exception: a "not" (`¬`) in front of the whole statement only records an
+  answer. Leave it out, and ask about what follows it.
 - Ask it openly, so that both yes and no could be the answer, even if the
   statement says which one it is. If the statement asks for a number or a
   formula, ask for that.
@@ -40,8 +47,8 @@ Good ones:
 
 - "Can the countries on any map be colored with four colors so that neighbors
   always differ?"
-- "Do pairs of prime numbers that are 2 apart, like 11 and 13, ever stop
-  appearing?"
+- "Do pairs of prime numbers that are 2 apart, like 11 and 13, keep appearing
+  forever?"
 - "Does using willpower on one task leave people with less of it for the next?"
 
 # Never mention status
