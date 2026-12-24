@@ -117,6 +117,41 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Rated by confidence',
   },
   {
+    slug: 'broken',
+    name: 'Listed as broken or weakened',
+    short: 'Broken or weakened',
+  },
+  {
+    slug: 'quantum-breakable',
+    name: 'Breakable by a quantum computer',
+    short: 'Quantum computer breaks it',
+  },
+  {
+    slug: 'agencies-differ',
+    name: 'National agencies differ',
+    short: 'Agencies differ',
+  },
+  {
+    slug: 'agencies-agree',
+    name: 'National agencies agree',
+    short: 'Agencies agree',
+  },
+  {
+    slug: 'no-serious-attack',
+    name: 'No serious attack listed',
+    short: 'No serious attack listed',
+  },
+  {
+    slug: 'sources-differ',
+    name: 'Scholars give different dates',
+    short: 'Dates differ',
+  },
+  {
+    slug: 'no-difference',
+    name: 'Scholars do not differ on dates',
+    short: 'Dates do not differ',
+  },
+  {
     slug: 'approval-withdrawn',
     name: 'Approved early, then withdrawn',
     short: 'Approval withdrawn',

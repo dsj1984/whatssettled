@@ -349,6 +349,44 @@ Checked 2026-12-24.
 - **Use:** claims by the makers. 39 models have both a reported score and a run by Epoch: 33 agree, 6 do not.
 - **Gap:** no open source lists what companies reported about closed models after October 2025.
 
+## Lists of attacks on encryption: PQShield's zoo and ngcc.dev
+
+Checked 2026-12-24.
+
+- **What they are:** two teams that follow new schemes meant to withstand quantum computers. PQShield's [Signatures Zoo](https://github.com/PQShield/nist-sigs-zoo) has 134 schemes. [ngcc.dev](https://ngcc.dev), by Markku-Juhani Saarinen, has 119 entries of China's competition and 9 of NIST's.
+- **Access:** YAML files in git, and two HTML pages. Both change almost every day.
+- **License:** the zoo's data is CC BY-SA 4.0 and ngcc.dev states none. Only facts are stored: names, numbers, dates, counts and severity. The text of a finding is never stored.
+- **Values:** the zoo marks broken parameter sets and warnings. ngcc.dev gives each finding a severity, a scope and a status, such as `confirmed`, `lead` or `withdrawn`.
+- **Traps:** a name can stand for two schemes, such as the UVW signature and the UVW key exchange. The competition's number tells them apart.
+- **Use:** positions. 85 schemes are in at least two of our sources. In 14 cases ngcc.dev lists a confirmed serious finding and the zoo does not.
+
+## crypto-status
+
+Checked 2026-12-24.
+
+- **What it is:** [what eight agencies say](https://github.com/quacktheplanet/crypto-status) about 34 encryption methods in 17 official documents, among them NIST, NSA, BSI and ANSSI.
+- **License:** CC0. **Access:** one JSON file in git.
+- **Traps:** an agency can approve a method for one use and refuse it for another, or set a last year. The page shows all of its words.
+- **Use:** one position for each agency and method.
+
+## PeriodO
+
+Checked 2026-12-24.
+
+- **What it is:** a [gazetteer](https://perio.do/en/) of how scholars and institutions define historical periods. 508 publications, 9,537 definitions.
+- **License:** public domain. **Access:** [one JSON file](https://data.perio.do/d.json), always sent with zstd compression, which Node 26 reads and Node 22 does not.
+- **Traps:** some editors typed 2670 BC as the ISO year -2670, which is 2671 BC, so a plain year in the author's own label wins. A few minus signs are missing. Two dynasties can share a name.
+- **Use:** positions, for the 244 periods that at least two authors date in the same area.
+
+## ChronOntology
+
+Checked 2026-12-24.
+
+- **What it is:** [a list of periods](https://chronontology.dainst.org) by the German Archaeological Institute, with dates taken from handbooks. 1,423 entries are its own. The rest are copies of PeriodO and the Getty's list, and are not read.
+- **License:** CC BY 4.0. Its descriptions are not stored.
+- **Traps:** long answers are cut off in the middle, so it is read ten entries at a time, and one at a time when that fails. Places are numbers in a second service. 478 entries have an English name, a place and both dates. Of the 29 names and areas it shares with all of PeriodO, 17 repeat dates that PeriodO has from the same book.
+- **Use:** positions, on pages that PeriodO opens.
+
 ## FDA lists of accelerated approvals
 
 Checked 2026-12-24.
@@ -362,6 +400,8 @@ Checked 2026-12-24.
 - **Left out:** a twelfth list of cancer approvals for new doses and forms, because medicine has no pages about doses.
 
 ## Read, and not used
+
+For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no license and has not been updated for long. The [Archive of Formal Proofs](https://www.isa-afp.org) (1,076 entries, 544 in computer science) has no second source beside it: the [Rocq package index](https://github.com/rocq-prover/opam) records no result of a check. Wikidata's query service and article pages disallow automated reading in `robots.txt`. No list of open questions in the history of science was found.
 
 **ClinicalTrials.gov** has the results of trials, and its `robots.txt` forbids automated readers to use its API. **PubMed's** API host (eutils) forbids them everything. By the rule in [Add a source](../runbooks/add-a-source.md) neither gets an adapter. Checked 2026-12-24.
 
@@ -435,7 +475,7 @@ The four papers are finished, so their tables are files in this repository and n
 | [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) | A long-running list of problems in quantum information | Closed to updates since 2026-12-14. At most a one-time import |
 | [Nanopublications](https://knowledgepixels.com/nanopub-ecosystem-paper/) | A network of small, signed, permanent statements with provenance. 79,672 stored on 2026-05-04 | Study its format before designing the federation feed. It has not been tested against hostile users |
 
-**What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science, condensed matter physics or cryptography. The search was brief, so one may exist.
+**What this changes.** Outside mathematics there are few lists of open problems, but there are good records of findings that were repeated, refuted or retracted. No registry of repeat attempts was found for chemistry, earth science or condensed matter physics. The search was brief, so one may exist. For cryptography a second search found lists of attacks, described above.
 
 ## How well records match across sources
 

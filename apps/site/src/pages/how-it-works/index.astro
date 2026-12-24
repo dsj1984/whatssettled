@@ -8,7 +8,9 @@ import {
   COMPUTED_HEADLINE_TABLE,
   FINDING_HEADLINE_TABLE,
   HEADLINE_TABLE,
+  INTERPRETIVE_HEADLINE_TABLE,
   LISTED_HEADLINE_TABLE,
+  SECURITY_HEADLINE_TABLE,
 } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
@@ -21,7 +23,10 @@ const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
 const hasFindings = tiers.has('empirical');
 const hasResults = tiers.has('computational');
 const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
-const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kindOf(group).finding);
+const groups = STATUS_GROUPS.filter((group) => {
+  const { finding, tier } = kindOf(group);
+  return tier ? tiers.has(tier) : hasFindings || hasResults || !finding;
+});
 ---
 <Page
   title="How it works | What’s Settled"
@@ -122,7 +127,7 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
       </table>
     </section>
   )}
-  {hasLists && (
+  {hasFindings && hasLists && (
     <section id="lists">
       <div class="prose">
         <h2>Pages that rest on lists</h2>
@@ -187,6 +192,57 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kin
         <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
         <tbody role="rowgroup">
           {COMPUTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
+  {tiers.has('security') && (
+    <section id="security">
+      <div class="prose">
+        <h2>Cryptography</h2>
+        <p>
+          Nobody can prove that a cipher or a signature scheme is safe. What people can do is try to
+          break it, and list what they found. So a page about a scheme says who lists an attack, who
+          does not, and what national agencies tell people to use.
+        </p>
+        <p>
+          The attacks come from the Signatures Zoo by PQShield and from ngcc.dev. The advice of the
+          agencies comes from crypto-status, which reads their official documents. We never say that
+          something is safe. A flaw in the design counts as serious only when its source confirms it
+          and calls it high or critical. A mistake in the submitted code is not an attack on the
+          design. No researcher of this field has checked these pages yet.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a scheme or algorithm. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {SECURITY_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
+  {tiers.has('interpretive') && (
+    <section id="periods">
+      <div class="prose">
+        <h2>Dates in archaeology</h2>
+        <p>
+          Scholars often mean different years by the same name, such as “Old Kingdom” or “Late
+          Bronze Age”. A page about a period lists the dates that each of them gives, and says how
+          far apart they are. It never says who is right.
+        </p>
+        <p>
+          The definitions come from PeriodO, which collects them from books and databases, and from
+          ChronOntology of the German Archaeological Institute. We compare only entries with the
+          same name for the same area, and count each author once. No archaeologist has checked these
+          pages yet.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a period. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {INTERPRETIVE_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
     </section>

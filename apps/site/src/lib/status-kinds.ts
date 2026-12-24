@@ -1,3 +1,4 @@
+import type { Tier } from '@whatssettled/core';
 import { STATUS_GROUPS, type StatusGroup } from './status-groups.ts';
 
 /** Who stands behind a value. Shown as a shape, so it survives print and color blindness. */
@@ -14,6 +15,8 @@ interface StatusKind {
   rules: readonly string[];
   /** Set for a status that only a finding can have, and never a proof. */
   finding?: true;
+  /** Set for a status that only one kind of field has. */
+  tier?: Tier;
 }
 
 /** What the build knows about each group in STATUS_GROUPS, by its slug. */
@@ -112,6 +115,48 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
     note: 'A group of experts says how sure it is',
     rules: ['E18'],
     finding: true,
+  },
+  broken: {
+    mark: 'problem',
+    note: 'Somebody who tracks attacks lists a serious one',
+    rules: ['K1', 'K2', 'K3'],
+    tier: 'security',
+  },
+  'quantum-breakable': {
+    mark: 'problem',
+    note: 'Safe only until somebody has a large quantum computer',
+    rules: ['K4'],
+    tier: 'security',
+  },
+  'agencies-differ': {
+    mark: 'problem',
+    note: 'They do not give the same advice about using it',
+    rules: ['K5'],
+    tier: 'security',
+  },
+  'agencies-agree': {
+    mark: 'listed',
+    note: 'All that we track give the same advice',
+    rules: ['K6'],
+    tier: 'security',
+  },
+  'no-serious-attack': {
+    mark: 'none',
+    note: 'That does not show that it is safe',
+    rules: ['K7', 'K8'],
+    tier: 'security',
+  },
+  'sources-differ': {
+    mark: 'problem',
+    note: 'Sources are more than five years apart',
+    rules: ['I1'],
+    tier: 'interpretive',
+  },
+  'no-difference': {
+    mark: 'listed',
+    note: 'Sources give the same dates, or only one gives any',
+    rules: ['I2', 'I3', 'I4'],
+    tier: 'interpretive',
   },
   'approval-withdrawn': {
     mark: 'problem',

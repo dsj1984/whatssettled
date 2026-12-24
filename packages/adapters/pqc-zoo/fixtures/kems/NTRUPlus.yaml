@@ -1,0 +1,9 @@
+name: NTRU+
+website: https://www.ntruplus.org/specification
+category: Lattices
+programmes:
+  kpqc: selected
+parametersets:
+  - name: NTRU+768
+  - name: NTRU+864
+  - name: NTRU+1152

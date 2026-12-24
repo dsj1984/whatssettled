@@ -138,6 +138,11 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `epoch` | Epoch AI's own test runs, one CSV | Once a day | Outside runs, compared with what was reported | Root, and is a checker |
 | `hugging-face` | The leaderboard of one test, one JSON response | Once a day | Scores that makers of open models reported | Root, and is a claimant |
 | `llm-stats` | Git, scores of companies' models until October 2025 | Once a month | Scores that companies reported | Root |
+| `crypto-status` | Git, one JSON file | Once a day | What eight security agencies say about encryption methods in use | Root |
+| `pqc-zoo` | Git, one YAML file for each scheme | Once a day | Attacks on new signature and key exchange schemes | Root |
+| `ngcc-dev` | Two pages of ngcc.dev | Once a day | Findings about the same schemes, by another team | Root |
+| `periodo` | PeriodO's dataset, one JSON file | Once a week | Dates that scholars give for a historical period | Root, and passes on what others wrote |
+| `chronontology` | The API of the German Archaeological Institute | Once a month | The same, from a handful of handbooks | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
@@ -526,7 +531,7 @@ CREATE TABLE fields (
   name            TEXT NOT NULL,
   scheme_code     TEXT,                           -- MSC code such as '11'
   openalex_id     TEXT,                           -- subject in the shared tree
-  tier            TEXT NOT NULL CHECK (tier IN ('formal','computational','empirical','interpretive'))
+  tier            TEXT NOT NULL CHECK (tier IN ('formal','computational','empirical','interpretive','security'))
 );
 CREATE TABLE problems (
   id              TEXT PRIMARY KEY,               -- 'P7'
@@ -1254,7 +1259,8 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | `formal` | As in 3.3 | The nine in 3.3 |
 | `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
 | `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
-| `interpretive` | `argued`, `contested`, `consensus_reported` | `claimed`, `human_reviewed`, `community_accepted`, `refuted`, `superseded`, `retracted` |
+| `interpretive` | `argued` | None yet |
+| `security` | `broken`, `partly_broken`, `attack_reported`, `quantum_broken`, `flaws_reported`, `no_attack_listed`, `approved`, `approved_with_limits`, `being_retired`, `not_approved` | None yet |
 
 Two dimensions are added: `retracted` in field phase 1 and `reproduced` in field phase 2:
 
@@ -1314,6 +1320,32 @@ The `computational` tier has a table of its own. Here `reproduced` means that so
 | C7 | The only checks are by the people who reported it | Reported. The only checks we know of are by the people who reported it. |
 | C8 | Otherwise | Reported. We know of no outside check. |
 
+The `security` tier is about schemes that keep data safe. No source can show that one is safe, so no headline says so.
+
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| K1 | Listed as `broken` | Listed as broken by {source}. |
+| K2 | Listed as `partly_broken` | Listed as broken in some versions by {source}. |
+| K3 | `attack_reported` | A serious weakness is reported by {source}. |
+| K4 | `quantum_broken` | A large quantum computer would break it. |
+| K5 | Agencies give different advice | Agencies differ. {Each advice, and who gives it} |
+| K6 | Agencies give the same advice | Approved by {agencies}. |
+| K7 | `flaws_reported` | No confirmed serious attack on the design is listed. Smaller or unconfirmed flaws are reported by {source}. |
+| K8 | Otherwise | No attack is listed. That does not show that it is safe. |
+
+K1 to K3 add the names of sources that do not list an attack. K1 to K4 add the advice of agencies.
+
+The `interpretive` tier compares the dates that scholars give. It says how far they are apart, and never who is right.
+
+| Rule | Condition | Headline |
+| --- | --- | --- |
+| I1 | A start or an end differs by more than five years | {n} sources differ. They put its start from {year} to {year}. |
+| I2 | At least two sources, and no such difference | {n} sources give the same dates. |
+| I3 | One source | One source dates this. |
+| I4 | A view that is not about dates | Scholars have views on this. |
+
+Dates that a list gives in its own name are not counted when a named author gives exactly the same, because the list most likely took them from there.
+
 A live `expression_of_concern` on the original paper is always added as a second sentence. So is a re-run that raised problems when repeats exist. A repeat that its own source calls uninformative does not count as passed or failed, and the page still lists it. The site never pools results or says what is true.
 
 As built for psychology and the social sciences on 2026-12-24:
@@ -1337,6 +1369,21 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **The field has two parts of its own,** "Security and privacy" and "Computer systems". OpenAlex has no such subjects, and ReproDB sorts its conferences this way.
 - **The comparison is ours, and the page says so.** The position is stored with the method `derived`. Scores are compared before entries without a claim are dropped, because a run says nothing until it is set beside a report.
 - **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
+
+As built for cryptography and archaeology on 2026-12-24:
+
+- **A page about a scheme** says who lists an attack and what agencies advise. The schemes are 119 entries of China's competition for new encryption, those in NIST's, and the methods in use today. Two teams follow the new ones, and their entries meet by the number that the competition gave.
+- **A finding counts as an attack** only if its source calls it confirmed, serious and about the design. Mistakes in code and open leads show as "smaller or unconfirmed flaws".
+- **A page about a period** asks when it began and ended in one area. It exists only when at least two independent authors date it and their dates overlap. Two books by one author are one view. Names are compared as written, so "Bronze Age" and "Bronzezeit" do not meet.
+- **"Phase 2" and the like get no page**, because the name means something else at each site.
+- **A date with a forgotten minus sign is left out.** It shows when another author has nearly the same year before Christ.
+- **ChronOntology adds to pages and opens none.** It names 8 of the 244 periods in the same way as PeriodO. That is thin for a second source. The comparison itself does not rest on it, because PeriodO holds the views of many authors.
+
+**What has no source.** Nothing is filled in by hand for these:
+
+- **History of science.** No open list of its questions or disputes was found in a form that a program can read. Wikipedia has lists of disputed discoveries, as text and under a license we do not copy.
+- **The other humanities.** The same. A page needs two named views on one question, and only the dating of periods is recorded that way.
+- **Verified software.** The [Archive of Formal Proofs](https://www.isa-afp.org) is open and could be read. It holds finished proofs that a computer has checked, and no second source says anything about the same ones. Every page would say the same thing and compare nothing.
 
 #### Worked example: ego depletion
 
@@ -1389,7 +1436,7 @@ Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has 
 | **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
 | **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | The Fifth US National Climate Assessment, and the IPCC's risk diagrams | `empirical` | 5 |
 | **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | FDA lists of accelerated approvals, FORRT | `empirical` | 6 |
-| **9. Humanities and nearby areas** | Arts and humanities, starting with archaeology and history of science. Cryptography and verified software | Who argues what, on which evidence? | None found. Needs partners | `interpretive` | 5 |
+| **9. Humanities and nearby areas** | Archaeology and cryptography. Nothing to read for history of science, the other humanities and verified software | When was it, according to whom? Is this scheme broken? | PeriodO, ChronOntology. PQShield's zoo, ngcc.dev, crypto-status | `interpretive` and `security` | 5 |
 
 Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 2 on 2026-12-23 (decision 6 in 8.5), and asked for all fields to be scoped. Later phases can swap without changing the design. Medicine waits because errors there can hurt people. Humanities wait because their tier is the hardest to state fairly.
 
@@ -1430,7 +1477,7 @@ As built on 2026-12-24:
 
 **Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply. ClinicalTrials.gov forbids automated use of its API, so the first new source is the FDA's lists of drugs that were approved early, on the condition that later trials confirm a benefit. They answer the same question in the words of the regulator. Papers about health that FORRT lists come beside them.
 
-**Phase 9.** In: dated questions with physical or documentary evidence, and "is this scheme broken?" for cryptography. Out: matters of taste, faith or politics. Cryptography may move earlier if a partner appears, since its tier is `formal` or `computational`.
+**Phase 9.** In: the dates of historical periods, and "is this scheme broken?" for cryptography. Out: matters of taste, faith or politics, and advice on what to use. Risk: a reader takes "no attack is listed" for "safe", so the page says that it is not.
 
 **Left out of every phase:** politics and news fact-checking, legal questions, personal health advice, and forecasts. They have no agreed way to check a claim, other groups serve them, or an error could directly harm someone.
 
@@ -1884,6 +1931,9 @@ What each source's terms allow us to do:
 | Palomar | Everything (CC0) | With credit anyway | |
 | Crescent | Everything (CC BY 4.0) | With credit | |
 | OEIS | A-numbers | Links | Copy names or terms |
+| crypto-status, PeriodO | Everything (CC0 and public domain) | With credit anyway | |
+| ChronOntology | Names, places and dates (CC BY 4.0) | With credit | |
+| PQShield's zoo, ngcc.dev | Names, counts, dates and severity | The same, with a link | Copy the text of an entry or a finding (CC BY-SA, and no license) |
 
 **Attribution** appears in three places: a link next to each fact, a credit line on each problem page naming the sources used, and `SOURCES.md` in every download. Each exported record has a `license_spdx` field.
 

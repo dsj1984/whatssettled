@@ -18,6 +18,8 @@ Option 3. A page outside mathematics is still a question, such as "Does using wi
 
 Two dimensions are added after launch. `reproduced` means the same data gave the same result. `retracted` records what a publisher did to a paper. `replicated` keeps its meaning of an independent repeat, which outside mathematics requires new data.
 
+A fifth tier, `security`, was added on 2026-12-24 for cryptography. An attack is a fact and advice by an agency is a rule, and neither is a finding or a proof. The words for repeats and proofs would have misled there.
+
 ## Consequences
 
 - Levels are never compared across tiers, and the site publishes no ranking of fields.

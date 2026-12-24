@@ -1,0 +1,27 @@
+name: HAWK
+website: https://hawk-sign.info
+category: Lattices
+versions:
+  - version: v1.1 (keygen update)
+    date: "2025-07-04"
+    programmes:
+      nist-onramp: round-3
+    broken: Note left out <a href="https://www-cdn.anthropic.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea/hawk_key_recovery.pdf">link</a> <a href="https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2r2u6SbHun4/m/0_I2KOZ_CQAJ">link</a>
+    parametersets:
+      - name: "1024"
+      - name: "512"
+  - version: v1.1
+    date: "2025-02-05"
+    programmes:
+      nist-onramp: round-2
+    broken: Note left out <a href="https://www-cdn.anthropic.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea/hawk_key_recovery.pdf">link</a> <a href="https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2r2u6SbHun4/m/0_I2KOZ_CQAJ">link</a>
+    parametersets:
+      - name: "1024"
+      - name: "512"
+  - version: v1.0
+    date: "2023-06-01"
+    programmes:
+      nist-onramp: round-1
+    parametersets:
+      - name: "1024"
+      - name: "512"

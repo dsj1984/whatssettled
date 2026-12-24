@@ -1,0 +1,65 @@
+name: CROSS
+website: https://cross-crypto.com/
+category: Code-based
+versions:
+  - version: v2.2
+    date: "2025-07-31"
+    parametersets:
+      - name: R-SDP 1 fast
+      - name: R-SDP 1 balanced
+      - name: R-SDP 1 small
+      - name: R-SDP(G) 1 fast
+      - name: R-SDP(G) 1 balanced
+      - name: R-SDP(G) 1 small
+      - name: R-SDP 3 fast
+      - name: R-SDP 3 balanced
+      - name: R-SDP 3 small
+      - name: R-SDP(G) 3 fast
+      - name: R-SDP(G) 3 balanced
+      - name: R-SDP(G) 3 small
+      - name: R-SDP 5 fast
+      - name: R-SDP 5 balanced
+      - name: R-SDP 5 small
+      - name: R-SDP(G) 5 fast
+      - name: R-SDP(G) 5 balanced
+      - name: R-SDP(G) 5 small
+  - version: v2
+    date: "2025-01-31"
+    programmes:
+      nist-onramp: round-2
+    parametersets:
+      - name: R-SDP 5 small
+      - name: R-SDP 5 balanced
+      - name: R-SDP 3 small
+      - name: R-SDP 3 balanced
+      - name: R-SDP 5 fast
+      - name: R-SDP(G) 5 small
+      - name: R-SDP(G) 5 balanced
+      - name: R-SDP 1 small
+      - name: R-SDP 1 balanced
+      - name: R-SDP(G) 3 small
+      - name: R-SDP(G) 3 balanced
+      - name: R-SDP 3 fast
+      - name: R-SDP(G) 5 fast
+      - name: R-SDP(G) 1 small
+      - name: R-SDP(G) 1 balanced
+      - name: R-SDP 1 fast
+      - name: R-SDP(G) 3 fast
+      - name: R-SDP(G) 1 fast
+  - version: Round 1
+    date: "2023-06-02"
+    programmes:
+      nist-onramp: round-1
+    parametersets:
+      - name: R-SDP 5 small
+      - name: R-SDP 3 small
+      - name: R-SDP 5 fast
+      - name: R-SDP(G) 5 small
+      - name: R-SDP 1 small
+      - name: R-SDP(G) 3 small
+      - name: R-SDP 3 fast
+      - name: R-SDP(G) 5 fast
+      - name: R-SDP(G) 1 small
+      - name: R-SDP 1 fast
+      - name: R-SDP(G) 3 fast
+      - name: R-SDP(G) 1 fast

@@ -1,0 +1,20 @@
+name: CEDRUSɑ
+website: https://www.niccs.org.cn/niccs/Round1Additional/pc/content/content_2101561076644139008.html
+category: Symmetric
+versions:
+  - version: Round 1
+    date: "2026-09-20"
+    programmes:
+      china-ngcc: round-1
+    parametersets:
+      - name: CEDRUSALPHA-160s
+        implementation: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/S5GGRLD7YZQQRH2VPPYET2GWYTHFWKXR/">link</a>
+      - name: CEDRUSALPHA-160f
+        implementation: Note left out <a href="https://list.niccs.org.cn/archives/list/pkcforum@list.niccs.org.cn/message/S5GGRLD7YZQQRH2VPPYET2GWYTHFWKXR/">link</a>
+      - name: CEDRUSALPHA-256s
+      - name: CEDRUSALPHA-256f
+      - name: CEDRUSALPHA-384s
+      - name: CEDRUSALPHA-384f
+      - name: CEDRUSALPHA-512s
+      - name: CEDRUSALPHA-512f
+    findings_url: https://ngcc.dev/reports/sign-04.html
