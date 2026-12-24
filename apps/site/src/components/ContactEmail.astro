@@ -1,0 +1,6 @@
+---
+import { CONTACT_EMAIL } from '../lib/links.ts';
+// The comments stop Cloudflare from replacing the address with a script that
+// decodes it, which would hide it from readers without JavaScript.
+---
+<!--email_off--><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a><!--/email_off-->

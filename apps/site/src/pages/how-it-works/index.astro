@@ -1,5 +1,6 @@
 ---
 import { HEADLINE_RULE_VERSION } from '@whatssettled/core';
+import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import Page from '../../layouts/Page.astro';
 import { HEADLINE_TABLE } from '../../lib/headline-rules.ts';
@@ -80,13 +81,13 @@ import { reportUrl } from '../../lib/links.ts';
   <section class="prose" id="errors">
     <h2>Errors and corrections</h2>
     <p>
-      Every problem page has a “Report an error” link. We aim to fix or hide a wrong status or a
+      Every page has a “Report an error” link. We aim to fix or hide a wrong status or a
       wrong match within two days, and everything else within fourteen. These are targets for one
       person. Each correction stays visible, with what was wrong and what changed.
     </p>
     <p>
       If you run a source and want something fixed, described differently or removed, the same link
-      works.
+      works. Without a GitHub account, write to <ContactEmail />.
     </p>
     <p>
       <a href={reportUrl('/how-it-works')}>Report an error</a> or
