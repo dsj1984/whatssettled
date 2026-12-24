@@ -11,8 +11,8 @@ const DIMENSION_WORDS: Record<Dimension, string> = {
   formalized: 'How much of it is written in a proof language. That does not mean anyone ran it',
   machine_checked: 'A proof checker was run on it',
   replicated:
-    'Somebody who did not make the claim ran the check again, or derived the result again. For a finding, a study with new data',
-  reproduced: 'The same data was analyzed again',
+    'Somebody who did not make the claim ran the check again, or derived the result again. For a finding, a study with new data. For a computed result, code or a method of their own',
+  reproduced: 'The same data, code or test was run again',
   agent_reviewed: 'An AI system read it',
   human_reviewed: 'A named person who did not make the claim read all of it',
   community_accepted: 'A journal, academy or prize body gave its verdict',

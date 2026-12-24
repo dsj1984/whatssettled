@@ -6,7 +6,11 @@ import { statusExample } from '../api/example.ts';
 import ContactEmail from '../components/ContactEmail.astro';
 import Page from '../layouts/Page.astro';
 import { DISAGREEMENT_TYPES } from '../lib/disagreements.ts';
-import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from '../lib/headline-rules.ts';
+import {
+  COMPUTED_HEADLINE_TABLE,
+  FINDING_HEADLINE_TABLE,
+  HEADLINE_TABLE,
+} from '../lib/headline-rules.ts';
 import { DIMENSION_TABLE, POSITION_TABLE } from '../lib/value-tables.ts';
 
 const base = `${SITE_ORIGIN}/api/v1`;
@@ -150,7 +154,7 @@ const FILES = [
       <caption>Values of headline</caption>
       <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Rule</th><th role="columnheader" scope="col">Headline</th></tr></thead>
       <tbody role="rowgroup">
-        {[...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE].map(({ rule, say }) => (
+        {[...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE, ...COMPUTED_HEADLINE_TABLE].map(({ rule, say }) => (
           <tr role="row"><th role="rowheader" scope="row"><code>{rule}</code></th><td role="cell">{say}</td></tr>
         ))}
       </tbody>

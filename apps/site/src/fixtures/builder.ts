@@ -44,6 +44,7 @@ export interface Repeat {
   title: string;
   result: 'passed' | 'partial' | 'failed' | null;
   shares_authors: boolean | null;
+  got?: string;
 }
 
 interface ClaimInput {

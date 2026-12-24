@@ -259,6 +259,6 @@ it('gives no status to a statement that was merged away', () => {
 });
 
 it('refuses a tier without rules instead of borrowing the ones for proofs', () => {
-  for (const field of world.data.fields) field.tier = 'computational';
-  expect(() => deriveStatuses(world.data)).toThrow('computational');
+  for (const field of world.data.fields) field.tier = 'interpretive';
+  expect(() => deriveStatuses(world.data)).toThrow('interpretive');
 });
