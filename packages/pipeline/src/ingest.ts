@@ -13,6 +13,7 @@ import { compareText, type Row, type TableName } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { type Changes, SourceHistory } from './history.ts';
 import { type ReadResult, readItems } from './read.ts';
+import { readEntries } from './resolve/entries.ts';
 import { packItems, type SnapshotStore, snapshotKey } from './snapshot.ts';
 import { readState, type SourceState, writeState } from './state.ts';
 import { ulid } from './ulid.ts';
@@ -48,7 +49,10 @@ export interface IngestOptions {
   readonly accept?: ReadonlySet<string>;
   /** Reads and compares, and writes nothing. */
   readonly dryRun?: boolean;
-  readonly context?: (adapter: Adapter) => FetchContext;
+  /** For tests, which reach no site. */
+  readonly context?: (adapter: Adapter) => Partial<FetchContext>;
+  /** Every adapter, for lookups, when only some of them run. Default: those that run. */
+  readonly adapters?: readonly Adapter[];
 }
 
 export interface SourceReport {
@@ -169,6 +173,22 @@ function inspect(
   };
 }
 
+/** What a `lookup` source is asked about: what our other entries say they are. */
+function knownRefs(tables: Tables, adapters: readonly Adapter[], scheme: string): string[] {
+  const sweeps = adapters.filter((each) => each.manifest.mode === 'sweep');
+  const found = readEntries(tables, sweeps)
+    .filter((entry) => !entry.gone)
+    .flatMap((entry) => entry.facts.refs)
+    .filter((ref) => ref.scheme === scheme && ref.relation === 'same');
+  return [...new Set(found.map((ref) => ref.value))].sort(compareText);
+}
+
+/** Lookups last, so that they also ask about what the others found in this run. */
+function sweepsFirst(adapters: readonly Adapter[]): Adapter[] {
+  const rank = ({ manifest }: Adapter) => (manifest.mode === 'lookup' ? 1 : 0);
+  return adapters.toSorted((a, b) => rank(a) - rank(b));
+}
+
 async function ingestSource(
   adapter: Adapter,
   tables: Tables,
@@ -179,9 +199,11 @@ async function ingestSource(
   const now = options.now ?? (() => new Date());
   const startedAt = now();
   const runId = ulid(startedAt);
-  const context = options.context?.(adapter) ?? {
+  const context: FetchContext = {
     http: createHttpClient({ minIntervalMs: manifest.minIntervalMs }),
     repoRoot: options.repoRoot,
+    known: (scheme) => knownRefs(tables, options.adapters ?? [], scheme),
+    ...options.context?.(adapter),
   };
   const state = await readState(store.root, manifest.id);
   let version: string | null = null;
@@ -360,12 +382,12 @@ export async function ingest(
   };
 
   const reports: SourceReport[] = [];
-  for (const adapter of adapters) {
+  for (const adapter of sweepsFirst(adapters)) {
     const { id, state } = adapter.manifest;
     if (state === 'retired' || state === 'hidden') {
       tables.sources.set(id, sourceRow(adapter.manifest, false));
     } else if (options.force || isDue(adapter, tables.runs, now())) {
-      reports.push(await ingestSource(adapter, tables, options));
+      reports.push(await ingestSource(adapter, tables, { adapters, ...options }));
     } else {
       reports.push({
         sourceId: id,

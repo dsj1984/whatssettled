@@ -19,6 +19,7 @@ import {
   groupRows,
   positionWord,
 } from './disagreements.ts';
+import { buildFinding, type Finding } from './finding.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import {
@@ -104,6 +105,7 @@ export interface OverviewRow {
   text: Rich;
 }
 
+/** Saved as JSON for the Worker to render, so it holds no Map, Set or Date. */
 export interface ProblemPage {
   id: string;
   path: string;
@@ -112,6 +114,8 @@ export interface ProblemPage {
   question: string | null;
   /** Who wrote the question, when no explanation says so further down. */
   questionLabel: string | null;
+  /** Set for a finding of a study. The parts of the page about proofs then do not apply. */
+  finding: Finding | null;
   claimedTitle: string;
   claimed: OverviewRow[];
   open: OverviewRow[];
@@ -123,7 +127,7 @@ export interface ProblemPage {
   explanation: {
     label: string;
     body: ExplanationBody;
-    citations: ReadonlyMap<string, Citation>;
+    citations: readonly Citation[];
   } | null;
   statements: StatementDetail[];
   /** Found by a computer and checked by nobody. */
@@ -133,7 +137,6 @@ export interface ProblemPage {
   unreachable: string[];
   mergedFrom: string[];
   credits: string;
-  asOf: string;
 }
 
 const EVIDENCE_WORDS: Record<string, string> = {
@@ -494,6 +497,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     fields: fields.map((f) => ({ id: f.id, name: f.name })),
     question: questionOf(index, problem.id),
     questionLabel: questionLabel(index, problem.id),
+    finding: buildFinding(index, problem),
     claimedTitle: claimedTitle(
       lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),
     ),
@@ -515,7 +519,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       ? {
           label: explanationLabel(index, explanation),
           body: explanation.body_json,
-          citations: new Map(explanation.citations_json.map((c) => [c.id, c])),
+          citations: explanation.citations_json,
         }
       : null,
     statements: details,
@@ -525,6 +529,5 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     unreachable: unreachableSources(index, statements),
     mergedFrom: (index.mergedInto.get(problem.id) ?? []).map((p) => p.id),
     credits: joinList([...credits]),
-    asOf: index.asOf,
   };
 }

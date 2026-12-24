@@ -4,6 +4,7 @@ import type { RecordStore } from '@whatssettled/core/record-store';
 import { type Match, matchEntry, PositionHistory, prizesOf } from './attach.ts';
 import type { Curation } from './curation.ts';
 import { type Entry, readEntries } from './entries.ts';
+import { type FindingsReport, resolveFindings } from './findings.ts';
 import { FORMAL_ANCHOR, NUMBER_ANCHOR } from './groups.ts';
 import { resolveProblems } from './problems.ts';
 import { propose, updateQueue } from './queue.ts';
@@ -18,6 +19,7 @@ export interface ResolveOptions {
 export interface ResolveReport {
   readonly problems: number;
   readonly statements: number;
+  readonly findings: FindingsReport;
   /** Entries attached by each rule, by source. */
   readonly matched: Readonly<Record<string, Readonly<Record<string, number>>>>;
   /** Entries with no problem of ours, by source. */
@@ -48,8 +50,15 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
     statement: await store.readLedger('statement'),
   };
 
-  const entries = readEntries(data, adapters);
+  // Findings are known by the DOI of their paper, so only the rest needs matching.
+  const isFormal = ({ manifest }: Adapter) => manifest.tiers.includes('formal');
+  const entries = readEntries(data, adapters.filter(isFormal));
+  const papers = readEntries(
+    data,
+    adapters.filter((adapter) => !isFormal(adapter)),
+  );
   const resolved = resolveProblems(data, entries, ledgers, curation.featured, now);
+  const { report: findings, ...listed } = resolveFindings(resolved, papers, ledgers, now);
   const answers = new Map(curation.answers.map((answer) => [answer.record, answer]));
   const known = new Set(resolved.statements.map((row) => row.id));
   for (const { record, statement } of curation.answers) {
@@ -98,20 +107,21 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
   const write = async <T extends TableName>(table: T, rows: Iterable<Row<T>>) => {
     await store.write(table, rows);
   };
-  await write('fields', resolved.fields);
-  await write('problems', resolved.problems);
-  await write('problem_fields', resolved.problem_fields);
-  await write('aliases', resolved.aliases);
-  await write('statements', resolved.statements);
-  await write('statement_versions', resolved.statement_versions);
+  await write('fields', listed.fields);
+  await write('problems', listed.problems);
+  await write('problem_fields', listed.problem_fields);
+  await write('aliases', listed.aliases);
+  await write('statements', listed.statements);
+  await write('statement_versions', listed.statement_versions);
   await write('positions', positions);
   const ours = new Set(entries.flatMap((entry) => prizesOf(entry, NOWHERE).map((row) => row.id)));
   await write('prizes', [...data.prizes.filter((row) => !ours.has(row.id)), ...prizes]);
   await write('match_decisions', decisions);
 
   return {
-    problems: resolved.problems.filter((row) => row.lifecycle === 'active').length,
-    statements: resolved.statements.filter((row) => row.lifecycle === 'active').length,
+    problems: listed.problems.filter((row) => row.lifecycle === 'active').length,
+    statements: listed.statements.filter((row) => row.lifecycle === 'active').length,
+    findings,
     matched,
     unmatched,
     queued,

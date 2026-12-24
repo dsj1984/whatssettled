@@ -1,0 +1,219 @@
+---
+import { SITE_ORIGIN } from '@whatssettled/core';
+import Shell from '../layouts/Shell.astro';
+import type { SiteInfo } from '../lib/dataset.ts';
+import { reportUrl } from '../lib/links.ts';
+import { formatDate, inlineToText } from '../lib/text.ts';
+import type { ProblemView } from '../problem-pages/stored.ts';
+import DifferNotes from './DifferNotes.astro';
+import Explanation from './Explanation.astro';
+import Finding from './Finding.astro';
+import FormalStatement from './FormalStatement.astro';
+import Inline from './Inline.astro';
+import Mark from './Mark.astro';
+import MarkKey from './MarkKey.astro';
+import NewPapers from './NewPapers.astro';
+import RichText from './RichText.astro';
+import StatementDetail from './StatementDetail.astro';
+import StatusIcon from './StatusIcon.astro';
+
+interface Props {
+  view: ProblemView;
+  info: SiteInfo;
+}
+// The Worker renders this too, and it has no database. Everything comes in through the props.
+const { info, view } = Astro.props;
+const { page, prizes, preview } = view;
+const { finding } = page;
+const several = page.statements.length > 1;
+const description = page.question
+  ? inlineToText(page.question)
+  : finding
+    ? `“${page.title}”, ${finding.paper.by}: ${finding.headline}`
+    : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
+/** More than this in one column would push the other answers off the first screen. */
+const MOST_ROWS = 4;
+const columns = [
+  {
+    title: page.claimedTitle,
+    rows: page.claimed,
+    empty: info.hasClaims
+      ? 'Nothing yet, as far as we know.'
+      : 'We have not read the sources that record claims yet.',
+  },
+  {
+    title: 'Still open',
+    rows: page.open,
+    empty: page.openElsewhere
+      ? 'Not the main part. Some other versions are open. They are listed below.'
+      : 'No part that we list is open.',
+  },
+];
+---
+<Shell
+  info={info}
+  title={`${page.title} | What’s Settled`}
+  description={description}
+  section="browse"
+  preview={preview}
+>
+  <article>
+    <p class="crumb">
+      <a href="/browse">Browse</a>
+      {page.fields.map((field) => <a href={`/browse/field/${field.id}`}>{field.name}</a>)}
+      <span>{finding ? 'Finding' : 'Problem'} {page.id}</span>
+      {
+        prizes.map((prize) => (
+          <a href={prize.url}>{prize.amount && `${prize.amount}, `}{prize.name}</a>
+        ))
+      }
+    </p>
+    {
+      page.mergedFrom.map((id) => (
+        <p class="bar from mb-3" id={`from-${id}`}>
+          You followed a link to {id}, which is the same problem as this one.
+        </p>
+      ))
+    }
+    <h1>{page.title}</h1>
+    {page.question && <p class="ask"><Inline text={page.question} /></p>}
+    {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
+
+    {finding && <Finding finding={finding} question={page.question} id={page.statements[0]?.id} />}
+    {!finding && (
+    <div class="two" class:list={{ 'mt-4': !page.question }}>
+      {
+        columns.map(({ title, rows, empty }) => (
+          <div>
+            <h2>{title}</h2>
+            {rows.length === 0 ? (
+              <p>{empty}</p>
+            ) : (
+              <ul>
+                {rows.slice(0, rows.length > MOST_ROWS + 1 ? MOST_ROWS : rows.length).map((row) => (
+                  <li>
+                    <StatusIcon slug={row.status} />
+                    <span>
+                      {row.label && <b>{row.label}. </b>}
+                      <RichText parts={row.text} />
+                    </span>
+                  </li>
+                ))}
+                {rows.length > MOST_ROWS + 1 && (
+                  <li><a href="#parts">{rows.length - MOST_ROWS} more parts are listed below</a></li>
+                )}
+              </ul>
+            )}
+          </div>
+        ))
+      }
+    </div>
+    )}
+
+    {
+      page.unreachable.map((note) => (
+        <p class="bar mt-4">{note}</p>
+      ))
+    }
+
+    <div class="flex flex-col">
+      {page.contested && <DifferNotes notes={page.differ} />}
+      {
+        page.glance && !finding && (
+          <div class="glance">
+            <h2>{page.glance.title}</h2>
+            <ul class="marks">
+              {page.glance.items.map((mark) => (
+                <li class:list={{ none: mark.mark === 'none' }}>
+                  <Mark mark={mark.mark} icon={mark.icon} />
+                  <span><b>{mark.label}<span class="vh">: </span></b><span>{mark.detail}</span></span>
+                </li>
+              ))}
+            </ul>
+            <MarkKey />
+          </div>
+        )
+      }
+      {!page.contested && <DifferNotes notes={page.differ} />}
+    </div>
+
+    {
+      page.explanation ? (
+        <Explanation {...page.explanation} />
+      ) : finding ? null : (
+        <section>
+          <h2>The exact statement</h2>
+          <p>We have not written a plain-language explanation yet.</p>
+          {page.statements.slice(0, 1).flatMap((s) =>
+            s.formal.slice(0, 1).map((formal) => <FormalStatement formal={formal} lead />),
+          )}
+          {!page.statements[0]?.formal.length && <p>We hold no exact statement for this part yet.</p>}
+        </section>
+      )
+    }
+
+    {page.papers.length > 0 && <NewPapers papers={page.papers} />}
+
+    <section id="expert">
+      {!finding && <>
+      <div class="head">
+        <h2>{several ? 'Each part, in detail' : 'In detail'}</h2>
+        <p id="all">
+          <a class="open" href="#all">Open all detail</a>
+          <a class="close" href="#expert">Close all detail</a>
+        </p>
+      </div>
+      <div id="parts">
+        {
+          page.statements.map((s) =>
+            several ? (
+              <details class="part" id={s.id}>
+                <summary>
+                  <StatusIcon slug={s.status} />
+                  <span class="grow">
+                    <b>{s.label}</b>
+                    {s.plain && <span class="block dim"><Inline text={s.plain} /></span>}
+                    <span class="block small dim">{s.headline}</span>
+                  </span>
+                </summary>
+                <div><StatementDetail statement={s} asOf={info.asOf} /></div>
+              </details>
+            ) : (
+              <div class="part" id={s.id}><StatementDetail statement={s} asOf={info.asOf} /></div>
+            ),
+          )
+        }
+      </div>
+      </>}
+      {
+        page.timeline.length > 0 && !finding && (
+          <div class="stmt">
+            <h3>Timeline</h3>
+            <ol class="time">
+              {page.timeline.map((event) => (
+                <li>
+                  <time datetime={event.at}>{event.date}</time>
+                  <span class:list={{ struck: event.struck }}><RichText parts={event.text} /></span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )
+      }
+      {
+        page.related.length > 0 && (
+          <div class="stmt prose">
+            <h3>Related statements</h3>
+            <ul>{page.related.map((parts) => <li><RichText parts={parts} /></li>)}</ul>
+          </div>
+        )
+      }
+      <div class="acts"><a class="btn" href={reportUrl(page.path)}>Report an error</a></div>
+      <p class="small dim">
+        Cite as: What’s Settled, “{page.title}”, {page.id}, data of {formatDate(info.asOf)},
+        {SITE_ORIGIN}/p/{page.id}. {page.credits && `Facts from ${page.credits}.`}
+      </p>
+    </section>
+  </article>
+  <script src="../scripts/details.ts"></script>
+</Shell>

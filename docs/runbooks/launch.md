@@ -77,4 +77,4 @@ The first command must print nothing for those days.
 If HTTPS gave no trouble, turn on HSTS for one day at first, then for a year. It
 tells browsers never to use HTTP for the site, and they remember it, so it cannot be
 taken back quickly. It goes in `apps/site/public/_headers` for files and in
-`apps/site/src/worker/index.ts` for the rest.
+`apps/site/src/worker/worker.ts` for the rest.

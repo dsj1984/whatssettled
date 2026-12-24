@@ -6,7 +6,7 @@ import { statusExample } from '../api/example.ts';
 import ContactEmail from '../components/ContactEmail.astro';
 import Page from '../layouts/Page.astro';
 import { DISAGREEMENT_TYPES } from '../lib/disagreements.ts';
-import { HEADLINE_TABLE } from '../lib/headline-rules.ts';
+import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from '../lib/headline-rules.ts';
 import { DIMENSION_TABLE, POSITION_TABLE } from '../lib/value-tables.ts';
 
 const base = `${SITE_ORIGIN}/api/v1`;
@@ -39,7 +39,10 @@ const ENDPOINTS = [
 ] as const;
 const FILES = [
   ['index.json', 'ID, title, other names and headlines of every problem. Search this one'],
-  ['whatssettled.sqlite.gz', 'Everything, as one SQLite database'],
+  [
+    'whatssettled.sqlite.gz',
+    'Everything, as one SQLite database. Above 250 MB a file comes in parts, .part1 and so on. Join them in order',
+  ],
   ['{table}.ndjson.gz', 'One table each, with one JSON record on a line'],
   ['manifest.json', 'Every file with its size and SHA-256, and the date of the data'],
   ['SHA256SUMS.txt', 'The same checksums, for sha256sum --check'],
@@ -147,7 +150,7 @@ const FILES = [
       <caption>Values of headline</caption>
       <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Rule</th><th role="columnheader" scope="col">Headline</th></tr></thead>
       <tbody role="rowgroup">
-        {HEADLINE_TABLE.map(({ rule, say }) => (
+        {[...HEADLINE_TABLE, ...FINDING_HEADLINE_TABLE].map(({ rule, say }) => (
           <tr role="row"><th role="rowheader" scope="row"><code>{rule}</code></th><td role="cell">{say}</td></tr>
         ))}
       </tbody>
@@ -188,6 +191,7 @@ const FILES = [
       <li>
         A list gives 50 entries, or up to 200 with <code>limit</code>. Pass
         <code>next_cursor</code> as <code>cursor</code> to get the next page. It is null on the last.
+        A page can hold fewer entries than you asked for, so only a null cursor means the end.
       </li>
       <li>You can ask 20 times in 10 seconds. After that the reply is 429. Wait 10 seconds.</li>
       <li>The data changes about four times a day, so keep an answer for a few minutes at least.</li>

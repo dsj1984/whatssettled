@@ -129,6 +129,10 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `sutherland` | Pages linked from the news on Andrew Sutherland's home page | Once a day, about 14 pages | Independent checks | Root |
 | `curated` | Files in `curation/evidence/` of the code repository | On change | Claims, evidence and independent checks | Root |
 | `arxiv` | OAI-PMH, titles and abstracts of new mathematics papers | Every run | Leads only: papers that name a listed problem, see 4.12 | Root |
+| `flora` | FORRT's library of repeat studies, a CSV on Zenodo | Once a week | Findings, claims, repeats as evidence and assertions | Root |
+| `fred` | FORRT's older FReD table, a CSV on Zenodo | Once a week | Sentences that say what a paper tested | Same group as `flora` |
+| `openalex` | Works by ID, 100 a request, for the papers above | Once a week | Subjects of papers | Root |
+| `crossref` | Works by DOI, 40 a request, for the papers above | Once a week | Retractions, warnings and corrections | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
@@ -569,7 +573,7 @@ CREATE TABLE statement_versions (
 CREATE TABLE actors (
   id              TEXT PRIMARY KEY,               -- 'openai', 'andrew-sutherland'
   name            TEXT NOT NULL,
-  kind            TEXT NOT NULL CHECK (kind IN ('person','organization','ai_system','tool','site')),
+  kind            TEXT NOT NULL CHECK (kind IN ('person','organization','ai_system','tool','site','team')),
   url             TEXT,
   operator_id     TEXT REFERENCES actors(id)      -- who runs an AI system or tool
 );
@@ -981,7 +985,8 @@ None needs more than five hops or a graph algorithm, so a graph store is not jus
 
 | Surface | Rendering | Cache |
 | --- | --- | --- |
-| Home, browse, disagreements, methodology, sources, problem pages | Pre-rendered | `max-age=0, must-revalidate` with ETag. Hashed CSS, JS and fonts for one year |
+| Home, browse, disagreements, methodology, sources, the first 1,000 problems | Pre-rendered | `max-age=0, must-revalidate` with ETag. Hashed CSS, JS and fonts for one year |
+| Every other problem page | Worker, on demand, from the same component ([ADR 0015](decisions/0015-pages-on-demand.md)) | The same for readers. One day at each Cloudflare location, for one build |
 | Search and filters | Files of the catalog, read by the browser ([ADR 0014](decisions/0014-catalog-files.md)) | One year. The folder is named after its content |
 | `/api/v1/*` | Worker, except `openapi.json`, which is a file | `public, max-age=300`, ETag from the build ID |
 | `/p/P7`, old slugs, merged IDs | Worker, 301 | `max-age=3600` |
@@ -1043,15 +1048,15 @@ The example shows real facts from the [audit](data-source-audit.md#seed-cases). 
 - **A record we hold but have not matched** returns 200 with `match.statement: null` and the source's own position.
 - **Advice** is one of a few fixed sentences, chosen by headline rule. Statements with the same rule get its sentence even if a detail of their headlines differs. It never says "safe to work on".
 - **Versioning.** Additive changes only within `v1`. A breaking change becomes `v2`, and `v1` runs for 12 more months.
-- **Pagination.** An opaque `cursor`, 50 per page, 200 at most. The cursor holds the build ID. If data has moved on, the reply is 409 and the client restarts.
+- **Pagination.** An opaque `cursor`, 50 per page, 200 at most. A page can hold fewer when a filter is rare, so only a null cursor means the end. The cursor holds the build ID. If data has moved on, the reply is 409 and the client restarts.
 - **Errors** use RFC 9457 problem details.
 - **Rate limits.** 20 requests per 10 seconds per IP address on `/api/*`, counted at each Cloudflare location by the Worker's [rate limiting binding](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/). It is set in `wrangler.jsonc`, so it is reviewed, tested and works on `workers.dev`. Over the limit returns 429. Bulk users are pointed to the download. If abuse ever costs money, add the [rate limiting rule](https://developers.cloudflare.com/waf/rate-limiting-rules/) of the free plan, which stops requests before they reach the Worker.
-- **Shards.** 256 files, keyed by the first byte of `sha256(norm(ref))`, mapping to problem files grouped 20 to a shard. A lookup reads two files, or three for the address of an entry we have not matched. The lists are one file each and stay in memory. They, and the newest 5,000 changes, are what will outgrow this first.
+- **Packs.** Problems and identifiers are in compressed packs, chosen by a hash of the key ([ADR 0015](decisions/0015-pages-on-demand.md)). A lookup reads two files, or three for the address of an entry we have not matched. Lists are cut into files of 500 entries, with a bitmap for each filter value. `/changes` holds the newest 5,000.
 - **Writes, later.** `POST /api/v2/assertions` with a signed body. Actors register a public key. Nothing in v1 assumes anonymity.
 
 #### Bulk download
 
-Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json` holding ID, title, aliases and headline for every problem. A manifest gives the size, checksum and date of each, and a license file and credits go with them. They are at `/downloads/latest/`. The first set of each month is kept at `/downloads/{yyyy-mm}/`. A Worker path replaces the planned `data.whatssettled.com`: it needs no DNS record and works before launch. The files have a bucket of their own, so a mistake there cannot expose the raw responses, which some sources do not let us republish.
+Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json` holding ID, title, aliases and headline for every problem. A manifest gives the size, checksum and date of each, and a license file and credits go with them. They are at `/downloads/latest/`. The first set of each month is kept at `/downloads/{yyyy-mm}/`. A Worker path replaces the planned `data.whatssettled.com`: it needs no DNS record and works before launch. The files have a bucket of their own, so a mistake there cannot expose the raw responses, which some sources do not let us republish. A file over 250 MB comes in parts, `.part1` and so on, to be joined in order.
 
 ### 4.6 Plain-language pipeline
 
@@ -1211,7 +1216,7 @@ interface ReviewRequest {
 
 ### 4.11 Beyond mathematics
 
-This section designs the growth to all fields. None of it is built for launch, apart from the seams listed at the end. See [ADR 0013](decisions/0013-beyond-mathematics.md).
+This section designs the growth to all fields. Field phase 2 is built and in shadow. The rest is not, apart from the seams listed at the end. See [ADR 0013](decisions/0013-beyond-mathematics.md).
 
 #### What a page is in other fields
 
@@ -1253,19 +1258,32 @@ Take the first matching rule.
 
 | Rule | Condition | Headline |
 | --- | --- | --- |
-| E1 | Every supporting paper has `retracted: retracted` | The paper behind this was retracted by {publisher}. |
-| E2 | An official catalog changed its position to `refuted` | {Source} now lists this as refuted. |
-| E3 | Independent repeats exist and point both ways | Repeat studies disagree. |
-| E4 | Repeats exist and none passed | Reported, but independent repeats did not find it. |
-| E5 | Repeats exist and all passed | Reported, and repeated by others with new data. |
-| E6 | `reproduced: failed` and no repeat | Reported, but re-running the same data gave a different result. |
-| E7 | `reproduced: passed` and no repeat | Reported. The same data gives the same result. Nobody has repeated it with new data, as far as we know. |
-| E8 | An official catalog lists it as `confirmed` | Listed as confirmed by {source}. |
-| E9 | Otherwise | Reported. We know of no independent check. |
+| E1 | The newest notice about the paper is `retracted: retracted` | The paper behind this has been retracted. |
+| E3 | Outside repeats exist and have different results | Repeat studies of this paper had different results. |
+| E4 | Outside repeats exist and none found it | Reported, but {a repeat study or repeat studies} did not find it. |
+| E5 | Outside repeats exist and all found it | Reported, and found again by {repeat studies}. |
+| E10 | Outside repeats exist and all found it only in part | Reported, and only partly found again by {repeat studies}. |
+| E6 | `reproduced: failed` or `partial`, and no outside repeat | Reported, but running the same data again raised problems. |
+| E7 | `reproduced: passed`, and no outside repeat | Reported. The same data gives the same result. We know of no repeat with new data. |
+| E11 | The only repeats share an author with the paper | Reported. The only repeat studies we know of share an author with the paper. |
+| E9 | Otherwise | Reported. We know of no outside check. |
+
+E2 (an official catalog now lists it as refuted) and E8 (a catalog lists it as confirmed) are not built, because no source of this kind is read yet.
 
 When independent sources take opposing positions, the disagreement sentence from 3.3 is added, as in mathematics. A source's own scale, such as GenCC's "limited" or the IPCC's "high confidence", is mapped to a position and always shown in its original words.
 
-A live `expression_of_concern` on the original paper is always added as a second sentence. A repeat that its own source calls uninformative does not count as passed or failed. `partial` counts as pointing both ways. The site never pools results or says what is true.
+A live `expression_of_concern` on the original paper is always added as a second sentence. So is a re-run that raised problems when repeats exist. A repeat that its own source calls uninformative does not count as passed or failed, and the page still lists it. The site never pools results or says what is true.
+
+As built for psychology and the social sciences on 2026-12-24:
+
+- **A page is about a paper.** FORRT pairs a repeat with a paper and not with one finding in it, so the headline says "the paper" and "repeat studies of this paper". The DOI is the identity of the page.
+- **What was tested** is a sentence that FReD holds for the paper. Without one the page shows the title of the paper and says that no source describes the finding in words we may show.
+- **Outside** means sharing no author, as FORRT records it. If FORRT does not say, the page shows "Not known" and the repeat counts as outside.
+- **"Computational issues"** in FORRT becomes `reproduced: partial`, the milder reading. Its original words are shown.
+- **The authors of a study count as one actor** of the kind `team`, named "Hagger et al. (2016)". The site has no page about a person.
+- **Assertions about a finding are replaced on every run**, unlike in mathematics. FORRT corrects its own reading, and a mistake must not stay. The versions of its records keep what it said before.
+- **A paper about health has no page**, even when psychology is its second subject. Health needs the extra rules below. Papers whose subjects are in no open field, or are unknown, wait as well. Each run reports how many.
+- **Dates can be a year only**, because that is all FORRT gives.
 
 #### Worked example: ego depletion
 
@@ -1279,7 +1297,7 @@ This tests the model on a question from psychology. The facts come from the [Wik
 | Baumeister and Vohs dispute the 2016 method | `refuted: disputed`, on the claim made by the 2016 study |
 | [Vohs and others, 2021](https://doi.org/10.1177/0956797621989733): 36 labs, 3,531 people, d = 0.06, no effect found | `replicated: failed` |
 
-Rule E4 gives: **"Reported, but independent repeats did not find it."** The page lists all five records, including the authors' objection. One lesson follows. A researcher who disputed the 2016 study led the 2021 one, so who ran a repeat matters to readers. `replicated` therefore stores any overlap between its authors and the authors of the original, and the page names who ran each repeat.
+Rule E4 gives: **"Reported, but repeat studies did not find it."** The page lists all five records, including the authors' objection. One lesson follows. A researcher who disputed the 2016 study led the 2021 one, so who ran a repeat matters to readers. `replicated` therefore stores any overlap between its authors and the authors of the original, and the page names who ran each repeat.
 
 #### Matching outside mathematics
 
@@ -1319,7 +1337,7 @@ Phases 1 to 9 add about 49 sessions to the 27 for launch. The owner chose phase 
 
 **Phase 1.** In: a weekly lookup of every DOI we hold, and problems whose statements fit the `formal` rules. Out: a page for each retracted paper. Risk: the license of each OpenFrontiers collection differs, so each is checked before use.
 
-**Phase 2.** In: findings with at least one independent repeat. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.
+**Phase 2.** In: findings with at least one repeat. A repeat by the same authors counts for a page, and the headline says so. Up to 3,134 pairs in FORRT, and about 3,900 claims evaluated by SCORE. Out: pooled estimates of our own, and rankings of authors or journals. Risk: authors who object. Overlap between the two sources must be recorded as lineage.
 
 **Phase 3.** In: objects and measurements with an official status, including planets later refuted, and widely tested claims such as [LK-99](https://physicsworld.com/a/room-temperature-superconductor-lk-99-fails-replication-tests/), the supposed room-temperature superconductor. Out: a page for each of thousands of routine measurements. Condensed matter has no registry, so it uses the retraction layer and at most 20 curated entries. Risk: few disagreements, since most lists have one official keeper.
 
@@ -1491,7 +1509,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 - Problem page: 100 KB or less compressed on first load, fonts included. 10 KB or less of script.
 - Largest Contentful Paint of 1.5 seconds or less on a mid-range phone over 4G. Cumulative Layout Shift under 0.05.
 - Search results within 200 ms of typing, after the index loads. With 300,000 problems and a processor slowed four times, a filter takes under half a second and a search under one.
-- 18,000 files per deployment. Build time of 10 minutes.
+- 19,000 files per deployment, which also holds with 300,000 problems. Build time of 10 minutes, or 30 with 300,000.
 
 ### 5.9 Cost model
 
@@ -1503,13 +1521,13 @@ Prices checked on 2026-12-23. Domains are already owned and are left out.
 | API calls a month | 100,000 | 1 million | 10 million |
 | Problems | 2,500 | 25,000 | 250,000 |
 | Static requests | $0, not metered | $0 | $0 |
-| Workers plan | $0 | $5, because of the file limit | $5 |
-| Database | $0, none | $0 on D1, or in the $5 plan | About $5 to $25 *(estimate)* |
+| Workers plan | $0 | $0, or $5 past 100,000 Worker requests a day | $5 |
+| Database | $0, none | $0, none | $0, none. The Worker reads packs of files |
 | R2 | $0, under 10 GB | About $1 | About $5 |
 | GitHub Actions, public repository | $0 | $0 | $0, or a paid runner |
 | Explanations | $30 once, then under $2 | Up to $10, capped | Up to $50, by choice |
 | Reading new papers | About $3, capped at $5 | $5, capped | $5, capped |
-| **Monthly total** | **$3 to $7** | **$11 to $21** | **$20 to $90** |
+| **Monthly total** | **$3 to $7** | **$6 to $21** | **$15 to $65** |
 
 #### What more fields cost
 
@@ -1520,15 +1538,15 @@ Fields add records, not much traffic, so the columns above still apply. As an *e
 
 #### Where the cliffs are
 
-1. **20,000 files in one deployment** on the free plan, reached at about 8,000 problems, with two files for each and the catalog. The paid plan is $5 a month and allows 100,000. This is the first cliff, and the cheapest to climb.
-2. **100,000 Worker requests a day** on the free plan. One badly behaved agent can reach it. Past the limit the API fails while pages keep working. Same $5 fix.
-3. **100,000 files**, at about 45,000 problems. Pages for rarely read problems must then render on demand.
+1. **100,000 Worker requests a day** on the free plan. The API and the problem pages rendered on demand use them. One badly behaved agent can reach it. Past the limit both fail, while the first 1,000 problems and all lists keep working. The paid plan is $5 a month.
+2. **10 milliseconds of processor time for a request** on the free plan. A page on demand takes about 4, mostly to unpack its pack. `PACK_CHARACTERS` in `apps/site/src/packs/build.ts` sets the size of a pack.
+3. **20,000 files in one deployment** on the free plan. No longer near: 300,000 problems need about 18,500, and the build stops at 19,000. The paid plan allows 100,000.
 4. **500 MB per free D1 database, and 10 GB on paid.** Matters only after the growth move.
 5. **Model spend** is the only cost that rises with ambition instead of traffic. It is capped twice.
 
 R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
-**Advice:** start on the free plan. Move to the $5 plan the first time either of the first two limits passes 70%.
+**Advice:** start on the free plan. Move to the $5 plan the first time daily Worker requests pass 70% of the limit.
 
 ## 6. Interface
 

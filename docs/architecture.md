@@ -74,14 +74,19 @@ can be repeated alone. A repeat with nothing new changes no file.
 ## Serving
 
 A request that matches a file is answered by Cloudflare without running any code.
-Only the rest reaches the Worker: API paths, downloads, short or old problem
-addresses, and pages that do not exist.
+Only the rest reaches the Worker: API paths, downloads, problem pages that are not
+files, short or old problem addresses, and pages that do not exist.
 
 The API computes nothing about status. `scripts/build-api.ts` writes every answer
 to small files beside the pages, and checks each against the published schema. The
 Worker finds the file that an identifier belongs to and returns part of it. Code
 and data are deployed as one version, so they always fit together. Handlers use
 the `Repository` interface, so a database can replace the files later.
+
+The first 1,000 problems have a page as a file. The Worker renders the others from
+`ProblemView.astro`, the component that makes the files too. `scripts/build-pages.ts`
+writes what it needs into packs ([ADR 0015](design/decisions/0015-pages-on-demand.md)).
+Code under `ProblemView.astro` must not import what reads the database.
 
 Search and filters run in the reader's browser. `scripts/build-catalog.ts` writes the
 index files they read ([ADR 0014](design/decisions/0014-catalog-files.md)).

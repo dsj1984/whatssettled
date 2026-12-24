@@ -1,12 +1,21 @@
-import { currentPositions, type Dataset, evaluateClaims } from '@whatssettled/core';
+import { currentPositions, type Dataset, evaluateClaims, versionNumber } from '@whatssettled/core';
 import { survivorOf } from './problem-paths.ts';
 
-/** Facts about the dataset as a whole, printed on every page. */
 export interface DataInfo {
   /** When the data was last built. */
   asOf: string;
   /** True for the hand-made sample. Pages then say so and ask not to be indexed. */
   sample: boolean;
+}
+
+/** Facts about the dataset as a whole, printed on every page. */
+export interface SiteInfo extends DataInfo {
+  /** False until a source that records claimed proofs has been read. */
+  hasClaims: boolean;
+}
+
+export function siteInfo({ asOf, sample, hasClaims }: SiteInfo): SiteInfo {
+  return { asOf, sample, hasClaims };
 }
 
 function keyed<T>(rows: readonly T[], key: (row: T) => string): Map<string, T> {
@@ -38,7 +47,6 @@ export function indexDataset(data: Dataset, info: DataInfo) {
   return {
     data,
     ...info,
-    /** False until a source that records claimed proofs has been read. */
     hasClaims: data.claims.length > 0,
     sources: keyed(data.sources, (s) => s.id),
     fields: keyed(data.fields, (f) => f.id),
@@ -58,12 +66,16 @@ export function indexDataset(data: Dataset, info: DataInfo) {
         .toSorted((a, b) => a.sort - b.sort || a.id.localeCompare(b.id, 'en', { numeric: true })),
       (s) => s.problem_id,
     ),
-    versionsByStatement: grouped(data.statement_versions, (v) => v.statement_id),
+    versionsByStatement: grouped(
+      data.statement_versions.toSorted((a, b) => versionNumber(a) - versionNumber(b)),
+      (v) => v.statement_id,
+    ),
     claimLinksByStatement: grouped(claimLinks, (l) => l.statement_id),
     statementsByClaim: grouped(claimLinks, (l) => l.claim_id),
     actorsByClaim: grouped(data.claim_actors, (a) => a.claim_id),
     evidenceByClaim: grouped(data.evidence, (e) => e.claim_id),
     evaluated: evaluateClaims(data),
+    reviewsByClaim: grouped(data.reviews, (r) => r.claim_id),
     assertionsByClaim: grouped(data.assertions, (a) => a.claim_id),
     positionsByStatement: grouped(currentPositions(data), (p) => p.statement_id),
     relationsByStatement: grouped(

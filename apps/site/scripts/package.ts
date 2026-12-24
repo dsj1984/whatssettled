@@ -1,6 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { cp, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { CLIENT } from './dist.ts';
 
 // Collects a finished build into deploy/: the bundled Worker and the files it
 // serves. The deploy job uploads exactly this, and builds nothing itself. The bulk downloads
@@ -14,4 +15,4 @@ execFileSync('pnpm', ['exec', 'wrangler', 'deploy', '--dry-run', '--outdir', 'de
   cwd: site,
   stdio: 'inherit',
 });
-await cp(`${site}/dist`, `${site}/deploy/assets`, { recursive: true });
+await cp(CLIENT, `${site}/deploy/assets`, { recursive: true });

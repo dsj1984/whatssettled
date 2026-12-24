@@ -205,6 +205,37 @@ Checked 2026-12-24.
 - **Traps:** `created` is the date of the newest version, not the first. The identifier gives the month of the first. A withdrawn paper stays listed, and only its comments say so.
 - **Use:** leads, never positions or claims. See [SPEC 4.12](SPEC.md#412-finding-new-results).
 
+## FORRT: FLoRA and FReD
+
+Checked 2026-12-24.
+
+- **What it is:** the Framework for Open and Reproducible Research Training keeps two tables of studies that repeated a published one. FLoRA is the current library: 2,884 pairs of a repeat and an original, about 2,616 originals. FReD is the older table, and the only one with a sentence on what was tested.
+- **Access:** CSV files on Zenodo, deposits [24461022](https://doi.org/10.5281/zenodo.24461022) for FLoRA and [24461606](https://doi.org/10.5281/zenodo.24461606) for FReD. `robots.txt` on Zenodo disallows the record API, so the newest version comes from the canonical link of the record page. OSF answers automated readers with 403 and is not used.
+- **License:** CC BY 4.0 for both. The outcome quotes in FLoRA are copied from papers, so they are not stored.
+- **Values:** `successful`, `failed`, `mixed`, `statistically successful but flawed`, `uninformative` and `descriptive only` for the 2,659 repeats with new data. The 225 re-runs of the same data have words for the computation and for robustness.
+- **Traps:** rows span several lines. One paper can have many rows. FReD's descriptions are sometimes about the repeat, or only repeat the title, and those are dropped. 741 papers are in both tables, and their titles and years agree in all of them.
+- **Lineage:** both are FORRT's, so they count as one voice.
+- **Use:** claims, evidence and `replicated` or `reproduced` assertions. Never a position, because FORRT gives no verdict of its own on a finding.
+
+## OpenAlex
+
+Checked 2026-12-24.
+
+- **Access:** `https://api.openalex.org/works` with a list of up to 100 IDs. No key.
+- **License:** CC0.
+- **Traps:** a paper has up to three topics, and their scores move with every release. Only their order is stored.
+- **Use:** the field of a paper, and nothing else.
+
+## Crossref with Retraction Watch
+
+Checked 2026-12-24.
+
+- **Access:** `https://api.crossref.org/works` with a list of DOIs. The public limit for lists is one request a second and one at a time, and a list of 40 takes several seconds.
+- **License:** Crossref puts no restriction on the reuse of its metadata. Abstracts can be protected, and are not read.
+- **Values:** the `updated-by` field lists notices: retraction, withdrawal, expression of concern, correction and others. The publisher and Retraction Watch often report the same one.
+- **Traps:** one value that is not a DOI makes the whole list fail.
+- **Use:** `retracted` assertions about papers that we already list. A retraction alone never creates a page.
+
 ## Additional sources found
 
 None of these is added to MVP scope except where stated.

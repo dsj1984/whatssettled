@@ -33,7 +33,9 @@ const problemId = z.string().regex(ID_PATTERNS.problem);
 const statementId = z.string().regex(ID_PATTERNS.statement);
 const claimId = z.string().regex(ID_PATTERNS.claim);
 const url = z.url();
-const day = z.union([z.iso.date(), z.iso.datetime()]);
+const day = z
+  .union([z.iso.date(), z.iso.datetime(), z.string().regex(/^\d{4}$/)])
+  .describe('A day, a time, or only a year, as the source gives it');
 
 /** Printed on every answer, so a copy of it still says how old it is. */
 const stamp = {
@@ -42,7 +44,7 @@ const stamp = {
 };
 
 export const headline = z
-  .strictObject({ rule: z.string().regex(/^H\d+$/), text })
+  .strictObject({ rule: z.string().regex(/^[EH]\d+$/), text })
   .describe('What the evidence adds up to. The rules are at https://whatssettled.com/how-it-works');
 
 export const positionOut = z

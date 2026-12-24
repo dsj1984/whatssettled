@@ -1,4 +1,4 @@
-import { type Problem, problemPath } from '@whatssettled/core';
+import type { Problem } from '@whatssettled/core';
 
 /** The problem that a chain of merges ends at. A problem that was not merged ends at itself. */
 export function survivorOf(problem: Problem, byId: ReadonlyMap<string, Problem>): Problem {
@@ -12,19 +12,4 @@ export function survivorOf(problem: Problem, byId: ReadonlyMap<string, Problem>)
     current = next;
   }
   return current;
-}
-
-/**
- * Where each problem ID leads. A merged problem leads to the one that replaced
- * it, at the line that tells the reader why they are on another page.
- */
-export function problemPaths(problems: readonly Problem[]): Record<string, string> {
-  const byId = new Map(problems.map((problem) => [problem.id, problem]));
-  return Object.fromEntries(
-    problems.map((problem) => {
-      const survivor = survivorOf(problem, byId);
-      const note = survivor === problem ? '' : `#from-${problem.id}`;
-      return [problem.id, `${problemPath(survivor)}${note}`];
-    }),
-  );
 }

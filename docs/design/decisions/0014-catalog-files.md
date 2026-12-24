@@ -35,5 +35,5 @@ Each single filter is still a static page, up to 50 pages long, so browsing work
 
 - Measured with 300,000 invented problems, in Chromium with the processor slowed four times and files served locally: 8,202 files, 16 seconds to build. Suggestions took 0.35 seconds. The first filter took 1.4 seconds and loaded 1.6 MB. Later filters and searches took 0.2 to 0.7 seconds. A real connection adds its own time.
 - Search needs every word. It finds the start of the last word, and singular and plural. It does not correct spelling.
-- **This does not lift the limit on problem pages.** Each problem still has a page and a picture, so SPEC 5.9 still holds: past about 8,000 problems the paid plan is needed, and past about 45,000 rarely read pages must be made on demand.
+- This alone did not lift the limit on problem pages. [ADR 0015](0015-pages-on-demand.md) does.
 - If 1.6 MB for the first filter becomes too much, `Catalog.explore` is the one function to move behind the Worker.

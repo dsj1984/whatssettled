@@ -5,7 +5,8 @@ add one deliberately.
 
 ## Pages
 
-Every page is a file made at build time. Addresses have no trailing slash and
+Pages are files made at build time, except that the Worker renders most problem
+pages on demand. The addresses do not differ. Addresses have no trailing slash and
 no `.html`. Page files are in `apps/site/src/pages/`.
 
 | Address | Shows |
@@ -35,11 +36,10 @@ A list has at most 50 pages as files. Combined filters, sorting and later pages 
 query, and need JavaScript: `/browse?field=…&status=…&with=…&sort=…&page=…`. `/search`
 takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
 
-`/sitemap.xml` and `/robots.txt` are also built, and so is a picture for each problem
-at `/social/{id}.png`, which other sites show beside a link. It never says a status,
-because they keep it after the status has changed. `/data/problem-paths.json` is
-internal to the Worker and may change, and so is everything in `/data/api/` and
-`/data/catalog/`.
+`/sitemap.xml`, which lists `/sitemap/{n}.xml`, and `/robots.txt` are also built, and so
+is a picture for each of the first 3,000 problems at `/social/{id}.png`, which other sites show beside a link. It never says a status,
+because they keep it after the status has changed. Everything in `/data/`
+is internal and may change.
 
 ### Anchors on a problem page
 
@@ -72,7 +72,7 @@ keep those anchors.
 
 | Address | Returns |
 | --- | --- |
-| `/downloads/latest/{file}` | The files of the newest build. `manifest.json` lists them |
+| `/downloads/latest/{file}` | The files of the newest build. `manifest.json` lists them. One over 250 MB comes as `{file}.part1` and so on |
 | `/downloads/{yyyy-mm}/{file}` | The first files of that month, kept for good |
 
 ## Redirects

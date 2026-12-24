@@ -1,10 +1,6 @@
-import type { Dataset, Row, StatementVersion } from '@whatssettled/core';
+import { type Dataset, type Row, type StatementVersion, versionNumber } from '@whatssettled/core';
 
 type Records = Pick<Dataset, 'statement_versions' | 'source_record_versions'>;
-
-function versionNumber(version: StatementVersion): number {
-  return Number(version.id.slice(version.id.indexOf('.v') + 2));
-}
 
 /**
  * The wordings that are in force. A wording is replaced by a later one

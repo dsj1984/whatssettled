@@ -26,6 +26,7 @@ const row: Row = {
   statuses: [5, 10],
   disagreement: true,
   fields: ['Logic & sets'],
+  by: null,
   alsoCalled: [],
 };
 

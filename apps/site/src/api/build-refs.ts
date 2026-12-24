@@ -1,16 +1,20 @@
+import type { Row } from '@whatssettled/core';
 import type { Entry } from '@whatssettled/pipeline';
 import { must, type SiteIndex } from '../lib/dataset.ts';
 import { survivorOf } from '../lib/problem-paths.ts';
-import { canonicalRef, refKey, refShard } from './refs.ts';
-import type { RefFile, Target, UnmatchedEntry } from './stored.ts';
+import { canonicalRef, refKey } from './refs.ts';
+import type { Target, UnmatchedEntry } from './stored.ts';
 
 /** A page that this many entries link to is a list, and names none of them. */
 const MAX_ENTRIES_PER_URL = 20;
 
+/** What an adapter reads from a source record, or null when none can read it. */
+export type EntryOf = (record: Row<'source_records'>) => Entry | null;
+
 type Place = Pick<Target, 'problem' | 'statement' | 'claim' | 'rule'>;
 
 class Refs {
-  readonly #byKey = new Map<string, Map<string, Target>>();
+  readonly byKey = new Map<string, Target[]>();
 
   /** `text` is an identifier, which has to match in full. */
   add(text: string, target: Omit<Target, 'text'>): void {
@@ -23,24 +27,15 @@ class Refs {
     this.#put(refKey(name), { text: null, ...target });
   }
 
+  /** Most identifiers have one target, so a list costs far less memory than a set. */
   #put(key: string, target: Target): void {
-    const targets = this.#byKey.get(key) ?? new Map<string, Target>();
-    targets.set(JSON.stringify(target), target);
-    this.#byKey.set(key, targets);
-  }
-
-  files(): Map<string, RefFile> {
-    const files = new Map<string, RefFile>();
-    // Every file exists, so a missing one is a fault and not an unknown reference.
-    for (let i = 0; i < 256; i += 1) files.set(i.toString(16).padStart(2, '0'), {});
-    for (const key of [...this.#byKey.keys()].sort()) {
-      const file = must(files, refShard(key));
-      Object.defineProperty(file, key, {
-        value: [...must(this.#byKey, key).values()],
-        enumerable: true,
-      });
+    const targets = this.byKey.get(key);
+    if (!targets) {
+      this.byKey.set(key, [target]);
+      return;
     }
-    return files;
+    const text = JSON.stringify(target);
+    if (!targets.some((known) => JSON.stringify(known) === text)) targets.push(target);
   }
 }
 
@@ -165,13 +160,12 @@ function addNames(index: SiteIndex, refs: Refs): void {
   }
 }
 
-function addRecords(index: SiteIndex, entries: readonly Entry[], refs: Refs): void {
+function addRecords(index: SiteIndex, entryOf: EntryOf, refs: Refs): void {
   const places = placesOfRecords(index);
-  const entryOf = new Map(entries.map((entry) => [entry.id, entry]));
   const byUrl = new Map<string, Omit<Target, 'text'>[]>();
   for (const row of index.data.source_records) {
     if (must(index.sources, row.source_id).state === 'hidden') continue;
-    const entry = entryOf.get(row.id);
+    const entry = entryOf(row);
     let targets: Omit<Target, 'text'>[] = (places.get(row.id) ?? []).map((place) => ({
       ...place,
       record: row.id,
@@ -204,11 +198,11 @@ function addRecords(index: SiteIndex, entries: readonly Entry[], refs: Refs): vo
   }
 }
 
-/** What every identifier stands for, as 256 files. */
-export function buildRefs(index: SiteIndex, entries: readonly Entry[]): Map<string, RefFile> {
+/** What every identifier stands for, by its key. */
+export function buildRefs(index: SiteIndex, entryOf: EntryOf): Map<string, Target[]> {
   const refs = new Refs();
   addOwnIds(index, refs);
   addNames(index, refs);
-  addRecords(index, entries, refs);
-  return refs.files();
+  addRecords(index, entryOf, refs);
+  return refs.byKey;
 }

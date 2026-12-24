@@ -21,7 +21,9 @@ const CLOCK = new Intl.DateTimeFormat('en-US', {
   timeZone: 'UTC',
 });
 
+/** A paper often has only a year, and a day would be made up. */
 export function formatDate(iso: string): string {
+  if (/^\d{4}$/.test(iso)) return iso;
   return DAY.format(new Date(iso));
 }
 
