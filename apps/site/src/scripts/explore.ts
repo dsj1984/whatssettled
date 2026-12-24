@@ -44,18 +44,18 @@ function open(): Promise<Catalog> {
   return catalog;
 }
 
-function headingOf(state: ExploreState, fields: Catalog['meta']['fields']) {
+function headingOf(state: ExploreState, { meta, noteOf }: Catalog) {
   if (state.q) return { name: `Results for “${state.q}”`, text: '' };
   const group = STATUS_GROUPS.find((g) => g.slug === state.status);
   const names = [
-    fields.find((f) => f.id === state.field)?.name,
+    meta.fields.find((f) => f.id === state.field)?.name,
     group?.name,
     ...WITH_GROUPS.filter((g) => state.with.includes(g.slug)).map((g) => g.name),
   ].filter((name) => name !== undefined);
   // Two filters make no good title. The chips below name them.
   if (names.length > 1) return { name: 'Problems', text: '' };
   const having = WITH_GROUPS.find((g) => state.with.includes(g.slug));
-  const text = group?.note ?? having?.note;
+  const text = group ? noteOf(group) : having?.note;
   return { name: names[0] ?? 'All problems', text: text ? `${text}.` : '' };
 }
 
@@ -77,7 +77,7 @@ async function show(url: URL): Promise<void> {
     // A newer question replaced this one.
     if (turn !== newest) return;
     state = { ...state, page: result.page };
-    const { name, text } = headingOf(state, all.meta.fields);
+    const { name, text } = headingOf(state, all);
     title.textContent = name;
     note.textContent = text;
     note.hidden = !text;

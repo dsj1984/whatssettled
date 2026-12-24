@@ -17,6 +17,7 @@ import { isListed } from '../../lib/listed.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_GROUPS } from '../../lib/status-groups.ts';
 import { kindOf } from '../../lib/status-kinds.ts';
+import { noteOf } from '../../lib/status-notes.ts';
 
 /** Nothing here speaks of findings before the first one has a page. */
 const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
@@ -77,7 +78,7 @@ const groups = STATUS_GROUPS.filter((group) => {
           groups.map((group) => (
             <tr role="row">
               <th role="rowheader" scope="row"><span class="cell"><StatusIcon slug={group.slug} /><a href={`/browse/status/${group.slug}`}>{group.short}</a></span></th>
-              <td role="cell">{group.note}</td>
+              <td role="cell">{noteOf(group)}</td>
             </tr>
           ))
         }

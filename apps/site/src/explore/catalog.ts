@@ -1,5 +1,6 @@
 import { normalizeAlias } from '@whatssettled/core/text';
 import { STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
+import { noteOf } from '../lib/status-notes.ts';
 import {
   CATALOG,
   type CatalogMeta,
@@ -32,6 +33,8 @@ type Fetch = (path: string) => Promise<Response>;
 /** Searches and filters all problems, from files. Reads only the files a question needs. */
 export class Catalog {
   readonly meta: CatalogMeta;
+  /** Here so that a page does not load the notes before somebody filters. */
+  readonly noteOf = noteOf;
   readonly #fetch: Fetch;
   readonly #kept = new Map<string, Promise<unknown>>();
   readonly #split: ReadonlySet<string>;
