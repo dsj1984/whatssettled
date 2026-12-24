@@ -7,6 +7,12 @@ import { normalizeAlias } from '@whatssettled/core/text';
 /** Names the newest catalog. Every other file is in a folder named after its content. */
 export const CATALOG = '/data/catalog/latest.json';
 
+/**
+ * Raise the number when the layout of `Columns` changes. A page that was open during
+ * a deploy then finds nothing to read, and does not read the new layout as the old one.
+ */
+export const COLUMNS = 'columns-2.gz';
+
 /** Problems in one file of rows. */
 export const ROWS_PER_FILE = 64;
 
@@ -27,8 +33,8 @@ export type ExactFile = Record<string, number[]>;
 
 /** One entry per problem in each column, in the order "Suggested". */
 export interface Columns {
-  /** One bit for each of STATUS_GROUPS. */
-  statuses: Uint16Array;
+  /** One bit for each of STATUS_GROUPS, so there is room for 32. */
+  statuses: Uint32Array;
   /** One bit for each of WITH_GROUPS. */
   having: Uint8Array;
   /** Days since 1970 of the last status change, or 0. */
@@ -78,7 +84,7 @@ export function unpackColumns(buffer: ArrayBuffer, total: number): Columns {
   };
   const byName = fromGaps(new Int32Array(buffer, take(4 * total), total));
   const fieldStart = fromGaps(new Uint32Array(buffer, take(4 * (total + 1)), total + 1));
-  const statuses = new Uint16Array(buffer, take(2 * total), total);
+  const statuses = new Uint32Array(buffer, take(4 * total), total);
   const changed = new Uint16Array(buffer, take(2 * total), total);
   const fieldTotal = fieldStart[total] ?? 0;
   const fields = new Uint16Array(buffer, take(2 * fieldTotal), fieldTotal);

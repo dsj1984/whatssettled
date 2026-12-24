@@ -99,6 +99,20 @@ const POSITION_WORDS: Record<string, string> = {
   independent: 'undecidable from the usual axioms',
   prize_undecided: 'prize undecided',
   prize_awarded: 'prize awarded',
+  reported: 'reported',
+  candidate: 'a candidate',
+  confirmed: 'confirmed',
+  refuted: 'refuted',
+  retracted: 'retracted',
+  not_replicated: 'not found again',
+  mixed: 'mixed results',
+  disputed: 'disputed',
+  reproduced: 'reproduced',
+  not_reproduced: 'not reproduced',
+  superseded: 'replaced by a newer one',
+  assessed_high: 'high confidence',
+  assessed_medium: 'medium confidence',
+  assessed_low: 'low confidence',
 };
 
 export function positionWord(position: Position): string {
@@ -122,8 +136,15 @@ function sourceOf(index: SiteIndex, position: Position): Source {
   return must(index.sources, position.source_id);
 }
 
+/** Who says it: the source, or the party whose verdict it passes on. */
+export function speakerName(index: SiteIndex, position: Position): string {
+  return position.said_by
+    ? must(index.actors, position.said_by).name
+    : sourceOf(index, position).name;
+}
+
 function sourceLink(index: SiteIndex, position: Position): RichPart {
-  return { text: sourceOf(index, position).name, href: position.source_url };
+  return { text: speakerName(index, position), href: position.source_url };
 }
 
 function positionSentence(index: SiteIndex, position: Position): Rich {

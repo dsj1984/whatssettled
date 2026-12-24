@@ -5,6 +5,10 @@ import type { Dataset } from './tables.ts';
 /** What a position comes down to when two are compared. Null for words about a prize. */
 export type Verdict = 'open' | 'claimed' | 'settled';
 
+/**
+ * `reported`, `mixed` and `disputed` are missing on purpose: a list that says so has
+ * not fallen behind another one.
+ */
 const VERDICTS: Readonly<Record<string, Verdict>> = {
   open: 'open',
   claimed: 'claimed',
@@ -12,10 +16,19 @@ const VERDICTS: Readonly<Record<string, Verdict>> = {
   disproved: 'settled',
   solved_unspecified: 'settled',
   independent: 'settled',
+  candidate: 'open',
+  confirmed: 'settled',
+  refuted: 'settled',
+  retracted: 'settled',
 };
 
 export function verdictOf(value: string): Verdict | null {
   return VERDICTS[value] ?? null;
+}
+
+/** Who a position speaks for: the source, or the one whose verdict it passes on. */
+export function speakerOf(position: Pick<Position, 'source_id' | 'said_by'>): string {
+  return position.said_by ?? position.source_id;
 }
 
 /**

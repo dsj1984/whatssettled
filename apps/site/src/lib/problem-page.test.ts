@@ -13,6 +13,7 @@ describe('new papers', () => {
     expect(page.papers.map((paper) => paper.says)).toEqual([
       'Says it settles “The whole question”',
       'Says it settles “Variant: larger numbers”, if something else unproved is true',
+      'Reports a proof or a disproof of “Variant: finite graphs”',
       'Gives the number of this problem. Not read yet',
       'Withdrawn by its authors',
     ]);
@@ -26,11 +27,14 @@ describe('new papers', () => {
   it('leave the problem open, with a link to the paper', () => {
     expect(page.claimed).toEqual([]);
     expect(sentences(page.open)).toEqual([
-      'Open. A paper says it settles this. We know of no check of it.',
+      'Open. A paper says this is settled. We know of no check of it.',
     ]);
     expect(page.open[0]?.text[1]).toMatchObject({ href: 'https://arxiv.org/abs/2612.90002' });
     // Neither a withdrawn paper nor a conditional one changes a headline.
     expect(page.statements[1]?.headline).toBe('Open. We know of no claimed proof.');
+    expect(page.statements[2]?.headline).toBe(
+      'Open. A post says this is settled. We know of no check of it.',
+    );
   });
 
   it('are left out when a claim already rests on them', () => {
@@ -197,6 +201,19 @@ describe('the rest of the page', () => {
     });
     expect(pageOf('P7').questionLabel).toBeNull();
     expect(pageOf('P3')).toMatchObject({ question: null, questionLabel: null });
+  });
+});
+
+describe('a page about medicine', () => {
+  it('says that it is not medical advice, and shows no text by AI', () => {
+    expect(states.data.questions.some((row) => row.problem_id === 'P949')).toBe(true);
+    expect(pageOf('P949')).toMatchObject({
+      caution: expect.stringContaining('not medical advice'),
+      question: null,
+      questionLabel: null,
+      explanation: null,
+    });
+    expect(pageOf('P941').caution).toBeNull();
   });
 });
 

@@ -4,14 +4,24 @@ import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
-import { FINDING_HEADLINE_TABLE, HEADLINE_TABLE } from '../../lib/headline-rules.ts';
+import {
+  COMPUTED_HEADLINE_TABLE,
+  FINDING_HEADLINE_TABLE,
+  HEADLINE_TABLE,
+  LISTED_HEADLINE_TABLE,
+} from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
+import { isListed } from '../../lib/listed.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_GROUPS } from '../../lib/status-groups.ts';
+import { kindOf } from '../../lib/status-kinds.ts';
 
 /** Nothing here speaks of findings before the first one has a page. */
-const hasFindings = siteIndex().data.fields.some((field) => field.tier === 'empirical');
-const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
+const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
+const hasFindings = tiers.has('empirical');
+const hasResults = tiers.has('computational');
+const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
+const groups = STATUS_GROUPS.filter((group) => hasFindings || hasResults || !kindOf(group).finding);
 ---
 <Page
   title="How it works | What’s Settled"
@@ -112,6 +122,52 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
       </table>
     </section>
   )}
+  {hasLists && (
+    <section id="lists">
+      <div class="prose">
+        <h2>Pages that rest on lists</h2>
+        <p>
+          In some fields, groups of specialists keep a list of what is known, such as the planets
+          found around other stars. For these we show what each list says, in our word and in its own,
+          with a link and a date. When two lists differ, the page says so and takes no side.
+        </p>
+        <p>
+          No researcher of these fields has checked the pages yet, and each page says so. The
+          sentence on a page is made by the rules below, and no person or AI writes it.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a page that rests on lists. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {LISTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
+  {hasResults && (
+    <section id="results">
+      <div class="prose">
+        <h2>Results in computing and AI</h2>
+        <p>
+          Code and tests can be run again. So a page about a computed result says who reported it,
+          who else ran it, and what came out. We never rank systems or say which one is best.
+        </p>
+        <p>
+          Running the same code shows that it does what the paper says. Rebuilding it from the
+          description alone shows more, so the two are kept apart. Checks by the people who
+          reported the result are shown, and do not count as outside checks.
+        </p>
+      </div>
+      <table class="stack" role="table">
+        <caption>The sentence on a computed result. The first row that fits is used</caption>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">We say</th><th role="columnheader" scope="col">When</th></tr></thead>
+        <tbody role="rowgroup">
+          {COMPUTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
+        </tbody>
+      </table>
+    </section>
+  )}
   <section class="prose">
     <h2>How we match problems across sites</h2>
     <p>
@@ -121,7 +177,7 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
     </p>
   </section>
   <section class="prose" id="papers">
-    <h2>How we find new papers</h2>
+    <h2>How we find new results</h2>
     <p>
       Several times a day a program goes through the new mathematics papers on arXiv. It looks for
       the number of an Erdős problem, or for the name of a problem we list. An AI model then reads
@@ -130,9 +186,14 @@ const groups = STATUS_GROUPS.filter((group) => hasFindings || !group.finding);
       counts.
     </p>
     <p>
-      This is a way to hear of a result early, and not a check of it. A paper found this way never
+      The same program reads new posts on the websites of AI labs and on the blogs of
+      mathematicians, where some results are announced first. The
+      <a href="/sources">sources page</a> names them.
+    </p>
+    <p>
+      This is a way to hear of a result early, and not a check of it. A paper or post found this way never
       turns an open problem into a settled one here. That takes a source that records the claim. We
-      miss papers that describe a problem without naming it.
+      miss those that describe a problem without naming it.
     </p>
   </section>
   <section class="prose">

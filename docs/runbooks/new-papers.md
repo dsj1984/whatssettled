@@ -1,10 +1,10 @@
-# New papers
+# New papers and posts
 
 Use this when a paper on a problem page is wrong, when one is missing, or when
 the search or the reader stopped.
 
-Every run of the pipeline goes through what arXiv announced since the last one.
-How papers are matched and read is in
+Every run of the pipeline goes through what arXiv announced since the last one,
+and through the new posts of nine websites. How they are matched and read is in
 [SPEC 4.12](../design/SPEC.md#412-finding-new-results). None of this needs a
 person. The commands run from a checkout of this repository, with the data
 repository beside it.
@@ -35,6 +35,14 @@ arXiv did not answer, or its format changed. The next run goes on from the last
 day that was read, so nothing is lost. If the format changed, repair
 `packages/pipeline/src/discover/oai.ts` and refresh its fixture.
 
+## The alert names a website
+
+Its feed or sitemap could not be read four times in a row. If the address moved,
+change it in `packages/pipeline/src/discover/websites.ts`. If the website is gone or
+its terms no longer allow this, take its entry out. What it told us before stays.
+
+To have a post read again, take its address out of `visited` in `state/discover.json`.
+
 ## The alert names `paper-reader`
 
 The model could not be reached, or turned the requests down. Look at the message:
@@ -45,6 +53,13 @@ those that give an Erdős number are listed meanwhile as not read yet.
 "The monthly limit is reached" in the log is not a fault. Reading goes on next
 month. The limit is `READING_CAP_USD` in `packages/pipeline/src/discover/reader.ts`.
 Raising it is the owner's decision.
+
+## Add a website
+
+Read its terms and its `robots.txt` first. Both have to allow programs. Then add an
+entry to `packages/pipeline/src/discover/websites.ts` with its RSS feed, or with its
+sitemap if that gives dates, and a line to the table in
+[the source audit](../design/data-source-audit.md#websites-of-ai-labs-and-mathematicians).
 
 ## Search another feed
 

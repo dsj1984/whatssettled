@@ -1,6 +1,9 @@
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
+import { selectQuestions } from './questions/select.ts';
+import { emptyQuestionState } from './questions/state.ts';
+import { wordingsByProblem } from './questions/wording.ts';
 import { selectProblems } from './select.ts';
 import { emptyState } from './state.ts';
 import { sampleData } from './testing.ts';
@@ -50,6 +53,24 @@ describe('selectProblems', () => {
       ['P2', 'article'],
     ]);
     expect(select(data, 2)).toHaveLength(2);
+  });
+
+  it('leaves out medicine, which needs a reader with medical training', () => {
+    const data = sampleData(2);
+    data.fields.push({
+      id: 'medicine',
+      parent_id: null,
+      name: 'Medicine',
+      scheme_code: null,
+      openalex_id: 'fields/27',
+      tier: 'empirical',
+    });
+    data.problem_fields.push({ problem_id: 'P1', field_id: 'medicine' });
+    expect(select(data).map(([id]) => id)).toEqual(['P2']);
+    const versions = new CurrentVersions(data);
+    const wordings = wordingsByProblem(data, versions);
+    const questions = selectQuestions(data, emptyQuestionState(), wordings, versions, 'v1');
+    expect(questions.map((each) => each.problem_id)).toEqual(['P2']);
   });
 
   it('leaves out merged problems and ones without a formal statement', () => {

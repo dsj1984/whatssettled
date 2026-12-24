@@ -12,6 +12,8 @@
     { "pattern": "isitsettled.com", "custom_domain": true },
     { "pattern": "www.isitsettled.com", "custom_domain": true },
     { "pattern": "problemregistry.com", "custom_domain": true },
-    { "pattern": "www.problemregistry.com", "custom_domain": true }
+    { "pattern": "www.problemregistry.com", "custom_domain": true },
+    { "pattern": "whatissettled.com", "custom_domain": true },
+    { "pattern": "www.whatissettled.com", "custom_domain": true }
   ]
 }

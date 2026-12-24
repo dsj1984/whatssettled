@@ -5,8 +5,10 @@ import {
   dimensionsFor,
   type Explanation,
   type ExplanationBody,
+  NOT_MEDICAL_ADVICE,
   type Problem,
   problemPath,
+  type Question,
   type Statement,
   statementPath,
   type Tier,
@@ -18,8 +20,10 @@ import {
   type DifferNote,
   groupRows,
   positionWord,
+  speakerName,
 } from './disagreements.ts';
 import { buildFinding, type Finding } from './finding.ts';
+import { buildListed, type Listed } from './listed.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import {
@@ -34,7 +38,7 @@ import {
   type PartyRole,
   partyOf,
 } from './status.ts';
-import { statusOfRule } from './status-groups.ts';
+import { statusOfRule } from './status-kinds.ts';
 import { capitalize, formatDate, joinList, type Rich } from './text.ts';
 
 export interface FormalText {
@@ -111,11 +115,15 @@ export interface ProblemPage {
   path: string;
   title: string;
   fields: { id: string; name: string }[];
+  /** Printed above everything else, on a page about medicine. */
+  caution: string | null;
   question: string | null;
   /** Who wrote the question, when no explanation says so further down. */
   questionLabel: string | null;
   /** Set for a finding of a study. The parts of the page about proofs then do not apply. */
   finding: Finding | null;
+  /** Set for a page that rests on lists. Parts about proofs do not apply here either. */
+  listed: Listed | null;
   claimedTitle: string;
   claimed: OverviewRow[];
   open: OverviewRow[];
@@ -148,7 +156,9 @@ const EVIDENCE_WORDS: Record<string, string> = {
   web_page: 'Web page',
 };
 
+/** No text by AI shows in medicine until a person with medical training has read it. */
 function currentExplanation(index: SiteIndex, problemId: string): Explanation | null {
+  if (index.medical.has(problemId)) return null;
   const usable = (index.explanationsByProblem.get(problemId) ?? [])
     .filter((e) => e.language === 'en' && !['draft', 'withdrawn'].includes(e.state))
     .toSorted((a, b) => b.version - a.version);
@@ -159,11 +169,16 @@ export function explanationOf(index: SiteIndex, problemId: string): ExplanationB
   return currentExplanation(index, problemId)?.body_json ?? null;
 }
 
+function writtenQuestion(index: SiteIndex, problemId: string): Question | null {
+  if (index.medical.has(problemId)) return null;
+  return index.questionByProblem.get(problemId) ?? null;
+}
+
 /** The opening line of the explanation, or the question written for lists. */
 export function questionOf(index: SiteIndex, problemId: string): string | null {
   return (
     explanationOf(index, problemId)?.one_line.text ??
-    index.questionByProblem.get(problemId)?.text ??
+    writtenQuestion(index, problemId)?.text ??
     null
   );
 }
@@ -191,7 +206,7 @@ function explanationLabel(index: SiteIndex, row: Explanation): string {
 
 /** Null when there is an explanation, whose own label covers its opening line. */
 function questionLabel(index: SiteIndex, problemId: string): string | null {
-  const row = explanationOf(index, problemId) ? undefined : index.questionByProblem.get(problemId);
+  const row = explanationOf(index, problemId) ? null : writtenQuestion(index, problemId);
   if (!row) return null;
   return row.state === 'out_of_date'
     ? 'Question written by AI for an earlier version of the statement.'
@@ -264,7 +279,7 @@ function positionLines(index: SiteIndex, statementId: string): PositionLine[] {
       ? `Copied from ${must(index.sources, upstream.source_id).name}${record?.derived_version ? ` at version ${record.derived_version}` : ''}`
       : 'Independent';
     return {
-      source: must(index.sources, p.source_id).name,
+      source: speakerName(index, p),
       url: p.source_url,
       says: capitalize(positionWord(p)),
       original: p.original_word,
@@ -482,7 +497,10 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   });
 
   const credits = new Set<string>();
-  for (const s of details) for (const p of s.positions) credits.add(p.source);
+  for (const p of statements.flatMap((s) => currentPositions(index, s.id))) {
+    credits.add(must(index.sources, p.source_id).name);
+    credits.add(speakerName(index, p));
+  }
   for (const claim of claims.values()) {
     for (const a of index.assertionsByClaim.get(claim.id) ?? []) {
       credits.add(actorName(index, a.actor_id));
@@ -490,14 +508,17 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   }
   for (const c of explanation?.citations_json ?? []) credits.add(c.title);
 
+  const listed = buildListed(index, problem);
   return {
     id: problem.id,
     path: problemPath(problem),
     title: problem.title,
     fields: fields.map((f) => ({ id: f.id, name: f.name })),
+    caution: index.medical.has(problem.id) ? NOT_MEDICAL_ADVICE : null,
     question: questionOf(index, problem.id),
     questionLabel: questionLabel(index, problem.id),
-    finding: buildFinding(index, problem),
+    finding: listed ? null : buildFinding(index, problem),
+    listed,
     claimedTitle: claimedTitle(
       lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),
     ),
@@ -514,7 +535,10 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
           }
         : null,
     contested: statements.some((s) => ['H1', 'H2'].includes(headlineOf(index, s).headline_rule)),
-    differ: groupRows(index, discrepancies).map((rows) => buildDifferNote(index, rows)),
+    // The table of what each source says shows it already.
+    differ: listed
+      ? []
+      : groupRows(index, discrepancies).map((rows) => buildDifferNote(index, rows)),
     explanation: explanation
       ? {
           label: explanationLabel(index, explanation),

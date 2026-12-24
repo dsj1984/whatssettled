@@ -36,6 +36,7 @@ function unmatched(nativeId: string, sequence?: string) {
       derived_version: null,
     },
     facts: {
+      actors: [],
       positions: [{ value: 'open', original_word: 'unsolved', source_url: url, asserted_at: null }],
       refs: sequence ? [{ scheme: 'oeis', value: sequence, relation: 'cites' }] : [],
     },
@@ -132,6 +133,12 @@ describe('status', () => {
     });
   });
 
+  it('warns with every answer about medicine', async () => {
+    expect((await statusOf('S949')).caution).toContain('not medical advice');
+    expect((await answer('/problems/P949', contract.problemAnswer)).caution).not.toBeNull();
+    expect((await statusOf('S941')).caution).toBeNull();
+  });
+
   it('says who stands behind each value', async () => {
     const { vector, advice } = await statusOf('S901');
     expect(vector?.community_accepted).toEqual({
@@ -170,7 +177,7 @@ describe('status', () => {
 
   it('gives new papers as leads, and the advice says who read them', async () => {
     const { papers } = await answer('/problems/P930', contract.problemAnswer);
-    expect(papers).toHaveLength(4);
+    expect(papers).toHaveLength(5);
     expect(papers[0]).toMatchObject({
       says: 'settles',
       statements: ['S980'],
@@ -301,8 +308,13 @@ describe('lists', () => {
     const all = await answer('/problems?field=mathematics', contract.problemList);
     const findings = await answer('/problems?field=psychology', contract.problemList);
     expect(findings.items[0]?.headlines[0]?.rule).toMatch(/^E/);
+    const results = await answer('/problems?field=computer-science', contract.problemList);
+    expect(results.items[0]?.headlines[0]?.rule).toMatch(/^C/);
+    const health = await answer('/problems?field=medicine', contract.problemList);
     const { total } = await answer('/problems', contract.problemList);
-    expect(all.total + findings.total).toBe(total);
+    const listed = await answer('/problems?field=physics', contract.problemList);
+    const others = [findings, results, health, listed].reduce((sum, list) => sum + list.total, 0);
+    expect(all.total + others).toBe(total);
     const disputed = await answer('/discrepancies?type=evidence_ahead', contract.discrepancyList);
     expect(disputed.items.length).toBeGreaterThan(0);
     expect(disputed.items.every(({ type }) => type === 'evidence_ahead')).toBe(true);

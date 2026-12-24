@@ -183,6 +183,7 @@ export class World {
       value,
       original_word: value,
       match_rule: rule,
+      said_by: null,
       derived_from_position: copyOf === '' ? null : copyOf,
       source_record_version_id: null,
       source_url: `${url}${record}`,

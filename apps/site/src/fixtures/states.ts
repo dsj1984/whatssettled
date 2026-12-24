@@ -331,6 +331,7 @@ export function buildStates(): Dataset {
     statements: [
       { id: 'S980', label: 'The whole question' },
       { id: 'S981', label: 'Variant: larger numbers', role: 'variant' },
+      { id: 'S982', label: 'Variant: finite graphs', role: 'variant' },
     ],
   });
   const problem_id = 'P930';
@@ -354,6 +355,24 @@ export function buildStates(): Dataset {
     statement_ids_json: ['S981'],
     quote: 'Assuming more, we prove it.',
   });
+  b.source({
+    id: 'example-blog',
+    name: 'Example blog',
+    home_url: 'https://example.org/blog',
+    kind: 'reference',
+  });
+  b.paper(
+    '2612.90006',
+    'What happened this week',
+    { problem_id, says: 'settles', statement_ids_json: ['S982'], quote: 'They proved it.' },
+    {
+      kind: 'post',
+      source_id: 'example-blog',
+      authors_json: ['Example blog'],
+      url: 'https://example.org/blog/this-week',
+      version_date: '2026-12-18',
+    },
+  );
   // Already the evidence of a claim, so its page does not call it new.
   b.paper('2612.90005', 'An accepted proof', { problem_id: 'P921', says: 'about', quote: 'x' });
 
@@ -392,6 +411,8 @@ export function buildStates(): Dataset {
   }
 
   addFindings(b);
+  addListed(b);
+  addResults(b);
   return b.build();
 }
 
@@ -399,6 +420,7 @@ export function buildStates(): Dataset {
 function addFindings(b: DatasetBuilder): void {
   b.field('psychology', 'Psychology', null, null, 'empirical');
   b.field('psychology/social-psychology', 'Social psychology', null, 'psychology', 'empirical');
+  b.field('medicine', 'Medicine', null, null, 'empirical', 'fields/27');
   const study = (by: string, result: Repeat['result'], more: Partial<Repeat> = {}): Repeat => ({
     repeat: 'replicated',
     by,
@@ -408,7 +430,7 @@ function addFindings(b: DatasetBuilder): void {
     ...more,
   });
   const same = { repeat: 'reproduced' } as const;
-  const findings: { name: string; repeats: Repeat[]; checks?: Check[] }[] = [
+  const findings: { name: string; repeats: Repeat[]; checks?: Check[]; field?: string }[] = [
     {
       name: 'taken back by its publisher',
       repeats: [study('Lee (2021)', 'failed')],
@@ -434,15 +456,20 @@ function addFindings(b: DatasetBuilder): void {
       name: 'without a clear result',
       repeats: [study('Weber (2021)', null, { shares_authors: null })],
     },
+    {
+      name: 'about health',
+      repeats: [study('Mori (2021)', 'failed')],
+      field: 'medicine',
+    },
   ];
-  findings.forEach(({ name, repeats, checks = [] }, i) => {
+  findings.forEach(({ name, repeats, checks = [], field = 'psychology/social-psychology' }, i) => {
     const number = 940 + i;
     const author = `Example et al. (${2000 + i})`;
     b.actor(`study-${number}`, author, 'team');
     b.problem({
       id: `P${number}`,
       title: `Example: a finding ${name}`,
-      fields: ['psychology/social-psychology'],
+      fields: [field],
       aliases: [[author, 'name']],
       statements: [
         { id: `S${number}`, label: 'The finding', finding: `People do something ${name}.` },
@@ -458,6 +485,144 @@ function addFindings(b: DatasetBuilder): void {
       evidence: repeats.map((repeat, n) => ({
         kind: 'paper',
         url: `${EXAMPLE}/${number}/repeat-${n + 1}`,
+        repeat,
+      })),
+      checks,
+    });
+  });
+  // Nothing writes one for medicine. If something ever does, it must not show.
+  b.data.questions.push({
+    problem_id: 'P949',
+    language: 'en',
+    text: 'Does this treatment work?',
+    based_on_json: ['S949.v1'],
+    state: 'ai_checked',
+    model: 'claude-opus-5-6',
+    prompt_version: 'sample',
+    created_at: '2026-12-23T05:17:00Z',
+  });
+}
+
+/** Invented planets, one for each headline that rests on what lists say. */
+function addListed(b: DatasetBuilder): void {
+  b.field('physics', 'Physics and astronomy', null, null, 'empirical');
+  for (const [id, name] of [
+    ['list-one', 'Example list one'],
+    ['list-two', 'Example list two'],
+  ] as const) {
+    b.source({ id, name, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
+  }
+  b.actor('sky-group', 'Example sky group', 'team');
+  type Said = [source: 'list-one' | 'list-two', value: string, word: string, saidBy?: string];
+  const things: { name: string; said: Said[] }[] = [
+    {
+      name: 'that two lists see differently',
+      said: [
+        ['list-one', 'confirmed', 'Confirmed planet'],
+        ['list-two', 'refuted', 'False positive', 'sky-group'],
+      ],
+    },
+    { name: 'that a list confirms', said: [['list-one', 'confirmed', 'Confirmed planet']] },
+    { name: 'that was refuted', said: [['list-one', 'refuted', 'False positive']] },
+    { name: 'that was taken back', said: [['list-one', 'retracted', 'Withdrawn']] },
+    { name: 'nobody could find again', said: [['list-one', 'not_replicated', 'Not recovered']] },
+    { name: 'in dispute', said: [['list-one', 'disputed', 'Controversial']] },
+    { name: 'rated by experts', said: [['list-one', 'assessed_high', 'very high confidence']] },
+    { name: 'that waits for a check', said: [['list-one', 'candidate', 'Candidate']] },
+  ];
+  things.forEach(({ name, said }, i) => {
+    const number = 1200 + i;
+    b.problem({
+      id: `P${number}`,
+      title: `Example: a planet ${name}`,
+      fields: ['physics'],
+      statements: [
+        {
+          id: `S${number}`,
+          label: 'The planet',
+          finding: `A planet ${name} goes around an example star.`,
+          facts: [
+            { name: 'Days in its year', value: '9.64' },
+            { name: 'First paper', value: 'Example et al. (2004)', url: `${EXAMPLE}/${number}` },
+          ],
+        },
+      ],
+    });
+    const positions = said.map(([source, value, word, saidBy]) =>
+      b.position({
+        statement: `S${number}`,
+        source,
+        value,
+        word,
+        url: `${EXAMPLE}/${source}/${number}`,
+        ...(saidBy ? { saidBy, on: '2024-05-06' } : {}),
+      }),
+    );
+    const [left, right] = positions;
+    if (left && right) {
+      b.disagreement('position_conflict', `S${number}`, left, right, '2026-12-23');
+    }
+  });
+}
+
+/** Invented scores and papers, one for each headline that a computed result can have. */
+function addResults(b: DatasetBuilder): void {
+  b.field('computer-science', 'Computer science', null, null, 'computational');
+  const check = (by: string, result: Repeat['result'], more: Partial<Repeat> = {}): Repeat => ({
+    repeat: 'reproduced',
+    by,
+    title: `A run by ${by}`,
+    result,
+    shares_authors: false,
+    ...more,
+  });
+  const results: { name: string; repeats: Repeat[]; checks?: Check[] }[] = [
+    {
+      name: 'in a paper that was retracted',
+      repeats: [],
+      checks: [['retracted', 'retracted', 'example-journal', `${EXAMPLE}/taken-back`, null]],
+    },
+    {
+      name: 'with checks that differ',
+      repeats: [check('Test lab one', 'passed'), check('Test lab two', 'failed')],
+    },
+    {
+      name: 'that came out lower',
+      repeats: [check('Test lab three', 'failed', { got: 'Scored 61.2%. Reported: 70.3%.' })],
+    },
+    {
+      name: 'that others rebuilt',
+      repeats: [check('Moreau (2021)', 'passed', { repeat: 'replicated' })],
+    },
+    { name: 'that others ran again', repeats: [check('A review committee', 'passed')] },
+    { name: 'that came out in part', repeats: [check('Tanaka (2021)', 'partial')] },
+    {
+      name: 'checked by its own lab',
+      repeats: [check('Results lab again', 'passed', { shares_authors: true })],
+    },
+    { name: 'that nobody checked', repeats: [] },
+  ];
+  b.actor('results-lab', 'Results lab', 'organization');
+  results.forEach(({ name, repeats, checks = [] }, i) => {
+    const number = 960 + i;
+    b.problem({
+      id: `P${number}`,
+      title: `Example: a result ${name}`,
+      fields: ['computer-science'],
+      statements: [
+        { id: `S${number}`, label: 'The result', finding: `A program scores high, ${name}.` },
+      ],
+    });
+    b.claim({
+      id: `C${number}`,
+      title: `A result ${name}`,
+      by: 'results-lab',
+      on: '2026-02-03',
+      url: `${EXAMPLE}/${number}`,
+      about: [{ statement: `S${number}`, effect: 'reports' }],
+      evidence: repeats.map((repeat, n) => ({
+        kind: 'computation',
+        url: `${EXAMPLE}/${number}/run-${n + 1}`,
         repeat,
       })),
       checks,

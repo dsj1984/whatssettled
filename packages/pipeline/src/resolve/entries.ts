@@ -1,5 +1,5 @@
 import { type Adapter, emitFacts, type Facts, type StoredRecord } from '@whatssettled/adapter-kit';
-import { compareText, type Dataset, type Row } from '@whatssettled/core';
+import { compareText, type Dataset, type Row, type Tier } from '@whatssettled/core';
 import { toStoredRecord } from '../history.ts';
 
 /** A source record as it stands, with what its adapter reads from it. */
@@ -12,6 +12,10 @@ export interface Entry {
   readonly gone: boolean;
   /** Listed by hand for this site, so what it refers to was checked by a person. */
   readonly curated: boolean;
+  /** One paper of a source that lists tested papers. Its ID is the paper's. */
+  readonly isPaper: boolean;
+  /** The kinds of evidence its source is about. */
+  readonly tiers: readonly Tier[];
 }
 
 /**
@@ -48,7 +52,19 @@ export function entryReader(
     }
     const gone = row.gone_at !== null;
     const curated = ['curated', 'prize_body'].includes(adapter.manifest.role);
-    return { id: row.id, sourceId: row.source_id, version, record, facts, gone, curated };
+    const { pages, tiers } = adapter.manifest;
+    const isPaper = pages === 'papers';
+    return {
+      id: row.id,
+      sourceId: row.source_id,
+      version,
+      record,
+      facts,
+      gone,
+      curated,
+      isPaper,
+      tiers,
+    };
   };
 }
 

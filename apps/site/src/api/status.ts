@@ -128,6 +128,7 @@ export function matchedStatus(
     other_statements: ordered.filter((each) => each !== statement).map(linkTo),
     // Headlines can differ in a detail, such as which source is behind, and need the same advice.
     advice: sameRule ? adviceFor(first.headline.rule) : ADVICE.mixed,
+    caution: problem.caution,
     url: statement?.url ?? problem.url,
   };
 }
@@ -155,6 +156,7 @@ export function unmatchedStatus(ref: string, record: string, entry: UnmatchedEnt
     discrepancies: [],
     other_statements: [],
     advice: ADVICE.unmatched,
+    caution: null,
     url: entry.url,
   };
 }

@@ -31,7 +31,8 @@ owner. Each cause has one issue, and it closes by itself when the cause is gone.
 | Alert | Raised when | What to do |
 | --- | --- | --- |
 | The site is not answering correctly | A page, the API or a redirect gives a wrong answer, or the data is more than 36 hours old | [Deploy and roll back](runbooks/deploy-and-roll-back.md), or look at the last data runs |
-| The source is `arxiv` or `paper-reader` | The search for new papers, or the model that reads them, failed | [New papers](runbooks/new-papers.md) |
+| The source is `arxiv`, a website or `paper-reader` | The search for new papers and posts, or the model that reads them, failed. A website has to fail four times in a row | [New papers](runbooks/new-papers.md) |
+| The source is `source-scout` | The monthly search for new sources failed. It tries again in the next run | Look at the message. The key and the limit are the same as for `paper-reader` |
 | A source failed or was held | One source could not be read, or its result looked wrong | [A source needs attention](runbooks/source-needs-attention.md) |
 
 A failed workflow is also emailed by GitHub. Errors in the Worker are in the

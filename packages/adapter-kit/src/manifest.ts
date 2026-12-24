@@ -63,12 +63,28 @@ const fileInput = z.strictObject({
 /** New records since a date. Read by `pnpm discover`, and not by an adapter. */
 const feedInput = z.strictObject({
   kind: z.literal('feed'),
-  feed: z.strictObject({
-    protocol: z.literal('oai-pmh'),
-    url: httpsUrl,
-    metadataPrefix: z.string(),
-    set: z.string(),
-  }),
+  feed: z.discriminatedUnion('protocol', [
+    z.strictObject({
+      protocol: z.literal('oai-pmh'),
+      url: httpsUrl,
+      metadataPrefix: z.string(),
+      set: z.string(),
+    }),
+    z.strictObject({
+      protocol: z.literal('rss'),
+      url: httpsUrl,
+      /** Whether we may open a post that the feed only announces. */
+      openPosts: z.boolean(),
+      /** Other hosts of the same owner to which its posts may lead. */
+      alsoHosts: z.array(z.string()).default([]),
+    }),
+    z.strictObject({
+      protocol: z.literal('sitemap'),
+      url: httpsUrl,
+      /** The start of the addresses that are posts. */
+      include: httpsUrl,
+    }),
+  ]),
 });
 
 const common = z.strictObject({
@@ -84,6 +100,12 @@ const common = z.strictObject({
   staleAfterHours: z.int().positive(),
   /** The source this one copies from, or null. */
   upstream: z.string().nullable(),
+  /**
+   * `papers`: every record is a paper that others tested, and gets a page. The
+   * record's ID is the DOI, or another lasting ID for a paper that has none, and it
+   * makes one claim. Papers with the same ID share a page and that claim.
+   */
+  pages: z.enum(['papers']).nullable().default(null),
   tiers: z.array(z.enum(['formal', 'computational', 'empirical', 'interpretive'])).min(1),
   license: z.strictObject({
     spdx: z.string().nullable(),

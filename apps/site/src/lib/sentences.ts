@@ -1,4 +1,4 @@
-import { type Claim, type Statement, verdictOf } from '@whatssettled/core';
+import { type Claim, FOUND, type Statement, verdictOf } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { papersOf } from './papers.ts';
 import { actorName, buildCell, headlineOf, isOpen, partyOf, publicEvidence } from './status.ts';
@@ -158,7 +158,7 @@ export function overviewSentence(index: SiteIndex, statement: Statement): Rich {
     if (found) {
       return [
         'Open. ',
-        { text: 'A paper says it settles this', href: found.paper.url },
+        { text: FOUND[found.paper.kind], href: found.paper.url },
         '. We know of no check of it.',
       ];
     }

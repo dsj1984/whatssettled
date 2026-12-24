@@ -2,6 +2,7 @@ import type { Dataset, PaperProblem } from '@whatssettled/core';
 import {
   Batches,
   type BatchModel,
+  type Charge,
   CurrentVersions,
   describeProblem,
   MISSING,
@@ -25,7 +26,10 @@ import {
 } from './reading.ts';
 import type { DiscoverState, Lead } from './state.ts';
 
-/** The most a calendar month (UTC) may cost. Dan's limit of 2026-12-24, apart from explanations. */
+/**
+ * The most a calendar month (UTC) may cost, the search for new sources included.
+ * Dan's limit of 2026-12-24, apart from explanations.
+ */
 export const READING_CAP_USD = 5;
 
 /** A batch that is lost with its run costs no more than this many readings. */
@@ -38,6 +42,8 @@ export interface PaperReaderOptions {
   readonly files: Pick<ReferenceReader, 'readSourceFile'>;
   /** Writes records and state to disk. Called before and after anything that costs money. */
   readonly save: () => Promise<void>;
+  /** What the search for new sources spent. Both stay under one limit. */
+  readonly otherCharges?: () => readonly Charge[];
   readonly log?: (line: string) => void;
   readonly now?: () => Date;
 }
@@ -135,7 +141,7 @@ export class PaperReader {
     const ids = wordings.map(({ statement }) => `${statement.id}: ${statement.label}`);
     return [
       `<problem>\n${about}\n\nIdentifiers of the statements, in the same order:\n${ids.join('\n') || 'none'}\n</problem>`,
-      `<paper>\nTitle: ${lead.title}\n\nAbstract: ${lead.abstract}\n\nComments: ${lead.comments || 'none'}\n</paper>`,
+      `<paper kind="${data.papers.find((row) => row.id === lead.paper_id)?.kind ?? 'paper'}">\nTitle: ${lead.title}\n\nAbstract: ${lead.abstract}\n\nComments: ${lead.comments || 'none'}\n</paper>`,
       ...(lead.reading
         ? [
             `<first_reading>\n${lead.reading.verdict} ${lead.reading.statement_ids.join(' ')}\n${lead.reading.quote}\n</first_reading>`,
@@ -177,10 +183,12 @@ export class PaperReader {
     const isRow = (row: PaperProblem) =>
       row.paper_id === lead.paper_id && row.problem_id === lead.problem_id;
     const others = data.paper_problems.filter((row) => !isRow(row));
-    const numbered = lead.rule === 'number';
+    // The number in a paper leaves no doubt. In a post it can be a passing remark.
+    const kind = data.papers.find((row) => row.id === lead.paper_id)?.kind ?? 'paper';
+    const listed = lead.rule === 'number' && kind === 'paper';
     // A name that belongs to something else, or is only mentioned, was a false lead.
     const off = !reading || reading.verdict === 'different' || reading.verdict === 'mentions';
-    if (!numbered && off) {
+    if (!listed && off) {
       data.paper_problems = others;
       return;
     }

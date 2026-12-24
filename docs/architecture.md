@@ -46,13 +46,15 @@ can be repeated alone. A repeat with nothing new changes no file.
    fetches nothing. The rules are in [SPEC 3.6](design/SPEC.md#36-identity-resolution).
 3. `pnpm claims` attaches each claim, and the checks of it, to the statements it is
    about. It changes nothing that `resolve` wrote.
-4. `pnpm discover` looks through new arXiv papers for those that name a listed problem,
+4. `pnpm discover` looks through new arXiv papers and the posts of AI labs and mathematicians for those that name a listed problem,
    and takes in what a model read in the earlier ones ([SPEC 4.12](design/SPEC.md#412-finding-new-results)).
 5. `pnpm derive` computes the disagreements, then the headlines, then what
    changed since the last run ([SPEC 3.7](design/SPEC.md#37-discrepancies)).
 
 6. `pnpm discover --send` hands new finds to the model. It comes last, so that a run
    that fails before has spent nothing.
+7. `pnpm scout` looks once a month for repositories that could become a source, and
+   proposes them in an issue ([SPEC 4.2](design/SPEC.md#42-ingestion-the-adapter-platform)).
 
 ## Boundaries that matter
 
@@ -64,7 +66,7 @@ can be repeated alone. A repeat with nothing new changes no file.
   is a question for a person, in a queue of at most 25 that may stay unanswered.
 - **Status is computed in one place.** `deriveStatuses` in `packages/core` turns
   evidence into headlines, and `deriveDiscrepancies` finds the disagreements. Pages and the API show the result and decide nothing.
-- **A paper is a lead.** What `discover` finds is shown apart from the evidence and never
+- **A paper or post is a lead.** What `discover` finds is shown apart from the evidence and never
   moves a statement out of "open".
 - **Explanations hold no status.** `packages/explain` never puts it in the text,
   so a new proof cannot make a text false. Its texts are data like any other: the

@@ -13,7 +13,7 @@ import { FORMAL_ANCHOR, NUMBER_ANCHOR } from './groups.ts';
 import type { ResolvedProblems } from './problems.ts';
 
 /** The rules of SPEC 3.6 that attach an entry without asking anyone. */
-export type MatchRule = 'A1' | 'A2' | 'A4' | 'curated';
+export type MatchRule = 'A1' | 'A2' | 'A4' | 'A9' | 'curated';
 
 export interface Match {
   readonly statementId: string;
@@ -114,7 +114,7 @@ export class PositionHistory {
   record(entry: Entry, match: Match): void {
     const [position] = entry.facts.positions;
     if (!position) return;
-    const { value, original_word, asserted_at, source_url } = position;
+    const { value, original_word, asserted_at, source_url, said_by } = position;
     const known = this.latest(entry.id);
     // A later change upstream does not turn an own finding into a copy.
     const derived =
@@ -132,6 +132,7 @@ export class PositionHistory {
       known.value === value &&
       known.original_word === original_word &&
       known.asserted_at === asserted_at &&
+      known.said_by === said_by &&
       (known.derived_from_position === null) === (derived === null) &&
       versionOf(known) === derived_version
     ) {
@@ -156,6 +157,7 @@ export class PositionHistory {
       value,
       original_word,
       match_rule: match.rule,
+      said_by,
       derived_from_position: derived,
       source_record_version_id: entry.version.id,
       source_url,
