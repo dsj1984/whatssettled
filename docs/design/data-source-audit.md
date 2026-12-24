@@ -254,6 +254,40 @@ Checked 2026-12-24.
 - **Traps:** one value that is not a DOI makes the whole list fail.
 - **Use:** `retracted` assertions about papers that we already list. A retraction alone never creates a page.
 
+## GenCC
+
+Read on 2026-12-24. The [Gene Curation Coalition](https://thegencc.org/) collects what expert groups say about links between a gene and a disease.
+
+- **Access:** one [CSV](https://thegencc.org/download) of 28 MB, made for programs, with a limit of 20 downloads a day. Its `robots.txt` allows readers other than the AI and SEO crawlers it names, with a delay of 10 seconds. It names Anthropic's crawlers, so only our own reader fetches it. We read it once a week.
+- **License:** CC0. It asks for credit to GenCC and its groups. It says that the data is not for diagnosis or medical decisions.
+- **Content** [measured]: 31,860 verdicts from 19 groups on 16,348 links, where a link is a gene, a disease and a way of inheritance. At least two groups judged 6,329 links. Of those, 24 have a group that calls the evidence definitive, strong or moderate beside one that disputes, refutes or finds none.
+- **What we keep:** 22,075 verdicts on 6,569 links: those that two groups judged, or that one disputes or refutes. The notes of the groups are not kept.
+- **Traps:** a few dates are typing errors, such as 1930. The older format of the file ended on 2026-09-30.
+
+## Mammal Diversity Database and ITIS
+
+Read on 2026-12-24. Both say which mammals are species of their own. A page asks that question for one animal.
+
+- **[Mammal Diversity Database](https://www.mammaldiversity.org/):** [CSV on Zenodo](https://doi.org/10.5281/zenodo.4139722), CC BY 4.0, version 2.5 with 6,904 species. The editors note why they treat an animal as they do and cite the papers. The name of the file holds the version, so it is found on the record's page. Its copy of the IUCN Red List status is not kept, because the Red List has terms of its own.
+- **[ITIS](https://www.itis.gov/):** run by United States agencies and partners. A [search service for programs](https://www.itis.gov/solr_documentation.html), CC0, no key. One request gives all 25,306 names of mammals (17 MB, 12 seconds). The service has no `robots.txt`.
+- **How they are matched** [measured]: by the last word of the name, its first author, its year and the family. Zoological naming never changes the first three when an animal is moved. Nothing is matched by likeness. A name is left out when two animals in one list share all four parts, or when ITIS leads to two species. 100 pairs drawn at random were read, and all were the same animal. Claude read them, not a zoologist.
+- **Which get a page** [measured]: 1,016 species that the editors flag as questionable or say were split from another. ITIS has 839 of them, and treats 269 as part of another species.
+
+### Sources for biology that we do not read
+
+Checked on 2026-12-24.
+
+| Source | Why not |
+| --- | --- |
+| [Conservation Evidence](https://www.conservationevidence.com/content/page/83) | CC BY-NC, which does not fit our CC BY data. Its `robots.txt` also turns away AI readers |
+| [Paleobiology Database](https://paleobiodb.org/) | A very good fit: every published opinion on whether an extinct animal is valid. But `robots.txt` closes `/data1.2/`, its API. **Worth asking its team** |
+| [ReproSci](https://reprosci.epfl.ch/workspaces/3tebs5), claims on the immunity of flies | Its page says the data cannot be reused in a publication without the authors' agreement. **Worth asking** |
+| Cancer biology repeat project | OSF answers automated readers with 403. FORRT already lists many of its repeats |
+| Brazilian Reproducibility Initiative | [Data](https://doi.org/10.7910/DVN/ZJRDIV) is CC BY 4.0, but Harvard Dataverse and OSF answer with 403 |
+| World bird lists (AviList, IOC, Clements) | Their sites turn away automated readers |
+| NCBI Taxonomy | `robots.txt` on its file server closes everything |
+| [Open Tree of Life](https://tree.opentreeoflife.org/) | Its site answered 503. **Not checked** |
+
 ## Climate assessments: NCA5 and the IPCC's risk diagrams
 
 Checked 2026-12-24.
@@ -389,7 +423,7 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | [GenCC](https://thegencc.org/terms.html) | Genetics | Public database | CC0 1.0 | Definitive, strong, moderate, limited, disputed, refuted, from each expert group separately. In December 2021 it held [15,241 verdicts from 12 groups](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613247/), and 246 genes had verdicts that conflict for the same disease and inheritance | Download format, current counts |
 | [Cancer biology repeat project](https://www.elifesciences.org/articles/71601) | Biology | Data on OSF (10.17605/osf.io/e5nvr) | None stated on the page | 158 effects from 23 papers, each judged on five criteria. Finished, so it is a one-time import | License of the data |
 | [Brazilian Reproducibility Initiative](https://sciety.org/articles/activity/10.7554/elife.111001.1) | Biology | Not found | Not found | 56 labs, 143 repeats of 56 experiments, 90 judged valid. 20% to 44% repeated, depending on the measure | Where the data is. The paper itself could not be opened |
-| [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known** |
+| [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known.** Checked since: [not usable](#sources-for-biology-that-we-do-not-read) |
 | [Materials Project](https://legacy.materialsproject.org/terms) | Materials, chemistry | API. Scraping is forbidden, and large downloads need an email first | CC BY 4.0, except the [GNoME set](https://docs.materialsproject.org/llms-full.txt), which is non-commercial | A `theoretical` flag: no known experimental structure matches | Whether a key is needed, request limits |
 | [NREL solar cell records](https://www.nrel.gov/pv/cell-efficiency.html) | Energy | [Spreadsheet](https://nrel.gov/pv/insights/posts/full-record-of-pv-cell-efficiency-data-now-publicly-available.html) of records since 1976 | Chart may be reused with credit. Data terms not stated | A record must be confirmed by a recognized test lab | Record count, data terms |
 | [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Says CC BY 4.0, but the IPCC's terms do not allow it. **Not used** | 8,094 IPCC statements, each rated low to very high confidence | |

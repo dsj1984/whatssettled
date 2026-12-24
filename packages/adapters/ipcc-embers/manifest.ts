@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://climrisk.org/cree/',
   role: 'reference',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   // The next assessment report is due in 2028 or later. Until then there are only corrections.
   cadence: 'monthly',
   // The crawl delay that Zenodo asks for.
