@@ -10,12 +10,15 @@ import { type ListedReport, pagesOfLists } from './listed.ts';
 import { writePages } from './pages.ts';
 import { resolveProblems } from './problems.ts';
 import { propose, updateQueue } from './queue.ts';
+import type { IsOpen } from './subjects.ts';
 
 export interface ResolveOptions {
   readonly store: RecordStore;
   readonly adapters: readonly Adapter[];
   readonly curation: Curation;
   readonly now?: () => Date;
+  /** Which fields may have pages. A preview opens all of them. */
+  readonly isOpen?: IsOpen;
 }
 
 export interface ResolveReport {
@@ -78,8 +81,8 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
   const asking = [...entries, ...others].filter(
     (entry) => shown.has(entry.sourceId) && !matchOf.has(entry),
   );
-  const findings = pagesOfFindings(others);
-  const lists = pagesOfLists(asking, resolved, ledgers.problem);
+  const findings = pagesOfFindings(others, options.isOpen);
+  const lists = pagesOfLists(asking, resolved, ledgers.problem, options.isOpen);
   const listed = writePages(resolved, [...findings.pages, ...lists.pages], ledgers, now);
   for (const [key, members] of lists.members) {
     const statementId = ledgers.statement.find(key);

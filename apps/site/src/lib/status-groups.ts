@@ -1,7 +1,4 @@
-/**
- * The words of a status. Browsers load this file, so what they do not need is in
- * status-kinds.ts, and what they need later is in status-notes.ts.
- */
+/** The words of a status. Browsers load this file, so what they do not need is in status-kinds.ts. */
 export interface StatusGroup {
   slug: string;
   name: string;
@@ -153,6 +150,21 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     slug: 'no-difference',
     name: 'Scholars do not differ on dates',
     short: 'Dates do not differ',
+  },
+  {
+    slug: 'approval-withdrawn',
+    name: 'Approved early, then withdrawn',
+    short: 'Approval withdrawn',
+  },
+  {
+    slug: 'approved-and-confirmed',
+    name: 'Approved early, benefit confirmed',
+    short: 'Benefit confirmed',
+  },
+  {
+    slug: 'approved-early',
+    name: 'Approved early, trials not finished',
+    short: 'Trials not finished',
   },
 ];
 

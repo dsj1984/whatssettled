@@ -21,6 +21,8 @@ export interface CatalogMeta {
   base: string;
   total: number;
   fields: { id: string; name: string; parent: string | null }[];
+  /** What each status means, by its slug. */
+  notes: Record<string, string>;
   exactFiles: number;
   /** Two-letter starts with so many words that they are split by the third letter. */
   split: string[];

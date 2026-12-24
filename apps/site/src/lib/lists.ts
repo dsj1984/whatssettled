@@ -9,8 +9,7 @@ import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
 import { STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
-import { statusOfRule } from './status-kinds.ts';
-import { noteOf } from './status-notes.ts';
+import { kindOf, statusOfRule } from './status-kinds.ts';
 import { formatDate, inlineToText, withPart } from './text.ts';
 
 const RECENT_CHANGES = 5;
@@ -129,7 +128,7 @@ export const statusGroups = perIndex((index): BrowseGroup[] => {
   return STATUS_GROUPS.map((group, i) => ({
     path: `status/${group.slug}`,
     name: group.name,
-    note: noteOf(group),
+    note: kindOf(group).note,
     filter: { status: group.slug },
     problems: problems.filter(({ statuses }) => statuses.includes(i)).map((p) => p.problem),
   }));

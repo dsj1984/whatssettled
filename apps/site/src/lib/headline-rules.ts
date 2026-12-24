@@ -177,6 +177,21 @@ export const INTERPRETIVE_HEADLINE_TABLE = [
 /** The rows of SPEC 4.11 for a page that rests on lists. They come before the table above. */
 export const LISTED_HEADLINE_TABLE = [
   {
+    rule: 'E21',
+    say: 'Approved early. The approval was later withdrawn, according to (source).',
+    when: 'The regulator lists the use as withdrawn. It does not say why',
+  },
+  {
+    rule: 'E20',
+    say: 'Approved early. The required trials later confirmed a benefit, according to (source).',
+    when: 'The regulator lists the benefit as verified',
+  },
+  {
+    rule: 'E19',
+    say: 'Approved early. The trials that must confirm a benefit are not finished, according to (source).',
+    when: 'The regulator lists the trials as ongoing',
+  },
+  {
     rule: 'E13',
     say: 'Sources disagree. (Source) says “(its words)”, and (source) says “(its words)”.',
     when: 'Two lists give answers that do not go together',
