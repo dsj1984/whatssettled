@@ -6,12 +6,12 @@ import { must, type SiteIndex } from './dataset.ts';
 import { fieldGroups, fieldsWithParents } from './lists.ts';
 import { perIndex } from './per-index.ts';
 
-/** Settled earlier, newly settled, or not settled. */
+/** Settled earlier, recently settled, or not settled. */
 type Part = 'done' | 'fresh' | 'rest';
 
 /** Said once before the first ring of a page. The words beside each ring do the rest. */
-export const WHAT_A_RING_IS =
-  'In each ring, solid is settled, striped is new, and pale is not settled.';
+export const whatARingIs = (period: string) =>
+  `In each ring, solid is settled, striped is recently settled (${period}), and pale is not settled.`;
 
 /**
  * How much of one list has a clear answer. Only a list that keeps its open entries beside
@@ -21,13 +21,15 @@ export interface SettledShare {
   area: AreaSlug;
   /** Everything with a clear answer, yes or no. */
   settled: number;
-  /** The part of it that is new. */
+  /** The part of it that was settled recently. */
   fresh: number;
   total: number;
   /** The entries in a few words, such as "early drug approvals". */
   unit: string;
   /** What the percentage is a percentage of. It follows the number. */
   of: string;
+  /** What "recently" means here, such as "in 2026". */
+  period: string;
   /** The parts of the ring, in the same words for every list. */
   parts: { part: Part; text: string }[];
   /** How many answers were yes and how many no. */
@@ -42,30 +44,34 @@ interface Entry {
   /** Its fields and every field above them. */
   fields: ReadonlySet<string>;
   medical: boolean;
-  /** When it was settled, or found. Null when nobody says and we did not see it. */
-  year?: number | null;
+  /** The day or the year it was settled, or found. Null when nobody says. */
+  on?: string | null;
 }
 
 interface Yardstick {
   unit: string;
   entries: readonly Entry[];
   split: (held: string, fell: string) => string;
-  /** When we first read a list without dates. Its answers are new when we saw them come. */
+  /** The list gives years and no days. */
+  onlyYears?: boolean;
+  /** When we first read a list without dates. We date only the answers that came since. */
   watchedFrom?: string;
 }
 
 const number = (n: number) => n.toLocaleString('en-US');
 
 const DAY = 24 * 60 * 60 * 1000;
-/** So that the stripes do not vanish on the first of January. */
-const AT_LEAST_DAYS = 90;
+const RECENT_DAYS = 90;
+/** The share of a ring from which 90 days show enough. A thinner stripe is hard to see. */
+const MOVEMENT = 0.03;
 
-/**
- * The first year that counts as new. Most lists give only the year of an answer, so a
- * period of days would leave them out.
- */
-const newSince = (asOf: string) =>
-  new Date(Date.parse(asOf) - AT_LEAST_DAYS * DAY).getUTCFullYear();
+/** What counts as recently settled. Rings that are shown together share one. */
+interface Period {
+  /** A date. Lists that give only years are compared by year. */
+  from: string;
+  /** In words, such as "in 2026". */
+  text: string;
+}
 
 /** What a source says now about each problem with a page. */
 function saidBy(index: SiteIndex, source: string) {
@@ -86,8 +92,8 @@ const placeOf = (index: SiteIndex, problem: Problem) => ({
   medical: index.medical.has(problem.id),
 });
 
-/** The year in which we saw a source settle a question that it had open, if we did. */
-function yearSeen(index: SiteIndex, current: Position, isSettled: (value: string) => boolean) {
+/** The day on which we saw a source settle a question that it had open, if we did. */
+function daySeen(index: SiteIndex, current: Position, isSettled: (value: string) => boolean) {
   const before = (allPositions(index).get(current.statement_id) ?? []).filter(
     ({ source_id, observed_at }) =>
       source_id === current.source_id && observed_at < current.observed_at,
@@ -95,7 +101,7 @@ function yearSeen(index: SiteIndex, current: Position, isSettled: (value: string
   return isSettled(current.value) &&
     before.length > 0 &&
     !before.some(({ value }) => isSettled(value))
-    ? Number(current.observed_at.slice(0, 4))
+    ? current.observed_at.slice(0, 10)
     : null;
 }
 
@@ -103,6 +109,10 @@ const allPositions = perIndex((index) => Map.groupBy(index.data.positions, (p) =
 
 const firstRead = (index: SiteIndex, source: string) =>
   index.runsBySource.get(source)?.at(-1)?.started_at ?? index.asOf;
+
+/** The first of some dates. Without all of them we cannot tell which came first. */
+const firstOf = (dates: readonly (string | null | undefined)[]) =>
+  dates.every((date) => date) ? (dates.toSorted()[0] ?? null) : null;
 
 const PROVED = new Set(['proved', 'solved_unspecified', 'independent']);
 const isSolved = (value: string) => PROVED.has(value) || value === 'disproved';
@@ -118,10 +128,12 @@ const erdosProblems = (index: SiteIndex): Yardstick => ({
         : values.includes('disproved')
           ? 'fell'
           : 'open',
-      year: positions.map((p) => yearSeen(index, p, isSolved)).find(Boolean) ?? null,
+      // The day from which the database gives the entry this status. Not always the day of the proof.
+      on: firstOf(
+        positions.filter(({ value }) => isSolved(value)).map(({ asserted_at }) => asserted_at),
+      ),
     };
   }),
-  watchedFrom: firstRead(index, 'erdos-db'),
   split: (held, fell) => `${held} proved or solved, ${fell} disproved`,
 });
 
@@ -146,6 +158,7 @@ function planets(index: SiteIndex): Yardstick {
   const fields = new Set(PLANET_FIELDS);
   return {
     unit: 'reported planets',
+    onlyYears: true,
     entries: [...latest.values()].map(({ fields_json }) => {
       const { status, year } = planet.parse(fields_json);
       const isConfirmed = status === 'Confirmed';
@@ -153,7 +166,7 @@ function planets(index: SiteIndex): Yardstick {
         result: isConfirmed ? 'held' : status === 'Retracted' ? 'fell' : 'open',
         fields,
         medical: false,
-        year: isConfirmed ? Number(year) : null,
+        on: isConfirmed ? year : null,
       };
     }),
     split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
@@ -166,7 +179,7 @@ const particles = (index: SiteIndex): Yardstick => ({
   unit: 'listed particles',
   entries: saidBy(index, 'particle-data-group').map(({ positions, ...place }) => ({
     ...place,
-    year: positions.map((p) => yearSeen(index, p, isEstablished)).find(Boolean) ?? null,
+    on: positions.map((p) => daySeen(index, p, isEstablished)).find(Boolean) ?? null,
     result: positions.some(({ value }) => isEstablished(value)) ? 'held' : 'open',
   })),
   watchedFrom: firstRead(index, 'particle-data-group'),
@@ -188,13 +201,11 @@ const earlyApprovals = (index: SiteIndex): Yardstick => ({
         : values.includes('approval_withdrawn')
           ? 'fell'
           : 'open',
-      year: date ? Number(date.slice(0, 4)) : null,
+      on: date,
     };
   }),
   split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
 });
-
-const isJudged = (value: string) => value === 'confirmed' || value === 'refuted';
 
 const geneLinks = (index: SiteIndex): Yardstick => ({
   unit: 'links between a gene and a disease',
@@ -209,10 +220,13 @@ const geneLinks = (index: SiteIndex): Yardstick => ({
           : values.size === 1 && values.has('refuted')
             ? 'fell'
             : 'open',
-      year: positions.map((p) => yearSeen(index, p, isJudged)).find(Boolean) ?? null,
+      on: firstOf(
+        positions
+          .filter(({ value }) => value === 'confirmed' || value === 'refuted')
+          .map(({ asserted_at }) => asserted_at),
+      ),
     };
   }),
-  watchedFrom: firstRead(index, 'gencc'),
   split: (held, fell) => `${held} well supported, ${fell} ruled out`,
 });
 
@@ -250,17 +264,17 @@ function repeatedStudies(index: SiteIndex): Yardstick {
         .filter(({ dimension, evidence_id }) => {
           return dimension === 'replicated' && outside.has(evidence_id ?? '');
         })
-        .map(({ asserted_at }) => asserted_at && Number(asserted_at.slice(0, 4)));
+        .map(({ asserted_at }) => asserted_at?.slice(0, 4));
       entries.push({
         ...place,
         result: rule === 'E5' ? 'held' : 'fell',
-        // Without every year we cannot tell which answer came first.
-        year: years.every(Boolean) ? Math.min(...years.map(Number)) : null,
+        on: firstOf(years),
       });
     }
   }
   return {
     unit: 'repeated studies',
+    onlyYears: true,
     entries,
     split: (held, fell) => `${held} found again, ${fell} not found again`,
   };
@@ -275,39 +289,59 @@ const yardsticks = perIndex((index) => ({
   studies: repeatedStudies(index),
 }));
 
-const sinceDay = (at: string) =>
-  `new since ${new Date(at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}`;
+/** A ring before we know which period it shares with the others. */
+interface Draft {
+  area: AreaSlug;
+  list: Yardstick;
+  entries: readonly Entry[];
+}
 
-const sinceYear = (index: SiteIndex, since: number) =>
-  since === Number(index.asOf.slice(0, 4)) ? `new in ${since}` : `new since January ${since}`;
+const isRecent = ({ result, on }: Entry, { from }: Period) =>
+  result !== 'open' && !!on && on >= from.slice(0, on.length);
 
-function shareOf(
-  index: SiteIndex,
-  area: AreaSlug,
-  { unit, split, watchedFrom }: Yardstick,
-  entries: readonly Entry[],
-): SettledShare {
-  const since = newSince(index.asOf);
+/**
+ * The last 90 days when every list knows the day and enough was settled, and otherwise
+ * this year. A year younger than 90 days takes the one before with it, so that the stripes
+ * do not vanish on the first of January.
+ */
+function periodFor(index: SiteIndex, drafts: readonly Draft[]): Period {
+  const from = new Date(Date.parse(index.asOf) - RECENT_DAYS * DAY).toISOString().slice(0, 10);
+  const days: Period = { from, text: `in the last ${RECENT_DAYS} days` };
+  const entries = drafts.flatMap((draft) => draft.entries);
+  const recent = entries.filter((entry) => isRecent(entry, days)).length;
+  const knowsDays = drafts.every(
+    ({ list }) => !list.onlyYears && (!list.watchedFrom || list.watchedFrom <= from),
+  );
+  if (knowsDays && recent >= MOVEMENT * entries.length) return days;
+  const year = from.slice(0, 4);
+  const isThisYear = index.asOf.startsWith(year);
+  return { from: `${year}-01-01`, text: isThisYear ? `in ${year}` : `since January ${year}` };
+}
+
+function shareOf({ area, list, entries }: Draft, period: Period): SettledShare {
+  const { unit, split, watchedFrom } = list;
   const held = entries.filter(({ result }) => result === 'held').length;
   const fell = entries.filter(({ result }) => result === 'fell').length;
   const settled = held + fell;
-  // Until we have watched a list for a whole year, "new" starts on the day we first read it.
-  const isWatched = watchedFrom !== undefined && Number(watchedFrom.slice(0, 4)) >= since;
-  const fresh = entries.filter(
-    ({ result, year }) => result !== 'open' && year && (isWatched || year >= since),
-  ).length;
+  const fresh = entries.filter((entry) => isRecent(entry, period)).length;
+  // What a list without dates settled before we first read it, nobody can place.
+  const isDated = !watchedFrom || watchedFrom <= period.from;
   return {
     area,
     settled,
-    fresh,
+    fresh: isDated ? fresh : 0,
     total: entries.length,
     unit,
     of: `of ${number(entries.length)} ${unit}`,
+    period: period.text,
     parts: [
-      { part: 'done', text: `${number(settled - fresh)} settled earlier` },
+      {
+        part: 'done',
+        text: `${number(isDated ? settled - fresh : settled)} settled${isDated ? ' earlier' : ''}`,
+      },
       {
         part: 'fresh',
-        text: `${number(fresh)} ${isWatched ? sinceDay(watchedFrom) : sinceYear(index, since)}`,
+        text: isDated ? `${number(fresh)} recently settled` : 'no recent dates yet',
       },
       { part: 'rest', text: `${number(entries.length - settled)} not settled` },
     ],
@@ -325,16 +359,17 @@ export const settledShares = perIndex((index): SettledShare[] => {
     ['life', approvals],
     ['society', studies],
   ] as const;
-  return lists
-    .map(([area, list]) =>
-      shareOf(
-        index,
-        area,
-        list,
-        list.entries.filter(({ fields }) => [...fields].some((id) => areaOf(id)?.slug === area)),
+  const drafts = lists
+    .map(([area, list]) => ({
+      area,
+      list,
+      entries: list.entries.filter(({ fields }) =>
+        [...fields].some((id) => areaOf(id)?.slug === area),
       ),
-    )
-    .filter(({ total }) => total > 0);
+    }))
+    .filter(({ entries }) => entries.length > 0);
+  const period = periodFor(index, drafts);
+  return drafts.map((draft) => shareOf(draft, period));
 });
 
 /** A percentage of fewer entries than this would mislead. */
@@ -345,34 +380,56 @@ export interface FieldShare extends SettledShare {
   name: string;
 }
 
-const largestFirst = (a: FieldShare, b: FieldShare) =>
-  b.total - a.total || a.name.localeCompare(b.name);
+interface FieldDraft extends Draft {
+  field: string;
+  name: string;
+}
 
-function sharesIn(index: SiteIndex, field: string, least: number): FieldShare[] {
+const largestFirst = (a: FieldDraft, b: FieldDraft) =>
+  b.entries.length - a.entries.length || a.name.localeCompare(b.name);
+
+function draftsIn(index: SiteIndex, field: string, least: number): FieldDraft[] {
   const area = areaOf(field)?.slug;
   if (!area) return [];
-  return Object.values(yardsticks(index)).flatMap((list) => {
-    const entries = list.entries.filter(({ fields }) => fields.has(field));
-    if (entries.length < least) return [];
-    const { name } = must(index.fields, field);
-    return [{ ...shareOf(index, area, list, entries), field, name }];
-  });
+  const { name } = must(index.fields, field);
+  return Object.values(yardsticks(index))
+    .map((list) => ({
+      area,
+      list,
+      entries: list.entries.filter(({ fields }) => fields.has(field)),
+      field,
+      name,
+    }))
+    .filter(({ entries }) => entries.length >= Math.max(1, least));
 }
 
 /**
  * The rings of a field: its own first, and then those of its parts. Where one part holds
  * every entry, only the part is shown, because it says more.
  */
-export function fieldShares(index: SiteIndex, field: string, least = LEAST_ENTRIES): FieldShare[] {
+function fieldDrafts(index: SiteIndex, field: string, least = LEAST_ENTRIES): FieldDraft[] {
   const parts = fieldGroups(index)
     .flatMap(({ filter }) => filter.field ?? [])
     .filter((id) => index.fields.get(id)?.parent_id === field)
-    .flatMap((id) => sharesIn(index, id, least))
+    .flatMap((id) => draftsIn(index, id, least))
     .toSorted(largestFirst);
-  const own = sharesIn(index, field, least).filter(
-    ({ unit, total }) => !parts.some((part) => part.unit === unit && part.total === total),
+  const own = draftsIn(index, field, least).filter(
+    ({ list, entries }) =>
+      !parts.some((part) => part.list === list && part.entries.length === entries.length),
   );
   return [...own.toSorted(largestFirst), ...parts];
+}
+
+const inWords = (drafts: readonly FieldDraft[], period: Period): FieldShare[] =>
+  drafts.map((draft) => ({
+    ...shareOf(draft, period),
+    field: draft.field,
+    name: draft.name,
+  }));
+
+export function fieldShares(index: SiteIndex, field: string, least?: number): FieldShare[] {
+  const drafts = fieldDrafts(index, field, least);
+  return inWords(drafts, periodFor(index, drafts));
 }
 
 const NOT_BOTH = 'No list we read holds both open and settled questions.';
@@ -393,7 +450,7 @@ const TOO_FEW = 'The lists we read have too few entries here.';
 
 /** Null for a field that has a ring, and for a part of a field. */
 export function whyNoShare(index: SiteIndex, field: string): string | null {
-  if (field.includes('/') || fieldShares(index, field).length > 0) return null;
+  if (field.includes('/') || fieldDrafts(index, field).length > 0) return null;
   return REASONS[field] ?? TOO_FEW;
 }
 
@@ -406,11 +463,12 @@ interface AreaShares {
 /** Every ring of the site, by area. A list that belongs to two fields shows once. */
 export const allShares = perIndex((index) => {
   const present = new Set(fieldGroups(index).map(({ filter }) => filter.field));
+  const byField = new Map([...present].flatMap((id) => (id ? [[id, fieldDrafts(index, id)]] : [])));
+  const period = periodFor(index, [...byField.values()].flat());
   const areas = AREAS.map(({ slug, name, fields }): AreaShares => {
     const seen = new Set<string>();
     const shares = fields
-      .filter((id) => present.has(id))
-      .flatMap((id) => fieldShares(index, id))
+      .flatMap((id) => inWords(byField.get(id) ?? [], period))
       .filter(({ unit, settled, fresh, total }) => {
         const key = [unit, settled, fresh, total].join();
         return !seen.has(key) && seen.add(key);
@@ -422,6 +480,7 @@ export const allShares = perIndex((index) => {
     return why ? [{ id, name: must(index.fields, id).name, why }] : [];
   });
   return {
+    period: period.text,
     areas,
     without: without.filter(({ why }) => why !== TOO_FEW),
     tooFew: without.filter(({ why }) => why === TOO_FEW),

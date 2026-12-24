@@ -1,6 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
-import { settledShares, WHAT_A_RING_IS } from '../lib/settled-share.ts';
+import { settledShares, whatARingIs } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import Ring from './Ring.astro';
@@ -20,7 +20,7 @@ const cards = Astro.props.areas.map((area) => ({
 ---
 <section>
   <h2 class="vh">Fields, and how much is settled</h2>
-  {shares.length > 0 && <p class="areas-lead">{WHAT_A_RING_IS}</p>}
+  {shares[0] && <p class="areas-lead">{whatARingIs(shares[0].period)}</p>}
   <ul class="areas">
     {
       cards.map(({ slug, name, share, parts: [first, rest] }) => (
