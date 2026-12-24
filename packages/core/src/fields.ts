@@ -461,8 +461,10 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
  */
 export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '14', // Business
+  '16', // Chemistry
   '18', // Decision sciences
   '20', // Economics
+  '25', // Materials
   '26', // Mathematics
   '32', // Psychology
   '33', // Social sciences

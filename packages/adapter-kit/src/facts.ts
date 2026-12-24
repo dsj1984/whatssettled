@@ -170,15 +170,6 @@ export const reviewInput = z.strictObject({
   reviewed_at: sourceDate.nullable(),
 });
 
-/** Placeholder until the shared version of this lands. Take that one when merging. */
-export const pageInput = z.strictObject({
-  key: text,
-  title: text,
-  names: z.array(text).default([]),
-  subfields: z.array(text),
-  opens: z.boolean().default(true),
-});
-
 export const factsSchema = z
   .strictObject({
     page: pageInput.nullable().default(null),
@@ -191,7 +182,6 @@ export const factsSchema = z
     assertions: z.array(assertionInput).default([]),
     reviews: z.array(reviewInput).default([]),
     refs: z.array(externalRef).default([]),
-    page: pageInput.optional(),
   })
   .superRefine((facts, context) => {
     const statements = new Set(facts.statements.map((statement) => statement.key));

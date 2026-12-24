@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://arxiv.org/abs/2611.09671',
   role: 'checker',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'monthly',
   minIntervalMs: 0,
   staleAfterHours: 1500,

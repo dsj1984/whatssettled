@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://doi.org/10.1038/s41586-023-06734-w',
   role: 'claimant',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'monthly',
   minIntervalMs: 0,
   staleAfterHours: 1500,

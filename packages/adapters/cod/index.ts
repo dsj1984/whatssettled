@@ -127,6 +127,7 @@ export const adapter = defineAdapter({
         key: `paper:${doi}`,
         title,
         names: [label, doi, `COD ${entry}`],
+        label: 'The structure',
         subfields: [
           elements.every((element) => ORGANIC_ELEMENTS.has(element))
             ? ORGANIC_CHEMISTRY

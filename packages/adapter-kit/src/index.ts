@@ -14,5 +14,4 @@ export * from './papers.ts';
 export * from './record.ts';
 export * from './refs.ts';
 export * from './types.ts';
-export * from './xlsx.ts';
 export * from './zenodo.ts';

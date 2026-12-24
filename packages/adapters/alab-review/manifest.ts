@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://doi.org/10.1103/PRXEnergy.3.011002',
   role: 'checker',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'monthly',
   minIntervalMs: 0,
   staleAfterHours: 1500,

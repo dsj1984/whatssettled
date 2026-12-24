@@ -36,6 +36,7 @@ export function materialFacts(record: StoredRecord, trial: MaterialTrial): Facts
       key: `material:${trial.key}`,
       title: `Predicted material ${formula}`,
       names: [trial.formula],
+      label: 'The prediction',
       subfields: [MATERIALS_CHEMISTRY],
       opens: trial.opens,
     },

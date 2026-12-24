@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://www.crystallography.net/cod/',
   role: 'registry',
   kind: 'json-api',
-  state: 'shadow',
+  state: 'live',
   cadence: 'weekly',
   // The crawl delay in its robots.txt.
   minIntervalMs: 5000,
