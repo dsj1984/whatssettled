@@ -4,6 +4,7 @@ import { type ApiBindings, api } from '../api/app.ts';
 import { type DownloadBindings, downloads } from '../api/downloads.ts';
 import type { RenderProblem } from '../problem-pages/render.ts';
 import { type PageBindings, problemPages } from '../problem-pages/serve.ts';
+import { oldAssets } from './old-assets.ts';
 
 type Bindings = ApiBindings & DownloadBindings & PageBindings;
 
@@ -16,9 +17,11 @@ export function createWorker(render: RenderProblem) {
   const secure = secureHeaders({ strictTransportSecurity: false, xFrameOptions: 'DENY' });
   app.use('/api/*', secure);
   app.use('/downloads/*', secure);
+  app.use('/_astro/*', secure);
 
   app.route('/', api);
   app.route('/', downloads);
+  app.route('/', oldAssets);
   app.route('/', problemPages(render));
 
   app.notFound(async (c) => {

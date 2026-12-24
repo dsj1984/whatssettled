@@ -36,7 +36,7 @@ configuration from code that is already merged.
 | Resource | Holds | Made by |
 | --- | --- | --- |
 | R2 bucket `whatssettled-data` | Raw responses. **Private**: some sources do not let their text be republished | By hand, once |
-| R2 bucket `whatssettled-downloads` | Bulk files, all public | `publish-downloads.ts`, at the first deploy |
+| R2 bucket `whatssettled-downloads` | Bulk files, all public, and under `assets/` the stylesheets, scripts and fonts of every version. The Worker serves those to a page that loads while a deploy is under way | `publish-downloads.ts`, at the first deploy |
 | Rate limit namespaces `7101` and `7102` | API requests per address, in production and in previews | `wrangler.jsonc` |
 
 ## Domains and DNS

@@ -1,10 +1,11 @@
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { setTimeout as wait } from 'node:timers/promises';
 import { BUCKET, describeFile, MANIFEST, type Manifest, manifestSchema } from './downloads.ts';
 
 // Uploads the bulk files to their public bucket, and makes the bucket the first
-// time. Runs in the deploy job, before the Worker that is bound to the bucket.
+// time. Runs in the deploy job, before the Worker that is bound to the bucket. Also keeps
+// the stylesheets, scripts and fonts of every version there: see src/worker/old-assets.ts.
 
 const API = 'https://api.cloudflare.com/client/v4';
 
@@ -83,15 +84,29 @@ export async function publishDownloads(folder: string, account: Account): Promis
   return ['latest', month];
 }
 
+/** Their names hold a hash of the content, so a file is never replaced by another. */
+export async function publishAssets(folder: string, account: Account): Promise<number> {
+  const names = await readdir(folder);
+  await Promise.all(
+    names.map(async (name) => {
+      const body = await readFile(join(folder, name));
+      const path = `/${BUCKET}/objects/assets/${encodeURIComponent(name)}`;
+      await succeed(await call(account, path, { method: 'PUT', body }), `${name} was not uploaded`);
+    }),
+  );
+  return names.length;
+}
+
 if (import.meta.main) {
-  const [folder] = process.argv.slice(2);
+  const [folder, assets] = process.argv.slice(2);
   const { CLOUDFLARE_ACCOUNT_ID: id, CLOUDFLARE_API_TOKEN: token } = process.env;
-  if (!folder || !id || !token) {
+  if (!folder || !assets || !id || !token) {
     console.error(
-      'Usage: CLOUDFLARE_ACCOUNT_ID=… CLOUDFLARE_API_TOKEN=… node scripts/publish-downloads.ts <folder>',
+      'Usage: CLOUDFLARE_ACCOUNT_ID=… CLOUDFLARE_API_TOKEN=… node scripts/publish-downloads.ts <downloads> <assets>',
     );
     process.exit(1);
   }
   const sets = await publishDownloads(resolve(folder), { id, token });
-  console.log(`Published ${sets.join(' and ')}`);
+  const count = await publishAssets(resolve(assets), { id, token });
+  console.log(`Published ${sets.join(' and ')}, and ${count} assets`);
 }
