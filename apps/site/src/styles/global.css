@@ -565,6 +565,13 @@
   .differ p:last-child {
     margin: 0;
   }
+  .papers {
+    display: grid;
+    gap: 1.25rem;
+    margin-block: 1.25rem;
+    padding: 0;
+    list-style: none;
+  }
   .glance {
     margin-top: 1.75rem;
   }

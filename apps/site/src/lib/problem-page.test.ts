@@ -6,6 +6,38 @@ import { richToText } from './text.ts';
 const sentences = (rows: { text: Parameters<typeof richToText>[0] }[]) =>
   rows.map((row) => richToText(row.text));
 
+describe('new papers', () => {
+  const page = pageOf('P930');
+
+  it('come with what they say, strongest first and withdrawn last', () => {
+    expect(page.papers.map((paper) => paper.says)).toEqual([
+      'Says it settles “The whole question”',
+      'Says it settles “Variant: larger numbers”, if something else unproved is true',
+      'Gives the number of this problem. Not read yet',
+      'Withdrawn by its authors',
+    ]);
+    expect(page.papers[0]).toMatchObject({
+      by: 'Ada Example and Ben Example',
+      date: 'Dec 20, 2026',
+    });
+    expect(page.papers.at(-1)?.quote).toBeNull();
+  });
+
+  it('leave the problem open, with a link to the paper', () => {
+    expect(page.claimed).toEqual([]);
+    expect(sentences(page.open)).toEqual([
+      'Open. A paper says it settles this. We know of no check of it.',
+    ]);
+    expect(page.open[0]?.text[1]).toMatchObject({ href: 'https://arxiv.org/abs/2612.90002' });
+    // Neither a withdrawn paper nor a conditional one changes a headline.
+    expect(page.statements[1]?.headline).toBe('Open. We know of no claimed proof.');
+  });
+
+  it('are left out when a claim already rests on them', () => {
+    expect(pageOf('P921').papers).toEqual([]);
+  });
+});
+
 describe('the first screen of a problem page', () => {
   it('separates the proved part of BSD from the open parts', () => {
     const page = pageOf('P7');

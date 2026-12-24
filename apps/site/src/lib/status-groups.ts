@@ -102,7 +102,7 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Open',
     note: 'No live claim of a full proof',
     mark: 'none',
-    rules: ['H11', 'H12', 'H14', 'H13'],
+    rules: ['H11', 'H15', 'H12', 'H14', 'H13'],
   },
 ];
 

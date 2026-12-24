@@ -34,6 +34,7 @@ export function indexDataset(data: Dataset, info: DataInfo) {
     return statementId ? [{ ...link, statement_id: statementId }] : [];
   });
   const problems = keyed(data.problems, (p) => p.id);
+  const papers = keyed(data.papers, (p) => p.id);
   return {
     data,
     ...info,
@@ -78,6 +79,10 @@ export function indexDataset(data: Dataset, info: DataInfo) {
       data.questions
         .filter((q) => q.language === 'en' && q.state !== 'withdrawn')
         .map((q) => [q.problem_id, q]),
+    ),
+    papersByProblem: grouped(
+      data.paper_problems.map((link) => ({ link, paper: must(papers, link.paper_id) })),
+      ({ link }) => link.problem_id,
     ),
     correctionsBySubject: grouped(data.corrections, (c) => c.subject_ref),
     openDiscrepanciesByStatement: grouped(

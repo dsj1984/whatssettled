@@ -1,5 +1,25 @@
 import { describe, expect, it } from 'vitest';
-import { formatDateTime, formatSaid, inlineToHtml, inlineToText, joinList } from './text.ts';
+import {
+  formatDateTime,
+  formatSaid,
+  inlineToHtml,
+  inlineToText,
+  joinList,
+  paperTextToHtml,
+} from './text.ts';
+
+describe('text from papers', () => {
+  it('shows math, and escapes everything else', () => {
+    expect(paperTextToHtml('For $n > 3$ -- a <b>bound</b>')).toMatch(
+      /^For <math.*<\/math> – a &lt;b&gt;bound&lt;\/b&gt;$/,
+    );
+  });
+
+  it('shows what it cannot set as it was typed', () => {
+    expect(paperTextToHtml('$\\nosuch{<x>}$')).toBe('$\\nosuch{&lt;x&gt;}$');
+    expect(paperTextToHtml('costs $5')).toBe('costs $5');
+  });
+});
 
 describe('inline markup', () => {
   it('escapes HTML, because the text is drafted by a model', () => {

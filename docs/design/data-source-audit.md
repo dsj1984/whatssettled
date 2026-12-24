@@ -195,6 +195,16 @@ A nightly link check on OEIS is not needed. The A-number format is validated by 
 
 **Use:** independent checks of OpenAI's proofs. The six other pages stay in `curation/evidence/`. A new page of that kind appears in the data as a record without facts.
 
+## arXiv
+
+Checked 2026-12-24.
+
+- **What it is:** the preprint server where most mathematics appears first. About 650 new or changed mathematics papers a day.
+- **Access:** the OAI-PMH interface at `https://oaipmh.arxiv.org/oai`, made for harvesting. No key. About 1,300 records a page, three seconds between requests. Selection is by day, and a `from` later than today is an error. `robots.txt` on `export.arxiv.org` disallows everything, so this project uses the OAI-PMH host only for the search.
+- **License:** descriptions are CC0. Each paper has its own license, so we link to papers and copy one sentence of the abstract.
+- **Traps:** `created` is the date of the newest version, not the first. The identifier gives the month of the first. A withdrawn paper stays listed, and only its comments say so.
+- **Use:** leads, never positions or claims. See [SPEC 4.12](SPEC.md#412-finding-new-results).
+
 ## Additional sources found
 
 None of these is added to MVP scope except where stated.

@@ -49,7 +49,7 @@ export async function failure(
   }
 }
 
-/** The sources are read every 12 hours, so this allows two missed runs. */
+/** The sources are read every six hours, so this allows several missed runs. */
 const STALE_AFTER_HOURS = 36;
 
 export function staleness(dataAsOf: string, now: Date): string | null {

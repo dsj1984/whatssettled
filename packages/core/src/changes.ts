@@ -1,4 +1,5 @@
 import { shortHash } from './hash.ts';
+import { settledInPapers } from './headline.ts';
 import { compareText } from './json.ts';
 import { currentPositions } from './positions.ts';
 import type { Change, StatementStatus } from './records.ts';
@@ -35,6 +36,7 @@ export function deriveChanges(
   for (const position of currentPositions(dataset)) {
     consider(position.statement_id, position.observed_at, position.source_url);
   }
+  for (const [statement, { at, url }] of settledInPapers(dataset)) consider(statement, at, url);
   const statementOf = new Map(
     dataset.statement_versions.map((version) => [version.id, version.statement_id]),
   );
