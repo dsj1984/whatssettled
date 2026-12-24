@@ -18,6 +18,10 @@ it('asks every other address over HTTP and HTTPS, and the canonical one over HTT
     'https://problemregistry.com',
     'http://www.problemregistry.com',
     'https://www.problemregistry.com',
+    'http://whatissettled.com',
+    'https://whatissettled.com',
+    'http://www.whatissettled.com',
+    'https://www.whatissettled.com',
   ]);
 });
 
