@@ -18,7 +18,7 @@ describeAdapterContract(adapter, {
   fixtures: [item],
   unknownStatus: {
     ...item,
-    body: item.body.replace(/^(Giraffa_reticulata,.*),0,([^,]*,){4}[^,]*$/m, '$1,2,NA,1,NA,NA,1'),
+    body: item.body.replace(/,[01](,[^,\n]*,[01],\w+,[^,\n]*,[01])$/m, ',2$1'),
   },
 });
 

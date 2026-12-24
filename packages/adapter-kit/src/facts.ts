@@ -43,6 +43,8 @@ export const positionInput = z.strictObject({
   original_word: text,
   source_url: webUrl,
   asserted_at: sourceDate.nullable(),
+  /** Who said it, when a source passes on the verdicts of several groups. An actor of the record. */
+  said_by: text.nullable().default(null),
 });
 
 export const prizeInput = z.strictObject({
@@ -146,8 +148,20 @@ export const reviewInput = z.strictObject({
   reviewed_at: sourceDate.nullable(),
 });
 
+/** The page a record belongs on. Records with the same key share one. */
+export const pageInput = z.strictObject({
+  key: text,
+  title: text,
+  names: z.array(text).default([]),
+  /** Numbers of OpenAlex subfields. */
+  subfields: z.array(z.string().regex(/^\d{4}$/)).min(1),
+  /** False for a record that adds to a page and never creates one. */
+  opens: z.boolean(),
+});
+
 export const factsSchema = z
   .strictObject({
+    page: pageInput.nullable().default(null),
     statements: z.array(statementInput).default([]),
     positions: z.array(positionInput).default([]),
     prizes: z.array(prizeInput).default([]),
