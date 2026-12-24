@@ -4,6 +4,7 @@ import DisagreementList from '../../components/DisagreementList.astro';
 import Pagination from '../../components/Pagination.astro';
 import Picks from '../../components/Picks.astro';
 import RichText from '../../components/RichText.astro';
+import Section from '../../components/Section.astro';
 import { MAX_LIST_PAGES } from '../../explore/state.ts';
 import Page from '../../layouts/Page.astro';
 import {
@@ -122,8 +123,7 @@ const alike = first ? lookalikes(index) : [];
   </section>
   {
     first && groups.length > 0 && (
-      <section>
-        <h2>Out-of-date copies, in bulk</h2>
+      <Section title="Out-of-date copies, in bulk">
         {groups.map((group) => (
           <p>
             <b>{group.count.toLocaleString('en-US')} problems</b> in {group.sourceName} are copies
@@ -131,20 +131,19 @@ const alike = first ? lookalikes(index) : [];
             <a href="/disagreements/reason/out-of-date-copies">See every one</a>
           </p>
         ))}
-      </section>
+      </Section>
     )
   }
   {
     alike.length > 0 && (
-      <section class="prose">
-        <h2>These look like disagreements and are not</h2>
+      <Section title="These look like disagreements and are not" prose>
         {alike.map((entry) => (
           <>
             <h3>{entry.title}</h3>
             <p><RichText parts={entry.text} /></p>
           </>
         ))}
-      </section>
+      </Section>
     )
   }
 </Page>

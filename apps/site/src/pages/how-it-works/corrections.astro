@@ -14,9 +14,11 @@ const corrections = data.corrections.toSorted((a, b) =>
   description="Every correction we have made, newest first."
   section="how-it-works"
 >
-  <section>
+  <div class="band">
     <h1>Corrections</h1>
     <p class="ask">What was wrong, and what we changed. Newest first.</p>
+  </div>
+  <section>
     {
       corrections.length === 0 && (
         <p>

@@ -1,0 +1,19 @@
+---
+interface Props {
+  title: string;
+  /** One line under the title that says where this comes from or how to take it. */
+  note?: string | undefined;
+  id?: string | undefined;
+  /** True where the content is running text. */
+  prose?: boolean;
+}
+const { title, note, id, prose = false } = Astro.props;
+---
+<section class="sect" id={id}>
+  <div class="sect-head">
+    <h2>{title}</h2>
+    {note && <p>{note}</p>}
+    <slot name="head" />
+  </div>
+  <div class:list={['sect-body', { prose }]}><slot /></div>
+</section>

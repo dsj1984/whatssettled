@@ -80,7 +80,7 @@ describe('the first screen of a problem page', () => {
     const page = pageOf('P8');
     expect(sentences(page.claimed)[0]).toContain('OpenAI published a disproof');
     expect(sentences(page.claimed)[0]).toContain('Other claims are listed below.');
-    expect(page.glance?.title).toBe('How far the claimed disproof has been checked');
+    expect(page.glance?.title).toBe('The claimed disproof.');
   });
 
   it('shows both sides when checked claims conflict', () => {
@@ -227,5 +227,11 @@ describe('what only a source tells us', () => {
   it('does not say that nothing is open when a variant is', () => {
     expect(pageOf('P905')).toMatchObject({ open: [], openElsewhere: true });
     expect(pageOf('P903').openElsewhere).toBe(false);
+  });
+
+  it('knows when nothing outside the first screen is claimed', () => {
+    const page = pageOf('P903');
+    const parts = page.statements.length;
+    expect(page.claimedElsewhere).toBe(parts > page.claimed.length + page.open.length);
   });
 });

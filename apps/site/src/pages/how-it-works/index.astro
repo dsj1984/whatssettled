@@ -2,6 +2,7 @@
 import { HEADLINE_RULE_VERSION } from '@whatssettled/core';
 import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
+import Section from '../../components/Section.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
 import {
@@ -37,9 +38,11 @@ const families = STATUS_FAMILIES.map((family) => ({
   description="We record who said what, when, and where. We do not decide what is true."
   section="how-it-works"
 >
-  <section>
+  <div class="band">
     <h1>How it works</h1>
     <p class="ask">We record who said what, when, and where. We do not decide what is true.</p>
+  </div>
+  <section>
     <div class="two">
       <div>
         <h2>What a page here tells you</h2>
@@ -58,8 +61,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       </div>
     </div>
   </section>
-  <section class="prose">
-    <h2>Why “solved” is not one thing</h2>
+  <Section title="Why “solved” is not one thing" prose>
     <p>
       A computer can check every step of a proof and still be checking the wrong statement. An
       expert can read a proof and miss a gap. So we keep a separate record of each kind of check, and
@@ -98,9 +100,8 @@ const families = STATUS_FAMILIES.map((family) => ({
         ))
       }
     </table>
-  </section>
-  <section>
-    <h2>The sentence at the top of each problem</h2>
+  </Section>
+  <Section title="The sentence at the top of each problem">
     <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
     <table class="stack" role="table">
       <caption>Headline rules, version {HEADLINE_RULE_VERSION}</caption>
@@ -111,11 +112,10 @@ const families = STATUS_FAMILIES.map((family) => ({
     </table>
     <p class="small dim">If a claim is a disproof, the sentence says so. When a source is behind, a second sentence
       says how many still list it as open.</p>
-  </section>
+  </Section>
   {hasFindings && (
-    <section id="findings">
+    <Section title="Findings in psychology and social science" id="findings">
       <div class="prose">
-        <h2>Findings in psychology and social science</h2>
         <p>
           Nobody can prove that people behave in a certain way. Other people can repeat the study and
           see whether they find the same. So a page about a finding lists the studies that tried it
@@ -140,11 +140,10 @@ const families = STATUS_FAMILIES.map((family) => ({
           {FINDING_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
-    </section>
+    </Section>
   )}
   {siteIndex().medical.size > 0 && (
-    <section id="medicine" class="prose">
-      <h2>Medicine and health</h2>
+    <Section title="Medicine and health" id="medicine" prose>
       <p>
         These pages are not medical advice, and each one says so above its title. They have no text
         written by AI, and no page is about doses. Nobody with medical training has checked them yet.
@@ -154,12 +153,11 @@ const families = STATUS_FAMILIES.map((family) => ({
         the approval. Its lists do not say why an approval was withdrawn, and they keep drugs that are
         no longer sold. Where the FDA lists a brand as discontinued, the page says so at the top.
       </p>
-    </section>
+    </Section>
   )}
   {hasFindings && hasLists && (
-    <section id="lists">
+    <Section title="Pages that rest on lists" id="lists">
       <div class="prose">
-        <h2>Pages that rest on lists</h2>
         <p>
           In some fields, groups of specialists keep a list of what is known, such as the planets
           found around other stars or the crystal structures that were withdrawn. In others, one
@@ -195,12 +193,11 @@ const families = STATUS_FAMILIES.map((family) => ({
           {LISTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
-    </section>
+    </Section>
   )}
   {hasResults && (
-    <section id="results">
+    <Section title="Results in computing and AI" id="results">
       <div class="prose">
-        <h2>Results in computing and AI</h2>
         <p>
           Code and tests can be run again. So a page about a computed result says who reported it,
           who else ran it, and what came out. We never rank systems or say which one is best.
@@ -234,12 +231,11 @@ const families = STATUS_FAMILIES.map((family) => ({
           {COMPUTED_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
-    </section>
+    </Section>
   )}
   {tiers.has('security') && (
-    <section id="security">
+    <Section title="Cryptography" id="security">
       <div class="prose">
-        <h2>Cryptography</h2>
         <p>
           Nobody can prove that a cipher or a signature scheme is safe. What people can do is try to
           break it, and list what they found. So a page about a scheme says who lists an attack, who
@@ -260,12 +256,11 @@ const families = STATUS_FAMILIES.map((family) => ({
           {SECURITY_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
-    </section>
+    </Section>
   )}
   {tiers.has('interpretive') && (
-    <section id="periods">
+    <Section title="Dates in archaeology" id="periods">
       <div class="prose">
-        <h2>Dates in archaeology</h2>
         <p>
           Scholars often mean different years by the same name, such as “Old Kingdom” or “Late
           Bronze Age”. A page about a period lists the dates that each of them gives, and says how
@@ -285,18 +280,16 @@ const families = STATUS_FAMILIES.map((family) => ({
           {INTERPRETIVE_HEADLINE_TABLE.map(({ say, when }) => <tr role="row"><th role="rowheader" scope="row">{say}</th><td role="cell">{when}</td></tr>)}
         </tbody>
       </table>
-    </section>
+    </Section>
   )}
-  <section class="prose">
-    <h2>How we match problems across sites</h2>
+  <Section title="How we match problems across sites" prose>
     <p>
       Only exact identifiers and direct links can join two records automatically. Similar titles are
       never enough, because “the BSD conjecture” can mean at least four different statements.
       Possible matches wait for a person.
     </p>
-  </section>
-  <section class="prose" id="papers">
-    <h2>How we find new results</h2>
+  </Section>
+  <Section title="How we find new results" id="papers" prose>
     <p>
       Several times a day a program goes through the new mathematics papers on arXiv. It looks for
       the number of an Erdős problem, or for the name of a problem we list. An AI model then reads
@@ -314,9 +307,8 @@ const families = STATUS_FAMILIES.map((family) => ({
       turns an open problem into a settled one here. That takes a source that records the claim. We
       miss those that describe a problem without naming it.
     </p>
-  </section>
-  <section class="prose">
-    <h2>How explanations are written</h2>
+  </Section>
+  <Section title="How explanations are written" prose>
     <p>
       An AI model drafts each one from a fixed set of sources. A second pass tries to find mistakes.
       The label on the page says whether a person has read it. Explanations never state whether a
@@ -327,16 +319,14 @@ const families = STATUS_FAMILIES.map((family) => ({
       the exact statement, or from the Wikipedia article where we hold only a name. A second pass
       checks it against the same text.
     </p>
-  </section>
-  <section class="prose">
-    <h2>Identifiers last</h2>
+  </Section>
+  <Section title="Identifiers last" prose>
     <p>
       Every identifier we have published will lead to the thing, to whatever replaced it, or to a
       page that explains why it was removed.
     </p>
-  </section>
-  <section class="prose" id="errors">
-    <h2>Errors and corrections</h2>
+  </Section>
+  <Section title="Errors and corrections" id="errors" prose>
     <p>
       Every page has a “Report an error” link. We aim to fix or hide a wrong status or a
       wrong match within two days, and everything else within fourteen. These are targets for one
@@ -350,5 +340,5 @@ const families = STATUS_FAMILIES.map((family) => ({
       <a href={reportUrl('/how-it-works')}>Report an error</a> or
       <a href="/how-it-works/corrections">read past corrections</a>
     </p>
-  </section>
+  </Section>
 </Page>

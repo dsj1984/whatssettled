@@ -1772,7 +1772,7 @@ Header: name, a menu of every field, Disagreements, How it works, Donate, and a 
 
 The feel is a well-kept public record: calm, exact, readable. Nothing moves and nothing competes with the words. Marks, cards and space carry what words do not have to: a list shows a mark and two or three words where it used to show a sentence.
 
-On 2026-12-24 the owner said that many pages blended together, and chose the style "Lens" out of three. Each area has a color and a line drawing. The page of a field or a problem has a soft glow of its color and its drawing at the top, so a reader sees at a glance where they are.
+On 2026-12-24 the owner said that many pages blended together, and chose the style "Lens" out of three. Each area has a color and a line drawing. The page of a field or a problem has a soft glow of its color and its drawing at the top, so a reader sees at a glance where they are. The same day the owner asked for pages that flow from top to bottom, with key sections easy to tell apart, and for glass effects. Every page now has one order and one look for a section, and what floats over the page is glass.
 
 **Type.** Self-hosted, under the SIL Open Font License.
 
@@ -1860,18 +1860,21 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 One page, two depths. A layperson never has to open anything. An expert never has to leave.
 
 1. **Title and the question** in one line
-2. **Claimed and checked / Still open:** one sentence per main statement, in two columns, each with its source. The titles describe evidence, because "settled" would be a verdict. The first title says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled"
-3. **Status at a glance:** six marks for the leading claim
-4. **Where sources differ**, if they do
-5. **Explanation:** what is asked, why it matters, what it changes in the real world, words used. With its label
-6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A line above says that nobody has checked them
-7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", source positions, timeline
-8. **Citation, JSON link, report an error**
+2. **Where it stands:** one sentence per main statement with its source, under "Claimed and checked" and "Still open". The titles describe evidence, because "settled" would be a verdict. The first says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled". A side with nothing in it is one line, not an empty column
+3. **How far it has been checked:** six marks for the leading claim
+4. **Where sources disagree**, if they do
+5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label. Then **words used here**
+6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that nobody has checked them
+7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
+8. **Timeline**, newest first, with older events folded
+9. **About this page:** citation, where the facts are from, report an error
+
+Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
 
 | State | Behaviour |
 | --- | --- |
-| Contested | The disagreement note moves above the glance. H1 and H2 wording |
-| No claims | Column one says "Nothing yet, as far as we know". The glance is left out |
+| Contested | The disagreement note moves above the checks. H1 and H2 wording |
+| No claims | A line says "Nothing is claimed yet, as far as we know." The checks are left out. When another version has a claim, the line says so |
 | No explanation | "We have not written a plain-language explanation yet." The formal statement moves up |
 | AI-checked explanation | Label: "Written by AI and checked against the sources. Not yet reviewed by a person." |
 | Out of date | Label: "The statement changed on {date}. This text describes the earlier version." |
