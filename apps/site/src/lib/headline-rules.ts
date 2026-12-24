@@ -126,7 +126,7 @@ export const LISTED_HEADLINE_TABLE = [
   { rule: 'E16', say: 'Listed as retracted by (source).', when: 'It was taken back' },
   {
     rule: 'E15',
-    say: 'Tried again and not found, according to (source).',
+    say: 'Tested and not found, according to (source).',
     when: 'The source knows of attempts that failed',
   },
   {

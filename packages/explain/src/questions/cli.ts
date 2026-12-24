@@ -13,6 +13,7 @@ export const QUESTIONS_USAGE = `  pnpm explain questions run [--limit n] [--wait
   pnpm explain questions pack <problem>            prints the first request. Costs nothing
   pnpm explain questions status                    what was spent, and what was given up on
   pnpm explain questions rewrite <problem>         asks for a better question in the next run
+  pnpm explain questions recheck                   puts questions of an older prompt through today's check
   pnpm explain questions withdraw <problem>        takes a question off the site
   pnpm explain questions trial --writers opus:low,haiku:medium --limit n
                                                    compares models on n problems. Publishes nothing`;
@@ -99,6 +100,11 @@ export async function questionsCommand(
     const waiting = free.candidates();
     console.log(`${waiting.length} problems need a question. The next ones:`);
     for (const each of waiting.slice(0, limit ?? SHOWN)) console.log(`  ${each.problem_id}`);
+    return;
+  }
+  if (command === 'recheck') {
+    console.log(`${free.recheck()} questions are checked again in the next run.`);
+    await save();
     return;
   }
   if (command === 'pack' && subject) {

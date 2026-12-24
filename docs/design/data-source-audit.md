@@ -254,6 +254,35 @@ Checked 2026-12-24.
 - **Traps:** one value that is not a DOI makes the whole list fail.
 - **Use:** `retracted` assertions about papers that we already list. A retraction alone never creates a page.
 
+## Climate assessments: NCA5 and the IPCC's risk diagrams
+
+Checked 2026-12-24.
+
+### Fifth US National Climate Assessment (NCA5, 2023)
+
+- **Access:** web pages, one for each chapter. The government closed its own site in 2025. The former Climate.gov team hosts an unchanged copy at [nca5.climate.us](https://nca5.climate.us/), and its `robots.txt` allows everything.
+- **License:** CC0. [Appendix 1](https://nca5.climate.us/chapter/appendix-1) says that the authors gave up all rights to the content. Figures can belong to others and are not read.
+- **Values:** `low`, `medium`, `high` and `very high confidence`, often with a likelihood such as `very likely`. The ratings stand inside the sentences, in marked elements. A few statements are called `unequivocal` instead.
+- **Traps:** chapter 18 writes its ratings as plain text, and one rating in chapter 24 is misspelled. Neither place is used.
+- **Checked:** all 70 statements and their ratings are the same in the PDF chapters of the report.
+
+### Risk diagrams of the IPCC ("burning embers")
+
+- **Access:** one JSON file on Zenodo, [12626977](https://doi.org/10.5281/zenodo.12626977), with 178 diagrams from the reports of 2001 to 2022. The version is part of the file's name.
+- **License:** CC BY 4.0. Its authors [say](https://climrisk.org/cree/ember/31/) that the IPCC confirmed the data may be shared. The descriptions in the file quote the IPCC and are not stored.
+- **Values:** `L`, `M`, `MH`, `H` and `VH` for each step between two levels of risk. Older reports leave some out.
+- **Traps:** diagrams for the ocean count the warming of the sea surface, and a few count sea level, carbon dioxide or land use. The last three are not read. Some names have spelling mistakes, which are kept.
+- **Checked:** the range and rating of all 98 risks are the same on the project's own web pages.
+
+### Climate sources that cannot be used
+
+- **ClimateX** and other copies of IPCC statements: the dataset says CC BY 4.0, but the [IPCC's terms](https://www.ipcc.ch/copyright/) allow only short excerpts and no derived collections.
+- **Data service of the US Global Change Research Program**: offline.
+
+### Farming practices, waiting
+
+- **[Farming practices library](https://data.europa.eu/89h/4e3c371a-be72-4ea0-aa0b-45f8cdda2064)** of the European Commission's Joint Research Centre: which farming practices help or harm soil, water, climate and harvests, according to published meta-analyses. Its sites are closed until 3 January 2027, so neither the file nor its license could be read.
+
 ## ReproDB
 
 Checked 2026-12-24.
@@ -323,7 +352,7 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | [Conservation Evidence](https://conservationevidence.com/data/) | Ecology | A download button and RSS. No API found | None stated on the page | 3,690 actions, rated from beneficial to no evidence found | Terms of use. **No adapter until they are known** |
 | [Materials Project](https://legacy.materialsproject.org/terms) | Materials, chemistry | API. Scraping is forbidden, and large downloads need an email first | CC BY 4.0, except the [GNoME set](https://docs.materialsproject.org/llms-full.txt), which is non-commercial | A `theoretical` flag: no known experimental structure matches | Whether a key is needed, request limits |
 | [NREL solar cell records](https://www.nrel.gov/pv/cell-efficiency.html) | Energy | [Spreadsheet](https://nrel.gov/pv/insights/posts/full-record-of-pv-cell-efficiency-data-now-publicly-available.html) of records since 1976 | Chart may be reused with credit. Data terms not stated | A record must be confirmed by a recognized test lab | Record count, data terms |
-| [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Paper is CC BY 4.0. Dataset license not checked | 8,094 IPCC statements, each rated low to very high confidence | Dataset license, IPCC's own terms for reuse |
+| [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Says CC BY 4.0, but the IPCC's terms do not allow it. **Not used** | 8,094 IPCC statements, each rated low to very high confidence | |
 | ClinicalTrials.gov | Medicine | REST API v2, no key needed. 603,967 studies on 2026-09-22, according to a [third-party guide](https://intuitionlabs.ai/pdfs/clinicaltrials-gov-api-v2-pipeline.pdf) | Not read | Registration and results status, not whether a finding held up | Terms, request limits |
 | [OpenAlex](https://help.openalex.org/api/) | All, for subjects | API, free without a key for basic use | CC0 | None. Used for the [subject tree](https://help.openalex.org/data/topics/) | The daily limits |
 | [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Dataset files were not opened |

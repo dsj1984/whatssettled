@@ -126,4 +126,12 @@ describe('createAnthropicModel', () => {
     await expect(failing(401).submit([request])).rejects.toThrow(BatchRejected);
     await expect(failing(500).submit([request])).rejects.not.toThrow(BatchRejected);
   });
+
+  it('repeats why the API refused a batch', async () => {
+    const error = { type: 'invalid_request_error', message: 'The usage limit is reached' };
+    const model = modelFor({
+      [`POST ${URL_ROOT}`]: () => Response.json({ type: 'error', error }, { status: 400 }),
+    });
+    await expect(model.submit([request])).rejects.toThrow(/400 .*The usage limit is reached/);
+  });
 });

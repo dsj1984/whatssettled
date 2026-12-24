@@ -13,7 +13,14 @@ import { type Entry, entryReader, isPublished } from '../resolve/entries.ts';
 import { FORMAL_ANCHOR } from '../resolve/groups.ts';
 import type { ClaimCuration } from './curation.ts';
 import { type ClaimGroup, groupClaims, type Member } from './groups.ts';
-import { findLinks, type Link, pageLinks, statementsByName, versionsFor } from './links.ts';
+import {
+  findLinks,
+  type Link,
+  ListedPages,
+  pageLinks,
+  statementsByName,
+  versionsFor,
+} from './links.ts';
 
 export interface ClaimsOptions {
   readonly store: RecordStore;
@@ -259,8 +266,11 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
   );
   // Most records of a registry of mathematics make no claim, and there are many of them.
   const read = entryReader(data, sources);
+  const statementLedger = await store.readLedger('statement');
+  const pages = new ListedPages(data, statementLedger);
   const entries = data.source_records.flatMap((row) => {
     const entry = read(row);
+    if (entry) pages.add(entry);
     return entry && (entry.facts.claims.length > 0 || entry.sourceId === FORMAL_ANCHOR)
       ? [entry]
       : [];
@@ -284,12 +294,11 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
   );
   const found = findLinks(groups, entries, statementsByName(data));
 
-  const statementLedger = await store.readLedger('statement');
   const active = new Set(
     data.statements.filter((row) => row.lifecycle === 'active').map((row) => row.id),
   );
   const linksOf = (group: ClaimGroup): readonly Link[] => [
-    ...pageLinks(group, statementLedger, active),
+    ...pageLinks(group, statementLedger, pages, active),
     ...(found.links.get(group) ?? []),
   ];
   // A claim that lost its link stays on record, because its ID was published.

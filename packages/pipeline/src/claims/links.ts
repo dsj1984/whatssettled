@@ -1,6 +1,7 @@
 import {
   type ClaimEffect,
   compareText,
+  currentPositions,
   type Dataset,
   type IdLedger,
   type Row,
@@ -42,6 +43,43 @@ export function statementsByName(
   return names;
 }
 
+/** Where resolve put the records that ask for a page, which can go by another key than theirs. */
+export class ListedPages {
+  readonly #ofRecord: ReadonlyMap<string, string>;
+  readonly #ofKey = new Map<string, string>();
+  readonly #ledger: IdLedger;
+
+  constructor(data: Parameters<typeof currentPositions>[0], ledger: IdLedger) {
+    const recordOf = new Map(
+      data.source_record_versions.map((row) => [row.id, row.source_record_id]),
+    );
+    this.#ledger = ledger;
+    this.#ofRecord = new Map(
+      currentPositions(data).flatMap(({ source_record_version_id, statement_id }) => {
+        const record = recordOf.get(source_record_version_id ?? '');
+        return record === undefined ? [] : [[record, statement_id] as const];
+      }),
+    );
+  }
+
+  /** Notes the key of a record, so that a claim can name the page by it. */
+  add({ id, facts }: Entry): void {
+    const statementId = this.#ofRecord.get(id);
+    if (facts.page && statementId !== undefined) this.#ofKey.set(facts.page.key, statementId);
+  }
+
+  byKey(key: string): string | null {
+    return this.#ofKey.get(key) ?? this.#ledger.find(pageKey(key));
+  }
+
+  /** Null for a record that resolve kept off the page, though it has the same key. */
+  ofEntry({ id, facts }: Entry): string | null {
+    if (!facts.page) return null;
+    if (facts.positions.length > 0) return this.#ofRecord.get(id) ?? null;
+    return this.byKey(facts.page.key);
+  }
+}
+
 /**
  * The statements of pages that sources asked for: a tested paper (rule A8), the page of
  * the record that makes the claim, and any page a claim names by its key (rule A9).
@@ -49,25 +87,25 @@ export function statementsByName(
 export function pageLinks(
   { members, about }: ClaimGroup,
   ledger: IdLedger,
+  pages: ListedPages,
   active: ReadonlySet<string>,
 ): Link[] {
   const links = new Map<string, Link>();
-  const add = (key: string, effect: ClaimEffect, rule: Link['rule']) => {
-    const statementId = ledger.find(key);
+  const add = (statementId: string | null, effect: ClaimEffect, rule: Link['rule']) => {
     if (statementId !== null && active.has(statementId)) {
       links.set(statementId, { statementId, effect, rule });
     }
   };
   for (const { entry } of members) {
-    if (entry.isPaper) add(findingKey(entry), 'reports', 'A8');
-    const { page, positions } = entry.facts;
+    if (entry.isPaper) add(ledger.find(findingKey(entry)), 'reports', 'A8');
+    const { positions } = entry.facts;
     // A claim about a question of mathematics has to say what it does to it.
     const isFormal = positions.some((position) => position.tier === 'formal');
-    if (page && !isFormal) add(pageKey(page.key), 'reports', 'A9');
+    if (!isFormal) add(pages.ofEntry(entry), 'reports', 'A9');
   }
   for (const subject of about) {
     // Which words a tier allows is checked for all links when the database is built.
-    if ('page' in subject) add(pageKey(subject.page), subject.effect as ClaimEffect, 'A9');
+    if ('page' in subject) add(pages.byKey(subject.page), subject.effect as ClaimEffect, 'A9');
   }
   return [...links.values()];
 }

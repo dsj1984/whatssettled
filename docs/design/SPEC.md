@@ -1119,7 +1119,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 
 So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
-**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. An explanation's `one_line` replaces it. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
+**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. A problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1289,7 +1289,7 @@ These rules come first when a source with a list of its own takes a position:
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
-| E15 | Listed as `not_replicated` | Tried again and not found, according to {source}. |
+| E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
 | E12 | Only listed as `candidate` | Listed as a candidate by {source}. Not confirmed yet. |
@@ -1359,7 +1359,9 @@ Three rules join A1 to A6. They accept automatically:
 
 One paper often reports several findings, so a shared DOI does not make two findings the same. There is no text matching of findings. If a source does not name the original, the repeat stays unlinked.
 
-**How a source asks for a page (A9).** Its adapter returns `page` with a key, a title and subfields. Records with one key share one page with one statement, whatever their source. The key decides the number of the page for ever. A record with `opens: false` adds to a page and never makes one. When a page is no longer asked for, it is taken down and keeps its number. In a field of mathematics, a page whose name is the name of a problem we already list is held back and counted, because it may be the same problem.
+**How a source asks for a page (A9).** Its adapter returns `page` with a key, a title and subfields. Records with one key share one page with one statement, whatever their source. The key decides the number of the page for ever. A record with `opens: false` adds to a page and never makes one, and one with `opens: 'alone'` makes one only while no other record does. When a page is no longer asked for, it is taken down and keeps its number. In a field of mathematics, a page whose name is the name of a problem we already list is held back and counted, because it may be the same problem.
+
+**When sources name a thing differently.** A record can carry more keys in `also`, such as the names a planet has in other catalogs. They count only for a record that has no page by its own key and does not open one with `opens: true`. It joins the one page that fits. If two fit, or if its source already has a record there, it joins none. `agrees` holds measured values, such as the length of a planet's year. When two records give the same one and differ by more than 1.5 times, they are not about the same thing, even under the same key. Every record kept off a page is counted in the report of the run, because a missing record does less harm than a verdict on something else.
 
 **One paper is one claim.** A source that lists papers says so in its manifest. The ID of its record is the DOI, and the claim about the paper is shared by all such sources.
 
@@ -1380,7 +1382,7 @@ Every field in the [OpenAlex subject list](https://api.openalex.org/fields) has 
 | **4. Computing and AI** | Computer science, AI capability claims | Do outside runs match the claimed score? | Epoch AI | `computational` | 5 |
 | **5. Biology** | Genetics and molecular biology, neuroscience, immunology and microbiology, ecology and organisms | Do expert groups agree on the evidence? Did the experiment repeat? | GenCC, the cancer biology and Brazilian repeat projects, Conservation Evidence | `empirical` | 6 |
 | **6. Matter and engineering** | Chemistry, chemical engineering, materials, energy, engineering | Was the predicted material made? Who measured the record? | Materials Project, NREL solar cell records | `computational` and `empirical` | 5 |
-| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | IPCC statements through ClimateX. A second source is needed | `empirical` | 5 |
+| **7. Earth and environment** | Earth and planetary science, climate, environmental science, agriculture | How sure do the assessments say we are, and has that changed? | The Fifth US National Climate Assessment, and the IPCC's risk diagrams | `empirical` | 5 |
 | **8. Medicine and health** | Medicine, pharmacology, nursing, dentistry, veterinary, health professions | Did later trials agree with the first one? | ClinicalTrials.gov by lookup, FORRT | `empirical` | 6 |
 | **9. Humanities and nearby areas** | Arts and humanities, starting with archaeology and history of science. Cryptography and verified software | Who argues what, on which evidence? | None found. Needs partners | `interpretive` | 5 |
 
@@ -1410,7 +1412,14 @@ As built on 2026-12-24:
 - **A withdrawn structure gets a page because a database holds it and marks it.** That is not a page for every retracted paper, which phase 1 rules out.
 - **No recipes.** Pages say what was tried and what formed. Ingredients, temperatures and times in the sources are not stored.
 
-**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Risk: only one source is known, so the gate is not met today.
+**Phase 7.** In: assessment statements with their stated confidence, and how it changed between reports. Out: policy questions and forecasts of our own. Two sources are built: 70 statements of the [Fifth US National Climate Assessment](https://nca5.climate.us/) and 98 climate risks from the [IPCC's risk diagrams](https://climrisk.org/cree/), of which five show how five reports in a row rated them. Both are finished reports, so nothing needs regular attention. Next: the European Commission's [evidence library on farming](https://www.nature.com/articles/s41597-024-03682-6), whose site is closed until January 2027. Rules:
+
+- An assessment's rating is not a check. It gets positions of its own, by low, medium or high confidence, and never `confirmed`. The page shows the original words.
+- A statement with several ratings counts as its least sure part.
+- The page of a climate risk is about the step from moderate to high risk. It takes the rating of the newest report and lists the older ones.
+- Statements about health wait for the rules of medicine. Statements about society, energy and policy are not read.
+- The US statements were picked once, by reading every rated sentence in 20 chapters. A key message is written as a paragraph, and most of its sentences make no sense alone.
+- The text of the IPCC is not stored, because its [terms](https://www.ipcc.ch/copyright/) allow only short excerpts. This rules out ClimateX, which copies 8,094 statements.
 
 **Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply.
 
