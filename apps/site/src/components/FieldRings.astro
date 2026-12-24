@@ -29,10 +29,9 @@ const isMedical = shares.some(({ medical }) => medical);
       <Ring small share={only} id={only.field} />
       <div>
         <h2>How much is settled here?</h2>
-        <p>{percentSettled(only)}% {only.of}.</p>
+        <p>{percentSettled(only)}% {only.of} are settled.</p>
         <RingParts share={only} />
         <p class="dim">
-          {only.split}. {only.next && `${only.next}. `}
           <a href="/how-it-works#how-much-is-settled">How we count</a>
         </p>
         {isMedical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
@@ -47,7 +46,7 @@ const isMedical = shares.some(({ medical }) => medical);
         <h2>How much is settled here?</h2>
         <a href="/how-it-works#how-much-is-settled">How we count</a>
       </div>
-      <p class="dim">{WHAT_A_RING_IS} A list without dates has no stripes.</p>
+      <p class="dim">{WHAT_A_RING_IS}</p>
       <RingRow shares={shares} />
       <p class="fine dim">
         A part with fewer than {LEAST_ENTRIES} entries on a list gets no ring, because its percentage would mislead.

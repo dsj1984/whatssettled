@@ -16,16 +16,14 @@ const at = (area: string, index = states) =>
 
 it('counts yes and no as settled, and a proof nobody has read as open', () => {
   expect(at('math')).toMatchObject({ settled: 3, fresh: 0, total: 7 });
-  expect(at('math').next).toBe('1 open one passed a computer check');
-  expect(at('math').parts.map(({ text }) => text)).toEqual(['3 solved', '4 still open']);
 });
 
 it('counts planets that have no page', () => {
   expect(at('physical')).toMatchObject({ settled: 54, fresh: 2, total: 55 });
   expect(at('physical').parts).toEqual([
-    { part: 'done', text: '52 settled before 2026' },
+    { part: 'done', text: '52 settled earlier' },
     { part: 'fresh', text: '2 new in 2026' },
-    { part: 'rest', text: '1 not confirmed yet' },
+    { part: 'rest', text: '1 not settled' },
   ]);
 });
 
@@ -46,7 +44,7 @@ it('reads only the latest version of an entry, and none that left the list', () 
 });
 
 it('counts early approvals with a decision', () => {
-  expect(at('life')).toMatchObject({ settled: 2, fresh: 0, total: 4, next: null });
+  expect(at('life')).toMatchObject({ settled: 2, fresh: 0, total: 4 });
 });
 
 it('counts a study as settled only when repeats by others agree', () => {
@@ -59,8 +57,9 @@ it('keeps last year as new until the new one is 90 days old', () => {
   expect(at('physical', january).parts[1]?.text).toBe('2 new since January 2026');
   const later = indexDataset(buildStates(), { asOf: '2027-05-02T00:00:00Z', sample: true });
   expect(at('physical', later).parts.map(({ text }) => text)).toEqual([
-    '54 settled',
-    '1 not confirmed yet',
+    '54 settled earlier',
+    '0 new in 2027',
+    '1 not settled',
   ]);
 });
 
@@ -103,14 +102,28 @@ it('leaves out computed results, whose list keeps almost only those that passed'
   expect(fieldShares(states, 'computer-science', 1)).toEqual([]);
 });
 
-it('dates a list without dates by what we saw change, once a whole year is on record', () => {
+it('uses the same three lines for every list', () => {
+  for (const { parts } of settledShares(states)) {
+    expect(parts.map(({ text }) => text.replace(/^[\d,]+ /, ''))).toEqual([
+      'settled earlier',
+      expect.stringMatching(/^new (in|since) /),
+      'not settled',
+    ]);
+  }
+});
+
+it('counts what we saw change on a list without dates, from the day we first read it', () => {
   const data = buildStates();
   const solved = data.positions.find((p) => p.source_id === 'erdos-db' && p.value === 'proved');
   if (!solved) expect.fail('no solved problem');
+  data.runs = data.runs.filter((run) => run.source_id !== 'erdos-db');
+  const on = (asOf: string) => {
+    const share = at('math', indexDataset(data, { asOf, sample: true }));
+    return share.parts.find(({ part }) => part === 'fresh')?.text;
+  };
+  // A first import is not news.
+  expect(on('2026-12-24T12:00:00Z')).toBe('0 new since Dec 24');
   data.positions.push({ ...solved, id: 'earlier', value: 'open' });
-  solved.observed_at = '2027-04-20T00:00:00Z';
-  const on = (asOf: string) => at('math', indexDataset(data, { asOf, sample: true })).fresh;
-  // In its first year we saw only a part of what changed.
-  expect(on('2026-12-31T00:00:00Z')).toBe(0);
-  expect(on('2027-05-02T00:00:00Z')).toBe(1);
+  solved.observed_at = '2099-01-01T00:00:00Z';
+  expect(on('2026-12-24T12:00:00Z')).toBe('1 new since Dec 24');
 });

@@ -11,7 +11,7 @@ type Part = 'done' | 'fresh' | 'rest';
 
 /** Said once before the first ring of a page. The words beside each ring do the rest. */
 export const WHAT_A_RING_IS =
-  'In each ring, solid is settled, striped is new, and pale is not settled yet.';
+  'In each ring, solid is settled, striped is new, and pale is not settled.';
 
 /**
  * How much of one list has a clear answer. Only a list that keeps its open entries beside
@@ -21,19 +21,17 @@ export interface SettledShare {
   area: AreaSlug;
   /** Everything with a clear answer, yes or no. */
   settled: number;
-  /** The part of it that is new. Zero when the list does not say when. */
+  /** The part of it that is new. */
   fresh: number;
   total: number;
   /** The entries in a few words, such as "early drug approvals". */
   unit: string;
   /** What the percentage is a percentage of. It follows the number. */
   of: string;
-  /** The parts of the ring in words. A part without entries is left out. */
+  /** The parts of the ring, in the same words for every list. */
   parts: { part: Part; text: string }[];
   /** How many answers were yes and how many no. */
   split: string;
-  /** What is close to settled. Null when the list does not say. */
-  next: string | null;
   /** Some entries are about health, so the page has to say that it gives no advice. */
   medical: boolean;
 }
@@ -44,25 +42,16 @@ interface Entry {
   /** Its fields and every field above them. */
   fields: ReadonlySet<string>;
   medical: boolean;
-  /** When it was settled, or found. Null when nobody says. */
+  /** When it was settled, or found. Null when nobody says and we did not see it. */
   year?: number | null;
-  /** Checked by a computer, and by nobody else yet. */
-  unread?: boolean;
 }
 
 interface Yardstick {
   unit: string;
   entries: readonly Entry[];
-  of: (total: string) => string;
-  /** What follows the number of settled entries, and of the others. */
-  words: { settled: string; rest: string };
   split: (held: string, fell: string) => string;
-  next?: (entries: readonly Entry[]) => string | null;
-  /**
-   * The first year that all dates are known for. A list without dates of its own gets them
-   * from what we saw change, so its first year here is not whole.
-   */
-  datedFrom?: number;
+  /** When we first read a list without dates. Its answers are new when we saw them come. */
+  watchedFrom?: string;
 }
 
 const number = (n: number) => n.toLocaleString('en-US');
@@ -97,24 +86,23 @@ const placeOf = (index: SiteIndex, problem: Problem) => ({
   medical: index.medical.has(problem.id),
 });
 
-/** The year in which we saw a source change its word to a settled one, if we did. */
+/** The year in which we saw a source settle a question that it had open, if we did. */
 function yearSeen(index: SiteIndex, current: Position, isSettled: (value: string) => boolean) {
   const before = (allPositions(index).get(current.statement_id) ?? []).filter(
     ({ source_id, observed_at }) =>
       source_id === current.source_id && observed_at < current.observed_at,
   );
-  return isSettled(current.value) && before.some(({ value }) => !isSettled(value))
+  return isSettled(current.value) &&
+    before.length > 0 &&
+    !before.some(({ value }) => isSettled(value))
     ? Number(current.observed_at.slice(0, 4))
     : null;
 }
 
 const allPositions = perIndex((index) => Map.groupBy(index.data.positions, (p) => p.statement_id));
 
-/** The year after we first read a source, which is the first one that we saw all of. */
-function firstWholeYear(index: SiteIndex, source: string): number {
-  const first = index.runsBySource.get(source)?.at(-1)?.started_at ?? index.asOf;
-  return Number(first.slice(0, 4)) + 1;
-}
+const firstRead = (index: SiteIndex, source: string) =>
+  index.runsBySource.get(source)?.at(-1)?.started_at ?? index.asOf;
 
 const PROVED = new Set(['proved', 'solved_unspecified', 'independent']);
 const isSolved = (value: string) => PROVED.has(value) || value === 'disproved';
@@ -130,19 +118,11 @@ const erdosProblems = (index: SiteIndex): Yardstick => ({
         : values.includes('disproved')
           ? 'fell'
           : 'open',
-      unread: values.includes('claimed'),
       year: positions.map((p) => yearSeen(index, p, isSolved)).find(Boolean) ?? null,
     };
   }),
-  datedFrom: firstWholeYear(index, 'erdos-db'),
-  of: (total) => `of ${total} problems of Paul Erdős are solved`,
-  words: { settled: 'solved', rest: 'still open' },
+  watchedFrom: firstRead(index, 'erdos-db'),
   split: (held, fell) => `${held} proved or solved, ${fell} disproved`,
-  next(entries) {
-    const unread = entries.filter((entry) => entry.unread).length;
-    if (unread === 0) return null;
-    return `${number(unread)} open ${unread === 1 ? 'one' : 'ones'} passed a computer check`;
-  },
 });
 
 const PLANET_FIELDS = ['physics', 'physics/astronomy-and-astrophysics'];
@@ -176,8 +156,6 @@ function planets(index: SiteIndex): Yardstick {
         year: isConfirmed ? Number(year) : null,
       };
     }),
-    of: (total) => `of ${total} reported planets are confirmed or ruled out`,
-    words: { settled: 'settled', rest: 'not confirmed yet' },
     split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
   };
 }
@@ -191,9 +169,7 @@ const particles = (index: SiteIndex): Yardstick => ({
     year: positions.map((p) => yearSeen(index, p, isEstablished)).find(Boolean) ?? null,
     result: positions.some(({ value }) => isEstablished(value)) ? 'held' : 'open',
   })),
-  datedFrom: firstWholeYear(index, 'particle-data-group'),
-  of: (total) => `of ${total} listed particles are established`,
-  words: { settled: 'established', rest: 'not established' },
+  watchedFrom: firstRead(index, 'particle-data-group'),
   split: (held) => `${held} established. The list does not mark the ones that were ruled out`,
 });
 
@@ -215,10 +191,10 @@ const earlyApprovals = (index: SiteIndex): Yardstick => ({
       year: date ? Number(date.slice(0, 4)) : null,
     };
   }),
-  of: (total) => `of ${total} early drug approvals have a final decision`,
-  words: { settled: 'decided', rest: 'still waiting' },
   split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
 });
+
+const isJudged = (value: string) => value === 'confirmed' || value === 'refuted';
 
 const geneLinks = (index: SiteIndex): Yardstick => ({
   unit: 'links between a gene and a disease',
@@ -233,10 +209,10 @@ const geneLinks = (index: SiteIndex): Yardstick => ({
           : values.size === 1 && values.has('refuted')
             ? 'fell'
             : 'open',
+      year: positions.map((p) => yearSeen(index, p, isJudged)).find(Boolean) ?? null,
     };
   }),
-  of: (total) => `of ${total} links between a gene and a disease are well supported or ruled out`,
-  words: { settled: 'settled', rest: 'not clear yet' },
+  watchedFrom: firstRead(index, 'gencc'),
   split: (held, fell) => `${held} well supported, ${fell} ruled out`,
 });
 
@@ -286,9 +262,7 @@ function repeatedStudies(index: SiteIndex): Yardstick {
   return {
     unit: 'repeated studies',
     entries,
-    of: (total) => `of ${total} studies got a clear yes or no when repeated`,
     split: (held, fell) => `${held} found again, ${fell} not found again`,
-    words: { settled: 'answered', rest: 'without a clear answer' },
   };
 }
 
@@ -301,43 +275,43 @@ const yardsticks = perIndex((index) => ({
   studies: repeatedStudies(index),
 }));
 
+const sinceDay = (at: string) =>
+  `new since ${new Date(at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}`;
+
+const sinceYear = (index: SiteIndex, since: number) =>
+  since === Number(index.asOf.slice(0, 4)) ? `new in ${since}` : `new since January ${since}`;
+
 function shareOf(
   index: SiteIndex,
   area: AreaSlug,
-  { unit, of, words, split, next, datedFrom = 0 }: Yardstick,
+  { unit, split, watchedFrom }: Yardstick,
   entries: readonly Entry[],
 ): SettledShare {
   const since = newSince(index.asOf);
   const held = entries.filter(({ result }) => result === 'held').length;
   const fell = entries.filter(({ result }) => result === 'fell').length;
   const settled = held + fell;
-  const fresh =
-    since < datedFrom
-      ? 0
-      : entries.filter(({ result, year }) => result !== 'open' && year && year >= since).length;
-  const isOneYear = since === Number(index.asOf.slice(0, 4));
-  const say = {
-    done: `${words.settled}${fresh > 0 ? ` before ${since}` : ''}`,
-    fresh: isOneYear ? `new in ${since}` : `new since January ${since}`,
-    rest: words.rest,
-  };
-  const counts = [
-    ['done', settled - fresh],
-    ['fresh', fresh],
-    ['rest', entries.length - settled],
-  ] as const;
+  // Until we have watched a list for a whole year, "new" starts on the day we first read it.
+  const isWatched = watchedFrom !== undefined && Number(watchedFrom.slice(0, 4)) >= since;
+  const fresh = entries.filter(
+    ({ result, year }) => result !== 'open' && year && (isWatched || year >= since),
+  ).length;
   return {
     area,
     settled,
     fresh,
     total: entries.length,
     unit,
-    of: of(number(entries.length)),
-    parts: counts.flatMap(([part, n]) =>
-      n > 0 ? [{ part, text: `${number(n)} ${say[part]}` }] : [],
-    ),
+    of: `of ${number(entries.length)} ${unit}`,
+    parts: [
+      { part: 'done', text: `${number(settled - fresh)} settled earlier` },
+      {
+        part: 'fresh',
+        text: `${number(fresh)} ${isWatched ? sinceDay(watchedFrom) : sinceYear(index, since)}`,
+      },
+      { part: 'rest', text: `${number(entries.length - settled)} not settled` },
+    ],
     split: split(number(held), number(fell)),
-    next: next?.(entries) ?? null,
     medical: entries.some(({ medical }) => medical),
   };
 }

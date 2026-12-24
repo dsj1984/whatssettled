@@ -1,8 +1,8 @@
 ---
 import type { SettledShare } from '../lib/settled-share.ts';
 
-// The key of one ring, in the words of its own list. Every ring has one beside it, because
-// a shared key further down was missed.
+// The key of one ring, with the same three lines everywhere. Every ring has one beside it,
+// because a shared key further down was missed.
 interface Props {
   share: Pick<SettledShare, 'parts'>;
 }
