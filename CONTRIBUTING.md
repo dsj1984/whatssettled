@@ -70,7 +70,10 @@ Every pull request runs `.github/workflows/ci.yml`:
 protection requires, so new jobs never need a settings change: add the job to
 its `needs` list.
 
-CodeQL runs separately and reports under the Security tab.
+CodeQL runs separately and reports under the Security tab. A ruleset on `main`
+blocks a merge that would add a high or critical security alert, or any alert
+of error severity. Fix it, or dismiss it there with a reason if it is a false
+positive.
 
 ## Dependencies
 

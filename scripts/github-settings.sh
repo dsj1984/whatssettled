@@ -45,4 +45,37 @@ gh api --silent -X PUT "repos/$repo/branches/main/protection" --input - <<'JSON'
 }
 JSON
 
+# A new high, critical or error-level CodeQL alert blocks the merge, and so does a missing
+# CodeQL result. Dismissing a false positive under the Security tab unblocks it.
+# Creating a ruleset twice makes two, so an existing one is updated instead.
+echo "main: new high or critical CodeQL alerts block a merge"
+ruleset=$(gh api "repos/$repo/rulesets" --jq '.[] | select(.name == "CodeQL on main") | .id')
+if [ -n "$ruleset" ]; then
+  method=PUT endpoint="repos/$repo/rulesets/$ruleset"
+else
+  method=POST endpoint="repos/$repo/rulesets"
+fi
+gh api --silent -X "$method" "$endpoint" --input - <<'JSON'
+{
+  "name": "CodeQL on main",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": { "ref_name": { "include": ["~DEFAULT_BRANCH"], "exclude": [] } },
+  "rules": [
+    {
+      "type": "code_scanning",
+      "parameters": {
+        "code_scanning_tools": [
+          {
+            "tool": "CodeQL",
+            "security_alerts_threshold": "high_or_higher",
+            "alerts_threshold": "errors"
+          }
+        ]
+      }
+    }
+  ]
+}
+JSON
+
 echo "Done: https://github.com/$repo/settings"
