@@ -216,6 +216,77 @@ export function buildStates(): Dataset {
     b.disagreement('position_conflict', 'S920', formal, solved, '2026-12-03');
   }
 
+  // A registry that lists a proof without naming its author, and two other
+  // registries that have missed it.
+  b.problem({
+    id: 'P921',
+    title: 'Example: a checked proof with no named author',
+    fields: ['mathematics/number-theory'],
+    statements: [
+      { id: 'S930', label: 'Main statement' },
+      { id: 'S931', label: 'Variant: larger numbers', role: 'variant' },
+    ],
+  });
+  const unnamed = b.claim({
+    id: 'C930',
+    title: 'A registered proof',
+    by: null,
+    reportedBy: 'other-lab',
+    on: '2026-12-04',
+    url: `${EXAMPLE}/registered`,
+    about: [
+      { statement: 'S930', effect: 'proves' },
+      { statement: 'S931', effect: 'proves' },
+    ],
+    evidence: [{ kind: 'lean_proof', url: `${EXAMPLE}/registered.lean` }],
+    checks: [
+      ['formalized', 'full_proof', 'other-lab', `${EXAMPLE}/registered`, '2026-12-04'],
+      ['machine_checked', 'passed', 'other-lab', `${EXAMPLE}/registered/log`, '2026-12-04'],
+    ],
+  });
+  for (const statement of ['S930', 'S931']) {
+    for (const [source, value, word] of [
+      ['formal-conjectures', 'open', 'research open'],
+      ['left-to-solve', 'claimed', 'open, claimed'],
+    ] as const) {
+      const missed = b.position({
+        statement,
+        source,
+        value,
+        word,
+        url: `${EXAMPLE}/${source}/921`,
+      });
+      b.disagreement('evidence_ahead', statement, missed, unnamed, '2026-12-05');
+    }
+  }
+
+  // People who registered or wrote down a proof, which may be somebody else's.
+  for (const [n, role] of [
+    [2, 'submitter'],
+    [3, 'formalizer'],
+  ] as const) {
+    b.problem({
+      id: `P92${n}`,
+      title: `Example: a proof registered by a ${role}`,
+      fields: ['mathematics/number-theory'],
+      statements: [{ id: `S93${n}`, label: 'The whole question' }],
+    });
+    b.claim({
+      id: `C93${n}`,
+      title: 'A registered proof',
+      by: 'example-expert',
+      role,
+      reportedBy: 'other-lab',
+      on: '2026-12-04',
+      url: `${EXAMPLE}/registered/${n}`,
+      about: [{ statement: `S93${n}`, effect: 'proves' }],
+      evidence: [{ kind: 'lean_proof', url: `${EXAMPLE}/registered/${n}.lean` }],
+      checks: [
+        ['formalized', 'full_proof', 'other-lab', `${EXAMPLE}/registered/${n}`, '2026-12-04'],
+      ],
+    });
+  }
+
   // One claim for each step of evidence that the examples above leave out.
   const log = `${EXAMPLE}/log`;
   const outside: Check[] = [['replicated', 'passed', 'other-lab', log, '2026-11-02']];

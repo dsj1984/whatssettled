@@ -1,6 +1,6 @@
 ---
 import type { ClaimDetail } from '../lib/problem-page.ts';
-import { formatDate } from '../lib/text.ts';
+import { formatDate, shortVersion } from '../lib/text.ts';
 import Mark from './Mark.astro';
 
 interface Props {
@@ -12,7 +12,7 @@ const { claim, asOf } = Astro.props;
 <div id={claim.id}>
   <table class="stack">
     <caption class:list={{ struck: claim.withdrawn }}>
-      Claim {claim.id}: {claim.who}, {claim.title}
+      Claim {claim.id}: {claim.who && `${claim.who}, `}{claim.title}
     </caption>
     <thead>
       <tr>
@@ -57,7 +57,7 @@ const { claim, asOf } = Astro.props;
       <p class="small">
         <b>Evidence:</b>{' '}
 {claim.evidence.map((e, i) => (
-          <>{i > 0 && ', '}<a href={e.url}>{e.kind}</a>{e.attacks && ' (against)'}{e.version && ` (${e.version})`}</>
+          <>{i > 0 && ', '}<a href={e.url}>{e.kind}</a>{e.attacks && ' (against)'}{e.version && ` (${shortVersion(e.version)})`}</>
         ))}
       </p>
     )

@@ -53,6 +53,29 @@ describe('the first screen of a problem page', () => {
     );
   });
 
+  it('does not leave a gap where an author should be, or credit the registry', () => {
+    const page = pageOf('P921');
+    expect(richToText(page.claimed[0]?.text ?? [])).toMatch(
+      /^A proof was published on Dec 4, 2026\. Other Lab checked it by computer/,
+    );
+    const cells = page.statements[0]?.claims[0]?.cells ?? [];
+    const marks = Object.fromEntries(cells.map((c) => [c.dimension, c.mark]));
+    expect(marks).toMatchObject({
+      claimed: 'claimant',
+      formalized: 'claimant',
+      machine_checked: 'other',
+    });
+    expect(page.timeline.map((e) => richToText(e.text))).toContain('Claimed: A registered proof');
+  });
+
+  it('says who registered a proof without calling it theirs', () => {
+    const opening = (id: string) => richToText(pageOf(id).claimed[0]?.text ?? []);
+    expect(opening('P922')).toMatch(/^Ada Example submitted a Lean proof on Dec 4, 2026\./);
+    expect(opening('P923')).toMatch(/^Ada Example wrote a Lean proof on Dec 4, 2026\./);
+    const claimed = pageOf('P922').glance?.items[0];
+    expect(claimed).toMatchObject({ mark: 'claimant', detail: 'Ada Example, Dec 4, 2026' });
+  });
+
   it('leaves the marks out when there is no claim', () => {
     const page = pageOf('P903');
     expect(page.claimed).toEqual([]);

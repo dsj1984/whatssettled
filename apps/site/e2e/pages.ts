@@ -8,6 +8,8 @@ export const PAGES = {
   withdrawn: '/p/P902-example-a-claim-that-was-withdrawn',
   noClaims: '/p/P903-example-no-claims-a-source-that-stopped-answering-and-b-odd-b-characters',
   manyParts: '/p/P920-example-many-parts-and-two-sources-against-one',
+  unnamed: '/p/P921-example-a-checked-proof-with-no-named-author',
+  submitted: '/p/P922-example-a-proof-registered-by-a-submitter',
   browse: '/browse',
   field: '/browse/field/mathematics/number-theory/2',
   status: '/browse/status/disputed',

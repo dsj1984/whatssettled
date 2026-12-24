@@ -8,7 +8,15 @@ import {
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { claimSentences } from './sentences.ts';
-import { capitalize, countWord, formatDate, type Rich, type RichPart } from './text.ts';
+import {
+  capitalize,
+  countWord,
+  formatDate,
+  type Rich,
+  type RichPart,
+  shortVersion,
+  withPart,
+} from './text.ts';
 
 /** Reader wording and order for each type. The order is the ranking in SPEC 3.7. */
 export const DISAGREEMENT_TYPES = [
@@ -72,7 +80,7 @@ export interface Disagreement {
   problemId: string;
   problemTitle: string;
   statementId: string;
-  /** Null when the problem has one part, so the label would only repeat the title. */
+  /** Null for the main or only part, where the label would only repeat the title. */
   statementLabel: string | null;
   kind: string;
   left: Rich;
@@ -117,11 +125,6 @@ function sourceLink(index: SiteIndex, position: Position): RichPart {
   return { text: sourceOf(index, position).name, href: position.source_url };
 }
 
-/** A full commit hash is too long to read, and its start is enough to find it. */
-function shortVersion(version: string): string {
-  return /^[0-9a-f]{40}$/.test(version) ? version.slice(0, 7) : version;
-}
-
 function positionSentence(index: SiteIndex, position: Position): Rich {
   const copies = copiesOf(index, position);
   const parts: RichPart[] = [sourceLink(index, position)];
@@ -164,10 +167,20 @@ export function groupRows(index: SiteIndex, rows: readonly Discrepancy[]): Discr
       row.type === 'position_conflict' &&
       !left.derived_from_position &&
       copiesOf(index, left).length === 0;
-    const key = joins ? [row.statement_id, row.right_ref, left.value].join('|') : row.id;
+    // A checked proof that several registries miss is one gap, whatever they say.
+    const missed = left && row.type === 'evidence_ahead';
+    const key = missed
+      ? ['missed', row.statement_id, row.right_ref].join('|')
+      : joins
+        ? [row.statement_id, row.right_ref, left.value].join('|')
+        : row.id;
     groups.set(key, [...(groups.get(key) ?? []), row]);
   }
   return [...groups.values()];
+}
+
+function sentencesOf(index: SiteIndex, positions: readonly Position[]): Rich {
+  return positions.flatMap((p, i) => [...(i > 0 ? [' '] : []), ...positionSentence(index, p)]);
 }
 
 /** "A and B say open." for sources that do not copy each other. */
@@ -182,9 +195,17 @@ function sharedSentence(index: SiteIndex, positions: readonly Position[]): Rich 
   return [...names, ' say ', { text: positionWord(first), strong: true }, '.'];
 }
 
-function kindSentence(index: SiteIndex, type: DisagreementType, left: Position | null): string {
-  if (type.id !== 'evidence_ahead' || !left) return type.kind;
-  const n = 1 + copiesOf(index, left).length;
+function registryCount(index: SiteIndex, lefts: readonly Position[]): number {
+  return lefts.reduce((n, left) => n + 1 + copiesOf(index, left).length, 0);
+}
+
+function kindSentence(
+  index: SiteIndex,
+  type: DisagreementType,
+  lefts: readonly Position[],
+): string {
+  if (type.id !== 'evidence_ahead' || lefts.length === 0) return type.kind;
+  const n = registryCount(index, lefts);
   return n === 1
     ? 'A checked proof is on record that a registry does not reflect yet'
     : `A checked proof is on record that ${countWord(n)} registries do not reflect yet`;
@@ -227,12 +248,16 @@ export function buildDisagreement(index: SiteIndex, rows: readonly Discrepancy[]
 
   const sources = [...lefts, rightPosition].flatMap((p) => (p ? [p, ...copiesOf(index, p)] : []));
   const parts = index.statementsByProblem.get(problem.id) ?? [];
-  let leftText: Rich = sharedSentence(index, lefts);
+  const mains = parts.filter((s) => s.role === 'main');
+  // The only main part is what the title already names.
+  const named = parts.length > 1 && !(mains.length === 1 && mains[0]?.id === statement.id);
+  let leftText: Rich =
+    type.id === 'evidence_ahead' ? sentencesOf(index, lefts) : sharedSentence(index, lefts);
   if (!left && claim) {
     const views = currentPositions(index, statement.id).filter((p) => !p.derived_from_position);
     leftText =
       views.length > 0
-        ? views.flatMap((p, i) => [...(i > 0 ? [' '] : []), ...positionSentence(index, p)])
+        ? sentencesOf(index, views)
         : ['No registry we track has a view on this version.'];
   }
   return {
@@ -241,8 +266,8 @@ export function buildDisagreement(index: SiteIndex, rows: readonly Discrepancy[]
     problemId: problem.id,
     problemTitle: problem.title,
     statementId: statement.id,
-    statementLabel: parts.length > 1 ? statement.label : null,
-    kind: kindSentence(index, type, left),
+    statementLabel: named ? statement.label : null,
+    kind: kindSentence(index, type, lefts),
     left: leftText,
     right: claim
       ? aboutClaim(index, claim, statement)
@@ -314,33 +339,37 @@ export interface DifferNote {
 /** The "sources differ" box on a problem page. */
 export function buildDifferNote(index: SiteIndex, rows: readonly Discrepancy[]): DifferNote {
   const d = buildDisagreement(index, rows);
-  const subject = d.statementLabel ? `: ${d.statementLabel}` : '';
-  const leftId = rows[0]?.left_position;
-  const left = leftId ? must(index.positions, leftId) : null;
-  if (d.type.id !== 'evidence_ahead' || !left) {
-    return { title: `${d.kind}${subject}`, paragraphs: [d.left, d.right] };
-  }
-  const copies = copiesOf(index, left);
-  const original = sourceOf(index, left).name;
-  const quoted = `“${left.original_word}”`;
-  const body: RichPart[] = [sourceLink(index, left), ` says ${quoted}. `];
-  for (const copy of copies) {
-    body.push(
-      sourceLink(index, copy),
-      ` says “${copy.original_word}” too, but it copies ${original}. `,
-    );
-  }
-  if (copies.length > 0) {
-    body.push(`So this is one opinion and not ${countWord(copies.length + 1)}. `);
-  }
-  body.push(
-    copies.length === 0
-      ? 'A checked proof is on record that it does not reflect yet.'
-      : `A checked proof is on record that ${copies.length === 1 ? 'neither reflects' : 'none of them reflects'} yet.`,
+  const lefts = rows.flatMap((r) =>
+    r.left_position ? [must(index.positions, r.left_position)] : [],
   );
-  const n = copies.length + 1;
+  if (d.type.id !== 'evidence_ahead' || lefts.length === 0) {
+    return { title: withPart(d.kind, d.statementLabel), paragraphs: [d.left, d.right] };
+  }
+  const body: RichPart[] = [];
+  for (const left of lefts) {
+    const copies = copiesOf(index, left);
+    const original = sourceOf(index, left).name;
+    body.push(sourceLink(index, left), ` says “${left.original_word}”. `);
+    for (const copy of copies) {
+      body.push(
+        sourceLink(index, copy),
+        ` says “${copy.original_word}” too, but it copies ${original}. `,
+      );
+    }
+    if (copies.length > 0) {
+      body.push(`So this is one opinion and not ${countWord(copies.length + 1)}. `);
+    }
+  }
+  const n = registryCount(index, lefts);
+  const missing = { 1: 'it does not reflect', 2: 'neither reflects' }[n] ?? 'none of them reflects';
+  body.push(`A checked proof is on record that ${missing} yet.`);
+  const words = new Set(lefts.map(positionWord));
+  const word = words.size === 1 ? [...words][0] : 'open';
   return {
-    title: `${capitalize(countWord(n))} ${n === 1 ? 'registry still lists' : 'registries still list'} this as ${positionWord(left)}${subject}`,
+    title: withPart(
+      `${capitalize(countWord(n))} ${n === 1 ? 'registry still lists' : 'registries still list'} this as ${word}`,
+      d.statementLabel,
+    ),
     paragraphs: [body],
   };
 }
