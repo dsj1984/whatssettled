@@ -239,8 +239,8 @@ export const adapter = defineAdapter({
     const fields = fieldsSchema.parse(record.fields);
     const { drug, indication, approved_on, decided_on, group, list } = fields;
     // First on the page, because the other words read as if one could still get the drug.
-    const gone = fields.sold === false ? ' The FDA now lists the brand as discontinued.' : '';
-    const body = `The FDA approved ${drug} early for this use: “${indication}”${gone}`;
+    const gone = fields.sold === false ? '. The FDA now lists the brand as discontinued.' : '';
+    const body = `The FDA approved ${drug} early for this use: “${indication.replace(/\.$/, '')}”${gone}`;
     return {
       page: {
         key: `${manifest.id}:${record.native_id}`,

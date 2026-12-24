@@ -125,7 +125,9 @@ describe('fda-early-approvals', () => {
     expect([gone, half, other].map((each) => each?.fields.sold)).toEqual([false, true, null]);
     if (!gone || !half) throw new Error('No records');
     const bodyOf = (record: typeof gone) => emitFacts(adapter, record).statements[0]?.body;
-    expect(bodyOf(gone)).toMatch(/now lists the brand as discontinued\.$/);
+    expect(bodyOf(gone)).toBe(
+      'The FDA approved Gone (gone) early for this use: “For a cancer”. The FDA now lists the brand as discontinued.',
+    );
     expect(bodyOf(half)).not.toContain('discontinued');
   });
 
