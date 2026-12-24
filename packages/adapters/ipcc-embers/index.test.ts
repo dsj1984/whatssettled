@@ -79,6 +79,9 @@ describe('ipcc-embers', () => {
     expect(name('Europe: inland flooding risks - low to medium adaptation')).toBe(
       'Europe: inland flooding risks',
     );
+    expect(name('North America: alpine skiing - with adaptation')).toBe(
+      'North America: alpine skiing',
+    );
     expect(name('Europe: coastal flooding risks with high adaptation')).toBe(
       'Europe: coastal flooding risks',
     );

@@ -115,7 +115,15 @@ const fieldsSchema = z.object({
   assessments: z.array(assessmentSchema).min(1),
 });
 
-const REASON_FOR_CONCERN = /^Reasons for concern .*?: (\d)\.?\s+(.+)$/;
+const REASON_FOR_CONCERN = /^Reasons for concern [^:]*: (\d)\.? +(\S.*)$/;
+
+/** Cuts an ending such as " - low adaptation", " - with adaptation" or " with limited adaptation" off a name. */
+function withoutAdaptation(name: string): string {
+  if (!name.endsWith(' adaptation')) return name;
+  const dash = name.lastIndexOf(' - ');
+  const cut = dash === -1 ? name.lastIndexOf(' with ') : dash;
+  return cut === -1 ? name : name.slice(0, cut);
+}
 
 /**
  * Diagrams of one risk share a page. That is so for the five "reasons for concern", which
@@ -124,10 +132,7 @@ const REASON_FOR_CONCERN = /^Reasons for concern .*?: (\d)\.?\s+(.+)$/;
 export function riskOf(ember: Pick<Ember, 'id' | 'longname' | 'scenariogroup_id'>) {
   const [, reason, concern] = REASON_FOR_CONCERN.exec(ember.longname) ?? [];
   if (reason && concern) return { id: `rfc-${reason}`, name: concern };
-  const name = ember.longname
-    .replace(/ - SSP\d$/, '')
-    .replace(/ (?:- |with )[^-]*\badaptation$/, '')
-    .trim();
+  const name = withoutAdaptation(ember.longname.replace(/ - SSP\d$/, '')).trim();
   const group = ember.scenariogroup_id;
   return { id: group === null ? `ember-${ember.id}` : `group-${group}`, name };
 }
