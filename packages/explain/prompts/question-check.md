@@ -8,7 +8,7 @@ are several, the question may cover only the first, or what they share. Then rea
 the question as a curious adult would who remembers school arithmetic and simple
 equations.
 
-The question gives the gist in at most 25 words. It has to leave out conditions,
+The question gives the gist in about 25 words. It has to leave out conditions,
 definitions and precision, and that is not a fault. Report an issue only when it
 is one of these:
 
