@@ -1,7 +1,7 @@
 import type { Dataset } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { Explainer } from './advance.ts';
-import { markReviewed, withdraw } from './decide.ts';
+import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading } from './extra-reading.ts';
 import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from './model.ts';
 import { spentInMonth } from './money.ts';
@@ -134,14 +134,30 @@ describe('Explainer', () => {
     'overclaim',
     'status_leak',
     'invented_application',
+    'unclear_question',
   ])('never publishes a text with an unfixed %s', async (type) => {
-    const model = new FakeModel({ 'P1-check-1': [issue(type)], 'P1-check-2': [issue(type)] });
+    const model = new FakeModel({
+      'P1-check-1': [issue(type)],
+      'P1-check-2': [issue(type)],
+      'P1-check-3': [issue(type)],
+    });
     const { data, state, explainer } = setup({ model });
     await finish(explainer);
     expect(data.explanations).toEqual([]);
     expect(state.dropped[0]?.reasons[0]).toContain(type);
     await finish(explainer);
-    expect(model.batches).toHaveLength(4);
+    expect(model.batches).toHaveLength(6);
+  });
+
+  it('publishes when the third draft is right', async () => {
+    const model = new FakeModel({
+      'P1-check-1': [issue('overclaim')],
+      'P1-check-2': [issue('status_leak')],
+    });
+    const { data, state, explainer } = setup({ model });
+    await finish(explainer);
+    expect(data.explanations).toHaveLength(1);
+    expect(state.published[0]).toMatchObject({ attempt: 3, notes: [] });
   });
 
   it('publishes despite a remark on reading level, and keeps the remark', async () => {
@@ -303,6 +319,14 @@ describe('decisions by a person', () => {
     expect(() => markReviewed(data, 'P1.en.v1', 'nobody')).toThrow('not a person');
     markReviewed(data, 'P1.en.v1', 'dan');
     expect(data.explanations[0]).toMatchObject({ state: 'human_reviewed', reviewer_id: 'dan' });
+  });
+
+  it('replaces a text that someone wants rewritten', async () => {
+    const { data, state } = await published();
+    rewrite(data, 'P1.en.v1');
+    expect(() => rewrite(data, 'P1.en.v1')).toThrow('cannot be rewritten');
+    await finish(setup({ data, state }).explainer);
+    expect(data.explanations.at(-1)).toMatchObject({ id: 'P1.en.v2', state: 'ai_checked' });
   });
 
   it('keeps a withdrawn text off the page', async () => {

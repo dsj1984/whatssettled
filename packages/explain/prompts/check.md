@@ -24,11 +24,18 @@ Report each problem you find as one issue with a type:
 - `overclaim`: importance, consequences or certainty go beyond the pack.
 - `status_leak`: it says or implies whether this problem or a part of it is open
   or settled, that someone claims a proof, or anything else that could become
-  false when a proof is accepted or rejected.
+  false when a proof is accepted or rejected. Saying what the statement would
+  imply, or that a use does not depend on it, is not a leak.
 - `invented_application`: a practical use, or a stated link to one, that the
   pack does not document, or a `kind` that is more optimistic than the pack.
+- `unclear_question`: `one_line` uses a word or idea that someone who remembers
+  only school arithmetic and simple equations would have to look up, even if the
+  draft explains it further down. Everyday words, and school words such as
+  fraction, prime number, equation or triangle, are fine. Leaving out a detail
+  is fine too, if the question is still about the same thing.
 - `reading_level`: a sentence that a reader without mathematics after school
-  could not follow, or a technical term that is not explained.
+  could not follow, or a technical term that is not explained. Use it for every
+  field except `one_line`.
 
 In `quote`, copy the exact words from the draft. In `reason`, say what is wrong
 and what the pack or your calculation says instead, precisely enough for the

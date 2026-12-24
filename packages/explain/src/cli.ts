@@ -4,7 +4,7 @@ import { parseArgs } from 'node:util';
 import { createHttpClient } from '@whatssettled/adapter-kit';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { Explainer } from './advance.ts';
-import { markReviewed, withdraw } from './decide.ts';
+import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { createAnthropicModel } from './model.ts';
 import { MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
@@ -21,6 +21,7 @@ const USAGE = `Usage:
   pnpm explain pack <problem> [--data dir]         prints the first request. Costs nothing
   pnpm explain status [--data dir]                 what was spent, and what was given up on
   pnpm explain review <explanation> --by <actor>   a named person has read it
+  pnpm explain rewrite <explanation>               asks for a better version in the next run
   pnpm explain withdraw <explanation>              takes it off its page
 
 --data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
@@ -77,6 +78,11 @@ async function main(): Promise<void> {
   const data = await store.readAll();
   if (command === 'review' && subject && values.by) {
     markReviewed(data, subject, values.by);
+    await store.write('explanations', data.explanations);
+    return;
+  }
+  if (command === 'rewrite' && subject) {
+    rewrite(data, subject);
     await store.write('explanations', data.explanations);
     return;
   }

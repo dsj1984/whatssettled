@@ -28,7 +28,13 @@ welcome when they pass that test.
 # Fields
 
 - `one_line`: the problem as one question of at most 25 words, ending in a
-  question mark.
+  question mark. Many readers see only this line, so it must make sense to
+  someone who remembers no more than school arithmetic and simple equations.
+  Name no idea they would have to look up, not even one you explain further
+  down: say what it does, or ask about a concrete example. Not "Is every planar
+  graph 4-colorable?" but "Can the countries on any map be colored with four
+  colors so that neighbors always differ?" It may leave out details that
+  `what_is_asked` adds, but it must not ask a different question.
 - `what_is_asked`: 80 to 150 words in total, in two or three short paragraphs.
   Give a concrete example within the first 60 words, with small numbers a reader
   can check. Work the arithmetic out before you write it down.
@@ -36,7 +42,8 @@ welcome when they pass that test.
 - `real_world`: 40 to 100 words in total, and an honest `kind`:
   - `direct`: the pack documents a use that depends on this answer. Name it.
   - `indirect`: the subject is used in practice, but this answer would not
-    change that use. Say both halves.
+    change that use. Say both halves, the second as a fact about the statement:
+    what it is about, and that the use does not rest on it.
   - `none_known`: the pack documents no use. Say why mathematicians study it.
     Choose this whenever you are unsure.
 

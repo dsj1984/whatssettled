@@ -20,6 +20,18 @@ export function markReviewed(data: Data, id: string, reviewerId: string): void {
 }
 
 /**
+ * Asks for a better text, for one that is right but reads badly. It stays on its
+ * page, labeled out of date, until the next run replaces it.
+ */
+export function rewrite(data: Data, id: string): void {
+  const row = find(data, id);
+  if (row.state !== 'ai_checked') {
+    throw new Error(`${id} is ${row.state}, so it cannot be rewritten`);
+  }
+  row.state = 'out_of_date';
+}
+
+/**
  * Takes a wrong text off its page. Older versions go too, or the page would
  * fall back to one of them.
  */
