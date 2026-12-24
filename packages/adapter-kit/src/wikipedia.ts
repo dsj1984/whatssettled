@@ -43,7 +43,7 @@ export interface SettledQuestion {
 /** One question that a list calls settled, on a page of its own. */
 export function settledFacts(question: SettledQuestion): FactsInput {
   const { key, title, names = [], label, tier, value, word, url } = question;
-  const isArticle = question.article !== url.replace(/#.*$/, '');
+  const isArticle = question.article !== url.split('#')[0];
   return {
     page: { key, title, names: [...names], subfields: [question.subfield] },
     statements: [
