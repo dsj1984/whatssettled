@@ -1,7 +1,7 @@
 import { cp, mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import type { Adapter } from '@whatssettled/adapter-kit';
+import { type Adapter, stripTags } from '@whatssettled/adapter-kit';
 import type { Dataset } from '@whatssettled/core';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
@@ -34,8 +34,7 @@ const structures = pairs.filter(({ kind }) => kind === 'structure');
 
 /** The letters and digits of a title, without the marks that each source has for raised text. */
 const plain = (text: string) =>
-  text
-    .replace(/<[^>]*>/g, '')
+  stripTags(text)
     .replace(/[^\p{L}\p{N}]+/gu, '')
     .toLowerCase();
 
