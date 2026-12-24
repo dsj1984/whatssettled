@@ -196,8 +196,9 @@ async function* fetchLists(http: HttpClient): AsyncIterable<RawItem> {
   yield { name: 'lists.json', url: manifest.homeUrl, body, context: {} };
 }
 
+/** The list of products runs late: Aduhelm had been off sale for years and was not marked. */
 const SOLD = {
-  yes: 'Yes, by the FDA’s list of products',
+  yes: 'Not marked as discontinued on the FDA’s list of products, which can be out of date',
   no: 'No. The FDA lists the brand as discontinued. Others may sell the same drug',
   unknown: 'Not known. The brand is not on the FDA’s list of products',
 } as const;
@@ -229,7 +230,7 @@ function factsOf({
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   // Each page says on its own when it changed, so a check would cost as much as a read.
   probe: async () => null,
   fetch: ({ http }) => fetchLists(http),

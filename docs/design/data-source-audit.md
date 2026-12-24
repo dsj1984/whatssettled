@@ -416,7 +416,7 @@ Checked 2026-12-24.
 - **Count:** 349 approvals. Trials are ongoing for 99, a benefit is verified for 200, and 50 were withdrawn.
 - **Identity:** the FDA gives no numbers. The drug and the day of its approval name one. Only where several uses were approved on one day does the text of the use tell them apart.
 - **Traps:** a row for each required trial, so an approval can have several. The lists do not say why an approval was withdrawn, so no page says that a trial failed. They also keep drugs that are no longer sold, such as Oxbryta, which its maker [took off the market over safety](https://www.fda.gov/drugs/drug-safety-and-availability/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due), and do not say so. An approval can be on two lists while the FDA moves it.
-- **Still sold?** The FDA's [list of products](https://open.fda.gov/apis/drug/drugsfda) says which brands are discontinued, through a public API without a key. The page of such a brand says so above the headline. Vaccines and many biologics are not on that list, and there the page says that it is not known.
+- **Still sold?** The FDA's [list of products](https://open.fda.gov/apis/drug/drugsfda) says which brands are discontinued, through a public API without a key. The page of such a brand says so above the headline. The list runs late: it did not mark Aduhelm, whose approval was withdrawn in 2024. So no page says that a brand is still sold. Vaccines and many biologics are not on that list, and there the page says that it is not known.
 - **Left out:** a twelfth list of cancer approvals for new doses and forms, because medicine has no pages about doses.
 
 ## QIQCOP Zoo
