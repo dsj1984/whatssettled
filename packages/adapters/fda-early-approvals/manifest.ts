@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program',
   role: 'registry',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'weekly',
   // The crawl delay that robots.txt asks for.
   minIntervalMs: 30_000,
