@@ -1,6 +1,7 @@
 ---
 import type { Citation, ExplanationBody } from '@whatssettled/core';
 import Inline from './Inline.astro';
+import Section from './Section.astro';
 
 interface Props {
   body: ExplanationBody;
@@ -16,7 +17,7 @@ const USE = {
   indirect: 'Indirectly useful.',
   none_known: 'No known practical use.',
 } as const;
-const sections: { title: string; lead?: string; paragraphs: Cited[] }[] = [
+const parts: { title: string; lead?: string; paragraphs: Cited[] }[] = [
   { title: 'What is being asked', paragraphs: body.what_is_asked },
   { title: 'Why it matters', paragraphs: body.why_it_matters },
   {
@@ -27,7 +28,7 @@ const sections: { title: string; lead?: string; paragraphs: Cited[] }[] = [
 ];
 /** Numbered in the order a reader meets them. */
 const used = [
-  ...new Set(sections.flatMap((s) => s.paragraphs.flatMap((paragraph) => paragraph.cites))),
+  ...new Set(parts.flatMap((s) => s.paragraphs.flatMap((paragraph) => paragraph.cites))),
 ].map((id) => {
   const citation = citations.get(id);
   if (!citation) throw new Error(`The explanation cites ${id}, which it does not list.`);
@@ -38,12 +39,12 @@ const numbered = (paragraph: Cited) =>
     .map((id) => ({ n: used.findIndex((c) => c.id === id) + 1, citation: citations.get(id) }))
     .toSorted((a, b) => a.n - b.n);
 ---
-<section class="read" aria-label="Explanation">
-  <div class="prose">
+<Section title="In plain words" note={label} id="explained">
+  <div class="story">
     {
-      sections.map(({ title, lead, paragraphs }) => (
-        <>
-          <h2>{title}</h2>
+      parts.map(({ title, lead, paragraphs }) => (
+        <div>
+          <h3>{title}</h3>
           {paragraphs.map((paragraph, i) => (
             <p>
               {i === 0 && lead && <b>{lead} </b>}
@@ -53,30 +54,25 @@ const numbered = (paragraph: Cited) =>
               ))}</span>
             </p>
           ))}
-        </>
+        </div>
       ))
     }
-    <p class="tag">{label}</p>
   </div>
-  <aside aria-label="Words and sources">
-    {
-      body.terms.length > 0 && (
-        <>
-          <h3>Words used here</h3>
-          <dl>
-            {body.terms.map(({ term, meaning }) => (
-              <>
-                <dt>{term}</dt>
-                <dd><Inline text={meaning} /></dd>
-              </>
-            ))}
-          </dl>
-        </>
-      )
-    }
-    <h3>Sources</h3>
-    <ol class="sources">
-      {used.map((citation) => <li><a href={citation.url}>{citation.title}</a></li>)}
-    </ol>
-  </aside>
-</section>
+  <ol class="sources" aria-label="Sources of this text">
+    {used.map((citation, i) => <li><span aria-hidden="true">{i + 1}</span><a href={citation.url}>{citation.title}</a></li>)}
+  </ol>
+</Section>
+{
+  body.terms.length > 0 && (
+    <Section title="Words used here" id="words">
+      <dl class="terms">
+        {body.terms.map(({ term, meaning }) => (
+          <div>
+            <dt>{term}</dt>
+            <dd><Inline text={meaning} /></dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
+  )
+}

@@ -83,7 +83,7 @@ test('typing on a list searches inside it', async ({ page }) => {
 test('the answer is on the first screen', async ({ page, viewport }) => {
   await page.goto(PAGES.problem);
   const height = viewport?.height ?? 0;
-  for (const part of ['h1', '.ask', '.two']) {
+  for (const part of ['h1', '.ask', '.answer']) {
     const box = await page.locator(part).first().boundingBox();
     expect(box && box.y + box.height).toBeLessThanOrEqual(height);
   }
@@ -113,11 +113,27 @@ test('a problem with many parts keeps its first screen short', async ({ page }) 
   await expect(page.locator('#parts')).toBeInViewport();
 });
 
+test('the header stays in view and covers neither a linked section nor its own menus', async ({
+  page,
+}) => {
+  await page.goto(`${PAGES.problem}#explained`);
+  const header = await page.locator('.brand').boundingBox();
+  const title = await page.locator('#explained h2').first().boundingBox();
+  expect(header?.y).toBeGreaterThanOrEqual(0);
+  expect(title?.y).toBeGreaterThanOrEqual((header?.y ?? 0) + (header?.height ?? 0));
+
+  // A click fails when something lies over its target.
+  await page.goto('/');
+  await page.getByRole('searchbox').or(page.getByRole('combobox')).first().fill('example');
+  await page.locator('#suggestions a, #suggestions [role="option"]').last().click();
+  await expect(page).not.toHaveURL('/');
+});
+
 test('one link opens every section', async ({ page }) => {
   await page.goto(PAGES.problem);
-  const total = await page.locator('details').count();
+  const total = await page.locator('main details').count();
   await page.getByRole('link', { name: 'Open all detail' }).click();
-  await expect(page.locator('details[open]')).toHaveCount(total);
+  await expect(page.locator('main details[open]')).toHaveCount(total);
 });
 
 test('a merged problem explains itself and unrelated visitors do not see it', async ({ page }) => {

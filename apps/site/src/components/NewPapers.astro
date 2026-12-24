@@ -1,38 +1,41 @@
 ---
 import type { PaperLine } from '../lib/papers.ts';
 import { paperTextToHtml } from '../lib/text.ts';
+import Section from './Section.astro';
 
 interface Props {
   papers: readonly PaperLine[];
 }
 const { papers } = Astro.props;
 /** A famous problem collects many. The first ones say the most. */
-const MOST = 6;
+const MOST = 3;
 const groups = [papers.slice(0, MOST), papers.slice(MOST)];
 ---
-<section id="papers" class="prose">
-  <h2>New papers and posts</h2>
-  <p>
-    A computer found and read these, on arXiv and on the websites of AI labs and mathematicians. <b>Nobody has checked them for us</b>,
-    and they do not count as evidence here. <a href="/how-it-works#papers">How this works</a>
-  </p>
+<Section title="New papers and posts" id="papers">
+  <Fragment slot="head">
+    <p>A computer found and read these. <b>Nobody has checked them for us</b>, and they do not count as evidence here.</p>
+    <a href="/how-it-works#papers">How this works</a>
+  </Fragment>
   {
     groups.filter((group) => group.length > 0).map((group, i) => {
       const list = (
-        <ul class="papers">
+        <ul class="time">
           {group.map((paper) => (
             <li>
-              <a href={paper.url}><Fragment set:html={paperTextToHtml(paper.title)} /></a>
-              <span class="block small dim">{paper.by && `${paper.by}. `}{paper.date}</span>
-              <span class="block"><b>{paper.says}.</b>{' '}
-                {paper.quote && <q><Fragment set:html={paperTextToHtml(paper.quote)} /></q>}</span>
+              <span class="when">{paper.date}</span>
+              <div>
+                <a class="name" href={paper.url}><Fragment set:html={paperTextToHtml(paper.title)} /></a>
+                {paper.by && <span class="block small dim">{paper.by}</span>}
+                <span class="block mt-1">{paper.says}.</span>
+                {paper.quote && <q class="block small dim"><Fragment set:html={paperTextToHtml(paper.quote)} /></q>}
+              </div>
             </li>
           ))}
         </ul>
       );
       return i === 0 ? list : (
-        <details><summary>{group.length} more</summary>{list}</details>
+        <details class="more"><summary>{group.length} more</summary>{list}</details>
       );
     })
   }
-</section>
+</Section>

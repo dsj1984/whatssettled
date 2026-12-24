@@ -1,41 +1,23 @@
 ---
 import type { Listed } from '../lib/listed.ts';
 import { statementToHtml } from '../lib/text.ts';
+import Answer from './Answer.astro';
 import Mark from './Mark.astro';
-import StatusIcon from './StatusIcon.astro';
+import Section from './Section.astro';
+import Unchecked from './Unchecked.astro';
 
 interface Props {
   listed: Listed;
-  question: string | null;
   /** What links to the statement lead to. */
   id: string | undefined;
 }
-const { listed, question, id } = Astro.props;
+const { listed, id } = Astro.props;
 const { says, lines, facts, papers, reading, isQuestion } = listed;
 ---
-{
-  says && !isQuestion && (
-    <>
-      <p class:list={[question ? 'mt-3' : 'ask']}>{says.text}</p>
-      {says.source && (
-        <p class="small dim">
-          As written by {says.url ? <a href={says.url}>{says.source}</a> : says.source}.
-        </p>
-      )}
-    </>
-  )
-}
-<div class="glance stand" id={id}>
-  <h2>Where it stands</h2>
-  <p class="verdict"><StatusIcon slug={listed.status} /><span>{listed.headline}</span></p>
-  <p class="small dim mt-3">
-    No researcher of this field has checked this page yet. Follow the links before you rely on it.
-  </p>
-</div>
+<Answer id={id} verdict={{ status: listed.status, text: listed.headline }}><Unchecked /></Answer>
 {
   says && isQuestion && (
-    <section class="prose">
-      <h2>The question</h2>
+    <Section title="The question" prose>
       {says.text ? (
         <>
           <Fragment set:html={statementToHtml(says.text)} />
@@ -55,13 +37,12 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
           {says.url && <a href={says.url}>Read the question there</a>}
         </p>
       )}
-    </section>
+    </Section>
   )
 }
-<section>
-  <h2>What each source says</h2>
+<Section title="What each source says" note="Every source on record, with a link to it." id="evidence">
   <table class="stack" role="table">
-    <caption>Every source on record, with a link to it</caption>
+    <caption class="vh">Every source on record, with a link to it</caption>
     <thead role="rowgroup">
       <tr role="row">
         <th role="columnheader" scope="col">Who</th>
@@ -86,12 +67,10 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
       }
     </tbody>
   </table>
-</section>
+</Section>
 {
   facts.length > 0 && (
-    <section>
-      <h2>Details</h2>
-      <p class="small dim">{says?.source ? `As given by ${says.source}` : 'What the sources add'}</p>
+    <Section title="Details" note={says?.source ? `As given by ${says.source}.` : 'What the sources add.'}>
       <dl class="facts">
         {facts.map((fact) => (
           <div>
@@ -100,24 +79,22 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
           </div>
         ))}
       </dl>
-    </section>
+    </Section>
   )
 }
 {
   papers.length > 0 && (
-    <section class="prose">
-      <h2>Papers about it</h2>
+    <Section title="Papers about it" prose>
       <ul>
         {papers.map((paper) => (
           <li><a href={paper.url}>{paper.title}</a>{paper.by && `, ${paper.by}`}{paper.notice && <>. {paper.notice.text} <a href={paper.notice.url}>Read the notice</a></>}</li>
         ))}
       </ul>
-    </section>
+    </Section>
   )
 }
-<section class="prose">
-  <h2>How to read this</h2>
+<Section title="How to read this" prose>
   <p>
     {reading.text} <a href={`/how-it-works#${reading.anchor}`}>{reading.link}</a>
   </p>
-</section>
+</Section>

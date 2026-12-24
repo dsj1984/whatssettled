@@ -131,6 +131,8 @@ export interface ProblemPage {
   open: OverviewRow[];
   /** A variant or part that the first screen leaves out is open. */
   openElsewhere: boolean;
+  /** The same, for one that somebody claims or a source lists as settled. */
+  claimedElsewhere: boolean;
   glance: { title: string; items: GlanceItem[] } | null;
   contested: boolean;
   differ: DifferNote[];
@@ -531,10 +533,13 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     openElsewhere: statements.some(
       (s) => !lead.includes(s) && isOpen(headlineOf(index, s).headline_rule),
     ),
+    claimedElsewhere: statements.some(
+      (s) => !lead.includes(s) && !isOpen(headlineOf(index, s).headline_rule),
+    ),
     glance:
       shown && shownClaim
         ? {
-            title: `How far the claimed ${resultWord(index, shownClaim.id, shown.id)} has been checked${labelled ? `: ${shown.label}` : ''}`,
+            title: `The claimed ${resultWord(index, shownClaim.id, shown.id)}${labelled ? `, for “${shown.label}”` : ''}.`,
             items: buildGlance(index, shownClaim),
           }
         : null,

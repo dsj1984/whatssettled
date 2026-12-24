@@ -6,6 +6,7 @@ import { reportUrl } from '../lib/links.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
 import { formatDate, inlineToText } from '../lib/text.ts';
 import type { ProblemView } from '../problem-pages/stored.ts';
+import Answer from './Answer.astro';
 import DifferNotes from './DifferNotes.astro';
 import Explanation from './Explanation.astro';
 import Finding from './Finding.astro';
@@ -16,8 +17,10 @@ import Mark from './Mark.astro';
 import MarkKey from './MarkKey.astro';
 import NewPapers from './NewPapers.astro';
 import RichText from './RichText.astro';
+import Section from './Section.astro';
 import StatementDetail from './StatementDetail.astro';
 import StatusIcon from './StatusIcon.astro';
+import Timeline from './Timeline.astro';
 
 interface Props {
   view: ProblemView;
@@ -29,6 +32,8 @@ const { page, prizes, preview } = view;
 const { finding, listed } = page;
 /** Neither kind of page has parts about proofs. */
 const isProof = !finding && !listed;
+/** Longer titles, such as those of papers, are set smaller. */
+const LONG_TITLE = 60;
 const area = areaOf(page.fields[0]?.id);
 const several = page.statements.length > 1;
 const summary = page.question
@@ -39,26 +44,37 @@ const summary = page.question
       ? `${page.title}: ${listed.headline}`
       : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
 const description = page.caution ? `${summary} ${page.caution}` : summary;
-/** More than this in one column would push the other answers off the first screen. */
+/** More than this would push the rest of the page out of sight. */
 const MOST_ROWS = 4;
-/** Longer titles, in letters, get a smaller size. */
-const LONG_TITLE = 60;
-const columns = [
+const groups = [
   {
     title: page.claimedTitle,
     rows: page.claimed,
-    empty: info.hasClaims
-      ? 'Nothing yet, as far as we know.'
-      : 'We have not read the sources that record claims yet.',
+    empty: page.claimedElsewhere
+      ? 'We know of no claim for the main part. Some other versions are claimed or settled, and they are listed below.'
+      : info.hasClaims
+        ? 'Nothing is claimed yet, as far as we know.'
+        : 'We have not read the sources that record claims yet.',
   },
   {
     title: 'Still open',
     rows: page.open,
     empty: page.openElsewhere
-      ? 'Not the main part. Some other versions are open. They are listed below.'
-      : 'No part that we list is open.',
+      ? 'The main part is not open. Some other versions are, and they are listed below.'
+      : 'No part that we list is still open.',
   },
 ];
+const filled = groups.filter(({ rows }) => rows.length > 0);
+/** A long page says at the top what is further down. */
+const jumps = [
+  { id: 'checks', text: 'Checks', on: isProof && page.glance },
+  { id: 'differ', text: 'Disagreements', on: page.differ.length > 0 },
+  { id: 'explained', text: 'In plain words', on: page.explanation },
+  { id: 'papers', text: 'New papers', on: page.papers.length > 0 },
+  { id: 'expert', text: 'Every detail', on: isProof },
+  { id: 'timeline', text: 'Timeline', on: isProof && page.timeline.length > 0 },
+].filter(({ on }) => on);
+const ENOUGH_TO_JUMP = 4;
 ---
 <Shell
   info={info}
@@ -91,26 +107,37 @@ const columns = [
     {page.caution && <p class="bar mb-3">{page.caution}</p>}
     <h1 class:list={{ long: page.title.length > LONG_TITLE }}>{page.title}</h1>
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
+    {!page.question && finding && (
+      <p class="ask">Reported by <a href={finding.paper.url}>{finding.paper.by}</a>.</p>
+    )}
+    {listed?.says && !listed.isQuestion && (
+      <p class={page.question ? 'mt-3' : 'ask'}>{listed.says.text}</p>
+    )}
+    {page.question && finding && (
+      <p class="small dim">Reported by <a href={finding.paper.url}>{finding.paper.by}</a>.</p>
+    )}
+    {listed?.says?.source && !listed.isQuestion && (
+      <p class="small dim">
+        As written by {listed.says.url ? <a href={listed.says.url}>{listed.says.source}</a> : listed.says.source}.
+      </p>
+    )}
     {page.questionLabel && <p class="small dim">{page.questionLabel}</p>}
     </div>
 
-    {finding && <Finding finding={finding} question={page.question} id={page.statements[0]?.id} />}
-    {listed && <Listed listed={listed} question={page.question} id={page.statements[0]?.id} />}
+    {finding && <Finding finding={finding} id={page.statements[0]?.id} />}
+    {listed && <Listed listed={listed} id={page.statements[0]?.id} />}
     {isProof && (
-    <div class="two">
-      {
-        columns.map(({ title, rows, empty }) => (
-          <div>
-            <h2>{title}</h2>
-            {rows.length === 0 ? (
-              <p>{empty}</p>
-            ) : (
+      <Answer>
+        <div class:list={['groups', { split: filled.length > 1 }]}>
+          {filled.map(({ title, rows }) => (
+            <div>
+              <h3>{title}</h3>
               <ul>
                 {rows.slice(0, rows.length > MOST_ROWS + 1 ? MOST_ROWS : rows.length).map((row) => (
                   <li>
                     <StatusIcon slug={row.status} />
                     <span>
-                      {row.label && <b>{row.label}. </b>}
+                      {row.label && <b class="block">{row.label}</b>}
                       <RichText parts={row.text} />
                     </span>
                   </li>
@@ -119,117 +146,108 @@ const columns = [
                   <li><a href="#parts">{rows.length - MOST_ROWS} more parts are listed below</a></li>
                 )}
               </ul>
-            )}
-          </div>
-        ))
-      }
-    </div>
+            </div>
+          ))}
+        </div>
+        {groups.filter(({ rows }) => rows.length === 0).map(({ empty }) => <p class="foot">{empty}</p>)}
+      </Answer>
     )}
-
     {
       page.unreachable.map((note) => (
         <p class="bar mt-4">{note}</p>
       ))
     }
+    {jumps.length >= ENOUGH_TO_JUMP && (
+      <nav class="jump" aria-label="On this page">
+        <ul class="tabs">
+          {jumps.map(({ id, text }) => <li><a href={`#${id}`}>{text}</a></li>)}
+        </ul>
+      </nav>
+    )}
 
-    <div class="flex flex-col">
-      {page.contested && <DifferNotes notes={page.differ} />}
-      {
-        page.glance && isProof && (
-          <div class="glance">
-            <h2>{page.glance.title}</h2>
-            <ul class="marks">
-              {page.glance.items.map((mark) => (
-                <li class:list={{ none: mark.mark === 'none' }}>
-                  <Mark mark={mark.mark} icon={mark.icon} />
-                  <span><b>{mark.label}<span class="vh">: </span></b><span>{mark.detail}</span></span>
-                </li>
-              ))}
-            </ul>
-            <MarkKey />
-          </div>
-        )
-      }
-      {!page.contested && <DifferNotes notes={page.differ} />}
-    </div>
+    {page.contested && <DifferNotes notes={page.differ} />}
+    {
+      page.glance && isProof && (
+        <Section title="How far it has been checked" note={page.glance.title} id="checks">
+          <ul class="marks">
+            {page.glance.items.map((mark) => (
+              <li class:list={{ none: mark.mark === 'none' }}>
+                <Mark mark={mark.mark} icon={mark.icon} />
+                <span><b>{mark.label}<span class="vh">: </span></b><span>{mark.detail}</span></span>
+              </li>
+            ))}
+          </ul>
+          <MarkKey />
+        </Section>
+      )
+    }
+    {!page.contested && <DifferNotes notes={page.differ} />}
 
     {
       page.explanation ? (
         <Explanation {...page.explanation} />
       ) : !isProof ? null : (
-        <section>
-          <h2>The exact statement</h2>
-          <p>We have not written a plain-language explanation yet.</p>
+        <Section title="The exact statement" note="We have not written a plain-language explanation yet.">
           {page.statements.slice(0, 1).flatMap((s) =>
             s.formal.slice(0, 1).map((formal) => <FormalStatement formal={formal} lead />),
           )}
           {!page.statements[0]?.formal.length && <p>We hold no exact statement for this part yet.</p>}
-        </section>
+        </Section>
       )
     }
 
     {page.papers.length > 0 && <NewPapers papers={page.papers} />}
 
-    <section id="expert">
-      {isProof && <>
-      <div class="head">
-        <h2>{several ? 'Each part, in detail' : 'In detail'}</h2>
-        <p id="all">
+    {isProof && (
+      <Section title={several ? 'Each part, in detail' : 'In detail'} id="expert">
+        <p slot="head" id="all">
           <a class="open" href="#all">Open all detail</a>
           <a class="close" href="#expert">Close all detail</a>
         </p>
-      </div>
-      <div id="parts">
-        {
-          page.statements.map((s) =>
-            several ? (
-              <details class="part" id={s.id}>
-                <summary>
-                  <StatusIcon slug={s.status} />
-                  <span class="grow">
-                    <b>{s.label}</b>
-                    {s.plain && <span class="block dim"><Inline text={s.plain} /></span>}
-                    <span class="block small dim">{s.headline}</span>
-                  </span>
-                </summary>
-                <div><StatementDetail statement={s} asOf={info.asOf} /></div>
-              </details>
-            ) : (
-              <div class="part" id={s.id}><StatementDetail statement={s} asOf={info.asOf} /></div>
-            ),
-          )
-        }
-      </div>
-      </>}
-      {
-        page.timeline.length > 0 && isProof && (
-          <div class="stmt">
-            <h3>Timeline</h3>
-            <ol class="time">
-              {page.timeline.map((event) => (
-                <li>
-                  <time datetime={event.at}>{event.date}</time>
-                  <span class:list={{ struck: event.struck }}><RichText parts={event.text} /></span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        )
-      }
-      {
-        page.related.length > 0 && (
-          <div class="stmt prose">
-            <h3>Related statements</h3>
-            <ul>{page.related.map((parts) => <li><RichText parts={parts} /></li>)}</ul>
-          </div>
-        )
-      }
-      <div class="acts"><a class="btn" href={reportUrl(page.path)}>Report an error</a></div>
-      <p class="small dim">
-        Cite as: What’s Settled, “{page.title}”, {page.id}, data of {formatDate(info.asOf)},
-        {SITE_ORIGIN}/p/{page.id}. {page.credits && `Facts from ${page.credits}.`}
-      </p>
-    </section>
+        <div id="parts">
+          {
+            page.statements.map((s) =>
+              several ? (
+                <details class="part" id={s.id}>
+                  <summary>
+                    <StatusIcon slug={s.status} />
+                    <span class="grow">
+                      <b>{s.label}</b>
+                      {s.plain && <span class="block"><Inline text={s.plain} /></span>}
+                      <span class="block small dim">{s.headline}</span>
+                    </span>
+                  </summary>
+                  <div><StatementDetail statement={s} asOf={info.asOf} /></div>
+                </details>
+              ) : (
+                <div class="part" id={s.id}><StatementDetail statement={s} asOf={info.asOf} /></div>
+              ),
+            )
+          }
+        </div>
+      </Section>
+    )}
+    {isProof && page.timeline.length > 0 && <Timeline events={page.timeline} />}
+    {
+      page.related.length > 0 && (
+        <Section title="Related statements" prose>
+          <ul>{page.related.map((parts) => <li><RichText parts={parts} /></li>)}</ul>
+        </Section>
+      )
+    }
+    <Section title="About this page" id="about">
+      <dl class="about">
+        <div>
+          <dt>Cite as</dt>
+          <dd>
+            What’s Settled, “{page.title}”, {page.id}, data of {formatDate(info.asOf)},
+            {SITE_ORIGIN}/p/{page.id}.
+          </dd>
+        </div>
+        {page.credits && <div><dt>Facts from</dt><dd>{page.credits}</dd></div>}
+      </dl>
+      <a class="btn" href={reportUrl(page.path)}>Report an error</a>
+    </Section>
   </article>
   <script src="../scripts/details.ts"></script>
 </Shell>

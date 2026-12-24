@@ -1,0 +1,16 @@
+---
+import StatusIcon from './StatusIcon.astro';
+
+interface Props {
+  /** What links to the statement lead to. */
+  id?: string | undefined;
+  /** For a page with one answer. Others put their own content in. */
+  verdict?: { status: string; text: string };
+}
+const { id, verdict } = Astro.props;
+---
+<div class="answer glass" id={id}>
+  <h2>Where it stands</h2>
+  {verdict && <p class="verdict"><StatusIcon slug={verdict.status} /><span>{verdict.text}</span></p>}
+  <slot />
+</div>

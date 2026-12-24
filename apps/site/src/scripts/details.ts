@@ -2,7 +2,8 @@
 // section that holds it. The stylesheet does the first without this script. The
 // script also tells screen readers that the sections are open.
 function setAll(open: boolean): void {
-  for (const details of document.querySelectorAll('details')) details.open = open;
+  for (const details of document.querySelectorAll<HTMLDetailsElement>('main details'))
+    details.open = open;
 }
 
 function reveal(event?: HashChangeEvent): void {
