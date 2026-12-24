@@ -199,7 +199,7 @@ describe('QuestionWriter', () => {
     const data = sampleData(2);
     data.positions.push({
       id: 'v_1',
-      statement_id: 'S1',
+      statement_id: data.statements[0]?.id ?? '',
       source_id: 'a-list',
       value: 'open',
       original_word: 'Open',
