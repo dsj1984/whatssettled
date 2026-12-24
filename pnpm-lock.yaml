@@ -152,6 +152,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/epoch:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/erdos-db:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -191,6 +200,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/hugging-face:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/ipcc-embers:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -201,6 +219,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/left-to-solve:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/llm-stats:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -237,6 +264,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/palomar:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/reprodb:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*

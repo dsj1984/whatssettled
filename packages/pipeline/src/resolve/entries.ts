@@ -1,6 +1,7 @@
 import { type Adapter, emitFacts, type Facts, type StoredRecord } from '@whatssettled/adapter-kit';
 import { compareText, type Dataset, type Row, type Tier } from '@whatssettled/core';
 import { toStoredRecord } from '../history.ts';
+import { withComparedScores } from './scores.ts';
 
 /** A source record as it stands, with what its adapter reads from it. */
 export interface Entry {
@@ -76,13 +77,16 @@ export function isPublished({ manifest }: Adapter): boolean {
   return manifest.state === 'live' || manifest.state === 'degraded';
 }
 
-/** The newest version of every record of the sources that have an adapter. */
+/**
+ * The newest version of every record of the sources that have an adapter. Scores of AI
+ * models are compared here, because what one entry says depends on another.
+ */
 export function readEntries(
   data: Pick<Dataset, 'source_records' | 'source_record_versions'>,
   adapters: readonly Adapter[],
 ): Entry[] {
   const read = entryReader(data, adapters);
-  return data.source_records.flatMap((row) => read(row) ?? []);
+  return withComparedScores(data.source_records.flatMap((row) => read(row) ?? []));
 }
 
 export function sameRef(entry: Entry, scheme: string): string | null {

@@ -37,7 +37,7 @@ describe('ipcc-embers', () => {
       'Special Report on 1.5 °C (2018)',
       'Sixth Assessment Report (2022), low adaptation',
     ]);
-    expect(rows[2]?.value).toContain('High risk is reached between 1.11 °C and 1.83 °C');
+    expect(rows[2]?.value).toContain('high risk is reached between 1.11 °C and 1.83 °C');
     // The page takes the rating of the newest report. The one before said medium.
     expect(positions).toMatchObject([
       { value: 'assessed_high', original_word: 'high confidence', asserted_at: '2022' },
