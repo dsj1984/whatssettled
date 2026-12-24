@@ -5,6 +5,8 @@ was published as a web page. The `curated` adapter reads every file here.
 
 - One entry is one finding about one claim. `same_as` names another source's
   claim. An entry without it is a claim of its own and says who made it in `by`.
+- `title` names the claim, not the finding. It is the title readers see, so all
+  entries about one claim have the same one.
 - `about` lists the statements by Lean name and what the claim does to each.
   Leave it out when the wording was not compared.
 - `found` is one of the words in `packages/adapters/curated/index.ts`.

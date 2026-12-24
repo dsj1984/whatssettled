@@ -24,6 +24,16 @@ An item that nobody answers for 60 days is dropped.
 Add an answer to `curation/matches.yaml` in the form shown at its top. It works for
 any entry that no rule attaches.
 
+## Attach a claim to a problem
+
+A claim is joined by itself when Formal Conjectures links to its proof. To join
+another, add it to `curation/claims.yaml` with the Lean name of the statement and
+what the claim does to it. Read both wordings first. To add a check that was
+published only as a web page, follow `curation/evidence/README.md`.
+
+`pnpm claims` lists links that point at nothing, and proof links that fit more than
+one claim.
+
 ## Undo a wrong match
 
 - **An answer from the queue was wrong.** Change it to `different` in

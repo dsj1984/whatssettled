@@ -61,6 +61,8 @@ const PROBLEMS = new Set([
 ]);
 /** On record, but neither a pass nor a problem. */
 const NEUTRAL = new Set(['statement_only', 'inconclusive', 'rebutted']);
+/** A pass that leaves something out, which the page has to say. */
+const IN_PART = new Set(['partial', 'partial_proof']);
 
 function valueWord(value: string): string {
   return VALUE_WORDS[value] ?? value;
@@ -82,7 +84,7 @@ export interface Cell {
   mark: Mark;
   /** Newest value of each actor, the deciding one first. */
   entries: CellEntry[];
-  /** Set when actors disagree, such as "1 of 3 disagrees". */
+  /** Set when actors disagree, such as "1 of 3 disagrees", or the value covers only a part. */
   note: string | null;
   lead: VectorEntry | null;
 }
@@ -130,6 +132,7 @@ export function buildCell(index: SiteIndex, claimId: string, dimension: Dimensio
     null;
   const ordered = lead ? [lead, ...entries.filter((e) => e !== lead)] : [];
   const problems = entries.filter((e) => PROBLEMS.has(e.value)).length;
+  const inPart = lead && IN_PART.has(lead.value) ? 'only in part' : null;
   return {
     dimension,
     label: DIMENSIONS[dimension].label,
@@ -138,7 +141,7 @@ export function buildCell(index: SiteIndex, claimId: string, dimension: Dimensio
     note:
       problems > 0 && problems < entries.length
         ? `${problems} of ${entries.length} ${problems === 1 ? 'reports' : 'report'} a problem`
-        : null,
+        : inPart,
     entries: ordered.map((e) => ({
       mark: markOf(e),
       value: valueWord(e.value),

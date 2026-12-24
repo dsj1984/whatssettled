@@ -122,13 +122,14 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `formal-conjectures` | Git at HEAD, `.lean` files and index JSON | Every run | Problems, statements, positions, evidence links | Root |
 | `erdos-db` | Git, `data/problems.yaml` | Every run | Problems, positions, prizes, OEIS references | Root |
 | `left-to-solve` | `/api/problems` full sweep, detail for changed rows | Once a day | Source records, positions | Copies `formal-conjectures` at `upstreamCommit` |
-| `palomar` | `/api/v1/results`, then entries | Every run, incremental. Full walk weekly | Evidence, assertions | Root |
+| `palomar` | `/api/v1/results`, then entries | Once a day, full walk of about 165 pages | Claims, evidence, assertions | Root |
 | `openai-math` | Blobless git clone, five kinds of file | Every run | Claims, evidence, withdrawals | Root, and is a claimant |
 | `crescent` | `claim-index.json` with ETag | Every run | Claims, assertions | Root |
-| `curated` | Files in `curation/` of the code repository | On change | Seed cases, Clay positions, independent checks | Root |
+| `clay` | The Millennium Prize page | Once a day | Positions, prizes | Root, and is a prize body |
+| `curated` | Files in `curation/evidence/` of the code repository | On change | Claims, evidence and independent checks | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
-The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. Reaching the cap means an adapter is missing. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
+The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. Andrew Sutherland's pages of re-checks fill most of the first 20 and are uniform, so they are the likely next adapter. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 
 ## 3. Domain model
 
@@ -349,7 +350,11 @@ As built:
 
 - **A problem is one Formal Conjectures file or one Erdős number.** The declaration `erdos_N` in the file of number N is the whole problem, and everything else there is a part or a variant. A file with no such declaration still gets a statement for the whole, so the number has something to attach to.
 - **IDs survive change.** They come from the ledgers and from where earlier runs attached each entry. A declaration that disappears while another with the same text appears in its file is a rename and keeps its ID. An entry that leaves every source is `removed`, never deleted.
-- **A3, A5 and A6 are not built.** They match evidence, and arrive with the evidence sources of milestone 5.
+- **A5 attaches a claim.** It joins a claim to a statement when the declaration links to its Palomar entry, or to a file on GitHub that holds its proof, at any commit. A link to a whole repository says too little and joins nothing. When one file proves several claims, none is joined and the run reports it.
+- **A3 and A6 are not built.** Nothing has needed them.
+- **A claim's direction** comes from what Formal Conjectures says about the statement, unless a curated link states it. A curated link wins.
+- **A claim about nothing we list gets no ID.** It is counted and waits in the source's records. A claim that once had an ID keeps it.
+- **A claim stays with the wording it was made about.** When a formal statement changes, the page says the claim is about an earlier wording, until a newer check covers the new one.
 - **A person's reference counts.** An entry of a hand-written source (`curated` or `prize_body`) attaches by an exact Lean name.
 - **One record is about one statement.** A source that covers two gives each its own record. The run stops otherwise.
 - **A wrong match is taken back whole.** Positions are otherwise only ever added. An entry that no longer matches loses its positions, and the disagreements that rested on them go too, because the mistake was ours and not the source's.
@@ -397,9 +402,9 @@ Example: Formal Conjectures [proves in Lean](https://github.com/google-deepmind/
 | --- | --- | --- |
 | Left to Solve catalog to Formal Conjectures | 99% automatic | Measured, 3,907 of 3,925 |
 | Erdős database to Formal Conjectures | 90% or more automatic for problems, about 80% for the main part | Measured, 203 files have no single main theorem |
-| Formal Conjectures to Palomar | 95% automatic through links | *Estimate* |
-| openai/math to problems | Under 25% automatic, the rest unlinked or queued | Measured, 2 of 637 names and 106 links |
-| Crescent to problems | Manual once, 33 claims | Curated at milestone 5 |
+| Formal Conjectures to Palomar | 100% of the links | Measured on 2026-12-24, all 566 linked entries exist |
+| openai/math to problems | A few percent, the rest unlinked | Measured on 2026-12-24. Most families are about questions no registry lists |
+| Crescent to problems | Manual once, 33 claims | 11 are about a statement we list |
 
 ### 3.7 Discrepancies
 
@@ -408,8 +413,8 @@ Computed on every run for each statement. A record keeps its `first_seen` date w
 | Type | Rule | Reader wording |
 | --- | --- | --- |
 | `stale_copy` | Position is derived, equals the upstream value at the pinned commit, and differs from the upstream now | "{B} copied {A} on {date}. {A} has changed since." |
-| `variant_mismatch` | A source attaches a claim to a statement that our claim record does not list, and the two are related | "{A} and {B} are talking about different versions." |
-| `prize_lag` | The actor is a prize body and the headline level is 4 or more | "The prize process has its own rules and timetable." |
+| `variant_mismatch` | A source names a claim, and attaches it to a statement that our claim record does not list, and the two are related. **Raised by no rule yet** | "{A} and {B} are talking about different versions." |
+| `prize_lag` | The source is a prize body, its prize is undecided, and a claim has level 4 or more | "The prize process has its own rules and timetable." |
 | `position_conflict` | Two independent positions differ between `open` and a settled value, or between `proved` and `disproved` | "{A} and {B} disagree." |
 | `review_pending` | One independent position is `claimed` and another is settled | "{A} counts a proof that {B} has not accepted yet." |
 | `evidence_ahead` | An independent position is `open` or `claimed`, and a claim has level 4 or more | "A checked proof is on record that {A} does not reflect yet." |
@@ -420,7 +425,8 @@ As built:
 
 - **Yes against no.** `proved` and `disproved` depend on how a question was put. They are compared only when both sources are known to use the same wording, so never when a position was matched by number (A4). The four such pairs we read were the same fact asked the other way round, different parts, or unclear.
 - **`review_pending` is a difference in policy.** The Erdős database links a Lean proof and keeps "open" until a person has read it. It is kept apart so that it does not inflate the disagreements.
-- **`variant_mismatch`** needs claims, and comes with milestone 5. So do real cases of `evidence_ahead`, `prize_lag` and `claim_disputed`, whose rules exist.
+- **`variant_mismatch` is not raised.** No source we read says which claim its "claimed" is about. The nearest rule, a "claimed" beside a sibling statement that has a claim, was tried on live data on 2026-12-24: it found 28 cases, all of them ordinary variants of Erdős problems and the like. It waits for a source that names the claim.
+- **A source is behind once.** When several checked proofs exist, `evidence_ahead` and `prize_lag` name the strongest.
 - **A disagreement keeps its ID** while the same two sources disagree about the same statement, even if their words change. When it ends it is closed and kept.
 
 Tone matters: "does not reflect yet" describes a difference and does not say the source is wrong. Waiting for review is a legitimate policy.
@@ -759,7 +765,7 @@ flowchart LR
   DB --> DL[Bulk download on R2]
 ```
 
-One run, in order: `fetch`, `parse`, `resolve`, `assert`, `build-db`, `derive`, `check`, `commit`, `build-site`, `deploy`. Every step reads files and writes files, so any step can be run alone on a laptop.
+One run, in order: `fetch`, `parse`, `resolve`, `claims`, `build-db`, `derive`, `check`, `commit`, `build-site`, `deploy`. Every step reads files and writes files, so any step can be run alone on a laptop.
 
 #### Three horizons and the seams between them
 
@@ -912,7 +918,7 @@ From platform step A, a monthly job asks which outside references appear most of
 | | MVP | Extension path | Trigger |
 | --- | --- | --- | --- |
 | Structured sources | Parsers | Same | |
-| openai/math | Deterministic parser for families, manuscripts, comparator theorems and withdrawals. `not_shown` is taken from the Lean scope file and curated for featured problems only | A model reads each scope file and proposes claims | Platform step A |
+| openai/math | Deterministic parser for families, manuscripts, comparator theorems and withdrawals. One claim for each comparator challenge and each manuscript, because one family often proves several results. `not_shown` is taken from the Lean scope file and curated for featured problems only | A model reads each scope file and proposes claims | Platform step A |
 | Papers and web pages | Curated by hand, capped at 100 | A model extracts atomic claims from arXiv papers | 10 or more requests for missing papers |
 
 **Extraction contract for later.** The model returns `{statement_quote, statement_location, effect, scope_limits, confidence}` for each claim. The quote must be found verbatim in the document, or the item is rejected. A second pass tries to refute it. Survivors are stored with `method = extracted_by_model`, and **cannot raise a level above 1** until a deterministic rule or a person links them.

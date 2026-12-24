@@ -44,7 +44,9 @@ can be repeated alone. A repeat with nothing new changes no file.
 2. `pnpm resolve` decides which entries are about the same statement, gives out
    IDs and writes down what each source says. It works from saved entries and
    fetches nothing. The rules are in [SPEC 3.6](design/SPEC.md#36-identity-resolution).
-3. `pnpm derive` computes the disagreements, then the headlines, then what
+3. `pnpm claims` attaches each claim, and the checks of it, to the statements it is
+   about. It changes nothing that `resolve` wrote.
+4. `pnpm derive` computes the disagreements, then the headlines, then what
    changed since the last run ([SPEC 3.7](design/SPEC.md#37-discrepancies)).
 
 ## Boundaries that matter

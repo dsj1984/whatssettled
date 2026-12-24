@@ -129,6 +129,23 @@ export function buildStates(): Dataset {
   });
 
   b.problem({
+    id: 'P906',
+    title: 'Example: a proof that somebody else checked only in part',
+    fields: ['mathematics/number-theory'],
+    statements: [{ id: 'S907', label: 'The whole question' }],
+  });
+  b.claim({
+    id: 'C906',
+    title: 'A proof with a checked core',
+    by: 'example-lab',
+    on: '2026-11-20',
+    url: `${EXAMPLE}/core`,
+    about: [{ statement: 'S907', effect: 'proves' }],
+    evidence: [{ kind: 'lean_proof', url: `${EXAMPLE}/core.lean` }],
+    checks: [['machine_checked', 'partial', 'other-lab', `${EXAMPLE}/check`, '2026-11-29']],
+  });
+
+  b.problem({
     id: 'P905',
     title: 'Example: a proof that one source counts and another has yet to read',
     fields: ['mathematics/number-theory'],

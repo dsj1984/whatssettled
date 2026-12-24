@@ -34,7 +34,8 @@ export function claimSentences(index: SiteIndex, claim: Claim, statement: Statem
 
   const replicated = buildCell(index, claim.id, 'replicated');
   const checked = buildCell(index, claim.id, 'machine_checked');
-  const outside = [replicated, checked].find((cell) => cell.mark === 'other' && cell.lead);
+  const others = [replicated, checked].filter((cell) => cell.mark === 'other' && cell.lead);
+  const outside = others.find((cell) => cell.lead?.value === 'passed') ?? others[0];
   const failed = [replicated, checked].find((cell) => cell.mark === 'problem' && cell.lead);
   if (failed?.lead) {
     parts.push(
@@ -45,7 +46,13 @@ export function claimSentences(index: SiteIndex, claim: Claim, statement: Statem
   } else if (outside?.lead) {
     parts.push(
       `${actorName(index, outside.lead.actor_id)} `,
-      { text: 're-checked it by computer', href: outside.lead.source_url },
+      {
+        text:
+          outside.lead.value === 'partial'
+            ? 'checked part of it by computer'
+            : 're-checked it by computer',
+        href: outside.lead.source_url,
+      },
       `${onDate(outside.lead.asserted_at, outside.lead.observed_at)}. `,
     );
   } else if (checked.lead) {

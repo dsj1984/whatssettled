@@ -422,7 +422,7 @@ describe('adapters', () => {
     expect(adapters.map((each) => each.manifest.id)).toEqual(
       expect.arrayContaining(['erdos-db', 'formal-conjectures', 'left-to-solve']),
     );
-    expect(() => pickAdapters(adapters, ['nope'])).toThrow('There are: erdos-db');
+    expect(() => pickAdapters(adapters, ['nope'])).toThrow(/There are: .*erdos-db/);
   });
 
   it('scaffolds a new one in shadow, and refuses to overwrite it', async () => {

@@ -16,7 +16,7 @@
     - { by: OpenAI, found: full_proof, on: "2026-09-08" }
 
 - id: bastounis-navier-stokes-dispute
-  title: The Lean proof does not match the written proof, according to three mathematicians
+  title: Breakdown of Navier–Stokes solutions with an outside force
   url: https://arxiv.org/abs/2610.08144
   read_on: "2026-12-24"
   same_as: crescent:ci-0020#claim

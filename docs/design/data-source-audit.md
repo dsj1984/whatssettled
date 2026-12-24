@@ -116,6 +116,8 @@ Three findings shape the design:
 
 **Use:** YAML only. Link to the site, never fetch it, never quote its prose. Credit "Erdős problems database contributors". Follow its lead and publish no solved-count leaderboards.
 
+**As built, 2026-12-24.** 4,114 records from 165 pages. The API has a cursor and no longer answers 409 in normal use. All entries are `registered`, and 16 carry the trust level `qualified`. The adapter walks everything once a day, because results change after they are published.
+
 ## openai/math
 
 - **Repository:** <https://github.com/openai/math>, read at [`25d68c0`](https://github.com/openai/math/commit/25d68c0) (2026-12-19).
@@ -132,7 +134,9 @@ Three findings shape the design:
 
 **Data quality.** The README describes the contents as "raw research data, rather than polished academic papers". The Lean scope documents are unusually candid about what is and is not formalized, and are the best input for claim scope. Only **2 of 637** comparator theorem names equal a Formal Conjectures name: weak BSD and Beal [measured]. Name matching alone will not connect lab claims to problems.
 
-**Use:** claims at family level, evidence at comparator level.
+**Use:** one claim for each comparator challenge and each manuscript, evidence at comparator level.
+
+**As built, 2026-12-24.** 384 records. OpenAI is recorded as claiming and formalizing, never as checking itself. Of 32 distinct proof files that Formal Conjectures links to, 27 are the proof of exactly one challenge.
 
 ## OEIS
 
@@ -169,6 +173,8 @@ A nightly link check on OEIS is not needed. The A-number format is validated by 
 - Each claim says what has *not* been shown and what would change the assessment. This is the best idea in the field and is adopted in our claim model.
 
 **What it does not do.** It has no problem identity, no comparison between registries, no plain-language page, and it grows only by hand. It had no entry for BSD, the Jacobian conjecture or the smooth Poincaré conjecture at the check. Hand curation has a visible cost: the Beal entry said no outside check existed as of 12-15, while [Sutherland's page](https://math.mit.edu/~drew/beal/) reports completed checks updated the same day.
+
+**As built, 2026-12-24.** 33 records. 11 claims are about a statement we list. A check that covers only part is kept as partial. Events that change a statement or correct an entry are not evidence and are skipped.
 
 **Use:** ingest as evidence events with credit. Propose cooperation after launch.
 
@@ -252,6 +258,15 @@ Positions as of 2026-12-23.
 | **Smooth 4D Poincaré** | Disproved in Formal Conjectures, with [two independent Lean proofs](https://math.mit.edu/~drew/exotic4sphere/) | "Open" in Left to Solve, in two records | Stale copy, plus a duplicate |
 
 Two corrections to the brief follow. "Weak/strong BSD" is not one stale case: only the rank part is stale, and showing the full formula as solved would be our error. The Jacobian conjecture tests variant handling and is not a disagreement.
+
+### Seed cases, as built
+
+Checked by `seed-cases.test.ts` on entries saved on 2026-12-24. Five cases match the table above. Two differ:
+
+- **Navier-Stokes has no variant mismatch.** On 2026-11-20 Levent Alpöge and Tristan Buckmaster [claimed breakdown without an outside force](https://github.com/tristanbuckmaster/navier-stokes), which this audit missed. Left to Solve's "claimed" on the unforced statements is therefore right for a reason of its own. The forced claim is still shown as disputed, by a [preprint](https://arxiv.org/abs/2610.08144).
+- **The smooth Poincaré conjecture has one more disagreement.** Left to Solve's second entry, from the Open Problem Garden, is not a copy of Formal Conjectures. It is attached by hand, and counts as a source that still says "open".
+
+abc and the Riemann hypothesis have more claims than the table names. That changes no result.
 
 ## What was tried and could not be verified
 

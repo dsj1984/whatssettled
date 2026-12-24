@@ -50,6 +50,16 @@ describe('curated', () => {
     });
   });
 
+  it('gives one claim one title, because readers see it', () => {
+    const titles = new Map<string, Set<string>>();
+    for (const record of records) {
+      for (const { same_as, title } of emitFacts(adapter, record).claims ?? []) {
+        if (same_as) titles.set(same_as, (titles.get(same_as) ?? new Set()).add(title));
+      }
+    }
+    expect([...titles.values()].filter((each) => each.size > 1)).toEqual([]);
+  });
+
   it('is due again after 90 days unless the entry says otherwise', () => {
     const due = (more: string) =>
       readItem(adapter, entry(`  same_as: a:1#x\n${more}${FINDING}`))[0]?.fields.recheck_after;
