@@ -1370,7 +1370,7 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **The comparison is ours, and the page says so.** The position is stored with the method `derived`. Scores are compared before entries without a claim are dropped, because a run says nothing until it is set beside a report.
 - **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
 
-As built for cryptography and archaeology on 2026-12-24:
+As built for cryptography and archaeology on 2026-12-24. Both are live under the owner's decision for new fields, without a researcher's check or a week in shadow. The owner also accepted two shortfalls: cryptography has 85 matched pairs and not 100, because its sources share no more, and the second source of archaeology reaches only 8 of its pages.
 
 - **A page about a scheme** says who lists an attack and what agencies advise. The schemes are 119 entries of China's competition for new encryption, those in NIST's, and the methods in use today. Two teams follow the new ones, and their entries meet by the number that the competition gave.
 - **A finding counts as an attack** only if its source calls it confirmed, serious and about the design. Mistakes in code and open leads show as "smaller or unconfirmed flaws".

@@ -6,7 +6,7 @@ export const manifest = defineManifest({
   homeUrl: 'https://ngcc.dev/',
   role: 'checker',
   kind: 'file',
-  state: 'shadow',
+  state: 'live',
   cadence: 'daily',
   minIntervalMs: 3000,
   staleAfterHours: 72,
