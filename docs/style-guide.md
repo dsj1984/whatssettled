@@ -30,8 +30,9 @@ arrives. A new font needs one too. The two that every page uses are preloaded in
 Font files are in `apps/site/src/styles/fonts/`, with licenses in
 `apps/site/public/licenses/`. Letters outside basic Latin, such as "ő", are in
 separate files that load only on pages that use them. To fit the page weight
-budget, `pyftsubset` cut three files down:
+budget, `fonttools` cut four files down:
 
+- the two Atkinson files to weights 400 to 700
 - the two `latin-ext` files to `U+0100-017F,U+0218-021B`
 - the italic to `U+0020-007E,U+2013,U+2014,U+2019,U+201C,U+201D`
 

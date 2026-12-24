@@ -13,6 +13,7 @@ export const GET = () => {
     '/sources',
     '/api',
     '/about',
+    '/donate',
     ...[...fieldGroups(index), ...statusGroups(index), ...withGroups(index)].map(
       (group) => `/browse/${group.path}`,
     ),

@@ -27,6 +27,7 @@ export const PAGES = {
   sources: '/sources',
   api: '/api',
   about: '/about',
+  donate: '/donate',
   notFound: '/not-a-page',
 } as const;
 
