@@ -62,6 +62,20 @@ describe('formal-conjectures', () => {
     expect(positionOf('Erdos1022.erdos_1022')).toBe('disproved');
   });
 
+  it('reads a solved question as independent when its docstring says so', () => {
+    expect(positionOf('Erdos919.erdos_919')).toBe('independent');
+    expect(positionOf('Erdos1119.erdos_1119')).toBe('independent');
+    expect(JSON.stringify(records.get('Erdos919.erdos_919'))).not.toContain('huge cardinal');
+  });
+
+  it('does not take a remark about independence for the answer', () => {
+    // Stated under the continuum hypothesis, where it holds.
+    expect(positionOf('Erdos597.erdos_597.variants.baumgartner')).toBe('solved_unspecified');
+    // The theorem says exactly when the answer is yes, and that is proved.
+    expect(positionOf('Erdos1127.erdos_1127')).toBe('solved_unspecified');
+    expect(positionOf('Erdos919.erdos_919.variants.aleph_1')).toBe('open');
+  });
+
   it('calls a claim refuted only when a universal statement is negated', () => {
     expect(positionOf('OeisA67857.conjecture')).toBe('disproved');
     // `¬ ∃` can be the conjecture itself, so the direction is left open.

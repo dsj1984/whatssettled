@@ -18,6 +18,7 @@ const fieldsSchema = z.object({
   category: z.string(),
   collection: z.string(),
   file: z.string(),
+  independent: z.literal(true).optional(),
   lean_name: z.string(),
   negated: z.boolean(),
   proofs: z.array(
@@ -45,13 +46,28 @@ function mathlibCommit(lakeManifest: string | undefined): string | null {
 }
 
 /**
+ * The repository has no tag for a question the usual axioms cannot settle. It
+ * calls it solved and says so in the docstring, which we may not store, so this
+ * is read while parsing. Only a sentence about the tagged question itself
+ * counts: a remark on a variant, or a theorem about independence, does not.
+ */
+function saysIndependent(doc: string): boolean {
+  return /\b(?:this|the) (?:question|problem|conjecture|answer) is \**independent of ZFC\b/i.test(
+    doc.replace(/\s+/g, ' '),
+  );
+}
+
+/**
  * "Solved" does not say which way, and the repository has a rule for that: when
  * the answer is no, the statement is rewritten with `¬` in front. For a tagged
  * yes-or-no question the rule decides. For a claim it does not, because "there
  * is no such number" may be the conjecture itself; only a negated `∀` is taken
  * as a refuted conjecture. Everything else stays unspecified.
  */
-function solvedPosition(fields: Fields): 'proved' | 'disproved' | 'solved_unspecified' {
+function solvedPosition(
+  fields: Fields,
+): 'proved' | 'disproved' | 'independent' | 'solved_unspecified' {
+  if (fields.independent) return 'independent';
   if (fields.question === 'yes_no') return fields.negated ? 'disproved' : 'proved';
   const refuted = fields.negated && /:\s*\(*\s*¬\s*\(*\s*∀/u.test(fields.statement);
   return fields.question === null && refuted ? 'disproved' : 'solved_unspecified';
@@ -85,7 +101,7 @@ function refsOf(record: StoredRecord, fields: Fields): ExternalRef[] {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const file = parseLeanFile(item.body);
@@ -104,6 +120,10 @@ export const adapter = defineAdapter({
           category: declaration.category,
           collection: item.name.split('/')[1] ?? '',
           file: item.name,
+          // Left out when it does not apply, so other records keep their version.
+          ...(declaration.question === 'yes_no' &&
+            declaration.category === 'research solved' &&
+            saysIndependent(declaration.doc) && { independent: true }),
           lean_name: declaration.name,
           negated: declaration.negated,
           proofs: declaration.proofs.map((proof) => ({ ...proof, assumes: [...proof.assumes] })),
