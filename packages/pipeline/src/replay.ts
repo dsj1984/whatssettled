@@ -8,9 +8,11 @@ import { type SnapshotStore, unpackItems } from './snapshot.ts';
 export interface ReplayReport {
   readonly sourceId: string;
   readonly snapshots: number;
-  /** Version IDs that only the current parser produces. */
+  /** Versions rebuilt from the saved responses. */
+  readonly rebuilt: number;
+  /** Rebuilt version IDs that are not on record. */
   readonly added: readonly string[];
-  /** Version IDs on record that the current parser no longer produces. */
+  /** Version IDs recorded from these responses that the current parser no longer produces. */
   readonly removed: readonly string[];
 }
 
@@ -41,7 +43,7 @@ export async function replay(
     const own = taken.filter((row) => row.source_id === sourceId);
     const history = new SourceHistory(sourceId);
     for (const row of own) {
-      const items = unpackItems(await options.snapshots.get(row.r2_key));
+      const items = unpackItems(await options.snapshots.get(row.r2_key), row.sha256);
       const read = readItems(adapter, items);
       const seen = { runId: row.run_id, at: row.fetched_at, snapshotSha256: row.sha256 };
       history.apply(history.compare(read.records), [], seen);
@@ -51,6 +53,9 @@ export async function replay(
     versions.push(...rebuilt.versions);
 
     const replayed = new Set(own.map((row) => row.sha256));
+    // The oldest saved response also rebuilds records first seen before it, in a
+    // run whose response was not kept. Those are on record too, so all count here.
+    const recorded = new Set(onRecord.map((row) => row.id));
     const before = new Set(
       onRecord
         .filter((row) => row.snapshot_sha256 !== null && replayed.has(row.snapshot_sha256))
@@ -60,7 +65,8 @@ export async function replay(
     reports.push({
       sourceId,
       snapshots: own.length,
-      added: [...after].filter((id) => !before.has(id)),
+      rebuilt: after.size,
+      added: [...after].filter((id) => !recorded.has(id)),
       removed: [...before].filter((id) => !after.has(id)),
     });
   }

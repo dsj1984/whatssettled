@@ -47,3 +47,8 @@ pnpm replay <id> --data <checkout> --snapshots <copy of the raw snapshots>
 ```
 
 It writes to a scratch folder and lists the versions that would differ.
+
+The raw responses are in a private bucket. To run this without copying them,
+start the **Replay** workflow in the data repository. It reads the bucket, uses
+the code on `main` or on a branch you name, and changes nothing. It is also the
+test that the saved responses can restore the records.

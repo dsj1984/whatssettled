@@ -103,7 +103,7 @@ async function runReplay(args: string[]): Promise<void> {
   });
   for (const report of reports) {
     console.log(
-      `${report.sourceId}: ${report.snapshots} snapshots, ${report.added.length} versions only in the replay, ${report.removed.length} only on record`,
+      `${report.sourceId}: ${report.snapshots} snapshots, ${report.rebuilt} versions rebuilt, ${report.added.length} only in the replay, ${report.removed.length} only on record`,
     );
     for (const id of report.added.slice(0, 20)) console.log(`  + ${id}`);
     for (const id of report.removed.slice(0, 20)) console.log(`  - ${id}`);
