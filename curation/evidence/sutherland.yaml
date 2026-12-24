@@ -1,0 +1,307 @@
+# Andrew Sutherland (MIT) re-runs published Lean proofs and says which statements
+# have the same text as Formal Conjectures. He notes on every page that whether a
+# statement says what the paper claims is a separate question.
+
+- id: sutherland-openai-bsd
+  title: OpenAI's proof of the rank part of the Birch and Swinnerton-Dyer conjecture
+  url: https://math.mit.edu/~drew/openai-bsd/
+  read_on: "2026-12-24"
+  same_as: openai-math:386#lean:BSD
+  about:
+    - { lean_name: WeierstrassCurve.Affine.Rat.weakBSD, effect: proves }
+  not_shown: The leading coefficient, which is the other half of the full conjecture, is left open by the authors' own account.
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-20",
+        how: "Comparator and several independent kernels, run with Claude Code, on openai/math at 25d68c07",
+      }
+
+- id: sutherland-openai-abc
+  title: OpenAI's proof of the abc conjecture for integers
+  url: https://math.mit.edu/~drew/abc/
+  read_on: "2026-12-24"
+  same_as: openai-math:383#lean:ClassicalABC
+  about:
+    - { lean_name: ABC.abc, effect: proves }
+    - { lean_name: ABC.abc.variants.lt_constant_mul, effect: proves }
+    - { lean_name: ABC.abc.variants.quality, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-15",
+        how: "Comparator and several independent kernels, run with Claude Code, on openai/math at d8a83e95",
+      }
+
+- id: sutherland-openai-beal
+  title: OpenAI's proof of Beal's conjecture
+  url: https://math.mit.edu/~drew/beal/
+  read_on: "2026-12-24"
+  same_as: openai-math:385#lean:Beal
+  about:
+    - { lean_name: BealConjecture.beal_conjecture, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-15",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-openai-erh
+  title: OpenAI's proof of the extended Riemann hypothesis
+  url: https://math.mit.edu/~drew/erh/
+  read_on: "2026-12-24"
+  same_as: openai-math:384#lean:ExtendedRiemannHypothesis
+  about:
+    - { lean_name: ERH.extended_riemann_hypothesis, effect: proves }
+    - { lean_name: GRH.generalized_riemann_hypothesis, effect: proves }
+    - { lean_name: RiemannHypothesis.riemannHypothesis, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-14",
+        how: "Comparator and several independent kernels, run with Claude Code, on openai/math at 0a7d702b",
+      }
+
+- id: sutherland-openai-schanuel
+  title: OpenAI's proof of Schanuel's conjecture
+  url: https://math.mit.edu/~drew/schanuel/
+  read_on: "2026-12-24"
+  same_as: openai-math:382#lean:Schanuel
+  about:
+    - { lean_name: Schanuel.schanuel_conjecture, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-19",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-openai-e-pi
+  title: OpenAI's proof that e and π are algebraically independent
+  url: https://math.mit.edu/~drew/schanuel/
+  read_on: "2026-12-24"
+  same_as: openai-math:382#lean:AlgebraicIndependenceEPi
+  about:
+    - { lean_name: Irrational.algebraicIndependent_e_pi, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-19",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-openai-exp-exp
+  title: OpenAI's proof that e to the power e is transcendental
+  url: https://math.mit.edu/~drew/schanuel/
+  read_on: "2026-12-24"
+  same_as: openai-math:382#lean:TranscendentalExpExp
+  about:
+    - { lean_name: Transcendental.exp_exp_transcendental, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-19",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-openai-four-exponentials
+  title: OpenAI's proof of the four exponentials conjecture
+  url: https://math.mit.edu/~drew/schanuel/
+  read_on: "2026-12-24"
+  same_as: openai-math:382#lean:FourExponentials
+  about:
+    - { lean_name: Exponentials.four_exponentials_conjecture, effect: proves }
+    - { lean_name: Exponentials.two_pow_three_pow_transcendental, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-19",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-openai-zagier
+  title: OpenAI's proof of Zagier's conjecture on multiple zeta values
+  url: https://math.mit.edu/~drew/leopoldt/
+  read_on: "2026-12-24"
+  same_as: openai-math:382#lean:ZagierMZV
+  about:
+    - { lean_name: ZagierMZV.zagier_conjecture, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-14",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-openai-zeta-values
+  title: OpenAI's proof that zeta values at odd numbers are irrational
+  url: https://math.mit.edu/~drew/leopoldt/
+  read_on: "2026-12-24"
+  same_as: openai-math:382#lean:RiemannZetaValues
+  about:
+    - { lean_name: RiemannZetaValues.irrational_seven, effect: proves }
+    - { lean_name: RiemannZetaValues.irrational_nine, effect: proves }
+    - { lean_name: RiemannZetaValues.irrational_eleven, effect: proves }
+    - { lean_name: RiemannZetaValues.irrational_odd, effect: proves }
+    - { lean_name: RiemannZetaValues.transcendental_three, effect: proves }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-14",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-openai-exotic-sphere
+  title: OpenAI's counterexample to the smooth Poincaré conjecture in dimension four
+  url: https://math.mit.edu/~drew/exotic4sphere/
+  read_on: "2026-12-24"
+  same_as: openai-math:381#lean:SmoothPoincare
+  about:
+    - {
+        lean_name: PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four,
+        effect: disproves,
+      }
+  findings:
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-08",
+        how: "Comparator and several independent kernels, run with Claude Code, on openai/math at 231fff3d",
+      }
+
+- id: anthropic-exotic-sphere
+  title: A second counterexample to the smooth Poincaré conjecture in dimension four
+  url: https://math.mit.edu/~drew/exotic4sphere/
+  read_on: "2026-12-24"
+  by: [Levent Alpöge, Anthropic]
+  claimed_on: "2026-12-07"
+  about:
+    - {
+        lean_name: PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four,
+        effect: disproves,
+      }
+  not_shown: The people who posted the proof say that they do not claim to understand it yet.
+  evidence:
+    - { kind: lean_proof, url: "https://github.com/manolesc/ExoticFourSphere", commit: 5845c7a2 }
+  findings:
+    - {
+        by: Anthropic,
+        found: full_proof,
+        on: "2026-12-07",
+        url: "https://github.com/manolesc/ExoticFourSphere",
+      }
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-08",
+        how: "Comparator and several independent kernels, run with Claude Code. It shares no code with the proof by OpenAI",
+      }
+
+- id: sutherland-alpoge-riemann
+  title: The Riemann hypothesis, as proved by Levent Alpöge with Claude
+  url: https://math.mit.edu/~drew/grh/
+  read_on: "2026-12-24"
+  same_as: crescent:ci-0002#claim
+  about:
+    - { lean_name: RiemannHypothesis.riemannHypothesis, effect: proves }
+    - { lean_name: GRH.generalized_riemann_hypothesis, effect: proves }
+  evidence:
+    - { kind: paper, url: "https://alpo.ge/remark.pdf" }
+    - { kind: lean_proof, url: "https://github.com/leanprover-community/riemann-hypothesis" }
+  findings:
+    - { by: Levent Alpöge, found: full_proof, on: "2026-11-20", url: "https://alpo.ge/remark.pdf" }
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-11-27",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sernau-riemann
+  title: A shorter Lean proof of the Riemann hypothesis
+  url: https://math.mit.edu/~drew/shortgrh/
+  read_on: "2026-12-24"
+  by: [Luke Sernau]
+  role: formalizer
+  claimed_on: "2026-11-25"
+  about:
+    - { lean_name: RiemannHypothesis.riemannHypothesis, effect: proves }
+    - { lean_name: GRH.generalized_riemann_hypothesis, effect: proves }
+  not_shown: Its own notes say that it has passed computer checks only and that no mathematician has read it through.
+  evidence:
+    - { kind: lean_proof, url: "https://github.com/lsernau/grh-lean", commit: 72fead10 }
+  findings:
+    - {
+        by: Luke Sernau,
+        found: full_proof,
+        on: "2026-11-25",
+        url: "https://github.com/lsernau/grh-lean",
+      }
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-11-27",
+        how: "Comparator and several independent kernels, run with Claude Code",
+      }
+
+- id: sutherland-alpoge-abc
+  title: The abc conjecture, as proved by Levent Alpöge and an anonymous colleague with Claude
+  url: https://math.mit.edu/~drew/alpoge-anon-claude/release/bridges/index.html
+  read_on: "2026-12-24"
+  same_as: crescent:ci-0021#claim
+  # The statement follows from one of their theorems, and that step is proved in Lean too.
+  about:
+    - { lean_name: ABC.abc, effect: proves }
+    - { lean_name: ABC.abc.variants.lt_constant_mul, effect: proves }
+    - { lean_name: ABC.abc.variants.quality, effect: proves }
+  evidence:
+    - { kind: lean_proof, url: "https://github.com/AndrewVSutherland/alpoge-anon-claude" }
+  findings:
+    - {
+        by: Levent Alpöge,
+        found: full_proof,
+        on: "2026-12-12",
+        url: "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      }
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-16",
+        how: "Comparator and several independent kernels, run with Claude Code",
+        url: "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      }
+
+- id: sutherland-alpoge-erh
+  title: The extended Riemann hypothesis, as proved by Levent Alpöge and an anonymous colleague with Claude
+  url: https://math.mit.edu/~drew/alpoge-anon-claude/release/bridges/index.html
+  read_on: "2026-12-24"
+  same_as: crescent:ci-0027#claim
+  about:
+    - { lean_name: ERH.extended_riemann_hypothesis, effect: proves }
+  evidence:
+    - { kind: lean_proof, url: "https://github.com/AndrewVSutherland/alpoge-anon-claude" }
+  findings:
+    - {
+        by: Levent Alpöge,
+        found: full_proof,
+        on: "2026-12-12",
+        url: "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      }
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-16",
+        how: "Comparator and several independent kernels, run with Claude Code",
+        url: "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      }

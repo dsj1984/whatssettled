@@ -1,0 +1,1964 @@
+{
+  "name": "Crescent Claim Index",
+  "version": "0.1.2",
+  "license": "CC BY 4.0",
+  "claims": [
+    {
+      "id": "ci-0001",
+      "short": "Sunflower",
+      "slug": "sunflower-1000-dollar-erdos-problem-ai-proof",
+      "title": "Fixed-petal sunflower conjecture (Erdős Problem 20)",
+      "field": "Combinatorics",
+      "claimants": ["OpenAI"],
+      "not_shown": [
+        {
+          "text": "The stronger form, with the best possible base, remains open by the manuscript’s own account."
+        },
+        {
+          "text": "The explicit threshold in the paper is not formalized in Lean."
+        },
+        {
+          "text": "The repository marks the review status of its Lean catalog as unchecked."
+        },
+        {
+          "text": "A different problem with a similar name, the Erdős-Szemerédi sunflower conjecture, has its own claimed proof by other authors."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0001.e01",
+          "date": "2026-11-24",
+          "kind": "claim",
+          "who": "OpenAI",
+          "what": "A manuscript bylined OpenAI says it proves the fixed-petal sunflower conjecture."
+        },
+        {
+          "id": "ci-0001.e02",
+          "date": "2026-11-24",
+          "kind": "artifact",
+          "who": "OpenAI",
+          "what": "The manuscript is added to the public openai/math repository with Lean formalizations of selected results."
+        },
+        {
+          "id": "ci-0001.e03",
+          "date": "2026-11-28",
+          "kind": "statement",
+          "who": "Gil Kalai",
+          "by": "Gil Kalai",
+          "what": "Writes that the Erdős-Rado sunflower conjecture is correct, citing OpenAI’s release."
+        },
+        {
+          "id": "ci-0001.e04",
+          "date": "2026-11-29",
+          "kind": "statement",
+          "who": "raunak2007",
+          "by": "raunak2007",
+          "what": "A reviewer writes that OpenAI’s theorem is not the community’s formal statement but implies it, with several bridging steps unproved in Lean."
+        },
+        {
+          "id": "ci-0001.e06",
+          "date": "2026-12-02",
+          "kind": "machine_check",
+          "who": "krokantegraafnageltosti",
+          "tool": "lake build, leanchecker and an audit script",
+          "scope": "OpenAI’s sunflower theorem as stated in its Lean code, at one commit. Not whether the statement matches the community’s formal statement.",
+          "covers": "claim",
+          "what": "A GitHub user reports building the theorem and rechecking it, with only the three standard axioms listed."
+        },
+        {
+          "id": "ci-0001.e07",
+          "date": "2026-12-03",
+          "kind": "machine_check",
+          "who": "krokantegraafnageltosti",
+          "tool": "nanoda, an independently written kernel",
+          "scope": "An export covering the theorem and a bridge statement. The reporter says it shows nothing about the preprint’s mathematics.",
+          "covers": "claim",
+          "what": "The same user reports a second kernel accepted all 178480 declarations of the export."
+        }
+      ],
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 8,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md",
+          "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/history.md",
+          "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
+          "https://github.com/google-deepmind/formal-conjectures/pull/8482",
+          "https://github.com/teorth/erdosproblems/pull/562",
+          "https://github.com/lefttosolve2/open-math-agents/issues/184577"
+        ]
+      }
+    },
+    {
+      "id": "ci-0002",
+      "short": "Riemann",
+      "slug": "riemann-hypothesis-lean-proof-certified",
+      "title": "Riemann Hypothesis proof in Lean (Alpoge and Claude)",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "The checks on the shorter proof say nothing about whether a mathematician has read or understood the argument."
+        },
+        {
+          "text": "The shorter proof’s own README says it has passed machine checks only, that no mathematician has read it through, and that no paper comes with it."
+        },
+        {
+          "text": "The shorter proof’s statements refer to a later version of the maths library, and the two versions have not been formally checked as equivalent."
+        },
+        {
+          "text": "The Clay prize requires a qualifying publication, two years and general acceptance."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0002.e01",
+          "date": "2026-11-20",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge writes that he believes he has, working with Claude, discovered a proof of the Riemann Hypothesis."
+        },
+        {
+          "id": "ci-0002.e02",
+          "date": "2026-11-20",
+          "kind": "artifact",
+          "who": "Levent Alpoge",
+          "what": "A Lean library of about 17 million lines is released."
+        },
+        {
+          "id": "ci-0002.e03",
+          "date": "2026-11-20",
+          "kind": "statement",
+          "who": "Association for Human Mathematics",
+          "by": "Association for Human Mathematics",
+          "what": "States that no human can reasonably claim to understand or be responsible for the Lean program, nor can any mathematician confirm with full certainty that the proof is correct."
+        },
+        {
+          "date": "2026-11-20",
+          "kind": "statement",
+          "who": "Terence Tao",
+          "by": "Terence Tao",
+          "what": "Tao notes the Lean-only proof, writes that very initial analysis suggests it uses heavy modern Langlands and arithmetic geometry, and expects digesting it to take time.",
+          "id": "ci-0002.e04"
+        },
+        {
+          "id": "ci-0002.e05",
+          "date": "2026-11-21",
+          "kind": "machine_check",
+          "who": "Lean FRO and Mathlib Initiative",
+          "tool": "Lean kernel, comparator, con-leche and other checkers, with compilation reported by dozens of people",
+          "scope": "Mathlib’s RiemannHypothesis statement and the released proof of it.",
+          "covers": "claim",
+          "what": "The Lean FRO and Mathlib Initiative certify the statement and the proof on that basis."
+        },
+        {
+          "id": "ci-0002.e13",
+          "date": "2026-11-25",
+          "kind": "artifact",
+          "who": "lsernau",
+          "what": "A shorter edition of the proof is published in a second repository."
+        },
+        {
+          "date": "2026-11-26",
+          "kind": "machine_check",
+          "who": "Michael Rubinstein",
+          "tool": "lake build, leanchecker, and lake comparator in paranoid mode with six kernels, run without the sandbox",
+          "scope": "The compact edition of the shorter proof, all 794 modules, run on a Waterloo cluster. Says nothing about whether a mathematician has read it, and the shorter edition is a separate repository from the original release.",
+          "covers": "part",
+          "what": "Rubinstein's page reports the compact edition compiles in full and is accepted by all checkers.",
+          "id": "ci-0002.e14"
+        },
+        {
+          "id": "ci-0002.e15",
+          "date": "2026-11-27",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "lake build, an axiom check, and several kernels on an export",
+          "scope": "The released library compiles without errors and its five headline theorems use only the three standard axioms. Says nothing about whether a mathematician has read it.",
+          "covers": "claim",
+          "what": "A verification page counts 175,187 files and reports error-free compilation."
+        },
+        {
+          "id": "ci-0002.e19",
+          "date": "2026-12-02",
+          "kind": "status",
+          "who": "Clay Mathematics Institute",
+          "body": "Clay Mathematics Institute",
+          "what": "MLQ.ai, citing BBC News, reports Clay’s president said the institute had not decided about the prize."
+        },
+        {
+          "id": "ci-0002.e23",
+          "date": "2026-12-04",
+          "kind": "status",
+          "who": "Clay Mathematics Institute",
+          "body": "Clay Mathematics Institute",
+          "what": "Its Millennium Prize page lists the Riemann Hypothesis under Active problems."
+        },
+        {
+          "id": "ci-0002.e26",
+          "date": "2026-12-05",
+          "kind": "read",
+          "who": "Ahmad B. Hassanat",
+          "reader": "Ahmad B. Hassanat",
+          "reads": "First approvals, as the Atlas maintainer, of four of the 803 review units of the readable rewrite at commit 72fead1: the statement unit (5 December), New.Main (9 December), Lib.Analytic.Landau and Lib.Analytic.EntireLFunction (13 December).",
+          "what": "The Riemann Proof Atlas register records the maintainer's own first approvals of the statement unit, New.Main, Lib.Analytic.Landau and Lib.Analytic.EntireLFunction between 5 and 13 December; each unit needs a second account before it is covered.",
+          "covers": "part"
+        },
+        {
+          "id": "ci-0002.e27",
+          "date": "2026-12-15",
+          "kind": "read",
+          "who": "Fausto Galetto",
+          "reader": "Fausto Galetto",
+          "reads": "One of the 803 Atlas review units of the readable rewrite at commit 72fead1, Lib.Analytic.ZeroSymmetry (zeros of L(s, chi) and L(1 - s, chi-bar) for every Dirichlet character), answering the unit note's six questions by email.",
+          "what": "Fausto Galetto, a former professor at Politecnico di Torino, reviewed the Atlas unit Lib.Analytic.ZeroSymmetry by email and found no error on its six questions; the maintainer filed it in the public register with his permission.",
+          "covers": "part"
+        },
+        {
+          "id": "ci-0002.e28",
+          "date": "2026-12-17",
+          "kind": "read",
+          "who": "Abby Lane",
+          "reader": "Abby Lane",
+          "reads": "Three of the 803 Atlas review units of the readable rewrite at commit 72fead1, as second approvals: the statement unit (whether the formal statement says the Riemann Hypothesis), New.Main and Lib.Analytic.Landau. Not the whole proof.",
+          "what": "Abby Lane, an independent researcher, approved the statement unit, New.Main and Lib.Analytic.Landau in the Atlas register as second approvals, so those three units meet the register's two-account threshold; 800 units remain.",
+          "covers": "part"
+        }
+      ],
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": ["Ahmad B. Hassanat", "Fausto Galetto", "Abby Lane"],
+        "unread": true,
+        "days_to_machine_check": 1,
+        "days_to_read": null,
+        "sources": [
+          "https://alpo.ge/remark.pdf",
+          "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "https://www.ahmath.org/statements",
+          "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+          "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked",
+          "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+          "https://galoisrepresentations.org/2026/11/23/initial-thoughts-on-rh/",
+          "https://interestingengineering.com/ai-robotics/anthropic-mathematician-riemann-proof-joke",
+          "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/",
+          "https://www.sciencemediacentre.org/?p=58805",
+          "https://math.mit.edu/~drew/shortgrh/",
+          "https://raw.githubusercontent.com/lsernau/grh-lean/main/README.md",
+          "https://mrubinst.github.io/grh-lean-compact-check/",
+          "https://math.mit.edu/~drew/grh/",
+          "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+          "https://www.numberphile.com/videos/james-maynard-on-the-riemann-hypothesis",
+          "https://dealroom.co/news/176913-no-one-was-close-to-the-ai-found-riemann-hypothesis-proof-but-humans-wil/",
+          "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+          "https://mlq.ai/news/clay-institute-undecided-on-1-million-riemann-prize-for-a-claude-aided-proof/",
+          "https://spectrum.ieee.org/riemann-ai-proof",
+          "https://www.claymath.org/millennium-problems/",
+          "https://www.claymath.org/news/millennium-prize-problems-update/",
+          "https://arxiv.org/abs/2612.08225",
+          "https://api.github.com/repos/ahmadhassant/riemann-proof-atlas/issues?state=all",
+          "https://raw.githubusercontent.com/ahmadhassant/riemann-proof-atlas/main/reviews/issue-7.json",
+          "https://raw.githubusercontent.com/ahmadhassant/riemann-proof-atlas/main/reviews/issue-8.json"
+        ]
+      }
+    },
+    {
+      "id": "ci-0003",
+      "short": "Encryption",
+      "slug": "did-ai-break-encryption-claude-lattice-attack",
+      "title": "Quantum attacks on lattice problems found by a Claude model",
+      "field": "Cryptography",
+      "claimants": ["Anthropic"],
+      "not_shown": [
+        {
+          "text": "The government statement of 2 December does not present an immediate and widespread threat, and reporting said it was not clear whether it referred to these papers."
+        },
+        {
+          "text": "Anthropic said, as quoted in the press, the results have no practical consequences for today’s systems but lower its long-term confidence in structured lattices."
+        },
+        {
+          "text": "The project is not submitted to the Palomar registry for now."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0003.e01",
+          "date": "2026-11-30",
+          "kind": "claim",
+          "who": "Anthropic",
+          "what": "A repository README says four lattice papers’ results were discovered by an internal research Claude model."
+        },
+        {
+          "id": "ci-0003.e02",
+          "date": "2026-11-30",
+          "kind": "artifact",
+          "who": "Anthropic",
+          "what": "The four papers and their Lean formalization are added to the anthropics/formal-math repository in one commit."
+        },
+        {
+          "id": "ci-0003.e03",
+          "date": "2026-11-30",
+          "kind": "machine_check",
+          "who": "Anthropic",
+          "tool": "Lean, in the repository’s manual CI run",
+          "scope": "Lean statements of the papers’ main theorems, in places simplified, with the departures listed in the repository. Not submitted to the Palomar registry for now.",
+          "covers": "claim",
+          "what": "The repository says Lean statements of its main theorems are checked."
+        },
+        {
+          "id": "ci-0003.e04",
+          "date": "2026-11-30",
+          "kind": "statement",
+          "who": "Cryptography Incident Review Group",
+          "by": "Cryptography Incident Review Group",
+          "what": "Writes that the attack at present requires vastly more computation than earlier attacks, and that its significance is asymptotic."
+        },
+        {
+          "id": "ci-0003.e05",
+          "date": "2026-12-01",
+          "kind": "statement",
+          "who": "Trail of Bits",
+          "by": "Trail of Bits",
+          "what": "Writes that the result does not affect RSA, elliptic curves, symmetric encryption, hashing or Bitcoin."
+        }
+      ],
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": false,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 0,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/anthropics/formal-math/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+          "https://api.github.com/repos/anthropics/formal-math/commits?path=lattices&per_page=20",
+          "https://raw.githubusercontent.com/anthropics/formal-math/main/README.md",
+          "https://cirg.org/statements/1/",
+          "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+          "https://arxiv.org/abs/2612.02416v1",
+          "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+        ]
+      }
+    },
+    {
+      "id": "ci-0004",
+      "short": "Navier-Stokes",
+      "slug": "navier-stokes-without-force-certificate-missing",
+      "title": "Navier-Stokes finite-time blow-up without force (Alpöge and Buckmaster)",
+      "field": "Fluid equations",
+      "claimants": ["Levent Alpöge", "Tristan Buckmaster"],
+      "not_shown": [
+        {
+          "text": "The formal theorem assumes that a particular profile exists, and some rates are not part of the formal statements."
+        },
+        {
+          "text": "A user reports that one proposition in the PDF omits a condition that the Lean statement includes, and says the main conclusion is not affected."
+        },
+        {
+          "text": "The Clay rules require publication, two years and general acceptance before a solution is considered."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0004.e01",
+          "date": "2026-11-20",
+          "kind": "claim",
+          "who": "Levent Alpöge and Tristan Buckmaster",
+          "what": "A paper claims some solutions of the unforced three-dimensional Navier-Stokes equations blow up in finite time."
+        },
+        {
+          "id": "ci-0004.e02",
+          "date": "2026-11-20",
+          "kind": "artifact",
+          "who": "Levent Alpöge and Tristan Buckmaster",
+          "what": "A 79 page paper and a Lean 4 package are published in a repository."
+        },
+        {
+          "id": "ci-0004.e03",
+          "date": "2026-11-20",
+          "kind": "statement",
+          "who": "manvirjaswal",
+          "by": "manvirjaswal",
+          "what": "Reports that one proposition in the PDF omits a joining condition the Lean statement includes, and says Theorem 1.1’s conclusion is not affected."
+        },
+        {
+          "id": "ci-0004.e04",
+          "date": "2026-11-20",
+          "kind": "statement",
+          "who": "Terence Tao",
+          "by": "Terence Tao",
+          "what": "Writes that the paper is technically human-readable with a broadly clear strategy, and that more work is needed for a proper, professionally written proof."
+        },
+        {
+          "id": "ci-0004.e05",
+          "date": "2026-11-29",
+          "kind": "machine_check",
+          "who": "mrsigx",
+          "tool": "lake build and an axiom script",
+          "scope": "The Lean package only. The numerical certificate is checked outside Lean and is not in the repository, and the formal theorem assumes a profile exists.",
+          "covers": "part",
+          "what": "A GitHub user reports a local build of one commit succeeded and 27 declarations use only the three standard axioms."
+        }
+      ],
+      "derived": {
+        "phase": 1,
+        "phase_name": "Artifact public",
+        "independent_machine_check": false,
+        "readers": [],
+        "part_readers": [],
+        "unread": false,
+        "days_to_machine_check": null,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf",
+          "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/README.md",
+          "https://github.com/tristanbuckmaster/navier-stokes/issues/2",
+          "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+          "https://github.com/tristanbuckmaster/navier-stokes/pull/4#issuecomment-7262891799",
+          "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/lean/README.md"
+        ]
+      }
+    },
+    {
+      "id": "ci-0005",
+      "short": "Dwarf planet",
+      "slug": "possible-dwarf-planet-found-with-claude",
+      "title": "Possible dwarf planet found with Claude (Wolk, DePue, Farritor)",
+      "field": "Astronomy",
+      "claimants": ["Joshua Wolk", "Will DePue", "Luke Farritor"],
+      "not_shown": [
+        {
+          "text": "The International Astronomical Union had not formally recognized it as of 29 November."
+        },
+        {
+          "text": "A Harvard astronomer welcomes the approach but cautions that it is not clear how the AI-assisted search was done, and thinks Claude likely used open-source tools he built."
+        },
+        {
+          "text": "The size is the finder’s estimate, and the shape is not yet certain."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0005.e01",
+          "date": "2026-11-11",
+          "kind": "claim",
+          "who": "Joshua Wolk",
+          "what": "Wolk writes that he and Claude found a dwarf planet candidate, with collaborators Will DePue and Luke Farritor."
+        },
+        {
+          "id": "ci-0005.e02",
+          "date": "2026-11-11",
+          "kind": "artifact",
+          "who": "Joshua Wolk",
+          "what": "The post reports the object in 13 archival images from 2013 to 2019 and gives an orbit fitted to them."
+        },
+        {
+          "id": "ci-0005.e03",
+          "date": "2026-11-11",
+          "kind": "read",
+          "who": "Mario Juric",
+          "reader": "Mario Juric",
+          "reads": "The images and the team’s data, which he ran through Rubin’s verification systems; the circumstances are as Scientific American reports them.",
+          "what": "Wolk thanks Juric of Rubin’s Solar System team for verifying the find, and Scientific American says he ran the data through Rubin’s verification systems to confirm the object is probably real."
+        },
+        {
+          "id": "ci-0005.e04",
+          "date": "2026-11-29",
+          "kind": "statement",
+          "who": "Matthew Holman",
+          "by": "Matthew Holman",
+          "what": "A Harvard astronomer welcomes the approach but cautions it is not clear how the AI-assisted search was achieved."
+        },
+        {
+          "id": "ci-0005.e05",
+          "date": "2026-11-29",
+          "kind": "status",
+          "who": "International Astronomical Union",
+          "body": "International Astronomical Union",
+          "what": "Scientific American says the candidate has yet to be formally recognized by the IAU."
+        },
+        {
+          "id": "ci-0005.e06",
+          "date": "2026-12-01",
+          "kind": "artifact",
+          "who": "Minor Planet Center",
+          "what": "A circular publishes observations and an orbit for an object called 2017 HT119, naming Wolk, DePue and Farritor as observers of its older images."
+        }
+      ],
+      "derived": {
+        "phase": 3,
+        "phase_name": "Read by a person",
+        "independent_machine_check": false,
+        "readers": ["Mario Juric"],
+        "part_readers": [],
+        "unread": false,
+        "days_to_machine_check": null,
+        "days_to_read": 0,
+        "sources": [
+          "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+          "https://www.minorplanetcenter.net/mpec/K26/K26X26.html"
+        ]
+      }
+    },
+    {
+      "id": "ci-0014",
+      "slug": "axiom-extended-riemann-totally-real-cm-fields",
+      "title": "Extended Riemann hypothesis for totally real and CM fields (Axiom)",
+      "field": "Number theory",
+      "claimants": ["Axiom Math"],
+      "not_shown": [
+        {
+          "text": "The claim is conditional: the proofs of the three assumed theorems are not formalized and the repository does not prove them."
+        },
+        {
+          "text": "The report says the proof assistant cannot check that the three axiom statements match the printed theorems; one reader checked citations only and the independent build did not cover this."
+        },
+        {
+          "text": "Pages read do not show a named person outside Axiom Math saying they read the mathematical argument."
+        },
+        {
+          "text": "The claim is limited to totally real and CM fields; for other cases the best known result stays at Re s above 31/32."
+        },
+        {
+          "text": "The third assumed theorem cites version 1 of its source paper, which has a second version of 30 November 2026 accepted at Duke Mathematical Journal."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0014.e01",
+          "date": "2026-11-29",
+          "kind": "claim",
+          "who": "Axiom Math",
+          "what": "Axiom Math posts a repository and report claiming the extended Riemann hypothesis for Dedekind zeta functions of totally real fields and CM fields, conditional on three published theorems entered as axioms.",
+          "url": "https://github.com/AxiomMath/erh-totally-real"
+        },
+        {
+          "id": "ci-0014.e02",
+          "date": "2026-11-29",
+          "kind": "artifact",
+          "who": "Axiom Math",
+          "what": "The Lean repository at commit c578e9b is public.",
+          "url": "https://github.com/AxiomMath/erh-totally-real"
+        },
+        {
+          "id": "ci-0014.e03",
+          "date": "2026-11-29",
+          "kind": "machine_check",
+          "who": "Axiom Math",
+          "what": "The README says each public theorem depends only on the three assumed theorems and Lean's three standard axioms.",
+          "url": "https://raw.githubusercontent.com/AxiomMath/erh-totally-real/main/README.md",
+          "tool": "Lean 4.36.0 with lake build and #print axioms, as the README describes",
+          "scope": "The seven theorems in main.lean as deduced from the three assumed theorems; it does not cover the proofs of those theorems or whether the axiom statements match the printed ones.",
+          "covers": "claim"
+        },
+        {
+          "id": "ci-0014.e04",
+          "date": "2026-11-30",
+          "kind": "machine_check",
+          "who": "MJIFmc (GitHub user, no stated affiliation with Axiom Math)",
+          "what": "A GitHub user reports an independent build of commit c578e9b that completed and an axiom listing with exactly the three assumed theorems and the standard three.",
+          "url": "https://github.com/AxiomMath/erh-totally-real/issues/2",
+          "tool": "Lean 4.36.0 with lake build and #print axioms, run by the reporting user",
+          "scope": "The seven theorems in main.lean as built from commit c578e9b; it does not cover the three cited theorems or the fidelity of the axiom statements.",
+          "covers": "claim"
+        }
+      ],
+      "short": "Axiom ERH",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": false,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 0,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/AxiomMath/erh-totally-real/main/README.md",
+          "https://api.github.com/repos/AxiomMath/erh-totally-real/commits/c578e9b1b80b7d649bde82eb8f0ff02d176ae301",
+          "https://api.github.com/repos/AxiomMath/erh-totally-real/git/trees/main?recursive=1",
+          "https://github.com/AxiomMath/erh-totally-real/issues/2"
+        ]
+      }
+    },
+    {
+      "id": "ci-0015",
+      "slug": "efx-allocations-need-not-exist-sat-ai",
+      "title": "EFX fair division counterexample",
+      "field": "Fair division and game theory",
+      "claimants": [
+        "Hannaneh Akrami",
+        "Simon Mackenzie",
+        "Alexander Mayorov",
+        "Kurt Mehlhorn",
+        "Shreyas Srinivas",
+        "Mashbat Suzuki",
+        "Christoph Weidenbach"
+      ],
+      "not_shown": [
+        {
+          "text": "Pages read do not show a named person who is not an author saying they checked the hand proof or the counterexample."
+        },
+        {
+          "text": "Pages read do not show a rerun of the solver proofs, Lean files or brute force checker by anyone who is not an author."
+        },
+        {
+          "text": "The paper's own appendix says the C++ program that generated the SAT formula is not formally verified."
+        },
+        {
+          "text": "The result does not settle EFX for additive valuations, which both the paper and Quanta call open."
+        },
+        {
+          "text": "The arXiv page shows no journal reference."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0015.e01",
+          "date": "2026-04-20",
+          "kind": "claim",
+          "who": "The paper's authors",
+          "what": "The authors post arXiv 2604.18216; the current version claims EFX allocations need not exist, with a three agent, eight goods counterexample.",
+          "url": "https://arxiv.org/abs/2604.18216"
+        },
+        {
+          "id": "ci-0015.e02",
+          "date": "2026-04-20",
+          "kind": "artifact",
+          "who": "The paper's authors",
+          "what": "The paper is public on arXiv from 20 April 2026; the current text is version 4 of 10 November 2026.",
+          "url": "https://arxiv.org/abs/2604.18216"
+        },
+        {
+          "id": "ci-0015.e03",
+          "date": "2026-11-10",
+          "kind": "machine_check",
+          "who": "The paper's authors",
+          "what": "The version of 10 November 2026 reports solver proof checks for seven goods, enumeration checks of the eight goods profile, and Lean checks that the SAT encoding states the EFX question.",
+          "url": "https://arxiv.org/pdf/2604.18216",
+          "tool": "SPASS-SAT and CaDiCaL with DRAT-trim, three enumeration programs, and Lean 4 with Mathlib, as the paper describes",
+          "scope": "The seven goods unsatisfiability proof, the eight goods valuation profile, and the correctness of the SAT encoding; it does not cover the C++ formula generator.",
+          "covers": "claim"
+        },
+        {
+          "id": "ci-0015.e04",
+          "date": "2026-11-10",
+          "kind": "statement",
+          "who": "The paper's authors",
+          "what": "The paper's declaration says GPT 5.5 and Opus 4.8 were used for the simpler counterexample and that no AI was used for the original SAT formula or its verification.",
+          "url": "https://arxiv.org/pdf/2604.18216",
+          "by": "The paper's authors"
+        }
+      ],
+      "short": "EFX",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 204,
+        "days_to_read": null,
+        "sources": ["https://arxiv.org/abs/2604.18216", "https://arxiv.org/pdf/2604.18216"]
+      }
+    },
+    {
+      "id": "ci-0016",
+      "slug": "hadwiger-covering-conjecture-3d-gemini-lean",
+      "title": "Hadwiger covering conjecture in three dimensions (Gemini harness)",
+      "field": "Convex and discrete geometry",
+      "claimants": ["Dror Aiger", "Sariel Har-Peled", "Goran Žužić", "Google Research"],
+      "not_shown": [
+        {
+          "text": "Pages read do not show a named person who is not an author saying they read the argument."
+        },
+        {
+          "text": "Pages read do not show anyone other than the authors building the Lean archive or running its checks; the archive read holds instructions, not recorded output."
+        },
+        {
+          "text": "The paper's own verification of the mathematics is described only as done by the three authors, without method."
+        },
+        {
+          "text": "Page read does not show peer review or a journal reference."
+        },
+        {
+          "text": "The paper claims eight copies in three dimensions only; the page read does not show a claim for four dimensions or higher."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0016.e01",
+          "date": "2026-11-24",
+          "kind": "claim",
+          "who": "Dror Aiger, Sariel Har-Peled and Goran Žužić",
+          "what": "The authors submit a preprint claiming that eight smaller copies cover every convex body in three dimensions, and say a Gemini 4 Carbon harness discovered the proof.",
+          "url": "https://arxiv.org/abs/2611.32334v1"
+        },
+        {
+          "id": "ci-0016.e02",
+          "date": "2026-11-24",
+          "kind": "artifact",
+          "who": "Dror Aiger, Sariel Har-Peled and Goran Žužić",
+          "what": "The preprint, titled Hadwiger's Covering Conjecture in Three Dimensions, is public on arXiv as version 1 under a CC BY 4.0 licence.",
+          "url": "https://arxiv.org/abs/2611.32334"
+        },
+        {
+          "id": "ci-0016.e03",
+          "date": "2026-11-27",
+          "kind": "artifact",
+          "who": "Dror Aiger, Sariel Har-Peled and Goran Žužić",
+          "what": "Version 3 adds a Lean 4 archive as ancillary files, with a README that gives build and audit instructions.",
+          "url": "https://arxiv.org/abs/2611.32334v3"
+        },
+        {
+          "id": "ci-0016.e04",
+          "date": "2026-11-27",
+          "kind": "statement",
+          "who": "Dror Aiger, Sariel Har-Peled and Goran Žužić",
+          "by": "The authors (AI Disclosure in the paper)",
+          "what": "The paper says a Gemini 4 Carbon harness found the proof, another agentic harness wrote the Lean verification, and the authors verified the mathematics themselves.",
+          "url": "https://arxiv.org/pdf/2611.32334v3"
+        },
+        {
+          "id": "ci-0016.e05",
+          "date": "2026-11-27",
+          "kind": "machine_check",
+          "who": "Dror Aiger, Sariel Har-Peled and Goran Žužić (with a Gemini 4 Carbon agentic harness)",
+          "what": "The authors report the proof is formally verified in Lean 4; the archive's README describes a zero-sorry formalization of the paper against an 18 line theorem statement.",
+          "url": "https://arxiv.org/src/2611.32334v3/anc/hadwiger_3d_lean.tar.gz",
+          "tool": "Lean 4 v4.33.1 with Mathlib v4.33.1, as the README states",
+          "scope": "The theorem hadwiger_covering_3d in Challenge.lean, three dimensions only; no recorded checker output was read and nobody outside the author group is shown rerunning it.",
+          "covers": "claim"
+        }
+      ],
+      "short": "Hadwiger 3D",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": false,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 3,
+        "days_to_read": null,
+        "sources": [
+          "https://arxiv.org/abs/2611.32334",
+          "https://arxiv.org/abs/2611.32334v1",
+          "https://arxiv.org/abs/2611.32334v3",
+          "https://arxiv.org/src/2611.32334v3/anc/hadwiger_3d_lean.tar.gz",
+          "https://arxiv.org/pdf/2611.32334v3"
+        ]
+      }
+    },
+    {
+      "id": "ci-0017",
+      "slug": "ai-assisted-quantum-gravity-null-cone-paper",
+      "title": "Quantization of gravity from the null cone (Chandrasekaran)",
+      "field": "Theoretical physics",
+      "claimants": ["Venkatesa Chandrasekaran"],
+      "not_shown": [
+        {
+          "text": "The acknowledgements do not say which calculations or proofs the model produced."
+        },
+        {
+          "text": "The paper itself leaves an explicit 2 to 2 amplitude test to future work and lists a uniqueness question as open."
+        },
+        {
+          "text": "Oppenheim says he did not check every detail of the AI audit he links, and the 21 obstacle tally is the AI referees' output."
+        },
+        {
+          "text": "Oppenheim links a status update on the obstacles for his own postquantum theory."
+        },
+        {
+          "text": "The pages read do not show a reply from the author to the critiques, or whether v2 and v3 answer them."
+        },
+        {
+          "text": "Business Insider quotes three other physicists with mixed views, none stated as having read the whole paper in the article read."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0017.e01",
+          "date": "2026-11-25",
+          "kind": "claim",
+          "who": "Venkatesa Chandrasekaran",
+          "what": "Chandrasekaran posts a paper proposing a background independent quantization of vacuum general relativity, with an entropy and a one loop logarithmic correction derived from it.",
+          "url": "https://arxiv.org/abs/2611.34924"
+        },
+        {
+          "id": "ci-0017.e02",
+          "date": "2026-11-25",
+          "kind": "artifact",
+          "who": "Venkatesa Chandrasekaran",
+          "what": "The full paper is public on arXiv as version 1; its acknowledgements state the role of GPT-6 Astra.",
+          "url": "https://arxiv.org/pdf/2611.34924"
+        },
+        {
+          "id": "ci-0017.e03",
+          "date": "2026-11-26",
+          "kind": "read",
+          "who": "Jonathan Oppenheim",
+          "what": "Oppenheim writes that he has looked over the paper, found its classical part sound, and concluded it does not come close to establishing a quantum theory of gravity.",
+          "url": "https://superposer.substack.com/p/has-ai-come-for-quantum-gravity",
+          "reader": "Jonathan Oppenheim",
+          "reads": "Looked over the whole paper and judged the classical constraint solving sound; ran an AI referee audit for the rest and says he did not check every detail of that audit."
+        },
+        {
+          "id": "ci-0017.e04",
+          "date": "2026-11-26",
+          "kind": "statement",
+          "who": "Peter Woit",
+          "what": "Business Insider reports Woit calling the paper a publicity stunt by OpenAI.",
+          "url": "https://www.aol.co.uk/articles/smart-people-saying-ai-assisted-235035000.html",
+          "by": "Peter Woit"
+        },
+        {
+          "id": "ci-0017.e05",
+          "date": "2026-11-26",
+          "kind": "statement",
+          "who": "Hontas Farmer",
+          "what": "Business Insider reports Farmer saying the paper checks out but proposes nothing testable and overlaps with published ideas.",
+          "url": "https://www.aol.co.uk/articles/smart-people-saying-ai-assisted-235035000.html",
+          "by": "Hontas Farmer"
+        }
+      ],
+      "short": "Quantum gravity",
+      "derived": {
+        "phase": 3,
+        "phase_name": "Read by a person",
+        "independent_machine_check": false,
+        "readers": ["Jonathan Oppenheim"],
+        "part_readers": [],
+        "unread": false,
+        "days_to_machine_check": null,
+        "days_to_read": 1,
+        "sources": [
+          "https://arxiv.org/abs/2611.34924",
+          "https://arxiv.org/pdf/2611.34924",
+          "https://superposer.substack.com/p/has-ai-come-for-quantum-gravity",
+          "https://www.aol.co.uk/articles/smart-people-saying-ai-assisted-235035000.html",
+          "https://arxiv.org/abs/2611.40520"
+        ]
+      }
+    },
+    {
+      "id": "ci-0020",
+      "slug": "openai-navier-stokes-forced-blow-up-credit-dispute",
+      "title": "OpenAI's September Navier-Stokes blow-up claim and the credit dispute",
+      "field": "Fluid equations",
+      "claimants": ["OpenAI"],
+      "not_shown": [
+        {
+          "text": "Whether OpenAI's systems used the pair's prompts, proofs or transcripts. OpenAI denies it; Buckmaster says he does not know and has not seen OpenAI's proof."
+        },
+        {
+          "text": "Who is right about the private calls and the authorship offers. Buckmaster, Bubeck, Altman and Alpoge give conflicting accounts."
+        },
+        {
+          "text": "Whether the Lean statement matches the Clay statements (C) and (D); nobody read here has checked it."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0020.e01",
+          "date": "2026-09-08",
+          "kind": "claim",
+          "who": "OpenAI",
+          "what": "OpenAI says an internal OpenAI system proved finite-time blow-up of Navier-Stokes with a smooth applied force, which it says establishes Clay statements (C) and (D).",
+          "url": "https://openai.com/index/navier-stokes-solution/"
+        },
+        {
+          "id": "ci-0020.e02",
+          "date": "2026-09-08",
+          "kind": "artifact",
+          "who": "OpenAI",
+          "what": "OpenAI's post links a written proof and a Lean formalization.",
+          "url": "https://openai.com/index/navier-stokes-solution/"
+        },
+        {
+          "id": "ci-0020.e03",
+          "date": "2026-09-08",
+          "kind": "statement",
+          "who": "Tristan Buckmaster",
+          "by": "Tristan Buckmaster",
+          "what": "Buckmaster says OpenAI learned of his and Alpoge's progress before announcing, that he was offered options that left Alpoge off authorship, and that he has not seen OpenAI's proof.",
+          "url": "https://cims.nyu.edu/~tristanb/statement.pdf"
+        },
+        {
+          "id": "ci-0020.e04",
+          "date": "2026-09-08",
+          "kind": "statement",
+          "who": "OpenAI",
+          "by": "OpenAI",
+          "what": "OpenAI says it began on 1 September after a rumour, saw none of the pair's work before their release, and on X that it could not rule out de-identified usage data helped improve its models.",
+          "url": "https://openai.com/index/navier-stokes-solution/"
+        }
+      ],
+      "short": "Navier-Stokes (OpenAI)",
+      "derived": {
+        "phase": 1,
+        "phase_name": "Artifact public",
+        "independent_machine_check": false,
+        "readers": [],
+        "part_readers": [],
+        "unread": false,
+        "days_to_machine_check": null,
+        "days_to_read": null,
+        "sources": [
+          "https://openai.com/index/navier-stokes-solution/",
+          "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+          "https://cims.nyu.edu/~tristanb/statement.pdf",
+          "https://api.fxtwitter.com/OpenAI/status/2097375276384567642",
+          "https://api.fxtwitter.com/SebastienBubeck/status/2097379411691516310",
+          "https://api.fxtwitter.com/SebastienBubeck/status/2097379415747342689",
+          "https://api.fxtwitter.com/__alpoge__/status/2097383870773748190",
+          "https://api.fxtwitter.com/sama/status/2097385167002415140",
+          "https://api.fxtwitter.com/SebastienBubeck/status/2097385316780777529",
+          "https://api.fxtwitter.com/__alpoge__/status/2097548261666033993",
+          "https://mastodon.social/@tristanbuckmaster/117247207157737650",
+          "https://www.claymath.org/news/navier-stokes-announcement/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0021",
+      "short": "abc",
+      "slug": "alpoge-abc-number-fields",
+      "title": "Alpoge's claimed result: abc over number fields",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0021.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0021.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0021.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0021.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0021.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs.",
+          "covers": "claim",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 7,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0022",
+      "short": "Effective Roth",
+      "slug": "alpoge-effective-roth",
+      "title": "Alpoge's claimed result: Effective Roth",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0022.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0022.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0022.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0022.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0022.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs.",
+          "covers": "claim",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 7,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0023",
+      "short": "Effective Mordell",
+      "slug": "alpoge-effective-mordell",
+      "title": "Alpoge's claimed result: Effective Mordell",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0023.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0023.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0023.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0023.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0023.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs.",
+          "covers": "claim",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 7,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0024",
+      "short": "Vojta including Bombieri-Lang",
+      "slug": "alpoge-vojta-bombieri-lang",
+      "title": "Alpoge's claimed result: Vojta including Bombieri-Lang",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0024.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0024.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0024.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0024.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0024.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs.",
+          "covers": "claim",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 7,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0025",
+      "short": "Effective Zilber-Pink",
+      "slug": "alpoge-effective-zilber-pink",
+      "title": "Alpoge's claimed result: Effective Zilber-Pink",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0025.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0025.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0025.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0025.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0025.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs.",
+          "covers": "claim",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 7,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0026",
+      "short": "Absolute shtuki",
+      "slug": "alpoge-absolute-shtuki-candidate",
+      "title": "Alpoge's claimed result: Absolute shtuki (candidate notion)",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0026.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0026.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0026.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0026.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0026.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs. This item is a definition candidate, so a passing statement is only part of what it needs.",
+          "covers": "part",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 1,
+        "phase_name": "Artifact public",
+        "independent_machine_check": false,
+        "readers": [],
+        "part_readers": [],
+        "unread": false,
+        "days_to_machine_check": null,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0027",
+      "short": "New proof of ERH, Artin and Dedekind",
+      "slug": "alpoge-erh-artin-dedekind-new-proof",
+      "title": "Alpoge's claimed result: New proof of ERH, Artin and Dedekind",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0027.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0027.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0027.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0027.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0027.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs.",
+          "covers": "claim",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 7,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0028",
+      "short": "Corollaries such as Skolem decidability",
+      "slug": "alpoge-corollaries-skolem-decidability",
+      "title": "Alpoge's claimed result: Corollaries such as Skolem decidability",
+      "field": "Number theory",
+      "claimants": ["Levent Alpoge"],
+      "not_shown": [
+        {
+          "text": "A paper or written argument for this item; the post says it will be out soon."
+        },
+        {
+          "text": "Whether the released Lean statement matches the named result; Sutherland's page says that is a separate question his checks do not settle."
+        },
+        {
+          "text": "Any named mathematician stating they read the proofs; Rubinstein's notes read the statements and say they were not compiled."
+        },
+        {
+          "text": "The definition Alpoge calls the key step."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0028.e01",
+          "date": "2026-12-07",
+          "kind": "claim",
+          "who": "Levent Alpoge",
+          "what": "Alpoge posts on X that he and a colleague obtained this item, with heavy use of Claude."
+        },
+        {
+          "id": "ci-0028.e02",
+          "date": "2026-12-07",
+          "kind": "statement",
+          "who": "Levent Alpoge",
+          "by": "Levent Alpoge",
+          "what": "The same post points to a statements-only Lean archive and says the write-up will be out soon; it names no proof or paper."
+        },
+        {
+          "id": "ci-0028.e03",
+          "date": "2026-12-08",
+          "kind": "statement",
+          "who": "Daniel Litt",
+          "by": "Daniel Litt",
+          "what": "Litt writes on X that at present it is just statements, with no proofs, and that he expects proofs shortly."
+        },
+        {
+          "id": "ci-0028.e04",
+          "date": "2026-12-13",
+          "kind": "artifact",
+          "who": "Andrew Sutherland",
+          "what": "Sutherland posts the 15 Lean projects, exactly as received on 12 December, with hashes and timestamps."
+        },
+        {
+          "id": "ci-0028.e05",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "Sandboxed builds, statement comparison, a three-axiom check and several independent Lean checkers, run with Claude Code",
+          "scope": "The 15 Lean projects received on 12 December, against the 41 statements published on 7 December: all 41 pass every check that finished. Says nothing about whether the statements say what is intended, and nothing about whether a mathematician has read the proofs.",
+          "covers": "claim",
+          "what": "Sutherland's page reports that all 41 published statements are proved in the 15 projects and pass every check that finished."
+        }
+      ],
+      "group": "alpoge-dec7",
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 7,
+        "days_to_read": null,
+        "sources": [
+          "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+          "https://alpo.ge/statements_only.tar.gz",
+          "https://api.fxtwitter.com/littmath/status/2130140406264307769",
+          "https://math.mit.edu/~drew/alpoge-anon-claude/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0029",
+      "slug": "openai-extended-riemann-hypothesis-dedekind-zeta",
+      "short": "Dedekind zeros (OpenAI)",
+      "title": "Extended Riemann hypothesis for all number fields (OpenAI manuscript)",
+      "field": "Number theory",
+      "claimants": ["OpenAI"],
+      "not_shown": [
+        {
+          "text": "Pages read show no named person other than OpenAI who says they read the whole argument; Saha describes a partial attempt to make sense of it."
+        },
+        {
+          "text": "The replays check the statements as OpenAI wrote them; Sutherland's page says whether those match the paper is a separate question these checks do not settle, and Rubinstein calls reading the statements a human task."
+        },
+        {
+          "text": "Saha says the argument leans on two other OpenAI preprints of over 200 and over 100 pages, which need human readers too; the Lean scope note for their family says some of their tensor results have no Comparator statement."
+        },
+        {
+          "text": "Pages read show no peer review, journal status or arXiv listing for the manuscript."
+        },
+        {
+          "text": "The ETH Zurich HumanLean paper reports mismatches between Lean and original math in earlier OpenAI and Axiom formalizations; the paper read does not mention this batch, so it says nothing about these statements."
+        },
+        {
+          "text": "Other manuscripts in the batch are not covered by this row: Schanuel and abc have their own rows, the Mumford-Tate paper has no Lean statement according to the scope note, and the Sutherland pages read show no Leopoldt, Vojta or Zilber-Pink challenge files."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0029.e01",
+          "date": "2026-12-12",
+          "kind": "claim",
+          "who": "OpenAI",
+          "what": "OpenAI adds a manuscript saying the nontrivial zeros of the Dedekind zeta function of every number field lie on the critical line, which gives the Riemann hypothesis for the rationals.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+        },
+        {
+          "id": "ci-0029.e02",
+          "date": "2026-12-12",
+          "kind": "artifact",
+          "who": "OpenAI",
+          "what": "The 145-page manuscript and its Lean files are public in the openai/math repository at merge commit 0a7d702, with a Lean scope note and a challenge file stating the theorems.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+        },
+        {
+          "id": "ci-0029.e03",
+          "date": "2026-12-12",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland (MIT)",
+          "what": "Sutherland reports that OpenAI's ExtendedRiemannHypothesis and HeckeArtin challenge files pass every check he ran, including Comparator and kernel replays.",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "tool": "Lean 4.34.1 with lake comparator, con-leche, con-ron, nanoda and kernel replays, run with Claude Code",
+          "scope": "The theorems RH, GRH for primitive Dirichlet characters and ERH as written in OpenAI's ExtendedRiemannHypothesis.lean, plus the Hecke and Artin statements, at commit 0a7d702; the page says it does not settle whether the statements match the paper.",
+          "covers": "claim"
+        },
+        {
+          "id": "ci-0029.e04",
+          "date": "2026-12-12",
+          "kind": "machine_check",
+          "who": "Michael Rubinstein",
+          "what": "Rubinstein reports an independent complete check of the family 384 Lean proofs, with Comparator accepted for both challenge files and standard axioms only.",
+          "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+          "tool": "Lean 4.34.1 with comparator, nanoda, con-ron, con-leche, Lean kernel and lean4lean, run by the reporter",
+          "scope": "The same challenge statements at commit 0a7d702, with the statements read by hand by the reporter; it does not cover the manuscript beyond its main theorem as stated in Lean.",
+          "covers": "claim"
+        },
+        {
+          "id": "ci-0029.e05",
+          "date": "2026-12-13",
+          "kind": "statement",
+          "who": "Abhishek Saha",
+          "what": "Saha writes that he spent part of a flight trying to make sense of the manuscript, notes its reliance on two longer preprints, and calls it very weird; he does not say he read the whole argument.",
+          "url": "https://api.fxtwitter.com/ObhishekSaha/status/2132028542888071474",
+          "by": "Abhishek Saha"
+        }
+      ],
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 0,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/openai/math/main/history.md",
+          "https://api.github.com/repos/openai/math/commits?per_page=5",
+          "https://raw.githubusercontent.com/openai/math/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+          "https://raw.githubusercontent.com/openai/math/main/lean/docs/384.md",
+          "https://raw.githubusercontent.com/openai/math/main/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean",
+          "https://math.mit.edu/~drew/erh/",
+          "https://mrubinst.github.io/openai-erh-lean-check/",
+          "https://api.fxtwitter.com/ObhishekSaha/status/2132028542888071474"
+        ]
+      }
+    },
+    {
+      "id": "ci-0030",
+      "slug": "openai-schanuel-conjecture-complex",
+      "short": "Schanuel (OpenAI)",
+      "title": "Schanuel's conjecture over the complex numbers (OpenAI manuscript)",
+      "field": "Number theory",
+      "claimants": ["OpenAI"],
+      "not_shown": [
+        {
+          "text": "Pages read show no named person other than OpenAI who says they read the Schanuel manuscript or the tensor preprints it builds on."
+        },
+        {
+          "text": "Sutherland's page says matching the papers' claims is a separate question the checks do not settle; one whole-closure kernel replay was marked running when the page was last updated."
+        },
+        {
+          "text": "The scope note says some results in the family, including the Mumford-Tate paper and decidability of the real exponential field, have no Comparator statement."
+        },
+        {
+          "text": "Pages read show no peer review or journal status."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0030.e01",
+          "date": "2026-12-12",
+          "kind": "claim",
+          "who": "OpenAI",
+          "what": "OpenAI adds a manuscript titled Schanuel's conjecture, which the contents page describes as proving the conjecture over the complex numbers and the p-adic analogue.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+        },
+        {
+          "id": "ci-0030.e02",
+          "date": "2026-12-12",
+          "kind": "artifact",
+          "who": "OpenAI",
+          "what": "The manuscript and a Lean scope note and challenge file for the complex statement are public in the openai/math repository.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/382.md"
+        },
+        {
+          "id": "ci-0030.e03",
+          "date": "2026-12-12",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland (MIT)",
+          "what": "Sutherland reports that nine family 382 challenge files, including the complex Schanuel statement, pass every check, with one whole-closure kernel replay still running at his last update.",
+          "url": "https://math.mit.edu/~drew/schanuel/",
+          "tool": "Lean 4.34.1 with lake comparator, con-leche, con-ron, nanoda and kernel replays, run with Claude Code",
+          "scope": "The complex Schanuel statement as written in OpenAI's Schanuel.lean at commit 0a7d702, and eight other family 382 challenge statements; not the p-adic, Leopoldt or zeta value statements, and not the whole-closure replay, which was running.",
+          "covers": "claim"
+        }
+      ],
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 0,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/openai/math/main/history.md",
+          "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+          "https://api.github.com/repos/openai/math/commits?per_page=5",
+          "https://raw.githubusercontent.com/openai/math/main/lean/docs/382.md",
+          "https://math.mit.edu/~drew/schanuel/",
+          "https://math.mit.edu/~drew/erh/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0031",
+      "slug": "openai-abc-conjecture-integers",
+      "short": "abc for integers (OpenAI)",
+      "title": "abc conjecture for the integers (OpenAI manuscript)",
+      "field": "Number theory",
+      "claimants": ["OpenAI"],
+      "not_shown": [
+        {
+          "text": "Pages read show no named person other than OpenAI who says they read the abc manuscript."
+        },
+        {
+          "text": "The MinimalFourTermException challenge fails two Comparator runs on a mismatched auxiliary proof term; Sutherland says no statement differs, but it does not pass Comparator as published."
+        },
+        {
+          "text": "The paper also claims abc over every fixed number field and a rational point bound by genus and number field alone, while the Lean scope note says its finiteness statement does not give that bound."
+        },
+        {
+          "text": "Sutherland's page says matching the papers' claims is a separate question these checks do not settle."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0031.e01",
+          "date": "2026-12-12",
+          "kind": "claim",
+          "who": "OpenAI",
+          "what": "OpenAI adds a manuscript titled The abc conjecture, which the contents page describes as giving an explicit bound for coprime integer triples and proving abc over every number field.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+        },
+        {
+          "id": "ci-0031.e02",
+          "date": "2026-12-12",
+          "kind": "artifact",
+          "who": "OpenAI",
+          "what": "The manuscript and a Lean scope note and challenge files for abc are public in the openai/math repository.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/383.md"
+        },
+        {
+          "id": "ci-0031.e03",
+          "date": "2026-12-12",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland (MIT)",
+          "what": "Sutherland reports that the ClassicalABC and EffectiveABC challenge files pass every check he ran, and that the fourth abc challenge fails two Comparator runs.",
+          "url": "https://math.mit.edu/~drew/abc/",
+          "tool": "Lean 4.34.1 with lake comparator, standalone Comparator, con-leche, con-ron, nanoda and kernel replays, run with Claude Code",
+          "scope": "The integer abc statements ClassicalABC and EffectiveABC as written by OpenAI at commit 0a7d702; not the number field case, and not MinimalFourTermException, which fails two Comparator runs.",
+          "covers": "claim"
+        },
+        {
+          "id": "ci-0031.e04",
+          "date": "2026-12-15",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland (MIT)",
+          "tool": "Lean 4.34.1 with lake comparator, standalone Comparator, con-leche, con-ron, nanoda and kernel replays, run with Claude Code",
+          "scope": "All four integer abc challenge files (ClassicalABC, EffectiveABC, SharpHigherABC, MinimalFourTermException) as written by OpenAI at commit d8a83e95f278; not the number field case, and the checks do not settle whether the statements say what the manuscript claims.",
+          "covers": "claim",
+          "what": "Sutherland reports that all four abc challenge files now pass every check he ran. OpenAI edited the MinimalFourTermException challenge file after the 12 December Comparator rejections; the proofs and the other challenge files are unchanged.",
+          "url": "https://math.mit.edu/~drew/abc/"
+        }
+      ],
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 0,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/openai/math/main/history.md",
+          "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+          "https://api.github.com/repos/openai/math/commits?per_page=5",
+          "https://raw.githubusercontent.com/openai/math/main/lean/docs/383.md",
+          "https://math.mit.edu/~drew/abc/",
+          "https://math.mit.edu/~drew/erh/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0032",
+      "slug": "fermats-last-theorem-lean-anthropic",
+      "short": "Fermat's Last Theorem (Anthropic)",
+      "title": "Fermat's Last Theorem in Lean (Anthropic)",
+      "field": "Number theory",
+      "claimants": ["Anthropic"],
+      "not_shown": [
+        {
+          "text": "The pages read show no named person other than the claimants saying they read the argument; the README itself says no tool can check that each intermediate theorem means what its name suggests."
+        },
+        {
+          "text": "Sutherland's checks run the same Lean statement the repository states; they do not say whether the Lean statement is the one a mathematician would accept, beyond the three forms listed on his page."
+        },
+        {
+          "text": "The repository is labelled a research artifact, not maintained and not accepting contributions."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0032.e01",
+          "date": "2026-09-03",
+          "kind": "claim",
+          "who": "Anthropic",
+          "what": "A repository is published that describes itself as a complete machine-checked Lean 4 proof of Fermat's Last Theorem.",
+          "url": "https://raw.githubusercontent.com/anthropics/fermats-last-theorem/main/README.md"
+        },
+        {
+          "id": "ci-0032.e02",
+          "date": "2026-09-03",
+          "kind": "artifact",
+          "who": "Anthropic",
+          "what": "The Lean source, 60,475 modules, is public in the repository with a proof-path guide and browsable documentation.",
+          "url": "https://github.com/anthropics/fermats-last-theorem"
+        },
+        {
+          "id": "ci-0032.e03",
+          "date": "2026-09-03",
+          "kind": "statement",
+          "who": "Anthropic",
+          "by": "Anthropic (README)",
+          "what": "The README says the build, comparator and an independent kernel, nanoda, all accepted the proof, and that it depends only on the three standard axioms.",
+          "url": "https://raw.githubusercontent.com/anthropics/fermats-last-theorem/main/README.md"
+        },
+        {
+          "id": "ci-0032.e04",
+          "date": "2026-12-14",
+          "kind": "machine_check",
+          "who": "Andrew Sutherland",
+          "tool": "sandboxed builds on two machines, an axiom check, kernel replays, byte-identical exports, comparator and several other checkers",
+          "scope": "The released repository compiles, the three forms of the theorem use only the standard axioms, and every checker accepted the exports. Says nothing about whether a mathematician has read the argument.",
+          "covers": "claim",
+          "what": "Sutherland's verification page reports that every check passed.",
+          "url": "https://math.mit.edu/~drew/flt/"
+        }
+      ],
+      "derived": {
+        "phase": 2,
+        "phase_name": "Machine-checked",
+        "independent_machine_check": true,
+        "readers": [],
+        "part_readers": [],
+        "unread": true,
+        "days_to_machine_check": 102,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/anthropics/fermats-last-theorem/main/README.md",
+          "https://api.github.com/repos/anthropics/fermats-last-theorem/commits",
+          "https://math.mit.edu/~drew/flt/"
+        ]
+      }
+    },
+    {
+      "id": "ci-0033",
+      "slug": "beals-conjecture-openai",
+      "short": "Beal's conjecture (OpenAI)",
+      "title": "Beal's conjecture (OpenAI manuscripts)",
+      "field": "Number theory",
+      "claimants": ["OpenAI"],
+      "not_shown": [
+        {
+          "text": "Pages read show no check by anyone outside OpenAI; Sutherland's index page has no verification page for Beal's conjecture on 2026-12-15."
+        },
+        {
+          "text": "OpenAI's note says the Lean proof differs from the proof in the first paper and that the formalization does not cover the main results of the other three papers."
+        },
+        {
+          "text": "The comparator challenge files state the targets with a placeholder for the proof; the README also says some unformalized results could have issues."
+        }
+      ],
+      "events": [
+        {
+          "id": "ci-0033.e01",
+          "date": "2026-12-14",
+          "kind": "claim",
+          "who": "OpenAI",
+          "what": "OpenAI's history file says four new manuscripts prove Beal's conjecture, with a new proof of Fermat's Last Theorem, and settle the Erdos-Mollin-Walsh conjecture.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/history.md"
+        },
+        {
+          "id": "ci-0033.e02",
+          "date": "2026-12-15",
+          "kind": "artifact",
+          "who": "OpenAI",
+          "what": "The repository commit adds the manuscripts' Lean formalizations and a scope note.",
+          "url": "https://github.com/openai/math"
+        },
+        {
+          "id": "ci-0033.e03",
+          "date": "2026-12-15",
+          "kind": "statement",
+          "who": "OpenAI",
+          "by": "OpenAI (Lean scope note)",
+          "what": "The note says Lean proves Beal's conjecture and, for equal exponents, Fermat's Last Theorem, with a proof that differs from the paper's, and that the other three papers' main results are not covered.",
+          "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/385.md"
+        }
+      ],
+      "derived": {
+        "phase": 1,
+        "phase_name": "Artifact public",
+        "independent_machine_check": false,
+        "readers": [],
+        "part_readers": [],
+        "unread": false,
+        "days_to_machine_check": null,
+        "days_to_read": null,
+        "sources": [
+          "https://raw.githubusercontent.com/openai/math/main/history.md",
+          "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "https://api.github.com/repos/openai/math/commits",
+          "https://raw.githubusercontent.com/openai/math/main/lean/docs/385.md"
+        ]
+      }
+    }
+  ]
+}

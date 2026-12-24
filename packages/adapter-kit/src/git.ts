@@ -45,6 +45,12 @@ export async function probeGit(source: GitSource): Promise<string> {
   return commit;
 }
 
+/** Whether a path fits a context pattern, where `*` stays within one folder. */
+function fits(pattern: string, name: string): boolean {
+  const parts = pattern.split('*').map((part) => part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  return new RegExp(`^${parts.join('[^/]*')}$`).test(name);
+}
+
 /** Clones only the files asked for, at the head of the default branch. */
 export async function* fetchGit(source: GitSource): AsyncIterable<RawItem> {
   const protocol = protocolOf(source.url);
@@ -59,18 +65,21 @@ export async function* fetchGit(source: GitSource): AsyncIterable<RawItem> {
     await git(['checkout', '-q'], protocol, dir);
     const commit = (await git(['rev-parse', 'HEAD'], protocol, dir)).trim();
 
-    const context: Record<string, string> = { commit };
-    for (const file of source.context) {
-      context[file] = await readFile(path.join(dir, file), 'utf8');
-    }
     const entries = await readdir(dir, { recursive: true, withFileTypes: true });
-    const names = entries
+    const files = entries
       .filter((entry) => entry.isFile())
       .map((entry) =>
         path.relative(dir, path.join(entry.parentPath, entry.name)).split(path.sep).join('/'),
       )
-      .filter((name) => !name.startsWith('.git/') && !source.context.includes(name))
+      .filter((name) => !name.startsWith('.git/'))
       .sort();
+    const context: Record<string, string> = { commit };
+    for (const pattern of source.context) {
+      const found = files.filter((name) => fits(pattern, name));
+      if (found.length === 0) throw new Error(`${source.url} has no file ${pattern}`);
+      for (const name of found) context[name] = await readFile(path.join(dir, name), 'utf8');
+    }
+    const names = files.filter((name) => !Object.hasOwn(context, name));
     for (const name of names) {
       yield { name, url: source.url, body: await readFile(path.join(dir, name), 'utf8'), context };
     }

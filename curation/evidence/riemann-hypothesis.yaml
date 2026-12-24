@@ -1,0 +1,12 @@
+- id: lean-fro-riemann
+  title: The Riemann hypothesis, as proved by Levent Alpöge with Claude
+  url: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+  read_on: "2026-12-24"
+  same_as: crescent:ci-0002#claim
+  findings:
+    - {
+        by: Lean FRO and Mathlib Initiative,
+        found: recheck_passed,
+        on: "2026-11-21",
+        how: "They certify the statement and the proof",
+      }

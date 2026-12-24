@@ -15,7 +15,10 @@ const gitInput = z.strictObject({
     url: httpsUrl,
     /** Files to read, in gitignore syntax. Nothing else is downloaded. */
     include: z.array(z.string().startsWith('/')).min(1),
-    /** Files handed to `parse` as context with every item, by repository path. */
+    /**
+     * Files handed to `parse` as context with every item, by repository path. A `*`
+     * stands for any name within one folder, such as `docs/*.md`.
+     */
     context: z.array(z.string()).default([]),
   }),
 });

@@ -1,0 +1,52 @@
+# Two different claims. OpenAI's is about fluid that an outside force pushes. The one
+# by Alpöge and Buckmaster is about fluid left alone, which is the better-known question.
+
+- id: openai-navier-stokes-forced
+  title: Breakdown of Navier–Stokes solutions with an outside force
+  url: https://openai.com/index/navier-stokes-solution/
+  read_on: "2026-12-24"
+  same_as: crescent:ci-0020#claim
+  about:
+    - { lean_name: NavierStokes.navier_stokes_breakdown_R3, effect: proves }
+    - { lean_name: NavierStokes.navier_stokes_breakdown_periodic, effect: proves }
+  not_shown: Anything about the version without an outside force.
+  evidence:
+    - { kind: lean_proof, url: "https://github.com/openai/NavierStokesAndEuler", commit: 8937a8f4 }
+  findings:
+    - { by: OpenAI, found: full_proof, on: "2026-09-08" }
+
+- id: bastounis-navier-stokes-dispute
+  title: The Lean proof does not match the written proof, according to three mathematicians
+  url: https://arxiv.org/abs/2610.08144
+  read_on: "2026-12-24"
+  same_as: crescent:ci-0020#claim
+  evidence:
+    - { kind: paper, url: "https://arxiv.org/abs/2610.08144", against: true }
+  findings:
+    - {
+        by: "Alexander Bastounis, Fabian Circelli and Anders C. Hansen",
+        found: disputed,
+        on: "2026-10-06",
+      }
+
+- id: alpoge-buckmaster-navier-stokes
+  title: Breakdown of Navier–Stokes solutions without an outside force
+  url: https://github.com/tristanbuckmaster/navier-stokes
+  read_on: "2026-12-24"
+  same_as: crescent:ci-0004#claim
+  about:
+    - { lean_name: NavierStokes.navier_stokes_existence_and_smoothness_R3, effect: disproves }
+    - { lean_name: NavierStokes.navier_stokes_existence_and_smoothness_periodic, effect: disproves }
+  not_shown: The Lean proof assumes that a certain flow profile exists. The computation that is said to find one has not been published.
+  evidence:
+    - {
+        kind: paper,
+        url: "https://github.com/tristanbuckmaster/navier-stokes/blob/main/paper/finite-time-blow-up-navier-stokes.pdf",
+      }
+    - {
+        kind: lean_proof,
+        url: "https://github.com/tristanbuckmaster/navier-stokes/tree/main/lean",
+        commit: ad53419d,
+      }
+  findings:
+    - { by: Levent Alpöge, found: partial_proof, on: "2026-11-20" }

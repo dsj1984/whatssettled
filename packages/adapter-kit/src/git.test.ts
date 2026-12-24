@@ -54,3 +54,14 @@ it('reads only the files asked for, with the commit and context', async () => {
   // A symlink arrives as the text of its target, so it cannot reach outside the clone.
   expect(items[2]?.body).toBe('/etc/hostname');
 });
+
+it('hands over a folder of context, and stops when a file it needs is missing', async () => {
+  const source = { url: pathToFileURL(dir).href, include: ['/version'], context: ['data/*.txt'] };
+  const items = [];
+  for await (const item of fetchGit(source)) items.push(item);
+  expect(items.map((item) => item.name)).toEqual(['version']);
+  expect(Object.keys(items[0]?.context ?? {})).toEqual(['commit', 'data/b.txt', 'data/link.txt']);
+
+  const missing = fetchGit({ ...source, context: ['docs/*.md'] });
+  await expect(missing[Symbol.asyncIterator]().next()).rejects.toThrow('has no file docs/*.md');
+});
