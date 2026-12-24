@@ -8,6 +8,8 @@ export interface Check {
   status: number;
   type: string;
   contains?: string;
+  /** Whether search engines must be told to stay away. Unchecked if left out. */
+  hidden?: boolean;
 }
 
 const CHECKS: Check[] = [
@@ -19,7 +21,7 @@ const CHECKS: Check[] = [
 
 export async function failure(
   base: string,
-  { path, status, type, contains }: Check,
+  { path, status, type, contains, hidden }: Check,
   request: typeof fetch = fetch,
 ): Promise<string | null> {
   try {
@@ -32,6 +34,8 @@ export async function failure(
     const actual = response.headers.get('content-type') ?? 'nothing';
     if (!actual.startsWith(type)) return `${path}: content type ${actual}, not ${type}`;
     if (contains && !body.includes(contains)) return `${path}: does not contain ${contains}`;
+    const isHidden = response.headers.get('x-robots-tag')?.includes('noindex') ?? false;
+    if (hidden && !isHidden) return `${path}: search engines are allowed`;
     return null;
   } catch (error) {
     return `${path}: ${error instanceof Error ? error.message : String(error)}`;
@@ -39,12 +43,18 @@ export async function failure(
 }
 
 async function main(base: string, commit: string | undefined): Promise<void> {
-  const checks = commit
-    ? [
-        ...CHECKS,
-        { path: '/data/build.json', status: 200, type: 'application/json', contains: commit },
-      ]
-    : CHECKS;
+  // Copies on workers.dev would compete with the real site in search results.
+  const hidden = new URL(base).hostname.endsWith('.workers.dev');
+  const checks = CHECKS.map((check) => ({ ...check, hidden: hidden && check.path === '/' }));
+  if (commit) {
+    checks.push({
+      path: '/data/build.json',
+      status: 200,
+      type: 'application/json',
+      contains: commit,
+      hidden: false,
+    });
+  }
   let failures: string[] = [];
   // A new address or version can take a little while to reach every location.
   for (let attempt = 1; attempt <= 10; attempt += 1) {

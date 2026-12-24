@@ -17,15 +17,11 @@ Revert the cause first, or the next data run will publish it again:
 - **Bad data:** `git revert` the commit in `whatssettled-data`, push it, then run
   the Deploy workflow.
 
-If the site must be fixed before that finishes, go back one version at once:
-
-```sh
-cd apps/site
-pnpm exec wrangler rollback
-```
-
-It asks you to sign in to Cloudflare the first time. The same button is in the
-Cloudflare dashboard, on the Worker's **Deployments** tab.
+If the site must be fixed before that finishes, open
+[the Roll back workflow](https://github.com/dsj1984/whatssettled/actions/workflows/rollback.yml)
+and choose **Run workflow**. It works from a phone. Leave the version empty to
+go back one, or paste a version ID from the Cloudflare dashboard, on the Worker's
+**Deployments** tab. The next deploy replaces it.
 
 ## Check that it worked
 
