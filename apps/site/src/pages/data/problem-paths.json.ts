@@ -1,7 +1,7 @@
-import { getDataset } from '../../lib/dataset.ts';
 import { problemPaths } from '../../lib/problem-paths.ts';
+import { siteIndex } from '../../lib/site-data.ts';
 
 /** Read by the Worker to redirect short and old addresses. */
-export async function GET(): Promise<Response> {
-  return Response.json(problemPaths((await getDataset()).problems));
+export function GET(): Response {
+  return Response.json(problemPaths(siteIndex().data.problems));
 }

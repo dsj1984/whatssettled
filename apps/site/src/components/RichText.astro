@@ -1,0 +1,15 @@
+---
+import type { Rich } from '../lib/text.ts';
+
+interface Props {
+  parts: Rich;
+}
+const { parts } = Astro.props;
+---
+{
+  parts.map((part) => {
+    if (typeof part === 'string') return part;
+    if (part.href) return <a href={part.href}>{part.text}</a>;
+    return part.strong ? <b>{part.text}</b> : part.text;
+  })
+}

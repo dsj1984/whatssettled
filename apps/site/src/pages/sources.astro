@@ -1,0 +1,60 @@
+---
+import Page from '../layouts/Page.astro';
+import { siteIndex } from '../lib/site-data.ts';
+import { formatDateTime } from '../lib/text.ts';
+
+const index = siteIndex();
+// Sources on trial or taken down are not shown.
+const sources = index.data.sources
+  .filter((s) => !['candidate', 'shadow', 'hidden'].includes(s.state))
+  .toSorted((a, b) => a.name.localeCompare(b.name));
+const lastGood = (id: string) =>
+  (index.runsBySource.get(id) ?? []).find((run) => ['ok', 'unchanged'].includes(run.outcome));
+---
+<Page
+  title="Sources | What’s Settled"
+  description="Where the records come from, when each was last read, and its license."
+>
+  <section>
+    <h1>Sources</h1>
+    <p class="ask">
+      We send readers to these sites and do not try to replace them. A link next to each fact goes to
+      its origin.
+    </p>
+    <table class="stack">
+      <caption>Sources we read</caption>
+      <thead>
+        <tr>
+          <th scope="col">Source</th>
+          <th scope="col">What we take</th>
+          <th scope="col">Last read</th>
+          <th scope="col">License</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          sources.map((source) => {
+            const run = lastGood(source.id);
+            const upstream = source.upstream_id && index.sources.get(source.upstream_id)?.name;
+            return (
+              <tr>
+                <th scope="row"><a href={source.home_url}>{source.name}</a></th>
+                <td data-l="We take">
+                  {source.attribution}
+                  {upstream && <span class="block fine dim">Not independent of {upstream}</span>}
+                </td>
+                <td data-l="Last read">
+                  {run ? formatDateTime(run.finished_at ?? run.started_at) : 'Not yet'}
+                  {source.state === 'degraded' && '. It is not answering now'}
+                  {source.state === 'retired' && '. We no longer read it'}
+                </td>
+                <td data-l="License">{source.license_spdx ?? source.license_note ?? 'Not stated. We store facts only'}</td>
+              </tr>
+            );
+          })
+        }
+      </tbody>
+    </table>
+    <p><a href="/disagreements">See where they disagree</a></p>
+  </section>
+</Page>

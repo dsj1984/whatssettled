@@ -1,0 +1,17 @@
+---
+interface Props {
+  big?: boolean;
+}
+const { big = false } = Astro.props;
+---
+<form class:list={['find', { big }]} role="search" action="/search">
+  <label class="vh" for="q">Search problems</label>
+  <input
+    id="q"
+    name="q"
+    type="search"
+    placeholder="Problem, number or Lean name"
+    autocomplete="off"
+  />
+  <button>Search</button>
+</form>

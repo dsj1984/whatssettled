@@ -1,0 +1,14 @@
+---
+import type { Mark } from '../lib/status.ts';
+
+interface Props {
+  mark: Mark;
+}
+const { mark } = Astro.props;
+---
+<svg class="mk" viewBox="0 0 20 20" aria-hidden="true">
+  {mark === 'other' && <circle class="f" cx="10" cy="10" r="8" />}
+  <circle cx="10" cy="10" r="8" stroke-dasharray={mark === 'none' ? '2.5 2.5' : undefined} />
+  {mark === 'claimant' && <path class="f" d="M10 2a8 8 0 0 0 0 16z" />}
+  {mark === 'problem' && <path d="M6.5 6.5l7 7m0-7l-7 7" />}
+</svg>

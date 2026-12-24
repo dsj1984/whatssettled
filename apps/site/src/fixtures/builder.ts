@@ -1,0 +1,345 @@
+import {
+  type Actor,
+  assertionId,
+  type Claim,
+  type ClaimStatement,
+  type Dataset,
+  type Dimension,
+  deriveStatuses,
+  type Evidence,
+  emptyDataset,
+  normalizeAlias,
+  type Position,
+  positionId,
+  type Source,
+  type Statement,
+  sha256Hex,
+  shortHash,
+  slugify,
+  sourceRecordId,
+  sourceRecordVersionId,
+} from '@whatssettled/core';
+
+/** A valid ULID per source, because every record version names the run that read it. */
+function runId(sourceId: string): string {
+  return `01KD6A3Z00${shortHash(sourceId).toUpperCase()}`;
+}
+
+export type Check = [
+  dimension: Dimension,
+  value: string,
+  actor: string,
+  url: string,
+  on: string | null,
+];
+
+interface ClaimInput {
+  id: string;
+  title: string;
+  by: string;
+  on: string | null;
+  url: string;
+  about: { statement: string; effect: ClaimStatement['effect'] }[];
+  evidence?: Pick<Evidence, 'kind' | 'url'>[];
+  axioms?: string[];
+  notShown?: string;
+  checks?: Check[];
+}
+
+interface PositionInput {
+  statement: string;
+  source: string;
+  value: string;
+  word: string;
+  url: string;
+  copies?: Position;
+  version?: string;
+}
+
+interface StatementInput {
+  id: string;
+  label: string;
+  role?: Statement['role'];
+  lean?: { name: string; file: string; body: string; words?: string };
+}
+
+/** Writes valid rows for every table from short descriptions. */
+export class DatasetBuilder {
+  readonly data: Dataset = emptyDataset();
+  readonly #observedAt: string;
+  #evidence = 0;
+
+  constructor(observedAt: string) {
+    this.#observedAt = observedAt;
+  }
+
+  /** Headlines come from the real rules, so the examples cannot drift from them. */
+  build(): Dataset {
+    return { ...this.data, statement_status: deriveStatuses(this.data) };
+  }
+
+  source(row: Pick<Source, 'id' | 'name' | 'home_url' | 'kind'> & Partial<Source>): void {
+    this.data.sources.push({
+      license_spdx: null,
+      license_note: null,
+      attribution: row.name,
+      upstream_id: null,
+      stale_after_h: 48,
+      adapter_kind: 'none',
+      mode: 'sweep',
+      state: 'live',
+      ...row,
+    });
+    this.data.runs.push({
+      id: runId(row.id),
+      source_id: row.id,
+      started_at: this.#observedAt,
+      finished_at: this.#observedAt,
+      outcome: 'ok',
+      upstream_version: null,
+      parser_version: 'by-hand',
+      counts_json: {},
+      error: null,
+    });
+  }
+
+  actor(id: string, name: string, kind: Actor['kind'], url: string | null = null): void {
+    this.data.actors.push({ id, name, kind, url, operator_id: null });
+  }
+
+  field(id: string, name: string, code: string | null, parent: string | null): void {
+    this.data.fields.push({
+      id,
+      parent_id: parent,
+      name,
+      scheme_code: code,
+      openalex_id: null,
+      tier: 'formal',
+    });
+  }
+
+  problem(input: {
+    id: string;
+    title: string;
+    fields: string[];
+    featured?: number;
+    aliases?: [alias: string, kind: Dataset['aliases'][number]['kind']][];
+    mergedInto?: string;
+    statements: StatementInput[];
+  }): void {
+    this.data.problems.push({
+      id: input.id,
+      slug: slugify(input.title),
+      title: input.title,
+      lifecycle: input.mergedInto ? 'merged' : 'active',
+      successor_id: input.mergedInto ?? null,
+      featured_rank: input.featured ?? null,
+      created_at: this.#observedAt,
+    });
+    for (const field_id of input.fields) {
+      this.data.problem_fields.push({ problem_id: input.id, field_id });
+    }
+    for (const [alias, kind] of input.aliases ?? []) {
+      this.data.aliases.push({ problem_id: input.id, alias, norm: normalizeAlias(alias), kind });
+    }
+    input.statements.forEach((s, sort) => {
+      this.#statement(input.id, s, sort);
+    });
+  }
+
+  #statement(problemId: string, s: StatementInput, sort: number): void {
+    this.data.statements.push({
+      id: s.id,
+      problem_id: problemId,
+      role: s.role ?? 'main',
+      label: s.label,
+      sort,
+      lifecycle: 'active',
+      successor_id: null,
+    });
+    const formalId = `${s.id}.v1`;
+    this.data.statement_versions.push({
+      id: formalId,
+      statement_id: s.id,
+      kind: 'formal',
+      language: 'lean4',
+      body: s.lean?.body ?? null,
+      norm_hash: sha256Hex(s.lean?.body ?? s.id),
+      lean_name: s.lean?.name ?? null,
+      context_json: s.lean ? { url: s.lean.file } : {},
+      translates_id: null,
+      source_record_version_id: null,
+      license_spdx: s.lean ? 'Apache-2.0' : null,
+      created_at: this.#observedAt,
+    });
+    if (s.lean) {
+      this.data.aliases.push({
+        problem_id: problemId,
+        alias: s.lean.name,
+        norm: normalizeAlias(s.lean.name),
+        kind: 'lean_name',
+      });
+    }
+    if (s.lean?.words) {
+      this.data.statement_versions.push({
+        id: `${s.id}.v2`,
+        statement_id: s.id,
+        kind: 'natural',
+        language: 'en',
+        body: s.lean.words,
+        norm_hash: sha256Hex(s.lean.words),
+        lean_name: null,
+        context_json: {},
+        translates_id: formalId,
+        source_record_version_id: null,
+        license_spdx: 'CC-BY-4.0',
+        created_at: this.#observedAt,
+      });
+    }
+  }
+
+  claim(input: ClaimInput): Claim {
+    const row: Claim = {
+      id: input.id,
+      kind: 'result',
+      title: input.title,
+      claimed_at: input.on,
+      not_shown: input.notShown ?? null,
+      source_url: input.url,
+      source_record_id: null,
+      supersedes_id: null,
+    };
+    this.data.claims.push(row);
+    this.data.claim_actors.push({ claim_id: input.id, actor_id: input.by, role: 'claimant' });
+    for (const { statement, effect } of input.about) {
+      this.data.claim_statements.push({
+        claim_id: input.id,
+        statement_version_id: `${statement}.v1`,
+        effect,
+        match_rule: 'curated',
+      });
+    }
+    for (const e of input.evidence ?? []) {
+      this.#evidence += 1;
+      this.data.evidence.push({
+        id: `E${this.#evidence}`,
+        claim_id: input.id,
+        kind: e.kind,
+        url: e.url,
+        version_ref: null,
+        external_id: null,
+        details_json: input.axioms && e.kind === 'checker_log' ? { axioms: input.axioms } : {},
+        stance: 'supports',
+      });
+    }
+    this.#check(input.id, ['claimed', 'asserted', input.by, input.url, input.on]);
+    for (const check of input.checks ?? []) this.#check(input.id, check);
+    return row;
+  }
+
+  #check(claimId: string, [dimension, value, actor, url, on]: Check): void {
+    const identity = {
+      claim_id: claimId,
+      statement_version_id: null,
+      dimension,
+      value,
+      actor_id: actor,
+      source_url: url,
+      asserted_at: on,
+    };
+    this.data.assertions.push({
+      id: assertionId(identity),
+      ...identity,
+      method: 'curated',
+      method_detail: null,
+      evidence_id: null,
+      review_id: null,
+      source_record_version_id: null,
+      observed_at: this.#observedAt,
+    });
+  }
+
+  position(input: PositionInput): Position {
+    const nativeId = new URL(input.url).pathname;
+    const recordId = sourceRecordId(input.source, nativeId);
+    const contentHash = sha256Hex(`${input.statement}|${input.value}|${input.url}`);
+    const recordVersionId = sourceRecordVersionId(recordId, contentHash);
+    if (!this.data.source_records.some((r) => r.id === recordId)) {
+      this.data.source_records.push({
+        id: recordId,
+        source_id: input.source,
+        native_id: nativeId,
+        url: input.url,
+        first_seen: this.#observedAt,
+        last_seen: this.#observedAt,
+        gone_at: null,
+      });
+    }
+    this.data.source_record_versions.push({
+      id: recordVersionId,
+      source_record_id: recordId,
+      content_hash: contentHash,
+      snapshot_sha256: null,
+      run_id: runId(input.source),
+      title: null,
+      fields_json: {},
+      derived_from: null,
+      derived_version: input.version ?? null,
+      observed_at: this.#observedAt,
+    });
+    const row: Position = {
+      id: positionId({
+        statement_id: input.statement,
+        source_id: input.source,
+        value: input.value,
+        asserted_at: null,
+        // Two records of one statement in one source need different IDs.
+        derived_version: `${input.version ?? ''}${input.url}`,
+        returns: 0,
+      }),
+      statement_id: input.statement,
+      source_id: input.source,
+      value: input.value,
+      original_word: input.word,
+      match_rule: input.copies ? 'A2' : 'curated',
+      derived_from_position: input.copies?.id ?? null,
+      source_record_version_id: recordVersionId,
+      source_url: input.url,
+      asserted_at: null,
+      observed_at: this.#observedAt,
+    };
+    this.data.positions.push(row);
+    return row;
+  }
+
+  disagreement(
+    type: Dataset['discrepancies'][number]['type'],
+    statement: string,
+    left: Position | null,
+    right: Position | Claim,
+    since: string,
+  ): void {
+    this.data.discrepancies.push({
+      id: sha256Hex(`${type}|${statement}|${left?.id}|${right.id}`).slice(0, 16),
+      statement_id: statement,
+      type,
+      left_position: left?.id ?? null,
+      right_ref: right.id,
+      first_seen: `${since}T00:00:00Z`,
+      closed_at: null,
+      rule_version: 1,
+    });
+  }
+
+  change(statement: string, on: string, text: string, url: string): void {
+    this.data.changes.push({
+      id: `change-${this.data.changes.length + 1}`,
+      statement_id: statement,
+      at: `${on}T00:00:00Z`,
+      kind: 'assertion',
+      before_text: null,
+      after_text: text,
+      source_url: url,
+    });
+  }
+}

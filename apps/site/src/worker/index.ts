@@ -35,7 +35,7 @@ app.get('/p/:page', async (c) => {
   const target = new URL(path, c.req.url);
   target.search = new URL(c.req.url).search;
   return c.body(null, 301, {
-    Location: `${target.pathname}${target.search}`,
+    Location: `${target.pathname}${target.search}${target.hash}`,
     'Cache-Control': 'public, max-age=3600',
   });
 });

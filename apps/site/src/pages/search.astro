@@ -1,0 +1,43 @@
+---
+import SearchForm from '../components/SearchForm.astro';
+import Page from '../layouts/Page.astro';
+import { reportUrl } from '../lib/links.ts';
+---
+<Page
+  title="Search | What’s Settled"
+  description="Find a problem by name, number or Lean name."
+  search={false}
+  noindex
+>
+  <section>
+    <h1 id="search-title">Search</h1>
+    <div class="my-4 max-w-[44rem]"><SearchForm /></div>
+    <noscript>
+      <p class="bar">Search needs JavaScript. <a href="/browse">Browse by field instead</a></p>
+    </noscript>
+    <p id="search-status" class="small dim" role="status"></p>
+    <h2 class="vh">Results</h2>
+    <ul id="search-results" class="items"></ul>
+    <template id="search-result">
+      <li>
+        <h3><a></a></h3>
+        <p data-part="question"></p>
+        <div data-part="headlines"></div>
+        <p class="small kind" data-part="disagreement">Sources disagree on this problem</p>
+        <p class="fine dim" data-part="meta"></p>
+      </li>
+    </template>
+    <p id="search-failed" hidden>
+      Search could not load. <a href="/browse">Browse by field instead</a>
+    </p>
+  </section>
+  <section>
+    <h2>Not what you wanted?</h2>
+    <p>
+      A problem missing from this list may still be open, claimed or settled. It only means we do not
+      have it. <a href="/browse">Browse by field</a> or
+      <a href={reportUrl('/search')}>tell us what is missing</a>.
+    </p>
+  </section>
+  <script src="../scripts/search.ts"></script>
+</Page>

@@ -15,8 +15,8 @@ const problem = (id: string, mergedInto: string | null = null): Problem => ({
 it('follows merges to the end', () => {
   expect(problemPaths([problem('P1'), problem('P2', 'P1'), problem('P3', 'P2')])).toEqual({
     P1: '/p/P1-slug-p1',
-    P2: '/p/P1-slug-p1',
-    P3: '/p/P1-slug-p1',
+    P2: '/p/P1-slug-p1#from-P2',
+    P3: '/p/P1-slug-p1#from-P3',
   });
 });
 

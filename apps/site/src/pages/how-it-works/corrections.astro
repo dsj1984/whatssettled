@@ -1,0 +1,41 @@
+---
+import Page from '../../layouts/Page.astro';
+import { reportUrl } from '../../lib/links.ts';
+import { siteIndex } from '../../lib/site-data.ts';
+import { formatDate } from '../../lib/text.ts';
+
+const { data } = siteIndex();
+const corrections = data.corrections.toSorted((a, b) =>
+  b.corrected_at.localeCompare(a.corrected_at),
+);
+---
+<Page
+  title="Corrections | What’s Settled"
+  description="Every correction we have made, newest first."
+  section="how-it-works"
+>
+  <section>
+    <h1>Corrections</h1>
+    <p class="ask">What was wrong, and what we changed. Newest first.</p>
+    {
+      corrections.length === 0 && (
+        <p>
+          None yet. <a href={reportUrl('/how-it-works/corrections')}>Report an error</a>
+        </p>
+      )
+    }
+    <ol class="time">
+      {
+        corrections.map((c) => (
+          <li>
+            <time datetime={c.corrected_at}>{formatDate(c.corrected_at)}</time>
+            <span>
+              <b>{c.subject_ref}.</b> {c.what_was_wrong} {c.what_changed}{' '}
+              {c.reported_url && <a href={c.reported_url}>Report</a>}
+            </span>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</Page>

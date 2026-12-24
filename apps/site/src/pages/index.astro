@@ -1,14 +1,83 @@
 ---
-import Base from '../layouts/Base.astro';
----
+import { problemPath } from '@whatssettled/core';
+import DisagreementList from '../components/DisagreementList.astro';
+import SearchForm from '../components/SearchForm.astro';
+import Page from '../layouts/Page.astro';
+import { foldStaleCopies, listDisagreements } from '../lib/disagreements.ts';
+import { activeProblems, recentChanges } from '../lib/lists.ts';
+import { siteIndex } from '../lib/site-data.ts';
 
-<Base title="What's Settled">
-  <h1 class="text-4xl font-semibold">What's Settled</h1>
-  <p class="mt-4">
-    A public record of open problems, who claims to have solved them, and what has been checked.
-    It is being built.
-  </p>
-  <p class="mt-4">
-    <a class="underline" href="https://github.com/dsj1984/whatssettled">Follow the work on GitHub</a>
-  </p>
-</Base>
+const index = siteIndex();
+const featured = activeProblems(index)
+  .filter((p) => p.featured_rank !== null)
+  .slice(0, 3);
+const seen = new Set<string>();
+const disagreements = foldStaleCopies(index, listDisagreements(index))
+  .shown.filter((d) => !seen.has(d.problemId) && seen.add(d.problemId))
+  .slice(0, 3);
+const changes = recentChanges(index);
+---
+<Page
+  title="What’s Settled"
+  description="What has been proved, what has only been claimed, and who checked."
+  search={false}
+>
+  <div class="hero">
+    <h1>What has been proved, what has only been claimed, and who checked.</h1>
+    <p>
+      One page for each unsolved, claimed or settled problem in mathematics, in plain words. Every
+      fact links to where it came from.
+    </p>
+    <SearchForm big />
+    {
+      featured.length > 0 && (
+        <p class="small">
+          Try{' '}
+          {featured.map((p, i) => (
+            <>
+              {i > 0 && (i === featured.length - 1 ? ' or ' : ', ')}
+              <a href={problemPath(p)}>{p.title}</a>
+            </>
+          ))}
+        </p>
+      )
+    }
+  </div>
+  <section>
+    <h2>Where sources disagree right now</h2>
+    {
+      disagreements.length > 0 ? (
+        <DisagreementList items={disagreements} />
+      ) : (
+        <p>No open disagreements.</p>
+      )
+    }
+    <p class="mt-4"><a href="/disagreements">All disagreements</a></p>
+  </section>
+  <section>
+    <h2>Recent changes</h2>
+    {changes.quietSince && <p>No status changes since {changes.quietSince}.</p>}
+    {changes.items.length === 0 && <p>No status changes on record yet.</p>}
+    <ol class="time">
+      {
+        changes.items.map((change) => (
+          <li>
+            <time datetime={change.iso}>{change.date}</time>
+            <span>
+              <a href={change.path}>{change.title}</a>. {change.text}. <a href={change.url}>Source</a>
+            </span>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+  <section>
+    <h2>Browse</h2>
+    <ul class="cols">
+      <li><a href="/browse#field">By field</a></li>
+      <li><a href="/browse#status">By status</a></li>
+      <li><a href="/browse#prize">With a prize</a></li>
+      <li><a href="/disagreements">With a disagreement</a></li>
+    </ul>
+  </section>
+</Page>

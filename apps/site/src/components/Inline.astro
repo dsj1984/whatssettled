@@ -1,0 +1,8 @@
+---
+import { inlineToHtml } from '../lib/text.ts';
+
+interface Props {
+  text: string;
+}
+---
+<Fragment set:html={inlineToHtml(Astro.props.text)} />

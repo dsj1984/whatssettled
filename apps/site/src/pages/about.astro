@@ -1,0 +1,32 @@
+---
+import Page from '../layouts/Page.astro';
+import { REPOSITORY, reportUrl } from '../lib/links.ts';
+---
+<Page title="About | What’s Settled" description="Who runs What’s Settled, and what it is for.">
+  <section class="prose">
+    <h1>About</h1>
+    <p class="ask">What has been proved, what has only been claimed, and who checked.</p>
+    <p>
+      AI systems now produce mathematical claims faster than people can review them. Registries
+      record these claims in different ways and on different days. What’s Settled gives each problem
+      one page that says what is asked, what has been claimed, how far each claim has been checked
+      and where sources disagree.
+    </p>
+    <p>
+      It is a project of Area Code Technologies, maintained by
+      <a href="https://github.com/dsj1984">Dan</a>. It has no accounts, no advertising and no
+      cookies.
+    </p>
+    <h2>Reuse</h2>
+    <p>
+      The data and explanations are under
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The code is under the
+      MIT license. Quoted statements keep the license of their source, shown next to the text.
+    </p>
+    <h2>Contact</h2>
+    <p>
+      <a href={reportUrl('/about')}>Report an error</a> or read the
+      <a href={REPOSITORY}>code</a>.
+    </p>
+  </section>
+</Page>

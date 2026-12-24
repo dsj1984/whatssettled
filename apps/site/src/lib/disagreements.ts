@@ -1,0 +1,300 @@
+import {
+  type Claim,
+  type Discrepancy,
+  type Position,
+  type Source,
+  type Statement,
+  statementPath,
+} from '@whatssettled/core';
+import { must, type SiteIndex } from './dataset.ts';
+import { claimSentences } from './sentences.ts';
+import { capitalize, countWord, formatDate, type Rich, type RichPart } from './text.ts';
+
+/** Reader wording and order for each type. The order is the ranking in SPEC 3.7. */
+export const DISAGREEMENT_TYPES = [
+  {
+    id: 'position_conflict',
+    slug: 'different-answers',
+    filter: 'Different answers',
+    kind: 'Sources give different answers',
+  },
+  {
+    id: 'evidence_ahead',
+    slug: 'proof-not-reflected',
+    filter: 'Proof not reflected yet',
+    kind: 'A checked proof is on record that is not reflected everywhere yet',
+  },
+  {
+    id: 'variant_mismatch',
+    slug: 'different-versions',
+    filter: 'Different versions',
+    kind: 'Sources are talking about different versions',
+  },
+  {
+    id: 'claim_disputed',
+    slug: 'disputed-proofs',
+    filter: 'Disputed proofs',
+    kind: 'The proof itself is disputed',
+  },
+  {
+    id: 'prize_lag',
+    slug: 'prize-timetable',
+    filter: 'Prize timetable',
+    kind: 'The prize process has its own rules and timetable',
+  },
+  {
+    id: 'internal_conflict',
+    slug: 'listed-twice',
+    filter: 'Listed twice',
+    kind: 'One source lists this twice, with different answers',
+  },
+  {
+    id: 'stale_copy',
+    slug: 'out-of-date-copies',
+    filter: 'Out-of-date copies',
+    kind: 'One source copied another before it changed',
+  },
+] as const;
+export type DisagreementType = (typeof DISAGREEMENT_TYPES)[number];
+
+/** Above this many, one source's stale copies become a single line on the main list. */
+export const STALE_GROUP_SIZE = 5;
+
+export interface Disagreement {
+  id: string;
+  type: DisagreementType;
+  problemId: string;
+  problemTitle: string;
+  statementId: string;
+  /** Null when the problem has one part, so the label would only repeat the title. */
+  statementLabel: string | null;
+  kind: string;
+  left: Rich;
+  right: Rich;
+  since: string;
+  sourceIds: string[];
+}
+
+const POSITION_WORDS: Record<string, string> = {
+  open: 'open',
+  claimed: 'claimed',
+  proved: 'proved',
+  disproved: 'disproved',
+  solved_unspecified: 'solved',
+  independent: 'undecidable from the usual axioms',
+  prize_undecided: 'prize undecided',
+  prize_awarded: 'prize awarded',
+};
+
+export function positionWord(position: Position): string {
+  return POSITION_WORDS[position.value] ?? position.value;
+}
+
+/** A source's newest answer. Older ones stay in the record but are no longer its view. */
+export function currentPositions(index: SiteIndex, statementId: string): Position[] {
+  const latest = new Map<string, Position>();
+  for (const p of index.positionsByStatement.get(statementId) ?? []) {
+    const record = p.source_record_version_id
+      ? index.recordVersions.get(p.source_record_version_id)?.source_record_id
+      : undefined;
+    // One source can hold two records of the same statement, and both count.
+    const key = `${p.source_id}|${record ?? p.source_url}`;
+    const known = latest.get(key);
+    if (!known || p.observed_at >= known.observed_at) latest.set(key, p);
+  }
+  return [...latest.values()].toSorted(
+    (a, b) => Number(a.derived_from_position !== null) - Number(b.derived_from_position !== null),
+  );
+}
+
+export function copiesOf(index: SiteIndex, position: Position): Position[] {
+  return currentPositions(index, position.statement_id).filter(
+    (p) => p.derived_from_position === position.id && p.value === position.value,
+  );
+}
+
+function sourceOf(index: SiteIndex, position: Position): Source {
+  return must(index.sources, position.source_id);
+}
+
+function sourceLink(index: SiteIndex, position: Position): RichPart {
+  return { text: sourceOf(index, position).name, href: position.source_url };
+}
+
+function positionSentence(index: SiteIndex, position: Position): Rich {
+  const copies = copiesOf(index, position);
+  const parts: RichPart[] = [sourceLink(index, position)];
+  copies.forEach((copy, i) => {
+    parts.push(i === copies.length - 1 ? ' and ' : ', ', sourceLink(index, copy));
+  });
+  if (copies.length > 0)
+    parts.push(copies.length === 1 ? ', which copies it,' : ', which copy it,');
+  parts.push(
+    copies.length > 0 ? ' say ' : ' says ',
+    { text: positionWord(position), strong: true },
+    '.',
+  );
+  if (position.derived_from_position) {
+    const record = position.source_record_version_id
+      ? index.recordVersions.get(position.source_record_version_id)
+      : undefined;
+    const upstream = index.positions.get(position.derived_from_position);
+    if (upstream) {
+      parts.push(` It copied ${sourceOf(index, upstream).name}`);
+      parts.push(record?.derived_version ? ` at version ${record.derived_version}.` : '.');
+    }
+  }
+  return parts;
+}
+
+function kindSentence(index: SiteIndex, type: DisagreementType, left: Position | null): string {
+  if (type.id !== 'evidence_ahead' || !left) return type.kind;
+  const n = 1 + copiesOf(index, left).length;
+  return n === 1
+    ? 'A checked proof is on record that a registry does not reflect yet'
+    : `A checked proof is on record that ${countWord(n)} registries do not reflect yet`;
+}
+
+/** A claim about another version says so first, because that is the whole difference. */
+function aboutClaim(index: SiteIndex, claim: Claim, statement: Statement): Rich {
+  const links = index.statementsByClaim.get(claim.id) ?? [];
+  const other = links.find((l) => l.statement_id !== statement.id);
+  if (!other || links.some((l) => l.statement_id === statement.id)) {
+    return claimSentences(index, claim, statement);
+  }
+  const actual = must(index.statements, other.statement_id);
+  return [
+    'The claim is about a different version: ',
+    {
+      text: actual.label,
+      href: statementPath(must(index.problems, actual.problem_id), actual.id),
+    },
+    '. ',
+    ...claimSentences(index, claim, actual),
+  ];
+}
+
+export function buildDisagreement(index: SiteIndex, row: Discrepancy): Disagreement {
+  const type = DISAGREEMENT_TYPES.find((t) => t.id === row.type);
+  if (!type) throw new Error(`Unknown disagreement type: ${row.type}`);
+  const statement = must(index.statements, row.statement_id);
+  const problem = must(index.problems, statement.problem_id);
+  const left = row.left_position ? must(index.positions, row.left_position) : null;
+  const claim = index.claims.get(row.right_ref);
+  const rightPosition = index.positions.get(row.right_ref);
+  if (!claim && !rightPosition) throw new Error(`Discrepancy ${row.id} has no right side.`);
+
+  const sources = [left, rightPosition].flatMap((p) => (p ? [p, ...copiesOf(index, p)] : []));
+  const parts = index.statementsByProblem.get(problem.id) ?? [];
+  let leftText: Rich = left ? positionSentence(index, left) : [];
+  if (!left && claim) {
+    const views = currentPositions(index, statement.id).filter((p) => !p.derived_from_position);
+    leftText =
+      views.length > 0
+        ? views.flatMap((p, i) => [...(i > 0 ? [' '] : []), ...positionSentence(index, p)])
+        : ['No registry we track has a view on this version.'];
+  }
+  return {
+    id: row.id,
+    type,
+    problemId: problem.id,
+    problemTitle: problem.title,
+    statementId: statement.id,
+    statementLabel: parts.length > 1 ? statement.label : null,
+    kind: kindSentence(index, type, left),
+    left: leftText,
+    right: claim
+      ? aboutClaim(index, claim, statement)
+      : rightPosition
+        ? positionSentence(index, rightPosition)
+        : [],
+    since: formatDate(row.first_seen),
+    sourceIds: [...new Set(sources.map((p) => p.source_id))],
+  };
+}
+
+/** Every open disagreement, most important first. */
+export function listDisagreements(index: SiteIndex): Disagreement[] {
+  const featured = (statementId: string): number => {
+    const { problem_id } = must(index.statements, statementId);
+    return must(index.problems, problem_id).featured_rank ?? Number.POSITIVE_INFINITY;
+  };
+  const typeRank = (type: string) => DISAGREEMENT_TYPES.findIndex((t) => t.id === type);
+  return index.data.discrepancies
+    .filter((d) => d.closed_at === null)
+    .toSorted(
+      (a, b) =>
+        Number(featured(b.statement_id) !== Number.POSITIVE_INFINITY) -
+          Number(featured(a.statement_id) !== Number.POSITIVE_INFINITY) ||
+        typeRank(a.type) - typeRank(b.type) ||
+        b.first_seen.localeCompare(a.first_seen) ||
+        a.id.localeCompare(b.id),
+    )
+    .map((row) => buildDisagreement(index, row));
+}
+
+export interface StaleGroup {
+  sourceId: string;
+  sourceName: string;
+  count: number;
+}
+
+/** Folds large batches of stale copies into one line per source, so they bury nothing. */
+export function foldStaleCopies(
+  index: SiteIndex,
+  all: readonly Disagreement[],
+): { shown: Disagreement[]; groups: StaleGroup[] } {
+  const bySource = new Map<string, Disagreement[]>();
+  for (const d of all) {
+    const source = d.sourceIds[0];
+    if (d.type.id !== 'stale_copy' || !source) continue;
+    bySource.set(source, [...(bySource.get(source) ?? []), d]);
+  }
+  const big = [...bySource].filter(([, items]) => items.length > STALE_GROUP_SIZE);
+  const folded = new Set(big.flatMap(([, items]) => items.map((d) => d.id)));
+  return {
+    shown: all.filter((d) => !folded.has(d.id)),
+    groups: big.map(([sourceId, items]) => ({
+      sourceId,
+      sourceName: must(index.sources, sourceId).name,
+      count: items.length,
+    })),
+  };
+}
+
+export interface DifferNote {
+  title: string;
+  paragraphs: Rich[];
+}
+
+/** The "sources differ" box on a problem page. */
+export function buildDifferNote(index: SiteIndex, d: Disagreement, row: Discrepancy): DifferNote {
+  const subject = d.statementLabel ? `: ${d.statementLabel}` : '';
+  const left = row.left_position ? must(index.positions, row.left_position) : null;
+  if (d.type.id !== 'evidence_ahead' || !left) {
+    return { title: `${d.kind}${subject}`, paragraphs: [d.left, d.right] };
+  }
+  const copies = copiesOf(index, left);
+  const original = sourceOf(index, left).name;
+  const quoted = `“${left.original_word}”`;
+  const body: RichPart[] = [sourceLink(index, left), ` says ${quoted}. `];
+  for (const copy of copies) {
+    body.push(
+      sourceLink(index, copy),
+      ` says “${copy.original_word}” too, but it copies ${original}. `,
+    );
+  }
+  if (copies.length > 0) {
+    body.push(`So this is one opinion and not ${countWord(copies.length + 1)}. `);
+  }
+  body.push(
+    copies.length === 0
+      ? 'A checked proof is on record that it does not reflect yet.'
+      : `A checked proof is on record that ${copies.length === 1 ? 'neither reflects' : 'none of them reflects'} yet.`,
+  );
+  const n = copies.length + 1;
+  return {
+    title: `${capitalize(countWord(n))} ${n === 1 ? 'registry still lists' : 'registries still list'} this as ${positionWord(left)}${subject}`,
+    paragraphs: [body],
+  };
+}

@@ -6,11 +6,11 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/check-dist.ts",
+    "build": "astro build && pagefind --site dist && node scripts/check-dist.ts",
     "bundle": "wrangler deploy --dry-run --outdir bundle",
     "serve": "wrangler dev --port 8788",
     "typecheck": "astro check",
-    "e2e": "playwright test"
+    "e2e": "SITE_FIXTURE=states pnpm run build && playwright test"
   },
   "dependencies": {
     "@tailwindcss/vite": "4.3.5",
@@ -18,6 +18,8 @@
     "@whatssettled/db": "workspace:*",
     "astro": "7.5.2",
     "hono": "5.0.3",
+    "katex": "0.19.1",
+    "pagefind": "1.6.0",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {

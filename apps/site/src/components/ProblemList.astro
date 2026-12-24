@@ -1,0 +1,28 @@
+---
+import type { ProblemItem } from '../lib/lists.ts';
+import Inline from './Inline.astro';
+
+interface Props {
+  items: readonly ProblemItem[];
+}
+const { items } = Astro.props;
+---
+<ul class="items">
+  {
+    items.map((item) => (
+      <li>
+        <h3><a href={item.path}>{item.title}</a></h3>
+        {item.question && <p><Inline text={item.question} /></p>}
+        {item.headlines.map((headline) => (
+          <p class="small">
+            {headline.label && <b>{headline.label}: </b>}{headline.text}
+          </p>
+        ))}
+        {item.disagreement && <p class="small kind">Sources disagree on this problem</p>}
+        <p class="fine dim">
+          {[item.fields, item.id].filter(Boolean).join('. ')}{item.alsoCalled.length > 0 && `. Also called ${item.alsoCalled.join(', ')}`}
+        </p>
+      </li>
+    ))
+  }
+</ul>
