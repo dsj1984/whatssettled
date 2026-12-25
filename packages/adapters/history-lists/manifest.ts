@@ -5,7 +5,7 @@ export const ARTICLES = 'https://en.wikipedia.org/wiki/';
 
 export const manifest = defineManifest({
   id: 'history-lists',
-  name: 'Wikipedia’s lists of lost things and disputed works',
+  name: 'Wikipedia’s history lists',
   homeUrl: `${ARTICLES}Category:Authorship_debates`,
   role: 'reference',
   kind: 'file',

@@ -103,7 +103,7 @@ export const adapter = defineAdapter({
       title: `Can coded document ${record.native_id} be read?${about ? ` (${about})` : ''}`,
       names: [record.title ?? ''],
       label: 'The document',
-      question: 'Can we read what this old document says in secret writing?',
+      question: 'Do we know what this document in secret writing says?',
       subfield: 'own:coded-documents',
       tier: 'interpretive',
       value: readStatus(STATUS, status),
