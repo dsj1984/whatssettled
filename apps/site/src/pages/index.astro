@@ -1,24 +1,16 @@
 ---
-import { problemPath } from '@whatssettled/core';
 import AreaCards from '../components/AreaCards.astro';
 import SearchForm from '../components/SearchForm.astro';
-import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { foldStaleCopies, listDisagreements } from '../lib/disagreements.ts';
 import { INTRO, INTRO_LINE } from '../lib/intro.ts';
-import { activeProblems, recentChanges } from '../lib/lists.ts';
+import { recentChanges } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { areaMenu } from '../lib/site-info.ts';
-import { inlineToText, withPart } from '../lib/text.ts';
+import { withPart } from '../lib/text.ts';
 import { longestWaits, yearsOf } from '../lib/waits.ts';
 
-/** Well known, with a plain question, and from different areas: argued about, answered and open. */
-const STARTERS = ['P1584', 'P24613', 'P25767'];
-
 const index = siteIndex();
-const problems = activeProblems(index);
-const starters = STARTERS.flatMap((id) => problems.find((p) => p.id === id) ?? []);
-
 const [split] = foldStaleCopies(index, listDisagreements(index)).shown;
 const [change] = recentChanges(index, 1).items;
 const wait = longestWaits(index).toSorted((a, b) => yearsOf(b) - yearsOf(a))[0];
@@ -59,11 +51,6 @@ const more = [
     <h1>{INTRO}</h1>
     <p>{INTRO_LINE}</p>
     <SearchForm big />
-    <p class="or">
-      {starters.length > 0 && 'Try '}
-      {starters.map((p) => <><a href={problemPath(p)}>{inlineToText(p.title)}</a>, </>)}
-      {starters.length > 0 ? 'or see' : 'See'} <a href="/browse">all {count(problems.length)} problems</a>
-    </p>
   </div>
   <AreaCards areas={areaMenu(index)} />
   <section>
