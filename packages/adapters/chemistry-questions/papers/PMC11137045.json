@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s42004-024-01200-8",
+  "title": "Open questions on carbonaceous matter in meteorites",
+  "authors": "Christ and others",
+  "year": "2024",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "topic": "Carbon in meteorites",
+  "subfield": "1906",
+  "questions": {
+    "1": {
+      "title": "How did the diamonds in ureilite meteorites form?",
+      "quote": "For ureilitic diamond, their origin is still a matter of debate and albeit iron meteorites contain graphite and must have experienced violent impact events or otherwise these metallic cores would not have been separated from their respective parent body, diamond is widely absent as it occurs in just three iron meteorites.",
+      "word": "still a matter of debate"
+    }
+  }
+}

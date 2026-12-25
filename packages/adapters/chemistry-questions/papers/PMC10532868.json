@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma16186109",
+  "title": "Grand Challenges in Materials Science: A Special Issue",
+  "authors": "Uskoković",
+  "year": "2023",
+  "published": "2023-09-07",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Grand challenges of materials science",
+  "subfield": "2500",
+  "questions": {
+    "1": {
+      "title": "Will a theoretical framework ever be deduced to allow the derivation of synthesis protocols for materials based on their intended functional properties alone?"
+    },
+    "2": {
+      "title": "Why is it that materials with extraordinary properties are being produced in the labs and reported in scientific journals like never before in history, yet the quality of materials in daily products is on the decline?"
+    }
+  }
+}

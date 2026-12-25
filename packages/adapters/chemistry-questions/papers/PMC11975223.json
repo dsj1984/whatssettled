@@ -1,0 +1,36 @@
+{
+  "doi": "10.1039/d5gc00489f",
+  "title": "Examining the potential of type V DESs for the solvent extraction of metal ions",
+  "authors": "Schaeffer and others",
+  "year": "2025",
+  "published": "2025-03-25",
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Deep eutectic solvents for extracting metals",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Extracting metals: can a non-coordinating DES [deep eutectic solvent] substitute common diluents in SX [solvent extraction] and what diluent(s) could it replace?"
+    },
+    "2": {
+      "title": "Deep eutectic solvents for extracting metals: Is solvent non-ideality relevant for an application?"
+    },
+    "3": {
+      "title": "Is there a link between [the non-ideality of deep eutectic solvents] and antagonistic extraction tendencies?"
+    },
+    "4": {
+      "title": "How does the use of extractants as both the chelating agent and [phase former of a deep eutectic solvent] impact the complex stoichiometry and atomic efficiency of ion-partition?"
+    },
+    "5": {
+      "title": "Is the [non-ideality of a deep eutectic solvent] reflected in the liquid phase nanostructuration and properties?"
+    },
+    "6": {
+      "title": "Deep eutectic solvents for extracting metals: What are the impacts of secondary contributions beyond hydrogen bonding?"
+    },
+    "7": {
+      "title": "How does the structure of a deep eutectic solvent change in real use for extracting metals?",
+      "quote": "A final question remains how the structure of type V DESs varies under practical SX applications as most studies to date have been performed on pure mixtures.",
+      "word": "final question"
+    }
+  }
+}

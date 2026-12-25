@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/nsr/nwag187",
+  "title": "Engineering nanopores in hard carbon for high-energy sodium-ion batteries",
+  "authors": "Xiao and others",
+  "year": "2026",
+  "published": "2026-03-25",
+  "license": "CC-BY-4.0",
+  "topic": "Sodium batteries",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "How do sodium ions get into the closed nanopores of hard carbon?",
+      "quote": "In particular, how sodium ions access and occupy closed nanopores remains an open question.",
+      "word": "open question"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "doi": "10.1039/d6sc02838a",
+  "title": "Why CO2 capture via supercapacitive swing adsorption needs a theory, not just tweaks",
+  "authors": "Seyffertitz and others",
+  "year": "2026",
+  "published": "2026-06-30",
+  "license": "CC-BY-3.0",
+  "topic": "Capturing carbon dioxide with supercapacitors",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "What drives carbon dioxide into a charged supercapacitor, and in what form is it stored there?",
+      "quote": "It is still unclear, at a fundamental level, what drives CO2 adsorption in supercapacitors, what is stored, where, and why.",
+      "word": "is still unclear"
+    },
+    "2": {
+      "title": "Which properties of carbon decide how well a supercapacitor captures carbon dioxide?",
+      "quote": "It therefore remains an open question which carbon characteristics govern SSA performance and how these might be predicted or optimised.",
+      "word": "open question"
+    },
+    "3": {
+      "title": "How does carbon dioxide change the charged layer in a supercapacitor that captures it?",
+      "quote": "In particular, in what way the influence of CO2 on the structure or properties of the EDL might be coupled to CO2 capture remains an open question.",
+      "word": "open question"
+    },
+    "4": {
+      "title": "Why does oxygen help a supercapacitor to capture carbon dioxide?",
+      "quote": "The mechanistic basis for the oxygen-assisted enhancement remains not yet understood.",
+      "word": "not yet understood"
+    },
+    "5": {
+      "title": "Which pore sizes are best for capturing carbon dioxide with a supercapacitor?",
+      "quote": "However, as discussed above, carbons with predominantly mesoporous structures can exhibit high capacitance but poor SSA performance, indicating that a clear optimal pore size distribution for SSA has not yet been established.",
+      "word": "not yet been established"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "doi": "10.1038/s42004-020-00349-2",
+  "title": "Open questions on the structures of crystalline water ices",
+  "authors": "Loerting and others",
+  "year": "2020",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Structures of ice",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "Do Uranus and Neptune hold superionic ice in their mantles?",
+      "quote": "Based on the conditions of the experiments, Uranus and Neptune might actually contain superionic ice within their mantles, but this is uncertain since it is unclear how contaminations, e.g., from carbon, affect their behaviour.",
+      "word": "is uncertain"
+    },
+    "2": {
+      "title": "Which crystal structures does ice have above 300 gigapascals?",
+      "quote": "Above about 300 GPa, a range of many other post ice X structures is predicted that have yet to be discovered in experiment.",
+      "word": "yet to be discovered"
+    },
+    "3": {
+      "title": "Why does hydrochloric acid speed up the ordering of high-pressure ices, and potassium hydroxide that of low-pressure ice?",
+      "quote": "As of now, it is still unknown why HCl accelerates ordering dynamics in high-pressure ices, and KOH in low-pressure ice, but not the other way around.",
+      "word": "is still unknown"
+    },
+    "4": {
+      "title": "Is there a more stable arrangement of the hydrogen atoms in the known ices?",
+      "quote": "Yet, it is still unclear for all ices known today whether a more stable arrangement of the H atoms exists, and whether this will be realised experimentally someday.",
+      "word": "is still unclear"
+    },
+    "5": {
+      "title": "How many of the more than 30 predicted ices can be made?",
+      "quote": "A recent machine learning study on ice phases actually suggests in total 51 ice polymorphs, more than 30 of which have not yet been reported in experiments."
+    }
+  }
+}

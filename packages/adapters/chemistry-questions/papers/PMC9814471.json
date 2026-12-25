@@ -1,0 +1,34 @@
+{
+  "doi": "10.1038/s42004-020-00388-9",
+  "title": "Open questions in organic crystal polymorphism",
+  "authors": "Cruz-Cabeza and others",
+  "year": "2020",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Crystal forms of organic compounds",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "Why are some compounds polymorphic [able to form several crystals] and others not?"
+    },
+    "2": {
+      "title": "Are polymorphs [different crystals of one compound] predictable from molecular structure?"
+    },
+    "3": {
+      "title": "Why are some polymorphs [crystal forms] so difficult to crystallise?"
+    },
+    "4": {
+      "title": "Do polymorphs [crystal forms] change stability under different conditions?"
+    },
+    "5": {
+      "title": "Can the crystallisation of polymorphs [different crystal forms] be directed by templating?"
+    },
+    "6": {
+      "title": "Are we able to detect and determine all polymorphs [crystal forms of a compound]?"
+    },
+    "7": {
+      "title": "Organic crystals: Can we predict structure-property relationships?"
+    }
+  }
+}

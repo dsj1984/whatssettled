@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/s42004-021-00527-w",
+  "title": "Open questions on the photophysics of ultrafast singlet fission",
+  "authors": "Johnson",
+  "year": "2021",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Singlet fission",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "What are the key factors that drive ultrafast singlet fission?"
+    },
+    "2": {
+      "title": "Singlet fission: How do the spin states of the triplet pair influence free triplet formation?"
+    },
+    "3": {
+      "title": "What molecular motions accompany or instigate singlet fission?"
+    }
+  }
+}

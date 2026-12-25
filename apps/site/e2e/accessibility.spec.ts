@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
-import { expect, type Page, test } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 import { PAGES } from './pages.ts';
+import { test } from './test.ts';
 
 // The target is WCAG 2.2 AA. These two rules are part of it, and off in axe by default.
 const RULES = {

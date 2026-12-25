@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/s42004-020-00418-6",
+  "title": "Open questions on the environmental chemistry of radionuclides",
+  "authors": "Deblonde and others",
+  "year": "2020",
+  "published": "2020-11-12",
+  "license": "CC-BY-4.0",
+  "topic": "Radioactive elements in the environment",
+  "subfield": "2304",
+  "questions": {
+    "1": {
+      "title": "Which solids control how much of a radioactive element dissolves in groundwater?",
+      "quote": "The major open questions that will spark new research in the near future include: the influence of natural organic chelators on the complexation and redox chemistry of metal ions, the role played by macromolecules and microorganisms, the existence of solid phases that control the solubility of radionuclides, and how to perform laboratory experiments that effectively reproduce the behavior of these elements at environmentally relevant (millennial) timescales and physicochemical conditions.",
+      "word": "open questions"
+    },
+    "2": {
+      "title": "Which new chemical species does the radiation of nuclear waste make in its surroundings over long times?",
+      "quote": "Another phenomenon still largely not understood is the formation and/or accumulation of new species (radicals, degradation products, soluble or solid) in the environment induced by the radiation field of nuclear waste (that emit varied radiation: α, β, γ, neutrons, X-rays, etc.) and over a long period of time.",
+      "word": "not understood"
+    }
+  }
+}

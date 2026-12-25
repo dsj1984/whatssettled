@@ -1267,28 +1267,32 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Can nitrogen exist in another form than the gas in air under everyday conditions?',
       ],
       [
-        'direct-carbon-capture',
-        'direct carbon capture economical',
-        'Affordable carbon capture from air',
-        'Can chemistry make it cheap enough to take carbon dioxide out of the air?',
-      ],
-      [
         'artificial-photosynthesis',
         'artificial photosynthesis make any',
         'Artificial photosynthesis',
         'Can sunlight, water and air be turned into fuel, as plants do?',
       ],
       [
+        'stable-frameworks-in-water',
+        'long-term hydrolytic stability',
+        'Metal-organic frameworks that survive water',
+        'Can these sponge-like crystals last in damp air for as long as industry needs?',
+      ],
+    ]),
+    ...list('1503', [
+      [
         'ammonia-at-room-temperature',
         'ammonia synthesis',
         'Making ammonia at room temperature',
         'Is there a way to make fertilizer on a large scale without great heat and pressure?',
       ],
+    ]),
+    ...list('1506', [
       [
-        'stable-frameworks-in-water',
-        'long-term hydrolytic stability',
-        'Metal-organic frameworks that survive water',
-        'Can these sponge-like crystals last in damp air for as long as industry needs?',
+        'direct-carbon-capture',
+        'direct carbon capture economical',
+        'Affordable carbon capture from air',
+        'Can chemistry make it cheap enough to take carbon dioxide out of the air?',
       ],
     ]),
     ...list('1602', [

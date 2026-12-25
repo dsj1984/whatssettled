@@ -1,0 +1,17 @@
+{
+  "doi": "10.1039/d2sc04920a",
+  "title": "Unlocking the potential of polymeric desalination membranes by understanding molecular-level interactions and transport mechanisms",
+  "authors": "Nickerson and others",
+  "year": "2022",
+  "published": "2022-12-13",
+  "license": "CC-BY-3.0",
+  "topic": "Desalination membranes",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "How do the movements of polymer chains and the gaps between them decide what passes through a membrane?",
+      "quote": "However, the relationship between polymer chain dynamics, the nature of voids, and transport remains unknown.",
+      "word": "remains unknown"
+    }
+  }
+}

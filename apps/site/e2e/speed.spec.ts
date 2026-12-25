@@ -1,5 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { expect } from '@playwright/test';
 import { PAGES } from './pages.ts';
+import { test } from './test.ts';
 
 test.skip(({ viewport }) => viewport?.width !== 390, 'The budget is for a phone');
 

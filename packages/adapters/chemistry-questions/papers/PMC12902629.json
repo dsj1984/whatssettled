@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/adma.202514994",
+  "title": "Electrochemical Carbon Dioxide Reduction to Methanol on Copper-Based Catalysts: Mechanistic Insights and Industrial Prospects",
+  "authors": "Bagchi and others",
+  "year": "2026",
+  "published": "2026-01-07",
+  "license": "CC-BY-4.0",
+  "topic": "Turning carbon dioxide into fuels",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Which steps lead copper catalysts to methanol rather than methane from carbon dioxide?",
+      "quote": "However, the exact mechanism beyond *CHO remains under debate, with studies suggesting divergent outcomes toward either CH3OH or CH4 depending on the binding configuration and catalyst properties.",
+      "word": "remains under debate"
+    }
+  }
+}

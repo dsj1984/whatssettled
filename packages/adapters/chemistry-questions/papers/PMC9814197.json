@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s42004-021-00542-x",
+  "title": "Open questions in boron species with globally 4n π systems",
+  "authors": "Ota and Kinjo",
+  "year": "2021",
+  "published": "2021-07-13",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Aromaticity of boron compounds",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "Are all planar compounds with 4n π systems in the singlet ground state always supposed to be anti-aromatic?"
+    },
+    "2": {
+      "title": "Is it possible to split a 4n π system into sub [4n + 2] π systems?"
+    },
+    "3": {
+      "title": "Is the chemical synthesis of aromatic 4n π electron systems possible?",
+      "subfield": "1605"
+    },
+    "4": {
+      "title": "Could we establish the protocol to predict the local aromaticity of 4n π molecules from their structure?"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41524-024-01310-w",
+  "title": "The energy landscape of magnetic materials",
+  "authors": "Ponet and others",
+  "year": "2024",
+  "published": "2024-07-16",
+  "license": "CC-BY-4.0",
+  "topic": "Density functional theory",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "What is the exact energy functional of density functional theory?",
+      "quote": "The form of the exact energy functional (which would lead to the exact ground state) remains an open question, and many approximations that perform better or worse for given systems have been created throughout the years.",
+      "word": "open question"
+    }
+  }
+}

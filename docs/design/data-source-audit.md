@@ -606,7 +606,7 @@ An entry that its article drops loses its position on the next weekly run. A new
 
 - **Medicine.** Wikipedia's list names areas such as cancer and hardly any question.
 - **[NASA's gaps in what is known about health in space](https://humanresearchroadmap.nasa.gov/Gaps/).** 174 entries. Its robots.txt answers with an error, which counts as no. Most entries are tasks for engineers, and "closed" can also mean handed to another office.
-- **Dentistry and chemical engineering.** No list with a license that allows quoting, or fewer questions than a field needs to open. Energy and engineering have lists since the search of 2026-12-25, below.
+- **Dentistry.** No list with a license that allows quoting. Energy, engineering and chemical engineering have lists since the searches of 2026-12-25, below.
 - **Fair division.** Mostly problems of mathematics that have a page already.
 
 ### Astronomy
@@ -654,7 +654,25 @@ None of these lists says when a question is settled, so both fields have open qu
 - **Ten questions concerning …**, a series in the journal Building and Environment. Its papers answer their questions.
 - **Papers named "grand challenges".** Most describe areas of work and ask no question that could be settled.
 - **UK public bodies.** Of their live questions, one about energy stands on its own.
-- **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, and a field needs 50. They are filed under chemistry, materials and environment.
+- **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, filed under chemistry, materials and environment. A later search found enough elsewhere, see [Chemistry, by branch](#chemistry-by-branch).
+
+### Chemistry, by branch
+
+Checked 2026-12-25, to fill the branches that had few pages. About 5,000 articles under CC BY were searched by program for questions and for sentences that call something open, and the results were picked by reading them.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| 115 papers, found through [Europe PMC](https://europepmc.org) and [Frontiers](https://www.frontiersin.org). 25 are from the series "Open questions" of [Communications Chemistry](https://www.nature.com/commschem/) | `chemistry-questions` | CC BY 2.0 to 4.0, named in each file | 232 questions, 60 of them on chemical engineering | Many papers call something open and do not word it as a question. Then the question is ours, and the page shows the sentence of the paper |
+| Wikipedia's lists of [misidentified elements](https://en.wikipedia.org/wiki/List_of_misidentified_chemical_elements) and of [molecules in space](https://en.wikipedia.org/wiki/List_of_interstellar_and_circumstellar_molecules), the part that is unconfirmed | `chemistry-lists` | CC BY-SA 4.0, names, years and links only | 38 elements that were none, and 15 molecules that somebody may have seen | Some rows are placeholders or old names of real elements. They are left out by name. Phosphine was confirmed since |
+
+A paper of new research often calls a question open and then answers it. Such a question was left out, unless the paper says so at its end or only in passing.
+
+**Looked at and not used:**
+
+- **Unsolved Problems in Chemical Engineering**, a report of Ohio State University from 2004. It may be copied for non-commercial use only.
+- **Lists of unsolved questions in Spectroscopy magazine.** All rights reserved.
+- **Wikipedia's category of [hypothetical compounds](https://en.wikipedia.org/wiki/Category:Hypothetical_chemical_compounds).** It holds many that have been made, such as gold(III) sulfide.
+- **The blind tests of [crystal structure prediction](https://doi.org/10.1107/S2052520624008679).** CC BY, and about 20 crystals that computers did or did not predict. Which rank counts as a success would be our own judgment.
 
 ### Discovering materials
 

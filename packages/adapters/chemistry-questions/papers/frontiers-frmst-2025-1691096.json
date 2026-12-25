@@ -1,0 +1,22 @@
+{
+  "doi": "10.3389/frmst.2025.1691096",
+  "title": "Grand challenges in anion exchange membrane energy applications",
+  "authors": "Yassin and Dekel",
+  "year": "2025",
+  "published": "2025-09-11",
+  "license": "CC-BY-4.0",
+  "topic": "Anion exchange membranes",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "How do mixed anions move through an anion exchange membrane?",
+      "quote": "Furthermore, the anion transport behavior in AEMs is complex and poorly understood since various anions with variable valences coexist in the system.",
+      "word": "poorly understood"
+    },
+    "2": {
+      "title": "How does carbon dioxide from the air harm anion exchange membrane fuel cells?",
+      "quote": "The literature highlights the lack of experimental studies examining the impact of carbonation on AEMFCs and the underlying factors responsible for the marked deterioration in performance in the presence of CO2.",
+      "word": "lack"
+    }
+  }
+}
