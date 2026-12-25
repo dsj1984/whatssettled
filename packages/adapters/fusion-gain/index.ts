@@ -17,7 +17,7 @@ const waySchema = shotSchema.extend({
 /** The ways of making fusion for which the paper lists a measured gain, in our words. */
 const TITLES = {
   'laser-indirect-drive':
-    'Can fusion driven by X-rays from a laser-heated capsule give off more energy than the laser delivers?',
+    'Can fusion driven by X-rays from a laser-heated container give off more energy than the laser delivers?',
   'laser-direct-drive':
     'Can fusion driven by laser light shining straight on the fuel give off more energy than the laser delivers?',
   tokamak:
