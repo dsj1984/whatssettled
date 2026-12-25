@@ -22,6 +22,7 @@ export const PAGES = {
   findings: '/browse/field/psychology',
   browse: '/browse',
   prize: '/browse/with/a-prize',
+  goodForAi: '/browse/with/good-for-ai',
   combined: '/browse?field=mathematics/number-theory&status=open',
   field: '/browse/field/mathematics/number-theory/2',
   status: '/browse/status/disputed',

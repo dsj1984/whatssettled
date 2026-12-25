@@ -18,7 +18,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/browse/field/{field}` | Problems in a field, such as `mathematics/number-theory` |
 | `/browse/group/{group}` | Problems in one of the seven groups of statuses, such as `held-up` |
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
-| `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize` or `an-explanation` |
+| `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize`, `an-explanation` or `good-for-ai` |
 | `/disagreements` | Where sources differ |
 | `/disagreements/field/{field}` | The same, for one whole field |
 | `/disagreements/reason/{reason}` | The same, for one kind of disagreement |

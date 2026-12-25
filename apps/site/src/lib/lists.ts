@@ -13,6 +13,7 @@ import { areaOf } from './areas.ts';
 import { whatHappened } from './change-text.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import { authorsOf, buildFinding } from './finding.ts';
+import { isGoodForAi } from './good-for-ai.ts';
 import { isListed } from './listed.ts';
 import { isMovement } from './movement.ts';
 import { perIndex } from './per-index.ts';
@@ -115,6 +116,16 @@ export interface BrowseGroup {
   problems: Problem[];
 }
 
+export const everything = perIndex(
+  (index): BrowseGroup => ({
+    path: '',
+    name: 'All problems',
+    note: null,
+    filter: {},
+    problems: activeProblems(index),
+  }),
+);
+
 /** The fields of a problem and every field above them. */
 export function fieldsWithParents(index: SiteIndex, problem: Problem): Set<string> {
   const ids = new Set<string>();
@@ -183,9 +194,48 @@ export const familyGroups = perIndex((index): BrowseGroup[] => {
   }));
 });
 
+/** What the filters beside a list offer. */
+export interface Offered {
+  /** How many problems each field has, with the other filters of the list on. */
+  fields: FieldCount[];
+  /** Statuses that nothing in the list has. */
+  empty: Set<string>;
+}
+
+/** The same numbers that `Catalog.explore` gives the browser for this list. */
+export const offeredIn = (() => {
+  const known = new WeakMap<BrowseGroup, Offered>();
+  return (index: SiteIndex, group: BrowseGroup): Offered => {
+    const before = known.get(group);
+    if (before) return before;
+    const { field = null, status = null, group: family = null } = group.filter;
+    const all = fieldCounts(index);
+    // A filter does not narrow its own choices, or nobody could change it.
+    let fields = all;
+    if (field === null && group.problems.length < activeProblems(index).length) {
+      const counts = new Map<string, number>();
+      for (const id of group.problems.flatMap((p) => [...fieldsWithParents(index, p)])) {
+        counts.set(id, (counts.get(id) ?? 0) + 1);
+      }
+      fields = all.map((each) => ({ ...each, count: counts.get(each.id) ?? 0 }));
+    }
+    const inList = new Set(group.problems);
+    const seen = new Set(
+      withStatuses(index)
+        .filter(({ problem }) => status !== null || family !== null || inList.has(problem))
+        .flatMap(({ statuses }) => statuses),
+    );
+    const empty = new Set(STATUS_GROUPS.filter((_, i) => !seen.has(i)).map(({ slug }) => slug));
+    const offered = { fields, empty };
+    known.set(group, offered);
+    return offered;
+  };
+})();
+
 function having(index: SiteIndex, problem: Problem, slug: WithSlug): boolean {
   if (slug === 'a-disagreement') return isDisputedBySources(index, problem);
   if (slug === 'an-explanation') return explanationOf(index, problem.id) !== null;
+  if (slug === 'good-for-ai') return isGoodForAi(index, problem);
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   return statements.some((s) => index.prizesByStatement.has(s.id));
 }

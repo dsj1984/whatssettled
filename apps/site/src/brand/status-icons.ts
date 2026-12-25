@@ -49,6 +49,8 @@ const GLYPHS = {
     '<path d="M12 5.7l5.6 2v4.2c0 3-2.2 5.2-5.6 6.5-3.4-1.3-5.6-3.5-5.6-6.5V7.7z"/><path d="M9.7 11.9l1.7 1.7 3-3.4"/>',
   shieldBroken:
     '<path d="M12 5.7l5.6 2v4.2c0 3-2.2 5.2-5.6 6.5-3.4-1.3-5.6-3.5-5.6-6.5V7.7zM13 6.1l-2.5 4.6 3 1.7-1.8 5.7"/>',
+  spark:
+    '<path d="M12 5.2c.8 4.4 2.4 6 6.8 6.8-4.4.8-6 2.4-6.8 6.8-.8-4.4-2.4-6-6.8-6.8 4.4-.8 6-2.4 6.8-6.8z"/>',
   split:
     '<path d="M12 18.2v-4.7c0-2-4.7-2-4.7-6.7M12 13.5c0-2 4.7-2 4.7-6.7M5.5 8.5l1.8-1.9 1.9 1.9M14.8 8.5l1.9-1.9 1.8 1.9"/>',
   stamp:
@@ -144,6 +146,7 @@ const ABOUT: Record<string, Glyph> = {
   'a-disagreement': 'differ',
   'a-prize': 'prize',
   'an-explanation': 'book',
+  'good-for-ai': 'spark',
 };
 
 function symbol(slug: string, mark: StatusMark): string {

@@ -11,7 +11,7 @@ import {
   statusFacets,
   withFacets,
 } from '../explore/view.ts';
-import { buildRow, fieldCounts, type PageSlice, statusGroups } from '../lib/lists.ts';
+import { type BrowseGroup, buildRow, everything, offeredIn, type PageSlice } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import DateLine from './DateLine.astro';
 import FieldRings from './FieldRings.astro';
@@ -21,18 +21,15 @@ import SearchForm from './SearchForm.astro';
 interface Props {
   title: string;
   note?: string | null;
-  filter?: Partial<ExploreState>;
+  /** The list that this page is a part of. Everything when left out. */
+  group?: BrowseGroup;
   slice?: PageSlice<Problem>;
-  /** Problems on all pages of the list. */
-  total?: number;
 }
-const { title, note = null, filter = {}, slice, total = 0 } = Astro.props;
 const index = siteIndex();
-const state: ExploreState = { ...EVERYTHING, ...filter, page: slice?.page ?? 1 };
-const empty = new Set(
-  statusGroups(index).flatMap((g) => (g.problems.length === 0 ? [g.filter.status ?? ''] : [])),
-);
-const fields = fieldCounts(index);
+const { title, note = null, group = everything(index), slice } = Astro.props;
+const total = group.problems.length;
+const state: ExploreState = { ...EVERYTHING, ...group.filter, page: slice?.page ?? 1 };
+const { fields, empty } = offeredIn(index, group);
 ---
 <section class="explore" id="explore">
   <div class="band">

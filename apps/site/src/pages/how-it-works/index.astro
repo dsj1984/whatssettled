@@ -46,6 +46,7 @@ const contents = [
   ...(hasResults ? [{ id: 'results', text: 'Computing and AI' }] : []),
   ...(tiers.has('security') ? [{ id: 'security', text: 'Cryptography' }] : []),
   ...(tiers.has('interpretive') ? [{ id: 'periods', text: 'Dates in archaeology' }] : []),
+  { id: 'good-for-ai', text: 'Problems that are good for AI' },
   { id: 'matching', text: 'Matching problems across sites' },
   { id: 'papers', text: 'Finding new results' },
   { id: 'explanations', text: 'How explanations are written' },
@@ -356,6 +357,21 @@ const contents = [
       </table>
     </Section>
   )}
+  <Section title="Problems that are good for AI" id="good-for-ai" prose>
+    <p>
+      AI makes the most progress where its work can be checked. So the filter
+      <a href="/browse/with/good-for-ai">Good for AI</a> shows problems with two things: a main part
+      that is still open, and a statement of that part in Lean, a language for proofs. A computer
+      can then check every step of a proposed answer.
+    </p>
+    <p>
+      We leave out questions that ask for a value, such as the best possible constant. A computer can
+      check that an answer to them is true, and a person still has to judge whether it says anything new.
+      The Lean statements come from <a href="https://github.com/google-deepmind/formal-conjectures">Formal
+      Conjectures</a>. Most are in mathematics, so other fields have few or none. The filter does not
+      say that a problem is easy, or that the Lean statement asks exactly what its author meant.
+    </p>
+  </Section>
   <Section title="How we match problems across sites" id="matching" prose>
     <p>
       Only exact identifiers and direct links can join two records automatically. Similar titles are
