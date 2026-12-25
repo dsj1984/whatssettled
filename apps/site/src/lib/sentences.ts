@@ -1,6 +1,7 @@
 import { type Claim, FOUND, type Statement, verdictOf } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { papersOf } from './papers.ts';
+import { headlineText } from './settled-answer.ts';
 import { actorName, buildCell, headlineOf, isOpen, partyOf, publicEvidence } from './status.ts';
 import { formatDate, type Rich, type RichPart } from './text.ts';
 
@@ -164,6 +165,7 @@ export function overviewSentence(index: SiteIndex, statement: Statement): Rich {
     }
   }
 
+  const headline = headlineText(index, statement);
   // The link goes to a source that says what the headline says.
   const own = (index.positionsByStatement.get(statement.id) ?? []).filter(
     (p) => p.derived_from_position === null,
@@ -171,11 +173,7 @@ export function overviewSentence(index: SiteIndex, statement: Statement): Rich {
   const verdict =
     { H10: 'settled', H16: 'settled', H14: 'claimed' }[status.headline_rule] ?? 'open';
   const independent = own.find((p) => verdictOf(p.value) === verdict) ?? own[0];
-  if (!independent) return [status.headline_text];
+  if (!independent) return [headline];
   const source = must(index.sources, independent.source_id);
-  return [
-    `${status.headline_text} `,
-    { text: `Source: ${source.name}`, href: independent.source_url },
-    '.',
-  ];
+  return [`${headline} `, { text: `Source: ${source.name}`, href: independent.source_url }, '.'];
 }

@@ -8,6 +8,7 @@ import { authorsOf, buildFinding } from './finding.ts';
 import { isListed } from './listed.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
+import { disagreementNote, rowState } from './row-state.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
 import { FAMILY_NOTES, kindOf, statusOfRule } from './status-kinds.ts';
@@ -43,7 +44,8 @@ export function buildRow(index: SiteIndex, problem: Problem): Row {
     question: question && inlineToText(question),
     by,
     statuses: statusesOf(index, problem),
-    disagreement: isDisputedBySources(index, problem),
+    state: rowState(index, problem),
+    disagreement: disagreementNote(index, problem),
     fields: fields.map((f) => must(index.fields, f.field_id).name),
     area: areaOf(first?.field_id)?.slug ?? null,
     science: first?.field_id.split('/')[0] ?? null,
