@@ -83,7 +83,7 @@ export interface Disagreement {
   sourceIds: string[];
 }
 
-const POSITION_WORDS: Record<string, string> = {
+export const POSITION_WORDS: Record<string, string> = {
   open: 'open',
   stated_open: 'open when it was listed',
   claimed: 'open, with a claim noted',

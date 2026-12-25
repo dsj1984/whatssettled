@@ -23,10 +23,7 @@ const changes = topChanges(index, 3);
   </div>
   <AreaCards areas={areaMenu(index)} />
   <section>
-    <div class="head news-head">
-      <h2>Recent changes</h2>
-      <a href="/changes">See more<span class="vh"> recent changes</span></a>
-    </div>
+    <h2 class="news-title">Recent changes</h2>
     {changes.length === 0 && <p class="dim">Nothing has moved since we began to watch.</p>}
     <ul class="news">
       {
@@ -39,5 +36,6 @@ const changes = topChanges(index, 3);
         ))
       }
     </ul>
+    <p class="news-more"><a href="/changes">See more<span class="vh"> recent changes</span></a></p>
   </section>
 </Page>
