@@ -4,6 +4,7 @@ import { parse } from 'yaml';
 import { z } from 'zod';
 import { isReadable } from './references.ts';
 
+/** Problems by name, each with what to read about it. */
 const fileSchema = z.array(
   z.strictObject({
     problem: z.string().min(1),

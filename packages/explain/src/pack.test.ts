@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ExtraReading } from './extra-reading.ts';
 import { buildPack, linksOf, partsOf } from './pack.ts';
 import type { Reference } from './references.ts';
-import { ARTICLE, fakeReader, sampleData } from './testing.ts';
+import { ARTICLE, fakeReader, putInWords, sampleData } from './testing.ts';
 import { CurrentVersions } from './versions.ts';
 
 const wiki = (name: string) => `https://en.wikipedia.org/wiki/${name}`;
@@ -61,6 +61,23 @@ describe('buildPack', () => {
     expect((await build(data)).entries[0]?.text).toContain('only records an answer');
   });
 
+  it('uses the words of a source, or only the title, where nothing is formal', async () => {
+    const data = sampleData();
+    putInWords(data, 'P1');
+    const second = data.statement_versions.find((each) => each.statement_id === 'S12');
+    Object.assign(second ?? {}, { body: null });
+    const { entries, wording } = await build(data);
+    expect(wording).toBe('words');
+    expect(entries[0]).toMatchObject({ id: 'question', kind: 'question' });
+    // One statement has a text we may show, and the other only its title.
+    expect(entries[0]?.text).toBe(
+      [
+        'Statement S11: Counting part\nWhat is S11?\nYear: 1977',
+        'Statement S12: Full formula\nThe list gives only the title above.\nYear: 1977',
+      ].join('\n\n'),
+    );
+  });
+
   it('has the same hash for the same texts, and another when one changes', async () => {
     expect((await build()).sha256).toBe((await build()).sha256);
     expect((await build(sampleData(), [], 'Edited.')).sha256).not.toBe((await build()).sha256);
@@ -76,6 +93,14 @@ describe('partsOf', () => {
     expect(ids()).toEqual(['S12']);
     Object.assign(data.statements[1] ?? {}, { lifecycle: 'removed' });
     expect(ids()).toEqual([]);
+  });
+
+  it('leaves out words where another statement is formal', () => {
+    const data = sampleData();
+    const first = data.statement_versions.find((each) => each.statement_id === 'S11');
+    Object.assign(first ?? {}, { kind: 'natural', language: 'en' });
+    const parts = partsOf('P1', data, new CurrentVersions(data));
+    expect(parts.map((part) => part.statement.id)).toEqual(['S12']);
   });
 });
 

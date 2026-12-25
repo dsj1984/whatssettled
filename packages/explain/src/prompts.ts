@@ -1,17 +1,28 @@
 import { readFileSync } from 'node:fs';
 import { shortHash } from '@whatssettled/core';
-import type { Pack } from './pack.ts';
+import type { Pack, Wording } from './pack.ts';
 import type { Draft } from './schema.ts';
 
 function load(name: string): string {
   return readFileSync(new URL(`../prompts/${name}.md`, import.meta.url), 'utf8');
 }
 
-export const DRAFT_PROMPT = load('draft');
-export const CHECK_PROMPT = load('check');
+interface Prompts {
+  readonly draft: string;
+  readonly check: string;
+  /** Stored with each explanation. It changes by itself when a prompt does. */
+  readonly version: string;
+}
 
-/** Stored with each explanation. It changes by itself when a prompt does. */
-export const PROMPT_VERSION = `mathematics-${shortHash(DRAFT_PROMPT + CHECK_PROMPT).slice(0, 8)}`;
+function promptsNamed(name: string, draft: string, check: string): Prompts {
+  return { draft, check, version: `${name}-${shortHash(draft + check).slice(0, 8)}` };
+}
+
+/** Formal wordings are mathematics. Those in words are every other field. */
+export const PROMPTS: Readonly<Record<Wording, Prompts>> = {
+  formal: promptsNamed('mathematics', load('draft'), load('check')),
+  words: promptsNamed('fields', load('field-draft'), load('field-check')),
+};
 
 function packText(pack: Pack): string {
   const names = pack.names.length > 0 ? `\nAlso called: ${pack.names.join('; ')}` : '';

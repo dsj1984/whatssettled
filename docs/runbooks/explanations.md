@@ -40,11 +40,14 @@ anything.
   `curation/references.yaml`. `pnpm explain pack P7` shows what the model gets.
 - **Not in the plan:** it has no formal statement, or it is past the limit
   `MAX_EXPLAINED` in `packages/explain/src/select.ts`. Featured problems come
-  first, then those in `curation/well-known.yaml`, in that order.
+  first, then those in `curation/well-known.yaml`, in that order. Outside mathematics,
+  only those in `curation/well-known-fields.yaml` get one, each with what to read.
 - **"The monthly limit is reached":** it goes on next month. The limit is
   `MONTHLY_CAP_USD` in `packages/explain/src/money.ts`, and the same limit is set
   on the workspace in the Anthropic console. The 100 well-known problems of
-  2026-12-24 have $15 of their own, once: `texts` in `ROUNDS_USD`.
+  2026-12-24 have $15 of their own, once: `texts` in `ROUNDS_USD`. Those of other fields
+  have $23, once, as `field-texts`. When that is spent, the rest get no text, because
+  the monthly money does not pay for them.
 
 ## One-line questions
 

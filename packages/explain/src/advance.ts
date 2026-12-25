@@ -5,15 +5,8 @@ import type { ExtraReading } from './extra-reading.ts';
 import { lintDraft } from './lint.ts';
 import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
 import { type Charge, MODEL, type Round, worstCost } from './money.ts';
-import { buildPack, type Pack } from './pack.ts';
-import {
-  CHECK_PROMPT,
-  checkRequest,
-  DRAFT_PROMPT,
-  draftRequest,
-  PROMPT_VERSION,
-  redraftRequest,
-} from './prompts.ts';
+import { buildPack, type Pack, type Wording } from './pack.ts';
+import { checkRequest, draftRequest, PROMPTS, redraftRequest } from './prompts.ts';
 import { type ReferenceReader, ReferenceUnavailable } from './references.ts';
 import { checkSchema, draftSchema, isBlocking } from './schema.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
@@ -37,7 +30,7 @@ export interface Work {
   /** Problems to explain right after the featured ones, best known first. */
   readonly wellKnown?: readonly string[];
   /** Approved money to use up before the monthly cap is touched. */
-  readonly round?: Round;
+  readonly rounds?: Partial<Readonly<Record<Wording, Round>>>;
   readonly capUsd?: number;
   /** What other work has spent or promised under the same cap. */
   readonly otherCharges?: () => readonly Charge[];
@@ -213,15 +206,15 @@ export class Explainer {
       state,
       this.#versions,
       extra,
-      PROMPT_VERSION,
+      { formal: PROMPTS.formal.version, words: PROMPTS.words.version },
       limit,
       wellKnown,
     );
-    for (const { problem_id, based_on, reason } of chosen) {
+    for (const { problem_id, based_on, wording, reason } of chosen) {
       state.items.push({
         problem_id,
         based_on: [...based_on],
-        prompt_version: PROMPT_VERSION,
+        prompt_version: PROMPTS[wording].version,
         stage: 'draft',
         attempt: 1,
         retried: false,
@@ -234,6 +227,10 @@ export class Explainer {
       });
       this.#log(`${problem_id} chosen: ${reason}.`);
     }
+  }
+
+  #wordingOf(item: Item): Wording {
+    return this.#versions.isFormal(item.based_on) ? 'formal' : 'words';
   }
 
   async #packFor(item: Item): Promise<Pack | null> {
@@ -257,23 +254,35 @@ export class Explainer {
 
   #requestFor(item: Item, pack: Pack): ModelRequest {
     const id = requestId(item);
+    const prompts = PROMPTS[pack.wording];
     if (item.stage === 'check') {
       if (!item.draft) throw new Error(`${item.problem_id} has no draft to check`);
-      return { id, stage: 'check', system: CHECK_PROMPT, user: checkRequest(pack, item.draft) };
+      return { id, stage: 'check', system: prompts.check, user: checkRequest(pack, item.draft) };
     }
     const user = item.draft ? redraftRequest(pack, item.draft, item.issues) : draftRequest(pack);
-    return { id, stage: 'draft', system: DRAFT_PROMPT, user };
+    return { id, stage: 'draft', system: prompts.draft, user };
   }
 
   async #submit(): Promise<void> {
+    await this.#submitFor('formal');
+    await this.#submitFor('words');
+  }
+
+  /** The approval for other fields was one sum, so only a text it already paid for may cost more. */
+  #mayUseMonthlyMoney({ problem_id }: Item, wording: Wording): boolean {
+    const { explanations } = this.#work.data;
+    return wording === 'formal' || explanations.some((row) => row.problem_id === problem_id);
+  }
+
+  async #submitFor(wording: Wording): Promise<void> {
     // Finish what is started before starting more.
     const waiting = this.#work.state.items
-      .filter((item) => item.batch_id === null)
+      .filter((item) => item.batch_id === null && this.#wordingOf(item) === wording)
       .sort((a, b) => progressOf(b) - progressOf(a));
     const requests: ModelRequest[] = [];
     const sent: Item[] = [];
     let reserved = 0;
-    let { round } = this.#work;
+    let round = this.#work.rounds?.[wording];
     for (const item of waiting) {
       const pack = await this.#packFor(item);
       if (!pack) continue;
@@ -283,6 +292,7 @@ export class Explainer {
       if (round && requests.length === 0 && !this.#batches.running) {
         if (!this.#batches.hasRoomFor(cost, round)) round = undefined;
       }
+      if (!round && !this.#mayUseMonthlyMoney(item, wording)) continue;
       if (!this.#batches.hasRoomFor(reserved + cost, round)) break;
       if (item.stage === 'draft') {
         item.pack_sha256 = pack.sha256;

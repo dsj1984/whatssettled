@@ -5,10 +5,18 @@ import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading } from './extra-reading.ts';
 import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from './model.ts';
 import { leftInRound, spentInMonth } from './money.ts';
+import { PROMPTS } from './prompts.ts';
 import { ReferenceUnavailable } from './references.ts';
 import type { Draft } from './schema.ts';
 import { type ExplainState, emptyState } from './state.ts';
-import { addVersion, fakeReader, goodDraft, sampleData, WIKIPEDIA_URL } from './testing.ts';
+import {
+  addVersion,
+  fakeReader,
+  goodDraft,
+  putInWords,
+  sampleData,
+  WIKIPEDIA_URL,
+} from './testing.ts';
 
 const USAGE = { input_tokens: 14_000, output_tokens: 5_000 };
 const NOW = new Date('2026-12-24T12:00:00Z');
@@ -275,7 +283,11 @@ describe('the spending cap', () => {
       ...texts,
       settled: { usd: 14.3, input_tokens: 1, output_tokens: 1, at: '2026-12-01T00:00:00Z' },
     });
-    const { data, explainer } = setup({ data: sampleData(9), state, options: { round: 'texts' } });
+    const { data, explainer } = setup({
+      data: sampleData(9),
+      state,
+      options: { rounds: { formal: 'texts' } },
+    });
     await explainer.advance();
     expect(state.batches[1]?.round).toBe('texts');
     expect(leftInRound(state.batches, 'texts')).toBeGreaterThanOrEqual(0);
@@ -285,8 +297,50 @@ describe('the spending cap', () => {
     expect(data.explanations).toHaveLength(9);
   });
 
+  it('pays for other fields from their own money only, and never from the monthly cap', async () => {
+    const data = sampleData(3);
+    putInWords(data, 'P1');
+    putInWords(data, 'P2');
+    const draft = goodDraft(1);
+    const model = new FakeModel({
+      'P1-draft-1': [
+        answer(JSON.parse(JSON.stringify(draft).replaceAll('"formal"', '"question"'))),
+      ],
+    });
+    const settled = { input_tokens: 1, output_tokens: 1, at: '2026-12-24T00:00:00Z' };
+    const spent = (usd: number) => ({
+      id: 'batch_old',
+      submitted_at: '2026-12-24T00:00:00Z',
+      reserved_usd: usd,
+      settled: { ...settled, usd },
+      round: 'field-texts' as const,
+    });
+    const options = { rounds: { words: 'field-texts' as const }, wellKnown: ['P1', 'P2'] };
+
+    // Enough for one request at a time, so P2 has to wait until P1 is done.
+    const state = emptyState();
+    state.batches.push(spent(22.7));
+    await finish(setup({ data, state, model, options }).explainer);
+    expect(data.explanations.map((row) => row.problem_id).sort()).toEqual(['P1', 'P3']);
+    expect(data.explanations.find((row) => row.problem_id === 'P1')?.prompt_version).toBe(
+      PROMPTS.words.version,
+    );
+    const words = model.batches.flat().filter(({ id }) => !id.startsWith('P3'));
+    expect(words[0]?.system).toBe(PROMPTS.words.draft);
+    expect(leftInRound(state.batches, 'field-texts')).toBeGreaterThanOrEqual(0);
+
+    state.batches.push(spent(1));
+    const before = model.batches.length;
+    await finish(setup({ data, state, model, options }).explainer);
+    expect(model.batches).toHaveLength(before);
+    expect(state.items.map((item) => item.problem_id)).toEqual(['P2']);
+  });
+
   it('does not touch the monthly cap while a batch of the round is running', async () => {
-    const { state, explainer } = setup({ data: sampleData(200), options: { round: 'texts' } });
+    const { state, explainer } = setup({
+      data: sampleData(200),
+      options: { rounds: { formal: 'texts' } },
+    });
     await explainer.advance();
     expect(state.items.some((item) => item.batch_id === null)).toBe(true);
     expect(spentInMonth(state.batches, NOW)).toBe(0);
