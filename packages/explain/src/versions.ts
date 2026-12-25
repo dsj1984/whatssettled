@@ -9,6 +9,7 @@ type Records = Pick<Dataset, 'statement_versions' | 'source_record_versions'>;
 export class CurrentVersions {
   readonly #byStatement = new Map<string, StatementVersion[]>();
   readonly #current = new Set<string>();
+  readonly #formal = new Set<string>();
   readonly recordVersions: ReadonlyMap<string, Row<'source_record_versions'>>;
 
   constructor(data: Records) {
@@ -22,6 +23,7 @@ export class CurrentVersions {
     }
     for (const version of newest.values()) {
       this.#current.add(version.id);
+      if (version.kind === 'formal') this.#formal.add(version.id);
       const list = this.#byStatement.get(version.statement_id) ?? [];
       this.#byStatement.set(version.statement_id, [...list, version]);
     }
@@ -29,6 +31,11 @@ export class CurrentVersions {
 
   isCurrent(versionId: string): boolean {
     return this.#current.has(versionId);
+  }
+
+  /** Whether any of these wordings, which are in force, is formal. */
+  isFormal(versionIds: readonly string[]): boolean {
+    return versionIds.some((id) => this.#formal.has(id));
   }
 
   /** The formal wording to explain: the first one recorded whose text we may show. */

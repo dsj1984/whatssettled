@@ -8,6 +8,7 @@ import {
   type StatementVersion,
   sha256Hex,
 } from '@whatssettled/core';
+import { z } from 'zod';
 import type { ExtraReading } from './extra-reading.ts';
 import { ABOUT_NOT, meaningOfNot, refutedIn } from './negation.ts';
 import { isReadable, type ReferenceReader, wikipediaTitle } from './references.ts';
@@ -21,10 +22,13 @@ const FIRST_TEXT_CHARS = 18_000;
 const OTHER_TEXT_CHARS = 7_000;
 const SOURCE_FILE_CHARS = 20_000;
 
+/** Whether a problem is stated formally, or only in the words of a source. */
+export type Wording = 'formal' | 'words';
+
 export interface PackEntry {
   /** What `cites` refers to. */
   readonly id: string;
-  readonly kind: 'formal' | 'reference';
+  readonly kind: 'formal' | 'question' | 'reference';
   readonly title: string;
   readonly url: string;
   readonly revision: string | null;
@@ -39,31 +43,47 @@ export interface PackPart {
 /** Everything the model may use. The texts are read once and never stored. */
 export interface Pack {
   readonly problem: Problem;
+  readonly wording: Wording;
   readonly names: readonly string[];
   readonly parts: readonly PackPart[];
   readonly entries: readonly (PackEntry & { readonly text: string })[];
   readonly sha256: string;
 }
 
-/** The main statements and parts that have a formal wording. Variants are left to the page. */
+/**
+ * The main statements and parts that have a formal wording, or else those that a source
+ * states in words or only names. Variants are left to the page.
+ */
 export function partsOf(
   problemId: string,
   data: Pick<Dataset, 'statements'>,
   versions: CurrentVersions,
 ): PackPart[] {
-  return data.statements
+  const statements = data.statements
     .filter(
       (statement) =>
         statement.problem_id === problemId &&
         statement.lifecycle === 'active' &&
         (statement.role === 'main' || statement.role === 'part'),
     )
-    .sort((a, b) => a.sort - b.sort || compareText(a.id, b.id))
-    .flatMap((statement) => {
-      const version = versions.of(statement.id);
-      return version ? [{ statement, version }] : [];
-    })
-    .slice(0, MAX_PARTS);
+    .sort((a, b) => a.sort - b.sort || compareText(a.id, b.id));
+  const withVersion = (find: (id: string) => StatementVersion | null) =>
+    statements
+      .flatMap((statement) => {
+        const version = find(statement.id);
+        return version ? [{ statement, version }] : [];
+      })
+      .slice(0, MAX_PARTS);
+  const formal = withVersion((id) => versions.of(id));
+  if (formal.length > 0) return formal;
+  return withVersion((id) => {
+    const version = versions.inWords(id) ?? versions.nameOnly(id);
+    return version?.kind === 'natural' ? version : null;
+  });
+}
+
+export function wordingOf(parts: readonly PackPart[]): Wording {
+  return parts.some(({ version }) => version.kind === 'formal') ? 'formal' : 'words';
 }
 
 /**
@@ -105,7 +125,22 @@ export function shorten(text: string, limit: number): string {
   return `${cut.slice(0, Math.max(cut.lastIndexOf('\n'), limit / 2))}\n[The rest is left out.]`;
 }
 
+const factsSchema = z.array(
+  z.object({ name: z.string(), value: z.string(), url: z.string().optional() }),
+);
+
+function textInWords({ statement, version }: PackPart): string {
+  const facts = factsSchema.safeParse(version.context_json.facts).data ?? [];
+  return [
+    `Statement ${statement.id}: ${statement.label}`,
+    version.body ?? 'The list gives only the title above.',
+    // Those with an address only say where to read more.
+    ...facts.filter(({ url }) => !url).map(({ name, value }) => `${name}: ${value}`),
+  ].join('\n');
+}
+
 function textOf(part: PackPart, refuted: ReadonlySet<string>): string {
+  if (part.version.kind !== 'formal') return textInWords(part);
   const { context_json: context, lean_name, body } = part.version;
   const variables = Array.isArray(context.variables) ? context.variables.map(String) : [];
   const not = meaningOfNot(part.statement, part.version, refuted);
@@ -118,7 +153,7 @@ function textOf(part: PackPart, refuted: ReadonlySet<string>): string {
 }
 
 /** Statements from one page are one entry, so that a paragraph does not cite it three times. */
-async function formalEntries(
+async function statementEntries(
   parts: readonly PackPart[],
   data: Pick<Dataset, 'sources' | 'source_records' | 'positions'>,
   versions: CurrentVersions,
@@ -141,17 +176,18 @@ async function formalEntries(
     byUrl.set(record.url, group);
   }
   const refuted = refutedIn(data);
+  const kind = wordingOf(parts) === 'formal' ? 'formal' : 'question';
   const entries: (PackEntry & { text: string })[] = [];
   for (const [url, group] of byUrl) {
     // The file holds the definitions, without which a line of Lean says little.
-    const file = await reader.readSourceFile(url, group.commit);
+    const file = kind === 'formal' ? await reader.readSourceFile(url, group.commit) : null;
     const text = [
       group.parts.map((part) => textOf(part, refuted)).join('\n\n'),
       ...(file ? [`The whole file:\n${shorten(file, SOURCE_FILE_CHARS)}`] : []),
     ].join('\n\n');
     entries.push({
-      id: numbered('formal', entries.length),
-      kind: 'formal',
+      id: numbered(kind, entries.length),
+      kind,
       title: group.name,
       url,
       revision: group.commit,
@@ -202,7 +238,7 @@ export async function buildPack(
   reader: ReferenceReader,
 ): Promise<Pack> {
   const parts = partsOf(problem.id, data, versions);
-  if (parts.length === 0) throw new Error(`${problem.id} has no formal statement to explain`);
+  if (parts.length === 0) throw new Error(`${problem.id} has no statement to explain`);
   const names = data.aliases
     .filter((alias) => alias.problem_id === problem.id)
     .filter((alias) => alias.kind === 'name' || alias.kind === 'abbreviation')
@@ -213,11 +249,12 @@ export async function buildPack(
     ...linksOf(problem.title, parts, versions),
   ]);
   const entries = [
-    ...(await formalEntries(parts, data, versions, reader)),
+    ...(await statementEntries(parts, data, versions, reader)),
     ...(await referenceEntries([...links], reader)),
   ];
   return {
     problem,
+    wording: wordingOf(parts),
     names,
     parts,
     entries,

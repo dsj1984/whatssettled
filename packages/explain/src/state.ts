@@ -7,7 +7,7 @@ import { draftSchema } from './schema.ts';
 const usd = z.number().nonnegative();
 const entry = z.strictObject({
   id: z.string(),
-  kind: z.enum(['formal', 'reference']),
+  kind: z.enum(['formal', 'question', 'reference']),
   title: z.string(),
   url: z.string(),
   revision: z.string().nullable(),
@@ -24,7 +24,7 @@ export const batchSchema = z.strictObject({
     .strictObject({ usd, input_tokens: z.int(), output_tokens: z.int(), at: z.iso.datetime() })
     .nullable(),
   /** Left out for a batch that the monthly cap covers. */
-  round: z.enum(['lists', 'texts', 'settled', 'arxiv']).optional(),
+  round: z.enum(['lists', 'texts', 'settled', 'arxiv', 'field-texts']).optional(),
 });
 
 export type BatchRecord = z.infer<typeof batchSchema>;
