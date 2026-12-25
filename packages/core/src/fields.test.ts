@@ -23,3 +23,16 @@ it('has artificial intelligence as a field, which OpenAlex files under computer 
   });
   expect(OPEN_FIELDS.has(place?.field ?? '')).toBe(true);
 });
+
+it('has linguistics as one field, which OpenAlex files in two places', () => {
+  for (const subfield of ['1203', '3310'])
+    expect(placeOfSubfield(subfield)?.rows).toMatchObject([{ id: 'linguistics' }]);
+  expect(OPEN_FIELDS.has('linguistics')).toBe(true);
+  // Scholars argue for a reading of a script, and test a rule of grammar.
+  expect(placeOfOwnField('writing-systems')).toMatchObject({
+    field: 'linguistics',
+    tier: 'interpretive',
+    rows: [{ id: 'linguistics' }, { id: 'linguistics/writing-systems', parent_id: 'linguistics' }],
+  });
+  expect(placeOfOwnField('grammar')?.tier).toBe('empirical');
+});

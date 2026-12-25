@@ -457,15 +457,21 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
     openalex_id: 'subfields/1702',
   },
   cryptography: { name: 'Cryptography', tier: 'security' },
+  // OpenAlex has it twice, under the humanities and under the social sciences.
+  linguistics: { name: 'Linguistics', tier: 'empirical', openalex_id: 'subfields/1203' },
   'verified-software': { name: 'Verified software', tier: 'formal' },
 };
 
 /** Subfields of OpenAlex that are whole fields here. */
-const FIELD_OF_SUBFIELD: Readonly<Record<string, string>> = { '1702': 'artificial-intelligence' };
+const FIELD_OF_SUBFIELD: Readonly<Record<string, string>> = {
+  '1203': 'linguistics',
+  '1702': 'artificial-intelligence',
+  '3310': 'linguistics',
+};
 
 /**
- * Parts that OpenAlex lacks of fields that it has, by their ID, with the number of the field
- * and the tier where it is not that of the field.
+ * Parts that OpenAlex lacks, by their ID, with the number of the field, or the ID of one of our
+ * own, and the tier where it is not that of the field.
  */
 const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: Tier }>> = {
   theory: { name: 'Theory of computing', field: '17', tier: 'formal' },
@@ -473,6 +479,9 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
   security: { name: 'Security and privacy', field: '17' },
   systems: { name: 'Computer systems', field: '17' },
   'general-physics': { name: 'General physics', field: '31' },
+  grammar: { name: 'Grammar', field: 'linguistics' },
+  'language-families': { name: 'Language families', field: 'linguistics' },
+  'writing-systems': { name: 'Writing systems', field: 'linguistics', tier: 'interpretive' },
 };
 
 /**
@@ -508,6 +517,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '36', // Health professions
   'artificial-intelligence',
   'cryptography',
+  'linguistics',
 ]);
 
 export interface Place {
@@ -553,10 +563,15 @@ export function placeOfSubfield(subfield: string): Place | null {
   return null;
 }
 
+function ownField(id: string): Field | null {
+  const own = OWN_FIELDS[id];
+  return own ? { id, parent_id: null, scheme_code: null, openalex_id: null, ...own } : null;
+}
+
 /** One of the fields that OpenAlex does not have, or a part that it lacks, or null. */
 export function placeOfOwnField(id: string): Place | null {
   const part = OWN_PARTS[id];
-  const parent = part ? fieldByNumber(part.field) : null;
+  const parent = part ? (fieldByNumber(part.field) ?? ownField(part.field)) : null;
   if (part && parent) {
     const tier = part.tier ?? parent.tier;
     const row = {
@@ -569,8 +584,6 @@ export function placeOfOwnField(id: string): Place | null {
     };
     return { field: part.field, tier, rows: [parent, row] };
   }
-  const own = OWN_FIELDS[id];
-  if (!own) return null;
-  const row = { id, parent_id: null, scheme_code: null, openalex_id: null, ...own };
-  return { field: id, tier: own.tier, rows: [row] };
+  const own = ownField(id);
+  return own ? { field: id, tier: own.tier, rows: [own] } : null;
 }

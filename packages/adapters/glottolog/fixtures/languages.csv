@@ -1,0 +1,35 @@
+ID,Name,Macroarea,Latitude,Longitude,Glottocode,ISO639P3code,Level,Countries,Family_ID,Language_ID,Closest_ISO369P3code,First_Year_Of_Documentation,Last_Year_Of_Documentation,Is_Isolate
+arti1236,Artificial Language,Africa;Australia;Eurasia;North America;Papunesia,,,arti1236,,family,,,,,,,
+uncl1493,Unclassifiable,Africa;Australia;Eurasia;North America;Papunesia;South America,,,uncl1493,,family,,,,,,,
+basq1248,Basque,Eurasia,43.2787,-1.31622,basq1248,eus,language,ES;FR,,,eus,,,true
+sign1238,Sign Language,Africa;Australia;Eurasia;North America;Papunesia;South America,,,sign1238,,family,,,,,,,
+ural1272,Uralic,Eurasia,59.499841367659826,43.33386416142866,ural1272,,family,,,,,,,
+grea1241,Great Andamanese,Eurasia,12.700505,92.82680291666667,grea1241,,family,,,,,,,
+ramu1234,Ramu,Papunesia,-4.6218626024171865,144.6316608954277,ramu1234,,family,,,,,,,
+musk1252,Muskogean,North America,32.051608879016094,-87.07994253828141,musk1252,,family,,,,,,,
+nivk1234,Nivkh,Eurasia,52.1857,141.9219,nivk1234,,family,,,,,,,
+buna1274,Bunaban,Australia,-18.118499999999997,125.991,buna1274,,family,,,,,,,
+unat1236,Unattested,Africa;Australia;Eurasia;North America;Papunesia;South America,,,unat1236,,family,,,,,,,
+maba1274,Maban,Africa,13.081883833333332,20.870880916666664,maba1274,,family,,,,,,,
+mang1423,Mangarrayi-Maran,Australia,-14.839683333333333,134.22533333333337,mang1423,,family,,,,,,,
+cent2045,Jalaa,Africa,9.59433,11.5853,cent2045,cet,language,NG,,,cet,,2010,true
+mola1238,Molale,North America,44.556,-122.857,mola1238,mbe,language,US,,,mbe,,1958,true
+bilu1245,Bilua,Papunesia,-7.92388,156.663,bilu1245,blb,language,PG;SB,,,blb,,,true
+esse1238,Esselen,North America,36.5473,-121.867,esse1238,esq,language,US,,,esq,,1900,true
+puel1244,Puelche,South America,-42.223,-68.666,puel1244,pue,language,AR,,,pue,1829,1956,true
+muni1258,Muniche,South America,-5.7441796,-76.426712,muni1258,myr,language,PE,,,myr,,2000,true
+puin1248,Puinave,South America,3.92974,-67.6886,puin1248,pui,language,CO;VE,,,pui,,,true
+kass1244,Kassite,Eurasia,,,kass1244,,language,IQ,uncl1493,,,,,false
+pict1238,Pictish,Eurasia,56.374,-3.9,pict1238,xpi,language,GB,uncl1493,,xpi,,,false
+numi1241,Numidian,Africa,,,numi1241,nxm,language,LY,uncl1493,,nxm,,-250,false
+pola1249,Polari,Eurasia,51.7866,-1.39091,pola1249,pld,language,GB,uncl1493,,pld,,,false
+hung1274,Hungarian,Eurasia,46.9068585714,19.6555271429,hung1274,hun,language,AT;HR;HU;RO;RS;SI;SK;UA,ural1272,,hun,,,false
+oldh1242,Old Hungarian,Eurasia,47.46,18.99,oldh1242,ohu,language,HU,ural1272,,ohu,895,1526,false
+erzy1239,Erzya,Eurasia,52.8548,45.3901,erzy1239,myv,language,AZ;BY;EE;KZ;LT;LV;RU;UA,ural1272,,myv,,,false
+moks1248,Moksha,Eurasia,54.1855,42.6728,moks1248,mdf,language,RU,ural1272,,mdf,,,false
+pung1239,Pungupungu,Australia,-12.8596,130.737,pung1239,,dialect,,wadj1254,wadj1254,wdj,,,
+anto1235,Antoniano Salinan,North America,36.18753,-121.05221,anto1235,,dialect,,sali1253,sali1253,sln,,,
+movi1243,Movima,South America,-13.8115,-65.6348,movi1243,mzp,language,BO,,,mzp,,,true
+sume1241,Sumerian,Eurasia,31.3,45.6667,sume1241,sux,language,IQ,,,sux,,-3100,true
+etru1241,Etruscan,Eurasia,41.9,12.4833,etru1241,ett,language,IT,,,ett,,-690,true
+zuni1245,Zuni,North America,35.0056,-108.782,zuni1245,zun,language,US,,,zun,,,true

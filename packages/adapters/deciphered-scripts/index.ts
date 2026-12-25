@@ -15,9 +15,6 @@ const TIMELINE = 'Timeline_of_decipherments';
 /** Scholars argue about a decipherment for decades, so a newer one is left out. */
 const LAST_YEAR = 2005;
 
-/** Language and linguistics, among the arts and humanities. */
-const LINGUISTICS = '1203';
-
 const fieldsSchema = z.object({ by: z.string(), year: z.string() });
 
 export const adapter = defineAdapter({
@@ -52,7 +49,7 @@ export const adapter = defineAdapter({
       names: [name],
       label: 'Can it be read?',
       question: `Can we read this ancient writing: ${name}?`,
-      subfield: LINGUISTICS,
+      subfield: 'own:writing-systems',
       tier: 'interpretive',
       value: 'solved_unspecified',
       word: `deciphered by ${by}, ${year}`,
