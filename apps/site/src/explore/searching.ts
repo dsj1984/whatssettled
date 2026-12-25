@@ -1,6 +1,6 @@
 import { normalizeAlias } from '@whatssettled/core/text';
 import { wordsOf } from './files.ts';
-import { SERIES, type SeriesSlug } from './series.ts';
+import { isFoldable, SERIES, type SeriesSlug } from './series.ts';
 import { EVERYTHING, type ExploreState, hrefOf } from './state.ts';
 import { count, escapeHtml } from './view.ts';
 
@@ -87,7 +87,9 @@ export function foldSeries(found: ArrayLike<number>, seriesOf: ArrayLike<number>
     totals.set(kind, (totals.get(kind) ?? 0) + 1);
   }
   const isFolded = (kind: number) =>
-    kind > 0 && totals.size > 1 && (totals.get(kind) ?? 0) >= SHOWN_OF_SERIES + FEWEST_FOLDED;
+    isFoldable(kind) &&
+    totals.size > 1 &&
+    (totals.get(kind) ?? 0) >= SHOWN_OF_SERIES + FEWEST_FOLDED;
   const seen = new Map<number, number>();
   const rows: number[] = [];
   const folds: Folded['folds'] = [];

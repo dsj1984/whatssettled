@@ -2,6 +2,16 @@ import type { Problem } from '@whatssettled/core';
 import { SERIES, type SeriesSlug } from '../explore/series.ts';
 import type { SiteIndex } from './dataset.ts';
 
+/**
+ * In a ring, a collection counts as at most this many problems. More would let the largest ones
+ * decide the number of a whole area. One would hide what they settle.
+ */
+export const MOST_OF_SERIES = 100;
+
+/**
+ * The sources of each collection. One belongs here when all its entries ask the same question and
+ * only the name changes. Lists of theorems, open questions or studies do not.
+ */
 const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   gwosc: 'detections',
   'ias-gravitational-waves': 'detections',
@@ -13,15 +23,34 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   itis: 'species',
   'smithsonian-volcanoes': 'volcanoes',
   uniprot: 'proteins',
+  pleiades: 'places',
+  'ics-chart': 'ages',
+  periodo: 'periods',
+  chronontology: 'periods',
+  alab: 'materials',
+  'alab-review': 'materials',
+  'arc-melting': 'materials',
+  synthesizability: 'materials',
+  cod: 'crystals',
+  'pqc-zoo': 'schemes',
+  'ngcc-dev': 'schemes',
+  'crypto-status': 'schemes',
+  'fda-early-approvals': 'approvals',
+  reprodb: 'reruns',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */
 export function seriesOf(index: SiteIndex, problem: Problem): number {
-  const positions = (index.statementsByProblem.get(problem.id) ?? []).flatMap(
-    (s) => index.positionsByStatement.get(s.id) ?? [],
-  );
+  const statements = index.statementsByProblem.get(problem.id) ?? [];
+  const sources = statements.flatMap(({ id }) => [
+    ...(index.positionsByStatement.get(id) ?? []).map((p) => p.source_id),
+    // A paper has no list that takes a position on it, only the source of its wording.
+    ...(index.versionsByStatement.get(id) ?? []).flatMap(
+      (v) => v.source_record_version_id?.split(':')[0] ?? [],
+    ),
+  ]);
   // Something that another list names too, such as a prize, is known for more than this.
-  const kinds = new Set(positions.map((p) => SOURCES[p.source_id]));
+  const kinds = new Set(sources.map((source) => SOURCES[source]));
   const [kind] = kinds;
   return kinds.size === 1 && kind ? SERIES.findIndex(({ slug }) => slug === kind) + 1 : 0;
 }

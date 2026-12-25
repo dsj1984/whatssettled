@@ -3,6 +3,7 @@ import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
 import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
+import { MOST_OF_SERIES } from '../lib/series.ts';
 import { allShares, LEAST_PROBLEMS, whatARingIs } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
@@ -20,7 +21,8 @@ const { period, areas, tooFew } = allShares(siteIndex());
     <p>{whatARingIs(period)}</p>
     <p class="dim">
       The share is of the problems we have, and not of everything a field studies. It also
-      depends on which lists we read, so do not rank fields by it.
+      depends on which lists we read, so do not rank fields by it. A large collection of similar
+      entries, such as planets, counts as at most {MOST_OF_SERIES} problems.
       <a href="/how-it-works#how-much-is-settled">How we count</a>.
     </p>
   </section>

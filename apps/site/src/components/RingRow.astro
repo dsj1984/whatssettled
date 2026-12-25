@@ -7,14 +7,16 @@ interface Props {
   shares: readonly FieldShare[];
 }
 const { shares } = Astro.props;
+/** A collection has the field of its page, so only the address is its own. */
+const slugOf = (href: string) => href.replaceAll(/[^a-z]+/g, '-');
 ---
 <ul class="ring-row">
   {
     shares.map((share) => (
       <li class="ring-card">
-        <Ring small share={share} id={share.field} />
-        <a class="title" href={`/browse/field/${share.field}`}>{share.name}</a>
-        <a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% </span>{share.of}</a>
+        <Ring small share={share} id={slugOf(share.href)} />
+        <a class="title" href={share.href}>{share.name}</a>
+        <a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% settled, </span>{share.problems}</a>
         <RingParts share={share} />
       </li>
     ))

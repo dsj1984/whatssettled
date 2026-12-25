@@ -2,6 +2,7 @@ import { expect, it } from 'vitest';
 import { buildStates } from '../fixtures/states.ts';
 import { indexDataset } from './dataset.ts';
 import { activeProblems, familyGroups } from './lists.ts';
+import { MOST_OF_SERIES } from './series.ts';
 import { allShares, areaShares, fieldShares, percentSettled, ringFile } from './settled-share.ts';
 import { states } from './testing.ts';
 
@@ -44,23 +45,66 @@ it('counts a clear yes or no as settled, and nothing else', () => {
   expect(left.every(({ id }) => ['P2', 'P3', 'P4', 'P8', 'P921'].includes(id))).toBe(true);
 });
 
-it('adds up, with the same three lines and one period for every ring', () => {
+it('adds up to 100%, with the same three lines and one period for every ring', () => {
   for (const share of areaShares(states)) {
     const [done = 0, fresh = 0, rest = 0] = share.parts.map(({ text }) =>
-      Number.parseInt(text.replaceAll(',', ''), 10),
+      text.startsWith('under') ? 0 : Number.parseInt(text, 10),
     );
-    expect([done + fresh, fresh, done + fresh + rest]).toEqual([
-      share.settled,
-      share.fresh,
-      share.total,
-    ]);
-    expect(share.parts.map(({ text }) => text.replace(/^[\d,]+ /, ''))).toEqual([
+    expect([done + fresh, done + fresh + rest]).toEqual([percentSettled(share), 100]);
+    expect(share.parts.map(({ text }) => text.replace(/^(under )?\d+% /, ''))).toEqual([
       'settled earlier',
       'recently settled',
       'not settled',
     ]);
     expect(share.period).toBe(at('math').period);
   }
+});
+
+/** The sample, with this many copies of its confirmed planet in a field. */
+function withPlanets(copies: number, field = 'physics') {
+  const data = buildStates();
+  const statement = data.statements.find(({ problem_id }) => problem_id === 'P1201');
+  const problem = data.problems.find(({ id }) => id === 'P1201');
+  const position = data.positions.find((p) => p.statement_id === statement?.id);
+  const source = data.sources.find(({ id }) => id === position?.source_id);
+  const status = data.statement_status.filter((row) => row.statement_id === statement?.id);
+  if (!statement || !problem || !position || !source) return expect.fail('no planet');
+  data.sources.push({ ...source, id: 'nasa-exoplanets' });
+  for (let i = 0; i < copies; i++) {
+    const id = `P9${1000 + i}`;
+    data.problems.push({ ...problem, id, slug: `${problem.slug}-${i}` });
+    data.statements.push({ ...statement, id: `S${id}`, problem_id: id });
+    data.problem_fields.push({ problem_id: id, field_id: field });
+    data.statement_status.push(...status.map((row) => ({ ...row, statement_id: `S${id}` })));
+    data.positions.push({
+      ...position,
+      id: `${position.id}-${i}`,
+      statement_id: `S${id}`,
+      source_id: 'nasa-exoplanets',
+      source_record_version_id: null,
+    });
+  }
+  return indexAt('2026-12-24T00:00:00Z', data);
+}
+
+it('counts a large collection as at most 100 problems, and says how many there are', () => {
+  const without = at('physical', withPlanets(0));
+  const large = at('physical', withPlanets(400));
+  expect(large.total).toBeCloseTo(without.total + MOST_OF_SERIES);
+  expect(large.settled).toBeCloseTo(without.settled + MOST_OF_SERIES);
+  expect(large.problems).toBe(`${without.total + 400} problems`);
+  const small = at('physical', withPlanets(40));
+  expect(small.total).toBe(without.total + 40);
+});
+
+it('shows a large collection on the page of its field', () => {
+  const field = 'mathematics/number-theory';
+  expect(fieldShares(withPlanets(40, field), field).collections).toEqual([]);
+  const index = withPlanets(400, field);
+  expect(fieldShares(index, field).collections).toMatchObject([
+    { name: 'Planets around other stars', href: `/browse?field=${field}&kind=planets` },
+  ]);
+  expect(fieldShares(index, 'mathematics').collections).toEqual([]);
 });
 
 /** The answers of the Erdős list with a date, or read from a list without dates. */
