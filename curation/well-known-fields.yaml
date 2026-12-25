@@ -1,0 +1,812 @@
+# Problems outside mathematics that most people have heard of or would open, best
+# known first, each with what to read about it. They get an explanation after the
+# well-known mathematics problems. Chosen by hand on 2026-12-25 for the round of about
+# 150 that the owner approved that day; the last ones are there in case others are given
+# up on. Near-identical entries, such as single planets, and health are left out on
+# purpose. The format is that of references.yaml, and nothing here goes out of date.
+
+- problem: "Dark matter"
+  read:
+    - https://en.wikipedia.org/wiki/Dark_matter
+    - https://en.wikipedia.org/wiki/Galaxy_rotation_curve
+    - https://en.wikipedia.org/wiki/Bullet_Cluster
+
+- problem: "Voynich manuscript"
+  read:
+    - https://en.wikipedia.org/wiki/Voynich_manuscript
+
+- problem: "Fusion power"
+  read:
+    - https://en.wikipedia.org/wiki/Fusion_power
+    - https://en.wikipedia.org/wiki/Nuclear_fusion
+    - https://en.wikipedia.org/wiki/ITER
+
+- problem: "How do language models acquire the ability to perform reasoning tasks from their training?"
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Reasoning_model
+    - https://en.wikipedia.org/wiki/Prompt_engineering
+
+- problem: "Origin of life"
+  read:
+    - https://en.wikipedia.org/wiki/Abiogenesis
+    - https://en.wikipedia.org/wiki/Hydrothermal_vent
+
+- problem: "Lost colony of Roanoke"
+  read:
+    - https://en.wikipedia.org/wiki/Roanoke_Colony
+    - https://en.wikipedia.org/wiki/Dare_Stones
+
+- problem: "Wow! signal"
+  read:
+    - https://en.wikipedia.org/wiki/Wow!_signal
+
+- problem: "Room-temperature superconductors"
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/Superconductivity
+
+- problem: "Altaic language family"
+  read:
+    - https://en.wikipedia.org/wiki/Altaic_languages
+
+- problem: "Dividend puzzle"
+  read:
+    - https://en.wikipedia.org/wiki/Dividend_puzzle
+    - https://en.wikipedia.org/wiki/Dividend
+
+- problem: "Gettier problem"
+  read:
+    - https://en.wikipedia.org/wiki/Gettier_problem
+    - https://en.wikipedia.org/wiki/Epistemology
+
+- problem: "Can AI forecast the temperature near the ground better than the leading physics-based model?"
+  read:
+    - https://en.wikipedia.org/wiki/Weather_forecasting
+    - https://en.wikipedia.org/wiki/Numerical_weather_prediction
+    - https://en.wikipedia.org/wiki/GraphCast
+
+- problem: "Dark energy"
+  read:
+    - https://en.wikipedia.org/wiki/Dark_energy
+    - https://en.wikipedia.org/wiki/Accelerating_expansion_of_the_universe
+
+- problem: "Hubble tension"
+  read:
+    - https://en.wikipedia.org/wiki/Hubble's_law
+    - https://en.wikipedia.org/wiki/Hubble_tension
+
+- problem: "Fermi paradox"
+  read:
+    - https://en.wikipedia.org/wiki/Fermi_paradox
+    - https://en.wikipedia.org/wiki/Drake_equation
+
+- problem: "Life on Mars"
+  read:
+    - https://en.wikipedia.org/wiki/Life_on_Mars
+    - https://en.wikipedia.org/wiki/Mars
+
+- problem: "Intelligent life elsewhere"
+  read:
+    - https://en.wikipedia.org/wiki/Extraterrestrial_intelligence
+    - https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence
+
+- problem: "Planets beyond Neptune"
+  read:
+    - https://en.wikipedia.org/wiki/Planet_Nine
+    - https://en.wikipedia.org/wiki/Trans-Neptunian_object
+
+- problem: "Black hole information paradox"
+  read:
+    - https://en.wikipedia.org/wiki/Black_hole_information_paradox
+    - https://en.wikipedia.org/wiki/Hawking_radiation
+
+- problem: "What is inside a black hole"
+  read:
+    - https://en.wikipedia.org/wiki/Gravitational_singularity
+    - https://en.wikipedia.org/wiki/Black_hole
+
+- problem: "More matter than antimatter"
+  read:
+    - https://en.wikipedia.org/wiki/Baryon_asymmetry
+    - https://en.wikipedia.org/wiki/Antimatter
+
+- problem: "Cosmic inflation"
+  read:
+    - https://en.wikipedia.org/wiki/Cosmic_inflation
+
+- problem: "Cause of the Big Bang"
+  read:
+    - https://en.wikipedia.org/wiki/Big_Bang
+    - https://en.wikipedia.org/wiki/Initial_singularity
+
+- problem: "Size of the universe"
+  read:
+    - https://en.wikipedia.org/wiki/Observable_universe
+    - https://en.wikipedia.org/wiki/Shape_of_the_universe
+
+- problem: "Fate of the universe"
+  read:
+    - https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe
+    - https://en.wikipedia.org/wiki/Heat_death_of_the_universe
+
+- problem: "Multiverse"
+  read:
+    - https://en.wikipedia.org/wiki/Multiverse
+
+- problem: "Fast radio bursts"
+  read:
+    - https://en.wikipedia.org/wiki/Fast_radio_burst
+
+- problem: "Tabby’s Star"
+  read:
+    - https://en.wikipedia.org/wiki/Tabby's_Star
+
+- problem: "Coronal heating problem"
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_corona
+    - https://en.wikipedia.org/wiki/Nanoflares
+
+- problem: "Life on the moons of Jupiter"
+  read:
+    - https://en.wikipedia.org/wiki/Europa_(moon)
+    - https://en.wikipedia.org/wiki/Ganymede_(moon)
+    - https://en.wikipedia.org/wiki/Extraterrestrial_liquid_water
+
+- problem: "How the Moon formed"
+  read:
+    - https://en.wikipedia.org/wiki/Origin_of_the_Moon
+    - https://en.wikipedia.org/wiki/Giant-impact_hypothesis
+
+- problem: "Origin of supermassive black holes"
+  read:
+    - https://en.wikipedia.org/wiki/Supermassive_black_hole
+    - https://en.wikipedia.org/wiki/Direct_collapse_black_hole
+
+- problem: "Little red dots"
+  read:
+    - https://en.wikipedia.org/wiki/Little_red_dot_(astronomical_object)
+
+- problem: "Highest-energy cosmic rays"
+  read:
+    - https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray
+    - https://en.wikipedia.org/wiki/Oh-My-God_particle
+
+- problem: "Whether dark energy changes"
+  read:
+    - https://en.wikipedia.org/wiki/Dark_energy
+    - https://en.wikipedia.org/wiki/Dark_Energy_Spectroscopic_Instrument
+
+- problem: "Faint young Sun paradox"
+  read:
+    - https://en.wikipedia.org/wiki/Faint_young_Sun_paradox
+
+- problem: "Length of a day on Saturn"
+  read:
+    - https://en.wikipedia.org/wiki/Saturn
+    - https://en.wikipedia.org/wiki/Magnetosphere_of_Saturn
+
+- problem: "Solar cycle"
+  read:
+    - https://en.wikipedia.org/wiki/Solar_cycle
+    - https://en.wikipedia.org/wiki/Solar_dynamo
+
+- problem: "Solar flares"
+  read:
+    - https://en.wikipedia.org/wiki/Solar_flare
+    - https://en.wikipedia.org/wiki/Magnetic_reconnection
+
+- problem: "Maunder Minimum"
+  read:
+    - https://en.wikipedia.org/wiki/Maunder_Minimum
+
+- problem: "How supernovas explode"
+  read:
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://en.wikipedia.org/wiki/Type_II_supernova
+
+- problem: "Mathematical objects"
+  read:
+    - https://en.wikipedia.org/wiki/Philosophy_of_mathematics
+    - https://en.wikipedia.org/wiki/Mathematical_object
+
+- problem: "Modified Newtonian dynamics"
+  read:
+    - https://en.wikipedia.org/wiki/Modified_Newtonian_dynamics
+    - https://en.wikipedia.org/wiki/Galaxy_rotation_curve
+
+- problem: "Lunar swirls"
+  read:
+    - https://en.wikipedia.org/wiki/Lunar_swirls
+    - https://en.wikipedia.org/wiki/Reiner_Gamma
+
+- problem: "Gamma-ray glow at the center of the galaxy"
+  read:
+    - https://en.wikipedia.org/wiki/Galactic_Center_GeV_excess
+    - https://en.wikipedia.org/wiki/Fermi_Gamma-ray_Space_Telescope
+
+- problem: "Final parsec problem"
+  read:
+    - https://en.wikipedia.org/wiki/Binary_black_hole
+    - https://en.wikipedia.org/wiki/Supermassive_black_hole
+
+- problem: "Astrophysical jets"
+  read:
+    - https://en.wikipedia.org/wiki/Astrophysical_jet
+    - https://en.wikipedia.org/wiki/Relativistic_jet
+
+- problem: "Flyby anomaly"
+  read:
+    - https://en.wikipedia.org/wiki/Flyby_anomaly
+
+- problem: "Brief lights on the Moon"
+  read:
+    - https://en.wikipedia.org/wiki/Transient_lunar_phenomenon
+
+- problem: "Ridge of Iapetus"
+  read:
+    - https://en.wikipedia.org/wiki/Iapetus_(moon)
+    - https://en.wikipedia.org/wiki/Equatorial_ridge
+
+- problem: "Giant black holes in the early universe"
+  read:
+    - https://en.wikipedia.org/wiki/Quasar
+    - https://en.wikipedia.org/wiki/Supermassive_black_hole
+
+- problem: "Quantum gravity"
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_gravity
+    - https://en.wikipedia.org/wiki/General_relativity
+
+- problem: "Theory of everything"
+  read:
+    - https://en.wikipedia.org/wiki/Theory_of_everything
+    - https://en.wikipedia.org/wiki/Grand_Unified_Theory
+
+- problem: "Arrow of time"
+  read:
+    - https://en.wikipedia.org/wiki/Arrow_of_time
+    - https://en.wikipedia.org/wiki/Entropy_as_an_arrow_of_time
+
+- problem: "Interpretation of quantum mechanics"
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+
+- problem: "High-temperature superconductivity"
+  read:
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://en.wikipedia.org/wiki/Superconductivity
+
+- problem: "Neutrino mass"
+  read:
+    - https://en.wikipedia.org/wiki/Neutrino
+    - https://en.wikipedia.org/wiki/Majorana_fermion
+
+- problem: "Supersymmetry"
+  read:
+    - https://en.wikipedia.org/wiki/Supersymmetry
+
+- problem: "Hierarchy problem"
+  read:
+    - https://en.wikipedia.org/wiki/Hierarchy_problem
+
+- problem: "Magnetic monopoles"
+  read:
+    - https://en.wikipedia.org/wiki/Magnetic_monopole
+
+- problem: "Proton decay"
+  read:
+    - https://en.wikipedia.org/wiki/Proton_decay
+
+- problem: "Ball lightning"
+  read:
+    - https://en.wikipedia.org/wiki/Ball_lightning
+
+- problem: "Turbulence"
+  read:
+    - https://en.wikipedia.org/wiki/Turbulence
+    - https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations
+
+- problem: "Neutron lifetime puzzle"
+  read:
+    - https://en.wikipedia.org/wiki/Free_neutron_decay
+
+- problem: "Magnetism of the muon"
+  read:
+    - https://en.wikipedia.org/wiki/Anomalous_magnetic_dipole_moment
+    - https://en.wikipedia.org/wiki/Muon_g-2
+
+- problem: "Cosmological constant problem"
+  read:
+    - https://en.wikipedia.org/wiki/Cosmological_constant_problem
+
+- problem: "Large quantum computers"
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_computing
+    - https://en.wikipedia.org/wiki/Quantum_error_correction
+
+- problem: "Values of the constants of nature"
+  read:
+    - https://en.wikipedia.org/wiki/Dimensionless_physical_constant
+    - https://en.wikipedia.org/wiki/Fine-tuned_universe
+
+- problem: "Glass transition"
+  read:
+    - https://en.wikipedia.org/wiki/Glass_transition
+    - https://en.wikipedia.org/wiki/Glass
+
+- problem: "Brazil nut effect"
+  read:
+    - https://en.wikipedia.org/wiki/Granular_convection
+
+- problem: "Extra dimensions"
+  read:
+    - https://en.wikipedia.org/wiki/Extra_dimensions
+    - https://en.wikipedia.org/wiki/String_theory
+
+- problem: "Can fusion driven by X-rays from a laser-heated container give off more energy than the laser delivers?"
+  read:
+    - https://en.wikipedia.org/wiki/Inertial_confinement_fusion
+    - https://en.wikipedia.org/wiki/National_Ignition_Facility
+
+- problem: "Can fusion in a tokamak, a ring-shaped magnetic trap, give off more energy than is sent in to heat it?"
+  read:
+    - https://en.wikipedia.org/wiki/Tokamak
+    - https://en.wikipedia.org/wiki/Fusion_energy_gain_factor
+    - https://en.wikipedia.org/wiki/ITER
+
+- problem: "Can fusion driven by laser light shining straight on the fuel give off more energy than the laser delivers?"
+  read:
+    - https://en.wikipedia.org/wiki/Inertial_confinement_fusion
+
+- problem: "Fusion reactors: can simultaneous power extraction and fuel sustainability be achieved?"
+  read:
+    - https://en.wikipedia.org/wiki/Breeding_blanket
+    - https://en.wikipedia.org/wiki/Fusion_power
+
+- problem: "Stellarators: is there an optimal type of [quasi-symmetric] shaping?"
+  read:
+    - https://en.wikipedia.org/wiki/Stellarator
+    - https://en.wikipedia.org/wiki/Wendelstein_7-X
+
+- problem: "Sudden collapses of fusion plasma: can plasma stability be assessed accurately enough in real time to predict stability limits?"
+  read:
+    - https://en.wikipedia.org/wiki/Tokamak
+    - https://en.wikipedia.org/wiki/Plasma_stability
+
+- problem: "Edge of fusion plasma: can [edge localized modes] be reliably eliminated or their impulsive power loading sufficiently reduced through 3-D magnetic fields and other means of modifying the plasma edge?"
+  read:
+    - https://en.wikipedia.org/wiki/Edge-localized_mode
+    - https://en.wikipedia.org/wiki/Tokamak
+
+- problem: "Do general reasoning capabilities of [large language models] reliably improve with scale?"
+  read:
+    - https://en.wikipedia.org/wiki/Neural_scaling_law
+    - https://en.wikipedia.org/wiki/Large_language_model
+
+- problem: "What factors may explain abrupt improvements in performance associated with emergent capabilities?"
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Neural_scaling_law
+
+- problem: "Can we design robust watermarking mechanisms that may help us identify [large language model]-generated content?"
+  read:
+    - https://en.wikipedia.org/wiki/Digital_watermarking
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Artificial_intelligence_content_detection
+
+- problem: "How can backdoors be detected in already-trained [large language models]?"
+  read:
+    - https://en.wikipedia.org/wiki/Adversarial_machine_learning
+    - https://en.wikipedia.org/wiki/Large_language_model
+
+- problem: "Do advances in capabilities of [large language models] cause [large language models] to become better at crafting jailbreaking attacks?"
+  read:
+    - https://en.wikipedia.org/wiki/Prompt_injection
+    - https://en.wikipedia.org/wiki/Large_language_model
+
+- problem: "What sort of societal biases are present within [large language models]?"
+  read:
+    - https://en.wikipedia.org/wiki/Algorithmic_bias
+    - https://en.wikipedia.org/wiki/Large_language_model
+
+- problem: "Can we understand why natural-language-based externalized reasoning can be unfaithful despite often resulting in improved performance?"
+  read:
+    - https://en.wikipedia.org/wiki/Prompt_engineering
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Mechanistic_interpretability
+
+- problem: "How can we determine whether a model understands the encoded values or is only mimicking them?"
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+
+- problem: "Can machine unlearning techniques be used or extended to precisely remove knowledge and capabilities from [a large language model]?"
+  read:
+    - https://en.wikipedia.org/wiki/Machine_unlearning
+    - https://en.wikipedia.org/wiki/Large_language_model
+
+- problem: "How can individuals be protected against harms caused by AI-assisted deepfakes?"
+  read:
+    - https://en.wikipedia.org/wiki/Deepfake
+
+- problem: "What will the impact of Artificial Intelligence be on the labour market, including for different groups?"
+  read:
+    - https://en.wikipedia.org/wiki/Technological_unemployment
+    - https://en.wikipedia.org/wiki/Artificial_intelligence
+
+- problem: "How can we better understand and forecast the disruptive effects of [large language models] on job availability and job quality in different sectors?"
+  read:
+    - https://en.wikipedia.org/wiki/Technological_unemployment
+    - https://en.wikipedia.org/wiki/Large_language_model
+
+- problem: "Which risks from AI are the most urgent to mitigate?"
+  read:
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence
+
+- problem: "How can we train large-scale models such that the concepts they use are naturally understandable to humans?"
+  read:
+    - https://en.wikipedia.org/wiki/Explainable_artificial_intelligence
+    - https://en.wikipedia.org/wiki/Mechanistic_interpretability
+
+- problem: "Can AI forecast rain and snow better than the leading physics-based model?"
+  read:
+    - https://en.wikipedia.org/wiki/Weather_forecasting
+    - https://en.wikipedia.org/wiki/Numerical_weather_prediction
+    - https://en.wikipedia.org/wiki/GraphCast
+
+- problem: "Linear A"
+  read:
+    - https://en.wikipedia.org/wiki/Linear_A
+    - https://en.wikipedia.org/wiki/Minoan_language
+
+- problem: "Indus script"
+  read:
+    - https://en.wikipedia.org/wiki/Indus_script
+
+- problem: "Rongorongo"
+  read:
+    - https://en.wikipedia.org/wiki/Rongorongo
+
+- problem: "Phaistos Disc"
+  read:
+    - https://en.wikipedia.org/wiki/Phaistos_Disc
+
+- problem: "Quipu"
+  read:
+    - https://en.wikipedia.org/wiki/Quipu
+
+- problem: "Rohonc Codex"
+  read:
+    - https://en.wikipedia.org/wiki/Rohonc_Codex
+
+- problem: "Proto-Elamite"
+  read:
+    - https://en.wikipedia.org/wiki/Proto-Elamite_script
+
+- problem: "Vinča symbols"
+  read:
+    - https://en.wikipedia.org/wiki/Vin%C4%8Da_symbols
+
+- problem: "Cretan hieroglyphs"
+  read:
+    - https://en.wikipedia.org/wiki/Cretan_hieroglyphs
+
+- problem: "Indo-Uralic language family"
+  read:
+    - https://en.wikipedia.org/wiki/Indo-Uralic_languages
+
+- problem: "Amerind language family"
+  read:
+    - https://en.wikipedia.org/wiki/Amerind_languages
+
+- problem: "Nostratic language family"
+  read:
+    - https://en.wikipedia.org/wiki/Nostratic_languages
+
+- problem: "Dene–Yeniseian language family"
+  read:
+    - https://en.wikipedia.org/wiki/Den%C3%A9%E2%80%93Yeniseian_languages
+
+- problem: "Japonic-Koreanic language family"
+  read:
+    - https://en.wikipedia.org/wiki/Japanese%E2%80%93Koreanic_languages
+    - https://en.wikipedia.org/wiki/Classification_of_the_Japonic_languages
+
+- problem: "Niger–Congo language family"
+  read:
+    - https://en.wikipedia.org/wiki/Niger%E2%80%93Congo_languages
+
+- problem: "Nilo-Saharan language family"
+  read:
+    - https://en.wikipedia.org/wiki/Nilo-Saharan_languages
+
+- problem: "Austric language family"
+  read:
+    - https://en.wikipedia.org/wiki/Austric_languages
+
+- problem: "Amelia Earhart"
+  read:
+    - https://en.wikipedia.org/wiki/Amelia_Earhart
+    - https://en.wikipedia.org/wiki/Speculation_on_the_disappearance_of_Amelia_Earhart_and_Fred_Noonan
+
+- problem: "Mary Celeste"
+  read:
+    - https://en.wikipedia.org/wiki/Mary_Celeste
+
+- problem: "Sea Peoples"
+  read:
+    - https://en.wikipedia.org/wiki/Sea_Peoples
+    - https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse
+
+- problem: "Roman dodecahedra"
+  read:
+    - https://en.wikipedia.org/wiki/Roman_dodecahedron
+
+- problem: "Princes in the Tower"
+  read:
+    - https://en.wikipedia.org/wiki/Princes_in_the_Tower
+
+- problem: "Lost Ninth Legion"
+  read:
+    - https://en.wikipedia.org/wiki/Legio_IX_Hispana
+
+- problem: "Tomb of Genghis Khan"
+  read:
+    - https://en.wikipedia.org/wiki/Tomb_of_Genghis_Khan
+
+- problem: "Tomb of Alexander the Great"
+  read:
+    - https://en.wikipedia.org/wiki/Tomb_of_Alexander_the_Great
+
+- problem: "Tomb of Antony and Cleopatra"
+  read:
+    - https://en.wikipedia.org/wiki/Tomb_of_Antony_and_Cleopatra
+
+- problem: "Amber Room"
+  read:
+    - https://en.wikipedia.org/wiki/Amber_Room
+
+- problem: "Man in the Iron Mask"
+  read:
+    - https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask
+
+- problem: "Dancing plague of 1518"
+  read:
+    - https://en.wikipedia.org/wiki/Dancing_plague_of_1518
+
+- problem: "Kaspar Hauser"
+  read:
+    - https://en.wikipedia.org/wiki/Kaspar_Hauser
+
+- problem: "Flannan Isles lighthouse keepers"
+  read:
+    - https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+
+- problem: "Franklin’s lost expedition"
+  read:
+    - https://en.wikipedia.org/wiki/Franklin's_lost_expedition
+
+- problem: "Land of Punt"
+  read:
+    - https://en.wikipedia.org/wiki/Land_of_Punt
+
+- problem: "Jack the Ripper"
+  read:
+    - https://en.wikipedia.org/wiki/Jack_the_Ripper
+
+- problem: "Who wrote the Iliad and the Odyssey?"
+  read:
+    - https://en.wikipedia.org/wiki/Homeric_Question
+    - https://en.wikipedia.org/wiki/Homer
+
+- problem: "Where is USS Cyclops, lost in 1918?"
+  read:
+    - https://en.wikipedia.org/wiki/USS_Cyclops_(AC-4)
+
+- problem: "Where is the Santa María, lost in 1492?"
+  read:
+    - https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_(ship)
+
+- problem: "Where is Le Griffon, lost in 1679?"
+  read:
+    - https://en.wikipedia.org/wiki/Le_Griffon
+
+- problem: "Where are the lost bones of Peking Man?"
+  read:
+    - https://en.wikipedia.org/wiki/Peking_Man
+
+- problem: "Where are the lost Imperial Fabergé eggs?"
+  read:
+    - https://en.wikipedia.org/wiki/Lost_Faberg%C3%A9_eggs
+    - https://en.wikipedia.org/wiki/Faberg%C3%A9_egg
+
+- problem: "Where is the menorah of the Second Temple?"
+  read:
+    - https://en.wikipedia.org/wiki/Temple_menorah
+
+- problem: "What does the Dorabella Cipher by Edward Elgar say? (1897)"
+  read:
+    - https://en.wikipedia.org/wiki/Dorabella_Cipher
+
+- problem: "What do the unread Beale ciphers say, and who wrote them?"
+  read:
+    - https://en.wikipedia.org/wiki/Beale_ciphers
+
+- problem: "What do the coded lines of the Somerton Man mean? (1948)"
+  read:
+    - https://en.wikipedia.org/wiki/Somerton_Man
+
+- problem: "Who wrote Sir Gawain and the Green Knight?"
+  read:
+    - https://en.wikipedia.org/wiki/Gawain_Poet
+    - https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight
+
+- problem: "Where are the treasures named in the Copper Scroll from the Dead Sea?"
+  read:
+    - https://en.wikipedia.org/wiki/Copper_Scroll
+
+- problem: "Cambrian explosion"
+  read:
+    - https://en.wikipedia.org/wiki/Cambrian_explosion
+
+- problem: "Extinction of the Neanderthals"
+  read:
+    - https://en.wikipedia.org/wiki/Neanderthal_extinction
+    - https://en.wikipedia.org/wiki/Neanderthal
+
+- problem: "Origin of viruses"
+  read:
+    - https://en.wikipedia.org/wiki/Virus
+    - https://en.wikipedia.org/wiki/Viral_evolution
+
+- problem: "Origin of complex cells"
+  read:
+    - https://en.wikipedia.org/wiki/Eukaryogenesis
+    - https://en.wikipedia.org/wiki/Symbiogenesis
+
+- problem: "Why sex persists"
+  read:
+    - https://en.wikipedia.org/wiki/Evolution_of_sexual_reproduction
+
+- problem: "Darwin’s abominable mystery"
+  read:
+    - https://en.wikipedia.org/wiki/Flowering_plant
+    - https://en.wikipedia.org/wiki/Evolutionary_history_of_plants
+
+- problem: "How animals find their way home"
+  read:
+    - https://en.wikipedia.org/wiki/Animal_navigation
+    - https://en.wikipedia.org/wiki/Magnetoreception
+
+- problem: "Monarch butterfly migration"
+  read:
+    - https://en.wikipedia.org/wiki/Monarch_butterfly_migration
+
+- problem: "Flocking"
+  read:
+    - https://en.wikipedia.org/wiki/Flock_(birds)
+    - https://en.wikipedia.org/wiki/Collective_animal_behavior
+
+- problem: "Tully monster"
+  read:
+    - https://en.wikipedia.org/wiki/Tullimonstrum
+
+- problem: "Plates of Stegosaurus"
+  read:
+    - https://en.wikipedia.org/wiki/Stegosaurus
+
+- problem: "Last universal common ancestor"
+  read:
+    - https://en.wikipedia.org/wiki/Last_universal_common_ancestor
+
+- problem: "Ediacaran organisms"
+  read:
+    - https://en.wikipedia.org/wiki/Ediacaran_biota
+
+- problem: "Paradox of the plankton"
+  read:
+    - https://en.wikipedia.org/wiki/Paradox_of_the_plankton
+
+- problem: "Heat inside the Earth"
+  read:
+    - https://en.wikipedia.org/wiki/Earth's_internal_heat_budget
+    - https://en.wikipedia.org/wiki/Geothermal_gradient
+
+- problem: "Light elements in the Earth’s core"
+  read:
+    - https://en.wikipedia.org/wiki/Earth's_outer_core
+    - https://en.wikipedia.org/wiki/Earth's_core
+
+- problem: "El Niño and other tropical cycles"
+  read:
+    - https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation
+
+- problem: "Skyquakes"
+  read:
+    - https://en.wikipedia.org/wiki/Skyquake
+
+- problem: "Number of tropical cyclones"
+  read:
+    - https://en.wikipedia.org/wiki/Tropical_cyclone
+    - https://en.wikipedia.org/wiki/Tropical_cyclones_and_climate_change
+
+- problem: "Hessdalen lights"
+  read:
+    - https://en.wikipedia.org/wiki/Hessdalen_lights
+
+- problem: "Tipping points: what are the risks of triggering irreversible changes across possible climate trajectories?"
+  read:
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+
+- problem: "Marine cloud brightening: if practicable, what will be the regional impacts of such [cloud brightening] interventions?"
+  read:
+    - https://en.wikipedia.org/wiki/Marine_cloud_brightening
+
+- problem: "Artificial photosynthesis"
+  read:
+    - https://en.wikipedia.org/wiki/Artificial_photosynthesis
+
+- problem: "Affordable carbon capture from air"
+  read:
+    - https://en.wikipedia.org/wiki/Direct_air_capture
+
+- problem: "Making ammonia at room temperature"
+  read:
+    - https://en.wikipedia.org/wiki/Haber_process
+    - https://en.wikipedia.org/wiki/Nitrogen_fixation
+    - https://en.wikipedia.org/wiki/Ammonia_production
+
+- problem: "End of the periodic table"
+  read:
+    - https://en.wikipedia.org/wiki/Extended_periodic_table
+    - https://en.wikipedia.org/wiki/Island_of_stability
+
+- problem: "Equity premium puzzle"
+  read:
+    - https://en.wikipedia.org/wiki/Equity_premium_puzzle
+
+- problem: "Home bias in trade"
+  read:
+    - https://en.wikipedia.org/wiki/Home_bias_in_trade_puzzle
+    - https://en.wikipedia.org/wiki/Gravity_model_of_trade
+
+- problem: "Hard problem of consciousness"
+  read:
+    - https://en.wikipedia.org/wiki/Hard_problem_of_consciousness
+
+- problem: "Mind–body problem"
+  read:
+    - https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem
+
+- problem: "Thinking machines"
+  read:
+    - https://en.wikipedia.org/wiki/Philosophy_of_artificial_intelligence
+    - https://en.wikipedia.org/wiki/Chinese_room
+    - https://en.wikipedia.org/wiki/Turing_test
+
+- problem: "Ship of Theseus"
+  read:
+    - https://en.wikipedia.org/wiki/Ship_of_Theseus
+
+- problem: "Molyneux’s problem"
+  read:
+    - https://en.wikipedia.org/wiki/Molyneux's_problem
+
+- problem: "Why there is something rather than nothing"
+  read:
+    - https://en.wikipedia.org/wiki/Why_there_is_anything_at_all
+
+- problem: "Problem of induction"
+  read:
+    - https://en.wikipedia.org/wiki/Problem_of_induction
+
+- problem: "Personal identity"
+  read:
+    - https://en.wikipedia.org/wiki/Personal_identity
+
+- problem: "Demarcation problem"
+  read:
+    - https://en.wikipedia.org/wiki/Demarcation_problem

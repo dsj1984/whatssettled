@@ -3,9 +3,9 @@ import { describe, expect, it } from 'vitest';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { selectQuestions } from './questions/select.ts';
 import { emptyQuestionState } from './questions/state.ts';
-import { selectProblems } from './select.ts';
+import { MAX_EXPLAINED, selectProblems } from './select.ts';
 import { emptyState } from './state.ts';
-import { sampleData } from './testing.ts';
+import { putInWords, sampleData } from './testing.ts';
 import { CurrentVersions } from './versions.ts';
 import { findWellKnown, readWellKnown } from './well-known.ts';
 
@@ -15,7 +15,7 @@ function select(data = sampleData(5), limit = 10, wellKnown: string[] = []) {
     emptyState(),
     new CurrentVersions(data),
     new ExtraReading([], data),
-    'v1',
+    { formal: 'v1', words: 'w1' },
     limit,
     wellKnown,
   ).map((each) => [each.problem_id, each.reason]);
@@ -90,6 +90,29 @@ describe('selectProblems', () => {
   });
 });
 
+describe('selectProblems outside mathematics', () => {
+  function inWords(problems: number) {
+    const data = sampleData(problems);
+    for (const { id } of data.problems) putInWords(data, id);
+    for (const problem of data.problems) problem.featured_rank = null;
+    return data;
+  }
+
+  it('takes only what was chosen by hand', () => {
+    expect(select(inWords(3), 10, ['P3'])).toEqual([['P3', 'well known']]);
+  });
+
+  it('has a number of its own, which mathematics can neither use nor lose', () => {
+    const data = sampleData(300);
+    const ids = data.problems.map((problem) => problem.id);
+    for (const problem of data.problems) problem.featured_rank = null;
+    for (const id of ids.slice(0, 150)) putInWords(data, id);
+    const chosen = select(data, MAX_EXPLAINED, ids).map(([id]) => Number(id?.slice(1)));
+    expect(chosen.filter((n) => n > 150)).toHaveLength(126);
+    expect(chosen).toHaveLength(MAX_EXPLAINED);
+  });
+});
+
 describe('findWellKnown', () => {
   it('keeps the order, and reports names that fit no problem', () => {
     const names = ['Problem 3', 'Missing', 'BSD.S11', 'problem 3'];
@@ -124,8 +147,10 @@ describe('ExtraReading', () => {
     expect(extra.unmatched).toEqual(['Twin', 'Missing']);
   });
 
-  it('can read the real file', async () => {
-    const file = path.resolve(import.meta.dirname, '../../../curation/references.yaml');
-    expect((await readExtraReading(file)).length).toBeGreaterThan(0);
+  it.each(['references.yaml', 'well-known-fields.yaml'])('can read %s', async (name) => {
+    const file = path.resolve(import.meta.dirname, '../../../curation', name);
+    const names = (await readExtraReading(file)).map((each) => each.problem);
+    expect(names.length).toBeGreaterThan(0);
+    expect(new Set(names).size).toBe(names.length);
   });
 });

@@ -110,6 +110,28 @@ export function sampleData(problems = 1): Dataset {
   return data;
 }
 
+/** States a problem in words only, as the sources of other fields do. */
+export function putInWords(data: Dataset, problemId: string): void {
+  const ids = new Set(
+    data.statements.filter((row) => row.problem_id === problemId).map((row) => row.id),
+  );
+  for (const version of data.statement_versions) {
+    if (!ids.has(version.statement_id)) continue;
+    Object.assign(version, {
+      kind: 'natural',
+      language: 'en',
+      body: `What is ${version.statement_id}?`,
+      lean_name: null,
+      context_json: {
+        facts: [
+          { name: 'Year', value: '1977' },
+          { name: 'More about it', value: 'Wikipedia', url: WIKIPEDIA_URL },
+        ],
+      },
+    });
+  }
+}
+
 export function goodDraft(problem = 1): Draft {
   const cites = ['wikipedia'];
   return {

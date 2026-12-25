@@ -1,19 +1,28 @@
-import { compareText, type Dataset, medicalProblems, parseId } from '@whatssettled/core';
+import {
+  compareText,
+  type Dataset,
+  medicalProblems,
+  parseId,
+  type Statement,
+} from '@whatssettled/core';
 import type { ExtraReading } from './extra-reading.ts';
-import { isArticle, linksOf, partsOf } from './pack.ts';
+import { isArticle, linksOf, partsOf, type Wording, wordingOf } from './pack.ts';
 import type { ExplainState } from './state.ts';
 import type { CurrentVersions } from './versions.ts';
 
 /**
- * How many problems may have an explanation: the first 26, and the 100 well-known
- * ones that the owner approved on 2026-12-24. Raise it in a pull request, once the
- * latest texts have been read and the cost of more is approved.
+ * How many problems may have an explanation. In mathematics, the first 26 and the 100
+ * well-known ones that the owner approved on 2026-12-24. In other fields, a first few of
+ * the 150 approved on 2026-12-25. Raise a number in a pull request, once the latest texts
+ * have been read and the cost of more is approved.
  */
-export const MAX_EXPLAINED = 126;
+const MAX_BY_WORDING: Readonly<Record<Wording, number>> = { formal: 126, words: 12 };
+export const MAX_EXPLAINED = MAX_BY_WORDING.formal + MAX_BY_WORDING.words;
 
 export interface Candidate {
   readonly problem_id: string;
   readonly based_on: readonly string[];
+  readonly wording: Wording;
   readonly reason: 'out of date' | 'featured' | 'well known' | 'disagreement' | 'prize' | 'article';
 }
 
@@ -32,7 +41,7 @@ export function selectProblems(
   state: ExplainState,
   versions: CurrentVersions,
   extra: ExtraReading,
-  promptVersion: string,
+  promptVersions: Readonly<Record<Wording, string>>,
   limit = MAX_EXPLAINED,
   /** Problem ids, best known first. */
   wellKnown: readonly string[] = [],
@@ -47,7 +56,7 @@ export function selectProblems(
   const busy = new Set(state.items.map((item) => item.problem_id));
   const given = new Set(
     state.dropped
-      .filter((entry) => entry.prompt_version === promptVersion)
+      .filter((entry) => Object.values(promptVersions).includes(entry.prompt_version))
       .map((entry) => keyOf(entry.problem_id, entry.based_on)),
   );
   const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
@@ -61,6 +70,15 @@ export function selectProblems(
   const medical = medicalProblems(data);
   const fame = new Map(wellKnown.map((id, index) => [id, index]));
 
+  const statementsOf = new Map<string, Statement[]>();
+  for (const row of data.statements) {
+    const list = statementsOf.get(row.problem_id);
+    if (list) list.push(row);
+    else statementsOf.set(row.problem_id, [row]);
+  }
+  const partsFor = (id: string) =>
+    partsOf(id, { statements: statementsOf.get(id) ?? [] }, versions);
+
   const found: (Candidate & { readonly rank: number; readonly number: number })[] = [];
   for (const problem of data.problems) {
     const written = newest.get(problem.id);
@@ -69,9 +87,13 @@ export function selectProblems(
     if (medical.has(problem.id)) continue;
     // A withdrawn text stays withdrawn until someone decides otherwise.
     if (written && written.state !== 'out_of_date') continue;
-    const parts = partsOf(problem.id, data, versions);
+    const parts = partsFor(problem.id);
     const basedOn = parts.map((part) => part.version.id);
     if (parts.length === 0 || given.has(keyOf(problem.id, basedOn))) continue;
+
+    const wording = wordingOf(parts);
+    // The lists of other fields are long, so only what was chosen by hand gets a text.
+    if (wording === 'words' && !written && !fame.has(problem.id)) continue;
 
     const links = [...extra.linksFor(problem.id), ...linksOf(problem.title, parts, versions)];
     const reason = written
@@ -91,6 +113,7 @@ export function selectProblems(
     found.push({
       problem_id: problem.id,
       based_on: basedOn,
+      wording,
       reason,
       rank: problem.featured_rank ?? fame.get(problem.id) ?? 0,
       number: parseId('problem', problem.id) ?? 0,
@@ -104,11 +127,19 @@ export function selectProblems(
       compareText(a.problem_id, b.problem_id),
   );
 
-  const taken = new Set([...newest.keys(), ...busy]).size;
-  let room = Math.max(0, limit - taken);
+  const taken = [...new Set([...newest.keys(), ...busy])];
+  let room = limit - taken.length;
+  const roomFor = { ...MAX_BY_WORDING };
+  for (const id of taken) roomFor[wordingOf(partsFor(id))] -= 1;
   return found
-    .filter((candidate) => candidate.reason === 'out of date' || room-- > 0)
-    .map(({ problem_id, based_on, reason }) => ({ problem_id, based_on, reason }));
+    .filter(({ reason, wording }) => {
+      if (reason === 'out of date') return true;
+      if (room <= 0 || roomFor[wording] <= 0) return false;
+      room -= 1;
+      roomFor[wording] -= 1;
+      return true;
+    })
+    .map(({ rank: _rank, number: _number, ...candidate }) => candidate);
 }
 
 function keyOf(problemId: string, basedOn: readonly string[]): string {

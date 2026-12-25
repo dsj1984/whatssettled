@@ -10,7 +10,7 @@ import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { createAnthropicModel } from './model.ts';
 import { leftInRound, MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
 import { buildPack } from './pack.ts';
-import { DRAFT_PROMPT, draftRequest, PROMPT_VERSION } from './prompts.ts';
+import { draftRequest, PROMPTS } from './prompts.ts';
 import { QUESTIONS_USAGE, questionsCommand } from './questions/cli.ts';
 import { questionState } from './questions/state.ts';
 import { createReferenceReader } from './references.ts';
@@ -72,6 +72,7 @@ function describeStatus(state: ExplainState): string {
   return [
     `This month: ${dollars(spentInMonth(state.batches, new Date()))} of $${MONTHLY_CAP_USD}`,
     `Left for the 100 well-known problems: ${dollars(leftInRound(state.batches, 'texts'))}`,
+    `Left for well-known problems outside mathematics: ${dollars(leftInRound(state.batches, 'field-texts'))}`,
     `Published: ${costs.length}${average}`,
     `Tokens so far: ${tokens('input_tokens')} in, ${tokens('output_tokens')} out`,
     `In progress: ${active.join(', ') || 'none'}`,
@@ -129,8 +130,10 @@ async function main(): Promise<void> {
 
   const state = await explainState.read(values.data);
   const file = await readExtraReading(path.join(repoRoot, 'curation/references.yaml'));
-  const extra = new ExtraReading(file, data);
-  const names = await readWellKnown(path.join(repoRoot, 'curation/well-known.yaml'));
+  const fields = await readExtraReading(path.join(repoRoot, 'curation/well-known-fields.yaml'));
+  const extra = new ExtraReading([...file, ...fields], data);
+  const mathematics = await readWellKnown(path.join(repoRoot, 'curation/well-known.yaml'));
+  const names = [...mathematics, ...fields.map((each) => each.problem)];
   const wellKnown = findWellKnown(names, data);
   const reader = createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS }));
   const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
@@ -142,7 +145,7 @@ async function main(): Promise<void> {
       state,
       versions,
       extra,
-      PROMPT_VERSION,
+      { formal: PROMPTS.formal.version, words: PROMPTS.words.version },
       limit,
       wellKnown.ids,
     );
@@ -150,7 +153,7 @@ async function main(): Promise<void> {
       const title = data.problems.find((row) => row.id === each.problem_id)?.title;
       console.log(`${each.problem_id}\t${each.reason}\t${title}`);
     }
-    for (const name of [...extra.unmatched, ...wellKnown.unmatched]) {
+    for (const name of new Set([...extra.unmatched, ...wellKnown.unmatched])) {
       console.log(`No single problem is called "${name}"`);
     }
     return;
@@ -160,8 +163,9 @@ async function main(): Promise<void> {
     if (!problem) throw new Error(`There is no problem ${subject}`);
     const pack = await buildPack(problem, data, new CurrentVersions(data), extra, reader);
     const user = draftRequest(pack);
-    console.log(`${DRAFT_PROMPT}\n-----\n${user}`);
-    console.error(`At most ${dollars(worstCost(DRAFT_PROMPT + user))}, normally about a third.`);
+    const prompt = PROMPTS[pack.wording].draft;
+    console.log(`${prompt}\n-----\n${user}`);
+    console.error(`At most ${dollars(worstCost(prompt + user))}, normally about a third.`);
     return;
   }
   if (command !== 'run') throw new Error(USAGE);
@@ -175,7 +179,7 @@ async function main(): Promise<void> {
     model: createAnthropicModel(),
     limit,
     wellKnown: wellKnown.ids,
-    round: 'texts',
+    rounds: { formal: 'texts', words: 'field-texts' },
     otherCharges: () => questionBatches,
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.
