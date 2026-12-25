@@ -3,6 +3,7 @@ import {
   minorProblems,
   type Problem,
   problemPath,
+  type Statement,
   statementPath,
 } from '@whatssettled/core';
 import type { CatalogEntry } from '../explore/build.ts';
@@ -301,52 +302,98 @@ export function prizesOf(index: SiteIndex, problem: Problem): PrizeLine[] {
 }
 
 export interface ChangeItem {
+  id: string;
   date: string;
   iso: string;
   title: string;
   path: string;
   text: string;
   url: string;
+  /** How well it is checked now: the icon of a status and its words. */
+  state: { icon: string; text: string };
+  /** The whole fields it is in, such as `mathematics`. */
+  sciences: string[];
 }
 
 const newestFirst = (a: Change, b: Change) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id);
+
+/** The page still calls these open, but the news is that somebody claims an answer. */
+const CLAIMS: Readonly<Record<string, string>> = {
+  H14: 'Claimed',
+  H15: 'Claimed, not checked',
+};
+
+function changeState(index: SiteIndex, statement: Statement): ChangeItem['state'] {
+  const { headline_rule } = headlineOf(index, statement);
+  const claimed = CLAIMS[headline_rule];
+  if (claimed) return { icon: 'not-checked', text: claimed };
+  const { slug, short } = statusOfRule(headline_rule);
+  return { icon: slug, text: short };
+}
+
+const sciencesOf = (index: SiteIndex, problem: Problem): string[] =>
+  [...fieldsWithParents(index, problem)].filter((id) => !id.includes('/'));
 
 function changeItem(index: SiteIndex, change: Change): ChangeItem {
   const statement = must(index.statements, change.statement_id);
   const problem = must(index.problems, statement.problem_id);
   const several = (index.statementsByProblem.get(problem.id) ?? []).length > 1;
   return {
+    id: change.id,
     date: formatDate(change.at),
     iso: change.at,
     title: withPart(problem.title, several ? statement.label : null),
     path: statementPath(problem, statement.id),
     text: whatHappened(index, change),
     url: change.source_url,
+    state: changeState(index, statement),
+    sciences: sciencesOf(index, problem),
   };
 }
 
-/** What happened in the world, newest first. Our own updates are in `ownUpdates`. */
+const newsOf = perIndex((index): ChangeItem[] =>
+  index.data.changes
+    .toSorted(newestFirst)
+    .filter((change) => isMovement(index, change))
+    .map((change) => changeItem(index, change)),
+);
+
+/**
+ * What happened in the world, newest first, in all fields or in some whole ones. Our own
+ * updates are in `ownUpdates`.
+ */
 export function recentChanges(
   index: SiteIndex,
   most: number,
+  fields?: readonly string[],
 ): {
   items: ChangeItem[];
   quietSince: string | null;
 } {
-  const items = index.data.changes
-    .toSorted(newestFirst)
-    .filter((change) => isMovement(index, change))
-    .slice(0, most)
-    .map((change) => changeItem(index, change));
+  const items = newsOf(index)
+    .filter(({ sciences }) => !fields || sciences.some((id) => fields.includes(id)))
+    .slice(0, most);
   const newest = items[0];
   const quietFrom = new Date(index.asOf).getTime() - QUIET_AFTER_DAYS * 86_400_000;
   const quiet = newest !== undefined && new Date(newest.iso).getTime() < quietFrom;
   return { items, quietSince: quiet ? newest.date : null };
 }
 
+/** The first of each area, in the same order, then the rest. */
+function areasInTurn<T extends { recent: boolean; area: string | undefined }>(items: T[]): T[] {
+  const seen = new Set<string>();
+  const firsts = items.filter(({ recent, area }) => {
+    if (!recent || !area || seen.has(area)) return false;
+    seen.add(area);
+    return true;
+  });
+  return [...firsts, ...items.filter((item) => !firsts.includes(item))];
+}
+
 /**
- * The few changes for the home page, newest first and one per problem. Recent ones that took a
- * problem out of "Open" go before newer ones that only add a claim nobody has checked.
+ * The few changes for the home page, newest first and one per problem. Each area with recent
+ * news has one before any area has two. Within that, those that took a problem out of "Open" go
+ * before newer ones that only add a claim nobody has checked.
  */
 export function topChanges(index: SiteIndex, most: number): ChangeItem[] {
   const recentFrom = new Date(index.asOf).getTime() - TOP_WITHIN_DAYS * 86_400_000;
@@ -358,12 +405,13 @@ export function topChanges(index: SiteIndex, most: number): ChangeItem[] {
       const statement = must(index.statements, change.statement_id);
       if (seen.has(statement.problem_id)) return [];
       seen.add(statement.problem_id);
-      const moved =
-        !isOpen(headlineOf(index, statement).headline_rule) && Date.parse(change.at) >= recentFrom;
-      return [{ change, moved, title: must(index.problems, statement.problem_id).title }];
+      const { id, title } = must(index.problems, statement.problem_id);
+      const recent = Date.parse(change.at) >= recentFrom;
+      const moved = recent && !isOpen(headlineOf(index, statement).headline_rule);
+      const area = areaOf(index.fieldsByProblem.get(id)?.[0]?.field_id)?.slug;
+      return [{ change, recent, moved, area, title }];
     });
-  return latest
-    .toSorted((a, b) => Number(b.moved) - Number(a.moved))
+  return areasInTurn(latest.toSorted((a, b) => Number(b.moved) - Number(a.moved)))
     .slice(0, most)
     .toSorted((a, b) => newestFirst(a.change, b.change))
     .map(({ change, title }) => ({ ...changeItem(index, change), title }));

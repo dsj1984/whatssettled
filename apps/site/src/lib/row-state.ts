@@ -6,6 +6,7 @@ import { answerOf } from './settled-answer.ts';
 import { headlineOf, leadStatements } from './status.ts';
 import { STATUS_GROUPS, type StatusGroup } from './status-groups.ts';
 import { statusOfRule } from './status-kinds.ts';
+import { strengthNote } from './strength.ts';
 
 /** Somebody has raised a problem, so no other part may hide it. */
 const ALARMS = ['conflicting', 'disputed'];
@@ -83,7 +84,11 @@ export function rowState(index: SiteIndex, problem: Problem): Row['state'] {
   }
 
   const { slug, short } = first.group;
-  if (slug !== 'settled') return { icon: slug, text: short, note: claimNote(index, statements) };
+  if (slug !== 'settled') {
+    const [only] = statements.length === 1 ? statements : [];
+    const note = claimNote(index, statements) ?? (only ? strengthNote(index, only) : null);
+    return { icon: slug, text: short, note };
+  }
   const answers = new Set(parts.map(({ answer }) => answer));
   if (answers.size > 1) return { icon: slug, text: short, note: 'The answer differs by part' };
   const text = first.answer ? `${short}: ${first.answer}` : short;

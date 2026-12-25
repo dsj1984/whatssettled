@@ -34,6 +34,30 @@ test('the search box offers problems and the keyboard can open one', async ({ pa
   await expect(page).toHaveURL(PAGES.problem);
 });
 
+test('the empty search box offers a few lists, and a search without a match the closest', async ({
+  page,
+}) => {
+  await page.goto('/');
+  const box = page.getByRole('combobox', { name: 'Search problems' });
+  await expect(page.getByRole('listbox')).toBeHidden();
+  await box.click();
+  await expect(page.getByRole('option').first()).toHaveText('Recently settled');
+  await box.fill('swinnerton dyer zebra');
+  await expect(page.getByRole('option').last()).toHaveText('No exact match. See the closest ones');
+  await box.fill('');
+  await page.getByRole('option', { name: 'Has a prize' }).click();
+  await expect(page).toHaveURL('/browse/with/a-prize');
+});
+
+test('the note about late updates is not in the page until it is true', async ({ page }) => {
+  await page.clock.setFixedTime('2026-12-24T00:00:00Z');
+  await page.goto('/about');
+  await expect(page.locator('#late')).toBeEmpty();
+  await page.clock.setFixedTime('2027-01-24T00:00:00Z');
+  await page.goto('/about');
+  await expect(page.locator('#late')).toContainText('Some records may be behind');
+});
+
 test('filters combine, share an address, and come off again', async ({ page }) => {
   await page.goto('/browse/field/mathematics/number-theory');
   const status = page.getByRole('status').first();

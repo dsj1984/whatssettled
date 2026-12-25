@@ -26,6 +26,8 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/settled` | How much is settled: a ring for each whole field |
 | `/waits` | How long answers took, and what became of early drug approvals |
 | `/changes` | Statuses that moved because of news, newest first |
+| `/changes/{area}` | The same for one of the four areas: `math`, `physical`, `life` or `society` |
+| `/changes/feed/{what}.xml` | The same as an Atom feed: `all`, an area, or a whole field such as `medicine` |
 | `/changes/ours` | Statuses that changed only because of our own work |
 | `/how-it-works` | Methods, marks and headline rules |
 | `/how-it-works/corrections` | Every correction, newest first |

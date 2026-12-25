@@ -1,4 +1,5 @@
 import { problemPath } from '@whatssettled/core';
+import { AREAS } from './areas.ts';
 import type { SiteIndex } from './dataset.ts';
 import { activeProblems, familyGroups, fieldGroups, statusGroups, withGroups } from './lists.ts';
 
@@ -14,6 +15,7 @@ export function sitemapParts(index: SiteIndex): string[][] {
     '/settled',
     '/waits',
     '/changes',
+    ...AREAS.map(({ slug }) => `/changes/${slug}`),
     '/changes/ours',
     '/how-it-works',
     '/how-it-works/corrections',

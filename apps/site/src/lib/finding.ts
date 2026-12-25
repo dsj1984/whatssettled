@@ -155,9 +155,12 @@ export function evidenceNotice({ details_json }: Evidence): (Notice & { value: s
   return { value, ...wordNotice(value, on, url) };
 }
 
+/** A later study or check of what a paper reported. Null for any other evidence. */
+export const repeatOf = (row: Evidence) => repeatSchema.safeParse(row.details_json).data ?? null;
+
 function repeatStudy(kind: Kind, row: Evidence): RepeatStudy[] {
-  const { success, data } = repeatSchema.safeParse(row.details_json);
-  if (!success) return [];
+  const data = repeatOf(row);
+  if (!data) return [];
   const { repeat, result, shares_authors: shares } = data;
   const notice = evidenceNotice(row);
   const counts = result !== null && notice?.value !== 'retracted';

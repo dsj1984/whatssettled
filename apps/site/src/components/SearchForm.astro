@@ -20,5 +20,5 @@ const { big = false, suggest = true } = Astro.props;
     spellcheck="false"
   />
   <button>{big ? 'Search' : <><span class="vh">Search</span><span aria-hidden="true">→</span></>}</button>
-  {suggest && <ul id="suggestions" role="listbox" aria-label="Problems" hidden></ul>}
+  {suggest && <ul id="suggestions" role="listbox" aria-label="Suggestions" hidden></ul>}
 </form>

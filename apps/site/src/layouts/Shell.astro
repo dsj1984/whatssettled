@@ -7,7 +7,7 @@ import SearchForm from '../components/SearchForm.astro';
 import type { AreaSlug } from '../lib/area-names.ts';
 import { ANALYTICS_TOKEN, reportUrl } from '../lib/links.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
-import { formatDate, formatDateTime } from '../lib/text.ts';
+import { formatDate } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
 import font from '../styles/fonts/figtree-latin-wght-normal.woff2?url';
 import '../styles/global.css';
@@ -117,9 +117,7 @@ const canonical = new URL(
         </aside>
       )
     }
-    <p id="late" class="bar" role="status" hidden data-as-of={asOf}>
-      Our last successful update was {formatDateTime(asOf)}. Some records may be behind.
-    </p>
+    <p id="late" class="bar" role="status" hidden data-as-of={asOf}></p>
     <main id="main"><div class="wrap"><slot /></div></main>
     <footer>
       <div class="wrap">
