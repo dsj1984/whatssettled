@@ -61,6 +61,12 @@ it('gives numbered asteroids the name that people know', () => {
   expect(factsOf('29075').page?.title).toBe('Could the asteroid 1950 DA hit Earth?');
 });
 
+it('lists an asteroid once that was removed under a name and again under its number', () => {
+  const ids = records.map((record) => record.native_id);
+  expect(ids).toContain('620100');
+  expect(ids).not.toContain('2016 WJ1');
+});
+
 it('refuses a list that is cut short', () => {
   const body = JSON.stringify({ ...JSON.parse(atRisk.body), count: '2282' });
   expect(() => adapter.parse({ ...atRisk, body })).toThrow('of 2282 asteroids');

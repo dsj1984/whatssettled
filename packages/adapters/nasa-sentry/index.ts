@@ -39,6 +39,9 @@ const NUMBERED: Readonly<Record<string, string>> = {
   '620100': '2016 WJ1',
 };
 
+/** Removed under these names, and listed again later under a number, which tells where they stand. */
+const LISTED_AGAIN: ReadonlySet<string> = new Set(['2001 WN5', '2012 DA14', '2016 WJ1']);
+
 const fieldsSchema = z.object({
   chance: z.number().nullable(),
   last_seen: z.string().nullable(),
@@ -75,7 +78,8 @@ export const adapter = defineAdapter({
 
   parse(item) {
     if (isRemoved(item)) {
-      return readList(removedSchema, item).map(({ des, removed }) => ({
+      const cleared = readList(removedSchema, item).filter(({ des }) => !LISTED_AGAIN.has(des));
+      return cleared.map(({ des, removed }) => ({
         native_id: des,
         url: 'https://cneos.jpl.nasa.gov/sentry/removed.html',
         title: NUMBERED[des] ?? des,
