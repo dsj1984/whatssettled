@@ -7,37 +7,31 @@ import { INTRO, INTRO_LINE } from '../lib/intro.ts';
 import { recentChanges } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { areaMenu } from '../lib/site-info.ts';
-import { withPart } from '../lib/text.ts';
 import { longestWaits, yearsOf } from '../lib/waits.ts';
 
 const index = siteIndex();
 const [split] = foldStaleCopies(index, listDisagreements(index)).shown;
 const [change] = recentChanges(index, 1).items;
 const wait = longestWaits(index).toSorted((a, b) => yearsOf(b) - yearsOf(a))[0];
+const years = wait && yearsOf(wait);
+/** Each has one example, on one line. */
 const more = [
   {
     title: 'Where sources disagree',
     href: '/disagreements',
-    example: split && {
-      name: withPart(split.problemTitle, split.statementLabel),
-      text: `${split.kind}.`,
-    },
-    empty: 'No open disagreements.',
+    line: split?.problemTitle ?? 'No open disagreements',
   },
   {
     title: 'How long an answer takes',
     href: '/waits',
-    example: wait && {
-      name: wait.title,
-      text: `${yearsOf(wait) === 1 ? '1 year' : `${yearsOf(wait)} years`}, from ${Math.floor(wait.from)} to ${Math.floor(wait.to)}.`,
-    },
-    empty: 'No source with both years has been read yet.',
+    line: wait
+      ? `${years} year${years === 1 ? '' : 's'}: ${wait.title}`
+      : 'No source with both years has been read yet',
   },
   {
     title: 'Recent changes',
     href: '/changes',
-    example: change && { name: change.title, text: change.text },
-    empty: 'Nothing has moved since we began to watch.',
+    line: change?.title ?? 'Nothing has moved since we began to watch',
   },
 ];
 ---
@@ -57,12 +51,10 @@ const more = [
     <h2 class="vh">More to see</h2>
     <ul class="more-links">
       {
-        more.map(({ title, href, example, empty }) => (
+        more.map(({ title, href, line }) => (
           <li>
             <h3><a href={href}>{title}</a></h3>
-            <p>
-              {example ? <><b>{example.name}.</b> {example.text}</> : empty}
-            </p>
+            <p>{line}</p>
           </li>
         ))
       }
