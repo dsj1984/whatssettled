@@ -4,6 +4,7 @@ import {
   WITH_GROUPS,
   type WithSlug,
 } from '../lib/status-groups.ts';
+import { SERIES, type SeriesSlug } from './series.ts';
 
 /** Problems on one page of a list. */
 export const PAGE_SIZE = 50;
@@ -30,6 +31,8 @@ export interface ExploreState {
   with: readonly WithSlug[];
   /** A part of a ring, such as "recent", or "recent.math" for an area. See `RING_PARTS`. */
   ring: string | null;
+  /** One of SERIES. */
+  kind: SeriesSlug | null;
   sort: Sort;
   page: number;
 }
@@ -41,13 +44,20 @@ export const EVERYTHING: ExploreState = {
   status: null,
   with: [],
   ring: null,
+  kind: null,
   sort: 'suggested',
   page: 1,
 };
 
 /** The file of a list that has one, such as "field/mathematics/number-theory". */
 function listPath(state: ExploreState): string | null {
-  if (state.q || state.ring || state.sort !== 'suggested' || state.page > MAX_LIST_PAGES)
+  if (
+    state.q ||
+    state.ring ||
+    state.kind ||
+    state.sort !== 'suggested' ||
+    state.page > MAX_LIST_PAGES
+  )
     return null;
   const parts = [
     ...(state.field ? [`field/${state.field}`] : []),
@@ -70,6 +80,7 @@ export function hrefOf(state: ExploreState): string {
     ['status', state.status],
     ...state.with.map((slug) => ['with', slug]),
     ['ring', state.ring],
+    ['kind', state.kind],
     ['sort', state.sort === 'suggested' ? '' : state.sort],
     ['page', state.page > 1 ? String(state.page) : ''],
   ]
@@ -102,6 +113,7 @@ export function parseState(url: URL, fields: ReadonlySet<string>): ExploreState 
     status,
     with: WITH_GROUPS.map((g) => g.slug).filter((slug) => having.includes(slug)),
     ring: query.get('ring'),
+    kind: SERIES.find((s) => s.slug === query.get('kind'))?.slug ?? null,
     sort: SORTS.find((s) => s.slug === query.get('sort'))?.slug ?? 'suggested',
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,
   };

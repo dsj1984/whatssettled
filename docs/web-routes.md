@@ -39,6 +39,7 @@ fields below it.
 A list has at most 50 pages as files. Combined filters, sorting and later pages use a
 query, and need JavaScript: `/browse?field=…&group=…&status=…&with=…&ring=…&sort=…&page=…`. `/search`
 takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
+`kind` is one of the kinds in `explore/series.ts`, such as `detections`, which searches fold.
 `ring` is a part of a ring, such as `recent`, or `recent.math` for an area. The parts are in
 `RING_PARTS` in `apps/site/src/explore/files.ts`.
 

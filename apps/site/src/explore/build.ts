@@ -28,6 +28,8 @@ export interface CatalogEntry {
   fields: number[];
   /** One bit for each of WITH_GROUPS. */
   having: number;
+  /** Its place in SERIES plus one, or 0. */
+  series: number;
   /** When its status last changed. */
   changedAt: string | null;
 }
@@ -129,6 +131,7 @@ export function buildCatalogFiles(
       row.statuses.reduce((bits, i) => bits | (1 << i), 0),
     ),
     having: Uint8Array.from(entries, (entry) => entry.having),
+    series: Uint8Array.from(entries, (entry) => entry.series),
     changed: Uint16Array.from(entries, ({ changedAt }) =>
       changedAt ? Math.floor(Date.parse(changedAt) / DAY_MS) : 0,
     ),

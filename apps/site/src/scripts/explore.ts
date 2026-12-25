@@ -36,6 +36,10 @@ const empty = element('explore-empty');
 const failed = element('explore-failed');
 const pager = element('explore-pages');
 const settled = element('explore-settled');
+const near = element('explore-near');
+const words = element('explore-words');
+/** After this long the old list would look like the answer to the new question. */
+const LATE_MS = 200;
 
 /** On a phone the families are one row that scrolls, so bring the chosen one into it. */
 function showChosen(): void {
@@ -57,6 +61,13 @@ function open(): Promise<Catalog> {
 async function show(url: URL): Promise<void> {
   const turn = ++newest;
   root.setAttribute('aria-busy', 'true');
+  const asked = url.searchParams.get('q')?.trim();
+  if (asked) title.textContent = resultsFor(asked);
+  const late = setTimeout(() => {
+    if (turn !== newest) return;
+    root.dataset.late = '';
+    status.textContent = asked ? 'Searching…' : 'Loading…';
+  }, LATE_MS);
   try {
     let all = await open();
     let state = parseState(url, new Set(all.meta.fields.map((f) => f.id)));
@@ -80,11 +91,25 @@ async function show(url: URL): Promise<void> {
     note.hidden = !text;
     document.title = `${name} | What’s Settled`;
     status.textContent =
-      result.total === 0 && state.q
-        ? `No problem matches “${state.q}”. That does not mean it is open or unknown.`
+      result.isNear || (result.total === 0 && state.q)
+        ? `No problem matches “${state.q}”${result.isNear ? '' : ' with these filters'}. That does not mean it is open or unknown.`
         : `${count(result.total)} ${result.total === 1 ? 'problem' : 'problems'}`;
     chips.innerHTML = chipsHtml(state, result.fields, result.ring);
+    const search = state.q ? await import('../explore/searching.ts') : null;
+    if (turn !== newest) return;
     rows.innerHTML = result.rows.map(rowHtml).join('');
+    // From the last one, so that a line put in does not move the places of the others.
+    for (const { after, slug, total } of result.folds.toReversed()) {
+      rows.children[after]?.insertAdjacentHTML(
+        'afterend',
+        search?.foldHtml(state, slug, total) ?? '',
+      );
+    }
+    // Filters could only take away from nothing.
+    root.toggleAttribute('data-none', result.isNear && result.total === 0);
+    near.hidden = !result.isNear || result.total === 0;
+    words.innerHTML = search?.wordsHtml(result.words) ?? '';
+    element('explore-try').hidden = result.words.length === 0;
     const pages = pagerHtml(result.page, result.pages, (page) => hrefOf({ ...state, page }));
     pager.innerHTML = pages && `<nav aria-label="Pages">${pages}</nav>`;
     empty.hidden = result.total > 0 || state.q !== '';
@@ -110,10 +135,12 @@ async function show(url: URL): Promise<void> {
     status.textContent = '';
     failed.hidden = false;
   } finally {
+    clearTimeout(late);
     if (turn === newest) {
       root.removeAttribute('aria-busy');
       root.dataset.ready = '';
       delete root.dataset.waiting;
+      delete root.dataset.late;
     }
   }
 }

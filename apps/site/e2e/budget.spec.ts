@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { PAGE_BUDGET, PAGES, SCRIPT_BUDGET } from './pages.ts';
+import { LIST_SCRIPT_BUDGET, PAGE_BUDGET, PAGES, SCRIPT_BUDGET } from './pages.ts';
 
 test.skip(({ viewport }) => viewport?.width !== 390, 'Both sizes load the same files');
 
@@ -20,7 +20,8 @@ for (const [name, path] of Object.entries(PAGES)) {
     const sum = (type?: string) =>
       [...sizes].reduce((n, [id, size]) => (!type || types.get(id) === type ? n + size : n), 0);
     test.info().annotations.push({ type: 'bytes', description: `${sum('Script')} of ${sum()}` });
-    expect(sum('Script')).toBeLessThan(SCRIPT_BUDGET);
+    const isList = (await page.locator('#explore').count()) > 0;
+    expect(sum('Script')).toBeLessThan(isList ? LIST_SCRIPT_BUDGET : SCRIPT_BUDGET);
     expect(sum()).toBeLessThan(PAGE_BUDGET);
   });
 }
