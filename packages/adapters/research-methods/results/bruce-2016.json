@@ -1,0 +1,75 @@
+{
+  "doi": "10.1186/s12916-016-0631-5",
+  "published": "2016-06-10",
+  "title": "Impact of interventions to improve the quality of peer review of biomedical journals: a systematic review and meta-analysis",
+  "authors": "Bruce et al. (2016)",
+  "results": {
+    "training": {
+      "title": "Do reviewers write better reviews after training?",
+      "topic": "Peer review",
+      "result": "not_replicated",
+      "word": "no impact",
+      "finding": "Training had no impact on the quality of the peer review report, but the heterogeneity across studies was high (66.2 %) and the 95 % confidence interval (95 % CI) relatively large",
+      "trials": 4,
+      "spread": 66
+    },
+    "statistician": {
+      "title": "Do papers get better when a statistician reviews them too?",
+      "topic": "Peer review",
+      "result": "stated_open",
+      "word": "need to be reproduced in other contexts",
+      "finding": "However, these studies were performed in a single journal and need to be reproduced in other contexts",
+      "effect": "SMD, 0.58; 95 % CI, 0.19 to 0.98",
+      "trials": 2,
+      "spread": 0
+    },
+    "checklist": {
+      "title": "Do papers get better when reviewers use a checklist?",
+      "topic": "Peer review",
+      "result": "not_replicated",
+      "word": "no effect",
+      "finding": "[U]se of a checklist had no effect on the quality of the final manuscript as compared with the usual process",
+      "effect": "SMD, 0.19; 95 % CI, –0.22 to 0.61",
+      "trials": 2,
+      "spread": 38
+    },
+    "open-quality": {
+      "title": "Do reviewers write better reviews when their names will be known?",
+      "topic": "Peer review",
+      "result": "confirmed",
+      "word": "increased",
+      "finding": "With open peer review, the quality of the peer review report increased",
+      "effect": "SMD, 0.14; 95 % CI, 0.05 to 0.24",
+      "spread": 0
+    },
+    "open-rejection": {
+      "title": "Do reviewers reject fewer papers when their names will be known?",
+      "topic": "Peer review",
+      "result": "confirmed",
+      "word": "decreased",
+      "finding": "[T]he recommendation to reject manuscripts for publication decreased, but the heterogeneity across studies was high",
+      "effect": "OR, 0.56; 95 % CI, 0.33 to 0.94",
+      "spread": 67
+    },
+    "blind-quality": {
+      "title": "Do reviewers write better reviews when they do not know who wrote the paper?",
+      "topic": "Peer review",
+      "result": "not_replicated",
+      "word": "did not affect",
+      "finding": "Blinded peer review did not affect the quality of the peer review report",
+      "effect": "SMD, 0.12; 95 % CI, –0.12 to 0.36",
+      "trials": 3,
+      "spread": 68
+    },
+    "blind-rejection": {
+      "title": "Are fewer or more papers rejected when reviewers do not know who wrote them?",
+      "topic": "Peer review",
+      "result": "not_replicated",
+      "word": "did not affect the rate of rejection",
+      "finding": "Blinded peer review i.e. peer reviewers are blinded to author names and affiliation did not affect the rate of rejection",
+      "effect": "OR, 0.77; 95 % CI, 0.39 to 1.50",
+      "trials": 3,
+      "spread": 69
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.1371/journal.pbio.3002255",
+  "title": "Open peer review urgently requires evidence: A call to action",
+  "authors": "Ross-Hellauer et al.",
+  "published": "2023-10-04",
+  "license": "CC-BY-4.0",
+  "word": "evidence",
+  "topic": "Open peer review",
+  "subfield": "own:research-on-research",
+  "questions": {
+    "1": "How do variants of [open peer review] affect the content and quality of the review process?",
+    "2": "What are the implications of [open peer review] elements for reviewers, authors, and other stakeholders involved in the review process?",
+    "3": "How do models of [open peer review] apply to review of objects other than traditional journal articles?"
+  }
+}

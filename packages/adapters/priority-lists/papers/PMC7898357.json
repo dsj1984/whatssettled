@@ -1,0 +1,23 @@
+{
+  "year": "2020",
+  "doi": "10.12688/f1000research.26594.1",
+  "title": "Improving open and rigorous science: ten key future research opportunities related to rigor, reproducibility, and transparency in scientific research",
+  "authors": "Valdez et al.",
+  "published": "2020-10-14",
+  "license": "CC-BY-4.0",
+  "word": "future research opportunities",
+  "topic": "Errors and transparency in research",
+  "subfield": "own:research-on-research",
+  "questions": {
+    "1": "Can [courses in statistics and mathematical modeling that focus on rigor, reproducibility and transparency] improve statistical practice?",
+    "2": "Can specialized training in scientific writing improve transparency?",
+    "3": "Does modality [such as face to face or online] affect the efficacy of [education in rigor, reproducibility and transparency]?",
+    "4": "Can automation help identify errors [in scientific publications] more efficiently?",
+    "5": "What is the prevalence and impact of errors [in scientific publications]?",
+    "6": "Do error prevention workflows reduce errors [in research]?",
+    "7": "How do we encourage post-publication error correction?",
+    "8": "How does “spin” in research communication affect stakeholders’ understanding and use of research evidence?",
+    "9": "Do tools to aid writing research reports increase the comprehensiveness and clarity of research reports?",
+    "10": "Is it possible to inculcate scientific values and norms related to truthful, rigorous, accurate, and comprehensive scientific reporting?"
+  }
+}
