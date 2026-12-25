@@ -24,6 +24,9 @@ const BANNED =
 const STATUS =
   /\b(?:(?:still|remains?) (?:an? )?(?:open|unknown|unproved|a mystery)|unproved|unresolved|open (?:problem|question)s?|(?:nobody|no one|no-one) (?:has|knows|yet|can)|yet to be|not yet|to this day|proof (?:is|was|has been) (?:claimed|announced|found)|claim(?:s|ed)? (?:a|to have a) proof)\b/giu;
 
+/** Our own word for the material the model gets. Readers have never seen a pack. */
+const OUR_WORDS = /\bthe pack\b/iu;
+
 interface Passage {
   readonly where: string;
   readonly text: string;
@@ -85,6 +88,9 @@ function wordProblems({ where, text }: Passage): string[] {
   return [
     ...banned.map((word) => `${where} uses the word "${word}", which is not allowed.`),
     ...status.map((words) => `${where} says something about status: "${words}".`),
+    ...(OUR_WORDS.test(plain)
+      ? [`${where} says "the pack", which readers do not know. Name the thing itself.`]
+      : []),
     ...(plain.includes('!') ? [`${where} has an exclamation mark.`] : []),
     ...sentencesOf(plain)
       .filter((sentence) => wordsOf(sentence).length > MAX_SENTENCE_WORDS)

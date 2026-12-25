@@ -1,6 +1,7 @@
 import { HttpError } from '@whatssettled/adapter-kit';
 import { describe, expect, it } from 'vitest';
-import { articleExcerpt, articleText, createArticleReader } from './article.ts';
+import { articleExcerpt, createArticleReader } from './article.ts';
+import { articleText } from './article-text.ts';
 import { ReferenceUnavailable } from './references.ts';
 
 const math = (tex: string) =>

@@ -19,12 +19,8 @@ function http(body: string | Error): HttpClient & { urls: string[] } {
   };
 }
 
-const page = (fields: object) =>
-  JSON.stringify({
-    query: {
-      pages: [{ title: 'Beal conjecture', extract: 'Text.', revisions: [{ revid: 7 }], ...fields }],
-    },
-  });
+const page = (body: string, name = 'Beal_conjecture') =>
+  `<script>RLCONF={"wgPageName":${JSON.stringify(name)},"wgRevisionId":7};</script>${body}`;
 const paper = (descriptions: object[]) =>
   JSON.stringify({
     data: { attributes: { titles: [{ title: "Roth's\n  theorem" }], descriptions, version: '2' } },
@@ -57,21 +53,49 @@ describe('links', () => {
 });
 
 describe('createReferenceReader', () => {
-  it('reads an article and notes its revision', async () => {
-    expect(await createReferenceReader(http(page({}))).read(LINK)).toEqual({
+  it('reads the page of an article, not the closed API, and notes its revision', async () => {
+    const client = http(page('<p>Text.</p>'));
+    expect(await createReferenceReader(client).read(LINK)).toEqual({
       origin: 'wikipedia',
       title: 'Wikipedia: Beal conjecture',
       url: 'https://en.wikipedia.org/wiki/Beal_conjecture',
       revision: '7',
       text: 'Text.',
     });
+    expect(client.urls).toEqual(['https://en.wikipedia.org/wiki/Beal_conjecture']);
   });
 
-  it('skips pages that are missing or only point elsewhere', async () => {
-    const missing = page({ missing: true, extract: undefined });
-    expect(await createReferenceReader(http(missing)).read(LINK)).toBeNull();
-    const fork = page({ pageprops: { disambiguation: '' } });
-    expect(await createReferenceReader(http(fork)).read(LINK)).toBeNull();
+  it('names the article that a redirect leads to', async () => {
+    const client = http(page('<p>Text.</p>', 'Artin"s_law,_new'));
+    expect(await createReferenceReader(client).read(LINK)).toMatchObject({
+      title: 'Wikipedia: Artin"s law, new',
+      url: 'https://en.wikipedia.org/wiki/Artin%22s_law,_new',
+    });
+  });
+
+  it('moves the section that a link names up behind the opening', async () => {
+    const long = `<p>${'a'.repeat(5000)}</p><h2 id="Early">Early</h2><p>b</p><h2 id="History">History</h2><p>c</p>`;
+    const read = async (link: string) =>
+      (await createReferenceReader(http(page(long))).read(link))?.text;
+    expect(await read(LINK)).toBe(`${'a'.repeat(3000)}\n[…]\n# History\nc`);
+    for (const link of [
+      LINK.replace('History', 'Gone'),
+      LINK.replace('History', '%'),
+      LINK.split('#')[0] ?? '',
+    ]) {
+      expect(await read(link)).toBe(`${'a'.repeat(5000)}\n# Early\nb\n# History\nc`);
+    }
+  });
+
+  it('skips pages without text or that only point elsewhere', async () => {
+    const read = (body: string) => createReferenceReader(http(page(body))).read(LINK);
+    expect(await read('<div>Nothing</div>')).toBeNull();
+    expect(await read('<p>May refer to:</p><table class="dmbox-disambig"></table>')).toBeNull();
+  });
+
+  it('tries again later when a page does not say its revision', async () => {
+    const read = createReferenceReader(http('<p>Text.</p>')).read(LINK);
+    await expect(read).rejects.toThrow(ReferenceUnavailable);
   });
 
   it('reads the abstract and version of a paper, from DataCite and not from arXiv', async () => {
