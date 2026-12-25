@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma14205979",
+  "title": "Local Interactions of Atmospheric Oxygen with MoS2 Crystals",
+  "authors": "Szoszkiewicz and Di Bartolomeo",
+  "year": "2021",
+  "published": "2021-10-11",
+  "license": "CC-BY-4.0",
+  "topic": "Two-dimensional materials",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "How does oxygen etch thin crystals of molybdenum disulfide?",
+      "quote": "However, despite substantial efforts interactions of oxygen with single MoS2 flakes and crystals are still not well understood, particularly in terms of several competing thermal etching mechanisms.",
+      "word": "still not well understood"
+    }
+  }
+}

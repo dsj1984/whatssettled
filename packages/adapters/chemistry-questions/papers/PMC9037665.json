@@ -1,0 +1,30 @@
+{
+  "doi": "10.1039/d1ra02887a",
+  "title": "On the key role of aluminium and other heteroatoms during interzeolite conversion synthesis",
+  "authors": "Devos and others",
+  "year": "2021",
+  "published": "2021-07-27",
+  "license": "CC-BY-3.0",
+  "word": "unanswered",
+  "topic": "Making one zeolite from another",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "What is the root cause of (kinetic) crystallization differences between zeolites forming from crystalline or amorphous/soluble sources?"
+    },
+    "2": {
+      "title": "Making one zeolite from another: Do ‘nanoparts’ actually participate in crystal growth or during nucleation?"
+    },
+    "3": {
+      "title": "During which stages does [aluminium play] a major role in [turning one zeolite into another]?"
+    },
+    "4": {
+      "title": "What is the speciation of the dissolved silicates and aluminates after [a zeolite is dissolved to make another]?"
+    },
+    "5": {
+      "title": "Why does making a zeolite from another zeolite work so well?",
+      "quote": "Yet, the mechanisms behind the success of interzeolite conversion remain unknown.",
+      "word": "remain unknown"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/s42004-020-00347-4",
+  "title": "Open questions on the chemical composition of airborne particles",
+  "authors": "Finlayson-Pitts and others",
+  "year": "2020",
+  "published": "2020-08-07",
+  "license": "CC-BY-4.0",
+  "topic": "What airborne particles are made of",
+  "subfield": "2304",
+  "questions": {
+    "1": {
+      "title": "What are the smallest airborne particles, below 100 nanometers, made of?",
+      "quote": "However, measuring the composition of these smaller (<100 nm) but more numerous particles remains largely an open issue.",
+      "word": "remains largely an open issue"
+    },
+    "2": {
+      "title": "Does a gas stay on the surface of a very viscous particle, and what does this do to its composition?",
+      "quote": "This may lead to a composition that differs from that expected based on solubility considerations alone, but little is known regarding such potential differences.",
+      "word": "little is known"
+    }
+  }
+}

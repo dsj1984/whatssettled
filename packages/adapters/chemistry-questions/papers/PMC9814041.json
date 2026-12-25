@@ -1,0 +1,27 @@
+{
+  "doi": "10.1038/s42004-022-00714-3",
+  "title": "Open questions on carbon-based molecules in space",
+  "authors": "Hansen and others",
+  "year": "2022",
+  "published": "2022-08-10",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Carbon molecules in space",
+  "subfield": "1607",
+  "questions": {
+    "1": {
+      "title": "Diffuse interstellar bands: Are these features due to highly processed PAHs [ring-shaped carbon molecules], or closed-shell cations?"
+    },
+    "2": {
+      "title": "Interstellar absorption at 217.5 nm: is the hump due to isolated gas-phase PAHs [ring-shaped carbon molecules] or clusters?"
+    },
+    "3": {
+      "title": "Interstellar absorption at 217.5 nm: How big do the PAHs [ring-shaped carbon molecules] need to be to account for the hump, and how much of the interstellar carbon budget would this require?"
+    },
+    "4": {
+      "title": "How are the large carbon molecules seen in space formed and destroyed?",
+      "quote": "In addition to the open questions on the carriers of astronomical spectroscopic features, there remain questions as to how these molecules are formed, and how they are destroyed.",
+      "word": "open questions"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/s42004-021-00529-8",
+  "title": "Open questions on chemistry in the synthesis and characterization of superheavy elements",
+  "authors": "Steinegger",
+  "year": "2021",
+  "published": "2021-06-10",
+  "license": "CC-BY-4.0",
+  "word": "Open questions",
+  "topic": "Chemistry of the superheavy elements",
+  "subfield": "1604",
+  "questions": {
+    "1": {
+      "title": "Do atoms of elements beyond oganesson live long enough to reach a detector?",
+      "quote": "Regardless, it remains to be seen if the increasingly short-lived radioisotopes of those elements of the 8th period survive the transit time of roughly 1 μs through the adjacent separator to the detector (see D in Fig. 1) in these years-long irradiation experiments."
+    },
+    "2": {
+      "title": "Which oxidation states would elements 121 to 138 have?",
+      "quote": "If radiochemists ever get hold of those elements, they will be confronted with challenging chemistry: The similarly small binding energies of all electrons in the 8s, 8p1/2, 7d, 6f, and 5g shells suggest high oxidations states and orbital-mixing of unknown character.",
+      "word": "unknown"
+    }
+  }
+}

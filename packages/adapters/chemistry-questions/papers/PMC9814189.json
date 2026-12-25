@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/s42004-022-00630-6",
+  "title": "Open questions on bonding involving lanthanide atoms",
+  "authors": "Vitova and others",
+  "year": "2022",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "topic": "Bonds of the lanthanides",
+  "subfield": "1604",
+  "questions": {
+    "1": {
+      "title": "Do lanthanide atoms form covalent bonds with their 4f electrons, as actinides do with 5f electrons?",
+      "quote": "Specifically, probing the occupied Ln 4f orbital is of interest to answer the open question if lanthanide atoms can form covalent bonds using their 4f orbitals similarly to actinide atoms, for which the usage of 5f orbitals has been documented.",
+      "word": "open question"
+    },
+    "2": {
+      "title": "Can lanthanide atoms in cluster compounds with other metals form covalent bonds?",
+      "quote": "Unusual Ln(II)-based molecular and Ln–(inter)metallic cluster-based compounds have largely unexplored bonding properties, and it is unclear whether and how commonly the lanthanide atoms in those materials can form covalent bonds.",
+      "word": "is unclear"
+    }
+  }
+}

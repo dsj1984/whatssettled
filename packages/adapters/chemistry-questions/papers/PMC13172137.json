@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s40820-026-02189-6",
+  "title": "Geometric and Electronic Engineering of Hydrogen Peroxide Production Electrocatalysts",
+  "authors": "Zhang and others",
+  "year": "2026",
+  "published": "2026-05-13",
+  "license": "CC-BY-4.0",
+  "topic": "Making hydrogen peroxide",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Which features of a catalyst make it reduce oxygen to hydrogen peroxide rather than water?",
+      "quote": "However, the relationships between the geometric and electronic structures of catalysts and their ORR activity and 2e– selectivity are still controversial.",
+      "word": "are still controversial"
+    }
+  }
+}

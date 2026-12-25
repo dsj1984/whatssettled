@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fchem.2021.808957",
+  "title": "Progress on Exploring the Luminescent Properties of Organic Molecular Aggregates by Multiscale Modeling",
+  "authors": "Zhao and Zheng",
+  "year": "2022",
+  "published": "2022-01-12",
+  "license": "CC-BY-4.0",
+  "topic": "Glowing host–guest compounds",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "Why do some molecules glow more brightly inside a host molecule?",
+      "quote": "However, the detailed structure–property relationship that determines the host–guest interaction–induced emission enhancement phenomenon remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

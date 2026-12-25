@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/membranes16090302",
+  "title": "A Three-Dimensional Framework for Rational Ion Separation with Polymeric Membrane Systems",
+  "authors": "Bess-Palacios and others",
+  "year": "2026",
+  "published": "2026-09-15",
+  "license": "CC-BY-4.0",
+  "topic": "Recycling lithium batteries",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "How much of the selectivity for lithium survives in real brines from spent batteries?",
+      "quote": "The question of how much of that selectivity is preserved in real brine matrices, with concentrations of Na+, K+, Ca2+, and organic matter characteristic of spent lithium battery effluents, remains unanswered in the literature.",
+      "word": "question"
+    }
+  }
+}

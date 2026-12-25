@@ -1,0 +1,31 @@
+{
+  "doi": "10.3390/ma16010248",
+  "title": "In-Service Delaminations in FRP Structures under Operational Loading Conditions: Are Current Fracture Testing and Analysis on Coupons Sufficient for Capturing the Essential Effects for Reliable Predictions?",
+  "authors": "Brunner and others",
+  "year": "2022",
+  "published": "2022-12-27",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Delamination of fiber composites",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "Is G [the energy release rate] from a coupon test a suitable parameter for describing the behaviour of delaminations in composite structures?"
+    },
+    "2": {
+      "title": "Can planar, two-dimensional, delamination propagation in composite plates or shells be properly predicted from essentially one-dimensional propagation in coupons?"
+    },
+    "3": {
+      "title": "How does fibre bridging in unidirectionally reinforced test coupons relate to delamination propagation in multidirectional lay-ups of components and structures?"
+    },
+    "4": {
+      "title": "Does planar delamination propagation depend on laminate thickness, thickness variation or the overall shape of the structure?"
+    },
+    "5": {
+      "title": "How does exposure to different, variable service environments affect delamination initiation and propagation?"
+    },
+    "6": {
+      "title": "Is the microscopic and mesoscopic morphology of FRP [fibre-reinforced polymer] composite structures sufficiently understood for accurate predictive modelling and simulation of delamination behaviour?"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "doi": "10.1038/s42004-021-00614-y",
+  "title": "Open questions on the transfer of chirality",
+  "authors": "Reid",
+  "year": "2021",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "Open questions",
+  "topic": "Passing on chirality in synthesis",
+  "subfield": "1605",
+  "questions": {
+    "1": {
+      "title": "What are the molecular interactions determining the transfer of chirality?"
+    },
+    "2": {
+      "title": "[Is it] possible in principle to design general catalysts [for enantioselective reactions]?"
+    },
+    "3": {
+      "title": "How general can an enantioselective catalyst be?"
+    },
+    "4": {
+      "title": "Are there weak interactions that steer the handedness of a product and have not yet been recognized?",
+      "quote": "A subsequently emerging question is whether additional NCIs have not yet been recognized as meaningful stereocontrolling elements?",
+      "word": "question"
+    }
+  }
+}

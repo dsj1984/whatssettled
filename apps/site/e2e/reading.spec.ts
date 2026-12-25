@@ -1,5 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { expect } from '@playwright/test';
 import { PAGES } from './pages.ts';
+import { test } from './test.ts';
 
 test('a reader finds a problem, opens the detail and reaches the source', async ({ page }) => {
   await page.goto('/');

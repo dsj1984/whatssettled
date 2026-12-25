@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/foods15224122",
+  "title": "Surface-Enhanced Raman Spectroscopy for Aflatoxin B1 Analysis: From Detectability to Quantitative Robustness and On-Site Deployment",
+  "authors": "Sun and others",
+  "year": "2026",
+  "published": "2026-11-17",
+  "license": "CC-BY-4.0",
+  "topic": "Raman sensors",
+  "subfield": "1602",
+  "questions": {
+    "1": {
+      "title": "Can surface-enhanced Raman spectroscopy reliably measure aflatoxin in real food?",
+      "quote": "However, whether SERS can consistently deliver reliable quantitative results under the complex food matrix conditions and stringent regulatory limits characteristic of AFB1 remains an open question.",
+      "word": "open question"
+    }
+  }
+}

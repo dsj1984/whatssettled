@@ -1,0 +1,22 @@
+{
+  "doi": "10.3389/fctls.2021.658965",
+  "title": "Grand Challenges in Computational Catalysis",
+  "authors": "Studt",
+  "year": "2021",
+  "published": "2021-04-15",
+  "license": "CC-BY-4.0",
+  "topic": "Computer models of catalysts",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "Can calculations at different scales of length and time be joined to model a catalyst at work?",
+      "quote": "Linking these various time and length scales with accurate free energy calculations in a multi-scale approach is still presenting a major challenge.",
+      "word": "major challenge"
+    },
+    "2": {
+      "title": "Can new catalysts be found by calculation alone?",
+      "quote": "The other grand challenge lies in the development of a knowledge-based approach enabling predictive modeling and thus fast computational screening for new catalyst leads.",
+      "word": "grand challenge"
+    }
+  }
+}

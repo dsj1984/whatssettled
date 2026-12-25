@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/membranes13040368",
+  "title": "Progress towards Stable and High-Performance Polyelectrolyte Multilayer Nanofiltration Membranes for Future Wastewater Treatment Applications",
+  "authors": "Bóna and others",
+  "year": "2023",
+  "published": "2023-03-23",
+  "license": "CC-BY-4.0",
+  "topic": "Making drinking water from seawater",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Does treating water with nanofiltration first keep desalination membranes working in the long run?",
+      "quote": "An important question remains unanswered in this study: how the hollow fiber NF pretreatment affects the stable functioning of RO membranes in the long run.",
+      "word": "important question"
+    }
+  }
+}

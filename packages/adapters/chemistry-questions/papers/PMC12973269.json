@@ -1,0 +1,22 @@
+{
+  "doi": "10.1021/acscatal.5c07014",
+  "title": "Grand Challenges and Opportunities in Stimulated Dynamic and Resonant Catalysis",
+  "authors": "Monai and others",
+  "year": "2026",
+  "published": "2026-02-11",
+  "license": "CC-BY-4.0",
+  "topic": "Catalysts driven by pulses",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "How does stretching and squeezing a catalyst in rapid cycles change its reactions?",
+      "quote": "Finally, the effect of dynamic strain on catalysis is yet to be understood and leveraged, despite decades of research in surface acoustic wave devices and the mechanical deformation of catalyst bodies.",
+      "word": "yet to be understood"
+    },
+    "2": {
+      "title": "How much charge can be packed onto a catalyst in an alternating electric field, and how fast can it be switched?",
+      "quote": "In these systems, the upper limit of charge condensation and the achievable modulation frequencies remain poorly characterized, highlighting the need for further evaluation.",
+      "word": "poorly characterized"
+    }
+  }
+}

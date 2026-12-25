@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/s42004-021-00483-5",
+  "title": "Open questions on the reactivity of Criegee intermediates",
+  "authors": "Caravan and others",
+  "year": "2021",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Criegee intermediates",
+  "subfield": "1902",
+  "questions": {
+    "1": {
+      "title": "How does a single water molecule attached to a Criegee intermediate change its reactions?",
+      "quote": "Developing a comprehensive understanding of how such complexation impacts reaction rates and product branching fractions of unimolecular and bimolecular reactions of reactive intermediates, such as the CIs formed from isoprene ozonolysis, is of significant fundamental interest and atmospheric pertinence."
+    },
+    "2": {
+      "title": "By which pathways do Criegee intermediates form the heavy molecules that grow into aerosol?",
+      "quote": "The pathways by which CIs can drive the formation of higher molecular weight, lower volatility SOA precursors, e.g., via the formation of functionalized hydroperoxides, requires further exploration.",
+      "word": "requires further exploration"
+    }
+  }
+}

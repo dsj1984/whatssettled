@@ -1,0 +1,30 @@
+{
+  "doi": "10.1038/s42004-020-00342-9",
+  "title": "Open questions on the physical properties of aerosols",
+  "authors": "Bzdek and others",
+  "year": "2020",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Physics of aerosols",
+  "subfield": "1902",
+  "questions": {
+    "1": {
+      "title": "Reactions in droplets: Are some aerosol microphysical properties more important than others in governing the magnitude of reaction acceleration?",
+      "subfield": "1606"
+    },
+    "2": {
+      "title": "Do droplets that are generated, reacted, and analysed within milliseconds undergo reaction at equilibrium, or do composition gradients arise due to rapid evaporation or limited diffusion timescales?",
+      "subfield": "1606"
+    },
+    "3": {
+      "title": "To what degree do fractal soot aggregates collapse in response to partitioning of semi-volatiles with varying surface tensions?"
+    },
+    "4": {
+      "title": "On what timescales do various [brown carbon] chromophores form and age?"
+    },
+    "5": {
+      "title": "What is the role of the particle surface in the [brown carbon] chemistry for reactions at liquid or solid particle surfaces?"
+    }
+  }
+}

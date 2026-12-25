@@ -1,0 +1,23 @@
+{
+  "doi": "10.3390/polym12010138",
+  "title": "A Comprehensive Review on Water Diffusion in Polymers Focusing on the Polymer–Metal Interface Combination",
+  "authors": "Yang and others",
+  "year": "2020",
+  "published": "2020-01-06",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Water in polymers",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "What are the main factors governing the exfoliation of metal and polymer [when water gets in between]?"
+    },
+    "2": {
+      "title": "Water in polymers: What are the conditions under which water clusters or an interaction between water and functional groups occur?"
+    },
+    "3": {
+      "title": "How do electrochemical reactions at the metal/polymer interface evolve?",
+      "subfield": "2508"
+    }
+  }
+}

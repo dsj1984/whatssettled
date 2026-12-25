@@ -1,0 +1,17 @@
+{
+  "doi": "10.1021/acs.chemmater.5c01751",
+  "title": "Lessons from Failed Attempts of Computationally Guided Synthesis of Aluminosilicate STF and IFR Zeolites in Hydroxide Media",
+  "authors": "Altundal and others",
+  "year": "2025",
+  "published": "2025-12-09",
+  "license": "CC-BY-4.0",
+  "topic": "Zeolites",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "Why can some predicted zeolites not be made?",
+      "quote": "This study aims to contribute answering the long-standing question of why some zeotypes cannot, or have not yet been, synthesized as aluminosilicates, using a computational approach that combines big data, artificial intelligence, accurate descriptors, and an algorithm for designing quaternary ammonium organic structure-directing agents (OSDAs) that help lower the total energy of the zeolite-OSDA system.",
+      "word": "long-standing question"
+    }
+  }
+}

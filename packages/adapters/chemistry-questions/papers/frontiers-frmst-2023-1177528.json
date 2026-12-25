@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/frmst.2023.1177528",
+  "title": "Grand challenge in membrane applications: Liquid",
+  "authors": "Hu",
+  "year": "2023",
+  "published": "2023-03-16",
+  "license": "CC-BY-4.0",
+  "topic": "Membranes for liquids",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Can membranes tell one ion or molecule from another of nearly the same size?",
+      "quote": "Therefore, the big challenge of membrane applications in precise separations lies in developing “fit-for-purpose” membranes with high selectivity at the molecular and ion levels.",
+      "word": "big challenge"
+    }
+  }
+}
