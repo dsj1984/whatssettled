@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s40820-025-01836-8",
+  "title": "Monolithic Perovskite/Perovskite/Silicon Triple-Junction Solar Cells: Fundamentals, Progress, and Prospects",
+  "authors": "Duan and others",
+  "year": "2025",
+  "published": "2025-07-21",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "Does light separate the ingredients of a perovskite fast enough to lower a solar cell’s voltage?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Given that the VOC is typically extracted from J-V measurements conducted within seconds, it remains unclear whether photo-induced phase segregation occurs rapidly enough to substantially impact the device VOC during such short timescales.",
+      "word": "remains unclear"
+    }
+  }
+}

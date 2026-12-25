@@ -1,0 +1,24 @@
+{
+  "doi": "10.48550/arXiv.2207.03389",
+  "title": "Benefits and Challenges of Dynamic Modelling of Cascading Failures in Power Systems",
+  "authors": "Dai and others",
+  "year": "2022",
+  "published": "2022-07-07",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2102",
+  "questions": {
+    "1": "What should a model of a spreading blackout assume?",
+    "2": "Do blackout models tuned to past blackouts help prevent new ones?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "At present, there is no clear consensus on the details of modelling assumptions for cascading failure simulation and analysis, as they vary in different systems and under different operating conditions.",
+      "word": "no clear consensus"
+    },
+    "2": {
+      "quote": "Although the tuning of simulators to reproduce past blackouts is important, it remains an open question whether such tuning will enhance the simulator's ability to provide useful decisions for other cascading blackouts.",
+      "word": "remains an open question"
+    }
+  }
+}

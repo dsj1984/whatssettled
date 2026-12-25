@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s20133740",
+  "title": "Review of Health Monitoring Techniques for Capacitors Used in Power Electronics Converters",
+  "authors": "Dang and Kwak",
+  "year": "2020",
+  "published": "2020-07-03",
+  "license": "CC-BY-4.0",
+  "topic": "Power electronics",
+  "subfield": "2208",
+  "questions": {
+    "1": "How should two types of capacitor be combined in a power converter?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the combined banks still have the following limitations: (1) the sizing criteria of the hybrid ratio is still an open question; (2) the hybrid ratio between two types of capacitor is mostly experience based.",
+      "word": "open question"
+    }
+  }
+}

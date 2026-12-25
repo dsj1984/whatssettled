@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-022-18452-w",
+  "title": "Fatigue damage assessment of complex railway turnout crossings via Peridynamics-based digital twin",
+  "authors": "Hamarat and others",
+  "year": "2022",
+  "published": "2022-08-23",
+  "license": "CC-BY-4.0",
+  "topic": "Railways",
+  "subfield": "2210",
+  "questions": {
+    "1": "How should fatigue damage be counted in a model of a railway crossing?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "That is because there is no consensus on the decision of nodal damage values.",
+      "word": "no consensus"
+    }
+  }
+}

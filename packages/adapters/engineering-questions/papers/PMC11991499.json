@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s25072173",
+  "title": "A Comparative Study of CO2 Forecasting Strategies in School Classrooms: A Step Toward Improving Indoor Air Quality",
+  "authors": "Garcia-Pinilla and others",
+  "year": "2025",
+  "published": "2025-03-29",
+  "license": "CC-BY-4.0",
+  "topic": "Ventilation",
+  "subfield": "2215",
+  "questions": {
+    "1": "Do complex AI models predict the air in a classroom better than simple ones?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether or not complex ML models consistently outperform simpler methods in TS forecasting remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

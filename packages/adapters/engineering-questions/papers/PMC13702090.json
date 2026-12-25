@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.jbiomech.2026.113574",
+  "title": "More isn’t always better: Higher exoskeleton torque does not consistently improve balance performance",
+  "authors": "Kim and others",
+  "year": "2026",
+  "published": "2026-09-10",
+  "license": "CC-BY-4.0",
+  "topic": "Exoskeletons",
+  "subfield": "2204",
+  "questions": {
+    "1": "Does balance decide how well an exoskeleton helps you walk?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it is unclear if these balance-related factors are linked to performance within an exoskeleton.",
+      "word": "it is unclear if"
+    }
+  }
+}

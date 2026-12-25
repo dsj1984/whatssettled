@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/adma.202502032",
+  "title": "Advancing Self‐Assembled Molecules Toward Interface‐Optimized Perovskite Solar Cells: from One to Two",
+  "authors": "Liu and others",
+  "year": "2025",
+  "published": "2025-04-29",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "How are the molecules arranged when the coating of a perovskite solar cell clumps together?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In the clusters of SAMs, whether the anchoring group was exposed to the surface or wrapped inside remains controversial. The direct observation of the aggregation process has not been realized yet.",
+      "word": "remains controversial"
+    }
+  }
+}

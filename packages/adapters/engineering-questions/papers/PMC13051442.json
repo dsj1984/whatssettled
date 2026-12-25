@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acselectrochem.5c00533",
+  "title": "Slow Scan Cyclic Voltammetry of Li-Ion Insertion in T‑Nb2O5 Reveals Hidden Peaks and Multi-Electron Redox",
+  "authors": "Salzer and others",
+  "year": "2026",
+  "published": "2026-03-19",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "2102",
+  "questions": {
+    "1": "What causes the sharp peaks when lithium enters niobium oxide very slowly?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The precise origin of these sharp cathodic features remains unresolved and represents an open avenue for future investigation.",
+      "word": "remains unresolved"
+    }
+  }
+}

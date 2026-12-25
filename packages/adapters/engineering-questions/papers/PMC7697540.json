@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ijerph17228354",
+  "title": "Impact of Urban Morphology and Climate on Heating Energy Consumption of Buildings in Severe Cold Regions",
+  "authors": "Song and others",
+  "year": "2020",
+  "published": "2020-11-11",
+  "license": "CC-BY-4.0",
+  "topic": "Buildings and energy",
+  "subfield": "2215",
+  "questions": {
+    "1": "Do denser buildings use less energy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "With regard to floor area ratio, many studies have discussed the relationship between FAR and building EUI, but there is still no consensus on whether a high FAR can reduce building energy consumption.",
+      "word": "no consensus"
+    }
+  }
+}

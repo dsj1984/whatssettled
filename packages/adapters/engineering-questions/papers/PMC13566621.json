@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma19173635",
+  "title": "Beyond SrTiO3: Emerging Perovskite Photocatalysts for Solar Water Splitting",
+  "authors": "Talebkeikhah and others",
+  "year": "2026",
+  "published": "2026-08-26",
+  "license": "CC-BY-4.0",
+  "topic": "Solar fuels",
+  "subfield": "2105",
+  "questions": {
+    "1": "Can a perovskite that absorbs visible light split water as well as strontium titanate does?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Consequently, it remains unclear whether the remarkable performance achieved with SrTiO3 can be replicated in visible-light-responsive perovskites.",
+      "word": "remains unclear"
+    }
+  }
+}

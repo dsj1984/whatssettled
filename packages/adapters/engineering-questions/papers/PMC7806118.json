@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/frobt.2020.00032",
+  "title": "Reinforcement Learning-Based Tracking Control of USVs in Varying Operational Conditions",
+  "authors": "Martinsen and others",
+  "year": "2020",
+  "published": "2020-03-20",
+  "license": "CC-BY-4.0",
+  "topic": "Ships",
+  "subfield": "2212",
+  "questions": {
+    "1": "How can you prove that a ship that learns while it sails is safe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Verifying this in a setting where the parameters are learned online is still an open problem.",
+      "word": "still an open problem"
+    }
+  }
+}

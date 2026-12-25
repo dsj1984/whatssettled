@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s12200-022-00025-4",
+  "title": "Toward memristive in-memory computing: principles and applications",
+  "authors": "Bao and others",
+  "year": "2022",
+  "published": "2022-05-12",
+  "license": "CC-BY-4.0",
+  "topic": "Computing hardware",
+  "subfield": "2208",
+  "questions": {
+    "1": "What is the best way to combine analog and digital processors that compute inside memory?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Besides that, the combination of the analog–digital co-processor and the pure-analog processor to take advantage of both is also worth exploring and remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

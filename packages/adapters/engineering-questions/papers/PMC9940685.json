@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-023-29944-8",
+  "title": "Isovists compactness and stairs as predictors of evacuation route choice",
+  "authors": "Snopková and others",
+  "year": "2023",
+  "published": "2023-02-20",
+  "license": "CC-BY-4.0",
+  "topic": "Fire safety",
+  "subfield": "2213",
+  "questions": {
+    "1": "Do people prefer to turn right or left when they leave a building?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Currently, there is no consensus on whether the route choice is also affected by its direction (whether it leads to the right or left), given the dominant hand used or the driving side of the road.",
+      "word": "no consensus"
+    }
+  }
+}

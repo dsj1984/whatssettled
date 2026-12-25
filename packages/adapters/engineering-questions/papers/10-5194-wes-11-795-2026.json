@@ -1,0 +1,19 @@
+{
+  "doi": "10.5194/wes-11-795-2026",
+  "title": "How accurately do engineering methods capture floating wind turbine performance and wake? A critical perspective using multi-fidelity simulations",
+  "authors": "Cioni and others",
+  "year": "2026",
+  "published": "2026-03-10",
+  "license": "CC-BY-4.0",
+  "topic": "Wind power",
+  "subfield": "2105",
+  "questions": {
+    "1": "How do the wakes behind floating wind turbines differ from those on fixed ones?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite recent progress in the investigation of fixed-bottom wind turbine wakes, understanding the wake dynamics of FOWTs and the differences from the fixed-bottom behavior over a range of operating conditions remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

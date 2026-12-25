@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym13020271",
+  "title": "Comparison of Degradation Behavior of Newly Developed Encapsulation Materials for Photovoltaic Applications under Different Artificial Ageing Tests",
+  "authors": "Barretta and others",
+  "year": "2021",
+  "published": "2021-01-15",
+  "license": "CC-BY-4.0",
+  "topic": "Solar panels",
+  "subfield": "2105",
+  "questions": {
+    "1": "How do additives in the plastic around solar cells change how it ages over decades?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Moreover, the influence of the materials formulation in terms of additives and their effects on encapsulant degradation over long term exposure is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}

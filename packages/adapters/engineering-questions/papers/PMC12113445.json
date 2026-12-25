@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma18102267",
+  "title": "Effect of Accelerated Degradation on the Dimensions and Mechanical Performance of 3D-Printed PLA Parts Using Different Filament Manufacturing Techniques",
+  "authors": "Castanon-Jano and others",
+  "year": "2025",
+  "published": "2025-05-13",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "How fast does printed PLA plastic break down outdoors?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "There is no consensus on maximum exposure thresholds or degradation kinetics for PLA under real outdoor conditions.",
+      "word": "no consensus"
+    }
+  }
+}

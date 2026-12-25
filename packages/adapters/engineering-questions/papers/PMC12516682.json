@@ -1,0 +1,29 @@
+{
+  "doi": "10.1111/risa.70054",
+  "title": "Managing infectious aerosols to counter engineered pandemics: Current recommendations and future research",
+  "authors": "Lerner and others",
+  "year": "2025",
+  "published": "2025-07-07",
+  "license": "CC-BY-4.0",
+  "topic": "Indoor air",
+  "subfield": "2215",
+  "questions": {
+    "1": "How well does each way of cleaning indoor air stop the most infectious diseases?",
+    "2": "What does cleaning indoor air do to people’s health over the years?",
+    "3": "Does cleaning indoor air bother people with sensitive skin, eyes or lungs?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How efficiently does each strategy disinfect air (in m3/min) and prevent the spread of the most infectious diseases in Settings #1–#5?",
+      "word": "How efficiently"
+    },
+    "2": {
+      "quote": "What are the long‐term health effects of spending typical amounts of time in Settings #1–#5 with each intervention?",
+      "word": "What are the long‐term health effects"
+    },
+    "3": {
+      "quote": "What are the short‐term health effects of each intervention on occupants of that setting who have skin, eye, or respiratory sensitivities?",
+      "word": "What are the short‐term health effects"
+    }
+  }
+}

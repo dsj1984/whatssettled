@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/s23094454",
+  "title": "External Human–Machine Interfaces for Automated Vehicles in Shared Spaces: A Review of the Human–Computer Interaction Literature",
+  "authors": "Brill and others",
+  "year": "2023",
+  "published": "2023-05-02",
+  "license": "CC-BY-4.0",
+  "topic": "Automated vehicles",
+  "subfield": "2203",
+  "questions": {
+    "1": "How should a self-driving car signal to people on foot and on bicycles?",
+    "2": "What does a self-driving car need to tell the people around it?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is currently no consensus regarding the optimal mode of communication to achieve the desired effectiveness of an eHMI.",
+      "word": "no consensus"
+    },
+    "2": {
+      "quote": "Furthermore, there is no consensus on what information is essential to communicate to VRUs, what modality (icon, text, light-based, auditory, etc.) is most effective, or the ideal communication strategy.",
+      "word": "no consensus"
+    }
+  }
+}

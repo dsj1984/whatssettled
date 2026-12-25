@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fnins.2022.959626",
+  "title": "Neuromorphic artificial intelligence systems",
+  "authors": "Ivanov and others",
+  "year": "2022",
+  "published": "2022-09-14",
+  "license": "CC-BY-4.0",
+  "topic": "Computing hardware",
+  "subfield": "2208",
+  "questions": {
+    "1": "Which features of the brain should computer chips copy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In the field of neuromorphic computing there is still no consensus on what properties should be copied from the brain.",
+      "word": "no consensus"
+    }
+  }
+}

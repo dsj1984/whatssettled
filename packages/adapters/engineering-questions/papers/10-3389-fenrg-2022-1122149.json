@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fenrg.2022.1122149",
+  "title": "Assessment of the protection system in response to different grid-tied converters",
+  "authors": "Xu and others",
+  "year": "2023",
+  "published": "2023-01-10",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2102",
+  "questions": {
+    "1": "Can the protection of a small grid cope when it joins or leaves the main grid?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, besides the generation, whether the protection system can coordinate this transition is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}

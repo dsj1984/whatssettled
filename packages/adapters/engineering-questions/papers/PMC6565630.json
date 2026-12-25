@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-019-10551-z",
+  "title": "Tailoring sodium intercalation in graphite for high energy and power sodium ion batteries",
+  "authors": "Xu and others",
+  "year": "2019",
+  "published": "2019-06-13",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "2102",
+  "questions": {
+    "1": "How can graphite be tuned so that sodium-ion batteries store more energy and deliver it faster?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How to tailor the co-intercalation potential for SIBs with high output voltage that can lead to high energy and power densities still remains an open question.",
+      "word": "open question"
+    }
+  }
+}

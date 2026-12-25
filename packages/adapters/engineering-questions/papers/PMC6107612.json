@@ -1,0 +1,19 @@
+{
+  "doi": "10.1098/rsta.2017.0336",
+  "title": "Friction of sea ice",
+  "authors": "Schulson",
+  "year": "2018",
+  "published": "2018-09-28",
+  "license": "CC-BY-4.0",
+  "topic": "Friction",
+  "subfield": "2210",
+  "questions": {
+    "1": "Does the friction of sea ice change after sliding a long way?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether sliding over a much greater distance has an effect is an open question.",
+      "word": "open question"
+    }
+  }
+}

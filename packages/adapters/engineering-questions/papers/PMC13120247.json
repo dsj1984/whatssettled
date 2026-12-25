@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/s26082460",
+  "title": "Vision-Based Artificial Intelligence for Adaptive Peen Forming: Sensing Architectures, Learning Models, and Closed-Loop Smart Manufacturing",
+  "authors": "Farooq and others",
+  "year": "2026",
+  "published": "2026-04-16",
+  "license": "CC-BY-4.0",
+  "topic": "Metal forming",
+  "subfield": "2209",
+  "questions": {
+    "1": "How accurate must a physics-based AI model be to control peen forming?",
+    "2": "Can an AI that controls peen forming still tell how sure it is when the metal or shape is new?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Validation of physics accuracy: How accurate must PDE residuals be for reliable predictions?",
+      "word": "How accurate must"
+    },
+    "2": {
+      "quote": "Do uncertainty estimates remain valid as the model encounters new materials, geometries?",
+      "word": "Do uncertainty estimates remain valid"
+    }
+  }
+}

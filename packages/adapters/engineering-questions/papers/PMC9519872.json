@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-022-19835-9",
+  "title": "Effect of processing parameters on texture and variant selection of as-built 300 maraging steel processed by laser powder bed fusion",
+  "authors": "Eres-Castellanos and others",
+  "year": "2022",
+  "published": "2022-09-28",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Can thicker layers or another laser change how crystals line up in 3D-printed metal?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether larger variations of layer thicknesses or a different laser emission strategy or printer could still lead to texture variations remains as an open question that must be further studied.",
+      "word": "open question"
+    }
+  }
+}

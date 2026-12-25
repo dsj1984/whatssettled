@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym18020192",
+  "title": "Polymer Composites in Additive Manufacturing: Current Technologies, Applications, and Emerging Trends",
+  "authors": "Rahman and others",
+  "year": "2026",
+  "published": "2026-01-10",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "How stable are parts printed from very different filled plastics?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Even though such a structure allows working with complex or densely filled formulations, the overall stability of the structure concerning various material compositions is an open question.",
+      "word": "open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fnins.2019.00804",
+  "title": "Direct Electrical Stimulation in Electrocorticographic Brain–Computer Interfaces: Enabling Technologies for Input to Cortex",
+  "authors": "Caldwell and others",
+  "year": "2019",
+  "published": "2019-08-07",
+  "license": "CC-BY-4.0",
+  "topic": "Brain-computer links",
+  "subfield": "2204",
+  "questions": {
+    "1": "How does touch created by stimulating the brain compare with real touch?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An open question is how using DES for feedback compares to a normal somatosensory pathway.",
+      "word": "open question"
+    }
+  }
+}

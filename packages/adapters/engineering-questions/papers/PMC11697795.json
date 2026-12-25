@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.ultsonch.2024.107185",
+  "title": "Micro-jet formation induced by the interaction of a spherical and toroidal cavitation bubble",
+  "authors": "Mur and others",
+  "year": "2024",
+  "published": "2024-12-06",
+  "license": "CC-BY-4.0",
+  "topic": "Fluid flow",
+  "subfield": "2210",
+  "questions": {
+    "1": "How can models of the tiny jets from collapsing bubbles be calibrated exactly?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Consequently, a consistent study allowing a mapping to this scenario does not yet exist, leaving exact calibration as an open question for future research.",
+      "word": "open question"
+    }
+  }
+}

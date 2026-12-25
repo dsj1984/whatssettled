@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s11671-016-1259-2",
+  "title": "Fundamental Study on the Fabrication of Inverted Planar Perovskite Solar Cells Using Two-Step Sequential Substrate Vibration-Assisted Spray Coating (2S-SVASC)",
+  "authors": "Zabihi and others",
+  "year": "2016",
+  "published": "2016-02-05",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "How does the speed at which the solvent dries shape a perovskite solar cell?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The effect of solvent evaporation rate or solvent volatility on chemical conversion and crystallization of perovskites is another open question in this field.",
+      "word": "open question"
+    }
+  }
+}

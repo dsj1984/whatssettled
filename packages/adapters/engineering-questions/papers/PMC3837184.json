@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.progpolymsci.2013.05.001",
+  "title": "Efficiency of bulk-heterojunction organic solar cells",
+  "authors": "Scharber and Sariciftci",
+  "year": "2013",
+  "published": "2013-12-01",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "Can organic solar cells get close to the theoretical limit with today’s materials?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether the material concepts available today will allow the development of organic solar cells approaching the SQ-limit remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

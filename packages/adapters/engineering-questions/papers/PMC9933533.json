@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acs.est.2c04246",
+  "title": "Linking Life Cycle and Integrated Assessment Modeling to Evaluate Technologies in an Evolving System Context: A Power-to-Hydrogen Case Study for the United States",
+  "authors": "Lamers and others",
+  "year": "2023",
+  "published": "2023-02-01",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogen",
+  "subfield": "2100",
+  "questions": {
+    "1": "Will high-temperature electrolyzers get cheaper as fast as today’s kind?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Yet, these studies are only partially based on PEME systems and it is unclear whether this LR would apply to similar, yet different electrolysis-based technologies like SOE.",
+      "word": "it is unclear whether"
+    }
+  }
+}

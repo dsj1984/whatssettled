@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym17010004",
+  "title": "A Critical Systematic Scoping Review on the Applications of Additive Manufacturing (AM) in the Marine Industry",
+  "authors": "Sözen and Neşer",
+  "year": "2024",
+  "published": "2024-12-24",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Does 3D printing use more or less energy than ordinary manufacturing?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "There is no consensus on energy issues in the AM field.",
+      "word": "no consensus"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s00348-022-03417-6",
+  "title": "The structure of near-wall re-entrant flow and its influence on cloud cavitation instability",
+  "authors": "Gawandalkar and Poelma",
+  "year": "2022",
+  "published": "2022-04-27",
+  "license": "CC-BY-4.0",
+  "topic": "Fluid flow",
+  "subfield": "2210",
+  "questions": {
+    "1": "What drives the backward jet that breaks up a cavitation cloud?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Consequently, there is no consensus on the physical mechanism driving the re-entrant jet initiated cloud shedding.",
+      "word": "no consensus"
+    }
+  }
+}

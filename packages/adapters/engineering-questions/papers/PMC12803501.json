@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acsenergylett.5c03429",
+  "title": "Navigating the Catholyte Landscape in All-Solid-State Batteries",
+  "authors": "Baumgärtner and others",
+  "year": "2025",
+  "published": "2025-12-24",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "2102",
+  "questions": {
+    "1": "How can lithium metal be kept stable next to metal chloride electrolytes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Contrary to LLZO or LPSCl, it is still unclear how lithium metal stability can be achieved in LMCs due to the propensity of the transition metal (e.g., In, Y, Nb, Ta, Ho) to be reduced by metallic lithium, and in some cases even by LiIn.",
+      "word": "still unclear"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym18172109",
+  "title": "Mass-Loaded Metamaterials Based on Polymer Matrix with Static–Dynamic Decoupling for Pressure-Resistant Broadband Underwater Sound Absorption",
+  "authors": "Liu and others",
+  "year": "2026",
+  "published": "2026-08-30",
+  "license": "CC-BY-4.0",
+  "topic": "Metamaterials",
+  "subfield": "2211",
+  "questions": {
+    "1": "How close to zero stiffness can a mass-loaded engineered material get?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether more aggressive mass-block layouts or alternative framework topologies can push r closer to zero remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma18102248",
+  "title": "From Sodium Storage Mechanism to Design of High-Capacity Carbon-Based Anode: A Review",
+  "authors": "Zhou and Shen",
+  "year": "2025",
+  "published": "2025-05-13",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "2102",
+  "questions": {
+    "1": "What exactly is a closed pore in the hard carbon of a sodium-ion battery?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the actual structural complexity far exceeds these simplified representations, and the precise definition of closed pores remains debated.",
+      "word": "remains debated"
+    }
+  }
+}

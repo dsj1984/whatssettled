@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma13040997",
+  "title": "First Large Scale Application with Self-Healing Concrete in Belgium: Analysis of the Laboratory Control Tests",
+  "authors": "Van Mullem and others",
+  "year": "2020",
+  "published": "2020-02-23",
+  "license": "CC-BY-4.0",
+  "topic": "Concrete",
+  "subfield": "2205",
+  "questions": {
+    "1": "When does a crack in concrete stop drawing in water?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Up until now, there is no consensus on the tipping point in capillary water absorption tests of cracked cementitious materials.",
+      "word": "no consensus"
+    }
+  }
+}

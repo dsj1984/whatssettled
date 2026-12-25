@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s22082952",
+  "title": "Wireless Power Transfer in Wirelessly Powered Sensor Networks: A Review of Recent Progress",
+  "authors": "Huda and others",
+  "year": "2022",
+  "published": "2022-04-12",
+  "license": "CC-BY-4.0",
+  "topic": "Wireless power",
+  "subfield": "2208",
+  "questions": {
+    "1": "How can large networks of wireless sensors receive as much power as possible?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, in large-scale sensor networks, maximizing the amount of received power remains an open issue.",
+      "word": "remains an open issue"
+    }
+  }
+}

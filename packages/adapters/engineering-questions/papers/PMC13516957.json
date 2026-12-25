@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/smsc.70329",
+  "title": "Luminescent Imaging of the Reverse Bias Behavior of Perovskite Solar Cells Using ReBEL",
+  "authors": "Henzel and others",
+  "year": "2026",
+  "published": "2026-08-25",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "Why do the edges of a perovskite solar cell break down first when the current is reversed?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The exact mechanism, e.g., local non‐ohmic shunts or a locally smaller breakdown voltage, remains unclear, however.",
+      "word": "remains unclear"
+    }
+  }
+}

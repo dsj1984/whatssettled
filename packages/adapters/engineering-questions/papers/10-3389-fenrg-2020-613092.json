@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/fenrg.2020.613092",
+  "title": "Activity and Stability of Oxides During Oxygen Evolution Reaction‐‐‐From Mechanistic Controversies Toward Relevant Electrocatalytic Descriptors",
+  "authors": "Zeradjanin and others",
+  "year": "2021",
+  "published": "2021-01-27",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogen",
+  "subfield": "2105",
+  "questions": {
+    "1": "Are the best catalysts for making oxygen from water bound to be the least stable?",
+    "2": "Why do oxides without crystal order split water better?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Importantly, the fundamental question about the existence and nature of a correlation between activity and stability remains open.",
+      "word": "remains open"
+    },
+    "2": {
+      "quote": "Amorphous oxides, due to the defective structure, could exhibit higher active surface area, but the intrinsic reasons why amorphous oxides are more active are still unknown.",
+      "word": "still unknown"
+    }
+  }
+}

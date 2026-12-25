@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/cells10010002",
+  "title": "Stem Cells and Extrusion 3D Printing for Hyaline Cartilage Engineering",
+  "authors": "Messaoudi and others",
+  "year": "2020",
+  "published": "2020-12-22",
+  "license": "CC-BY-4.0",
+  "topic": "Tissue engineering",
+  "subfield": "2204",
+  "questions": {
+    "1": "How many cells should be printed to grow cartilage?",
+    "2": "Which cells are best for growing cartilage?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The cell seeding density to use during 3D bioprinting remains an open question.",
+      "word": "remains an open question"
+    },
+    "2": {
+      "quote": "The ideal cell type to use for cartilage TE is still controversial.",
+      "word": "still controversial"
+    }
+  }
+}

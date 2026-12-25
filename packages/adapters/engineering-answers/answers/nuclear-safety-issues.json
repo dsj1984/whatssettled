@@ -1,0 +1,594 @@
+{
+  "by": {
+    "id": "us-nrc",
+    "name": "US Nuclear Regulatory Commission"
+  },
+  "list": "A Prioritization of Generic Safety Issues, Supplement 21, June 1996",
+  "url": "https://www.osti.gov/servlets/purl/1255445",
+  "topic": "Nuclear safety",
+  "decided": "1996",
+  "subfield": "2104",
+  "answers": {
+    "issue-a-6": {
+      "title": "Do US nuclear plants need new safety rules about the forces on early boiling water containments when steam rushes into the pool?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-6, Mark I Short-Term Program",
+      "topic": "Containment"
+    },
+    "issue-a-8": {
+      "title": "Do US nuclear plants need new safety rules about the forces on Mark II containments when steam rushes into the pool?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-8, Mark II Containment Pool Dynamic Loads Long-Term Program",
+      "topic": "Containment"
+    },
+    "issue-a-10": {
+      "title": "Do US nuclear plants need new safety rules about cracks in the feedwater nozzles of boiling water reactors?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-10, BWR Feedwater Nozzle Cracking",
+      "topic": "Cracks and materials"
+    },
+    "issue-a-11": {
+      "title": "Do US nuclear plants need new safety rules about reactor vessels whose steel has lost toughness?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-11, Reactor Vessel Materials Toughness",
+      "topic": "Cracks and materials"
+    },
+    "issue-a-12": {
+      "title": "Do US nuclear plants need new safety rules about brittle supports of steam generators and coolant pumps?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-12, Fracture Toughness of Steam Generator and Reactor Coolant Pump Supports",
+      "topic": "Cracks and materials"
+    },
+    "issue-a-13": {
+      "title": "Do US nuclear plants need new safety rules about shock absorbers on pipes that may not work?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-13, Snubber Operability Assurance",
+      "topic": "Pipes and supports"
+    },
+    "issue-a-15": {
+      "title": "Do US nuclear plants need new safety rules about cleaning reactor pipes and steam generators with chemicals?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue A-15, Primary Coolant System Decontamination and Steam Generator Chemical Cleaning",
+      "topic": "Cooling the reactor"
+    },
+    "issue-a-16": {
+      "title": "Do US nuclear plants need new safety rules about steam that disturbs the emergency spray over the core?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-16, Steam Effects on BWR Core Spray Distribution",
+      "topic": "Cooling the reactor"
+    },
+    "issue-a-24": {
+      "title": "Do US nuclear plants need new safety rules about electrical safety equipment that must survive an accident?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-24, Qualification of Class 1E Safety-Related Equipment",
+      "topic": "Electrical systems"
+    },
+    "issue-a-25": {
+      "title": "Do US nuclear plants need new safety rules about ordinary equipment that shares power with safety systems?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-25, Non-Safety Loads on Class 1E Power Sources",
+      "topic": "Electrical systems"
+    },
+    "issue-a-26": {
+      "title": "Do US nuclear plants need new safety rules about sudden pressure in a cold reactor vessel?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-26, Reactor Vessel Pressure Transient Protection",
+      "topic": "Reactor vessel"
+    },
+    "issue-a-28": {
+      "title": "Do US nuclear plants need new safety rules about storing more spent fuel in the same pool?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-28, Increase in Spent Fuel Pool Storage Capacity",
+      "topic": "Spent fuel"
+    },
+    "issue-a-31": {
+      "title": "Do US nuclear plants need new safety rules about the systems that cool a reactor after it shuts down?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-31, RHR Shutdown Requirements",
+      "topic": "Cooling the reactor"
+    },
+    "issue-a-35": {
+      "title": "Do US nuclear plants need new safety rules about low voltage from the power grid?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-35, Adequacy of Offsite Power Systems",
+      "topic": "Electrical systems"
+    },
+    "issue-a-36": {
+      "title": "Do US nuclear plants need new safety rules about heavy loads carried near spent fuel?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-36, Control of Heavy Loads Near Spent Fuel",
+      "topic": "Spent fuel"
+    },
+    "issue-a-39": {
+      "title": "Do US nuclear plants need new safety rules about the force and heat of relief valves that blow steam into a pool?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-39, Determination of Safety Relief Valve Pool Dynamic Loads and Temperature Limits",
+      "topic": "Containment"
+    },
+    "issue-a-42": {
+      "title": "Do US nuclear plants need new safety rules about cracks in the pipes of boiling water reactors?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-42, Pipe Cracks in Boiling Water Reactors",
+      "topic": "Cracks and materials"
+    },
+    "issue-a-45": {
+      "title": "Do US nuclear plants need new safety rules about removing the heat that is left after shutdown?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue A-45, Shutdown Decay Heat Removal Requirements",
+      "topic": "Cooling the reactor"
+    },
+    "issue-a-47": {
+      "title": "Do US nuclear plants need new safety rules about failures of ordinary control systems that affect safety?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-47, Safety Implications of Control Systems",
+      "topic": "Instruments and controls"
+    },
+    "issue-a-49": {
+      "title": "Do US nuclear plants need new safety rules about cold water that hits a hot reactor vessel under pressure?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue A-49, Pressurized Thermal Shock",
+      "topic": "Reactor vessel"
+    },
+    "issue-b-5": {
+      "title": "Do US nuclear plants need new safety rules about steel containments that might buckle?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-5, Ductility of Two-Way Slabs and Shells and Buckling Behavior of Steel Containments",
+      "topic": "Containment"
+    },
+    "issue-b-9": {
+      "title": "Do US nuclear plants need new safety rules about the places where cables pass through the containment?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-9, Electrical Cable Penetrations of Containment",
+      "topic": "Containment"
+    },
+    "issue-b-10": {
+      "title": "Do US nuclear plants need new safety rules about the behavior of Mark III containments in an accident?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue B-10, Behavior of BWR Mark III Containments",
+      "topic": "Containment"
+    },
+    "issue-b-12": {
+      "title": "Do US nuclear plants need new safety rules about cooling the containment when no pipe has broken?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-12, Containment Cooling Requirements (Non-LOCA)",
+      "topic": "Containment"
+    },
+    "issue-b-19": {
+      "title": "Do US nuclear plants need new safety rules about power swings caused by boiling water in the core?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-19, Thermal-Hydraulic Stability",
+      "topic": "Cooling the reactor"
+    },
+    "issue-b-26": {
+      "title": "Do US nuclear plants need new safety rules about the strength of openings in the containment?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-26, Structural Integrity of Containment Penetrations",
+      "topic": "Containment"
+    },
+    "issue-b-48": {
+      "title": "Do US nuclear plants need new safety rules about mechanical failures of control rod drives?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-48, BWR Control Rod Drive Mechanical Failures",
+      "topic": "Control rods"
+    },
+    "issue-b-54": {
+      "title": "Do US nuclear plants need new safety rules about containments that use ice to condense steam?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-54, Ice Condenser Containments",
+      "topic": "Containment"
+    },
+    "issue-b-56": {
+      "title": "Do US nuclear plants need new safety rules about emergency diesel generators that fail to start?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue B-56, Diesel Reliability",
+      "topic": "Electrical systems"
+    },
+    "issue-b-60": {
+      "title": "Do US nuclear plants need new safety rules about detecting loose parts inside the reactor?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-60, Loose Parts Monitoring Systems",
+      "topic": "Instruments and controls"
+    },
+    "issue-b-66": {
+      "title": "Do US nuclear plants need new safety rules about measuring how much outside air leaks into the control room?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue B-66, Control Room Infiltration Measurements",
+      "topic": "Control room"
+    },
+    "issue-b-70": {
+      "title": "Do US nuclear plants need new safety rules about falling grid frequency that slows the coolant pumps?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue B-70, Power Grid Frequency Degradation and Effect on Primary Coolant Pumps",
+      "topic": "Electrical systems"
+    },
+    "issue-c-8": {
+      "title": "Do US nuclear plants need new safety rules about leaks from the main steam valves?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue C-8, Main Steam Line Leakage Control Systems",
+      "topic": "Pipes and supports"
+    },
+    "issue-c-10": {
+      "title": "Do US nuclear plants need new safety rules about the sprays that clean the air of the containment after a pipe breaks?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue C-10, Effective Operation of Containment Sprays in a LOCA",
+      "topic": "Containment"
+    },
+    "issue-c-12": {
+      "title": "Do US nuclear plants need new safety rules about vibration in the main cooling system?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue C-12, Primary System Vibration Assessment",
+      "topic": "Pipes and supports"
+    },
+    "issue-3": {
+      "title": "Do US nuclear plants need new safety rules about safety instruments whose settings drift?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 3, Set Point Drift in Instrumentation",
+      "topic": "Instruments and controls"
+    },
+    "issue-12": {
+      "title": "Do US nuclear plants need new safety rules about jet pumps that crack inside the reactor?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 12, BWR Jet Pump Integrity",
+      "topic": "Cracks and materials"
+    },
+    "issue-14": {
+      "title": "Do US nuclear plants need new safety rules about cracks in the pipes of pressurized water reactors?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 14, PWR Pipe Cracks",
+      "topic": "Cracks and materials"
+    },
+    "issue-15": {
+      "title": "Do US nuclear plants need new safety rules about radiation that makes the supports of the reactor vessel brittle?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 15, Radiation Effects on Reactor Vessel Supports",
+      "topic": "Reactor vessel"
+    },
+    "issue-20": {
+      "title": "Do US nuclear plants need new safety rules about the electromagnetic pulse of a nuclear explosion?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 20, Effects of Electromagnetic Pulse on Nuclear Power Plants",
+      "topic": "Electrical systems"
+    },
+    "issue-22": {
+      "title": "Do US nuclear plants need new safety rules about the accidental thinning of the boron that slows the reaction?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 22, Inadvertent Boron Dilution Events",
+      "topic": "Cooling the reactor"
+    },
+    "issue-24": {
+      "title": "Do US nuclear plants need new safety rules about switching emergency cooling by hand to water from the floor of the containment?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 24, Automatic ECCS Switchover to Recirculation",
+      "topic": "Cooling the reactor"
+    },
+    "issue-25": {
+      "title": "Do US nuclear plants need new safety rules about low air pressure that stops control rods from going in?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 25, Automatic Air Header Dump on BWR Scram System",
+      "topic": "Control rods"
+    },
+    "issue-29": {
+      "title": "Do US nuclear plants need new safety rules about bolts that weaken or break?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 29, Bolting Degradation or Failure in Nuclear Power Plants",
+      "topic": "Cracks and materials"
+    },
+    "issue-36": {
+      "title": "Do US nuclear plants need new safety rules about losing the water that cools a plant’s equipment?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 36, Loss of Service Water",
+      "topic": "Cooling the reactor"
+    },
+    "issue-40": {
+      "title": "Do US nuclear plants need new safety rules about a broken pipe in the system that drives in the control rods?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 40, Safety Concerns Associated with Pipe Breaks in the BWR Scram System",
+      "topic": "Control rods"
+    },
+    "issue-41": {
+      "title": "Do US nuclear plants need new safety rules about water that collects where the control rod system drains?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 41, BWR Scram Discharge Volume Systems",
+      "topic": "Control rods"
+    },
+    "issue-43": {
+      "title": "Do US nuclear plants need new safety rules about dirty or lost compressed air that valves depend on?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 43, Reliability of Air Systems",
+      "topic": "Pipes and supports"
+    },
+    "issue-45": {
+      "title": "Do US nuclear plants need new safety rules about instruments that freeze in extreme cold?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 45, Inoperability of Instrumentation Due to Extreme Cold Weather",
+      "topic": "Instruments and controls"
+    },
+    "issue-50": {
+      "title": "Do US nuclear plants need new safety rules about instruments that misread the water level in a boiling water reactor?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 50, Reactor Vessel Level Instrumentation in BWRs",
+      "topic": "Instruments and controls"
+    },
+    "issue-51": {
+      "title": "Do US nuclear plants need new safety rules about mussels, mud and rust in the cooling water?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 51, Proposed Requirements for Improving the Reliability of Open Cycle Service Water Systems",
+      "topic": "Cooling the reactor"
+    },
+    "issue-57": {
+      "title": "Do US nuclear plants need new safety rules about sprinklers that go off and wet safety equipment?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 57, Effects of Fire Protection System Actuation on Safety-Related Equipment",
+      "topic": "Fire and other hazards"
+    },
+    "issue-61": {
+      "title": "Do US nuclear plants need new safety rules about a relief pipe that breaks above the pool of the containment?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 61, SRV Line Break Inside the BWR Wetwell Airspace of Mark I and II Containments",
+      "topic": "Containment"
+    },
+    "issue-64": {
+      "title": "Do US nuclear plants need new safety rules about marking the pipes that lead to safety instruments?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 64, Identification of Protection System Instrument Sensing Lines",
+      "topic": "Instruments and controls"
+    },
+    "issue-69": {
+      "title": "Do US nuclear plants need new safety rules about cracks in the nozzles that add water to Babcock and Wilcox reactors?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 69, Make-up Nozzle Cracking in B&W Plants",
+      "topic": "Cracks and materials"
+    },
+    "issue-70": {
+      "title": "Do US nuclear plants need new safety rules about relief valves that stick open?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 70, PORV and Block Valve Reliability",
+      "topic": "Pipes and supports"
+    },
+    "issue-73": {
+      "title": "Do US nuclear plants need new safety rules about metal sleeves that come loose in reactor pipes?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 73, Detached Thermal Sleeves",
+      "topic": "Pipes and supports"
+    },
+    "issue-79": {
+      "title": "Do US nuclear plants need new safety rules about stress in the vessel when a reactor cools without its pumps?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 79, Unanalyzed Reactor Vessel Thermal Stress During Natural Convection Cooldown",
+      "topic": "Reactor vessel"
+    },
+    "issue-84": {
+      "title": "Do US nuclear plants need new safety rules about Combustion Engineering reactors that have no relief valves?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 84, CE PORVs",
+      "topic": "Pipes and supports"
+    },
+    "issue-86": {
+      "title": "Do US nuclear plants need new safety rules about corrosion cracks in the pipes of boiling water reactors over the long term?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 86, Long Range Plan for Dealing with Stress Corrosion Cracking in BWR Piping",
+      "topic": "Cracks and materials"
+    },
+    "issue-87": {
+      "title": "Do US nuclear plants need new safety rules about valves that may not close when a steam pipe breaks?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 87, Failure of HPCI Steam Line Without Isolation",
+      "topic": "Pipes and supports"
+    },
+    "issue-91": {
+      "title": "Do US nuclear plants need new safety rules about broken crankshafts in emergency diesel generators?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 91, Main Crankshaft Failures in Transamerica DeLaval Emergency Diesel Generators",
+      "topic": "Electrical systems"
+    },
+    "issue-93": {
+      "title": "Do US nuclear plants need new safety rules about steam that gets into backup water pumps and stops them?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 93, Steam Binding of Auxiliary Feedwater Pumps",
+      "topic": "Cooling the reactor"
+    },
+    "issue-94": {
+      "title": "Do US nuclear plants need new safety rules about more protection against high pressure in a cold reactor?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 94, Additional Low Temperature Overpressure Protection for Light Water Reactors",
+      "topic": "Reactor vessel"
+    },
+    "issue-95": {
+      "title": "Do US nuclear plants need new safety rules about spray water that gets trapped before it can be used again?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 95, Loss of Effective Volume for Containment Recirculation Spray",
+      "topic": "Containment"
+    },
+    "issue-99": {
+      "title": "Do US nuclear plants need new safety rules about losing cooling while a reactor is shut down with little water?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 99, RCS/RHR Suction Line Valve Interlock on PWRs",
+      "topic": "Cooling the reactor"
+    },
+    "issue-101": {
+      "title": "Do US nuclear plants need new safety rules about one broken pipe that fools several water level gauges?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 101, BWR Water Level Redundancy",
+      "topic": "Instruments and controls"
+    },
+    "issue-105": {
+      "title": "Do US nuclear plants need new safety rules about reactor water that breaks into low-pressure pipes outside the containment?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 105, Interfacing Systems LOCA at LWRs",
+      "topic": "Pipes and supports"
+    },
+    "issue-106": {
+      "title": "Do US nuclear plants need new safety rules about pipes with hydrogen in vital parts of a plant?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 106, Piping and Use of Highly Combustible Gases in Vital Areas",
+      "topic": "Fire and other hazards"
+    },
+    "issue-113": {
+      "title": "Do US nuclear plants need new safety rules about testing the largest shock absorbers at full motion?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 113, Dynamic Qualification Testing of Large Bore Hydraulic Snubbers",
+      "topic": "Pipes and supports"
+    },
+    "issue-115": {
+      "title": "Do US nuclear plants need new safety rules about the electronics that shut down Westinghouse reactors?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 115, Enhancement of the Reliability of Westinghouse Solid State Protection System",
+      "topic": "Instruments and controls"
+    },
+    "issue-118": {
+      "title": "Do US nuclear plants need new safety rules about broken anchors of the steel cables in concrete containments?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 118, Tendon Anchorage Failure",
+      "topic": "Containment"
+    },
+    "issue-120": {
+      "title": "Do US nuclear plants need new safety rules about testing safety systems while the reactor runs?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 120, On-Line Testability of Protection Systems",
+      "topic": "Instruments and controls"
+    },
+    "issue-124": {
+      "title": "Do US nuclear plants need new safety rules about the reliability of backup water pumps?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 124, Auxiliary Feedwater System Reliability",
+      "topic": "Cooling the reactor"
+    },
+    "issue-128": {
+      "title": "Do US nuclear plants need new safety rules about the reliability of batteries and backup power?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 128, Electrical Power Reliability",
+      "topic": "Electrical systems"
+    },
+    "issue-130": {
+      "title": "Do US nuclear plants need new safety rules about cooling pumps that reactors at one site share?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 130, Essential Service Water Pump Failures at Multiplant Sites",
+      "topic": "Cooling the reactor"
+    },
+    "issue-135": {
+      "title": "Do US nuclear plants need new safety rules about steam generators that fill up with water?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 135, Steam Generator and Steam Line Overfill",
+      "topic": "Cooling the reactor"
+    },
+    "issue-142": {
+      "title": "Do US nuclear plants need new safety rules about electrical isolators that let faults through?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 142, Leakage Through Electrical Isolators in Instrumentation Circuits",
+      "topic": "Electrical systems"
+    },
+    "issue-143": {
+      "title": "Do US nuclear plants need new safety rules about equipment rooms that lose their cooling?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 143, Availability of Chilled Water Systems and Room Cooling",
+      "topic": "Cooling the reactor"
+    },
+    "issue-146": {
+      "title": "Do US nuclear plants need new safety rules about equipment that stands on flexible supports?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 146, Support Flexibility of Equipment and Components",
+      "topic": "Pipes and supports"
+    },
+    "issue-151": {
+      "title": "Do US nuclear plants need new safety rules about the switch that stops the pumps when control rods fail?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 151, Reliability of Anticipated Transient Without SCRAM Recirculation Pump Trip in BWRs",
+      "topic": "Control rods"
+    },
+    "issue-176": {
+      "title": "Do US nuclear plants need new safety rules about pressure sensors that lose their oil?",
+      "verdict": "settled",
+      "word": "No New Requirements",
+      "entry": "Issue 176, Loss of Fill-Oil in Rosemount Transmitters",
+      "topic": "Instruments and controls"
+    },
+    "issue-177": {
+      "title": "Do US nuclear plants need new safety rules about cars that break through the gate of a plant?",
+      "verdict": "settled",
+      "word": "The Establishment of New Regulatory Requirements",
+      "entry": "Issue 177, Vehicle Intrusion at TMI",
+      "topic": "Fire and other hazards"
+    }
+  }
+}

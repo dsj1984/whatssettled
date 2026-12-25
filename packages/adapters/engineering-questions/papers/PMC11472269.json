@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acsami.4c11016",
+  "title": "Spectroscopic Study of Strain, Oxidation, and Formation of Few-Layer Graphene at Steel Surfaces Tribologically Tested against MoS2 Films",
+  "authors": "Wittrock and others",
+  "year": "2024",
+  "published": "2024-09-26",
+  "license": "CC-BY-4.0",
+  "topic": "Lubricants",
+  "subfield": "2210",
+  "questions": {
+    "1": "How do added metals change the way molybdenum disulfide coats the part it rubs against?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In this context, it is an open question how a transition metal X in MoS2:X may affect the transfer of material from the main body to the counter body.",
+      "word": "open question"
+    }
+  }
+}

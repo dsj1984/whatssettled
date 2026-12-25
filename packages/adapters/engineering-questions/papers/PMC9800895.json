@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fbioe.2022.1060895",
+  "title": "Integrating mechanical sensor readouts into organ-on-a-chip platforms",
+  "authors": "Morales and others",
+  "year": "2022",
+  "published": "2022-12-16",
+  "license": "CC-BY-4.0",
+  "topic": "Organs on chips",
+  "subfield": "2204",
+  "questions": {
+    "1": "Do soft beads that measure force inside a tissue change how it works?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "For example, whether soft hydrogel particles included in a tissue to measure local force change the function of that tissue remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

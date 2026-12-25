@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fnins.2020.627276",
+  "title": "Learning to Approximate Functions Using Nb-Doped SrTiO3 Memristors",
+  "authors": "Tiotto and others",
+  "year": "2021",
+  "published": "2021-02-19",
+  "license": "CC-BY-4.0",
+  "topic": "Computing hardware",
+  "subfield": "2208",
+  "questions": {
+    "1": "Should an artificial synapse respond in a straight line or a curve?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Recent works highlight how there is currently no consensus on if a linear response or a non-linear behavior of memristive synapses is more advantageous.",
+      "word": "no consensus"
+    }
+  }
+}

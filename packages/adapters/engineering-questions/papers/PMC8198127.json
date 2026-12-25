@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma14112891",
+  "title": "Effect of External Charging on Nanoparticle Formation in a Flame",
+  "authors": "Fomenko and others",
+  "year": "2021",
+  "published": "2021-05-28",
+  "license": "CC-BY-4.0",
+  "topic": "Combustion",
+  "subfield": "2210",
+  "questions": {
+    "1": "How do nanoparticles form in flames?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is no consensus on how the particle formation occurs in flames.",
+      "word": "no consensus"
+    }
+  }
+}

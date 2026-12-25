@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s12984-022-01118-z",
+  "title": "Human-prosthesis cooperation: combining adaptive prosthesis control with visual feedback guided gait",
+  "authors": "Fylstra and others",
+  "year": "2022",
+  "published": "2022-12-14",
+  "license": "CC-BY-4.0",
+  "topic": "Artificial limbs",
+  "subfield": "2204",
+  "questions": {
+    "1": "How should walking be shared between a person and a powered artificial leg?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The open question is what gait control goals should be assigned to humans and prostheses controllers to achieve improved gait performance in prosthesis users.",
+      "word": "open question"
+    }
+  }
+}
