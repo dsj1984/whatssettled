@@ -1691,7 +1691,7 @@ The starting point is the owner's existing production stack: TypeScript, Astro o
 
 ### 5.2 Repository layout
 
-Code repository `whatssettled` (MIT):
+Code repository `whatssettled` (AGPL-3.0):
 
 ```text
 apps/site/            Astro pages, Worker entry, API routes
@@ -2091,7 +2091,8 @@ The methodology page says this in those words.
 
 | Thing | License |
 | --- | --- |
-| Code | MIT |
+| Code | AGPL-3.0, see [ADR 0016](decisions/0016-code-license.md) |
+| Name and logo | Not licensed |
 | Our data and explanations | CC BY 4.0 |
 | Quoted statements | The source's license, shown next to the text |
 

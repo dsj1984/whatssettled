@@ -1,6 +1,6 @@
 # ADR 0010: Licensing
 
-**Status:** accepted, 2026-12-23. The owner chose CC BY 4.0 for data on the same day.
+**Status:** accepted, 2026-12-23. The owner chose CC BY 4.0 for data on the same day. The code license is superseded by [0016](0016-code-license.md).
 
 ## Context
 

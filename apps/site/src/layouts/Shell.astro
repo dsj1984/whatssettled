@@ -5,7 +5,7 @@ import FieldsMenu from '../components/FieldsMenu.astro';
 import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import type { AreaSlug } from '../lib/area-names.ts';
-import { ANALYTICS_TOKEN, reportUrl } from '../lib/links.ts';
+import { ANALYTICS_TOKEN, REPOSITORY, reportUrl } from '../lib/links.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
 import { formatDate, formatDateTime } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
@@ -133,7 +133,7 @@ const canonical = new URL(
         </ul>
         <p>
           Last checked <time datetime={asOf}>{formatDate(asOf)}</time>. Data
-          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code MIT.
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href={REPOSITORY}>code</a> AGPL.
         </p>
       </div>
     </footer>

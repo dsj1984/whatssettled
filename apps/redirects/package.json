@@ -2,7 +2,7 @@
   "name": "@whatssettled/redirects",
   "version": "0.0.0",
   "private": true,
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "devDependencies": {
     "wrangler": "4.175.0"

@@ -27,7 +27,7 @@ function files(id: string, kind: ScaffoldKind, today: string): Record<string, st
         name: `@whatssettled/adapter-${id}`,
         version: '0.0.0',
         private: true,
-        license: 'MIT',
+        license: 'AGPL-3.0-only',
         type: 'module',
         exports: { '.': './index.ts' },
         dependencies: { '@whatssettled/adapter-kit': 'workspace:*' },

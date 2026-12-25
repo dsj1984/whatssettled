@@ -12,12 +12,13 @@ Newest first. The owner approved the design on 2026-12-23.
 
 | ADR | Decision | Status | Date |
 | --- | --- | --- | --- |
+| [0016](design/decisions/0016-code-license.md) | AGPL-3.0 code, and the name and logo are not licensed | Accepted | 2026-12-25 |
 | [0015](design/decisions/0015-pages-on-demand.md) | Most problem pages render on demand, from data in packs | Accepted | 2026-12-24 |
 | [0014](design/decisions/0014-catalog-files.md) | Search and filters read index files in the browser | Accepted | 2026-12-24 |
 | [0013](design/decisions/0013-beyond-mathematics.md) | One model for all fields, with its own words and rules for each tier | Accepted | 2026-12-23 |
 | [0012](design/decisions/0012-adapter-platform.md) | One adapter kit. New sources are a manifest and two functions, and start in shadow | Accepted | 2026-12-23 |
 | [0011](design/decisions/0011-source-lineage.md) | Record who copies whom, and count copies once | Accepted | 2026-12-23 |
-| [0010](design/decisions/0010-licensing.md) | MIT code, CC BY 4.0 data, facts and links from sources | Accepted | 2026-12-23 |
+| [0010](design/decisions/0010-licensing.md) | MIT code, CC BY 4.0 data, facts and links from sources | Code license superseded by 0016 | 2026-12-23 |
 | [0009](design/decisions/0009-search.md) | Pagefind for people, exact lookup for agents | Superseded by 0014 for people | 2026-12-23 |
 | [0008](design/decisions/0008-ingestion-runtime.md) | TypeScript scripts on scheduled GitHub Actions | Accepted | 2026-12-23 |
 | [0007](design/decisions/0007-hosting.md) | Cloudflare Workers static assets, deployed from GitHub Actions | Accepted | 2026-12-23 |
