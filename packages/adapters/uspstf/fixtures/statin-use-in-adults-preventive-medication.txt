@@ -1,0 +1,29 @@
+<div class="recommendation-statement  tag_adult  tag_female  tag_preventive_medication  tag_male  tag_cardiovascular_disorders_heart_and_vascular_diseases  tag_senior ">
+<h1 data-qa="extendedtitle">Statin Use for the Primary Prevention of Cardiovascular Disease in Adults: Preventive Medication</h1>
+            <h4 data-qa="pubdate" class="pubdate">August    23, 2022</h4>
+<table class="table" style="margin-bottom: 25px;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Adults aged 40 to 75 years who have 1 or more cardiovascular risk factors and an estimated 10-year cardiovascular disease (CVD) risk of 10% or greater</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeC'>
+                                <td>Adults aged 40 to 75 years who have 1 or more cardiovascular risk factors and an estimated 10-year CVD risk of 7.5% to less than 10%</td>
+                                <td></td> 
+                                <td><span class='gradeC'> C</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Adults 76 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

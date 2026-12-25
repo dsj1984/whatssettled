@@ -1,0 +1,24 @@
+<div class="recommendation-statement  tag_counseling  tag_pregnant  tag_screening  tag_adult  tag_miscellaneous  tag_female  tag_preventive_medication  tag_male  tag_senior ">
+<h1 data-qa="extendedtitle">Oral Health in Adults: Screening and Preventive Interventions</h1>
+            <h4 data-qa="pubdate" class="pubdate">November  07, 2023</h4>
+<table class="table" style="margin-bottom: 25px;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Asymptomatic adults 18 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Asymptomatic adults 18 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

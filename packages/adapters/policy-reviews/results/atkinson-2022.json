@@ -1,0 +1,28 @@
+{
+  "doi": "10.1111/ele.14025",
+  "published": "2022-05-12",
+  "title": "Terrestrial ecosystem restoration increases biodiversity and reduces its variability, but not to reference levels: A global meta-analysis",
+  "authors": "Atkinson et al. (2022)",
+  "results": {
+    "biodiversity": {
+      "title": "Does restoring damaged land bring back biodiversity?",
+      "topic": "Restoring nature",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "increased biodiversity",
+      "finding": "relative to unrestored (degraded) sites, restoration actions increased biodiversity by an average of 20%",
+      "effect": "+20%",
+      "studies": 83
+    },
+    "reference": {
+      "title": "Does restored land reach the biodiversity of land that was never damaged?",
+      "topic": "Restoring nature",
+      "subfield": "2303",
+      "result": "not_replicated",
+      "word": "13% below the biodiversity of reference",
+      "finding": "restoration sites remained, on average, 13% below the biodiversity of reference (target) ecosystems",
+      "effect": "−13%",
+      "studies": 83
+    }
+  }
+}

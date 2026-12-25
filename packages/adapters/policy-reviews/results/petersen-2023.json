@@ -1,0 +1,25 @@
+{
+  "doi": "10.1002/cl2.1302",
+  "published": "2023-01-10",
+  "title": "Police stops to reduce crime: A systematic review and meta-analysis",
+  "authors": "Petersen et al. (2023)",
+  "results": {
+    "individuals": {
+      "title": "Do police stops harm the people who are stopped?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "confirmed",
+      "word": "negative individual-level effects",
+      "finding": "evidence of negative individual-level effects makes it difficult to recommend the use of these tactics over alternative policing interventions"
+    },
+    "crime": {
+      "title": "Do police stops of people on foot reduce crime in the area?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "confirmed",
+      "word": "favorable effects",
+      "finding": "our findings point to favorable effects of pedestrian stop interventions on place-based crime and displacement outcomes",
+      "effect": "−13% (95% CI −16% to −9%)"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+<div class="recommendation-statement  tag_vision_and_hearing_disorders  tag_screening  tag_adult  tag_female  tag_male  tag_senior ">
+<h1 data-qa="extendedtitle">Hearing Loss in Older Adults: Screening</h1>
+            <h4 data-qa="pubdate" class="pubdate">March     23, 2021</h4>
+<table class="table" style="margin-bottom: 25px;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Asymptomatic adults 50 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

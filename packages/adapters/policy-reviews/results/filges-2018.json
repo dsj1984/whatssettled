@@ -1,0 +1,18 @@
+{
+  "doi": "10.4073/csr.2018.2",
+  "published": "2018-02-28",
+  "title": "Reducing unemployment benefit duration to increase job finding rates: a systematic review",
+  "authors": "Filges et al. (2018)",
+  "results": {
+    "jobs": {
+      "title": "Do people find work sooner when unemployment benefits end earlier?",
+      "topic": "Work and benefits",
+      "subfield": "2002",
+      "result": "confirmed",
+      "word": "has a small effect on the job finding rate",
+      "finding": "shortening the maximum duration of unemployment benefit entitlement has a small effect on the job finding rate of the unemployed",
+      "effect": "Hazard ratio 1.10 (95% CI 1.03 to 1.17)",
+      "studies": 7
+    }
+  }
+}

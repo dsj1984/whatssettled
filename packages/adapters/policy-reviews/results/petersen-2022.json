@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/cl2.1217",
+  "published": "2022-01-28",
+  "title": "Effects of second responder programs on repeat incidents of family abuse: An updated systematic review and meta-analysis",
+  "authors": "Petersen et al. (2022)",
+  "results": {
+    "repeat": {
+      "title": "Does a second visit by police and a counselor stop repeated family abuse?",
+      "topic": "Domestic violence",
+      "subfield": "3308",
+      "result": "not_replicated",
+      "word": "do not, on average, appear to reduce",
+      "finding": "second responder programs do not, on average, appear to reduce the prevalence of repeat family abuse"
+    }
+  }
+}

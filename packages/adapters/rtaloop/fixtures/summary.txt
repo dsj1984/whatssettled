@@ -1,0 +1,200 @@
+<html>
+<head>
+<title>RTA List of open problems - Summary of problems</title>
+</head>
+<body>
+
+<h1 align=center>Summary of Problems</h1>
+<p>
+<table border=2 cellpadding=2>
+<tr><td valign=top><a href=1.html>1</a></td><td valign=top>Which rewrite systems can be directly defined in lambda calculus?
+</td></tr><tr><td valign=top><a href=2.html>2</a></td><td valign=top>Investigate the properties of <EM>spectri</EM> for special classes of rewrite
+systems. 
+</td></tr><tr><td valign=top><a href=3.html>3</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>What is the complexity of deciding ground-reducibility?
+</td></tr><tr><td valign=top><a href=4.html>4</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is it decidable whether a term is is typable in the second-order </FONT></FONT><FONT COLOR=black>&#X3BB; 2</FONT><FONT COLOR=black>
+calculus? 
+</td></tr><tr><td valign=top><a href=5.html>5</a></td><td valign=top> Does surjective pairing conservatively extend
+&#X3BB;&#X3B2;&#X3B7;-conversion?
+</td></tr><tr><td valign=top><a href=6.html>6</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is </FONT></FONT><FONT COLOR=black><EM>unicity of normal forms with respect to reduction</EM></FONT><FONT COLOR=black> a
+modular property of left-linear term-rewriting systems?
+</td></tr><tr><td valign=top><a href=7.html>7</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is it possible to decide whether the set of ground normal forms
+with respect to a given (finite) term-rewriting system
+is a regular tree language? 
+</td></tr><tr><td valign=top><a href=8.html>8</a></td><td valign=top>Is the decidability of strong sequentiality for orthogonal term
+rewriting systems NP-complete?
+</td></tr><tr><td valign=top><a href=9.html>9</a></td><td valign=top>Is left-sequentiality a decidable property of orthogonal systems?
+</td></tr><tr><td valign=top><a href=10.html>10</a></td><td valign=top>Has any full, finitely-generated and Church-Rosser
+term-rewriting system (or system with bound variables)
+a recursive, one-step, normalizing reduction strategy?
+</td></tr><tr><td valign=top><a href=11.html>11</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is unicity of normal forms a modular property of standard conditional systems?
+</td></tr><tr><td valign=top><a href=12.html>12</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>What is the complexity of the decision problem for the confluence
+of ground term-rewriting systems?
+</td></tr><tr><td valign=top><a href=13.html>13</a></td><td valign=top> Give decidable criteria for left-linear rewriting systems to be
+Church-Rosser.
+</td></tr><tr><td valign=top><a href=14.html>14</a></td><td valign=top>Which conditional rewrite systems are subcommutative?
+</td></tr><tr><td valign=top><a href=15.html>15</a></td><td valign=top>Is the extension of Combinatory Logic by Boolean constants confluent?
+</td></tr><tr><td valign=top><a href=16.html>16</a></td><td valign=top>Under what conditions does confluence of a normal semi-equational conditional
+term rewriting system imply confluence of the associated oriented system?
+</td></tr><tr><td valign=top><a href=17.html>17</a></td><td valign=top>Is a certain conditional rewrite system, which is a linearization of
+Combinatory Logic extended with surjective pairing, confluent?
+</td></tr><tr><td valign=top><a href=18.html>18</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Does &#X201C;almost-confluence&#X201D; hold for convergent infinite reduction sequences?
+</td></tr><tr><td valign=top><a href=19.html>19</a></td><td valign=top> Can strong normalization of the typed lambda calculus be proved by a
+reasonably straightforward mapping from typed terms to a well-founded
+ordering?
+</td></tr><tr><td valign=top><a href=20.html>20</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>What is the best bound on the length of a derivation for a one-rule
+length-preserving string-rewriting system?
+</td></tr><tr><td valign=top><a href=21.html>21</a></td><td valign=top> Is termination of one linear rule decidable?
+</td></tr><tr><td valign=top><a href=22.html>22</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Devise practical methods for proving termination of conditional rewriting
+systems.
+</td></tr><tr><td valign=top><a href=23.html>23</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Must any termination </FONT></FONT><FONT COLOR=black><EM>ordering</EM></FONT><FONT COLOR=black> used for proving termination of the
+</FONT><FONT COLOR=black><EM>Battle of Hydra and Hercules</EM></FONT><FONT COLOR=black>-system have the Howard ordinal as its
+order type?
+</td></tr><tr><td valign=top><a href=24.html>24</a></td><td valign=top>Is satisfiability of lpo or rpo ordering constraints decidable in case of
+non-total precedences?
+</td></tr><tr><td valign=top><a href=25.html>25</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is the </FONT></FONT><FONT COLOR=black>&#X3A3;</FONT><SUB><FONT COLOR=black>2</FONT></SUB><FONT COLOR=black>-fragment of the first-order theory of ground terms 
+modulo AC decidable?
+</td></tr><tr><td valign=top><a href=26.html>26</a></td><td valign=top>Is it true for non-orthogonal systems that decreasing redexes implies
+termination? If not, can some decent subclasses be delineated for which the
+implication does hold?
+</td></tr><tr><td valign=top><a href=27.html>27</a></td><td valign=top>How can the notion of <EM>well-rewrite-ordering</EM> be used to as the basis for
+some new kind of &#X201C;recursive path ordering&#X201D;?
+</td></tr><tr><td valign=top><a href=28.html>28</a></td><td valign=top>Develop effective methods to decide whether a system decreases with respect to
+some <EM>exponential interpretation</EM>.
+</td></tr><tr><td valign=top><a href=29.html>29</a></td><td valign=top> Which is the coarsest relation such that its union with any rewrite relation
+preserves termination?
+</td></tr><tr><td valign=top><a href=30.html>30</a></td><td valign=top>What are the complexities of various term ordering decision problems?
+</td></tr><tr><td valign=top><a href=31.html>31</a></td><td valign=top>Is there a decidable uniform word problem for which there is no variant on the
+rewriting theme that can decide it&#X2014;without adding new symbols?
+</td></tr><tr><td valign=top><a href=32.html>32</a></td><td valign=top>Is there a finite term-rewriting system of some kind for free lattices?
+</td></tr><tr><td valign=top><a href=33.html>33</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>How can completion modulo ACUI be made effective?
+</td></tr><tr><td valign=top><a href=34.html>34</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is there a set of inference rules that always succeeds in computing a
+convergent set of rewrite rules for a given set of equations and an
+ordering, provided that it exists?
+</td></tr><tr><td valign=top><a href=35.html>35</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Can completion be incomplete when the ordering is changed en route?
+</td></tr><tr><td valign=top><a href=36.html>36</a></td><td valign=top>Find more restrictive strategies in Boolean-ring based methods for
+resolution-like first-order theorem proving.
+</td></tr><tr><td valign=top><a href=37.html>37</a></td><td valign=top> Is there a notion of &#X201C;complete theory&#X201D; for which <EM>contextual deduction</EM> is
+complete for refutation of ground clauses?
+</td></tr><tr><td valign=top><a href=38.html>38</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is unification modulo </FONT></FONT><FONT COLOR=black><EM>distributivity</EM></FONT><FONT COLOR=black> decidable?
+</td></tr><tr><td valign=top><a href=39.html>39</a></td><td valign=top>Can the application condition on the <EM>Merge</EM> rule in the computation of
+dag-solved forms of unification problems be improved?
+</td></tr><tr><td valign=top><a href=40.html>40</a></td><td valign=top>Does AC unification terminate under more flexible control?
+</td></tr><tr><td valign=top><a href=41.html>41</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>What is the complexity of the first-order theory of trees?
+</td></tr><tr><td valign=top><a href=42.html>42</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Can negations be effectivly eliminated from first-order formulas over trees,
+where equality is the only predicate?
+</td></tr><tr><td valign=top><a href=43.html>43</a></td><td valign=top>Design a framework for combining constraint solving algorithms.
+</td></tr><tr><td valign=top><a href=44.html>44</a></td><td valign=top>How to compute finite and complete sets of unifiers for any finitary
+unification problem of a syntactic equational theory.
+</td></tr><tr><td valign=top><a href=45.html>45</a></td><td valign=top>Which ordinals correspond to reduction graphs in the &#X3BB;-calculus?
+</td></tr><tr><td valign=top><a href=46.html>46</a></td><td valign=top>For which equational theories is ground reducibility of extended rewriting
+decidable? 
+</td></tr><tr><td valign=top><a href=47.html>47</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Prove a </FONT></FONT><FONT COLOR=black><EM>Parallel Moves Lemma</EM></FONT><FONT COLOR=black> for reductions of infinite length.
+</td></tr><tr><td valign=top><a href=48.html>48</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is embedding a well-quasi-ordering on strings?
+</td></tr><tr><td valign=top><a href=49.html>49</a></td><td valign=top>Can completion always be made terminating when limiting the depth of
+occurrences of critical pairs?
+</td></tr><tr><td valign=top><a href=50.html>50</a></td><td valign=top>Investigate confluence and termination of combinations of typed lambda-calculi
+with term rewriting systems.
+</td></tr><tr><td valign=top><a href=51.html>51</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is the first order theory of one-step rewriting decidable?
+</td></tr><tr><td valign=top><a href=52.html>52</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is there a fixed point combinator </FONT></FONT><FONT COLOR=black><I>Y</I></FONT><FONT COLOR=black> for which </FONT><FONT COLOR=black><I>Y</I> &#X2194;</FONT><SUP><FONT COLOR=black>*</FONT></SUP><FONT COLOR=black> <I>Y</I>(<I>SI</I>)</FONT><FONT COLOR=black>?
+</td></tr><tr><td valign=top><a href=53.html>53</a></td><td valign=top>Are there <EM>hyper-recurrent</EM> combinators?
+</td></tr><tr><td valign=top><a href=54.html>54</a></td><td valign=top>In combinatory logic, is there a <EM>uniform universal generator</EM>?
+</td></tr><tr><td valign=top><a href=55.html>55</a></td><td valign=top>In the &#X3BB;-calculus, which sets have the form {<I>M</I> | <I>Q</I> &#X2192;<SUP>*</SUP>
+<I>PM</I>}? 
+</td></tr><tr><td valign=top><a href=56.html>56</a></td><td valign=top>Does the Church-Rosser property of abstract reduction systems
+imply decreasing Church-Rosser?
+</td></tr><tr><td valign=top><a href=57.html>57</a></td><td valign=top>Does there exist a semigroup theory for which there is a reduced canonical
+term-rewriting system that is not length decreasing?
+</td></tr><tr><td valign=top><a href=58.html>58</a></td><td valign=top>Is any &#X201C;strongly&#X201D; non-overlapping right-linear term-rewriting system
+confluent?
+</td></tr><tr><td valign=top><a href=59.html>59</a></td><td valign=top>What are sufficient condition for the modularity of confluence?
+</td></tr><tr><td valign=top><a href=60.html>60</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Does termination of a many-sorted rewrite system reduce to the one-sorted case
+in case all variables are of the same sort?
+</td></tr><tr><td valign=top><a href=61.html>61</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Are weakly orthogonal higher-order rewrite systems confluent?
+</td></tr><tr><td valign=top><a href=62.html>62</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is the union of two left-linear, confluent combinatory reduction systems over
+the same alphabet, where the rules of the first system do not overlap the
+rules of the second, confluent?
+</td></tr><tr><td valign=top><a href=63.html>63</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is confluence of right-ground term-rewriting systems decidable?
+</td></tr><tr><td valign=top><a href=64.html>64</a></td><td valign=top>Is confluence of ordered rewriting decidable when the (existential fragment of
+the) ordering is? 
+</td></tr><tr><td valign=top><a href=65.html>65</a></td><td valign=top>Is the system of Cohen and Watson for arithmetic terminating?
+</td></tr><tr><td valign=top><a href=66.html>66</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is there an equational theory for which unification with constants is
+decidable, but general unification is undecidable?
+</td></tr><tr><td valign=top><a href=67.html>67</a></td><td valign=top>Investigate the exact difference between <EM>linear constant restrictions</EM>
+and <EM>arbitrary constant restrictions</EM> in unification problems.
+</td></tr><tr><td valign=top><a href=68.html>68</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is satisfiability of </FONT></FONT><FONT COLOR=black><EM>set constraints with projection and boolean
+operators</EM></FONT><FONT COLOR=black> decidable?
+</td></tr><tr><td valign=top><a href=69.html>69</a></td><td valign=top>What is the syntactic type of (mid-, three-way) distributivity?
+</td></tr><tr><td valign=top><a href=70.html>70</a></td><td valign=top>Design a notion of <EM>automata</EM> for graphs.
+</td></tr><tr><td valign=top><a href=71.html>71</a></td><td valign=top>Design pattern-matching algorithms for graphs.
+</td></tr><tr><td valign=top><a href=72.html>72</a></td><td valign=top> Give a definition of graph transduction that extends rational word
+transductions.
+</td></tr><tr><td valign=top><a href=73.html>73</a></td><td valign=top> Find an embedding theorem for directed graphs.
+</td></tr><tr><td valign=top><a href=74.html>74</a></td><td valign=top> How can termination orderings for term rewriting be adapted to cover
+those cases in which graph rewriting is terminating although term
+rewriting is not?
+</td></tr><tr><td valign=top><a href=75.html>75</a></td><td valign=top> What sufficient conditions make confluence of general (hyper-)graph
+rewriting decidable?
+</td></tr><tr><td valign=top><a href=76.html>76</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is </FONT></FONT><FONT COLOR=black><EM>cycle unification</EM></FONT><FONT COLOR=black> decidable?
+</td></tr><tr><td valign=top><a href=77.html>77</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is there a finite, normal form, associative-commutative term-rewriting
+system for lattices?
+</td></tr><tr><td valign=top><a href=78.html>78</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is there a calculus of explicit substitution that is both confluent
+and preserves termination?
+</td></tr><tr><td valign=top><a href=79.html>79</a></td><td valign=top> Does a system that is nonoverlapping under unification with infinite
+terms have unique normal forms?
+</td></tr><tr><td valign=top><a href=80.html>80</a></td><td valign=top> Is strong sequentiality decidable for arbitrary rewrite systems?
+</td></tr><tr><td valign=top><a href=81.html>81</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is it possible to bound the derivation lengths of simply terminating
+rewrite systems by a multiply recursive function?
+</td></tr><tr><td valign=top><a href=82.html>82</a></td><td valign=top>Is there a convergent extended rewrite system for ternary boolean algebra, in
+which certain equations hold?
+</td></tr><tr><td valign=top><a href=83.html>83</a></td><td valign=top>Extend combination results on rewrite orderings to systems involving
+&#X3B2;&#X3B7; reductions.
+</td></tr><tr><td valign=top><a href=84.html>84</a></td><td valign=top>Is unification of patterns modulo any set of variable-preserving equations
+decidable? 
+</td></tr><tr><td valign=top><a href=85.html>85</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Can the restrictions on orderings for the use in ordered theorem proving
+strategies be relaxed?
+</td></tr><tr><td valign=top><a href=86.html>86</a></td><td valign=top> Is the union of two totally terminating rewrite systems, which do
+not share any symbols, totally terminating?
+</td></tr><tr><td valign=top><a href=87.html>87</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is it decidable whether a single term rewrite rule can be proved
+terminating by a monotonic ordering that is total on ground terms?
+</td></tr><tr><td valign=top><a href=88.html>88</a></td><td valign=top>Is there
+a calculus of explicit substitution that is confluent on open terms,
+simulates one-step beta-reduction and preserves beta-strong normalization?
+</td></tr><tr><td valign=top><a href=89.html>89</a></td><td valign=top>Is the satisfiablity of ordering constraints (lpo) in conjunction with
+predicates like irreducibility by a fixed rewrite system or membership
+in a regular tree language decidable?
+</td></tr><tr><td valign=top><a href=90.html>90</a></td><td valign=top>Are <EM>context unification</EM> and
+<EM>linear second order unification</EM> decidable?
+</td></tr><tr><td valign=top><a href=91.html>91</a></td><td valign=top>Does every automatic group have a presentation through
+some finite convergent string-rewriting system? Does every automatic monoid have an
+automatic structure such that the set of representatives 
+is a prefix-closed cross-section?
+</td></tr><tr><td valign=top><a href=92.html>92</a></td><td valign=top>What is the exact complexity of word unification?
+</td></tr><tr><td valign=top><a href=93.html>93</a></td><td valign=top>Are the existential fragment or the positive fragment
+of the theory of one-step rewriting decidable?
+</td></tr><tr><td valign=top><a href=94.html>94</a></td><td valign=top>Is <EM>higher-order matching</EM> decidable?
+</td></tr><tr><td valign=top><a href=95.html>95</a></td><td valign=top> Is there a one-rule string rewriting system that is non-terminating
+but also non-looping?
+</td></tr><tr><td valign=top><a href=96.html>96</a></td><td valign=top>Is the word problem for all proper combinators of order smaller than 3
+decidable?
+</td></tr><tr><td valign=top><a href=97.html>97</a></td><td valign=top>Is the word problem for the <I>S</I>-combinator decidable?
+</td></tr><tr><td valign=top><a href=98.html>98</a></td><td valign=top>Is unification modulo the theory of allegories decidable?
+</td></tr><tr><td valign=top><a href=99.html>99</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Is the first-order theory of any </FONT></FONT><FONT COLOR=black><EM>Knuth-Bendix ordering</EM></FONT><FONT COLOR=black> decidable?
+</td></tr><tr><td valign=top><a href=100.html>100</a></td><td valign=top>Design new termination methods based on the gap-embedding theorems of Friedman
+and Kriz.
+</td></tr><tr><td valign=top><a href=101.html>101</a></td><td valign=top>Are universality and inclusion of AC-recognizable languages decidable?
+</td></tr><tr><td valign=top><a href=102.html>102</a></td><td valign=top> Investigate normalization by a canonical term rewrite system in the setting
+of second-order monadic logic
+</td></tr><tr><td valign=top><a href=103.html>103</a></td><td valign=top> Equational axiomatization of graph operations
+</td></tr><tr><td valign=top><a href=104.html>104</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Termination of replacing two successive occurrences of the same
+symbol in a string
+</td></tr><tr><td valign=top><a href=105.html>105</a></td><td valign=top><FONT COLOR=red>[Solved] <FONT COLOR=black>Derivational complexity of replacing two successive occurrences of the
+same symbol in a string
+</td></tr><tr><td valign=top><a href=106.html>106</a></td><td valign=top> Can we use the dependency pair method to prove relative termination?
+</td></tr><tr><td valign=top><a href=107.html>107</a></td><td valign=top> Give a complete (resource free) characterisation of rewrite systems with
+polynomial derivational complexity.
+</td></tr></table>
+<hr>
+[<a href=../index.html>RTALooP home</a>]
+<hr>
+</body>
+</html>

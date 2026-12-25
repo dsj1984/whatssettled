@@ -1,0 +1,34 @@
+<div class="recommendation-statement  tag_pregnant  tag_screening  tag_adult  tag_female  tag_adolescent  tag_cancer  tag_senior ">
+<h1 data-qa="extendedtitle">Cervical Cancer: Screening</h1>
+            <h4 data-qa="pubdate" class="pubdate">August    21, 2018</h4>
+<table class="table" style="margin-bottom: 25px;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeA'>
+                                <td>Women aged 21 to 65 years</td>
+                                <td></td> 
+                                <td><span class='gradeA'> A</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeD'>
+                                <td>Women younger than 21 years</td>
+                                <td></td> 
+                                <td><span class='gradeD'> D</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeD'>
+                                <td>Women who have had a hysterectomy </td>
+                                <td></td> 
+                                <td><span class='gradeD'> D</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeD'>
+                                <td>Women older than 65 years</td>
+                                <td></td> 
+                                <td><span class='gradeD'> D</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

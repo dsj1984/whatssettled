@@ -1,0 +1,18 @@
+{
+  "doi": "10.1111/cobi.14237",
+  "published": "2024-02-02",
+  "title": "A meta-analysis of the effect of visiting zoos and aquariums on visitors' conservation knowledge, beliefs, and behavior",
+  "authors": "McNally et al. (2024)",
+  "results": {
+    "visitors": {
+      "title": "Do zoos and aquariums make visitors care more about protecting nature?",
+      "topic": "Protecting wildlife",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "positive effect",
+      "finding": "a small to medium positive effect of engaging with zoo-led interventions on outcomes",
+      "effect": "d = 0.40 (95% CI 0.28 to 0.51)",
+      "studies": 56
+    }
+  }
+}

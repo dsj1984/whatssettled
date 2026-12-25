@@ -1,0 +1,24 @@
+{
+  "doi": "10.4073/csr.2019.1",
+  "published": "2019-06-01",
+  "title": "Effects of bystander programs on the prevention of sexual assault among adolescents and college students: A systematic review",
+  "authors": "Kettrey et al. (2019)",
+  "results": {
+    "stepping-in": {
+      "title": "Do young people step in more often against sexual assault after a bystander program?",
+      "topic": "Sexual assault",
+      "subfield": "3207",
+      "result": "confirmed",
+      "word": "significant effect on bystander intervention",
+      "finding": "Bystander programs have a significant effect on bystander intervention"
+    },
+    "perpetration": {
+      "title": "Do bystander programs lead young people to commit fewer sexual assaults?",
+      "topic": "Sexual assault",
+      "subfield": "3207",
+      "result": "not_replicated",
+      "word": "no evidence",
+      "finding": "there is no evidence that these programs have an effect on rates of sexual assault perpetration"
+    }
+  }
+}

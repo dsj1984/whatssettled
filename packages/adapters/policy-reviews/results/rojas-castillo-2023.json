@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/cobi.14172",
+  "published": "2023-11-06",
+  "title": "Meta-analysis contrasting freshwater biodiversity in forests and oil palm plantations with and without riparian buffers",
+  "authors": "Rojas-Castillo et al. (2023)",
+  "results": {
+    "streams": {
+      "title": "Do streams in oil palm plantations hold fewer species than streams in forests?",
+      "topic": "Farming and wildlife",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "fewer stream taxa",
+      "finding": "plantations lacking buffers hosted 44% and 19% fewer stream taxa than primary and disturbed forests, respectively",
+      "studies": 29
+    }
+  }
+}

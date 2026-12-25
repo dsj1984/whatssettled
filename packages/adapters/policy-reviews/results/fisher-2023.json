@@ -1,0 +1,25 @@
+{
+  "doi": "10.1002/cl2.1360",
+  "published": "2023-11-08",
+  "title": "School-based law enforcement strategies to reduce crime, increase perceptions of safety, and improve learning outcomes in primary and secondary schools: A systematic review",
+  "authors": "Fisher et al. (2023)",
+  "results": {
+    "crime": {
+      "title": "Do police officers in schools reduce crime and violence there?",
+      "topic": "Schools and safety",
+      "subfield": "3308",
+      "result": "not_replicated",
+      "word": "not associated with any measures of crime or violence",
+      "finding": "SBLE [school-based law enforcement] use was not associated with any measures of crime or violence in schools"
+    },
+    "discipline": {
+      "title": "Are more students suspended or expelled when police work in schools?",
+      "topic": "Schools and safety",
+      "subfield": "3308",
+      "result": "confirmed",
+      "word": "increased exclusionary discipline",
+      "finding": "SBLE [school-based law enforcement] use was associated with increased exclusionary discipline",
+      "effect": "g = 0.15 (95% CI 0.02 to 0.27)"
+    }
+  }
+}

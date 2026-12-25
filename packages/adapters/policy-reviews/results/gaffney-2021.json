@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1143",
+  "published": "2021-04-05",
+  "title": "Effectiveness of school-based programs to reduce bullying perpetration and victimization: An updated systematic review and meta-analysis",
+  "authors": "Gaffney et al. (2021)",
+  "results": {
+    "bullying": {
+      "title": "Do school programs against bullying reduce it?",
+      "topic": "Bullying",
+      "subfield": "3207",
+      "result": "confirmed",
+      "word": "effective in reducing bullying",
+      "finding": "school-based antibullying programs are effective in reducing bullying perpetration and bullying victimization, although effect sizes are modest",
+      "studies": 100
+    }
+  }
+}

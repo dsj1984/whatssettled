@@ -1,0 +1,18 @@
+{
+  "doi": "10.1002/cl2.1441",
+  "published": "2024-10-10",
+  "title": "Interview and interrogation methods and their effects on true and false confessions: A systematic review update and extension",
+  "authors": "Catlin et al. (2024)",
+  "results": {
+    "false-confessions": {
+      "title": "Do accusing interrogations lead to more false confessions?",
+      "topic": "Interrogations",
+      "subfield": "3308",
+      "result": "confirmed",
+      "word": "yielded more false confessions",
+      "finding": "accusatorial conditions yielded more false confessions than direct questioning",
+      "effect": "Odds ratio 3.03 (95% CI 1.83 to 5.02)",
+      "studies": 20
+    }
+  }
+}

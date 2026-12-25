@@ -1,0 +1,34 @@
+<div class="recommendation-statement  tag_screening  tag_adult  tag_female  tag_male  tag_cardiovascular_disorders_heart_and_vascular_diseases  tag_senior ">
+<h1 data-qa="extendedtitle">Abdominal Aortic Aneurysm: Screening</h1>
+            <h4 data-qa="pubdate" class="pubdate">December  10, 2019</h4>
+<table class="table" style="margin-bottom: 25px;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Men aged 65 to 75 years who have ever smoked</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeC'>
+                                <td>Men aged 65 to 75 years who have never smoked</td>
+                                <td></td> 
+                                <td><span class='gradeC'> C</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeD'>
+                                <td>Women who have never smoked </td>
+                                <td></td> 
+                                <td><span class='gradeD'> D</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Women aged 65 to 75 years who have ever smoked</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

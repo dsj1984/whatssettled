@@ -1,0 +1,346 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"  
+  "http://www.w3.org/TR/html4/loose.dtd">  
+<html > 
+<head><title> Problem Anthology</title> 
+<meta name="TLCA open problem list" content="typed lambda calculus, semantics, category theory, open problem list">  
+ <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"> 
+<meta name="generator" content="TeX4ht (http://www.cse.ohio-state.edu/~gurari/TeX4ht/mn.html)"> 
+<meta name="originator" content="TeX4ht (http://www.cse.ohio-state.edu/~gurari/TeX4ht/mn.html)"> 
+<!-- html,3,frames --> 
+<meta name="src" content="opltlca.tex"> 
+<meta name="date" content="2014-07-21 09:36:00"> 
+<link rel="stylesheet" type="text/css" href="opltlca.css"> 
+</head><body 
+>
+   [<a 
+href="opltlcali1.html" >Next</a>]&nbsp;&nbsp;[<a 
+href="opltlcase1.html" >Previous</a>]&nbsp;&nbsp;[<a 
+href="opltlca3.html#opltlcase2.html" >Up</a>]&nbsp;&nbsp;<hr><h3 class="sectionHead"><span class="titlemark">   </span> <a 
+ id="x12-11000"></a>Problem Anthology</h3>
+   A full version of the TLCA List of Open Problems can be downloaded  <a 
+href="opltlca.pdf" >
+HERE </a>. Moreover, a two pages per sheet can be downloaded from  <a 
+href="http://tlca.di.unito.it/opltlca/opltlca2.pdf" > HERE
+</a>.
+<!--l. 16--><p class="noindent">
+   <div class="subsectionTOCS">
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu8.html#x13-12000" id="QQ2-13-12"><span 
+class="cmbx-12">Problem # 1 [SOLVED]</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Roger Hindley </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Is there a direct proof of the con&#xFB02;uence of <img 
+src="opltlca2x.png" alt="&#x03B2; &#x03B7;  "  class="math" >-strong
+reduction? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu8.html#x13-13000" id="QQ2-13-15">References for # 1
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu9.html#x14-14000" id="QQ2-14-16"><span 
+class="cmbx-12">Problem # 2 [SOLVED]</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Roger Hindley </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Is ticket entailment decidable? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu9.html#x14-15000" id="QQ2-14-19">References for # 2
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu10.html#x15-16000" id="QQ2-15-20"><span 
+class="cmbx-12">Problem # 3 [SOLVED]</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Richard Statman </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Does the range property hold for the theory&#x00A0;<img 
+src="opltlca3x.png" alt="&#x210B; "  class="math" >? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu10.html#x15-17000" id="QQ2-15-23">References for # 3
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu11.html#x16-18000" id="QQ2-16-24"><span 
+class="cmbx-12">Problem # 4</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Richard Statman </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>A &#xFB01;xed point combinator from <img 
+src="opltlca4x.png" alt="B  "  class="math" > and <img 
+src="opltlca5x.png" alt="&#x03C9;  "  class="math" > alone? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu11.html#x16-19000" id="QQ2-16-27">References for # 4
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu12.html#x17-20000" id="QQ2-17-28"><span 
+class="cmbx-12">Problem # 5</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Pawe&#322; Urzyczyn </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement.  </span>Are there terms untypable in <img 
+src="opltlca6x.png" alt="F
+ &#x03C9;  "  class="math" > but typable
+with help of positive recursive types? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu12.html#x17-21000" id="QQ2-17-31">References for # 5
+<br class="newline"></a></span>
+
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu13.html#x18-22000" id="QQ2-18-32"><span 
+class="cmbx-12">Problem # 6</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Richard Statman </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Basis Decision Problem. </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu13.html#x18-23000" id="QQ2-18-35">References for # 6
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu14.html#x19-24000" id="QQ2-19-36"><span 
+class="cmbx-12">Problem # 7</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Richard Statman </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Word problem for combinators of orders less than 3.</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu14.html#x19-25000" id="QQ2-19-39">References for # 7
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu15.html#x20-26000" id="QQ2-20-40"><span 
+class="cmbx-12">Problem # 8</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Richard Statman </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement.  </span>Which results on one-step effective strategies
+carry over from combinatory logic to lambda-calculus? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu15.html#x20-27000" id="QQ2-20-43">References for # 8
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu16.html#x21-28000" id="QQ2-21-44"><span 
+class="cmbx-12">Problem # 9</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Morten Heine S�rensen </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Is every weakly normalizing PTS also strongly
+normalizing? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu16.html#x21-29000" id="QQ2-21-47">References for # 9
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu17.html#x22-30000" id="QQ2-22-48"><span 
+class="cmbx-12">Problem # 10</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Richard Statman </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Do uniform universal generators exist? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu17.html#x22-31000" id="QQ2-22-51">References for # 10
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu18.html#x23-32000" id="QQ2-23-52"><span 
+class="cmbx-12">Problem # 11</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Pawe&#322; Urzyczyn </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement.  </span>Which equations on intersection types preserve
+normalization?</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu18.html#x23-33000" id="QQ2-23-55">References for # 11
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu19.html#x24-34000" id="QQ2-24-56"><span 
+class="cmbx-12">Problem # 12</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Pawe&#322; Urzyczyn </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Does the typability hierarchy of <img 
+src="opltlca7x.png" alt="F&#x03C9;  "  class="math" > collapse on <img 
+src="opltlca8x.png" alt="F1   "  class="math" >? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu19.html#x24-35000" id="QQ2-24-59">References for # 12
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu20.html#x25-36000" id="QQ2-25-60"><span 
+class="cmbx-12">Problem # 13</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Mariangiola Dezani-Ciancaglini </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Inhabitation for intersection type systems </span>
+
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu20.html#x25-37000" id="QQ2-25-63">References for # 13
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu21.html#x26-38000" id="QQ2-26-64"><span 
+class="cmbx-12">Problem # 14</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Simona Ronchi Della Rocca </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>For every <img 
+src="opltlca9x.png" alt="n  "  class="math" >, determine the set of terms which can be
+typed in the strati&#xFB01;ed polymorphic type assignment system of order <img 
+src="opltlca10x.png" alt="n  "  class="math" >.</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu21.html#x26-39000" id="QQ2-26-67">References for # 14
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu22.html#x27-40000" id="QQ2-27-68"><span 
+class="cmbx-12">Problem # 15</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Alex Simpson </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Is the equational theory of typed <img 
+src="opltlca11x.png" alt="&#x03BB;  "  class="math" >-calculus with
+&#xFB01;nite sums the maximum consistent typically-ambiguous congruence? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu22.html#x27-41000" id="QQ2-27-71">References for # 15
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu23.html#x28-42000" id="QQ2-28-72"><span 
+class="cmbx-12">Problem # 16</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Jakob Rehof </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Is the subtype entailment problem decidable?</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu23.html#x28-43000" id="QQ2-28-75">References for # 16
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu24.html#x29-44000" id="QQ2-29-76"><span 
+class="cmbx-12">Problem # 17</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Pawe&#322; Urzyczyn </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement.  </span>Can recursive types be de&#xFB01;ned in system&#x00A0;<img 
+src="opltlca12x.png" alt="F  "  class="math" >? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu24.html#x29-45000" id="QQ2-29-79">References for # 17
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu25.html#x30-46000" id="QQ2-30-80"><span 
+class="cmbx-12">Problem # 18</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Mariangiola Dezani-Ciancaglini </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Find trees representing contextual equivalences</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu25.html#x30-47000" id="QQ2-30-83">References for # 18
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu26.html#x31-48000" id="QQ2-31-84"><span 
+class="cmbx-12">Problem # 19 [SOLVED]</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Mariangiola Dezani-Ciancaglini </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Does easiness imply simple easiness? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu26.html#x31-49000" id="QQ2-31-87">References for # 19
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu27.html#x32-50000" id="QQ2-32-88"><span 
+class="cmbx-12">Problem # 20 [SOLVED]</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Mariangiola Dezani-Ciancaglini </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Type theoretic characterisation of hereditary permutations</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu27.html#x32-51000" id="QQ2-32-91">References for # 20
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu28.html#x33-52000" id="QQ2-33-92"><span 
+class="cmbx-12">Problem # 21</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Pawe&#322; Urzyczyn </span>
+
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Is higher-order matching decidable with many atoms? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu28.html#x33-53000" id="QQ2-33-95">References for # 21
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu29.html#x34-54000" id="QQ2-34-96"><span 
+class="cmbx-12">Problem # 22</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Furio Honsell </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement.  </span>Is there a continuously complete CPO model
+of the <img 
+src="opltlca13x.png" alt="&#x03BB;  "  class="math" >-calculus whose theory is precisely <img 
+src="opltlca14x.png" alt="&#x03BB;&#x03B2;&#x03B7;  "  class="math" > or <img 
+src="opltlca15x.png" alt="&#x03BB;&#x03B2;  "  class="math" >?</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu29.html#x34-55000" id="QQ2-34-99">References for # 22
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu30.html#x35-56000" id="QQ2-35-100"><span 
+class="cmbx-12">Problem # 23</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Robin Adams </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Does Expansion Postponement hold for every PTS?</span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu30.html#x35-57000" id="QQ2-35-103">References for # 23
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu31.html#x36-58000" id="QQ2-36-104"><span 
+class="cmbx-12">Problem # 24</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Corrado B�hm </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement.  </span>On the equational meaning of deeds </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu31.html#x36-59000" id="QQ2-36-107">References for # 24
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu32.html#x37-60000" id="QQ2-37-108"><span 
+class="cmbx-12">Problem # 25</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Benedetto Intrigila </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>How many &#xFB01;xed points can a&#x00A0;combinator have? </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu32.html#x37-61000" id="QQ2-37-111">References for # 25
+<br class="newline"></a></span>
+<br>   &#x00A0;<span class="subsectionToc"> <a 
+href="opltlcasu33.html#x38-62000" id="QQ2-38-112"><span 
+class="cmbx-12">Problem # 26</span></a></span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmti-12">Submitted by </span>Henk Barendregt </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><span 
+class="cmbx-12">Statement. </span>Assign (in an &#8216;easy&#8217; way) ordinals to terms of the simply
+typed lambda calculus such that reduction of the term yields a smaller ordinal. </span>
+<br>   &#x00A0;&#x00A0;<span class="likesubsubsectionToc"><a 
+href="opltlcasu33.html#x38-63000" id="QQ2-38-115">References for # 26
+<br class="newline"></a></span>
+   </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   <hr>[<a 
+href="opltlcali1.html" >Next</a>]&nbsp;&nbsp;[<a 
+href="opltlcase1.html" >Previous</a>]&nbsp;&nbsp;[<a 
+href="opltlca3.html#opltlcase2.html" >Up</a>]&nbsp;&nbsp;<hr> <div style='float: left'>&copy; 2006 <a href='http://www.di.unito.it/'>Dip. Informatica - Universita di Torino</a> </div> <div style='float: right'> Last modified: July 21, 2014</div> <a 
+ id="tailopltlcase2.html"></a>  
+</body></html> 

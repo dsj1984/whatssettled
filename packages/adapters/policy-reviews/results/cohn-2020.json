@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/cl2.1091",
+  "published": "2020-06-29",
+  "title": "Red light camera interventions for reducing traffic violations and traffic crashes: A systematic review",
+  "authors": "Cohn et al. (2020)",
+  "results": {
+    "injury": {
+      "title": "Do red light cameras reduce crashes in which people are hurt?",
+      "topic": "Road safety",
+      "subfield": "3313",
+      "result": "confirmed",
+      "word": "decrease in total injury crashes",
+      "finding": "a 20% decrease in total injury crashes",
+      "effect": "−20%"
+    },
+    "rear-end": {
+      "title": "Do red light cameras cause more rear-end crashes?",
+      "topic": "Road safety",
+      "subfield": "3313",
+      "result": "confirmed",
+      "word": "increase in rear end crashes",
+      "finding": "RLCs [red light cameras] are also associated with a statistically significant increase in rear end crashes of 19%",
+      "effect": "+19%"
+    }
+  }
+}

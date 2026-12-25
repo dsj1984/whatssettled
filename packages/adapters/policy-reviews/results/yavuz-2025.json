@@ -1,0 +1,40 @@
+{
+  "doi": "10.1002/cl2.70060",
+  "published": "2025-08-15",
+  "title": "Improving Energy Access, Climate and Socio-Economic Outcomes Through Off-Grid Electrification Technologies: A Systematic Review",
+  "authors": "Yavuz et al. (2025)",
+  "results": {
+    "kerosene": {
+      "title": "Do households without a power grid burn less kerosene when they get solar lamps or other small power systems?",
+      "topic": "Power without a grid",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "significantly reduced kerosene consumption",
+      "finding": "interventions significantly reduced kerosene consumption and increased the use and uptake of off-grid technologies"
+    },
+    "income": {
+      "title": "Do small power systems raise the income of households without a power grid?",
+      "topic": "Power without a grid",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "small positive effect on income",
+      "finding": "we found a small positive effect on income, time spent studying and women’s empowerment"
+    },
+    "expenditure": {
+      "title": "Do small power systems lower what households without a power grid spend on energy?",
+      "topic": "Power without a grid",
+      "subfield": "2105",
+      "result": "not_replicated",
+      "word": "no statistically significant effect",
+      "finding": "we found no statistically significant effect on other energy security measures, such as reliability and affordability, as well as lighting use and energy expenditure"
+    },
+    "air": {
+      "title": "Do small power systems make the air cleaner for households without a power grid?",
+      "topic": "Power without a grid",
+      "subfield": "2105",
+      "result": "stated_open",
+      "word": "very few studies",
+      "finding": "We identified very few studies evaluating a climate-related outcome and found no significant effect on air pollution"
+    }
+  }
+}

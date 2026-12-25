@@ -1,0 +1,18 @@
+{
+  "doi": "10.1016/j.scitotenv.2025.178541",
+  "published": "2025-01-17",
+  "title": "Assessing biochar's impact on greenhouse gas emissions, microbial biomass, and enzyme activities in agricultural soils through meta-analysis and machine learning",
+  "authors": "Bai et al. (2025)",
+  "results": {
+    "nitrous-oxide": {
+      "title": "Does charcoal dug into fields cut the nitrous oxide they give off?",
+      "topic": "Farming and the environment",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "decrease in N2O emissions",
+      "finding": "This led to a 13.1 % decrease in N2O emissions",
+      "effect": "−13.1%",
+      "studies": 157
+    }
+  }
+}
