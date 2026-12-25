@@ -1,0 +1,15 @@
+{
+  "year": "2016",
+  "doi": "10.5194/gmd-9-2973-2016",
+  "title": "The Land Use Model Intercomparison Project (LUMIP) contribution to CMIP6: rationale and experimental design",
+  "authors": "Lawrence et al.",
+  "published": "2016-09-02",
+  "license": "CC-BY-3.0",
+  "word": "questions",
+  "topic": "Land use in climate models",
+  "subfield": "1902",
+  "questions": {
+    "1": "What are the effects of [land-use and land-cover change] on climate and biogeochemical cycling (past–future)?",
+    "2": "What are the impacts of land management on surface fluxes of carbon, water, and energy, and are there regional land-management strategies with the promise to help mitigate climate change?"
+  }
+}

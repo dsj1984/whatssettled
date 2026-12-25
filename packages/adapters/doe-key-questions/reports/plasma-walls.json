@@ -1,0 +1,26 @@
+{
+  "year": "2015",
+  "title": "Fusion Energy Sciences Workshop on Plasma Materials Interactions",
+  "url": "https://science.osti.gov/-/media/fes/pdf/workshop-reports/2016/PMI_fullreport_21Aug2015.pdf",
+  "topic": "Walls and exhaust of fusion reactors",
+  "subfield": "3106",
+  "word": "Question",
+  "elsewhere": {
+    "9": "2104",
+    "10": "2104",
+    "11": "2104"
+  },
+  "questions": {
+    "1": "Exhaust of fusion reactors: what are the physics mechanisms of divertor power dissipation and detachment?",
+    "2": "Exhaust of fusion reactors: are fast flowing or evaporative/radiative liquid target solutions compatible with high performance plasmas?",
+    "3": "Exhaust of fusion reactors: what are the effects of divertor magnetic topology, geometry and materials, including solid, liquid, vapor, on divertor solutions for future devices?",
+    "4": "Edge of fusion plasma: what governs far [scrape-off layer] transport, including blobs and transients, and main chamber recycling, and can we predict it quantitatively?",
+    "5": "Walls of fusion reactors: what governs impurity erosion, transport into the core plasma, and long-range migration, and how do we control them?",
+    "6": "Edge of fusion plasma: what physics sets the profiles of plasma temperature and density in the edge transport barrier or “pedestal”?",
+    "7": "Edge of fusion plasma: how are impurities transported in the pedestal and what is their effect?",
+    "8": "Edge of fusion plasma: how can the pedestal and divertor be integrated to optimize performance of burning plasmas?",
+    "9": "Walls of fusion reactors: what are the key neutron irradiation synergies with [plasma-material interactions], and can advanced materials address these?",
+    "10": "Walls of fusion reactors: what are the maximum steady-state heat fluxes and temperatures for actively cooled solid and liquid components?",
+    "11": "Walls of fusion reactors: how will the fusion neutron-induced transmutation and helium production affect the [plasma-facing component’s] function, bulk and surface?"
+  }
+}

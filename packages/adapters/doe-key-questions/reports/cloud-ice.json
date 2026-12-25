@@ -1,0 +1,28 @@
+{
+  "year": "2026",
+  "title": "New Directions in Atmospheric Ice Processes Research",
+  "url": "https://science.osti.gov/-/media/ber/pdf/workshop-reports/2026/ASR-IceProcesses-Workshop-Report-SC-2023_Digital.pdf",
+  "topic": "Ice in clouds",
+  "subfield": "1902",
+  "word": "Key research question",
+  "questions": {
+    "1": "Ice in clouds: what are [ice-nucleating particle] size distributions in ambient air, spatially at the ground and vertically?",
+    "2": "Ice in clouds: when is it important to represent time dependence during in-cloud activation?",
+    "3": "Ice in clouds: what is the relative contribution and overall importance of biological [ice-nucleating particles] compared to mineral sources in the real environment?",
+    "4": "Ice in clouds: for dust, are biological or organic surface materials the primary nucleating entity?",
+    "5": "Ice in clouds: how do [ice-nucleating particles] transform once airborne and how does that subsequently impact their ice nucleating properties?",
+    "6": "Ice in clouds: which removal processes are important for controlling [ice-nucleating particle] numbers?",
+    "7": "Ice in clouds: what are the individual pathways for [secondary ice production] and their dependence on the atmospheric state?",
+    "8": "Ice in clouds: which are the most important [secondary ice production] mechanisms that affect ice crystal number concentrations?",
+    "9": "Ice in clouds: what is the impact of various thermodynamic and dynamic conditions on ice crystal growth and shape within a given cloud?",
+    "10": "Ice in clouds: how is ice formation and growth dependent on the properties of liquid hydrometeors?",
+    "11": "Ice in clouds: how do the size-dependent ice number, mass, shape, and habit evolve over time?",
+    "12": "Ice in clouds: what is the spatial heterogeneity of ice number, mass, shape, and habit?",
+    "13": "Ice in clouds: do cloud microphysics models accurately predict the evolution of ice number[,] size, and habit?",
+    "14": "Ice in clouds: what is the magnitude and spatiotemporal variability of vertical motions impacting ice-containing clouds?",
+    "15": "Storm clouds: how large are convective updrafts and downdrafts, and how are they organized spatially?",
+    "16": "Climate models: how can [cloud] microphysics processes be parameterized in a computationally efficient manner for coarse-resolution models?",
+    "17": "Ice in clouds: what are the emergent mean effects of ice multiplication processes at the cloud field scale or the scale of a global climate model column?",
+    "18": "Ice in clouds: how do ice number, size, and habit, as well as cloud drop number and size, evolve during the life cycle of an ice-containing cloud?"
+  }
+}

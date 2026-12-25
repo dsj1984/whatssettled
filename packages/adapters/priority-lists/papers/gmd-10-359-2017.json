@@ -1,0 +1,20 @@
+{
+  "year": "2017",
+  "doi": "10.5194/gmd-10-359-2017",
+  "title": "The Cloud Feedback Model Intercomparison Project (CFMIP) contribution to CMIP6",
+  "authors": "Webb et al.",
+  "published": "2017-01-25",
+  "license": "CC-BY-3.0",
+  "word": "questions",
+  "topic": "Clouds in climate models",
+  "subfield": "1902",
+  "questions": {
+    "1": "Climate models: what are the physical mechanisms underlying the range of cloud feedbacks and cloud adjustments predicted by climate models, and which models have the most credible cloud feedbacks?",
+    "2": "Are cloud feedbacks consistent for climate cooling and warming, and if not, why?",
+    "3": "How do cloud-radiative effects impact the structure, the strength and the variability of the general atmospheric circulation in present and future climates?",
+    "4": "How do responses in the climate system due to changes in solar forcing differ from changes due to CO₂, and is the response sensitive to the sign of the forcing?",
+    "5": "To what extent is regional climate change per CO₂ doubling state-dependent (non-linear), and why?",
+    "6": "Are climate feedbacks during the 20th century different to those acting on long-term climate change and climate sensitivity?",
+    "7": "How do regional climate responses (e.g. in precipitation) and their uncertainties in coupled models arise from the combination of different aspects of CO₂ forcing and sea surface warming?"
+  }
+}

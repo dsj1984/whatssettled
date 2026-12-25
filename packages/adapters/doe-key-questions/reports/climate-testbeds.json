@@ -1,0 +1,13 @@
+{
+  "year": "2013",
+  "title": "Climate and Environmental Sciences Division Atmospheric Testbed Workshop",
+  "url": "https://science.osti.gov/-/media/ber/pdf/Brochures/CESD_Atmospheric_Testbed_Workshop_V9_LOW.pdf",
+  "topic": "Testing climate models",
+  "subfield": "1902",
+  "word": "Science question",
+  "questions": {
+    "1": "Climate models: what processes control the formation of brown carbon, and what is the best way to represent brown carbon and its effect on optical and cloud nucleating properties in models?",
+    "2": "What factors cause the Community Earth System Model 1 to simulate a double Intertropical Convergence Zone in the Atlantic and eastern Pacific Oceans?",
+    "3": "Climate models: how well does new theory on new particle formation, particularly related to organics, represent observed size and number distributions?"
+  }
+}
