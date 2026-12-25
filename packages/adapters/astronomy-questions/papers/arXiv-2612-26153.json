@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.26153",
+  "title": "The spatio-temporal architecture of young stars across the Local Bubble: A statistical 3D analysis",
+  "authors": "Tarantino and others",
+  "year": "2026",
+  "published": "2026-12-16",
+  "license": "CC-BY-4.0",
+  "topic": "Star formation near the Sun",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Did the expanding Local Bubble trigger the birth of the young stars around us?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether recent star formation near the Sun was triggered by the expansion of the Local Bubble (LB), or originated in pre-existing clouds later modulated by the bubble, remains debated.",
+      "word": "remains debated"
+    }
+  }
+}

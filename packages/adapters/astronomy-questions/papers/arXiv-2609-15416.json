@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2609.15416",
+  "title": "Influence of the large-scale structure velocity field on halo mass assembly within cosmic filaments",
+  "authors": "Díaz-Axtle and others",
+  "year": "2026",
+  "published": "2026-09-14",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic web",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "How do flows of matter in the cosmic web feed clumps of dark matter?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The cosmic web governs the growth of dark matter halos through anisotropic matter flows, yet the role of local velocity-field dynamics in halo mass assembly remains poorly understood.",
+      "word": "remains poorly understood"
+    }
+  }
+}

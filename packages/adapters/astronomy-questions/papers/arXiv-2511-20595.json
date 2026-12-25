@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2511.20595",
+  "title": "Inferring the Impacts of Baryonic Feedback from Kinetic Sunyaev-Zeldovich Cross-Correlations",
+  "authors": "Laguë and others",
+  "year": "2025",
+  "published": "2025-11-25",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic web",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "How far do exploding stars and black holes push matter around in the universe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The complex processes of baryonic feedback associated with galaxy evolution are still poorly understood, and their impact on the clustering of matter on small scales remains difficult to quantify.",
+      "word": "are still poorly understood"
+    }
+  }
+}

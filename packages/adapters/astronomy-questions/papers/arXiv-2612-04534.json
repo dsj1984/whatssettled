@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.04534",
+  "title": "Tracing methanol survival through collapse to planet-forming regions",
+  "authors": "Santos and others",
+  "year": "2026",
+  "published": "2026-12-02",
+  "license": "CC-BY-4.0",
+  "topic": "Building blocks of life",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "How much of the organic matter around newborn stars ends up in planets?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The inheritance of organic material from molecular clouds to planet-forming regions sets the initial chemical conditions for the formation of potentially habitable worlds, yet it remains unclear how much of the rich organic inventory observed in protostellar environments is ultimately incorporated into planet-forming disks.",
+      "word": "remains unclear"
+    }
+  }
+}

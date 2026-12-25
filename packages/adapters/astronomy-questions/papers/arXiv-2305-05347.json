@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2305.05347",
+  "title": "On the onset delays of solar energetic electrons and protons: Evidence for a common accelerator",
+  "authors": "Strauss and others",
+  "year": "2023",
+  "published": "2023-05-09",
+  "license": "CC-BY-4.0",
+  "topic": "Particle storms from the Sun",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Does one process speed up both the electrons and the protons of solar storms?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The processes responsible for the acceleration of solar energetic particles (SEPs) are still not well understood, including whether SEP electrons and protons are accelerated by common or separate processes.",
+      "word": "are still not well understood"
+    }
+  }
+}

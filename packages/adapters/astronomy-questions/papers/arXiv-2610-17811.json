@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.17811",
+  "title": "Tracing the Influence of Distant companions on Exoplanetary Systems (TIDES) I. Highly Eccentric and Misaligned Binary Companions to Hot Jupiters",
+  "authors": "Morgan and others",
+  "year": "2026",
+  "published": "2026-10-13",
+  "license": "CC-BY-4.0",
+  "topic": "Hot Jupiters",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How did hot Jupiters get so close to their stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of hot Jupiters remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

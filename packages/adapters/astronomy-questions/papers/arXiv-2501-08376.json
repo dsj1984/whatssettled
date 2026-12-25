@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2501.08376",
+  "title": "Strong nebular HeII emission induced by He$^+$ ionizing photons escaping through the clumpy winds of massive stars",
+  "authors": "Roy and others",
+  "year": "2025",
+  "published": "2025-01-14",
+  "license": "CC-BY-4.0",
+  "topic": "Hard light of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What gives the light that strips helium in some galaxies of its electrons?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of nebular HeII-emission in both local and high-redshift galaxies remains an unsolved problem.",
+      "word": "remains an unsolved problem"
+    }
+  }
+}

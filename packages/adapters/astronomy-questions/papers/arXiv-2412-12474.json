@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2412.12474",
+  "title": "Study of Satellite Plane Structure Characteristics Based on TNG50 Simulations: A Comparative Analysis from Plane to Non-Plane Structures",
+  "authors": "Caiyu and Lin",
+  "year": "2024",
+  "published": "2024-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Satellite galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Why do satellite galaxies line up in thin planes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In recent years, multiple plane structures of satellite galaxies have been identified in the nearby universe, although their formation mechanisms remain unclear.",
+      "word": "remain unclear"
+    }
+  }
+}

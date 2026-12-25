@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2606.13350",
+  "title": "An unidentified absorption feature at 5.11 $μ$m on the surface of Titan and Pluto from JWST spectroscopy",
+  "authors": "Bézard and others",
+  "year": "2026",
+  "published": "2026-06-11",
+  "license": "CC-BY-4.0",
+  "topic": "Titan",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What is the solid surface of Titan made of?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The chemical composition of the solid surface of Titan thus remains very uncertain.",
+      "word": "remains very uncertain"
+    }
+  }
+}

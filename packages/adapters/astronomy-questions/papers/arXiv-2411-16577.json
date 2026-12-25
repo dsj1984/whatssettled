@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2411.16577",
+  "title": "The JWST Weather Report from the Isolated Exoplanet Analog SIMP 0136+0933: Pressure-Dependent Variability Driven by Multiple Mechanisms",
+  "authors": "McCarthy and others",
+  "year": "2024",
+  "published": "2024-11-25",
+  "license": "CC-BY-4.0",
+  "topic": "Brown dwarfs",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "What makes the patchy patterns on brown dwarfs?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The physical nature of these features is not well understood, with clouds, temperature variations, thermochemical instabilities, and infrared-emitting aurora all proposed as contributing mechanisms.",
+      "word": "is not well understood"
+    }
+  }
+}

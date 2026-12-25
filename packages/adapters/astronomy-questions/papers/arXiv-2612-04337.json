@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.04337",
+  "title": "Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background",
+  "authors": "Khatiya and others",
+  "year": "2026",
+  "published": "2026-12-02",
+  "license": "CC-BY-4.0",
+  "topic": "Type Ia supernovae",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What kinds of stars become type Ia supernovae?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although Type Ia Supernova (SN Ia) are widely used as standard candles, the nature of their progenitors remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

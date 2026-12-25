@@ -1,0 +1,21 @@
+{
+  "doi": "10.12688/openreseurope.17459.2",
+  "title": "Atacama Large Aperture Submillimeter Telescope (AtLAST) science: Gas and dust in nearby galaxies",
+  "authors": "Liu and others",
+  "year": "2024",
+  "published": "2024-07-12",
+  "license": "CC-BY-4.0",
+  "word": "important questions",
+  "topic": "Star formation in galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Why do galaxies stop forming stars?",
+    "2": "Is the gas-star formation relation universal?",
+    "3": "How do magnetic fields affect star formation at cloud scales?",
+    "4": "What determines the diversity and evolution of magnetic field strengths among galaxies?",
+    "5": "Star formation: Is there a density threshold?",
+    "6": "What drives the star formation efficiency / timescale variations?",
+    "7": "What are the properties of interstellar dust in the diffuse and dense [interstellar medium]?",
+    "8": "How does metallicity drive the gas-to-dust ratio?"
+  }
+}

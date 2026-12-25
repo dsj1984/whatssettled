@@ -1,0 +1,15 @@
+{
+  "doi": "10.1007/s11214-022-00931-1",
+  "title": "The Plasma Environment of Comet 67P/Churyumov-Gerasimenko",
+  "authors": "Goetz and others",
+  "year": "2022",
+  "published": "2022-11-10",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Comets",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Is the cometopause a physical boundary or a gradual transition in the composition of the cometary ions?",
+    "2": "Comets: Why is there evidence for ion acceleration at 67P within the cavity but not at 1P/Halley?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2510.26990",
+  "title": "Faint active galactic nuclei supplied 31-75% of hydrogen-ionizing photons at z>5",
+  "authors": "Singha and others",
+  "year": "2025",
+  "published": "2025-10-30",
+  "license": "CC-BY-4.0",
+  "topic": "Reionization",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "What sources gave the light that finished the reionization of the universe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the ionizing photons that completed hydrogen reionization remains debated.",
+      "word": "remains debated"
+    }
+  }
+}

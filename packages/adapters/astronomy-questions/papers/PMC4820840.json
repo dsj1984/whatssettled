@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/ncomms11058",
+  "title": "Observational evidence for enhanced magnetic activity of superflare stars",
+  "authors": "Karoff and others",
+  "year": "2016",
+  "published": "2016-03-24",
+  "license": "CC-BY-4.0",
+  "topic": "Superflares",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Do superflares of other stars have the same cause as solar flares?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Superflares are large explosive events on stellar surfaces, much larger than solar flares, but it remains unclear whether they share the same origin.",
+      "word": "remains unclear"
+    }
+  }
+}

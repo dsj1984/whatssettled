@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.10243",
+  "title": "Linking Solar Magnetism, Extreme Solar Particle Events and Stellar Superflares",
+  "authors": "Vasilyev and others",
+  "year": "2026",
+  "published": "2026-02-10",
+  "license": "CC-BY-4.0",
+  "topic": "Superflares",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Are extreme particle storms of the Sun and superflares of other stars the same thing?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether these solar and stellar extremes are physically related remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

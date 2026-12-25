@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-020-15251-7",
+  "title": "NASA's InSight mission on Mars-first glimpses of the planet's interior from seismology",
+  "authors": "Knapmeyer-Endrun and Kawamura",
+  "year": "2020",
+  "published": "2020-03-19",
+  "license": "CC-BY-4.0",
+  "topic": "Mars",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Does Mars have a solid inner core?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The size of Mars’ core is currently uncertain by at least ± 15%, and it is unknown whether it is entirely liquid or contains a solid inner core, like the Earth’s.",
+      "word": "it is unknown whether"
+    }
+  }
+}

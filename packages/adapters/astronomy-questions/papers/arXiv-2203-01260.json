@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2203.01260",
+  "title": "The Diffuse Gamma-Ray Flux from Clusters of Galaxies",
+  "authors": "Hussain and others",
+  "year": "2022",
+  "published": "2022-03-02",
+  "license": "CC-BY-4.0",
+  "topic": "Gamma-ray background",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "What makes the faint gamma-ray glow of the whole sky?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the diffuse gamma-ray background (DGRB), the one that remains after subtracting all individual sources from observed gamma-ray sky, is unknown.",
+      "word": "is unknown"
+    }
+  }
+}

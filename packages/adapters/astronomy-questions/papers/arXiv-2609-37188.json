@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2609.37188",
+  "title": "MEGATRON: Dwarf Galaxy Quenching in the Epoch of Reionization",
+  "authors": "Attard and others",
+  "year": "2026",
+  "published": "2026-09-29",
+  "license": "CC-BY-4.0",
+  "topic": "First galaxies",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Why did the first small galaxies make stars in short bursts?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Low-mass galaxies during the Epoch of Reionization are expected to form stars in short bursts separated by periods of inactivity, but what regulates this cycle, and how sensitive it is to the modelling of stellar feedback, remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

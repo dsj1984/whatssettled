@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2205.04419",
+  "title": "Solar-Cycle Variation of quiet-Sun Magnetism and Surface Gravity Oscillation Mode",
+  "authors": "Korpi-Lagg and others",
+  "year": "2022",
+  "published": "2022-05-09",
+  "license": "CC-BY-4.0",
+  "topic": "Magnetism of the Sun",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Where does the magnetic field of the quiet Sun come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the quiet Sun magnetism is under debate.",
+      "word": "is under debate"
+    }
+  }
+}

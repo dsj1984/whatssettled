@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2603.20363",
+  "title": "The Pristine HeII Emitter near GN-z11: Constraining the Mass Distribution of the First Stars",
+  "authors": "Rusta and others",
+  "year": "2026",
+  "published": "2026-03-20",
+  "license": "CC-BY-4.0",
+  "topic": "First stars",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How massive were the first stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The properties of the first metal-free stars remain largely unknown, and so far, the only data-driven constraints on their mass distribution (IMF) come from near-field cosmology.",
+      "word": "remain largely unknown"
+    }
+  }
+}

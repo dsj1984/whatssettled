@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.33443",
+  "title": "Fast Outflow Driven from the Magnetically Arrested Disc",
+  "authors": "Yi and Li",
+  "year": "2026",
+  "published": "2026-10-24",
+  "license": "CC-BY-4.0",
+  "topic": "Winds of black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What drives the fastest winds from black holes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Fast outflows are commonly observed in accreting black hole systems, yet their launching mechanism remains debated, especially when the gas is highly ionized and radiation line driving becomes inefficient.",
+      "word": "remains debated"
+    }
+  }
+}

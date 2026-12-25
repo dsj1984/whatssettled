@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2601.11712",
+  "title": "The ALMA survey to Resolve exoKuiper belt Substructures (ARKS) IV: CO gas imaging and overview",
+  "authors": "Mac Manamon and others",
+  "year": "2026",
+  "published": "2026-01-16",
+  "license": "CC-BY-4.0",
+  "topic": "Dust around stars",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Where does the gas around stars with old debris disks come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "CO gas is detected in a significant number of debris discs, but its origin and evolution remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

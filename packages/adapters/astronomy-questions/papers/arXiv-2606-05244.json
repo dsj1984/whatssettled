@@ -1,0 +1,17 @@
+{
+  "doi": "10.48550/arXiv.2606.05244",
+  "title": "UK White Paper on Space-based total solar eclipse observations: structure and dynamics of the solar atmosphere",
+  "authors": "Green and others",
+  "year": "2026",
+  "published": "2026-06-03",
+  "license": "CC-BY-4.0",
+  "word": "high-priority science questions",
+  "topic": "The Sun",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What is the strength and structure of the global magnetic field of the Sun?",
+    "2": "The Sun: What is the role of magnetic waves in heating and accelerating plasma?",
+    "3": "The Sun: How and why does the plasma composition, density and temperature vary across coronal structures?",
+    "4": "What is the fine-scale structure of the extended solar wind, and how is this linked to small-scale events near the Sun?"
+  }
+}

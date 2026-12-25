@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/ncomms8617",
+  "title": "Extensive volatile loss during formation and differentiation of the Moon",
+  "authors": "Kato and others",
+  "year": "2015",
+  "published": "2015-07-03",
+  "license": "CC-BY-4.0",
+  "topic": "The Moon",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How did the Moon lose its zinc but keep some of its water?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An outstanding question is how Zn and other moderately volatile elements were lost from the Moon, while water, which is far more volatile, seems to have been retained in some samples.",
+      "word": "outstanding question"
+    }
+  }
+}

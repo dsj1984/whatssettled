@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2505.14774",
+  "title": "Are magnetic fields in cosmic voids primordial?",
+  "authors": "Lark and others",
+  "year": "2025",
+  "published": "2025-05-20",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic magnetism",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Are the great voids between galaxies magnetic, and why?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The existence and origin of magnetic fields in cosmic voids remains an open question: Observational evidence inferred from gamma-ray spectra of TeV blazars has been debated for over a decade, while early-Universe magnetogenesis models typically invoke physics beyond the Standard Model of particle physics.",
+      "word": "remains an open question"
+    }
+  }
+}

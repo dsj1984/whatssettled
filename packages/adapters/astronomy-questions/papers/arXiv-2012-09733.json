@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2012.09733",
+  "title": "Synthetic gamma-ray lightcurves of Kerr black-hole magnetospheric activity from particle-in-cell simulations",
+  "authors": "Crinquand and others",
+  "year": "2020",
+  "published": "2020-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Jets of black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How can giant black holes flare within minutes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Context: The origin of ultra-rapid flares of very high-energy radiation from active galactic nuclei remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

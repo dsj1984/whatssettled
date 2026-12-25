@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.03875",
+  "title": "Spectroscopic monitoring of long secondary period variables. The case of J-type carbon stars",
+  "authors": "Planquart and others",
+  "year": "2026",
+  "published": "2026-10-02",
+  "license": "CC-BY-4.0",
+  "topic": "Carbon stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What enriches J-type carbon stars in carbon-13?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "J-type carbon stars are a subclass of carbon stars enriched in 13C, and the origin of this chemical peculiarity is unclear.",
+      "word": "is unclear"
+    }
+  }
+}

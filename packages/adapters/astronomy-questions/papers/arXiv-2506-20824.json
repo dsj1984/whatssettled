@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2506.20824",
+  "title": "Planck Constraints on Axion-Like Particles through Isotropic Cosmic Birefringence",
+  "authors": "Namikawa and others",
+  "year": "2025",
+  "published": "2025-06-25",
+  "license": "CC-BY-4.0",
+  "topic": "Oldest light",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Is the oldest light in the universe slowly twisted on its way to us, and by what?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Recent measurements report a hint of isotropic cosmic birefringence, though its origin remains uncertain.",
+      "word": "remains uncertain"
+    }
+  }
+}

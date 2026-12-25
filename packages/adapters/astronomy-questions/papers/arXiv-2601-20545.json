@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2601.20545",
+  "title": "Analyzing PAHs as a Tracer of Anomalous Microwave Emission Near the Galactic Plane Using the COSMOGLOBE DIRBE Reduction",
+  "authors": "Pare and others",
+  "year": "2026",
+  "published": "2026-01-28",
+  "license": "CC-BY-4.0",
+  "topic": "Glow of the Milky Way",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "What makes the anomalous microwave glow of our galaxy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The physical mechanism producing Anomalous Microwave Emission (AME) has been an unresolved puzzle for close to 30 years.",
+      "word": "has been an unresolved puzzle"
+    }
+  }
+}

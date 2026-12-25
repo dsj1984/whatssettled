@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.01097",
+  "title": "Radiation-Driven Origin of Super-Equipartition Magnetic Fields in Accretion Discs and Outflows",
+  "authors": "Vyas and Pe'er",
+  "year": "2026",
+  "published": "2026-02-01",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Where do the magnetic fields around black holes come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Magnetic fields play a central role in accretion physics around black holes, yet their physical origin within accretion flows remains an open problem.",
+      "word": "remains an open problem"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "doi": "10.1007/s11214-025-01219-w",
+  "title": "The Origins & Reservoirs of Exocomets",
+  "authors": "Bannister and others",
+  "year": "2025",
+  "published": "2025-09-29",
+  "license": "CC-BY-4.0",
+  "word": "questions that remain largely unanswered",
+  "topic": "Comets of other stars",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Which small-body reservoir of a system is its dominant source of exocomets?",
+    "2": "Are planets required to produce high-eccentricity comets?",
+    "3": "How large is the fraction of non-local objects (captured from other stars) in an Oort cloud?",
+    "4": "How massive are debris discs, which are the likely reservoirs for exocomets?",
+    "5": "What sets where debris discs form?",
+    "6": "Is the diversity seen in debris-disc shapes due to different formation conditions, or the action of planets?",
+    "7": "Are planetesimals primarily implanted into Oort-cloud analogues during the protoplanetary disc stage or afterwards?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2504.12046",
+  "title": "The Dynamic Inner Disk of a Planet Forming Star",
+  "authors": "Setterholm and others",
+  "year": "2025",
+  "published": "2025-04-16",
+  "license": "CC-BY-4.0",
+  "topic": "Birth of planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How do planets form in the zone where water can be liquid?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whereas signatures of gas-giant planets at large orbital separations have been observed and successfully modeled within protoplanetary disks, the formation pathways of planets within their host star's future habitable zones remain poorly understood.",
+      "word": "remain poorly understood"
+    }
+  }
+}

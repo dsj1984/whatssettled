@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2405.21049",
+  "title": "Boil-off of red supergiants: mass loss and type II-P supernovae",
+  "authors": "Fuller and Tsuna",
+  "year": "2024",
+  "published": "2024-05-31",
+  "license": "CC-BY-4.0",
+  "topic": "Red supergiants",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do red supergiants lose their mass?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The mass loss mechanism of red supergiant stars is not well understood, even though it has crucial consequences for their stellar evolution and the appearance of supernovae that occur upon core-collapse.",
+      "word": "is not well understood"
+    }
+  }
+}

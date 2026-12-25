@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.15670",
+  "title": "From Halos to Galaxies. XIV: Why Central Pure Disk Galaxies Survive: Halo Mass, Disk Stability, and Weak Quenching Pathways",
+  "authors": "Zhu and others",
+  "year": "2026",
+  "published": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "topic": "Shapes of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do disk galaxies without a central bulge form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Pure disk (bulgeless) galaxies are structurally extreme systems whose origin remains unclear in hierarchical galaxy formation.",
+      "word": "remains unclear"
+    }
+  }
+}

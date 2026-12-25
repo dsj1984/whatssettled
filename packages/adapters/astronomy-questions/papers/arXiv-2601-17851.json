@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2601.17851",
+  "title": "Joint constraint on the propagation origin of the cosmic-ray spectral knee from energy spectrum and anisotropy observations",
+  "authors": "Yue and others",
+  "year": "2026",
+  "published": "2026-01-25",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic rays",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Why do cosmic rays suddenly become rarer above a certain energy, the “knee”?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin mechanism of the cosmic-ray knee region remains an unresolved mystery, with acceleration, interaction, and propagation models drawing significant attention.",
+      "word": "remains an unresolved mystery"
+    }
+  }
+}

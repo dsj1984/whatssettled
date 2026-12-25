@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2309.12305",
+  "title": "Gamma-ray burst precursors from tidally resonant neutron star oceans: potential implications for GRB 211211A",
+  "authors": "Sullivan and others",
+  "year": "2023",
+  "published": "2023-09-21",
+  "license": "CC-BY-4.0",
+  "topic": "Gamma-ray bursts",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Why do some gamma-ray bursts have a weak flash just before?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While the origins of these precursors remain unknown, one potential explanation relies on the resonance of neutron star pulsational modes with the tidal forces during the inspiral phase of a compact binary merger.",
+      "word": "remain unknown"
+    }
+  }
+}

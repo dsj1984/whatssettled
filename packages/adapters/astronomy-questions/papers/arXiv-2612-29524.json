@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.29524",
+  "title": "Kinematic signatures for fossil AGN outflows in the SDSS MaNGA sample",
+  "authors": "Brosi and others",
+  "year": "2026",
+  "published": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How long does a giant black hole stay active, and how often?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Feedback from active galactic nuclei (AGN) plays an important role in the evolution of their host galaxies, yet the lifecycle of individual AGN episodes remains poorly understood.",
+      "word": "remains poorly understood"
+    }
+  }
+}

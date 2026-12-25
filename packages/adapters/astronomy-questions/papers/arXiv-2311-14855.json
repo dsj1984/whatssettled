@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2311.14855",
+  "title": "Great Balls of FIRE III: Modeling Black Hole Mergers from Massive Star Clusters in Simulations of Galaxies",
+  "authors": "Bruel and others",
+  "year": "2023",
+  "published": "2023-11-24",
+  "license": "CC-BY-4.0",
+  "topic": "Merging black holes",
+  "subfield": "own:gravitational-waves",
+  "questions": {
+    "1": "Do some of the merging black holes date from the Big Bang?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "After the nearly hundred gravitational-wave detections reported by the LIGO-Virgo-KAGRA Collaboration, the question of the cosmological origin of merging binary black holes (BBHs) remains open.",
+      "word": "remains open"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2506.19948",
+  "title": "Interior rotation modelling of the $β$ Cep pulsator HD 192575 including multiplet asymmetries",
+  "authors": "Vanlaer and others",
+  "year": "2025",
+  "published": "2025-06-24",
+  "license": "CC-BY-4.0",
+  "topic": "Spin of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do stars move spin between their core and their surface?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the mechanisms behind the transport of angular momentum in stars at various stages of their evolution are not well understood.",
+      "word": "are not well understood"
+    }
+  }
+}

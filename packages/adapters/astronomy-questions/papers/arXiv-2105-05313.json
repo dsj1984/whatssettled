@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2105.05313",
+  "title": "Rates of protoplanetary accretion and differentiation set nitrogen budget of rocky planets",
+  "authors": "Grewal and others",
+  "year": "2021",
+  "published": "2021-05-11",
+  "license": "CC-BY-4.0",
+  "topic": "Building blocks of life",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "What happens to the nitrogen and carbon of a young planet as its core forms?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The effect of protoplanetary differentiation on the fate of life essential volatiles like nitrogen and carbon and its subsequent effect on the dynamics of planetary growth is unknown.",
+      "word": "is unknown"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.14496",
+  "title": "Back to Normal Again: Possible Destinies of JWST overmassive SMBHs and \"Little Red Dots\" in the View of Shin-Uchuu Simulation",
+  "authors": "Hu and others",
+  "year": "2026",
+  "published": "2026-02-16",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How did some early black holes grow too big for their galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of these ``overmassive'' BHs remains elusive, demanding either a heavy seed formation scenario or rapid growth of seed BHs.",
+      "word": "remains elusive"
+    }
+  }
+}

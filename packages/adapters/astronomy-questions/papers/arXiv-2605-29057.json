@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2605.29057",
+  "title": "Ejected Surface Regolith as a Potential Source Material for Centaur Rings",
+  "authors": "Anand and others",
+  "year": "2026",
+  "published": "2026-05-27",
+  "license": "CC-BY-4.0",
+  "topic": "Rings",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How did small bodies like Chariklo get their rings?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Ring systems have been observed around Centaur Chariklo (10199) and other small bodies but their origin and dynamical histories are still debated.",
+      "word": "are still debated"
+    }
+  }
+}

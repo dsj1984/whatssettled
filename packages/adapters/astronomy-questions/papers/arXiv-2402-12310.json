@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2402.12310",
+  "title": "Cosmic dust fertilization of glacial prebiotic chemistry on early Earth",
+  "authors": "Walton and others",
+  "year": "2024",
+  "published": "2024-02-19",
+  "license": "CC-BY-4.0",
+  "topic": "Building blocks of life",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "How could the ingredients of life reach a planet’s surface unharmed?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Limiting prebiotic ingredients may, therefore, have been delivered by exogenous material; however, the mechanisms by which exogeneous material may be reliably and non-destructively supplied to a planetary surface remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

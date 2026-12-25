@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2401.15152",
+  "title": "MaNGA AGN dwarf galaxies (MAD) -- I. A new sample of AGN in dwarf galaxies with spatially resolved spectroscopy",
+  "authors": "Mezcua and Sánchez",
+  "year": "2024",
+  "published": "2024-01-26",
+  "license": "CC-BY-4.0",
+  "topic": "Dwarf galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do dwarf galaxies light up their black holes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Yet, how AGN in dwarf galaxies form is still debated, in part due to scant demographics.",
+      "word": "is still debated"
+    }
+  }
+}

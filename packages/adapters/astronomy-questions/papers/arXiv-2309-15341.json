@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2309.15341",
+  "title": "Representing low mass black hole seeds in cosmological simulations: A new sub-grid stochastic seed model",
+  "authors": "Bhowmick and others",
+  "year": "2023",
+  "published": "2023-09-27",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Were the seeds of giant black holes light or heavy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The nature of the first seeds of supermassive black holes (SMBHs) is currently unknown, with postulated initial masses ranging from ∼10⁵ M⊙ to as low as ∼10² M⊙.",
+      "word": "is currently unknown"
+    }
+  }
+}

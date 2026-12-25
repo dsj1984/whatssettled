@@ -1,0 +1,15 @@
+{
+  "doi": "10.1007/s11214-026-01345-z",
+  "title": "The Geoscience and Observables of Hot Rocky Exoplanets",
+  "authors": "Lustig-Yaeger and others",
+  "year": "2026",
+  "published": "2026-12-02",
+  "license": "CC-BY-4.0",
+  "word": "population-level question",
+  "topic": "Hot rocky planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Do rocky planets share a dominant surface composition?",
+    "2": "Do small worlds close to their stars consistently have ultramafic crusts?"
+  }
+}

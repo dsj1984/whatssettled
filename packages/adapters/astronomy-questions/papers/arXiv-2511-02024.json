@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2511.02024",
+  "title": "Investigating the Role of Protostellar Variability with PRIMA Using Monte Carlo Simulations",
+  "authors": "Lee and others",
+  "year": "2025",
+  "published": "2025-11-03",
+  "license": "CC-BY-4.0",
+  "topic": "Young stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How much of its mass does a young star gain in outbursts?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Evidence suggests that protostellar outbursts likely play a critical role in the stellar mass assembly process, but the extent of this contribution is not well understood.",
+      "word": "is not well understood"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2311.12118",
+  "title": "Intermediate-Mass Black Holes in Star Clusters and Dwarf Galaxies",
+  "authors": "Askar and others",
+  "year": "2023",
+  "published": "2023-11-20",
+  "license": "CC-BY-4.0",
+  "topic": "Middleweight black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Are intermediate-mass black holes a kind of their own?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether IMBHs really stand as an independent category of BHs or rather they represent the heaviest stellar mass and the lightest supermassive BHs is still unclear, mostly owing to the lack of an observational smoking gun.",
+      "word": "is still unclear"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.09582",
+  "title": "X-ray Timing and Spectral studies of the bare AGN Mrk 110",
+  "authors": "Lahiri and others",
+  "year": "2026",
+  "published": "2026-02-10",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What makes the extra soft X-rays of active black holes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the soft X-ray excess below 2 keV in active galactic nuclei (AGNs) remains debated, with relativistic reflection from the inner accretion disk and warm Comptonization in an optically thick corona being the leading explanations.",
+      "word": "remains debated"
+    }
+  }
+}

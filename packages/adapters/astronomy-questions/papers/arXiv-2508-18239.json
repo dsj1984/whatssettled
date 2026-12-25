@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2508.18239",
+  "title": "Free-floating Planets Produced by Planet-Planet Scatterings: Ejection Velocity and Survival Rate of Their Moons",
+  "authors": "Huang and Lai",
+  "year": "2025",
+  "published": "2025-08-25",
+  "license": "CC-BY-4.0",
+  "topic": "Free-floating planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Can planets thrown out of their system keep their moons?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "If these planets originally host moons, it remains an open question whether such satellites can remain gravitationally bound to FFPs after ejection.",
+      "word": "remains an open question"
+    }
+  }
+}

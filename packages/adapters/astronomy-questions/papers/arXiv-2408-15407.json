@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2408.15407",
+  "title": "Constraints on the physical origin of large cavities in transition disks from multi-wavelength dust continuum emission",
+  "authors": "Sierra and others",
+  "year": "2024",
+  "published": "2024-08-27",
+  "license": "CC-BY-4.0",
+  "topic": "Planet-forming disks",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "What carves the large holes in some planet-forming disks?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The physical origin of the large cavities observed in transition disks is to date still unclear.",
+      "word": "still unclear"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s41116-016-0002-5",
+  "title": "Large gradual solar energetic particle events",
+  "authors": "Desai and Giacalone",
+  "year": "2016",
+  "published": "2016-09-07",
+  "license": "CC-BY-4.0",
+  "word": "Important unanswered questions",
+  "topic": "Particle storms from the Sun",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What causes the large event-to-event variations in key [solar energetic particle] properties such as peak intensity, maximum energy, temporal and spectral profiles, event-integrated fluences, etc.?",
+    "2": "How big was the [solar energetic particle] event associated with the Carrington event?",
+    "3": "Particle storms from the Sun: Why do some impulsive electron events show little evidence of dropouts?"
+  }
+}

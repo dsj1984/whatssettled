@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2611.03812",
+  "title": "The STARfall pathway: forging intermediate-mass black holes through stellar collisions in dense star clusters",
+  "authors": "Simonato and others",
+  "year": "2026",
+  "published": "2026-11-02",
+  "license": "CC-BY-4.0",
+  "topic": "Middleweight black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do intermediate-mass black holes form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Intermediate-mass black holes (IMBHs, 10² < m_BH/M⊙ < 10⁵) are elusive objects bridging the gap between stellar-mass and supermassive black holes, whose origin remains uncertain.",
+      "word": "origin remains uncertain"
+    }
+  }
+}

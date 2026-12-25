@@ -1,0 +1,15 @@
+{
+  "doi": "10.1007/s11207-025-02552-7",
+  "title": "Numerical Modeling of Prominences and Coronal Rain with the MPI-AMRVAC Code",
+  "authors": "Liakh and Jenkins",
+  "year": "2025",
+  "published": "2025-10-28",
+  "license": "CC-BY-4.0",
+  "word": "Several key questions",
+  "topic": "The Sun's outer atmosphere",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What is the structure of the magnetic field supporting prominences, and how does it form?",
+    "2": "How can prominence structures be perturbed to have such large amplitudes as measured in observations?"
+  }
+}

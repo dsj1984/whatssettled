@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2608.12790",
+  "title": "Are Hot Jupiters Tidally Disrupted During Stellar Main Sequence?",
+  "authors": "Hu and others",
+  "year": "2026",
+  "published": "2026-08-13",
+  "license": "CC-BY-4.0",
+  "topic": "Hot Jupiters",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Do stars tear their hot Jupiters apart during their normal lives?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the strength of tidal dissipation is highly uncertain, and it remains an open question whether HJs are tidally disrupted during the stellar main sequence.",
+      "word": "is highly uncertain"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2408.14592",
+  "title": "Massive star cluster formation III. Early mass segregation during cluster assembly",
+  "authors": "Polak and others",
+  "year": "2024",
+  "published": "2024-08-26",
+  "license": "CC-BY-4.0",
+  "topic": "Star clusters",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Are massive stars born in the center of a cluster, or do they sink there?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Mass segregation is seen in many star clusters, but whether massive stars form in the center of a cluster or migrate there dynamically is still debated.",
+      "word": "is still debated"
+    }
+  }
+}

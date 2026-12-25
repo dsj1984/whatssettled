@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2608.25439",
+  "title": "Circular polarimetry of suspect wind-accreting pre-polars II",
+  "authors": "Hakala and others",
+  "year": "2026",
+  "published": "2026-08-26",
+  "license": "CC-BY-4.0",
+  "topic": "White dwarfs",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Where do white dwarfs get their magnetic fields?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of white dwarf magnetic fields is an open question.",
+      "word": "is an open question"
+    }
+  }
+}

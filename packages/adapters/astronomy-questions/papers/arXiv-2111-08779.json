@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2111.08779",
+  "title": "Planets or asteroids? A geochemical method to constrain the masses of White Dwarf pollutants",
+  "authors": "Buchan and others",
+  "year": "2021",
+  "published": "2021-11-16",
+  "license": "CC-BY-4.0",
+  "topic": "White dwarfs",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "What kind of bodies fall onto white dwarfs?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the nature of the bodies which pollute white dwarfs is not well understood: are they small asteroids, minor planets, or even terrestrial planets?",
+      "word": "is not well understood"
+    }
+  }
+}

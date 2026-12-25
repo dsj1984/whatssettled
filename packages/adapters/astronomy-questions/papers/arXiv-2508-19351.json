@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2508.19351",
+  "title": "The mass of the Milky Way from outer halo stars measured by DESI DR1",
+  "authors": "Medina and others",
+  "year": "2025",
+  "published": "2025-08-26",
+  "license": "CC-BY-4.0",
+  "topic": "Milky Way",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How heavy is the Milky Way?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "As a benchmark for galaxy evolution and dark matter studies, the total mass of the Milky Way is a parameter of cosmological significance, and its value at large radii from the Galactic center remains highly uncertain.",
+      "word": "remains highly uncertain"
+    }
+  }
+}

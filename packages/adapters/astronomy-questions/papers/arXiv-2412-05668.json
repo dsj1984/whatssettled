@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2412.05668",
+  "title": "Kinematic evidence of magnetospheric accretion for Herbig Ae stars with JWST NIRSpec",
+  "authors": "Rogers and others",
+  "year": "2024",
+  "published": "2024-12-07",
+  "license": "CC-BY-4.0",
+  "topic": "Young stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Where does the hydrogen light of young stars come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Hydrogen emission lines have been used to estimate the mass accretion rate of pre-main-sequence stars for over 25 years, although the physical origin of these lines is still unclear.",
+      "word": "is still unclear"
+    }
+  }
+}

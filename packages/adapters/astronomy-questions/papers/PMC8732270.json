@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41586-021-04159-x",
+  "title": "An early transition to magnetic supercriticality in star formation",
+  "authors": "Ching and others",
+  "year": "2022",
+  "published": "2022-01-05",
+  "license": "CC-BY-4.0",
+  "topic": "Birth of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "When and how do gas clouds beat their own magnetism and collapse into stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "When and how the transition from the magnetically subcritical CNM that is incapable of forming stars through direct gravitational collapse to the supercritical star-forming cores occurs is a central unresolved question in star formation.",
+      "word": "is a central unresolved question"
+    }
+  }
+}

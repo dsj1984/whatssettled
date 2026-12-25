@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2605.11095",
+  "title": "Chemical signatures of planetary systems in their host stars. Near-infrared spectroscopy of four planet-hosting wide binaries",
+  "authors": "Lim and others",
+  "year": "2026",
+  "published": "2026-05-11",
+  "license": "CC-BY-4.0",
+  "topic": "Stars with planets",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Do planets leave a chemical fingerprint on their stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An important open question in exoplanet studies is whether planets leave detectable chemical fingerprints on their host stars.",
+      "word": "open question"
+    }
+  }
+}

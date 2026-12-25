@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2409.03529",
+  "title": "Irregular moons possibly injected from the outer solar system by a stellar flyby",
+  "authors": "Pfalzner and others",
+  "year": "2024",
+  "published": "2024-09-05",
+  "license": "CC-BY-4.0",
+  "topic": "Moons of giant planets",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Where did the irregular moons of the giant planets come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of these irregular moons is still an open question, but these moons have a lot in common with the objects beyond Neptune (trans-Neptunian objects -- TNOs), suggestive of a common origin.",
+      "word": "is still an open question"
+    }
+  }
+}

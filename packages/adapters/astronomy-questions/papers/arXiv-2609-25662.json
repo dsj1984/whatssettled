@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2609.25662",
+  "title": "Probing the Mass--Redshift Dependence of Binary Black Holes and its Implications for $H_0$ with GWTC-5.0",
+  "authors": "Liu and others",
+  "year": "2026",
+  "published": "2026-09-22",
+  "license": "CC-BY-4.0",
+  "topic": "Black holes over time",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Does the range of black hole masses change as the universe ages?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether the BH mass distribution evolves with redshift, however, remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

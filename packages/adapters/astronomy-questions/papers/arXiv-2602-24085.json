@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.24085",
+  "title": "The hydrodynamics of stratified ultra-relativistic outflows and the origin of GRB X-ray plateaus",
+  "authors": "Sadeh and others",
+  "year": "2026",
+  "published": "2026-02-27",
+  "license": "CC-BY-4.0",
+  "topic": "Gamma-ray bursts",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Why does the X-ray afterglow of many gamma-ray bursts stop fading for a while?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the X-ray plateau phase observed in a large fraction of gamma-ray burst afterglows remains debated.",
+      "word": "remains debated"
+    }
+  }
+}

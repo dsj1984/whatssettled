@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2308.15903",
+  "title": "The destiny of Dark Matter",
+  "authors": "Tracanna and Hansen",
+  "year": "2023",
+  "published": "2023-08-30",
+  "license": "CC-BY-4.0",
+  "topic": "Dark matter",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "What will become of dark matter in the far future?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Dark matter (DM) makes up the remaining 85% of the matter in the universe, however, the fate of DM is unknown.",
+      "word": "is unknown"
+    }
+  }
+}

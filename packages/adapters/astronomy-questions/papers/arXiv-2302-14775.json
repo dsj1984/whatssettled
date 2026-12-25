@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2302.14775",
+  "title": "The stability of some galaxy disks is still perplexing",
+  "authors": "Sellwood and Carlberg",
+  "year": "2023",
+  "published": "2023-02-28",
+  "license": "CC-BY-4.0",
+  "topic": "Shapes of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do some disk galaxies avoid forming a bar?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The problem of how some disk galaxies avoid forming bars remains unsolved.",
+      "word": "remains unsolved"
+    }
+  }
+}

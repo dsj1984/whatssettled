@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2510.12079",
+  "title": "Short-Lived Radioisotopic enrichment from AGB interlopers in low-mass star-forming regions",
+  "authors": "Eatson and Parker",
+  "year": "2025",
+  "published": "2025-10-14",
+  "license": "CC-BY-4.0",
+  "topic": "Young planetary systems",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How did the early Solar System get so much radioactive aluminum?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The decay of Short-Lived Radioisotopes (SLRs) can be a significant source of heating early in protoplanetary systems, though how a protoplanetary disk becomes enriched with these SLRs far above the galactic background level remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

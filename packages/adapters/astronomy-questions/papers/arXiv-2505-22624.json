@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2505.22624",
+  "title": "Spectroscopic Observations of Supra-Arcade Downflows",
+  "authors": "French and others",
+  "year": "2025",
+  "published": "2025-05-28",
+  "license": "CC-BY-4.0",
+  "topic": "Solar flares",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What makes the dark streaks that fall toward the Sun after a flare?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite their somewhat-frequent appearance in EUV imaging of off-limb flares, the origins of Supra-Arcade Downflows (SADs) remain a mystery.",
+      "word": "remain a mystery"
+    }
+  }
+}
