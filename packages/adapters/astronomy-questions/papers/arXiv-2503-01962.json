@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2503.01962",
+  "title": "Curvature Perturbations from First-Order Phase Transitions: Implications to Black Holes and Gravitational Waves",
+  "authors": "Franciolini and others",
+  "year": "2025",
+  "published": "2025-03-03",
+  "license": "CC-BY-4.0",
+  "topic": "Black holes from the Big Bang",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Did black holes form when the young universe changed state?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Understanding whether primordial black holes form during strong first-order phase transition (FOPT) is a crucial open question in cosmology.",
+      "word": "is a crucial open question"
+    }
+  }
+}

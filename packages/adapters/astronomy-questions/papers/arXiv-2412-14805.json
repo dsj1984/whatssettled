@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2412.14805",
+  "title": "Coronal kink oscillations and photospheric driving: combining SolO/EUI and SST/CRISP high-resolution observations",
+  "authors": "Poirier and others",
+  "year": "2024",
+  "published": "2024-12-19",
+  "license": "CC-BY-4.0",
+  "topic": "The Sun's atmosphere",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What keeps loops in the Sun’s atmosphere swaying without fading?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The driving and excitation mechanisms of decay-less kink oscillations in coronal loops remain under debate.",
+      "word": "remain under debate"
+    }
+  }
+}

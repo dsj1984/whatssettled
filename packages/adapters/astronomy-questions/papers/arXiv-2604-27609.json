@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2604.27609",
+  "title": "Eclipsing time variations in close binaries produced by azimuthal dynamo waves",
+  "authors": "Navarrete and others",
+  "year": "2026",
+  "published": "2026-04-30",
+  "license": "CC-BY-4.0",
+  "topic": "Pairs of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What shifts the eclipse times of close star pairs?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The nature of eclipsing time variations (ETVs) in post-common-envelope binaries (PCEBs) is still unknown.",
+      "word": "is still unknown"
+    }
+  }
+}

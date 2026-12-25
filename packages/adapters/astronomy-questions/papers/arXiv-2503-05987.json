@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2503.05987",
+  "title": "Two Phases of Particle Acceleration of a Solar Flare Associated with in situ Energetic Particles",
+  "authors": "Wang and others",
+  "year": "2025",
+  "published": "2025-03-07",
+  "license": "CC-BY-4.0",
+  "topic": "Particle storms from the Sun",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do solar flares fling out bursts of particles?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How impulsive solar energetic particle (SEP) events are produced by magnetic-reconnection-driven processes during solar flares remains an outstanding question.",
+      "word": "remains an outstanding question"
+    }
+  }
+}

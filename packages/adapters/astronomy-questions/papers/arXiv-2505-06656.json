@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2505.06656",
+  "title": "A catalogue of candidate milli-parsec separation massive black hole binaries from long term optical photometric monitoring",
+  "authors": "Foustoul and others",
+  "year": "2025",
+  "published": "2025-05-10",
+  "license": "CC-BY-4.0",
+  "topic": "Pairs of giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How much do giant black holes grow by merging?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The role of mergers in the evolution of massive black holes is still unclear, and their dynamical evolution, from the formation of pairs to binaries and the final coalescence, carries large physical uncertainties.",
+      "word": "is still unclear"
+    }
+  }
+}

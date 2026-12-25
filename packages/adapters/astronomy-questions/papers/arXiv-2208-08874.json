@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2208.08874",
+  "title": "The Gaia-ESO Survey: Preparing the ground for 4MOST & WEAVE galactic surveys. Chemical evolution of lithium with machine learning",
+  "authors": "Nepal and others",
+  "year": "2022",
+  "published": "2022-08-18",
+  "license": "CC-BY-4.0",
+  "topic": "Origin of the elements",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How did the amount of lithium in the Milky Way change over time?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "With its origin coming from several sources (Big Bang, stars, cosmic rays) and given its strong depletion during its stellar lifetime, the lithium element is of great interest as its chemical evolution in the Milky Way is not well understood at present.",
+      "word": "is not well understood"
+    }
+  }
+}

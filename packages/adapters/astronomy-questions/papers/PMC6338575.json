@@ -1,0 +1,23 @@
+{
+  "doi": "10.1089/ast.2018.1955",
+  "title": "The NASA Roadmap to Ocean Worlds",
+  "authors": "Hendrix and others",
+  "year": "2018",
+  "published": "2018-12-29",
+  "license": "CC-BY-4.0",
+  "word": "driving question",
+  "topic": "Ocean worlds",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "What niches for life are possible in ocean worlds?",
+    "2": "Are solvents other than water capable of supporting life?",
+    "3": "Can life transcend the physicochemical limits exhibited by life on the Earth?",
+    "4": "Are there processes essential to the origin of life that definitively do not occur in sub-ice oceans?",
+    "5": "Can life take advantage of energy sources other than those known to support life on the Earth (redox or visible-near IR light)?",
+    "6": "Can biochemistry be based on elements other than those utilized by life on the Earth?",
+    "7": "Can a liquid environment be too extensive in space and time to be habitable?",
+    "8": "To what extent have Earth and ocean worlds exchanged material throughout the history of the Solar System?",
+    "9": "Would an Earth-based biomolecule brought to the surface of an ocean world definitely end up in its ocean?",
+    "10": "What metabolic strategies are expected to occur in ocean worlds?"
+  }
+}

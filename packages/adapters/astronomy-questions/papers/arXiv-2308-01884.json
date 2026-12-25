@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2308.01884",
+  "title": "LOFAR detection of extended emission around a mini-halo in the galaxy cluster Abell 1413",
+  "authors": "Lusetti and others",
+  "year": "2023",
+  "published": "2023-08-03",
+  "license": "CC-BY-4.0",
+  "topic": "Galaxy clusters",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "How are the giant and the small radio halos of galaxy clusters related?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The relation between giant radio halos and mini-halos in galaxy clusters is not understood.",
+      "word": "is not understood"
+    }
+  }
+}

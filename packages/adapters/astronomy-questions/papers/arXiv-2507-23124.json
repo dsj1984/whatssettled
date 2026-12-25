@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2507.23124",
+  "title": "The Role of Tectonic Luck in Long-Term Habitability of Abiotic Earth-like Planets",
+  "authors": "Coy and others",
+  "year": "2025",
+  "published": "2025-07-30",
+  "license": "CC-BY-4.0",
+  "topic": "Habitable planets",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "How do volcanoes and drifting continents change how long a planet stays fit for life?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the impacts on long-term habitability of randomly varying volcanic outgassing, tectonic collisions, and tectonic parameters (e.g., number of continental plates, size of plates, plate velocity) remain poorly understood.",
+      "word": "remain poorly understood"
+    }
+  }
+}

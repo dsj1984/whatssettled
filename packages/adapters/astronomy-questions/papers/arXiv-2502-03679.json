@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2502.03679",
+  "title": "The relationship between galaxy size and halo properties: Insights from the IllustrisTNG simulations and differential clustering",
+  "authors": "Somerville and others",
+  "year": "2025",
+  "published": "2025-02-05",
+  "license": "CC-BY-4.0",
+  "topic": "Sizes of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What decides how large a galaxy is?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The physical origin of the radial sizes of galaxies and how galaxy sizes are correlated with the properties of their host dark matter halos is an open question in galaxy formation.",
+      "word": "is an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.37385",
+  "title": "Hot subdwarf stars in wide binary and triple systems",
+  "authors": "Geier and others",
+  "year": "2026",
+  "published": "2026-12-22",
+  "license": "CC-BY-4.0",
+  "topic": "Hot subdwarf stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do red giants lose their envelope and become hot subdwarf stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The formation of hot subdwarf stars (sdO/Bs), which are the stripped cores of red giants, is still not understood.",
+      "word": "is still not understood"
+    }
+  }
+}

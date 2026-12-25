@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2310.04504",
+  "title": "A multishock scenario for the formation of radio relics",
+  "authors": "Smolinski and others",
+  "year": "2023",
+  "published": "2023-10-06",
+  "license": "CC-BY-4.0",
+  "topic": "Galaxy clusters",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Where do the fast particles in the radio relics of galaxy clusters come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Still, the origin of relativistic particles that make up relics is not fully understood.",
+      "word": "is not fully understood"
+    }
+  }
+}

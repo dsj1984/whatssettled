@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s11214-022-00893-4",
+  "title": "Shocks in the Very Local Interstellar Medium",
+  "authors": "Mostafavi and others",
+  "year": "2022",
+  "published": "2022-05-09",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Edge of the Solar System",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Is there a bow shock or bow wave in front of the [heliopause] in the [interstellar medium]?",
+    "2": "How far is the interstellar medium mediated by the heliosphere, and where is the transition from [the very local] to the pristine interstellar medium?",
+    "3": "What is the reason for the observed continuous increasing plasma density beyond the [heliopause]?",
+    "4": "What is the origin of pressure waves in the [very local interstellar medium]?"
+  }
+}

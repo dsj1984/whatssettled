@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2607.07782",
+  "title": "Supersonic Motion in the Driving Region of M82",
+  "authors": "Grayson and others",
+  "year": "2026",
+  "published": "2026-07-08",
+  "license": "CC-BY-4.0",
+  "topic": "Winds of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What drives the great outflow of the galaxy M82?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The prototypical starburst galaxy M82 is host to an expansive, multiphase outflow whose driving mechanism is not fully understood.",
+      "word": "is not fully understood"
+    }
+  }
+}

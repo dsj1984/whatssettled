@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2109.15185",
+  "title": "ATOMS: ALMA Three-millimeter Observations of Massive Star-forming regions -- VI. On the formation of the \"L\" type filament in G286.21+0.17",
+  "authors": "Zhou and others",
+  "year": "2021",
+  "published": "2021-09-30",
+  "license": "CC-BY-4.0",
+  "topic": "Star formation",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do the long threads of gas form in which stars are born?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Filaments play an important role in star formation, but the formation process of filaments themselves is still unclear.",
+      "word": "is still unclear"
+    }
+  }
+}

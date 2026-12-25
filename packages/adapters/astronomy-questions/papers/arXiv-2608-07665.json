@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2608.07665",
+  "title": "GLOW II: A Census of Oxygen in Low-Mass Galaxies",
+  "authors": "McQuinn and others",
+  "year": "2026",
+  "published": "2026-08-07",
+  "license": "CC-BY-4.0",
+  "topic": "Gas around galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Where is the missing oxygen that the stars of galaxies have made?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although ionized oxygen is detected in the CGM, it remains unclear whether most missing oxygen resides there or has been expelled entirely.",
+      "word": "remains unclear"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41586-025-09161-1",
+  "title": "Carbonate formation and fluctuating habitability on Mars",
+  "authors": "Kite and others",
+  "year": "2025",
+  "published": "2025-07-02",
+  "license": "CC-BY-4.0",
+  "topic": "Mars",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Why are there so few carbonate rocks from early Mars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Major open questions remain, including why relatively few carbonates are known from Mars’s early (pre-3.5 Ga) period of regionally integrated river networks (Methods).",
+      "word": "open questions"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-021-26403-8",
+  "title": "Polluted white dwarfs reveal exotic mantle rock types on exoplanets in our solar neighborhood",
+  "authors": "Putirka and Xu",
+  "year": "2021",
+  "published": "2021-11-02",
+  "license": "CC-BY-4.0",
+  "topic": "Rocky planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Is Earth typical or a rarity among rocky planets?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Exoplanet studies also force us to face still unresolved questions of why Earth is so utterly different from its immediate planetary neighbors, and whether such contrasts are typical or inevitable.",
+      "word": "still unresolved questions"
+    }
+  }
+}

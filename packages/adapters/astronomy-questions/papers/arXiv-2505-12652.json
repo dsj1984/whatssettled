@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2505.12652",
+  "title": "Determination of Jupiter's Primordial Physical State",
+  "authors": "Batygin and Adams",
+  "year": "2025",
+  "published": "2025-05-19",
+  "license": "CC-BY-4.0",
+  "topic": "Jupiter",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "When and how did Jupiter form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The details and chronology of Jupiter's formation, however, remain elusive, primarily due to the inherent uncertainties of accretionary models, highlighting the need for independent constraints.",
+      "word": "remain elusive"
+    }
+  }
+}

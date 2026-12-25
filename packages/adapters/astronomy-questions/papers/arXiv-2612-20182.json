@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.20182",
+  "title": "Correlated changes in the pulsation spectrum of and the mass loss from KIC 9715425 (B3-5e)",
+  "authors": "Oplištilová and others",
+  "year": "2026",
+  "published": "2026-12-12",
+  "license": "CC-BY-4.0",
+  "topic": "Be stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do Be stars keep up the disks of gas around them?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The mechanism by which Be stars sustain their circumstellar discs through episodic mass-loss events remains an open question in stellar astrophysics.",
+      "word": "remains an open question"
+    }
+  }
+}

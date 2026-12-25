@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2307.10542",
+  "title": "Photometric Survey of Neptune's Trojan Asteroids I: The Color Distribution",
+  "authors": "Markwardt and others",
+  "year": "2023",
+  "published": "2023-07-20",
+  "license": "CC-BY-4.0",
+  "topic": "Asteroids",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Why do the colors of Neptune’s Trojans go with their orbits?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of such a correlation remains an open question which will be addressed by future observations of the surface composition of these targets and their rotational properties.",
+      "word": "remains an open question"
+    }
+  }
+}

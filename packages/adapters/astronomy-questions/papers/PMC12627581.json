@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-025-24419-4",
+  "title": "Provenance and distribution of zinc in terrestrial planets",
+  "authors": "Martins and others",
+  "year": "2025",
+  "published": "2025-11-18",
+  "license": "CC-BY-4.0",
+  "topic": "The Moon",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What was Theia, the body that struck Earth to make the Moon, made of?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While the Moon is generally thought to have formed primarily from the impactor, Theia’s composition remains elusive, as it cannot be directly accessed.",
+      "word": "remains elusive"
+    }
+  }
+}

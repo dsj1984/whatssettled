@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2406.03174",
+  "title": "The Amaterasu particle: constraining the superheavy dark matter origin of UHECRs",
+  "authors": "Sarmah and others",
+  "year": "2024",
+  "published": "2024-06-05",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic rays",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Where did the Amaterasu particle, one of the most energetic ever seen, come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the TA Amaterasu event is puzzling, as its arrival direction points back to a void in the local Universe, lacking conventional astrophysical ultra-high-energy (UHE) cosmic ray sources.",
+      "word": "is puzzling"
+    }
+  }
+}

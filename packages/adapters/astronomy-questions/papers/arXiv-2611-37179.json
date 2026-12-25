@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2611.37179",
+  "title": "Ballistic surfing acceleration: A physical alternative to diffusive shock acceleration for cosmic rays",
+  "authors": "Stasiewicz",
+  "year": "2026",
+  "published": "2026-11-27",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic rays",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "How do shock waves in space speed up particles?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Particle acceleration at collisionless shocks is widely invoked to explain the origin of cosmic rays and non-thermal emission throughout the Universe, yet its physical basis remains unresolved.",
+      "word": "is remains unresolved"
+    }
+  }
+}

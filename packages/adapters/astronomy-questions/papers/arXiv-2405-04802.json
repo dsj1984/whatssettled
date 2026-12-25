@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2405.04802",
+  "title": "The Northern Cross Fast Radio Burst project IV. Multi-wavelength study of the actively repeating FRB 20220912A",
+  "authors": "Pelliciari and others",
+  "year": "2024",
+  "published": "2024-05-08",
+  "license": "CC-BY-4.0",
+  "topic": "Fast radio bursts",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Do all fast radio bursts repeat?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A fraction of the FRB population have shown repeating bursts, however it's still unclear whether these represent a distinct class of sources.",
+      "word": "still unclear"
+    }
+  }
+}

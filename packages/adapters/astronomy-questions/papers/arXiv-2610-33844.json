@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.33844",
+  "title": "Far Ultraviolet Variability on Timescales of a Few hours in the Recurrent Nova M31N 2008-12a: Origin and Implications",
+  "authors": "Basu and others",
+  "year": "2026",
+  "published": "2026-10-24",
+  "license": "CC-BY-4.0",
+  "topic": "Novae",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Does the disk around a white dwarf survive a nova eruption?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The fate of the accretion disk during nova eruptions remains an open question, particularly in rapidly recurring novae, where high accretion rates and low ejecta masses may allow the disk to survive the eruption.",
+      "word": "remains an open question"
+    }
+  }
+}

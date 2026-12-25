@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.16194",
+  "title": "Detectability of 21-cm Power Spectra from the Epoch of Reionization using Modern Radio Telescopes",
+  "authors": "Koochaksaraei and others",
+  "year": "2026",
+  "published": "2026-10-12",
+  "license": "CC-BY-4.0",
+  "topic": "Reionization",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "How did the gas between galaxies warm up in the young universe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "One of the unsolved questions in astrophysics and cosmology is the development of a robust physical model to explain the thermal history of the intergalactic medium during the epoch of reionization.",
+      "word": "unsolved questions"
+    }
+  }
+}

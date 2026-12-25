@@ -1,0 +1,19 @@
+{
+  "doi": "10.1029/2021gl096583",
+  "title": "Unsteady Magnetopause Reconnection Under Quasi-Steady Solar Wind Driving",
+  "authors": "Zou and others",
+  "year": "2022",
+  "published": "2022-01-04",
+  "license": "CC-BY-4.0",
+  "topic": "Earth's magnetic shield",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Does the magnetic shield of Earth break open in bursts or steadily?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the consensus that magnetic reconnection at the sun and in the Earth's magnetotail typically occurs in a highly bursty manner, whether the same is true for magnetopause reconnection remains an outstanding question.",
+      "word": "remains an outstanding question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2307.11150",
+  "title": "Constraining turbulence in protoplanetary discs using the gap contrast: an application to the DSHARP sample",
+  "authors": "Pizzati and others",
+  "year": "2023",
+  "published": "2023-07-20",
+  "license": "CC-BY-4.0",
+  "topic": "Planet-forming disks",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How turbulent is the gas in which planets form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Constraining the strength of gas turbulence in protoplanetary discs is an open problem that has relevant implications for the physics of gas accretion and planet formation.",
+      "word": "is an open problem"
+    }
+  }
+}

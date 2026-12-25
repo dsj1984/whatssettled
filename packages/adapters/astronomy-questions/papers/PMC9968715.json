@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-023-36841-1",
+  "title": "Thermodynamics of diamond formation from hydrocarbon mixtures in planets",
+  "authors": "Cheng and others",
+  "year": "2023",
+  "published": "2023-02-27",
+  "license": "CC-BY-4.0",
+  "topic": "Giant planets",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Why does Neptune give off so much more heat than it gets from the Sun?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The diamond formation and the accompanying heat release may explain the long-standing puzzle that Neptune (but not Uranus) radiates much more energy than that it receives from the Sun.",
+      "word": "long-standing puzzle"
+    }
+  }
+}

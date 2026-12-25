@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2608.23208",
+  "title": "Potential sublimating exocomets around the young star PDS 70",
+  "authors": "Novais and others",
+  "year": "2026",
+  "published": "2026-08-24",
+  "license": "CC-BY-4.0",
+  "topic": "Planet-forming disks",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Where did the water close to the young star PDS 70 come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Recent observations by the James Webb Space Telescope (JWST) have indicated the presence of water in the inner regions of the disc around the young protostar PDS 70, but the origin of this water remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

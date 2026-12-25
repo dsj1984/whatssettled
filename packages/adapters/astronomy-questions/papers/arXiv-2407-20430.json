@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2407.20430",
+  "title": "Investigating the Electron Capture Supernova Candidate AT 2019abn with JWST Spectroscopy",
+  "authors": "Rose and others",
+  "year": "2024",
+  "published": "2024-07-29",
+  "license": "CC-BY-4.0",
+  "topic": "Infrared outbursts",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What are intermediate-luminosity red transients: mergers, outbursts or explosions?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In part because they are so obscured by dust, it is unknown what produces an ILRT with hypotheses ranging from high mass stellar merger events, non-terminal stellar outbursts, or terminal supernovae explosions through electron-capture in super-AGB stars.",
+      "word": "is unknown"
+    }
+  }
+}

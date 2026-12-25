@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2407.14410",
+  "title": "The Discovery and Evolution of a Possible New Epoch of Cometary Activity by the Centaur (2060) Chiron",
+  "authors": "Dobson and others",
+  "year": "2024",
+  "published": "2024-07-19",
+  "license": "CC-BY-4.0",
+  "topic": "Centaurs",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Why do some Centaurs, icy bodies far from the Sun, become active like comets?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Some Centaurs are known to exhibit cometary activity, though unlike comets this activity tends not to correlate with heliocentric distance and the mechanism behind it is currently poorly understood.",
+      "word": "currently poorly understood"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2410.04467",
+  "title": "Formation of giant radio sources in galaxy clusters",
+  "authors": "Duan and others",
+  "year": "2024",
+  "published": "2024-10-06",
+  "license": "CC-BY-4.0",
+  "topic": "Giant radio galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do giant radio galaxies form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The number of observed giant radio sources (GRSs) has increased significantly in recent years, yet their formation mechanisms remain elusive.",
+      "word": "remain elusive"
+    }
+  }
+}

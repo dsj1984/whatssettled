@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.21623",
+  "title": "A clump population framework for star formation across galactic scales",
+  "authors": "Zhou and others",
+  "year": "2026",
+  "published": "2026-10-15",
+  "license": "CC-BY-4.0",
+  "topic": "Star formation",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Do stars form by the same laws everywhere, in small clouds and whole galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether star formation across different spatial scales and galactic environments follows universal laws remains poorly understood.",
+      "word": "remains poorly understood"
+    }
+  }
+}

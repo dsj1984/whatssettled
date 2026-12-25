@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.12190",
+  "title": "The Pressure-dependent Weather on the Cold, Planetary-mass Companion, Ross 458c",
+  "authors": "Bull and others",
+  "year": "2026",
+  "published": "2026-12-07",
+  "license": "CC-BY-4.0",
+  "topic": "Brown dwarfs",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What makes the coldest brown dwarfs change in brightness?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Yet, the exact mechanisms that drive variability in late-T brown dwarfs are still unknown.",
+      "word": "are still unknown"
+    }
+  }
+}

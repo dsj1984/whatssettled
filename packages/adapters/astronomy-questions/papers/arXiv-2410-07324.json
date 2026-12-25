@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2410.07324",
+  "title": "Constraints on Long-Ranged Interactions Between Dark Matter and the Standard Model",
+  "authors": "Bogorad and others",
+  "year": "2024",
+  "published": "2024-10-09",
+  "license": "CC-BY-4.0",
+  "topic": "Dark matter",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Does any force besides gravity act between dark matter and ordinary matter?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Dark matter's existence is known thanks to its gravitational interaction with Standard Model particles, but it remains unknown whether this is the only force present between them.",
+      "word": "is known"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "doi": "10.3390/life10050052",
+  "title": "Factoring Origin of Life Hypotheses into the Search for Life in the Solar System and Beyond",
+  "authors": "Longo and Damer",
+  "year": "2020",
+  "published": "2020-04-27",
+  "license": "CC-BY-4.0",
+  "word": "unresolved questions",
+  "topic": "Life in the Solar System",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "Was early Mars “warm and wet” or “cold and icy”?",
+    "2": "Have Europa and Enceladus held oceans for the entire history of the Solar System?",
+    "3": "Can hydrothermal vents form under the conditions of extreme pressure present at Europa’s ocean floor?",
+    "4": "Did Martian hydrothermal systems persist long enough for early microbes to evolve the ability to deposit stromatolitic biosignatures?",
+    "5": "Without continental weathering, are there alternative sources for phosphorus on Europa, Enceladus, and exoplanets with global oceans?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.15788",
+  "title": "Between Plateaus and Slopes: A Data-Driven Exploration of Spectral Diversity Across Type IIP/L Supernovae",
+  "authors": "Csörnyei and Gutiérrez",
+  "year": "2026",
+  "published": "2026-02-17",
+  "license": "CC-BY-4.0",
+  "topic": "Supernovae",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Are the subtypes of type II supernovae different kinds or one range?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Type II supernovae (SNe II) have been traditionally separated into several subgroups based on their photometric and spectroscopic properties, but whether these represent distinct progenitors or a continuous distribution remains debated.",
+      "word": "remains debated"
+    }
+  }
+}

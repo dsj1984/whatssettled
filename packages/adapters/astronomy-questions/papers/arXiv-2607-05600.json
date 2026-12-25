@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2607.05600",
+  "title": "Tracing the source of carbon oxides on the large moons of Uranus",
+  "authors": "Cartwright and others",
+  "year": "2026",
+  "published": "2026-07-06",
+  "license": "CC-BY-4.0",
+  "topic": "Moons of Uranus",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Where did the carbon dioxide on the moons of Uranus come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The Uranian moons Ariel, Umbriel, Titania, and Oberon are enriched in CO2 mixed with CO, but the origin(s) of these carbon oxides, be they primarily native or radiolytic, remains uncertain.",
+      "word": "remains uncertain"
+    }
+  }
+}

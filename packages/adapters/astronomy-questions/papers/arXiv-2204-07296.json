@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2204.07296",
+  "title": "Large-scale Dynamics of Winds Driven by Line Force from a Thin Accretion Disk",
+  "authors": "Zhu and others",
+  "year": "2022",
+  "published": "2022-04-15",
+  "license": "CC-BY-4.0",
+  "topic": "Winds of black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How far do the winds of black holes reach?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Therefore, it is unknown how far the winds can go and what the properties of the winds will be if they can move to large radii.",
+      "word": "is unknown"
+    }
+  }
+}

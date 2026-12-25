@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2606.18336",
+  "title": "The Maximum Density of a Collisionally-Produced Planet is A Function of its Mass and Orbital Period",
+  "authors": "Brady and Seligman",
+  "year": "2026",
+  "published": "2026-06-16",
+  "license": "CC-BY-4.0",
+  "topic": "Dense planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How do planets as dense as Mercury form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "There are many different theoretical explanations for the formation of high-density Mercury-like planets, but concrete evidence for any of these formation mechanisms remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

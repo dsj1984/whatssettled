@@ -1,0 +1,14 @@
+{
+  "doi": "10.1007/s11214-020-00787-3",
+  "title": "SERENA: Particle Instrument Suite for Determining the Sun-Mercury Interaction from BepiColombo",
+  "authors": "Orsini and others",
+  "year": "2021",
+  "published": "2021-01-12",
+  "license": "CC-BY-4.0",
+  "word": "basic scientific questions",
+  "topic": "Mercury",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What is the role of the weak magnetic field in Mercury’s evolution?"
+  }
+}

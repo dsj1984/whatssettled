@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2403.03325",
+  "title": "JWST Reveals CH$_4$, CO$_2$, and H$_2$O in a Metal-rich Miscible Atmosphere on a Two-Earth-Radius Exoplanet",
+  "authors": "Benneke and others",
+  "year": "2024",
+  "published": "2024-03-05",
+  "license": "CC-BY-4.0",
+  "topic": "Planets smaller than Neptune",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "What are the planets between Earth and Neptune in size made of?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Even though sub-Neptunes likely represent the most common outcome of planet formation, their natures remain poorly understood.",
+      "word": "remain poorly understood"
+    }
+  }
+}

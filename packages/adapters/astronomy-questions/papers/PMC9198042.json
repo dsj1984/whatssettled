@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-022-30807-5",
+  "title": "Evidence of water on the lunar surface from Chang'E-5 in-situ spectra and returned samples",
+  "authors": "Liu and others",
+  "year": "2022",
+  "published": "2022-06-14",
+  "license": "CC-BY-4.0",
+  "topic": "The Moon",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Where did the Moon’s water come from, and where is it?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The sources and distributions of water on the Moon is still an open question with no consensus.",
+      "word": "is still an open question"
+    }
+  }
+}

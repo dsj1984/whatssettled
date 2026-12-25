@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2303.18009",
+  "title": "Could compact stars in globular clusters constrain dark matter?",
+  "authors": "Garani and others",
+  "year": "2023",
+  "published": "2023-03-31",
+  "license": "CC-BY-4.0",
+  "topic": "Globular clusters",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Do globular clusters hold dark matter?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The dark matter content of globular clusters, highly compact gravity-bound stellar systems, is unknown.",
+      "word": "is unknown"
+    }
+  }
+}

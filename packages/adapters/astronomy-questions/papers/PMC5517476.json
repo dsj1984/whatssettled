@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-017-05987-6",
+  "title": "HD 66051, an eclipsing binary hosting a highly peculiar, HgMn-related star",
+  "authors": "Niemczura and others",
+  "year": "2017",
+  "published": "2017-07-19",
+  "license": "CC-BY-4.0",
+  "topic": "Odd stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Why do similar stars end up with different patterns of elements on their surface?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The observed abundance ratios may differ significantly from one star to another, and it is not understood why the diffusion processes thought to operate in these stars create different abundance patterns in objects of similar temperature.",
+      "word": "is not understood"
+    }
+  }
+}

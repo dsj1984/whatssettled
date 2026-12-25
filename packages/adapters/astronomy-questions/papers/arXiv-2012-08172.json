@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2012.08172",
+  "title": "The evolution of binary neutron star post-merger remnants: a review",
+  "authors": "Sarin and Lasky",
+  "year": "2020",
+  "published": "2020-12-15",
+  "license": "CC-BY-4.0",
+  "topic": "Colliding neutron stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "When did the merged neutron stars of GW170817 collapse into a black hole?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the wealth of information, it is still unclear when the remnant of GW170817 collapsed to form a black hole.",
+      "word": "is still unclear"
+    }
+  }
+}

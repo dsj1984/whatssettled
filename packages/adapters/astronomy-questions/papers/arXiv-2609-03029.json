@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2609.03029",
+  "title": "JWST MIRI reveals a potential atmosphere on the ultra-hot rocky planet TOI-431b",
+  "authors": "Smith and others",
+  "year": "2026",
+  "published": "2026-09-02",
+  "license": "CC-BY-4.0",
+  "topic": "Lava worlds",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Can lava worlds keep an atmosphere?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An open question in exoplanet science is whether rocky exoplanets extremely close in to their host stars, `lava worlds', can retain significant atmospheres.",
+      "word": "open question"
+    }
+  }
+}

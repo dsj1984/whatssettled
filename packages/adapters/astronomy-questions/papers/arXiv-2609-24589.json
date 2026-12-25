@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2609.24589",
+  "title": "LATED: JWST integral field spectroscopy of a galaxy caught in chemical infancy at $z=4.8$ behind Abell 2744",
+  "authors": "Li and others",
+  "year": "2026",
+  "published": "2026-09-21",
+  "license": "CC-BY-4.0",
+  "topic": "First stars",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "When did the last of the first generation of stars form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "When Population III (Pop III) star formation ended remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "doi": "10.1007/s11207-023-02170-1",
+  "title": "Defining the Middle Corona",
+  "authors": "West and others",
+  "year": "2023",
+  "published": "2023-06-14",
+  "license": "CC-BY-4.0",
+  "word": "Open Questions",
+  "topic": "The Sun's outer atmosphere",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How does the magnetic topology of the corona transition from mostly closed to almost entirely open in the middle corona?",
+    "2": "What role does the middle corona play in [coronal mass ejection] acceleration?",
+    "3": "How do changes within the middle and outer corona propagate back to the Sun?",
+    "4": "What is the nature of the interface between the middle and outer corona?",
+    "5": "How does magnetic reconnection in the middle corona release stored magnetic energy to accelerate [coronal mass ejections] and heat the surrounding environment?"
+  }
+}

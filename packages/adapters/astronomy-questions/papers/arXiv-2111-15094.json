@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2111.15094",
+  "title": "Do Oceanic Convection and Clathrate Dissociation Drive Europa's Geysers?",
+  "authors": "Shibley and Laughlin",
+  "year": "2021",
+  "published": "2021-11-30",
+  "license": "CC-BY-4.0",
+  "topic": "Europa",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How can water erupt through the thick ice of Europa?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Unlike the water-rich geysers observed on Enceladus, Europa's geysers appear to be an intermittent phenomenon, and the dynamical mechanism permitting water to sporadically erupt through a kilometers-thick ice sheet is not well understood.",
+      "word": "is not well understood"
+    }
+  }
+}

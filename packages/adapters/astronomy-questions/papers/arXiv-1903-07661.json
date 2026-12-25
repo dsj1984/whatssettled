@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.1903.07661",
+  "title": "Rethinking CO Antibiosignatures in the Search for Life Beyond the Solar System",
+  "authors": "Schwieterman and others",
+  "year": "2019",
+  "published": "2019-03-18",
+  "license": "CC-BY-4.0",
+  "topic": "Signs of life",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "Which gases would show that a planet has no life?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the quantitative extent to which putative antibiosignatures could exist in the atmospheres of inhabited planets is not well understood.",
+      "word": "is not well understood"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2611.38562",
+  "title": "AGN Impact on Kiloparsec-scale Star Formation in Nearby Galaxies: Insights from Radio-selected AGNs in ALMaQUEST",
+  "authors": "Chen and others",
+  "year": "2026",
+  "published": "2026-11-28",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Does an active black hole help or hinder the birth of stars in its galaxy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In particular, whether AGN feedback enhances, suppresses, or redistributes SF on (sub)kiloparsec scales remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2410.24020",
+  "title": "Cross-correlation of Luminous Red Galaxies with ML-selected AGN in HSC-SSP II: AGN classification and clustering with DESI spectroscopy",
+  "authors": "Rosado and others",
+  "year": "2024",
+  "published": "2024-10-31",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Are the different kinds of active black holes stages of one life?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An unresolved question in studies of active galactic nuclei (AGN) is whether their different classes probe different evolutionary stages of black hole--host galaxy interaction.",
+      "word": "unresolved question"
+    }
+  }
+}

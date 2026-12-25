@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2609.35992",
+  "title": "CHAMPS: The COSMOS High-Redshift ALMA-MIRI Population Survey - A New Census of the Dusty Early Universe",
+  "authors": "Faisst and others",
+  "year": "2026",
+  "published": "2026-09-28",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic dust",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How did cosmic dust build up over the history of the universe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Understanding how dust forms and evolves over cosmic time is a key open problem in extragalactic astrophysics.",
+      "word": "is a key open problem"
+    }
+  }
+}

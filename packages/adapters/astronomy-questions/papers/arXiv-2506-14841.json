@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2506.14841",
+  "title": "How CO Affects the Composition of Titan's Tholins Generated with ECR Plasma",
+  "authors": "Yang and others",
+  "year": "2025",
+  "published": "2025-06-16",
+  "license": "CC-BY-4.0",
+  "topic": "Titan",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How does the thick haze of Titan form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Titan's atmosphere possesses thick haze layers, but their formation mechanisms remain poorly understood, including the influence of oxygen-containing gas components on organic matter synthesis.",
+      "word": "remain poorly understood"
+    }
+  }
+}

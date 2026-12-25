@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2607.12731",
+  "title": "An internal shock model calibrated with real gamma-ray burst light curves using a genetic algorithm",
+  "authors": "Maistrello and others",
+  "year": "2026",
+  "published": "2026-07-14",
+  "license": "CC-BY-4.0",
+  "topic": "Gamma-ray bursts",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "What makes the first flash of a gamma-ray burst?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of gamma-ray burst (GRB) prompt emission remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2303.07612",
+  "title": "Determining the Shape, Size, and Sources of the Zodiacal Dust Cloud using Polarized Ultraviolet Scattered Sunlight",
+  "authors": "Bryden and others",
+  "year": "2023",
+  "published": "2023-03-14",
+  "license": "CC-BY-4.0",
+  "topic": "Zodiacal light",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Does the dust of the zodiacal light come from comets or asteroids?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The solar system's Zodiacal Cloud is visible to the unaided eye, yet the origin of its constituent dust particles is not well understood, with a wide range of proposed divisions between sources in the asteroid belt and Jupiter Family comets.",
+      "word": "is not well understood"
+    }
+  }
+}

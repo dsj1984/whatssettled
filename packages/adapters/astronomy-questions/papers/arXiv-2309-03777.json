@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2309.03777",
+  "title": "The peculiar ejecta of the nova V1425 Aquilae",
+  "authors": "Tappert and others",
+  "year": "2023",
+  "published": "2023-09-07",
+  "license": "CC-BY-4.0",
+  "topic": "Novae",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How exactly does a nova throw off its matter?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Many important details of the mechanisms underlying the ejection of material during a (classical) nova eruption are still not understood.",
+      "word": "are still not understood"
+    }
+  }
+}

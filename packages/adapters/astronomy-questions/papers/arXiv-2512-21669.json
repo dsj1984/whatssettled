@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2512.21669",
+  "title": "VLBI Diagnostics of Off-axis Jets in Radio Flares of Tidal Disruption Events",
+  "authors": "Matsumoto",
+  "year": "2025",
+  "published": "2025-12-25",
+  "license": "CC-BY-4.0",
+  "topic": "Torn-apart stars",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Why do some stars torn apart by black holes flare in radio years later?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of late-time radio flares in tidal disruption events remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

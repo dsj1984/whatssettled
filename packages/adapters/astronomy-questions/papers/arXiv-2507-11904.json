@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2507.11904",
+  "title": "Can plasmoid-mediated reconnection occur in collisionless systems?",
+  "authors": "Akutagawa and others",
+  "year": "2025",
+  "published": "2025-07-16",
+  "license": "CC-BY-4.0",
+  "topic": "Magnetic reconnection",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Why does magnetic reconnection happen at nearly the same speed everywhere?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The outstanding question is why the reconnection rate is O(0.01 - 0.1) in many astrophysical phenomena, for example solar flares and terrestrial substorms.",
+      "word": "outstanding question"
+    }
+  }
+}

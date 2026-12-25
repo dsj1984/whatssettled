@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2406.03829",
+  "title": "How much do we know the halo mass function? Predictions beyond resolution",
+  "authors": "Cui",
+  "year": "2024",
+  "published": "2024-06-06",
+  "license": "CC-BY-4.0",
+  "topic": "Dark matter",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "How small is the smallest clump of dark matter?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, as the nature of dark matter particles is still unclear, the smallest halo that can be formed in the universe is still unknown.",
+      "word": "is still unclear"
+    }
+  }
+}

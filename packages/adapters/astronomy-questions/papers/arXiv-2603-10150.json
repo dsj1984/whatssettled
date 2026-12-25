@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2603.10150",
+  "title": "Accreting White Dwarfs: An Unreview",
+  "authors": "Scaringi and others",
+  "year": "2026",
+  "published": "2026-03-10",
+  "license": "CC-BY-4.0",
+  "word": "critical questions remain unresolved",
+  "topic": "White dwarfs that feed",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What drives viscosity and sustains accretion in largely neutral disks?",
+    "2": "Accreting white dwarfs: How are powerful winds launched, and how do they feed back on the disk and binary evolution?",
+    "3": "Do accreting white dwarfs drive (radio) jets?",
+    "4": "What triggers and sustains the misalignment and retrograde precession of disks in [accreting white dwarfs]?",
+    "5": "Do [accreting white dwarfs] contain a hot “corona”?",
+    "6": "What triggers outbursts in Intermediate Polars?"
+  }
+}

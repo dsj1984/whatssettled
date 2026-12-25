@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2502.11118",
+  "title": "Observation-Based Iterative Map for Solar Cycles. I. Nature of Solar Cycle Variability",
+  "authors": "Wang and others",
+  "year": "2025",
+  "published": "2025-02-16",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cycle",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Is the solar cycle uneven because of chaos or of chance?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether solar cycle variability is dominated by deterministic chaos or stochastic perturbations remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

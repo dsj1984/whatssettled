@@ -1,0 +1,15 @@
+{
+  "doi": "10.1007/s11214-023-00948-0",
+  "title": "Extragalactic Science with the Orbiting Astronomical Satellite Investigating Stellar Systems (OASIS) Observatory",
+  "authors": "Aalto and others",
+  "year": "2023",
+  "published": "2023-02-02",
+  "license": "CC-BY-4.0",
+  "word": "Science frontier questions",
+  "topic": "Gas in galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do baryons cycle in and out of galaxies, and what do they do while they are there?",
+    "2": "What controls the mass-energy-chemical cycles within galaxies?"
+  }
+}

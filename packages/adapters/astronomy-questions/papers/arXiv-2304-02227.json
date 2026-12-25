@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2304.02227",
+  "title": "On the origin of the split main sequences of the young massive cluster NGC 1856",
+  "authors": "Wang and others",
+  "year": "2023",
+  "published": "2023-04-05",
+  "license": "CC-BY-4.0",
+  "topic": "Spin of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Why do the stars of young clusters split into fast and slow spinners?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Nevertheless, the origin of the stellar rotation dichotomy remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

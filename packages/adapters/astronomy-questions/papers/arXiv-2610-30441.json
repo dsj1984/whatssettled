@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.30441",
+  "title": "JWST observations of the planetary nebula NGC 6302 IV: PAH spectral characteristics, formation and evolution",
+  "authors": "Clark and others",
+  "year": "2026",
+  "published": "2026-10-21",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic dust",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How does carbon dust form around stars rich in oxygen?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Polycyclic aromatic hydrocarbons (PAHs) and carbonaceous dust have been observed in Oxygen-rich planetary nebulae (PNe), yet their formation and evolution in these environments is an open question.",
+      "word": "is an open question"
+    }
+  }
+}

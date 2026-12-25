@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2606.20204",
+  "title": "Solar Wind Dependence on Source Distance from the Open-Closed Boundary",
+  "authors": "Wilkins and others",
+  "year": "2026",
+  "published": "2026-06-18",
+  "license": "CC-BY-4.0",
+  "topic": "Solar wind",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Where does the slow solar wind come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin and variability of the slow solar wind remains an open question in solar physics, but is thought to be closely linked to dynamics at the Sun's open-closed magnetic flux boundary (OCB).",
+      "word": "remains an open question"
+    }
+  }
+}

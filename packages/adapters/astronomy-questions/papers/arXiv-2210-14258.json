@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2210.14258",
+  "title": "Search for gravitational-wave transients associated with magnetar bursts during the third Advanced LIGO and Advanced Virgo observing run",
+  "authors": "Merfeld",
+  "year": "2022",
+  "published": "2022-10-25",
+  "license": "CC-BY-4.0",
+  "topic": "Magnetars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What makes magnetars flare?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Magnetars are neutron stars with exceptionally strong dipole magnetic fields which are observed to display a range of x-ray flaring behavior, but the flaring mechanism is not well understood.",
+      "word": "is not well understood"
+    }
+  }
+}

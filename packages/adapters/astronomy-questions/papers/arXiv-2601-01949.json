@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2601.01949",
+  "title": "Strangeon Ergostars",
+  "authors": "Xia and others",
+  "year": "2026",
+  "published": "2026-01-05",
+  "license": "CC-BY-4.0",
+  "topic": "Gamma-ray bursts",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Does a black hole or a magnetic star power short gamma-ray bursts?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The nature of the central engine powering short gamma-ray bursts (sGRBs) in binary neutron star (BNS) mergers remains a key open question in the era of multi-messenger astronomy.",
+      "word": "remains a key open question"
+    }
+  }
+}

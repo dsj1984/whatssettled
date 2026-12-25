@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2611.17995",
+  "title": "Asteroseismology of blue straggler stars in $ω$ Centauri. Stellar collisions as a possible formation scenario",
+  "authors": "Daszynska-Daszkiewicz and others",
+  "year": "2026",
+  "published": "2026-11-13",
+  "license": "CC-BY-4.0",
+  "topic": "Blue stragglers",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do blue straggler stars get their second youth?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Blue stragglers are intriguing stars that appear more massive and younger than expected from single-star evolution, yet their evolutionary histories remain elusive because of the multiple possible formation channels.",
+      "word": "remain elusive"
+    }
+  }
+}

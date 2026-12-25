@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2506.08126",
+  "title": "AstroSat/UVIT Study of NGC 663: First detection of Be+sdOB systems in a young star cluster",
+  "authors": "Nedhath and others",
+  "year": "2025",
+  "published": "2025-06-09",
+  "license": "CC-BY-4.0",
+  "topic": "Be stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What makes Be stars spin so fast?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Be stars are rapidly rotating stars surrounded by a disc; however, the origin of these stars remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

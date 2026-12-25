@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2410.14804",
+  "title": "SMILES: Potentially Higher Ionizing Photon Production Efficiency in Overdense Regions",
+  "authors": "Zhu and others",
+  "year": "2024",
+  "published": "2024-10-18",
+  "license": "CC-BY-4.0",
+  "topic": "Reionization",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "In which places did the reionization of the universe begin?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The topology of reionization and the environments where galaxies efficiently produce ionizing photons are key open questions.",
+      "word": "are key open questions"
+    }
+  }
+}

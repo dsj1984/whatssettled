@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2511.09296",
+  "title": "Occurrence rate of stellar Type II radio bursts from a 100 star-year search for coronal mass ejections",
+  "authors": "Konijn and others",
+  "year": "2025",
+  "published": "2025-11-12",
+  "license": "CC-BY-4.0",
+  "topic": "Eruptions of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How often do other stars hurl out matter as the Sun does?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Coronal mass ejections (CMEs) are major drivers of space weather in the Solar System, but their occurrence rate on other stars is unknown.",
+      "word": "is unknown"
+    }
+  }
+}

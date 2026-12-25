@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2603.23747",
+  "title": "Estimation of the magnetic field strength from ALMA dust polarization in the protocluster G327.29",
+  "authors": "Koley and others",
+  "year": "2026",
+  "published": "2026-03-24",
+  "license": "CC-BY-4.0",
+  "topic": "Star formation",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How much do magnetic fields and turbulence steer the birth of stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite being studied in many molecular clouds, the exact role of magnetic fields and turbulence in star formation is still poorly understood.",
+      "word": "is still poorly understood"
+    }
+  }
+}

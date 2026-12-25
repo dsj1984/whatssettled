@@ -1,0 +1,19 @@
+{
+  "doi": "10.1073/pnas.2416190122",
+  "title": "A first look at rocky exoplanets with JWST",
+  "authors": "Kreidberg and Stevenson",
+  "year": "2025",
+  "published": "2025-09-22",
+  "license": "CC-BY-4.0",
+  "topic": "Rocky planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How does the type of star change which planets keep their air?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "it is still unknown how the shoreline is affected by stellar type or irradiation history",
+      "word": "is still unknown"
+    }
+  }
+}

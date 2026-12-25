@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-018-07549-4",
+  "title": "Formation of electron radiation belts at Saturn by Z-mode wave acceleration",
+  "authors": "Woodfield and others",
+  "year": "2018",
+  "published": "2018-11-29",
+  "license": "CC-BY-4.0",
+  "topic": "Saturn",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How does Saturn speed up the electrons in its radiation belts?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "At Saturn electrons are trapped in the planet’s magnetic field and accelerated to relativistic energies to form the radiation belts, but how this dramatic increase in electron energy occurs is still unknown.",
+      "word": "is still unknown"
+    }
+  }
+}

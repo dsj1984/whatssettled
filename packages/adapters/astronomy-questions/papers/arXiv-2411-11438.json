@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2411.11438",
+  "title": "Lack of Bulge Alignment in Late-type Galaxies with Large-scale Filaments Plausibly Unveils a Radial Migration Formation Scenario",
+  "authors": "Xue and Rong",
+  "year": "2024",
+  "published": "2024-11-18",
+  "license": "CC-BY-4.0",
+  "topic": "Shapes of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Which forms first in a spiral galaxy, the bulge or the disk?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The formation sequence of bulges and disks in late-type galaxies (LTGs) remains debated.",
+      "word": "remains debated"
+    }
+  }
+}

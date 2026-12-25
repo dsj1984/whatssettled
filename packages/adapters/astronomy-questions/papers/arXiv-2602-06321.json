@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.06321",
+  "title": "An Archival Optical Counterpart Search for Extragalactic Fast X-Ray Transients Discovered by Einstein Probe",
+  "authors": "Liang and others",
+  "year": "2026",
+  "published": "2026-02-06",
+  "license": "CC-BY-4.0",
+  "topic": "X-ray flashes",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "What causes the brief X-ray flashes from distant galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Extragalactic fast X-ray transients (eFXTs) represent a rapidly growing class of high-energy phenomena, whose physical origins remain poorly understood.",
+      "word": "remain poorly understood"
+    }
+  }
+}

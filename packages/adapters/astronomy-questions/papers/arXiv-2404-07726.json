@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2404.07726",
+  "title": "A Giant Metrewave Radio Telescope Survey of Radio-loud Broad Absorption Line Quasars",
+  "authors": "Hayashi and others",
+  "year": "2024",
+  "published": "2024-04-11",
+  "license": "CC-BY-4.0",
+  "topic": "Quasars",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Do all quasars blow strong winds, or do we see only some from the right side?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While the origin of BALs is thought to be related to the accretion disc wind, it remains unclear whether the observed ratio of BAL to non-BAL quasars is due to orientation.",
+      "word": "remains unclear"
+    }
+  }
+}

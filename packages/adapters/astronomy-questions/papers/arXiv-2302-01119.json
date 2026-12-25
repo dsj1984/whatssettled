@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2302.01119",
+  "title": "Fractal aggregates of sub-micron-sized grains in the young planet-forming disk around IM Lup",
+  "authors": "Tazaki and others",
+  "year": "2023",
+  "published": "2023-02-02",
+  "license": "CC-BY-4.0",
+  "topic": "Birth of planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "What did the first clumps of dust in planet-forming disks look like?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite rapidly growing disk observations, it remains a mystery what primordial dust aggregates look like and what the physical and chemical properties of their constituent grains (monomers) are in young planet-forming disks.",
+      "word": "remains a mystery"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2404.05670",
+  "title": "The impact of large-scale galaxy clustering on the variance of the Hellings-Downs correlation: theoretical framework",
+  "authors": "Grimm and others",
+  "year": "2024",
+  "published": "2024-04-08",
+  "license": "CC-BY-4.0",
+  "topic": "Gravitational-wave background",
+  "subfield": "own:gravitational-waves",
+  "questions": {
+    "1": "What makes the low hum of gravitational waves that pulsars reveal?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While pulsar timing array experiments have recently found evidence for the existence of a stochastic gravitational wave (GW) background, its origin is still unclear.",
+      "word": "still unclear"
+    }
+  }
+}

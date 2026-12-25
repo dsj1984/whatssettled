@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2510.21863",
+  "title": "Metallicity regulates planet formation across all masses",
+  "authors": "Nguyen and Adibekyan",
+  "year": "2025",
+  "published": "2025-10-23",
+  "license": "CC-BY-4.0",
+  "topic": "Birth of planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Do the most massive planets form like planets or like stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While the core accretion paradigm is widely accepted as the dominant mechanism for forming low- and intermediate-mass planets, the origin of the most massive planets remains debated, with gravitational instability often invoked to explain their existence.",
+      "word": "remains debated"
+    }
+  }
+}

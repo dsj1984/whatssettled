@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2511.07546",
+  "title": "General Circulation Models of Hycean Worlds",
+  "authors": "Barrier and Madhusudhan",
+  "year": "2025",
+  "published": "2025-11-10",
+  "license": "CC-BY-4.0",
+  "topic": "Ocean planets",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "What are the climates of planets covered by oceans under hydrogen skies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A proposed subset, Hycean planets, would have liquid water oceans and be potentially habitable, but there are many unanswered questions about their atmospheric dynamics and 3D climate states.",
+      "word": "many unanswered questions"
+    }
+  }
+}

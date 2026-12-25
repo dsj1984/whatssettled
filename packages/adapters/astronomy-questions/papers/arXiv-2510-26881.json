@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2510.26881",
+  "title": "Shooting for the stars: Jet-mode feedback and AGN jet deceleration from stellar mass-loading",
+  "authors": "O'Shea and others",
+  "year": "2025",
+  "published": "2025-10-30",
+  "license": "CC-BY-4.0",
+  "topic": "Jets of black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How do narrow jets affect a whole galaxy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "AGN jets are thought to be vital ingredients in galaxy evolution through the action of kinetic feedback; however, how narrow, relativistic outflows couple to galaxies remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

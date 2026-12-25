@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.02421",
+  "title": "Nonlinear interaction between dynamo-generated magnetic fields, mean flows and internal gravity waves in stellar stably-stratified layers: From 3D to 1D",
+  "authors": "Daniel and others",
+  "year": "2026",
+  "published": "2026-02-02",
+  "license": "CC-BY-4.0",
+  "topic": "Magnetism of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How strong are the magnetic fields deep inside stars, and what made them?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Magnetic fields have been constrained at the surface of several massive and intermediate-mass stars, but their origin and properties in deep stellar radiative interiors are still debated, despite recent detections in the core of some red giant stars.",
+      "word": "are still debated"
+    }
+  }
+}

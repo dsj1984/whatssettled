@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2611.38203",
+  "title": "Stellar Evolution Models and Asteroseismic Predictions for Red Giants in the Galactic Nuclear Star Cluster",
+  "authors": "Machado and others",
+  "year": "2026",
+  "published": "2026-11-27",
+  "license": "CC-BY-4.0",
+  "topic": "Center of the Milky Way",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How did the star cluster at the center of the Milky Way form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The nuclear star cluster (NSC) of the Milky Way is the closest galactic nucleus where individual stars can be resolved, yet its formation history remains poorly understood.",
+      "word": "remains poorly understood"
+    }
+  }
+}

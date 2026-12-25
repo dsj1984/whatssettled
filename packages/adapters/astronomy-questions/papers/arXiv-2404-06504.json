@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2404.06504",
+  "title": "Evidence for Primordial Alignment: Insights from Stellar Obliquity Measurements for Compact Sub-Saturn Systems",
+  "authors": "Radzom and others",
+  "year": "2024",
+  "published": "2024-04-09",
+  "license": "CC-BY-4.0",
+  "topic": "Tilted orbits",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How do the orbits of planets get tilted against the spin of their star?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite decades of effort, the mechanisms by which the spin axis of a star and the orbital axes of its planets become misaligned remain elusive.",
+      "word": "remain elusive"
+    }
+  }
+}

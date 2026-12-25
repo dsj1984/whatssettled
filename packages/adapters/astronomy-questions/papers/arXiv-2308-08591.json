@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2308.08591",
+  "title": "A massive helium star with a sufficiently strong magnetic field to form a magnetar",
+  "authors": "Shenar and others",
+  "year": "2023",
+  "published": "2023-08-16",
+  "license": "CC-BY-4.0",
+  "topic": "Magnetars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do magnetars form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Magnetars are highly magnetized neutron stars; their formation mechanism is unknown.",
+      "word": "is unknown"
+    }
+  }
+}

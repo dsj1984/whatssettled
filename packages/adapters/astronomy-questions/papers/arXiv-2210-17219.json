@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2210.17219",
+  "title": "Supernova-remnant origin of the Galactic-Centre filaments",
+  "authors": "Sofue",
+  "year": "2022",
+  "published": "2022-10-31",
+  "license": "CC-BY-4.0",
+  "topic": "Center of the Milky Way",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What makes the glowing threads at the center of our galaxy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The mechanism to produce the numerous Galactic-Centre filaments (GCF) that vertically penetrate the Galactic plane without clear evidence of connection to the disc remains a mystery .",
+      "word": "remains a mystery"
+    }
+  }
+}

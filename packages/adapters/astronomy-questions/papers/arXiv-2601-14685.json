@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2601.14685",
+  "title": "Detailed lens modeling and kinematics of the submillimeter galaxy G09v1.97. An analysis of CO, H2O, H2O+, and dust continuum emission",
+  "authors": "Kade and others",
+  "year": "2026",
+  "published": "2026-01-21",
+  "license": "CC-BY-4.0",
+  "topic": "Star formation",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What sets off the most violent bursts of star birth in the early universe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The formation mechanisms of intensely starbursting galaxies at high redshift remain unknown.",
+      "word": "remain unknown"
+    }
+  }
+}

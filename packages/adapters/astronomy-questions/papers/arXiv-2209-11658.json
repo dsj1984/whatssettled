@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2209.11658",
+  "title": "Detection and estimation of the cosmic dipole with the Einstein Telescope and Cosmic Explorer",
+  "authors": "Mastrogiovanni and others",
+  "year": "2022",
+  "published": "2022-09-23",
+  "license": "CC-BY-4.0",
+  "topic": "Motion through the universe",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Why do counts of distant galaxies and the oldest light disagree on how fast we move?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "One of the open issues of the standard cosmological model is the value of the cosmic dipole measured from the Cosmic Microwave Background (CMB), as well as from the number count of quasars and radio sources.",
+      "word": "open issues"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2509.17061",
+  "title": "The Nature of Turbulence at Sub-Electron Scales in the Solar Wind",
+  "authors": "Mondal and others",
+  "year": "2025",
+  "published": "2025-09-21",
+  "license": "CC-BY-4.0",
+  "topic": "Solar wind",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What kind of turbulence heats the electrons of the solar wind?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The nature of turbulence at sub-electron scales has remained an open question, central to understanding how electrons are heated in the solar wind.",
+      "word": "open question"
+    }
+  }
+}

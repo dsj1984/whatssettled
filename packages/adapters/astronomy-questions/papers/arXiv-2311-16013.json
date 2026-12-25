@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2311.16013",
+  "title": "Problems in the astrophysics of accretion onto compact celestial bodies",
+  "authors": "Lasota",
+  "year": "2023",
+  "published": "2023-11-27",
+  "license": "CC-BY-4.0",
+  "topic": "Pairs of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What causes the superhumps in the light of some star pairs?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the superhumps observed in cataclysmic variables and X-ray binaries is, contrary to the common opinion, still unknown.",
+      "word": "still unknown"
+    }
+  }
+}
