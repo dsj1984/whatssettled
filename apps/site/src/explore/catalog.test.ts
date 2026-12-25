@@ -2,9 +2,11 @@ import { gunzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import {
   catalogEntries,
+  everything,
   familyGroups,
   fieldCounts,
   fieldGroups,
+  offeredIn,
   statusGroups,
   withGroups,
 } from '../lib/lists.ts';
@@ -143,13 +145,15 @@ describe('many pages of one kind', () => {
 // The build and the browser filter with different code, so hold one to the other.
 describe('filters', () => {
   const groups = [
+    everything(states),
     ...fieldGroups(states),
     ...familyGroups(states),
     ...statusGroups(states),
     ...withGroups(states),
   ];
   it.each(groups.map((g) => [g.path, g] as const))('%s matches its page', async (_, group) => {
-    const { total, rows } = await view(group.filter);
+    const { total, rows, fields, emptyStatuses } = await view(group.filter);
+    expect(offeredIn(states, group)).toEqual({ fields, empty: emptyStatuses });
     expect(total).toBe(group.problems.length);
     expect(rows.map((row) => row.id)).toEqual(group.problems.slice(0, PAGE_SIZE).map((p) => p.id));
   });
@@ -162,6 +166,12 @@ describe('filters', () => {
     expect(both.total).toBe(field?.count);
     expect(both.fields).toEqual(all.fields);
     expect(both.emptyStatuses.has(status)).toBe(false);
+  });
+
+  it('still say what a yes-or-no filter means beside a field', async () => {
+    const both = await view({ field: 'mathematics', with: ['good-for-ai'] });
+    expect(both.heading.name).toBe('Problems');
+    expect(both.heading.text).toMatch(/^Open problems that are written in Lean/);
   });
 
   it('sort by name with numbers as numbers', async () => {

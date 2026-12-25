@@ -4,8 +4,7 @@ import Explorer from '../../components/Explorer.astro';
 import Page from '../../layouts/Page.astro';
 import { areaOf } from '../../lib/areas.ts';
 import {
-  activeProblems,
-  type BrowseGroup,
+  everything,
   familyGroups,
   fieldGroups,
   paginate,
@@ -16,15 +15,8 @@ import { siteIndex } from '../../lib/site-data.ts';
 
 export const getStaticPaths = (() => {
   const index = siteIndex();
-  const everything: BrowseGroup = {
-    path: '',
-    name: 'All problems',
-    note: null,
-    filter: {},
-    problems: activeProblems(index),
-  };
   const groups = [
-    everything,
+    everything(index),
     ...fieldGroups(index),
     ...familyGroups(index),
     ...statusGroups(index),
@@ -57,8 +49,7 @@ const suffix = slice.page > 1 ? `, page ${slice.page}` : '';
   <Explorer
     title={group.name}
     note={group.note && `${group.note}.`}
-    filter={group.filter}
+    group={group}
     slice={slice}
-    total={group.problems.length}
   />
 </Page>

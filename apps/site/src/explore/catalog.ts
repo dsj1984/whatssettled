@@ -52,9 +52,9 @@ function headingOf(state: ExploreState, { fields, notes }: CatalogMeta) {
     group?.name,
     ...WITH_GROUPS.filter((g) => state.with.includes(g.slug)).map((g) => g.name),
   ].filter((name) => name !== undefined);
+  const having = WITH_GROUPS.findLast((g) => state.with.includes(g.slug));
   // Two filters make no good title. The chips below name them.
-  if (names.length > 1) return { name: 'Problems', text: '' };
-  const having = WITH_GROUPS.find((g) => state.with.includes(g.slug));
+  if (names.length > 1) return { name: 'Problems', text: having ? `${having.note}.` : '' };
   const text = (group && notes[state.group ? `group/${group.slug}` : group.slug]) ?? having?.note;
   return { name: names[0] ?? 'All problems', text: text ? `${text}.` : '' };
 }
