@@ -614,6 +614,29 @@ The rules of grammar are quoted from tables S2 and S4 of the supplement, and the
 - **Papers called "challenges" or "open questions"** at Europe PMC, about 230 under CC BY. Going by their titles, and the text of four, all but one describe work to be done, or are about patients or software.
 - **Every one of the 8,600 languages of Glottolog.** That a language belongs to a family was hardly ever a question.
 
+### History
+
+Checked 2026-12-25. Only questions that evidence can settle: who wrote something, what a coded document says, where a thing is, whether a find is real.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| [DECODE](https://de-crypt.org/decrypt-web/RecordsList), the database of the DECRYPT project | `historical-ciphers` | No license and no terms are stated, and it has no robots.txt. Its records are open to everybody. Facts and links only, with no picture or text of a document | 2,545 documents in secret writing, mostly letters of diplomats: 1,360 "Decrypted", 385 "Partially decrypted" and 800 "Non-decrypted" | Of its 10,106 records, most are keys, which ask nothing. Authors are typed in by hand, so a doubtful one is left out. "Decrypted" can also mean that the receiver wrote the solution beside the text |
+| [Itiner-e](https://doi.org/10.5281/zenodo.17122148), roads of the Roman Empire, September 2025 | `roman-roads` | CC BY 4.0 | 272 roads that are "hypothetical" somewhere on their way, which [its paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12592351) explains as "identified but not located", and 126 that are "certain" all the way | About 5,500 more are "conjectured", meaning known and drawn as well as the sources allow. About 300 pieces have no two named ends |
+| [Open Historical Problems](https://github.com/oliverzink/open-historical-problems) | `historical-problems` | MIT | 73 questions about scanned documents, such as who kept a whaling logbook | The work of one person. Its 16 "solved" entries are that person's answers, which nobody else is known to have checked, so they get no page. Ancient scripts and three famous mysteries have pages already |
+| Wikipedia's lists of [missing ships](https://en.wikipedia.org/wiki/List_of_missing_ships) and [missing treasures](https://en.wikipedia.org/wiki/List_of_missing_treasures) (facts only) | `history-lists` | CC BY-SA 4.0, so only names, years and links are stored | 186 ships and 15 treasures | Some treasures are legends, and only "confirmed" ones count. Losses since 1977 are left out |
+| Wikipedia's categories of [uncertain authorship](https://en.wikipedia.org/wiki/Category:Works_of_uncertain_authorship), [authorship debates](https://en.wikipedia.org/wiki/Category:Authorship_debates), [archaeological controversies](https://en.wikipedia.org/wiki/Category:Archaeological_controversies) and [archaeological forgeries](https://en.wikipedia.org/wiki/Category:Archaeological_forgeries) (facts only) | `history-lists` | The same | 52 open questions, and 25 forgeries as settled ones | The categories mix in songs, people and fringe claims, so only names in `names.ts` count. Forgeries that some scholars defend, such as the Shapira Scroll, the Getty kouros and the Kensington Runestone, are left out |
+
+A ship or treasure that is found leaves its list and loses its position. It does not turn into "Settled".
+
+**Looked at and not used:**
+
+- **[Grand challenges for archaeology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3903258)**, 25 questions. They are broad, such as why societies collapse, and the paper states no open license.
+- **[Dead Sea Scrolls-like fragments](https://lyingpen.uia.no/databases/post-2002frgs/)** that came on the market after 2002, many of them forged. The copy of the data at DataverseNO is closed to robots, and the entries on the project's own site were not gone through.
+- **[Electronic Sawyer](https://esawyer.lib.cam.ac.uk)**, on charters of Anglo-Saxon England. Its verdicts on forgery are, as far as we saw, comments by many scholars and not a status. Its terms were not checked.
+- **[Lost Plays Database](https://lostplays.folger.edu).** A lost play is rarely a question that somebody works on.
+- **[A list of Egyptology problems](https://www.historyandheadlines.com/list-of-unsolved-problems-in-egyptology/) and others like it.** Magazine articles, with no license.
+- **Wikidata**, which has "disputed" authors and dates. Its robots.txt closes the query service.
+
 ## Key solved problems of any age
 
 Checked 2026-12-24. Whoever solved them, and whenever.

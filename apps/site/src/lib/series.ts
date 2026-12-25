@@ -38,6 +38,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'fda-early-approvals': 'approvals',
   reprodb: 'reruns',
   glottolog: 'languages',
+  'historical-ciphers': 'ciphers',
+  'roman-roads': 'roads',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */
