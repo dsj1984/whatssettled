@@ -16,6 +16,8 @@ const REPO_ROOT = path.resolve(import.meta.dirname, '../../../..');
 const thing = z.object({
   id: z.string(),
   key: z.string().nullable(),
+  /** The key of its statement, which stays when another source has the page. */
+  own: z.string().default('it'),
   value: z.string(),
   title: z.string().default('Kepler-1 b'),
   subfields: z.array(z.string()).default(['2614']),
@@ -72,7 +74,7 @@ function list(id: string, things: () => Thing[], papers = false): Adapter {
     emit(record) {
       const fields = thing.parse(record.fields);
       const speaker = nameActor(fields.saidBy ?? 'Nobody Else');
-      const { key, title, subfields, opens, also, doi, about } = fields;
+      const { key, own, title, subfields, opens, also, doi, about } = fields;
       const agrees = { days: Number(fields.days) };
       return {
         page: key === null ? null : { key, title, subfields, opens, also, agrees },
@@ -80,7 +82,7 @@ function list(id: string, things: () => Thing[], papers = false): Adapter {
         statements: key
           ? [
               {
-                key: 'it',
+                key: own,
                 role: 'main',
                 label: 'It',
                 kind: 'natural',
@@ -96,7 +98,7 @@ function list(id: string, things: () => Thing[], papers = false): Adapter {
         positions: key
           ? [
               {
-                statement_key: 'it',
+                statement_key: own,
                 tier: fields.tier,
                 value: fields.value,
                 original_word: fields.value,
@@ -327,6 +329,23 @@ describe('pages that sources ask for', () => {
       expect(active).toHaveLength(1);
       expect(shown(data)).toEqual(['one']);
       expect(listed.heldBack).toEqual({ 'another thing under the same name': 1 });
+    });
+
+    it('lead from the page that one had to the page they now share', async () => {
+      one = [{ id: 'x', key: 'planet:a', own: 'planet:a', value: 'open', title: 'Kepler-1 b' }];
+      two = [{ id: 'y', key: 'planet:b', own: 'planet:b', value: 'open', title: 'KOI-1' }];
+      const before = (await run()).active;
+      const [first, second] = ['Kepler-1 b', 'KOI-1'].map((title) =>
+        before.find((row) => row.title === title),
+      );
+      two = two.map((each) => ({ ...each, key: 'planet:a', opens: 'alone' }));
+      const { active, data } = await run();
+      expect(active).toMatchObject([{ id: first?.id }]);
+      const old = data.problems.find((row) => row.id === second?.id);
+      expect(old).toMatchObject({ lifecycle: 'merged', successor_id: first?.id });
+      expect(data.statements.map((row) => row.lifecycle).toSorted()).toEqual(['active', 'merged']);
+      two = two.map((each) => ({ ...each, key: 'planet:b', opens: true }));
+      expect((await run()).active).toHaveLength(2);
     });
 
     it('keep the number of a page that only one of them had', async () => {

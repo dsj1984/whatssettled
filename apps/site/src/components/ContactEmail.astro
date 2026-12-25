@@ -1,6 +1,15 @@
 ---
-import { CONTACT_EMAIL } from '../lib/links.ts';
+import { CONTACT_EMAIL, reportEmail } from '../lib/links.ts';
+
+interface Props {
+  /** The page that the email is about. */
+  page?: string;
+  /** Shown in place of the address. */
+  text?: string;
+}
+const { page, text = CONTACT_EMAIL } = Astro.props;
+const href = page === undefined ? `mailto:${CONTACT_EMAIL}` : reportEmail(page);
 // The comments stop Cloudflare from replacing the address with a script that
 // decodes it, which would hide it from readers without JavaScript.
 ---
-<!--email_off--><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a><!--/email_off-->
+<!--email_off--><a href={href}>{text}</a><!--/email_off-->

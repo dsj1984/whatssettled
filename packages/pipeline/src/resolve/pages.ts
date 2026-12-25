@@ -15,6 +15,8 @@ import type { Ledgers } from './problems.ts';
 export interface Page {
   /** What the ledgers know the problem and its statement by. It decides both numbers. */
   readonly key: string;
+  /** What the ledgers know pages by that are now part of this one. Their addresses lead here. */
+  readonly absorbs?: readonly string[];
   readonly title: string;
   /** What the one statement is called. */
   readonly label: string;
@@ -36,7 +38,7 @@ const PREFIXES = ['finding:', 'page:'];
 /**
  * Brings the rows of these pages up to date, over the rows that `resolveProblems` made,
  * and leaves those as they are. A page that is no longer asked for is taken down and
- * keeps its number, so it comes back under the same address.
+ * keeps its number, so it comes back under the same address. One that joined another points there.
  */
 export function writePages(
   data: PageTables,
@@ -56,10 +58,12 @@ export function writePages(
   }
   /** Where each problem belongs now, which replaces where it was. */
   const placed = new Map<string, string[]>();
+  const absorbedBy = new Map<string, { problem_id: string; statement_id: string }>();
 
-  for (const { key, title, label, names, places, wording } of pages) {
+  for (const { key, absorbs = [], title, label, names, places, wording } of pages) {
     const problem_id = ledgers.problem.issue(key, now);
     const statement_id = ledgers.statement.issue(key, now);
+    for (const old of absorbs) absorbedBy.set(old, { problem_id, statement_id });
     problems.set(problem_id, {
       id: problem_id,
       slug: slugify(title),
@@ -93,10 +97,19 @@ export function writePages(
   for (const { id, issued_for } of ledgers.problem.entries) {
     const row = problems.get(id);
     if (!PREFIXES.some((prefix) => issued_for.startsWith(prefix))) continue;
-    if (placed.has(id) || row?.lifecycle !== 'active') continue;
+    if (placed.has(id) || !row) continue;
+    const own = statements.get(ledgers.statement.find(issued_for) ?? '');
+    const into = absorbedBy.get(issued_for);
+    if (into) {
+      problems.set(id, { ...row, lifecycle: 'merged', successor_id: into.problem_id });
+      if (own) {
+        statements.set(own.id, { ...own, lifecycle: 'merged', successor_id: into.statement_id });
+      }
+      continue;
+    }
+    if (row.lifecycle !== 'active') continue;
     problems.set(id, { ...row, lifecycle: 'removed' });
     // A page has one statement, issued for the same key.
-    const own = statements.get(ledgers.statement.find(issued_for) ?? '');
     if (own) statements.set(own.id, { ...own, lifecycle: 'removed' });
   }
   return {

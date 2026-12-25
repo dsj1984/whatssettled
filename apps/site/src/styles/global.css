@@ -703,6 +703,12 @@ body[data-area="all"] {
     color: var(--ink);
     text-decoration: none;
   }
+  .report {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.875rem;
+  }
   .btn:hover {
     border-color: var(--ink-2);
   }

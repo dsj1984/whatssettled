@@ -1,4 +1,5 @@
 ---
+import ContactEmail from '../components/ContactEmail.astro';
 import Explorer from '../components/Explorer.astro';
 import Page from '../layouts/Page.astro';
 import { reportUrl } from '../lib/links.ts';
@@ -12,6 +13,7 @@ import { reportUrl } from '../lib/links.ts';
   <Explorer title="Search" />
   <p class="small dim closing">
     A problem missing from this list may still be open, claimed or settled. It only means we do not
-    have it. <a href={reportUrl('/search')}>Tell us what is missing</a>
+    have it. <a href={reportUrl('/search')}>Tell us what is missing</a>, or
+    <ContactEmail text="send an email" />
   </p>
 </Page>

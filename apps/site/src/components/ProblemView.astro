@@ -7,6 +7,7 @@ import type { SiteInfo } from '../lib/site-info.ts';
 import { formatDate, inlineToText } from '../lib/text.ts';
 import type { ProblemView } from '../problem-pages/stored.ts';
 import Answer from './Answer.astro';
+import ContactEmail from './ContactEmail.astro';
 import DifferNotes from './DifferNotes.astro';
 import Explanation from './Explanation.astro';
 import Finding from './Finding.astro';
@@ -243,7 +244,10 @@ const ENOUGH_TO_JUMP = 4;
         </div>
         {page.credits && <div><dt>Facts from</dt><dd>{page.credits}</dd></div>}
       </dl>
-      <a class="btn" href={reportUrl(page.path)}>Report an error</a>
+      <p class="report">
+        <a class="btn" href={reportUrl(page.path)}>Report an error</a>
+        <span>or write to <ContactEmail page={page.path} />.</span>
+      </p>
     </Section>
   </article>
   <script src="../scripts/details.ts"></script>

@@ -1869,7 +1869,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box with three well-known problems to try, one card for each of the four areas, then links to disagreements, long waits and recent changes with one example each.
+- **Order:** the question "What do we really know?" and one line on what to do here, search box with three well-known problems to try, one argued about, one answered and one open, each with a plain question, one card for each of the four areas, then links to disagreements, long waits and recent changes with one example each.
 - **Area card:** the ring with the words that name its list, then the largest fields, with the rest folded. The owner asked for a shorter page on 2026-12-24 and picked this one out of three. Nothing new goes on it unless something leaves.
 - **Recent changes** have their own page, `/changes`, with the latest 50.
 - **Empty:** if nothing changed in 14 days, that page says "No status changes since {date}".
@@ -2033,7 +2033,7 @@ The methodology page says this in those words.
 
 ### 7.2 Errors and corrections
 
-- **Report an error** is on every page. It opens a GitHub issue form filled in with the page and statement ID. An email address is offered for people without GitHub.
+- **Report an error** is on every page. It opens a GitHub issue form filled in with the page and statement ID. Beside it, "Report by email" opens an email that names the page, for people without GitHub. A problem page shows the address in the text too.
 - **Targets:** a wrong status or a wrong match is hidden or fixed within 2 days. Everything else within 14 days. These are targets for one person, and the page says so.
 - **Visible:** each correction is a record with what was wrong and what changed. It appears on the problem's timeline and on the corrections page. Nothing is changed silently.
 - If a source's own data was wrong, we say so and link their fix.

@@ -1,5 +1,6 @@
 ---
 import { ICON_SHEET } from '../brand/status-icons.ts';
+import ContactEmail from '../components/ContactEmail.astro';
 import FieldsMenu from '../components/FieldsMenu.astro';
 import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
@@ -131,6 +132,7 @@ const canonical = new URL(
           <li><a href="/donate">Donate</a></li>
           <li><a href={REPOSITORY}>Code</a></li>
           <li><a href={reportUrl(canonical.pathname)}>Report an error</a></li>
+          <li><ContactEmail page={canonical.pathname} text="Report by email" /></li>
         </ul>
         <p class="small">
           Data as of <time datetime={asOf}>{formatDateTime(asOf)}</time>. Data and explanations:
