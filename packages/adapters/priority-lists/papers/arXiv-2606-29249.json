@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2606.29249",
+  "title": "40 years of cuprate high-Tc superconductors: a perspective on theories",
+  "authors": "Bathinda",
+  "published": "2026-06-28",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Cuprate superconductors",
+  "subfield": "3104",
+  "tasks": false,
+  "questions": {
+    "1": "Is superconductivity from repulsion a good framework to understand unconventional superconductivity?",
+    "2": "How can the same electrons that are being paired with each other also provide the very pairing glue [in a cuprate superconductor]?",
+    "3": "Cuprate superconductors: how does finite temperature non-Fermi liquid behaviour emerge from a Fermi liquid ground state?",
+    "4": "Cuprate superconductors: why does the carrier number drop so abruptly below [a certain level of doping]?"
+  }
+}

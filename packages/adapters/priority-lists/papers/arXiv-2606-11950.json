@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2606.11950",
+  "title": "Perspective: The Physics of Active Solids — From Hamiltonians to Active Matter Models",
+  "authors": "Bhattacharya et al.",
+  "published": "2026-06-10",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Active solids",
+  "subfield": "own:soft-matter",
+  "tasks": false,
+  "questions": {
+    "1": "Does one observe the same saddle-node bifurcation during a plastic event in active glasses, or is it governed by a completely different instability?"
+  }
+}

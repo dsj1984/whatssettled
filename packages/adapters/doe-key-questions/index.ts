@@ -29,13 +29,13 @@ const fieldsSchema = z.object({
 const reportOf = (item: RawItem) => reportSchema.parse(JSON.parse(item.body));
 
 /**
- * The questions of workshops that the department held to find out what research energy, fusion
+ * The questions of workshops that the department held to find out what research energy, physics
  * and climate models need, in its words. A subject before a colon is ours, and words in square brackets
  * replace an abbreviation.
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '4',
+  parserVersion: '5',
 
   parse(item) {
     const id = path.basename(item.name, '.json');

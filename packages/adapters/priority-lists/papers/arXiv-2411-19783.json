@@ -1,0 +1,22 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2411.19783",
+  "title": "The 2024 Motile Active Matter Roadmap",
+  "authors": "Gompper et al.",
+  "published": "2024-11-29",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Matter that moves itself",
+  "subfield": "own:soft-matter",
+  "elsewhere": {
+    "2": "1304"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "How can [active systems] be designed to mimic various aspects of information processing by biological cells?",
+    "2": "How do cells build structures external to themselves in a robust and accurate manner?",
+    "3": "How can we make artificial materials that act as machines?",
+    "4": "Active solids: what nonlinear states arise in active solids due to the abundance of available instabilities?",
+    "5": "Active matter: can we identify minimal continuum models which capture [the behaviour of this variety of active systems]?"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "year": "2023",
+  "doi": "10.3389/fmicb.2023.1192831",
+  "title": "DNA supercoiling in bacteria: state of play and challenges from a viewpoint of physics based modeling",
+  "authors": "Junier et al.",
+  "published": "2023-10-30",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Physics of DNA",
+  "subfield": "1304",
+  "tasks": false,
+  "questions": {
+    "1": "What is the level of DNA supercoiling in bacteria?",
+    "2": "DNA of bacteria: can a model based on the interplay between only DNA and [the enzymes that read it] capture quantitatively gene transcription?",
+    "3": "DNA of bacteria: can fiber models of DNA be used to simulate the folding of an entire bacterial chromosome?",
+    "4": "DNA of bacteria: does supercoiling really participate in genome compaction?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2204.12579",
+  "title": "Pairing symmetry of twisted bilayer graphene: a phenomenological synthesis",
+  "authors": "Lake et al.",
+  "published": "2022-04-26",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Twisted graphene",
+  "subfield": "3104",
+  "tasks": false,
+  "questions": {
+    "1": "What is the nature and mechanism of the superconductivity in [twisted bilayer graphene]?",
+    "2": "Twisted bilayer graphene: what is the relationship, if any, between the superconductivity and the proximate correlated insulator?",
+    "3": "What is the physics of the strange metallic normal state observed in the vicinity of the correlated insulators in [twisted bilayer graphene]?"
+  }
+}

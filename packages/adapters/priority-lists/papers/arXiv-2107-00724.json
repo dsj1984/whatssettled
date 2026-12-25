@@ -1,0 +1,29 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2107.00724",
+  "title": "Symmetry, Thermodynamics and Topology in Active Matter",
+  "authors": "Bowick et al.",
+  "published": "2021-07-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Active matter",
+  "subfield": "own:soft-matter",
+  "elsewhere": {
+    "10": "1304",
+    "11": "1304"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "What are the universal properties of active turbulence?",
+    "2": "Active turbulence: can we identify and classify various scenarios that drive the transition from spontaneous laminar flows to chaotic ones?",
+    "3": "Active matter: can we achieve robust behaviors by controlling topology and geometry of active flows?",
+    "4": "Active matter: what is the role of hydrodynamic interactions relative to ones mediated by chemical fields?",
+    "5": "Active matter: what are the consequences of [nonreciprocity] in pattern-forming systems with scalar, polar or nematic symmetry?",
+    "6": "Can elementary active-matter models with chirality offer novel approaches to exploring chiral discrimination and proofreading – life-or-death issues during protein synthesis in the cell?",
+    "7": "How far from equilibrium is active matter?",
+    "8": "How does dissipation result in self-organization and maintenance of spatiotemporal patterns in active matter?",
+    "9": "Does dissipation engineering enable programmable active matter?",
+    "10": "Tissue as active matter: what is the role of growth and growth anisotropy in organizing ordered cell packings?",
+    "11": "Cells as active matter: what is the influence of noise on the regulatory feedbacks that control cellular organization?"
+  }
+}

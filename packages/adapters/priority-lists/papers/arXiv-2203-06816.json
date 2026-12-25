@@ -1,0 +1,18 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2203.06816",
+  "title": "Accelerator and Beam Physics: Grand Challenges and Research Opportunities",
+  "authors": "Nagaitsev et al.",
+  "published": "2022-03-14",
+  "license": "CC-BY-4.0",
+  "word": "grand challenges",
+  "topic": "Particle accelerators",
+  "subfield": "3105",
+  "tasks": false,
+  "questions": {
+    "1": "Particle accelerators: how do we increase beam intensities by orders of magnitude?",
+    "2": "Particle accelerators: how do we increase beam phase-space density by orders of magnitude, towards the quantum degeneracy limit?",
+    "3": "Particle accelerators: how do we measure and control the beam distribution down to the level of individual particles?",
+    "4": "How do we develop predictive “virtual particle accelerators”?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2103.12097",
+  "title": "The Hubbard Model",
+  "authors": "Arovas et al.",
+  "published": "2021-03-22",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "The Hubbard model of electrons",
+  "subfield": "3104",
+  "tasks": false,
+  "questions": {
+    "1": "Is the Hubbard model a high temperature [superconductor]?",
+    "2": "What exotic phases arise [in the Hubbard model]?",
+    "3": "Hubbard model: what sort of non-Fermi-liquid behaviors occur at elevated [temperature]?"
+  }
+}

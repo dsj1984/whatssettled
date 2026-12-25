@@ -63,6 +63,15 @@ it('has astronomy as a field with parts, which OpenAlex files under physics', ()
   expect(OPEN_FIELDS.has('astronomy')).toBe(true);
 });
 
+it('has fluids and soft matter as parts of physics', () => {
+  for (const id of ['fluids', 'soft-matter'])
+    expect(placeOfCode(`own:${id}`)).toMatchObject({
+      field: '31',
+      tier: 'empirical',
+      rows: [{ id: 'physics' }, { id: `physics/${id}`, parent_id: 'physics' }],
+    });
+});
+
 it('files gene regulation and design under genetics, with its rules', () => {
   for (const id of ['gene-regulation', 'biological-design'])
     expect(placeOfCode(`own:${id}`)).toMatchObject({ field: '13', tier: 'empirical' });

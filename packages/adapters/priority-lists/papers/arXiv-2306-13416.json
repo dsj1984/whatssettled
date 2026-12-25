@@ -1,0 +1,18 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2306.13416",
+  "title": "A review on shear jamming",
+  "authors": "Pan et al.",
+  "published": "2023-06-23",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Jamming",
+  "subfield": "own:soft-matter",
+  "tasks": false,
+  "questions": {
+    "1": "Are there any connections between shear jamming and other rheological behavior of amorphous materials?",
+    "2": "How would shear jamming depend on experimental protocols (e.g., uniform versus boundary-driven shear)?",
+    "3": "What is the origin of fragile states preceding shear jamming?",
+    "4": "How would a finite shear rate affect shear jamming?"
+  }
+}

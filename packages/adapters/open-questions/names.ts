@@ -313,6 +313,36 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'How do some dead stars get the strongest magnetic fields known?',
       ],
     ]),
+    ...list('3102', [
+      [
+        'sonoluminescence',
+        'Sonoluminescence',
+        'Sonoluminescence',
+        'Why does a bubble in a liquid flash with light when sound makes it collapse?',
+      ],
+    ]),
+    ...list('own:fluids', [
+      [
+        'turbulence',
+        'Turbulent flow',
+        'Turbulence',
+        'Is there a theory that predicts how a turbulent liquid or gas behaves?',
+      ],
+    ]),
+    ...list('own:soft-matter', [
+      [
+        'glass-transition',
+        'Amorphous solids',
+        'Glass transition',
+        'What happens when a liquid turns into glass, and is glass a true state of matter?',
+      ],
+      [
+        'granular-convection',
+        'Granular convection',
+        'Brazil nut effect',
+        'Why do the largest pieces rise to the top when a mix of grains is shaken?',
+      ],
+    ]),
     ...list('3104', [
       [
         'high-temperature-superconductivity',
@@ -321,22 +351,10 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Why do some materials carry electricity without loss at temperatures far above what the older theory allows?',
       ],
       [
-        'glass-transition',
-        'Amorphous solids',
-        'Glass transition',
-        'What happens when a liquid turns into glass, and is glass a true state of matter?',
-      ],
-      [
         'cryogenic-electron-emission',
         'Cryogenic electron emission',
         'Cryogenic electron emission',
         'Why do some detectors give off more electrons in the dark as they get colder?',
-      ],
-      [
-        'sonoluminescence',
-        'Sonoluminescence',
-        'Sonoluminescence',
-        'Why does a bubble in a liquid flash with light when sound makes it collapse?',
       ],
       [
         'gauge-block-wringing',
@@ -364,18 +382,6 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
       ],
     ]),
     ...list('3109', [
-      [
-        'turbulence',
-        'Turbulent flow',
-        'Turbulence',
-        'Is there a theory that predicts how a turbulent liquid or gas behaves?',
-      ],
-      [
-        'granular-convection',
-        'Granular convection',
-        'Brazil nut effect',
-        'Why do the largest pieces rise to the top when a mix of grains is shaken?',
-      ],
       [
         'injection-problem',
         'The injection problem',

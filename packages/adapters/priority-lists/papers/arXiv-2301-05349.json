@@ -1,0 +1,25 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2301.05349",
+  "title": "Roadmap on structured waves",
+  "authors": "Bliokh et al.",
+  "published": "2023-01-13",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Structured light and sound",
+  "subfield": "3107",
+  "elsewhere": {
+    "1": "3102",
+    "2": "3102",
+    "3": "3102"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "How can the polarization state of sound be used to manipulate anisotropic media as is done in electromagnetism for many decades with optical spin angular momentum?",
+    "2": "How can the singularities and topological textures of inhomogeneously polarised acoustic fields be used to shape matter in non-trivial ways?",
+    "3": "Sound that moves matter: how can spin-orbit interaction mediated by anisotropic or inhomogeneous media be used to enrich the toolbox of acoustomechanics?",
+    "4": "Structured light: how can we achieve and similarly control the [degrees of freedom] of incoherent sources?",
+    "5": "Is it possible to use non-Hermitian engineering to, for example, overcome the stringent material requirements for meta-materials used for optical cloaking?",
+    "6": "Can one exploit topological concepts to build photonic structures that are robust against fabrication imperfections?"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2609.01022",
+  "title": "Superfluidity and Vortex Dynamics in Neutron Stars",
+  "authors": "Link and Sedrakian",
+  "published": "2026-09-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Superfluids inside neutron stars",
+  "subfield": "own:stars",
+  "tasks": false,
+  "questions": {
+    "1": "Superfluid protons in neutron stars: what is the quantitative impact of medium polarization on the proton [pairing] gap, and how sensitively does it depend on the proton fraction and the neutron-matter equation of state?",
+    "2": "How large are non-adiabatic and strong-coupling corrections to nucleonic pairing?",
+    "3": "What are the pairing gaps of Λ, Ξ, and Σ hyperons in dense matter, and what is their net effect on neutron-star cooling and rotation?",
+    "4": "Can neutron-star observations–in particular cooling curves, glitch statistics, post-glitch relaxation, and gravitational-wave constraints on the equation of state and stellar moment of inertia–place meaningful bounds on pairing gaps across the different density regimes?"
+  }
+}

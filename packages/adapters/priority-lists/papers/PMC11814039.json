@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1007/s11214-025-01143-z",
+  "title": "Outstanding Questions and Future Research on Magnetic Reconnection",
+  "authors": "Nakamura et al.",
+  "published": "2025-02-11",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Magnetic reconnection",
+  "subfield": "own:plasma",
+  "tasks": false,
+  "questions": {
+    "1": "Magnetic reconnection near Earth: are secondary reconnection sites created by turbulence or external (e.g., magnetosheath) conditions near the primary X-line?",
+    "2": "Magnetic reconnection near Earth: is it possible that multiple X-lines develop simultaneously, with the roles of primary vs. secondary being later established?"
+  }
+}

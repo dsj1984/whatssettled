@@ -549,6 +549,8 @@ const OWN_PARTS: Readonly<
   decisions: { name: 'Judgment and decisions', field: '32', openalex_id: 'fields/18' },
   'research-on-research': { name: 'Research on research', field: '33' },
   plasma: { name: 'Plasma and fusion', field: '31' },
+  fluids: { name: 'Fluids and turbulence', field: '31' },
+  'soft-matter': { name: 'Soft matter and glasses', field: '31' },
   'ai-abilities': { name: 'Abilities and scaling', field: 'artificial-intelligence' },
   'ai-inner-workings': { name: 'How models work inside', field: 'artificial-intelligence' },
   'ai-safety': { name: 'Safety and alignment', field: 'artificial-intelligence' },

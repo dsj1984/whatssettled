@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2510.21061",
+  "title": "The spinterface mechanism for the chiral-induced spin selectivity effect: A Critical Perspective",
+  "authors": "Sarkar et al.",
+  "published": "2025-10-24",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Electron spin and chiral molecules",
+  "subfield": "3107",
+  "tasks": false,
+  "questions": {
+    "1": "Chiral molecules as spin filters: if bias voltage is required to generate the [chirality-induced spin selectivity] effect, what is the mechanism for the [effect] observed in photoemission experiments?"
+  }
+}

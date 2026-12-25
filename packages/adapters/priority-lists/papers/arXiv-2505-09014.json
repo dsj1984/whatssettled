@@ -1,0 +1,22 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2505.09014",
+  "title": "Black hole mimickers: from theory to observation",
+  "authors": "Bambi et al.",
+  "published": "2025-05-13",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Black holes and their look-alikes",
+  "subfield": "own:galaxies",
+  "tasks": false,
+  "questions": {
+    "1": "Black hole look-alikes: do the proposed mimickers possess a well-established formation mechanism?",
+    "2": "Can these objects plausibly replace all classical black holes, thereby resolving all theoretical issues associated with black holes?",
+    "3": "Black hole look-alikes: are these objects sufficiently long-lived in realistic astrophysical environments?",
+    "4": "What are the nonlinear dynamical properties of stable light rings?",
+    "5": "Are the merger and ringdown phases of (particularly equal-mass) mimicker binaries truly analogous to those of classical black holes?",
+    "6": "To what extent could the astrophysical environment obscure tests of the black hole (mimicker) paradigm?",
+    "7": "How do [black hole] mimickers interact with infalling matter?",
+    "8": "Can the geometry and brightness of the photon ring or shadow region provide model-independent evidence against the presence of an event horizon?"
+  }
+}

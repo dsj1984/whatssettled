@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2601.16575",
+  "title": "The 2026 Skyrmionics Roadmap",
+  "authors": "Koraltan et al.",
+  "published": "2026-01-23",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Skyrmions",
+  "subfield": "3104",
+  "tasks": false,
+  "questions": {
+    "1": "Is the concept of a magnetic skyrmion transferable to quantum magnetism, and what are the properties of such quantum skyrmions?",
+    "2": "What are quantum phases of skyrmions and how distinct is the phase diagram for classical and quantum many-skyrmion systems?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2606.01358",
+  "title": "A review on the kinetic theory of oscillator chains",
+  "authors": "Germain et al.",
+  "published": "2026-05-31",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Heat in chains of oscillators",
+  "subfield": "3109",
+  "tasks": false,
+  "questions": {
+    "1": "Heat in chains of oscillators: is it possible to justify mathematically the hydrodynamic limits [of the kinetic wave equation] in the non-degenerate case?",
+    "2": "Heat in chains of oscillators: for the inhomogeneous [kinetic wave equation] set on the interval with non-trivial and non-matching boundary conditions, is there a stationary solution?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2018",
+  "title": "Opportunities for Basic Research for Next-Generation Quantum Systems",
+  "url": "https://science.osti.gov/-/media/bes/pdf/reports/2018/Quantum_systems.pdf",
+  "topic": "Quantum systems",
+  "subfield": "3107",
+  "elsewhere": {
+    "5": "3109",
+    "6": "3109"
+  },
+  "questions": {
+    "1": "How far can we go in teleporting entangled states?",
+    "2": "Quantum entanglement: at what degree of spatial separation can we generate and detect entangled states?",
+    "3": "Quantum heat engines: how can we construct a coherent engine and optimize its efficiency and power output?",
+    "4": "How do we describe and probe heat management for quantum devices?",
+    "5": "Quantum heat engines: how do the corresponding quantum fluctuation relations constrain the behavior of real quantum devices—both atomic-scale, as in trapped atoms and ions, and macroscopic, as in superconducting qubits?",
+    "6": "How do nanoscale quantum devices thermalize, and how may this reaction be controlled?"
+  }
+}

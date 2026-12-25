@@ -1,0 +1,21 @@
+{
+  "year": "2020",
+  "doi": "10.48550/arXiv.2010.00584",
+  "title": "The Future of the Correlated Electron Problem",
+  "authors": "Alexandradinata et al.",
+  "published": "2020-10-01",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Strongly correlated electrons",
+  "subfield": "3104",
+  "tasks": false,
+  "questions": {
+    "1": "Is there a general definition of a strongly correlated material?",
+    "2": "Is a general framework to understand strong electronic correlations possible?",
+    "3": "Strongly correlated electrons: is “hidden order” ubiquitous?",
+    "4": "Can we hope to understand exotic superconductors in the same way we understand conventional superconductors?",
+    "5": "Unconventional superconductors: what role does the dimensionality of the electronic structure play?",
+    "6": "Unconventional superconductors: why do very different systems have similar phase diagrams?",
+    "7": "Can there be a liquid superconductor?"
+  }
+}

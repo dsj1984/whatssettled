@@ -1,0 +1,28 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2312.14278",
+  "title": "Ductile-to-brittle transition and yielding in soft amorphous materials: perspectives and open questions",
+  "authors": "Divoux et al.",
+  "published": "2023-12-21",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "How soft materials break and flow",
+  "subfield": "own:soft-matter",
+  "elsewhere": {
+    "3": "1304",
+    "4": "1304",
+    "5": "1304",
+    "6": "1304",
+    "7": "1304"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "Soft solids: how can one define brittle vs. ductile behavior at the mesoscale and/or at the microscale?",
+    "2": "Soft solids: can we connect the nature of the precursors to the [ductile-to-brittle transition] and the subsequent failure scenario?",
+    "3": "How exactly do biomolecular interactions control the glassiness of the cytoplasm?",
+    "4": "What is the role of the cell cytoskeleton in the tissue's emergent collective behavior?",
+    "5": "How does the rheology of a tissue determine its role in morphogenesis?",
+    "6": "Do tissue models and biopolymer networks sit in the same stiffening universality class, and how does shear-stiffening influence ductility of tissues?",
+    "7": "How does elastoplastic tissue flow differ from glassy elastoplastic flow, and how much information about such flow can be inferred from tissue cellular structure?"
+  }
+}

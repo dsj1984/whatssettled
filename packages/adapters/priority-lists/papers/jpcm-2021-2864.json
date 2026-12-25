@@ -1,0 +1,21 @@
+{
+  "year": "2022",
+  "doi": "10.1088/1361-648X/ac2864",
+  "title": "The 2021 room-temperature superconductivity roadmap",
+  "authors": "Boeri et al.",
+  "published": "2022-03-03",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Room-temperature superconductors",
+  "subfield": "3104",
+  "tasks": false,
+  "questions": {
+    "1": "Is protonation (hydrogenation) the future of conventional superconductivity at room pressure?",
+    "2": "What are the highest superconducting [critical temperatures] possible in condensed matter?",
+    "3": "Superconductors rich in hydrogen: what is the superconducting mechanism of these low-Z systems when their full quantum character is properly included?",
+    "4": "Superconductors rich in hydrogen: what additional new physics might be revealed in these low-Z systems?",
+    "5": "Superconductors rich in hydrogen: what structures and compositions should be targeted for stabilization?",
+    "6": "Superconductors: could materials be synthesized and stabilized using multiple extreme environments, including magnetic or electric fields?",
+    "7": "Hydrogen under pressure: is pressure-induced metallization in the crystalline phase accompanied by a structural phase transition, either with or without molecular dissociation, or is it caused by progressive closure of the electronic gap in the same structure?"
+  }
+}

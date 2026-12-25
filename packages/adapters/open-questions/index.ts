@@ -28,7 +28,7 @@ function listOf(item: RawItem): string {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
     const list = listOf(item);

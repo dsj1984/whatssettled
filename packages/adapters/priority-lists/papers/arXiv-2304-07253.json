@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2304.07253",
+  "title": "Fundamental limits to near-field optical response",
+  "authors": "Miller",
+  "published": "2023-04-14",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Light at very small distances",
+  "subfield": "3107",
+  "tasks": false,
+  "questions": {
+    "1": "Light trapped in tiny spaces: what is the best possible scaling of mode volume with minimum feature size?",
+    "2": "Light close to a surface: is there an analytical or semi-analytical bound [on the local density of states] that can be derived that is nearly achievable across all frequencies?"
+  }
+}
