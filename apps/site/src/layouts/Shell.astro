@@ -5,9 +5,9 @@ import FieldsMenu from '../components/FieldsMenu.astro';
 import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import type { AreaSlug } from '../lib/area-names.ts';
-import { ANALYTICS_TOKEN, REPOSITORY, reportUrl } from '../lib/links.ts';
+import { ANALYTICS_TOKEN, reportUrl } from '../lib/links.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
-import { formatDateTime } from '../lib/text.ts';
+import { formatDate, formatDateTime } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
 import font from '../styles/fonts/figtree-latin-wght-normal.woff2?url';
 import '../styles/global.css';
@@ -124,19 +124,16 @@ const canonical = new URL(
     <footer>
       <div class="wrap">
         <ul>
-          <li><a href="/sources">Sources</a></li>
-          <li><a href="/api">API and data</a></li>
-          <li><a href="/changes">Recent changes</a></li>
-          <li><a href="/how-it-works/corrections">Corrections</a></li>
           <li><a href="/about">About</a></li>
-          <li><a href="/donate">Donate</a></li>
-          <li><a href={REPOSITORY}>Code</a></li>
-          <li><a href={reportUrl(canonical.pathname)}>Report an error</a></li>
-          <li><ContactEmail page={canonical.pathname} text="Report by email" /></li>
+          <li><a href="/api">API and data</a></li>
+          <li>
+            <a href={reportUrl(canonical.pathname)}>Report an error</a> or
+            <ContactEmail page={canonical.pathname} text="send an email" />
+          </li>
         </ul>
-        <p class="small">
-          Site last checked for updates <time datetime={asOf}>{formatDateTime(asOf)}</time>. Data and explanations:
-          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: MIT.
+        <p>
+          Last checked <time datetime={asOf}>{formatDate(asOf)}</time>. Data
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code MIT.
         </p>
       </div>
     </footer>

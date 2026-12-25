@@ -1832,7 +1832,7 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
 Lists have their own addresses under `/browse` and `/disagreements`. The full set is in [web-routes.md](../web-routes.md).
 
-Header: name, a menu of every field, Disagreements, How it works, Donate, and a search box. Footer: Sources, API and data, Corrections, About, Donate, license, data time. On a phone the menu holds the other pages too, and the search box is a round button that opens over the header. The box offers problems while the reader types, with the field of each, and offers to look in one field only. `Ctrl` or `⌘` with `K` reaches it from any page.
+Header: name, a menu of every field, Disagreements, How it works, Donate, and a search box. Footer: About, API and data, a way to report an error on GitHub or by email, the day of the last check, and the licenses. The owner asked for a simpler one on 2026-12-25. What the menu holds is not repeated there. Corrections are linked from How it works, recent changes from the home page and the code from About. On a phone the menu holds the other pages too, and the search box is a round button that opens over the header. The box offers problems while the reader types, with the field of each, and offers to look in one field only. `Ctrl` or `⌘` with `K` reaches it from any page.
 
 **Four areas.** With 24 fields in use, a flat list no longer helps. Every field belongs to one of four areas: Mathematics and computing, Physical world, Life and health, Mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
 
@@ -2082,7 +2082,7 @@ The methodology page says this in those words.
 
 ### 7.2 Errors and corrections
 
-- **Report an error** is on every page. It opens a GitHub issue form filled in with the page and statement ID. Beside it, "Report by email" opens an email that names the page, for people without GitHub. A problem page shows the address in the text too.
+- **Report an error** is on every page. It opens a GitHub issue form filled in with the page and statement ID. Beside it, "send an email" opens an email that names the page, for people without GitHub. A problem page shows the address in the text too.
 - **Targets:** a wrong status or a wrong match is hidden or fixed within 2 days. Everything else within 14 days. These are targets for one person, and the page says so.
 - **Visible:** each correction is a record with what was wrong and what changed. It appears on the problem's timeline and on the corrections page. Nothing is changed silently.
 - If a source's own data was wrong, we say so and link their fix.
