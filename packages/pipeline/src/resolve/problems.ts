@@ -20,7 +20,7 @@ import {
 } from './groups.ts';
 import { cleanTitle, compareStatements, distinctLabels, labelOf } from './names.ts';
 import { plainMath } from './plain-math.ts';
-import { fieldRow, ROOT_FIELD, subjectOf, subjectOfTag } from './subjects.ts';
+import { placesOfSubject, ROOT_FIELD, subjectOf, subjectOfTag } from './subjects.ts';
 
 type ProblemTables = Pick<
   Dataset,
@@ -299,12 +299,11 @@ class ProblemBuilder {
     );
     const tags = numbered ? fieldList(numbered, 'tags').map(subjectOfTag) : [];
     const chosen = classes.some((subject) => subject !== null) ? classes : tags;
-    const subjects = new Map(
-      chosen.flatMap((subject) => (subject ? [[subject.id, subject] as const] : [])),
-    );
+    const places = chosen.flatMap((subject) => (subject ? placesOfSubject(subject) : []));
     if (!this.#fields.has(ROOT_FIELD.id)) this.#fields.set(ROOT_FIELD.id, ROOT_FIELD);
-    for (const subject of subjects.values()) this.#fields.set(subject.id, fieldRow(subject));
-    const ids = subjects.size > 0 ? [...subjects.keys()] : [ROOT_FIELD.id];
+    for (const row of places.flatMap(({ rows }) => rows)) this.#fields.set(row.id, row);
+    const own = new Set(places.flatMap(({ rows }) => rows.at(-1)?.id ?? []));
+    const ids = own.size > 0 ? [...own] : [ROOT_FIELD.id];
     this.#fieldsOf.set(
       problemId,
       ids.map((field_id) => ({ problem_id: problemId, field_id })),

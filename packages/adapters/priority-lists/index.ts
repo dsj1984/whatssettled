@@ -34,10 +34,10 @@ const paperOf = (item: RawItem) => paperSchema.parse(JSON.parse(item.body));
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
-    const id = /PMC\d+/.exec(item.name)?.[0];
+    const id = /PMC\d+|arXiv-\d+\.\d+/.exec(item.name)?.[0];
     if (!id) throw new Error(`${item.name} does not start with the number of a paper`);
     const { questions, title: paper, license: _, ...about } = paperOf(item);
     return Object.entries(questions).map(([place, title]) => ({

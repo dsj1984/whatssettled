@@ -54,6 +54,7 @@ page: {
   tables are in `packages/core/src/fields.ts`.
 - **`opens: false`** is for a record that adds to a page and is no reason to
   have one. With `'alone'` it opens a page only while no other record does.
+- **`msc:68`** puts a problem in computer science too. The resolver adds that place.
 - **`also`** lists keys that other sources may use for the same thing. Only a
   record with `opens: false` or `'alone'` goes by them, and only when exactly one
   page fits.

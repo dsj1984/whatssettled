@@ -1,6 +1,6 @@
 import type { Tier } from '@whatssettled/core';
 import type { FactsInput } from './facts.ts';
-import { decodeEntities } from './html.ts';
+import { decodeEntities, htmlToText } from './html.ts';
 
 /** What the readers of lists on Wikipedia share. They take facts and links, and no text. */
 
@@ -20,6 +20,33 @@ export function wikiArticle(html: string): string | null {
   if (/redlink=1|class="[^"]*\bnew\b/.test(tag)) return null;
   const url = decodeEntities(address);
   return /^https:\/\/en\.wikipedia\.org\/wiki\/[^?]+$/.test(url) ? encodeURI(decodeURI(url)) : null;
+}
+
+/** A line of the table of contents, such as "2.2 Quantum gravity". */
+const CONTENTS = /^\d{1,2}(?:\.\d+)* \p{Lu}/u;
+
+export interface WikiPiece {
+  /** Headings count as `#` and their address. */
+  readonly text: string;
+  readonly html: string;
+}
+
+/** Every entry of a list, first cell of a row and heading, above the notes. */
+export function wikiPieces(html: string): WikiPiece[] {
+  // Data for the editor of Wikipedia, which holds tags of its own.
+  const clean = html.replace(/ data-mw=(?:"[^"]*"|'[^']*')/g, '');
+  const start = clean.search(/<h2\b/);
+  const notes = clean.search(/<h2 id="(?:See_also|Notes|References)"/);
+  const body = clean.slice(start, notes === -1 ? undefined : notes);
+  const parts = body.matchAll(
+    /<h[2-4] id="([^"]*)"|<(?:li|dt)\b[^>]*>(.*?)(?=<\/li>|<\/dt>|<ul\b|<dl\b)|<tr\b[^>]*>\s*<t[dh]\b[^>]*>(.*?)<\/t[dh]>/gs,
+  );
+  return [...parts]
+    .map(([, heading, entry, cell]) => {
+      const part = entry ?? cell ?? '';
+      return { text: heading === undefined ? htmlToText(part) : `#${heading}`, html: part };
+    })
+    .filter(({ text }) => !CONTENTS.test(text));
 }
 
 export interface ListedQuestion {

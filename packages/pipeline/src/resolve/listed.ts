@@ -6,7 +6,7 @@ import { mentionsAny, type Named } from './mentions.ts';
 import type { Page } from './pages.ts';
 import { plainMath } from './plain-math.ts';
 import type { ResolvedProblems } from './problems.ts';
-import { type IsOpen, isOpenField, placeOfCode } from './subjects.ts';
+import { type IsOpen, isOpenField, placesOfCode } from './subjects.ts';
 
 const PREFIX = 'page:';
 
@@ -106,7 +106,7 @@ export function pagesOfLists(
     // A page keeps its number when a source with another name for the thing takes it over.
     const keys = [opener, ...group].flatMap((entry) => pageKey(entry.facts.page?.key ?? ''));
     const key = keys.find((each) => ledger.find(each) !== null) ?? pageKey(page.key);
-    const places = page.subfields.map(placeOfCode);
+    const places = page.subfields.flatMap(placesOfCode);
     const [{ tier, field } = { tier: null, field: '' }] = places;
     const wrong = [
       ...places.map((place) => place.tier),

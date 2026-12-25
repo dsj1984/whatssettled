@@ -143,14 +143,27 @@ export function fieldRow({ id, name, code }: Subject): Field {
   return { ...ROOT_FIELD, id, name, parent_id: ROOT_FIELD.id, scheme_code: code };
 }
 
+/**
+ * Classes that readers also look for in another field, by the ID of its part. Their
+ * problems are in both.
+ */
+const ALSO_IN: Readonly<Record<string, string>> = { '68': 'theory' };
+
+/** Every place of a class of mathematics, that class first. */
+export function placesOfSubject(subject: Subject): Place[] {
+  const own: Place = { field: '26', tier: 'formal', rows: [ROOT_FIELD, fieldRow(subject)] };
+  const other = placeOfOwnField(ALSO_IN[subject.code] ?? '');
+  return other ? [own, other] : [own];
+}
+
 /** Where a page belongs, from what an adapter gives under `page.subfields`. */
-export function placeOfCode(code: string): Place {
+export function placesOfCode(code: string): Place[] {
   const [, scheme, value = ''] = /^(own|msc):(.+)$/.exec(code) ?? [];
   const mscClass = scheme === 'msc' ? value : SUBFIELD_CLASSES[code];
   const subject = mscClass === undefined ? null : subjectOf(mscClass);
-  if (subject) return { field: '26', tier: 'formal', rows: [ROOT_FIELD, fieldRow(subject)] };
+  if (subject) return placesOfSubject(subject);
   const place = scheme === 'own' ? placeOfOwnField(value) : scheme ? null : placeOfSubfield(code);
   if (!place) throw new Error(`There is no subject called ${code}`);
   // Mathematics had its row before it had a number, and that row stays as it is.
-  return place.field === '26' ? { ...place, rows: [ROOT_FIELD, ...place.rows.slice(1)] } : place;
+  return [place.field === '26' ? { ...place, rows: [ROOT_FIELD, ...place.rows.slice(1)] } : place];
 }
