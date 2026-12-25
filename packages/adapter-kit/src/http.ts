@@ -1,4 +1,5 @@
 import { setTimeout as sleep } from 'node:timers/promises';
+import { gunzipSync } from 'node:zlib';
 
 export const USER_AGENT = 'whatssettled-bot (+https://whatssettled.com)';
 
@@ -127,5 +128,8 @@ async function readBody(response: Response, url: string): Promise<string> {
     if (bytes > MAX_BYTES) throw new Error(`${url} sent more than ${MAX_BYTES} bytes`);
     chunks.push(chunk);
   }
-  return Buffer.concat(chunks).toString('utf8');
+  const body = Buffer.concat(chunks);
+  // A file that was packed before it was put on the server, such as `places.csv.gz`.
+  const isPacked = body[0] === 0x1f && body[1] === 0x8b;
+  return (isPacked ? gunzipSync(body, { maxOutputLength: MAX_BYTES }) : body).toString('utf8');
 }

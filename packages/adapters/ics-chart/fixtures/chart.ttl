@@ -1,0 +1,710 @@
+gtsd:Meghalayan
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Holocene ;
+    skos:definition
+        "A time period from 0.0042 to 0 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "q7"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Meghalayan"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 0.0042 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 0 ;
+        ] ;
+    sh:order 1 ;
+    schema:color "#FDEDEC"^^gtsd:RGBHex ;
+.
+
+gtsd:UpperPleistocene
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Pleistocene ;
+    skos:definition
+        "A time period from 0.129 to 0.0117 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "q4"^^gtsd:ccgmShortCode ;
+    time:hasBeginning
+        [
+            gtsd:inMYA 0.129 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 0.0117 ;
+        ] ;
+    sh:order 5 ;
+    schema:color "#FFF2D3"^^gtsd:RGBHex ;
+.
+
+gtsd:Calabrian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Pleistocene ;
+    skos:definition
+        "A time period from 1.80 to 0.774 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "q2"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Calabrian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 1.80 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 0.774 ;
+        ] ;
+    sh:order 7 ;
+    schema:color "#FFF2BA"^^gtsd:RGBHex ;
+.
+
+gtsd:Burdigalian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Miocene ;
+    skos:definition
+        "A time period from 20.45 to 15.98 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "n2"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Burdigalian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 20.45 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 15.98 ;
+        ] ;
+    sh:order 18 ;
+    schema:color "#FFFF41"^^gtsd:RGBHex ;
+.
+
+gtsd:Aquitanian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Miocene ;
+    skos:definition
+        "A time period from 23.03 to 20.45 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "n1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Aquitanian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 23.03 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 20.45 ;
+        ] ;
+    sh:order 19 ;
+    schema:color "#FFFF33"^^gtsd:RGBHex ;
+.
+
+gtsd:Danian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Paleocene ;
+    skos:definition
+        "A time period from 66.00 to 61.66 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "e1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Danian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 66.00 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 61.66 ;
+        ] ;
+    sh:order 33 ;
+    schema:color "#FDB462"^^gtsd:RGBHex ;
+.
+
+gtsd:Aptian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:LowerCretaceous ;
+    skos:definition
+        "A time period from 121.4 to 113.2 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "b5"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Aptian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 121.4 ;
+            schema:marginOfError 0.6 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 113.2 ;
+            schema:marginOfError 0.3 ;
+        ] ;
+    sh:order 44 ;
+    schema:color "#BFE48A"^^gtsd:RGBHex ;
+.
+
+gtsd:Valanginian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:LowerCretaceous ;
+    skos:definition
+        "A time period from 137.05 to 132.6 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "b2"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Valanginian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 137.05 ;
+            schema:marginOfError 0.2 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 132.6 ;
+            schema:marginOfError 0.6 ;
+        ] ;
+    sh:order 47 ;
+    schema:color "#99D36A"^^gtsd:RGBHex ;
+.
+
+gtsd:Cretaceous
+    a skos:Concept ;
+    gts:rank rank:Period ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Mesozoic ;
+    skos:definition
+        "A time period from 143.1 to 66.00 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:narrower
+        gtsd:LowerCretaceous ,
+        gtsd:UpperCretaceous ;
+    skos:notation "K"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Cretaceous"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 143.1 ;
+            schema:marginOfError 0.6 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 66.00 ;
+        ] ;
+    sh:order 49 ;
+    schema:color "#7FC64E"^^gtsd:RGBHex ;
+.
+
+gtsd:Hettangian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:LowerJurassic ;
+    skos:definition
+        "A time period from 201.4 to 199.5 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "I1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Hettangian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 201.4 ;
+            schema:marginOfError 0.2 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 199.5 ;
+            schema:marginOfError 0.3 ;
+        ] ;
+    sh:order 63 ;
+    schema:color "#4EB3D3"^^gtsd:RGBHex ;
+.
+
+gtsd:Anisian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:MiddleTriassic ;
+    skos:changeNote "2026-06: hasBeginning 246.7 -> 247.0" ;
+    skos:definition
+        "A time period from 247.0 to 241.464 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "t3"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Anisian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 247.0 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 241.464 ;
+            schema:marginOfError 0.28 ;
+        ] ;
+    sh:order 71 ;
+    schema:color "#BC75B7"^^gtsd:RGBHex ;
+.
+
+gtsd:Olenekian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:LowerTriassic ;
+    skos:changeNote "2026-06: hasBeginning 249.9 -> 250.8, hasEnd 246.7 -> 247.0" ;
+    skos:definition
+        "A time period from 250.8 to 247.0 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "t2"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Olenekian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 250.8 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 247.0 ;
+        ] ;
+    sh:order 73 ;
+    schema:color "#B051A5"^^gtsd:RGBHex ;
+.
+
+gtsd:Induan
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:LowerTriassic ;
+    skos:changeNote "2026-06: hasEnd 249.9 -> 250.8" ;
+    skos:definition
+        "A time period from 251.902 to 250.8 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "t1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Induan"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 251.902 ;
+            schema:marginOfError 0.024 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 250.8 ;
+        ] ;
+    sh:order 74 ;
+    schema:color "#A4469F"^^gtsd:RGBHex ;
+.
+
+gtsd:Wuchiapingian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Lopingian ;
+    skos:changeNote "2026-06: hasBeginning 259.51 -> 259.857" ;
+    skos:definition
+        "A time period from 259.857 to 254.14 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "p8"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Wuchiapingian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 259.857 ;
+            schema:marginOfError 0.084 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 254.14 ;
+            schema:marginOfError 0.07 ;
+        ] ;
+    sh:order 81 ;
+    schema:color "#FCB4A2"^^gtsd:RGBHex ;
+.
+
+gtsd:Kungurian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Cisuralian ;
+    skos:definition
+        "A time period from 283.3 to 274.4 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "p4"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Kungurian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 283.3 ;
+            schema:marginOfError 0.4 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 274.4 ;
+            schema:marginOfError 0.4 ;
+        ] ;
+    sh:order 86 ;
+    schema:color "#E38776"^^gtsd:RGBHex ;
+.
+
+gtsd:Bashkirian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:LowerPennsylvanian ;
+    skos:definition
+        "A time period from 323.4 to 315.2 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "c4"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Bashkirian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 323.4 ;
+            schema:marginOfError 0.4 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 315.2 ;
+            schema:marginOfError 0.2 ;
+        ] ;
+    sh:order 97 ;
+    schema:color "#99C2B5"^^gtsd:RGBHex ;
+.
+
+gtsd:Telychian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Llandovery ;
+    skos:definition
+        "A time period from 438.6 to 432.9 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "s3"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Telychian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 438.6 ;
+            schema:marginOfError 1.0 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 432.9 ;
+            schema:marginOfError 1.2 ;
+        ] ;
+    sh:order 126 ;
+    schema:color "#BFE6CF"^^gtsd:RGBHex ;
+.
+
+gtsd:CambrianStage10
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Furongian ;
+    skos:definition
+        "A time period from 491.0 to 486.85 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "ep10"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Stage 10"@en ,
+    time:hasBeginning
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 491.0 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 486.85 ;
+            schema:marginOfError 1.5 ;
+        ] ;
+    sh:order 142 ;
+    schema:color "#E6F5C9"^^gtsd:RGBHex ;
+.
+
+gtsd:Wuliuan
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Miaolingian ;
+    skos:definition
+        "A time period from 506.5 to 504.5 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "ep5"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Wuliuan"@en ,
+    time:hasBeginning
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 506.5 ;
+        ] ;
+    time:hasEnd
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 504.5 ;
+        ] ;
+    sh:order 149 ;
+    schema:color "#B3D492"^^gtsd:RGBHex ;
+.
+
+gtsd:CambrianStage2
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Terreneuvian ;
+    skos:definition
+        "A time period from 529.0 to 521.0 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "ep3"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Stage 2"@en ,
+    time:hasBeginning
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 529.0 ;
+        ] ;
+    time:hasEnd
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 521.0 ;
+        ] ;
+    sh:order 152 ;
+    schema:color "#A6BA80"^^gtsd:RGBHex ;
+.
+
+gtsd:Fortunian
+    a skos:Concept ;
+    gts:rank rank:Age ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Terreneuvian ;
+    skos:definition
+        "A time period from 538.8 to 529.0 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "ep1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Fortunian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 538.8 ;
+            schema:marginOfError 0.6 ;
+        ] ;
+    time:hasEnd
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 529.0 ;
+        ] ;
+    sh:order 155 ;
+    schema:color "#99B575"^^gtsd:RGBHex ;
+.
+
+gtsd:Ediacaran
+    a skos:Concept ;
+    gts:rank rank:Period ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Neoproterozoic ;
+    skos:definition
+        "A time period from 635 to 538.8 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "NP3"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Ediacaran"@en ,
+    time:hasBeginning
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 635 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 538.8 ;
+            schema:marginOfError 0.6 ;
+        ] ;
+    sh:order 158 ;
+    schema:color "#FED96A"^^gtsd:RGBHex ;
+.
+
+gtsd:Cryogenian
+    a skos:Concept ;
+    gts:rank rank:Period ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Neoproterozoic ;
+    skos:definition
+        "A time period from 720 to 635 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "NP2"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Cryogenian"@en ,
+    time:hasBeginning
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 720 ;
+        ] ;
+    time:hasEnd
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 635 ;
+        ] ;
+    sh:order 159 ;
+    schema:color "#FECC5C"^^gtsd:RGBHex ;
+.
+
+gtsd:Tonian
+    a skos:Concept ;
+    gts:rank rank:Period ;
+    gts:ratifiedGSSA true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Neoproterozoic ;
+    skos:definition
+        "A time period from 1000 to 720 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "NP1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Tonian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 1000 ;
+        ] ;
+    time:hasEnd
+        [
+            skos:note "uncertain" ;
+            gtsd:inMYA 720 ;
+        ] ;
+    sh:order 161 ;
+    schema:color "#FEBF4E"^^gtsd:RGBHex ;
+.
+
+gtsd:Siderian
+    a skos:Concept ;
+    gts:rank rank:Period ;
+    gts:ratifiedGSSA true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Paleoproterozoic ;
+    skos:definition
+        "A time period from 2500 to 2300 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "PP1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Siderian"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 2500 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 2300 ;
+        ] ;
+    sh:order 171 ;
+    schema:color "#F74F7C"^^gtsd:RGBHex ;
+.
+
+gtsd:Neoproterozoic
+    a skos:Concept ;
+    gts:rank rank:Era ;
+    gts:ratifiedGSSA true ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Proterozoic ;
+    skos:definition
+        "A time period from 1000 to 538.8 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:narrower
+        gtsd:Cryogenian ,
+        gtsd:Ediacaran ,
+        gtsd:Tonian ;
+    skos:notation "NP"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Neoproterozoic"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 1000 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 538.8 ;
+            schema:marginOfError 0.6 ;
+        ] ;
+    sh:order 160 ;
+    schema:color "#FEB342"^^gtsd:RGBHex ;
+.
+
+gtsd:Hadean
+    a skos:Concept ;
+    gts:rank rank:Eon ;
+    gts:ratifiedGSSA true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Precambrian ;
+    skos:definition
+        "A time period from 4567 to 4031 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:notation "HA"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Hadean"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 4567 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 4031 ;
+            schema:marginOfError 3 ;
+        ] ;
+    sh:order 177 ;
+    schema:color "#AE027E"^^gtsd:RGBHex ;
+.
+
+gtsd:Miocene
+    a skos:Concept ;
+    gts:rank rank:Epoch ;
+    gts:ratifiedGSSP true ;
+    rdfs:isDefinedBy ds: ;
+    skos:broader gtsd:Neogene ;
+    skos:definition
+        "A time period from 23.04 to 5.333 million years ago"@en ,
+    skos:inScheme cs: ;
+    skos:narrower
+        gtsd:Aquitanian ,
+        gtsd:Burdigalian ,
+        gtsd:Langhian ,
+        gtsd:Messinian ,
+        gtsd:Serravallian ,
+        gtsd:Tortonian ;
+    skos:notation "N1"^^gtsd:ccgmShortCode ;
+    skos:prefLabel
+        "Miocene"@en ,
+    time:hasBeginning
+        [
+            gtsd:inMYA 23.04 ;
+        ] ;
+    time:hasEnd
+        [
+            gtsd:inMYA 5.333 ;
+        ] ;
+    sh:order 20 ;
+    schema:color "#FFFF00"^^gtsd:RGBHex ;
+.

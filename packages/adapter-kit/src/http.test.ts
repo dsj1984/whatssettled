@@ -1,3 +1,4 @@
+import { gzipSync } from 'node:zlib';
 import { describe, expect, it, vi } from 'vitest';
 import { createHttpClient, HttpError, parseRetryAfter, USER_AGENT } from './http.ts';
 
@@ -51,6 +52,11 @@ describe('createHttpClient', () => {
     const { http, fetch } = client([status(403)]);
     await expect(http.get(URL_A)).rejects.toBeInstanceOf(HttpError);
     expect(fetch).toHaveBeenCalledTimes(1);
+  });
+
+  it('unpacks a compressed file', async () => {
+    const { http } = client([new Response(new Uint8Array(gzipSync('id,title\n1,Ištunda')))]);
+    expect((await http.get(URL_A)).body).toBe('id,title\n1,Ištunda');
   });
 
   it('refuses a redirect to another host', async () => {

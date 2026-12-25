@@ -1,0 +1,325 @@
+{
+  "type": "FeatureCollection",
+  "numberMatched": 29,
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 210010,
+        "Volcano_Name": "West Eifel Volcanic Field",
+        "Country": "Germany",
+        "Primary_Volcano_Type": "Volcanic field",
+        "Evidence_Category": "Eruption Dated",
+        "Last_Eruption_Year": -8300
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 210020,
+        "Volcano_Name": "Chaine des Puys",
+        "Country": "France",
+        "Primary_Volcano_Type": "Lava dome(s)",
+        "Evidence_Category": "Eruption Dated",
+        "Last_Eruption_Year": -4040
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 210030,
+        "Volcano_Name": "Olot Volcanic Field",
+        "Country": "Spain",
+        "Primary_Volcano_Type": "Volcanic field",
+        "Evidence_Category": "Evidence Credible",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 210040,
+        "Volcano_Name": "Calatrava Volcanic Field",
+        "Country": "Spain",
+        "Primary_Volcano_Type": "Volcanic field",
+        "Evidence_Category": "Eruption Dated",
+        "Last_Eruption_Year": -3600
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211010,
+        "Volcano_Name": "Campi Flegrei",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Caldera",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 1538
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211020,
+        "Volcano_Name": "Vesuvius",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 1944
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211031,
+        "Volcano_Name": "Palinuro",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Compound",
+        "Evidence_Category": "Eruption Dated",
+        "Last_Eruption_Year": -8040
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211030,
+        "Volcano_Name": "Ischia",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Complex",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 1302
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211041,
+        "Volcano_Name": "Panarea",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Evidence Uncertain",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211042,
+        "Volcano_Name": "Lipari",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Stratovolcano(es)",
+        "Evidence_Category": "Eruption Dated",
+        "Last_Eruption_Year": 1230
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211040,
+        "Volcano_Name": "Stromboli",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 211050,
+        "Volcano_Name": "Vulcano",
+        "Country": "Italy",
+        "Primary_Volcano_Type": "Stratovolcano(es)",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 1890
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 213000,
+        "Volcano_Name": "Kula",
+        "Country": "Turkiye",
+        "Primary_Volcano_Type": "Volcanic field",
+        "Evidence_Category": "Evidence Credible",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 213002,
+        "Volcano_Name": "Hasandag-Keciboyduran Volcanic Complex",
+        "Country": "Turkiye",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Evidence Credible",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 213011,
+        "Volcano_Name": "Karaca Dag",
+        "Country": "Turkiye",
+        "Primary_Volcano_Type": "Shield",
+        "Evidence_Category": "Evidence Credible",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 214050,
+        "Volcano_Name": "Samsari Volcanic Center",
+        "Country": "Georgia",
+        "Primary_Volcano_Type": "Volcanic field",
+        "Evidence_Category": "Evidence Uncertain",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 214060,
+        "Volcano_Name": "Aragats",
+        "Country": "Armenia",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Evidence Credible",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 221102,
+        "Volcano_Name": "Mallahle",
+        "Country": "Ethiopia-Eritrea",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Evidence Uncertain",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 221103,
+        "Volcano_Name": "Sork Ale",
+        "Country": "Ethiopia-Eritrea",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Evidence Uncertain",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 221110,
+        "Volcano_Name": "Afdera",
+        "Country": "Ethiopia",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Evidence Uncertain",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 221291,
+        "Volcano_Name": "Bilate River Field",
+        "Country": "Ethiopia",
+        "Primary_Volcano_Type": "Volcanic field",
+        "Evidence_Category": "Unrest / Holocene",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 225020,
+        "Volcano_Name": "Voon, Tarso",
+        "Country": "Chad",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Unrest / Holocene",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 241101,
+        "Volcano_Name": "Clark",
+        "Country": "New Zealand",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Unrest / Holocene",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 241102,
+        "Volcano_Name": "Tangaroa",
+        "Country": "New Zealand",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Unrest / Holocene",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 241110,
+        "Volcano_Name": "Rumble V",
+        "Country": "New Zealand",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Unrest / Holocene",
+        "Last_Eruption_Year": null
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 258010,
+        "Volcano_Name": "Matthew Island",
+        "Country": "France - claimed by Vanuatu",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 1956
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 331020,
+        "Volcano_Name": "CoAxial Segment",
+        "Country": "Undersea Features",
+        "Primary_Volcano_Type": "Fissure vent(s)",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 1993
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 353060,
+        "Volcano_Name": "Azul, Cerro",
+        "Country": "Ecuador",
+        "Primary_Volcano_Type": "Shield",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 2008
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Volcano_Number": 357060,
+        "Volcano_Name": "Azul, Cerro",
+        "Country": "Chile",
+        "Primary_Volcano_Type": "Stratovolcano",
+        "Evidence_Category": "Eruption Observed",
+        "Last_Eruption_Year": 1967
+      }
+    }
+  ]
+}

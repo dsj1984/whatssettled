@@ -34,12 +34,20 @@ export interface ListedQuestion {
   readonly question: string | null;
   readonly subfield: string;
   readonly tier: Tier;
-  readonly value: 'solved_unspecified' | 'stated_open' | 'discarded' | 'awarded';
+  readonly value:
+    | 'solved_unspecified'
+    | 'stated_open'
+    | 'discarded'
+    | 'awarded'
+    | 'confirmed'
+    | 'candidate';
   /** What the list says, such as "strongly solved, 1995". */
   readonly word: string;
   readonly url: string;
   /** The article about it. The same as the list when it has none. */
   readonly article: string;
+  /** False for an entry that keeps an older page up to date and is no reason to make one. */
+  readonly opens?: boolean;
   /** The day the source said so, where it gives one. */
   readonly on?: string | null;
   /** Who calls it so, when the source passes on the word of somebody else. */
@@ -68,7 +76,7 @@ export function listedFacts(question: ListedQuestion): FactsInput {
       names: [...names],
       subfields: [question.subfield],
       // The other source named its page, and that name stays.
-      ...(page === key ? {} : { opens: 'alone' as const }),
+      ...(page === key ? { opens: question.opens ?? true } : { opens: 'alone' as const }),
     },
     statements: [
       {
