@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "title": "Artificial Intelligence for Earth System Predictability",
+  "url": "https://ess.science.energy.gov/wp-content/uploads/2023/05/AI4ESP-Workshop-Report.pdf",
+  "topic": "AI in climate and Earth system models",
+  "subfield": "1902",
+  "word": "Question",
+  "questions": {
+    "1": "Where is the regional hydrologic cycle expected to intensify in a warming climate and what are the consequences of that intensification?",
+    "2": "Fast stand-ins for climate models: can we build surrogates for scenarios that are not (well) represented in training data: different model structures (e.g., parameterization schemes), different boundary conditions, or rare or [no-analog] events, etc.?",
+    "3": "Earth system models: how do we hybridize physics and [machine learning] machinery to improve model predictability, leveraging existing methods, tools, and software?",
+    "4": "Fast stand-ins for climate models: what are the errors and uncertainty associated with the emulators and how do they propagate across scales?"
+  }
+}

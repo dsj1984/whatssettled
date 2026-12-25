@@ -3,7 +3,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 export const manifest = defineManifest({
   id: 'doe-key-questions',
   name: 'Research needs of the US Department of Energy',
-  homeUrl: 'https://science.osti.gov/bes/Community-Resources/Reports',
+  homeUrl: 'https://science.osti.gov',
   role: 'reference',
   kind: 'file',
   state: 'live',
@@ -24,6 +24,6 @@ export const manifest = defineManifest({
     robotsAllowed: true,
     checkedAt: '2026-12-25',
   },
-  attribution: 'Office of Basic Energy Sciences, US Department of Energy',
-  stores: ['title', 'report', 'subfield', 'topic', 'year'],
+  attribution: 'Office of Science, US Department of Energy',
+  stores: ['title', 'report', 'subfield', 'topic', 'word', 'year'],
 });

@@ -1,0 +1,16 @@
+{
+  "year": "2016",
+  "doi": "10.5194/gmd-9-1937-2016",
+  "title": "Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization",
+  "authors": "Eyring et al.",
+  "published": "2016-05-26",
+  "license": "CC-BY-3.0",
+  "word": "broad questions",
+  "topic": "Climate models",
+  "subfield": "1902",
+  "questions": {
+    "1": "Climate change: how does the Earth system respond to forcing?",
+    "2": "Climate models: what are the origins and consequences of systematic model biases?",
+    "3": "How can we assess future climate changes given internal climate variability, predictability, and uncertainties in scenarios?"
+  }
+}

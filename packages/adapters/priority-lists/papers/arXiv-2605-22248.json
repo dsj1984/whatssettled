@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2605.22248",
+  "title": "No Epoch Like the Present: Robust Climate Emulation Requires Out-of-Distribution Generalisation",
+  "authors": "Stanley-Clamp et al.",
+  "published": "2026-05-21",
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Fast stand-ins for climate models",
+  "subfield": "1902",
+  "questions": {
+    "1": "Fast stand-ins for climate models: when deploying [machine learning] models in unknown future scenarios, is it preferable to prioritise higher in-distribution skill that degrades under shift, or lower skill that remains stable?"
+  }
+}

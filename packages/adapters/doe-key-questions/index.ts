@@ -7,9 +7,13 @@ import { manifest } from './manifest.ts';
 const reportSchema = z.strictObject({
   title: z.string().min(1),
   year: z.string().regex(/^\d{4}$/),
-  url: z.url({ protocol: /^https$/, hostname: /^science\.osti\.gov$/ }),
+  url: z.url({ protocol: /^https$/, hostname: /^(science\.osti|ess\.science\.energy)\.gov$/ }),
   topic: z.string().min(1),
   subfield: z.string(),
+  /** The questions that belong to another subfield than the rest, by their place. */
+  elsewhere: z.record(z.string(), z.string()).default({}),
+  /** What the report calls its questions. */
+  word: z.string().min(1).default('Key question'),
   /** By their place in our copy, which is part of the key of a page. Never renumber them. */
   questions: z.record(z.string().regex(/^\d+$/), z.string().endsWith('?')),
 });
@@ -18,33 +22,34 @@ const fieldsSchema = z.object({
   report: z.string(),
   subfield: z.string(),
   topic: z.string(),
+  word: z.string(),
   year: z.string(),
 });
 
 const reportOf = (item: RawItem) => reportSchema.parse(JSON.parse(item.body));
 
 /**
- * The key questions of workshops that the department held to find out what research energy
- * needs, in its words. A subject before a colon is ours, and words in square brackets
+ * The questions of workshops that the department held to find out what research energy, fusion
+ * and climate models need, in its words. A subject before a colon is ours, and words in square brackets
  * replace an abbreviation.
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const id = path.basename(item.name, '.json');
-    const { questions, title: report, url, ...about } = reportOf(item);
+    const { questions, title: report, url, elsewhere, ...about } = reportOf(item);
     return Object.entries(questions).map(([place, title]) => ({
       native_id: `${id}-${place}`,
       url,
       title,
-      fields: { ...about, report },
+      fields: { ...about, subfield: elsewhere[place] ?? about.subfield, report },
     }));
   },
 
   emit(record) {
-    const { report, subfield, topic, year } = fieldsSchema.parse(record.fields);
+    const { report, subfield, topic, word, year } = fieldsSchema.parse(record.fields);
     const place = placeOfSubfield(subfield);
     if (!place) throw new Error(`There is no subfield ${subfield}`);
     return listedFacts({
@@ -55,7 +60,7 @@ export const adapter = defineAdapter({
       subfield,
       tier: place.tier,
       value: 'stated_open',
-      word: 'Key question',
+      word,
       url: record.url,
       article: record.url,
       saidBy: {
@@ -71,5 +76,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => [reportOf(item)],
-  guards: { minRecords: 50, maxChangePct: 5, maxGonePct: 5 },
+  guards: { minRecords: 150, maxChangePct: 5, maxGonePct: 5 },
 });

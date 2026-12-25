@@ -1,0 +1,20 @@
+{
+  "year": "2019",
+  "doi": "10.5194/gmd-12-1139-2019",
+  "title": "The Polar Amplification Model Intercomparison Project (PAMIP) contribution to CMIP6: investigating the causes and consequences of polar amplification",
+  "authors": "Smith et al.",
+  "published": "2019-03-25",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Why the poles warm faster",
+  "subfield": "1902",
+  "questions": {
+    "1": "What are the relative roles of local sea ice and remote sea surface temperature changes in driving polar amplification?",
+    "2": "How does the global climate system respond to changes in Arctic and Antarctic sea ice?",
+    "3": "What role does ocean–atmosphere coupling play in the response to sea ice?",
+    "4": "How and why does the atmospheric response to Arctic sea ice depend on the pattern of sea ice forcing?",
+    "5": "How and why does the atmospheric response to Arctic sea ice depend on the model background state?",
+    "6": "What have been the roles of local sea ice and remote sea surface temperature in polar amplification, and the response to sea ice, over the recent period since 1979?",
+    "7": "How does the response to sea ice evolve on decadal and longer timescales?"
+  }
+}
