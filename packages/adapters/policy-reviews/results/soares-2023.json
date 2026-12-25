@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s10705-022-10256-8",
+  "published": "2023-01-28",
+  "title": "Mitigation of nitrous oxide emissions in grazing systems through nitrification inhibitors: a meta-analysis",
+  "authors": "Soares et al. (2023)",
+  "results": {
+    "nitrous-oxide": {
+      "title": "Do nitrification inhibitors cut the nitrous oxide that grazed land gives off?",
+      "topic": "Farming and the environment",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "reduced the N₂O EF",
+      "finding": "NIs [nitrification inhibitors] reduced the N₂O EF [emission factor] from N addition by 56.6% (51.1–61.5%)",
+      "effect": "−56.6%"
+    }
+  }
+}

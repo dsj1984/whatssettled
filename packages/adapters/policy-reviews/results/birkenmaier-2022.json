@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1225",
+  "published": "2022-03-14",
+  "title": "Interventions designed to improve financial capability: A systematic review",
+  "authors": "Birkenmaier et al. (2022)",
+  "results": {
+    "finances": {
+      "title": "Do courses and services about money improve how people manage it?",
+      "topic": "Personal finance",
+      "subfield": "2002",
+      "result": "stated_open",
+      "word": "lack of strong evidence",
+      "finding": "There is a lack of strong evidence about the effectiveness of financial capability intervention",
+      "studies": 24
+    }
+  }
+}

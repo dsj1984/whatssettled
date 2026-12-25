@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1243",
+  "published": "2022-05-25",
+  "title": "Online interventions for reducing hate speech and cyberhate: A systematic review",
+  "authors": "Windisch et al. (2022)",
+  "results": {
+    "hate": {
+      "title": "Do online measures against hate speech reduce it?",
+      "topic": "Hate speech",
+      "subfield": "3312",
+      "result": "stated_open",
+      "word": "insufficient",
+      "finding": "The evidence is insufficient to determine the effectiveness of online hate speech/cyberhate interventions for reducing the creation and/or consumption of hateful content online",
+      "studies": 2
+    }
+  }
+}

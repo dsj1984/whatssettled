@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/cl2.1234",
+  "published": "2022-06-01",
+  "title": "Safety interventions for the prevention of accidents at work: A systematic review",
+  "authors": "Dyreborg et al. (2022)",
+  "results": {
+    "engineering": {
+      "title": "Do safer machines and workplaces prevent more injuries than training and rules?",
+      "topic": "Accidents at work",
+      "subfield": "2213",
+      "result": "confirmed",
+      "word": "more effective at reducing injuries",
+      "finding": "Engineering controls are more effective at reducing injuries than other approaches, particularly when engineered changes can be introduced without requiring “decision-to-use” by workplaces"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<div class="recommendation-statement  tag_musculoskeletal_disorders  tag_screening  tag_adult  tag_female  tag_male  tag_senior ">
+<h1 data-qa="extendedtitle">Osteoporosis to Prevent Fractures: Screening</h1>
+            <h4 data-qa="pubdate" class="pubdate">January   14, 2025</h4>
+<table class="table" style="margin-bottom: 0;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Women 65 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Postmenopausal women younger than 65 years with 1 or more risk factors for osteoporosis</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Men</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

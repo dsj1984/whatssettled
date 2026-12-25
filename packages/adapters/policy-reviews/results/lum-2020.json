@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/cl2.1112",
+  "published": "2020-09-09",
+  "title": "Body-worn cameras' effects on police officers and citizen behavior: A systematic review",
+  "authors": "Lum et al. (2020)",
+  "results": {
+    "force": {
+      "title": "Do body cameras make police use less force?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "stated_open",
+      "word": "insufficient",
+      "finding": "The current evidence is insufficient for concluding that BWCs [body-worn cameras] reduce officer use of force",
+      "effect": "−6.8% (95% CI −19.5% to 7.9%)"
+    },
+    "complaints": {
+      "title": "Do fewer people complain about police who wear body cameras?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "confirmed",
+      "word": "can reduce the number of citizen complaints",
+      "finding": "BWCs [body-worn cameras] can reduce the number of citizen complaints against police officers",
+      "effect": "−16.6% (95% CI −30.0% to −0.7%)"
+    }
+  }
+}

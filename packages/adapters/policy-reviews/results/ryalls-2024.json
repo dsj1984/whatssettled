@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s41467-024-49729-5",
+  "published": "2024-07-11",
+  "title": "Air pollution disproportionately impairs beneficial invertebrates: a meta-analysis",
+  "authors": "Ryalls et al. (2024)",
+  "results": {
+    "beneficial": {
+      "title": "Does air pollution harm insects that pollinate plants or eat pests?",
+      "topic": "Pollution and wildlife",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "reduced by air pollution",
+      "finding": "beneficial invertebrate performance is reduced by air pollution",
+      "studies": 120
+    },
+    "pests": {
+      "title": "Does air pollution harm insects that are plant pests?",
+      "topic": "Pollution and wildlife",
+      "subfield": "2303",
+      "result": "not_replicated",
+      "word": "not significantly affected",
+      "finding": "the performance of plant pest invertebrates is not significantly affected",
+      "studies": 120
+    }
+  }
+}

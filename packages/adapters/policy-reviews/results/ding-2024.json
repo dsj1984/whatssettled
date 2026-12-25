@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.isci.2024.111504",
+  "published": "2024-11-29",
+  "title": "The impact of elevated CO2 on methanogen abundance and methane emissions in terrestrial ecosystems: A meta-analysis",
+  "authors": "Ding et al. (2024)",
+  "results": {
+    "methane": {
+      "title": "Does more carbon dioxide in the air make soils give off more methane?",
+      "topic": "Climate feedbacks",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "promotes",
+      "finding": "eCO2 [elevated CO2] promotes both the abundance of the functional methanogenic gene mcrA and CH4 emissions",
+      "studies": 59
+    }
+  }
+}

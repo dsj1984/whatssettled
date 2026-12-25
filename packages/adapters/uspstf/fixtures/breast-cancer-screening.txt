@@ -1,0 +1,29 @@
+<div class="recommendation-statement  tag_screening  tag_adult  tag_female  tag_cancer  tag_senior ">
+<h1 data-qa="extendedtitle">Breast Cancer: Screening</h1>
+            <h4 data-qa="pubdate" class="pubdate">April     30, 2024</h4>
+<table class="table" style="margin-bottom: 0;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Women aged 40 to 74 years</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Women 75 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Women with dense breasts</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

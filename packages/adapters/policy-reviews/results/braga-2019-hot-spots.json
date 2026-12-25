@@ -1,0 +1,25 @@
+{
+  "doi": "10.1002/cl2.1046",
+  "published": "2019-09-08",
+  "title": "Hot spots policing of small geographic areas effects on crime",
+  "authors": "Braga et al. (2019)",
+  "results": {
+    "crime": {
+      "title": "Does policing the few places with the most crime reduce crime there?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "confirmed",
+      "word": "effective crime prevention strategy",
+      "finding": "hot spots policing is an effective crime prevention strategy",
+      "studies": 65
+    },
+    "displacement": {
+      "title": "Does crime just move around the corner when police focus on the worst places?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "not_replicated",
+      "word": "does not inevitably lead to crime displacement",
+      "finding": "focusing police efforts on high-activity crime places does not inevitably lead to crime displacement"
+    }
+  }
+}

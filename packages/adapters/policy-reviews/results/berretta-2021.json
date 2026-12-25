@@ -1,0 +1,28 @@
+{
+  "doi": "10.1002/cl2.1206",
+  "published": "2021-12-17",
+  "title": "Residential energy efficiency interventions: A meta-analysis of effectiveness studies",
+  "authors": "Berretta et al. (2021)",
+  "results": {
+    "bundles": {
+      "title": "Do homes use less energy after a set of energy efficiency upgrades?",
+      "topic": "Saving energy at home",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "significant reduction in energy consumption",
+      "finding": "installing an REEI bundle is associated with a significant reduction in energy consumption",
+      "effect": "Hedges’ g −0.36 (95% CI −0.52 to −0.19)",
+      "studies": 7
+    },
+    "heat-pumps": {
+      "title": "Do efficient heat pumps lower the electricity use of homes?",
+      "topic": "Saving energy at home",
+      "subfield": "2105",
+      "result": "mixed",
+      "word": "substantial variation between the two studies",
+      "finding": "However, there was substantial variation between the two studies",
+      "effect": "Hedges’ g −0.11 (95% CI −0.41 to 0.20)",
+      "studies": 2
+    }
+  }
+}

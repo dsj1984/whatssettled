@@ -200,6 +200,18 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/community-guide:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/computing-questions:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -722,6 +734,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/policy-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/pqc-zoo:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -787,9 +805,6 @@ importers:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
-      zod:
-        specifier: 4.6.7
-        version: 4.6.7
 
   packages/adapters/roman-roads:
     dependencies:
@@ -799,6 +814,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/rtaloop:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/smithsonian-volcanoes:
     dependencies:
@@ -866,6 +887,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/tlca:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/topp:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -889,6 +916,18 @@ importers:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/uspstf:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
       zod:
         specifier: 4.6.7
         version: 4.6.7

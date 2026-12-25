@@ -1,0 +1,24 @@
+{
+  "doi": "10.1002/cl2.1050",
+  "published": "2019-09-08",
+  "title": "Disorder policing to reduce crime: A systematic review",
+  "authors": "Braga et al. (2019)",
+  "results": {
+    "community": {
+      "title": "Does crime fall when police and residents fix disorder in a neighborhood together?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "confirmed",
+      "word": "associated with reductions in crime",
+      "finding": "policing disorder through community and problem‐solving is associated with reductions in crime"
+    },
+    "aggressive": {
+      "title": "Does crime fall when police strictly punish minor offenses?",
+      "topic": "Policing",
+      "subfield": "3308",
+      "result": "not_replicated",
+      "word": "do not seem to generate crime reductions",
+      "finding": "Aggressive, order maintenance approaches do not seem to generate crime reductions"
+    }
+  }
+}

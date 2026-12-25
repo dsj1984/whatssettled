@@ -1,0 +1,24 @@
+<div class="recommendation-statement  tag_pregnant  tag_screening  tag_adult  tag_female  tag_mental_health_conditions_and_substance_abuse  tag_male  tag_senior ">
+<h1 data-qa="extendedtitle">Anxiety Disorders in Adults: Screening</h1>
+            <h4 data-qa="pubdate" class="pubdate">June      20, 2023</h4>
+<table class="table" style="margin-bottom: 0;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Adults 64 years or younger, including pregnant and postpartum persons</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Older adults 65 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

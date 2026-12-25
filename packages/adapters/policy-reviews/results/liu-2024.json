@@ -1,0 +1,28 @@
+{
+  "doi": "10.1038/s41467-024-47769-5",
+  "published": "2024-04-29",
+  "title": "A global meta-analysis on the drivers of salt marsh planting success and implications for ecosystem services",
+  "authors": "Liu et al. (2024)",
+  "results": {
+    "shoreline": {
+      "title": "Does planting salt marshes protect the shoreline?",
+      "topic": "Restoring nature",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "enhances shoreline protection",
+      "finding": "Planting enhances shoreline protection, primary productivity, soil carbon storage, biodiversity conservation and fishery production",
+      "effect": "Effect size 0.61",
+      "studies": 210
+    },
+    "natural": {
+      "title": "Do planted salt marshes do as much for people and wildlife as natural ones?",
+      "topic": "Restoring nature",
+      "subfield": "2306",
+      "result": "not_replicated",
+      "word": "not yet fully recovered",
+      "finding": "the ecosystem services of planted marshes, except for shoreline protection, have not yet fully recovered compared with natural wetlands",
+      "effect": "Effect size −0.25 (95% CI −0.29 to −0.22)",
+      "studies": 210
+    }
+  }
+}

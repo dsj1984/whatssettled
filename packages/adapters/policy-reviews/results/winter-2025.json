@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.jenvman.2025.128029",
+  "published": "2025-11-18",
+  "title": "Extensive vineyard management and semi-natural habitats increase biodiversity and ecosystem services: insights from a global meta-analysis",
+  "authors": "Winter et al. (2025)",
+  "results": {
+    "wildlife": {
+      "title": "Do vineyards that are farmed less intensively hold more wildlife and do more for the land?",
+      "topic": "Farming and wildlife",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "increased biodiversity",
+      "finding": "extensive management increased biodiversity and ES [ecosystem services] provision by 14.2 % in comparison to more intensive practices",
+      "effect": "+14.2%",
+      "studies": 221
+    },
+    "organic-yield": {
+      "title": "Do organic vineyards yield fewer grapes?",
+      "topic": "Farming and the environment",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "reduced grape yield",
+      "finding": "organic management reduced grape yield by 20 %",
+      "effect": "−20%",
+      "studies": 221
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.scitotenv.2024.169882",
+  "published": "2024-01-10",
+  "title": "Effect of shade on biodiversity within coffee farms: A meta-analysis",
+  "authors": "Manson et al. (2024)",
+  "results": {
+    "shade": {
+      "title": "Do coffee farms with shade trees hold more kinds of wildlife than farms in full sun?",
+      "topic": "Farming and wildlife",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "significantly higher",
+      "finding": "species diversity was significantly higher in HS [high shade] when compared to sun and LS [low shade]",
+      "studies": 69
+    }
+  }
+}

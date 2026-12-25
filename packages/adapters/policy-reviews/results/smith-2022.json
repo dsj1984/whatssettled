@@ -1,0 +1,25 @@
+{
+  "doi": "10.1111/cobi.13966",
+  "published": "2022-09-08",
+  "title": "Meta-analysis of ecosystem services associated with oyster restoration",
+  "authors": "Smith et al. (2022)",
+  "results": {
+    "habitat": {
+      "title": "Do restored oyster reefs hold more sea life?",
+      "topic": "Restoring nature",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "enhancement of habitat provisioning",
+      "finding": "34-97% enhancement of habitat provisioning"
+    },
+    "nitrogen": {
+      "title": "Do restored oyster reefs remove more nitrogen from the water?",
+      "topic": "Restoring nature",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "more nitrogen removal",
+      "finding": "54% more nitrogen removal",
+      "effect": "+54%"
+    }
+  }
+}

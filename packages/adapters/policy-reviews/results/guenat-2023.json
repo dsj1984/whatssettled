@@ -1,0 +1,32 @@
+{
+  "doi": "10.1002/ece3.9990",
+  "published": "2023-04-18",
+  "title": "A global meta-analysis reveals contrasting impacts of air, light, and noise pollution on pollination",
+  "authors": "Guenat and Dallimer (2023)",
+  "results": {
+    "air": {
+      "title": "Does air pollution harm the pollination of plants?",
+      "topic": "Pollution and wildlife",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "negatively impacts pollination",
+      "finding": "air pollution negatively impacts pollination"
+    },
+    "light": {
+      "title": "Does artificial light at night harm the pollination of plants?",
+      "topic": "Pollution and wildlife",
+      "subfield": "2303",
+      "result": "not_replicated",
+      "word": "no effect of light pollution",
+      "finding": "there was no effect of light pollution, despite previous studies that concentrated solely on pollinators suggesting a negative impact"
+    },
+    "noise": {
+      "title": "Does noise harm the pollination of plants?",
+      "topic": "Pollution and wildlife",
+      "subfield": "2303",
+      "result": "stated_open",
+      "word": "extremely limited",
+      "finding": "Evidence for noise pollution was extremely limited"
+    }
+  }
+}

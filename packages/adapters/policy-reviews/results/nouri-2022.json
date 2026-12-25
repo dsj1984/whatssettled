@@ -1,0 +1,27 @@
+{
+  "doi": "10.1111/gcb.16269",
+  "published": "2022-06-08",
+  "title": "When do cover crops reduce nitrate leaching? A global meta-analysis",
+  "authors": "Nouri et al. (2022)",
+  "results": {
+    "nitrate": {
+      "title": "Do cover crops keep nitrate from washing out of fields?",
+      "topic": "Farming and the environment",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "reduced nitrate leaching",
+      "finding": "cover crops reduced nitrate leaching by 69% compared with fallow",
+      "effect": "−69%",
+      "studies": 41
+    },
+    "water": {
+      "title": "Do cover crops change how much water drains from fields?",
+      "topic": "Farming and the environment",
+      "subfield": "1102",
+      "result": "not_replicated",
+      "word": "nonsignificant",
+      "finding": "The impact of cover crops on water drainage was nonsignificant",
+      "studies": 41
+    }
+  }
+}

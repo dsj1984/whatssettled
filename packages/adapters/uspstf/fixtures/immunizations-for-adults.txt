@@ -1,0 +1,4 @@
+<div class="recommendation-statement  tag_infectious_diseases  tag_adult  tag_female  tag_preventive_medication  tag_male ">
+<h1 data-qa="extendedtitle">Immunizations for Adults</h1>
+            <h4 data-qa="pubdate" class="pubdate"></h4>
+

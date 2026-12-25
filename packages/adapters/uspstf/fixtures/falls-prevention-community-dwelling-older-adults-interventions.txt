@@ -1,0 +1,24 @@
+<div class="recommendation-statement  tag_musculoskeletal_disorders  tag_counseling  tag_female  tag_male  tag_injury_prevention  tag_senior ">
+<h1 data-qa="extendedtitle">Falls Prevention in Community-Dwelling Older Adults: Interventions</h1>
+            <h4 data-qa="pubdate" class="pubdate">June      04, 2024</h4>
+<table class="table" style="margin-bottom: 0;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Community-dwelling adults 65 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeC'>
+                                <td>Community-dwelling adults 65 years or older</td>
+                                <td></td> 
+                                <td><span class='gradeC'> C</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

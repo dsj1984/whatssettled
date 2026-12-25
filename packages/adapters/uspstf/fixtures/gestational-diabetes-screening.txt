@@ -1,0 +1,24 @@
+<div class="recommendation-statement  tag_obstetric_and_gynecologic_conditions  tag_pregnant  tag_screening  tag_adult  tag_adolescent ">
+<h1 data-qa="extendedtitle">Gestational Diabetes: Screening</h1>
+            <h4 data-qa="pubdate" class="pubdate">August    10, 2021</h4>
+<table class="table" style="margin-bottom: 25px;">
+                    <thead>
+                        <tr>
+                            <th>Population</th>
+                            <th>Recommendation</th>
+                            <th><a target="_blank" href="/uspstf/grade-definitions">Grade</a></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr class='spec_recom gradeB'>
+                                <td>Asymptomatic pregnant persons at 24 weeks of gestation or after</td>
+                                <td></td> 
+                                <td><span class='gradeB'> B</span></td> 
+                            </tr>
+                                                                                <tr class='spec_recom gradeI'>
+                                <td>Asymptomatic pregnant persons before 24 weeks of gestation</td>
+                                <td></td> 
+                                <td><span class='gradeI'> I</span></td> 
+                            </tr>
+                                            </tbody>
+                </table>

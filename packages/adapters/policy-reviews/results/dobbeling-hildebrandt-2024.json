@@ -1,0 +1,18 @@
+{
+  "doi": "10.1038/s41467-024-48512-w",
+  "published": "2024-05-16",
+  "title": "Systematic review and meta-analysis of ex-post evaluations on the effectiveness of carbon pricing",
+  "authors": "Döbbeling-Hildebrandt et al. (2024)",
+  "results": {
+    "emissions": {
+      "title": "Does putting a price on carbon lower emissions?",
+      "topic": "Climate policy",
+      "subfield": "2308",
+      "result": "confirmed",
+      "word": "substantial emission reductions",
+      "finding": "introducing a carbon price has yielded immediate and substantial emission reductions for at least 17 of these policies, despite the low level of prices in most instances",
+      "effect": "Between −5% and −21% across the schemes",
+      "studies": 80
+    }
+  }
+}

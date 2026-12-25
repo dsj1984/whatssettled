@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.isci.2024.110540",
+  "published": "2024-07-20",
+  "title": "Global changes and their environmental stressors have a significant impact on soil biodiversity-A meta-analysis",
+  "authors": "Phillips et al. (2024)",
+  "results": {
+    "land-use": {
+      "title": "Does intensive land use reduce the animals that live in soil?",
+      "topic": "Life in the soil",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "large reductions in soil fauna communities",
+      "finding": "Land-use intensification resulted in large reductions in soil fauna communities, especially for the larger-bodied groups"
+    },
+    "pollution": {
+      "title": "Does pollution harm the variety of life in soil?",
+      "topic": "Life in the soil",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "largest negative impact on soil biodiversity",
+      "finding": "pollution caused the largest negative impact on soil biodiversity"
+    }
+  }
+}

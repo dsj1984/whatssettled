@@ -1,0 +1,18 @@
+{
+  "doi": "10.1038/s41467-025-67925-9",
+  "published": "2026-01-15",
+  "title": "Meta-analysis reveals negative but highly variable impacts of invasive alien species across terrestrial insect orders",
+  "authors": "Skinner et al. (2026)",
+  "results": {
+    "insects": {
+      "title": "Do invasive species reduce the number of insects on land?",
+      "topic": "Invasive species",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "reduce the abundance of insects",
+      "finding": "invasive alien species reduce the abundance of insects included in our study by 31%, and species richness by 26%",
+      "effect": "−31%",
+      "studies": 52
+    }
+  }
+}

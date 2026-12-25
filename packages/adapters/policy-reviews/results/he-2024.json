@@ -1,0 +1,33 @@
+{
+  "doi": "10.1038/s41467-024-46991-5",
+  "published": "2024-03-26",
+  "title": "Meta-analysis shows the impacts of ecological restoration on greenhouse gas emissions",
+  "authors": "He et al. (2024)",
+  "results": {
+    "warming": {
+      "title": "Does restoring forests, grasslands and wetlands lower their effect on global warming?",
+      "topic": "Restoring nature",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "decrease the global warming potentials",
+      "finding": "forest, grassland and wetland restoration decrease the global warming potentials by 327.7%, 157.7% and 62.0% compared with their paired control ecosystems, respectively"
+    },
+    "wetland-methane": {
+      "title": "Do restored wetlands give off more methane?",
+      "topic": "Restoring nature",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "increases CH4 emissions",
+      "finding": "wetland restoration increases CH4 emissions by 544.4%, primarily attributable to elevated water table depth",
+      "effect": "+544.4%"
+    },
+    "forest-nitrous-oxide": {
+      "title": "Does restoring forests and grasslands change how much nitrous oxide they give off?",
+      "topic": "Restoring nature",
+      "subfield": "2306",
+      "result": "not_replicated",
+      "word": "no significant effect on N2O emissions",
+      "finding": "Forest and grassland restoration have no significant effect on N2O emissions"
+    }
+  }
+}
