@@ -2,38 +2,13 @@
 import AreaCards from '../components/AreaCards.astro';
 import SearchForm from '../components/SearchForm.astro';
 import Page from '../layouts/Page.astro';
-import { foldStaleCopies, listDisagreements } from '../lib/disagreements.ts';
 import { INTRO, INTRO_LINE } from '../lib/intro.ts';
-import { recentChanges } from '../lib/lists.ts';
+import { topChanges } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { areaMenu } from '../lib/site-info.ts';
-import { longestWaits, yearsOf } from '../lib/waits.ts';
 
 const index = siteIndex();
-const [split] = foldStaleCopies(index, listDisagreements(index)).shown;
-const [change] = recentChanges(index, 1).items;
-const wait = longestWaits(index).toSorted((a, b) => yearsOf(b) - yearsOf(a))[0];
-const years = wait && yearsOf(wait);
-/** Each has one example, on one line. */
-const more = [
-  {
-    title: 'Where sources disagree',
-    href: '/disagreements',
-    line: split?.problemTitle ?? 'No open disagreements',
-  },
-  {
-    title: 'How long an answer takes',
-    href: '/waits',
-    line: wait
-      ? `${years} year${years === 1 ? '' : 's'}: ${wait.title}`
-      : 'No source with both years has been read yet',
-  },
-  {
-    title: 'Recent changes',
-    href: '/changes',
-    line: change?.title ?? 'Nothing has moved since we began to watch',
-  },
-];
+const changes = topChanges(index, 3);
 ---
 <Page
   title="What’s Settled"
@@ -48,13 +23,18 @@ const more = [
   </div>
   <AreaCards areas={areaMenu(index)} />
   <section>
-    <h2 class="vh">More to see</h2>
-    <ul class="more-links">
+    <div class="head news-head">
+      <h2>Recent changes</h2>
+      <a href="/changes">See more<span class="vh"> recent changes</span></a>
+    </div>
+    {changes.length === 0 && <p class="dim">Nothing has moved since we began to watch.</p>}
+    <ul class="news">
       {
-        more.map(({ title, href, line }) => (
+        changes.map(({ iso, date, title, path, text }) => (
           <li>
-            <h3><a href={href}>{title}</a></h3>
-            <p>{line}</p>
+            <a class="title" href={path}>{title}</a>
+            <span class="dim">{text}</span>
+            <time class="when" datetime={iso}>{date}</time>
           </li>
         ))
       }

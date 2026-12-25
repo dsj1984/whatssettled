@@ -13,6 +13,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
 - Titles in lists, filters and menus are in ink. The link color is for links inside
   text, which are also underlined.
 - Group with space first, then a card or a panel. No heavy borders.
+- The footer rests at the bottom of the window when a page is shorter than it. On the home
+  page a tall desktop window also shares its spare height between the parts (`--air`).
 - A page shows where it belongs. A field or a problem has the color and the drawing of
   its area at the top. Pages about the site itself have neither.
 
