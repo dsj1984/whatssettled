@@ -14,7 +14,7 @@ credentials, and the running cost.
 | --- | --- | --- |
 | A source's text carries a script or a bad link | Pages escape all text. The content security policy allows no inline script, and from other sites only Cloudflare's visit counter. Links must be web addresses | `apps/site/public/_headers`, `packages/core/src/records.ts` |
 | A source sends wrong or broken data | Every row is checked against its schema. A run that changes too much, or uses an unknown status word, is held | [A source needs attention](runbooks/source-needs-attention.md) |
-| A source's text tries to instruct the model that writes explanations | The model has no tools and no secrets. Its text is checked by rules and a second pass, and is labeled as written by AI | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
+| A source's text tries to instruct the model that writes explanations | The model has no tools and no secrets. Its text is checked by rules and a second pass, and How it works says that a model writes it | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
 | Someone floods the API | A limit for each address, applied by Cloudflare. Pages and files do not run the Worker | `apps/site/wrangler.jsonc` |
 | Model spending runs away | A cap of $10 a month, and fixed sums that the owner approved once, reserved before each request | `packages/explain/src/money.ts` |
 | A pull request steals a credential | The job that builds never sees a secret. The job that holds the token runs only merged code. Forks get no secrets | `.github/workflows/` |

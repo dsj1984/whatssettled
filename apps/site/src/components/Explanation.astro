@@ -6,9 +6,9 @@ import Section from './Section.astro';
 interface Props {
   body: ExplanationBody;
   citations: readonly Citation[];
-  label: string;
+  note: string | null;
 }
-const { body, label } = Astro.props;
+const { body, note } = Astro.props;
 const citations = new Map(Astro.props.citations.map((citation) => [citation.id, citation]));
 type Cited = ExplanationBody['one_line'];
 
@@ -39,7 +39,7 @@ const numbered = (paragraph: Cited) =>
     .map((id) => ({ n: used.findIndex((c) => c.id === id) + 1, citation: citations.get(id) }))
     .toSorted((a, b) => a.n - b.n);
 ---
-<Section title="In plain words" note={label} id="explained">
+<Section title="In plain words" note={note ?? undefined} id="explained">
   <div class="story">
     {
       parts.map(({ title, lead, paragraphs }) => (

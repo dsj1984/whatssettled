@@ -248,9 +248,8 @@ test.describe('without scripts', () => {
   });
 });
 
-test('a finding says that no researcher has checked its page', async ({ page }) => {
+test('a finding lists the repeat that did not find it', async ({ page }) => {
   await page.goto(PAGES.finding);
-  await expect(page.getByText('No researcher of this field has checked this page')).toBeVisible();
   await expect(page.getByRole('row', { name: /Did not find it/ })).toBeVisible();
 });
 
