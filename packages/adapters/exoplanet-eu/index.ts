@@ -23,9 +23,15 @@ const POSITIONS = {
 
 /**
  * Words that give a planet a page of its own when NASA does not list it. There are thousands
- * of candidates, and those only add to a page that is there.
+ * of candidates, and those only add to a page that is there. "Confirmed" has a rule of its own.
  */
-const OPENS: readonly string[] = ['Confirmed', 'Unconfirmed', 'Controversial', 'Retracted'];
+const QUESTIONED: readonly string[] = ['Unconfirmed', 'Controversial', 'Retracted'];
+
+/**
+ * In masses of Jupiter. The catalog also lists brown dwarfs, many of them without a star, and
+ * its word for those is "Confirmed" too. This is where NASA draws the line.
+ */
+const HEAVIEST_PLANET = 30;
 
 /** Comets, moons and visitors from other stars are listed too, and are no planets. */
 const NO_PLANET = /^(?:Exocomet|Exomoon|ISO) /;
@@ -39,6 +45,8 @@ const fieldsSchema = z.object({
   method: z.string().nullable(),
   year: z.string().nullable(),
   published: z.string().nullable(),
+  /** Only there for one that is too heavy for a planet. */
+  too_heavy: z.literal(true).optional(),
 });
 
 const list = (value: string | undefined) =>
@@ -99,22 +107,23 @@ export const adapter = defineAdapter({
           method: row.detection_type || null,
           year: row.discovered || null,
           published: row.publication || null,
+          ...(Number(row.mass || row.mass_sini) > HEAVIEST_PLANET ? { too_heavy: true } : {}),
         },
       };
     });
   },
 
   emit(record) {
-    const { status, names, keys, star, period_days, method, year, published } = fieldsSchema.parse(
-      record.fields,
-    );
+    const fields = fieldsSchema.parse(record.fields);
+    const { status, names, keys, star, period_days, method, year, published } = fields;
+    const isPlanet = status === 'Confirmed' && star !== null && !fields.too_heavy;
     return planetPage({
       title: record.native_id,
       names,
       keys,
       star,
       period_days,
-      opens: OPENS.includes(status) ? 'alone' : false,
+      opens: isPlanet || QUESTIONED.includes(status) ? 'alone' : false,
       facts: [
         ['How it was found', method],
         ['First reported', year],

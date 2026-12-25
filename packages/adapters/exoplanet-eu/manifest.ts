@@ -28,6 +28,7 @@ export const manifest = defineManifest({
   stores: [
     'title',
     'status',
+    'too_heavy',
     'names',
     'keys',
     'star',

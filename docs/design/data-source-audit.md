@@ -304,7 +304,7 @@ Read on 2026-12-24. The [Gene Curation Coalition](https://thegencc.org/) collect
 - **Access:** one [CSV](https://thegencc.org/download) of 28 MB, made for programs, with a limit of 20 downloads a day. Its `robots.txt` allows readers other than the AI and SEO crawlers it names, with a delay of 10 seconds. It names Anthropic's crawlers, so only our own reader fetches it. We read it once a week.
 - **License:** CC0. It asks for credit to GenCC and its groups. It says that the data is not for diagnosis or medical decisions.
 - **Content** [measured]: 31,860 verdicts from 19 groups on 16,348 links, where a link is a gene, a disease and a way of inheritance. At least two groups judged 6,329 links. Of those, 24 have a group that calls the evidence definitive, strong or moderate beside one that disputes, refutes or finds none.
-- **What we keep:** 22,075 verdicts on 6,569 links: those that two groups judged, or that one disputes or refutes. The notes of the groups are not kept.
+- **What we keep:** 24,323 verdicts on 8,814 links: those that two groups judged, and those that one group alone calls definitive or strong, or disputes or refutes. The other 7,500 have weaker support from one group. The notes of the groups are not kept.
 - **Traps:** a few dates are typing errors, such as 1930. The older format of the file ended on 2026-09-30.
 
 ## Mammal Diversity Database and ITIS
@@ -314,7 +314,7 @@ Read on 2026-12-24. Both say which mammals are species of their own. A page asks
 - **[Mammal Diversity Database](https://www.mammaldiversity.org/):** [CSV on Zenodo](https://doi.org/10.5281/zenodo.4139722), CC BY 4.0, version 2.5 with 6,904 species. The editors note why they treat an animal as they do and cite the papers. The name of the file holds the version, so it is found on the record's page. Its copy of the IUCN Red List status is not kept, because the Red List has terms of its own.
 - **[ITIS](https://www.itis.gov/):** run by United States agencies and partners. A [search service for programs](https://www.itis.gov/solr_documentation.html), CC0, no key. One request gives all 25,306 names of mammals (17 MB, 12 seconds). The service has no `robots.txt`.
 - **How they are matched** [measured]: by the last word of the name, its first author, its year and the family. Zoological naming never changes the first three when an animal is moved. Nothing is matched by likeness. A name is left out when two animals in one list share all four parts, or when ITIS leads to two species. 100 pairs drawn at random were read, and all were the same animal. Claude read them, not a zoologist.
-- **Which get a page** [measured]: 1,016 species that the editors flag as questionable or say were split from another. ITIS has 839 of them, and treats 269 as part of another species.
+- **Which get a page** [measured]: 6,876 species, all but the few that cannot be told apart by those four parts. 1,016 of them are flagged as questionable or were split from another. ITIS has 5,766, and treats about 300 as part of another species.
 
 ### Sources for biology that we do not read
 
@@ -472,7 +472,7 @@ Checked 2026-12-24.
 
 - **What it is:** [1,200 theorems](https://1000-plus.github.io) from Wikipedia's list of theorems, one YAML file each, with a subject class and who proved it in which proof assistant.
 - **License:** the Unlicense (public domain).
-- **Traps:** several theorems share a name, and only the linked article tells them apart. The class `00` holds physics. An entry can be formalized in statement only, as Fermat's Last Theorem is.
+- **Traps:** several theorems share a name, and only the linked article tells them apart. The class `00` holds physics. Some are called theorems and are principles or conjectures, such as the no-hair theorem. An entry can be formalized in statement only, as Fermat's Last Theorem is.
 
 ## Wikipedia's list of conjectures
 
@@ -491,7 +491,7 @@ An outside reviewer suggested about 30 sources. Each was checked against the sam
 | Source | Adapter | What it gives | Trap |
 | --- | --- | --- | --- |
 | [International Chronostratigraphic Chart](https://github.com/i-c-stratigraphy/chart) and [table of boundary points](https://stratigraphy.org/gssps/) (CC BY 4.0) | `ics-chart` | 111 ages, and periods before the Cambrian. 89 have an agreed start | The chart flags only boundaries marked at a place. Ten older ones are a number of years, and only the table calls them ratified |
-| [Global Volcanism Program](https://volcano.si.edu) of the Smithsonian ([CC0 unless marked](https://volcano.si.edu/gvp_termsofuse.cfm)) | `smithsonian-volcanoes` | 1,206 volcanoes of the past 11,700 years with the kind of evidence. 655 get a page | Its web pages refuse programs. The web service it documents for them answers |
+| [Global Volcanism Program](https://volcano.si.edu) of the Smithsonian ([CC0 unless marked](https://volcano.si.edu/gvp_termsofuse.cfm)) | `smithsonian-volcanoes` | 1,206 volcanoes of the past 11,700 years with the kind of evidence. All get a page | Its web pages refuse programs. The web service it documents for them answers |
 | [Pleiades](https://pleiades.stoa.org) (CC BY 3.0) | `pleiades` | 379 ancient places whose site is lost | "Unlocated" is also used for peoples, for things nobody looked for, and for bare names from an atlas |
 | [UniProt](https://www.uniprot.org) (CC BY 4.0) | `uniprot` | Whether each of 20,429 human proteins is known to exist: 18,668 were seen, 1,172 have other evidence, 589 are predicted or doubtful | Its `robots.txt` closes the address that sends all of them at once, so the search is read in 41 pages. What a protein does is not read, because much of it is about illness |
 | [bbchallenge](https://wiki.bbchallenge.org/wiki/Holdouts_lists) (CC BY 4.0) | `busy-beaver` | 14 sizes of machine, with how many machines are undecided | Two sizes have a page from Formal Conjectures, joined in `curation/matches.yaml` |
@@ -581,6 +581,23 @@ Checked 2026-12-24. Whoever solved them, and whenever.
 - **Milestones atlas.** Most of it comes from Formal Conjectures and the Erdős problems, which we read at their source.
 - **Prize in Economic Sciences in Memory of Alfred Nobel**, from the same source. Nearly all of its 58 years honor a theory, a method or an analysis, and economists still argue about several. "Accepted by the field" would claim too much.
 - **[Timeline of fundamental physics discoveries](https://en.wikipedia.org/wiki/Timeline_of_fundamental_physics_discoveries) and list of experiments.** Discoveries stand beside inventions, proposals and models that were given up.
+
+## Settled entries that get no page
+
+Every source was gone through on 2026-12-25 for entries that it calls settled and that had no page. These stay without one:
+
+| Source | Settled entries | Why not |
+| --- | --- | --- |
+| Left to Solve, conjectures about number sequences | About 8,000 | Small remarks, most of them settled by a program on that site. The owner left out the open ones for the same reason |
+| Left to Solve, questions from MathOverflow | 2,000 "known" | The label is not reliable. MathOverflow shows an accepted answer for 35 of the 2,082. Among the "known" ones are questions about famous open problems |
+| Left to Solve, other lists | About 200 | Its copies of the Open Problem Garden and Wikipedia. We read Wikipedia itself, and the other is described under "Key solved problems of any age" |
+| Palomar Registry | 3,823 proofs | A program checked each proof against its own statement. Nobody compared that with a question that somebody asked, and anyone can register |
+| openai/math | 349 families | Claims of one lab, which are no verdict |
+| Pleiades | Places with a known site | It does not say which of them were ever lost |
+| Crystallography Open Database | Structures that stand | Nobody doubted them |
+| Open Problems in Quantum Mechanics, Open Problems Project | 9 and a few | No status, or a story in place of one |
+| exoplanet.eu | About 1,750 "confirmed" | Brown dwarfs, bodies without a star, and planets that are on another page under another name |
+| FORRT | About 70 repeated papers | No subject known, or a field that these studies do not fit, such as software and philosophy |
 
 ## Read, and not used
 

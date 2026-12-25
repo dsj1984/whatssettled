@@ -34,6 +34,19 @@ describe('exoplanet-eu', () => {
     expect(factsOf('GJ 581 g').page?.opens).toBe('alone');
   });
 
+  it('opens none for a brown dwarf or something without a star, which it calls confirmed too', () => {
+    const [head = '', ...rows] = item.body.split('\n');
+    const planet = rows.find((row) => row.startsWith('51 Peg b,')) ?? '';
+    const opensWith = (row: string) => {
+      const [record] = readItem(adapter, { ...item, body: [head, row].join('\n') });
+      if (!record) throw new Error('No record');
+      return emitFacts(adapter, record).page?.opens;
+    };
+    expect(opensWith(planet.replace('Confirmed,', 'Confirmed,12'))).toBe('alone');
+    expect(opensWith(planet.replace('Confirmed,', 'Confirmed,45'))).toBe(false);
+    expect(opensWith(planet.replace(',51 Peg,', ',,'))).toBe(false);
+  });
+
   it('takes "Retracted" as said of the planet, and shows the word', () => {
     expect(factsOf('Kepler-289 d').positions).toMatchObject([
       { value: 'refuted', original_word: 'Retracted' },

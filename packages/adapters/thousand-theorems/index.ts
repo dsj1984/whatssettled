@@ -133,12 +133,12 @@ export const adapter = defineAdapter({
           body: null,
           identity_text: `theorem:${key}`,
           lean_name: null,
-          context_json: isAboutAModel
-            ? {
-                facts: [{ name: 'What the proof covers', value: ABOUT_THE_MODEL }],
-                our_words: true,
-              }
-            : {},
+          context_json: {
+            ...(isAboutAModel && {
+              facts: [{ name: 'What the proof covers', value: ABOUT_THE_MODEL }],
+              our_words: true,
+            }),
+          },
           license_spdx: null,
         },
       ],

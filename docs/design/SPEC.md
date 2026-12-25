@@ -162,7 +162,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 
 - A proof that Wikipedia dates after 2023 is left out. Wikipedia adds announced proofs within days, and for a new one we wait for a source that records who checked it. The list of disproved conjectures gives no years, so it is read whole.
 - Wikipedia's other lists, such as "Problems solved since 2020", are not read, for the same reason.
-- Theorems of physics, economics and engineering are left out unless they have a formal proof, because they rest on a model of the world.
+- Theorems of physics, economics and engineering rest on a model of the world. Unless one has a formal proof, its page says that the proof covers the model and not the world. Nine that people call theorems and argue about are left out, such as the Coase theorem. They are named in the adapter.
 - The paper search of 4.12 does not look for these names, because each paper read costs money.
 
 **Settled questions in other fields.** Four parts of Wikipedia list them in a form that a program can read: solved puzzles of physics, theories that science gave up, scripts that were deciphered and games that were solved. They follow the rules above, and these:
@@ -1515,7 +1515,7 @@ As built for the three subjects on 2026-12-24:
 
 As built on 2026-12-24, and live since the same day:
 
-- **Planets.** The NASA Exoplanet Archive opens a page for each planet it lists or has removed, about 6,560. exoplanet.eu adds its own verdict to those. It opens a page only for a planet that it calls unconfirmed, controversial or retracted, about 110. Its other 5,500 entries are routine candidates and get no page.
+- **Planets.** The NASA Exoplanet Archive opens a page for each planet it lists or has removed, about 6,560. exoplanet.eu adds its own verdict to those. It opens a page for a planet that NASA does not list when it calls it unconfirmed, controversial or retracted, about 110, and since 2026-12-25 also when it calls it confirmed, 797 more. It uses that word for brown dwarfs too, and for bodies without a star. So a confirmed one needs a star and at most 30 times the mass of Jupiter, which is where NASA draws the line. About 3,000 routine candidates get no page. Neither does an entry whose year has exactly the length of one on another page, because it is most likely the same planet under another name.
 - **Particles.** The Particle Data Group rates 416. It is the only list of its kind, so these pages have one source.
 - **Gravitational waves.** The LIGO, Virgo and KAGRA teams list 521 signals, and an outside group searched the same data and lists 42. Their "confident" only means that the signal is more likely real than not. We therefore say `confirmed` only at 99% or more, and `candidate` below that. That line is ours, and the page shows the chance that the teams give.
 - **Condensed matter is left out.** It has no registry, and curated entries such as [LK-99](https://physicsworld.com/a/room-temperature-superconductor-lk-99-fails-replication-tests/), the supposed room-temperature superconductor, would each need a new check every 90 days. The retraction layer covers its papers.
@@ -1529,6 +1529,8 @@ New results arrive without manual work: the planet catalogs are read every day, 
 As built on 2026-12-24: two lists of mammals for a third kind of page, "is this animal a species of its own?", and GenCC for genes and diseases. GenCC, the species pages, and the papers in fields 11, 13 and 28 are open. The maintainer approved gene pages on 2026-12-24. Conservation Evidence is out, because its license forbids commercial reuse. The two repeat projects cannot be read automatically, and FORRT lists many of the cancer repeats. All papers in genetics (field 13) and neuroscience (field 28) follow the rules for medicine, because several link genes to an illness and no subject of theirs says so. A paper about ecology or organisms is held back when any of its subjects is medical. The [audit](data-source-audit.md#gencc) has the numbers and the sources that were turned down.
 
 Since 2026-12-25 UniProt adds "Does the human protein X exist?". Evidence at protein level is `confirmed`. Evidence from the gene at work, or from related species, is `candidate`, because UniProt says that neither proves the protein. "Predicted" and "Uncertain" are `stated_open`. All 20,429 proteins are read, and the 1,761 that nobody has seen get a page. When one of them is seen, its page changes to confirmed. The owner wants the other 18,668 too. They wait until the rings of 6.5 count a large set of like entries as a group, and then `OPENS_SEEN` in the adapter is set to `true`. A trial on 2026-12-25 with all of them built 54,115 problems in 9,310 files, and a search loaded up to 11 KB more.
+
+Since 2026-12-25 the settled part of these registries has pages too: a gene link that a single group calls definitive or strong, and the 5,860 mammals that nobody doubts. The rule for all fields is under "Settled entries" below.
 
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
@@ -1551,7 +1553,7 @@ As built on 2026-12-24:
 - The US statements were picked once, by reading every rated sentence in 20 chapters. A key message is written as a paragraph, and most of its sentences make no sense alone.
 - The text of the IPCC is not stored, because its [terms](https://www.ipcc.ch/copyright/) allow only short excerpts. This rules out ClimateX, which copies 8,094 statements.
 
-Since 2026-12-25 two registries add questions about Earth itself. The International Commission on Stratigraphy says which geologic ages have an officially agreed start: "Ratified" is `solved_unspecified`, and everything else is `stated_open`. The Smithsonian's Global Volcanism Program says how good the evidence is that a volcano erupted in the past 11,700 years: an eruption that was seen or dated is `confirmed`, "Evidence Credible" is `candidate`, and "Evidence Uncertain" is `stated_open`. A volcano that somebody saw erupt gets no page, because nobody asks.
+Since 2026-12-25 two registries add questions about Earth itself. The International Commission on Stratigraphy says which geologic ages have an officially agreed start: "Ratified" is `solved_unspecified`, and everything else is `stated_open`. The Smithsonian's Global Volcanism Program says how good the evidence is that a volcano erupted in the past 11,700 years: an eruption that was seen or dated is `confirmed`, "Evidence Credible" is `candidate`, and "Evidence Uncertain" is `stated_open`. Until 2026-12-25 a volcano that somebody saw erupt had no page.
 
 **Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply. ClinicalTrials.gov forbids automated use of its API, so the first new source is the FDA's lists of drugs that were approved early, on the condition that later trials confirm a benefit. They answer the same question in the words of the regulator. Papers about health that FORRT lists come beside them.
 
@@ -1589,6 +1591,15 @@ As built on 2026-12-24, in `packages/core/src/medical.ts`:
 - **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
 - **Publishing** a medical field needs the owner's explicit yes. The owner gave it on 2026-12-24 for medicine and for genes, after seeing pictures of the pages. Conditions 3 and 4 of the entry gate and the seven days in shadow were not met. The note on every page says that no researcher has checked it.
+
+#### Settled entries
+
+The owner decided on 2026-12-25 that the site is an index of settled questions as much as of open ones. So an entry that its source calls settled gets a page like an open one. The percentage rule of 6.5 keeps large sets from deciding the number of an area. An entry still gets no page in these cases:
+
+- **The source does not say that it is settled**, or its word for it is unreliable. The [audit](data-source-audit.md#settled-entries-that-get-no-page) lists them.
+- **Nobody ever had to find it out.** A catalog of facts holds no question. Most ancient places were never lost, and most crystal structures were never doubted.
+- **The same thing has a page already.**
+- **A rule for its field forbids it**, such as those for medicine.
 
 #### What must be true at launch
 
