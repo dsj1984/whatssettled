@@ -20,13 +20,39 @@ export const HEALTH_TEXT: Record<Health, string> = {
   retired: 'No longer read',
 };
 
-/** What readers should know when a source is not up to date. */
-export const HEALTH_NOTE: Partial<Record<Health, string>> = {
-  failed: 'It did not answer our last check. What we have stays, and we ask again in the next run.',
-  held: 'Its last answer looked wrong, so we kept the earlier data. We ask again in the next run.',
-  late: 'Our last good check is longer ago than we allow for this source.',
-  unread: 'We have not been able to read it yet.',
+/**
+ * Green: up to date. Yellow: the last check failed, but what we have is recent enough.
+ * Red: nothing recent enough. A source that we stopped reading has no color.
+ */
+export type Level = 'green' | 'yellow' | 'red';
+
+export const LEVEL_OF: Record<Health, Level | null> = {
+  good: 'green',
+  failed: 'yellow',
+  held: 'yellow',
+  late: 'red',
+  unread: 'red',
+  retired: null,
 };
+
+export const LEVELS: readonly { level: Level; name: string; meaning: string }[] = [
+  {
+    level: 'green',
+    name: 'Up to date',
+    meaning: 'our last check went well.',
+  },
+  {
+    level: 'yellow',
+    name: 'Delayed',
+    meaning:
+      'our last check got no answer, or one that looked wrong. What we have is still recent, and we ask again in the next run.',
+  },
+  {
+    level: 'red',
+    name: 'Out of date',
+    meaning: 'our last good check is longer ago than we allow for that source.',
+  },
+];
 
 const stillRead = (health: Health) => health !== 'retired';
 
@@ -87,6 +113,37 @@ function usedRecords(data: Dataset): Set<string> {
   const versions = [...data.positions, ...data.assertions, ...data.statement_versions];
   return new Set(
     versions.flatMap(({ source_record_version_id: id }) => (id ? [id.split('@')[0] ?? id] : [])),
+  );
+}
+
+/** The whole fields that each source tells us something about, the one with most problems first. */
+export function fieldsBySource(index: SiteIndex): Map<string, string[]> {
+  const { data } = index;
+  const problems = new Map<string, Set<string>>();
+  const add = (version: string | null, statement: string | null) => {
+    const problem = statement && index.statements.get(statement)?.problem_id;
+    if (!version || !problem) return;
+    const source = version.slice(0, version.indexOf(':'));
+    const seen = problems.get(source) ?? new Set();
+    problems.set(source, seen.add(problem));
+  };
+  for (const row of [...data.positions, ...data.statement_versions])
+    add(row.source_record_version_id, row.statement_id);
+  for (const row of data.assertions) {
+    for (const { statement_id } of index.statementsByClaim.get(row.claim_id ?? '') ?? [])
+      add(row.source_record_version_id, statement_id);
+  }
+  return new Map(
+    [...problems].map(([source, ids]) => {
+      const counts = new Map<string, number>();
+      for (const id of ids) {
+        const rows = index.fieldsByProblem.get(id) ?? [];
+        for (const field of new Set(rows.map(({ field_id }) => field_id.split('/')[0] ?? '')))
+          counts.set(field, (counts.get(field) ?? 0) + 1);
+      }
+      const most = [...counts].toSorted(([a, m], [b, n]) => n - m || a.localeCompare(b));
+      return [source, most.map(([field]) => field)];
+    }),
   );
 }
 
