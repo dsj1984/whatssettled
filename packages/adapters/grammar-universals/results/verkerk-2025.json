@@ -1,0 +1,1491 @@
+{
+  "doi": "10.1038/s41562-025-02325-z",
+  "published": "2025-11-17",
+  "rules": {
+    "0001_or_2a": {
+      "title": "Do languages with prepositions put the possessor after the noun?",
+      "claim": "Universal 2. In languages with prepositions, the genitive almost always follows the governing noun, while in languages with postpositions it almost always precedes",
+      "tested": "Adp-N ⇒ N-Gen",
+      "by": "Greenberg (1963)",
+      "languages": 1958,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0001_or_2b": {
+      "title": "Do languages with postpositions put the possessor before the noun?",
+      "claim": "Universal 2. In languages with prepositions, the genitive almost always follows the governing noun, while in languages with postpositions it almost always precedes",
+      "tested": "N-Adp ⇒ Gen-N",
+      "by": "Greenberg (1963)",
+      "languages": 1881,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0005": {
+      "title": "Do languages with subject-object-verb order that put the possessor after the noun also put adjectives after it?",
+      "claim": "Universal 5. If a language has dominant SOV order and the genitive follows the governing noun, then the adjective likewise follows the noun.",
+      "tested": "SOV & N-Gen ⇒ N-Adj",
+      "by": "Greenberg (1963)",
+      "languages": 1787,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0008": {
+      "title": "Do languages that put the verb after its subject and object mark nouns for case?",
+      "claim": "Universal 41. If in a language the verb follows both the nominal subject and nominal object as the dominant order, the language almost always has a case system.",
+      "tested": "SOV|OSV ⇒ case",
+      "by": "Greenberg (1963)",
+      "languages": 1772,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0015a": {
+      "title": "Do languages that put the object before the verb attach negation, causation and the like after the verb root?",
+      "claim": "Verbal modifiers like those for negation, causation, and reflexive or reciprocal are placed after verb roots in OV languages and before verb roots in VO languages.",
+      "tested": "OV ⇒ V-Mod",
+      "by": "W. P. Lehmann (1973)",
+      "languages": 1941,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0015b": {
+      "title": "Do languages that put the verb before the object attach negation, causation and the like before the verb root?",
+      "claim": "Verbal modifiers like those for negation, causation, and reflexive or reciprocal are placed after verb roots in OV languages and before verb roots in VO languages.",
+      "tested": "VO ⇒ Mod-V",
+      "by": "W. P. Lehmann (1973)",
+      "languages": 1926,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0045": {
+      "title": "If verbs agree with their object in a language, do they also agree with their subject?",
+      "claim": "If there is a construction in which the verb agrees with some member of the relational hierarchy Subject > DO > IO > Oblique > [Genitive], then there are at least some constructions in which the verb agrees with members higher on that hierarchy .",
+      "tested": "Obj index ⇒ Sbj index",
+      "by": "Croft (1988)",
+      "languages": 2031,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0055": {
+      "title": "Do languages with verb-subject-object order have prepositions?",
+      "claim": "Universal 3. Languages with dominant VSO order are always prepositional.",
+      "tested": "VSO ⇒ Adp-N",
+      "by": "Greenberg (1963)",
+      "languages": 1939,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0057a": {
+      "title": "Do languages that put adjectives before the noun also put numerals before it?",
+      "claim": "Universal 18. When the descriptive adjective precedes the noun, the demonstrative and the numeral, with overwhelmingly more than chance frequency, do likewise.",
+      "tested": "Adj-N ⇒ Num-N",
+      "by": "Greenberg (1963)",
+      "languages": 1809,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0057b": {
+      "title": "Do languages that put adjectives before the noun also put words like “this” before it?",
+      "claim": "Universal 18. When the descriptive adjective precedes the noun, the demonstrative and the numeral, with overwhelmingly more than chance frequency, do likewise.",
+      "tested": "Adj-N ⇒ Dem-N",
+      "by": "Greenberg (1963)",
+      "languages": 1840,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0062a": {
+      "title": "Do languages that put relative clauses before the noun also put adjectives before it?",
+      "claim": "Universal 24. If the relative expression precedes the noun either as the only construction or as an alternate construction, either the language is postpositional, or the adjective precedes the noun or both.",
+      "tested": "Rel-N ⇒ Adj-N",
+      "by": "Greenberg (1963)",
+      "languages": 1410,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0062b": {
+      "title": "Do languages that put relative clauses before the noun have postpositions?",
+      "claim": "Universal 24. If the relative expression precedes the noun either as the only construction or as an alternate construction, either the language is postpositional, or the adjective precedes the noun or both.",
+      "tested": "Rel-N ⇒ N-Adp",
+      "by": "Greenberg (1963)",
+      "languages": 1336,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0065_or_66": {
+      "title": "Do languages with subject-object-verb order that put adjectives before the noun also put the possessor before it?",
+      "claim": "If a language has SOV word order, then if the adjective precedes the noun, the genitive precedes the noun. If a language has dominant SOV order and the genitive follows the governing noun, then the adjective likewise follows the noun.",
+      "tested": "SOV & Adj-N ⇒ Gen-N",
+      "by": "Hawkins (1983)",
+      "languages": 1787,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0067_or_68": {
+      "title": "Do languages with verb-subject-object order that put adjectives after the noun also put the possessor after it?",
+      "claim": "If a language has VSO word order, then if the adjective follows the noun, the genitive follows the noun.",
+      "tested": "VSO & N-Adj ⇒ N-Gen",
+      "by": "Hawkins (1983)",
+      "languages": 1787,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0069": {
+      "title": "Do languages with prepositions that put adjectives after the noun also put the possessor after it?",
+      "claim": "If a language has Prep word order, then if the adjective follows the noun, the genitive follows the noun.",
+      "tested": "Adp-N & N-Adj ⇒ N-Gen",
+      "by": "Hawkins (1983)",
+      "languages": 1754,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0070": {
+      "title": "Do languages with prepositions, and any order but subject-verb-object, that put adjectives after the noun also put the possessor after it?",
+      "claim": "If a language has prepositions and any verb position other than SVO, then if the adjectives follows the noun, the genitive follows the noun.",
+      "tested": "Adp-N & no SVO & N-Adj ⇒ N-Gen",
+      "by": "Hawkins (1983)",
+      "languages": 1695,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0071": {
+      "title": "Do languages with postpositions that put adjectives before the noun also put the possessor before it?",
+      "claim": "If a language has Postp word order, and if the adjective precedes the noun, then the genitive precedes the noun.",
+      "tested": "N-Adp & Adj-N ⇒ Gen-N",
+      "by": "Hawkins (1983)",
+      "languages": 1679,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0072": {
+      "title": "Do languages with prepositions that put words like “this” after the noun also put adjectives after it?",
+      "claim": "If a language has Prep word order, then if the demonstrative determiner follows the noun, the adjective follows the noun.",
+      "tested": "Adp-N & N-Dem ⇒ N-Adj",
+      "by": "Hawkins (1983)",
+      "languages": 1729,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0073": {
+      "title": "Do languages that put words like “this” after the noun also put adjectives after it?",
+      "claim": "If the demonstrative determiner follows the noun, then the adjective follows the noun.",
+      "tested": "N-Dem ⇒ N-Adj",
+      "by": "Hawkins (1983)",
+      "languages": 1840,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0074": {
+      "title": "Do languages with prepositions that put numerals after the noun also put adjectives after it?",
+      "claim": "If a language has Prep word order, then if the numeral follows the noun, the adjective follows the noun.",
+      "tested": "Adp-N & N-Num ⇒ N-Adj",
+      "by": "Hawkins (1983)",
+      "languages": 1702,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0075": {
+      "title": "Do languages that put numerals after the noun also put adjectives after it?",
+      "claim": "If a language has noun before numeral, then it has noun before adjective.",
+      "tested": "N-Num ⇒ N-Adj",
+      "by": "Hawkins (1983)",
+      "languages": 1809,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0084": {
+      "title": "If verbs agree with anything in a language, do they agree with subjects?",
+      "claim": "If in a language the verb agrees with anything, it agrees with some or all subjects.",
+      "tested": "verb agr ⇒ agr S",
+      "by": "Moravcsik (1974)",
+      "languages": 1663,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0087": {
+      "title": "Do languages with prepositions that put words like “this” after the noun also put relative clauses after it?",
+      "claim": "IF a language has Prep word order, then if the demonstrative follows the noun, the relative clause follows the noun.",
+      "tested": "Adp-N & N-Dem ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1473,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0088": {
+      "title": "Do languages that put words like “this” after the noun also put relative clauses after it?",
+      "claim": "If a language has noun before demonstrative, then it has noun before relative clause.",
+      "tested": "N-Dem ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1540,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0091": {
+      "title": "Do languages with prepositions that put adjectives after the noun also put relative clauses after it?",
+      "claim": "IF a language has Prep word order, then if the adjective follows the noun, the relative clause follows the noun.",
+      "tested": "Adp-N & N-Adj ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1466,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0093": {
+      "title": "If a language has gender in words for “you”, does it have gender in words for “he” and “she”?",
+      "claim": "IF a language has pronominal gender in the 2nd person singular, THEN it has a greater probability of having this distinction in the 3rd person singular than of not having it.",
+      "tested": "gender 2SG ⇒ gender 3SG",
+      "by": "Greenberg, Osgood, & Jenkins (1963)",
+      "languages": 1948,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0095a": {
+      "title": "Do languages with postpositions that put adjectives or relative clauses before the noun also put words like “this” before it?",
+      "claim": "IF there are postpositions, THEN (IF adjectives precede nouns or relatives precede nouns, THEN demonstratives preced nouns and numerals precede nouns) and (IF demonstratives precede nouns or numerals precede nouns, THEN genitives precede nouns).",
+      "tested": "N-Adp & (Adj-N|Rel-N) ⇒ Dem-N",
+      "by": "Hawkins (1983)",
+      "languages": 1277,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0095b": {
+      "title": "Do languages with postpositions that put adjectives or relative clauses before the noun also put numerals before it?",
+      "claim": "IF there are postpositions, THEN (IF adjectives precede nouns or relatives precede nouns, THEN demonstratives preced nouns and numerals precede nouns) and (IF demonstratives precede nouns or numerals precede nouns, THEN genitives precede nouns).",
+      "tested": "N-Adp & (Adj-N|Rel-N) ⇒ Num-N",
+      "by": "Hawkins (1983)",
+      "languages": 1262,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0096": {
+      "title": "Do languages with postpositions that put adjectives or relative clauses before the noun also put words like “my” before it?",
+      "claim": "IF there are postpositions, THEN (IF adjectives precede nouns or relatives precede nouns, THEN demonstratives preced nouns and numerals precede nouns and possessives preced nouns) and (IF demonstratives precede nouns or numerals precede nouns or possessives precede nouns, THEN genitives precede nouns).",
+      "tested": "N-Adp & (Adj-N|Rel-N) ⇒ Pron-N",
+      "by": "Hawkins (1983)",
+      "languages": 1278,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0101": {
+      "title": "Do languages that put the possessor after the noun also put adjectives after it?",
+      "claim": "If the possessive adjective follows the noun, then the descriptive adjective follows the noun.",
+      "tested": "N-Gen ⇒ N-Adj",
+      "by": "Hawkins (1983)",
+      "languages": 1872,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0107a": {
+      "title": "Do languages that put the verb before the object put relative clauses after the noun?",
+      "claim": "Nominal modifiers (such as relative, adjectival, and attributive expressions) follow nouns in VO languages and precede nouns in OV languages",
+      "tested": "VO ⇒ N-Rel",
+      "by": "Greenberg (1963)",
+      "languages": 1517,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0107b": {
+      "title": "Do languages that put the object before the verb put adjectives before the noun?",
+      "claim": "Nominal modifiers (such as relative, adjectival, and attributive expressions) follow nouns in VO languages and precede nouns in OV languages",
+      "tested": "OV ⇒ Adj-N",
+      "by": "Greenberg (1963)",
+      "languages": 1834,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0108": {
+      "title": "Do languages that put the object before the verb place question markers at the end of the sentence?",
+      "claim": "In consistent OV languages, interrogative markers follow verbs, occupying final position in the sentence.",
+      "tested": "OV ⇒ Sent-Q",
+      "by": "W. P. Lehmann (1973)",
+      "languages": 1541,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0110": {
+      "title": "Do languages that put relative clauses after the noun also put adjectives after it?",
+      "claim": "There is a clear tendency for Rel N languages to be Adj N and for N Rel languages to be N Adj.",
+      "tested": "N-Rel ⇒ N-Adj",
+      "by": "Dryer (1988)",
+      "languages": 1530,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0116": {
+      "title": "Do languages that mark case also mark number?",
+      "claim": "number is, as has been seen, closer to the stem and generally present when case is present, while the opposite relation holds far more rarely.",
+      "tested": "case ⇒ number",
+      "by": "Greenberg (1963)",
+      "languages": 2226,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0121": {
+      "title": "Do languages with prepositions that put numerals after the noun also put relative clauses after it?",
+      "claim": "If a language is prepositional, then if the numeral follows the noun, the relative clause follows the noun.",
+      "tested": "Adp-N & N-Num ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1438,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0125": {
+      "title": "Do languages with subject-object-verb order that put modifiers before the noun have postpositions?",
+      "claim": "If a language has both SOV in a full sentence and determining N+determined N in a Noun Phrase, then it has at least some postpositions, which historically come either from verbs (ex. Bengali), or from nouns (ex. Mande languages (W. Africa)).",
+      "tested": "SOV & Det-N ⇒ N-Adp",
+      "by": "Hagège (1982)",
+      "languages": 1265,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0126n": {
+      "title": "Do languages that put numerals after the noun also put relative clauses after it?",
+      "claim": "If a language has noun before numeral, then it has noun before relative clause.",
+      "tested": "N-Num ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1500,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0144": {
+      "title": "Do languages whose adjectives do not agree with the noun put the possessor before the noun?",
+      "claim": "If a language has no adjective agreement, then the genitive will precede the noun.",
+      "tested": "no Adj Agr ⇒ Gen-N",
+      "by": "LINFER",
+      "languages": 1680,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0145": {
+      "title": "Do languages that put the object last treat adjectives like verbs?",
+      "claim": "SOV correlates positively with non-verbal status of predicative adjectives, whereas SVO and VSO have a tendency to favour verbal predicative adjectives.",
+      "tested": "SVO/VSO ⇒ V-like Pred Adj",
+      "by": "Stassen (1992)",
+      "languages": 1697,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0147": {
+      "title": "Do languages whose adjectives take the form of relative clauses have subject-verb-object order?",
+      "claim": "If attributive adjectives have the form of relative clauses, there is a positive correlation with SVO.",
+      "tested": "V-like Attr Adj ⇒ SVO",
+      "by": "Stassen (1992)",
+      "languages": 1643,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0166": {
+      "title": "If verbs agree with their object by a prefix, do they also agree with their subject?",
+      "claim": "If a verb agrees in prefix with the direct object, then at least some of the verbs agree with the subject.",
+      "tested": "pref-V Obj ⇒ V agr Sbj",
+      "by": "Kozinsky (1981)",
+      "languages": 2021,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0173": {
+      "title": "Do languages with prepositions that put words like “this” after the noun also put the possessor after it?",
+      "claim": "If a language is prepositional, then if the demonstrative follows the noun, the genitive follows the noun.",
+      "tested": "Adp-N & N-Dem ⇒ N-Gen",
+      "by": "Hawkins (1983)",
+      "languages": 1872,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0174": {
+      "title": "Do languages with prepositions that put numerals after the noun also put the possessor after it?",
+      "claim": "If a language is prepositional, then if the numeral follows the noun, the genitive follows the noun.",
+      "tested": "Adp-N & N-Num ⇒ N-Gen",
+      "by": "Hawkins (1983)",
+      "languages": 1840,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0175": {
+      "title": "Do languages with prepositions that put the possessor after the noun also put relative clauses after it?",
+      "claim": "If a language has Prep word order, then if the genitive follows the noun, the relative clause follows the noun.",
+      "tested": "Adp-N & N-Gen ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1477,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0176": {
+      "title": "Do languages that put the possessor after the noun also put relative clauses after it?",
+      "claim": "If the genitive follows the noun, then the relative clause follows the noun.",
+      "tested": "N-Gen ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1545,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0177": {
+      "title": "Do languages with postpositions that put words like “this” before the noun also put the possessor before it?",
+      "claim": "If a language has Postp word order, then if the demonstrative precedes the noun, the genitive precedes the noun.",
+      "tested": "N-Adp & Dem-N ⇒ Gen-N",
+      "by": "Hawkins (1983)",
+      "languages": 1801,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0178": {
+      "title": "Do languages with postpositions that put numerals before the noun also put the possessor before it?",
+      "claim": "If a language has Postp word order, then if the numeral precedes the noun, the genitive precedes the noun.",
+      "tested": "N-Adp & Num-N ⇒ Gen-N",
+      "by": "Hawkins (1983)",
+      "languages": 1779,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0179a": {
+      "title": "If adjectives agree with the noun in gender, do they also agree in number?",
+      "claim": "There is a hierarchy: Number > Gender > Case, such that if some target agrees in one category on the hierarchy then it will also agree in all categories higher on the hierarchy.",
+      "tested": "gender Adj ⇒ number Adj",
+      "by": "LINFER",
+      "languages": 1730,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0179b": {
+      "title": "If words like “this” agree with the noun in gender, do they also agree in number?",
+      "claim": "There is a hierarchy: Number > Gender > Case, such that if some target agrees in one category on the hierarchy then it will also agree in all categories higher on the hierarchy.",
+      "tested": "gender Dem ⇒ number Dem",
+      "by": "LINFER",
+      "languages": 1770,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0179c": {
+      "title": "If articles agree with the noun in gender, do they also agree in number?",
+      "claim": "There is a hierarchy: Number > Gender > Case, such that if some target agrees in one category on the hierarchy then it will also agree in all categories higher on the hierarchy.",
+      "tested": "gender Art ⇒ number Art",
+      "by": "LINFER",
+      "languages": 1783,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0183": {
+      "title": "If nouns change for case in a language, do some pronouns too?",
+      "claim": "If there is case-inflection on nouns, there is also case- inflection on some pronouns.",
+      "tested": "case Nouns ⇒ case PronN",
+      "by": "Moravcsik (1993)",
+      "languages": 1871,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0228": {
+      "title": "If nouns change for case in a language, do verbs change their form too?",
+      "claim": "If nouns inflect for case, then verbs inflect for some inflectional category.",
+      "tested": "nom case ⇒ verbal infl",
+      "by": "Campanella (1638)",
+      "languages": 1993,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0229": {
+      "title": "If nouns change for number in a language, do they change for case too?",
+      "claim": "If nominals inflect for number, they also inflect for case.",
+      "tested": "nom number ⇒ nom case",
+      "by": "Campanella (1638)",
+      "languages": 1993,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0230b": {
+      "title": "Do languages without case have prepositions?",
+      "claim": "IF constituent order is rigid, THEN cases are absent, and vice versa; ; If cases are absent, THEN the use of prepositions is extensive, and vice versa;; IF order is rigid, THEN the use of prepositions is extensive, and vice versa. : IF constituent order is flexible, THEN cases are present, and vice versa; ; IF cases are present, THEN the use of prepositions is sparse, and vice versa; ; IF order is flexible, THEN the use of prepositions is sparse, and vice versa.",
+      "tested": "no case ⇒ Adp-N",
+      "by": "Girard (1747)",
+      "languages": 1872,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0230c": {
+      "title": "Do languages with a rigid word order have prepositions?",
+      "claim": "IF constituent order is rigid, THEN cases are absent, and vice versa; ; If cases are absent, THEN the use of prepositions is extensive, and vice versa;; IF order is rigid, THEN the use of prepositions is extensive, and vice versa. : IF constituent order is flexible, THEN cases are present, and vice versa; ; IF cases are present, THEN the use of prepositions is sparse, and vice versa; ; IF order is flexible, THEN the use of prepositions is sparse, and vice versa.",
+      "tested": "rigid order ⇒ Adp-N",
+      "by": "Girard (1747)",
+      "languages": 1738,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0230d": {
+      "title": "Do languages with a free word order mark case?",
+      "claim": "IF constituent order is rigid, THEN cases are absent, and vice versa; ; If cases are absent, THEN the use of prepositions is extensive, and vice versa;; IF order is rigid, THEN the use of prepositions is extensive, and vice versa. : IF constituent order is flexible, THEN cases are present, and vice versa; ; IF cases are present, THEN the use of prepositions is sparse, and vice versa; ; IF order is flexible, THEN the use of prepositions is sparse, and vice versa.",
+      "tested": "free order ⇒ case",
+      "by": "Girard (1747)",
+      "languages": 1688,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0231a": {
+      "title": "Do languages with a rigid word order or no case compare adjectives with a separate word, like “more”?",
+      "claim": "If constituent order is rigid (or if there is no case inflection), then the gradation of adjectives is expressed by function words; if constituent order is flexible (or if there is case inflection), then the gradation of adjectives is expressed inflectionally.",
+      "tested": "rigid|no case ⇒ grad adj word",
+      "by": "Girard (1747)",
+      "languages": 1688,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0231b": {
+      "title": "Do languages with a free word order or case compare adjectives with an ending, like “-er”?",
+      "claim": "If constituent order is rigid (or if there is no case inflection), then the gradation of adjectives is expressed by function words; if constituent order is flexible (or if there is case inflection), then the gradation of adjectives is expressed inflectionally.",
+      "tested": "free|case ⇒ gradation adj infl",
+      "by": "Girard (1747)",
+      "languages": 995,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0232": {
+      "title": "Do languages with a rigid word order and no case have a definite article?",
+      "claim": "If constituent order is rigid and there is no case inflection, then there is a definite article, but not vice versa.",
+      "tested": "rigid & no case ⇒ def Art",
+      "by": "Girard (1747)",
+      "languages": 1588,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0237a": {
+      "title": "If adjectives change for number in a language, do nouns too?",
+      "claim": "If adjectives inflect for any category, nouns inflect for this category as well.",
+      "tested": "number adj ⇒ number noun",
+      "by": "Smith (1761) [1983]",
+      "languages": 1766,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0238a": {
+      "title": "Do languages with a rigid word order put the subject before the verb?",
+      "claim": "If constituent order is rigid, all determined constituents precede their respective determining constituents; in particular, subjects precede their predicates, verbs their complements (objects, prepositional phrases), prepositions their complements (noun phrases), head nouns their attributive adjectives, relative clauses, and complements (prepositional phrases).",
+      "tested": "rigid order ⇒ SV",
+      "by": "Beauzée (1767)",
+      "languages": 1781,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0238b": {
+      "title": "Do languages with a rigid word order put adjectives after the noun?",
+      "claim": "If constituent order is rigid, all determined constituents precede their respective determining constituents; in particular, subjects precede their predicates, verbs their complements (objects, prepositional phrases), prepositions their complements (noun phrases), head nouns their attributive adjectives, relative clauses, and complements (prepositional phrases).",
+      "tested": "rigid order ⇒ N-Adj",
+      "by": "Beauzée (1767)",
+      "languages": 1608,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0238d": {
+      "title": "Do languages with a rigid word order put relative clauses after the noun?",
+      "claim": "If constituent order is rigid, all determined constituents precede their respective determining constituents; in particular, subjects precede their predicates, verbs their complements (objects, prepositional phrases), prepositions their complements (noun phrases), head nouns their attributive adjectives, relative clauses, and complements (prepositional phrases).",
+      "tested": "rigid order ⇒ N-Rel",
+      "by": "Beauzée (1767)",
+      "languages": 1377,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0239b": {
+      "title": "Do languages with a free word order mark number on nouns, adjectives and articles?",
+      "claim": "If constituent order is free, all potentially declinable kinds of nominal words in relationships of determination – nouns, pronouns, adjectives (including articles) – are declined at least for case, the cardinal relational category, but presumably for number and gender as well.",
+      "tested": "free ⇒ num noun adj art",
+      "by": "Beauzée (1767)",
+      "languages": 1387,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0239c": {
+      "title": "Do languages with a free word order mark gender on nouns, pronouns, adjectives and articles?",
+      "claim": "If constituent order is free, all potentially declinable kinds of nominal words in relationships of determination – nouns, pronouns, adjectives (including articles) – are declined at least for case, the cardinal relational category, but presumably for number and gender as well.",
+      "tested": "free ⇒ gen (pro)noun adj art",
+      "by": "Beauzée (1767)",
+      "languages": 1550,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0240a": {
+      "title": "Do ergative languages put the possessor before the noun and adjectives after it?",
+      "claim": "If a language has ergative case marking, it will with far more than chance frequency also have divergent ordering of genitive and adjective attributes (with genitives preceding and with adjectives following their head nouns); if it has divergent genitive and adjective ordering, it will [supposedly with somewhat lower frequency] also have ergative case marking.",
+      "tested": "ergative case ⇒ Gen-N & N-Adj",
+      "by": "Gabelentz (1894)",
+      "languages": 1485,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0245a": {
+      "title": "Do nouns change their form in languages with a free word order?",
+      "claim": "If constituent order is free without limits, then nominal words are inflected, but not vice versa; if constituent order is rigid without inversions, then there is no nominal inflection, but again not vice versa.",
+      "tested": "free order ⇒ infl noun",
+      "by": "Beauzée (1767)",
+      "languages": 1835,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0245b": {
+      "title": "Do nouns keep one form in languages with a completely rigid word order?",
+      "claim": "If constituent order is free without limits, then nominal words are inflected, but not vice versa; if constituent order is rigid without inversions, then there is no nominal inflection, but again not vice versa.",
+      "tested": "rigid & no inv ⇒ no infl noun",
+      "by": "Beauzée (1767)",
+      "languages": 879,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0247": {
+      "title": "Do languages with a special form for the object have grammatical gender?",
+      "claim": "The presence of the category of gender is connected with the development of the morphological opposition of nominative/accusative. In those systems where the special form of accusative is attested, the category of gender exists.",
+      "tested": "accusative ⇒ gender",
+      "by": "Palmaitis (1978)",
+      "languages": 1617,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0260": {
+      "title": "Do verbs in ergative languages mark person with prefixes?",
+      "claim": "In ergative languages personal conjugation is of prefixal or prefix-suffixal nature.",
+      "tested": "ergative ⇒ pref pers conj",
+      "by": "Klimov (1973)",
+      "languages": 1609,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0276": {
+      "title": "If adjectives or verbs mark number in a language, do nouns too?",
+      "claim": "If there is a regular number distinction in the forms of the adjective or of the verb, there is the same distinction in the forms of the noun of the given language.",
+      "tested": "num (adj|verb) ⇒ num (noun)",
+      "by": "Vardul' (1969)",
+      "languages": 1766,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0320": {
+      "title": "If pronouns differ between subject and object, like “I” and “me”, do nouns too?",
+      "claim": "If personal pronouns have an opposition of the syntactic forms of nominative and accusative, then this opposition is relevant for nouns as well.",
+      "tested": "nom/acc pron ⇒ nom/acc noun",
+      "by": "Kozinsky (1981)",
+      "languages": 1529,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0328": {
+      "title": "If verbs agree with their subject by a prefix, do they also agree with their object?",
+      "claim": "If a verb agrees with a subject in prefix, then verbs have affixes or clitics which agree with the direct object.",
+      "tested": "verb agr S prefix ⇒ verb agr P",
+      "by": "Kozinsky (1981)",
+      "languages": 2045,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0331a": {
+      "title": "If verbs mark their subject only by a prefix, do they mark their object only by a prefix?",
+      "claim": "If the prefix position is the only possible one for a subject-affix, then the object- affix also occupies this position in all forms (with the exception of Wolio) or at least in some of them (no exceptions).",
+      "tested": "S pref ⇒ O pref & no O suff (strong)",
+      "by": "Kozinsky (1981)",
+      "languages": 2031,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0331b": {
+      "title": "If verbs mark their subject only by a prefix, do they mark their object at all?",
+      "claim": "If the prefix position is the only possible one for a subject-affix, then the object- affix also occupies this position in all forms (with the exception of Wolio) or at least in some of them (no exceptions).",
+      "tested": "S pref ⇒ O pref | O suff (weak)",
+      "by": "Kozinsky (1981)",
+      "languages": 2044,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0332": {
+      "title": "If verbs mark their object only by a suffix, do they mark their subject by a suffix too?",
+      "claim": "If the suffix position is the only possible one for an object-affix, then the subject- affix also occupies this position at least in some cases.",
+      "tested": "o suffix ⇒ s suffix",
+      "by": "Kozinsky (1981)",
+      "languages": 2037,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0344": {
+      "title": "If the verb comes before the subject in sentences with an object, does it also do so in those without?",
+      "claim": "If the order VS is dominant with transitive verbs, then it will be dominant with intransitive verbs as well.",
+      "tested": "VS (tr. verb) ⇒ VS (intr. verb)",
+      "by": "Kozinsky (1981)",
+      "languages": 2071,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0356": {
+      "title": "Do languages whose verbs mark subject and object by suffixes put the subject before the verb?",
+      "claim": "In the languages where the verb agrees with subject and object, if forms like V-s are the only possible ones, then the dominant order is SV.",
+      "tested": "verb agr S&P suff ⇒ SV",
+      "by": "Kozinsky (1981)",
+      "languages": 1946,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0357": {
+      "title": "Do verbs that come before the subject, and mark it by a suffix, mark the object by a suffix too?",
+      "claim": "If in a dominant word order VS the only possible forms are the forms of the V-s conjugation, then the forms like V-o are also the only possible ones.",
+      "tested": "VS & suff agr S ⇒ suff agr P",
+      "by": "Kozinsky (1981)",
+      "languages": 1943,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0365": {
+      "title": "Do languages whose verbs mark the object by a prefix, and mark the subject, put the subject before the verb?",
+      "claim": "If the verb agrees with the subject and object and there is at least one o-V form, then the dominant order is SV.",
+      "tested": "agr S & pref verb P ⇒ SV",
+      "by": "Kozinsky (1981)",
+      "languages": 1956,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0386": {
+      "title": "If nouns change their form in a language, do verbs too?",
+      "claim": "If a language has nominal inflection, it also has verbal inflection.",
+      "tested": "nominal infl ⇒ verbal infl",
+      "by": "Moravcsik (1994)",
+      "languages": 2226,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0423": {
+      "title": "Do languages with prepositions, and any order but subject-object-verb, put relative clauses after the noun?",
+      "claim": "If a language has Prep word order, then if the verb position is not SOV, the relative clause follows the noun.",
+      "tested": "Adp-N & no SOV ⇒ N-Rel",
+      "by": "Hawkins (1983)",
+      "languages": 1470,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0439": {
+      "title": "Do languages without an accusative grammar put the verb first?",
+      "claim": "Non-accusative alignment may be associated with verb- initial order.",
+      "tested": "non-acc align ⇒ V-initial",
+      "by": "Nichols (1992)",
+      "languages": 1516,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0446": {
+      "title": "Do languages with a free word order or the verb last have postpositions or case?",
+      "claim": "If a language has Verb-final (rigid, or non-rigid) or free word order as (one of) its basic word order(s), then it has postpositions or case affixes.",
+      "tested": "V-final | free ⇒ N-Adp | case",
+      "by": "Rijkhoff (1992)",
+      "languages": 1603,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0454": {
+      "title": "Do languages that say “my hand” with a prefix put the possessor before the noun?",
+      "claim": "Personal possessive prefixes always imply a GN order, but not the converse; for personal possessive suffixes there is no such rule. Alternative formulation Ultan 1978: 26: \"An examination of the 12 languages in the sample having inalienable pronominal prefixes shows that all have a GN constituent order in possessive constructions. In other words, a prefix implies a constituent order of GN in cases of inalienable possession by pronominal affix.\"",
+      "tested": "inalien poss pref ⇒ Gen-N",
+      "by": "Ultan (1978e)",
+      "languages": 1407,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0489": {
+      "title": "Do languages with subject-object-verb order have postpositions?",
+      "claim": "Universal 4. With overwhelmingly greater than chance frequency, languages with normal SOV order are postpositional.",
+      "tested": "SOV ⇒ N-Adp",
+      "by": "Greenberg (1963)",
+      "languages": 1870,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0493a": {
+      "title": "Do languages with a question marker at the start of the sentence have prepositions?",
+      "claim": "Universal 9. With well more than chance frequency, when question particles or affixes are specified in position by reference to the sentence as a whole, if initial, such elements are found in prepositional languages, and, if final, in postpositional.",
+      "tested": "Q-Sent ⇒ Adp-N",
+      "by": "Greenberg (1963)",
+      "languages": 1515,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0493b": {
+      "title": "Do languages with a question marker at the end of the sentence have postpositions?",
+      "claim": "Universal 9. With well more than chance frequency, when question particles or affixes are specified in position by reference to the sentence as a whole, if initial, such elements are found in prepositional languages, and, if final, in postpositional.",
+      "tested": "Sent-Q ⇒ N-Adp",
+      "by": "Greenberg (1963)",
+      "languages": 1457,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0504a": {
+      "title": "Do languages that use only prefixes have prepositions?",
+      "claim": "Universal 27. If a language is exclusively suffixing, it is postpositional; if it is exclusively prefixing, it is prepositional.",
+      "tested": "prefixes ⇒ Adp-N",
+      "by": "Greenberg (1963)",
+      "languages": 1381,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0504b": {
+      "title": "Do languages that use only suffixes have postpositions?",
+      "claim": "Universal 27. If a language is exclusively suffixing, it is postpositional; if it is exclusively prefixing, it is prepositional.",
+      "tested": "suffixes ⇒ N-Adp",
+      "by": "Greenberg (1963)",
+      "languages": 1348,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0506": {
+      "title": "If words change their form for grammar in a language, can new words be built the same way?",
+      "claim": "If a language has inflection, it always has derivation.",
+      "tested": "inflection ⇒ word formation",
+      "by": "Greenberg (1963)",
+      "languages": 329,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0507": {
+      "title": "If verbs mark person and number in a language, do they mark tense or mood too?",
+      "claim": "If the verb has categories of person-number or if it has categories of gender, it always has tense-mood categories.",
+      "tested": "(person)-number ⇒ tense-mood",
+      "by": "Greenberg (1963)",
+      "languages": 1297,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0511a": {
+      "title": "Does every language with a special form for three things have one for two?",
+      "claim": "Universal 34. No language has a trial number unless it has a dual. No language has a dual unless it has a plural.",
+      "tested": "trial ⇒ dual",
+      "by": "Greenberg (1963)",
+      "languages": 1788,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0511b": {
+      "title": "Does every language with a special form for two things have a plural?",
+      "claim": "Universal 34. No language has a trial number unless it has a dual. No language has a dual unless it has a plural.",
+      "tested": "dual ⇒ plural",
+      "by": "Greenberg (1963)",
+      "languages": 1753,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0513": {
+      "title": "Does every language with grammatical gender also mark number?",
+      "claim": "Universal 36. If a language has the category of gender, it always has the category of number.",
+      "tested": "gender ⇒ number",
+      "by": "Greenberg (1963)",
+      "languages": 2226,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0516": {
+      "title": "If nouns have gender in a language, do pronouns too?",
+      "claim": "Universal 43. If a language has gender categories in the noun, it has gender categories in the pronoun.",
+      "tested": "gender noun ⇒ gender pron",
+      "by": "Greenberg (1963)",
+      "languages": 2226,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0517": {
+      "title": "If words for “I” or “we” have gender in a language, do those for “you” or “they” too?",
+      "claim": "If a language has gender distinctions in the 1st person, it always has gender distinctions in the 2nd or 3rd person, or in both.",
+      "tested": "gender (1) ⇒ gender (2 &| 3)",
+      "by": "Greenberg (1963)",
+      "languages": 1947,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0521": {
+      "title": "If adjectives agree with the noun in a language, do words like “this” too?",
+      "claim": "In more than one language, and possibly in all, if the adnominal adjective agrees with the noun, so does the adnominal demonstrative.",
+      "tested": "Adj agr noun ⇒ Dem agr noun",
+      "by": "Moravcsik (1997)",
+      "languages": 1627,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0564": {
+      "title": "If nouns have a special form for two in a language, do pronouns too?",
+      "claim": "If the Dual extends to nouns, it also extends to pronouns.",
+      "tested": "Du (noun) ⇒ Du (pronoun)",
+      "by": "Cuny (1906)",
+      "languages": 1777,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0569": {
+      "title": "Does a language without case have articles?",
+      "claim": "No (Indo-European) language does without both morphological case marking and articles.",
+      "tested": "no case (noun) ⇒ article",
+      "by": "Renzi (1992)",
+      "languages": 1993,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0572": {
+      "title": "If a language must mark “a” or “the”, must it mark the plural too?",
+      "claim": "If a language has obligatory marking of (in)definiteness, then it has obligatory marking of nominal plurality (but not vice versa).",
+      "tested": "obli (in)Def mark ⇒ obli PL mark",
+      "by": "Gil (1987)",
+      "languages": 2226,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0573": {
+      "title": "If a language must mark “a” or “the”, can it count without classifiers?",
+      "claim": "If a language has obligatory marking of (in)definiteness, then it has no obligatory marking of numeral classification (but not vice versa).",
+      "tested": "obli (in)Def mark ⇒ no obli NumCl",
+      "by": "Gil (1987)",
+      "languages": 1745,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0577": {
+      "title": "If some nouns change to an unrelated form, like “person” and “people”, do some pronouns or verbs too?",
+      "claim": "If any inflectional category is expressed through suppletion in nouns, it is also expressed suppletively in pronouns or verbs.",
+      "tested": "suppl infl noun ⇒ suppl infl Pron|verb",
+      "by": "Moravcsik (1993), Sugomoto (1989)",
+      "languages": 1422,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0582": {
+      "title": "If nouns change their form in a language, do pronouns too?",
+      "claim": "If there is any inflection in nouns, there are also some inflections in pronouns.",
+      "tested": "infl (noun) ⇒ infl (pronoun)",
+      "by": "Moravcsik (1993), data from Hurford & Kirby (1995)",
+      "languages": 2226,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0612": {
+      "title": "Do languages whose verbs mark a change of subject put the verb last?",
+      "claim": "If there is Switch-Reference marking, languages will mostly be verb-final.",
+      "tested": "switch-reference ⇒ V-final",
+      "by": "Haiman & Munro (1983)",
+      "languages": 1579,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "0668": {
+      "title": "Do languages with subject-object-verb order place question markers at the end of the sentence?",
+      "claim": "Most question particles occur in sentence-initial (or enclitic to the initial constituent) or in sentence-final position. Question particles almost always occur finally in SOV languages and show a greater tendency to occur initially in other types.",
+      "tested": "SOV ⇒ Sent-Q",
+      "by": "Ultan (1978c)",
+      "languages": 1541,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0798": {
+      "title": "Do languages that mark tense on verbs treat adjectives like nouns?",
+      "claim": "The Tensedness Universals of Adjective Encoding: A. If a language is tensed, it will have nouny adjectives.",
+      "tested": "tensed ⇒ N-like Pred Adj",
+      "by": "Stassen (1997)",
+      "languages": 1780,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "0822": {
+      "title": "Are correlative relative clauses found only in languages that put the verb last?",
+      "claim": "Correlatives are limited to verb-final languages, and in fact, are largely limited to \"loose\" verb-final ones, namely which permit some NPs, especially \"heavy\" ones to occur to the right of the verb without any special effect of foregrounding or backgrounding.",
+      "tested": "correlative Rel ⇒ V-final",
+      "by": "Keenan (1985)",
+      "languages": 1237,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0837": {
+      "title": "Do verbs mark person and number in languages with verb-subject-object order?",
+      "claim": "VSO languages tend to have Person-Number inflection. Standardized: IF basic order is VSO, THEN there is very likely to be verbal person- number inflection or both person-number and tense- aspect-mood inflection, but not verbal tense-aspect-mood",
+      "tested": "VSO ⇒ person & number infl",
+      "by": "Bybee (1985)",
+      "languages": 1412,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0889a": {
+      "title": "Do languages that put the object before the verb have suffixes?",
+      "claim": "OV languages tend to have suffixes and VO languages prefixes.",
+      "tested": "OV ⇒ suffixes",
+      "by": "W.P.Lehmann (1978)",
+      "languages": 2086,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0889b": {
+      "title": "Do languages that put the verb before the object have prefixes?",
+      "claim": "OV languages tend to have suffixes and VO languages prefixes.",
+      "tested": "VO ⇒ prefixes",
+      "by": "W.P.Lehmann (1978)",
+      "languages": 2086,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0917a": {
+      "title": "Do languages that put the verb before the object place question markers at the start of the sentence?",
+      "claim": "Consistent OV languages are consistently left-branching (placing phrasal constituents before nonphrasal ones) while consistent VO languages are consistently right-branching.",
+      "tested": "VO ⇒ Qpart-S",
+      "by": "Dryer (1988a)",
+      "languages": 1551,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0917c": {
+      "title": "Do languages that put the object before the verb put relative clauses before the noun?",
+      "claim": "Consistent OV languages are consistently left-branching (placing phrasal constituents before nonphrasal ones) while consistent VO languages are consistently right-branching.",
+      "tested": "OV ⇒ Rel-N",
+      "by": "Dryer (1988a)",
+      "languages": 1408,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0964a": {
+      "title": "Do languages that put the verb before the object put articles before the noun?",
+      "claim": "VO languages exhibit a statistically greater tendency to place articles before the noun than OV languages do. To the opposite, the tendency to place the noun before the articles is higher among OV languages than it is among VO languages.",
+      "tested": "VO ⇒ Art-N",
+      "by": "Dryer (1989a)",
+      "languages": 1911,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0964b": {
+      "title": "Do languages that put the object before the verb put articles after the noun?",
+      "claim": "VO languages exhibit a statistically greater tendency to place articles before the noun than OV languages do. To the opposite, the tendency to place the noun before the articles is higher among OV languages than it is among VO languages.",
+      "tested": "OV ⇒ N-Art",
+      "by": "Dryer (1989a)",
+      "languages": 1904,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "0982": {
+      "title": "Do languages that compare with a word for a place, like “big from him”, put the verb first or last?",
+      "claim": "If a language has a locative comparative, then it is either SOV or VSO.",
+      "tested": "loc compa ⇒ SOV|VSO",
+      "by": "Stassen (1984)",
+      "languages": 1108,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "0983": {
+      "title": "Do languages that compare with a word for “exceed” have subject-verb-object order?",
+      "claim": "If a language has an exceed comparative, then it is SVO.",
+      "tested": "exceed compa ⇒ SVO",
+      "by": "Stassen (1984)",
+      "languages": 1140,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "1053": {
+      "title": "If articles and words like “this” agree with the noun, do adjectives and other modifiers too?",
+      "claim": "If determiners agree within NPs, modifiers are likelier also to agree than not to agree.",
+      "tested": "agr Dets ⇒ agr Mods",
+      "by": "Plank (1994)",
+      "languages": 2226,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "1114": {
+      "title": "Do languages that put the verb before the object put words like “that” at the start of a clause?",
+      "claim": "VO languages are exceptionlessly Comp-initial. OV languages exemplify both final complementizers and initial complementizers.",
+      "tested": "VO ⇒ Comp-S",
+      "by": "Hawkins (1990)",
+      "languages": 1003,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "1142a": {
+      "title": "Do languages with a passive have subject-verb-object order?",
+      "claim": "Passivization is prominent in SVO languages, but not at all in OV languages.",
+      "tested": "passive ⇒ SVO",
+      "by": "W.P.Lehmann (1978)",
+      "languages": 1144,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1142b": {
+      "title": "Do languages without a passive have subject-object-verb order?",
+      "claim": "Passivization is prominent in SVO languages, but not at all in OV languages.",
+      "tested": "no passive ⇒ SOV",
+      "by": "W.P.Lehmann (1978)",
+      "languages": 1144,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1163": {
+      "title": "Do languages with a word for “a” also have one for “the”?",
+      "claim": "If a language has a grammaticalized indefinite article, it is likely to also have a definite article, while the reverse does not necessarily hold true.",
+      "tested": "indefinite Art ⇒ definite Art",
+      "by": "Moravcsik (1969)",
+      "languages": 1905,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "1216": {
+      "title": "Do languages with postpositions mark nouns for case?",
+      "claim": "If there are (local) postpositions, then there will also be nominal case inflection (not necessarily including local cases, though).",
+      "tested": "N-Adp ⇒ case (noun)",
+      "by": "Stolz (1992)",
+      "languages": 1838,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1334a": {
+      "title": "Do languages with prepositions that put relative clauses before the noun also put the possessor before it?",
+      "claim": "Prepositional Noun-Modifier Hierarchy (PrNMH): If a language is prepositional, then if Relative clause Noun order then Genitive Noun order, if Genitive Noun order then Adjective Noun order, and if Adjective Noun order then Demonstrative Noun order.",
+      "tested": "Adp-N & Rel-N ⇒ Gen-N",
+      "by": "Hawkins (1983)",
+      "languages": 1367,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1334b": {
+      "title": "Do languages with prepositions that put relative clauses and possessors before the noun also put adjectives before it?",
+      "claim": "Prepositional Noun-Modifier Hierarchy (PrNMH): If a language is prepositional, then if Relative clause Noun order then Genitive Noun order, if Genitive Noun order then Adjective Noun order, and if Adjective Noun order then Demonstrative Noun order.",
+      "tested": "Adp-N & Rel-N & Gen-N ⇒ Adj-N",
+      "by": "Hawkins (1983)",
+      "languages": 1333,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1334c": {
+      "title": "Do languages with prepositions that put relative clauses, possessors and adjectives before the noun also put words like “this” before it?",
+      "claim": "Prepositional Noun-Modifier Hierarchy (PrNMH): If a language is prepositional, then if Relative clause Noun order then Genitive Noun order, if Genitive Noun order then Adjective Noun order, and if Adjective Noun order then Demonstrative Noun order.",
+      "tested": "Ap-N & RC-N & Ge-N & Aj-N ⇒ Dm-N",
+      "by": "Hawkins (1983)",
+      "languages": 1311,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1341": {
+      "title": "If verbs have a form for “each other” or “oneself”, do they agree with their subject?",
+      "claim": "If a language has a verbal reciprocal/reflexive, it must have an overt AGR marker. Standardized IF there is a verbal reciprocal/reflexive, THEN there must be verb agreement at least with subject.",
+      "tested": "verb reci/refl ⇒ verb agr S",
+      "by": "Subbarao (1997), Subbarao (1998)",
+      "languages": 1599,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "1349": {
+      "title": "Do languages that hardly mark the plural count with classifiers?",
+      "claim": "Numeral classifiers occur in the languages where plural is weakly developed.",
+      "tested": "weak PL ⇒ Num Cl",
+      "by": "Serebrennikov (1974)",
+      "languages": 1638,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1372": {
+      "title": "Do languages with a verb for “have” put the verb between subject and object?",
+      "claim": "A lexically distinct form of verb HAVE is generally missing in verb peripheral languages (i.e. SOV, VOS). That is, a verb HAVE is generally confined to SVO languages.",
+      "tested": "verb HAVE ⇒ SVO",
+      "by": "Mahajan (1997)",
+      "languages": 1348,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1415": {
+      "title": "If nouns agree with their possessor in a language, do verbs agree with their subject?",
+      "claim": "If heads of possessive constructions agree with their possessors in a given language then verbs agree with subjects in that language. Standardized IF heads of possessive constructions (=possessees) agree with their possessors, THEN verbs agree with subjects.",
+      "tested": "poss agr ⇒ verb agr S",
+      "by": "Keenan (1974)",
+      "languages": 1595,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "1427": {
+      "title": "Do languages without prefixes mark places with case endings?",
+      "claim": "If in a language there are no prefixes, then there will be inflectional (i.e. not prepositional) local cases.",
+      "tested": "no prefix ⇒ inflectional local cases",
+      "by": "Serebrennikov (1974)",
+      "languages": 1386,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1430": {
+      "title": "Do languages that mark “my” and “your” by a suffix leave out “is” in the present tense?",
+      "claim": "If a language has possessive suffixes on nouns, most commonly it will lack overt copula form (of 'to be') in the present tense.",
+      "tested": "N-poss suff ⇒ no PRS Cop",
+      "by": "Serebrennikov (1974)",
+      "languages": 1404,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1434": {
+      "title": "Do languages with many tenses do without a distinction between finished and unfinished actions?",
+      "claim": "A large number of tense oppositions correlates with the absence of aspect differentiation.",
+      "tested": "many tenses ⇒ no aspect",
+      "by": "Serebrennikov (1974)",
+      "languages": 1547,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1436": {
+      "title": "Do languages that put adjectives after the noun have a word for “is” in the present tense?",
+      "claim": "If in a language the adjective follows the noun, there is an overt copula form (of 'to be') in the present tense form.",
+      "tested": "N-Adj ⇒ PRS overt cop",
+      "by": "Serebrennikov (1974)",
+      "languages": 1628,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1499": {
+      "title": "Do languages that string several verbs together in one clause have little inflection?",
+      "claim": "Languages with serial verb constructions tend to have VO ordering with verb serialization and one object per verb (but some permit two objects); they tend to be isolating, with little inflectional morphology. Syllable structure is typically simple, and many have lexical and/or grammatical tone distinctions.",
+      "tested": "SVC ⇒ little infl",
+      "by": "Lord (1993)",
+      "languages": 1447,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1531": {
+      "title": "Do languages that put the verb first have prefixes?",
+      "claim": "Verb-initial languages evidence significant prefixing, though normally there is some suffixing as well. There is a possibility of ambi-fixing (discontinuous affixes), and a somewhat greater than chance tendency for discontinuous demonstratives.",
+      "tested": "V-initial ⇒ prefixes",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1469,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1534": {
+      "title": "Do languages that put the verb first place question markers at the start of the sentence?",
+      "claim": "In verb-initial languages, the question particle, if any, occurs sentence initial in yes- no questions.",
+      "tested": "V-initial ⇒ Q-Sent",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1551,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1537": {
+      "title": "Do languages that put the verb first put words like “that” before their clause?",
+      "claim": "In verb-initial languages, subordinate markers such as complementizers, nominalizers, and subordinate conjunctions precede their clauses.",
+      "tested": "V-initial ⇒ C-Sent",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1003,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1544": {
+      "title": "Do languages that put the verb first mark the role of nouns on the verb?",
+      "claim": "In verb-initial languages, verbal case marking is attested to a very significant degree. IF word order is verb- initial, THEN there is relational marking (agreement, applicative, etc.) associated with the verb. Standardized IF word order is verb-initial, THEN there is relational marking (agreement, applicative, etc.) associated with the verb.",
+      "tested": "V-initial ⇒ verbal case",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1543,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1546a": {
+      "title": "Do adjectives agree more with the noun in languages that put the verb last?",
+      "claim": "In verb-initial languages, there is probably less agreement of adjectives with common nouns than in verb- final languages, especially case agreement.",
+      "tested": "V-final ⇒ more Adj-N agr",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1662,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1546b": {
+      "title": "Do adjectives agree less with the noun in languages that put the verb first?",
+      "claim": "In verb-initial languages, there is probably less agreement of adjectives with common nouns than in verb- final languages, especially case agreement.",
+      "tested": "V-initial ⇒ less Adj-N agr",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1662,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1548a": {
+      "title": "Do languages that put the verb last have at most one kind of article?",
+      "claim": "In verb-initial languages, the existence of several articles (definite, indefinite, specific, plural, proper noun) is much more common than in verb- final languages.",
+      "tested": "V-final ⇒ no several Art",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 2086,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1548b": {
+      "title": "Do languages that put the verb first have several kinds of articles?",
+      "claim": "In verb-initial languages, the existence of several articles (definite, indefinite, specific, plural, proper noun) is much more common than in verb- final languages.",
+      "tested": "V-initial ⇒ several Art",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 2086,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1549": {
+      "title": "Do languages that put the verb first put the possessor after the noun?",
+      "claim": "With great regularity possessor NPs follow the head NP in verb-initial languages.",
+      "tested": "V-initial ⇒ N-Gen",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1990,
+      "correlated": false,
+      "changedTogether": true
+    },
+    "1550": {
+      "title": "Do languages that put the verb first put relative clauses after the noun?",
+      "claim": "In verb-initial languages the dominant order of relative clauses is always postnominal.",
+      "tested": "V-initial ⇒ N-Rel",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1517,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "1559": {
+      "title": "Do languages that put the verb first have a passive?",
+      "claim": "Verb-initial languages always have a passive voice and it is almost always marked in the verbal morphology (rather than by a serial verb construction as in Chinese, for example).",
+      "tested": "V-initial ⇒ passive voice",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1675,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1560": {
+      "title": "Do verbs agree with nothing or with two things in languages that put the verb first?",
+      "claim": "With possibly greater than chance frequency, the verb in verb-initial languages either agrees with no NPs, or with two NPs (both subject and direct object, or sometimes subject and indirect object).",
+      "tested": "V-ini ⇒ no verb agr | agr 2 NPs",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1697,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1561": {
+      "title": "Do languages that put the verb first do without a word for “is”?",
+      "claim": "Verb-initial languages normally have no overt copula.",
+      "tested": "V-initial ⇒ no overt copula",
+      "by": "unpublished statements of Keenan's, reproduced in Payne (1990)",
+      "languages": 1776,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1586": {
+      "title": "Do languages that mark possession on the thing owned treat “my hand” and “my house” differently?",
+      "claim": "An opposition of \"alienable\" and \"inalienable\" possession is almost inevitable in languages where possession is regularly head-marked. The alienable-inalienable opposition is almost never signaled by dependent- marked morphology.",
+      "tested": "Poss head-m ⇒ alien-ina opp",
+      "by": "Nichols (1992)",
+      "languages": 1422,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "1589": {
+      "title": "Do languages that put the verb last have postpositions and suffixes?",
+      "claim": "Verb-final languages exhibit a very strong postposing tendency which leads to their preponderance of suffixes.",
+      "tested": "V-final ⇒ postp & suff",
+      "by": "Bybee Pagliuca & Perkins (1990)",
+      "languages": 1453,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1591": {
+      "title": "Are relative clauses with the noun inside found only in languages with subject-object-verb order?",
+      "claim": "Clear cases of internal relative clauses are present only in languages whose basic word order is SOV.",
+      "tested": "int Rel ⇒ SOV",
+      "by": "Keenan (1985b)",
+      "languages": 1259,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "1592": {
+      "title": "Do languages with the noun inside its relative clause put modifiers before the noun?",
+      "claim": "The restriction of internally headed relative clauses to OV languages implies that these relative clauses are found in languages having left- branching rather than (in addition to) right-branching NP structure.",
+      "tested": "int Rel ⇒ left-branching NP",
+      "by": "Cole (1987)",
+      "languages": 1274,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "1593": {
+      "title": "Are relative clauses with the noun inside found only in languages that may leave out pronouns?",
+      "claim": "Internally headed relative clauses occur only in languages manifesting null anaphora (that is, the use of null NPs in place of lexical pronouns etc. in most argument positions).",
+      "tested": "int Rel ⇒ null anaphora",
+      "by": "Cole (1987)",
+      "languages": 1017,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1610": {
+      "title": "Do languages whose verbs agree with their object put the verb first or last?",
+      "claim": "In languages with verb agreement, patient verb agreement appears more frequently in verb-peripheral languages [i.e. verb-initial and verb-final languages] than in verb-medial languages.",
+      "tested": "patient agr ⇒ V-initial|V-final",
+      "by": "Foster & Hofling (1987)",
+      "languages": 1973,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1612a": {
+      "title": "Do articles agree with the noun when they follow it in languages with subject-object-verb order?",
+      "claim": "In SOV languages, when the expected order of Modifier- Noun does not occur, agreement [between noun and modifier] tends to appear.",
+      "tested": "SOV & N-Art ⇒ N-Art agr",
+      "by": "Foster & Hofling (1987)",
+      "languages": 1649,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1612b": {
+      "title": "Do adjectives agree with the noun when they follow it in languages with subject-object-verb order?",
+      "claim": "In SOV languages, when the expected order of Modifier- Noun does not occur, agreement [between noun and modifier] tends to appear.",
+      "tested": "SOV & N-Adj ⇒ N-Adj agr",
+      "by": "Foster & Hofling (1987)",
+      "languages": 1614,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1612d": {
+      "title": "Do words like “this” agree with the noun when they follow it in languages with subject-object-verb order?",
+      "claim": "In SOV languages, when the expected order of Modifier- Noun does not occur, agreement [between noun and modifier] tends to appear.",
+      "tested": "SOV & N-Dem ⇒ N-Dem agr",
+      "by": "Foster & Hofling (1987)",
+      "languages": 1648,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1621": {
+      "title": "Do languages with adjectives count without classifiers?",
+      "claim": "If a language has adjectives, then the numeral tends to modify the noun directly (that is, in most languages that have adjectives the numeral does not require the occurrence of a sortal classifier), but not vice versa.",
+      "tested": "Adj ⇒ no sortal Cl",
+      "by": "Rijkhoff (2000)",
+      "languages": 1296,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1653": {
+      "title": "Do languages without tense say “she doctor” without a word for “is”?",
+      "claim": "If a language is non-tensed, the nominal predicate does not require a copula.",
+      "tested": "non-tensed ⇒ no cop nom Pred",
+      "by": "Kalinina (1998)",
+      "languages": 1761,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1667a": {
+      "title": "Do languages that put words like “that” at the end of a clause have subject-object-verb order?",
+      "claim": "There is a tendency for conjunctions (including comlementizers) to occur in clause-final position in SOV languages and in clause- initial position in VSO languages.",
+      "tested": "S-Comp ⇒ SOV",
+      "by": "Kuno (1974)",
+      "languages": 1012,
+      "correlated": true,
+      "changedTogether": false
+    },
+    "1667b": {
+      "title": "Do languages that put words like “that” at the start of a clause have verb-subject-object order?",
+      "claim": "There is a tendency for conjunctions (including comlementizers) to occur in clause-final position in SOV languages and in clause- initial position in VSO languages.",
+      "tested": "Comp-S ⇒ VSO",
+      "by": "Kuno (1974)",
+      "languages": 1003,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "1741": {
+      "title": "If nouns take prefixes in a language, do verbs too?",
+      "claim": "There is more prefixing on verb than on noun. If a language has any prefixes on noun, it will also have prefixes on verb with considerably more than chance frequency.",
+      "tested": "Gen pref ⇒ verbal prefs",
+      "by": "Cutler, Hawkins, & Gilligan (1985); Hawkins & Gilligan (1988), C. Lehmann & Moravcsik (2000)",
+      "languages": 1523,
+      "correlated": true,
+      "changedTogether": true
+    },
+    "1827": {
+      "title": "Do languages that put adjectives or relative clauses before the noun also put the possessor before it?",
+      "claim": "If a language shows the order RelNoun or AdjNoun in its noun phrase, it is very likely to also show PossNoun, but not vice versa.",
+      "tested": "Rel-N | Adj-N ⇒ Gen-N",
+      "by": "Givón (1971)",
+      "languages": 1386,
+      "correlated": false,
+      "changedTogether": false
+    },
+    "2012": {
+      "title": "Is marking a change of subject on the verb found only in languages with an accusative grammar?",
+      "claim": "A system of switch-reference marking is found only in languages with an accusative syntax.",
+      "tested": "switch-reference ⇒ accusative",
+      "by": "Aikhenvald & Dixon (1998)",
+      "languages": 1223,
+      "correlated": false,
+      "changedTogether": false
+    }
+  }
+}

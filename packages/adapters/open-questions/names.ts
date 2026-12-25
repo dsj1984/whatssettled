@@ -1507,7 +1507,7 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
     ]),
   ]),
   Undeciphered_writing_systems: Object.fromEntries(
-    list('1203', [
+    list('own:writing-systems', [
       ['indus-script', 'Indus script –', 'Indus script', null],
       ['proto-elamite', 'Proto-Elamite script –', 'Proto-Elamite', null],
       ['byblos-syllabary', 'Byblos syllabary –', 'Byblos syllabary', null],

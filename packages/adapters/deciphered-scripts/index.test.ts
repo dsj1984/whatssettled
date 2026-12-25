@@ -25,7 +25,11 @@ describeAdapterContract(adapter, { fixtures: [item], unknownStatus: null });
 
 it('says who read a script first, and when', () => {
   expect(factsOf('Linear B')).toMatchObject({
-    page: { key: 'script:linear-b', title: 'Decipherment of Linear B', subfields: ['1203'] },
+    page: {
+      key: 'script:linear-b',
+      title: 'Decipherment of Linear B',
+      subfields: ['own:writing-systems'],
+    },
     positions: [
       {
         value: 'solved_unspecified',

@@ -61,9 +61,11 @@ export function placeOf(
     const place = placeOfSubfield(subfield);
     const mind = subfield === COGNITIVE_NEUROSCIENCE ? fieldByNumber(PSYCHOLOGY) : null;
     const [parent, part] = mind ? [mind, place?.rows[1]] : (place?.rows ?? []);
-    if (!parent || !part || !tiers.includes(parent.tier)) continue;
-    if (!isOpen(mind ? PSYCHOLOGY : field)) continue;
+    if (!place || !parent || !tiers.includes(parent.tier)) continue;
+    if (!isOpen(mind ? PSYCHOLOGY : place.field)) continue;
     if (!mind && isMedical && NEAR_HEALTH.includes(field)) continue;
+    // A subfield that is a whole field here.
+    if (!part) return place;
     const id = `${parent.id}/${part.id.split('/').at(-1)}`;
     return {
       field: mind ? PSYCHOLOGY : field,

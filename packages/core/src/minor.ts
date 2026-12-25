@@ -7,6 +7,8 @@ import type { Dataset } from './tables.ts';
 export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'arxiv-problems',
   'doe-key-questions',
+  'glottolog',
+  'grammar-universals',
   'mathoverflow',
   'nasa-shortfalls',
   'pleiades',
