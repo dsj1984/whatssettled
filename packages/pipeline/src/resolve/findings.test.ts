@@ -277,8 +277,14 @@ describe('the field of a paper', () => {
     expect(fieldIds(subject('27', '2738'), subject('32', '3207'))[0]).toBe('medicine');
   });
 
+  it('is medicine and not engineering when a paper is about both', () => {
+    const biomedical = subject('22', '2204');
+    expect(fieldIds(biomedical)[0]).toBe('engineering');
+    expect(fieldIds(biomedical, subject('27'))[0]).toBe('medicine');
+  });
+
   it('is held back in a field that is not open', () => {
-    expect(fieldIds(subject('22'))).toBe('another field');
+    expect(fieldIds(subject('15'))).toBe('another field');
     // Statistics is open, for theorems.
     expect(fieldIds(subject('26', '2613'))).toBe('another field');
     expect(fieldIds()).toBe('no subject known');

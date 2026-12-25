@@ -1,0 +1,15 @@
+{
+  "year": "2017",
+  "title": "Basic Research Needs for Next Generation Electrical Energy Storage",
+  "url": "https://science.osti.gov/-/media/bes/pdf/brochures/2017/Electrical_Energy_Brochure.pdf",
+  "topic": "Energy storage",
+  "subfield": "2102",
+  "questions": {
+    "1": "Energy storage: how can we understand the functionality of materials sufficiently to anticipate their behavior in electrochemical configurations?",
+    "2": "Energy storage: what modeling frameworks can express the spatiotemporal evolution of material-chemical systems, across varying spatial and temporal scales?",
+    "3": "Energy storage: can we characterize the chemical and material reactions and behaviors that comprise dynamic interfaces?",
+    "4": "Energy storage: how can interfaces be designed and synthesized to enhance storage performance and/or mitigate degradation?",
+    "5": "Energy storage: what strategies can we use to exploit high-capacity electrode materials and higher voltage electrolyte chemistries while ensuring reliable cycling?",
+    "6": "Energy storage: what drives the key degradation and failure mechanisms?"
+  }
+}

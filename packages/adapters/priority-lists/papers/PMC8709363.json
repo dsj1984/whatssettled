@@ -1,0 +1,20 @@
+{
+  "year": "2021",
+  "doi": "10.3390/nano11123326",
+  "title": "Ten Open Questions about Laser-Induced Periodic Surface Structures",
+  "authors": "Bonse et al.",
+  "published": "2021-12-07",
+  "license": "CC-BY-4.0",
+  "word": "Open Questions",
+  "topic": "Laser-induced periodic surface structures",
+  "subfield": "2209",
+  "questions": {
+    "1": "Can [laser-made ripples] be generated on every material?",
+    "2": "What is the minimum structural size of [laser-made ripples]?",
+    "3": "How can the regularity of [laser-made ripples] be uniquely quantified?",
+    "4": "How can the regularity of [laser-made ripples] be controlled?",
+    "6": "How can the wettability of [surfaces covered with laser-made ripples] be stabilized in the long term to be reliable in everyday life?",
+    "7": "Can [the properties of laser-made ripples] be modulated/switched dynamically?",
+    "8": "Which are the most suitable methods to visualize [how laser-made ripples form]?"
+  }
+}
