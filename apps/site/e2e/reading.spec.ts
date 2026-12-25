@@ -195,6 +195,18 @@ test('a slow search does not show the last results as its own', async ({ page })
   await expect(page.locator('#explore-rows h3').first()).toContainText('Jacobian');
 });
 
+test('every entry of the contents of How it works leads to a section', async ({ page }) => {
+  await page.goto(PAGES.howItWorks);
+  const links = page.getByRole('navigation', { name: 'On this page' }).getByRole('link');
+  const targets = await links.evaluateAll((all) =>
+    all.map((a) => a.getAttribute('href')).filter((href) => href?.startsWith('#')),
+  );
+  expect(targets.length).toBeGreaterThan(10);
+  for (const target of targets) await expect(page.locator(`section${target} h2`)).toHaveCount(1);
+  const ids = await page.locator('main .sect').evaluateAll((all) => all.map(({ id }) => `#${id}`));
+  expect(targets).toEqual(ids);
+});
+
 test('a reader can report an error with or without a GitHub account', async ({ page }) => {
   await page.goto(PAGES.sources);
   const report = page.getByRole('link', { name: 'Report an error' });

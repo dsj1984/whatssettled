@@ -90,6 +90,9 @@ is for reading. A long list shows its first few lines and folds the rest.
 
 ## Glass
 
+The page fades out under the header as it scrolls (`.top::before`), so that no letters show
+between its parts. At the top of a page nothing is covered.
+
 Glass is for what floats over the page: the three parts of the header, menus, search
 suggestions, and the answer card. Nothing else is glass, so that it keeps its meaning.
 
