@@ -18,8 +18,8 @@
       "topic": "Peer review",
       "result": "stated_open",
       "word": "need to be reproduced in other contexts",
-      "finding": "However, these studies were performed in a single journal and need to be reproduced in other contexts",
-      "effect": "SMD, 0.58; 95 % CI, 0.19 to 0.98",
+      "finding": "Adding a statistical peer reviewer increased the quality of the final manuscript as compared to the usual process […] However, these studies were performed in a single journal and need to be reproduced in other contexts",
+      "effect": "Standardized mean difference 0.58; 95 % CI, 0.19 to 0.98",
       "trials": 2,
       "spread": 0
     },
@@ -29,7 +29,7 @@
       "result": "not_replicated",
       "word": "no effect",
       "finding": "[U]se of a checklist had no effect on the quality of the final manuscript as compared with the usual process",
-      "effect": "SMD, 0.19; 95 % CI, –0.22 to 0.61",
+      "effect": "Standardized mean difference 0.19; 95 % CI, –0.22 to 0.61",
       "trials": 2,
       "spread": 38
     },
@@ -39,7 +39,7 @@
       "result": "confirmed",
       "word": "increased",
       "finding": "With open peer review, the quality of the peer review report increased",
-      "effect": "SMD, 0.14; 95 % CI, 0.05 to 0.24",
+      "effect": "Standardized mean difference 0.14; 95 % CI, 0.05 to 0.24",
       "spread": 0
     },
     "open-rejection": {
@@ -48,7 +48,7 @@
       "result": "confirmed",
       "word": "decreased",
       "finding": "[T]he recommendation to reject manuscripts for publication decreased, but the heterogeneity across studies was high",
-      "effect": "OR, 0.56; 95 % CI, 0.33 to 0.94",
+      "effect": "Odds ratio 0.56; 95 % CI, 0.33 to 0.94",
       "spread": 67
     },
     "blind-quality": {
@@ -57,7 +57,7 @@
       "result": "not_replicated",
       "word": "did not affect",
       "finding": "Blinded peer review did not affect the quality of the peer review report",
-      "effect": "SMD, 0.12; 95 % CI, –0.12 to 0.36",
+      "effect": "Standardized mean difference 0.12; 95 % CI, –0.12 to 0.36",
       "trials": 3,
       "spread": 68
     },
@@ -67,7 +67,7 @@
       "result": "not_replicated",
       "word": "did not affect the rate of rejection",
       "finding": "Blinded peer review i.e. peer reviewers are blinded to author names and affiliation did not affect the rate of rejection",
-      "effect": "OR, 0.77; 95 % CI, 0.39 to 1.50",
+      "effect": "Odds ratio 0.77; 95 % CI, 0.39 to 1.50",
       "trials": 3,
       "spread": 69
     }

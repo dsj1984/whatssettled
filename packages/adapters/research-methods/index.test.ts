@@ -38,7 +38,7 @@ it('confirms what a review found with high certainty', () => {
               name: 'What the review says',
               value: expect.stringMatching(/increases recruitment$/),
             },
-            { name: 'Average effect', value: '6% (95% CI 3% to 9%)' },
+            { name: 'Average effect', value: 'Risk difference 6% (95% CI 3% to 9%)' },
             { name: 'Experiments compared', value: '2' },
             { name: 'People in them', value: '1,450' },
             { name: 'Certainty, as the review grades it', value: 'high' },
