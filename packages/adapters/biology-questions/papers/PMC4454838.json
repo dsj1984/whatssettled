@@ -1,0 +1,17 @@
+{
+  "year": "2015",
+  "doi": "10.7554/elife.06793",
+  "title": "The secret lives of Drosophila flies",
+  "authors": "Markow",
+  "published": "2015-06-04",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Fruit flies in the wild",
+  "subfield": "1109",
+  "questions": {
+    "0": "Why can some Drosophila species feed and breed in certain resources while other species cannot?",
+    "1": "Why can some Drosophila species tolerate extreme environmental conditions while others cannot?",
+    "2": "What accounts for the particular microbial communities found inside the guts of D. melanogaster and of other species?",
+    "3": "What accounts for the astounding variability in the reproductive biology of Drosophila species?"
+  }
+}

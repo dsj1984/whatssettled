@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1038/s41580-025-00881-w",
+  "title": "Structure, function and assembly of nuclear pore complexes",
+  "authors": "Petrovic et al.",
+  "published": "2025-09-09",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "The gates of the cell nucleus",
+  "subfield": "1307",
+  "questions": {
+    "0": "What is the molecular mechanism that enables mRNA export at physiological rates?",
+    "1": "How is the remarkable specificity of transport factors for a broad spectrum of cargos structurally encoded?",
+    "3": "How is [nuclear pore complex] assembly regulated in different contexts?",
+    "4": "How are [nuclear pore complexes] surveilled, and by what factors?"
+  }
+}

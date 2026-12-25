@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1093/plphys/kiaa066",
+  "title": "Adaptation of the parasitic plant lifecycle: germination is controlled by essential host signaling molecules",
+  "authors": "Bouwmeester et al.",
+  "published": "2021-04-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Parasitic plants",
+  "subfield": "1110",
+  "questions": {
+    "1": "What is the biological relevance of the observation that many plant species produce and secrete a range of different strigolactones?",
+    "2": "What is the contribution of [certain] strigolactone receptors to host specificity in parasitic plants or does downstream signaling play a role?",
+    "3": "What is the role of germination and underlying mechanism in the rapid adaptation of (orobanchaceous) parasitic plants to a new host?"
+  }
+}

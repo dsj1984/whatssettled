@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1371/journal.ppat.1013090",
+  "title": "Influenza A virus RNA localisation and the interceding trafficking pathways of the host cell",
+  "authors": "Bonazza and Courtney",
+  "published": "2025-04-23",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "The influenza virus inside a cell",
+  "subfield": "2406",
+  "questions": {
+    "0": "Do [the genome complexes of influenza virus] dissociate into individual complexes during uncoating prior to nuclear import, or remain as a single large complex?",
+    "4": "How do [the genome complexes of influenza virus] selectively bundle to generate replication-competent progeny virions?",
+    "5": "How is influenza virus adapted to exploit different trafficking machinery/pathways that may be encountered across diverse host species?"
+  }
+}

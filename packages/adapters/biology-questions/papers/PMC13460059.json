@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.1016/j.tim.2026.03.005",
+  "title": "Micro-scale spatial metagenomics opens a new era in microbiome ecology",
+  "authors": "Moraïs and Mizrahi",
+  "published": "2026-04-02",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Where microbes live beside each other",
+  "subfield": "2404",
+  "questions": {
+    "0": "How does microbial community composition determine spatial organization at micron scales, and which taxonomic or functional traits most strongly shape spatial patterning?",
+    "1": "How does fine-scale spatial organization shape microbial cooperation, competition, and metabolic crossfeeding within complex communities?",
+    "2": "Do closely related microbial strains spatially segregate to reduce competition, or colocalize to enable functional redundancy and resilience?",
+    "3": "How stable are spatial microbial architectures over time, and how do perturbations such as diet, antibiotics, or inflammation reshape microscale biogeography?",
+    "4": "To what extent does spatial heterogeneity influence functional output, including metabolite production, enzymatic activity, and host–microbe interactions?"
+  }
+}

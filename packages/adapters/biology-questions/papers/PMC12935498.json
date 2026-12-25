@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.1111/1462-2920.70255",
+  "title": "A Concept Using α-Niche Evolution Within Bacterial Communities to Direct β-Niche Evolution of Focal Species",
+  "authors": "Scheuerl and Rivett",
+  "published": "2026-03-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Evolution in communities of bacteria",
+  "subfield": "2404",
+  "questions": {
+    "0": "What can bacteria metabolise on their own, and for what kind of resources are collaborative networks required?",
+    "1": "Evolution in communities of bacteria: are there resources that foster collaborative behaviour or are there some that lead to enhanced competition?",
+    "4": "Evolution in communities of bacteria: in what conditions will species interactions amend evolutionary trajectories or not?",
+    "7": "Evolution in communities of bacteria: do facilitative interactions, where species rely on partners, increase or decrease the amount of evolution in a community context?",
+    "8": "Evolution in communities of bacteria: are negative (e.g., competitive) or positive (e.g., mutualistic) interactions on average more important?"
+  }
+}

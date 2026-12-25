@@ -331,6 +331,9 @@ Checked on 2026-12-24.
 | World bird lists (AviList, IOC, Clements) | Their sites turn away automated readers |
 | NCBI Taxonomy | `robots.txt` on its file server closes everything |
 | [Open Tree of Life](https://tree.opentreeoflife.org/) | Its site answered 503. **Not checked** |
+| [ChecklistBank](https://www.checklistbank.org/), the Catalogue of Life | Checked 2026-12-25. `robots.txt` closes everything |
+| Catalog of Fishes, AmphibiaWeb | Checked 2026-12-25. Both turn away automated readers |
+| [Lindken et al.](https://doi.org/10.1111/gcb.17107), 856 land animals still lost | Checked 2026-12-25. Dryad has the table under CC0, and answers automated readers with 403. **Worth asking** |
 
 ## Climate assessments: NCA5 and the IPCC's risk diagrams
 
@@ -700,6 +703,29 @@ Checked 2026-12-25. Everything was copied once, so nothing needs upkeep. The que
 - **[A review of emulators](https://arxiv.org/abs/2603.22320)** (CC BY). It asks no list of questions.
 - **Other reports of the Department of Energy**, on measuring rain in models, mountains, plants and the southeast coast. Their questions need the text around them.
 - **The department's reports on laser fusion as a power source (2022) and on the frontiers of plasma science.** Their links return a web page in place of the report.
+
+### Biology
+
+Checked 2026-12-25. Searches of [Europe PMC](https://europepmc.org) for reviews with a list of open questions gave about 30,000 papers under CC BY. Their texts came from the [open bucket](https://registry.opendata.aws/ncbi-pmc/) of PubMed Central, and Claude read the lists and chose. Everything but Re:wild was copied once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| 299 papers, most of them reviews with a box of outstanding questions | `biology-questions` | CC BY 2.0, 3.0 or 4.0, named in each file | 1,019 questions in the words of the papers: plants, microbes, water life, animals, evolution, the brain, cells, parasites, development, immunity, aging, ecosystems, fossils, viruses, hormones and more |
+| [The World's Rediscovered Species](https://doi.org/10.1371/journal.pone.0022531), 2011, Table S1 | `rediscovered-species` | CC BY 4.0 | 350 amphibians, birds and mammals that were lost and found again |
+| [Re:wild's most wanted lost species](https://www.rewild.org/lost-species), and those [found](https://www.rewild.org/lost-species/found) | `rewild-lost-species` | All rights reserved, so facts only: names, when each was last seen and how long it was lost. `robots.txt` allows both pages | 40 species, among them fish, insects, reptiles, plants, a coral and a fungus. 19 are still lost |
+
+**Which questions were left out:** those that a stranger could not follow, those about methods or careers, those whose answer the paper gives itself, and most that name single genes. A question that needs its subject has it in front, before a colon.
+
+**Traps:**
+
+- **The key of a page holds the place of the question in its paper.** Never renumber them.
+- **The table of rediscovered animals is from 2011.** Some may be lost again, or extinct, so the page says that an animal was found and not that it still lives. The ivory-billed woodpecker is left out, because the paper itself says that its rediscovery is unconfirmed.
+- **Re:wild's pages have slips**, such as a year in the future and one set of facts on two birds. The year of the find is not read, and facts that stand on two species are dropped.
+
+**Looked at and not used:**
+
+- **Lists of 50 or 100 questions** on [palaeoecology](https://doi.org/10.1111/1365-2745.12195) and [microbial ecology](https://doi.org/10.1093/femsec/fix044) (CC BY-NC and CC BY-NC-ND), and on [plant science](https://doi.org/10.1111/nph.18771), whose record names no open license.
+- **A second opinion on which birds, fish, reptiles or plants are species.** A page needs two lists that can disagree, as mammals have. ITIS covers the others too, but every second list that was found turns readers away.
 
 ### Gene regulation and genome design
 

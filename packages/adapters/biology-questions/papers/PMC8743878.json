@@ -1,0 +1,17 @@
+{
+  "year": "2022",
+  "doi": "10.1098/rstb.2020.0445",
+  "title": "The dynamics of dominance: open questions, challenges and solutions",
+  "authors": "Strauss and Shizuka",
+  "published": "2022-01-10",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Rank among animals",
+  "subfield": "1103",
+  "questions": {
+    "0": "How and why do individuals change position in the dominance hierarchy?",
+    "1": "How do dominance trajectories across life produce fitness trajectories and impact selection on status-seeking behaviour?",
+    "2": "How do dominance relationships form and dissolve?",
+    "4": "Rank among animals: what are the causes and consequences of social instability?"
+  }
+}

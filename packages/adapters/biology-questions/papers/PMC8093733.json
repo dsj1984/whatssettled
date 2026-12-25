@@ -1,0 +1,21 @@
+{
+  "year": "2021",
+  "doi": "10.1002/ece3.7391",
+  "title": "Tackling unresolved questions in forest ecology: The past and future role of simulation models",
+  "authors": "Maréchaux et al.",
+  "published": "2021-03-30",
+  "license": "CC-BY-4.0",
+  "word": "unresolved questions",
+  "topic": "Forests",
+  "subfield": "2303",
+  "questions": {
+    "0": "Which coexistence mechanisms shape forest communities across environmental gradients?",
+    "1": "How important are rare species for the functioning of forest ecosystems?",
+    "2": "Which forest systems and which of their properties are most sensitive to changes in community composition across scales and why?",
+    "3": "Which factors control the resilience of forest ecosystems to various disturbances?",
+    "4": "What makes forests susceptible to rapid system shifts and how can we project tipping points?",
+    "6": "How do native and invasive tree species move with global change?",
+    "7": "What are the main drivers of carbon allocation within plants and forest ecosystems?",
+    "8": "Why and when do trees die?"
+  }
+}

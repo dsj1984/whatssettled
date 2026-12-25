@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.1111/acel.14154",
+  "title": "Subcellular structure, heterogeneity, and plasticity of senescent cells",
+  "authors": "Bitencourt et al.",
+  "published": "2024-03-30",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Senescent cells, which stopped dividing",
+  "subfield": "1302",
+  "questions": {
+    "1": "Can individual [senescent cells] assume different cellular states?",
+    "2": "How plastic and dynamic are [senescent cells]?",
+    "4": "What are the mechanisms regulating the point‐of‐no‐return from quiescence to senescence?",
+    "5": "What factors or structural features affect the fate of a [senescent cell]?",
+    "6": "Are there differences in the phenotype and behavior of [senescent cells] induced by different stressors?",
+    "9": "What are the triggers and drivers of senescence in physiological contexts (e.g., tissue repair and embryo development)?"
+  }
+}

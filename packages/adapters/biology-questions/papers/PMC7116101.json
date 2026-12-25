@@ -1,0 +1,16 @@
+{
+  "year": "2020",
+  "doi": "10.1016/j.tips.2020.05.006",
+  "title": "Causes and Consequences of Snake Venom Variation",
+  "authors": "Casewell et al.",
+  "published": "2020-06-19",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Snake venom",
+  "subfield": "1105",
+  "questions": {
+    "0": "What are the relative contributions of ecological factors and functional evolution to the generation of snake venom variation?",
+    "1": "How feasible is it to develop a rational comparative framework to understand and predict whether existing antivenoms will neutralize the venoms of untested snake species?",
+    "2": "How many novel antitoxin molecules are required to provide broad neutralizing breadth in the presence of extensive snake venom variation?"
+  }
+}

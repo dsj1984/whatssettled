@@ -1,0 +1,15 @@
+{
+  "year": "2021",
+  "doi": "10.3390/genes12091422",
+  "title": "Insulators in Plants: Progress and Open Questions",
+  "authors": "Kurbidaeva and Purugganan",
+  "published": "2021-09-16",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Plant genomes",
+  "subfield": "1110",
+  "questions": {
+    "0": "What are the sequence determinants of plant insulators?",
+    "1": "Plant genomes: what are the rules governing the formation of chromatin loops?"
+  }
+}

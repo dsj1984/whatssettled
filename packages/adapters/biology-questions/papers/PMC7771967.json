@@ -1,0 +1,15 @@
+{
+  "year": "2020",
+  "doi": "10.7554/elife.63550",
+  "title": "The brain in motion: How ensemble fluidity drives memory-updating and flexibility",
+  "authors": "Mau et al.",
+  "published": "2020-12-29",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Memories that move between nerve cells",
+  "subfield": "2805",
+  "questions": {
+    "0": "What is the neurobiological milieu that determines the rate of representational drift [the slow change in which nerve cells hold a memory]? Do neuromodulators, sleep, or neuroendocrine signals exert influence?",
+    "2": "Memories that move between nerve cells: how does ensemble remodeling occur in order to retain stored information while adding new information?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1128/mmbr.00354-25",
+  "title": "From dividing to dormant: embracing the full activity spectrum for environmental microorganisms",
+  "authors": "Guigard et al.",
+  "published": "2026-06-25",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Dormant microbes",
+  "subfield": "2404",
+  "questions": {
+    "0": "What is the diversity of the microbial dormant pool (i.e., \"seed bank\") in environmental ecosystems?",
+    "1": "How old is the deep dormant pool [of microbes], and how does its age vary across environments?",
+    "2": "How does the dormant pool [of microbes] change in its composition and depth of (in)activity over time and in response to disturbance?",
+    "4": "What are the contributions of activity switching to community-level microbiome dynamics?"
+  }
+}

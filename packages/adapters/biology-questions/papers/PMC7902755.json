@@ -1,0 +1,18 @@
+{
+  "year": "2020",
+  "doi": "10.1016/j.tins.2020.03.009",
+  "title": "Noisy Synaptic Conductance: Bug or a Feature?",
+  "authors": "Rusakov et al.",
+  "published": "2020-04-21",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Noise at the contacts between nerve cells",
+  "subfield": "2804",
+  "questions": {
+    "0": "What is the experimental relationship between synaptic noise and synaptic morphology?",
+    "3": "How does synaptic noise influence dendritic signal integration?",
+    "4": "Do central synapses change their 'noisiness' with development and aging?",
+    "7": "Does the magnitude of synaptic noise correlate with a neural circuit’s ability to undergo plastic changes?",
+    "8": "Does the magnitude of neural network noise correlate with the animal's ability to learn?"
+  }
+}

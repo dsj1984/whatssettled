@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.1038/s41419-025-07943-z",
+  "title": "Biogenesis, functional roles, and pathological implications of migrasomes",
+  "authors": "Liu et al.",
+  "published": "2025-08-19",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Migrasomes, parcels left behind by moving cells",
+  "subfield": "1307",
+  "questions": {
+    "1": "How do migrasome functions differ across physiological versus pathological contexts (e.g., immune responses, tumor microenvironments)?",
+    "2": "Beyond releasing contents or being internalized by recipient cells, do migrasomes engage alternative mechanisms (e.g., membrane fusion, long-range signaling) to exert biological effects?"
+  }
+}

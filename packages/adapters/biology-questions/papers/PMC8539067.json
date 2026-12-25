@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.3390/v13102015",
+  "title": "HSV-1 DNA Replication-Coordinated Regulation by Viral and Cellular Factors",
+  "authors": "Packard and Dembowski",
+  "published": "2021-10-07",
+  "license": "CC-BY-4.0",
+  "word": "remaining questions",
+  "topic": "Herpes viruses",
+  "subfield": "2406",
+  "questions": {
+    "2": "Herpes viruses: how are mistakes that occur during viral DNA replication repaired?",
+    "3": "How does [herpes simplex virus] utilize recombination for DNA synthesis?",
+    "5": "How does regulation of viral DNA replication contribute to reactivation from latency [of herpes simplex virus]?"
+  }
+}

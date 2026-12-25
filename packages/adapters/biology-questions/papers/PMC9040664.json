@@ -1,0 +1,16 @@
+{
+  "year": "2022",
+  "doi": "10.1093/biolre/ioac037",
+  "title": "Mysteries and unsolved problems of mammalian fertilization and related topics",
+  "authors": "Yanagimachi",
+  "published": "2022-04-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Fertilization in mammals",
+  "subfield": "1309",
+  "questions": {
+    "0": "Why is the presence of cumulus oophorus (CO) around the egg beneficial for fertilization?",
+    "1": "How do spermatozoa pass through the zona pellucida of eggs?",
+    "2": "Is the zona pellucida essential for fertilization and embryo development?"
+  }
+}

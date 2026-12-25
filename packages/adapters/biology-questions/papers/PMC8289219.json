@@ -1,0 +1,17 @@
+{
+  "year": "2021",
+  "doi": "10.1099/mic.0.001043",
+  "title": "Microbe Profile: Bdellovibrio bacteriovorus: a specialized bacterial predator of bacteria",
+  "authors": "Lovering and Sockett",
+  "published": "2021-04-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Bdellovibrio, a bacterium that hunts bacteria",
+  "subfield": "2404",
+  "questions": {
+    "0": "Bdellovibrio, a bacterium that hunts bacteria: which features of prey determine susceptibility to Bdellovibrio?",
+    "1": "Bdellovibrio, a bacterium that hunts bacteria: by what means is the decision to invade or not determined?",
+    "2": "Bdellovibrio, a bacterium that hunts bacteria: what is the mechanistic basis for whole cell invasion, namely controlled entry through the outer membrane of prey?",
+    "4": "Bdellovibrio, a bacterium that hunts bacteria: what are the key signalling events/molecules that inform on exhaustion of prey cell resources pre-exit?"
+  }
+}

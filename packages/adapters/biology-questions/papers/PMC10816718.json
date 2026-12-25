@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.1126/sciadv.adk8937",
+  "title": "Spatiotemporal control of pattern formation during somitogenesis",
+  "authors": "McDaniel et al.",
+  "published": "2024-01-26",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How the segments of a spine form",
+  "subfield": "1309",
+  "questions": {
+    "0": "What is the mechanism controlling somite numbers in each species?",
+    "5": "What is the pacemaker of the segmentation clock [that lays down the segments of an embryo]?",
+    "9": "What is the role of metabolism and mechanics in axis elongation and somite segmentation?"
+  }
+}

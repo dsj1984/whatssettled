@@ -1,0 +1,18 @@
+{
+  "year": "2023",
+  "doi": "10.1038/s42003-023-05505-7",
+  "title": "Enduring questions in regenerative biology and the search for answers",
+  "authors": "Seifert et al.",
+  "published": "2023-11-09",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Regeneration of body parts",
+  "subfield": "1309",
+  "questions": {
+    "0": "Which key processes comprise regeneration?",
+    "1": "What constitutes the beginning of regeneration?",
+    "2": "What constitutes the end of a regenerative process?",
+    "3": "How does patterning happen across different scales to generate proportioned organs and tissues [in regeneration]?",
+    "4": "Is regeneration driven by gene regulatory modules that are conserved across species?"
+  }
+}

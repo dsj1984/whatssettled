@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.1371/journal.pbio.3002796",
+  "title": "Hijackers, hitchhikers, or co-drivers? The mysteries of mobilizable genetic elements",
+  "authors": "Ares-Arroyo et al.",
+  "published": "2024-08-29",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Pieces of DNA that hitch a ride between bacteria",
+  "subfield": "2404",
+  "questions": {
+    "a": "What are the host-ranges and helper-ranges of hitchers [pieces of DNA that move with the help of others]?",
+    "b": "The costs and benefits of hitcher mobilization [of DNA between bacteria]: hijackers, hitchhikers, or co-drivers?",
+    "c": "When and how did hitchers [pieces of DNA that move with the help of others] emerge?"
+  }
+}

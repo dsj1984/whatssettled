@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.1128/jvi.01787-25",
+  "title": "Elucidating the enigmatic biology of arteriviruses through receptor discovery",
+  "authors": "Bailey",
+  "published": "2026-03-30",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Arteriviruses, which infect many animals",
+  "subfield": "2406",
+  "questions": {
+    "0": "Arteriviruses, which infect many animals: how does receptor utilization impact infection dynamics?",
+    "2": "Arteriviruses, which infect many animals: how does receptor/co-receptor utilization relate to cellular tropism and disease?",
+    "8": "Arteriviruses, which infect many animals: how do differences in receptor orthologs act as barriers to cross-species infection?"
+  }
+}

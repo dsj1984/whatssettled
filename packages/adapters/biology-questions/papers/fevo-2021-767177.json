@@ -1,0 +1,20 @@
+{
+  "year": "2021",
+  "doi": "10.3389/fevo.2021.767177",
+  "title": "11 Pressing Research Questions on How Light Pollution Affects Biodiversity",
+  "authors": "Hölker et al.",
+  "published": "2021-12-08",
+  "license": "CC-BY-4.0",
+  "word": "pressing research questions",
+  "topic": "Light at night and wildlife",
+  "subfield": "2303",
+  "questions": {
+    "4": "Which species traits are most sensitive to [artificial light at night]?",
+    "5": "Above which thresholds does [artificial light at night] exposure become critical?",
+    "6": "How and at what rates can populations adapt to [artificial light at night]?",
+    "7": "How does [artificial light at night] alter biodiversity by redistributing species?",
+    "8": "How does [artificial light at night] affect biodiversity through indirectly altering species interactions?",
+    "9": "What are the effects of [artificial light at night] on biodiversity at the ecosystem and at the landscape level?",
+    "10": "How does [artificial light at night] interact with multiple global change stressors?"
+  }
+}

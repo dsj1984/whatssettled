@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1007/s00442-020-04810-w",
+  "title": "Population cycles and outbreaks of small rodents: ten essential questions we still need to solve",
+  "authors": "Andreassen et al.",
+  "published": "2020-12-28",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Booms and crashes of small rodents",
+  "subfield": "2303",
+  "questions": {
+    "0": "How does the temporal synchrony in the dynamics within the small rodent community shape population cycles and outbreaks?",
+    "1": "How does the small rodent community affect the whole ecosystem dynamics?",
+    "2": "Is there a systematic shift in small rodent diet through a population cycle or season that is important for shaping the dynamics?"
+  }
+}

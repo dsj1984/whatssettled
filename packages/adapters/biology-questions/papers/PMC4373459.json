@@ -1,0 +1,20 @@
+{
+  "year": "2015",
+  "doi": "10.7554/elife.05826",
+  "title": "The unexhausted potential of E. coli",
+  "authors": "Blount",
+  "published": "2015-03-25",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Escherichia coli in the wild",
+  "subfield": "2404",
+  "questions": {
+    "0": "What is the function of swarming motility [of Escherichia coli] in nature?",
+    "1": "What proportion of any given E. coli strain's complement of genes is adaptive to life in a host vs life in the external environment?",
+    "2": "How many different ecotypes of E. coli that occupy distinct niches are there?",
+    "3": "To what degree is E. coli's genomic evolution in the wild driven by horizontal gene transfer vs mutation?",
+    "4": "On average, how many generations do wild E. coli strains undergo in a year?",
+    "5": "What is the average pace of evolution for wild E. coli?",
+    "6": "What impact does change in human lifestyles have on the relationship between humans and E. coli, and what are the health consequences?"
+  }
+}

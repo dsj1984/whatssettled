@@ -1,0 +1,19 @@
+{
+  "year": "2019",
+  "doi": "10.1016/j.tics.2019.10.003",
+  "title": "How Curiosity Enhances Hippocampus-Dependent Memory: The Prediction, Appraisal, Curiosity, and Exploration (PACE) Framework",
+  "authors": "Gruber and Ranganath",
+  "published": "2019-11-07",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Curiosity and memory",
+  "subfield": "2805",
+  "questions": {
+    "0": "What are the relationships between curious states and curiosity traits and how do they jointly or independently influence learning and memory?",
+    "1": "How does curiosity interact with post-information processes in support of learning (e.g., surprise, interestingness, novelty)?",
+    "2": "How does curiosity interact with emotional effects on memory?",
+    "3": "How does curiosity affect early and late memory consolidation during awake rest and sleep periods?",
+    "5": "How does curiosity affect learning and memory across the lifespan?",
+    "6": "How does curiosity influence memory in patients with memory impairments?"
+  }
+}

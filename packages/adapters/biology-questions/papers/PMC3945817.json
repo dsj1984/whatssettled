@@ -1,0 +1,17 @@
+{
+  "year": "2014",
+  "doi": "10.1016/j.tins.2013.12.003",
+  "title": "What do grid cells contribute to place cell firing?",
+  "authors": "Bush et al.",
+  "published": "2014-01-30",
+  "license": "CC-BY-3.0",
+  "word": "outstanding questions",
+  "topic": "Nerve cells that map a place",
+  "subfield": "2805",
+  "questions": {
+    "4": "What explains the stable differences in firing rate between the spatial receptive fields of a grid cell [a nerve cell that maps space]?",
+    "5": "What inputs are necessary for the global remapping of place cell responses?",
+    "7": "What are the relative contributions of environmental and self-motion information to place cell firing?",
+    "8": "Do place cells form a pre-configured chart driven by self-motion (via grid cells) which then becomes associated to sensory input in a particular environment?"
+  }
+}

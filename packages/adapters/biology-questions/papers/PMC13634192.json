@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.1093/ismejo/wrag236",
+  "title": "Bacterial motility in rhizosphere colonization: mechanisms, constraints, and implications for microbial inoculants",
+  "authors": "Wang et al.",
+  "published": "2026-01-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Bacteria that swim to roots",
+  "subfield": "2404",
+  "questions": {
+    "0": "What is the quantitative relationship between bacterial motility speed and colonization success?",
+    "4": "Does the introduction of highly motile inoculants affect the structure and function of native soil microbial communities and ecosystem functioning?",
+    "5": "Bacteria that swim to roots: what trade-offs exist between motility and other beneficial traits such as stress tolerance, biofilm formation, and metabolite production?"
+  }
+}

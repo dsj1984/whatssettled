@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.7554/elife.88028",
+  "title": "Sensory collectives in natural systems",
+  "authors": "Williams et al.",
+  "published": "2023-11-29",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Sensing as a group",
+  "subfield": "1103",
+  "questions": {
+    "1": "How is the sensory perception of a collective correlated among individuals?",
+    "3": "What are the individual computational costs and benefits of an efficient sensory collective?"
+  }
+}

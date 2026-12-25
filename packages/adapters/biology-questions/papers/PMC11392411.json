@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.1371/journal.ppat.1012430",
+  "title": "Drivers of diversification in fungal pathogen populations",
+  "authors": "Murante and Hogan",
+  "published": "2024-09-12",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Fungi that evolve inside a patient",
+  "subfield": "2404",
+  "questions": {
+    "1": "Fungi that evolve inside a patient: are there selective pressures that are specific to chronic infections and acute infections?",
+    "3": "Fungi that evolve inside a patient: do genetically diverse populations have emergent properties due to interactions between evolved lineages that may influence host damage or response to antifungal action?",
+    "5": "Do other microbes influence the evolution of fungi in complex multispecies infections?"
+  }
+}

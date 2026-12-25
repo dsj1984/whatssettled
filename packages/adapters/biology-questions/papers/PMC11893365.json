@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1099/mic.0.001521",
+  "title": "Microbe Profile: Salmonella Typhimurium: the master of the art of adaptation",
+  "authors": "Perez-Sepulveda and Hinton",
+  "published": "2025-01-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Salmonella",
+  "subfield": "2404",
+  "questions": {
+    "0": "How do alterations in microbiome composition affect Salmonella Typhimurium colonization and pathogenesis in humans?",
+    "3": "How are novel S. Typhimurium lineages transmitted in Africa?",
+    "4": "How will climate change impact the epidemiology of [Salmonella] Typhimurium infections in humans?"
+  }
+}

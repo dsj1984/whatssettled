@@ -1,0 +1,17 @@
+{
+  "year": "2024",
+  "doi": "10.1016/j.tcsw.2024.100122",
+  "title": "Top five unanswered questions in bacterial cell wall research",
+  "authors": "Batt et al.",
+  "published": "2024-02-21",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "The wall around bacteria",
+  "subfield": "2404",
+  "questions": {
+    "a": "What are the minimum requirements of the [bacterial] cell wall?",
+    "b": "How is the [bacterial] cell wall remodelled?",
+    "c": "How does the [bacterial] cell wall participate in cell signalling?",
+    "d": "How dynamic is the [bacterial] cell wall?"
+  }
+}

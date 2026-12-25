@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1016/j.pt.2026.10.010",
+  "title": "Life-history trade-offs: the constraints underlying mosquito-borne pathogen transmission",
+  "authors": "Johnson et al.",
+  "published": "2026-11-16",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Mosquitoes that carry disease",
+  "subfield": "2405",
+  "questions": {
+    "1": "Mosquitoes that carry disease: what physiological mechanisms generate tradeoffs between reproduction, immunity, survival, and pathogen susceptibility?",
+    "3": "Mosquitoes that carry disease: when does incorporating life-history tradeoffs meaningfully improve transmission model predictions?",
+    "4": "Mosquitoes that carry disease: can life-history theory explain behavioral changes during infection that have traditionally been attributed to parasite manipulation?",
+    "5": "Mosquitoes that carry disease: how do life history tradeoffs shift during biological invasions, and what are the consequences for pathogen emergence?"
+  }
+}

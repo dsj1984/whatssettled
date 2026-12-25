@@ -1,0 +1,16 @@
+{
+  "year": "2020",
+  "doi": "10.3389/fgene.2020.574936",
+  "title": "The Chemical Exposome of Human Aging",
+  "authors": "Misra",
+  "published": "2020-11-23",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "What we are exposed to, and aging",
+  "subfield": "1302",
+  "questions": {
+    "0": "What contributes to aging more- the genome or the exposome [everything a body is exposed to], both, or is it more dependent on the exposure in question?",
+    "5": "Does the exposome [everything a body is exposed to] affect males and females differently in humans and animal models?",
+    "8": "What we are exposed to, and aging: does specific human genotypes and phenotypes predispose individuals to exposome- mediated aging to varied degrees?"
+  }
+}

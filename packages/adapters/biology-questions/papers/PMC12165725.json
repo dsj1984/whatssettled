@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1016/j.tibs.2024.12.008",
+  "title": "Structured protein domains enter the spotlight: modulators of biomolecular condensate form and function",
+  "authors": "Hess and Joseph",
+  "published": "2025-01-17",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Droplets inside cells without a membrane",
+  "subfield": "1307",
+  "questions": {
+    "0": "Droplets inside cells without a membrane: are the binding mechanisms or binding affinities of structured protein domains altered within condensates?",
+    "3": "Droplets inside cells without a membrane: how do long-lasting oligomer complexes change the topology, molecular arrangement, and material properties of condensates?",
+    "8": "Droplets inside cells without a membrane: can we control structured protein domain stability by tuning the molecular composition of condensates?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1093/jxb/eraf543",
+  "title": "Cross-kingdom RNAi: a universal mechanism of inter-organismal communication with many unknowns",
+  "authors": "Kellari et al.",
+  "published": "2026-03-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "RNA messages between species",
+  "subfield": "1110",
+  "questions": {
+    "0": "RNA messages between species: are translocated [small RNAs] inside or outside [vesicles]?",
+    "2": "RNA messages between species: which types of RNA molecules are translocated?",
+    "3": "RNA messages between species: are the primary signals sufficient for systemic function?",
+    "4": "RNA messages between species: do translocated [small RNAs] trigger epigenetic modifications?"
+  }
+}

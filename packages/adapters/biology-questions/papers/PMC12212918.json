@@ -1,0 +1,19 @@
+{
+  "year": "2025",
+  "doi": "10.7554/elife.105011",
+  "title": "Current insights into insect immune memory",
+  "authors": "Krejčová and Bajgar",
+  "published": "2025-07-01",
+  "license": "CC-BY-4.0",
+  "word": "key questions",
+  "topic": "How insects remember an infection",
+  "subfield": "2403",
+  "questions": {
+    "0": "Why do certain pathogens induce immune memory formation [in insects] while others lead to tolerance?",
+    "1": "How insects remember an infection: are there specific subpopulations of hemocytes dedicated to the formation of immune memory?",
+    "2": "Why does inherited immune memory [of insects] persist for only a few generations?",
+    "4": "How insects remember an infection: how does the cell distinguish between viral nucleic acids and secondary viral nucleic acids?",
+    "6": "If antiviral immune memory is inherited [in insects], does the incorporation of viral DNA fragments into germ cells occur?",
+    "11": "How insects remember an infection: can hemocytes share the pathogen-specific [immune protein] to instruct other hemocytes in the body?"
+  }
+}

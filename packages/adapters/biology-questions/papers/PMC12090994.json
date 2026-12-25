@@ -1,0 +1,17 @@
+{
+  "year": "2024",
+  "doi": "10.1016/j.tim.2024.04.001",
+  "title": "Tradeoffs and constraints on the evolution of tailocins",
+  "authors": "Backman et al.",
+  "published": "2024-06-18",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Weapons that bacteria build from old viruses",
+  "subfield": "2404",
+  "questions": {
+    "0": "Why do tailocins [weapons that bacteria build from old viruses] primarily target closely related bacteria?",
+    "1": "Why do bacteria typically encode only one (or two) tailocins [weapons built from old viruses]? Why not target more bacteria?",
+    "3": "What determines the proportion of bacteria that self-sacrifice and produce tailocins [weapons built from old viruses]?",
+    "4": "Which ecological factors within microbial communities promote the evolution of tailocins [weapons that bacteria build from old viruses]?"
+  }
+}

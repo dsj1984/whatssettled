@@ -1,0 +1,18 @@
+{
+  "year": "2016",
+  "doi": "10.1016/j.tim.2016.07.001",
+  "title": "Driving Apart and Segregating Genomes in Archaea",
+  "authors": "Barillà",
+  "published": "2016-07-20",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How archaea divide their genome",
+  "subfield": "2404",
+  "questions": {
+    "0": "How do halophilic archaea handle the simultaneous segregation of multiple replicons that include chromosome and megaplasmids?",
+    "2": "How is genome segregation coordinated with DNA replication and cell division in archaea?",
+    "3": "Does the archaeal chromosome adopt a specific orientation in relation to reference points within the cell?",
+    "4": "What are the characteristics of centromeres on archaeal chromosome and plasmids?",
+    "6": "Do spherical archaeal cells have functional ‘poles’? If yes, do the poles play a role in chromosome segregation?"
+  }
+}

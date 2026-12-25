@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.1016/j.tcb.2022.07.003",
+  "title": "The emergence of the stem cell niche",
+  "authors": "Hicks and Pyle",
+  "published": "2022-08-04",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How stem cells find their place",
+  "subfield": "1309",
+  "questions": {
+    "0": "What dictates progenitor differentiation versus [stem cell] niche formation?",
+    "2": "How many transitional states are there between fetal progenitor and adult stem cells?",
+    "3": "What regulates stem cell set point and number of niches across tissues?",
+    "5": "How stem cells find their place: what are similarities and differences between development and regeneration?",
+    "6": "Can new [stem cell] niches be rejuvenated in settings of aging or disease?",
+    "7": "Would the formation of new [stem cell] niches improve the rate or magnitude of regeneration?"
+  }
+}

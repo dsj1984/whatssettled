@@ -96,6 +96,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     `period ${PERIODS.findIndex((start) => Number.parseFloat(text('starts')) <= start)}`,
   ],
   'cell-genes': ({ text }) => [text('needed')],
+  // The kind of animal, and the decade when it was last seen.
+  'lost-species': ({ text }) => [`${text('kind')}, ${text('last_seen').slice(0, 3)}`, text('kind')],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
 };
 

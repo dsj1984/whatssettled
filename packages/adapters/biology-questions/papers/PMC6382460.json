@@ -1,0 +1,15 @@
+{
+  "year": "2019",
+  "doi": "10.1016/j.tics.2018.12.005",
+  "title": "Theories of Error Back-Propagation in the Brain",
+  "authors": "Whittington and Bogacz",
+  "published": "2019-01-28",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How the brain learns from errors",
+  "subfield": "2804",
+  "questions": {
+    "2": "How can efficient learning of temporal sequences be implemented in biological networks?",
+    "3": "How can the dynamics of neural circuits be optimised to support efficient learning?"
+  }
+}

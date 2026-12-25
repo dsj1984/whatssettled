@@ -1,0 +1,15 @@
+{
+  "year": "2019",
+  "doi": "10.1016/j.tibs.2019.06.008",
+  "title": "Nature and Regulation of Protein Folding on the Ribosome",
+  "authors": "Waudby et al.",
+  "published": "2019-07-10",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How proteins fold while they are being made",
+  "subfield": "1303",
+  "questions": {
+    "0": "How does the ribosome surface recognise nascent chains and modulate free energy landscapes?",
+    "4": "How are free energy landscapes and translation kinetics modulated and regulated in eukaryotes compared with prokaryotes?"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.1038/s41418-025-01485-9",
+  "title": "Cell differentiation, aging, and death in spatially organized yeast communities: mechanisms and consequences",
+  "authors": "Palková and Váchová",
+  "published": "2025-03-29",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Aging and death in yeast",
+  "subfield": "1302",
+  "questions": {
+    "0": "Which intracellular and extracellular signals drive cell death in spatially organized yeast communities?",
+    "1": "Where, why, and how do cells die within yeast biofilms?"
+  }
+}

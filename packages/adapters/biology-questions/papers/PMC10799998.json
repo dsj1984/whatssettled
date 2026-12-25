@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.1093/aob/mcad119",
+  "title": "Elevated nocturnal respiratory rates in the mitochondria of CAM plants: current knowledge and unanswered questions",
+  "authors": "Leverett and Borland",
+  "published": "2023-11-01",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "Plants that take in carbon dioxide at night",
+  "subfield": "1110",
+  "questions": {
+    "0": "Do all CAM plants [which take in carbon dioxide at night] show elevated rates of nocturnal respiration?",
+    "3": "Can mitochondria [of plants that take in carbon dioxide at night] fix CO2 to form citrate at night?",
+    "4": "Does mitochondrial anatomy differ between CAM and C3 plants [two kinds of photosynthesis]?"
+  }
+}

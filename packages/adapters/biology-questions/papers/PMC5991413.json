@@ -1,0 +1,16 @@
+{
+  "year": "2018",
+  "doi": "10.1371/journal.pbio.2006203",
+  "title": "Unsolved mysteries: How does lipid peroxidation cause ferroptosis?",
+  "authors": "Feng and Stockwell",
+  "published": "2018-05-24",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Ferroptosis, a way for cells to die",
+  "subfield": "1307",
+  "questions": {
+    "a": "What causes lipid peroxidation [in the cell death called ferroptosis], Fenton chemistry or [lipoxygenases]?",
+    "b": "Where does lipid peroxidation take place [in the cell death called ferroptosis]?",
+    "c": "How does lipid peroxidation lead to ferroptotic cell death?"
+  }
+}

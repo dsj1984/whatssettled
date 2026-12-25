@@ -1,0 +1,21 @@
+{
+  "year": "2023",
+  "doi": "10.1038/s41467-023-38381-0",
+  "title": "Phosphate limitation and ocean acidification co-shape phytoplankton physiology and community structure",
+  "authors": "Lin",
+  "published": "2023-05-10",
+  "license": "CC-BY-4.0",
+  "word": "major questions",
+  "topic": "Plankton in an acidifying ocean",
+  "subfield": "1104",
+  "questions": {
+    "0": "How much energetic benefit can phytoplankton species with carbon-concentrating mechanisms (CCM) gain from ocean acidification?",
+    "1": "How will ocean acidification promote heterotrophy or mixotrophy in protists?",
+    "2": "How will ocean acidification and phosphate limitation affect the ability of phytoplankton to defend against grazing and microbial attacks?",
+    "3": "How will ocean acidification alone or tandem with phosphorus limitation influence sexual and asexual reproduction?",
+    "7": "How will acidification and phosphate limitation alter diversity and community structure of phytoplankton?",
+    "8": "How will acidification and phosphate limitation affect the likelihood of harmful algal bloom (HAB) outbreaks?",
+    "9": "How will ocean acidification alone or in tandem with phosphate limitation influence phytoplankton-mediated carbon export?",
+    "10": "Are phytoplankton physiologically plastic to ocean acidification?"
+  }
+}

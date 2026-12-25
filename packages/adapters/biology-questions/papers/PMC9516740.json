@@ -1,0 +1,17 @@
+{
+  "year": "2022",
+  "doi": "10.1093/plphys/kiac204",
+  "title": "Circadian entrainment in Arabidopsis",
+  "authors": "Wang et al.",
+  "published": "2022-09-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "The daily clock of plants",
+  "subfield": "1110",
+  "questions": {
+    "0": "The daily clock of plants: what are the molecular signaling pathways by which red and blue light regulate the transcription of circadian oscillator genes?",
+    "1": "The daily clock of plants: what is the physiological role for interactions between temperature and light signaling pathways in regulation of the circadian oscillator?",
+    "2": "Why does the circadian oscillator [of plants] respond to sugar signals?",
+    "3": "The daily clock of plants: what are the key molecular changes in the oscillator that adjust circadian phase?"
+  }
+}

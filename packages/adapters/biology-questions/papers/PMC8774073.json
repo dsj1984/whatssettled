@@ -1,0 +1,28 @@
+{
+  "year": "2022",
+  "doi": "10.1093/plcell/koab225",
+  "title": "Fifteen compelling open questions in plant cell biology",
+  "authors": "Roeder et al.",
+  "published": "2022-01-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Cells of plants",
+  "subfield": "1110",
+  "questions": {
+    "a": "How are organelle identity, domains, and boundaries maintained under the continuous flux of vesicle trafficking and membrane remodeling?",
+    "b": "Is the plant cortical microtubule cytoskeleton a mechanosensory apparatus?",
+    "c": "How are the cellular pathways of cell wall synthesis, assembly, modification, and integrity sensing linked in plants?",
+    "d": "Why do plasmodesmata [the channels between plant cells] open and close?",
+    "e": "Is there retrograde signaling from vacuoles to the nucleus [in plant cells]?",
+    "f": "How do root cells accommodate fungal endosymbionts?",
+    "g": "What is the role of cell edges in plant morphogenesis?",
+    "h": "How is the cell division site determined [in plants]?",
+    "i": "What are the emergent effects of polyploidy on the biology of the cell [in plants], and how are any such \"rules\" conditioned by cell type?",
+    "j": "Can mechanical forces trigger new cell fates in plants?",
+    "k": "How does a single differentiated somatic cell [of a plant] reprogram and gain pluripotency?",
+    "l": "How does polarity develop de novo in isolated plant cells?",
+    "m": "What is the spectrum of cellular functions for membraneless organelles and intrinsically disordered proteins [in plants]?",
+    "n": "How do plants deal with internal noise?",
+    "o": "How does order emerge in cells and propagate to organs and organisms from complex dynamical processes?"
+  }
+}

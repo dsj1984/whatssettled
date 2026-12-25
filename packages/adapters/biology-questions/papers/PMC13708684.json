@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.3390/pathogens15101076",
+  "title": "An Evolutionary Weakness: Can We Exploit Parasite-Bacteria Symbiosis?",
+  "authors": "Berry et al.",
+  "published": "2026-10-10",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Bacteria that live inside parasites",
+  "subfield": "2405",
+  "questions": {
+    "0": "What molecular mechanisms underpin the dependence of filarial nematodes on Wolbachia for reproduction and survival?",
+    "1": "Why is obligate bacterial endosymbiosis rare in protozoan parasites compared to multicellular helminths?",
+    "2": "Are there undiscovered obligate endosymbiotic relationships in clinically relevant protozoa that could be exploited therapeutically?"
+  }
+}

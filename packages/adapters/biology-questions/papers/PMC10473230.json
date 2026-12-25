@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.1093/plcell/koad062",
+  "title": "Plants use molecular mechanisms mediated by biomolecular condensates to integrate environmental cues with development",
+  "authors": "Field et al.",
+  "published": "2023-09-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Droplets inside plant cells",
+  "subfield": "1110",
+  "questions": {
+    "0": "What developmental processes in plants require biomolecular condensate formation?",
+    "1": "Droplets inside plant cells: do environmental conditions change development directly through changes in biomolecular condensate formation and condensate properties?"
+  }
+}

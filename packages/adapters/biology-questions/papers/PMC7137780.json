@@ -1,0 +1,15 @@
+{
+  "year": "2019",
+  "doi": "10.1099/mic.0.000839",
+  "title": "Microbe Profile: Thermococcus kodakarensis: the model hyperthermophilic archaeon",
+  "authors": "Atomi and Reeve",
+  "published": "2019-11-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "An archaeon that lives in near-boiling water",
+  "subfield": "2404",
+  "questions": {
+    "1": "How does a T. kodakarensis cell [an archaeon of near-boiling water] accommodate, duplicate and segregate 10–20 genomes each cell cycle?",
+    "2": "An archaeon that lives in near-boiling water: how are metabolic intermediates and cofactors protected from thermal degradation?"
+  }
+}
