@@ -49,7 +49,7 @@ const yearText = (year: number) => (year < 0 ? `${-year} BC` : `AD ${year}`);
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     volcanoesIn(item).map((volcano) => ({
@@ -81,8 +81,6 @@ export const adapter = defineAdapter({
       word: evidence,
       url: record.url,
       article: record.url,
-      // Somebody saw it erupt, so there was never a question to ask.
-      opens: evidence !== 'Eruption Observed',
       facts: [
         { name: 'Country', value: country },
         ...(type ? [{ name: 'Type', value: type }] : []),

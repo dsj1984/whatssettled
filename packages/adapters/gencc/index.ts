@@ -19,7 +19,7 @@ const fieldsSchema = z.object({
   group: z.string().min(1),
   verdict: z.string(),
   date: z.iso.date().nullable(),
-  /** Whether there is something to compare: several groups, or one that says no. */
+  /** Whether the link gets a page: several groups judged it, or one is sure either way. */
   opens: z.boolean(),
 });
 type Fields = z.output<typeof fieldsSchema>;
@@ -38,7 +38,8 @@ const VERDICTS = {
   'Disputed Evidence': 'disputed',
   'Refuted Evidence': 'refuted',
 } as const;
-const AGAINST: readonly string[] = ['Disputed Evidence', 'Refuted Evidence'];
+/** Verdicts that are enough from one group: the link is shown, or it is in doubt or denied. */
+const SURE: readonly string[] = ['Definitive', 'Strong', 'Disputed Evidence', 'Refuted Evidence'];
 
 /** Earlier dates are typing errors. No group graded evidence before then. */
 const FIRST_YEAR = '2000';
@@ -58,7 +59,7 @@ function urlOf(row: Row): string {
   return report?.protocol === 'https:' ? report.href : `${manifest.homeUrl}genes/${row.gene_curie}`;
 }
 
-/** One entry for each verdict, on links that more than one group judged or that one rejects. */
+/** One entry for each verdict, on links that more than one group judged or one is sure about. */
 function parseVerdicts(item: RawItem): ParsedRecord[] {
   const links = new Map<string, Row[]>();
   for (const row of parseCsv(item.body)) {
@@ -67,7 +68,7 @@ function parseVerdicts(item: RawItem): ParsedRecord[] {
   return [...links.values()].flatMap((rows) => {
     const groups = new Set(rows.map((row) => row.submitter_curie));
     const opens =
-      groups.size > 1 || rows.some((row) => AGAINST.includes(row.classification_title ?? ''));
+      groups.size > 1 || rows.some((row) => SURE.includes(row.classification_title ?? ''));
     if (!opens) return [];
     return rows.map((row) => {
       const fields: Fields = {
@@ -106,7 +107,7 @@ function inheritanceOf({ inheritance }: Fields): string | null {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   // Asking for the version counts as a download, and there is a limit of 20 a day.
   probe: async () => null,

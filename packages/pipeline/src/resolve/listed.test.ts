@@ -331,6 +331,17 @@ describe('pages that sources ask for', () => {
       expect(listed.heldBack).toEqual({ 'another thing under the same name': 1 });
     });
 
+    it('get one page when they measured exactly the same under unrelated names', async () => {
+      const heldWhen = async (days: string) => {
+        one = [{ id: 'a', key: 'planet:a', value: 'open', days }];
+        two = [{ ...other, key: 'planet:other', days, opens: 'alone' }];
+        return (await run()).listed.heldBack;
+      };
+      expect(await heldWhen('13.6308')).toEqual({ 'the exact measurement of another page': 1 });
+      // A round number is no measurement to know something by.
+      expect(await heldWhen('500')).toEqual({});
+    });
+
     it('lead from the page that one had to the page they now share', async () => {
       one = [{ id: 'x', key: 'planet:a', own: 'planet:a', value: 'open', title: 'Kepler-1 b' }];
       two = [{ id: 'y', key: 'planet:b', own: 'planet:b', value: 'open', title: 'KOI-1' }];

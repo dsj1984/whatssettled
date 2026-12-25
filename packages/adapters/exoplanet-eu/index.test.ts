@@ -26,9 +26,25 @@ function factsOf(id: string) {
 }
 
 describe('exoplanet-eu', () => {
-  it('adds to the page of a confirmed planet, and opens one only for a planet in doubt', () => {
-    expect(factsOf('51 Peg b').page?.opens).toBe(false);
+  it('opens a page for a planet that no other catalog has, unless it is only a candidate', () => {
+    expect(factsOf('51 Peg b').page?.opens).toBe('alone');
+    const candidate = records.find((each) => each.fields.status === 'Candidate');
+    if (!candidate) throw new Error('No candidate');
+    expect(emitFacts(adapter, candidate).page?.opens).toBe(false);
     expect(factsOf('GJ 581 g').page?.opens).toBe('alone');
+  });
+
+  it('opens none for a brown dwarf or something without a star, which it calls confirmed too', () => {
+    const [head = '', ...rows] = item.body.split('\n');
+    const planet = rows.find((row) => row.startsWith('51 Peg b,')) ?? '';
+    const opensWith = (row: string) => {
+      const [record] = readItem(adapter, { ...item, body: [head, row].join('\n') });
+      if (!record) throw new Error('No record');
+      return emitFacts(adapter, record).page?.opens;
+    };
+    expect(opensWith(planet.replace('Confirmed,', 'Confirmed,12'))).toBe('alone');
+    expect(opensWith(planet.replace('Confirmed,', 'Confirmed,45'))).toBe(false);
+    expect(opensWith(planet.replace(',51 Peg,', ',,'))).toBe(false);
   });
 
   it('takes "Retracted" as said of the planet, and shows the word', () => {

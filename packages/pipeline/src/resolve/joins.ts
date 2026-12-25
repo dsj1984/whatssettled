@@ -19,6 +19,21 @@ function isLikely(a: Entry, b: Entry): boolean {
   });
 }
 
+/** An exact value has a fraction and this many digits. 500 days can be many a planet's year. */
+const MIN_DIGITS = 5;
+const SAME = 1e-5;
+
+/** Whether both give the same exact value, which two different things hardly ever share. */
+function isSameMeasurement(a: Entry, b: Entry): boolean {
+  const theirs = pageOf(b).agrees;
+  return Object.entries(pageOf(a).agrees).some(([name, value]) => {
+    const other = theirs[name];
+    const digits = String(value).replace(/^[0.]+|\./g, '').length;
+    const isExact = !Number.isInteger(value) && digits >= MIN_DIGITS;
+    return isExact && other !== undefined && Math.abs(value / other - 1) <= SAME;
+  });
+}
+
 const add = <T>(map: Map<string, T[]>, key: string, value: T) => {
   const list = map.get(key);
   if (list) list.push(value);
@@ -32,6 +47,8 @@ export interface Joined {
   readonly unclear: readonly Entry[];
   /** Records with the name of a page and measurements that do not fit it. */
   readonly contradicted: readonly Entry[];
+  /** Records without a page of their own name that measure exactly what one page does. */
+  readonly repeated: readonly Entry[];
 }
 
 /**
@@ -68,6 +85,7 @@ export function joinByOtherNames(entries: readonly Entry[]): Joined {
     }
   }
   const unclear: Entry[] = [];
+  const repeated: Entry[] = [];
   const alone = new Map<string, Entry[]>();
   const wanting = new Map<string, Entry[]>();
   for (const entry of loose) {
@@ -93,12 +111,19 @@ export function joinByOtherNames(entries: readonly Entry[]): Joined {
       (isOnly ? members : unclear).push(entry);
     }
   }
+  const openers = [...pages.values()].flatMap(([opener]) => opener ?? []);
+  const measured = openers.filter((entry) => Object.keys(pageOf(entry).agrees).length > 0);
   for (const [key, group] of alone) {
     const first = group.find((entry) => pageOf(entry).opens) ?? group[0];
     if (!first) continue;
+    // Most likely the same thing under a name that neither source knows the other by.
+    if (pageOf(first).opens && measured.some((entry) => isSameMeasurement(first, entry))) {
+      repeated.push(...group);
+      continue;
+    }
     const rest = group.filter((entry) => entry !== first);
     pages.set(key, [first, ...rest.filter((entry) => isLikely(first, entry))]);
     contradicted.push(...rest.filter((entry) => !isLikely(first, entry)));
   }
-  return { groups: [...pages.values()], unclear, contradicted };
+  return { groups: [...pages.values()], unclear, contradicted, repeated };
 }

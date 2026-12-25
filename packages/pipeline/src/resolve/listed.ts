@@ -84,9 +84,10 @@ export function pagesOfLists(
     heldBack[why] = (heldBack[why] ?? 0) + 1;
   };
   const asking = entries.filter((entry) => !entry.gone && entry.facts.page !== null);
-  const { groups, unclear, contradicted } = joinByOtherNames(asking);
+  const { groups, unclear, contradicted, repeated } = joinByOtherNames(asking);
   for (const _ of unclear) hold('names that fit more than one page');
   for (const _ of contradicted) hold('another thing under the same name');
+  for (const _ of repeated) hold('the exact measurement of another page');
 
   const pages: Page[] = [];
   const members = new Map<string, readonly Entry[]>();

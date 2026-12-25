@@ -35,9 +35,6 @@ const FLAGS = {
   '1': { value: 'reported', word: 'Species, flagged as questionable' },
 } as const;
 
-/** The words the editors use when an animal was part of another species before. */
-const SPLIT = /\bsplit from\b/;
-
 type Row = Record<string, string>;
 
 function known(value: string | undefined): string | null {
@@ -70,13 +67,12 @@ function fieldsOf(row: Row): Fields {
   };
 }
 
-/** The species whose standing is or was in question. For the other 5,900 there is nothing to ask. */
+/** Every species but the few that share all parts of their key, which cannot be told apart. */
 function parseSpecies(item: RawItem) {
   const rows = parseCsv(item.body).map((row) => ({ row, fields: fieldsOf(row) }));
   const uses = new Map<string | null, number>();
   for (const { fields } of rows) uses.set(keyOf(fields), (uses.get(keyOf(fields)) ?? 0) + 1);
   return rows
-    .filter(({ fields }) => fields.flagged !== '0' || SPLIT.test(fields.note ?? ''))
     .filter(({ fields }) => keyOf(fields) !== null && uses.get(keyOf(fields)) === 1)
     .map(({ row, fields }) => ({
       native_id: row.id ?? '',
@@ -89,7 +85,7 @@ function parseSpecies(item: RawItem) {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   ...zenodoFile('4139722', /^MDD_v[\d.]+_\d+species\.csv$/),
   parse: parseSpecies,
 
@@ -149,5 +145,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => parseCsv(item.body),
-  guards: { minRecords: 800, maxChangePct: 10, maxGonePct: 10 },
+  guards: { minRecords: 6000, maxChangePct: 10, maxGonePct: 10 },
 });

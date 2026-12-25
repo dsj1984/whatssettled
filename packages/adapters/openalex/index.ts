@@ -10,7 +10,12 @@ const workSchema = z.object({
   id: z.string(),
   topics: z.array(z.object({ subfield: place, field: place })),
 });
-const pageSchema = z.object({ results: z.array(workSchema) });
+/** It joins entries about one paper, and answers a question about the old one with the new. */
+const mergeSchema = z.object({ id: z.string(), merge_into_id: z.string() });
+const pageSchema = z.object({
+  meta: z.object({ merged_ids: z.array(mergeSchema).default([]) }).optional(),
+  results: z.array(workSchema),
+});
 
 const lastPart = (url: string) => url.split('/').at(-1) ?? url;
 
@@ -27,14 +32,15 @@ async function* fetchWorks(http: HttpClient, ids: readonly string[]): AsyncItera
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   // Which papers to ask about changes on our side, so there is nothing to compare.
   probe: async () => null,
   fetch: ({ http, known }) => fetchWorks(http, known('openalex')),
 
   parse(item) {
-    return pageSchema.parse(JSON.parse(item.body)).results.map((work) => {
+    const { meta, results } = pageSchema.parse(JSON.parse(item.body));
+    return results.flatMap((work) => {
       // Best first. Scores move with every release of OpenAlex, so only the order is kept.
       const subjects = new Map(
         work.topics.map(({ subfield, field }) => [
@@ -46,12 +52,14 @@ export const adapter = defineAdapter({
           },
         ]),
       );
-      return {
-        native_id: lastPart(work.id),
+      const old = meta?.merged_ids.filter((each) => each.merge_into_id === work.id) ?? [];
+      // Our other sources may still know the paper by the old number.
+      return [work, ...old].map(({ id }) => ({
+        native_id: lastPart(id),
         url: work.id,
         title: null,
         fields: { subjects: [...subjects.values()] },
-      };
+      }));
     });
   },
 
