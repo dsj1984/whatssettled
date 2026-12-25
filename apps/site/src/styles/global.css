@@ -1883,8 +1883,30 @@ body[data-area="all"] {
   .explore[data-waiting] > :is(nav, .found) {
     visibility: hidden;
   }
+  .explore[data-waiting] #explore-count {
+    visibility: visible;
+  }
   .explore[aria-busy] .rows {
     opacity: 0.5;
+  }
+  /* An old list under a new title would read as its answer. */
+  .explore[data-late] :is(.rows, .try, #explore-pages) {
+    visibility: hidden;
+  }
+  .explore[data-none] > nav,
+  .explore[data-none] .found-top > :is(a, .sort) {
+    display: none;
+  }
+  .rows .fold {
+    padding-block: 1rem;
+  }
+  .try {
+    margin-top: 1.5rem;
+  }
+  .try h2 {
+    font-size: 1.25rem;
+    line-height: 1.25;
+    margin-bottom: 0.5rem;
   }
   /* Room for results that are still loading, so the end of the page does not jump. */
   @media (scripting: enabled) {

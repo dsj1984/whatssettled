@@ -9,6 +9,7 @@ import { isListed } from './listed.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { disagreementNote, rowState } from './row-state.ts';
+import { seriesOf } from './series.ts';
 import { actorName, headlineOf, leadStatements } from './status.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
 import { FAMILY_NOTES, kindOf, statusOfRule } from './status-kinds.ts';
@@ -74,16 +75,17 @@ function isWellKnown(index: SiteIndex, problem: Problem): boolean {
 
 /**
  * The order "Suggested": featured problems, then explained ones, then famous conjectures
- * that are settled, then those with a question, then by title. Questions that few people
- * know come after everything else.
+ * that are settled, then those with a question, then by title. After those come the many
+ * entries of one list, such as planets, and last the questions that few people know.
  */
 export const activeProblems = perIndex((index): Problem[] => {
   const minor = minorProblems(index.data);
   const interest = (p: Problem) => {
-    if (minor.has(p.id)) return -1;
+    if (minor.has(p.id)) return -2;
     if (explanationOf(index, p.id)) return 3;
     if (isWellKnown(index, p)) return 2;
-    return questionOf(index, p.id) ? 1 : 0;
+    if (questionOf(index, p.id)) return 1;
+    return seriesOf(index, p) > 0 ? -1 : 0;
   };
   const rank = (p: Problem) => p.featured_rank ?? Number.MAX_SAFE_INTEGER - interest(p);
   return index.data.problems
@@ -209,6 +211,7 @@ export function catalogEntries(
       (bits, { slug }, i) => (having(index, problem, slug) ? bits | (1 << i) : bits),
       0,
     ),
+    series: seriesOf(index, problem),
     changedAt: changedAt.get(problem.id) ?? null,
   }));
 }

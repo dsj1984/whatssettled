@@ -12,7 +12,7 @@ export const CATALOG = '/data/catalog/latest.json';
  * Raise the number when the layout of `Columns` changes. A page that was open during
  * a deploy then finds nothing to read, and does not read the new layout as the old one.
  */
-export const COLUMNS = 'columns-2.gz';
+export const COLUMNS = 'columns-3.gz';
 
 /** Problems in one file of rows. */
 export const ROWS_PER_FILE = 64;
@@ -62,6 +62,8 @@ export interface Columns {
   statuses: Uint32Array;
   /** One bit for each of WITH_GROUPS. */
   having: Uint8Array;
+  /** Place in SERIES plus one, or 0 for a page that is not one of many. */
+  series: Uint8Array;
   /** Days since 1970 of the last status change, or 0. */
   changed: Uint16Array;
   /** Place in the order "Name". */
@@ -91,6 +93,7 @@ export function packColumns(c: Columns): Uint8Array {
     c.changed,
     c.fields,
     c.having,
+    c.series,
   ];
   const bytes = new Uint8Array(parts.reduce((sum, part) => sum + part.byteLength, 0));
   let at = 0;
@@ -114,7 +117,8 @@ export function unpackColumns(buffer: ArrayBuffer, total: number): Columns {
   const fieldTotal = fieldStart[total] ?? 0;
   const fields = new Uint16Array(buffer, take(2 * fieldTotal), fieldTotal);
   const having = new Uint8Array(buffer, take(total), total);
-  return { statuses, having, changed, byName, fieldStart, fields };
+  const series = new Uint8Array(buffer, take(total), total);
+  return { statuses, having, series, changed, byName, fieldStart, fields };
 }
 
 /** Too common to tell problems apart. */

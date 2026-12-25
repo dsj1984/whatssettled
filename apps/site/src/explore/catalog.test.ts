@@ -79,6 +79,67 @@ describe('search', () => {
   });
 });
 
+describe('a search that finds nothing', () => {
+  it('offers what shares its telling words, and says that it is not a match', async () => {
+    const asked = await view({ q: 'Why does the birch and swinnerton zzzz conjecture hold' });
+    expect(asked).toMatchObject({ isNear: true });
+    expect(asked.rows[0]?.id).toBe('P7');
+  });
+
+  it('offers nothing for one shared word of many, and names the word', async () => {
+    const asked = await view({ q: 'does birch cause zzzz qqqq' });
+    expect(asked).toMatchObject({ isNear: true, total: 0 });
+    expect(asked.words.map(({ word }) => word)).toEqual(['birch']);
+    const alone = await view({ q: 'birch' });
+    expect(alone).toMatchObject({ isNear: false, total: asked.words[0]?.total });
+  });
+});
+
+describe('a question', () => {
+  it('finds what it is about, without the words that only ask', async () => {
+    const asked = await view({ q: 'why does the riemann hypothesis' });
+    expect(asked).toMatchObject({ isNear: false });
+    expect(asked.total).toBe((await view({ q: 'riemann hypothesis' })).total);
+    expect(asked.total).toBeGreaterThan(0);
+  });
+});
+
+describe('many pages of one kind', () => {
+  const [base] = entries;
+  if (!base) throw new Error('The fixtures have no problem');
+  const entry = (n: number, title: string, series: number): CatalogEntry => ({
+    ...base,
+    row: { ...base.row, id: `P${n}`, title },
+    names: [title],
+    text: '',
+    series,
+  });
+  const large = serve(
+    buildCatalogFiles(
+      [
+        entry(1, 'Waves in general', 0),
+        ...Array.from({ length: 60 }, (_, i) => entry(i + 2, `Waves seen ${i}`, 1)),
+        entry(99, 'Waves and tides', 0),
+      ],
+      fields,
+    ),
+  );
+
+  it('fold behind the first few, and open in full', async () => {
+    const all = await (await large).explore({ ...EVERYTHING, q: 'waves' });
+    expect(all).toMatchObject({ total: 62, pages: 1 });
+    expect(all.rows.map((row) => row.id)).toEqual(['P1', 'P2', 'P3', 'P4', 'P99']);
+    expect(all.folds).toEqual([{ after: 3, slug: 'detections', total: 60 }]);
+    const only = await (await large).explore({ ...EVERYTHING, q: 'waves', kind: 'detections' });
+    expect(only).toMatchObject({ total: 60, pages: 2, folds: [] });
+  });
+
+  it('stay as they are when a search is about them', async () => {
+    const seen = await (await large).explore({ ...EVERYTHING, q: 'waves seen' });
+    expect(seen).toMatchObject({ total: 60, folds: [] });
+  });
+});
+
 // The build and the browser filter with different code, so hold one to the other.
 describe('filters', () => {
   const groups = [
@@ -132,6 +193,7 @@ describe('a very large word list', () => {
       text: 'private',
       fields: [0],
       having: 0,
+      series: 0,
       changedAt: null,
     }),
   );

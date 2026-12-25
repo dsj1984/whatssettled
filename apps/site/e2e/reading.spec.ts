@@ -173,6 +173,28 @@ test('a search with no match says that this proves nothing', async ({ page }) =>
   );
 });
 
+test('a question with no match gets the closest ones, marked as such', async ({ page }) => {
+  await page.goto('/search?q=why+does+the+riemann+hypothesis+zzzz');
+  await expect(page.getByRole('heading', { name: 'Closest matches' })).toBeVisible();
+  await expect(page.locator('#explore-rows h3').first()).toContainText('Riemann');
+  await page.getByRole('link', { name: /^riemann/ }).click();
+  await expect(page).toHaveURL('/search?q=riemann');
+  await expect(page.getByRole('heading', { name: 'Closest matches' })).toBeHidden();
+});
+
+test('a slow search does not show the last results as its own', async ({ page }) => {
+  await page.goto('/search?q=riemann');
+  await expect(page.locator('#explore-rows h3').first()).toBeVisible();
+  await page.route('**/words/**', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    await route.continue();
+  });
+  await page.getByRole('searchbox').fill('jacobian');
+  await expect(page.getByRole('status').filter({ hasText: 'Searching' })).toBeVisible();
+  await expect(page.locator('#explore-rows')).toBeHidden();
+  await expect(page.locator('#explore-rows h3').first()).toContainText('Jacobian');
+});
+
 test('a reader can report an error with or without a GitHub account', async ({ page }) => {
   await page.goto(PAGES.sources);
   const report = page.getByRole('link', { name: 'Report an error' });

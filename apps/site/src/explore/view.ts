@@ -6,6 +6,7 @@ import {
   WITH_GROUPS,
   type WithSlug,
 } from '../lib/status-groups.ts';
+import { SERIES } from './series.ts';
 import { type ExploreState, hrefOf } from './state.ts';
 
 // The build and the browser draw the same lists, so both call these functions.
@@ -164,7 +165,7 @@ export function nextFields(fields: readonly FieldCount[], chosen: string | null)
 }
 
 export function fieldFacets(state: ExploreState, fields: readonly FieldCount[]): string {
-  const next = nextFields(fields, state.field);
+  const next = nextFields(fields, state.field).filter((f) => f.count > 0 || f.id === state.field);
   // With no field chosen they are whole fields of different areas, so show which.
   const dots = state.field === null;
   const items = next.map((field) => {
@@ -172,7 +173,7 @@ export function fieldFacets(state: ExploreState, fields: readonly FieldCount[]):
     const href = hrefOf({ ...state, field: on ? field.parent : field.id, page: 1 });
     const number = ` <span class="n">${count(field.count)}<span class="vh"> problems</span></span>`;
     const name = `${dots ? areaDot(field.area) : ''}${escapeHtml(field.name)}`;
-    return { on, html: facet(name, href, on, number, !on && field.count === 0 ? 'faint' : '') };
+    return { on, html: facet(name, href, on, number) };
   });
   if (items.length === 0) return '';
   // The chosen one stays in sight, however few problems it has.
@@ -216,9 +217,14 @@ export function chipsHtml(
   for (const { slug, name } of WITH_GROUPS.filter((g) => state.with.includes(g.slug))) {
     chips.push([name, { ...state, with: state.with.filter((s) => s !== slug), page: 1 }]);
   }
+  const series = SERIES.find((s) => s.slug === state.kind);
+  if (series) {
+    const name = `${series.name.charAt(0).toUpperCase()}${series.name.slice(1)}`;
+    chips.push([name, { ...state, kind: null, page: 1 }]);
+  }
   if (ring) chips.push([ring, { ...state, ring: null, page: 1 }]);
   // The title already names a single one, and the filters above it can take it off.
-  if (chips.length === 1 && !state.q && !ring) return '';
+  if (chips.length === 1 && !state.q && !ring && !series) return '';
   const html = chips.map(
     ([name, without]) =>
       `<li><a class="chip" href="${escapeHtml(hrefOf(without))}"><span class="vh">Remove filter: </span>${escapeHtml(name)}<span aria-hidden="true">×</span></a></li>`,
@@ -231,6 +237,7 @@ export function chipsHtml(
       status: null,
       with: [],
       ring: null,
+      kind: null,
       page: 1,
     };
     html.push(`<li><a href="${escapeHtml(hrefOf(clear))}">Clear all</a></li>`);

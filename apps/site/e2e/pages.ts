@@ -45,3 +45,5 @@ export const PAGES = {
 /** The most a first visit may download, compressed, fonts included. SPEC 5.8. */
 export const PAGE_BUDGET = 100_000;
 export const SCRIPT_BUDGET = 10_000;
+/** Lists search and filter in the browser. */
+export const LIST_SCRIPT_BUDGET = 11_000;

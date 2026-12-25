@@ -16,6 +16,8 @@ import {
   wordFile,
   wordsOf,
 } from './files.ts';
+import type { Folded } from './searching.ts';
+import { SERIES } from './series.ts';
 import { type ExploreState, hrefOf, PAGE_SIZE } from './state.ts';
 import { type FieldCount, type Row, resultsFor } from './view.ts';
 
@@ -29,6 +31,12 @@ export interface ExploreResult {
   /** Statuses that would show nothing beside the other filters. */
   emptyStatuses: Set<string>;
   heading: { name: string; text: string };
+  /** Kinds of pages folded into one line, each behind a place in `rows`. */
+  folds: Folded['folds'];
+  /** Nothing has every word, so `rows` holds what shares the most telling ones. */
+  isNear: boolean;
+  /** The words of such a search that something does have. */
+  words: { word: string; total: number }[];
   /** The name of the chosen part of a ring. */
   ring: string | undefined;
 }
@@ -50,6 +58,9 @@ function headingOf(state: ExploreState, { fields, notes }: CatalogMeta) {
   const text = (group && notes[state.group ? `group/${group.slug}` : group.slug]) ?? having?.note;
   return { name: names[0] ?? 'All problems', text: text ? `${text}.` : '' };
 }
+
+/** Only searches need it, so lists do not load it. */
+const searching = () => import('./searching.ts');
 
 type Fetch = (path: string) => Promise<Response>;
 
@@ -134,12 +145,20 @@ export class Catalog {
 
   /** Matching problems, best first: a whole name, then all words in the title, then the rest. */
   async search(query: string): Promise<Int32Array> {
+    const found = await this.#withAll(query, wordsOf(normalizeAlias(query)));
+    if (found.length > 0) return found;
+    // "Why do we sleep" is about sleep, but a name that has those words comes first.
+    const telling = (await searching()).tellingWords(query);
+    return telling.length > 0 ? this.#withAll(query, telling, false) : found;
+  }
+
+  async #withAll(query: string, wanted: readonly string[], typing = true): Promise<Int32Array> {
     const name = normalizeAlias(query);
     if (!name) return new Int32Array();
-    const words = [...new Set(wordsOf(name))];
+    const words = [...new Set(wanted)];
     const [exact, ...found] = await Promise.all([
       this.#json<ExactFile>(`exact/${exactFile(name, this.meta.exactFiles)}.json`),
-      ...words.map((word, i) => this.#withWord(word, i === words.length - 1)),
+      ...words.map((word, i) => this.#withWord(word, typing && i === words.length - 1)),
     ]);
     const tiers: number[][] = [Object.hasOwn(exact, name) ? (exact[name] ?? []) : [], [], []];
     const first = new Set(tiers[0]);
@@ -205,12 +224,19 @@ export class Catalog {
 
   async explore(state: ExploreState): Promise<ExploreResult> {
     const { total, fields } = this.meta;
-    const [columns, ring, candidates] = await Promise.all([
+    const [columns, ring, matches] = await Promise.all([
       this.#columns(),
       this.#ring(state),
       state.q ? this.search(state.q) : Int32Array.from({ length: total }, (_, i) => i),
     ]);
-    const { statuses, having, changed, byName, fieldStart } = columns;
+    const search = state.q ? await searching() : null;
+    const near =
+      search && matches.length === 0
+        ? await search.closest(state.q, this.meta.total, (word) => this.#withWord(word, false))
+        : null;
+    const candidates = near ? near.rows : matches;
+    const kind = SERIES.findIndex(({ slug }) => slug === state.kind) + 1;
+    const { statuses, having, series, changed, byName, fieldStart } = columns;
     const chosen = state.status
       ? [state.status]
       : (STATUS_FAMILIES.find((f) => f.slug === state.group)?.groups ?? []);
@@ -229,6 +255,7 @@ export class Catalog {
     const shown = candidates.filter((row) => {
       if (((having[row] ?? 0) & wanted) !== wanted) return false;
       if (ring && !ring.has(row)) return false;
+      if (kind > 0 && series[row] !== kind) return false;
       const own = columns.fields.subarray(fieldStart[row], fieldStart[row + 1]);
       if (ring?.area && !own.some((f) => fields[f]?.area === ring.area)) return false;
       const inField = field < 0 || own.includes(field);
@@ -242,11 +269,21 @@ export class Catalog {
       shown.sort((a, b) => (changed[b] ?? 0) - (changed[a] ?? 0) || a - b);
     }
 
-    const pages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
+    // Another order is a wish to see everything in it.
+    const isFolding = kind === 0 && !near && state.sort === 'suggested';
+    const { rows, folds } =
+      search && isFolding ? search.foldSeries(shown, series) : { rows: shown, folds: [] };
+    const pages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
     const page = Math.min(state.page, pages);
+    const start = (page - 1) * PAGE_SIZE;
     return {
       total: shown.length,
-      rows: await this.rows(shown.subarray((page - 1) * PAGE_SIZE, page * PAGE_SIZE)),
+      rows: await this.rows(rows.slice(start, start + PAGE_SIZE)),
+      folds: folds
+        .map((fold) => ({ ...fold, after: fold.after - start }))
+        .filter(({ after }) => after >= 0 && after < PAGE_SIZE),
+      isNear: near !== null,
+      words: near?.words ?? [],
       page,
       pages,
       heading:

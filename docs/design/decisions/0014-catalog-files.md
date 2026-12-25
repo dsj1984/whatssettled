@@ -25,7 +25,7 @@ The build writes a **catalog**: small files that the browser reads as it needs t
 - `rows/` holds what a list shows, 64 problems to a file.
 - `words/` maps each word to its problems, in files by the first two letters. A large file is split by the third.
 - `exact/` maps whole names, numbers and identifiers.
-- `columns-2.gz` holds status, fields and the other filters for every problem, a few bytes each. Only filters and sorting load it.
+- `columns-3.gz` holds status, fields and the other filters for every problem, a few bytes each. Only filters and sorting load it.
 
 The folder is named after its content, so a page that is open during a deploy never mixes two catalogs. The same functions draw a list in the build and in the browser (`apps/site/src/explore/view.ts`).
 
@@ -34,6 +34,8 @@ Each single filter is still a static page, up to 50 pages long, so browsing work
 ## Consequences
 
 - Measured with 300,000 invented problems, in Chromium with the processor slowed four times and files served locally: 8,202 files, 16 seconds to build. Suggestions took 0.35 seconds. The first filter took 1.4 seconds and loaded 1.6 MB. Later filters and searches took 0.2 to 0.7 seconds. A real connection adds its own time.
-- Search needs every word. It finds the start of the last word, and singular and plural. It does not correct spelling.
+- Search needs every word. When nothing has them all, it shows up to ten problems that share the rarest ones, under a heading that says so, and offers those words on their own. When most of a search is not shared, it shows none.
+- A search shows the first three of a kind that a list supplies by the hundred, such as planets, and one link to the rest (`explore/searching.ts`).
+- Search It finds the start of the last word, and singular and plural. It does not correct spelling.
 - This alone did not lift the limit on problem pages. [ADR 0015](0015-pages-on-demand.md) does.
 - If 1.6 MB for the first filter becomes too much, `Catalog.explore` is the one function to move behind the Worker.

@@ -67,6 +67,14 @@ const fields = fieldCounts(index);
         </select>
       </label>
     </div>
+    <div id="explore-try" class="try" hidden>
+      <h2>Search for one word</h2>
+      <ul id="explore-words" class="picks" />
+    </div>
+    <div id="explore-near" class="try" hidden>
+      <h2>Closest matches</h2>
+      <p class="small dim">These share words with your search. They may not answer it.</p>
+    </div>
     <h2 class="vh">Problems</h2>
     <ul id="explore-rows" class="rows" set:html={(slice?.items ?? []).map((p) => rowHtml(buildRow(index, p))).join('')} />
     <p id="explore-empty" class="nothing" hidden={!slice || slice.items.length > 0}>No problems here right now.</p>

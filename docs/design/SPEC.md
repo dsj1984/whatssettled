@@ -1726,7 +1726,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 
 ### 5.8 Performance budgets
 
-- Problem page: 100 KB or less compressed on first load, fonts included. 10 KB or less of script.
+- Problem page: 100 KB or less compressed on first load, fonts included. 10 KB or less of script, and 11 KB for a list, which searches and filters in the browser. What only a search needs loads with a search.
 - Largest Contentful Paint of 1.5 seconds or less on a mid-range phone over 4G. Cumulative Layout Shift under 0.05.
 - Search results within 200 ms of typing, after the index loads. With 300,000 problems and a processor slowed four times, a filter takes under half a second and a search under one.
 - 19,000 files per deployment, which also holds with 300,000 problems. Build time of 10 minutes, or 30 with 300,000.
@@ -1882,8 +1882,10 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 - **One status per problem** (`lib/row-state.ts`). When the main parts differ and one is open, the status says "in part", with a count below it: "Settled in part. 1 part proved, 2 open." No record says which part is the best known, so none of them speaks for the whole. When none is open, the least certain one leads. The filters still find a problem by the status of any main part.
 - **Which way it went:** "Settled: yes" or "no" beside a yes-or-no question, and otherwise "proved", "disproved", "discarded" or "undecidable". Only where a source says so. Most say just "solved", and then so do we.
 - **Order:** exact alias, then title, then text. Featured problems win ties.
-- **Loading:** the box works at once, and the old list fades until the new one is there.
-- **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." Then links to browse, and to report a missing problem.
+- **Many of a kind:** detections, planets, particles, gene links and mammal species come by the hundred. A search that also finds other pages shows the first three of a kind and one link to the rest. Fields without a result are not offered.
+- **Questions:** when nothing has every word, words that only ask, such as "why does", are left out.
+- **Loading:** the box works at once. After 0.2 seconds the page says "Searching…" and hides the old list, which would read as the answer to the new question.
+- **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." Then up to ten closest matches, which share the rarest words of the search, with a line that they may not answer it. When too little is shared there are none, only the single words that would find something. Then a link to report a missing problem.
 - **No JavaScript:** a message and a link to browse.
 - **Error:** "Search and filters could not load. Browse the lists instead."
 
