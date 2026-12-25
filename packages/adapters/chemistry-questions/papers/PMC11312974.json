@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma17153653",
+  "title": "Anisotropy of Additively Manufactured Metallic Materials",
+  "authors": "Huangfu and others",
+  "year": "2024",
+  "published": "2024-07-24",
+  "license": "CC-BY-4.0",
+  "topic": "3D-printed metals",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Are 3D-printed metals as good as cast and forged ones even in their weakest direction?",
+      "quote": "More importantly, whether the performance of metals manufactured in the worst direction by AM can meet the minimum requirements of traditional casting and forging metals remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

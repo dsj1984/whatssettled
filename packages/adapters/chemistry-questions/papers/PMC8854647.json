@@ -1,0 +1,22 @@
+{
+  "doi": "10.3389/fchem.2022.834503",
+  "title": "Liquid-Liquid Phase Separation in Nucleation Process of Biomineralization",
+  "authors": "Qin and others",
+  "year": "2022",
+  "published": "2022-02-04",
+  "license": "CC-BY-4.0",
+  "topic": "How crystals begin",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "How does the first crystal appear in a solution?",
+      "quote": "How the first crystal appears in solution or colloid, although has been studied for decades, remains unclear.",
+      "word": "remains unclear"
+    },
+    "2": {
+      "title": "Do the clusters that come before a crystal gather by separating into two liquids?",
+      "quote": "However, the question about whether the PNCs aggregate through LLPS remains unclear.",
+      "word": "question"
+    }
+  }
+}

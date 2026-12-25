@@ -1,0 +1,17 @@
+{
+  "doi": "10.1039/d6sm00053c",
+  "title": "Viscoelasticity and elastoplasticity in the power law creep and yielding of gels and fibre network materials under stress",
+  "authors": "Hertaeg and Fielding",
+  "year": "2026",
+  "published": "2026-05-07",
+  "license": "CC-BY-3.0",
+  "topic": "Gels and fiber networks",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "What explains why power law creep is so common in gels and fiber networks?",
+      "quote": "Whether these two mechanisms are together sufficient to explain why power law creep appears as so widespread a phenomenon across network materials remains an open question.",
+      "word": "open question"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano14080683",
+  "title": "Research Progress on Rashba Effect in Two-Dimensional Organic–Inorganic Hybrid Lead Halide Perovskites",
+  "authors": "Guo and others",
+  "year": "2024",
+  "published": "2024-04-16",
+  "license": "CC-BY-4.0",
+  "topic": "Two-dimensional perovskites",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "What causes Rashba spin splitting in two-dimensional halide perovskites?",
+      "quote": "Despite considerable reports on Rashba effects in 2D perovskites, the origin of Rashba spin splitting in 2D perovskites is still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

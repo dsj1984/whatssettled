@@ -155,7 +155,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `historical-ciphers` | The search page of DECODE, three requests | Once a month | Pages for historical documents in secret writing, read and unread, positions | Root |
 | `historical-problems` | One page of a repository on GitHub | Once a week | Pages for unnamed diaries, logbooks, letters and unread ciphers, positions | Root |
 | `history-lists` | Wikipedia's lists of missing ships and treasures, and four of its categories | Once a week | Pages for lost things, disputed authorship and doubtful finds, positions | Root |
-| `chemistry-questions` | Open questions from 115 papers on chemistry, in this repository | Copied once | Pages for open questions of chemistry, chemical engineering and materials, positions | Root |
+| `chemistry-questions` | Open questions from 229 papers on chemistry and materials, in this repository | Copied once | Pages for open questions of chemistry, chemical engineering and materials, positions | Root |
 | `chemistry-lists` | Wikipedia's lists of misidentified elements and of molecules in space, two pages | Once a week | Pages for elements that were none and for molecules that may be in space, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |

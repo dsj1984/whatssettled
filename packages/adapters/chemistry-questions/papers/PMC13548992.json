@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/smll.202511608",
+  "title": "Navigating Classical and Nonclassical Realms of Nucleation and Crystallization",
+  "authors": "Wolf and Vekilov",
+  "year": "2026",
+  "published": "2026-08-17",
+  "license": "CC-BY-4.0",
+  "topic": "How crystals begin",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "Do small molecules dissolved in water separate by spinodal decomposition before they crystallize?",
+      "quote": "For small, low-molecular-weight solutes—whether organic (e.g., amino acids) or inorganic (e.g., mineral solutes), especially in aqueous solution—spinodal demixing has not yet been observed in situ.",
+      "word": "not yet been observed"
+    }
+  }
+}

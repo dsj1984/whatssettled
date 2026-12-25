@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/ma16134750",
+  "title": "The Role of Lithium in the Aging Precipitation Process of Al-Zn-Mg-Cu Alloys and Its Effect on the Properties",
+  "authors": "Sun and others",
+  "year": "2023",
+  "published": "2023-06-30",
+  "license": "CC-BY-4.0",
+  "topic": "Aluminum alloys that harden with age",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "What is the crystal structure of the η′ phase that strengthens Al-Zn-Mg-Cu alloys?",
+      "quote": "The crystal structure of the η′ phase is still controversial because the η′ phase, as an intermediate transition phase in the Al-Zn-Mg-Cu alloy, usually has a transformation process.",
+      "word": "is still controversial"
+    },
+    "2": {
+      "title": "What is the crystal structure of the S phase in aluminum alloys?",
+      "quote": "However, measurements of the crystal structure of the S phase are still controversial.",
+      "word": "are still controversial"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/smll.202310546",
+  "title": "Flexoelectricity, Triboelectricity, and Free Interfacial Charges",
+  "authors": "Marks and Olson",
+  "year": "2024",
+  "published": "2024-08-25",
+  "license": "CC-BY-4.0",
+  "topic": "Charging by contact",
+  "subfield": "2508",
+  "questions": {
+    "1": {
+      "title": "How does the bending of surfaces couple to free charges at interfaces?",
+      "quote": "A known constraint is that the sum of the Born charges is zero at a surface, and how this will couple to deformations at surfaces and interfaces is an open question.",
+      "word": "open question"
+    }
+  }
+}

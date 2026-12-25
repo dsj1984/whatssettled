@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano10020261",
+  "title": "Origin of the Photoluminescence of Metal Nanoclusters: From Metal-Centered Emission to Ligand-Centered Emission",
+  "authors": "Yang and others",
+  "year": "2020",
+  "published": "2020-02-04",
+  "license": "CC-BY-4.0",
+  "topic": "Metal nanoclusters",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "Why do clusters of a few metal atoms glow?",
+      "quote": "However, the origin of photoluminescence (PL) of MNCs is still not fully understood, which has limited their practical application.",
+      "word": "still not fully understood"
+    }
+  }
+}

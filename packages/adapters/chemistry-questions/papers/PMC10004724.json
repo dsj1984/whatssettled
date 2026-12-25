@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16051799",
+  "title": "Ultrasonic Fatigue Testing of Structural Steel S275JR+AR with Insights into Corrosion, Mean Stress and Frequency Effects",
+  "authors": "Gorash and others",
+  "year": "2023",
+  "published": "2023-02-22",
+  "license": "CC-BY-4.0",
+  "topic": "Metal fatigue",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Does the fatigue curve of steel level off between high and very high numbers of cycles?",
+      "quote": "The existence of the plateau that characterises a transition from HCF to VHCF is an open question.",
+      "word": "open question"
+    }
+  }
+}

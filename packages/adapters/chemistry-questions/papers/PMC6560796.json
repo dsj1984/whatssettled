@@ -1,0 +1,22 @@
+{
+  "doi": "10.1007/s10853-017-1978-5",
+  "title": "Understanding and mitigating hydrogen embrittlement of steels: a review of experimental, modelling and design progress from atomistic to continuum",
+  "authors": "Barrera and others",
+  "year": "2018",
+  "published": "2018-02-06",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogen embrittlement of steel",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Which way of weakening atomic bonds matters most when hydrogen makes real steels brittle?",
+      "quote": "Although these studies provide support for various mechanisms of decohesion, there are still open questions before a consensus can be reached on which is most important in real systems.",
+      "word": "are still open questions"
+    },
+    "2": {
+      "title": "Is a lower stacking fault energy alone enough for hydrogen to change how dislocations cross-slip in metals?",
+      "quote": "Despite this, there is no consensus on whether a reduction in SFE (typically around 20%) alone is sufficient to affect cross-slip.",
+      "word": "no consensus"
+    }
+  }
+}

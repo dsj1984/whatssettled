@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma15020479",
+  "title": "Modeling the Hydrogen Redistribution at the Grain Boundary of Misoriented Bicrystals in Austenite Stainless Steel",
+  "authors": "Yang and others",
+  "year": "2022",
+  "published": "2022-01-09",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogen embrittlement of steel",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Do grain boundaries speed up or trap hydrogen as it moves through a metal?",
+      "quote": "The contribution of the grain boundaries (GBs) to the diffusion and trapping of hydrogen remains a controversial point in the understanding of hydrogen embrittlement phenomena.",
+      "word": "controversial"
+    }
+  }
+}

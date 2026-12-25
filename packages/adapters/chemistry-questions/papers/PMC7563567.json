@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/polym12091884",
+  "title": "Local Effects of Ring Topology Observed in Polymer Conformation and Dynamics by Neutron Scattering—A Review",
+  "authors": "Arrighi and Higgins",
+  "year": "2020",
+  "published": "2020-08-21",
+  "license": "CC-BY-4.0",
+  "topic": "Ring-shaped polymers",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "Do long ring-shaped polymers collapse into globules, as simulations predict?",
+      "quote": "However, the predicted collapse into globules for high molecular weight rings (which has been seen in simulations) has not yet been observed.",
+      "word": "not yet been observed"
+    }
+  }
+}

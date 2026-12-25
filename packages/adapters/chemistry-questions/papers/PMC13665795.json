@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma19194152",
+  "title": "Dislocation-Loop-Induced Secondary Recrystallization in Fe-3 wt.% Si: Y-Stabilized 〈100〉 Loops as Inhibitor Alternatives",
+  "authors": "Wang and others",
+  "year": "2026",
+  "published": "2026-09-29",
+  "license": "CC-BY-4.0",
+  "topic": "Defects in iron",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "How do 〈100〉 dislocation loops form in iron alloys?",
+      "quote": "In summary, the formation mechanism of 〈100〉 dislocation loops remains unresolved, and most existing studies have focused on their behavior under irradiation rather than under solidification or thermomechanical conditions.",
+      "word": "remains unresolved"
+    }
+  }
+}

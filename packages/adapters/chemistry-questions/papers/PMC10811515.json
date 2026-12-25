@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/advs.202306110",
+  "title": "Towards Long-Term Stable Perovskite Solar Cells: Degradation Mechanisms and Stabilization Techniques",
+  "authors": "Ahn and Choi",
+  "year": "2023",
+  "published": "2023-11-23",
+  "license": "CC-BY-4.0",
+  "topic": "Perovskite solar cells",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Why do mixed halide perovskites split into iodide-rich and bromide-rich regions?",
+      "quote": "The mechanism underlying the segregation is still debated, but either photon absorption or current injection seem to be mainly responsible for spatial separation of iodide-rich and bromide-rich regions.",
+      "word": "is still debated"
+    }
+  }
+}

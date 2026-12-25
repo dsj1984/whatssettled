@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s40580-020-00242-7",
+  "title": "Perovskite oxides as transparent semiconductors: a review",
+  "authors": "He and others",
+  "year": "2020",
+  "published": "2020-10-02",
+  "license": "CC-BY-4.0",
+  "topic": "Transparent conductors",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Could strontium vanadate replace indium tin oxide in electronics?",
+      "quote": "An open question still facing SVO materials is if it will be one of the candidates to replace ITO in many optoelectronic devices.",
+      "word": "open question"
+    }
+  }
+}

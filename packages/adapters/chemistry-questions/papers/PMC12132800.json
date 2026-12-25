@@ -1,0 +1,17 @@
+{
+  "doi": "10.1021/acs.chemrev.3c00755",
+  "title": "The Golden Age of Thermally Activated Delayed Fluorescence Materials: Design and Exploitation",
+  "authors": "Dos Santos and others",
+  "year": "2024",
+  "published": "2024-12-12",
+  "license": "CC-BY-4.0",
+  "topic": "Light-emitting molecules",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Can an ideal blue emitter be found for displays that use thermally activated delayed fluorescence?",
+      "quote": "The period between 2017–2022 has witnessed an intense search for an ideal blue emitter, which to this day remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41378-021-00334-2",
+  "title": "Plasmonic–perovskite solar cells, light emitters, and sensors",
+  "authors": "Ai and others",
+  "year": "2022",
+  "published": "2022-01-12",
+  "license": "CC-BY-4.0",
+  "topic": "Perovskite solar cells",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "How much do optical and electrical effects each contribute when metal nanoparticles improve perovskite solar cells?",
+      "quote": "In addition, the separation of the various optical and electrical effects is still an open question along with determining the exact contribution from each effect.",
+      "word": "open question"
+    }
+  }
+}

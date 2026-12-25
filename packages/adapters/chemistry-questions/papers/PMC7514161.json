@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/e21010054",
+  "title": "Deformation Behavior of Bulk Metallic Glasses and High Entropy Alloys under Complex Stress Fields: A Review",
+  "authors": "Chen and others",
+  "year": "2019",
+  "published": "2019-01-11",
+  "license": "CC-BY-4.0",
+  "topic": "Metallic glasses",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "How do shear bands start in metallic glasses?",
+      "quote": "Although the shear-banding mechanisms in BMGs are still under debate, all three kinds of scenarios share a common point that the initiation of shear bands is significantly dependent on applied stress fields.",
+      "word": "still under debate"
+    }
+  }
+}

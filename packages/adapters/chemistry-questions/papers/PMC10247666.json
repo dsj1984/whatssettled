@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s40820-023-01120-7",
+  "title": "Towards Practical Application of Li–S Battery with High Sulfur Loading and Lean Electrolyte: Will Carbon-Based Hosts Win This Race?",
+  "authors": "Gong and others",
+  "year": "2023",
+  "published": "2023-06-07",
+  "license": "CC-BY-4.0",
+  "topic": "Lithium-sulfur batteries",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Are carbon-based hosts the best way to hold sulfur in lithium-sulfur batteries that are made at scale?",
+      "quote": "However, even when considering just the cathode side, there is still no consensus on whether carbon-based hosts will prove to be the best sulfur hosts for the industrialization of Li–S batteries.",
+      "word": "no consensus"
+    }
+  }
+}

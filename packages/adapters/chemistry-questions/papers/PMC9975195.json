@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-023-29522-y",
+  "title": "Effect of cavity shape on microstructural evolution of pure aluminum in electrically-assisted solidification",
+  "authors": "Choi and others",
+  "year": "2023",
+  "published": "2023-02-28",
+  "license": "CC-BY-4.0",
+  "topic": "Solidification of metals",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "How does an electric current change the grain structure of a metal as it solidifies?",
+      "quote": "However, the underlying mechanism of the effect of the electric current on the solidification structure remains controversial.",
+      "word": "remains controversial"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-017-03090-4",
+  "title": "Experiment-based modelling of grain boundary β-phase (Mg2Al3) evolution during sensitisation of aluminium alloy AA5083",
+  "authors": "Zhang and others",
+  "year": "2017",
+  "published": "2017-06-07",
+  "license": "CC-BY-4.0",
+  "topic": "Corrosion cracks in aluminum",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "How do stress corrosion cracks spread in aluminum-magnesium alloys?",
+      "quote": "How SCC cracking propagates in 5xxx series Al-alloys presently remains under debate, with certain works indicating the contribution of hydrogen embrittlement in combination with anodic dissolution of β-phase.",
+      "word": "remains under debate"
+    }
+  }
+}

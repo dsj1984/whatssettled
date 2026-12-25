@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma15207339",
+  "title": "Gallium Oxide for Gas Sensor Applications: A Comprehensive Review",
+  "authors": "Zhu and others",
+  "year": "2022",
+  "published": "2022-10-20",
+  "license": "CC-BY-4.0",
+  "topic": "Gallium oxide",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Why does gallium oxide conduct electrons even when nothing was added to it?",
+      "quote": "However, the as-prepared Ga2O3 exhibits intrinsic n-type conductivity, and the reason for the unintentional doping is still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

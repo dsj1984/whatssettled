@@ -677,6 +677,18 @@ A paper of new research often calls a question open and then answers it. Such a 
 - **Wikipedia's category of [hypothetical compounds](https://en.wikipedia.org/wiki/Category:Hypothetical_chemical_compounds).** It holds many that have been made, such as gold(III) sulfide.
 - **The blind tests of [crystal structure prediction](https://doi.org/10.1107/S2052520624008679).** CC BY, and about 20 crystals that computers did or did not predict. Which rank counts as a success would be our own judgment.
 
+### Materials science, by branch
+
+Checked 2026-12-25. Nearly every page on materials was about a predicted compound, and metals, ceramics, composites and biomaterials had none. About 10,600 articles under CC BY were found through Europe PMC, and 2,700 of their sentences call something open. The questions were picked by reading them, by the rules of the section above.
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| 114 papers, most of them reviews | `chemistry-questions` | CC BY 2.0 to 4.0, named in each file | 137 questions: 34 on metals and alloys, 25 on electronic, optical and magnetic materials, 20 on ceramics, glass, cement and composites, 18 on surfaces and friction, 12 each on polymers and on materials chemistry, 8 on batteries, 7 on biomaterials and 1 on catalysis |
+
+Superconductors, magnetism and semiconductor physics are with the questions of physics.
+
+Not used: the [Grand Challenge articles](https://www.frontiersin.org/journals/materials) of Frontiers in Materials. They name goals, such as better glass or safer reactors, and ask almost nothing that could be settled.
+
 ### Discovering materials
 
 Checked 2026-12-25. No long list of open questions about finding new materials was found, so these are short. All are quoted, and copied once.

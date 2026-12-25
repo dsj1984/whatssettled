@@ -69,6 +69,17 @@ it('has enough on chemical engineering for a field of its own', () => {
   expect(inField.length).toBeGreaterThanOrEqual(50);
 });
 
+it.each([
+  ['biomaterials', '2502', 5],
+  ['ceramics and composites', '2503', 15],
+  ['electronic, optical and magnetic materials', '2504', 20],
+  ['metals and alloys', '2506', 30],
+  ['polymers', '2507', 10],
+])('has questions on %s', (_, code, least) => {
+  const found = records.filter(({ fields }) => fields.subfield === code);
+  expect(found.length).toBeGreaterThanOrEqual(least);
+});
+
 it('takes no paper whose license forbids sharing, and no quote without its word', () => {
   const item = items.find(({ name }) => name === 'PMC9814366.json');
   if (!item) throw new Error('No paper');

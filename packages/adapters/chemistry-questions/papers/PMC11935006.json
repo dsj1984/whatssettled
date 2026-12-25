@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/smsc.202400028",
+  "title": "Positive and Negative Effects under Light Illumination in Halide Perovskites",
+  "authors": "Zhang and others",
+  "year": "2024",
+  "published": "2024-05-12",
+  "license": "CC-BY-4.0",
+  "topic": "Perovskite solar cells",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Why do perovskite solar cells improve after they have been in the light for a while?",
+      "quote": "Although widely observed in PSCs, the underlying mechanism behind the LSE is still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

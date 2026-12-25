@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma17030640",
+  "title": "The Effect of Doping on the Electrical and Dielectric Properties of Hydroxyapatite for Medical Applications: From Powders to Thin Films",
+  "authors": "Duta and others",
+  "year": "2024",
+  "published": "2024-01-28",
+  "license": "CC-BY-4.0",
+  "topic": "Hydroxyapatite",
+  "subfield": "2502",
+  "questions": {
+    "1": {
+      "title": "What carries the electric current in hydroxyapatite: protons, hydroxide ions or holes?",
+      "quote": "The exact conductivity mechanism of HA remains unclear, but it has been proposed that OH− ions, protons (H+), or holes could serve as the primary charge carriers.",
+      "word": "remains unclear"
+    }
+  }
+}

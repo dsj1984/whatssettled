@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16062442",
+  "title": "Morphology Determines an Efficient Coherent Electron Transport for Push–Pull Organic Semiconductors Based on Triphenylamine and Dicyanovinyl Groups",
+  "authors": "Romero and others",
+  "year": "2023",
+  "published": "2023-03-18",
+  "license": "CC-BY-4.0",
+  "topic": "Organic solar cells",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Do organic solar cells make more charge when their molecules lie flat or stand on edge?",
+      "quote": "Currently, there is no consensus about which molecular orientation leads to a more efficient charge generation when comparing edge- and face-on stacking modes.",
+      "word": "no consensus"
+    }
+  }
+}

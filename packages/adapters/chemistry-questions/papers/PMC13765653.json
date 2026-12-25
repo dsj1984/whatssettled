@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/polym18212775",
+  "title": "PEDOT:PSS for Printed Flexible Sensors: Linking Film Morphology to Transduction, Stability and Calibration",
+  "authors": "Gül and others",
+  "year": "2026",
+  "published": "2026-11-06",
+  "license": "CC-BY-4.0",
+  "topic": "Conducting polymers",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "Does removing PSS from the conducting polymer PEDOT:PSS make it more or less stable?",
+      "quote": "The open question is whether the aggressive removal of PSS improves or degrades stability.",
+      "word": "open question"
+    }
+  }
+}

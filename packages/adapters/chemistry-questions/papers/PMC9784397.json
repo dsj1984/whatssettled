@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma15248719",
+  "title": "Brief Theoretical Overview of Bi-Fe-O Based Thin Films",
+  "authors": "Misiurev and others",
+  "year": "2022",
+  "published": "2022-12-07",
+  "license": "CC-BY-4.0",
+  "topic": "Bismuth ferrite",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Why does bismuth ferrite produce electricity under light?",
+      "quote": "The physical mechanism of photovoltaic response is still unknown and requires further and deeper investigation.",
+      "word": "is still unknown"
+    }
+  }
+}

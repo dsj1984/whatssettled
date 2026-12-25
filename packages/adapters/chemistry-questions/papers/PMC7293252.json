@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-020-65066-1",
+  "title": "Determination of mesopores in the wood cell wall at dry and wet state",
+  "authors": "Nopens and others",
+  "year": "2020",
+  "published": "2020-06-12",
+  "license": "CC-BY-4.0",
+  "topic": "Wood",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "Does the cell wall of wood in its native state contain pores smaller than 2 nanometers?",
+      "quote": "As they are not detectable with cryo-techniques because they are below 2 nm and therefore show no freezing behavior, their existence in the native wood matrix is an open question.",
+      "word": "open question"
+    }
+  }
+}

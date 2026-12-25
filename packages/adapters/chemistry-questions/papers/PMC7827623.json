@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/e23010098",
+  "title": "High-Entropy Alloys for Advanced Nuclear Applications",
+  "authors": "Pickering and others",
+  "year": "2021",
+  "published": "2021-01-11",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "High-entropy alloys in reactors",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Do HEAs [high-entropy alloys] possess enhanced intrinsic damage resistance versus conventional alloys?"
+    },
+    "2": {
+      "title": "Do refractory BCC HEAs [high-entropy alloys] possess special irradiation damage resistance, versus less-concentrated BCC alloys and/or FCC HEAs?"
+    }
+  }
+}

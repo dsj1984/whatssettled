@@ -1,0 +1,22 @@
+{
+  "doi": "10.1002/adma.202506417",
+  "title": "Advances in Topological Thermoelectrics: Harnessing Quantum Materials for Energy Applications",
+  "authors": "Yang and others",
+  "year": "2025",
+  "published": "2025-10-02",
+  "license": "CC-BY-4.0",
+  "topic": "Thermoelectrics",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Do topological phonons change how much heat thermoelectric materials conduct?",
+      "quote": "While topological phonons are theorized to impact thermal transport significantly, their role in TE materials remains largely unknown.",
+      "word": "remains largely unknown"
+    },
+    "2": {
+      "title": "What do topological boundary states do for thermoelectric materials in bulk?",
+      "quote": "The role of topological boundary states in bulk TI composites and heterostructures also remains poorly understood and represents an exciting avenue for enhancing zT.",
+      "word": "poorly understood"
+    }
+  }
+}

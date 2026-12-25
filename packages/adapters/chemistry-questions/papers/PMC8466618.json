@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano11092238",
+  "title": "Some Thermoelectric Phenomena in Copper Chalcogenides Replaced by Lithium and Sodium Alkaline Metals",
+  "authors": "Kubenova and others",
+  "year": "2021",
+  "published": "2021-08-30",
+  "license": "CC-BY-4.0",
+  "topic": "Thermoelectrics",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Why does copper selenide conduct so little heat below room temperature?",
+      "quote": "The ultralow lattice thermal conductivity in the well-ordered simple binary Cu2−δSe compounds below room temperature is quite abnormal and special, but the mechanism is still unknown.",
+      "word": "is still unknown"
+    }
+  }
+}

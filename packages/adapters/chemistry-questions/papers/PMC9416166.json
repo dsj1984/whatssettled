@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano12162810",
+  "title": "Recent Progress in Fabrication and Application of BN Nanostructures and BN-Based Nanohybrids",
+  "authors": "Shtansky and others",
+  "year": "2022",
+  "published": "2022-08-16",
+  "license": "CC-BY-4.0",
+  "topic": "Boron nitride",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "What are the defects in boron nitride that emit single photons?",
+      "quote": "The nature of QEs in h-BN has not been fully elucidated, since the generation and activation mechanisms remain poorly understood.",
+      "word": "poorly understood"
+    }
+  }
+}

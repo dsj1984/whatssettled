@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/gels12090775",
+  "title": "Design and Application of Strong and Tough Low-Friction Hydrogels",
+  "authors": "Wei and others",
+  "year": "2026",
+  "published": "2026-08-30",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogels",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "Can self-healing hydrogels be made to heal faster than they wear away?",
+      "quote": "Whether this mismatch can be overcome by accelerating bond kinetics (e.g., via catalysis, local heating, or mechanochemical activation) or whether it represents an intrinsic limitation of current dynamic chemistries remains a critical open question.",
+      "word": "open question"
+    }
+  }
+}

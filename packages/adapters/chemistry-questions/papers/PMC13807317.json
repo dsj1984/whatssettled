@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/polym18222896",
+  "title": "Bio-Based Adhesives Through the Lens of Crosslinking Chemistry: Mechanisms, Feedstock Compatibility, Performance and Industrial Status",
+  "authors": "Cao and others",
+  "year": "2026",
+  "published": "2026-11-18",
+  "license": "CC-BY-4.0",
+  "topic": "Glue from plants",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "Can a glue from plants match phenol-formaldehyde in wood panels for outdoor use?",
+      "quote": "Pressure-sensitive and hot-melt uses are absent from this literature, water-borne uses are limited to tannin-fortified starch corrugating adhesives, and whether any substitute can match PF in exterior grades remains unanswered.",
+      "word": "remains unanswered"
+    },
+    "2": {
+      "title": "Can a catalyst lower the temperature at which wood panels are pressed with citric acid glue?",
+      "quote": "Open questions are whether catalysts such as sodium hypophosphite can lower pressing temperatures, whether other diacids work in panels, and whether ADP or phytic acid forms P–O–C bonds with biomass.",
+      "word": "Open questions"
+    }
+  }
+}

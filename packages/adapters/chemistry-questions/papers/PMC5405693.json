@@ -1,0 +1,17 @@
+{
+  "doi": "10.3762/bjnano.8.85",
+  "title": "Investigation of growth dynamics of carbon nanotubes",
+  "authors": "Kharlamova and Leiderer",
+  "year": "2017",
+  "published": "2017-04-11",
+  "license": "CC-BY-4.0",
+  "topic": "Carbon nanotubes",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "How can nanotubes of one chirality grow in preference to others?",
+      "quote": "However, the mechanism of chirality selective growth of nanotubes is still debated.",
+      "word": "is still debated"
+    }
+  }
+}
