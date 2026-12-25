@@ -450,13 +450,26 @@ const FIELDS: Readonly<
 };
 
 /** Subjects that OpenAlex does not have, by their ID. Add one only when nothing above fits. */
-const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier }>> = {
+const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_id?: string }>> = {
+  'artificial-intelligence': {
+    name: 'Artificial intelligence',
+    tier: 'computational',
+    openalex_id: 'subfields/1702',
+  },
   cryptography: { name: 'Cryptography', tier: 'security' },
   'verified-software': { name: 'Verified software', tier: 'formal' },
 };
 
-/** Parts that OpenAlex lacks of fields that it has, by their ID, with the number of the field. */
-const OWN_PARTS: Readonly<Record<string, { name: string; field: string }>> = {
+/** Subfields of OpenAlex that are whole fields here. */
+const FIELD_OF_SUBFIELD: Readonly<Record<string, string>> = { '1702': 'artificial-intelligence' };
+
+/**
+ * Parts that OpenAlex lacks of fields that it has, by their ID, with the number of the field
+ * and the tier where it is not that of the field.
+ */
+const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: Tier }>> = {
+  theory: { name: 'Theory of computing', field: '17', tier: 'formal' },
+  games: { name: 'Games', field: '17' },
   security: { name: 'Security and privacy', field: '17' },
   systems: { name: 'Computer systems', field: '17' },
   'general-physics': { name: 'General physics', field: '31' },
@@ -493,6 +506,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '34', // Veterinary medicine
   '35', // Dentistry
   '36', // Health professions
+  'artificial-intelligence',
   'cryptography',
 ]);
 
@@ -521,6 +535,8 @@ export function fieldByNumber(number: string): Field | null {
 
 /** Where a subfield such as `3103` belongs, or null when OpenAlex has no such number. */
 export function placeOfSubfield(subfield: string): Place | null {
+  const whole = FIELD_OF_SUBFIELD[subfield];
+  if (whole !== undefined) return placeOfOwnField(whole);
   for (const [number, { subfields }] of Object.entries(FIELDS)) {
     const name = subfields[subfield];
     const parent = fieldByNumber(number);
@@ -542,8 +558,16 @@ export function placeOfOwnField(id: string): Place | null {
   const part = OWN_PARTS[id];
   const parent = part ? fieldByNumber(part.field) : null;
   if (part && parent) {
-    const row = { ...parent, id: `${parent.id}/${id}`, parent_id: parent.id, name: part.name };
-    return { field: part.field, tier: parent.tier, rows: [parent, { ...row, openalex_id: null }] };
+    const tier = part.tier ?? parent.tier;
+    const row = {
+      ...parent,
+      id: `${parent.id}/${id}`,
+      parent_id: parent.id,
+      name: part.name,
+      openalex_id: null,
+      tier,
+    };
+    return { field: part.field, tier, rows: [parent, row] };
   }
   const own = OWN_FIELDS[id];
   if (!own) return null;

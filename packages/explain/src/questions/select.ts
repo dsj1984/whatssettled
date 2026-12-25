@@ -10,11 +10,15 @@ import type { QuestionState } from './state.ts';
  */
 const FIELDS: ReadonlySet<string> = new Set(['mathematics']);
 
+/** Its problems are all in mathematics too, so being here says nothing about what was approved. */
+const THEORY_OF_COMPUTING = 'computer-science/theory';
+
 /** Problems that belong to these fields and to no other. */
 function inPaidFields(data: Pick<Dataset, 'problem_fields'>): ReadonlySet<string> {
   const inside = new Set<string>();
   const outside = new Set<string>();
   for (const { problem_id, field_id } of data.problem_fields) {
+    if (field_id === THEORY_OF_COMPUTING) continue;
     const [top = ''] = field_id.split('/');
     (FIELDS.has(top) ? inside : outside).add(problem_id);
   }

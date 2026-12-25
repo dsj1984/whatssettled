@@ -300,6 +300,13 @@ describe('QuestionWriter', () => {
     expect(writer.candidates().map((each) => each.problem_id)).toEqual(['P1']);
   });
 
+  it('still covers a problem of mathematics that is in the theory of computing too', () => {
+    const data = sampleData(2);
+    data.problem_fields.push({ problem_id: 'P1', field_id: 'computer-science/theory' });
+    const { writer } = setup({ data });
+    expect(writer.candidates().map((each) => each.problem_id)).toEqual(['P1', 'P2']);
+  });
+
   it('asks nothing about a finding known only by the title of its paper', async () => {
     const data = sampleData();
     for (const row of data.statement_versions) {

@@ -149,6 +149,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `discarded-theories` | Wikipedia's list of superseded theories, one page | Once a week | Pages for theories that science gave up, in eight subjects, positions | Root |
 | `deciphered-scripts` | Wikipedia's article on decipherment, one table | Once a week | Pages for ancient scripts that can be read again, positions | Root |
 | `solved-games` | Wikipedia's article on solved games, two sections | Once a week | Pages for games whose best play is known, positions | Root |
+| `computing-questions` | Wikipedia's list of unsolved problems in computer science, and its category of the same name | Once a week | Pages for open problems of computer science, positions | Root |
 | `ics-chart` | Git, the International Chronostratigraphic Chart, with the table of boundary points from stratigraphy.org | Once a week | Pages for the start of each geologic age, positions | Root |
 | `smithsonian-volcanoes` | The web service of the Smithsonian's Global Volcanism Program, one request | Once a week | Pages for volcanoes that nobody saw erupt, positions | Root |
 | `pleiades` | The daily dump of the Pleiades gazetteer, one packed CSV | Once a week | Pages for ancient places whose site is lost, positions | Root |
@@ -1420,7 +1421,9 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **A score needs both halves.** A reported score without an outside run gets no page, and neither does a run without a report. So the site never says that nobody checked a model only because a name did not match.
 - **"The same" has a margin.** The best outside run may lie below the reported score by twice its own standard error. A lower score counts as "not the same" only if the model was not told to think briefly, and if it did better than guessing. Otherwise there is no page. The page shows both numbers and the margin.
 - **One test so far,** GPQA Diamond. It has one fixed set of questions and one way to count. Scores on programming tests depend on the tools around the model, so they do not compare.
-- **The field has two parts of its own,** "Security and privacy" and "Computer systems". OpenAlex has no such subjects, and ReproDB sorts its conferences this way.
+- **The field has parts of its own,** "Security and privacy", "Computer systems", "Theory of computing" and "Games". OpenAlex has no such subjects, and ReproDB sorts its conferences this way.
+- **Artificial intelligence is a field of its own** since 2026-12-25, because readers look for it by that name. OpenAlex has it as a part of computer science, so its subfield 1702 is mapped to our field in `packages/core/src/fields.ts`.
+- **Class 68 of mathematics is in both fields.** The problems of theoretical computer science, such as P versus NP, are in mathematics and in "Theory of computing", a part of computer science in the `formal` tier. The resolver adds the second place, so no source has to.
 - **The comparison is ours, and the page says so.** The position is stored with the method `derived`. Scores are compared before entries without a claim are dropped, because a run says nothing until it is set beside a report.
 - **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
 

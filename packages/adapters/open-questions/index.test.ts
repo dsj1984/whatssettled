@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
-import { emitFacts, readItem } from '@whatssettled/adapter-kit';
+import { emitFacts, readItem, wikiPieces } from '@whatssettled/adapter-kit';
 import { describeAdapterContract } from '@whatssettled/adapter-kit/contract';
 import { expect, it } from 'vitest';
-import { adapter, piecesOf } from './index.ts';
+import { adapter } from './index.ts';
 import { ARTICLES } from './manifest.ts';
 import { ENTRIES } from './names.ts';
 
@@ -56,5 +56,5 @@ it('skips the table of contents and the notes', () => {
   const html =
     '<h2 id="A"><li>2.2 Quantum gravity</li><li>Quantum gravity: how?</li>' +
     '<h2 id="See_also"><li>Not an entry</li>';
-  expect(piecesOf(html).map(({ text }) => text)).toEqual(['#A', 'Quantum gravity: how?']);
+  expect(wikiPieces(html).map(({ text }) => text)).toEqual(['#A', 'Quantum gravity: how?']);
 });

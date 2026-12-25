@@ -17,9 +17,6 @@ const LAST_YEAR = 2023;
 
 const YEAR = /\b(?:19|20)\d{2}\b/;
 
-/** Computational theory and mathematics. */
-const THEORY = '1703';
-
 const fieldsSchema = z.object({ how: z.string(), year: z.string().nullable() });
 
 export const adapter = defineAdapter({
@@ -64,7 +61,7 @@ export const adapter = defineAdapter({
       names: [name],
       label: 'The game',
       question: `Who wins ${name}, or is it a draw, when nobody makes a mistake?`,
-      subfield: THEORY,
+      subfield: 'own:games',
       tier: 'computational',
       value: 'solved_unspecified',
       word: year ? `${how}, ${year}` : how,

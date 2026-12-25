@@ -1,9 +1,9 @@
 import {
   defineAdapter,
-  htmlToText,
   listedFacts,
   type RawItem,
   wikiArticle,
+  wikiPieces,
 } from '@whatssettled/adapter-kit';
 import { placeOfOwnField, placeOfSubfield } from '@whatssettled/core';
 import { z } from 'zod';
@@ -20,33 +20,6 @@ const SCRIPTS = 'Undeciphered_writing_systems';
 
 const fieldsSchema = z.object({ list: z.string() });
 
-/** A line of the table of contents, such as "2.2 Quantum gravity". */
-const CONTENTS = /^\d{1,2}(?:\.\d+)* \p{Lu}/u;
-
-interface Piece {
-  /** Headings count as `#` and their address. */
-  readonly text: string;
-  readonly html: string;
-}
-
-/** Every entry of a list, first cell of a row and heading, above the notes. */
-export function piecesOf(html: string): Piece[] {
-  // Data for the editor of Wikipedia, which holds tags of its own.
-  const clean = html.replace(/ data-mw=(?:"[^"]*"|'[^']*')/g, '');
-  const start = clean.search(/<h2\b/);
-  const notes = clean.search(/<h2 id="(?:See_also|Notes|References)"/);
-  const body = clean.slice(start, notes === -1 ? undefined : notes);
-  const parts = body.matchAll(
-    /<h[2-4] id="([^"]*)"|<(?:li|dt)\b[^>]*>(.*?)(?=<\/li>|<\/dt>|<ul\b|<dl\b)|<tr\b[^>]*>\s*<t[dh]\b[^>]*>(.*?)<\/t[dh]>/gs,
-  );
-  return [...parts]
-    .map(([, heading, entry, cell]) => {
-      const part = entry ?? cell ?? '';
-      return { text: heading === undefined ? htmlToText(part) : `#${heading}`, html: part };
-    })
-    .filter(({ text }) => !CONTENTS.test(text));
-}
-
 function listOf(item: RawItem): string {
   const list = decodeURIComponent(item.url.slice(ARTICLES.length));
   if (!(list in ENTRIES)) throw new Error(`${item.name} is not one of the lists`);
@@ -59,7 +32,7 @@ export const adapter = defineAdapter({
 
   parse(item) {
     const list = listOf(item);
-    const pieces = piecesOf(item.body);
+    const pieces = wikiPieces(item.body);
     return Object.entries(ENTRIES[list] ?? {}).flatMap(([id, { find, title }]) => {
       const piece =
         pieces.find(({ text }) => text.startsWith(find)) ??

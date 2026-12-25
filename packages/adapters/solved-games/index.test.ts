@@ -25,7 +25,7 @@ describeAdapterContract(adapter, { fixtures: [item], unknownStatus: null });
 
 it('says how a game was solved, and when', () => {
   expect(factsOf('Connect Four')).toMatchObject({
-    page: { key: 'game:connect-four', subfields: ['1703'] },
+    page: { key: 'game:connect-four', subfields: ['own:games'] },
     positions: [{ value: 'solved_unspecified', original_word: 'solved, 1988' }],
   });
   expect(factsOf('English draughts (checkers)').positions[0]?.original_word).toBe(

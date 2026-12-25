@@ -14,7 +14,7 @@ export const AREAS: readonly Area[] = [
   {
     slug: 'math',
     name: AREA_NAMES.math,
-    fields: ['mathematics', 'computer-science', 'cryptography'],
+    fields: ['mathematics', 'computer-science', 'artificial-intelligence', 'cryptography'],
   },
   {
     slug: 'physical',
@@ -63,6 +63,7 @@ export const AREAS: readonly Area[] = [
 /** For the cards of the home page, where a field has the width of one word. */
 export const SHORT_NAMES: Readonly<Record<string, string>> = {
   'computer-science': 'Computing',
+  'artificial-intelligence': 'AI',
   physics: 'Physics',
   materials: 'Materials',
   'earth-science': 'Earth',
