@@ -18,6 +18,7 @@ import { must, type SiteIndex } from '../lib/dataset.ts';
 import { currentPositions, listDisagreements } from '../lib/disagreements.ts';
 import { activeProblems } from '../lib/lists.ts';
 import { papersOf } from '../lib/papers.ts';
+import { rowState } from '../lib/row-state.ts';
 import { headlineOf, leadStatements } from '../lib/status.ts';
 import { buildPacks, packsFor } from '../packs/build.ts';
 import { HEADLINE_RULES } from './advice.ts';
@@ -161,6 +162,11 @@ function claimOut(index: SiteIndex, claim: Claim, url: string): ClaimOut {
   };
 }
 
+function shortStatus(index: SiteIndex, problem: Problem): ProblemItem['short_status'] {
+  const { text, note } = rowState(index, problem);
+  return { text, note };
+}
+
 function problemItem(index: SiteIndex, problem: Problem): ProblemItem {
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   const fields = (index.fieldsByProblem.get(problem.id) ?? []).map((row) => row.field_id);
@@ -177,6 +183,7 @@ function problemItem(index: SiteIndex, problem: Problem): ProblemItem {
       label: statement.label,
       ...headlineOut(headlineOf(index, statement)),
     })),
+    short_status: shortStatus(index, problem),
     statements: statements.length,
     discrepancies: discrepancyTypes(
       index,

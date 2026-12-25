@@ -394,5 +394,20 @@ it('describes every endpoint, with every reference resolved', () => {
     expect(names).toContain(name);
   }
   expect(text).not.toContain('"$ref":"#/$defs');
-  expect(Object.keys(document.paths)).toHaveLength(8);
+  expect(Object.keys(document.paths)).toHaveLength(9);
+});
+
+describe('badges', () => {
+  it('show the short status, and may be shown on any site', async () => {
+    const { short_status } = await answer('/problems/P903', contract.problemAnswer);
+    expect(short_status).toEqual({ text: 'Open', note: null });
+    const response = await get('/problems/P903/badge.svg');
+    expect(response.headers.get('Content-Type')).toBe('image/svg+xml; charset=utf-8');
+    expect(response.headers.get('Cross-Origin-Resource-Policy')).toBe('cross-origin');
+    expect(await response.text()).toContain('aria-label="What’s Settled: Open"');
+  });
+
+  it('do not exist for an ID that was never issued', async () => {
+    await expect(problem('/problems/P999999/badge.svg')).resolves.toMatchObject({ status: 404 });
+  });
 });

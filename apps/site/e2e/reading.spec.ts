@@ -366,3 +366,14 @@ test('a page says when its sources were checked and when it last changed', async
   await page.goto(PAGES.field);
   await expect(page.locator('.dates')).toContainText('Site last checked for updates');
 });
+
+test('a reader copies the BibTeX entry of a problem', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(PAGES.problem);
+  await page.getByText('BibTeX and a badge for your site').click();
+  await page.getByRole('button', { name: 'Copy BibTeX' }).click();
+  await expect(page.getByRole('button', { name: 'Copied' })).toBeVisible();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(
+    /^@misc\{whatssettled-P/,
+  );
+});

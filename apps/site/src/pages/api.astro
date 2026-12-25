@@ -3,6 +3,7 @@ import { SITE_ORIGIN } from '@whatssettled/core';
 import { ADVICE } from '../api/advice.ts';
 import { ERROR_TABLE } from '../api/errors.ts';
 import { statusExample } from '../api/example.ts';
+import { TOOL_TABLE } from '../api/mcp.ts';
 import ContactEmail from '../components/ContactEmail.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
@@ -30,6 +31,7 @@ const REFS = [
 const ENDPOINTS = [
   ['/status?ref={ref}', 'What is known about one identifier'],
   ['/problems/{id}', 'Everything about a problem in one answer: statements, positions, claims'],
+  ['/problems/{id}/badge.svg', 'Its status as a small picture, to show on another site'],
   ['/statements/{id}', 'One exact statement, and who said what about it'],
   ['/claims/{id}', 'One claim, with its evidence and every check on record'],
   ['/problems', 'All problems. Filters: field, headline'],
@@ -189,6 +191,29 @@ const FILES = [
       </tbody>
     </table>
   </Section>
+  <Section title="Connect an AI agent" id="agents">
+    <p>
+      Agents that speak the <a href="https://modelcontextprotocol.io">Model Context Protocol</a> can
+      search and read the site at this address. It needs no key, and it can change nothing:
+    </p>
+    <pre tabindex="0" data-copy="Copy address"><code>{SITE_ORIGIN}/mcp</code></pre>
+    <table class="stack" role="table">
+      <caption>Tools</caption>
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Tool</th><th role="columnheader" scope="col">What it does</th></tr></thead>
+      <tbody role="rowgroup">
+        {TOOL_TABLE.map(({ name, description }) => (
+          <tr role="row"><th role="rowheader" scope="row"><code>{name}</code></th><td role="cell">{description}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </Section>
+  <Section title="Show a status on your site" id="badge" prose>
+    <p>
+      Every problem has a badge that shows its status and changes when the status does. The code to
+      paste is at the end of each problem page, with a BibTeX entry to cite it:
+    </p>
+    <pre tabindex="0"><code>{SITE_ORIGIN}/api/v1/problems/P7/badge.svg</code></pre>
+  </Section>
   <Section title="Lists and limits" id="lists" prose>
     <ul>
       <li>
@@ -248,4 +273,5 @@ const FILES = [
     </p>
     <p>Something missing or wrong? Write to <ContactEmail />.</p>
   </Section>
+  <script src="../scripts/copy.ts"></script>
 </Page>

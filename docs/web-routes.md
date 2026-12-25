@@ -72,10 +72,16 @@ field. Both are made from the code in `apps/site/src/api/`.
 | --- | --- |
 | `/api/v1/status?ref=` | What is known about one identifier |
 | `/api/v1/problems/{id}`, `/statements/{id}`, `/claims/{id}` | One entry, with where each fact came from |
+| `/api/v1/problems/{id}/badge.svg` | The short status as a picture. Every problem page has the code to embed it |
 | `/api/v1/problems?field=&headline=` | A list |
 | `/api/v1/discrepancies?type=&source=` | A list |
 | `/api/v1/changes?since=` | A list, newest first |
 | `/api/v1/sources` | Sources, last run, license |
+
+`POST /mcp` gives AI agents the same answers, and search, over the Model Context
+Protocol. The code is `apps/site/src/api/mcp.ts`, and
+[ADR 0017](design/decisions/0017-agent-endpoint.md) says why it has no SDK. Tools
+may be added. Do not rename one, because people list them in their settings.
 
 Within `v1`, only add fields. Error types are links to `/api#error-{code}`, so
 keep those anchors.

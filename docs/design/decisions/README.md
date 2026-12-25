@@ -20,3 +20,4 @@ Each record is short: context, options, decision, consequences. The owner approv
 | [0014](0014-catalog-files.md) | Search and filters read index files in the browser. Replaces 0009 for people |
 | [0015](0015-pages-on-demand.md) | Most problem pages render on demand, from data in packs. Changes 0002 and 0005 |
 | [0016](0016-code-license.md) | AGPL-3.0 code, and the name and logo are not licensed. Changes 0010 |
+| [0017](0017-agent-endpoint.md) | AI agents search and read at `/mcp`, written without an SDK. Adds to 0005 |

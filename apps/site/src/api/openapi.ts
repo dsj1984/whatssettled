@@ -148,6 +148,19 @@ export function openApiDocument(origin: string) {
         id('P'),
         ID_ERRORS,
       ),
+      '/problems/{id}/badge.svg': {
+        get: {
+          operationId: 'getBadge',
+          summary: 'The status of a problem as a small picture, to show on another site',
+          parameters: id('P'),
+          responses: {
+            200: { description: 'The badge', content: { 'image/svg+xml': { schema: text } } },
+            404: error(ID_ERRORS[404]),
+            410: error(ID_ERRORS[410]),
+            429: error('More than 20 requests in 10 seconds'),
+          },
+        },
+      },
       '/statements/{id}': get(
         'getStatement',
         'One exact statement, with who said what about it',

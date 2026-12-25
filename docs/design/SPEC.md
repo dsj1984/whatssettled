@@ -1067,6 +1067,7 @@ None needs more than five hops or a graph algorithm, so a graph store is not jus
 | Every other problem page | Worker, on demand, from the same component ([ADR 0015](decisions/0015-pages-on-demand.md)) | The same for readers. One day at each Cloudflare location, for one build |
 | Search and filters | Files of the catalog, read by the browser ([ADR 0014](decisions/0014-catalog-files.md)) | One year. The folder is named after its content |
 | `/api/v1/*` | Worker, except `openapi.json`, which is a file | `public, max-age=300`, ETag from the build ID |
+| `/mcp` | Worker, for AI agents ([ADR 0017](decisions/0017-agent-endpoint.md)) | None |
 | `/p/P7`, old slugs, merged IDs | Worker, 301 | `max-age=3600` |
 | Bulk files, `/downloads/*` | Worker, from the R2 bucket `whatssettled-downloads` | One hour for `latest`, one year for dated files |
 
@@ -1078,6 +1079,7 @@ Base: `https://whatssettled.com/api/v1`. JSON only, CORS open, no key.
 | --- | --- |
 | `GET /status?ref={ref}` | Status for one identifier. The agent check |
 | `GET /problems/{id}` | A problem with statements, claims, positions |
+| `GET /problems/{id}/badge.svg` | Its short status as a picture, for other sites. The one answer that is not JSON |
 | `GET /statements/{id}` | One statement with its full vector and provenance |
 | `GET /claims/{id}` | One claim with evidence and assertions |
 | `GET /problems?field=&headline=&cursor=` | List |
