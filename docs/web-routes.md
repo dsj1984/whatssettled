@@ -20,11 +20,13 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
 | `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize` or `an-explanation` |
 | `/disagreements` | Where sources differ |
+| `/disagreements/field/{field}` | The same, for one whole field |
 | `/disagreements/reason/{reason}` | The same, for one kind of disagreement |
 | `/disagreements/source/{source}` | The same, for one source |
 | `/settled` | How much is settled: a ring for each whole field |
 | `/waits` | How long answers took, and what became of early drug approvals |
-| `/changes` | The latest changes of status, newest first |
+| `/changes` | Statuses that moved because of news, newest first |
+| `/changes/ours` | Statuses that changed only because of our own work |
 | `/how-it-works` | Methods, marks and headline rules |
 | `/how-it-works/corrections` | Every correction, newest first |
 | `/sources` | What we read, whether each source is up to date, when it was last checked, and under which license |
