@@ -28,9 +28,11 @@ export const HEALTH_NOTE: Partial<Record<Health, string>> = {
   unread: 'We have not been able to read it yet.',
 };
 
+const stillRead = (health: Health) => health !== 'retired';
+
 /** One line for all sources that we still read. The browser uses it too. */
 export function summaryOf(all: readonly Health[]): string {
-  const read = all.filter((health) => health !== 'retired');
+  const read = all.filter(stillRead);
   const good = read.filter((health) => health === 'good').length;
   if (good === read.length) return `All ${good} sources are up to date`;
   return `${good} of ${read.length} sources are up to date`;
@@ -107,4 +109,9 @@ export function sourceStatuses(index: SiteIndex): SourceStatus[] {
         used: used.get(source.id) ?? 0,
       };
     });
+}
+
+/** How many sources we read: the number that the Sources page opens with. */
+export function sourcesRead(index: SiteIndex): number {
+  return sourceStatuses(index).filter(({ health }) => stillRead(health)).length;
 }
