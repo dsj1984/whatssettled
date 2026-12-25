@@ -1,7 +1,14 @@
 import type { Run, Source } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { must } from './dataset.ts';
-import { healthOf, sourceStatuses, sourcesRead, summaryOf } from './source-health.ts';
+import {
+  fieldsBySource,
+  healthOf,
+  LEVEL_OF,
+  sourceStatuses,
+  sourcesRead,
+  summaryOf,
+} from './source-health.ts';
 import { states } from './testing.ts';
 
 const [template] = states.data.runs;
@@ -56,4 +63,20 @@ it('sums up without the sources that we stopped reading', () => {
 it('counts the sources that the Sources page speaks of', () => {
   const all = sourceStatuses(states).map(({ health }) => health);
   expect(summaryOf(all)).toContain(`${sourcesRead(states)} sources are`);
+});
+
+it('gives red only to a source without a recent good check', () => {
+  const level = (list: Run[]) => LEVEL_OF[health(list)];
+  expect(level(runs(['unchanged', 4]))).toBe('green');
+  expect(level(runs(['failed', 4], ['ok', 3]))).toBe('yellow');
+  expect(level(runs(['held', 4], ['ok', 3]))).toBe('yellow');
+  expect(level(runs(['failed', 4], ['ok', 1]))).toBe('red');
+  expect(level([])).toBe('red');
+  expect(LEVEL_OF.retired).toBeNull();
+});
+
+it('names the whole fields that a source speaks about', () => {
+  const fields = fieldsBySource(states);
+  expect(fields.get('formal-conjectures')?.[0]).toBe('mathematics');
+  for (const id of [...fields.values()].flat()) expect(states.fields.get(id)?.parent_id).toBeNull();
 });

@@ -311,12 +311,44 @@ test('the sources page says what is wrong, and notices when the runs have stoppe
   const row = page.getByRole('row', { name: /Example Registry/ });
   await expect(summary).toHaveText(/^(\d+) of (?!\1 )\d+ sources are up to date$/);
   await expect(row).toContainText('New data on hold');
-  await expect(page.getByRole('listitem').filter({ hasText: 'Example Registry.' })).toBeVisible();
+  await expect(row.locator('.light')).toHaveAttribute('data-light', 'yellow');
 
   await page.clock.setFixedTime(new Date('2028-01-01T00:00:00Z'));
   await page.reload();
   await expect(summary).toHaveText(/^0 of \d+ sources are up to date$/);
   await expect(row).toContainText('Behind schedule');
+  await expect(row.locator('.light')).toHaveAttribute('data-light', 'red');
+});
+
+test('a reader searches, filters and sorts the sources, and can share the result', async ({
+  page,
+}) => {
+  await page.clock.setFixedTime(new Date('2026-12-23T21:00:00Z'));
+  await page.goto(PAGES.sources);
+  const rows = page.locator('#source-rows tr:visible');
+  const all = await rows.count();
+  const words = page.getByRole('searchbox', { name: 'Search sources' });
+
+  await words.fill('Erdős');
+  await expect(rows.first()).toContainText('erdos-db');
+  expect(await rows.count()).toBeLessThan(all);
+  await words.fill('no such source');
+  await expect(rows).toHaveCount(0);
+  await expect(page.getByText('No source matches.')).toBeVisible();
+  await page.getByRole('button', { name: 'Clear filters' }).click();
+  await expect(rows).toHaveCount(all);
+  await expect(page).toHaveURL(PAGES.sources);
+
+  await page.getByRole('button', { name: /^Delayed/ }).click();
+  await expect(rows).toHaveCount(1);
+  await expect(page).toHaveURL(/\?health=yellow$/);
+  await page.reload();
+  await expect(rows).toHaveCount(1);
+  await expect(page.locator('#source-count')).toHaveText(`1 of ${all} sources`);
+
+  await page.goto(`${PAGES.sources}?field=mathematics&sort=health`);
+  await expect(page.getByRole('combobox', { name: 'Field' })).toHaveValue('mathematics');
+  await expect(rows.first()).toContainText('New data on hold');
 });
 
 test('the rings of a field leave when another filter joins, and come back', async ({ page }) => {

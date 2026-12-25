@@ -1,45 +1,69 @@
 ---
-import Answer from '../components/Answer.astro';
-import Section from '../components/Section.astro';
 import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
+import { AREAS } from '../lib/areas.ts';
+import { must } from '../lib/dataset.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import {
   CADENCE_TEXT,
-  HEALTH_NOTE,
+  fieldsBySource,
   HEALTH_TEXT,
+  LEVEL_OF,
+  LEVELS,
   type SourceStatus,
   sourceStatuses,
   summaryOf,
 } from '../lib/source-health.ts';
 import { formatDate, formatDateTime } from '../lib/text.ts';
 
-const index = siteIndex();
-const all = sourceStatuses(index);
-const troubled = all.filter(({ health }) => HEALTH_NOTE[health]);
+/** More would make the row of a source with many fields very tall. */
+const FIRST_FIELDS = 3;
 
-const isFeed = ({ source }: SourceStatus) => source.adapter_kind === 'feed';
-const isLookup = ({ source }: SourceStatus) => source.mode === 'lookup';
-const groups = [
-  {
-    id: 'lists',
-    title: 'Lists and results',
-    note: 'What our pages show comes from these.',
-    rows: all.filter((row) => !isFeed(row) && !isLookup(row)),
-  },
-  {
-    id: 'reference',
-    title: 'Reference works',
-    note: 'We look up names, dates and papers here.',
-    rows: all.filter((row) => !isFeed(row) && isLookup(row)),
-  },
-  {
-    id: 'news',
-    title: 'Watched for news',
-    note: 'We search these for new papers and posts about problems we list. They have no records of their own here.',
-    rows: all.filter(isFeed),
-  },
-].filter(({ rows }) => rows.length > 0);
+const index = siteIndex();
+const fieldsOf = fieldsBySource(index);
+const kindOf = ({ source }: SourceStatus) => {
+  if (source.adapter_kind === 'feed') return 'news';
+  return source.mode === 'lookup' ? 'reference' : 'list';
+};
+const rows = sourceStatuses(index).map((row) => ({
+  ...row,
+  kind: kindOf(row),
+  fields: (fieldsOf.get(row.source.id) ?? []).map((id) => must(index.fields, id)),
+}));
+const total = rows.length;
+
+const KINDS = [
+  { slug: 'list', name: 'Lists and results' },
+  { slug: 'reference', name: 'Reference works' },
+  { slug: 'news', name: 'Watched for news' },
+];
+const kinds = KINDS.map((kind) => ({
+  ...kind,
+  total: rows.filter((row) => row.kind === kind.slug).length,
+})).filter((kind) => kind.total > 0);
+
+const inField = (id: string) => rows.filter(({ fields }) => fields.some((f) => f.id === id)).length;
+const areas = AREAS.map(({ slug, name, fields }) => ({
+  slug,
+  name,
+  fields: fields
+    .map((id) => ({ id, name: index.fields.get(id)?.name ?? id, total: inField(id) }))
+    .filter((field) => field.total > 0),
+})).filter(({ fields }) => fields.length > 0);
+
+/** What the subject menu can choose: whole fields, and the areas that they are in. */
+function subjectsOf({ fields }: (typeof rows)[number]): string {
+  const ids = fields.map(({ id }) => id);
+  const within = AREAS.filter((area) => area.fields.some((id) => ids.includes(id)));
+  return [...within.map(({ slug }) => slug), ...ids].join(' ');
+}
+
+/** Words that the search box finds, beside those that the row shows. */
+function wordsOf({ source, kind, fields }: (typeof rows)[number]): string {
+  const host = new URL(source.home_url).hostname;
+  const rest = fields.slice(FIRST_FIELDS).map(({ name }) => name);
+  return [host, KINDS.find(({ slug }) => slug === kind)?.name, ...rest].join(' ');
+}
 
 /** Who to credit, on what terms, and whose word it repeats. */
 function termsOf({ source }: SourceStatus): string {
@@ -64,82 +88,137 @@ function usedText({ records, used }: SourceStatus): string | null {
   title="Sources | What’s Settled"
   description="Where the records come from, whether each source is up to date, when it was last checked, and its license."
 >
-  <div class="band">
+  <div class="band slim">
     <h1>Sources</h1>
-    <p class="ask">
-      We send readers to these sites and do not try to replace them. A link next to each fact goes to
-      its origin.
+    <p class="ask">We send readers to these sites rather than replace them. Every fact links to its origin.</p>
+    <p class="dates">
+      <span id="summary">{summaryOf(rows.map(({ health }) => health))}</span>
+      <span>Our last run was <time datetime={index.asOf}>{formatDateTime(index.asOf)}</time></span>
     </p>
   </div>
-  <Answer>
-    <h3 id="summary">{summaryOf(all.map(({ health }) => health))}</h3>
-    {
-      troubled.length > 0 && (
-        <ul class="troubled">
-          {troubled.map(({ source, health }) => (
-            <li>
-              <strong>{source.name}.</strong> {HEALTH_NOTE[health]}
-            </li>
-          ))}
-        </ul>
-      )
-    }
-    <p class="foot">
-      Our last run was {formatDateTime(index.asOf)}. Each source has its own schedule, and is up to
-      date while its last good check is recent enough for it.
-    </p>
-  </Answer>
-  {
-    groups.map(({ id, title, note, rows }) => (
-      <Section title={title} note={note} id={id}>
-        <table class="stack checks" role="table">
-          <caption class="vh">When we last read each source: {title}</caption>
-          <thead role="rowgroup">
-            <tr role="row">
-              <th role="columnheader" scope="col">Source</th>
-              <th role="columnheader" scope="col">Health</th>
-              <th role="columnheader" scope="col">Last good check</th>
-              <th role="columnheader" scope="col">Last new data</th>
-              {id !== 'news' && (
-                <th role="columnheader" scope="col">Records</th>
+  <div id="source-tools" role="search" aria-label="Sources">
+    <div class="found-top">
+    <ul class="tabs" aria-label="Health">
+      <li><button type="button" data-level="" aria-pressed="true">All <span class="n">{total}</span></button></li>
+      {
+        LEVELS.map(({ level, name }) => (
+          <li>
+            <button type="button" data-level={level} aria-pressed="false">
+              <span class="light" data-light={level} />{name} <span class="n">{rows.filter(({ health }) => LEVEL_OF[health] === level).length}</span>
+            </button>
+          </li>
+        ))
+      }
+    </ul>
+    <p id="source-count" role="status">{total} sources</p>
+    <button type="button" id="source-clear" class="chip" hidden>Clear filters</button>
+    </div>
+    <div class="found-top">
+      <label class="sort grow">
+        <span class="vh">Search sources</span>
+        <input id="source-words" type="search" placeholder="Search by name, field or license" autocomplete="off" spellcheck="false" />
+      </label>
+      <label class="sort">
+        <span class="vh">Field</span>
+        <select id="source-subject">
+          <option value="">All fields</option>
+          {
+            areas.map(({ slug, name, fields }) => (
+              <optgroup label={name}>
+                <option value={slug}>All of {name}</option>
+                {fields.map((field) => <option value={field.id}>{field.name} ({field.total})</option>)}
+              </optgroup>
+            ))
+          }
+        </select>
+      </label>
+      <label class="sort">
+        <span class="vh">Kind</span>
+        <select id="source-kind">
+          <option value="">All kinds</option>
+          {kinds.map((kind) => <option value={kind.slug}>{kind.name} ({kind.total})</option>)}
+        </select>
+      </label>
+      <label class="sort">
+        <span class="vh">Sort by</span>
+        <select id="source-sort">
+          <option value="">Sort by name</option>
+          <option value="health">Worst health first</option>
+          <option value="new">Newest data first</option>
+          <option value="records">Most records first</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <table class="stack checks" role="table">
+    <caption class="vh">Every source, its health and when we last read it</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">Source</th>
+        <th role="columnheader" scope="col">Fields</th>
+        <th role="columnheader" scope="col">Health</th>
+        <th role="columnheader" scope="col">Last good check</th>
+        <th role="columnheader" scope="col">Last new data</th>
+        <th role="columnheader" scope="col">Records</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup" id="source-rows">
+      {rows.map((row) => {
+        const { source, health, lastGood, lastNew, lateAt, kind, fields, records } = row;
+        return (
+          <tr
+            role="row"
+            data-kind={kind}
+            data-subjects={subjectsOf(row)}
+            data-words={wordsOf(row)}
+            data-new={lastNew}
+            data-records={records}
+          >
+            <th role="rowheader" scope="row">
+              <a href={source.home_url}>{source.name}</a>
+              <span class="fine dim">{termsOf(row)}</span>
+            </th>
+            <td role="cell" data-l={fields.length > 0 ? 'Fields' : undefined}>
+              {fields.slice(0, FIRST_FIELDS).map(({ id, name }, i) => (
+                <Fragment>{i > 0 && ', '}<a href={`/browse/field/${id}`}>{name}</a></Fragment>
+              ))}
+              {fields.length > FIRST_FIELDS && ` and ${fields.length - FIRST_FIELDS} more`}
+              {fields.length === 0 && (
+                <span class="dim">{kind === 'news' ? 'Watched for news in every field' : 'Used to look things up'}</span>
               )}
-            </tr>
-          </thead>
-          <tbody role="rowgroup">
-            {rows.map((row) => {
-              const { source, health, lastGood, lastNew, lateAt } = row;
-              return (
-                <tr role="row">
-                  <th role="rowheader" scope="row">
-                    <a href={source.home_url}>{source.name}</a>
-                    <span class="fine dim">{termsOf(row)}</span>
-                  </th>
-                  <td role="cell" data-l="Health">
-                    <span class="health" data-health={health} data-late-at={lateAt}>{HEALTH_TEXT[health]}</span>
-                  </td>
-                  <td role="cell" data-l="Last good check">
-                    {lastGood ? <time datetime={lastGood}>{formatDateTime(lastGood)}</time> : 'None yet'}
-                    {source.cadence && health !== 'retired' && (
-                      <span class="fine dim">{CADENCE_TEXT[source.cadence]}</span>
-                    )}
-                  </td>
-                  <td role="cell" data-l="Last new data">
-                    {lastNew ? <time datetime={lastNew}>{formatDate(lastNew)}</time> : 'None yet'}
-                  </td>
-                  {id !== 'news' && (
-                    <td role="cell" data-l="Records">
-                      {count(row.records)}
-                      {usedText(row) && <span class="fine dim">{usedText(row)}</span>}
-                    </td>
-                  )}
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </Section>
-    ))
-  }
-  <p class="mt-6"><a href="/disagreements">See where they disagree</a></p>
+            </td>
+            <td role="cell" data-l="Health">
+              <span class="health"><span class="light" data-light={LEVEL_OF[health]} /><span data-health={health} data-late-at={lateAt}>{HEALTH_TEXT[health]}</span></span>
+            </td>
+            <td role="cell" data-l="Last good check">
+              {lastGood ? <time datetime={lastGood}>{formatDateTime(lastGood)}</time> : 'None yet'}
+              {source.cadence && health !== 'retired' && (
+                <span class="fine dim">{CADENCE_TEXT[source.cadence]}</span>
+              )}
+            </td>
+            <td role="cell" data-l="Last new data">
+              {lastNew ? <time datetime={lastNew}>{formatDate(lastNew)}</time> : 'None yet'}
+            </td>
+            <td role="cell" data-l={kind === 'news' ? undefined : 'Records'}>
+              {kind !== 'news' && count(records)}
+              {usedText(row) && <span class="fine dim">{usedText(row)}</span>}
+            </td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+  <p id="source-none" class="nothing" hidden>No source matches. Try fewer words or clear the filters.</p>
+  <section aria-labelledby="colors">
+    <h2 id="colors">What the colors mean</h2>
+    <ul class="levels">
+      {
+        LEVELS.map(({ level, name, meaning }) => (
+          <li><span class="light" data-light={level} /><span><strong>{name}:</strong> {meaning}</span></li>
+        ))
+      }
+    </ul>
+    <p class="mt-6">Each source has its own schedule. <a href="/disagreements">See where they disagree</a></p>
+  </section>
   <script src="../scripts/sources.ts"></script>
 </Page>

@@ -68,8 +68,10 @@
   --ink-2: light-dark(#474d59, #b3b9c6);
   --line: light-dark(#e4e6ec, #2c313b);
   --edge: light-dark(#8a909c, #747b8a);
-  /* Only for a source that is up to date, on the sources page. */
-  --up: light-dark(#15803d, #4ade80);
+  /* Only for the health of a source, on the sources page. */
+  --green: light-dark(#15803d, #4ade80);
+  --yellow: light-dark(#d99a00, #facc15);
+  --red: light-dark(#c81e1e, #f87171);
   --shade: light-dark(rgb(16 18 24 / 24%), rgb(0 0 0 / 70%));
   --area: var(--ink-2);
   --area-ink: light-dark(#1d2f96, #b9c5ff);
@@ -1367,7 +1369,7 @@ body[data-area="all"] {
     gap: 0.5rem;
   }
   .checks tbody th {
-    width: 32%;
+    width: 30%;
   }
   .checks .fine {
     display: block;
@@ -1377,25 +1379,92 @@ body[data-area="all"] {
   .health {
     white-space: nowrap;
   }
-  /* A full mark is up to date and an empty one is not. The words say the same. */
-  .health::before {
-    content: "";
+  /* Three shapes as well as three colors, for readers who cannot tell the colors apart. */
+  .light {
     display: inline-block;
-    width: 0.625rem;
-    height: 0.625rem;
-    margin-right: 0.5rem;
-    border: 2px solid currentcolor;
+    flex: none;
+    width: 0.75rem;
+    height: 0.75rem;
+    forced-color-adjust: none;
+    border: 2px solid var(--ink-2);
     border-radius: 50%;
   }
-  .health[data-health="good"]::before {
-    border-color: var(--up);
-    border-width: 0.3125rem;
+  .light[data-light] {
+    border: 0;
+    background: var(--green);
   }
-  .health:not([data-health="good"]) {
+  .light[data-light="yellow"] {
+    background: var(--yellow);
+    border-radius: 0;
+    clip-path: polygon(50% 4%, 100% 96%, 0 96%);
+  }
+  .light[data-light="red"] {
+    background: var(--red);
+    border-radius: 1px;
+  }
+  .health .light {
+    margin-right: 0.5rem;
+  }
+  .light:is([data-light="yellow"], [data-light="red"]) + [data-health] {
     font-weight: 700;
   }
-  .troubled {
-    margin-top: 0.75rem;
+  .levels li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.625rem;
+    max-width: 66ch;
+    padding-block: 0.25rem;
+  }
+  .band.slim {
+    padding-block: 1.5rem 1.25rem;
+  }
+  .slim h1 {
+    font-size: 2.25rem;
+  }
+  .slim .ask {
+    max-width: none;
+    margin-top: 0.5rem;
+    font-size: 1.0625rem;
+  }
+  .slim .dates {
+    margin-top: 0.5rem;
+  }
+  /* Its filters need the script. */
+  @media (scripting: none) {
+    #source-tools {
+      display: none;
+    }
+  }
+  #source-tools label {
+    flex: 1 1 9rem;
+  }
+  #source-tools :is(input, select) {
+    width: 100%;
+  }
+  @media (max-width: 760px) {
+    /* All four colors stay in sight. */
+    #source-tools .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      width: 100%;
+      border-radius: 1.5rem;
+    }
+    #source-tools .tabs button {
+      width: 100%;
+    }
+  }
+  #source-tools .n {
+    color: var(--ink-2);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+  #source-tools label.grow {
+    flex: 2 1 16rem;
+  }
+  button.chip {
+    font: inherit;
+    background: none;
+    cursor: pointer;
   }
   .cell .mk {
     width: 1.1875rem;
@@ -2096,7 +2165,7 @@ body[data-area="all"] {
     display: none;
   }
   .picks a,
-  .tabs a {
+  .tabs :is(a, button) {
     display: flex;
     align-items: center;
     gap: 0.5rem;
@@ -2144,10 +2213,17 @@ body[data-area="all"] {
   .tabs li {
     flex: none;
   }
-  .tabs a:hover {
+  .tabs button {
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: 0.9375rem;
+    cursor: pointer;
+  }
+  .tabs :is(a, button):hover {
     text-decoration: underline;
   }
-  .tabs [aria-current] {
+  .tabs :is([aria-current], [aria-pressed="true"]) {
     background: light-dark(#fff, #3a414e);
     box-shadow: 0 1px 4px var(--shade);
     font-weight: 600;
@@ -2214,7 +2290,7 @@ body[data-area="all"] {
       clip-path: inset(50%);
     }
   }
-  .sort select {
+  .sort :is(select, input) {
     font: inherit;
     color: var(--ink);
     background: var(--card);
@@ -2593,7 +2669,7 @@ body[data-area="all"] {
     .checks tbody th {
       width: auto;
     }
-    /* Sixty sources with a line for each fact would be a very long page. */
+    /* A hundred sources with a line for each fact would be a very long page. */
     .checks td .fine {
       display: inline;
     }
@@ -2653,6 +2729,7 @@ body[data-area="all"] {
     }
     .picks [aria-current],
     .tabs [aria-current],
+    .tabs [aria-pressed="true"],
     .pager [aria-current="page"],
     #suggestions [aria-selected="true"] {
       outline: 2px solid Highlight;

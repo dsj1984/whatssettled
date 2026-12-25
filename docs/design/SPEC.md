@@ -1304,7 +1304,7 @@ interface ReviewRequest {
 
 **Data-quality metrics**, computed each run and stored: automatic match rate per source, queue length and oldest item, open disagreements by type, median age of position data per source, share of statuses with a source date, explanations by state, corrections in the last 90 days.
 
-**Public status page: yes**, at `/sources`, generated from `runs`. It shows each source's health, last successful check, schedule, last new data, record count, and how many of its records are on our pages. A source is up to date while its last good check is newer than its own `stale_after_h`. The reader's browser checks this again, so the page stays right if the runs stop. It costs nothing, and hiding staleness would contradict the product.
+**Public status page: yes**, at `/sources`, generated from `runs`. It shows each source's health, last successful check, schedule, last new data, record count, how many of its records are on our pages, and the fields it speaks about. A source is green (up to date) while its last check went well and its last good check is newer than its own `stale_after_h`, yellow (delayed) when the last check failed or was held but the last good one is still within that limit, and red (out of date) past the limit or when it was never read. Readers can search the list, filter it by health, field and kind, and sort it. The address keeps what they chose. The reader's browser checks this again, so the page stays right if the runs stop. It costs nothing, and hiding staleness would contradict the product.
 
 ### 4.11 Beyond mathematics
 

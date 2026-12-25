@@ -20,9 +20,10 @@ A well-kept public record: calm, exact, readable. Nothing moves.
 
 Colors, fonts and widths are variables at the top of
 `apps/site/src/styles/global.css`, with light and dark values. Use the variables
-and never a literal color. There is no red, and the only
-green is the dot of a source that is up to date on `/sources`, which the owner asked for. It
-speaks of our own checks and never of a problem.
+and never a literal color. Green, yellow and red are only
+for the health of a source on `/sources`, which the owner asked for. They speak of our own
+checks and never of a problem. Each has a shape of its own (disc, triangle, square) and its
+name in words beside it. `LEVEL_OF` in `lib/source-health.ts` says which is which.
 
 Color means the area of science, and nothing else. The logo alone has all four. `data-area` on an element gives it
 `--area` for fills and `--area-ink` for text. Always put the name of the field or area
