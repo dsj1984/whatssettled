@@ -1895,7 +1895,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 - **Purpose:** find the right problem, and separate problems with similar names.
 - **Each result:** title, one-line question, field, one status as a mark with words, and why its sources differ if they do.
 - **One status per problem** (`lib/row-state.ts`). When the main parts differ and one is open, the status says "in part", with a count below it: "Settled in part. 1 part proved, 2 open." No record says which part is the best known, so none of them speaks for the whole. When none is open, the least certain one leads. The filters still find a problem by the status of any main part.
-- **Which way it went:** "Settled: yes" or "no" beside a yes-or-no question, and otherwise "proved", "disproved", "discarded" or "undecidable". Only where a source says so. Most say just "solved", and then so do we.
+- **Which way it went:** the word of the source: "Settled: proved", "disproved", "discarded" or "undecidable". Never "yes" or "no". "Settled: no" reads as "not settled", and a source judges its own statement, while our question may ask for the opposite. Most sources say just "solved", and then so do we.
 - **Order:** exact alias, then title, then text. Featured problems win ties.
 - **Many of a kind:** detections, planets, particles, gene links, species and other collections (`src/explore/series.ts`) come by the hundred. Drug approvals and rerun papers do not fold, because each title says what it is about. A search that also finds other pages shows the first three of a kind and one link to the rest. Fields without a result are not offered.
 - **Questions:** when nothing has every word, words that only ask, such as "why does", are left out.
