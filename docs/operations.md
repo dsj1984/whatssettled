@@ -44,5 +44,6 @@ schedule of each source, and every page shows a notice if the data is more than 
 ## Cost
 
 Explanations and one-line questions together stop at $10 a month. Sums that
-the owner approved once are counted apart, in `ROUNDS_USD`. Reading new papers stops
+the owner approved once are counted apart, in `ROUNDS_USD`, and `CEILING` limits
+all of it together until January 17, 2027. Reading new papers stops
 at $5. Nothing else costs money for each use. The other limits are in [SPEC 5.9](design/SPEC.md#59-cost-model).

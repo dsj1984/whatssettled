@@ -34,12 +34,18 @@ interface Context {
 /** Parts of one file belong to several problems, and each problem is asked about twice or more. */
 function readOnce(reader: QuestionReader): QuestionReader {
   const texts = new Map<string, Promise<string | null>>();
+  const papers = new Map<string, ReturnType<QuestionReader['read']>>();
   const once = (key: string, read: () => Promise<string | null>) => {
     const text = texts.get(key) ?? read();
     texts.set(key, text);
     return text;
   };
   return {
+    read: (url) => {
+      const paper = papers.get(url) ?? reader.read(url);
+      papers.set(url, paper);
+      return paper;
+    },
     readSourceFile: (url, commit) =>
       once(`${url} ${commit}`, () => reader.readSourceFile(url, commit)),
     readArticle: (url) => once(url, () => reader.readArticle(url)),
@@ -54,6 +60,7 @@ function describeStatus(data: Dataset, state: QuestionState, others: readonly Ch
     `This month, explanations included: $${spent.toFixed(3)} of $${MONTHLY_CAP_USD}`,
     `Left of the money for problems that lists brought: $${leftInRound(state.batches, 'lists').toFixed(3)}`,
     `Left of the money for settled problems: $${leftInRound(state.batches, 'settled').toFixed(3)}`,
+    `Left of the money for problems from arXiv: $${leftInRound(state.batches, 'arxiv').toFixed(3)}`,
     `Questions written: ${data.questions.length}, for $${mine.toFixed(3)} since the start`,
     `In progress: ${state.items.length}`,
     `Given up on: ${state.dropped.length}`,
