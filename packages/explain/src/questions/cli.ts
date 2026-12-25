@@ -61,6 +61,7 @@ function describeStatus(data: Dataset, state: QuestionState, others: readonly Ch
     `Left of the money for problems that lists brought: $${leftInRound(state.batches, 'lists').toFixed(3)}`,
     `Left of the money for settled problems: $${leftInRound(state.batches, 'settled').toFixed(3)}`,
     `Left of the money for problems from arXiv: $${leftInRound(state.batches, 'arxiv').toFixed(3)}`,
+    `Left of the money for the rest of them: $${leftInRound(state.batches, 'arxiv-rest').toFixed(3)}`,
     `Questions written: ${data.questions.length}, for $${mine.toFixed(3)} since the start`,
     `In progress: ${state.items.length}`,
     `Given up on: ${state.dropped.length}`,

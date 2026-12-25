@@ -317,6 +317,7 @@ export class QuestionWriter {
     await this.#submitFor('lists');
     await this.#submitFor('settled');
     await this.#submitFor('arxiv');
+    await this.#submitFor('arxiv-rest');
   }
 
   /** One batch for the problems that this round pays for, or that the monthly cap covers. */

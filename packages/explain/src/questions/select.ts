@@ -39,13 +39,17 @@ const LISTS: ReadonlyMap<string, Round> = new Map([
 ]);
 
 /**
- * The place of each arXiv paper whose problem gets a question. These are the 1,500 most
- * cited, by OpenAlex on 2026-12-25, of the 2,352 whose problem was listed as open. The list
- * is fixed, so that a new paper costs nothing until someone approves it.
+ * The place of each arXiv paper whose problem gets a question. First come the 1,500 most
+ * cited of those listed as open, by OpenAlex on 2026-12-25, then the other open ones and the
+ * rest, in the same order. The list is fixed, so that a new paper costs nothing until
+ * someone approves it.
  */
 const ARXIV_PLACES: ReadonlyMap<string, number> = new Map(
   arxivPapers.map((paper, place) => [paper, place]),
 );
+
+/** So many of them are paid for by the first round, and the others by the second. */
+const FIRST_ARXIV_ROUND = 1_500;
 
 /** The chosen problems from arXiv, each with its place. */
 function arxivPlaces(
@@ -77,7 +81,9 @@ export function listedProblems(
     const paid = listed.get(problem) === null ? null : LISTS.get(source_id);
     listed.set(problem, paid ?? null);
   }
-  for (const problem of arxivPlaces(data).keys()) listed.set(problem, 'arxiv');
+  for (const [problem, place] of arxivPlaces(data)) {
+    listed.set(problem, place < FIRST_ARXIV_ROUND ? 'arxiv' : 'arxiv-rest');
+  }
   return listed;
 }
 

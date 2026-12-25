@@ -58,8 +58,8 @@ without the problems that lists of open questions brought (rule A9). Those of
 `packages/explain/src/money.ts`. When it is spent, the rest get none. Settled problems that
 `NAME_LISTS` in `questions/named.ts` brought have $50, once, as `settled`. We hold only
 their names, so the model reads their Wikipedia article. Of the open problems from arXiv,
-the 1,500 whose papers are cited most have $42, once, as `arxiv`. They are fixed in
-`questions/arxiv-papers.json`, and the model reads the abstract too. Until
+the 1,500 whose papers are cited most have $42, once, as `arxiv`, and the rest from there
+have $32, once, as `arxiv-rest`. They are fixed in `questions/arxiv-papers.json`, and the model reads the abstract too. Until
 January 17, 2027 a ceiling (`CEILING` in `money.ts`) holds for all rounds and months
 together. A question
 costs about $0.03, so count a field's problems, and have the cost approved,

@@ -26,9 +26,10 @@ export const MONTHLY_CAP_USD = 10;
  * information, mathematical physics and computing theory. `texts` is $15, once, approved
  * the same day for full explanations of another 100 well-known problems. `settled` is $50,
  * once, approved the same day for settled problems that a list knows only by name. `arxiv`
- * is $42, once, approved on 2026-12-25 for 1,500 open problems from arXiv papers.
+ * is $42, once, approved on 2026-12-25 for 1,500 open problems from arXiv papers, and
+ * `arxiv-rest` is $32, once, approved the same day for all others from there.
  */
-const ROUNDS_USD = { lists: 12, texts: 15, settled: 50, arxiv: 42 } as const;
+const ROUNDS_USD = { lists: 12, texts: 15, settled: 50, arxiv: 42, 'arxiv-rest': 32 } as const;
 export type Round = keyof typeof ROUNDS_USD;
 
 /** What is left of a round's money, counting what running batches can still cost. */

@@ -279,10 +279,11 @@ describe('QuestionWriter', () => {
 
   it('reads the abstract behind a chosen problem from arXiv, and pays from its round', async () => {
     const data = sampleData(3);
-    // The most cited paper, and one that nobody chose.
+    // The most cited paper, one that nobody chose, and one of the second round.
     for (const [problem, paper] of [
       [1, arxivPapers[0]],
       [2, '9999.99999'],
+      [3, arxivPapers[1_500]],
     ] as const) {
       const ids = data.statements.flatMap((row) =>
         row.problem_id === `P${problem}` ? row.id : [],
@@ -311,13 +312,20 @@ describe('QuestionWriter', () => {
     const reader = { ...fakeReader(), read };
     const { state, model, writer } = setup({ data, more: { reader } });
     await finish(writer);
-    expect(model.ids.filter((id) => !id.startsWith('P3'))).toEqual([
+    expect(model.ids.toSorted()).toEqual([
       'P1-question-1',
       'P1-question-check-1',
+      'P3-question-1',
+      'P3-question-check-1',
     ]);
     const request = model.batches.flat().find(({ id }) => id === 'P1-question-1');
     expect(request?.user).toContain('We bound the number of primes.');
-    expect(state.batches.filter((batch) => batch.round === 'arxiv')).toHaveLength(2);
+    expect(state.batches.map((batch) => batch.round).toSorted()).toEqual([
+      'arxiv',
+      'arxiv',
+      'arxiv-rest',
+      'arxiv-rest',
+    ]);
   });
 
   it('stays under the ceiling over all spending until it ends', async () => {
