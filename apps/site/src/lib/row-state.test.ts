@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { SiteIndex } from './dataset.ts';
 import { activeProblems } from './lists.ts';
 import { disagreementNote, rowState } from './row-state.ts';
-import { answerWord, headlineText } from './settled-answer.ts';
+import { headlineText } from './settled-answer.ts';
 import { leadStatements } from './status.ts';
 import { states } from './testing.ts';
 
@@ -60,6 +60,13 @@ describe('the one status of a problem', () => {
     expect(stateOf(['H2'], ['H8']).text).toBe('Disputed');
   });
 
+  it('gives the word of the source, and no "no" beside a question that may ask the opposite', () => {
+    const [index, problem] = withParts([['H16', 'disproved']]);
+    const question = { ...states.data.questions[0], text: 'Can there be more than that?' };
+    const asked = { ...index, questionByProblem: new Map([[problem.id, question]]) } as SiteIndex;
+    expect(rowState(asked, problem).text).toBe('Settled: disproved');
+  });
+
   it('says which way it was settled, and never guesses', () => {
     expect(stateOf(['H16', 'disproved']).text).toBe('Settled: disproved');
     expect(stateOf(['H16', 'solved_unspecified'])).toMatchObject({ text: 'Settled', note: null });
@@ -67,18 +74,6 @@ describe('the one status of a problem', () => {
       text: 'Settled',
       note: 'The answer differs by part',
     });
-  });
-});
-
-describe('yes and no', () => {
-  it.each([
-    ['Is the Earth flat?', 'no'],
-    ['When something burns, does it give off a substance?', 'no'],
-    ['For what share of primes does it hold?', 'disproved'],
-    ['As n grows, how many are there?', 'disproved'],
-    [null, 'disproved'],
-  ])('fit %j', (question, word) => {
-    expect(answerWord('disproved', question)).toBe(word);
   });
 });
 

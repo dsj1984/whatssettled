@@ -2,12 +2,10 @@ import { type Problem, type Statement, verdictOf } from '@whatssettled/core';
 import type { Row } from '../explore/view.ts';
 import type { SiteIndex } from './dataset.ts';
 import { DISAGREEMENT_TYPES, type DisagreementType } from './disagreements.ts';
-import { questionOf } from './problem-page.ts';
-import { answerOf, answerWord } from './settled-answer.ts';
+import { answerOf } from './settled-answer.ts';
 import { headlineOf, leadStatements } from './status.ts';
 import { STATUS_GROUPS, type StatusGroup } from './status-groups.ts';
 import { statusOfRule } from './status-kinds.ts';
-import { inlineToText } from './text.ts';
 
 /** Somebody has raised a problem, so no other part may hide it. */
 const ALARMS = ['conflicting', 'disputed'];
@@ -31,8 +29,7 @@ function tally(parts: readonly Part[]): string {
     (a, b) => STATUS_GROUPS.indexOf(a.group) - STATUS_GROUPS.indexOf(b.group),
   );
   for (const { group, answer } of inOrder) {
-    const word =
-      group.slug === 'settled' && answer ? answerWord(answer, null) : group.short.toLowerCase();
+    const word = group.slug === 'settled' && answer ? answer : group.short.toLowerCase();
     words.set(word, (words.get(word) ?? 0) + 1);
   }
   return [...words].map(([word, n], i) => `${i === 0 ? count(n, 'part') : n} ${word}`).join(', ');
@@ -89,10 +86,8 @@ export function rowState(index: SiteIndex, problem: Problem): Row['state'] {
   if (slug !== 'settled') return { icon: slug, text: short, note: claimNote(index, statements) };
   const answers = new Set(parts.map(({ answer }) => answer));
   if (answers.size > 1) return { icon: slug, text: short, note: 'The answer differs by part' };
-  // With several parts, a "yes" would not say to which of them.
-  const question = parts.length === 1 ? questionOf(index, problem.id) : null;
-  const word = first.answer && answerWord(first.answer, question && inlineToText(question));
-  return { icon: slug, text: word ? `${short}: ${word}` : short, note: null };
+  const text = first.answer ? `${short}: ${first.answer}` : short;
+  return { icon: slug, text, note: null };
 }
 
 const REASONS: Readonly<Record<DisagreementType['id'], string>> = {
