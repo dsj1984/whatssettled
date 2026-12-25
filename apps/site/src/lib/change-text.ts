@@ -66,7 +66,7 @@ function byEvent(index: SiteIndex, event: Assertion, statementId: string): strin
     return who ? `${who} claimed a ${noun}.` : `A ${noun} was claimed.`;
   }
   const deed = DEEDS[`${event.dimension}:${event.value}`];
-  return deed ? `${actorName(index, event.actor_id)} ${deed.replace('%', noun)}.` : null;
+  return deed ? `${actorName(index, event.actor_id)} ${deed.replaceAll('%', noun)}.` : null;
 }
 
 /** What happened, for the lists of changes: who did what, and never whether they are right. */
