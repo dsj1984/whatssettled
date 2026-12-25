@@ -50,6 +50,11 @@ const summary = page.question
       ? `${page.title}: ${listed.headline}`
       : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
 const description = page.caution ? `${summary} ${page.caution}` : summary;
+/** A question in our own words says nothing more under the opening question of an explanation. */
+const isAskedTwice =
+  page.question !== null &&
+  listed?.says?.source === null &&
+  listed.says.text?.endsWith('?') === true;
 const checks = checksOf(info.checks, page.dates.sources);
 /** More than this would push the rest of the page out of sight. */
 const MOST_ROWS = 4;
@@ -118,7 +123,7 @@ const ENOUGH_TO_JUMP = 4;
     {!page.question && finding && (
       <p class="ask">Reported by <a href={finding.paper.url}>{finding.paper.by}</a>.</p>
     )}
-    {listed?.says && !listed.isQuestion && (
+    {listed?.says && !listed.isQuestion && !isAskedTwice && (
       <p class={page.question ? 'mt-3' : 'ask'}>{listed.says.text}</p>
     )}
     {page.question && finding && (

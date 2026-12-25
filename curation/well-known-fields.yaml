@@ -64,7 +64,6 @@
   read:
     - https://en.wikipedia.org/wiki/Weather_forecasting
     - https://en.wikipedia.org/wiki/Numerical_weather_prediction
-    - https://en.wikipedia.org/wiki/GraphCast
 
 - problem: "Dark energy"
   read:
@@ -74,7 +73,6 @@
 - problem: "Hubble tension"
   read:
     - https://en.wikipedia.org/wiki/Hubble's_law
-    - https://en.wikipedia.org/wiki/Hubble_tension
 
 - problem: "Fermi paradox"
   read:
@@ -233,7 +231,6 @@
 - problem: "Astrophysical jets"
   read:
     - https://en.wikipedia.org/wiki/Astrophysical_jet
-    - https://en.wikipedia.org/wiki/Relativistic_jet
 
 - problem: "Flyby anomaly"
   read:
@@ -343,6 +340,7 @@
 - problem: "Extra dimensions"
   read:
     - https://en.wikipedia.org/wiki/Extra_dimensions
+    - https://en.wikipedia.org/wiki/Kaluza%E2%80%93Klein_theory
     - https://en.wikipedia.org/wiki/String_theory
 
 - problem: "Can fusion driven by X-rays from a laser-heated container give off more energy than the laser delivers?"
@@ -455,7 +453,6 @@
   read:
     - https://en.wikipedia.org/wiki/Weather_forecasting
     - https://en.wikipedia.org/wiki/Numerical_weather_prediction
-    - https://en.wikipedia.org/wiki/GraphCast
 
 - problem: "Linear A"
   read:
@@ -512,7 +509,7 @@
 
 - problem: "Japonic-Koreanic language family"
   read:
-    - https://en.wikipedia.org/wiki/Japanese%E2%80%93Koreanic_languages
+    - https://en.wikipedia.org/wiki/Comparison_of_Japanese_and_Korean
     - https://en.wikipedia.org/wiki/Classification_of_the_Japonic_languages
 
 - problem: "Niger–Congo language family"
@@ -620,7 +617,6 @@
 
 - problem: "Where are the lost Imperial Fabergé eggs?"
   read:
-    - https://en.wikipedia.org/wiki/Lost_Faberg%C3%A9_eggs
     - https://en.wikipedia.org/wiki/Faberg%C3%A9_egg
 
 - problem: "Where is the menorah of the Second Temple?"

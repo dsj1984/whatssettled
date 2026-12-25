@@ -28,7 +28,9 @@ Report each problem you find as one issue with a type:
   something is unknown or unexplained, which idea is accepted or most likely,
   that work goes on, or anything else that could become false when a new result
   comes out. Describing ideas side by side, saying what an answer would have to
-  explain, and reporting what was found in a named year are not leaks.
+  explain, saying what people study the question for, and reporting what was
+  found in a named year are not leaks. What people study it for needs no passage
+  when it follows from the question itself.
 - `invented_application`: a practical use, or a stated link to one, that the
   pack does not document, or a `kind` that is more optimistic than the pack.
 - `unclear_question`: `one_line` uses a word or idea that someone without any
