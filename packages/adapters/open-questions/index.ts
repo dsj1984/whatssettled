@@ -5,7 +5,7 @@ import {
   wikiArticle,
   wikiPieces,
 } from '@whatssettled/adapter-kit';
-import { placeOfOwnField, placeOfSubfield } from '@whatssettled/core';
+import { placeOfCode } from '@whatssettled/core';
 import { z } from 'zod';
 import { ARTICLES, manifest } from './manifest.ts';
 import { ENTRIES } from './names.ts';
@@ -28,11 +28,12 @@ function listOf(item: RawItem): string {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const list = listOf(item);
-    const pieces = wikiPieces(item.body);
+    // Categories have short addresses, and articles have whole ones.
+    const pieces = wikiPieces(item.body.replaceAll('href="/wiki/', `href="${ARTICLES}`));
     return Object.entries(ENTRIES[list] ?? {}).flatMap(([id, { find, title }]) => {
       const piece =
         pieces.find(({ text }) => text.startsWith(find)) ??
@@ -53,8 +54,7 @@ export const adapter = defineAdapter({
     const { list } = fieldsSchema.parse(record.fields);
     const entry = ENTRIES[list]?.[record.native_id];
     if (!entry) throw new Error(`${record.native_id} is not in names.ts`);
-    const [, own] = /^own:(.*)/.exec(entry.subfield) ?? [];
-    const place = own ? placeOfOwnField(own) : placeOfSubfield(entry.subfield);
+    const place = placeOfCode(entry.subfield);
     if (!place) throw new Error(`There is no subfield ${entry.subfield}`);
     const isScript = list === SCRIPTS;
     return listedFacts({

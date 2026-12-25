@@ -41,7 +41,7 @@ page: {
   key: 'exoplanet:kepler-22-b',
   title: 'Kepler-22 b',
   names: ['KOI-87.01'],
-  subfields: ['3103'],
+  subfields: ['own:exoplanets'],
 },
 ```
 
@@ -50,7 +50,8 @@ page: {
   never change how it is made.
 - **`subfields`** are numbers from OpenAlex, the main one first. For mathematics
   use `msc:68`, and for what OpenAlex lacks `own:verified-software` (a field)
-  or `own:security` (a part of a field). The
+  or `own:security` (a part of a field). OpenAlex files astronomy under physics,
+  and here it has parts of its own, such as `own:cosmology`. The
   tables are in `packages/core/src/fields.ts`.
 - **`opens: false`** is for a record that adds to a page and is no reason to
   have one. With `'alone'` it opens a page only while no other record does.

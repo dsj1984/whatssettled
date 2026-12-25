@@ -583,7 +583,7 @@ function addViews(b: DatasetBuilder): void {
 
 /** Invented planets, one for each headline that rests on what lists say. */
 function addListed(b: DatasetBuilder): void {
-  b.field('physics', 'Physics and astronomy', null, null, 'empirical');
+  b.field('physics', 'Physics', null, null, 'empirical');
   for (const [id, name] of [
     ['list-one', 'Example list one'],
     ['list-two', 'Example list two'],

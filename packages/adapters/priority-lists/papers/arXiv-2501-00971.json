@@ -1,0 +1,33 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2501.00971",
+  "title": "Open Questions and Future Directions in Titan Science",
+  "authors": "Nixon et al.",
+  "published": "2025-01-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Titan, the largest moon of Saturn",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What were the building blocks of Titan?",
+    "2": "How does Titan fit into the dynamical history of the Saturn system?",
+    "3": "When and how did Titan’s atmosphere form?",
+    "4": "Titan: What is the internal state of differentiation including the core?",
+    "5": "Is Titan’s deep water ocean sterile?",
+    "6": "Titan: Does the crust contain significant amounts of clathrates?",
+    "7": "Is there active geotectonic activity on Titan at the present day?",
+    "8": "Are Titan’s lakes and seas connected through the sub-surface?",
+    "9": "What is the composition of Titan seas and lakes?",
+    "10": "How are molecules produced in Titan’s atmosphere altered on the surface?",
+    "11": "What is the origin and composition of Titan’s dunes?",
+    "12": "Titan: When were the river channels carved and the low latitude seas filled?",
+    "13": "Titan: Is there exposed water (or other) ice on the surface?",
+    "14": "Titan: What types of clouds exist in the troposphere and stratosphere?",
+    "15": "How often does it rain on Titan?",
+    "16": "Titan: What is the availability of [phosphorus] and [sulfur] compounds for chemistry?",
+    "17": "What is the composition of Titan’s aerosols?",
+    "18": "Titan: What is the cause of the tilted atmospheric rotation?",
+    "19": "Titan: Are there important biological precursor molecules produced in the atmosphere?",
+    "20": "Is Titan’s atmosphere stable over time?"
+  }
+}

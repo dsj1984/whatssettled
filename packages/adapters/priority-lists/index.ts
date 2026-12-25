@@ -1,5 +1,5 @@
 import { defineAdapter, listedFacts, type RawItem } from '@whatssettled/adapter-kit';
-import { placeOfSubfield, slugify } from '@whatssettled/core';
+import { placeOfCode, slugify } from '@whatssettled/core';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 
@@ -45,7 +45,7 @@ function idOf(name: string): string {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
 
   parse(item) {
     const id = idOf(item.name);
@@ -66,7 +66,7 @@ export const adapter = defineAdapter({
     const { authors, doi, paper, published, subfield, topic, word, year } = fieldsSchema.parse(
       record.fields,
     );
-    const place = placeOfSubfield(subfield);
+    const place = placeOfCode(subfield);
     if (!place) throw new Error(`There is no subfield ${subfield}`);
     const by = `${authors} (${year})`;
     return listedFacts({

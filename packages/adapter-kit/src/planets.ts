@@ -78,8 +78,7 @@ export function planetSuffix(written: string): string | null {
   return /(?:(?<=[ \dA-D)])[b-z]|\.\d\d)$/.exec(written.trim())?.[0] ?? null;
 }
 
-/** OpenAlex: Astronomy and Astrophysics. */
-const SUBFIELD = '3103';
+const SUBFIELD = 'own:exoplanets';
 
 /** Null for what the catalog does not say. The address is where a reader can check it. */
 export type PlanetDetail = readonly [name: string, value: string | number | null, url?: string];

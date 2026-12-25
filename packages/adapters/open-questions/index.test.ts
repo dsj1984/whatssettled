@@ -11,7 +11,10 @@ import { ENTRIES } from './names.ts';
 const items = Object.keys(ENTRIES).map((list) => ({
   name: list,
   url: ARTICLES + list,
-  body: readFileSync(path.join(import.meta.dirname, `fixtures/${list}.html`), 'utf8'),
+  body: readFileSync(
+    path.join(import.meta.dirname, `fixtures/${list.replace(':', '_')}.html`),
+    'utf8',
+  ),
   context: {},
 }));
 const records = items.flatMap((item) => readItem(adapter, item));
@@ -34,7 +37,7 @@ it('finds every entry, each under one name', () => {
 
 it('says that a question is listed as open, in the word of its list', () => {
   expect(factsOf('dark-matter')).toMatchObject({
-    page: { key: 'question:dark-matter', subfields: ['3103'] },
+    page: { key: 'question:dark-matter', subfields: ['own:cosmology'] },
     positions: [{ value: 'stated_open', original_word: 'unsolved' }],
   });
   expect(factsOf('voynich-manuscript')).toMatchObject({
@@ -57,4 +60,10 @@ it('skips the table of contents and the notes', () => {
     '<h2 id="A"><li>2.2 Quantum gravity</li><li>Quantum gravity: how?</li>' +
     '<h2 id="See_also"><li>Not an entry</li>';
   expect(wikiPieces(html).map(({ text }) => text)).toEqual(['#A', 'Quantum gravity: how?']);
+});
+
+it('reads the entries of a category, and links to the article of each', () => {
+  const record = records.find(({ native_id }) => native_id === 'odd-radio-circles');
+  expect(record?.url).toBe('https://en.wikipedia.org/wiki/Odd_radio_circle');
+  expect(factsOf('odd-radio-circles').page?.subfields).toEqual(['own:space-signals']);
 });

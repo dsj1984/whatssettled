@@ -59,6 +59,12 @@ describe('createHttpClient', () => {
     expect((await http.get(URL_A)).body).toBe('id,title\n1,Ištunda');
   });
 
+  it('keeps every byte of a FITS file', async () => {
+    const bytes = Buffer.from([...Buffer.from('SIMPLE  = T'), 0x00, 0x80, 0xff]);
+    const { http } = client([new Response(new Uint8Array(bytes))]);
+    expect(Buffer.from((await http.get(URL_A)).body, 'latin1')).toEqual(bytes);
+  });
+
   it('names the next page', async () => {
     const link = '</list?page=1>; rel="prev", </list?page=3>; rel="next"';
     const { http } = client([status(200, { link }), status(200)]);

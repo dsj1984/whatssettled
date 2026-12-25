@@ -8,8 +8,7 @@ import type { ParsedRecord, RawItem, StoredRecord } from './types.ts';
  * list by an outside group that searched the same data. Two adapters read it, one for each voice.
  */
 const ORIGIN = 'https://gwosc.org';
-/** OpenAlex: Astronomy and Astrophysics. */
-const SUBFIELD = '3103';
+const SUBFIELD = 'own:gravitational-waves';
 
 const listSchema = z.object({
   events: z.record(

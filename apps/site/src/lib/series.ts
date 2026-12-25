@@ -37,6 +37,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'crypto-status': 'schemes',
   'fda-early-approvals': 'approvals',
   reprodb: 'reruns',
+  'fermi-lat': 'gamma-rays',
+  'nasa-sentry': 'asteroids',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

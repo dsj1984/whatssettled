@@ -62,7 +62,7 @@ describe('browse groups', () => {
     const others = fieldGroups(states).filter(({ name }) =>
       [
         'Psychology',
-        'Physics and astronomy',
+        'Physics',
         'Medicine',
         'Computer science',
         'Cryptography',

@@ -563,6 +563,25 @@ An entry that its article drops loses its position on the next weekly run. A new
 - **Dentistry, chemical engineering and materials.** No list with a license that allows quoting, or fewer questions than a field needs to open. Energy and engineering have lists since the search of 2026-12-25, below.
 - **Fair division.** Mostly problems of mathematics that have a page already.
 
+### Astronomy
+
+Checked 2026-12-25.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| [Fermi LAT 16-year source list](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/psc/) (FL16Y) | `fermi-lat` | [Free to use with an acknowledgment](https://fermi.gsfc.nasa.gov/ssc/data/policy/) | 7,220 gamma-ray sources: 452 identified, 4,654 near a likely object, 2,114 unexplained | An early version of the fifth catalog. Pages go by the name in the fourth, which the list repeats, so they survive the next release. Capitals in the class mean "identified", and `UNK` in capitals still means that nobody knows what the object is |
+| [Sentry](https://cneos.jpl.nasa.gov/sentry/), by [its interface for programs](https://ssd-api.jpl.nasa.gov/doc/sentry.html) | `nasa-sentry` | Work of the US government | 2,282 asteroids with a chance to hit Earth, and 3,623 removed with the day | A removed one has only its number, so the seven numbered ones have their names in `index.ts` |
+| Wikipedia's [list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy) and [category](https://en.wikipedia.org/wiki/Category:Unsolved_problems_in_astronomy) of unsolved problems in astronomy | `open-questions` | CC BY-SA 4.0, names and links only | 30 more questions, such as odd radio circles and lunar swirls | The category still holds riddles that have been solved, such as the signal BLC1 |
+| Papers on open questions about [Titan](https://arxiv.org/abs/2501.00971), [massive stars](https://arxiv.org/abs/2209.04165), [the Solar System](https://arxiv.org/abs/2211.04474), [Uranus](https://arxiv.org/abs/2401.08900) and [primordial black holes](https://arxiv.org/abs/2403.02907) | `priority-lists` | CC BY 4.0 | 55 questions in the words of the authors | Many lists of this kind have a license that forbids quoting |
+
+**Looked at and not used:**
+
+- **The two US decadal surveys,** which hold the best-known lists of questions in astronomy and planetary science. The National Academies keep the copyright.
+- **[NASA's science gaps for exoplanets](https://arxiv.org/abs/2507.18665).** CC BY-NC-SA, which does not fit our license.
+- **[Goals of NASA's Mars program](https://science.nasa.gov/wp-content/uploads/2026/10/mep-science-objectives-2026b.pdf).** Areas of work. The one clear question, life on Mars, has a page.
+- **[UK astronomy roadmap](https://arxiv.org/abs/2301.05457).** CC BY, but its questions are quoted from a European roadmap whose license was not found.
+- **TeVCat.** Its `robots.txt` answers with reservations about reuse, and Fermi covers the same kind of source.
+
 ### Energy and engineering
 
 Checked 2026-12-25. Each list was copied once, so nothing needs upkeep, and each page names the date of its list. Every question is in the words of its source. A subject before a colon is ours, and square brackets replace an abbreviation.
