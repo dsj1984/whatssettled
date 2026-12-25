@@ -37,6 +37,8 @@ const POLL_MS = 60_000;
 const REFERENCE_INTERVAL_MS = 2_000;
 /** Questions read only files on GitHub, thousands of them. */
 const FILE_INTERVAL_MS = 300;
+/** DataCite allows 500 requests in five minutes. */
+const PAPER_INTERVAL_MS = 700;
 const ARTICLE_INTERVAL_MS = 1_000;
 
 const repoRoot = path.resolve(import.meta.dirname, '../../..');
@@ -92,6 +94,7 @@ async function main(): Promise<void> {
       root: values.data,
       reader: {
         ...createReferenceReader(createHttpClient({ minIntervalMs: FILE_INTERVAL_MS })),
+        read: createReferenceReader(createHttpClient({ minIntervalMs: PAPER_INTERVAL_MS })).read,
         ...createArticleReader(createHttpClient({ minIntervalMs: ARTICLE_INTERVAL_MS })),
       },
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),

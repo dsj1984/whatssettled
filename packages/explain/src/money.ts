@@ -25,9 +25,10 @@ export const MONTHLY_CAP_USD = 10;
  * is $12, once, approved on 2026-12-24 for the problems that three lists brought: quantum
  * information, mathematical physics and computing theory. `texts` is $15, once, approved
  * the same day for full explanations of another 100 well-known problems. `settled` is $50,
- * once, approved the same day for settled problems that a list knows only by name.
+ * once, approved the same day for settled problems that a list knows only by name. `arxiv`
+ * is $42, once, approved on 2026-12-25 for 1,500 open problems from arXiv papers.
  */
-const ROUNDS_USD = { lists: 12, texts: 15, settled: 50 } as const;
+const ROUNDS_USD = { lists: 12, texts: 15, settled: 50, arxiv: 42 } as const;
 export type Round = keyof typeof ROUNDS_USD;
 
 /** What is left of a round's money, counting what running batches can still cost. */
@@ -37,6 +38,29 @@ export function leftInRound(charges: readonly Charge[], round: Round): number {
     .reduce(
       (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
       ROUNDS_USD[round] as number,
+    );
+}
+
+/**
+ * On 2026-12-25 the owner set a ceiling of $120 for everything until January 17: every
+ * round, every monthly cap, and the reader of new papers. That reader keeps its own books
+ * and can use up to $10 of it in the two months, so this is what is left for this package.
+ */
+const CEILING = {
+  from: '2026-12-25T16:13:00Z',
+  until: '2027-01-18T00:00:00Z',
+  usd: 110,
+} as const;
+
+/** What the ceiling still allows. `charges` must hold those of explanations and questions. */
+export function leftUnderCeiling(charges: readonly Charge[], now: Date): number {
+  const from = Date.parse(CEILING.from);
+  if (now.getTime() >= Date.parse(CEILING.until)) return Number.POSITIVE_INFINITY;
+  return charges
+    .filter((charge) => Date.parse(charge.submitted_at) >= from)
+    .reduce(
+      (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
+      CEILING.usd as number,
     );
 }
 
