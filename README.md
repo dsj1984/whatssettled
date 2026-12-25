@@ -48,6 +48,19 @@ AI-agent workflow framework that supplies the `.agents/` directory.
 
 ## License
 
-Code is [MIT licensed](LICENSE). The data and explanations are under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted statements keep
-the license of their source.
+Copyright (C) 2026 dsj1984.
+
+- **Code:** the [GNU Affero General Public License, version 3](LICENSE)
+  (AGPL-3.0-only). If you run a changed version as a website, you must offer its
+  visitors your source code.
+- **Data and explanations:**
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted statements
+  keep the license of their source.
+- **Name and logo:** not included in either license. Give credit to "What's
+  Settled" and link to it, but do not use the name or logo for your own site or
+  product, or in a way that suggests we run or endorse it.
+- **Work by others:** the fonts and the `.agents/` directory keep their own
+  licenses.
+
+Versions published before 2026-12-25 were under the MIT license, and copies of
+those stay under it.
