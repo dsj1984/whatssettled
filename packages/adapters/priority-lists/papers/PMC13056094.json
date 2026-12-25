@@ -1,0 +1,20 @@
+{
+  "year": "2026",
+  "doi": "10.1073/pnas.2531134123",
+  "title": "What is quantum biology?",
+  "authors": "Scholes and Fleming",
+  "published": "2026-03-20",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Quantum biology",
+  "subfield": "1304",
+  "tasks": false,
+  "questions": {
+    "1": "What undiscovered functions could be enabled by quantum effects in biological systems?",
+    "2": "Quantum biology: can we articulate an advantage that the quantum mechanism confers compared to a classical counterpart?",
+    "3": "Are there ways in which a large classical system can appear to exhibit quantum properties?",
+    "4": "Quantum biology: how can entanglement be measured in complex systems?",
+    "5": "Quantum biology: how would molecular-scale function enabled by entanglement scale up to the biological scale—and still retain distinct signatures of quantum correlations?",
+    "6": "How are the microscale mechanisms that engage quantum-mechanical or quantum-like phenomena amplified to the biological scale so as to provide a functional basis for new classical functions?"
+  }
+}

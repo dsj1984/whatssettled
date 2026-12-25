@@ -1,0 +1,40 @@
+{
+  "year": "2016",
+  "doi": "10.1088/0031-8949/92/1/012501",
+  "title": "Life, the Universe, and everything—42 fundamental questions",
+  "authors": "Allen and Lidström",
+  "published": "2016-11-15",
+  "license": "CC-BY-3.0",
+  "word": "fundamental questions",
+  "topic": "Fundamental questions",
+  "subfield": "own:general-physics",
+  "elsewhere": {
+    "2": "3106",
+    "3": "3106",
+    "4": "own:cosmology",
+    "5": "3106",
+    "6": "3106",
+    "7": "3104",
+    "8": "3104",
+    "9": "3104",
+    "11": "3106",
+    "12": "3106"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "What is the origin of the entropy and temperature of black holes?",
+    "2": "Why are the particles of ordinary matter copied twice at higher energy?",
+    "3": "Are Einstein relativity and standard field theory always valid?",
+    "4": "Is our universe stable?",
+    "5": "Are quarks always confined inside the particles that they compose?",
+    "6": "What are the complete phase diagrams for systems with nontrivial forces, such as the strong nuclear force?",
+    "7": "What new forms of superconductivity and superfluidity remain to be discovered?",
+    "8": "What new topological phases remain to be discovered?",
+    "9": "What other new phases and forms of matter remain to be discovered?",
+    "10": "Are there exotic features in the geometry of spacetime, perhaps including those which could permit time travel?",
+    "11": "Why do all forces have the form of gauge theories?",
+    "12": "Why is Nature described by quantum fields?",
+    "13": "Is physics mathematically consistent?",
+    "14": "What are the ultimate limits to theoretical, computational, experimental, and observational techniques?"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "year": "2025",
+  "doi": "10.1039/d4sm01289e",
+  "title": "Liquid slide electrification: advances and open questions",
+  "authors": "Ratschow et al.",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Electric charge from sliding drops",
+  "subfield": "own:fluids",
+  "tasks": false,
+  "questions": {
+    "1": "How does the drop charge evolve, when a drop slides over a surface?",
+    "2": "Drops sliding over a surface: how long do surface charges remain on a surface?",
+    "3": "How is the surface charge formed at the interface between a solid hydrophobic surface and water?",
+    "4": "Can the contribution of electron transfer during liquid slide electrification be unambiguously quantified experimentally?",
+    "5": "Drops sliding over a surface: how are charges deposited, despite the fact that the process is energetically unfavorable?",
+    "6": "Drops sliding over a surface: which atomistic processes influence the dewetting of charges?",
+    "7": "How does slide electrification take place in mixtures of solvents?",
+    "8": "Can slide electrification be probed on hydrophilic substrates?",
+    "9": "Drops sliding over a surface: how do surfactants influence charge separation and the formation of hydration shells?",
+    "10": "Does slide electrification lead to enhanced deposition of charged surfactants and dissolved polyelectrolytes, like DNA, on the dewetted surface?",
+    "11": "Drops sliding over a surface: can electric breakdown in the dielectric substrate or gas discharge at the contact line be probed in experiments?"
+  }
+}

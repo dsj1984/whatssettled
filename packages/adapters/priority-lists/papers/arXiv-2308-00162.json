@@ -1,0 +1,24 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2308.00162",
+  "title": "Soft matter physics of the ground beneath our feet",
+  "authors": "Voigtländer et al.",
+  "published": "2023-07-31",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Physics of the ground",
+  "subfield": "own:soft-matter",
+  "elsewhere": {
+    "2": "1907"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "How does a hill material turn into a debris flow?",
+    "2": "Why do persistently degassing volcanoes erupt?",
+    "3": "What does near-criticality look like in nature, and over what scales should we consider it?",
+    "4": "Which kinds of forcing harden granular landscapes, and which ones set them up for failure?",
+    "5": "Slow creep of hillsides: what determines whether creep is spatially localized or diffuse, and can we understand earthflow dynamics as creep along a shear band?",
+    "6": "When a hillslope or glacier progresses towards a point of failure, do similar hallmarks forecast likely failure locations and times?",
+    "7": "Riverbeds: how do adjustments in particle entrainment thresholds impact thresholds for channel widening?"
+  }
+}

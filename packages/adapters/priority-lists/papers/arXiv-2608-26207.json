@@ -1,0 +1,27 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2608.26207",
+  "title": "Frontier Questions and Emerging Directions in Nuclear Science and Technology",
+  "authors": "Ma",
+  "published": "2026-08-26",
+  "license": "CC-BY-4.0",
+  "word": "frontier questions",
+  "topic": "Nuclear physics",
+  "subfield": "3106",
+  "elsewhere": {
+    "6": "2104",
+    "7": "2104",
+    "8": "3105"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "How does [the theory of quarks and gluons] generate nucleon mass, and how do confinement and chiral symmetry breaking manifest across scales?",
+    "2": "What are the phases and transport properties of nuclear matter under extreme temperature and baryon density, in the strong electromagnetic fields and vorticity generated in heavy-ion collisions, and in the gravitational and magnetic environments of compact stars?",
+    "3": "How do shell evolution, clustering, deformation, collectivity, and superheavy stability emerge within a unified description of nuclear structure?",
+    "4": "What new phenomena and reaction mechanisms appear in exotic nuclei far from the valley of β stability?",
+    "5": "How do astrophysical environments and weak interactions shape the cosmic origin of the elements?",
+    "6": "How can advanced fission and controlled fusion contribute to a safe, clean, and sustainable energy system?",
+    "7": "Can spent fuel management, waste disposal, and emergency-response systems be organized into a long-term and system-level solution?",
+    "8": "How can next-generation accelerators, detectors, and intelligent experimental platforms reshape the research paradigm?"
+  }
+}

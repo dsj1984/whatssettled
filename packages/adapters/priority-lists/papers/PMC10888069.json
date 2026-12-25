@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.3390/e26020118",
+  "title": "Open Problems within Nonextensive Statistical Mechanics",
+  "authors": "Nelson",
+  "published": "2024-01-29",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Statistics of complex systems",
+  "subfield": "3109",
+  "tasks": false,
+  "questions": {
+    "1": "How should the statistical complexity of a system be quantified?",
+    "2": "Statistics of complex systems: what is the proper normalization of a generalized entropy, and how does the normalization impact the relationship between a generalized entropy and the statistical degrees of freedom?",
+    "3": "Nonextensive statistical mechanics: should the generalized exponential function be applied to the survival function rather than the probability density functions?",
+    "4": "Can the difference between generalized entropy and [ordinary] entropy be explained in terms of the degrees of freedom and its inverse, the nonlinear statistical coupling?",
+    "5": "Can a generalization of the Fourier transform be defined that utilizes the complementary properties of the compact-support and heavy-tailed domains?"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2508.05611",
+  "title": "Mind the Gap: From Resolving Theoretical Foundations of Chiral(ity)-Induced Spin Selectivity to Pioneering Implementations in Quantum Sensing",
+  "authors": "Foo et al.",
+  "published": "2025-08-07",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Electron spin and chiral molecules",
+  "subfield": "3107",
+  "elsewhere": {
+    "5": "1304"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "How does spin-selection in [chirality-induced spin selectivity] precisely occur?",
+    "2": "Does spin-orbit coupling alone give rise to spin-selectivity [in chiral molecules]?",
+    "3": "Can [chirality-induced spin selectivity] exist as a linear-response phenomenon?",
+    "4": "To what extent is [chirality-induced spin selectivity] a point-chiral phenomenon as opposed to a helical or geometrically-chiral one?",
+    "5": "How does [chirality-induced spin selectivity] feature in biological processes?"
+  }
+}

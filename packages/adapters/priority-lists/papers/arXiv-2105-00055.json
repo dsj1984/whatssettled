@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2105.00055",
+  "title": "Perspective: Challenges and Transformative Opportunities in Superconductor Vortex Physics",
+  "authors": "Eley et al.",
+  "published": "2021-04-30",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Vortices in superconductors",
+  "subfield": "3104",
+  "tasks": false,
+  "questions": {
+    "1": "Superconductors: how do thermal and quantum vortex creep depend on material parameters and how can we efficiently consider creep in predictive simulations?",
+    "2": "Superconductors: what is the highest attainable critical current?",
+    "3": "Superconductors: how do we optimize vortex pinning in quantum circuits and controllably exploit vortices in certain schemes for topological computing?",
+    "4": "Superconductors: what is the relationship between [the critical current] and point defect densities as well as vortex structures and vortex phases?",
+    "5": "Superconductors: what is the slowest achievable creep rate in different superconductors?"
+  }
+}

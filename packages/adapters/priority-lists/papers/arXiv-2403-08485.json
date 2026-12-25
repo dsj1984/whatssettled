@@ -1,0 +1,17 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2403.08485",
+  "title": "Opportunities and open questions in modern β decay",
+  "authors": "Hayen",
+  "published": "2024-03-13",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Beta decay",
+  "subfield": "3106",
+  "tasks": false,
+  "questions": {
+    "1": "Beta decay: what systems and observables are most sensitive to current unknowns?",
+    "2": "Beta decay: how should one consistently include final state interactions to 0.01%-level precision?",
+    "3": "Beta decay: what inputs are needed for understanding nuclear structure effects on [the smallest corrections from electromagnetism]?"
+  }
+}

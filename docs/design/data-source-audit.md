@@ -717,7 +717,30 @@ Checked 2026-12-25. Everything was copied once, so nothing needs upkeep. The que
 - **EUROfusion's reports on stellarators.** No license was found.
 - **[A review of emulators](https://arxiv.org/abs/2603.22320)** (CC BY). It asks no list of questions.
 - **Other reports of the Department of Energy**, on measuring rain in models, mountains, plants and the southeast coast. Their questions need the text around them.
-- **The department's reports on laser fusion as a power source (2022) and on the frontiers of plasma science.** Their links return a web page in place of the report.
+- **The department's report on laser fusion as a power source (2022).** Its questions are about planning. The one on the frontiers of plasma science was read later, see "Physics" below.
+
+### Physics
+
+Checked 2026-12-25. The aim was every branch of physics that had few or no open questions here. Everything was copied once, so nothing needs upkeep. The questions follow the rules of the sections above: the words of the source, with our subject before a colon and square brackets in place of an abbreviation.
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| Nine reports of the US Department of Energy: [plasma science](https://science.osti.gov/-/media/fes/pdf/program-news/Frontiers_of_Plasma_Science_Final_Report.pdf) (2016), [matter at extreme pressure](https://science.osti.gov/-/media/fes/pdf/workshop-reports/Hedlp_brn_workshop_report_oct_2010.pdf) (2010), [low-temperature plasma](https://science.osti.gov/-/media/fes/pdf/workshop-reports/Low_temp_plasma_workshop_report_sept_08.pdf) (2008), nuclear physics in [2015](https://science.osti.gov/-/media/np/nsac/pdf/2015LRP/2015_LRPNS_091815.pdf) and [2023](https://science.osti.gov/-/media/np/pdf/Reports/2024/2024-NSAC-LRP-Report_Final.pdf), [quantum materials](https://science.osti.gov/-/media/bes/pdf/reports/2016/BRN_Quantum_Materials_for-Energy_Relevant_Technology.pdf) (2016), [ultrafast X-rays](https://science.osti.gov/-/media/bes/pdf/reports/2018/Ultrafast_x-ray_science_rpt.pdf) (2017), [quantum systems](https://science.osti.gov/-/media/bes/pdf/reports/2018/Quantum_systems.pdf) (2018) and [matter and energy](https://science.osti.gov/-/media/bes/besac/pdf/Reports/Challenges_at_the_Frontiers_of_Matter_and_Energy_rpt.pdf) (2015) | `doe-key-questions` | Work of the US government | 169 questions |
+| 44 papers, most of them reviews, on superconductors, magnets, glass, active matter, fluids, optics, atoms in strong light, the foundations of quantum physics, statistical physics, biophysics, nuclear and particle physics, accelerators and structured sound. Each file in `papers/` names its paper | `priority-lists` | CC BY 3.0 or 4.0, checked for each paper at DataCite, Crossref or the journal | 226 questions |
+
+**Traps:**
+
+- **A review often answers its own question.** Many ask one only to introduce a section. Those were left out, such as whether shear alone can jam a pile of grains.
+- **arXiv shows its own default license for most papers,** and it does not allow quoting whole lists. Only papers under CC BY were read, so well-known reviews are missing.
+- **The oldest report is from 2008.** None of them says what was settled since.
+
+**Looked at and not used:**
+
+- **Acoustics has no usable list.** [Unsolved problems in acoustics](https://physicstoday.aip.org/features/unsolved-problems-in-acoustics) in Physics Today is under copyright, and roadmaps on sound in materials name goals and ask no questions. The subject has only a few questions from a roadmap on structured waves.
+- **[Eight mathematical questions on fluids and structures](https://doi.org/10.4171/RLM/870).** It needs a subscription.
+- **Older reports of the Department of Energy on superconductivity, magnets and light.** Their links return a web page in place of the report.
+- **Radiation physics.** Nothing beyond the doses used in medicine, which this site does not ask about.
+- **[Big Mysteries Survey](https://arxiv.org/abs/2605.11058)** (CC BY). It asks physicists what they believe, and each mystery in it has a page.
 
 ### Gene regulation and genome design
 

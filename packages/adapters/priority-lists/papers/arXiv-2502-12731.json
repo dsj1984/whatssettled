@@ -1,0 +1,17 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2502.12731",
+  "title": "Form and function in biological filaments: A physicist's review",
+  "authors": "Cammann et al.",
+  "published": "2025-02-18",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Filaments of living matter",
+  "subfield": "1304",
+  "tasks": false,
+  "questions": {
+    "1": "How do groups of cilia generate fluid flow?",
+    "2": "Moving filaments in living things: can we identify measures of effective activity that bridge various orders of magnitude in length scale?",
+    "3": "Why [are] filaments a recurring motif across living systems?"
+  }
+}

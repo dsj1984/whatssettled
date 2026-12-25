@@ -1,0 +1,20 @@
+{
+  "year": "2019",
+  "doi": "10.48550/arXiv.1905.00382",
+  "title": "The Higgs program and open questions in particle physics and cosmology",
+  "authors": "Heinemann and Nir",
+  "published": "2019-05-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "The Higgs boson",
+  "subfield": "3106",
+  "tasks": false,
+  "questions": {
+    "1": "Is [the Higgs boson] the only scalar degree of freedom?",
+    "2": "Particles that ordinary forces do not touch: are there light [Standard Model]-singlet degrees of freedom (in particular, related to Dark Matter)?",
+    "3": "Why is there structure (smallness and hierarchy) in the charged fermion masses and the [quark] mixing angles?",
+    "4": "Why, in contrast to the charged fermions, [does] there [seem] to be no structure (neither hierarchy nor degeneracy nor smallness) in the neutrino-related flavor parameters?",
+    "5": "If there is new physics at the TeV scale, what is the mechanism (alignment and/or degeneracy) that prevents it from significantly modifying the [Standard Model] predictions for flavor changing neutral current processes?",
+    "6": "Do [matter-antimatter symmetry] violating [Higgs] interactions generate the baryon asymmetry?"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2605.24738",
+  "title": "Fundamental limits in photonics and electromagnetics: a tutorial",
+  "authors": "Miller and Monticone",
+  "published": "2026-05-23",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Limits of optics",
+  "subfield": "3107",
+  "tasks": false,
+  "questions": {
+    "1": "Are there [fundamental reasons other than those now known] that prevent a lossless metal from existing?",
+    "2": "Can general bounds on nonlinear susceptibilities be established that incorporate dispersion and bandwidth constraints, without relying on specific quantum-mechanical assumptions, as in the linear case?",
+    "3": "Can [the framework of the diffraction limit] be rigorously extended to vector electromagnetic fields?",
+    "4": "How thin a lens or other optical device can be: can the heuristic thickness bounds be derived rigorously?",
+    "5": "Light sent through an object forwards and backwards: are there fundamental bounds on this absorption–scattering asymmetry under time-reversed illumination?",
+    "6": "What scaling laws govern the minimum size of a resonant circuit with imperfect conductors and/or imperfect dielectrics?",
+    "7": "Are there more general causality- and passivity-based limitations on the size-bandwidth-performance product for any type of invisibility cloaks?",
+    "8": "Slowing light down: can rigorous fundamental limits on the delay-bandwidth product for generic structures be derived directly from causality arguments and sum rules?"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "year": "2023",
+  "doi": "10.1038/s42004-023-00823-7",
+  "title": "Open questions on liquid–liquid phase separation",
+  "authors": "Spruijt",
+  "published": "2023-02-03",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Droplets that form inside liquids",
+  "subfield": "own:soft-matter",
+  "elsewhere": {
+    "1": "own:life-beyond-earth"
+  },
+  "tasks": false,
+  "questions": {
+    "1": "How could coacervates have survived long enough to play a role in the emergence of life?",
+    "2": "Can coacervate protocells selectively multiply a subset of molecules?",
+    "3": "Can coacervates move directionally, triggered by chemical signals, in a chemotactic fashion?",
+    "4": "Can molecular information be stored and replicated in coacervates?"
+  }
+}

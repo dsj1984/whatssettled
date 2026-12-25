@@ -1,0 +1,26 @@
+{
+  "year": "2008",
+  "title": "Low Temperature Plasma Science: Not Only the Fourth State of Matter but All of Them",
+  "url": "https://science.osti.gov/-/media/fes/pdf/workshop-reports/Low_temp_plasma_workshop_report_sept_08.pdf",
+  "topic": "Low-temperature plasma",
+  "subfield": "own:plasma",
+  "word": "Question",
+  "questions": {
+    "1": "How does the multitude of plasma species coming to a complex surface synergistically interact to provide unique reaction pathways for materials processing?",
+    "2": "How do [low temperature plasmas] interact with organics, living tissue analogues, and living tissue?",
+    "3": "How do plasmas create and modify nanometer-sized materials and their surfaces to make novel functional nano-structures?",
+    "4": "How do plasma-surface interactions affect the composition, stability, and dynamics of the plasma?",
+    "5": "What are the fundamental principles governing generation of nonlinear structures appearing in [low temperature plasmas]?",
+    "6": "Cathode spots of an electric arc: why do spots move in the opposite direction to the E × B drift?",
+    "7": "How do entities of a new phase nucleate and grow in a plasma?",
+    "8": "What processes govern the coupling of the plasma to suspended nanoparticles?",
+    "9": "How do plasmas interact with liquid-gas multiphase media?",
+    "10": "What unusual properties can be found in plasma metamaterials containing dispersed nanoscale and quantum-confined objects?",
+    "11": "Electric discharges in gas: how does the pulse rise time affect transient electron kinetics, including generation of runaway electrons?",
+    "12": "What is the mechanism of the glow-to-arc transition that limits the current density in micro-plasmas?",
+    "13": "What limits the size of micro-plasmas?",
+    "14": "How do local and nonlocal phenomena in the presence of nonlinearities affect the development of spatial and temporal “structures” in the plasma (streamers, sparks, arcs, striations, constrictions, etc.)?",
+    "15": "How do collisional and collisionless heating operate in magnetized plasmas?",
+    "16": "How does plasma initiate and propagate in saline solutions in the presence of multiphase (gas-liquid) moving boundaries?"
+  }
+}

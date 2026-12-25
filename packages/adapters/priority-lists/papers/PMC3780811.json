@@ -1,0 +1,28 @@
+{
+  "year": "2013",
+  "doi": "10.1098/rspa.2013.0299",
+  "title": "The Oxford Questions on the foundations of quantum physics",
+  "authors": "Briggs et al.",
+  "published": "2013-09-08",
+  "license": "CC-BY-3.0",
+  "word": "the Oxford Questions",
+  "topic": "Foundations of quantum physics",
+  "subfield": "own:general-physics",
+  "tasks": false,
+  "questions": {
+    "1": "Is irreversibility fundamental for describing the classical world?",
+    "2": "How is irreversibility involved in quantum measurement?",
+    "3": "What can we learn about quantum physics by using the notion of information?",
+    "4": "Does the classical world emerge from the quantum, and if so which concepts are needed to describe this emergence?",
+    "5": "Quantum physics: how should we understand the transition from observation to informed action?",
+    "6": "How can a single-world realistic interpretation of quantum theory be compatible with non-locality and special relativity?",
+    "7": "What experiments can probe macroscopic superpositions, including tests of Leggett–Garg inequalities?",
+    "8": "Quantum physics: what experiments are useful for large complex systems, including technological and biological?",
+    "9": "How can the progressive collapse of the wave function be experimentally monitored?",
+    "10": "What insights are to be gained from category-theoretic, informational, geometric and operational approaches to formulating quantum theory?",
+    "11": "What are productive heuristics for revisions of quantum theory?",
+    "12": "How does quantum physics cohere with space–time and with mass–energy?",
+    "13": "How do different aspects of the notion of reality influence our assessment of the different interpretations of quantum theory?",
+    "14": "How do different concepts of probability contribute to interpreting quantum theory?"
+  }
+}

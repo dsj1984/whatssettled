@@ -1,0 +1,18 @@
+{
+  "year": "2021",
+  "doi": "10.1140/epjd/s10053-021-00224-2",
+  "title": "Quantum battles in attoscience: tunnelling",
+  "authors": "Hofmann et al.",
+  "published": "2021-07-20",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Quantum tunnelling",
+  "subfield": "3107",
+  "tasks": false,
+  "questions": {
+    "1": "What is the nature of tunnelling?",
+    "2": "Does tunnelling take time, and if yes, how much?",
+    "3": "What is the nature of tunnelling at the classical/quantum intersection?",
+    "4": "What is the “beginning” and “end” of tunnelling, and how do we define it?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2201.07895",
+  "title": "European Strategy for Particle Physics — Accelerator R&D Roadmap",
+  "authors": "Adolphsen et al.",
+  "published": "2022-01-19",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Magnets for particle accelerators",
+  "subfield": "3105",
+  "tasks": false,
+  "questions": {
+    "1": "What is the practical magnetic field reach of Nb3Sn accelerator magnets, driven by conductor performance, but bounded by mechanical and protection limits?",
+    "2": "Can we improve robustness of Nb3Sn magnets, reduce training, guarantee performance retention, and prevent degradation, considering the complete life cycle of the magnet, from manufacturing to operation?",
+    "3": "What are the design and materials limits of a quenching high-field Nb3Sn magnet, and which detection and protection methods need to be put in place to remain within these limits?",
+    "4": "What is the potential of [high-temperature superconductors] to equal and surpass the present and projected limits of Nb3Sn, and in particular is the target of 20 T for [such] accelerator magnets realistic?",
+    "5": "Besides magnetic field reach, is [a high-temperature superconductor] a suitable conductor for accelerator magnets, considering all aspects from conductor to magnet and from design to operation?"
+  }
+}

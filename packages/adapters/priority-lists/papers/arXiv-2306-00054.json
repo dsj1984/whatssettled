@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2306.00054",
+  "title": "Noncommuting conserved charges in quantum thermodynamics and beyond",
+  "authors": "Majidy et al.",
+  "published": "2023-05-31",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Quantum thermodynamics",
+  "subfield": "3109",
+  "tasks": false,
+  "questions": {
+    "1": "How do noncommuting charges affect thermodynamic phenomena?",
+    "2": "To what extent can classical mechanics reproduce noncommuting-charge thermodynamics?",
+    "3": "Do gauge theories realize noncommuting thermodynamic charges naturally?"
+  }
+}

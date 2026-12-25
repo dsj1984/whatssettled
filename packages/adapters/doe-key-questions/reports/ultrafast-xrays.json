@@ -1,0 +1,21 @@
+{
+  "year": "2017",
+  "title": "Opportunities for Basic Research at the Frontiers of XFEL Ultrafast Science",
+  "url": "https://science.osti.gov/-/media/bes/pdf/reports/2018/Ultrafast_x-ray_science_rpt.pdf",
+  "topic": "Ultrafast physics",
+  "subfield": "3107",
+  "elsewhere": {
+    "4": "3104",
+    "5": "3104",
+    "6": "3104"
+  },
+  "questions": {
+    "1": "How does electronic charge move from atom to atom in a molecular system?",
+    "2": "Electrons moving inside molecules: how do electron-electron interactions and correlations alter this motion?",
+    "3": "Electrons moving inside molecules: how do the atoms rearrange following this electronic motion and, conversely, how does this atomic motion affect the coherent electronic motion?",
+    "4": "How can light be used to create novel quantum phases of matter, with properties that do not exist in equilibrium?",
+    "5": "Quantum materials: how can ultrafast optical excitations be utilized to impose quantum coherence or create new topological states?",
+    "6": "How can the lifetime of novel transient quantum phases be extended and manipulated for practical use?",
+    "7": "How can rare events be captured without the use of external stimulation, as in conventional pump-probe measurements?"
+  }
+}

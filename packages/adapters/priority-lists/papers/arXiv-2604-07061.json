@@ -1,0 +1,23 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2604.07061",
+  "title": "Topological Defects in Amorphous Solids",
+  "authors": "Baggioli et al.",
+  "published": "2026-04-08",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Defects in glass",
+  "subfield": "own:soft-matter",
+  "tasks": false,
+  "questions": {
+    "1": "Is there a meaningful order parameter in an amorphous solid that allows for a rigorous definition of topological defects?",
+    "2": "Glasses: can one predict the location of plastic events directly from the initial, undeformed configuration?",
+    "3": "Are topological charges in amorphous solids inherently structural, or do they only relate to response measures such as normal modes and displacements?",
+    "4": "Is there a unified description of topological defects in crystals and glasses, or are the two fundamentally distinct?",
+    "5": "Glasses: are individual topological defects physically relevant, or must one instead consider coarse-grained topological densities?",
+    "6": "Glasses: is it possible to formulate an effective interaction between topological defects?",
+    "7": "What properties [of glasses] do depend on the presence of topological defects?",
+    "8": "Do topological theories provide new ways of understanding the glass transition and the yielding instability?",
+    "9": "Do topological structures play a role in strongly supercooled liquids?"
+  }
+}

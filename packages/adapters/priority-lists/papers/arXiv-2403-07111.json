@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2403.07111",
+  "title": "Many-Body Localization in the Age of Classical Computing",
+  "authors": "Sierant et al.",
+  "published": "2024-03-11",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Many-body localization",
+  "subfield": "3109",
+  "tasks": false,
+  "questions": {
+    "1": "Quantum systems that never settle: under what conditions does the [many-body localization] regime give rise to [a many-body localized] phase, in which the thermalization does not occur even in the asymptotic limit?",
+    "2": "What is the relation of the Fock-space localization to [many-body localization]?",
+    "3": "Is it possible to find a system in which [eigenstate thermalization] and subdiffusion actually coexist?",
+    "4": "Can we understand whether the slow dynamics leads to thermalization or gives rise to the [many-body localized] phase without the need to wait for extremely long times?",
+    "5": "Are there universal spectral properties, beyond the standard random-matrix-theory predictions, which characterize the strongly disordered many-body systems at finite sizes?"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2606.24128",
+  "title": "Dynamics of diffusive-convective staircases in the ocean",
+  "authors": "Timmermans and Carpenter",
+  "published": "2026-06-23",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "Layers in the ocean",
+  "subfield": "own:fluids",
+  "tasks": false,
+  "questions": {
+    "1": "Layers of warm and salty water in the ocean: how rapidly does a staircase re-form after disruption (by a mesoscale eddy, for example), and over what timescales does re-equilibration occur?"
+  }
+}
