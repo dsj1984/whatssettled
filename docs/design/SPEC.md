@@ -179,6 +179,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `designed-binders` | Counts from the data of Overath et al. (2025), in this repository | Copied once | Pages for targets that a protein designed by computer has bound, positions | Root |
 | `biology-millennium` | One page, The Millennium Problems for Biology | Once a week | Pages for open challenges in biological design, positions | Root |
 | `biology-questions` | The open questions of 299 review articles in biology, in this repository | Copied once | Pages for open questions of cells, plants, animals, microbes and the brain, positions | Root |
+| `medicine-questions` | The open questions of 209 medical papers, in this repository | Copied once | Pages for open questions of 40 medical specialties, positions | Root |
 | `rediscovered-species` | One table of Scheffers et al. (2011), in this repository | Copied once | Pages for amphibians, birds and mammals that were lost and found again, positions | Root |
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |
 | `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |

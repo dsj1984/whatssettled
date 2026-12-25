@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.3390/genes17070730",
+  "title": "Recreational Genetic Databases, Artificial Intelligence, and Forensic Genetics: Technical Advances, Legal Challenges, and Bioethical Perspectives",
+  "authors": "Sauvagère et al.",
+  "published": "2026-06-24",
+  "license": "CC-BY-4.0",
+  "word": "question",
+  "topic": "Genetic genealogy in criminal cases",
+  "subfield": "2734",
+  "questions": {
+    "1": "Can a genetic profile obtained from a foreign DTC [direct-to-consumer] genetic database without formal judicial cooperation be treated as procedurally valid in a European criminal proceeding?",
+    "3": "May an individual be compelled to provide a reference DNA sample solely on the basis of a genealogical correspondence obtained through IGG [investigative genetic genealogy], despite not being a direct suspect at the outset?",
+    "5": "How should legal systems protect genetically distinctive minorities, including Indigenous populations and endogamous communities, from disproportionate identifiability [through genetic genealogy]?"
+  }
+}

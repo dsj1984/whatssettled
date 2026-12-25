@@ -18,6 +18,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'historical-ciphers',
   'historical-problems',
   'mathoverflow',
+  'medicine-questions',
   'minimal-cell',
   'nasa-sentry',
   'nasa-shortfalls',

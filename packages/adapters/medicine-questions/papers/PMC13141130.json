@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.1136/bmjopen-2025-113946",
+  "title": "Delphi approach to prioritising research in cardiovascular and kidney disease using routinely collected data",
+  "authors": "Forsyth et al.",
+  "published": "2026-04-27",
+  "license": "CC-BY-4.0",
+  "word": "question",
+  "topic": "Chronic kidney disease",
+  "subfield": "2727",
+  "questions": {
+    "1": "What are the most effective strategies for early diagnosis and intervention in CKD [chronic kidney disease]?",
+    "3": "What are the risk factors for CKD [chronic kidney disease] in children?",
+    "4": "How can early-life interventions reduce the risk of CKD [chronic kidney disease] in later life?",
+    "7": "How do genetic and non-genetic factors contribute to the progression of CKD [chronic kidney disease]?",
+    "8": "How does hypertension influence the progression of CKD [chronic kidney disease]?",
+    "9": "What are the long-term cardiovascular outcomes for patients who have undergone dialysis?",
+    "16": "How effective are statins in preventing CKD [chronic kidney disease] progression?",
+    "20": "What is the impact of cardiac interventions such as transcatheter aortic valve implantation (TAVi) on kidney function?",
+    "38": "How does antibiotic use affect CKD [chronic kidney disease] progression?"
+  }
+}

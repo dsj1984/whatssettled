@@ -1,0 +1,17 @@
+{
+  "year": "2022",
+  "doi": "10.1186/s13017-022-00432-0",
+  "title": "Research priorities in emergency general surgery (EGS): a modified Delphi approach",
+  "authors": "Vaughan et al.",
+  "published": "2022-06-16",
+  "license": "CC-BY-4.0",
+  "word": "question",
+  "topic": "Emergency surgery",
+  "subfield": "2746",
+  "questions": {
+    "1": "What is the impact of emergency laparotomy [an operation that opens the belly] on quality of life in frail patients?",
+    "2": "Which pre- or post-operative interventions improve clinical outcomes in patients with frailty after emergency surgery?",
+    "3": "What are the best predictors of adverse outcomes and mortality in older adults presenting with emergency general surgery pathology?",
+    "5": "What is the value of enhanced recovery after surgery (ERAS) programmes for EGS [emergency general surgery] patients, compared to standard management?"
+  }
+}

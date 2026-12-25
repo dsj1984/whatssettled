@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.1038/s41409-026-02808-1",
+  "title": "CAR T cells and T cell engagers for autoimmunity-lessons from hematology",
+  "authors": "Kayser and Nagler",
+  "published": "2026-02-23",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "CAR T cells for autoimmune disease",
+  "subfield": "2723",
+  "questions": {
+    "4": "Are universal donor products [CAR T cells for autoimmune disease] safe without graft-versus-host risk?",
+    "7": "What are the long-term risks of infection, immune dysregulation, or secondary malignancy [of CAR T cells for autoimmune disease]?"
+  }
+}

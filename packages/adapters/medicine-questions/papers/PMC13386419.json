@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.3389/fdgth.2026.1831150",
+  "title": "Integrating clinical decision support systems, nursing vigilance, and physician prescribing patterns to reduce preventable adverse drug events: a structured evidence-based narrative review on human-AI interface in medication safety",
+  "authors": "Alruwaili et al.",
+  "published": "2026-07-07",
+  "license": "CC-BY-4.0",
+  "word": "research agenda",
+  "topic": "Software that supports doctors' decisions",
+  "subfield": "2718",
+  "questions": {
+    "1": "Can CDS [clinical decision support] alerts be personalised to physician prescribing style and patient risk context without reducing safety?",
+    "3": "Do explainable AI outputs alter clinician trust, override behaviour, and ADE [adverse drug event] rates?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1007/s10029-021-02519-0",
+  "title": "A modified Delphi process to establish research priorities in hernia surgery",
+  "authors": "Scrimgeour et al.",
+  "published": "2021-10-31",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Hernia surgery",
+  "subfield": "2746",
+  "questions": {
+    "2": "What is the true incidence of complications following hernia surgery and is there a difference in complications between mesh and non-mesh groups?",
+    "4": "What are the most effective strategies for preventing and managing chronic pain after hernia surgery?",
+    "5": "What is the true incidence of chronic groin pain after hernia surgery (open and laparoscopic)?"
+  }
+}

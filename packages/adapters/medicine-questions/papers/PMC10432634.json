@@ -1,0 +1,20 @@
+{
+  "year": "2023",
+  "doi": "10.1136/openhrt-2023-002378",
+  "title": "Cardiovascular imaging research priorities",
+  "authors": "MacArthur et al.",
+  "published": "2023-08-01",
+  "license": "CC-BY-4.0",
+  "word": "question",
+  "topic": "Imaging of the heart",
+  "subfield": "2741",
+  "questions": {
+    "2": "How can cardiovascular imaging be used to make more rapid and accurate diagnoses?",
+    "3": "How do we use cardiovascular imaging to guide management, reduce disease progression and improve prognosis for patients with coronary artery disease?",
+    "4": "How can we use cardiovascular imaging to avoid invasive procedures?",
+    "5": "How do we use cardiovascular imaging to identify patients at risk of sudden cardiac death?",
+    "6": "Can we use cardiovascular imaging to better diagnose the cause and subtypes of heart failure, and predict which patients with heart failure would benefit from different treatments?",
+    "7": "Can we reduce the number of cardiac imaging tests that patients need during follow-up?",
+    "8": "How do we use cardiovascular imaging to identify people at risk of developing heart failure?"
+  }
+}

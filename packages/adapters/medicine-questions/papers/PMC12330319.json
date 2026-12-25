@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1002/cncr.70030",
+  "title": "Controversies in metastatic hormone-sensitive prostate cancer",
+  "authors": "Tsung et al.",
+  "published": "2025-08-01",
+  "license": "CC-BY-4.0",
+  "word": "controversies",
+  "topic": "Prostate cancer that has spread",
+  "subfield": "2748",
+  "questions": {
+    "1": "Prostate cancer that has spread: Does earlier detection and intervention with PSMA PET [a sensitive scan for prostate cancer] improve outcomes in an incurable disease state?",
+    "4": "Do patients with PSMA PET [a sensitive scan for prostate cancer] only recurrences after definitive treatment have worse outcomes compared to patients with BCR [rising PSA after treatment] by conventional imaging (that often detects metastases several years after PSMA PET identification)?",
+    "6": "Prostate cancer that has spread: How does triplet therapy compare to doublet therapy (ADT [hormone therapy] plus ARPI [newer hormone-blocking drugs])?"
+  }
+}

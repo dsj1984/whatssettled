@@ -1,0 +1,17 @@
+{
+  "year": "2020",
+  "doi": "10.1007/s41999-020-00426-8",
+  "title": "A European Research Agenda for Geriatric Emergency Medicine: a modified Delphi study",
+  "authors": "Mooijaart et al.",
+  "published": "2020-11-21",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Older people in emergency care",
+  "subfield": "2711",
+  "questions": {
+    "1": "Is implementation of elements of CGA [comprehensive geriatric assessment], such as screening for frailty and geriatric interventions, effective in improving outcomes for older patients?",
+    "2": "Which interventions in older ED [emergency department] patients are effective in reducing ED or hospital length of stay?",
+    "3": "Is ‘hospital at home’ effective and cost-effective in improving outcomes in older ED [emergency department] patients?",
+    "5": "What interventions are effective in reducing ED [emergency department] visits of older adults?"
+  }
+}

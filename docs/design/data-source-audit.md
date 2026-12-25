@@ -780,6 +780,27 @@ Checked 2026-12-25. Searches of [Europe PMC](https://europepmc.org) for reviews 
 - **Lists of 50 or 100 questions** on [palaeoecology](https://doi.org/10.1111/1365-2745.12195) and [microbial ecology](https://doi.org/10.1093/femsec/fix044) (CC BY-NC and CC BY-NC-ND), and on [plant science](https://doi.org/10.1111/nph.18771), whose record names no open license.
 - **A second opinion on which birds, fish, reptiles or plants are species.** A page needs two lists that can disagree, as mammals have. ITIS covers the others too, but every second list that was found turns readers away.
 
+### Medicine, by specialty
+
+Checked 2026-12-25. Several specialties had fewer than ten questions, and urology had none. Searches of [Europe PMC](https://europepmc.org) for reviews and for lists of research priorities gave about 21,600 papers under CC BY. Their texts came from the [open bucket](https://registry.opendata.aws/ncbi-pmc/) of PubMed Central, and Claude read the lists and chose. They were copied once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| 209 papers: reviews with a list of open questions, and priorities that patients, carers and doctors agreed on | `medicine-questions` | CC BY 2.0, 3.0 or 4.0, named in each file | 515 questions in the words of the papers: kidneys, blood, liver, transplants, reproductive medicine, skin, the bladder and prostate, teeth and gums, ear, nose and throat, imaging, rehabilitation, pain, emergency care, old age, palliative care, surgery and more |
+
+**Which questions were left out:** those about which drug or dose to take, those that a stranger could not follow, those about careers or the work of one hospital, and those whose answer the paper gives itself. Every question is quoted. Words in square brackets explain an abbreviation, and a subject before a colon is ours.
+
+**Traps:**
+
+- **The key of a page holds the place of the question in its paper.** Never renumber them.
+- **The oldest paper is from 2010.** None of them says what was settled since.
+
+**Looked at and not used:**
+
+- **Medical microbiology, medical biochemistry and histology have no list of their own.** Their questions stand under infections, immunity and biochemistry.
+- **Pathology and forensic medicine have few lists.** Most papers there ask questions only to introduce a section.
+- **The website of the James Lind Alliance.** Its `robots.txt` turns readers away. Its lists are used where the group behind one published it under CC BY.
+
 ### Gene regulation and genome design
 
 Checked 2026-12-25. Two sources are read every week. The others were copied once, so nothing needs upkeep. The quoted questions follow the rules of "Open questions outside mathematics".

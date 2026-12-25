@@ -1,0 +1,17 @@
+{
+  "year": "2022",
+  "doi": "10.3389/fdgth.2022.958284",
+  "title": "Open questions and research gaps for monitoring and updating AI-enabled tools in clinical settings",
+  "authors": "Davis et al.",
+  "published": "2022-09-02",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Upkeep of medical AI",
+  "subfield": "2718",
+  "questions": {
+    "1": "How should model ownership impact local control over maintenance [of AI tools in health care]?",
+    "2": "How do we ensure comparable performance across demographic groups is sustained during the maintenance phase [of AI tools in health care]?",
+    "4": "At what level should model performance be monitored and maintained [for AI tools in health care]?",
+    "6": "How do we define meaningful changes in performance [of AI tools in health care]?"
+  }
+}
