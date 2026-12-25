@@ -38,6 +38,29 @@ describe('buildPack', () => {
     expect(references[1]?.text).toContain('left out');
   });
 
+  it('says that a negation records an answer, so that the text asks for what was disproved', async () => {
+    const data = sampleData();
+    const row = data.statement_versions.find((each) => each.statement_id === 'S11');
+    if (!row) throw new Error('The sample has changed');
+    row.context_json.negated = true;
+    expect((await build(data)).entries[0]?.text).toContain('part of what the problem claims');
+    data.positions.push({
+      id: 'o_1',
+      statement_id: 'S11',
+      source_id: 'formal-conjectures',
+      value: 'disproved',
+      original_word: 'research solved',
+      match_rule: 'A1',
+      said_by: null,
+      derived_from_position: null,
+      source_record_version_id: null,
+      source_url: 'https://example.org/S11',
+      asserted_at: null,
+      observed_at: '2026-12-24T00:00:00.000Z',
+    });
+    expect((await build(data)).entries[0]?.text).toContain('only records an answer');
+  });
+
   it('has the same hash for the same texts, and another when one changes', async () => {
     expect((await build()).sha256).toBe((await build()).sha256);
     expect((await build(sampleData(), [], 'Edited.')).sha256).not.toBe((await build()).sha256);
