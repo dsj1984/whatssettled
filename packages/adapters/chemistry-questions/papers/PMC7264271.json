@@ -1,0 +1,28 @@
+{
+  "doi": "10.1038/s41467-020-16527-8",
+  "title": "Four-dimensional metal-organic frameworks",
+  "authors": "Evans and others",
+  "year": "2020",
+  "published": "2020-06-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Flexible metal-organic frameworks",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "Porous frameworks: What factors determine the spatiotemporal evolution of deformable networks?"
+    },
+    "2": {
+      "title": "Flexible porous frameworks: How can we engineer energy barriers for the selective recognition of molecules?"
+    },
+    "3": {
+      "title": "Can we synthesize a specific [porous] framework architecture as a fast or slow switching system?"
+    },
+    "4": {
+      "title": "Is it possible to deliberately program a material with an aperiodic movement along a temporal trajectory, in which the stimulus is only initiating the movement?"
+    },
+    "5": {
+      "title": "Flexible porous frameworks: What are the intrinsic timescales of inelastic structural transformations?"
+    }
+  }
+}

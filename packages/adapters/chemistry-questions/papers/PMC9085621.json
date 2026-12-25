@@ -1,0 +1,17 @@
+{
+  "doi": "10.1039/c8ra05308a",
+  "title": "Efficient conversion of 5-hydroxymethylfurfural to high-value chemicals by chemo- and bio-catalysis",
+  "authors": "Xia and others",
+  "year": "2018",
+  "published": "2018-08-30",
+  "license": "CC-BY-3.0",
+  "topic": "Chemicals from plants",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "How does HMF, a chemical made from sugar, react with air to maleic anhydride?",
+      "quote": "The mechanism of HMF aerobic oxidation to MA is still under debate, and some novel, robust and highly efficient catalyst need to be further explored in order to meet the large scale application.",
+      "word": "still under debate"
+    }
+  }
+}

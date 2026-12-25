@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/molecules26020392",
+  "title": "Brief Overview of Ice Nucleation",
+  "authors": "Maeda and Vyazovkin",
+  "year": "2021",
+  "published": "2021-01-13",
+  "license": "CC-BY-4.0",
+  "topic": "Freezing of water",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "How does ice start to form at the surface of supercooled water?",
+      "quote": "Though conceptually sensible, a precise mechanism of surface nucleation or contact nucleation remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

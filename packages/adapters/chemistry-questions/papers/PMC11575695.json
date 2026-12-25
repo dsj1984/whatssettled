@@ -1,0 +1,17 @@
+{
+  "doi": "10.1080/14686996.2024.2416383",
+  "title": "Emerging computational and machine learning methodologies for proton-conducting oxides: materials discovery and fundamental understanding",
+  "authors": "Fujii and others",
+  "year": "2024",
+  "published": "2024-10-29",
+  "license": "CC-BY-4.0",
+  "topic": "Proton conductors",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "Which surroundings of an oxygen gap help a perovskite oxide to take up water?",
+      "quote": "Despite some indications of changes in the local structure during hydration, the oxygen vacancy environment that is most favorable for hydration in perovskite oxides remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

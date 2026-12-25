@@ -1,0 +1,21 @@
+{
+  "doi": "10.1038/s42004-020-00344-7",
+  "title": "Open questions on nonequilibrium thermodynamics of chemical reaction networks",
+  "authors": "Esposito",
+  "year": "2020",
+  "published": "2020-08-07",
+  "license": "CC-BY-4.0",
+  "word": "Open questions",
+  "topic": "Thermodynamics of reaction networks",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "Can stochastic thermodynamics give the energy cost of complex reaction networks, such as genetic ones?",
+      "quote": "This is very good news for studies on metabolism, but more work is needed to consider transient effects and find out whether ST could also be used to assess the cost of more complex networks, such as the genetic ones."
+    },
+    "2": {
+      "title": "What are the fundamental limits of computing with chemical reactions?",
+      "quote": "It could also help assess the fundamental limits of chemical computation and possibly formulate meaningful comparisons with electronic computation."
+    }
+  }
+}

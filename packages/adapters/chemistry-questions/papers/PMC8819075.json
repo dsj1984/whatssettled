@@ -1,0 +1,22 @@
+{
+  "doi": "10.3389/fchem.2021.820417",
+  "title": "Integration of Machine Learning and Coarse-Grained Molecular Simulations for Polymer Materials: Physical Understandings and Molecular Design",
+  "authors": "Nguyen and others",
+  "year": "2022",
+  "published": "2022-01-24",
+  "license": "CC-BY-4.0",
+  "word": "key questions",
+  "topic": "Sequence of polymer chains",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "To what [extent] does chain sequence matter for mechanical properties of polymers?"
+    },
+    "2": {
+      "title": "How does the monomer sequence scale relate to the chain length scale of polymers?"
+    },
+    "3": {
+      "title": "Are there fundamental limits associated with how the monomer sequence can determine the structure/mechanics of polymers and vice versa?"
+    }
+  }
+}

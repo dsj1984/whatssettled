@@ -1,0 +1,28 @@
+{
+  "doi": "10.3762/bjoc.9.308",
+  "title": "Advancements in the mechanistic understanding of the copper-catalyzed azide–alkyne cycloaddition",
+  "authors": "Berg and others",
+  "year": "2013",
+  "published": "2013-12-02",
+  "license": "CC-BY-2.0",
+  "word": "unanswered",
+  "topic": "How the copper click reaction works",
+  "subfield": "1605",
+  "questions": {
+    "1": {
+      "title": "Can we isolate and structurally characterize dicopper acetylide intermediates of CuAAC reactions [the copper click reaction]?"
+    },
+    "2": {
+      "title": "Copper click reaction: Is the C–N bond formation always the rate-determining elementary step?"
+    },
+    "3": {
+      "title": "[Copper click reaction:] Can the pKa value of the coordinated alkyne substrate be determined, and what influence does the addition of acids and bases to the reaction mixture have on the CuAAC’s mechanism?"
+    },
+    "4": {
+      "title": "Copper click reaction: Will the rate-determining step change depending on the acidity of the medium?"
+    },
+    "5": {
+      "title": "How does dioxygen interfere with the dinuclear complexes needed for efficient CuAAC catalysis [the copper click reaction]?"
+    }
+  }
+}

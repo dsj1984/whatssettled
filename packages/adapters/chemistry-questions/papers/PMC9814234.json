@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s42004-022-00646-y",
+  "title": "Open questions on the interaction dynamics of molecules and clusters in the gas phase",
+  "authors": "Gatchell and Zettergren",
+  "year": "2022",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Molecules and clusters in the gas phase",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "How do molecules form and survive in the interstellar medium?"
+    },
+    "2": {
+      "title": "What are the mechanisms behind aerosol formation in planetary atmospheres?",
+      "subfield": "1902"
+    },
+    "3": {
+      "title": "Which quantum states are populated in cation-anion, ion-neutral, and ion-electron reactions, and what are the corresponding reaction rates?"
+    },
+    "4": {
+      "title": "What are the rates and branching fractions for fragmentation, radiative cooling, electron emission, and isomerization when molecules and clusters are internally heated?"
+    }
+  }
+}

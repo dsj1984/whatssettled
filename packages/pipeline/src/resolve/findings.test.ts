@@ -294,7 +294,11 @@ describe('the field of a paper', () => {
   });
 
   it('is held back in a field that is not open', () => {
-    expect(fieldIds(subject('15'))).toBe('another field');
+    const catalysis = [subject('15', '1503')];
+    expect(placeOf(catalysis, ['empirical'], (field) => field !== '15')).toEqual({
+      heldBack: 'another field',
+    });
+    expect(fieldIds(...catalysis)[0]).toBe('chemical-engineering');
     // Statistics is open, for theorems.
     expect(fieldIds(subject('26', '2613'))).toBe('another field');
     expect(fieldIds()).toBe('no subject known');

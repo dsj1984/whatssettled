@@ -1,0 +1,22 @@
+{
+  "doi": "10.1002/smll.202508150",
+  "title": "Direct Air Capture of Carbon Dioxide into MFI Frameworks by Low-Temperature Swing Under Realistic Humidity",
+  "authors": "Löbner and others",
+  "year": "2025",
+  "published": "2025-11-14",
+  "license": "CC-BY-4.0",
+  "topic": "Capturing carbon dioxide from the air",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Why does carbon dioxide prefer some adsorbents when the air is moist?",
+      "quote": "The question remains why CO2 adsorbs preferentially in the presence of moisture under ambient conditions.",
+      "word": "question remains"
+    },
+    "2": {
+      "title": "How does temperature change the way water gathers in the pores of a carbon dioxide adsorbent?",
+      "quote": "The interactions of adsorbed water molecules (e.g., clustering within micropores) are also very likely to depend strongly on adsorption temperature, which remains an open question for future investigation.",
+      "word": "open question"
+    }
+  }
+}

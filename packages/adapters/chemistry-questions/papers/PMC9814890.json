@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s42004-020-00339-4",
+  "title": "Open questions on atmospheric nanoparticle growth",
+  "authors": "Yli-Juuti and others",
+  "year": "2020",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "topic": "Growth of particles in the air",
+  "subfield": "1902",
+  "questions": {
+    "1": {
+      "title": "How do newly formed particles grow in the air over the sea?",
+      "quote": "Particle growth mechanisms in environments other than the boreal forests, for example in the marine boundary layer, are not well understood.",
+      "word": "not well understood"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym12010163",
+  "title": "Machine-Learning-Assisted De Novo Design of Organic Molecules and Polymers: Opportunities and Challenges",
+  "authors": "Chen and others",
+  "year": "2020",
+  "published": "2020-01-08",
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Machine learning for molecules and polymers",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "Which [machine learning] model is the best for a certain material property prediction?"
+    },
+    "2": {
+      "title": "When applying [machine learning] models to materials design, is there any unified theory to physically or chemically interpret the relationship established between a chemical structure to its properties?"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/polym18091126",
+  "title": "Viscoelastic Hydrogels Governed by Molecular Interactions and Mechanochemical Effects",
+  "authors": "Zhang and others",
+  "year": "2026",
+  "published": "2026-05-02",
+  "license": "CC-BY-4.0",
+  "topic": "Polymer networks",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "How do the links and chains of a polymer network together decide how it relaxes and deforms?",
+      "quote": "Specifically, how network architecture, crosslinking chemistry, and polymer chain dynamics collectively determine relaxation processes, energy dissipation, and nonlinear mechanical responses is still not fully understood.",
+      "word": "still not fully understood"
+    }
+  }
+}

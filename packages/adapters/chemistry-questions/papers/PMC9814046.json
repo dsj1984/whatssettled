@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s42004-021-00539-6",
+  "title": "Open questions on methane hydrate nucleation",
+  "authors": "Guo and Zhang",
+  "year": "2021",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Methane hydrate",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "How does methane hydrate form?"
+    },
+    "2": {
+      "title": "What does the smallest stable nucleus of methane hydrate look like?",
+      "quote": "The first open question rests with the accurate description of the critical nucleus.",
+      "word": "open question"
+    },
+    "3": {
+      "title": "What sets the long wait before methane hydrate starts to form in a solution of methane?",
+      "quote": "The third open question lies in the metastable methane solution in which the blob’s appearance may be a rate-controlling step with an induction time of 200–1200 ns, compared to the short nucleation stage of typical 10–100 ns.",
+      "word": "open question"
+    }
+  }
+}

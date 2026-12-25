@@ -1,0 +1,31 @@
+{
+  "doi": "10.1038/s42004-020-00433-7",
+  "title": "Open questions in functional molecular topology",
+  "authors": "Schaufelberger",
+  "year": "2020",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "Open questions",
+  "topic": "Molecular knots",
+  "subfield": "1605",
+  "questions": {
+    "1": {
+      "title": "What useful functions do synthetic molecular knots have?"
+    },
+    "2": {
+      "title": "What are molecular knots really used for in nature?"
+    },
+    "3": {
+      "title": "Molecular knots: Is a certain knot topology best suited to a specific function?"
+    },
+    "4": {
+      "title": "Molecular knots: How does knotting change the mechanical properties of a strand?"
+    },
+    "5": {
+      "title": "What is the tightest knot that can be tied [in a molecule]?"
+    },
+    "6": {
+      "title": "How do conformational dynamics affect [molecular] knots?"
+    }
+  }
+}

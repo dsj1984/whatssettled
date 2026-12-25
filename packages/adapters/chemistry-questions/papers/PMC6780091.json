@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/membranes9090111",
+  "title": "Biofouling of Polyamide Membranes: Fouling Mechanisms, Current Mitigation and Cleaning Strategies, and Future Prospects",
+  "authors": "Kucera",
+  "year": "2019",
+  "published": "2019-08-30",
+  "license": "CC-BY-4.0",
+  "topic": "Making drinking water from seawater",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "How do chloramines act on polyamide membranes?",
+      "quote": "The exact mechanism of interaction between chloramines and polyamide membranes is not yet understood, however.",
+      "word": "not yet understood"
+    },
+    "2": {
+      "title": "How does chlorine dioxide act on polyamide membranes?",
+      "quote": "Since the reaction of ClO2 is different than OCl−, the interaction of ClO2 with the membrane is not yet fully understood.",
+      "word": "not yet fully understood"
+    }
+  }
+}

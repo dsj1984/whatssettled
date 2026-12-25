@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano12193450",
+  "title": "Coupling Effects of Ionic Surfactants and Electrolytes on the Stability of Bulk Nanobubbles",
+  "authors": "Ma and others",
+  "year": "2022",
+  "published": "2022-10-02",
+  "license": "CC-BY-4.0",
+  "topic": "Nanobubbles",
+  "subfield": "1507",
+  "questions": {
+    "1": {
+      "title": "Does surface charge keep nanobubbles in water stable?",
+      "quote": "Although it is an open question as to whether bulk nanobubbles are stabilized by the surface charging, the composition and physicochemical properties of solutions, including temperature, pressure, pH, ion strength and impurities, play a vital role in the stability of bulk nanobubbles.",
+      "word": "open question"
+    }
+  }
+}

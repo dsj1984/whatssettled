@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/membranes10090206",
+  "title": "Reverse Electrodialysis: Co- and Counterflow Optimization of Multistage Configurations for Maximum Energy Efficiency",
+  "authors": "Veerman",
+  "year": "2020",
+  "published": "2020-08-28",
+  "license": "CC-BY-4.0",
+  "topic": "Electrodialysis",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Do segmented electrodes still help in an electrodialysis stack with many cells?",
+      "quote": "The question remains whether electrode segmentation still makes sense if the stack gets many cell pairs.",
+      "word": "question remains"
+    }
+  }
+}

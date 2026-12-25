@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16196357",
+  "title": "Supported Gold Catalysts for Base-Free Furfural Oxidation: The State of the Art and Machine-Learning-Enabled Optimization",
+  "authors": "Thuriot-Roukos and others",
+  "year": "2023",
+  "published": "2023-09-22",
+  "license": "CC-BY-4.0",
+  "topic": "Gold catalysts",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "Can gold catalysts make esters by oxidation without added base?",
+      "quote": "Despite the significant increase in the use of gold catalysts in oxidation and oxidative esterification, the challenge of base utilization remains unresolved.",
+      "word": "challenge"
+    }
+  }
+}
