@@ -67,6 +67,8 @@ export interface ListedQuestion {
     | 'discarded'
     | 'awarded'
     | 'confirmed'
+    | 'mixed'
+    | 'not_replicated'
     | 'candidate';
   /** What the list says, such as "strongly solved, 1995". */
   readonly word: string;

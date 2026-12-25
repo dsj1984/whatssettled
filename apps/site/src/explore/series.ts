@@ -20,6 +20,7 @@ export const SERIES = [
   { slug: 'schemes', name: 'encryption schemes' },
   { slug: 'approvals', name: 'early drug approvals' },
   { slug: 'reruns', name: 'computing papers run again' },
+  { slug: 'languages', name: 'language families and isolates' },
   { slug: 'gamma-rays', name: 'gamma-ray sources' },
   { slug: 'asteroids', name: 'asteroids that might hit Earth' },
 ] as const;

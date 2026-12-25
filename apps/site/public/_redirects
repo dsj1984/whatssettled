@@ -1,7 +1,11 @@
-# Lists that moved when a part of a field became a field, or got a clearer name.
+# Lists that moved when a part of a field became one of its own, or got a clearer name.
 /browse/field/computer-science/artificial-intelligence /browse/field/artificial-intelligence 301
 /browse/field/computer-science/artificial-intelligence/* /browse/field/artificial-intelligence/:splat 301
 /browse/field/computer-science/computational-theory-and-mathematics /browse/field/computer-science/games 301
 /browse/field/computer-science/computational-theory-and-mathematics/* /browse/field/computer-science/games/:splat 301
 /browse/field/physics/astronomy-and-astrophysics /browse/field/astronomy 301
 /browse/field/physics/astronomy-and-astrophysics/* /browse/field/astronomy/:splat 301
+/browse/field/arts-and-humanities/language-and-linguistics /browse/field/linguistics 301
+/browse/field/arts-and-humanities/language-and-linguistics/* /browse/field/linguistics/:splat 301
+/browse/field/social-sciences/linguistics-and-language /browse/field/linguistics 301
+/browse/field/social-sciences/linguistics-and-language/* /browse/field/linguistics/:splat 301

@@ -557,7 +557,6 @@ An entry that its article drops loses its position on the next weekly run. A new
 
 **Nothing usable found:**
 
-- **Linguistics.** Wikipedia no longer has a list.
 - **Medicine.** Wikipedia's list names areas such as cancer and hardly any question.
 - **[NASA's gaps in what is known about health in space](https://humanresearchroadmap.nasa.gov/Gaps/).** 174 entries. Its robots.txt answers with an error, which counts as no. Most entries are tasks for engineers, and "closed" can also mean handed to another office.
 - **Dentistry, chemical engineering and materials.** No list with a license that allows quoting, or fewer questions than a field needs to open. Energy and engineering have lists since the search of 2026-12-25, below.
@@ -609,6 +608,30 @@ None of these lists says when a question is settled, so both fields have open qu
 - **Papers named "grand challenges".** Most describe areas of work and ask no question that could be settled.
 - **UK public bodies.** Of their live questions, one about energy stands on its own.
 - **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, and a field needs 50. They are filed under chemistry, materials and environment.
+
+### Linguistics
+
+Checked 2026-12-25. Wikipedia deleted its list of unsolved problems in linguistics, and a deeper search found these.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| [Glottolog](https://glottolog.org), read from [its table](https://github.com/glottolog/glottolog-cldf) | `glottolog` | CC BY 4.0. Its robots.txt allows the pages we link to | 237 language families, 183 languages without a known relative ("isolates") and 119 of which too little is known to tell ("unclassifiable") | Eight of its families are drawers for sign languages, pidgins and the like, and get no page. Neither do five secret vocabularies among the unclassifiable, such as Polari. "Isolate" is its word, and "open" is ours |
+| [Verkerk et al. (2025)](https://doi.org/10.1038/s41562-025-02325-z), Nature Human Behaviour | `grammar-universals` | CC BY 4.0, supplement included | 165 of the 191 rules of grammar that it tested on up to 2,226 languages. It supports 60, of which 52 are here | See below |
+| [Proposed language families](https://en.wikipedia.org/wiki/List_of_proposed_language_families) on Wikipedia (facts only) | `proposed-language-families` | CC BY-SA 4.0, so only names are read, and the questions are in our words | 30 proposals under consideration and 20 that are "widely rejected", such as Altaic | Family trees are tables within the rows, and a rejected proposal can have one as a branch that is still considered |
+| [Open problems in computational historical linguistics](https://doi.org/10.12688/openreseurope.16804.2) (CC BY 4.0) | `priority-lists` | CC BY 4.0 | 10 problems | They are named and not asked |
+
+The rules of grammar are quoted from tables S2 and S4 of the supplement, and the titles are in our words. A rule counts as confirmed when it passes both tests of the study, which is what the study calls supported. With one test it is mixed, and with none it was not found. Left out are:
+
+- **Results that point the other way.** For 6 rules the study finds a clear effect with a minus sign, so the halves go together less often than by chance, or the sign depends on how the rule was coded. It still counts two of them as supported.
+- **The same thing asked twice.** 10 rules repeat another one in reverse or in other words. Where two such rules got different results, neither has a page.
+- **Rules that nobody could follow.** 6 join several features with "or", and 4 are quoted from a German text of 1926.
+
+**Looked at and not used:**
+
+- **The Universals Archive of Konstanz**, with about 2,000 proposed rules. No license was found, and its interface did not answer. Verkerk et al. tested the ones that can be tested.
+- **A copy of Wikipedia's deleted list** at EverybodyWiki. Wikipedia removed it, and much of it has no source.
+- **Papers called "challenges" or "open questions"** at Europe PMC, about 230 under CC BY. Going by their titles, and the text of four, all but one describe work to be done, or are about patients or software.
+- **Every one of the 8,600 languages of Glottolog.** That a language belongs to a family was hardly ever a question.
 
 ## Key solved problems of any age
 

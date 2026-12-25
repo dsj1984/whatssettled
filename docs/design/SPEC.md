@@ -149,6 +149,9 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `discarded-theories` | Wikipedia's list of superseded theories, one page | Once a week | Pages for theories that science gave up, in eight subjects, positions | Root |
 | `deciphered-scripts` | Wikipedia's article on decipherment, one table | Once a week | Pages for ancient scripts that can be read again, positions | Root |
 | `solved-games` | Wikipedia's article on solved games, two sections | Once a week | Pages for games whose best play is known, positions | Root |
+| `glottolog` | Git, one table of Glottolog | Once a week | Pages for language families, languages without a known relative and languages too little known to classify, positions | Root |
+| `proposed-language-families` | Wikipedia's list of proposed language families, one page | Once a week | Pages for larger families that somebody proposed, positions | Root |
+| `grammar-universals` | The results of one study, Verkerk et al. (2025), in this repository | Copied once | Pages for proposed rules of grammar that were tested, positions | Root |
 | `computing-questions` | Wikipedia's list of unsolved problems in computer science, and its category of the same name | Once a week | Pages for open problems of computer science, positions | Root |
 | `fermi-lat` | NASA's list of gamma-ray sources seen by the Fermi telescope, one FITS file | Once a week | Pages for gamma-ray sources, explained or not, positions | Root |
 | `nasa-sentry` | The interface of NASA's Sentry, two requests | Every day | Pages for asteroids that might hit Earth or were cleared, positions | Root |
@@ -1425,6 +1428,7 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **One test so far,** GPQA Diamond. It has one fixed set of questions and one way to count. Scores on programming tests depend on the tools around the model, so they do not compare.
 - **The field has parts of its own,** "Security and privacy", "Computer systems", "Theory of computing" and "Games". OpenAlex has no such subjects, and ReproDB sorts its conferences this way.
 - **Artificial intelligence is a field of its own** since 2026-12-25, because readers look for it by that name. OpenAlex has it as a part of computer science, so its subfield 1702 is mapped to our field in `packages/core/src/fields.ts`.
+- **Linguistics is a field of its own** since 2026-12-25. OpenAlex has it twice, as 1203 under the humanities and 3310 under the social sciences, and both are mapped to our field. Its parts are "Language families", "Grammar" and "Writing systems". The last is in the `interpretive` tier, because scholars argue for a reading of a script, and the others are `empirical`.
 - **Class 68 of mathematics is in both fields.** The problems of theoretical computer science, such as P versus NP, are in mathematics and in "Theory of computing", a part of computer science in the `formal` tier. The resolver adds the second place, so no source has to.
 - **The comparison is ours, and the page says so.** The position is stored with the method `derived`. Scores are compared before entries without a claim are dropped, because a run says nothing until it is set beside a report.
 - **What makers report comes from them:** from the model's own card, or from a page of theirs that a list links to. Scores from several tries at each question, or with tools, are left out. So are older models that a page repeats beside a new one.
@@ -1819,7 +1823,7 @@ Header: name, a menu of every field, Disagreements, How it works, Donate, and a 
 
 **Four areas.** With 24 fields in use, a flat list no longer helps. Every field belongs to one of four areas: Mathematics and computing, Physical world, Life and health, Mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
 
-**Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and three yes-or-no filters combine, and the address holds the choice. The field filter goes one step at a time: the fields, then the parts of the chosen one.
+**Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and four yes-or-no filters combine, and the address holds the choice. The field filter goes one step at a time: the fields, then the parts of the chosen one.
 
 **Seven groups of statuses.** The 32 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses. A problem always shows its exact status and never the name of the group.
 

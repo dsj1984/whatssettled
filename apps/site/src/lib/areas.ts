@@ -53,6 +53,7 @@ export const AREAS: readonly Area[] = [
     fields: [
       'psychology',
       'social-sciences',
+      'linguistics',
       'arts-and-humanities',
       'business',
       'decision-sciences',

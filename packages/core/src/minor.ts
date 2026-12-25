@@ -8,6 +8,8 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'arxiv-problems',
   'doe-key-questions',
   'fermi-lat',
+  'glottolog',
+  'grammar-universals',
   'mathoverflow',
   'nasa-sentry',
   'nasa-shortfalls',

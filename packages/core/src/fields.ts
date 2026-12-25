@@ -458,19 +458,23 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
   },
   astronomy: { name: 'Astronomy', tier: 'empirical', openalex_id: 'subfields/3103' },
   cryptography: { name: 'Cryptography', tier: 'security' },
+  // OpenAlex has it twice, under the humanities and under the social sciences.
+  linguistics: { name: 'Linguistics', tier: 'empirical', openalex_id: 'subfields/1203' },
   'verified-software': { name: 'Verified software', tier: 'formal' },
 };
 
 /** Subfields of OpenAlex that are a field of our own here, or a part of one. */
 const OWN_ID_OF_SUBFIELD: Readonly<Record<string, string>> = {
+  '1203': 'linguistics',
   '1702': 'artificial-intelligence',
   '1912': 'solar-system',
   '3103': 'astronomy',
+  '3310': 'linguistics',
 };
 
 /**
- * Parts that OpenAlex lacks, by their ID, with their field and the tier where it is not that
- * of the field. The field is a number of OpenAlex, or the ID of one of our own.
+ * Parts that OpenAlex lacks, by their ID, with the number of the field, or the ID of one of our
+ * own, and the tier where it is not that of the field.
  */
 const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: Tier }>> = {
   theory: { name: 'Theory of computing', field: '17', tier: 'formal' },
@@ -486,6 +490,9 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
   'gravitational-waves': { name: 'Gravitational waves', field: 'astronomy' },
   'space-signals': { name: 'Signals from space', field: 'astronomy' },
   'life-beyond-earth': { name: 'Life beyond Earth', field: 'astronomy' },
+  grammar: { name: 'Grammar', field: 'linguistics' },
+  'language-families': { name: 'Language families', field: 'linguistics' },
+  'writing-systems': { name: 'Writing systems', field: 'linguistics', tier: 'interpretive' },
 };
 
 /**
@@ -522,6 +529,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   'artificial-intelligence',
   'astronomy',
   'cryptography',
+  'linguistics',
 ]);
 
 export interface Place {

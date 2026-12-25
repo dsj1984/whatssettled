@@ -37,6 +37,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'crypto-status': 'schemes',
   'fda-early-approvals': 'approvals',
   reprodb: 'reruns',
+  glottolog: 'languages',
   'fermi-lat': 'gamma-rays',
   'nasa-sentry': 'asteroids',
 };
