@@ -75,6 +75,7 @@ export const SHORT_NAMES: Readonly<Record<string, string>> = {
   'computer-science': 'Computing',
   'artificial-intelligence': 'AI',
   materials: 'Materials',
+  'chemical-engineering': 'Chemical eng.',
   climate: 'Climate',
   'earth-science': 'Earth',
   environment: 'Environment',
