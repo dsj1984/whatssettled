@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2612.27911",
+  "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+  "authors": "Wang et al.",
+  "published": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "word": "key question",
+  "topic": "Discovering materials with AI",
+  "subfield": "2505",
+  "questions": {
+    "1": "Why do AI-recommended materials remain difficult to reproduce?",
+    "2": "Do smarter AI models discover more materials?",
+    "3": "Predicted materials: what process data are missing between predicted candidates and actionable synthesis protocols?",
+    "4": "New materials: under what conditions can synthesis outcomes be reliably reproduced?"
+  }
+}

@@ -118,6 +118,7 @@ function isSettledPart(index: SiteIndex, statement: Statement): boolean {
 const planet = z.object({ year: z.string().nullable() });
 const notebook = z.object({ solution: z.string().nullable() });
 const approval = z.object({ decided_on: z.iso.date().nullable() });
+const ceramic = z.object({ tried: z.string() });
 const SOLVED_IN = /\b(\d{4})$/;
 
 type DateOf = (position: Position, fields: unknown) => string | null;
@@ -139,6 +140,11 @@ const DATES: Readonly<Record<string, DateOf>> = {
   alab: itsOwnDate,
   'arc-melting': itsOwnDate,
   synthesizability: itsOwnDate,
+  'high-entropy-carbides': itsOwnDate,
+  'high-entropy-oxides': itsOwnDate,
+  // Its table repeats what older papers found, without saying when.
+  'high-entropy-ceramics': (position, fields) =>
+    ceramic.parse(fields).tried === 'this paper' ? itsOwnDate(position, fields) : null,
   'exoplanet-eu': ({ value }, fields) => (value === 'confirmed' ? planet.parse(fields).year : null),
   'fda-early-approvals': (_, fields) => approval.parse(fields).decided_on,
   kourovka: (_, fields) => SOLVED_IN.exec(notebook.parse(fields).solution ?? '')?.[1] ?? null,

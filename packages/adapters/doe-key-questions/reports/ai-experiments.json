@@ -1,0 +1,11 @@
+{
+  "year": "2020",
+  "title": "Producing and Managing Large Scientific Data with Artificial Intelligence and Machine Learning",
+  "url": "https://science.osti.gov/-/media/bes/pdf/reports/2020/AIML_Roundtable_Brochure.pdf",
+  "topic": "AI in experiments on materials",
+  "subfield": "2505",
+  "questions": {
+    "1": "How do we extract robust and meaningful information from the increasingly vast and complex data now being produced at [the department’s X-ray, neutron and nanoscale] facilities?",
+    "2": "How do we enable virtual laboratories—offline design and optimization of facility operation and experiments—to achieve new scientific goals?"
+  }
+}
