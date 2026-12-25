@@ -1340,6 +1340,12 @@ body[data-area="all"] {
     font-size: 1rem;
     line-height: 1.5;
   }
+  .time li p {
+    margin: 0.125rem 0 0;
+  }
+  .time + .closing {
+    margin-top: 1.75rem;
+  }
   .when {
     color: var(--ink-2);
   }
@@ -1856,7 +1862,7 @@ body[data-area="all"] {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
     gap: 0.75rem 2rem;
-    align-items: center;
+    align-items: start;
     padding: 1.5rem 1.75rem;
     border: 1px solid var(--line);
     border-radius: 1.75rem;
@@ -1865,6 +1871,13 @@ body[data-area="all"] {
   .splits {
     display: grid;
     gap: 0.875rem;
+  }
+  .reasons {
+    display: grid;
+    gap: 1.25rem;
+  }
+  .reasons .meta {
+    margin: 0 0 0.5rem;
   }
   .sides {
     display: grid;

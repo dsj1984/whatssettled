@@ -32,6 +32,7 @@ export const PAGES = {
   rings: '/browse/field/physics',
   waits: '/waits',
   changes: '/changes',
+  ours: '/changes/ours',
   search: '/search?q=conjecture',
   howItWorks: '/how-it-works',
   corrections: '/how-it-works/corrections',

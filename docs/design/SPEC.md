@@ -1871,8 +1871,8 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 - **Purpose:** get a visitor to a problem, and show why this exists.
 - **Order:** the question "What do we really know?" and one line on what to do here, search box with three well-known problems to try, one argued about, one answered and one open, each with a plain question, one card for each of the four areas, then links to disagreements, long waits and recent changes with one example each.
 - **Area card:** the ring with the words that name its list, then the largest fields, with the rest folded. The owner asked for a shorter page on 2026-12-24 and picked this one out of three. Nothing new goes on it unless something leaves.
-- **Recent changes** have their own page, `/changes`, with the latest 50.
-- **Empty:** if nothing changed in 14 days, that page says "No status changes since {date}".
+- **Recent changes** have their own page, `/changes`, with the latest 50. It and the card hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
+- **Empty:** if nothing changed in 14 days, that page says "Nothing has moved since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
 #### Search ([mockup](mockups/search.html))
@@ -1924,8 +1924,9 @@ Pages about a finding or an entry on a list follow the same order with their own
 #### Disagreements ([mockup](mockups/disagreements.html))
 
 - **Purpose:** the headline feature. Something to cite, and useful to the sources themselves.
-- **Each entry:** problem, statement, what each side says with links and dates, the type in plain words, how long it has stood.
-- **Filters:** type and source, as links to static pages, so they work without JavaScript.
+- **Each entry:** one problem with every reason that its sources differ, each with the part it is about, the type in plain words and what each side says with links. The date is the day we first saw it, and says so, because the sources may have differed for years.
+- **Order:** featured problems, then the whole fields in turns, so that no single list fills the first pages.
+- **Filters:** field with a count, type and source, as links to static pages, so they work without JavaScript. The number of problems is shown, with a link to search them under `/browse/with/a-disagreement`.
 - **Groups:** stale copies are collapsed to one line per source with a count and a download.
 - **Empty:** "No open disagreements of this type."
 - Also shows two cases that look like disagreements and are not, because that is where readers go wrong.

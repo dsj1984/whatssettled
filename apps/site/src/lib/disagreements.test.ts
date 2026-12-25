@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { foldStaleCopies, listDisagreements } from './disagreements.ts';
+import { byProblem, foldStaleCopies, listDisagreements } from './disagreements.ts';
 import { lookalikes } from './not-disagreements.ts';
 import { pageOf, states } from './testing.ts';
 import { richToText } from './text.ts';
@@ -46,7 +46,7 @@ describe('the disagreement list', () => {
       'Example Registry and Formal Conjectures say open.',
     );
     expect(richToText(same[0]?.right ?? [])).toBe('Left to Solve says solved.');
-    expect(same[0]?.since).toBe('Dec 3, 2026');
+    expect(same[0]?.seen).toMatch(/^2026-12-03/);
     expect(same[0]?.sourceIds).toHaveLength(3);
     expect(pageOf('P920').differ).toHaveLength(1);
   });
@@ -104,4 +104,36 @@ it('drops a hand-written lookalike once the data stops supporting it', () => {
   if (!old) throw new Error('The sample lost its strong BSD statement');
   status.set(old.statement_id, { ...old, headline_rule: 'H6' });
   expect(lookalikes({ ...states, status })).toHaveLength(1);
+});
+
+describe('the list by problem', () => {
+  const list = byProblem(states, all);
+
+  it('has each problem once, with all its reasons', () => {
+    expect(new Set(list.map((entry) => entry.id)).size).toBe(list.length);
+    expect(list.flatMap((entry) => entry.reasons)).toHaveLength(all.length);
+    expect(list.some((entry) => entry.reasons.length > 1)).toBe(true);
+  });
+
+  it('lets fields take turns after the featured problems', () => {
+    const [first, second] = [...new Set(all.map((d) => d.problemId))].filter(
+      (id) => states.problems.get(id)?.featured_rank === null,
+    );
+    const other = all.find((d) => ![first, second].includes(d.problemId));
+    if (!first || !second || !other) throw new Error('The fixtures have too few');
+    const problem = states.problems.get(other.problemId);
+    if (!problem) throw new Error('The problem is missing');
+    const field = (field_id: string, problem_id: string) => ({ problem_id, field_id });
+    const index = {
+      ...states,
+      problems: new Map(states.problems).set(problem.id, { ...problem, featured_rank: null }),
+      fieldsByProblem: new Map([
+        [first, [field('a', first)]],
+        [second, [field('a/b', second)]],
+        [problem.id, [field('c', problem.id)]],
+      ]),
+    };
+    const rows = [first, second, problem.id].flatMap((id) => all.filter((d) => d.problemId === id));
+    expect(byProblem(index, rows).map((entry) => entry.id)).toEqual([first, problem.id, second]);
+  });
 });

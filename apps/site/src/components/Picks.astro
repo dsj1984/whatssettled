@@ -1,14 +1,17 @@
 ---
+import { count } from '../explore/view.ts';
+
 interface Props {
-  links: readonly { href: string; name: string }[];
+  /** `total` is how many problems a link shows. */
+  links: readonly { href: string; name: string; total?: number }[];
   current: string;
 }
 const { links, current } = Astro.props;
 ---
 <ul class="picks">
   {
-    links.map(({ href, name }) => (
-      <li><a href={href} aria-current={href === current ? 'page' : undefined}>{name}</a></li>
+    links.map(({ href, name, total }) => (
+      <li><a href={href} aria-current={href === current ? 'page' : undefined}>{name}{total !== undefined && <span class="n">{count(total)}<span class="vh"> problems</span></span>}</a></li>
     ))
   }
 </ul>
