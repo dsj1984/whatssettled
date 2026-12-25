@@ -1,0 +1,1640 @@
+ensembl,symbol,domain,assessment,motif,dna
+DUX1_HUMAN,DUX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,ATAATCTGATTAT / CTAATCTGATTA
+DUX3_HUMAN,DUX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAATTAAATTAA
+ENSG00000001167,NFYA,CBF/NF-Y,Known motif,Motif (measured) - Lambert 2018,CTNATTGG
+ENSG00000004848,ARX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTNNATTA / TAATTAG
+ENSG00000005073,HOXA11,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTACGACC / TTTTATNNC
+ENSG00000005102,MEOX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000005513,SOX8,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,CATCAATTGCAGTGAT
+ENSG00000005801,ZNF195,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000005889,ZFX,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGGCCNCGNC / GNNNNNCAGGCCNNGNC
+ENSG00000006047,YBX2,CSD,Inferred motif,Motif (inferred) - Lambert 2018,GTNCCATC
+ENSG00000006194,ZNF263,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGAGCAC / CTCCTCCC
+ENSG00000006377,DLX6,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000006468,ETV1,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAAGT
+ENSG00000006704,GTF2IRD1,GTF2I-like,Known motif,Motif (measured) - Lambert 2018,TNTCGCNG
+ENSG00000007372,PAX6,Homeodomain; Paired box,Known motif,Motif (measured) - Lambert 2018,ACGCNTNANNGC
+ENSG00000007866,TEAD3,TEA,Known motif,Motif (measured) - Lambert 2018,CATTCCNNNCATNCC / CATTCC
+ENSG00000007968,E2F2,E2F,Known motif,Motif (measured) - Lambert 2018,TTTGGCGCCA
+ENSG00000008196,TFAP2B,AP-2,Known motif,Motif (measured) - Lambert 2018,CCNNNGG
+ENSG00000008197,TFAP2D,AP-2,Known motif,Motif (measured) - Lambert 2018,ACGNGCCNCNGGC
+ENSG00000008441,NFIX,SMAD,Known motif,Motif (measured) - Lambert 2018,TTGGCANNNTGCCA
+ENSG00000009709,PAX7,Homeodomain; Paired box,Known motif,Motif (measured) - Lambert 2018,TAATNNATTA
+ENSG00000009950,MLXIPL,bHLH,Known motif,Motif (measured) - Lambert 2018,TCACGTGAT
+ENSG00000010030,ETV7,Ets,Known motif,Motif (measured) - Lambert 2018,CGGAAGTACTTCCG / TTCCNGGAANT
+ENSG00000010244,ZNF207,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000010539,ZNF200,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCGGAAG
+ENSG00000010803,SCMH1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000010818,HIVEP2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCCAGCT / GGNNNGGNAAC
+ENSG00000011243,AKAP8L,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000011332,DPF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTATAGGTG
+ENSG00000011451,WIZ,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000011590,ZBTB32,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGTACAGTANTACTGTACA
+ENSG00000012223,LTF,,Known motif,Motif (measured) - Lambert 2018,GNNACTTNC
+ENSG00000012504,NR1H4,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AGNTCATTGACCNNNNNGGTCANNGGNNNNAGGTCA
+ENSG00000016082,ISL1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAANTG
+ENSG00000018869,ZNF582,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTNCTTGCAGCCNAANGCANNCC / CCTCTGNNATNNCNNNGGCTGNGNANGC
+ENSG00000019549,SNAI2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGGTGCA
+ENSG00000020256,ZFP64,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGNCCCGGGA
+ENSG00000020633,RUNX3,Runt,Known motif,Motif (measured) - Lambert 2018,AACCGCAA
+ENSG00000025156,HSF2,HSF,Known motif,Motif (measured) - Lambert 2018,GAANNTTCTAGAA
+ENSG00000025293,PHF20,AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000025434,NR1H3,Nuclear receptor,Inferred motif,Motif (inferred) - Lambert 2018,TAAAGGTCAAAGGTCAAC
+ENSG00000028277,POU2F2,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TGNATATNNA
+ENSG00000028839,TBPL1,TBP,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000029153,ARNTL2,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CACGTGAC
+ENSG00000030419,IKZF2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNGGGA / AGGAAAA
+ENSG00000036549,ZZZ3,Myb/SANT,Known motif,Motif (measured) - Lambert 2018,AATCCA
+ENSG00000037965,HOXC8,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000039600,SOX30,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAAT
+ENSG00000041988,THAP3,THAP finger,Likely to be sequence specific TF,No data,
+ENSG00000043039,BARX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNNTT
+ENSG00000043355,ZIC2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCNGNNGG
+ENSG00000048405,ZNF800,C2H2 ZF,Known motif,New motif - Codebook,CGCAC
+ENSG00000049768,FOXP3,Forkhead,Known motif,Motif (measured) - Lambert 2018,TAAACA / ATTTGTATGACAAAT
+ENSG00000050344,NFE2L3,bZIP,Known motif,Motif (measured) - Lambert 2018,TATTNGCAAGGA
+ENSG00000052850,ALX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTNNATTA / TAATT
+ENSG00000053254,FOXN3,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACAA
+ENSG00000054598,FOXC1,Forkhead,Known motif,Motif (measured) - Lambert 2018,ANGTAAANA
+ENSG00000056277,ZNF280C,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000057657,PRDM1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAGTGAAAGT
+ENSG00000059122,FLYWCH1,FLYWCH,Known motif,New motif - Codebook,CGNNNNGNNNCGANNCG
+ENSG00000059728,MXD1,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CACGTGAC
+ENSG00000060138,YBX3,CSD,Known motif,Motif (measured) - Lambert 2018,GTNCCATC
+ENSG00000060566,CREB3L3,bZIP,Known motif,New motif - Codebook,GGNNACGTGGCA
+ENSG00000061455,PRDM6,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AANNNAAAAAANANNAAAA
+ENSG00000062194,GPBP1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000062370,ZNF112,C2H2 ZF,Known motif,New motif - literature,TGCCAATTTCNNTGGTGTAAATAC
+ENSG00000063438,AHRR,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,TNGCGTG
+ENSG00000063515,GSC2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC / TAAT
+ENSG00000063587,ZNF275,C2H2 ZF,Known motif,New motif - Codebook,GGTGCTNGGGNCNC
+ENSG00000064195,DLX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000064218,DMRT3,DM,Known motif,Motif (measured) - Lambert 2018,AAATTGNTACATT / TTGATACAT
+ENSG00000064489,BORCS8-MEF2B,MADS box,Known motif,Motif (measured) - Lambert 2018,TGTTACCATATNNGG / CCNNATNNNG
+ENSG00000064835,POU1F1,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,ANTATGCNAATNAG
+ENSG00000064961,HMG20B,HMG/Sox,Inferred motif,Motif (inferred) - Lambert 2018,ANATAAT
+ENSG00000065029,ZNF76,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANNTCCCAGNANGCNNNGCG / TNCCCANAATGCANNGCG
+ENSG00000065526,SPEN,,Likely to be sequence specific TF,No data,
+ENSG00000065970,FOXJ2,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACANAAACA
+ENSG00000065978,YBX1,CSD,Known motif,Motif (measured) - Lambert 2018,GTNCCATC
+ENSG00000066136,NFYC,,Known motif,Motif (measured) - Lambert 2018,CTNATTGGCT / GCNCTNATTGGC
+ENSG00000066336,SPI1,Ets,Known motif,Motif (measured) - Lambert 2018,AAAAAGCGGAAGT
+ENSG00000066422,ZBTB11,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGNGCGCCCA
+ENSG00000066697,MSANTD3,MADF,Known motif,Motif (measured) - Lambert 2018,CACTCAC
+ENSG00000066827,ZFAT,C2H2 ZF,Known motif,New motif - Codebook,GCAGATTCGNCANA
+ENSG00000067066,SP100,SAND,Known motif,New motif - Codebook,
+ENSG00000067082,KLF6,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCC
+ENSG00000067646,ZFY,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,AGGCCNNGGC
+ENSG00000068305,MEF2A,MADS box,Known motif,Motif (measured) - Lambert 2018,CTANAAATAG
+ENSG00000068323,TFE3,bHLH,Known motif,Motif (measured) - Lambert 2018,TCACGTG / CACGTGAC
+ENSG00000069011,PITX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000069667,RORA,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,ANAGGTCAANTNNAGGTCA / TANCTAGGTNAGTAGGTCA
+ENSG00000069812,HES2,bHLH,Known motif,Motif (measured) - Lambert 2018,GNCACGTGCC
+ENSG00000070444,MNT,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTG
+ENSG00000070476,ZXDC,C2H2 ZF,Known motif,New motif - Codebook,GCAGGGGC
+ENSG00000071564,TCF3,bHLH,Known motif,Motif (measured) - Lambert 2018,CAGGTG
+ENSG00000071655,MBD3,MBD,Known motif,New motif - Codebook,
+ENSG00000072310,SREBF1,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGCNA / TCNCGTGA
+ENSG00000072736,NFATC3,Rel,Known motif,Motif (measured) - Lambert 2018,GGAAA
+ENSG00000073282,TP63,p53,Known motif,Motif (measured) - Lambert 2018,GACATGTCNCNACATGT
+ENSG00000073861,TBX21,T-box,Known motif,Motif (measured) - Lambert 2018,TTCACACCT
+ENSG00000074047,GLI2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACCACCCACNNNG
+ENSG00000074219,TEAD2,TEA,Known motif,Motif (measured) - Lambert 2018,CNCATTCC
+ENSG00000074657,ZNF532,C2H2 ZF,Known motif,New motif - Codebook,GTGCC
+ENSG00000075407,ZNF37A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGANNG
+ENSG00000075426,FOSL2,bZIP,Known motif,Motif (measured) - Lambert 2018,TGANTCANNNTGACGTCA / TGACGTCA
+ENSG00000075891,PAX2,Homeodomain; Paired box,Known motif,Motif (measured) - Lambert 2018,GTCACGCNTNANTG / CGTCACGCNNNNNNGC
+ENSG00000076108,BAZ2A,MBD; AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000077092,RARB,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TGACCTTTTGACCT
+ENSG00000077150,NFKB2,Rel,Known motif,Motif (measured) - Lambert 2018,GGGGANTCCCC / GGGGAANNACC
+ENSG00000078399,HOXA9,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTANGA
+ENSG00000078900,TP73,p53,Known motif,Motif (measured) - Lambert 2018,CANGNCCAGNCNTGNC
+ENSG00000079263,SP140,SAND,Known motif,New motif - Codebook,
+ENSG00000079432,CIC,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,GTCAGCA
+ENSG00000080298,RFX3,RFX,Known motif,Motif (measured) - Lambert 2018,GTTNCCATGGNAAC
+ENSG00000080603,SRCAP,AT hook,Likely to be sequence specific TF,No data,
+ENSG00000081059,TCF7,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ANATCAAAG
+ENSG00000081189,MEF2C,MADS box,Known motif,Motif (measured) - Lambert 2018,CCNNATNTNG / TACTANAAATAG
+ENSG00000081386,ZNF510,C2H2 ZF,Known motif,New motif - Codebook,TGNTGNGGAANCNANTANGANGT
+ENSG00000081665,ZNF506,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNNGAGCCCCCA
+ENSG00000082175,PGR,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GNACNNNNTGTNC
+ENSG00000082641,NFE2L1,bZIP,Known motif,Motif (measured) - Lambert 2018,ATGAC
+ENSG00000083307,GRHL2,Grainyhead,Known motif,Motif (measured) - Lambert 2018,AAACNNGTNNNNCNNGTT
+ENSG00000083812,ZNF324,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GATNAAACCATCCT / TCNANCCATCCTTGC
+ENSG00000083814,ZNF671,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCCACTC
+ENSG00000083817,ZNF416,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGCCCAGTCAAGTTGAC
+ENSG00000083828,ZNF586,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGGCCNNGAGG
+ENSG00000083838,ZNF446,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000083844,ZNF264,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGGGCACTAATCCCATNNNNNNGGNCCC
+ENSG00000084093,REST,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTCAGCACCATGGACAGCNCC
+ENSG00000084676,NCOA1,bHLH,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000085274,MYNN,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAATAAAAGNC
+ENSG00000085276,MECOM,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGANAAGATAANA
+ENSG00000085644,ZNF213,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GANNNCNGGCGGCG
+ENSG00000086102,NFX1,NFX,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000087510,TFAP2C,AP-2,Known motif,Motif (measured) - Lambert 2018,TGCCNNNNGGC
+ENSG00000087903,RFX2,RFX,Known motif,Motif (measured) - Lambert 2018,GTTNCCATGGCAAC
+ENSG00000088876,ZNF343,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCGNGGNGAAGCGG / CGCTTCCCC
+ENSG00000088881,EBF4,EBF1,Known motif,Motif (measured) - Lambert 2018,CGGATAACCCTTGTTATCA
+ENSG00000089094,KDM2B,CxxC,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000089116,LHX5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000089225,TBX5,T-box,Known motif,Motif (measured) - Lambert 2018,TNACACCT / AGGTGTNANNTNTNACACCT
+ENSG00000089335,ZNF302,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AACNNCAGTCACTCAACT
+ENSG00000089775,ZBTB25,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000090447,TFAP4,bHLH,Known motif,Motif (measured) - Lambert 2018,ANCAGCTGNT
+ENSG00000090612,ZNF268,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000091010,POU4F3,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,ATNAATNATGCAT
+ENSG00000091656,ZFHX4,C2H2 ZF; Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,GTGNANTTAAT / TAATTANTAAT
+ENSG00000091831,ESR1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AGGTCACNGTGACCT
+ENSG00000092067,CEBPE,bZIP,Known motif,Motif (measured) - Lambert 2018,TTNCGCAA
+ENSG00000092607,TBX15,T-box,Known motif,Motif (measured) - Lambert 2018,TCACACCT
+ENSG00000095574,IKZF5,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,ANNATGCAGAGT
+ENSG00000095794,CREM,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA
+ENSG00000095951,HIVEP1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGGAAATCCC
+ENSG00000096401,CDC5L,Myb/SANT,Known motif,Motif (measured) - Lambert 2018,GNGNNTTAANNTA / GANTTAACNTAA
+ENSG00000096654,ZNF184,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGTGAGGA / TAGAAAGNNGNAT
+ENSG00000099326,MZF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNGGGGA
+ENSG00000099364,FBXL19,CxxC,Known motif,New motif - Codebook,
+ENSG00000100105,PATZ1,C2H2 ZF; AT hook,Known motif,Motif (measured) - Lambert 2018,GGGNGGGG / GGGGGGGGNC
+ENSG00000100146,SOX10,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAANG
+ENSG00000100207,TCF20,AT-hook,Known motif,New motif - Codebook,
+ENSG00000100219,XBP1,bZIP,Known motif,Motif (measured) - Lambert 2018,GATGACGTGNC
+ENSG00000100426,ZBED4,BED ZF,Known motif,New motif - Codebook,CNGAACC
+ENSG00000100625,SIX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CGTATC
+ENSG00000100644,HIF1A,bHLH,Known motif,Motif (measured) - Lambert 2018,CCGCACGTNNNC
+ENSG00000100811,YY1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AANATGGCG
+ENSG00000100968,NFATC4,Rel,Known motif,Motif (measured) - Lambert 2018,GGAAA
+ENSG00000100987,VSX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTAG
+ENSG00000101057,MYBL2,Myb/SANT,Known motif,Motif (measured) - Lambert 2018,TAACGGTT
+ENSG00000101076,HNF4A,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCAAAGTCCA
+ENSG00000101096,NFATC2,Rel,Known motif,Motif (measured) - Lambert 2018,TGGAAA
+ENSG00000101115,SALL4,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GCTGATAACAG
+ENSG00000101126,ADNP,Homeodomain,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000101190,TCFL5,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGCGCNC
+ENSG00000101216,GMEB2,SAND,Known motif,Motif (measured) - Lambert 2018,TTACGNA
+ENSG00000101412,E2F1,E2F,Known motif,Motif (measured) - Lambert 2018,TTTGGCGCCA
+ENSG00000101457,DNTTIP1,AT hook,Known motif,New motif - Codebook,
+ENSG00000101493,ZNF516,C2H2 ZF,Known motif,New motif - Codebook,ANTGG
+ENSG00000101544,ADNP2,Homeodomain,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000101883,RHOXF1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TNATCC
+ENSG00000102034,ELF4,Ets,Known motif,Motif (measured) - Lambert 2018,ANGCGGAAGT
+ENSG00000102145,GATA1,GATA,Known motif,Motif (measured) - Lambert 2018,GATAAGA
+ENSG00000102189,EEA1,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000102349,KLF8,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCCC
+ENSG00000102554,KLF5,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACNCCC
+ENSG00000102804,TSC22D1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000102870,ZNF629,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000102878,HSF4,HSF,Known motif,Motif (measured) - Lambert 2018,GAANNTTCTAGAA
+ENSG00000102901,CENPT,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000102908,NFAT5,Rel,Known motif,Motif (measured) - Lambert 2018,TGGAAAATTAC / TGGAAANNTAC
+ENSG00000102935,ZNF423,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCACCCANGGGTG / GNCACCCNAGGGTGC
+ENSG00000102974,CTCF,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNNCAGGGGGCGC
+ENSG00000102984,ZNF821,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGACAGACNGACA
+ENSG00000103199,ZNF500,C2H2 ZF,Known motif,New motif - Codebook,GTCNACAC
+ENSG00000103241,FOXF1,Forkhead,Known motif,Motif (measured) - Lambert 2018,ATAAACA
+ENSG00000103343,ZNF174,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGCNAGTGANNGNC
+ENSG00000103449,SALL1,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,TNCAAAA
+ENSG00000103495,MAZ,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGNGGGG
+ENSG00000104221,BRF2,,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000104447,TRPS1,GATA,Known motif,Motif (measured) - Lambert 2018,AGGANATAGNNNC
+ENSG00000104856,RELB,Rel,Known motif,Motif (measured) - Lambert 2018,GGAAANNCCC / GGGANTTTC
+ENSG00000104885,DOT1L,AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000104903,LYL1,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CAGNTGG
+ENSG00000104976,SNAPC2,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000105127,AKAP8,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000105136,ZNF419,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAGAGTNTAGGGCTGNANT / AATNCAGCCCTAGACTCTCCC
+ENSG00000105261,OVOL3,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000105392,CRX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000105419,MEIS3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACAGNTGTCA
+ENSG00000105497,ZNF175,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACACANNANAANGAATACA
+ENSG00000105516,DBP,bZIP,Known motif,Motif (measured) - Lambert 2018,TTACGTAA
+ENSG00000105610,KLF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCGCCC
+ENSG00000105672,ETV2,Ets,Known motif,Motif (measured) - Lambert 2018,AACCGGAAAT / ACCGGAANT
+ENSG00000105698,USF2,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTGAC
+ENSG00000105708,ZNF14,C2H2 ZF,Known motif,New motif - Codebook,TCTGACCAGTANACCCAGGCA
+ENSG00000105717,PBX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000105722,ERF,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAAGT
+ENSG00000105732,ZNF574,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTAGAGNGGCC
+ENSG00000105750,ZNF85,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGATTNCANCA / AGATTCCNGCANTT
+ENSG00000105856,HBP1,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000105866,SP4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCACGCCCNCT
+ENSG00000105880,DLX5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000105967,TFEC,bHLH,Known motif,Motif (measured) - Lambert 2018,CACNTGA / GTCACGTG
+ENSG00000105991,HOXA1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT / TAATTA
+ENSG00000105996,HOXA2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA
+ENSG00000105997,HOXA3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000106004,HOXA5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT / TAATNNC
+ENSG00000106006,HOXA6,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNNC
+ENSG00000106031,HOXA13,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTATTGG
+ENSG00000106038,EVX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA / TAATTA
+ENSG00000106261,ZKSCAN1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCCTACTANG
+ENSG00000106331,PAX4,Homeodomain; Paired box,Known motif,Motif (measured) - Lambert 2018,CTAATTA
+ENSG00000106410,NOBOX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TNATT
+ENSG00000106459,NRF1,,Known motif,Motif (measured) - Lambert 2018,GCGCATGCGC
+ENSG00000106511,MEOX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000106536,POU6F2,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TAATNAGNT
+ENSG00000106546,AHR,bHLH,Known motif,Motif (measured) - Lambert 2018,TNGCGTG
+ENSG00000106554,CHCHD3,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000106571,GLI3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACCACCCACGNNG
+ENSG00000106624,AEBP1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000106689,LHX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TNATTA
+ENSG00000106852,LHX6,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGATT
+ENSG00000106948,AKNA,AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000107175,CREB3,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTGGC
+ENSG00000107187,LHX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000107249,GLIS3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACCCCCCACGAAG
+ENSG00000107485,GATA3,GATA,Known motif,Motif (measured) - Lambert 2018,GATAA
+ENSG00000107807,TLX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CNNNTTNNC / CTTGGCNNNNTNCC
+ENSG00000107859,PITX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000108001,EBF3,EBF1,Known motif,Motif (measured) - Lambert 2018,TCCCNNGNGA
+ENSG00000108509,CAMTA2,CG-1,Known motif,New motif - Codebook,CNGCANTGCG
+ENSG00000108511,HOXB6,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNNC
+ENSG00000108788,MLX,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTG
+ENSG00000108813,DLX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000108924,HLF,bZIP,Known motif,Motif (measured) - Lambert 2018,TTACNTAA / TTACGTAA
+ENSG00000109101,FOXN1,Forkhead,Known motif,Motif (measured) - Lambert 2018,ANNGACGCT
+ENSG00000109132,PHOX2B,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTNNATTA
+ENSG00000109320,NFKB1,Rel,Known motif,Motif (measured) - Lambert 2018,GGGNAANNNCC / AGGGGANTCCCCT
+ENSG00000109381,ELF2,Ets,Known motif,Motif (measured) - Lambert 2018,ACCCGGAAGT
+ENSG00000109705,NKX3-2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAGTGG
+ENSG00000109787,KLF3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCCNCGCCC
+ENSG00000109851,DBX1,Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,ATTAATTA
+ENSG00000109906,ZBTB16,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANNTANAGT / TNNNTNGNNGNTAAAGNTTNATNNGTTC
+ENSG00000110693,SOX6,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAATNG
+ENSG00000110777,POU2AF1,,Known motif,Motif (measured) - Lambert 2018,GATTTGCATAT
+ENSG00000110851,PRDM4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTTCAAGGCCCCC / CNGTTTCAAGGCNCCCC
+ENSG00000110925,CSRNP2,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000111046,MYF6,bHLH,Known motif,Motif (measured) - Lambert 2018,AACANCTGNC
+ENSG00000111049,MYF5,bHLH,Known motif,Motif (measured) - Lambert 2018,CNNCAGCTGNC
+ENSG00000111087,GLI1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACCACCCA
+ENSG00000111145,ELK3,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAAGT
+ENSG00000111206,FOXM1,Forkhead,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000111249,CUX2,CUT; Homeodomain,Known motif,Motif (measured) - Lambert 2018,TATCGATNA
+ENSG00000111269,CREBL2,bZIP,Inferred motif,Motif (inferred) - Lambert 2018,ATNACGTNA
+ENSG00000111424,VDR,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCANNNGGTTCNNNNNNGTTCA / TGAACNCNATGAACNC
+ENSG00000111704,NANOG,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TNATNG
+ENSG00000111783,RFX4,RFX,Known motif,Motif (measured) - Lambert 2018,GTNNCCATGGNNAC
+ENSG00000112033,PPARD,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCAAAGGTCA / ANNGGTCATGACC
+ENSG00000112182,BACH2,bZIP,Known motif,Motif (measured) - Lambert 2018,ANNATGANTCATGNT / AAANNATGACGTCATNNTTT
+ENSG00000112200,ZNF451,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000112238,PRDM13,C2H2 ZF,Known motif,New motif - Codebook,CACCNG
+ENSG00000112242,E2F3,E2F,Known motif,Motif (measured) - Lambert 2018,TTTTGGCGCCATTTTT
+ENSG00000112246,SIM1,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CCGCACGTNNNC
+ENSG00000112333,NR2E1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AAGTCA
+ENSG00000112365,ZBTB24,C2H2 ZF; AT hook,Known motif,New motif - Codebook,AGGTCCTGGNAGGTNANA
+ENSG00000112511,PHF1,,Known motif,Motif (measured) - Lambert 2018,TCGG
+ENSG00000112561,TFEB,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTGAC
+ENSG00000112592,TBP,TBP,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000112658,SRF,MADS box,Known motif,Motif (measured) - Lambert 2018,CCATATATGGT
+ENSG00000112837,TBX18,T-box,Known motif,Motif (measured) - Lambert 2018,TTCACACCT
+ENSG00000113196,HAND1,bHLH,Known motif,Motif (measured) - Lambert 2018,GNNTCTGGNNTT
+ENSG00000113430,IRX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000113580,NR3C1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GNACANNNTGTNC / GNACATNATGTNC
+ENSG00000113658,SMAD5,SMAD,Known motif,Motif (measured) - Lambert 2018,GTCTAGACA
+ENSG00000113722,CDX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTATNNC / GTTTTATNGC
+ENSG00000113761,ZNF346,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000113916,BCL6,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCTTTCNAGGAA / GNAATCGAGGAAT
+ENSG00000114126,TFDP2,E2F,Inferred motif,Motif (inferred) - Lambert 2018,TTTCCCGCNNNNT
+ENSG00000114315,HES1,bHLH,Known motif,Motif (measured) - Lambert 2018,GGCNCGTGNC
+ENSG00000114439,BBX,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,TGAACNNNGTTCA
+ENSG00000114853,ZBTB47,C2H2 ZF,Known motif,New motif - Codebook,GNNNNNAANGGGTTAA
+ENSG00000114861,FOXP1,Forkhead,Known motif,Motif (measured) - Lambert 2018,TGTTTNNNNTNNNNNNNNANNNACAACA / GTAAACAA
+ENSG00000115041,KCNIP3,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000115112,TFCP2L1,Grainyhead,Known motif,Motif (measured) - Lambert 2018,ACNNGTNNNNACNNGT
+ENSG00000115163,CENPA,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000115297,TLX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000115415,STAT1,STAT,Known motif,Motif (measured) - Lambert 2018,TTCCNGGAA
+ENSG00000115507,OTX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000115568,ZNF142,C2H2 ZF,Known motif,New motif - Codebook,GCGGGCGGGCG
+ENSG00000115816,CEBPZ,,Known motif,Motif (measured) - Lambert 2018,CTNATTGGCT / CTCATTGGCTG
+ENSG00000115844,DLX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000115966,ATF2,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTNA / TNACGTCA
+ENSG00000116016,EPAS1,bHLH,Known motif,Motif (measured) - Lambert 2018,ACGTGC
+ENSG00000116017,ARID3A,ARID/BRIGHT,Known motif,Motif (measured) - Lambert 2018,ATNAAA
+ENSG00000116035,VAX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000116044,NFE2L2,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACTCAGCA
+ENSG00000116132,PRRX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000116539,ASH1L,AT hook,Likely to be sequence specific TF,No data,
+ENSG00000116604,MEF2D,MADS box,Known motif,Motif (measured) - Lambert 2018,CTANAAATAG / CCANATNTNG
+ENSG00000116731,PRDM2,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000116809,ZBTB17,C2H2 ZF,Known motif,New motif - literature,AATCGATT
+ENSG00000116819,TFAP2E,AP-2,Known motif,Motif (measured) - Lambert 2018,GCCNNNGGC / TGCCCNNNGGC
+ENSG00000116833,NR5A2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TCAAGGTCA
+ENSG00000116990,MYCL,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CCACGTG / CCACGTGG
+ENSG00000117000,RLF,C2H2 ZF,Known motif,New motif - Codebook,
+ENSG00000117010,ZNF684,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACAGTCCACCCCTT / CACCCCTT
+ENSG00000117036,ETV3,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGATATCCGGT
+ENSG00000117139,KDM5B,ARID/BRIGHT,Known motif,New motif - literature,GGCGGCNGCGGCNG
+ENSG00000117505,DR1,,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000117595,IRF6,IRF,Known motif,Motif (measured) - Lambert 2018,ACCGAAACT / AGTNTCNNNNNNNCGANAC
+ENSG00000117707,PROX1,Prospero; homeodomain,Known motif,Motif (measured) - Lambert 2018,AAGACGNCTTA / AAGGCGTCNT
+ENSG00000118058,KMT2A,CxxC; AT hook,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000118156,ZNF541,C2H2 ZF; Myb/SANT,Known motif,Motif (measured) - Lambert 2018,CCCATGCGCGGG
+ENSG00000118217,ATF6,bZIP,Known motif,Motif (measured) - Lambert 2018,TGNTGACGTGGCA / GNTGACGTCANC
+ENSG00000118260,CREB1,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA
+ENSG00000118263,KLF7,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCGCCC
+ENSG00000118418,HMGN3,HMG/Sox,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000118495,PLAGL1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGCCCCCNG
+ENSG00000118513,MYB,Myb/SANT,Known motif,Motif (measured) - Lambert 2018,AACNG
+ENSG00000118526,TCF21,bHLH,Known motif,Motif (measured) - Lambert 2018,CAGCTGTT / ACCATATG
+ENSG00000118620,ZNF430,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNCANGGNGGCNNGC
+ENSG00000118689,FOXO3,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACA
+ENSG00000118707,TGIF2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACAGCTGTCA
+ENSG00000118922,KLF12,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCC
+ENSG00000119042,SATB2,CUT; Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,ANNANTAANG / ATAAA
+ENSG00000119138,KLF9,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TAACGG
+ENSG00000119403,PHF19,,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000119508,NR4A3,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,CAAAGGTCA
+ENSG00000119547,ONECUT2,CUT; Homeodomain,Known motif,Motif (measured) - Lambert 2018,TATCGATC
+ENSG00000119574,ZBTB45,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TATAGGNG
+ENSG00000119608,PROX2,Prospero; homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,AAGGCGTCNT
+ENSG00000119614,VSX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CTAATTA
+ENSG00000119715,ESRRB,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TCAAGGTCA / CAAGGTC
+ENSG00000119725,ZNF410,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CATCCCATAATANTC / CANCCCATAATA
+ENSG00000119866,BCL11A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANGNGGAANTGAAA / GGAANTGA
+ENSG00000119919,NKX2-3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CACTTNNC / CACTT
+ENSG00000119950,MXI1,bHLH,Known motif,Motif (measured) - Lambert 2018,CCACGTGG
+ENSG00000120068,HOXB8,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNNC
+ENSG00000120075,HOXB5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000120093,HOXB3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000120094,HOXB1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000120149,MSX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTG
+ENSG00000120669,SOHLH2,bHLH,Known motif,Motif (measured) - Lambert 2018,GCACGTGC / GCACGNG
+ENSG00000120690,ELF1,Ets,Known motif,Motif (measured) - Lambert 2018,ANCCGGAAGT
+ENSG00000120693,SMAD9,SMAD,Known motif,Motif (measured) - Lambert 2018,GGTCTAGACNT
+ENSG00000120738,EGR1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGCCCNCGCA
+ENSG00000120784,ZFP30,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GANNNNGNTANANGNNG
+ENSG00000120798,NR2C1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCNNGACC / GGTCA
+ENSG00000120832,MTERF2,mTERF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000120837,NFYB,,Known motif,Motif (measured) - Lambert 2018,CTGATTGG / CTNATTGG
+ENSG00000120963,ZNF706,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000121068,TBX2,T-box,Known motif,Motif (measured) - Lambert 2018,ACAC
+ENSG00000121075,TBX4,T-box,Known motif,Motif (measured) - Lambert 2018,TCACACCT / AGGTGTNANNTNTCACACCT
+ENSG00000121297,TSHZ3,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000121406,ZNF549,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGCTGCCCAATTCAT
+ENSG00000121413,ZSCAN18,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000121417,ZNF211,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATATACCAT
+ENSG00000121454,LHX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000121864,ZNF639,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000121903,ZSCAN20,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000122034,GTF3A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGATGGGAG
+ENSG00000122085,MTERF4,mTERF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000122145,TBX22,T-box,Known motif,Motif (measured) - Lambert 2018,AGGTGANAANTTCACACCT
+ENSG00000122180,MYOG,bHLH,Known motif,Motif (measured) - Lambert 2018,ACAGCTGNCG
+ENSG00000122386,ZNF205,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAACTCTCC
+ENSG00000122482,ZNF644,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000122592,HOXA7,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNNC
+ENSG00000122691,TWIST1,bHLH,Known motif,Motif (measured) - Lambert 2018,ACACNTGG
+ENSG00000122859,NEUROG3,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,ACATATGT
+ENSG00000122877,EGR2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGCCCACGCA
+ENSG00000123095,BHLHE41,bHLH,Known motif,Motif (measured) - Lambert 2018,TCACGTGAC
+ENSG00000123268,ATF1,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA
+ENSG00000123307,NEUROD4,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,AANTANNNNNNCATATG
+ENSG00000123358,NR4A1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AAAGGTCA
+ENSG00000123364,HOXC13,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CTCGTAAAA
+ENSG00000123388,HOXC11,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTNACGAC
+ENSG00000123405,NFE2,bZIP,Known motif,Motif (measured) - Lambert 2018,ATGACTCAT / ATGANTCAT
+ENSG00000123407,HOXC12,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTACGAC
+ENSG00000123411,IKZF4,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,TNGGGA / AGGAAAA
+ENSG00000123576,ESX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000123636,BAZ2B,MBD,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000123685,BATF3,bZIP,Known motif,Motif (measured) - Lambert 2018,GNTGACGTCATC
+ENSG00000123933,MXD4,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CACGTGAC
+ENSG00000124092,CTCFL,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNNCAGGGGGCGC
+ENSG00000124151,NCOA3,bHLH,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000124203,ZNF831,C2H2 ZF,Known motif,New motif - Codebook,GGGANNCC
+ENSG00000124216,SNAI1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGGTGCA / CACCTG
+ENSG00000124232,RBPJL,CSL,Inferred motif,Motif (inferred) - Lambert 2018,TTCCCANG
+ENSG00000124440,HIF3A,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,AAATNTNATATCNT
+ENSG00000124444,ZNF576,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000124459,ZNF45,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGGAATATA
+ENSG00000124496,TRERF1,C2H2 ZF; Myb/SANT,Inferred motif,Motif (inferred) - Lambert 2018,AGACNTTAGTCA
+ENSG00000124613,ZNF391,C2H2 ZF,Known motif,New motif - literature,GNACGCTGNCACCANGTGGCGGCA
+ENSG00000124664,SPDEF,Ets,Known motif,Motif (measured) - Lambert 2018,ANCCGGATGT
+ENSG00000124766,SOX4,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAAAGG
+ENSG00000124782,RREB1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCCNAANCANCCNCNNNC
+ENSG00000124813,RUNX2,Runt,Known motif,Motif (measured) - Lambert 2018,AACCGCAANAACCGCAA
+ENSG00000124827,GCM2,GCM,Known motif,Motif (measured) - Lambert 2018,ACCCGCAT
+ENSG00000124920,MYRF,Ndt80/PhoG,Known motif,Motif (measured) - Lambert 2018,TGGTACCA
+ENSG00000125285,SOX21,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,TCAATANCATTGA
+ENSG00000125347,IRF1,IRF,Known motif,Motif (measured) - Lambert 2018,GAAANTGAAANT
+ENSG00000125398,SOX9,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAAT
+ENSG00000125482,TTF1,Myb/SANT,Known motif,New motif - Codebook,GNCNNCTGGTCNNCC
+ENSG00000125492,BARHL1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAACG / TAANNG
+ENSG00000125520,SLC2A4RG,C2H2 ZF,Known motif,New motif - Codebook,GCCGGCCGG
+ENSG00000125533,BHLHE23,bHLH,Known motif,Motif (measured) - Lambert 2018,ANCATATG
+ENSG00000125618,PAX8,Paired box,Known motif,Motif (measured) - Lambert 2018,CNNTNANGCGTGACG
+ENSG00000125740,FOSB,bZIP,Known motif,Motif (measured) - Lambert 2018,ATGACGTCAT
+ENSG00000125798,FOXA2,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTNAATATTNNC
+ENSG00000125812,GZF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TATANANGCGCA
+ENSG00000125813,PAX1,Paired box,Known motif,Motif (measured) - Lambert 2018,CGTCACGCNTGANTG / CANTNANGCGTGACG
+ENSG00000125816,NKX2-4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000125817,CENPB,CENPB,Known motif,Motif (measured) - Lambert 2018,TTCGNNNNANGCGGG
+ENSG00000125820,NKX2-2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000125826,RBCK1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000125846,ZNF133,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANGNNNCAACANANGTATAANTGG
+ENSG00000125850,OVOL2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TAACGGT / TAACGG
+ENSG00000125878,TCF15,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CANNTG
+ENSG00000125945,ZNF436,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCCTCCAGGAAGCC
+ENSG00000125952,MAX,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTG
+ENSG00000126003,PLAGL2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGGCCC
+ENSG00000126351,THRA,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TGACCTNATNAGGTCA
+ENSG00000126368,NR1D1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TGACCNACTNACCNANNT
+ENSG00000126456,IRF3,IRF,Known motif,Motif (measured) - Lambert 2018,GGAAACNGAAACCGAAAC
+ENSG00000126464,PRR12,AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000126561,STAT5A,STAT,Known motif,Motif (measured) - Lambert 2018,TTCNNNGAANT
+ENSG00000126603,GLIS2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACCCCCCGCNANG / ACCCCCCNCGNNGC
+ENSG00000126705,AHDC1,AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000126733,DACH2,SKI/SNO/DAC,Known motif,New motif - Codebook,TNATGACGATTG
+ENSG00000126746,ZNF384,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAAAAAAG / TTTTTNNNNNNNNNNNNNAAAA
+ENSG00000126767,ELK1,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAAGT
+ENSG00000126778,SIX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CGTATC
+ENSG00000126804,ZBTB1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCGCA
+ENSG00000127081,ZNF484,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGANNGNNGNACANG
+ENSG00000127124,HIVEP3,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,CCCCAGCT / GGNNNGGNAAC
+ENSG00000127152,BCL11B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTGAACGCNNNNNCTACAC
+ENSG00000127445,PIN1,MBD,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000127528,KLF2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACNCCC
+ENSG00000127903,ZNF835,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000127989,MTERF1,mTERF,Known motif,Motif (measured) - Lambert 2018,TGGTANNNGTNGGT
+ENSG00000128000,ZNF780B,C2H2 ZF,Known motif,New motif - Codebook,GCTGCTG
+ENSG00000128272,ATF4,bZIP,Known motif,Motif (measured) - Lambert 2018,GGATGACGTCATCC
+ENSG00000128573,FOXP2,Forkhead,Known motif,Motif (measured) - Lambert 2018,TAAACAA
+ENSG00000128604,IRF5,IRF,Known motif,Motif (measured) - Lambert 2018,CGAAACCGAAAC
+ENSG00000128610,FEZF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAANNGCA
+ENSG00000128645,HOXD1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000128652,HOXD3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CTAATTAC
+ENSG00000128709,HOXD9,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTATNNC
+ENSG00000128710,HOXD10,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTACGAC
+ENSG00000128713,HOXD11,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTACGA
+ENSG00000128714,HOXD13,Homeodomain,Known motif,Motif (measured) - Lambert 2018,GCTCGTAAAA
+ENSG00000129028,THAP10,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000129071,MBD4,MBD,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000129152,MYOD1,bHLH,Known motif,Motif (measured) - Lambert 2018,CGNCAGCTGT
+ENSG00000129173,E2F8,E2F,Known motif,Motif (measured) - Lambert 2018,TTTGGCGGGAAA / TTTGGCGGGAA
+ENSG00000129194,SOX15,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ATCAATAACATTGAT
+ENSG00000129514,FOXA1,Forkhead,Known motif,Motif (measured) - Lambert 2018,CNNTAAGTAAACAAA
+ENSG00000129535,NRL,bZIP,Known motif,Motif (measured) - Lambert 2018,TGCTGAC
+ENSG00000129654,FOXJ1,Forkhead,Known motif,Motif (measured) - Lambert 2018,TAAACAAA
+ENSG00000129911,KLF16,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCACGCCCCC / CCACGCCC
+ENSG00000130182,ZSCAN10,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GGNAGTGC
+ENSG00000130254,SAFB2,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000130522,JUND,bZIP,Known motif,Motif (measured) - Lambert 2018,ATGACGTNA
+ENSG00000130544,ZNF557,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGGGA
+ENSG00000130584,ZBTB46,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000130675,MNX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAATT / TAATT
+ENSG00000130684,ZNF337,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAATTTNTCACCACT
+ENSG00000130700,GATA5,GATA,Known motif,Motif (measured) - Lambert 2018,GATAA
+ENSG00000130711,PRDM12,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACAGNTNACC
+ENSG00000130751,NPAS1,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CCGCACGTNNNC
+ENSG00000130803,ZNF317,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACAGCNGAC / AATAAGANTNACAGCNGANTTCTC
+ENSG00000130816,DNMT1,CxxC,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000130818,ZNF426,C2H2 ZF,Known motif,New motif - literature,GAGACNGAGTCTNNC
+ENSG00000130844,ZNF331,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANAACCNNCCTGCNGAGCCCNGCC / CTGCNGAGCCC
+ENSG00000130856,ZNF236,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTAATATTNA / ANCAATANTGGC
+ENSG00000130940,CASZ1,C2H2 ZF,Known motif,New motif - Codebook,TTTTGGGNNNANNNNNNNNNNTTT
+ENSG00000131061,ZNF341,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGNGGNNGNNGGAANAGC
+ENSG00000131115,ZNF227,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000131116,ZNF428,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000131127,ZNF141,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGGACGCNCCCNCC
+ENSG00000131196,NFATC1,Rel,Known motif,Motif (measured) - Lambert 2018,ATGGAAA
+ENSG00000131264,CDX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTATNNCC
+ENSG00000131381,RBSN,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000131408,NR1H2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TAAAGGTCAAAGGTCAAC
+ENSG00000131668,BARX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNGNTNTTTAATNG / TAATNG
+ENSG00000131721,RHOXF2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000131759,RARA,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AGGTCANG
+ENSG00000131845,ZNF304,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCCCNCCCCNNTCNNGCC
+ENSG00000131848,ZSCAN5A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTCCCNCCCCAAANC
+ENSG00000131849,ZNF132,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCTTCCCNCNNTCC
+ENSG00000131914,LIN28A,CSD,Inferred motif,Motif (inferred) - Lambert 2018,CGCNGTNATATCGCG
+ENSG00000131931,THAP1,THAP finger,Known motif,Motif (measured) - Lambert 2018,TGCCCNNANNNAANATGGCG
+ENSG00000132005,RFX1,RFX,Known motif,Motif (measured) - Lambert 2018,GTTNCCATGGNAAC
+ENSG00000132010,ZNF20,C2H2 ZF,Known motif,New motif - Codebook,AGTACNCTCCNCANA
+ENSG00000132024,CC2D1A,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000132170,PPARG,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TNACCNANNNNGACCTTTGNCCNA
+ENSG00000132604,TERF2,Myb/SANT,Inferred motif,Motif (inferred) - Lambert 2018,AACCCTA
+ENSG00000132846,ZBED3,BED ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000133250,ZNF414,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000133740,E2F5,E2F,Known motif,Motif (measured) - Lambert 2018,TTTNGCGC
+ENSG00000133794,ARNTL,bHLH,Known motif,Motif (measured) - Lambert 2018,GTCACGTGAC / CACGTGA
+ENSG00000133937,GSC,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000134046,MBD2,MBD,Known motif,Motif (measured) - Lambert 2018,GNCCGGNG
+ENSG00000134107,BHLHE40,bHLH,Known motif,Motif (measured) - Lambert 2018,GNCACGTG / GTCACGTGAC
+ENSG00000134138,MEIS2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACANCTGTC
+ENSG00000134317,GRHL1,Grainyhead,Known motif,Motif (measured) - Lambert 2018,AACCGGTT
+ENSG00000134323,MYCN,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTG
+ENSG00000134438,RAX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT / TAATTA
+ENSG00000134532,SOX5,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAAT
+ENSG00000134595,SOX3,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ACAAT
+ENSG00000134852,CLOCK,bHLH,Known motif,Motif (measured) - Lambert 2018,AACACGTGT / CACGTG
+ENSG00000134874,DZIP1,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000134954,ETS1,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGANGNNCNTCCGGT
+ENSG00000135100,HNF1A,Homeodomain,Known motif,Motif (measured) - Lambert 2018,GTTAATNATTAA
+ENSG00000135111,TBX3,T-box,Known motif,Motif (measured) - Lambert 2018,TNACACCT
+ENSG00000135148,TRAFD1,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000135164,DMTF1,Myb/SANT,Known motif,New motif - Codebook,CATCCGGG
+ENSG00000135365,PHF21A,AT hook,Known motif,New motif - Codebook,
+ENSG00000135373,EHF,Ets,Known motif,Motif (measured) - Lambert 2018,ACCCGGAAGTA / ACCCGGAAGT
+ENSG00000135374,ELF5,Ets,Known motif,Motif (measured) - Lambert 2018,ANNNGGAAGT
+ENSG00000135457,TFCP2,Grainyhead,Known motif,Motif (measured) - Lambert 2018,ACCGGTTNAAACNGGT
+ENSG00000135547,HEY2,bHLH,Known motif,Motif (measured) - Lambert 2018,GCACGTG
+ENSG00000135625,EGR4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGCCCACGCA
+ENSG00000135638,EMX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000135899,SP110,SAND,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000135903,PAX3,Homeodomain; Paired box,Known motif,Motif (measured) - Lambert 2018,TAATCNATTA
+ENSG00000136169,SETDB2,MBD,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000136327,NKX2-8,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TCAAGTG
+ENSG00000136352,NKX2-1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000136367,ZFHX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000136451,VEZF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGGG
+ENSG00000136504,KAT7,C2H2 ZF,Known motif,New motif - literature,GGCGGCGGCGGCGGCNGCG
+ENSG00000136535,TBR1,T-box,Known motif,Motif (measured) - Lambert 2018,TTTCACACCT / TTTCACACCTT
+ENSG00000136574,GATA4,GATA,Known motif,Motif (measured) - Lambert 2018,GATAA
+ENSG00000136603,SKIL,SKI/SNO/DAC,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000136630,HLX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000136826,KLF4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACNCCC
+ENSG00000136866,ZFP37,C2H2 ZF,Known motif,New motif - literature,TTAGAAATGCTNGGNNCC
+ENSG00000136870,ZNF189,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAACAGNANNNG / CNNTTCC
+ENSG00000136931,NR5A1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,CAAGGTCA
+ENSG00000136936,XPA,,Known motif,Motif (measured) - Lambert 2018,CACCTCACAC
+ENSG00000136944,LMX1B,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAATT
+ENSG00000136997,MYC,bHLH,Known motif,Motif (measured) - Lambert 2018,CCACGTGNTC
+ENSG00000137090,DMRT1,DM,Known motif,Motif (measured) - Lambert 2018,GNNACA
+ENSG00000137166,FOXP4,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,GTAAACA
+ENSG00000137185,ZSCAN9,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGATAAGATAAGAANCA
+ENSG00000137203,TFAP2A,AP-2,Known motif,Motif (measured) - Lambert 2018,GCCCNNNGGC
+ENSG00000137265,IRF4,IRF,Known motif,Motif (measured) - Lambert 2018,CGAAACCGAAACNA / CGAAACCGAAAC
+ENSG00000137270,GCM1,GCM,Known motif,Motif (measured) - Lambert 2018,ATGCGGGTAC
+ENSG00000137273,FOXF2,Forkhead,Known motif,Motif (measured) - Lambert 2018,ANNGTAAACAA
+ENSG00000137309,HMGA1,AT hook,Known motif,Motif (measured) - Lambert 2018,ATTTT
+ENSG00000137492,THAP12,THAP finger,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000137504,CREBZF,bZIP,Inferred motif,Motif (inferred) - Lambert 2018,ACGT
+ENSG00000137709,POU2F3,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TATGCNAAT
+ENSG00000137871,ZNF280D,C2H2 ZF,Known motif,New motif - literature,TATNGCTNNNTAGTAT
+ENSG00000137947,GTF2B,,Known motif,Motif (measured) - Lambert 2018,CTTNNATANT
+ENSG00000138073,PREB,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000138083,SIX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TATC
+ENSG00000138136,LBX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTAG
+ENSG00000138311,ZNF365,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000138336,TET1,CxxC,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000138378,STAT4,STAT,Known motif,Motif (measured) - Lambert 2018,TTTTCTNGGAAA
+ENSG00000138380,CARF,,Known motif,Motif (measured) - Lambert 2018,GCCTCGTTNT
+ENSG00000138738,PRDM5,C2H2 ZF,Known motif,New motif - Codebook,GNNNNNNNGGNNNNNANGGNGATCNNG
+ENSG00000138795,LEF1,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ANATCAAAG
+ENSG00000139083,ETV6,Ets,Known motif,Motif (measured) - Lambert 2018,CCGGAANCGGAAGT / CGGAAGT
+ENSG00000139154,AEBP2,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000139352,ASCL1,bHLH,Known motif,Motif (measured) - Lambert 2018,GCAGCTGC
+ENSG00000139445,FOXN4,Forkhead,Known motif,Motif (measured) - Lambert 2018,CNNANNGACGCNAT / GANNNGNCGCGTCNNNNNNC
+ENSG00000139515,PDX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000139651,ZNF740,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCCCCCCAC
+ENSG00000139793,MBNL2,CCCH ZF,Known motif,New motif - Codebook,
+ENSG00000139800,ZIC5,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCAGCGGGGGGTC
+ENSG00000140009,ESR2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCA
+ENSG00000140044,JDP2,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA
+ENSG00000140262,TCF12,bHLH,Known motif,Motif (measured) - Lambert 2018,CACNTGC
+ENSG00000140265,ZSCAN29,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCGCGTAGNCGTCTACNC
+ENSG00000140382,HMG20A,HMG/Sox,Known motif,New motif - Codebook,GCATAGGNAA
+ENSG00000140396,NCOA2,bHLH,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000140548,ZNF710,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000140632,GLYR1,AT hook,Known motif,New motif - Codebook,
+ENSG00000140836,ZFHX3,C2H2 ZF; Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000140968,IRF8,IRF,Known motif,Motif (measured) - Lambert 2018,CGAAACNGAAAC
+ENSG00000140987,ZSCAN32,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000140993,TIGD7,CENPB,Known motif,New motif - Codebook,CNNTAATTCGNAC
+ENSG00000141040,ZNF287,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAAAAAAAAANAANANANANNNAANANANA
+ENSG00000141258,SGSM2,BED ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000141448,GATA6,GATA,Known motif,Motif (measured) - Lambert 2018,GATAACGATC
+ENSG00000141510,TP53,p53,Known motif,Motif (measured) - Lambert 2018,ACATGNCCNGNCATGNC
+ENSG00000141568,FOXK2,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,TAAACAA
+ENSG00000141579,ZNF750,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000141644,MBD1,MBD; CxxC ZF,Known motif,New motif - Codebook,
+ENSG00000141646,SMAD4,SMAD,Known motif,Motif (measured) - Lambert 2018,CNAGACA
+ENSG00000141905,NFIC,SMAD,Known motif,Motif (measured) - Lambert 2018,TGGCANNNNGCCAA
+ENSG00000141946,ZIM3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AACAGAAANCNA / AACAGAAANC
+ENSG00000141956,PRDM15,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGAANTCCNA
+ENSG00000142025,DMRTC2,DM,Known motif,Motif (measured) - Lambert 2018,AATTGNTACATT
+ENSG00000142065,ZFP14,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAGNNNCNGGAANG / CNNTCCNGNGCCTCC
+ENSG00000142409,ZNF787,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGGCANNNNNNGTGCAT / GGNAAACTGAGGCA
+ENSG00000142528,ZNF473,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000142556,ZNF614,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGNTNANGTCANNNNTCT
+ENSG00000142611,PRDM16,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,AAGANAAGATAANA
+ENSG00000142700,DMRTA2,DM,Known motif,Motif (measured) - Lambert 2018,TTGNTACANT
+ENSG00000143006,DMRTB1,DM,Known motif,New motif - literature,GNTACAATGTANC
+ENSG00000143032,BARHL2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAANTG
+ENSG00000143033,MTF2,,Known motif,Motif (measured) - Lambert 2018,CCCGNCGG
+ENSG00000143067,ZNF697,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GNGCGAGGG
+ENSG00000143157,POGK,Brinker,Known motif,New motif - Codebook,TCGACNTTANGTCGAC
+ENSG00000143171,RXRG,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GNGGTCAAAGGTCA
+ENSG00000143178,TBX19,T-box,Known motif,Motif (measured) - Lambert 2018,TTCACACNTANGTGNNAA / ANGTGNNANNNTNACACCT
+ENSG00000143190,POU2F1,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TGNATATNCAT
+ENSG00000143257,NR1I3,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AGNNCNNNNNAGTTC / AAAGTTCA
+ENSG00000143355,LHX9,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTNG
+ENSG00000143365,RORC,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TGACCNANNT
+ENSG00000143373,ZNF687,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000143379,SETDB1,MBD,Known motif,Motif (measured) - Lambert 2018,ACTACANNTCCCNGNANGCNNNG
+ENSG00000143390,RFX5,RFX,Known motif,Motif (measured) - Lambert 2018,GTTGCNATGGNAAC
+ENSG00000143437,ARNT,bHLH,Known motif,Motif (measured) - Lambert 2018,GCACGTGA
+ENSG00000143578,CREB3L4,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTGGC
+ENSG00000143614,GATAD2B,GATA,Known motif,New motif - literature,CTTATCT
+ENSG00000143842,SOX13,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,GAACAAT
+ENSG00000143867,OSR1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACNGTAGC
+ENSG00000143995,MEIS1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACA
+ENSG00000144026,ZNF514,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000144161,ZC3H8,CCCH ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000144331,ZNF385B,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000144355,DLX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000144485,HES6,bHLH,Known motif,Motif (measured) - Lambert 2018,ACACGTGCC
+ENSG00000144655,CSRNP1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000144747,TMF1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000144792,ZNF660,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TAGGNTGGGNNATCA
+ENSG00000144852,NR1I2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GAACNNNNTGNACT / GAACTNNNTGAACTC
+ENSG00000145908,ZNF300,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CANNCNNCCNNACNCNNCNCNCNNNNCA
+ENSG00000146285,SCML4,AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000146587,RBAK,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNAGNANNNGNC
+ENSG00000146592,CREB5,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA / TNACGTCA
+ENSG00000146618,FERD3L,bHLH,Known motif,Motif (measured) - Lambert 2018,GCNNCAGCTGTNAC / GCNNCATATGNNAC
+ENSG00000146676,PURB,,Known motif,New motif - Codebook,TNNNNCCNAC
+ENSG00000146757,ZNF92,C2H2 ZF,Known motif,New motif - Codebook,ATGTCCAGGCAGAAGTNTGCT
+ENSG00000147117,ZNF157,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNTANTGCNNNCCNTNCCANGNC
+ENSG00000147118,ZNF182,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAAANAAAANG
+ENSG00000147124,ZNF41,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACANGGGANNNNNNCACCATGAGGNA
+ENSG00000147180,ZNF711,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGGCCTNG
+ENSG00000147183,CPXCR1,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000147421,HMBOX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAGTTA / CTAGTTA
+ENSG00000147488,ST18,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,AAGTTT
+ENSG00000147596,PRDM14,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTTAGAGACC
+ENSG00000147601,TERF1,Myb/SANT,Known motif,New motif - Codebook,AACCCTA
+ENSG00000147789,ZNF7,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGACAANNNCAAGTGNTGNC
+ENSG00000147862,NFIB,SMAD,Known motif,Motif (measured) - Lambert 2018,TTGGCANNNTGCCA / TGGCANNNNGCCAA
+ENSG00000148143,ZNF462,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000148200,NR6A1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,CAAGNTCAAGNTCA
+ENSG00000148300,REXO4,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000148411,NACC2,BEN,Known motif,New motif - Codebook,CANNCNTG
+ENSG00000148516,ZEB1,C2H2 ZF; Homeodomain,Known motif,Motif (measured) - Lambert 2018,CAGGTGNG
+ENSG00000148704,VAX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA / TAATT
+ENSG00000148737,TCF7L2,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ATCAAAG
+ENSG00000148826,NKX6-2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAATNA / TAATT
+ENSG00000149050,ZNF214,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCATCAANGTCCTCAANAA
+ENSG00000149054,ZNF215,C2H2 ZF,Known motif,New motif - Codebook,GCNCCTNC
+ENSG00000149922,TBX6,T-box,Known motif,Motif (measured) - Lambert 2018,TNACACCT
+ENSG00000149948,HMGA2,AT hook,Known motif,Motif (measured) - Lambert 2018,ATATTNNNNNNNATT
+ENSG00000150051,MKX,Homeodomain,Known motif,New motif - Codebook,CATGT
+ENSG00000150347,ARID5B,ARID/BRIGHT,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000150907,FOXO1,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACATGTTTAC
+ENSG00000151090,THRB,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TGACCTNNNNNAGGTCA
+ENSG00000151322,NPAS3,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CCGCACGTNNNC
+ENSG00000151379,MSGN1,bHLH,Known motif,Motif (measured) - Lambert 2018,CANNTGG
+ENSG00000151500,THYN1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000151612,ZNF827,C2H2 ZF,Known motif,New motif - Codebook,TAGG
+ENSG00000151615,POU4F2,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TNATTAATTATNCA / CTCATTAATTATGCA
+ENSG00000151623,NR3C2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GNACANNNTGTNC
+ENSG00000151650,VENTX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000151657,KIN,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000151702,FLI1,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAANT
+ENSG00000151789,ZNF385D,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTCGCGAC
+ENSG00000152192,POU4F1,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,ATGNATNATGCAT
+ENSG00000152217,SETBP1,AT hook,Known motif,New motif - Codebook,
+ENSG00000152284,TCF7L1,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AAAGATCAAAGG
+ENSG00000152433,ZNF547,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCTAATNCNGCAGGC / GCTAATGC
+ENSG00000152439,ZNF773,C2H2 ZF,Known motif,New motif - Codebook,AAGGAGGAGTATTTAGGGAAGCCCAA
+ENSG00000152443,ZNF776,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGATGCCNGCNNCNTGCTTC
+ENSG00000152454,ZNF256,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000152467,ZSCAN1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCACACNCTGANAA
+ENSG00000152475,ZNF837,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000152784,PRDM8,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000152804,HHEX,Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,
+ENSG00000152926,ZNF117,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GNGCNGCAG
+ENSG00000152977,ZIC1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCAGCNGGGGG
+ENSG00000153207,AHCTF1,AT hook,Known motif,New motif - Codebook,AATTT
+ENSG00000153234,NR4A2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TTTAAAGGTCA
+ENSG00000153266,FEZF2,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,AAAAGAGCAATCA
+ENSG00000153560,UBP1,Grainyhead,Known motif,Motif (measured) - Lambert 2018,CCGGTNNNNACCGG
+ENSG00000153779,TGIF2LX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACAGCTGTCA
+ENSG00000153814,JAZF1,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000153879,CEBPG,bZIP,Known motif,Motif (measured) - Lambert 2018,ATTNCGCAA
+ENSG00000153896,ZNF599,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000153975,ZUP1,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000154655,L3MBTL4,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000154727,GABPA,Ets,Known motif,Motif (measured) - Lambert 2018,CCGGAANT
+ENSG00000154832,CXXC1,CxxC,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000154957,ZNF18,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGTTCACAC / GTTCACAC
+ENSG00000155090,KLF10,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCACACCCNCGNCACNCCCNC
+ENSG00000155592,ZKSCAN2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAAAAC
+ENSG00000156127,BATF,bZIP,Known motif,Motif (measured) - Lambert 2018,ANGACAC
+ENSG00000156150,ALX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000156273,BACH1,bZIP,Known motif,Motif (measured) - Lambert 2018,ATGACTCAGCA
+ENSG00000156374,PCGF6,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000156469,MTERF3,mTERF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000156853,ZNF689,C2H2 ZF,Known motif,New motif - Codebook,TNTTTTTCTTGNCTTATTGCNTTGGC
+ENSG00000156925,ZIC3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CACAGCGGGGGGTC
+ENSG00000157429,ZNF19,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNCNNCGTCAGNNCCC
+ENSG00000157554,ERG,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAANT
+ENSG00000157557,ETS2,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAAGNNCTTCCGGT
+ENSG00000157613,CREB3L1,bZIP,Known motif,Motif (measured) - Lambert 2018,TGCCACGTGGCA
+ENSG00000157657,ZNF618,C2H2 ZF,Known motif,New motif - Codebook,ANAANTTTNNAANTTNNNA
+ENSG00000157933,SKI,SKI/SNO/DAC,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000158055,GRHL3,Grainyhead,Known motif,New motif - Codebook,AACCGGTTNNNCNNG
+ENSG00000158691,ZSCAN12,C2H2 ZF,Known motif,New motif - Codebook,TTCNCAAANTNNGNNCC
+ENSG00000158711,ELK4,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAANT
+ENSG00000158773,USF1,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTGA / CACGTGAC
+ENSG00000158805,ZNF276,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAGGTGGNCNATACNNCCTTNA
+ENSG00000159140,SON,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000159184,HOXB13,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000159216,RUNX1,Runt,Known motif,Motif (measured) - Lambert 2018,ACCACA
+ENSG00000159263,SIM2,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CCGCACGTNNNC
+ENSG00000159387,IRX6,Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,TGTT
+ENSG00000159556,ISL2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAANTGC / TAAGTG
+ENSG00000159588,CCDC17,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000159592,GPBP1L1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000159882,ZNF230,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000159885,ZNF222,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCTGANAT
+ENSG00000159905,ZNF221,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000159915,ZNF233,C2H2 ZF,Known motif,New motif - Codebook,GCTNCCNT
+ENSG00000159917,ZNF235,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAAAANAAANAAAAANATNNANNNNANNA
+ENSG00000160007,ARHGAP35,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000160062,ZBTB8A,C2H2 ZF,Known motif,New motif - Codebook,GGGCG
+ENSG00000160094,ZNF362,C2H2 ZF,Known motif,New motif - Codebook,AAAAAAA
+ENSG00000160113,NR2F6,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCAAAGGTCA
+ENSG00000160199,PKNOX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACAGCTGTCA
+ENSG00000160224,AIRE,SAND,Known motif,Motif (measured) - Lambert 2018,TGGNNNNANTGGNT
+ENSG00000160229,ZNF66,C2H2 ZF,Known motif,New motif - Codebook,CTGCATACA
+ENSG00000160321,ZNF208,C2H2 ZF,Known motif,New motif - Codebook,AGGTGTGAGCCAGT
+ENSG00000160336,ZNF761,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNNAATCAGA
+ENSG00000160352,ZNF714,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGCAGCANNGC
+ENSG00000160633,SAFB,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000160685,ZBTB7B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGACCACCGAA / CGACCACC
+ENSG00000160908,ZNF394,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGGAGNAGCTGNNGNNG
+ENSG00000160961,ZNF333,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGCTCCAC
+ENSG00000160973,FOXH1,Forkhead,Known motif,Motif (measured) - Lambert 2018,AATCCACA
+ENSG00000161277,THAP8,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000161298,ZNF382,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGNCANNANTACAGACNCNACNG / GAGNNANNANTACAGNCNCNA
+ENSG00000161405,IKZF3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNNGGGAA
+ENSG00000161551,ZNF577,C2H2 ZF,Known motif,New motif - literature,GCNNNNCCNCTTGAGNNC
+ENSG00000161642,ZNF385A,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000161914,ZNF653,C2H2 ZF; AT hook,Known motif,Motif (measured) - Lambert 2018,TTNNTNTCNNCCGACNNTNA
+ENSG00000161940,BCL6B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCTTTCNAGGAAT
+ENSG00000162086,ZNF75A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGTGGGAAAAGC
+ENSG00000162367,TAL1,bHLH,Known motif,Motif (measured) - Lambert 2018,CAGNTGG
+ENSG00000162419,GMEB1,SAND,Known motif,Motif (measured) - Lambert 2018,TTACGTAANTTACGTAA
+ENSG00000162599,NFIA,SMAD,Known motif,Motif (measured) - Lambert 2018,TGGCANNNTGCCAA / TTGGCA
+ENSG00000162601,MYSM1,Myb/SANT,Known motif,New motif - Codebook,GGATGGCNNNGGAT
+ENSG00000162624,LHX8,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CTAATTA / TNATTGCAATNA
+ENSG00000162664,ZNF326,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000162676,GFI1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AATCACNGCANNNCACTC
+ENSG00000162702,ZNF281,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGGAGGGG / TGGGGGAGGGGC
+ENSG00000162714,ZNF496,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTNGCCCAGGCTGGAGTGCAGTGGCGNAAT
+ENSG00000162761,LMX1A,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAATTA
+ENSG00000162772,ATF3,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA
+ENSG00000162924,REL,Rel,Known motif,Motif (measured) - Lambert 2018,GGAAANNCC
+ENSG00000162992,NEUROD1,bHLH,Known motif,Motif (measured) - Lambert 2018,AANTANNNNNNCATATG
+ENSG00000163064,EN1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000163132,MSX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTG
+ENSG00000163320,CGGBP1,CGGBP,Known motif,New motif - Codebook,CGGCGGC
+ENSG00000163435,ELF3,Ets; AT hook,Known motif,Motif (measured) - Lambert 2018,ACCCGGAAGTA
+ENSG00000163497,FEV,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAAGT
+ENSG00000163508,EOMES,T-box,Known motif,Motif (measured) - Lambert 2018,TTCACACCT
+ENSG00000163516,ANKZF1,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000163623,NKX6-1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000163666,HESX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000163792,TCF23,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CANNTG
+ENSG00000163795,ZNF513,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GATGNTGATGATGNT
+ENSG00000163848,ZNF148,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGGNGG
+ENSG00000163884,KLF15,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNCNCCCNC / CCNCGCCCNC
+ENSG00000163909,HEYL,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,GCACGTG
+ENSG00000164011,ZNF691,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GAGNAC
+ENSG00000164048,ZNF589,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCAGGGTANCAGCNG / GGNNNNNNCCNTNG
+ENSG00000164093,PITX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCCC / TAATCC
+ENSG00000164107,HAND2,bHLH,Known motif,Motif (measured) - Lambert 2018,GCAGGTGTT
+ENSG00000164185,ZNF474,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000164256,PRDM9,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNNTNNNNCCNCCNTNNCCNCC
+ENSG00000164296,TIGD6,CENPB,Inferred motif,Motif (inferred) - Lambert 2018,ACGAA
+ENSG00000164299,SPZ1,,Known motif,Motif (measured) - Lambert 2018,GGCNGNNACNNNGGG / CCCNCC
+ENSG00000164330,EBF1,EBF1,Known motif,Motif (measured) - Lambert 2018,ANTCCCNNGGGANT
+ENSG00000164334,FAM170A,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000164379,FOXQ1,Forkhead,Known motif,Motif (measured) - Lambert 2018,TANNTAAAC
+ENSG00000164438,TLX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,AATTGNNNNNNNNNNCAATT / AATTGNNNNNNNNNNNNNCAATT
+ENSG00000164458,T,T-box,Known motif,Motif (measured) - Lambert 2018,ANGTGTGAAANNTCACACCT / TTCACACNTANGTGTGAA
+ENSG00000164532,TBX20,T-box,Known motif,Motif (measured) - Lambert 2018,TCACACCTTCACACCT
+ENSG00000164600,NEUROD6,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,AANTANNNNNNCATATG / CATATG
+ENSG00000164631,ZNF12,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATGCTNTAACAANNANCCCC / GCNGCNGNNANNA
+ENSG00000164651,SP8,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCCNC
+ENSG00000164683,HEY1,bHLH,Known motif,Motif (measured) - Lambert 2018,GCACGTG
+ENSG00000164684,ZNF704,C-Clamp,Known motif,Motif (measured) - Lambert 2018,CCGGCCGG
+ENSG00000164736,SOX17,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAATNG
+ENSG00000164749,HNF4G,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GNNCAAAGTCCA
+ENSG00000164778,EN2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000164853,UNCX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000164900,GBX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTNG
+ENSG00000164916,FOXK1,Forkhead,Known motif,Motif (measured) - Lambert 2018,TNAACA
+ENSG00000164920,OSR2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGTAGC
+ENSG00000165030,NFIL3,bZIP,Known motif,Motif (measured) - Lambert 2018,TTACNTAA
+ENSG00000165061,ZMAT4,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000165066,NKX6-3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATG
+ENSG00000165156,ZHX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000165244,ZNF367,C2H2 ZF,Known motif,New motif - Codebook,TTAAA
+ENSG00000165259,HDX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000165462,PHOX2A,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTNNATTA / TAATT
+ENSG00000165495,PKNOX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACAGGTGTCA / TGACANNTGTCA
+ENSG00000165512,ZNF22,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAAAAAAA
+ENSG00000165556,CDX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAT
+ENSG00000165588,OTX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000165606,DRGX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNNAATTA / TAATT
+ENSG00000165643,SOHLH1,bHLH,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000165655,ZNF503,C2H2 ZF,Known motif,New motif - Codebook,CCNGCTGNG
+ENSG00000165684,SNAPC4,Myb/SANT,Likely to be sequence specific TF,No data,
+ENSG00000165702,GFI1B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAATCACNGCNNNNCACTC
+ENSG00000165804,ZNF219,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGNGGGGGGNG / GNGGGGGGNGGA
+ENSG00000165821,SALL2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCACCC
+ENSG00000165891,E2F7,E2F,Known motif,Motif (measured) - Lambert 2018,TTTTGGCGGGAAAA / TTTTGGCGGGAAA
+ENSG00000166188,ZNF319,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000166211,SPIC,Ets,Known motif,Motif (measured) - Lambert 2018,AAAAGNGGAAGTA
+ENSG00000166261,ZNF202,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNCNTCC
+ENSG00000166268,MYRFL,Ndt80/PhoG,Known motif,New motif - Codebook,GGNNNNGNCACNGNCTGGCAC
+ENSG00000166349,RAG1,,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000166432,ZMAT1,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000166454,ATMIN,C2H2 ZF,Known motif,New motif - Codebook,TNCNNCNGNNTNNTTCNNCNGNA
+ENSG00000166478,ZNF143,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNCCCANAATGCANNG
+ENSG00000166526,ZNF3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCNNTNANTCANTCA
+ENSG00000166529,ZSCAN21,C2H2 ZF,Known motif,New motif - literature,AGNACTNAGCA
+ENSG00000166704,ZNF606,C2H2 ZF,Known motif,New motif - Codebook,TCGGTTTCCTCATC
+ENSG00000166716,ZNF592,C2H2 ZF,Known motif,New motif - literature,AGNNACTCCATCTTG
+ENSG00000166823,MESP1,bHLH,Known motif,Motif (measured) - Lambert 2018,CACCTG
+ENSG00000166860,ZBTB39,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000166888,STAT6,STAT,Known motif,Motif (measured) - Lambert 2018,TTCCNNNGAA
+ENSG00000166949,SMAD3,SMAD,Known motif,Motif (measured) - Lambert 2018,GTCTAGACA
+ENSG00000166987,MBD6,MBD,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000167034,NKX3-1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAGTGG
+ENSG00000167074,TEF,bZIP,Known motif,Motif (measured) - Lambert 2018,TTACNTAA
+ENSG00000167081,PBX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGATTGNNNG
+ENSG00000167157,PRRX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTAG
+ENSG00000167182,SP2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGCGGGG / TAAGNCCCGCCCNCT
+ENSG00000167232,ZNF91,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000167377,ZNF23,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CACCCATGGCCGCGNCC
+ENSG00000167380,ZNF226,C2H2 ZF,Known motif,New motif - Codebook,TNAGATAAATNGGCANNCG
+ENSG00000167384,ZNF180,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNCNNNCCCCNCCCNNCCC
+ENSG00000167394,ZNF668,C2H2 ZF,Known motif,New motif - Codebook,CNNCNGGGTCCTANAGNC
+ENSG00000167395,ZNF646,C2H2 ZF,Known motif,New motif - Codebook,TGTGTGT
+ENSG00000167491,GATAD2A,GATA,Known motif,New motif - Codebook,GATAA
+ENSG00000167528,ZNF641,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACCCCCCCA
+ENSG00000167554,ZNF610,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAGCGGC / GCCGCTCC
+ENSG00000167555,ZNF528,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAAGNCATTTC / GNAATGNCTTCCC
+ENSG00000167562,ZNF701,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNTNGGTGCTC
+ENSG00000167625,ZNF526,C2H2 ZF,Known motif,New motif - Codebook,CAAGAGCGGCGNC
+ENSG00000167635,ZNF146,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAATANTANNCAGC
+ENSG00000167637,ZNF283,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCCNGGCCNNANCAGCCNNNCC
+ENSG00000167685,ZNF444,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGGAGGGGGACG
+ENSG00000167766,ZNF83,C2H2 ZF,Known motif,New motif - Codebook,CNTNNTNTCNT
+ENSG00000167785,ZNF558,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATGAAAGNCATGAATCNACANATCCNA
+ENSG00000167800,TBX10,T-box,Inferred motif,Motif (inferred) - Lambert 2018,TTCACACCT
+ENSG00000167840,ZNF232,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGTTAAANGTAGATTAAG
+ENSG00000167962,ZNF598,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000167967,E4F1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGACGTA
+ENSG00000167981,ZNF597,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAAAATGGCGGC
+ENSG00000168062,BATF2,bZIP,Known motif,New motif - Codebook,TGACG
+ENSG00000168152,THAP9,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000168214,RBPJ,CSL,Known motif,Motif (measured) - Lambert 2018,TTCCCA
+ENSG00000168267,PTF1A,bHLH,Known motif,Motif (measured) - Lambert 2018,GTCAGCTGTT
+ENSG00000168269,FOXI1,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACA
+ENSG00000168286,THAP11,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000168310,IRF2,IRF,Known motif,Motif (measured) - Lambert 2018,GAAANNGAAA
+ENSG00000168348,INSM2,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000168505,GBX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000168610,STAT3,STAT,Known motif,Motif (measured) - Lambert 2018,TTTCCNNGAA
+ENSG00000168661,ZNF30,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGCCGCCCCGTCCG
+ENSG00000168769,TET2,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000168772,CXXC4,CxxC,Known motif,New motif - Codebook,
+ENSG00000168779,SHOX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000168795,ZBTB5,C2H2 ZF,Known motif,New motif - Codebook,GNGATCNANT
+ENSG00000168813,ZNF507,C2H2 ZF,Known motif,New motif - Codebook,CACGNCACGA
+ENSG00000168826,ZBTB49,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGACNNGCCANGCGAAA
+ENSG00000168874,ATOH8,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,AANTANNNNNNCATATG / CATATG
+ENSG00000168875,SOX14,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ACAATG
+ENSG00000168916,ZNF608,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000169016,E2F6,E2F,Known motif,Motif (measured) - Lambert 2018,GGCGGGA
+ENSG00000169057,MECP2,MBD; AT hook,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000169083,AR,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGNACANNNTGTNC / GNACACNNTGTNCC
+ENSG00000169131,ZNF354A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTAAATGGNCTAAA / TTTAGNCCATTTAC
+ENSG00000169136,ATF5,bZIP,Known motif,Motif (measured) - Lambert 2018,TAAGGNAGANG
+ENSG00000169155,ZBTB43,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTGCTNNNNNNNNGGCAC
+ENSG00000169297,NR0B1,,Known motif,Motif (measured) - Lambert 2018,TCCCNCNC / TGACCTT
+ENSG00000169548,ZNF280A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCTCTCCAGTNTGAATTCTCTGAT
+ENSG00000169554,ZEB2,C2H2 ZF; Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,CAGGTGNG
+ENSG00000169594,BNC1,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,CCNCCNTCA
+ENSG00000169635,HIC2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGCA
+ENSG00000169689,CENPX,,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000169740,ZNF32,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTAACNNGANACC
+ENSG00000169840,GSX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000169856,ONECUT1,CUT; Homeodomain,Known motif,Motif (measured) - Lambert 2018,TATCGAT
+ENSG00000169926,KLF13,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCCNC
+ENSG00000169946,ZFPM2,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000169951,ZNF764,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGCANCCCAGCTCTANNAGAC
+ENSG00000169953,HSFY2,HSF,Known motif,Motif (measured) - Lambert 2018,TTCGAANNNTTCGAA
+ENSG00000169955,ZNF747,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000169957,ZNF768,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCAGAGAGGTTAAG
+ENSG00000169981,ZNF35,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATATATAAAGAGCTCNTACAA
+ENSG00000169989,TIGD4,CENPB,Known motif,New motif - Codebook,CCCNGNTA
+ENSG00000170100,ZNF778,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGACNNCGNC / CNCCAGATGCCNGC
+ENSG00000170122,FOXD4,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,GTTAAAGCNANTTTAA / GGTAAATCAAGGGANT
+ENSG00000170166,HOXD4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA / TAAT
+ENSG00000170178,HOXD12,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTACGAC
+ENSG00000170260,ZNF212,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGAGAGAGAGAGAGAGAGAGAGAGAGAGA
+ENSG00000170265,ZNF282,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTCCCANNACNC
+ENSG00000170325,PRDM10,C2H2 ZF,Known motif,New motif - Codebook,CCCCCNNNNNNNNNNNNNNATGGTANNNNCC
+ENSG00000170345,FOS,bZIP,Known motif,Motif (measured) - Lambert 2018,GATGACGTCATC
+ENSG00000170365,SMAD1,SMAD,Known motif,Motif (measured) - Lambert 2018,GGCAGACAGG
+ENSG00000170370,EMX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA
+ENSG00000170374,SP7,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGGNGG
+ENSG00000170396,ZNF804A,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000170448,NFXL1,NFX,Known motif,New motif - literature,CTTGCCNAAGGTCACACAG
+ENSG00000170485,NPAS2,bHLH,Known motif,Motif (measured) - Lambert 2018,CACGTG
+ENSG00000170515,PA2G4,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000170549,IRX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,ACANNNNNNNNNNTGT
+ENSG00000170561,IRX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGTCNTGT
+ENSG00000170577,SIX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CGTATC
+ENSG00000170581,STAT2,STAT,Known motif,Motif (measured) - Lambert 2018,TNAGTTTCNNTTTC / TNANTTTCNNTTNC
+ENSG00000170608,FOXA3,Forkhead,Known motif,Motif (measured) - Lambert 2018,CCTTANGTAAACAAA / TANGNAAATATTNACNTA
+ENSG00000170631,ZNF16,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGCCATNGAAGGTTNT
+ENSG00000170653,ATF7,bZIP,Known motif,Motif (measured) - Lambert 2018,ATGACGTCAT / TGACGTCA
+ENSG00000170684,ZNF296,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANTGNCCAC
+ENSG00000170689,HOXB9,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTACGAC / TTTTATNNC
+ENSG00000170802,FOXN2,Forkhead,Known motif,Motif (measured) - Lambert 2018,GACGC / GCGTCNNNNNGACGC
+ENSG00000170903,MSANTD4,Myb/SANT,Known motif,New motif - Codebook,TACTNC
+ENSG00000170949,ZNF160,C2H2 ZF,Known motif,New motif - Codebook,GAAATGNAAAATNCANTNGAAA
+ENSG00000170954,ZNF415,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TACACGATTANNATC
+ENSG00000171056,SOX7,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAATNNNANTGTT
+ENSG00000171116,HSFX1,HSF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000171161,ZNF672,C2H2 ZF,Known motif,New motif - Codebook,GNNNGNCGNCAGGGGNNTGNCNGNNNTGG
+ENSG00000171163,ZNF692,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGCCCACC / GGGGCCCAC
+ENSG00000171169,NAIF1,MADF,Inferred motif,Motif (inferred) - Lambert 2018,TACG
+ENSG00000171223,JUNB,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA
+ENSG00000171291,ZNF439,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGTCACCNTCNGG
+ENSG00000171295,ZNF440,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGCAGAACNANT
+ENSG00000171425,ZNF581,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTTCTANAAGG
+ENSG00000171443,ZNF524,C2H2 ZF; AT hook,Known motif,Motif (measured) - Lambert 2018,CTCGNACCC
+ENSG00000171448,ZBTB26,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCNAGAAAA
+ENSG00000171466,ZNF562,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNCCAGCAAGGCAAA
+ENSG00000171467,ZNF318,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000171469,ZNF561,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCAGAAA
+ENSG00000171532,NEUROD2,bHLH,Known motif,Motif (measured) - Lambert 2018,CATATG
+ENSG00000171540,OTP,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000171574,ZNF584,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCATANCANTTTTGAAA
+ENSG00000171604,CXXC5,CxxC,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000171606,ZNF274,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGAGAACTCANA / GAGAACTCANACTG
+ENSG00000171634,BPTF,,Known motif,Motif (measured) - Lambert 2018,TNTTGT / TNNGTGTTNTG
+ENSG00000171649,ZIK1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANGGCAAANGCACNNNGA
+ENSG00000171735,CAMTA1,CG-1,Known motif,New motif - Codebook,TNNCGCA
+ENSG00000171786,NHLH1,bHLH,Known motif,Motif (measured) - Lambert 2018,GGGNCGCAGCTGCNNCC
+ENSG00000171817,ZNF540,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAACGTCNAC
+ENSG00000171827,ZNF570,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANANANNNNNNAAGAAAA
+ENSG00000171872,KLF17,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCACCCNT
+ENSG00000171940,ZNF217,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTNGGAAT
+ENSG00000171956,FOXB1,Forkhead,Known motif,Motif (measured) - Lambert 2018,ATGTAAATATTGACA
+ENSG00000171970,ZNF57,C2H2 ZF,Known motif,New motif - Codebook,TACNCCCTCCCCNCCC
+ENSG00000172000,ZNF556,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000172006,ZNF554,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGNGNCANNTNGGNNNCT
+ENSG00000172059,KLF11,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCCNCNCCACGCCCNC
+ENSG00000172216,CEBPB,bZIP,Known motif,Motif (measured) - Lambert 2018,TTNCGCAA
+ENSG00000172238,ATOH1,bHLH,Known motif,Motif (measured) - Lambert 2018,AACAGCTGTC / ANCATATG
+ENSG00000172262,ZNF131,C2H2 ZF,Known motif,New motif - Codebook,GNCGCNNGCGAC
+ENSG00000172273,HINFP,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCGGACGNTGCNNCGTCCGC
+ENSG00000172379,ARNT2,bHLH,Known motif,Motif (measured) - Lambert 2018,GTCACGTG
+ENSG00000172466,ZNF24,C2H2 ZF,Known motif,New motif - literature,TCATTCATTCATTCA
+ENSG00000172468,HSFY1,HSF,Known motif,Motif (measured) - Lambert 2018,TCGAACGTTTCGAANG / TTCGAANNNTTCGAA
+ENSG00000172733,PURG,,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000172748,ZNF596,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNNGAGNCNGAG
+ENSG00000172789,HOXC5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000172818,OVOL1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATAACGGT
+ENSG00000172819,RARG,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCA
+ENSG00000172845,SP3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCCNC / GCCACGCCCNC
+ENSG00000172888,ZNF621,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAANTCCCAGGGNAG
+ENSG00000173039,RELA,Rel,Known motif,Motif (measured) - Lambert 2018,GGAAANNCCC
+ENSG00000173041,ZNF680,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNNNNGNCNAAGAAGANTNA / GNCNNAGAAGANTNAGG
+ENSG00000173068,BNC2,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,CCNCCNTCA
+ENSG00000173120,KDM2A,CxxC,Known motif,New motif - Codebook,
+ENSG00000173153,ESRRA,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,CAAGGTCA
+ENSG00000173253,DMRT2,DM,Known motif,Motif (measured) - Lambert 2018,ATANATT
+ENSG00000173258,ZNF483,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGNGAGCTGCA
+ENSG00000173275,ZNF449,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGCCCAACC
+ENSG00000173276,ZBTB21,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000173404,INSM1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGTNAGGGGGC / GCCCCCTGNCA
+ENSG00000173451,THAP2,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000173480,ZNF417,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGCGCCCAANNTGGGNC
+ENSG00000173673,HES3,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,GGCNCGTGNC / CACGNG
+ENSG00000173757,STAT5B,STAT,Known motif,Motif (measured) - Lambert 2018,AATTCCNNGAAA / ANTTCNNGGAANT
+ENSG00000173825,TIGD3,CENPB,Known motif,New motif - Codebook,CGNNTANNNGCAT
+ENSG00000173875,ZNF791,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTCTGACCCCNCCTCCNNTCTAAA
+ENSG00000173894,CBX2,AT hook,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000173917,HOXB2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA / TAATT
+ENSG00000173976,RAX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000174197,MGA,T-box; bHLH,Known motif,Motif (measured) - Lambert 2018,AGGTGTGANNTNACACCT
+ENSG00000174255,ZNF80,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000174279,EVX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA / TAATTA
+ENSG00000174282,ZBTB4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCNANCGCNATTG / CCTAGATGGCAGGTGGG
+ENSG00000174306,ZHX3,Homeodomain,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000174332,GLIS1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACCCCCCACGANG / ACCCCCCACGNNG
+ENSG00000174428,GTF2IRD2B,GTF2I-like,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000174446,SNAPC5,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000174576,NPAS4,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,AGTCACGANT
+ENSG00000174586,ZNF497,C2H2 ZF,Known motif,New motif - Codebook,TAAACAGATGANCAAT
+ENSG00000174652,ZNF266,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTCACAGGNCC
+ENSG00000174738,NR1D2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,TGACCNACTNACCNA
+ENSG00000174796,THAP6,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000174963,ZIC4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCNGCGGGGGGNC / CNCNNNGGGNGG
+ENSG00000175105,ZNF654,C2H2 ZF,Known motif,New motif - literature,CTGGNGAGCACATGGNATTTCNANGNCAAC
+ENSG00000175197,DDIT3,bZIP,Known motif,Motif (measured) - Lambert 2018,GGGGATTGCA / GGATAGNNTAACC
+ENSG00000175213,ZNF408,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000175279,CENPS,,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000175322,ZNF519,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGCNGCNGCCGCCC
+ENSG00000175325,PROP1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNNAATTA
+ENSG00000175329,ISX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CTAATTA
+ENSG00000175395,ZNF25,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGAANAANANAGGTTGCTGCATTTAGAAA
+ENSG00000175550,DRAP1,,Known motif,New motif - literature,CTNTAAA
+ENSG00000175592,FOSL1,bZIP,Known motif,Motif (measured) - Lambert 2018,AATGACACG
+ENSG00000175691,ZNF77,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACTNCAC
+ENSG00000175727,MLXIP,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CACGTG
+ENSG00000175745,NR2F1,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCAAAGGTCA
+ENSG00000175787,ZNF169,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANGGAG
+ENSG00000175809,ZNF645,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000175832,ETV4,Ets,Known motif,Motif (measured) - Lambert 2018,ACCGGAAGT
+ENSG00000175879,HOXD8,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT / TAATNNC
+ENSG00000176009,ASCL3,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,GCAGCTGC
+ENSG00000176024,ZNF613,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAAAAAA
+ENSG00000176083,ZNF683,C2H2 ZF,Known motif,New motif - Codebook,ANGTGAAAGTG
+ENSG00000176160,HSF5,HSF,Known motif,Motif (measured) - Lambert 2018,ACGTTCTAGAANGT / GAACGTTNNNNNNNNNNNCGTTC
+ENSG00000176165,FOXG1,Forkhead,Known motif,Motif (measured) - Lambert 2018,TAAACA
+ENSG00000176182,MYPOP,Myb/SANT,Known motif,New motif - Codebook,GCGCNA
+ENSG00000176222,ZNF404,C2H2 ZF,Known motif,New motif - literature,GAGACNGAGNCTCNC
+ENSG00000176293,ZNF135,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTGAGGTNGAGC / TCGACCTCC
+ENSG00000176302,FOXR1,Forkhead,Known motif,Motif (measured) - Lambert 2018,CAAAC
+ENSG00000176371,ZSCAN2,C2H2 ZF,Known motif,New motif - Codebook,GANNNNNGTTAGACNNNAGGAAGNACTTCC
+ENSG00000176399,DMRTA1,DM,Known motif,Motif (measured) - Lambert 2018,ANTTGNTACANT
+ENSG00000176407,KCMF1,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000176472,ZNF575,C2H2 ZF,Known motif,New motif - Codebook,TGCTNCNG
+ENSG00000176542,USF3,bHLH,Known motif,New motif - Codebook,CCACGTG
+ENSG00000176678,FOXL1,Forkhead,Known motif,Motif (measured) - Lambert 2018,TAAACA / TAAANAAACA
+ENSG00000176679,TGIF2LY,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACAGCTGTCA
+ENSG00000176692,FOXC2,Forkhead,Known motif,Motif (measured) - Lambert 2018,ANGTAAACA
+ENSG00000176723,ZNF843,C2H2 ZF,Known motif,New motif - literature,CCCNGNAG
+ENSG00000176842,IRX5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGTNNTGT / CNTGTNNNACANG
+ENSG00000176887,SOX11,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ACAA
+ENSG00000176946,THAP4,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000177030,DEAF1,SAND,Inferred motif,Motif (inferred) - Lambert 2018,CGNNNTCGGGNNTTTCCGNA / TTCGGGNNTTTCCGG
+ENSG00000177045,SIX5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,GGAGTTGT
+ENSG00000177125,ZBTB34,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,TCGGCNAANNCGGCA
+ENSG00000177311,ZBTB38,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000177374,HIC1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGCCNNC
+ENSG00000177426,TGIF1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGACAGCTGTCA
+ENSG00000177463,NR2C2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCAAAGGTCA / GGTCA
+ENSG00000177468,OLIG3,bHLH,Known motif,Motif (measured) - Lambert 2018,ACCATATGNT
+ENSG00000177485,ZBTB33,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNTCTCGCGAGANC
+ENSG00000177494,ZBED2,BED ZF,Known motif,New motif - Codebook,CGAANC
+ENSG00000177508,IRX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,ACATGNNNNNNCATGT
+ENSG00000177551,NHLH2,bHLH,Known motif,Motif (measured) - Lambert 2018,GGNCGCAGCTGCGNCCC
+ENSG00000177599,ZNF491,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000177606,JUN,bZIP,Known motif,Motif (measured) - Lambert 2018,ATGACGTCAT
+ENSG00000177683,THAP5,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000177732,SOX12,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ACCGAACAAT
+ENSG00000177842,ZNF620,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTTNCNANAANNATTTAACTCCCNNNTC
+ENSG00000177853,ZNF518A,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000177873,ZNF619,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNNNCCCCNCCCNCAGGAATNC
+ENSG00000177888,ZBTB41,C2H2 ZF,Known motif,New motif - Codebook,CNNCCCTNNNNNNCCCCC
+ENSG00000177932,ZNF354C,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCCAC / CCAC
+ENSG00000177946,CENPBD1,CENPB,Known motif,Motif (measured) - Lambert 2018,CGTA
+ENSG00000178150,ZNF114,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTTATAG
+ENSG00000178163,ZNF518B,C2H2 ZF,Known motif,New motif - Codebook,GTAGNNNNCNA
+ENSG00000178175,ZNF366,C2H2 ZF,Known motif,New motif - literature,ANGGANGGANNGANG
+ENSG00000178177,LCORL,Pipsqueak,Known motif,Motif (measured) - Lambert 2018,CCNAA
+ENSG00000178187,ZNF454,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNGCGCCNGGCGCNA
+ENSG00000178229,ZNF543,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTGGNCAG / GGNCCCCTCCC
+ENSG00000178338,ZNF354B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AATGGNNTANAT
+ENSG00000178386,ZNF223,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCANNAGNNGGC
+ENSG00000178403,NEUROG2,bHLH,Known motif,Motif (measured) - Lambert 2018,ACATATGT
+ENSG00000178573,MAF,bZIP,Known motif,Motif (measured) - Lambert 2018,TGCTGACNNNGCA
+ENSG00000178662,CSRNP3,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000178665,ZNF713,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TAGAANAATGCCACGAA
+ENSG00000178764,ZHX2,Homeodomain,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000178860,MSC,bHLH,Known motif,Motif (measured) - Lambert 2018,ACAGCTGT
+ENSG00000178917,ZNF852,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,AAACTGTNNAGNGC
+ENSG00000178919,FOXE1,Forkhead,Known motif,Motif (measured) - Lambert 2018,TAAANAAACAA
+ENSG00000178928,TPRX1,Homeodomain,Known motif,New motif - Codebook,GATTA
+ENSG00000178935,ZNF552,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCCTCGTGG
+ENSG00000178951,ZBTB7A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCGACCACC / CGACCACCG
+ENSG00000179059,ZFP42,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAAAATGGCNGC / CAANATGGCNGCC
+ENSG00000179111,HES7,bHLH,Known motif,Motif (measured) - Lambert 2018,GGCACGTGCC / CNCGTGCC
+ENSG00000179195,ZNF664,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GTTNAATNCGC
+ENSG00000179348,GATA2,GATA,Known motif,Motif (measured) - Lambert 2018,GATAA
+ENSG00000179361,ARID3B,ARID/BRIGHT,Inferred motif,Motif (inferred) - Lambert 2018,TATTAAT
+ENSG00000179388,EGR3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGCCCACGCA
+ENSG00000179456,ZBTB18,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATCCAGATGT
+ENSG00000179528,LBX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000179588,ZFPM1,C2H2 ZF,Known motif,New motif - Codebook,TTATC
+ENSG00000179627,ZBTB42,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCANCTGG
+ENSG00000179772,FOXS1,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,TNAANA
+ENSG00000179774,ATOH7,bHLH,Known motif,Motif (measured) - Lambert 2018,CATATGNT
+ENSG00000179886,TIGD5,CENPB,Known motif,New motif - Codebook,CCNNNNTATANCGC
+ENSG00000179909,ZNF154,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACNTACTAGACA
+ENSG00000179922,ZNF784,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACCTACC
+ENSG00000179930,ZNF648,C2H2 ZF,Known motif,New motif - Codebook,GNNGGGGAGNNNGNNGNNNNCGCTGNCCNC
+ENSG00000179943,FIZ1,C2H2 ZF,Known motif,New motif - Codebook,CGCAGNATTCGNACNCANNNCC
+ENSG00000179965,ZNF771,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGCTAACCANT / CGCTAACCATT
+ENSG00000179981,TSHZ1,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000180035,ZNF48,C2H2 ZF,Known motif,New motif - Codebook,CNNTGTCTCT
+ENSG00000180053,NKX2-6,Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,TNAAGTG
+ENSG00000180257,ZNF816,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANNNANGGGGACATGC / CCCNGCATGTCCCCNNNNNT
+ENSG00000180318,ALX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCTAATTA / TAATTNNATTA
+ENSG00000180346,TIGD2,CENPB,Inferred motif,Motif (inferred) - Lambert 2018,CGGNT
+ENSG00000180357,ZNF609,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000180479,ZNF571,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCGCCGCNGCCNCC
+ENSG00000180532,ZSCAN4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCACACNCTGNNA
+ENSG00000180535,BHLHA15,bHLH,Known motif,Motif (measured) - Lambert 2018,CATATG
+ENSG00000180613,GSX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000180626,ZNF594,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNGTGAGAGCNGC
+ENSG00000180787,ZFP3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNTGNNTAGGAGTT
+ENSG00000180806,HOXC9,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTACGAC / TTTTATTNC
+ENSG00000180818,HOXC10,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTTANGAC
+ENSG00000180828,BHLHE22,bHLH,Known motif,Motif (measured) - Lambert 2018,AAACATATGNT / ANCATATG
+ENSG00000180855,ZNF443,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AANNCCAGCNNCTNNGNAGAC
+ENSG00000180884,ZNF792,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNNCANGCCNGCGCCCNCAGNTAGGCNCNG
+ENSG00000180938,ZNF572,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000181007,ZFP82,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGAATTAGTGAACTGGAAGAT / GANNNNGNTANANGNNG
+ENSG00000181135,ZNF707,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACCCCACTCCTGGT
+ENSG00000181220,ZNF746,C2H2 ZF,Known motif,New motif - Codebook,CCCNCC
+ENSG00000181315,ZNF322,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGGCTNNGTANCAGGCTC
+ENSG00000181444,ZNF467,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNGGGGGAGGG
+ENSG00000181449,SOX2,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ATCAATANCATTGAT
+ENSG00000181450,ZNF678,C2H2 ZF,Known motif,New motif - Codebook,GCAAGNNTGCAATGGGNAGCACAGCA
+ENSG00000181472,ZBTB2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTACCGGAAA
+ENSG00000181638,ZFP41,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNGGAGAGTTAGC
+ENSG00000181666,HKR1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCCTCCCNNGNNC
+ENSG00000181690,PLAG1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGCCCAAGGGGG
+ENSG00000181722,ZBTB20,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATACNTT
+ENSG00000181827,RFX7,RFX,Known motif,Motif (measured) - Lambert 2018,CGTTGCNA
+ENSG00000181894,ZNF329,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTGGATCNAGCCNNNCCTGAA
+ENSG00000181896,ZNF101,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GANACNGGGGCNAC
+ENSG00000181965,NEUROG1,bHLH,Known motif,Motif (measured) - Lambert 2018,ACATATGT / CATATG
+ENSG00000182111,ZNF716,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAAANANNAANNT
+ENSG00000182141,ZNF708,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNAGGTACAGC / GAGGNACAGC
+ENSG00000182158,CREB3L2,bZIP,Known motif,Motif (measured) - Lambert 2018,CACGTGGC
+ENSG00000182318,ZSCAN22,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTCNGANGGNGGAGGC
+ENSG00000182348,ZNF804B,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000182463,TSHZ2,C2H2 ZF,Known motif,New motif - Codebook,
+ENSG00000182521,TBPL2,TBP,Inferred motif,Motif (inferred) - Lambert 2018,
+ENSG00000182568,SATB1,CUT; Homeodomain,Known motif,Motif (measured) - Lambert 2018,ANNANTAANG / ATAAA
+ENSG00000182742,HOXB4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA
+ENSG00000182759,MAFA,bZIP,Known motif,Motif (measured) - Lambert 2018,ANNNTGCTGAC
+ENSG00000182903,ZNF721,C2H2 ZF,Known motif,New motif - Codebook,AANNAGCGNNNCC
+ENSG00000182968,SOX1,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000182983,ZNF662,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTAGCCCNNNCCTACC
+ENSG00000182986,ZNF320,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CANNGGCCCCNNGGNCCCNC / CANNNGCCCCNNGGNCCC
+ENSG00000183072,NKX2-5,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CCACTTNA
+ENSG00000183309,ZNF623,C2H2 ZF,Known motif,New motif - Codebook,CCTGCCNCAGGNCCTTTGCAC
+ENSG00000183340,JRKL,CENPB,Inferred motif,Motif (inferred) - Lambert 2018,CGGNT
+ENSG00000183434,TFDP3,E2F,Inferred motif,Motif (inferred) - Lambert 2018,TTTCCCGCNNNNT
+ENSG00000183621,ZNF438,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000183647,ZNF530,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGNCCCTNNCCNTNC
+ENSG00000183733,FIGLA,bHLH,Known motif,Motif (measured) - Lambert 2018,CAGGTG / CACCTG
+ENSG00000183734,ASCL2,bHLH,Known motif,Motif (measured) - Lambert 2018,CAGCTG
+ENSG00000183770,FOXL2,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACA
+ENSG00000183779,ZNF703,C2H2 ZF,Known motif,New motif - Codebook,CATNAA
+ENSG00000183850,ZNF730,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGNAGCNA
+ENSG00000184058,TBX1,T-box,Known motif,Motif (measured) - Lambert 2018,TCACACCT
+ENSG00000184221,OLIG1,bHLH,Known motif,Motif (measured) - Lambert 2018,ANCATATGNT
+ENSG00000184271,POU6F1,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,CTCATTA
+ENSG00000184302,SIX6,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TATC
+ENSG00000184436,THAP7,THAP finger,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000184481,FOXO4,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACA
+ENSG00000184486,POU3F2,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TATGCNAATNA
+ENSG00000184492,FOXD4L1,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,GTTAAAGCNANTTTAA
+ENSG00000184517,ZFP1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNTNATACCCANC
+ENSG00000184635,ZNF93,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNAGCAGCAGNNNNTGCTGCNNNNNNG
+ENSG00000184659,FOXD4L4,Forkhead,Known motif,Motif (measured) - Lambert 2018,GGTAAATCAAGGGANT
+ENSG00000184677,ZBTB40,C2H2 ZF,Known motif,New motif - Codebook,AATAAAGTTTTGTTGA
+ENSG00000184828,ZBTB7C,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGACCACCG
+ENSG00000184895,SRY,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,AACAATGNTATTGTT
+ENSG00000184937,WT1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCGGGGGNG
+ENSG00000184939,ZFP90,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANNCAGCTAAAG
+ENSG00000185002,RFX6,RFX,Inferred motif,Motif (inferred) - Lambert 2018,GTNNCNANG
+ENSG00000185022,MAFF,bZIP,Known motif,Motif (measured) - Lambert 2018,TGCTGANTCAGCA
+ENSG00000185122,HSF1,HSF,Known motif,Motif (measured) - Lambert 2018,GAANGTTCNNGAA
+ENSG00000185129,PURA,,Known motif,Motif (measured) - Lambert 2018,CCNNGCCCNCCNNNNCC / CTGNCCC
+ENSG00000185155,MIXL1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT / TAATNNNATTA
+ENSG00000185177,ZNF479,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCCCCNNNGTCATC
+ENSG00000185219,ZNF445,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAATCCTTGACNANCNAGGGTTCCNTCNC
+ENSG00000185238,PRMT3,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000185252,ZNF74,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AACAANNCTGCANTGAACATC
+ENSG00000185278,ZBTB37,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCGGCNAANNCGGCA
+ENSG00000185404,SP140L,SAND,Known motif,New motif - Codebook,TGNCGT
+ENSG00000185420,SMYD3,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000185507,IRF7,IRF,Known motif,Motif (measured) - Lambert 2018,CGAAANCGAAA
+ENSG00000185513,L3MBTL1,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000185551,NR2F2,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCA
+ENSG00000185591,SP1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNCNCCCNC / GCCACGCCCNC
+ENSG00000185610,DBX2,Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,
+ENSG00000185630,PBX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGATNGA / TGATTGA
+ENSG00000185668,POU3F1,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TATGCNAAT
+ENSG00000185669,SNAI3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGGTGNA
+ENSG00000185670,ZBTB3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGCAGNG
+ENSG00000185697,MYBL1,Myb/SANT,Known motif,Motif (measured) - Lambert 2018,AACCGTTAA
+ENSG00000185730,ZNF696,C2H2 ZF,Known motif,New motif - Codebook,GTTAAGAAAGNNNCNGAGG
+ENSG00000185811,IKZF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGGA
+ENSG00000185869,ZNF829,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000185947,ZNF267,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNCNNCACNNGCCNNNNG
+ENSG00000185960,SHOX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000186017,ZNF566,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCGCCTCCNNTNCCGC
+ENSG00000186020,ZNF529,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNTCNTCCCNCTNCCCNCNC
+ENSG00000186026,ZNF284,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GATCGCA
+ENSG00000186051,TAL2,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CAGNTGG
+ENSG00000186103,ARGFX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,CTAATTA / TAATTANATTA
+ENSG00000186130,ZBTB6,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNTGATNGAGCC
+ENSG00000186230,ZNF749,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AACCCCAAC
+ENSG00000186272,ZNF17,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNNGANCANGCA
+ENSG00000186300,ZNF555,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CACACNCTNANCNNNNGAGNNGNCNCCCGC
+ENSG00000186350,RXRA,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GNGGTCAAAGGTCA
+ENSG00000186376,ZNF75D,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGGCTTTCCCAC
+ENSG00000186416,NKRF,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000186446,ZNF501,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCGACGCGAACA
+ENSG00000186448,ZNF197,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AANGNCANNANNA
+ENSG00000186487,MYT1L,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,AAGTTT
+ENSG00000186496,ZNF396,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTTCGNACA
+ENSG00000186564,FOXD2,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACA
+ENSG00000186660,ZFP91,C2H2 ZF,Known motif,New motif - Codebook,CTTAAAGGGACAGNNNC
+ENSG00000186766,FOXI2,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,AANGTAAACAA / GTAAACA
+ENSG00000186777,ZNF732,C2H2 ZF,Known motif,New motif - Codebook,CNNNGNCACTG
+ENSG00000186790,FOXE3,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,TAAANAAACAA / AACA
+ENSG00000186812,ZNF397,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000186814,ZSCAN30,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCNGNNGCC
+ENSG00000186918,ZNF395,C2H2 ZF,Known motif,New motif - Codebook,GCCGG
+ENSG00000186951,PPARA,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AGGTCA
+ENSG00000187079,TEAD1,TEA,Known motif,Motif (measured) - Lambert 2018,CATTCC
+ENSG00000187098,MITF,bHLH,Known motif,Motif (measured) - Lambert 2018,TCACGNG
+ENSG00000187140,FOXD3,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAANA
+ENSG00000187187,ZNF546,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000187559,FOXD4L3,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,GGTAAATCAAGGGANT
+ENSG00000187595,ZNF385C,C2H2 ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000187605,TET3,CxxC,Known motif,New motif - Codebook,
+ENSG00000187607,ZNF286A,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000187626,ZKSCAN4,C2H2 ZF,Known motif,New motif - Codebook,TGGGATATACTTAT
+ENSG00000187772,LIN28B,CSD,Known motif,Motif (measured) - Lambert 2018,CGCNGTNATATCGCG
+ENSG00000187792,ZNF70,C2H2 ZF,Known motif,New motif - Codebook,GGAGG
+ENSG00000187801,ZFP69B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTTCCAGCCAC
+ENSG00000187815,ZFP69,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTGNCTNGAAACAAGNNA
+ENSG00000187821,HELT,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,GCACGTG
+ENSG00000187855,ASCL4,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,GCAGCTGC
+ENSG00000187987,ZSCAN23,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTTGTAATTAGCACATGA
+ENSG00000188033,ZNF490,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNANGCAGCANAC
+ENSG00000188070,ZFTA,BED ZF,Known motif,New motif - Codebook,CNGGGGCCAC
+ENSG00000188095,MESP2,bHLH,Known motif,Motif (measured) - Lambert 2018,CANCATATGNNG
+ENSG00000188171,ZNF626,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCANGGNNCANAAGANCCNTANNT
+ENSG00000188227,ZNF793,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGCCCCAAGC
+ENSG00000188283,ZNF383,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCAGGCNCCTTCCNNCTTGTNGCTC
+ENSG00000188290,HES4,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,GGCNCGTGNC / CACGNG
+ENSG00000188295,ZNF669,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNNGANNGGTCATCNNCCC / ANNGGTCNTCGCCCC
+ENSG00000188313,PLSCR1,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000188321,ZNF559,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000188620,HMX3,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAANTG
+ENSG00000188629,ZNF177,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNGNTCGANNGGNNNAGTCAT
+ENSG00000188779,SKOR1,,Known motif,Motif (measured) - Lambert 2018,GTAATTA
+ENSG00000188785,ZNF548,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCTGCNGNCNCCNNGNNCNNG
+ENSG00000188786,MTF1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTTGCACACGGCAC / GCCGTGTGCAAAA
+ENSG00000188816,HMX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAAGTGNT
+ENSG00000188868,ZNF563,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCCNNNCNGGCANCTG
+ENSG00000188909,BSX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000188981,MSANTD1,MADF,Known motif,New motif - Codebook,CTTAAGT
+ENSG00000188994,ZNF292,C2H2 ZF,Known motif,New motif - Codebook,CAGNNNNNNNNCTGCA
+ENSG00000189042,ZNF567,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAANANNNNANANAANNAGACNNNNAGATG
+ENSG00000189079,ARID2,ARID/BRIGHT; RFX,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000189120,SP6,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GCCACGCCCAGT
+ENSG00000189144,ZNF573,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGNNANGGCACACNNANGA
+ENSG00000189164,ZNF527,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNTCTGTNNCTNNCNNCC
+ENSG00000189180,ZNF33A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCAGTGCAC / AGNCAC
+ENSG00000189190,ZNF600,C2H2 ZF,Known motif,New motif - literature,TCCAGAACA
+ENSG00000189298,ZKSCAN3,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCGAGGNTAGNCCA / GGGCTAGCC
+ENSG00000189299,FOXR2,Forkhead,Known motif,Motif (measured) - Lambert 2018,ANATANACATAAAT
+ENSG00000189308,LIN54,TCR/CxC,Inferred motif,Motif (inferred) - Lambert 2018,ATTNAAA
+ENSG00000189420,ZFP92,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CGATAAAATG
+ENSG00000196081,ZNF724,C2H2 ZF,Known motif,New motif - Codebook,AAGTCCAAGNANGTCGTNNANG
+ENSG00000196092,PAX5,Paired box,Known motif,Motif (measured) - Lambert 2018,GTCACGCNTNANTG
+ENSG00000196109,ZNF676,C2H2 ZF,Known motif,New motif - Codebook,GCGANGGNNNNCNGCACNC
+ENSG00000196110,ZNF699,C2H2 ZF,Known motif,New motif - Codebook,GCNGGNNNTGAAGGGTGA
+ENSG00000196132,MYT1,C2H2 ZF,Known motif,New motif - Codebook,AAAGTT
+ENSG00000196150,ZNF250,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTGCANGG / AGGCCNAC
+ENSG00000196152,ZNF79,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAGAAANNAATNTCTAA
+ENSG00000196172,ZNF681,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAGGACGNNG
+ENSG00000196214,ZNF766,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANAAACC
+ENSG00000196233,LCOR,Pipsqueak,Known motif,Motif (measured) - Lambert 2018,CCNAA
+ENSG00000196247,ZNF107,C2H2 ZF,Known motif,New motif - Codebook,TTNTGCNCNTGCNCNCCANNC
+ENSG00000196263,ZNF471,C2H2 ZF,Known motif,New motif - Codebook,AAANAGNATGAG
+ENSG00000196267,ZNF836,C2H2 ZF,Known motif,New motif - Codebook,GATGTGGCCTGGCTGCTTCTA
+ENSG00000196268,ZNF493,C2H2 ZF,Known motif,New motif - Codebook,TGGGCACTGTTCNGGATGNNNNG
+ENSG00000196275,GTF2IRD2,GTF2I-like,Known motif,New motif - Codebook,GCGGGCC
+ENSG00000196323,ZBTB44,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATGCAT
+ENSG00000196345,ZKSCAN7,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAACTGTNNAGNGC
+ENSG00000196350,ZNF729,C2H2 ZF,Known motif,New motif - Codebook,CTGCTNCAGGTTCCNNNC
+ENSG00000196357,ZNF565,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATGNTGTGAGGAAGCCCA
+ENSG00000196378,ZNF34,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANANGANAAGNCTG
+ENSG00000196381,ZNF781,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000196387,ZNF140,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGCGGAATTG
+ENSG00000196391,ZNF774,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GANGANGAGNNNGNG
+ENSG00000196417,ZNF765,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCTNGGCNNNGCNCTGNC
+ENSG00000196418,ZNF124,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAAGGAANAAG
+ENSG00000196437,ZNF569,C2H2 ZF,Known motif,New motif - Codebook,GGNNNAGNA
+ENSG00000196453,ZNF777,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTCCGNCCCGTCGAACAAT
+ENSG00000196456,ZNF775,C2H2 ZF,Known motif,New motif - Codebook,TTCTCNC
+ENSG00000196458,ZNF605,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNNTCTNNNNCCC
+ENSG00000196460,RFX8,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000196466,ZNF799,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCAATCACTGAGACANCANGTNTTGC
+ENSG00000196482,ESRRG,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AAGGTCA
+ENSG00000196597,ZNF782,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AANTCCAACATCNNGNCCNNCTCANNNNC
+ENSG00000196605,ZNF846,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCCCG
+ENSG00000196628,TCF4,bHLH,Known motif,Motif (measured) - Lambert 2018,CACCTG
+ENSG00000196646,ZNF136,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AACCAAGAATNCTATANCCAGCAAAA
+ENSG00000196652,ZKSCAN5,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCACCTCC
+ENSG00000196653,ZNF502,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGACNNNTGCAGTAGC
+ENSG00000196670,ZFP62,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000196693,ZNF33B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATTNAATTCCNTNNNNTNAAA
+ENSG00000196700,ZNF512B,C2H2 ZF,Known motif,New motif - literature,AGNNAGNAAG
+ENSG00000196705,ZNF431,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCTTCNAGCC
+ENSG00000196724,ZNF418,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGGCTAAAAGCA
+ENSG00000196757,ZNF700,C2H2 ZF,Known motif,New motif - Codebook,GNACNG
+ENSG00000196767,POU3F4,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TAANTTATGCA
+ENSG00000196793,ZNF239,C2H2 ZF,Known motif,New motif - literature,CAGNNCTTNTCAGAGCCTT
+ENSG00000196812,ZSCAN16,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGGCTCTGTTAACANT
+ENSG00000196843,ARID5A,ARID/BRIGHT,Known motif,Motif (measured) - Lambert 2018,TAATATT
+ENSG00000196867,ZFP28,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GACANCNGANGAAANNGANATNAT
+ENSG00000196946,ZNF705A,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,CCAAAAAAA
+ENSG00000196967,ZNF585A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GANNACAGA
+ENSG00000197008,ZNF138,C2H2 ZF,Known motif,New motif - literature,GAGNGAGACTCNNTCTCAAAA
+ENSG00000197013,ZNF429,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCATTNNNNCCTNTGCC
+ENSG00000197016,ZNF470,C2H2 ZF,Known motif,New motif - Codebook,CNGNAANCNGAAGANNA
+ENSG00000197020,ZNF100,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGCCGCCGCCNTGG
+ENSG00000197024,ZNF398,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTNNNTCCCTCCCT
+ENSG00000197037,ZSCAN25,C2H2 ZF,Known motif,New motif - Codebook,AGGGGTG
+ENSG00000197044,ZNF441,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTCCGCCNC
+ENSG00000197050,ZNF420,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000197054,ZNF763,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000197062,ZSCAN26,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGGGGGCATA
+ENSG00000197063,MAFG,bZIP,Known motif,Motif (measured) - Lambert 2018,TGCTGACNNNGC
+ENSG00000197114,ZGPAT,CCCH ZF,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000197123,ZNF679,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GGCAGCAGA
+ENSG00000197124,ZNF682,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNNAAGCCC / CCCNCNNNGGCNNAGCCCC
+ENSG00000197128,ZNF772,C2H2 ZF,Known motif,New motif - Codebook,GTAATTAAGGTNNCTAATCAGTTGA
+ENSG00000197134,ZNF257,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGGCNA
+ENSG00000197162,ZNF785,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACNNNNACANACACANNCNCACACACACA
+ENSG00000197213,ZSCAN5B,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000197279,ZNF165,C2H2 ZF,Known motif,New motif - literature,TGCCTGCNCCNCC
+ENSG00000197343,ZNF655,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCTA
+ENSG00000197360,ZNF98,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AANGACAANAAAAAGGNA
+ENSG00000197362,ZNF786,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCCCAG
+ENSG00000197363,ZNF517,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000197372,ZNF675,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNNNNGGAGGACAAAATG / GNNNNNNGGNNNNGGNGGNCAAAANG
+ENSG00000197385,ZNF860,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGCTCCCTGC
+ENSG00000197472,ZNF695,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGGAA
+ENSG00000197483,ZNF628,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCAACCAACCTTG
+ENSG00000197497,ZNF665,C2H2 ZF,Known motif,New motif - Codebook,GANNGCGANACNTCCNNCGACGC
+ENSG00000197566,ZNF624,C2H2 ZF,Known motif,New motif - literature,AGAAAGCTACTNNAGGATGTNCTCC
+ENSG00000197576,HOXA4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA
+ENSG00000197579,TOPORS,,Known motif,Motif (measured) - Lambert 2018,TCCCAGCTACTTTGGGA
+ENSG00000197587,DMBX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATCC
+ENSG00000197608,ZNF841,C2H2 ZF,Known motif,New motif - Codebook,AGCACCCANGTCAC
+ENSG00000197619,ZNF615,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAANNNCTGCNNCCC / AGTACAGTNCTT
+ENSG00000197647,ZNF433,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACNANTGTNNTNATT
+ENSG00000197714,ZNF460,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAACGCCCCCCG / CGCCNCCTCCCC
+ENSG00000197757,HOXC6,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAATTAC
+ENSG00000197779,ZNF81,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGTGNNACCANNNNNGA
+ENSG00000197782,ZNF780A,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNNNCNNCCTGCCNNNNC
+ENSG00000197808,ZNF461,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000197841,ZNF181,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNNCNNNCCNANAANC
+ENSG00000197857,ZNF44,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTCNCNNCNGCANNANC
+ENSG00000197863,ZNF790,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGCTGCAC
+ENSG00000197905,TEAD4,TEA,Known motif,Motif (measured) - Lambert 2018,CATTCC
+ENSG00000197921,HES5,bHLH,Known motif,Motif (measured) - Lambert 2018,GGCACGTGCC
+ENSG00000197928,ZNF677,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNANNCNNANAAGAACAGC
+ENSG00000197933,ZNF823,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNANAGAGAA
+ENSG00000197935,ZNF311,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCNNCNGNNGCTGCNGCNNC
+ENSG00000197937,ZNF347,C2H2 ZF,Known motif,New motif - Codebook,CCCNCTCCATCCCCTTTCCAGCTCC
+ENSG00000197951,ZNF71,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNGCCANNGNNANNAGGGAAA
+ENSG00000197961,ZNF121,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGGNCNNNNNAGCNAGNCCCC
+ENSG00000198026,ZNF335,C2H2 ZF,Known motif,New motif - Codebook,CAGGCANNNNNNNNGNCANC
+ENSG00000198028,ZNF560,C2H2 ZF,Known motif,New motif - literature,CAGAGNGAGACTCNGTCTCAA
+ENSG00000198039,ZNF273,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGAGGAGCTAC / AGGAGCTAC
+ENSG00000198040,ZNF84,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNANNNGNNNGAACAGGNA
+ENSG00000198046,ZNF667,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCNTTAANAGCTCANC
+ENSG00000198081,ZBTB14,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCGTGCACGCGCA
+ENSG00000198093,ZNF649,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATATAA
+ENSG00000198105,ZNF248,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNNACNATGTTCATGNANA
+ENSG00000198131,ZNF544,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000198146,ZNF770,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGAGGCNGNG
+ENSG00000198169,ZNF251,C2H2 ZF,Known motif,New motif - Codebook,GCGNTAANNG
+ENSG00000198176,TFDP1,E2F,Known motif,Motif (measured) - Lambert 2018,TTTCCCGCNNNNT
+ENSG00000198182,ZNF607,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000198185,ZNF334,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAGTNANNTTTNAGNNNNNAATNAGNA
+ENSG00000198205,ZXDA,C2H2 ZF,Known motif,New motif - Codebook,GCAGGGGCNG
+ENSG00000198298,ZNF485,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANATNTCCCCATTCC
+ENSG00000198300,PEG3,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000198315,ZKSCAN8,C2H2 ZF,Known motif,New motif - literature,CCNNCTGTATACA
+ENSG00000198342,ZNF442,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACAGCAGGTNTTGCAGCAGAGAAAGAGT
+ENSG00000198346,ZNF813,C2H2 ZF,Known motif,New motif - Codebook,CCNTCCTTC
+ENSG00000198353,HOXC4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATNA
+ENSG00000198393,ZNF26,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTCATCA
+ENSG00000198429,ZNF69,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCACAGCNNCC
+ENSG00000198440,ZNF583,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000198453,ZNF568,C2H2 ZF,Known motif,New motif - Codebook,GAACAG
+ENSG00000198455,ZXDB,C2H2 ZF,Known motif,New motif - Codebook,CAGGGGCNG
+ENSG00000198464,ZNF480,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCATTCC
+ENSG00000198466,ZNF587,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CANNTGGCGCCCAACATNGGNC
+ENSG00000198482,ZNF808,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANNNGGNNCTTTNNAGACC
+ENSG00000198517,MAFK,bZIP,Known motif,Motif (measured) - Lambert 2018,TGCTGANTCAGCA
+ENSG00000198521,ZNF43,C2H2 ZF,Known motif,New motif - Codebook,
+ENSG00000198538,ZNF28,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGCACCCCNCNNNCCCC
+ENSG00000198546,ZNF511,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000198551,ZNF627,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTCAACAGTGGGCTTAAA
+ENSG00000198556,ZNF789,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTNCTGACACCA
+ENSG00000198597,ZNF536,C2H2 ZF,Known motif,New motif - Codebook,TTAAGGTTAANG
+ENSG00000198633,ZNF534,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNTCTNNCCCCNC
+ENSG00000198715,GLMP,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000198740,ZNF652,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,AAGNGTTAA
+ENSG00000198783,ZNF830,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000198795,ZNF521,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGGGGGNCCCCA
+ENSG00000198807,PAX9,Paired box,Known motif,Motif (measured) - Lambert 2018,CGTCACGCNTGANTG / CNNNNANGCGTGAC
+ENSG00000198815,FOXJ3,Forkhead,Known motif,Motif (measured) - Lambert 2018,TAAACAA
+ENSG00000198816,ZNF358,C2H2 ZF,Known motif,New motif - Codebook,AGNGACCTTGNNTANGTCNTT
+ENSG00000198824,CHAMP1,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000198839,ZNF277,C2H2 ZF; BED ZF,Likely to be sequence specific TF,No data,
+ENSG00000198911,SREBF2,bHLH,Known motif,Motif (measured) - Lambert 2018,TCACGTGAT
+ENSG00000198914,POU3F3,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TNAATANNNA
+ENSG00000198939,ZFP2,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,GAAAANGAAACT
+ENSG00000198945,L3MBTL3,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000198963,RORB,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,ANNTNGGTCA
+ENSG00000203326,ZNF525,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATTACTAATNAAGNT
+ENSG00000203883,SOX18,HMG/Sox,Known motif,Motif (measured) - Lambert 2018,ATCAATGNNATTGAT
+ENSG00000203989,RHOXF2B,Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,TAATCC
+ENSG00000204060,FOXO6,Forkhead,Known motif,Motif (measured) - Lambert 2018,GTAAACATGTTTAC
+ENSG00000204103,MAFB,bZIP,Known motif,Motif (measured) - Lambert 2018,TGCTGAC
+ENSG00000204231,RXRB,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,GGTCAAAGGTCA
+ENSG00000204304,PBX2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,ANNTGATTGAT
+ENSG00000204335,SP5,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACCNCGCCNCC
+ENSG00000204366,ZBTB12,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTAGAACC
+ENSG00000204514,ZNF814,C2H2 ZF,Known motif,New motif - Codebook,TAGGGANGG
+ENSG00000204519,ZNF551,C2H2 ZF,Known motif,New motif - Codebook,GCNTNNGTGTCCAGAGTTTTT
+ENSG00000204524,ZNF805,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CACAAGCCAAGGAANNC
+ENSG00000204531,POU5F1,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TATGNNAAT / TATGNNAATNA
+ENSG00000204532,ZSCAN5C,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GTGAGTNAANAAANC
+ENSG00000204595,DPRX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,GATAATCC
+ENSG00000204604,ZNF468,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNCCCCCTCCC
+ENSG00000204611,ZNF616,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TCNNGCTCACC
+ENSG00000204612,FOXB2,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,ANGTNAATATTTNC / ANGTAAANA
+ENSG00000204644,ZFP57,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCGGCA
+ENSG00000204779,FOXD4L5,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,GGTAAATCAAGGGANT
+ENSG00000204859,ZBTB48,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGGGANC
+ENSG00000204920,ZNF155,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000204946,ZNF783,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CNGCGNCC
+ENSG00000204947,ZNF425,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCCTC
+ENSG00000205143,ARID3C,ARID/BRIGHT,Inferred motif,Motif (inferred) - Lambert 2018,ATNAAA
+ENSG00000205189,ZBTB10,C2H2 ZF,Known motif,New motif - literature,CNNNGNACCCCAA
+ENSG00000205250,E2F4,E2F,Known motif,Motif (measured) - Lambert 2018,TTTGGCGCCAAA
+ENSG00000205683,DPF3,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,CTATAGGTG
+ENSG00000205857,NANOGNB,Homeodomain,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000205899,BHLHA9,bHLH,Known motif,New motif - Codebook,CANCTG
+ENSG00000205903,ZNF316,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNCCGGACC / TTGAAAAG
+ENSG00000205922,ONECUT3,CUT; Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTATNGATTTTT / ATCGAT
+ENSG00000205927,OLIG2,bHLH,Known motif,Motif (measured) - Lambert 2018,ANCATATGNT
+ENSG00000212993,POU5F1B,Homeodomain; POU,Known motif,Motif (measured) - Lambert 2018,TATGCNAAT / TGNATATNCAT
+ENSG00000213015,ZNF580,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTACCCNNNNNCTACCCT
+ENSG00000213020,ZNF611,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNCNGGCNNNGGCGCTCC
+ENSG00000213096,ZNF254,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TAGCCTCCCAGC
+ENSG00000213347,MXD3,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CACGTGAC
+ENSG00000213588,ZBTB9,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000213676,ATF6B,bZIP,Known motif,Motif (measured) - Lambert 2018,GNTGACGTGGCA
+ENSG00000213762,ZNF134,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTNANCAGGTGNNG
+ENSG00000213793,ZNF888,C2H2 ZF,Known motif,New motif - Codebook,CCCCCNNNNAGAA
+ENSG00000213799,ZNF845,C2H2 ZF,Known motif,New motif - Codebook,GNNNNNANTCCNC
+ENSG00000213921,LEUTX,Homeodomain,Known motif,New motif - Codebook,TAATCC
+ENSG00000213928,IRF9,IRF,Known motif,Motif (measured) - Lambert 2018,AACGAAACCGAAACT / CGAAACNGAAAC
+ENSG00000213967,ZNF726,C2H2 ZF,Known motif,New motif - Codebook,CNCGCNNTNGNGATTNCTT
+ENSG00000213973,ZNF99,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000213988,ZNF90,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTGATTATTCACCCA
+ENSG00000213999,MEF2B,MADS box,Known motif,Motif (measured) - Lambert 2018,TGTTACCATATNNGG
+ENSG00000214022,REPIN1,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000214029,ZNF891,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNCNNNGGCTTCNAGCC
+ENSG00000214189,ZNF788P,C2H2 ZF,Known motif,New motif - Codebook,CGTNNACG
+ENSG00000214336,FOXI3,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,AANGTAAACAA / GTAAACA
+ENSG00000214513,NOTO,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTA / CTAATT
+ENSG00000214534,ZNF705E,C2H2 ZF,Known motif,New motif - Codebook,CCCTCTCCCTCTCCCTCTCCC
+ENSG00000214575,CPEB1,,Known motif,Motif (measured) - Lambert 2018,TTTTTATT
+ENSG00000214652,ZNF727,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGTCCAAATGC
+ENSG00000214717,ZBED1,BED ZF,Known motif,Motif (measured) - Lambert 2018,ATGTCGCGANAG / TNTCGCGANAT
+ENSG00000215271,HOMEZ,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TNTAATCGTTTT
+ENSG00000215343,ZNF705D,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,CCAAAAAAA
+ENSG00000215356,ZNF705B,C2H2 ZF,Inferred motif,Motif (inferred) - Lambert 2018,CCAAAAAAA
+ENSG00000215372,ZNF705G,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AANAAACCTCT
+ENSG00000215397,SCRT2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCAACAGGTG
+ENSG00000215421,ZNF407,C2H2 ZF,Known motif,New motif - Codebook,TGNNCCNNNTCGGCNNCCGTAG
+ENSG00000215474,SKOR2,SAND,Known motif,Motif (measured) - Lambert 2018,ANCNGTAATTAA
+ENSG00000215612,HMX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTAATTGNT / GNTAANTG
+ENSG00000217236,SP9,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCCNC
+ENSG00000218891,ZNF579,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000220201,ZGLP1,GATA,Known motif,New motif - Codebook,GATC
+ENSG00000221818,EBF2,EBF1,Known motif,Motif (measured) - Lambert 2018,TGAAACCCCCNTT
+ENSG00000221869,CEBPD,bZIP,Known motif,Motif (measured) - Lambert 2018,TTNCGCAA
+ENSG00000221923,ZNF880,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTGCNCTCTCCCNNNCCCNNNNNNC
+ENSG00000221944,TIGD1,CENPB,Known motif,Motif (measured) - Lambert 2018,CGCAATA
+ENSG00000221994,ZNF630,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000223547,ZNF844,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000223614,ZNF735,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGCAGCAGA
+ENSG00000225614,ZNF469,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000227059,ANHX,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTGACANG
+ENSG00000227124,ZNF717,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000228623,ZNF883,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GAGGCAGCCAC
+ENSG00000229544,NKX1-2,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000229676,ZNF492,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANAAGANCAANAAAAAGG
+ENSG00000229809,ZNF688,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000230257,NFE4,,Known motif,Motif (measured) - Lambert 2018,CNCCCTCNCCNG
+ENSG00000230797,YY2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANATGGCGG
+ENSG00000232040,ZBED9,BED ZF,Known motif,New motif - Codebook,TGGCCANTNCNCGAANTGGCC
+ENSG00000232237,ASCL5,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,GCAGCTGC
+ENSG00000233608,TWIST2,bHLH,Known motif,Motif (measured) - Lambert 2018,CCATATGT
+ENSG00000233757,AC092835,C2H2 ZF,Known motif,New motif - Codebook,ATTCNNACTANNGTGTNAATG
+ENSG00000234284,ZNF879,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ATAACAATNNTAAANATANATGCACCNAACANNANAGC
+ENSG00000234444,ZNF736,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AAAANCCCCAGA
+ENSG00000234616,JRK,CENPB,Known motif,New motif - Codebook,CCTCNNTTANCCGGAA
+ENSG00000235109,ZSCAN31,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CAGCAGGGCANTTAT / GNNGCAGGGCANTTATGC
+ENSG00000235608,NKX1-1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAAT
+ENSG00000236104,ZBTB22,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CACTANNNTAGTG
+ENSG00000236287,ZBED5,BED ZF,Known motif,New motif - Codebook,CGGNACCC
+ENSG00000236609,ZNF853,C2H2 ZF,Known motif,New motif - Codebook,CGCTTAGNNC
+ENSG00000237440,ZNF737,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGTTGTATTGTGAGGTAGAAAAAGCCACTC
+ENSG00000237765,FAM200B,BED ZF,Known motif,New motif - Codebook,GCGACCC
+ENSG00000242852,ZNF709,C2H2 ZF,Known motif,New motif - Codebook,CTCNNCTCCTTCTGGGNCTCC
+ENSG00000243660,ZNF487,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNNTNTGCTTNTTNTTTTNTTTTTNTTNG
+ENSG00000243678,NME2,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000243943,ZNF512,C2H2 ZF; BED ZF,Known motif,New motif - literature,AGAAAGAAAG
+ENSG00000244405,ETV5,Ets,Known motif,Motif (measured) - Lambert 2018,CCGGANG / CGGANG
+ENSG00000245680,ZNF585B,C2H2 ZF,Known motif,New motif - literature,GAGGCCTAGGAGGAAAAAATGGTT
+ENSG00000245848,CEBPA,bZIP,Known motif,Motif (measured) - Lambert 2018,TTGCGNAA
+ENSG00000248483,POU5F2,Homeodomain; POU,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000249459,ZNF286B,C2H2 ZF,Known motif,New motif - Codebook,GGGANGCTCNTTAC
+ENSG00000249471,ZNF324B,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGCCATCCTTNGCTGNCAG
+ENSG00000249709,ZNF564,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CTTGGACTT
+ENSG00000249961,TERB1,Myb/SANT,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000250312,ZNF718,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGNATNGCG
+ENSG00000250571,GLI4,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGCCTTGAATGCCANGCNNA
+ENSG00000250709,CCDC169-SOHLH2,bHLH,Known motif,Motif (measured) - Lambert 2018,GCACGTGC / GCACGNG
+ENSG00000251192,ZNF674,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGNGCNCCA
+ENSG00000251247,ZNF345,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTGCAACNNNNNCAACCGNAC
+ENSG00000251369,ZNF550,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TGCCCTAGCNNNNNNT
+ENSG00000251493,FOXD1,Forkhead,Known motif,Motif (measured) - Lambert 2018,ACAATAANATT / ANGTAAACA
+ENSG00000253293,HOXA10,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TTTACGA
+ENSG00000253831,ETV3L,Ets,Known motif,Motif (measured) - Lambert 2018,
+ENSG00000254004,ZNF260,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGANNNNNANNNNGC
+ENSG00000255192,NANOGP8,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TNATNG
+ENSG00000256087,ZNF432,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TTNCNCNNCCNNNCCNNCNCCNTNCCTCTC
+ENSG00000256223,ZNF10,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCCTACCTC
+ENSG00000256229,ZNF486,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCGAAACCCGG
+ENSG00000256294,ZNF225,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ANNAAAAANAAANNAATNNAANNGGTAA
+ENSG00000256463,SALL3,C2H2 ZF,Known motif,New motif - Codebook,TATNA
+ENSG00000256683,ZNF350,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNNNGGTNANAAAANNGCNG
+ENSG00000256771,ZNF253,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000257315,ZBED6,BED ZF,Inferred motif,Motif (inferred) - Lambert 2018,GGCGAGC
+ENSG00000257446,ZNF878,C2H2 ZF,Known motif,New motif - Codebook,CNNNNCGGNANAAANA
+ENSG00000257591,ZNF625,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000257923,CUX1,CUT; Homeodomain,Known motif,Motif (measured) - Lambert 2018,TATNGATNA
+ENSG00000258405,ZNF578,C2H2 ZF,Known motif,New motif - Codebook,GGTCCTGNAG
+ENSG00000258873,DUXA,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGATTANNTNA
+ENSG00000260027,HOXB7,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATTAC / TAATNNC
+ENSG00000260428,SCX,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,CANNTG
+ENSG00000260596,DUX4,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TGATTNNNTTA / TTAATTAAATTAA
+ENSG00000261221,ZNF865,C2H2 ZF,Known motif,New motif - Codebook,CGNNCACGCNCACACACACACGCACA
+ENSG00000261678,SCRT1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCAACAGGT
+ENSG00000261787,TCF24,bHLH,Inferred motif,Motif (inferred) - Lambert 2018,AACANNTG
+ENSG00000263001,GTF2I,GTF2I-like,Known motif,Motif (measured) - Lambert 2018,GAGGNAGG / AGNANGTG
+ENSG00000263002,ZNF234,C2H2 ZF,Known motif,New motif - Codebook,AGTNNGATAAATNGGAGANC
+ENSG00000264668,AC138696.1,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GNGGAGAGTTAGC
+ENSG00000265763,ZNF488,C2H2 ZF,Known motif,New motif - literature,CNCAGCAGG
+ENSG00000266265,KLF14,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCACGCCCNC
+ENSG00000267041,ZNF850,C2H2 ZF,Known motif,New motif - Codebook,ANACCNGAGAGNGGCTNC
+ENSG00000267179,AC008770,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000267281,AC023509.3,bZIP,Known motif,Motif (measured) - Lambert 2018,TGACGTCA
+ENSG00000267508,ZNF285,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GCCAATTNCNNTGGTGTAAAT
+ENSG00000267680,ZNF224,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,ACNNNGGNGCNNNANGANTC / TNNANCNNAGNGANTCANNTGGNNNCNNNGNNNA
+ENSG00000268738,HSFX2,HSF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000269067,ZNF728,C2H2 ZF,Known motif,New motif - Codebook,GCTGGTTCCAGNCNNNCCAAC
+ENSG00000269343,ZNF587B,C2H2 ZF,Known motif,New motif - Codebook,ANNCANTGTCCGNC
+ENSG00000269404,SPIB,Ets,Known motif,Motif (measured) - Lambert 2018,AANGNGGAAGT
+ENSG00000269699,ZIM2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,CCNTCCNCCNTCTNCTNCCNGCCTGNGGCC
+ENSG00000272333,KMT2B,CxxC; AT hook,Known motif,New motif - literature,GCGGCGGC
+ENSG00000272602,ZNF595,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGAGGGNNTC
+ENSG00000273274,ZBTB8B,C2H2 ZF,Known motif,New motif - Codebook,TACCCG
+ENSG00000273514,FOXD4L6,Forkhead,Inferred motif,Motif (inferred) - Lambert 2018,GGTAAATCAAGGGANT
+ENSG00000273706,LHX1,Homeodomain,Known motif,Motif (measured) - Lambert 2018,TAATT
+ENSG00000274349,ZNF658,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,GGGGTGGGACGAGGTGGG
+ENSG00000274529,SEBOX,Homeodomain,Inferred motif,Motif (inferred) - Lambert 2018,TTAATTA
+ENSG00000275004,ZNF280B,C2H2 ZF,Likely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000275111,ZNF2,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,AGCGCCNCC
+ENSG00000275410,HNF1B,Homeodomain,Known motif,Motif (measured) - Lambert 2018,GTTAATNATTAA
+ENSG00000276644,DACH1,SKI/SNO/DAC,Known motif,New motif - Codebook,CAATNGTCATAAT
+ENSG00000277258,PCGF2,,Unlikely to be sequence specific TF,No motif - Codebook tested,
+ENSG00000277462,ZNF670,C2H2 ZF,Likely to be sequence specific TF,No data,
+ENSG00000278129,ZNF8,C2H2 ZF,Known motif,Motif (measured) - Lambert 2018,TNGNCNTACCANA / ANTGTGGTAC
+ENSG00000278318,ZNF229,C2H2 ZF,Known motif,New motif - Codebook,TNTGCGANGTNATNNCC
+ENSG00000278570,NR2E3,Nuclear receptor,Known motif,Motif (measured) - Lambert 2018,AGATCA

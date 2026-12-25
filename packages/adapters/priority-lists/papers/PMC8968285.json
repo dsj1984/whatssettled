@@ -1,0 +1,16 @@
+{
+  "year": "2022",
+  "doi": "10.1093/plphys/kiac033",
+  "title": "CRISPR–Cas-mediated transcriptional control and epi-mutagenesis",
+  "authors": "Gardiner et al.",
+  "published": "2022-02-03",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "CRISPR",
+  "subfield": "own:biological-design",
+  "questions": {
+    "2": "Can tissue-specific expression of advanced CRISPR–dCas systems improve targeting efficiency, as has been the case with [zinc finger] and CRISPR–Cas9 constructs?",
+    "3": "How can we create tools which allow for the targeting of different effectors to separate sites in the genome to provide the ability to adjust entire transcriptional networks by activating and repressing specific components simultaneously?",
+    "4": "Can [CRISPR tools that switch genes on or off] be delivered to plants using a non-transgenic approach?"
+  }
+}

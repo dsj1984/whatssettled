@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.1016/j.tcb.2025.03.001",
+  "title": "3D genome folding in epigenetic regulation and cellular memory",
+  "authors": "Paldi and Cavalli",
+  "published": "2026-01-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How DNA folds in the cell",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "What are the global rules governing cause–consequence relationships between gene expression changes and changes in genome folding?",
+    "2": "To what extent does 3D genome folding have a regulatory role in gene expression control?",
+    "3": "How are transient 3D chromatin contacts converted to stable gene expression signals?",
+    "4": "Can 3D chromatin contacts be transmitted to daughter cells?",
+    "5": "What are the molecular factors that provide architecture-based memory [in cells]?",
+    "6": "What is the role of mitosis in cellular fate decisions?"
+  }
+}

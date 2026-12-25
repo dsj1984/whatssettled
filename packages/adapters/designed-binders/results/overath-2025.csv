@@ -1,0 +1,14 @@
+id,name,about,bound,designers
+egfr,EGFR,A protein on human cells that tells them to grow,12,Cao et al.
+fgfr2,FGFR2,A protein on human cells that tells them to grow,193,Cao et al.
+il-10-receptor,the IL-10 receptor,A protein on human immune cells,2,Bennett et al.
+il-2-receptor,the IL-2 receptor,A protein on human immune cells,6,Bennett et al.
+il-7-receptor,the IL-7 receptor,A protein on human immune cells,38,Cao et al. and Watson et al.
+insulin-receptor,the insulin receptor,The protein through which human cells sense insulin,20,Cao et al. and Watson et al.
+ltk,LTK,A protein on human cells that passes on signals,3,Bennett et al.
+mdm2,MDM2,A human protein that holds back p53,55,Watson et al.
+pd-l1,PD-L1,A protein on human cells that holds back immune cells,12,Watson et al.
+sars-cov-2-spike,the coronavirus spike,The part of SARS-CoV-2 that holds on to human cells,9,Cao et al.
+trka,TrkA,A protein on human nerve cells,9,Cao et al. and Watson et al.
+virb8,VirB8,A protein of bacteria,9,Cao et al.
+snake-neurotoxin,a snake neurotoxin,A short-chain toxin from snake venom,7,Vázquez Torres et al.

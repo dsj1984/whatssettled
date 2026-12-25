@@ -484,6 +484,8 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
   security: { name: 'Security and privacy', field: '17' },
   systems: { name: 'Computer systems', field: '17' },
   'general-physics': { name: 'General physics', field: '31' },
+  'gene-regulation': { name: 'Gene regulation', field: '13' },
+  'biological-design': { name: 'Genome and protein design', field: '13' },
   'solar-system': { name: 'Solar System', field: 'astronomy' },
   stars: { name: 'The Sun and other stars', field: 'astronomy' },
   exoplanets: { name: 'Planets of other stars', field: 'astronomy' },

@@ -1,0 +1,21 @@
+{
+  "year": "2019",
+  "doi": "10.1016/j.tig.2019.05.005",
+  "title": "Transcriptional Control by Premature Termination: A Forgotten Mechanism",
+  "authors": "Kamieniarz-Gdula and Proudfoot",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Genes that stop being read early",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "What is the relative contribution of Pol II pausing and transcription termination to Pol II accumulation at promoters and to the control of transcription elongation?",
+    "2": "What is the molecular mechanism of [premature transcription termination] and which pathways are involved?",
+    "3": "Is [premature transcription termination] always preceded by RNA cleavage?",
+    "4": "What is the role of canonical RNA 3′-processing and termination factors in [premature transcription termination]?",
+    "5": "Are early and normal termination processes at gene ends co-regulated?",
+    "6": "How are the prematurely terminated RNAs processed and what determines their stability?",
+    "7": "Which biological processes depend on early termination [of transcription]?",
+    "8": "Which [premature transcription termination] events are beneficial and which are harmful?"
+  }
+}

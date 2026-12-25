@@ -1,0 +1,23 @@
+{
+  "year": "2018",
+  "doi": "10.1186/s12915-018-0565-9",
+  "title": "Open questions: CRISPR biology",
+  "authors": "Koonin",
+  "published": "2018-09-24",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "CRISPR",
+  "subfield": "1312",
+  "questions": {
+    "1": "Why are CRISPR-Cas systems so unevenly and sparsely—compared to other defense systems—distributed in the microbial world?",
+    "2": "Why are class 2 [CRISPR-Cas] systems virtually absent in archaea and completely non-existent in hyperthermophiles?",
+    "3": "What is the cost of CRISPR-Cas systems for the microbes that carry them?",
+    "4": "How important and how efficient is self vs non-self discrimination by CRISPR-Cas systems?",
+    "5": "What is the balance between CRISPR-Cas activity and horizontal gene transfer?",
+    "6": "What is the relationship between CRISPR-Cas, on the one hand, and programmed cell death and microbial dormancy, on the other hand?",
+    "7": "How common are non-defense, regulatory, and signal-transduction functions of CRISPR-Cas systems?",
+    "8": "Are CRISPR-Cas systems important for bacterial virulence?",
+    "9": "What are the functions of CRISPR-Cas systems encoded by transposons and plasmids?",
+    "10": "What is the ultimate origin(s) of CRISPR-Cas?"
+  }
+}

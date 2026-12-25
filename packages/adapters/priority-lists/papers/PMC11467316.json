@@ -1,0 +1,18 @@
+{
+  "year": "2024",
+  "doi": "10.1038/s44319-024-00223-5",
+  "title": "Kick-starting the zygotic genome: licensors, specifiers, and beyond",
+  "authors": "Zou et al.",
+  "published": "2024-08-19",
+  "license": "CC-BY-4.0",
+  "word": "in need of answers",
+  "topic": "How an embryo switches on its genes",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "What are other key [zygotic genome activation transcription factors] in mammals?",
+    "2": "How do different [zygotic genome activation transcription factors] cooperatively activate [the zygotic genome]?",
+    "3": "What are the key [zygotic genome activation transcription factors] in other species?",
+    "4": "How do [transcription factors] and chromatin regulators cooperatively specify [zygotic genome activation] genes?",
+    "5": "What controls the timing of [zygotic genome activation]?"
+  }
+}

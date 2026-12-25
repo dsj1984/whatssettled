@@ -1,0 +1,18 @@
+{
+  "year": "2016",
+  "doi": "10.1016/j.tcb.2016.04.002",
+  "title": "Structural Insights into Ring Formation of Cohesin and Related Smc Complexes",
+  "authors": "Gligoris and Löwe",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How DNA folds in the cell",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "What is the most basic, fundamental function that makes Smc complexes ubiquitous?",
+    "2": "What is the precise series of events that leads to loading, entrapment, releasing, and stable cohesion [of cohesin]?",
+    "4": "Are there similar processes, such as loading and releasing activities, in condensin and Smc5-6?",
+    "8": "How does CTCF direct DNA looping by cohesin and what is the topology of those complexes?",
+    "9": "Is there a direct mechanistic interplay between different Smc-kleisin complexes in organising chromatin?"
+  }
+}

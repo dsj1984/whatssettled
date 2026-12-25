@@ -1,0 +1,17 @@
+{
+  "year": "2024",
+  "doi": "10.1038/s42003-024-05892-5",
+  "title": "Transcriptional condensates: a blessing or a curse for gene regulation?",
+  "authors": "Stortz et al.",
+  "published": "2024-02-16",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Droplets that gather around genes",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "Is condensation functionally involved in transcriptional initiation?",
+    "2": "Who comes first, chromatin organization or transcriptional condensates?",
+    "3": "How can we mechanistically explain the functional outcomes associated with condensates built from different constituents?",
+    "4": "Does a given family of transcriptional condensates within a single cell present different compositions?"
+  }
+}

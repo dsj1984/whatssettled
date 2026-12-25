@@ -1,0 +1,17 @@
+{
+  "year": "2013",
+  "doi": "10.1186/1741-7007-11-21",
+  "title": "Open questions: epigenetics and the role of heterochromatin in development",
+  "authors": "Gasser",
+  "published": "2013-03-04",
+  "license": "CC-BY-2.0",
+  "word": "open questions",
+  "topic": "The packaging of DNA",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "What is the crosstalk between different types of chromatin mediated silencing?",
+    "2": "Why is inactive chromatin sequestered in clusters around the nucleolus and at the nuclear lamina?",
+    "3": "What signals affect heterochromatin organization in response to the environment?",
+    "4": "Is there an epigenetic code that restricts transcription factor activity, or is the epigenetic landscape merely a result of transcriptional factor regulation?"
+  }
+}

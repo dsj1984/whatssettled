@@ -1,0 +1,24 @@
+{
+  "year": "2024",
+  "doi": "10.1038/s44319-024-00245-z",
+  "title": "Epigenetic inheritance and gene expression regulation in early Drosophila embryos",
+  "authors": "Ciabrelli et al.",
+  "published": "2024-09-16",
+  "license": "CC-BY-4.0",
+  "word": "in need of answers",
+  "topic": "Fruit fly embryos",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "How are A-compartments established and maintained in the early embryo?",
+    "2": "How are long-range loops established and maintained in the early embryo?",
+    "3": "What role does CBP/Nejire play in the activation of [the zygotic genome]?",
+    "4": "How are chromatin remodelers recruited to chromatin right after fertilization? Is this via pioneer factors or other mechanisms?",
+    "5": "How are Polycomb domains established on the paternal chromosomes after fertilization?",
+    "6": "How are tethering elements stabilized in the early embryo?",
+    "7": "What is the timing of enhancer RNA expression? Are they expressed before or concomitantly with the [activation of the zygotic genome]?",
+    "8": "Who are the recruiters of E(z), Su(var)3-9 and dSetDB1 complexes?",
+    "10": "Do maternal H3K9me3 and H3K27me3 have functions in early meiosis?",
+    "11": "How do HP1a foci behave in single mutants of H3K9 histone methyltransferase?",
+    "12": "How, when, and where are [histone deacetylases] recruited in the early embryo?"
+  }
+}

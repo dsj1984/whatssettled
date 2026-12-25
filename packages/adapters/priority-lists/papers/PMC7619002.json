@@ -1,0 +1,18 @@
+{
+  "year": "2025",
+  "doi": "10.1016/j.tibs.2025.06.004",
+  "title": "From transcription to export: mRNA’s winding path to the cytoplasm",
+  "authors": "Stewart",
+  "published": "2025-07-15",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "The way of messenger RNA out of the nucleus",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "2": "How do different proteins in the gene expression pathway interact with mRNAs?",
+    "3": "What is the role of mRNA conformation in the binding and release of [RNA-binding proteins] and transport factors?",
+    "4": "What is the signal that nuclear processing has been completed and that the generation of an export-competent [messenger RNA particle] should commence?",
+    "5": "Are the structure and composition of the [messenger RNA particles] generated for a particular transcript always the same?",
+    "7": "How are different steps of the gene expression pathway coordinated?"
+  }
+}

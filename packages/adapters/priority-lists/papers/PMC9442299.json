@@ -1,0 +1,18 @@
+{
+  "year": "2022",
+  "doi": "10.15252/embr.202255146",
+  "title": "CTCF shapes chromatin structure and gene expression in health and disease",
+  "authors": "Dehingia et al.",
+  "published": "2022-08-22",
+  "license": "CC-BY-4.0",
+  "word": "in need of answers",
+  "topic": "How DNA folds in the cell",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "What mechanisms determine the choice of [CTCF-binding sites] for boundary function?",
+    "2": "How does RNA contribute to CTCF–CTCF loop formation and boundary activity, and can RNA affect the stability of CTCF dimers at the anchor of architectural loops?",
+    "3": "What mechanisms underlie the genome-wide maturation of chromatin topology during embryonic stem cell differentiation?",
+    "4": "How does the local chromatin environment impact insulator activity and how do promoter-enhancer interactions depend on CTCF?",
+    "5": "How do post-translational modifications and protein partners of CTCF contribute to its architectural functions?"
+  }
+}
