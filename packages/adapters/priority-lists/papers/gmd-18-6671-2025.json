@@ -1,0 +1,17 @@
+{
+  "year": "2025",
+  "doi": "10.5194/gmd-18-6671-2025",
+  "title": "An evolving Coupled Model Intercomparison Project phase 7 (CMIP7) and Fast Track in support of future climate assessment",
+  "authors": "Dunne et al.",
+  "published": "2025-10-01",
+  "license": "CC-BY-4.0",
+  "word": "fundamental research questions",
+  "topic": "What the next climate models should answer",
+  "subfield": "1902",
+  "questions": {
+    "1": "Patterns of sea surface change: how will tropical ocean temperature patterns co-evolve with those at higher latitudes?",
+    "2": "Changing weather: how will dangerous weather patterns evolve?",
+    "3": "Water–carbon–climate nexus: how will Earth respond to human efforts to manage the carbon cycle?",
+    "4": "Tipping points: what are the risks of triggering irreversible changes across possible climate trajectories?"
+  }
+}

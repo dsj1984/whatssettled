@@ -1,0 +1,14 @@
+{
+  "year": "2019",
+  "title": "Advancing Fusion with Machine Learning Research Needs Workshop Report",
+  "url": "https://science.osti.gov/-/media/fes/pdf/workshop-reports/FES_ASCR_Machine_Learning_Report.pdf",
+  "topic": "Machine learning for fusion",
+  "subfield": "3106",
+  "word": "Question",
+  "questions": {
+    "1": "What fusion plasma control problems are most effectively addressed or accelerated by nonlinear, data-driven approaches in the [machine learning] domain?",
+    "2": "What machine learning control approaches are best suited for solving (appropriate) fusion plasma control problems, and what further development is needed to improve the effectiveness of such approaches?",
+    "3": "What fusion problems can be effectively addressed through hybrid learning methods such as combining computational model predictions with inference from large datasets?",
+    "4": "Machine learning for fusion: how should extrapolation and uncertainty be quantified in [machine-learning]-generated predictors?"
+  }
+}

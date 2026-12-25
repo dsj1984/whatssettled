@@ -41,6 +41,18 @@ it('quotes the question and names the report', () => {
   });
 });
 
+it('files a question with another subject than the rest of its report', () => {
+  const factsOf = (id: string) => {
+    const record = records.find(({ native_id }) => native_id === id);
+    return record && emitFacts(adapter, record);
+  };
+  expect(factsOf('magnetic-fusion-1')).toMatchObject({
+    page: { subfields: ['3106'] },
+    positions: [{ original_word: 'Question' }],
+  });
+  expect(factsOf('magnetic-fusion-30')?.page?.subfields).toEqual(['2104']);
+});
+
 it('asks nothing twice, and nothing with an open bracket', () => {
   const titles = records.map(({ title }) => title ?? '');
   expect(titles.filter((title, at) => titles.indexOf(title) !== at)).toEqual([]);

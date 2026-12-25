@@ -1,0 +1,17 @@
+{
+  "year": "2017",
+  "doi": "10.5194/gmd-10-585-2017",
+  "title": "AerChemMIP: quantifying the effects of chemistry and aerosols in CMIP6",
+  "authors": "Collins et al.",
+  "published": "2017-02-09",
+  "license": "CC-BY-3.0",
+  "word": "scientific questions",
+  "topic": "Short-lived gases and particles in climate models",
+  "subfield": "1902",
+  "questions": {
+    "1": "How have anthropogenic emissions contributed to global radiative forcing and affected regional climate over the historical period?",
+    "2": "How might future policies (on climate, air quality and land use) affect the abundances of [near-term climate forcers] and their climate impacts?",
+    "3": "How do uncertainties in historical [near-term climate forcer] emissions affect radiative forcing estimates?",
+    "4": "How important are climate feedbacks to natural [near-term climate forcer] emissions, atmospheric composition, and radiative effects?"
+  }
+}

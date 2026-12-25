@@ -1,0 +1,12 @@
+{
+  "year": "2021",
+  "title": "NOAA-DOE Precipitation Processes and Predictability Workshop",
+  "url": "https://science.osti.gov/-/media/ber/pdf/workshop-reports/2021/EESM_0073_REPORT_NOAA-DOEworkshop-210720.pdf",
+  "topic": "Predicting rain and snow",
+  "subfield": "1902",
+  "word": "Thematic question",
+  "questions": {
+    "1": "What are the sources of predictability that have the biggest influences on precipitation at weather, subseasonal-to-seasonal, and multi-decadal timescales, including extremes?",
+    "2": "Climate models: what are the key physical processes that have the strongest imprint on the model biases and precipitation predictions and projections?"
+  }
+}

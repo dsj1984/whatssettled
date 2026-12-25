@@ -609,6 +609,37 @@ None of these lists says when a question is settled, so both fields have open qu
 - **UK public bodies.** Of their live questions, one about energy stands on its own.
 - **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, and a field needs 50. They are filed under chemistry, materials and environment.
 
+### Fusion and climate models
+
+Checked 2026-12-25. Everything was copied once, so nothing needs upkeep. The questions follow the rules of the section above: the words of the source, with our subject before a colon and square brackets in place of an abbreviation.
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| Five reports of the US Department of Energy on fusion: [magnetic fusion](https://science.osti.gov/-/media/fes/pdf/workshop-reports/Res_needs_mag_fusion_report_june_2009.pdf) (2009), [walls](https://science.osti.gov/-/media/fes/pdf/workshop-reports/2016/PMI_fullreport_21Aug2015.pdf) and [sudden losses of plasma](https://science.osti.gov/-/media/fes/pdf/program-news/Transients_Report.pdf) (2015), [machine learning](https://science.osti.gov/-/media/fes/pdf/workshop-reports/FES_ASCR_Machine_Learning_Report.pdf) (2019), and [laser fusion](https://science.osti.gov/-/media/fes/pdf/workshop-reports/FES_Grand_Challenges_Report_final.pdf) (2009) | `doe-key-questions` | [Government information on its sites is in the public domain](https://www.energy.gov/web-policies) | 75 questions, among them how to predict, avoid and control disruptions |
+| Six reports of the same department on clouds, rain and climate models: [ice in clouds](https://science.osti.gov/-/media/ber/pdf/workshop-reports/2026/ASR-IceProcesses-Workshop-Report-SC-2023_Digital.pdf) (2026), [clouds at sea](https://science.osti.gov/-/media/ber/pdf/workshop-reports/2024/BER-ShipObservationsReport_final.pdf) (2024), [AI for the Earth system](https://ess.science.energy.gov/wp-content/uploads/2023/05/AI4ESP-Workshop-Report.pdf) and [brighter clouds](https://science.osti.gov/-/media/ber/pdf/community-resources/2022/WorkshopReport_20221109_FINAL.pdf) (2022), [rain](https://science.osti.gov/-/media/ber/pdf/workshop-reports/2021/EESM_0073_REPORT_NOAA-DOEworkshop-210720.pdf) (2021), and [testbeds](https://science.osti.gov/-/media/ber/pdf/Brochures/CESD_Atmospheric_Testbed_Workshop_V9_LOW.pdf) (2013) | `doe-key-questions` | As above | 43 questions |
+| The plans of six comparisons of climate models: [CMIP6](https://doi.org/10.5194/gmd-9-1937-2016), [CMIP7](https://doi.org/10.5194/gmd-18-6671-2025), [clouds](https://doi.org/10.5194/gmd-10-359-2017), [polar warming](https://doi.org/10.5194/gmd-12-1139-2019), [aerosols and chemistry](https://doi.org/10.5194/gmd-10-585-2017) and [land use](https://doi.org/10.5194/gmd-9-2973-2016) | `priority-lists` | CC BY 3.0 or 4.0 | 27 questions |
+| [A paper in Earth System Dynamics](https://doi.org/10.5194/esd-15-1319-2024) (2024) and [one on emulating climate models](https://arxiv.org/abs/2605.22248) (2026) | `priority-lists` | CC BY 4.0 | 7 questions, one of them about fast emulation |
+| [Wurzel and Hsu's record of fusion results](https://doi.org/10.1063/5.0297357), 2025 | `fusion-gain` | CC BY 4.0 | Whether each of three ways to fuse atoms gave more energy than it took in. One did, in December 2022. The other two are listed as open, with the best result so far |
+| [WeatherBench](https://sites.research.google/gr/weatherbench/), scores for 2022 | `weatherbench` | No license is stated for the scores, so only the numbers are kept | Eight pages: whether AI forecasts a quantity better than the leading physics-based model |
+
+**Traps:**
+
+- **Energy in is not power from the wall.** The gain in `fusion-gain` compares the fusion energy with the energy that the laser delivered, or with the heat sent into the plasma. That is far less than the machine draws from the grid, and the pages say what is compared.
+- **Google runs WeatherBench and made the AI model that leads it.** Each page says so.
+- **WeatherBench measures weather, up to 14 days ahead.** It says nothing about climate. No source was found that says which questions on emulating a climate are settled.
+- **Rain is checked against ERA5 only**, which is itself partly the output of a model.
+- **The reports are up to 17 years old and do not say what was settled since.** Questions that later work seems to have answered were left out, such as whether AI can learn to control a tokamak.
+
+**Looked at and not used:**
+
+- **"Rewiring climate modeling"**, an article on machine learning emulators. nature.com refuses automated readers.
+- **Zenodo's search.** Its robots.txt closes the API. The workshop reports of Blue-Action found there have questions for discussion, too vague to settle.
+- **The plans of other comparisons in CMIP6**, for oceans, ice sheets, monsoons, past climates and causes of change. They state aims and ask no question that stands on its own.
+- **EUROfusion's reports on stellarators.** No license was found.
+- **[A review of emulators](https://arxiv.org/abs/2603.22320)** (CC BY). It asks no list of questions.
+- **Other reports of the Department of Energy**, on measuring rain in models, mountains, plants and the southeast coast. Their questions need the text around them.
+- **The department's reports on laser fusion as a power source (2022) and on the frontiers of plasma science.** Their links return a web page in place of the report.
+
 ### Linguistics
 
 Checked 2026-12-25. Wikipedia deleted its list of unsolved problems in linguistics, and a deeper search found these.

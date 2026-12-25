@@ -1,0 +1,23 @@
+{
+  "year": "2015",
+  "title": "Fusion Energy Sciences Workshop on Transients in Tokamak Plasmas",
+  "url": "https://science.osti.gov/-/media/fes/pdf/program-news/Transients_Report.pdf",
+  "topic": "Sudden events in fusion plasma",
+  "subfield": "3106",
+  "word": "Question",
+  "questions": {
+    "1": "Sudden collapses of fusion plasma: how can disruption prediction be further improved to bridge from approximately 4% disruptivity down to 2%, 1%, and below?",
+    "2": "Sudden collapses of fusion plasma: how can we prevent melting of the divertor or first wall while releasing the plasma stored energy on a timescale dictated by uncontrolled instabilities?",
+    "3": "Sudden collapses of fusion plasma: how do we minimize the occurrence of large jxB forces as the poloidal magnetic energy of the plasma is rapidly dissipated?",
+    "4": "Sudden collapses of fusion plasma: how do we avoid direct interaction of large population of energetic runaway electrons with the first wall?",
+    "5": "Sudden collapses of fusion plasma: do multiple or complex mitigation scenarios reduce reliability?",
+    "6": "Sudden collapses of fusion plasma: how likely are high halo current fractions in ITER?",
+    "7": "Sudden collapses of fusion plasma: what drives asymmetric [vertical displacement events] and their rotation?",
+    "8": "Sudden collapses of fusion plasma: is the [runaway electron] seed suppression in mitigation scenarios strong enough to compensate the very large avalanche multiplication in high current devices?",
+    "9": "Sudden collapses of fusion plasma: can the runaway energy be dissipated by a second injection into the current quench or into the early plateau phase?",
+    "10": "Sudden collapses of fusion plasma: what determines the time of final loss of the runaway beam?",
+    "11": "Sudden collapses of fusion plasma: why does the 2/1 locked tearing mode island produce disruption?",
+    "12": "Edge of fusion plasma: are [three-dimensional magnetic perturbation] mitigated [edge localized modes] sufficient for ITER or a reactor?",
+    "13": "Fusion plasma: how can one prevent the transition from I-mode to H-mode?"
+  }
+}
