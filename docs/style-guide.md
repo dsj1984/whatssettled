@@ -129,8 +129,8 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   shows its exact status. A new status needs a group.
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
-- Never add marks up: no totals, percentages or progress bars. The two exceptions, the
-  rings and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
+- Never add marks up: no totals, percentages or progress bars. The exceptions, the
+  rings, the bars under the fields on the home page and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
   field. Say near it that it counts our problems, not a whole science, and that a large
   collection counts as at most 100. The solid part is
