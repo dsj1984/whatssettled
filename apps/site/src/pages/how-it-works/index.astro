@@ -34,6 +34,24 @@ const families = STATUS_FAMILIES.map((family) => ({
   ...family,
   shown: groups.filter(({ slug }) => family.groups.includes(slug)),
 })).filter(({ shown }) => shown.length > 0);
+/** The sections in their order. The page is long, so readers need a way to one of them. */
+const contents = [
+  { id: 'statuses', text: 'What each status means' },
+  { id: 'marks', text: 'The marks and the kinds of check' },
+  { id: 'how-much-is-settled', text: 'How much is settled' },
+  { id: 'headlines', text: 'The sentence on each problem' },
+  ...(hasFindings ? [{ id: 'findings', text: 'Psychology and social science' }] : []),
+  ...(siteIndex().medical.size > 0 ? [{ id: 'medicine', text: 'Medicine and health' }] : []),
+  ...(hasFindings && hasLists ? [{ id: 'lists', text: 'Pages that rest on lists' }] : []),
+  ...(hasResults ? [{ id: 'results', text: 'Computing and AI' }] : []),
+  ...(tiers.has('security') ? [{ id: 'security', text: 'Cryptography' }] : []),
+  ...(tiers.has('interpretive') ? [{ id: 'periods', text: 'Dates in archaeology' }] : []),
+  { id: 'matching', text: 'Matching problems across sites' },
+  { id: 'papers', text: 'Finding new results' },
+  { id: 'explanations', text: 'How explanations are written' },
+  { id: 'identifiers', text: 'Identifiers' },
+  { id: 'errors', text: 'Errors and corrections' },
+];
 ---
 <Page
   title="How it works | What’s Settled"
@@ -44,6 +62,13 @@ const families = STATUS_FAMILIES.map((family) => ({
     <h1>How it works</h1>
     <p class="ask">We record who said what, when, and where. We do not decide what is true.</p>
   </div>
+  <nav class="contents" aria-labelledby="contents">
+    <h2 id="contents">On this page</h2>
+    <ul>
+      {contents.map(({ id, text }) => <li><a href={`#${id}`}>{text}</a></li>)}
+    </ul>
+    <p>Who runs the site, and how to reach them: <a href="/about">About</a></p>
+  </nav>
   <section>
     <div class="two">
       <div>
@@ -63,23 +88,17 @@ const families = STATUS_FAMILIES.map((family) => ({
       </div>
     </div>
   </section>
-  <Section title="Why “solved” is not one thing" prose>
-    <p>
-      A computer can check every step of a proof and still be checking the wrong statement. An
-      expert can read a proof and miss a gap. So we keep a separate record of each kind of check, and
-      show you which are empty.
-    </p>
-    <h3 id="marks">The marks</h3>
-    <MarkKey />
-    <h3>The status in a list</h3>
-    <p>
-      A problem with several parts can show more than one. The picture says what was done, and the
-      circle around it still says who did it. A bookmark or a flag appears only here, for what a source says.
-    </p>
-    <p>
-      <strong>Settled</strong> means that a source we name lists the problem as proved, disproved or
-      solved, and that no source we read says otherwise. We repeat its word and do not judge the proof.
-    </p>
+  <Section title="What each status means" id="statuses">
+    <div class="prose">
+      <p>
+        A problem with several parts can show more than one. The picture says what was done, and the
+        circle around it still says who did it. A bookmark or a flag appears only here, for what a source says.
+      </p>
+      <p>
+        <strong>Settled</strong> means that a source we name lists the problem as proved, disproved or
+        solved, and that no source we read says otherwise. We repeat its word and do not judge the proof.
+      </p>
+    </div>
     <table class="stack" role="table">
       <caption>Status words, in the seven groups of the filter</caption>
       <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
@@ -102,6 +121,15 @@ const families = STATUS_FAMILIES.map((family) => ({
         ))
       }
     </table>
+  </Section>
+  <Section title="Why “solved” is not one thing" id="marks" prose>
+    <p>
+      A computer can check every step of a proof and still be checking the wrong statement. An
+      expert can read a proof and miss a gap. So we keep a separate record of each kind of check, and
+      show you which are empty.
+    </p>
+    <h3>The marks</h3>
+    <MarkKey />
   </Section>
   <Section title="How much is settled" id="how-much-is-settled" prose>
     <p>
@@ -150,7 +178,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       small. When we see such a list settle a question that it had open, we use that day.
     </p>
   </Section>
-  <Section title="The sentence at the top of each problem">
+  <Section title="The sentence at the top of each problem" id="headlines">
     <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
     <table class="stack" role="table">
       <caption>Headline rules, version {HEADLINE_RULE_VERSION}</caption>
@@ -331,7 +359,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       </table>
     </Section>
   )}
-  <Section title="How we match problems across sites" prose>
+  <Section title="How we match problems across sites" id="matching" prose>
     <p>
       Only exact identifiers and direct links can join two records automatically. Similar titles are
       never enough, because “the BSD conjecture” can mean at least four different statements.
@@ -357,7 +385,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       miss those that describe a problem without naming it.
     </p>
   </Section>
-  <Section title="How explanations are written" prose>
+  <Section title="How explanations are written" id="explanations" prose>
     <p>
       An AI model drafts each one from a fixed set of sources. A second pass tries to find mistakes.
       The label on the page says whether a person has read it. Explanations never state whether a
@@ -369,7 +397,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       checks it against the same text.
     </p>
   </Section>
-  <Section title="Identifiers last" prose>
+  <Section title="Identifiers last" id="identifiers" prose>
     <p>
       Every identifier we have published will lead to the thing, to whatever replaced it, or to a
       page that explains why it was removed.
