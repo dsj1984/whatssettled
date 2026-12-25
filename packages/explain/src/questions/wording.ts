@@ -6,6 +6,7 @@ import {
   type Statement,
   type StatementVersion,
 } from '@whatssettled/core';
+import { ABOUT_NOT, type MeaningOfNot, meaningOfNot, refutedIn } from '../negation.ts';
 import { shorten } from '../pack.ts';
 import type { ReferenceReader } from '../references.ts';
 import type { CurrentVersions } from '../versions.ts';
@@ -17,12 +18,7 @@ const FILE_CHARS = 9_000;
 export interface Wording {
   readonly statement: Statement;
   readonly version: StatementVersion;
-  /**
-   * What a `¬` in front of the statement is, or null without one. The registry puts it
-   * there when the answer is no, and then the site says "disproved". Otherwise it belongs
-   * to the statement, and "proved" includes it.
-   */
-  readonly not: 'records_answer' | 'is_claimed' | null;
+  readonly not: MeaningOfNot | null;
 }
 
 /** The main statements of every problem, and their parts, as far as we hold a text for them. */
@@ -30,9 +26,7 @@ export function wordingsByProblem(
   data: Pick<Dataset, 'statements' | 'positions'>,
   versions: CurrentVersions,
 ): Map<string, Wording[]> {
-  const refuted = new Set(
-    data.positions.filter((row) => row.value === 'disproved').map((row) => row.statement_id),
-  );
+  const refuted = refutedIn(data);
   const found = new Map<string, Wording[]>();
   for (const statement of data.statements) {
     if (statement.lifecycle !== 'active') continue;
@@ -42,8 +36,7 @@ export function wordingsByProblem(
     if (!version || version.context_json.basis === 'title') continue;
     // Such a sentence is plain already, and thousands of them would use up the budget.
     if (isOurWording(version.context_json)) continue;
-    const negated = version.context_json.negated === true;
-    const not = !negated ? null : refuted.has(statement.id) ? 'records_answer' : 'is_claimed';
+    const not = meaningOfNot(statement, version, refuted);
     const list = found.get(statement.problem_id);
     if (list) list.push({ statement, version, not });
     else found.set(statement.problem_id, [{ statement, version, not }]);
@@ -60,11 +53,6 @@ export function wordingsByProblem(
   }
   return found;
 }
-
-const ABOUT_NOT = {
-  records_answer: 'The `¬` in front only records an answer. The problem is what follows it.',
-  is_claimed: 'The `¬` in front is part of what the problem claims.',
-};
 
 function textOf({ statement, version, not }: Wording): string {
   const { variables } = version.context_json;
