@@ -1,4 +1,10 @@
-import { defineAdapter, listedFacts, parseCsv, type RawItem } from '@whatssettled/adapter-kit';
+import {
+  defineAdapter,
+  htmlToText,
+  listedFacts,
+  parseCsv,
+  type RawItem,
+} from '@whatssettled/adapter-kit';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 import { isLost, questionAbout } from './places.ts';
@@ -29,10 +35,7 @@ export const adapter = defineAdapter({
           url: `https://pleiades.stoa.org/places/${id}`,
           title: title.trim(),
           fields: {
-            description: description
-              .replace(/<[^>]*>/g, '')
-              .replace(/\s+/g, ' ')
-              .trim(),
+            description: htmlToText(description),
           },
         },
       ];
