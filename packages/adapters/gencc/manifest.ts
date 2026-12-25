@@ -1,5 +1,8 @@
 import { defineManifest } from '@whatssettled/adapter-kit';
 
+export const VERDICTS_URL =
+  'https://thegencc.org/download/action/submissions-export-csv?format=new';
+
 export const manifest = defineManifest({
   id: 'gencc',
   name: 'Gene Curation Coalition',
@@ -13,10 +16,10 @@ export const manifest = defineManifest({
   staleAfterHours: 240,
   upstream: null,
   tiers: ['empirical'],
-  file: { url: 'https://thegencc.org/download/action/submissions-export-csv?format=new' },
+  file: { url: VERDICTS_URL },
   license: {
     spdx: 'CC0-1.0',
-    note: 'It asks for credit to GenCC and the groups',
+    note: 'It asks for credit to GenCC and the groups. The kinds of disease are from Mondo, CC BY 4.0',
     checkedAt: '2026-12-24',
   },
   access: {
@@ -24,7 +27,8 @@ export const manifest = defineManifest({
     robotsAllowed: true,
     checkedAt: '2026-12-24',
   },
-  attribution: 'The Gene Curation Coalition (GenCC) and its member groups, thegencc.org',
+  attribution:
+    'The Gene Curation Coalition (GenCC) and its member groups, thegencc.org. Kinds of disease: Mondo Disease Ontology',
   stores: [
     'title',
     'date',
@@ -35,6 +39,7 @@ export const manifest = defineManifest({
     'group',
     'inheritance',
     'inheritance_id',
+    'kinds',
     'opens',
     'verdict',
   ],

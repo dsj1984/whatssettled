@@ -13,7 +13,7 @@ export const manifest = defineManifest({
   upstream: null,
   tiers: ['empirical'],
   file: {
-    url: 'https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(reviewed:true)&fields=accession,protein_name,gene_primary,protein_existence,cc_caution&format=tsv&size=500',
+    url: 'https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(reviewed:true)&fields=accession,protein_name,gene_primary,protein_existence,cc_caution,protein_families,xref_proteomes,length&format=tsv&size=500',
   },
   license: {
     spdx: 'CC-BY-4.0',
@@ -26,5 +26,5 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-25',
   },
   attribution: 'The UniProt Consortium',
-  stores: ['title', 'gene', 'existence', 'caution'],
+  stores: ['title', 'gene', 'existence', 'caution', 'family', 'chromosome', 'length'],
 });

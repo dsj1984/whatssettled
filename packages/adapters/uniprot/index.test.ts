@@ -60,6 +60,16 @@ it('calls a protein that was seen confirmed', () => {
   });
 });
 
+it('keeps what sorts a protein into a group', () => {
+  const fieldsOf = (id: string) => records.find((each) => each.native_id === id)?.fields;
+  expect(fieldsOf('P01308')).toMatchObject({
+    family: 'Insulin family',
+    chromosome: '11',
+    length: 110,
+  });
+  expect(fieldsOf('A0A075B6Y3')).toMatchObject({ family: null });
+});
+
 it('follows the pages to the last one', async () => {
   const second = 'https://rest.uniprot.org/second';
   const get = async (url: string) => ({
