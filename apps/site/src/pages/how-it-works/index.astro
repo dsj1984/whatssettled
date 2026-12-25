@@ -4,6 +4,7 @@ import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import Section from '../../components/Section.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
+import { SERIES } from '../../explore/series.ts';
 import Page from '../../layouts/Page.astro';
 import {
   COMPUTED_HEADLINE_TABLE,
@@ -15,6 +16,7 @@ import {
 } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
+import { MOST_OF_SERIES } from '../../lib/series.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS } from '../../lib/status-groups.ts';
 import { FAMILY_NOTES, kindOf } from '../../lib/status-kinds.ts';
@@ -106,7 +108,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       <a href="/settled">The rings</a> count every problem on this site, in each area and each
       field. They do not say how much of a science is settled, because nobody can count that. The
       share also depends on which lists we read. A list of open questions makes it smaller, and
-      a list of confirmed planets makes it larger.
+      a list of known theorems makes it larger.
     </p>
     <ul>
       <li>
@@ -123,11 +125,22 @@ const families = STATUS_FAMILIES.map((family) => ({
       <li>A problem that belongs to two fields counts in both.</li>
     </ul>
     <p>
+      <strong>Large collections count for less.</strong> Some lists ask the same question thousands
+      of times and change only the name, such as whether a planet is real. Each of these counts as at
+      most {MOST_OF_SERIES} problems, in proportion to how many of its entries are settled. Otherwise
+      a few of them would decide the number of a whole area. The number of problems beside a ring is
+      always the real one, and each collection has its own ring on the page of its field. These are
+      the collections:{' '}
+      {SERIES.map(({ slug, name }, i) => (
+        <Fragment>{i > 0 && ', '}<a href={`/browse?kind=${slug}`}>{name}</a></Fragment>
+      ))}.
+    </p>
+    <p>
       The striped part was settled recently. Rings on the same page use the same period, and
-      the page names it. It is the last 90 days if at least 3% of the problems were settled in
+      the page names it. It is the last 90 days if at least 3% of the ring was settled in
       that time and we know the day of each recent answer. Otherwise it is this year, and until
-      the end of March last year too. A stripe too thin to see is drawn a little wider, and the
-      number beside it is exact.
+      the end of March last year too. A stripe too thin to see is drawn a little wider than
+      it should be. The percentage beside it is right.
     </p>
     <p>
       The dates come from the sources: the day a proof was checked, a study was repeated or a

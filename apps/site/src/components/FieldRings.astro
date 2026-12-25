@@ -1,5 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { MOST_OF_SERIES } from '../lib/series.ts';
 import { fieldShares, percentSettled } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import Ring from './Ring.astro';
@@ -9,7 +10,8 @@ import RingRow from './RingRow.astro';
 interface Props {
   field: string;
 }
-const { own, parts, isComplete } = fieldShares(siteIndex(), Astro.props.field);
+const { own, parts, isComplete, collections } = fieldShares(siteIndex(), Astro.props.field);
+const hasCollections = collections.length > 0;
 ---
 {
   own && (
@@ -17,10 +19,10 @@ const { own, parts, isComplete } = fieldShares(siteIndex(), Astro.props.field);
       <Ring small share={own} id={own.field} />
       <div>
         <h2>How much is settled here?</h2>
-        <p><a class="ring-all" href={own.href}>{percentSettled(own)}% {own.of} are settled</a></p>
+        <p><a class="ring-all" href={own.href}>{percentSettled(own)}% settled, {own.problems}</a></p>
         <RingParts share={own} />
         <p class="dim">
-          This counts the problems on this site. Recently means {own.period}. <a href="/how-it-works#how-much-is-settled">How we count</a>
+          This counts the problems on this site{hasCollections && `, and a large collection of similar entries as at most ${MOST_OF_SERIES}`}. Recently means {own.period}. <a href="/how-it-works#how-much-is-settled">How we count</a>
         </p>
         {own.medical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
       </div>
@@ -32,6 +34,14 @@ const { own, parts, isComplete } = fieldShares(siteIndex(), Astro.props.field);
     <section class="settled">
       <h2>{isComplete ? 'Its parts' : 'Its largest parts'}</h2>
       <RingRow shares={parts} />
+    </section>
+  )
+}
+{
+  hasCollections && (
+    <section class="settled">
+      <h2>Large collections here</h2>
+      <RingRow shares={collections} />
     </section>
   )
 }

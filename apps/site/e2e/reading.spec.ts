@@ -290,14 +290,14 @@ test('a ring, its parts and its key open the problems they count', async ({ page
   await expect(page.locator('#explore-title')).toHaveText(/: Settled earlier$/);
   await page.goBack();
   const open = panel.getByRole('link', { name: /not settled/ });
-  const counted = Number.parseInt((await open.textContent()) ?? '', 10);
+  const counted = /, (\d+) problem/.exec((await open.textContent()) ?? '')?.[1];
   await open.press('Enter');
   await expect(page).toHaveURL(/ring=open$/);
   await expect(page.locator('#explore-count')).toHaveText(`${counted} problems`);
 
   await page.goto('/');
   const card = page.locator('.ring-card').first();
-  const total = /of (\d+) problems/.exec((await card.textContent()) ?? '')?.[1];
+  const total = /settled, (\d+) problems/.exec((await card.textContent()) ?? '')?.[1];
   // The link of the card lies above its title.
   await card.locator('h3').click({ force: true });
   await expect(page).toHaveURL(/ring=all\.math$/);

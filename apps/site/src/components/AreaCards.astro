@@ -1,5 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { MOST_OF_SERIES } from '../lib/series.ts';
 import { areaShares, percentSettled } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
@@ -26,7 +27,7 @@ const cards = Astro.props.areas.map((area) => ({
             <>
               <Ring share={share} id={slug} />
               <div class="says">
-                <p><a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% </span>{share.of}</a></p>
+                <p><a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% settled, </span>{share.problems}</a></p>
                 <RingParts share={share} />
               </div>
             </>
@@ -45,6 +46,7 @@ const cards = Astro.props.areas.map((area) => ({
       <div class="areas-note">
         <p>
           Each ring counts every problem on this site in that area, not all of science.
+          A large collection of similar entries, such as planets, counts as at most {MOST_OF_SERIES}.
           Settled can mean yes or no, and recently means {shares[0]?.period}.
           <a href="/settled">All fields</a>, <a href="/how-it-works#how-much-is-settled">how we count</a>.
           {shares.some(({ medical }) => medical) && ` ${NOT_MEDICAL_ADVICE}`}

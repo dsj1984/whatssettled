@@ -1,12 +1,14 @@
 import type { Position, Problem, Statement } from '@whatssettled/core';
 import { z } from 'zod';
 import type { RingFile } from '../explore/files.ts';
+import { SERIES, type SeriesSlug } from '../explore/series.ts';
 import { EVERYTHING, hrefOf } from '../explore/state.ts';
 import type { AreaSlug } from './area-names.ts';
 import { AREAS, areaOf } from './areas.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import { activeProblems, fieldGroups, fieldsWithParents } from './lists.ts';
 import { perIndex } from './per-index.ts';
+import { MOST_OF_SERIES, seriesOf } from './series.ts';
 import { headlineOf, leadStatements } from './status.ts';
 import { familyOf } from './status-groups.ts';
 import { statusOfRule } from './status-kinds.ts';
@@ -20,19 +22,22 @@ export const whatARingIs = (period: string) =>
 
 /** How many of the problems on this site have a clear answer, in an area or a field. */
 export interface SettledShare {
-  /** Everything with a clear answer, yes or no. */
+  /**
+   * Everything with a clear answer, yes or no. Like `fresh` and `total`, this counts a large
+   * collection as `MOST_OF_SERIES` problems, so it is only good for a percentage.
+   */
   settled: number;
   /** The part of it that was settled recently. */
   fresh: number;
   total: number;
-  /** What the percentage is a percentage of. It follows the number. */
-  of: string;
+  /** How many problems there really are, in words. */
+  problems: string;
   /** What "recently" means here, such as "in 2026". */
   period: string;
   /** The list of everything it counts. */
   href: string;
   /** The parts of the ring, in the same words everywhere. */
-  parts: { part: Part; text: string; href: string | null }[];
+  parts: { part: Part; text: string; count: number; href: string | null }[];
   /** Some problems are about health, so the page has to say that it gives no advice. */
   medical: boolean;
 }
@@ -53,9 +58,14 @@ interface Entry {
   /** Its fields and every field above them. */
   fields: ReadonlySet<string>;
   medical: boolean;
+  /** The collection it belongs to, as `seriesOf` gives it. */
+  series: number;
+  /** As how much of a problem it counts. */
+  weight: number;
 }
 
-const number = (n: number) => n.toLocaleString('en-US');
+export const inProblems = (n: number) =>
+  `${n.toLocaleString('en-US')} problem${n === 1 ? '' : 's'}`;
 
 const DAY = 24 * 60 * 60 * 1000;
 const RECENT_DAYS = 90;
@@ -209,7 +219,7 @@ function settledOn(index: SiteIndex, statement: Statement): string | null {
   return [...checks, ...datesInLists(index, statement)].toSorted()[0] ?? null;
 }
 
-function entryOf(index: SiteIndex, problem: Problem): Entry {
+function entryOf(index: SiteIndex, problem: Problem): Omit<Entry, 'weight'> {
   const parts = leadStatements(index, problem.id);
   // A problem with several main parts is settled when the last one is.
   const isSettled = parts.length > 0 && parts.every((part) => isSettledPart(index, part));
@@ -219,11 +229,22 @@ function entryOf(index: SiteIndex, problem: Problem): Entry {
     on: dates.every((date) => date) ? (dates.toSorted().at(-1) ?? null) : null,
     fields: fieldsWithParents(index, problem),
     medical: index.medical.has(problem.id),
+    series: seriesOf(index, problem),
   };
 }
 
 /** Every problem with a page, in the order of the catalog. */
-const allEntries = perIndex((index) => activeProblems(index).map((p) => entryOf(index, p)));
+const allEntries = perIndex((index): Entry[] => {
+  const entries = activeProblems(index).map((p) => entryOf(index, p));
+  const sizes = new Map<number, number>();
+  for (const { series } of entries) sizes.set(series, (sizes.get(series) ?? 0) + 1);
+  return entries.map((entry) => ({
+    ...entry,
+    weight: entry.series ? Math.min(1, MOST_OF_SERIES / (sizes.get(entry.series) ?? 1)) : 1,
+  }));
+});
+
+const weigh = (entries: readonly Entry[]) => entries.reduce((sum, { weight }) => sum + weight, 0);
 
 const isRecent = ({ on }: Entry, { from }: Period) => !!on && on >= from.slice(0, on.length);
 
@@ -259,7 +280,7 @@ function periodFor(index: SiteIndex, entries: readonly Entry[]): Period {
   const [days, year] = [daysOf(index), yearOf(index)];
   const recent = entries.filter((entry) => isRecent(entry, days));
   const knowsDays = !entries.some((entry) => isOnlyYear(entry) && isRecent(entry, year));
-  return knowsDays && recent.length >= MOVEMENT * entries.length ? days : year;
+  return knowsDays && weigh(recent) >= MOVEMENT * weigh(entries) ? days : year;
 }
 
 /** The part of a ring that each problem of the catalog belongs to. */
@@ -280,33 +301,33 @@ export function ringFile(index: SiteIndex): RingFile {
 function shareOf(
   entries: readonly Entry[],
   period: Period,
-  place: { field: string } | { area: AreaSlug },
+  place: { field: string; kind?: SeriesSlug } | { area: AreaSlug },
 ): SettledShare {
-  const settled = entries.filter(({ isSettled }) => isSettled).length;
-  const fresh = entries.filter((entry) => isRecent(entry, period)).length;
+  const settled = entries.filter(({ isSettled }) => isSettled);
+  const fresh = settled.filter((entry) => isRecent(entry, period));
+  const share = { settled: weigh(settled), fresh: weigh(fresh), total: weigh(entries) };
   const to = (part: string) =>
     hrefOf({
       ...EVERYTHING,
-      ...('field' in place
-        ? { field: place.field, ring: part }
-        : { ring: `${part}.${place.area}` }),
+      ...('field' in place ? place : {}),
+      ring: 'area' in place ? `${part}.${place.area}` : part,
     });
   const days = period.text.includes('days') ? '90' : '';
   const parts = [
-    ['done', settled - fresh, 'settled earlier', `earlier${days}`],
-    ['fresh', fresh, 'recently settled', `recent${days}`],
-    ['rest', entries.length - settled, 'not settled', 'open'],
+    ['done', settled.length - fresh.length, 'settled earlier', `earlier${days}`],
+    ['fresh', fresh.length, 'recently settled', `recent${days}`],
+    ['rest', entries.length - settled.length, 'not settled', 'open'],
   ] as const;
+  const percents = percentsOf(share);
   return {
-    href: 'field' in place ? hrefOf({ ...EVERYTHING, field: place.field }) : to('all'),
-    settled,
-    fresh,
-    total: entries.length,
-    of: `of ${number(entries.length)} problem${entries.length === 1 ? '' : 's'}`,
+    href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
+    ...share,
+    problems: inProblems(entries.length),
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({
       part,
-      text: `${number(n)} ${words}`,
+      text: `${n > 0 && percents[part] === 0 ? 'under 1' : percents[part]}% ${words}`,
+      count: n,
       href: n > 0 ? to(slug) : null,
     })),
     medical: entries.some(({ medical }) => medical),
@@ -356,12 +377,28 @@ interface FieldShares {
   parts: FieldShare[];
   /** Every part is there. */
   isComplete: boolean;
+  /** Its large collections, on the page of a field without parts. */
+  collections: FieldShare[];
+}
+
+/** The rings of the collections that count as fewer problems than they have. */
+function collectionsIn(field: string, own: readonly Entry[], period: Period): FieldShare[] {
+  return [...Map.groupBy(own, ({ series }) => series)]
+    .filter(([, entries]) => (entries[0]?.weight ?? 1) < 1 && entries.length < own.length)
+    .toSorted(([, a], [, b]) => b.length - a.length)
+    .flatMap(([series, entries]) => {
+      const kind = SERIES[series - 1];
+      if (!kind || entries.length < LEAST_PROBLEMS) return [];
+      const name = `${kind.name.charAt(0).toUpperCase()}${kind.name.slice(1)}`;
+      return [{ field, name, ...shareOf(entries, period, { field, kind: kind.slug }) }];
+    });
 }
 
 /** The ring of a field, and those of its parts. A part that holds the whole field adds nothing. */
 export function fieldShares(index: SiteIndex, field: string): FieldShares {
   const own = entriesByField(index).get(field) ?? [];
-  if (own.length < LEAST_PROBLEMS) return { own: null, parts: [], isComplete: true };
+  if (own.length < LEAST_PROBLEMS)
+    return { own: null, parts: [], isComplete: true, collections: [] };
   const period = periodFor(index, own);
   const parts = fieldGroups(index).flatMap(({ filter, problems }) =>
     filter.field &&
@@ -379,6 +416,7 @@ export function fieldShares(index: SiteIndex, field: string): FieldShares {
       period,
     ),
     isComplete: shown.length === parts.length,
+    collections: parts.length > 0 ? [] : collectionsIn(field, own, period),
   };
 }
 
@@ -412,4 +450,11 @@ export const allShares = perIndex((index) => {
 export function percentSettled({ settled, total }: Pick<SettledShare, 'settled' | 'total'>) {
   if (settled === 0 || settled === total) return settled === 0 ? 0 : 100;
   return Math.min(99, Math.max(1, Math.round((100 * settled) / total)));
+}
+
+/** Whole numbers that add up to 100, and to what the ring says. */
+function percentsOf(share: Pick<SettledShare, 'settled' | 'fresh' | 'total'>) {
+  const settled = percentSettled(share);
+  const fresh = Math.min(settled, Math.round((100 * share.fresh) / share.total));
+  return { done: settled - fresh, fresh, rest: 100 - settled };
 }

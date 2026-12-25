@@ -1,5 +1,6 @@
 import { minorProblems, type Problem, problemPath, statementPath } from '@whatssettled/core';
 import type { CatalogEntry } from '../explore/build.ts';
+import { isFoldable } from '../explore/series.ts';
 import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
 import type { FieldCount, Row } from '../explore/view.ts';
 import { areaOf } from './areas.ts';
@@ -85,7 +86,7 @@ export const activeProblems = perIndex((index): Problem[] => {
     if (explanationOf(index, p.id)) return 3;
     if (isWellKnown(index, p)) return 2;
     if (questionOf(index, p.id)) return 1;
-    return seriesOf(index, p) > 0 ? -1 : 0;
+    return isFoldable(seriesOf(index, p)) ? -1 : 0;
   };
   const rank = (p: Problem) => p.featured_rank ?? Number.MAX_SAFE_INTEGER - interest(p);
   return index.data.problems
