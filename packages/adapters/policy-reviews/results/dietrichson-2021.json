@@ -1,0 +1,27 @@
+{
+  "doi": "10.1002/cl2.1152",
+  "published": "2021-04-06",
+  "title": "Targeted school-based interventions for improving reading and mathematics for students with or at risk of academic difficulties in Grades K-6: A systematic review",
+  "authors": "Dietrichson et al. (2021)",
+  "results": {
+    "small-groups": {
+      "title": "Does teaching in small groups help children who struggle with reading or math?",
+      "topic": "Students who struggle",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "likely to be effective",
+      "finding": "Peer-assisted instruction and small-group instruction are likely to be effective components of such interventions",
+      "effect": "Effect size around 0.35 to 0.45"
+    },
+    "overall": {
+      "title": "Can extra help at primary school narrow the gap for children who fall behind?",
+      "topic": "Students who struggle",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "positive and statistically significant",
+      "finding": "interventions targeting students with or at risk of academic difficulties from kindergarten to Grade 6 have on average positive and statistically significant short-term and follow-up effects on standardised tests in reading and mathematics",
+      "effect": "Effect size 0.30 (95% CI 0.25 to 0.34)",
+      "studies": 205
+    }
+  }
+}

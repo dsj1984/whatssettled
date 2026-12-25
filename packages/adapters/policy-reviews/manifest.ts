@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'policy-reviews',
-  name: 'Reviews of what works for climate, nature, safety and society',
+  name: 'Reviews of what works for climate, nature, schools and society',
   homeUrl: 'https://www.campbellcollaboration.org/',
   role: 'reference',
   kind: 'file',
@@ -25,13 +25,14 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-25',
   },
   attribution:
-    'The authors of 43 reviews, 25 of them in Campbell Systematic Reviews, each named on its page',
+    'The authors of 68 reviews, 45 of them in Campbell Systematic Reviews, each named on its page',
   stores: [
     'title',
     'authors',
     'doi',
     'effect',
     'finding',
+    'participants',
     'published',
     'result',
     'review',

@@ -1,0 +1,18 @@
+{
+  "doi": "10.1002/cl2.70063",
+  "published": "2025-10-22",
+  "title": "School-Based Interventions for Reducing Disciplinary School Exclusion. An Updated Systematic Review",
+  "authors": "Valdebenito et al. (2025)",
+  "results": {
+    "exclusion": {
+      "title": "Can school programs reduce suspensions?",
+      "topic": "Classroom behavior",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "small but statistically significant reduction",
+      "finding": "school-based interventions were associated with a small but statistically significant reduction in school exclusion",
+      "effect": "SMD 0.104 (95% CI 0.04 to 0.17)",
+      "studies": 32
+    }
+  }
+}

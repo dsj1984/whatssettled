@@ -1,0 +1,18 @@
+{
+  "doi": "10.1371/journal.pone.0183618",
+  "published": "2017-08-28",
+  "title": "Is crossed laterality associated with academic achievement and intelligence? A systematic review and meta-analysis",
+  "authors": "Ferrero et al. (2017)",
+  "results": {
+    "laterality": {
+      "title": "Do children do worse at school when their stronger hand and eye are on different sides?",
+      "topic": "Learning difficulties",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "do not support the claim",
+      "finding": "the results of these studies do not support the claim that there is a reliable association between crossed laterality and either academic achievement or intelligence",
+      "studies": 26,
+      "participants": 3578
+    }
+  }
+}

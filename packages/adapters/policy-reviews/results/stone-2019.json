@@ -1,0 +1,32 @@
+{
+  "doi": "10.1002/cl2.1067",
+  "published": "2019-12-30",
+  "title": "What works to improve early grade literacy in Latin America and the Caribbean? A systematic review and meta-analysis",
+  "authors": "Stone et al. (2019)",
+  "results": {
+    "training": {
+      "title": "Does training teachers improve early reading in Latin America?",
+      "topic": "Early reading in Latin America",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "do not show positive effects",
+      "finding": "teacher training, nutrition, and technology in education programs on average do not show positive effects on EGL [early grade literacy] outcomes in the LAC [Latin America and the Caribbean] region"
+    },
+    "meals": {
+      "title": "Do school meals improve early reading in Latin America?",
+      "topic": "Early reading in Latin America",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "do not show positive effects",
+      "finding": "teacher training, nutrition, and technology in education programs on average do not show positive effects on EGL [early grade literacy] outcomes in the LAC [Latin America and the Caribbean] region"
+    },
+    "technology": {
+      "title": "Do computers in class improve early reading in Latin America?",
+      "topic": "Early reading in Latin America",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "do not show positive effects",
+      "finding": "teacher training, nutrition, and technology in education programs on average do not show positive effects on EGL [early grade literacy] outcomes in the LAC [Latin America and the Caribbean] region"
+    }
+  }
+}

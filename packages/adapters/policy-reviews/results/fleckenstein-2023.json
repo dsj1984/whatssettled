@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/frai.2023.1162454",
+  "published": "2023-07-03",
+  "title": "Automated feedback and writing: a multi-level meta-analysis of effects on students' performance",
+  "authors": "Fleckenstein et al. (2023)",
+  "results": {
+    "feedback": {
+      "title": "Does automated feedback improve how students write?",
+      "topic": "Writing",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "medium effect",
+      "finding": "results based on a three-level model with random effects show a medium effect (g = 0.55) of automated feedback on students' writing performance",
+      "effect": "g = 0.55"
+    }
+  }
+}

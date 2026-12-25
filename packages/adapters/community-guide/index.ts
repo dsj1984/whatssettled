@@ -36,7 +36,7 @@ const month = (date: string) =>
 /** What improves the health of a community, by the task force that the CDC supports. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     listSchema.parse(JSON.parse(item.body)).map(({ title, ...fields }) => ({

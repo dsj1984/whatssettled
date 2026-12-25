@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/cl2.1417",
+  "published": "2024-06-20",
+  "title": "A systematic review of mobile device use in the primary school classroom and impact on pupil literacy and numeracy attainment: A systematic review",
+  "authors": "Dorris et al. (2024)",
+  "results": {
+    "tablets": {
+      "title": "Do phones and tablets in primary school classrooms improve reading and math?",
+      "topic": "Schools",
+      "subfield": "3304",
+      "result": "stated_open",
+      "word": "must be interpreted with caution",
+      "finding": "mobile device use in the classroom led to a significant, positive effect on literacy and numeracy outcomes for the children involved […] the findings must be interpreted with caution",
+      "effect": "d = 0.24 (95% CI 0.07 to 0.41)",
+      "studies": 18,
+      "participants": 11126
+    }
+  }
+}

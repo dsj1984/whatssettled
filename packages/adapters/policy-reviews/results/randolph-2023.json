@@ -1,0 +1,18 @@
+{
+  "doi": "10.1002/cl2.1330",
+  "published": "2023-08-07",
+  "title": "Montessori education's impact on academic and nonacademic outcomes: A systematic review",
+  "authors": "Randolph et al. (2023)",
+  "results": {
+    "montessori": {
+      "title": "Do children learn more in Montessori schools than in traditional ones?",
+      "topic": "Teaching methods",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "meaningful and positive impact",
+      "finding": "Montessori education has a meaningful and positive impact on child outcomes, both academic and nonacademic, relative to outcomes seen when using traditional educational methods",
+      "effect": "g = 0.24 for all academic outcomes",
+      "studies": 32
+    }
+  }
+}

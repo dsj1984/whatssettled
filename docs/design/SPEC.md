@@ -157,8 +157,10 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `history-lists` | Wikipedia's lists of missing ships and treasures, and four of its categories | Once a week | Pages for lost things, disputed authorship and doubtful finds, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
-| `policy-reviews` | The conclusions of 43 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, safety and crime, positions | Root |
+| `policy-reviews` | The conclusions of 68 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety and crime, positions | Root |
 | `community-guide` | The findings of the US Community Preventive Services Task Force, in this repository | Copied once | Pages for what improves the health of a community, positions | Root |
+| `wwc-guides` | The practice guides of the US What Works Clearinghouse, about 30 requests | Once a month | Pages for advice to teachers and schools, positions | Root |
+| `wwc-programs` | The program ratings of the US What Works Clearinghouse, in this repository | Copied once | Pages for what a school program improves, positions | Root |
 | `uspstf` | The pages of the US Preventive Services Task Force, about 115 requests | Once a month | Pages for preventive care, by group of people, positions | Root |
 | `rtaloop` | One page of the RTA List of Open Problems | Once a week | Pages for problems in rewriting, positions | Root |
 | `tlca` | One page of the TLCA List of Open Problems | Once a week | Pages for problems in lambda calculus, positions | Root |

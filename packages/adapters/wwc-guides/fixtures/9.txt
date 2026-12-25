@@ -1,0 +1,108 @@
+<strong>Released: </strong>August 2008
+</span>
+<br />
+</div>
+</div>
+<div class="page-header underGuide" style="width: 65%; margin-bottom: 27px;">Dropout Prevention</div>
+<div>
+This Educator's Practice Guide has been updated. In September 2017, the WWC published
+which includes the latest information about early warning indicators and reviews an additional nine years of education research on dropout
+prevention. Also, the research that was used in this 2008 guide was reviewed again, using more rigorous evidence standards.
+</div>
+</div>
+<!-- tabs -->
+<ul id="practiceGuideTabs" class="nav nav-tabs">
+<li class="active"><a href="#tab-summary" aria-label="summary" aria-current="page" data-toggle="tab">Recommendations</a></li>
+<li><a href="#tab-details" aria-label="details" data-toggle="tab">Details</a></li>
+<li><a href="#tab-panel" aria-label="panel" data-toggle="tab">Panel</a></li>
+</ul>
+<!-- tab panels -->
+<div id="practiceGuideTabContent" class="tab-content">
+<!-- summary -->
+<div role="tabpanel" class="tab-pane active" id="tab-summary">
+<div class="wwc-info-block glossary-tooltip">
+Geared toward educators, administrators, and policymakers, this guide provides recommendations that focus on reducing high school dropout rates. Strategies presented include identifying and advocating for at-risk students, implementing programs to improve behavior and social skills, and keeping students engaged in the school environment.
+</div>
+<!-- recommendations -->
+<div class="row pgrContainer" style="margin-left: 0px; margin-right: 0px;">
+<div id="pgr1" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">1</div>
+<div class="pull-right">
+<div class="tier-t4"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt70" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Minimal Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Utilize data systems that support a realistic diagnosis of the number of students who drop out and that help identify individual students at high risk of dropping out.
+</div>
+</div>
+<div id="pgr1DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr2" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">2</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Assign adult advocates to students at risk of dropping out.
+</div>
+</div>
+<div id="pgr2DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr3" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">3</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Provide academic support and enrichment to improve academic performance.
+</div>
+</div>
+<div id="pgr3DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr4" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">4</div>
+<div class="pull-right">
+<div class="tier-t4"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt70" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Minimal Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Implement programs to improve students’ classroom behavior and social skills.
+</div>
+</div>
+<div id="pgr4DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr5" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">5</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Personalize the learning environment and instructional process.
+</div>
+</div>
+<div id="pgr5DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr6" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">6</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Provide rigorous and relevant instruction to better engage students in learning and provide the skills needed to graduate and to serve them after they leave school.
+</div>
+</div>
+<div id="pgr6DetailContainer" class="pgrDetailContainer col-md-12"></div>
+</div>
+<!-- recommendation details -->
+<div

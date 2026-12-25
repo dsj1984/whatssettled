@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1291",
+  "published": "2022-12-07",
+  "title": "The effects of inclusion on academic achievement, socioemotional development and wellbeing of children with special educational needs",
+  "authors": "Dalgaard et al. (2022)",
+  "results": {
+    "learning": {
+      "title": "Do children with special needs learn more in regular classes than in separate ones?",
+      "topic": "Special education",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "do not suggest on average any sizeable positive or negative effects",
+      "finding": "Results of the meta-analyses do not suggest on average any sizeable positive or negative effects of inclusion on children's academic achievement as measured by language, literacy, and math outcomes or on the overall psychosocial adjustment of children",
+      "studies": 15
+    }
+  }
+}
