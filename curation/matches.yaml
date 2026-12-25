@@ -136,3 +136,15 @@
   statement: S5996
   answer: same
   on: "2026-12-24"
+
+# The Busy Beaver values that Formal Conjectures states too, counted in steps like these.
+
+- record: "busy-beaver:5-2"
+  statement: S5815
+  answer: same
+  on: "2026-12-25"
+
+- record: "busy-beaver:6-2"
+  statement: S5816
+  answer: same
+  on: "2026-12-25"

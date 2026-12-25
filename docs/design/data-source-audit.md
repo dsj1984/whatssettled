@@ -482,6 +482,44 @@ Checked 2026-12-24.
 - **License:** CC BY-SA 4.0, which ours does not fit. Only facts are stored: names, people, years and links. `robots.txt` allows articles and forbids the API, so the article is read.
 - **Trap:** its lists of recent solutions name proofs that were announced weeks ago, some of them disputed or unchecked.
 
+## Sources from the review of 2026-12-25
+
+An outside reviewer suggested about 30 sources. Each was checked against the same three questions: do its terms and `robots.txt` allow us to read it, can the data be read, and does it say whether something is settled. All checked 2026-12-25.
+
+**Added:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [International Chronostratigraphic Chart](https://github.com/i-c-stratigraphy/chart) and [table of boundary points](https://stratigraphy.org/gssps/) (CC BY 4.0) | `ics-chart` | 111 ages, and periods before the Cambrian. 89 have an agreed start | The chart flags only boundaries marked at a place. Ten older ones are a number of years, and only the table calls them ratified |
+| [Global Volcanism Program](https://volcano.si.edu) of the Smithsonian ([CC0 unless marked](https://volcano.si.edu/gvp_termsofuse.cfm)) | `smithsonian-volcanoes` | 1,206 volcanoes of the past 11,700 years with the kind of evidence. 655 get a page | Its web pages refuse programs. The web service it documents for them answers |
+| [Pleiades](https://pleiades.stoa.org) (CC BY 3.0) | `pleiades` | 379 ancient places whose site is lost | "Unlocated" is also used for peoples, for things nobody looked for, and for bare names from an atlas |
+| [bbchallenge](https://wiki.bbchallenge.org/wiki/Holdouts_lists) (CC BY 4.0) | `busy-beaver` | 14 sizes of machine, with how many machines are undecided | Two sizes have a page from Formal Conjectures, joined in `curation/matches.yaml` |
+
+**Closed to automated readers**, by `robots.txt` or by refusing them:
+
+- **ClinicalTrials.gov** (its API), **ClinVar** (the NCBI file server), **ClinGen**, **Open Targets** (the EBI file server), **Catalogue of Life** (its API), **GBIF** (its website), **Wikidata** (queries and entity pages) and **OSF** with its preprints and registrations. ClinGen's verdicts reach us through GenCC.
+- **Materials Project** needs a personal key and forbids scraping.
+
+**Readable, and without a word on what is settled:**
+
+- **USGS earthquakes, NOAA and NASA climate records, NIST's WebBook and constants, PubChem, the Protein Data Bank, planetary names and the Minor Planet Center.** Measurements and catalogs. The last two also could not be read in full.
+- **AEA RCT Registry.** Says whether a trial is running or finished, and not what it found.
+- **openFDA.** Its list of approved drugs already gives us withdrawn brands. Reports of side effects are not verdicts.
+- **Europe PMC.** A library of papers. We already use it to find lists of priorities.
+- **Complexity Zoo.** A list of classes. It does not mark which questions about them are open.
+
+**Already covered:**
+
+- **NIST's post-quantum standards** come through `pqc-zoo` and `crypto-status`.
+- **[Formalizing 100 theorems](https://www.cs.ru.nl/~freek/100/)** is contained in `thousand-theorems`. The Archive of Formal Proofs and Open Problem Garden are described under "Read, and not used".
+- **OpenFrontiers.** 12,151 rows, 11,349 of them mathematics, mostly from lists we read at their source. It calls 5,591 "unassessed".
+
+**Could be added, and waits:**
+
+- **[UniProt](https://www.uniprot.org)** (CC BY 4.0) says whether a protein is known to exist. For human proteins, 18,668 entries are proved and 1,761 are not. They are obscure, and the field already has thousands of pages.
+- **[PhilPapers Survey](https://survey2020.philpeople.org).** What philosophers think on about 100 questions. According to the reviewer its data is CC BY-NC, which does not fit our license. It needs permission.
+- **bioRxiv, medRxiv and EarthArXiv for new papers.** Of 2,267 papers from December 2026, none named a problem we list. ChemRxiv was not measured. Finding papers by meaning would need a model to read each one.
+
 ## Settled questions outside mathematics
 
 Checked 2026-12-24. Wikipedia, CC BY-SA 4.0, so only names, people, years and links are stored.
@@ -595,7 +633,7 @@ Checked on 2026-12-23 by reading each source's documentation, except where state
 | [ClimateX](https://arxiv.org/html/2311.17107v1) | Climate | Dataset on Hugging Face | Says CC BY 4.0, but the IPCC's terms do not allow it. **Not used** | 8,094 IPCC statements, each rated low to very high confidence | |
 | ClinicalTrials.gov | Medicine | REST API v2, no key needed. 603,967 studies on 2026-09-22, according to a [third-party guide](https://intuitionlabs.ai/pdfs/clinicaltrials-gov-api-v2-pipeline.pdf) | Not read | Registration and results status, not whether a finding held up | Terms, request limits |
 | [OpenAlex](https://help.openalex.org/api/) | All, for subjects | API, free without a key for basic use | CC0 | None. Used for the [subject tree](https://help.openalex.org/data/topics/) | The daily limits |
-| [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Dataset files were not opened |
+| [OpenFrontiers](https://arxiv.org/pdf/2610.37739) | 93.4% mathematics, plus quantum information, computer science and others | [Dataset](https://huggingface.co/collections/FlippyDora/openfrontiers) of 12,151 records from 62 collections | Set per collection. Some are CC BY-SA | Open, partially solved, solved, disputed, unassessed | Opened on 2026-12-25. 5,591 are "unassessed", and most come from lists we already read |
 
 ### Chemistry, materials, energy and engineering, as built
 

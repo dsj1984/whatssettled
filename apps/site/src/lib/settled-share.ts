@@ -125,6 +125,7 @@ const DATES: Readonly<Record<string, DateOf>> = {
   'nobel-physics': itsOwnDate,
   'nobel-chemistry': itsOwnDate,
   'nobel-medicine': itsOwnDate,
+  'ics-chart': itsOwnDate,
   alab: itsOwnDate,
   'arc-melting': itsOwnDate,
   synthesizability: itsOwnDate,

@@ -149,6 +149,10 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `discarded-theories` | Wikipedia's list of superseded theories, one page | Once a week | Pages for theories that science gave up, in eight subjects, positions | Root |
 | `deciphered-scripts` | Wikipedia's article on decipherment, one table | Once a week | Pages for ancient scripts that can be read again, positions | Root |
 | `solved-games` | Wikipedia's article on solved games, two sections | Once a week | Pages for games whose best play is known, positions | Root |
+| `ics-chart` | Git, the International Chronostratigraphic Chart, with the table of boundary points from stratigraphy.org | Once a week | Pages for the start of each geologic age, positions | Root |
+| `smithsonian-volcanoes` | The web service of the Smithsonian's Global Volcanism Program, one request | Once a week | Pages for volcanoes that nobody saw erupt, positions | Root |
+| `pleiades` | The daily dump of the Pleiades gazetteer, one packed CSV | Once a week | Pages for ancient places whose site is lost, positions | Root |
+| `busy-beaver` | The table of holdouts on the wiki of bbchallenge, one page | Once a week | Pages for busy beaver numbers, positions | Root |
 | `arxiv-problems` | The API of DataCite, which holds arXiv's descriptions, 100 papers a request, for the papers that Left to Solve lists | Once a week | Pages for the problems those papers pose | Root |
 | `mathoverflow` | The API of Stack Exchange, about 50 requests, for the questions that Left to Solve lists | Once a week | Pages for well-regarded questions | Root |
 | `oeis` | None | Never fetched | Links only | None |
@@ -1544,9 +1548,13 @@ As built on 2026-12-24:
 - The US statements were picked once, by reading every rated sentence in 20 chapters. A key message is written as a paragraph, and most of its sentences make no sense alone.
 - The text of the IPCC is not stored, because its [terms](https://www.ipcc.ch/copyright/) allow only short excerpts. This rules out ClimateX, which copies 8,094 statements.
 
+Since 2026-12-25 two registries add questions about Earth itself. The International Commission on Stratigraphy says which geologic ages have an officially agreed start: "Ratified" is `solved_unspecified`, and everything else is `stated_open`. The Smithsonian's Global Volcanism Program says how good the evidence is that a volcano erupted in the past 11,700 years: an eruption that was seen or dated is `confirmed`, "Evidence Credible" is `candidate`, and "Evidence Uncertain" is `stated_open`. A volcano that somebody saw erupt gets no page, because nobody asks.
+
 **Phase 8.** In: questions where a trial was followed by another trial of the same treatment and outcome. Out: doses, personal advice and anything urgent. The extra rules below apply. ClinicalTrials.gov forbids automated use of its API, so the first new source is the FDA's lists of drugs that were approved early, on the condition that later trials confirm a benefit. They answer the same question in the words of the regulator. Papers about health that FORRT lists come beside them.
 
 **Phase 9.** In: the dates of historical periods, and "is this scheme broken?" for cryptography. Out: matters of taste, faith or politics, and advice on what to use. Risk: a reader takes "no attack is listed" for "safe", so the page says that it is not.
+
+Since 2026-12-25 the Pleiades gazetteer adds ancient places whose site is lost ("Where was Idistaviso?"), about 380 of its 6,522 entries without a location. The entry has to say in its own description that the place is lost. Peoples, bare names and stock sentences are left out. Pleiades does not say when a place was found, so a place that is found loses its position and never turns into "Settled".
 
 **Left out of every phase:** politics and news fact-checking, legal questions, personal health advice, and forecasts. They have no agreed way to check a claim, other groups serve them, or an error could directly harm someone.
 
@@ -2049,6 +2057,9 @@ What each source's terms allow us to do:
 | OEIS | A-numbers | Links | Copy names or terms |
 | crypto-status, PeriodO | Everything (CC0 and public domain) | With credit anyway | |
 | ChronOntology | Names, places and dates (CC BY 4.0) | With credit | |
+| Stratigraphy chart, bbchallenge's wiki | Everything we read (CC BY 4.0) | With credit | |
+| Pleiades | Names and descriptions (CC BY 3.0) | With credit | |
+| Smithsonian's volcano list | Names, places, evidence (CC0) | With credit anyway | Fetch its web pages, which refuse programs. Use its web service |
 | PQShield's zoo, ngcc.dev | Names, counts, dates and severity | The same, with a link | Copy the text of an entry or a finding (CC BY-SA, and no license) |
 
 **Attribution** appears in three places: a link next to each fact, a credit line on each problem page naming the sources used, and `SOURCES.md` in every download. Each exported record has a `license_spdx` field.
