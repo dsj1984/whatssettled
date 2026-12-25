@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2102.03427",
+  "title": "Observable Predictions from Perturber-coupled High-eccentricity Tidal Migration of Warm Jupiters",
+  "authors": "Jackson and others",
+  "year": "2021",
+  "published": "2021-02-05",
+  "license": "CC-BY-4.0",
+  "topic": "Warm Jupiters",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How do warm Jupiters form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of warm Jupiters (gas giant planets with periods between 10 and 200 days) is an open question in exoplanet formation and evolution.",
+      "word": "is an open question"
+    }
+  }
+}

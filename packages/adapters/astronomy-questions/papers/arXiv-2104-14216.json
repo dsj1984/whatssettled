@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2104.14216",
+  "title": "A near-infrared interferometric survey of debris-disk stars. VII. The hot/warm dust connection",
+  "authors": "Absil and others",
+  "year": "2021",
+  "published": "2021-04-29",
+  "license": "CC-BY-4.0",
+  "topic": "Dust around stars",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How can hot dust survive so close to many stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of hot exozodiacal dust and its connection with outer dust reservoirs remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

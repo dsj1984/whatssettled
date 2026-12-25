@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2407.15979",
+  "title": "Modeling Multiple Radius Valley Emergence Mechanisms With Multi-Transiting Systems",
+  "authors": "VanWyngarden and Cloutier",
+  "year": "2024",
+  "published": "2024-07-22",
+  "license": "CC-BY-4.0",
+  "topic": "Planets smaller than Neptune",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Why are planets about 1.8 times the size of Earth so rare?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of the radius valley separating these two planet populations remains an open question and has been posited to emerge either directly from the planet formation process or via subsequent atmospheric escape.",
+      "word": "remains an open question"
+    }
+  }
+}

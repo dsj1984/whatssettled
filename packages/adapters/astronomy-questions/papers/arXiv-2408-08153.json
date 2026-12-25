@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2408.08153",
+  "title": "Chemical complexity and dust formation around evolved stars",
+  "authors": "Van de Sande",
+  "year": "2024",
+  "published": "2024-08-15",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic dust",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How does dust condense in the winds of old stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, exactly how dust condenses from the gas phase and grows is still unknown: an astrochemical problem with consequences for stellar evolution.",
+      "word": "is still unknown"
+    }
+  }
+}

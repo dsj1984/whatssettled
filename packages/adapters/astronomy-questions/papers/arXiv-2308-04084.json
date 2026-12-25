@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2308.04084",
+  "title": "Polycyclic Aromatic Hydrocarbon Molecules and the 2175 Angstrom Interstellar Extinction Bump",
+  "authors": "Lin and others",
+  "year": "2023",
+  "published": "2023-08-08",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic dust",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What in cosmic dust swallows light at 2175 angstroms?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The exact nature of the 2175 Angstrom extinction bump, the strongest spectroscopic absorption feature superimposed on the interstellar extinction curve, remains unknown ever since its discovery in 1965.",
+      "word": "remains unknown"
+    }
+  }
+}

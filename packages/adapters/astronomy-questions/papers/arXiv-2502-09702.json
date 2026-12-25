@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2502.09702",
+  "title": "Habitable Zone and Atmosphere Retention Distance (HaZARD) Stellar-evolution-dependent loss models of secondary atmospheres",
+  "authors": "Van Looveren and others",
+  "year": "2025",
+  "published": "2025-02-13",
+  "license": "CC-BY-4.0",
+  "topic": "Rocky planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Are atmospheres rare on Earth-sized planets?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A major open question in exoplanet research is whether secondary atmospheres are rare around Earth-sized rocky exoplanets.",
+      "word": "open question"
+    }
+  }
+}

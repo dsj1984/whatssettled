@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2512.15976",
+  "title": "The Sesquinary Catastrophe on Deimos can reconcile its excited past with its dynamically cool present",
+  "authors": "Anand and others",
+  "year": "2025",
+  "published": "2025-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Moons of Mars",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Were the moons of Mars captured, or did an impact make them?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origins of the Martian moons Phobos and Deimos are highly debated, and hypotheses include formation from an impact-generated circum-Martian disk or from capture of asteroids.",
+      "word": "are highly debated"
+    }
+  }
+}

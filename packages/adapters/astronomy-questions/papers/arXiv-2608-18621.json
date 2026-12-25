@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2608.18621",
+  "title": "Hector Galaxy Survey: Falling in Between - Infalling Galaxies in the Midst of the Abell 3667 Merger",
+  "authors": "Çakır and others",
+  "year": "2026",
+  "published": "2026-08-19",
+  "license": "CC-BY-4.0",
+  "topic": "Galaxy clusters",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Do collisions between galaxy clusters strip more gas from their galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether cluster mergers enhance ram pressure stripping (RPS) and accelerate member galaxy evolution remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

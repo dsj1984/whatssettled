@@ -1,0 +1,15 @@
+{
+  "doi": "10.1007/s11214-023-00973-z",
+  "title": "The Electric and Magnetic Fields Instrument Suite and Integrated Science (EMFISIS): Science, Data, and Usage Best Practices",
+  "authors": "Kletzing and others",
+  "year": "2023",
+  "published": "2023-04-25",
+  "license": "CC-BY-4.0",
+  "word": "primary scientific questions",
+  "topic": "Earth's radiation belts",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Which physical processes produce radiation belt enhancement events?",
+    "2": "Radiation belts: What are the dominant mechanisms for relativistic electron loss?"
+  }
+}

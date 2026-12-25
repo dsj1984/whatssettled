@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2501.12340",
+  "title": "Tracing magnetic switchbacks to their source: An assessment of solar coronal jets as switchback precursors",
+  "authors": "Bizien and others",
+  "year": "2025",
+  "published": "2025-01-21",
+  "license": "CC-BY-4.0",
+  "topic": "Solar wind",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What makes the sudden switchbacks in the magnetic field of the solar wind?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of large-amplitude magnetic field deflections in the solar wind, known as magnetic switchbacks, is still under debate.",
+      "word": "is still under debate"
+    }
+  }
+}

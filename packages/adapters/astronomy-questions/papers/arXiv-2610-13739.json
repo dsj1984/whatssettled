@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.13739",
+  "title": "Relaxation Dark Energy: Compositional Dynamics and the Future of Cosmic Acceleration",
+  "authors": "Tasinato",
+  "year": "2026",
+  "published": "2026-10-09",
+  "license": "CC-BY-4.0",
+  "topic": "Dark energy",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "What does an ever faster expansion mean in a quantum theory of gravity?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "If cosmic acceleration is driven by a positive cosmological constant, the universe approaches an eternally accelerating de Sitter state, whose interpretation in quantum gravity remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

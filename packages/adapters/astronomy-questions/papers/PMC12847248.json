@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11214-026-01267-w",
+  "title": "Properties of Magnetic Switchbacks in the Near-Sun Solar Wind",
+  "authors": "Badman and others",
+  "year": "2026",
+  "published": "2026-01-27",
+  "license": "CC-BY-4.0",
+  "word": "following key questions",
+  "topic": "Solar wind",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Are switchbacks dynamically important in the initial acceleration of the solar wind and potentially in magnetized astrophysical winds in general?",
+    "2": "Are switchbacks direct signatures of the processes responsible for solar wind acceleration in the lower corona?",
+    "3": "Are switchbacks a significant source of heating for non-adiabatic expansion of the plasma in interplanetary space?"
+  }
+}

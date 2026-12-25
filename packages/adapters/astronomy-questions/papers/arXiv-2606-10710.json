@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2606.10710",
+  "title": "Hubble as a Unique Discovery Engine of the Fate of Massive Stars and Black Hole Formation",
+  "authors": "Gilkis and others",
+  "year": "2026",
+  "published": "2026-06-09",
+  "license": "CC-BY-4.0",
+  "topic": "Birth of black holes",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Which stars collapse into black holes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How stellar-mass black holes are formed is an open question in astrophysics, with very limited observational constraints.",
+      "word": "is an open question"
+    }
+  }
+}

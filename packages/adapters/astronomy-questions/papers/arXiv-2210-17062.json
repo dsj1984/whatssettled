@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2210.17062",
+  "title": "TESS Giants Transiting Giants III: An eccentric warm Jupiter supports a period-eccentricity relation for giant planets transiting evolved stars",
+  "authors": "Grunblatt and others",
+  "year": "2022",
+  "published": "2022-10-31",
+  "license": "CC-BY-4.0",
+  "topic": "Dying stars",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "What happens to planets when their star grows old?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The fate of planets around rapidly evolving stars is not well understood.",
+      "word": "is not well understood"
+    }
+  }
+}

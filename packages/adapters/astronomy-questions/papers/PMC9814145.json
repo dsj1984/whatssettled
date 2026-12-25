@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s42004-022-00677-5",
+  "title": "A chemical link between methylamine and methylene imine and implications for interstellar glycine formation",
+  "authors": "Joshi and Lee",
+  "year": "2022",
+  "published": "2022-05-12",
+  "license": "CC-BY-4.0",
+  "topic": "Building blocks of life",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "How does the amino acid glycine form in space?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The detection of glycine in comets is suggestive of a cosmic origin for amino acids on Earth, but the formation of glycine in interstellar media remains poorly understood.",
+      "word": "remains poorly understood"
+    }
+  }
+}

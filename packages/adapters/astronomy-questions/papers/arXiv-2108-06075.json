@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2108.06075",
+  "title": "Observational evidence points at AGB stars as possible progenitors of CEMP-s & r/s stars",
+  "authors": "Purandardas and Goswami",
+  "year": "2021",
+  "published": "2021-08-13",
+  "license": "CC-BY-4.0",
+  "topic": "First stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Where did the oldest carbon-rich stars get their heavy elements?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Origin of enhanced abundance of heavy elements observed in the surface chemical composition of carbon-enhanced metal-poor (CEMP) stars still remain poorly understood.",
+      "word": "still remain poorly understood"
+    }
+  }
+}

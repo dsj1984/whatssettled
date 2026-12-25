@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.04114",
+  "title": "Closing the Gap: A Test of the Streaming Instability Using Simulations and Observations of the Cold-Classical Kuiper Belt Size Distribution",
+  "authors": "Hall and others",
+  "year": "2026",
+  "published": "2026-10-02",
+  "license": "CC-BY-4.0",
+  "topic": "Birth of planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How does dust grow into bodies a kilometer wide?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How planetesimals form is a major open question in studies of planet formation, as the growth of smaller solids must overcome barriers such as radial drift, fragmentation, and bouncing.",
+      "word": "is a major open question"
+    }
+  }
+}

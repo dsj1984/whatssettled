@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2606.07511",
+  "title": "GJ 3929 b as the First Complete Rocky Worlds DDT Data Set",
+  "authors": "Connors and others",
+  "year": "2026",
+  "published": "2026-06-05",
+  "license": "CC-BY-4.0",
+  "topic": "Rocky planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Do rocky planets of red dwarf stars have atmospheres?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite their large abundance, it is still unknown whether and under what conditions rocky planets around M dwarf stars can host atmospheres.",
+      "word": "is still unknown"
+    }
+  }
+}

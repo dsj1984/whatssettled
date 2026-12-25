@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2611.06735",
+  "title": "Can Magnetic Reconnection Accelerate Energetic Particles in the Heliosheath?",
+  "authors": "Seo and others",
+  "year": "2026",
+  "published": "2026-11-04",
+  "license": "CC-BY-4.0",
+  "topic": "Edge of the Solar System",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How do particles gain their energy at the edge of the Solar System?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The mechanism for accelerating energetic particles in the outer heliosphere is still under debate.",
+      "word": "is still under debate"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2608.05916",
+  "title": "Phase-resolved QPO Analysis of GX 339-4: Improved Technique and Consistent Behaviors between QPOs and Broadband Noise",
+  "authors": "Qin and others",
+  "year": "2026",
+  "published": "2026-08-06",
+  "license": "CC-BY-4.0",
+  "topic": "Flickering black holes",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Why does the X-ray light of black holes flicker in a rhythm?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The nature of low-frequency quasi-periodic oscillations (QPOs) in black hole X-ray binaries remains unclear, and their relationship with the accompanying broadband noise (BBN) is still under debate.",
+      "word": "remains unclear"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2506.17427",
+  "title": "Detection of positron in-flight annihilation from the Galaxy",
+  "authors": "Knödlseder and others",
+  "year": "2025",
+  "published": "2025-06-20",
+  "license": "CC-BY-4.0",
+  "topic": "Antimatter in the Milky Way",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "Where does the antimatter at the center of our galaxy come from?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although the annihilation of positrons towards the Galactic centre was established more than 50 years ago through the detection of a 511 keV γ-ray line, the origin of the positrons remains unknown.",
+      "word": "remains unknown"
+    }
+  }
+}

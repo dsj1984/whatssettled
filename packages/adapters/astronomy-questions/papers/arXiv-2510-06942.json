@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2510.06942",
+  "title": "Simulations of Globular Cluster Evolution with Multiple Stellar Populations",
+  "authors": "Giersz and others",
+  "year": "2025",
+  "published": "2025-10-08",
+  "license": "CC-BY-4.0",
+  "topic": "Globular clusters",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Why do globular clusters hold several populations of stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The formation of stars with light-element abundance variations in globular clusters and the subsequent dynamical evolution of these multiple populations remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

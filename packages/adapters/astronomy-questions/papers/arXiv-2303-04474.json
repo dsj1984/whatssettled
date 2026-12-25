@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2303.04474",
+  "title": "Habitability and sub glacial liquid water on planets of M-dwarf stars",
+  "authors": "Wandel",
+  "year": "2023",
+  "published": "2023-03-08",
+  "license": "CC-BY-4.0",
+  "topic": "Planets of red dwarfs",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "Can planets of red dwarf stars have liquid water and life?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A long-standing issue in astrobiology is whether planets orbiting the most abundant type of stars, M-dwarfs, can support liquid water and eventually life.",
+      "word": "long-standing issue"
+    }
+  }
+}

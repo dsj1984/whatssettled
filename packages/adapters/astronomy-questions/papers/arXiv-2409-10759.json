@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2409.10759",
+  "title": "A growing braking index and spin-down swings for the pulsar PSR B0540-69",
+  "authors": "Espinoza and others",
+  "year": "2024",
+  "published": "2024-09-16",
+  "license": "CC-BY-4.0",
+  "topic": "Pulsars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "What slows down the spin of pulsars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The way pulsars spin down is not understood in detail, but a number of possible physical mechanisms produce a spin-down rate that scales as a power of the rotation rate (ν̇ ∝ −νⁿ), with the power-law index n called the braking index.",
+      "word": "is not understood"
+    }
+  }
+}

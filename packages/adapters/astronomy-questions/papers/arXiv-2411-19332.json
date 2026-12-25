@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2411.19332",
+  "title": "Signatures of black hole seeding in the local Universe: Predictions from the BRAHMA cosmological simulations",
+  "authors": "Bhowmick and others",
+  "year": "2024",
+  "published": "2024-11-28",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Do traces of the first black hole seeds survive today?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The first \"seeds\" of supermassive black holes (BHs) continue to be an outstanding puzzle, and it is currently unclear whether the imprints of early seed formation survive today.",
+      "word": "continue to be an outstanding puzzle"
+    }
+  }
+}

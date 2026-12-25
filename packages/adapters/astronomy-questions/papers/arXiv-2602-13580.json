@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2602.13580",
+  "title": "Modelling the non-equilibrium chemistry of the Milky Way's cold nuclear wind",
+  "authors": "Noon and others",
+  "year": "2026",
+  "published": "2026-02-14",
+  "license": "CC-BY-4.0",
+  "topic": "Winds of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How does cold gas survive in the hot winds of galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Cold atomic and molecular gas are commonly observed in the winds of both external galaxies and the Milky Way, yet the survival and origin of these cool phases within hot galactic winds is poorly understood.",
+      "word": "is poorly understood"
+    }
+  }
+}

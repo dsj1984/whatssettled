@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2408.04772",
+  "title": "Jovian Vortex Hunter: a citizen science project to study Jupiter's vortices",
+  "authors": "Sankar and others",
+  "year": "2024",
+  "published": "2024-08-08",
+  "license": "CC-BY-4.0",
+  "topic": "Weather on giant planets",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How do the great storms on giant planets form, and how long do they last?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The formation processes for these vortices is poorly understood, and aside from a few known, long-lived ovals, such as the Great Red Spot, and Oval BA, vortex stability and their temporal evolution are currently largely unknown.",
+      "word": "is poorly understood"
+    }
+  }
+}

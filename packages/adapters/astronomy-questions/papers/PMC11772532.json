@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11214-024-01126-6",
+  "title": "Solar Wind Magnetosphere Ionosphere Link Explorer (SMILE): Science and Mission Overview",
+  "authors": "Wang and others",
+  "year": "2025",
+  "published": "2025-01-27",
+  "license": "CC-BY-4.0",
+  "word": "main science questions",
+  "topic": "Earth's magnetic shield",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What are the fundamental modes of the dayside solar wind/magnetosphere interaction?",
+    "2": "Earth’s magnetic field: What defines the substorm cycle?",
+    "3": "How do [coronal mass ejection]-driven storms arise and what is their relationship to substorms?"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "doi": "10.48550/arXiv.2606.27546",
+  "title": "The Astrophysics of Fast Radio Bursts",
+  "authors": "Curtin and others",
+  "year": "2026",
+  "published": "2026-06-25",
+  "license": "CC-BY-4.0",
+  "word": "high-level questions",
+  "topic": "Fast radio bursts",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "How do [fast radio bursts] relate to the significantly less luminous radio transients we detect from Galactic sources?",
+    "2": "What physical properties of [fast radio bursts] are intrinsic rather than due to propagation effects?"
+  }
+}

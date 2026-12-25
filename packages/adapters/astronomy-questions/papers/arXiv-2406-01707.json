@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2406.01707",
+  "title": "X-Ray Bright Active Galactic Nuclei in Local Dwarf Galaxies: Insights from eROSITA",
+  "authors": "Sacchi and others",
+  "year": "2024",
+  "published": "2024-06-03",
+  "license": "CC-BY-4.0",
+  "topic": "Dwarf galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Do most dwarf galaxies have a giant black hole?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although supermassive black holes (SMBHs) reside in the heart of virtually every massive galaxy, it remains debated whether dwarf galaxies commonly host SMBHs.",
+      "word": "remains debated"
+    }
+  }
+}

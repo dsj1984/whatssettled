@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2509.08687",
+  "title": "The Small Magellanic Cloud through the lens of the James Webb Space Telescope : binaries and mass function within the galaxy outskirts",
+  "authors": "Legnardi and others",
+  "year": "2025",
+  "published": "2025-09-10",
+  "license": "CC-BY-4.0",
+  "topic": "Star formation",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Are stars of different masses born in the same proportions everywhere?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether the IMF is universal or varies with environment remains one of the central open questions in astrophysics.",
+      "word": "remains one of the central open questions"
+    }
+  }
+}

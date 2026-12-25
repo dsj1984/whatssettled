@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.23120",
+  "title": "Nuclear star clusters in the first billion years with VESTRAL",
+  "authors": "Pillepich and others",
+  "year": "2026",
+  "published": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "topic": "Star clusters in galaxy centers",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "When and how did the dense star clusters at the centers of galaxies form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Nuclear star clusters (NSCs) are among the densest stellar systems in the Universe, yet when and how they first form is unknown.",
+      "word": "is unknown"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2606.18104",
+  "title": "The ultra-deep HI radial profiles of late-type galaxies from MHONGOOSE",
+  "authors": "Veronese and others",
+  "year": "2026",
+  "published": "2026-06-16",
+  "license": "CC-BY-4.0",
+  "topic": "Edges of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Where does the gas disk of a galaxy end, and why?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Galaxy discs have a finite extent, yet how and where their neutral atomic hydrogen (HI) components end is not fully understood.",
+      "word": "is not fully understood"
+    }
+  }
+}

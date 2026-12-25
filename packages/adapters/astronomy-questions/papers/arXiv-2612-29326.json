@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.29326",
+  "title": "A Higher Precision Distance to a z>2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization",
+  "authors": "Greiveldinger and others",
+  "year": "2026",
+  "published": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Exploding stars as yardsticks",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Do the most distant type Ia supernovae resemble the nearby ones used to measure the universe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "At z>1, it remains unclear how well distant SNe Ia resemble those nearby.",
+      "word": "remains unclear"
+    }
+  }
+}

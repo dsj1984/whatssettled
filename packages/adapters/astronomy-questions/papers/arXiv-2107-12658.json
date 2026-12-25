@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2107.12658",
+  "title": "Constraints on planetesimal accretion inferred from particle-size distribution in CO chondrites",
+  "authors": "Pinto and others",
+  "year": "2021",
+  "published": "2021-07-27",
+  "license": "CC-BY-4.0",
+  "topic": "Meteorites",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How did chondrules, the tiny beads in meteorites, end up in the first planetary bodies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Notably, the mechanism by which chondrules -- sub-millimetric spheroids that dominate primitive meteorites -- were incorporated into planetesimals remains poorly understood.",
+      "word": "remains poorly understood"
+    }
+  }
+}

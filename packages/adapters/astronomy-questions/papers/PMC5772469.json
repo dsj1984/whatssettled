@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-018-19163-x",
+  "title": "Mercury sodium exospheric emission as a proxy for solar perturbations transit",
+  "authors": "Orsini and others",
+  "year": "2018",
+  "published": "2018-01-17",
+  "license": "CC-BY-4.0",
+  "topic": "Mercury",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What lifts sodium off the surface of Mercury?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the large number of empirical and theoretical studies, the source processes of the Na exosphere of Mercury still remain debated.",
+      "word": "still remain debated"
+    }
+  }
+}

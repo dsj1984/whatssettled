@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2611.02372",
+  "title": "Jovian Polar Vortex Generation in a Shallow-Water Model with Quasi-Stochastic Convection",
+  "authors": "Ruan and others",
+  "year": "2026",
+  "published": "2026-11-02",
+  "license": "CC-BY-4.0",
+  "topic": "Weather on giant planets",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What keeps the storms at the poles of giant planets together?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the role of moist convective organization in the formation and maintenance of such polar vortices remains poorly understood.",
+      "word": "remains poorly understood"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41586-023-06135-z",
+  "title": "Silicon isotope constraints on terrestrial planet accretion",
+  "authors": "Onyett and others",
+  "year": "2023",
+  "published": "2023-06-14",
+  "license": "CC-BY-4.0",
+  "topic": "Birth of planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "How did the rocky planets form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Thus, the mechanisms of terrestrial planet formation are still debated and theories such as pebble accretion allowing rapid formation timescales have emerged.",
+      "word": "are still debated"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2507.13453",
+  "title": "ASKAP J144834-685644: a newly discovered long period radio transient detected from radio to X-rays",
+  "authors": "Anumarlapudi and others",
+  "year": "2025",
+  "published": "2025-07-17",
+  "license": "CC-BY-4.0",
+  "topic": "Slow radio pulses",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "What sends out radio pulses that repeat only every few minutes to hours?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Fewer than a dozen LPTs have been detected so far, and their origin (source and emission mechanism) remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

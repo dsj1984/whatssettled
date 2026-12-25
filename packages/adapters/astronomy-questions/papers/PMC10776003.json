@@ -1,0 +1,19 @@
+{
+  "doi": "10.1126/sciadv.adg8826",
+  "title": "Iron-sulfur chemistry can explain the ultraviolet absorber in the clouds of Venus",
+  "authors": "Jiang and others",
+  "year": "2024",
+  "published": "2024-01-05",
+  "license": "CC-BY-4.0",
+  "topic": "Venus",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Can iron minerals in the clouds of Venus last long enough to darken them?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether these minerals are stable under the harsh but variable Venusian atmospheric conditions, thus potentially contributing to the observed UV absorbance, remains unanswered.",
+      "word": "remains unanswered"
+    }
+  }
+}

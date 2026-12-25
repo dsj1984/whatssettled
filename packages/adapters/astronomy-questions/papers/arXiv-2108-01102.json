@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2108.01102",
+  "title": "Dark Matter Deficient Galaxies And Their Member Star Clusters Form Simultaneously During High-velocity Galaxy Collisions In 1.25 pc Resolution Simulations",
+  "authors": "Lee and others",
+  "year": "2021",
+  "published": "2021-08-02",
+  "license": "CC-BY-4.0",
+  "topic": "Dark matter",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How did galaxies form that seem to lack dark matter?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How diffuse dwarf galaxies that are deficient in dark matter -- such as NGC1052-DF2 and NGC1052-DF4 -- formed remains a mystery.",
+      "word": "remains a mystery"
+    }
+  }
+}

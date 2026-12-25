@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2603.29743",
+  "title": "New Constraints on the M Dwarf Cosmic Shoreline from a Galaxy Far, Far Away",
+  "authors": "Radica",
+  "year": "2026",
+  "published": "2026-03-31",
+  "license": "CC-BY-4.0",
+  "topic": "Rocky planets",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Is there a clear line between rocky planets with and without air?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether there is a cosmic shoreline that divides terrestrial planets which have atmospheres from those that don't is one of the biggest open questions in exoplanet science.",
+      "word": "is one of the biggest open questions"
+    }
+  }
+}

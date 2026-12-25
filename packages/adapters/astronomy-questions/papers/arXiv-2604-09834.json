@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2604.09834",
+  "title": "Observational and Dynamical Constraints on an Unseen Outer Perturber in the GJ 436 Hot Neptune System",
+  "authors": "Im and others",
+  "year": "2026",
+  "published": "2026-04-10",
+  "license": "CC-BY-4.0",
+  "topic": "Tilted orbits",
+  "subfield": "own:exoplanets",
+  "questions": {
+    "1": "Why do many planets circle over the poles of their stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Many of these planets exhibit polar orbits, yet the mechanisms responsible for these misalignments between the stellar spin axis and planet orbit normal remain under debate.",
+      "word": "remain under debate"
+    }
+  }
+}

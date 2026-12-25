@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.13842",
+  "title": "Ultra compact dwarfs as tidal remnants of nucleated dwarf galaxies",
+  "authors": "Sadhu and others",
+  "year": "2026",
+  "published": "2026-12-08",
+  "license": "CC-BY-4.0",
+  "topic": "Tiny galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Are ultra-compact dwarf galaxies giant star clusters or the cores of torn-apart galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The origin of ultra compact dwarfs ( UCDs: M∗ ∼ 10⁶–10⁸ M⊙, Rₕ ∼ 10–50 pc) remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2505.00880",
+  "title": "A Model of UV-Blue Absorbance in Bulk Liquid of Venusian Cloud Aerosols Is Consistent with Efficient Organic Absorbers at High Concentrations",
+  "authors": "Spacek and others",
+  "year": "2025",
+  "published": "2025-05-01",
+  "license": "CC-BY-4.0",
+  "topic": "Venus",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What swallows ultraviolet light in the clouds of Venus?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The identity of the UV absorber(s), active between at least 280 and 500 nm, remains unknown, as no proposed candidate fully matches all observational data.",
+      "word": "remains unknown"
+    }
+  }
+}

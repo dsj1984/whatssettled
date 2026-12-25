@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2609.16126",
+  "title": "On the dynamical accessibility of twin stars",
+  "authors": "Naseri and Paschalidis",
+  "year": "2026",
+  "published": "2026-09-14",
+  "license": "CC-BY-4.0",
+  "topic": "Neutron stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Can twin stars, equal in mass and different in size, really form?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although equilibrium twin stars may exist, whether they can be dynamically formed remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

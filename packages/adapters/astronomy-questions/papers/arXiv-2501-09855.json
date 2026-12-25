@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2501.09855",
+  "title": "So long Kolmogorov: the forward and backward turbulence cascades in a supernovae-driven, multiphase interstellar medium",
+  "authors": "Beattie and others",
+  "year": "2025",
+  "published": "2025-01-16",
+  "license": "CC-BY-4.0",
+  "topic": "Gas between the stars",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "What kind of turbulence stirs the gas between the stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The interstellar medium (ISM) of disk galaxies is turbulent, and yet the fundamental nature of ISM turbulence, the energy cascade, is not understood in detail.",
+      "word": "is not understood"
+    }
+  }
+}

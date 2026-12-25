@@ -1,0 +1,31 @@
+{
+  "doi": "10.48550/arXiv.2607.03106",
+  "title": "White Paper on Phototrophic Biosignatures: Research Priorities for the Search for Life on Other Worlds",
+  "authors": "Kiang and others",
+  "year": "2026",
+  "published": "2026-07-03",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Light-fed life on other worlds",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "How will the biosignatures of pigments differ for different atmospheric compositions and parent stellar type?",
+    "2": "To what extent do the photosystems observed on Earth reflect fundamental energetic constraints versus historical contingencies of evolution and competition?",
+    "3": "Can photosynthesis exhibit biosignatures that are agnostic to the specific chemical composition that produces them?",
+    "4": "What delayed the rise of atmospheric O2 after the emergence of oxygenic photosynthesis?",
+    "5": "How and when did chlorophyll emerge?",
+    "6": "How and when did retinal and rhodopsin emerge?",
+    "7": "Could rhodopsin-based proton-pumping have emerged prior to oxygenic photosynthesis?",
+    "8": "Is chlorophyll ultimately the best molecule for light harvesting and charge separation?",
+    "9": "What is the long wavelength limit for oxygenic photosynthesis or photosynthesis at all?",
+    "10": "Can light harvesting pigment spectral tuning to the spectral light environment be considered an agnostic biosignature?",
+    "11": "Can photosynthesis occur without membranes in a soluble system?",
+    "12": "Can photosynthesis occur without energy storage that depends on generating proton gradients?",
+    "13": "How does planetary chemistry (i.e. trace metal availability, geochemistry, or availability of electron donors and acceptors) influence the evolution of photosynthetic electron transfer?",
+    "14": "What alternative carbon fixation schemes could be successful and become prevalent on another planet?",
+    "15": "Can we constrain the co-evolutionary stage of a planet and biosphere from limited observational data?",
+    "16": "Does photosynthesis inevitably evolve to become more oxidizing?",
+    "17": "What controls the proliferation/productivity of phototrophy over a planet’s surface?",
+    "18": "How do we demarcate the photosynthetic “habitable zone” around a star?"
+  }
+}

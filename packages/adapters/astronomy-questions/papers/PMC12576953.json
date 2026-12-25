@@ -1,0 +1,19 @@
+{
+  "doi": "10.1093/nsr/nwaf384",
+  "title": "Active landslides on the Moon",
+  "authors": "Xiao and others",
+  "year": "2025",
+  "published": "2025-09-11",
+  "license": "CC-BY-4.0",
+  "topic": "The Moon",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What sets off landslides on the Moon, impacts or moonquakes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Investigations for the geological context of the new landslides suggested that both new impacts and moonquakes formed by fault slip are potential triggers, but their relative contribution remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

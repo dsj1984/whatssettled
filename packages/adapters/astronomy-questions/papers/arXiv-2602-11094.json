@@ -1,0 +1,24 @@
+{
+  "doi": "10.48550/arXiv.2602.11094",
+  "title": "Future Perspectives on Black Hole Jet Mechanisms: Insights from Next-Generation Observatories and Theoretical Developments",
+  "authors": "Ribeiro and da Rocha",
+  "year": "2026",
+  "published": "2026-02-11",
+  "license": "CC-BY-4.0",
+  "word": "key questions remain unanswered",
+  "topic": "Jets of black holes",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Jets of black holes: What determines the efficiency of jet launching?",
+    "2": "Jets of black holes: How is energy dissipated along the jet?",
+    "3": "Jets of black holes: What role does plasma composition play?",
+    "4": "Jets of black holes: How do jets couple to their environments?",
+    "5": "What role do plasma instabilities play in jet collimation and particle acceleration?",
+    "6": "Jets of black holes: What is the dominant mechanism—shocks, turbulence, or reconnection—for accelerating particles to ultra-relativistic energies?",
+    "7": "How do magnetic instabilities, entrainment, and interaction with the external medium determine jet morphology?",
+    "8": "How efficiently do jets deposit energy into galactic and cluster environments, and how does this regulate galaxy evolution?",
+    "9": "What determines the duty cycle of jet activity, and how does it relate to black hole accretion and galaxy mergers?",
+    "10": "What fraction of high-energy cosmic rays and neutrinos originate in black hole jets?",
+    "11": "How do jets relate to gravitational wave sources, particularly black hole mergers and neutron star disruptions?"
+  }
+}

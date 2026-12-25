@@ -1,0 +1,19 @@
+{
+  "doi": "10.1126/sciadv.aef2247",
+  "title": "Rock diversity revealed by pinpoint landing: Japan's first lunar lander uncovers mantle-crust evolution at Mare Nectaris",
+  "authors": "Saiki and others",
+  "year": "2026",
+  "published": "2026-12-18",
+  "license": "CC-BY-4.0",
+  "topic": "The Moon",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Does the rock on the Moon’s surface still show how its crust and mantle split apart?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A key open question in lunar science is whether the crust-mantle differentiation sequence predicted by magma-ocean and mantle-overturn models is preserved in exposed materials on the lunar surface.",
+      "word": "open question"
+    }
+  }
+}

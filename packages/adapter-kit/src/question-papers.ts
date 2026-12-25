@@ -15,14 +15,18 @@ const paperSchema = z.strictObject({
   /** The day it came out, where the paper gives one. */
   published: z.iso.date().nullable(),
   license: z.string().regex(/^CC-BY-\d\.\d$/),
-  /** What the paper calls its questions. */
-  word: z.string().min(1),
+  /** What the paper calls its questions. Needed for those without a quote below. */
+  word: z.string().min(1).optional(),
   topic: z.string().min(1),
   subfield: z.string(),
   /** The questions that belong to another subfield than the rest, by their place. */
   elsewhere: z.record(z.string(), z.string()).default({}),
   /** By their place in the paper, which is part of the key of a page. Never renumber them. */
   questions: z.record(z.string().regex(/^[a-z]*\d*$/), z.string().endsWith('?')),
+  /** For questions in our words, by their place: the sentence that calls it open, and the part that says so. */
+  quotes: z
+    .record(z.string(), z.strictObject({ quote: z.string().min(1), word: z.string().min(1) }))
+    .default({}),
 });
 
 const fieldsSchema = z.object({
@@ -30,6 +34,7 @@ const fieldsSchema = z.object({
   doi: z.string(),
   paper: z.string(),
   published: z.string().nullable(),
+  quote: z.string().optional(),
   subfield: z.string(),
   topic: z.string(),
   word: z.string(),
@@ -58,19 +63,27 @@ export function defineQuestionPapers({ keyPrefix, ...source }: QuestionPapers) {
 
     parse(item) {
       const id = idOf(item.name);
-      const { questions, title: paper, license: _, elsewhere, ...about } = paperOf(item);
-      return Object.entries(questions).map(([place, title]) => ({
-        native_id: `${id}-${place}`,
-        url: `https://doi.org/${about.doi}`,
-        title,
-        fields: { ...about, subfield: elsewhere[place] ?? about.subfield, paper },
-      }));
+      const { questions, title: paper, license: _, elsewhere, quotes, ...about } = paperOf(item);
+      return Object.entries(questions).map(([place, title]) => {
+        const said = quotes[place];
+        if (said && !said.quote.includes(said.word)) {
+          throw new Error(`${id}-${place} does not say "${said.word}"`);
+        }
+        const word = said?.word ?? about.word;
+        if (!word) throw new Error(`${id}-${place} has no word that calls it open`);
+        const subfield = elsewhere[place] ?? about.subfield;
+        return {
+          native_id: `${id}-${place}`,
+          url: `https://doi.org/${about.doi}`,
+          title,
+          fields: { ...about, subfield, paper, word, ...(said && { quote: said.quote }) },
+        };
+      });
     },
 
     emit(record) {
-      const { authors, doi, paper, published, subfield, topic, word, year } = fieldsSchema.parse(
-        record.fields,
-      );
+      const { authors, doi, paper, published, quote, subfield, topic, word, year } =
+        fieldsSchema.parse(record.fields);
       const place = placeOfCode(subfield);
       if (!place) throw new Error(`There is no subfield ${subfield}`);
       return listedFacts({
@@ -92,6 +105,7 @@ export function defineQuestionPapers({ keyPrefix, ...source }: QuestionPapers) {
         },
         facts: [
           { name: 'Subject', value: topic },
+          ...(quote ? [{ name: 'In the paper’s words', value: quote }] : []),
           { name: 'Listed in', value: paper, url: record.url },
         ],
       });

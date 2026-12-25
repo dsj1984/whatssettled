@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rsta.2024.0036",
+  "title": "Manifesto: challenging the standard cosmological model",
+  "authors": "Binney and others",
+  "year": "2025",
+  "published": "2025-02-13",
+  "license": "CC-BY-4.0",
+  "word": "re-examine the fundamental assumptions",
+  "topic": "The standard picture of the universe",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "On what length scale does the assumed statistical homogeneity of the Universe actually emerge?",
+    "2": "What are the implications of the observed mismatch between the rest frames in which the [cosmic microwave background] and distant matter (traced by radio galaxies and quasars) are isotropic?",
+    "3": "Is the cosmological constant Λ, the dominant constituent of the Universe in the standard cosmological model, even consistent with quantum gravity?"
+  }
+}

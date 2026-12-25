@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-024-46233-8",
+  "title": "Lunar rock investigation and tri-aspect characterization of lunar farside regolith by a digital twin",
+  "authors": "Ding and others",
+  "year": "2024",
+  "published": "2024-03-08",
+  "license": "CC-BY-4.0",
+  "topic": "The Moon",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Has anyone found a piece of the Moon’s mantle?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Notably, the definitive identification of mantle materials, whether on the lunar surface or in the analysis of returned samples, remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

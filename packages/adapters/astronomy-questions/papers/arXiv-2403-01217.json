@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2403.01217",
+  "title": "The origin of lopsided satellite galaxy distribution around isolated systems in MillenniumTNG",
+  "authors": "Liu and others",
+  "year": "2024",
+  "published": "2024-03-02",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic web",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Why do satellite galaxies gather on one side of their system?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the physical origin of the lopsided signal in isolated systems is still unknown.",
+      "word": "is still unknown"
+    }
+  }
+}

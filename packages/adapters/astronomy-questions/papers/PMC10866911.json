@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-024-52585-4",
+  "title": "A population of faint, old, and massive quiescent galaxies at [Formula: see text] revealed by JWST NIRSpec Spectroscopy",
+  "authors": "Nanayakkara and others",
+  "year": "2024",
+  "published": "2024-02-14",
+  "license": "CC-BY-4.0",
+  "topic": "Dead galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Why did some early galaxies grow so fast and then suddenly stop making stars?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Currently, the mechanisms that led to the rapid mass buildup and abrupt quenching of star-formation is an outstanding question.",
+      "word": "is an outstanding question"
+    }
+  }
+}

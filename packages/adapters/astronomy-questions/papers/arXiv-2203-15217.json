@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2203.15217",
+  "title": "The analytic radial acceleration relation for galaxy clusters",
+  "authors": "Chan and Law",
+  "year": "2022",
+  "published": "2022-03-29",
+  "license": "CC-BY-4.0",
+  "topic": "Galaxy clusters",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Do galaxy clusters follow the same law of acceleration as galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, whether the radial acceleration relation could also be found in galaxy clusters is controversial.",
+      "word": "is controversial"
+    }
+  }
+}

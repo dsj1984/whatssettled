@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2501.16602",
+  "title": "Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter",
+  "authors": "Straight and others",
+  "year": "2025",
+  "published": "2025-01-28",
+  "license": "CC-BY-4.0",
+  "topic": "Dark matter",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Can we tell whether dark matter collides with itself, or whether exploding stars only make it look so?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether the two processes (baryonic feedback and self-interactions) are distinguishable, however, remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11214-026-01291-w",
+  "title": "Direct Samples of Interstellar and Interplanetary Material with IMAP",
+  "authors": "Szalay and others",
+  "year": "2026",
+  "published": "2026-04-02",
+  "license": "CC-BY-4.0",
+  "word": "Relevant science questions",
+  "topic": "Edge of the Solar System",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "How does the current [interstellar medium] composition compare to the material from which the solar system formed?",
+    "2": "Why do the Stardust and Cassini [interstellar dust] composition measurements differ?",
+    "3": "Are silicate and carbonaceous material mixed within each [interstellar dust] grain, or are there two distant grain populations each dominated by a single compositional type?"
+  }
+}

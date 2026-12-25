@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2407.01690",
+  "title": "Structure-wide dark matter density depletion induced by local degeneracies",
+  "authors": "Yang and Lin",
+  "year": "2024",
+  "published": "2024-07-01",
+  "license": "CC-BY-4.0",
+  "topic": "Dark matter",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "Why is dark matter spread so evenly in the centers of some dwarf galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The longstanding cusp-core problem--the discrepancy between the steep central density cusps predicted by cold dark matter (DM) simulations and certain shallow cores observed in dwarf galaxies, in particular the associated diversity of inner profiles--remains hotly debated despite decades of study.",
+      "word": "remains hotly debated"
+    }
+  }
+}

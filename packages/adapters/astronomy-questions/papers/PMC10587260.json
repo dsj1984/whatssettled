@@ -1,0 +1,15 @@
+{
+  "doi": "10.1007/s11214-023-01013-6",
+  "title": "Plasma Environment, Radiation, Structure, and Evolution of the Uranian System (PERSEUS): A Dedicated Orbiter Mission Concept to Study Space Physics at Uranus",
+  "authors": "Cohen and others",
+  "year": "2023",
+  "published": "2023-10-19",
+  "license": "CC-BY-4.0",
+  "word": "Science Question",
+  "topic": "Uranus",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "Which Processes Source and Shape Uranus’s Radiation Belts?",
+    "2": "What Does Uranus’s Global Current System Look Like and How Does This Couple to Upper Atmospheric Dynamics?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2306.09119",
+  "title": "An abrupt change in the stellar spin-down law at the fully convective boundary",
+  "authors": "Lu and others",
+  "year": "2023",
+  "published": "2023-06-15",
+  "license": "CC-BY-4.0",
+  "topic": "Magnetism of stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Does a star need a core like the Sun’s to have a magnetic field like the Sun’s?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The importance of the existence of a radiative core in generating a solar-like magnetic dynamo is still unclear.",
+      "word": "is still unclear"
+    }
+  }
+}

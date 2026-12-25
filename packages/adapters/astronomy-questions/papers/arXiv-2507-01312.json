@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2507.01312",
+  "title": "Spatially Resolving the Fundamental Elements of Reionization in Galaxies",
+  "authors": "Xu and others",
+  "year": "2025",
+  "published": "2025-07-02",
+  "license": "CC-BY-4.0",
+  "topic": "Reionization",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "How does ultraviolet light escape from galaxies?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Young, massive star clusters are believed to be the primary LyC sources, yet the physical mechanisms enabling LyC escape remain poorly understood.",
+      "word": "remain poorly understood"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2201.04148",
+  "title": "The Origin of Exponential Star-forming Disks",
+  "authors": "Wang and Lilly",
+  "year": "2022",
+  "published": "2022-01-11",
+  "license": "CC-BY-4.0",
+  "topic": "Shapes of galaxies",
+  "subfield": "own:galaxies",
+  "questions": {
+    "1": "Why does the light of galaxy disks fade outward by the same simple law?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The disk components of galaxies generally show an exponential profile extending over several scale lengths, both in mass and star-formation rate, but the physical origin is not well understood.",
+      "word": "is not well understood"
+    }
+  }
+}

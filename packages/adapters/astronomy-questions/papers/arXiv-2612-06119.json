@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.06119",
+  "title": "Are Long Gamma-Ray Burst Jets Launched by MADs?",
+  "authors": "Garcia-Garcia and others",
+  "year": "2026",
+  "published": "2026-12-03",
+  "license": "CC-BY-4.0",
+  "topic": "Gamma-ray bursts",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "How do gamma-ray bursts launch their jets?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The exact launching mechanism of ultra-relativistic jets in gamma-ray bursts (GRBs) remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

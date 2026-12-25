@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2203.12137",
+  "title": "A disk instability model for the quasi-periodic eruptions of GSN 069",
+  "authors": "Pan and others",
+  "year": "2022",
+  "published": "2022-03-23",
+  "license": "CC-BY-4.0",
+  "topic": "Giant black holes",
+  "subfield": "own:space-signals",
+  "questions": {
+    "1": "What makes some galaxies flash in X-rays every few hours?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The mechanism for the QPEs of GSN 069 is still unclear so far.",
+      "word": "is still unclear"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2606.12522",
+  "title": "Magnetic fields at the dawn of structure formation I. The CARLA J1510+5958 proto-cluster",
+  "authors": "Pagliotta and others",
+  "year": "2026",
+  "published": "2026-06-10",
+  "license": "CC-BY-4.0",
+  "topic": "Cosmic magnetism",
+  "subfield": "own:cosmology",
+  "questions": {
+    "1": "How did galaxy clusters in the early universe get their magnetic fields?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While magnetic fields in local galaxy clusters have been studied, their origin, amplification, and strength at high redshift are poorly understood.",
+      "word": "are poorly understood"
+    }
+  }
+}
