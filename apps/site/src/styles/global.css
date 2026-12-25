@@ -68,6 +68,8 @@
   --ink-2: light-dark(#474d59, #b3b9c6);
   --line: light-dark(#e4e6ec, #2c313b);
   --edge: light-dark(#8a909c, #747b8a);
+  /* Only for a source that is up to date, on the sources page. */
+  --up: light-dark(#15803d, #4ade80);
   --shade: light-dark(rgb(16 18 24 / 24%), rgb(0 0 0 / 70%));
   --area: var(--ink-2);
   --area-ink: light-dark(#1d2f96, #b9c5ff);
@@ -1298,6 +1300,7 @@ body[data-area="all"] {
     border-radius: 50%;
   }
   .health[data-health="good"]::before {
+    border-color: var(--up);
     border-width: 0.3125rem;
   }
   .health:not([data-health="good"]) {
