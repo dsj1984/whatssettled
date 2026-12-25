@@ -1,5 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
+import DateLine from '../../components/DateLine.astro';
 import DisagreementList from '../../components/DisagreementList.astro';
 import Pagination from '../../components/Pagination.astro';
 import Picks from '../../components/Picks.astro';
@@ -130,6 +131,7 @@ const alike = first ? lookalikes(index) : [];
         The same problem can be “open” on one site and “solved” on another. Here is each case, and
         the reason.
       </p>
+      <DateLine asOf={siteIndex().asOf} />
     </div>
     <nav id="filters" aria-label="Filters">
       <h2 class="vh">Field</h2>

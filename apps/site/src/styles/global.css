@@ -1091,6 +1091,15 @@ body[data-area="all"] {
     max-width: 48ch;
     color: var(--ink-2);
   }
+  /* When the page was last checked. Quiet, and in the same place on every page. */
+  .dates {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    margin: 1.25rem 0 0;
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
   .band .ask {
     margin-bottom: 0;
   }
@@ -2506,6 +2515,9 @@ body[data-area="all"] {
     }
     .stack .cell {
       display: inline-flex;
+    }
+    .dates {
+      margin-top: 0.625rem;
     }
     .checks tbody th {
       width: auto;

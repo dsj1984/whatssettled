@@ -1906,7 +1906,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
 8. **Timeline**, newest first, with older events folded
 9. **Related:** up to six other problems in up to three groups, each headed by its reason, with status and question. The rules are below
-10. **About this page:** citation, where the facts are from, report an error
+10. **About this page:** citation, where the facts are from, when each source was last checked, report an error
 
 Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, related, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
 

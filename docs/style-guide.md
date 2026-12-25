@@ -73,14 +73,15 @@ Figtree Bold.
 
 Every page about something is built the same way, whatever its field.
 
-1. The band: area and field, any caution, the title, and the question in one line.
+1. The band: area and field, any caution, the title, the question in one line, and the
+   `DateLine`: when its sources were last checked and when the page last changed.
 2. `Answer`: "Where it stands", on glass. A reader who stops here has the answer.
 3. Links to the sections, only on a page with four or more of them.
 4. One `Section` for each thing the page has. Its name and a short note are on the left
    and stay in view, and what it holds is on the right. On a phone the name is on top.
 5. `Related`: up to six other problems, each under the reason that it is there.
-6. "About this page", always last: how to cite it, where its facts are from, and how to
-   report an error.
+6. "About this page", always last: how to cite it, where its facts are from, when each of
+   its sources was last checked, and how to report an error.
 
 Leave out a section that has nothing to show, unless its absence is information. Keep the
 order, which is in [SPEC 6.5](design/SPEC.md#65-pages). Do not draw a section by hand.
@@ -152,6 +153,7 @@ These are in `apps/site/src/components/`.
 | `FieldsMenu` | The menu of every field in the header |
 | `Picks` | A row of links to choose from |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
+| `DateLine` | When a page was last checked. On a problem page, the source that was checked longest ago counts. On a list, the last run of the site does |
 | `DisagreementList` | Any list of disagreements |
 | `WaitList` | Lines from the year a question was asked to the year it was answered |
 | `WaitBars` | How many waits lasted each number of years |

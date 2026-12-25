@@ -24,6 +24,7 @@ import {
 } from './disagreements.ts';
 import { buildFinding, evidenceNotice, type Finding, type Notice } from './finding.ts';
 import { buildListed, type Listed } from './listed.ts';
+import { type PageDates, pageDates } from './page-dates.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import { headlineText } from './settled-answer.ts';
@@ -150,6 +151,7 @@ export interface ProblemPage {
   unreachable: string[];
   mergedFrom: string[];
   credits: string;
+  dates: PageDates;
 }
 
 const EVIDENCE_WORDS: Record<string, string> = {
@@ -521,6 +523,10 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   }
   for (const c of explanation?.citations_json ?? []) credits.add(c.title);
 
+  const papers = papersOf(index, problem.id);
+  const written = [explanation ?? writtenQuestion(index, problem.id)].flatMap(
+    (row) => row?.created_at ?? [],
+  );
   const listed = buildListed(index, problem);
   if (listed?.says?.source) credits.add(listed.says.source);
   return {
@@ -564,11 +570,12 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
         }
       : null,
     statements: details,
-    papers: papersOf(index, problem.id).map((found) => paperLine(index, found)),
+    papers: papers.map((found) => paperLine(index, found)),
     timeline: timeline(index, problem, [...claims.values()]),
     related: relatedStatements(index, problem),
     unreachable: unreachableSources(index, statements),
     mergedFrom: (index.mergedInto.get(problem.id) ?? []).map((p) => p.id),
     credits: joinList([...credits]),
+    dates: pageDates(index, problem, statements, claims.values(), papers, written),
   };
 }

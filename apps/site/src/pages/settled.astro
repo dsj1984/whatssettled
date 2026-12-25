@@ -1,5 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import DateLine from '../components/DateLine.astro';
 import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
@@ -16,6 +17,7 @@ const { period, areas, tooFew } = allShares(siteIndex());
   <div class="band">
     <h1>How much is settled?</h1>
     <p class="ask">The share of our problems with a clear answer, field by field.</p>
+    <DateLine asOf={siteIndex().asOf} />
   </div>
   <section class="prose">
     <p>{whatARingIs(period)}</p>
