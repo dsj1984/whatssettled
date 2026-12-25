@@ -19,6 +19,8 @@ const fieldsSchema = z.object({
   /** How many languages a family has. */
   languages: z.number().int().nullable(),
   where: z.string(),
+  /** The part of the world, for families and single languages alike. For the rings. */
+  area: z.string(),
 });
 type Kind = z.output<typeof fieldsSchema>['kind'];
 
@@ -57,12 +59,13 @@ function kindOf(row: Row): Kind | null {
   return row.Family_ID === UNCLASSIFIABLE && !VOCABULARIES.has(row.Name) ? 'unclassifiable' : null;
 }
 
+const areasOf = ({ Macroarea }: Pick<Row, 'Macroarea'>) =>
+  Macroarea.split(';').map((area) => AREAS[area] ?? area);
+
 function whereIs({ Countries, Macroarea }: Row): string {
   const codes = Countries.split(';').filter(Boolean);
   if (codes.length > 0) return codes.map((code) => countries.of(code) ?? code).join(', ');
-  return Macroarea.split(';')
-    .map((area) => AREAS[area] ?? area)
-    .join(', ');
+  return areasOf({ Macroarea }).join(', ');
 }
 
 const QUESTIONS: Readonly<Record<Kind, (name: string) => string>> = {
@@ -85,7 +88,7 @@ const MEANINGS: Readonly<Record<Kind, string>> = {
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const rows = rowsIn(item);
@@ -104,6 +107,7 @@ export const adapter = defineAdapter({
             kind,
             languages: kind === 'family' ? (sizes.get(row.ID) ?? 0) : null,
             where: whereIs(row),
+            area: areasOf(row)[0] ?? '',
           },
         },
       ];

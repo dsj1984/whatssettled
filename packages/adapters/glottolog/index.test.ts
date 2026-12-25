@@ -47,6 +47,13 @@ it('counts a family as confirmed, with the number of its languages', () => {
   });
 });
 
+it('names the part of the world the same way for a family and for a single language', () => {
+  const areas = ['ural1272', 'basq1248'].map(
+    (id) => records.find(({ native_id }) => native_id === id)?.fields.area,
+  );
+  expect(areas).toEqual(['Eurasia', 'Eurasia']);
+});
+
 it('counts a language without a known relative as open', () => {
   expect(factsOf('basq1248')).toMatchObject({
     page: { title: 'Is Basque related to any other known language?' },

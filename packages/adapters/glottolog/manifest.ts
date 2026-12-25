@@ -23,5 +23,5 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-25',
   },
   attribution: 'Glottolog, Max Planck Institute for Evolutionary Anthropology, glottolog.org',
-  stores: ['title', 'kind', 'languages', 'where'],
+  stores: ['title', 'kind', 'languages', 'where', 'area'],
 });
