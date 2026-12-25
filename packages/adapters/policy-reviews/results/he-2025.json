@@ -1,0 +1,18 @@
+{
+  "doi": "10.3389/fpubh.2025.1651883",
+  "published": "2025-09-16",
+  "title": "Effects of school-based physical activity on academic achievement in children and adolescents: a systematic review and meta-analysis",
+  "authors": "He et al. (2025)",
+  "results": {
+    "exercise": {
+      "title": "Does more physical activity at school improve grades in math?",
+      "topic": "Physical activity",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "significantly improved academic achievement",
+      "finding": "physical activity programs significantly improved academic achievement, especially in mathematics",
+      "effect": "SMD 0.11 (95% CI 0.04 to 0.18)",
+      "studies": 17
+    }
+  }
+}

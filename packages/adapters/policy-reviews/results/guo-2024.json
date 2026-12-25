@@ -1,0 +1,18 @@
+{
+  "doi": "10.1002/cl2.1431",
+  "published": "2024-09-18",
+  "title": "The relationship between homework time and academic performance among K-12: A systematic review",
+  "authors": "Guo et al. (2024)",
+  "results": {
+    "homework": {
+      "title": "Does homework improve how well children do at school?",
+      "topic": "Schools",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "had better academic performance",
+      "finding": "the students who did homework had better academic performance than that those who did not",
+      "effect": "g = 0.45 (95% CI 0.24 to 0.66)",
+      "studies": 14
+    }
+  }
+}

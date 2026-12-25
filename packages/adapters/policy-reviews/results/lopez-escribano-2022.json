@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fpsyg.2022.841573",
+  "published": "2022-05-26",
+  "title": "Promoting Handwriting Fluency for Preschool and Elementary-Age Students: Meta-Analysis and Meta-Synthesis of Research From 2000 to 2020",
+  "authors": "López-Escribano et al. (2022)",
+  "results": {
+    "fluency": {
+      "title": "Does teaching handwriting help children write more fluently?",
+      "topic": "Writing",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "statistically significant greater writing fluency",
+      "finding": "teaching different handwriting intervention programs resulted in statistically significant greater writing fluency",
+      "effect": "Effect size 0.64",
+      "studies": 31,
+      "participants": 2030
+    }
+  }
+}

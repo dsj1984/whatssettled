@@ -1,0 +1,81 @@
+<strong>Released: </strong>July 2016<br/>(Revised December 2019)
+</span>
+<br />
+<br />
+</div>
+</div>
+<div class="page-header underGuide" style="width: 65%; margin-bottom: 27px;">Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade</div>
+</div>
+<!-- tabs -->
+<ul id="practiceGuideTabs" class="nav nav-tabs">
+<li class="active"><a href="#tab-summary" aria-label="summary" aria-current="page" data-toggle="tab">Recommendations</a></li>
+<li><a href="#tab-details" aria-label="details" data-toggle="tab">Details</a></li>
+<li><a href="#tab-panel" aria-label="panel" data-toggle="tab">Panel</a></li>
+<li><a href="#tab-resource" aria-controls="panel" data-toggle="tab">Related Resources</a></li>
+</ul>
+<!-- tab panels -->
+<div id="practiceGuideTabContent" class="tab-content">
+<!-- summary -->
+<div role="tabpanel" class="tab-pane active" id="tab-summary">
+<div class="wwc-info-block glossary-tooltip">
+This practice guide provides four recommendations for teaching foundational reading skills to students in kindergarten through 3rd grade. Each recommendation includes implementation steps and solutions for common obstacles. The recommendations also summarize and rate supporting evidence. This guide is geared towards teachers, administrators, and other educators who want to improve their students&rsquo; foundational reading skills, and is a companion to the practice guide, <a href="/ncee/wwc/PracticeGuide/14">Improving Reading Comprehension in Kindergarten Through 3rd Grade</a>.
+</div>
+<!-- recommendations -->
+<div class="row pgrContainer" style="margin-left: 0px; margin-right: 0px;">
+<div id="pgr1" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">1</div>
+<div class="pull-right">
+<div class="tier-t4"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt70" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Minimal Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+<p>Teach students academic language skills, including the use of inferential and narrative language, and vocabulary knowledge.</p>
+</div>
+</div>
+<div id="pgr1DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr2" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">2</div>
+<div class="pull-right">
+<div class="tier-t1"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt90" style="display:block; cursor: pointer;" data-toggle="tooltip" name="Strong Evidence" data-original-title="" title="">
+</span>
+</div>
+<div class="pgrText">
+<p>Develop awareness of the segments of sounds in speech and how they link to letters.</p>
+</div>
+</div>
+<div id="pgr2DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr3" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">3</div>
+<div class="pull-right">
+<div class="tier-t1"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt90" style="display:block; cursor: pointer;" data-toggle="tooltip" name="Strong Evidence" data-original-title="" title="">
+</span>
+</div>
+<div class="pgrText">
+<p>Teach students to decode words, analyze word parts, and write and recognize words.</p>
+</div>
+</div>
+<div id="pgr3DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr4" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">4</div>
+<div class="pull-right">
+<div class="tier-t2"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+<p>Ensure that each student reads connected text every day to support reading accuracy, fluency, and comprehension.</p>
+</div>
+</div>
+<div id="pgr4DetailContainer" class="pgrDetailContainer col-md-12"></div>
+</div>
+<!-- recommendation details -->
+<div

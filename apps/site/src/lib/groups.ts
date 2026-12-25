@@ -96,6 +96,7 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     `period ${PERIODS.findIndex((start) => Number.parseFloat(text('starts')) <= start)}`,
   ],
   'cell-genes': ({ text }) => [text('needed')],
+  programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
 };
 
 /** Each source record as it is now. A position keeps the version it was read from. */

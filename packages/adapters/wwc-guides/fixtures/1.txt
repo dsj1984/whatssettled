@@ -1,0 +1,144 @@
+<strong>Released: </strong>September 2007
+</span>
+<br />
+</div>
+</div>
+<div class="page-header underGuide" style="width: 65%; margin-bottom: 27px;">Organizing Instruction and Study to Improve Student Learning</div>
+</div>
+<!-- tabs -->
+<ul id="practiceGuideTabs" class="nav nav-tabs">
+<li class="active"><a href="#tab-summary" aria-label="summary" aria-current="page" data-toggle="tab">Recommendations</a></li>
+<li><a href="#tab-details" aria-label="details" data-toggle="tab">Details</a></li>
+<li><a href="#tab-panel" aria-label="panel" data-toggle="tab">Panel</a></li>
+</ul>
+<!-- tab panels -->
+<div id="practiceGuideTabContent" class="tab-content">
+<!-- summary -->
+<div role="tabpanel" class="tab-pane active" id="tab-summary">
+<div class="wwc-info-block glossary-tooltip">
+This guide includes a set of concrete actions relating to the use of instructional and study time that are applicable to subjects that demand a great deal of content learning, including social studies, science, and mathematics. The guide was developed with some of the most important principles to emerge from research on learning and memory in mind.
+</div>
+<!-- recommendations -->
+<div class="row pgrContainer" style="margin-left: 0px; margin-right: 0px;">
+<div id="pgr1" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">1</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Space learning over time.
+</div>
+</div>
+<div id="pgr1DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr2" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">2</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Interleave worked example solutions with problem-solving exercises.
+</div>
+</div>
+<div id="pgr2DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr3" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">3</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Combine graphics with verbal descriptions.
+</div>
+</div>
+<div id="pgr3DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr4" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">4</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Connect and integrate abstract and concrete representations of concepts.
+</div>
+</div>
+<div id="pgr4DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr5a" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">5a</div>
+<div class="pull-right">
+<div class="tier-t4"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt70" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Minimal Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Use quizzing to promote learning.                                    Use pre-questions to introduce a new topic.
+</div>
+</div>
+<div id="pgr5aDetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr5b" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">5b</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt90" style="display:block; cursor: pointer;" data-toggle="tooltip" name="Strong Evidence" data-original-title="" title="">
+</span>
+</div>
+<div class="pgrText">
+Use quizzing to promote learning.                                    Use quizzes to re-expose students to key content.
+</div>
+</div>
+<div id="pgr5bDetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr6a" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">6a</div>
+<div class="pull-right">
+<div class="tier-t4"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt70" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Minimal Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Help students allocate study time efficiently.                                    Teach students how to use delayed judgments of learning to identify content that needs further study.
+</div>
+</div>
+<div id="pgr6aDetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr6b" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">6b</div>
+<div class="pull-right">
+<div class="tier-t4"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt70" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Minimal Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Help students allocate study time efficiently.                                    Use tests and quizzes to identify content that needs to be learned.
+</div>
+</div>
+<div id="pgr6bDetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr7" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">7</div>
+<div class="pull-right">
+<div class="tier-t3"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt90" style="display:block; cursor: pointer;" data-toggle="tooltip" name="Strong Evidence" data-original-title="" title="">
+</span>
+</div>
+<div class="pgrText">
+Ask deep explanatory questions.
+</div>
+</div>
+<div id="pgr7DetailContainer" class="pgrDetailContainer col-md-12"></div>
+</div>
+<!-- recommendation details -->
+<div

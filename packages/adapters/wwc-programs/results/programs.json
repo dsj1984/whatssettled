@@ -1,0 +1,4682 @@
+[
+  {
+    "id": 1,
+    "title": "Effect of Cooperative Integrated Reading and Composition (CIRC) on reading comprehension (older students)",
+    "program": "Cooperative Integrated Reading and Composition (CIRC)",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 903
+  },
+  {
+    "id": 1,
+    "title": "Effect of Cooperative Integrated Reading and Composition (CIRC) on reading and writing skills",
+    "program": "Cooperative Integrated Reading and Composition (CIRC)",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 873
+  },
+  {
+    "id": 1,
+    "title": "Effect of Cooperative Integrated Reading and Composition (CIRC) on reading comprehension (beginning readers)",
+    "program": "Cooperative Integrated Reading and Composition (CIRC)",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 712
+  },
+  {
+    "id": 1,
+    "title": "Effect of Cooperative Integrated Reading and Composition (CIRC) on reading",
+    "program": "Cooperative Integrated Reading and Composition (CIRC)",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 320
+  },
+  {
+    "id": 6,
+    "title": "Effect of Teach for America (TFA) on reading and writing",
+    "program": "Teach for America (TFA)",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "English language arts achievement",
+    "rating": "No Discernible Effects",
+    "studies": 5,
+    "students": 53595
+  },
+  {
+    "id": 6,
+    "title": "Effect of Teach for America (TFA) on math",
+    "program": "Teach for America (TFA)",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Positive Effects",
+    "studies": 6,
+    "students": 65324
+  },
+  {
+    "id": 6,
+    "title": "Effect of Teach for America (TFA) on science",
+    "program": "Teach for America (TFA)",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Science Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 36104
+  },
+  {
+    "id": 6,
+    "title": "Effect of Teach for America (TFA) on social studies",
+    "program": "Teach for America (TFA)",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Social Studies Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 7289
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on reading comprehension (older students)",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 120
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on knowledge of letters and sounds",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 1677
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on reading comprehension (beginning readers)",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 2,
+    "students": 171
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on reading fluency (beginning readers)",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 41
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on math (elementary school)",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Elementary School Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 328
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on reading",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 99
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on reading comprehension (students with a learning disability)",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 60
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on math (students with a learning disability)",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 40
+  },
+  {
+    "id": 7,
+    "title": "Effect of Peer-Assisted Learning Strategies on reading fluency (students with a learning disability)",
+    "program": "Peer-Assisted Learning Strategies",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 60
+  },
+  {
+    "id": 17,
+    "title": "Effect of Saxon Math on math",
+    "program": "Saxon Math",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Mixed Effects",
+    "studies": 5,
+    "students": 7946
+  },
+  {
+    "id": 19,
+    "title": "Effect of Knowledge is Power Program (KIPP) on reading and writing",
+    "program": "Knowledge is Power Program (KIPP)",
+    "review": "Charter Schools",
+    "outcome": "English language arts achievement",
+    "rating": "Positive Effects",
+    "studies": 4,
+    "students": 20804
+  },
+  {
+    "id": 19,
+    "title": "Effect of Knowledge is Power Program (KIPP) on math",
+    "program": "Knowledge is Power Program (KIPP)",
+    "review": "Charter Schools",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Positive Effects",
+    "studies": 4,
+    "students": 19542
+  },
+  {
+    "id": 19,
+    "title": "Effect of Knowledge is Power Program (KIPP) on science",
+    "program": "Knowledge is Power Program (KIPP)",
+    "review": "Charter Schools",
+    "outcome": "Science Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 18712
+  },
+  {
+    "id": 19,
+    "title": "Effect of Knowledge is Power Program (KIPP) on social studies",
+    "program": "Knowledge is Power Program (KIPP)",
+    "review": "Charter Schools",
+    "outcome": "Social Studies Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 10363
+  },
+  {
+    "id": 19,
+    "title": "Effect of Knowledge is Power Program (KIPP) on progress of students",
+    "program": "Knowledge is Power Program (KIPP)",
+    "review": "Charter Schools",
+    "outcome": "Student progression",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 852
+  },
+  {
+    "id": 20,
+    "title": "Effect of Connected Mathematics Project (CMP) on math",
+    "program": "Connected Mathematics Project (CMP)",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 3062
+  },
+  {
+    "id": 21,
+    "title": "Effect of Bilingual Cooperative Integrated Reading and Composition (BCIRC) on learning English",
+    "program": "Bilingual Cooperative Integrated Reading and Composition (BCIRC)",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 85
+  },
+  {
+    "id": 21,
+    "title": "Effect of Bilingual Cooperative Integrated Reading and Composition (BCIRC) on reading",
+    "program": "Bilingual Cooperative Integrated Reading and Composition (BCIRC)",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 85
+  },
+  {
+    "id": 35,
+    "title": "Effect of The Expert Mathematician on math",
+    "program": "The Expert Mathematician",
+    "review": "Middle School Math",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 70
+  },
+  {
+    "id": 58,
+    "title": "Effect of eMINTS Comprehensive Program on math",
+    "program": "eMINTS Comprehensive Program",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 3096
+  },
+  {
+    "id": 58,
+    "title": "Effect of eMINTS Comprehensive Program on reading and writing skills",
+    "program": "eMINTS Comprehensive Program",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Literacy Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 3245
+  },
+  {
+    "id": 62,
+    "title": "Effect of Facilitating Long-term Improvements in Graduation and Higher Education for Tomorrow (FLIGHT) on enrolling in college",
+    "program": "Facilitating Long-term Improvements in Graduation and Higher Education for Tomorrow (FLIGHT)",
+    "review": "Transition to College",
+    "outcome": "Access and enrollment",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 180
+  },
+  {
+    "id": 62,
+    "title": "Effect of Facilitating Long-term Improvements in Graduation and Higher Education for Tomorrow (FLIGHT) on high school attendance",
+    "program": "Facilitating Long-term Improvements in Graduation and Higher Education for Tomorrow (FLIGHT)",
+    "review": "Transition to College",
+    "outcome": "Attendance (high school)",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 241
+  },
+  {
+    "id": 62,
+    "title": "Effect of Facilitating Long-term Improvements in Graduation and Higher Education for Tomorrow (FLIGHT) on academic achievement in high school",
+    "program": "Facilitating Long-term Improvements in Graduation and Higher Education for Tomorrow (FLIGHT)",
+    "review": "Transition to College",
+    "outcome": "General academic achievement (high school)",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 240
+  },
+  {
+    "id": 83,
+    "title": "Effect of Open Learning Initiative (OLI) on academic achievement",
+    "program": "Open Learning Initiative (OLI)",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Academic achievement",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 795
+  },
+  {
+    "id": 83,
+    "title": "Effect of Open Learning Initiative (OLI) on earning credits and staying in college",
+    "program": "Open Learning Initiative (OLI)",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Credit accumulation and persistence",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 605
+  },
+  {
+    "id": 86,
+    "title": "Effect of PLATO on math",
+    "program": "PLATO",
+    "review": "Middle School Math",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1037
+  },
+  {
+    "id": 99,
+    "title": "Effect of ACT/SAT Test Preparation and Coaching Programs on academic achievement in high school",
+    "program": "ACT/SAT Test Preparation and Coaching Programs",
+    "review": "Transition to College",
+    "outcome": "General academic achievement (high school)",
+    "rating": "Positive Effects",
+    "studies": 6,
+    "students": 65603
+  },
+  {
+    "id": 102,
+    "title": "Effect of Building Decision Skills on knowledge, attitudes and values",
+    "program": "Building Decision Skills",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 282
+  },
+  {
+    "id": 103,
+    "title": "Effect of Caring School Community (CSC) on academic achievement",
+    "program": "Caring School Community (CSC)",
+    "review": "Character Education",
+    "outcome": "Academic achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 3014
+  },
+  {
+    "id": 103,
+    "title": "Effect of Caring School Community (CSC) on behavior",
+    "program": "Caring School Community (CSC)",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 2336
+  },
+  {
+    "id": 103,
+    "title": "Effect of Caring School Community (CSC) on knowledge, attitudes and values",
+    "program": "Caring School Community (CSC)",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 2304
+  },
+  {
+    "id": 117,
+    "title": "Effect of Heartwood Ethics Curriculum/An Ethics Curriculum for Children on behavior",
+    "program": "Heartwood Ethics Curriculum/An Ethics Curriculum for Children",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 485
+  },
+  {
+    "id": 117,
+    "title": "Effect of Heartwood Ethics Curriculum/An Ethics Curriculum for Children on knowledge, attitudes and values",
+    "program": "Heartwood Ethics Curriculum/An Ethics Curriculum for Children",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 482
+  },
+  {
+    "id": 186,
+    "title": "Effect of Facing History and Ourselves on behavior",
+    "program": "Facing History and Ourselves",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 346
+  },
+  {
+    "id": 186,
+    "title": "Effect of Facing History and Ourselves on knowledge, attitudes and values",
+    "program": "Facing History and Ourselves",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 346
+  },
+  {
+    "id": 187,
+    "title": "Effect of Lessons in Character on academic achievement",
+    "program": "Lessons in Character",
+    "review": "Character Education",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 140
+  },
+  {
+    "id": 187,
+    "title": "Effect of Lessons in Character on behavior",
+    "program": "Lessons in Character",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 140
+  },
+  {
+    "id": 187,
+    "title": "Effect of Lessons in Character on knowledge, attitudes and values",
+    "program": "Lessons in Character",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 433
+  },
+  {
+    "id": 190,
+    "title": "Effect of Voices Literature and Character Education (Voices LACE) on knowledge, attitudes and values",
+    "program": "Voices Literature and Character Education (Voices LACE)",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 98
+  },
+  {
+    "id": 204,
+    "title": "Effect of Connect with Kids on behavior",
+    "program": "Connect with Kids",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 24
+  },
+  {
+    "id": 207,
+    "title": "Effect of Everyday Mathematics on math",
+    "program": "Everyday Mathematics",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 3436
+  },
+  {
+    "id": 208,
+    "title": "Effect of Positive Action (PA) on academic achievement",
+    "program": "Positive Action (PA)",
+    "review": "Character Education",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 2696
+  },
+  {
+    "id": 208,
+    "title": "Effect of Positive Action (PA) on behavior",
+    "program": "Positive Action (PA)",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 2696
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on knowledge of letters and sounds",
+    "program": "Reading Recovery",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 148
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on reading comprehension",
+    "program": "Reading Recovery",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 145
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on reading fluency",
+    "program": "Reading Recovery",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 74
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on reading",
+    "program": "Reading Recovery",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 227
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on reading and writing",
+    "program": "Reading Recovery",
+    "review": "English Language Arts Interventions",
+    "outcome": "General Literacy Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 6888
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on receptive communication",
+    "program": "Reading Recovery",
+    "review": "English Language Arts Interventions",
+    "outcome": "Receptive Communication",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 234
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on spelling and grammar in writing",
+    "program": "Reading Recovery",
+    "review": "English Language Arts Interventions",
+    "outcome": "Writing Conventions",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 314
+  },
+  {
+    "id": 209,
+    "title": "Effect of Reading Recovery on how much students write",
+    "program": "Reading Recovery",
+    "review": "English Language Arts Interventions",
+    "outcome": "Writing productivity",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 234
+  },
+  {
+    "id": 210,
+    "title": "Effect of Accelerated Reader on reading comprehension (older students)",
+    "program": "Accelerated Reader",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 1037
+  },
+  {
+    "id": 210,
+    "title": "Effect of Accelerated Reader on reading fluency (older students)",
+    "program": "Accelerated Reader",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 45
+  },
+  {
+    "id": 210,
+    "title": "Effect of Accelerated Reader on reading comprehension (beginning readers)",
+    "program": "Accelerated Reader",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 2,
+    "students": 265
+  },
+  {
+    "id": 210,
+    "title": "Effect of Accelerated Reader on reading fluency (beginning readers)",
+    "program": "Accelerated Reader",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 32
+  },
+  {
+    "id": 211,
+    "title": "Effect of DaisyQuest on knowledge of letters and sounds (beginning readers)",
+    "program": "DaisyQuest",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Positive Effects",
+    "studies": 4,
+    "students": 213
+  },
+  {
+    "id": 211,
+    "title": "Effect of DaisyQuest on knowledge of letters and sounds (young children)",
+    "program": "DaisyQuest",
+    "review": "Early Childhood Education",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 27
+  },
+  {
+    "id": 212,
+    "title": "Effect of Direct Instruction on cognition",
+    "program": "Direct Instruction",
+    "review": "Early Childhood Education",
+    "outcome": "Cognition",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 164
+  },
+  {
+    "id": 212,
+    "title": "Effect of Direct Instruction on math",
+    "program": "Direct Instruction",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 164
+  },
+  {
+    "id": 212,
+    "title": "Effect of Direct Instruction on oral language",
+    "program": "Direct Instruction",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 164
+  },
+  {
+    "id": 212,
+    "title": "Effect of Direct Instruction on print knowledge",
+    "program": "Direct Instruction",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 164
+  },
+  {
+    "id": 214,
+    "title": "Effect of Success for All on knowledge of letters and sounds",
+    "program": "Success for All",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Positive Effects",
+    "studies": 8,
+    "students": 7957
+  },
+  {
+    "id": 214,
+    "title": "Effect of Success for All on reading comprehension",
+    "program": "Success for All",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 8,
+    "students": 9733
+  },
+  {
+    "id": 214,
+    "title": "Effect of Success for All on reading fluency",
+    "program": "Success for All",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 1186
+  },
+  {
+    "id": 214,
+    "title": "Effect of Success for All on reading",
+    "program": "Success for All",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "Mixed Effects",
+    "studies": 6,
+    "students": 2574
+  },
+  {
+    "id": 215,
+    "title": "Effect of Little Books on reading",
+    "program": "Little Books",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 165
+  },
+  {
+    "id": 216,
+    "title": "Effect of Ladders to Literacy on knowledge of letters and sounds",
+    "program": "Ladders to Literacy",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 4,
+    "students": 760
+  },
+  {
+    "id": 216,
+    "title": "Effect of Ladders to Literacy on reading comprehension",
+    "program": "Ladders to Literacy",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 489
+  },
+  {
+    "id": 216,
+    "title": "Effect of Ladders to Literacy on reading fluency",
+    "program": "Ladders to Literacy",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 66
+  },
+  {
+    "id": 216,
+    "title": "Effect of Ladders to Literacy on math",
+    "program": "Ladders to Literacy",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 105
+  },
+  {
+    "id": 216,
+    "title": "Effect of Ladders to Literacy on oral language",
+    "program": "Ladders to Literacy",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "Potentially Negative Effects",
+    "studies": 2,
+    "students": 139
+  },
+  {
+    "id": 216,
+    "title": "Effect of Ladders to Literacy on phonological processing",
+    "program": "Ladders to Literacy",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 105
+  },
+  {
+    "id": 216,
+    "title": "Effect of Ladders to Literacy on print knowledge",
+    "program": "Ladders to Literacy",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 105
+  },
+  {
+    "id": 229,
+    "title": "Effect of Failure Free Reading on knowledge of letters and sounds",
+    "program": "Failure Free Reading",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 93
+  },
+  {
+    "id": 229,
+    "title": "Effect of Failure Free Reading on reading comprehension",
+    "program": "Failure Free Reading",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 93
+  },
+  {
+    "id": 229,
+    "title": "Effect of Failure Free Reading on reading fluency",
+    "program": "Failure Free Reading",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 93
+  },
+  {
+    "id": 230,
+    "title": "Effect of Lexia Reading on knowledge of letters and sounds",
+    "program": "Lexia Reading",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 97
+  },
+  {
+    "id": 230,
+    "title": "Effect of Lexia Reading on reading comprehension",
+    "program": "Lexia Reading",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 71
+  },
+  {
+    "id": 230,
+    "title": "Effect of Lexia Reading on reading fluency",
+    "program": "Lexia Reading",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 25
+  },
+  {
+    "id": 230,
+    "title": "Effect of Lexia Reading on reading",
+    "program": "Lexia Reading",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 167
+  },
+  {
+    "id": 232,
+    "title": "Effect of Open Court Reading on reading comprehension (older students)",
+    "program": "Open Court Reading",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 917
+  },
+  {
+    "id": 232,
+    "title": "Effect of Open Court Reading on reading comprehension (beginning readers)",
+    "program": "Open Court Reading",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 679
+  },
+  {
+    "id": 232,
+    "title": "Effect of Open Court Reading on reading",
+    "program": "Open Court Reading",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 434
+  },
+  {
+    "id": 233,
+    "title": "Effect of Fluency Formula on reading comprehension",
+    "program": "Fluency Formula",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 128
+  },
+  {
+    "id": 233,
+    "title": "Effect of Fluency Formula on reading fluency",
+    "program": "Fluency Formula",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 128
+  },
+  {
+    "id": 235,
+    "title": "Effect of Project Read on knowledge of letters and sounds",
+    "program": "Project Read",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 14
+  },
+  {
+    "id": 235,
+    "title": "Effect of Project Read on reading comprehension",
+    "program": "Project Read",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 14
+  },
+  {
+    "id": 235,
+    "title": "Effect of Project Read on reading",
+    "program": "Project Read",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 66
+  },
+  {
+    "id": 237,
+    "title": "Effect of Head Start on math",
+    "program": "Head Start",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1617
+  },
+  {
+    "id": 237,
+    "title": "Effect of Head Start on reading",
+    "program": "Head Start",
+    "review": "Early Childhood Education",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2062
+  },
+  {
+    "id": 237,
+    "title": "Effect of Head Start on social-emotional development",
+    "program": "Head Start",
+    "review": "Early Childhood Education",
+    "outcome": "Social-emotional development",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 2062
+  },
+  {
+    "id": 240,
+    "title": "Effect of Headsprout Early Reading on oral language",
+    "program": "Headsprout Early Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 62
+  },
+  {
+    "id": 240,
+    "title": "Effect of Headsprout Early Reading on print knowledge",
+    "program": "Headsprout Early Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 62
+  },
+  {
+    "id": 241,
+    "title": "Effect of Early Intervention in Reading (EIR) on knowledge of letters and sounds",
+    "program": "Early Intervention in Reading (EIR)",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 56
+  },
+  {
+    "id": 241,
+    "title": "Effect of Early Intervention in Reading (EIR) on reading comprehension",
+    "program": "Early Intervention in Reading (EIR)",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 57
+  },
+  {
+    "id": 245,
+    "title": "Effect of Instructional Conversations and Literature Logs on learning English",
+    "program": "Instructional Conversations and Literature Logs",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 84
+  },
+  {
+    "id": 245,
+    "title": "Effect of Instructional Conversations and Literature Logs on reading",
+    "program": "Instructional Conversations and Literature Logs",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 116
+  },
+  {
+    "id": 247,
+    "title": "Effect of Peer Tutoring and Response Groups on learning English",
+    "program": "Peer Tutoring and Response Groups",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 106
+  },
+  {
+    "id": 250,
+    "title": "Effect of Too Good For Violence (TGFV) on behavior",
+    "program": "Too Good For Violence (TGFV)",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 998
+  },
+  {
+    "id": 250,
+    "title": "Effect of Too Good For Violence (TGFV) on knowledge, attitudes and values",
+    "program": "Too Good For Violence (TGFV)",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 998
+  },
+  {
+    "id": 251,
+    "title": "Effect of Too Good for Drugs (TGFD) on behavior",
+    "program": "Too Good for Drugs (TGFD)",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1050
+  },
+  {
+    "id": 251,
+    "title": "Effect of Too Good for Drugs (TGFD) on knowledge, attitudes and values",
+    "program": "Too Good for Drugs (TGFD)",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 940
+  },
+  {
+    "id": 252,
+    "title": "Effect of Too Good for Drugs and Violence (TGFD & V) on knowledge, attitudes and values",
+    "program": "Too Good for Drugs and Violence (TGFD & V)",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 502
+  },
+  {
+    "id": 256,
+    "title": "Effect of Enhanced Proactive Reading on learning English",
+    "program": "Enhanced Proactive Reading",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 127
+  },
+  {
+    "id": 256,
+    "title": "Effect of Enhanced Proactive Reading on reading",
+    "program": "Enhanced Proactive Reading",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 131
+  },
+  {
+    "id": 259,
+    "title": "Effect of Arthur on learning English",
+    "program": "Arthur",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 102
+  },
+  {
+    "id": 261,
+    "title": "Effect of Lions Quest: Skills for Adolescence on behavior",
+    "program": "Lions Quest: Skills for Adolescence",
+    "review": "Character Education",
+    "outcome": "Behavior",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 5462
+  },
+  {
+    "id": 269,
+    "title": "Effect of Lions Quest: Skills for Action on knowledge, attitudes and values",
+    "program": "Lions Quest: Skills for Action",
+    "review": "Character Education",
+    "outcome": "Knowledge, attitudes, & values",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 730
+  },
+  {
+    "id": 271,
+    "title": "Effect of Dialogic Reading on oral language",
+    "program": "Dialogic Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "Positive Effects",
+    "studies": 5,
+    "students": 351
+  },
+  {
+    "id": 271,
+    "title": "Effect of Dialogic Reading on phonological processing",
+    "program": "Dialogic Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 61
+  },
+  {
+    "id": 271,
+    "title": "Effect of Dialogic Reading on communication and language",
+    "program": "Dialogic Reading",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Communication/ Language",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 52
+  },
+  {
+    "id": 272,
+    "title": "Effect of Sound Foundations on early reading and writing",
+    "program": "Sound Foundations",
+    "review": "Early Childhood Education",
+    "outcome": "Early reading/writing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 126
+  },
+  {
+    "id": 272,
+    "title": "Effect of Sound Foundations on phonological processing",
+    "program": "Sound Foundations",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 126
+  },
+  {
+    "id": 274,
+    "title": "Effect of Phonological Awareness Training on phonological processing",
+    "program": "Phonological Awareness Training",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "Positive Effects",
+    "studies": 5,
+    "students": 120
+  },
+  {
+    "id": 274,
+    "title": "Effect of Phonological Awareness Training on communication and language",
+    "program": "Phonological Awareness Training",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Communication/ Language",
+    "rating": "Positive Effects",
+    "studies": 4,
+    "students": 78
+  },
+  {
+    "id": 275,
+    "title": "Effect of Phonological Awareness Training plus Letter Knowledge Training on cognition",
+    "program": "Phonological Awareness Training plus Letter Knowledge Training",
+    "review": "Early Childhood Education",
+    "outcome": "Cognition",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 129
+  },
+  {
+    "id": 275,
+    "title": "Effect of Phonological Awareness Training plus Letter Knowledge Training on early reading and writing",
+    "program": "Phonological Awareness Training plus Letter Knowledge Training",
+    "review": "Early Childhood Education",
+    "outcome": "Early reading/writing",
+    "rating": "Potentially Positive Effects",
+    "studies": 3,
+    "students": 234
+  },
+  {
+    "id": 275,
+    "title": "Effect of Phonological Awareness Training plus Letter Knowledge Training on oral language",
+    "program": "Phonological Awareness Training plus Letter Knowledge Training",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "Potentially Negative Effects",
+    "studies": 2,
+    "students": 162
+  },
+  {
+    "id": 275,
+    "title": "Effect of Phonological Awareness Training plus Letter Knowledge Training on phonological processing",
+    "program": "Phonological Awareness Training plus Letter Knowledge Training",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 234
+  },
+  {
+    "id": 275,
+    "title": "Effect of Phonological Awareness Training plus Letter Knowledge Training on print knowledge",
+    "program": "Phonological Awareness Training plus Letter Knowledge Training",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 234
+  },
+  {
+    "id": 277,
+    "title": "Effect of Shared Book Reading on knowledge of letters and sounds",
+    "program": "Shared Book Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 3,
+    "students": 356
+  },
+  {
+    "id": 277,
+    "title": "Effect of Shared Book Reading on reading comprehension",
+    "program": "Shared Book Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 5,
+    "students": 259
+  },
+  {
+    "id": 277,
+    "title": "Effect of Shared Book Reading on language development",
+    "program": "Shared Book Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Language development",
+    "rating": "Mixed Effects",
+    "studies": 4,
+    "students": 567
+  },
+  {
+    "id": 277,
+    "title": "Effect of Shared Book Reading on reading",
+    "program": "Shared Book Reading",
+    "review": "Early Childhood Education",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 38
+  },
+  {
+    "id": 289,
+    "title": "Effect of Houghton Mifflin Mathematics on math",
+    "program": "Houghton Mifflin Mathematics",
+    "review": "Elementary School Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 425
+  },
+  {
+    "id": 290,
+    "title": "Effect of Investigations in Number, Data, and Space on math",
+    "program": "Investigations in Number, Data, and Space",
+    "review": "Elementary School Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Mixed Effects",
+    "studies": 2,
+    "students": 2574
+  },
+  {
+    "id": 305,
+    "title": "Effect of Progress in Mathematics on math",
+    "program": "Progress in Mathematics",
+    "review": "Elementary School Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 186
+  },
+  {
+    "id": 309,
+    "title": "Effect of Accelerated Math on math",
+    "program": "Accelerated Math",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Mixed Effects",
+    "studies": 6,
+    "students": 3200
+  },
+  {
+    "id": 311,
+    "title": "Effect of Scott Foresman-Addison Wesley Elementary Mathematics on math",
+    "program": "Scott Foresman-Addison Wesley Elementary Mathematics",
+    "review": "Elementary School Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 3967
+  },
+  {
+    "id": 312,
+    "title": "Effect of Check & Connect on finishing high school",
+    "program": "Check & Connect",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 144
+  },
+  {
+    "id": 312,
+    "title": "Effect of Check & Connect on moving up through school",
+    "program": "Check & Connect",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 92
+  },
+  {
+    "id": 312,
+    "title": "Effect of Check & Connect on staying in school",
+    "program": "Check & Connect",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 238
+  },
+  {
+    "id": 316,
+    "title": "Effect of High School Redirection on finishing high school",
+    "program": "High School Redirection",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "No Discernible Effects",
+    "studies": 3,
+    "students": 1510
+  },
+  {
+    "id": 316,
+    "title": "Effect of High School Redirection on moving up through school",
+    "program": "High School Redirection",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 732
+  },
+  {
+    "id": 316,
+    "title": "Effect of High School Redirection on staying in school",
+    "program": "High School Redirection",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 1634
+  },
+  {
+    "id": 318,
+    "title": "Effect of Middle College High School on finishing high school",
+    "program": "Middle College High School",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 394
+  },
+  {
+    "id": 318,
+    "title": "Effect of Middle College High School on staying in school",
+    "program": "Middle College High School",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 394
+  },
+  {
+    "id": 319,
+    "title": "Effect of Twelve Together on moving up through school",
+    "program": "Twelve Together",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 219
+  },
+  {
+    "id": 319,
+    "title": "Effect of Twelve Together on staying in school",
+    "program": "Twelve Together",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 219
+  },
+  {
+    "id": 320,
+    "title": "Effect of Talent Search on finishing high school",
+    "program": "Talent Search",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 9854
+  },
+  {
+    "id": 321,
+    "title": "Effect of Career Academies on finishing high school",
+    "program": "Career Academies",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1428
+  },
+  {
+    "id": 321,
+    "title": "Effect of Career Academies on moving up through school",
+    "program": "Career Academies",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1379
+  },
+  {
+    "id": 321,
+    "title": "Effect of Career Academies on staying in school",
+    "program": "Career Academies",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1454
+  },
+  {
+    "id": 322,
+    "title": "Effect of Achievement for Latinos through Academic Success (ALAS) on moving up through school",
+    "program": "Achievement for Latinos through Academic Success (ALAS)",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 81
+  },
+  {
+    "id": 322,
+    "title": "Effect of Achievement for Latinos through Academic Success (ALAS) on staying in school",
+    "program": "Achievement for Latinos through Academic Success (ALAS)",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 94
+  },
+  {
+    "id": 323,
+    "title": "Effect of Quantum Opportunity Program on finishing high school",
+    "program": "Quantum Opportunity Program",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 914
+  },
+  {
+    "id": 323,
+    "title": "Effect of Quantum Opportunity Program on moving up through school",
+    "program": "Quantum Opportunity Program",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 766
+  },
+  {
+    "id": 324,
+    "title": "Effect of Read Well on learning English",
+    "program": "Read Well",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 34
+  },
+  {
+    "id": 324,
+    "title": "Effect of Read Well on reading",
+    "program": "Read Well",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 34
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on reading and writing skills",
+    "program": "Read Naturally",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 156
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on knowledge of letters and sounds",
+    "program": "Read Naturally",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 264
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on reading comprehension",
+    "program": "Read Naturally",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 4,
+    "students": 439
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on reading fluency (beginning readers)",
+    "program": "Read Naturally",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Mixed Effects",
+    "studies": 4,
+    "students": 440
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on reading (beginning readers)",
+    "program": "Read Naturally",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 126
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on learning English",
+    "program": "Read Naturally",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 39
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on reading (English learners)",
+    "program": "Read Naturally",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 99
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on reading fluency (students with a learning disability)",
+    "program": "Read Naturally",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 20
+  },
+  {
+    "id": 325,
+    "title": "Effect of Read Naturally on writing",
+    "program": "Read Naturally",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Writing achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 20
+  },
+  {
+    "id": 326,
+    "title": "Effect of Vocabulary Improvement Program for English Language Learners and Their Classmates (VIP) on learning English",
+    "program": "Vocabulary Improvement Program for English Language Learners and Their Classmates (VIP)",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 16
+  },
+  {
+    "id": 326,
+    "title": "Effect of Vocabulary Improvement Program for English Language Learners and Their Classmates (VIP) on reading",
+    "program": "Vocabulary Improvement Program for English Language Learners and Their Classmates (VIP)",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 16
+  },
+  {
+    "id": 361,
+    "title": "Effect of Voyager Universal Literacy System on knowledge of letters and sounds",
+    "program": "Voyager Universal Literacy System",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 611
+  },
+  {
+    "id": 361,
+    "title": "Effect of Voyager Universal Literacy System on reading comprehension",
+    "program": "Voyager Universal Literacy System",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 213
+  },
+  {
+    "id": 365,
+    "title": "Effect of Financial Incentives for Teen Parents to Stay in School on finishing high school",
+    "program": "Financial Incentives for Teen Parents to Stay in School",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 1819
+  },
+  {
+    "id": 365,
+    "title": "Effect of Financial Incentives for Teen Parents to Stay in School on moving up through school",
+    "program": "Financial Incentives for Teen Parents to Stay in School",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 913
+  },
+  {
+    "id": 365,
+    "title": "Effect of Financial Incentives for Teen Parents to Stay in School on staying in school",
+    "program": "Financial Incentives for Teen Parents to Stay in School",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 1819
+  },
+  {
+    "id": 370,
+    "title": "Effect of Read, Write & Type! on knowledge of letters and sounds",
+    "program": "Read, Write & Type!",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 104
+  },
+  {
+    "id": 370,
+    "title": "Effect of Read, Write & Type! on reading comprehension",
+    "program": "Read, Write & Type!",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 104
+  },
+  {
+    "id": 374,
+    "title": "Effect of Start Making a Reader Today (SMART) on knowledge of letters and sounds",
+    "program": "Start Making a Reader Today (SMART)",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 84
+  },
+  {
+    "id": 374,
+    "title": "Effect of Start Making a Reader Today (SMART) on reading comprehension",
+    "program": "Start Making a Reader Today (SMART)",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 84
+  },
+  {
+    "id": 374,
+    "title": "Effect of Start Making a Reader Today (SMART) on reading fluency",
+    "program": "Start Making a Reader Today (SMART)",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 84
+  },
+  {
+    "id": 375,
+    "title": "Effect of Stepping Stones to Literacy on knowledge of letters and sounds",
+    "program": "Stepping Stones to Literacy",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 99
+  },
+  {
+    "id": 377,
+    "title": "Effect of Words and Concepts on oral language",
+    "program": "Words and Concepts",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 78
+  },
+  {
+    "id": 378,
+    "title": "Effect of University of Chicago School Mathematics Project (UCSMP) Algebra on algebra",
+    "program": "University of Chicago School Mathematics Project (UCSMP) Algebra",
+    "review": "Secondary Mathematics",
+    "outcome": "Algebra",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 225
+  },
+  {
+    "id": 378,
+    "title": "Effect of University of Chicago School Mathematics Project (UCSMP) Algebra on math",
+    "program": "University of Chicago School Mathematics Project (UCSMP) Algebra",
+    "review": "Secondary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 189
+  },
+  {
+    "id": 380,
+    "title": "Effect of Transition Mathematics on math",
+    "program": "Transition Mathematics",
+    "review": "Middle School Math",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 972
+  },
+  {
+    "id": 383,
+    "title": "Effect of Corrective Reading on knowledge of letters and sounds (older students)",
+    "program": "Corrective Reading",
+    "review": "Adolescent Literacy",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 86
+  },
+  {
+    "id": 383,
+    "title": "Effect of Corrective Reading on reading comprehension (older students)",
+    "program": "Corrective Reading",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 86
+  },
+  {
+    "id": 383,
+    "title": "Effect of Corrective Reading on reading fluency (older students)",
+    "program": "Corrective Reading",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 86
+  },
+  {
+    "id": 383,
+    "title": "Effect of Corrective Reading on knowledge of letters and sounds (beginning readers)",
+    "program": "Corrective Reading",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 79
+  },
+  {
+    "id": 383,
+    "title": "Effect of Corrective Reading on reading comprehension (beginning readers)",
+    "program": "Corrective Reading",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 79
+  },
+  {
+    "id": 383,
+    "title": "Effect of Corrective Reading on reading fluency (beginning readers)",
+    "program": "Corrective Reading",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 79
+  },
+  {
+    "id": 393,
+    "title": "Effect of National Guard Youth ChalleNGe Program on finishing high school",
+    "program": "National Guard Youth ChalleNGe Program",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1196
+  },
+  {
+    "id": 397,
+    "title": "Effect of Curiosity Corner on cognition",
+    "program": "Curiosity Corner",
+    "review": "Early Childhood Education",
+    "outcome": "Cognition",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 165
+  },
+  {
+    "id": 397,
+    "title": "Effect of Curiosity Corner on math",
+    "program": "Curiosity Corner",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 204
+  },
+  {
+    "id": 397,
+    "title": "Effect of Curiosity Corner on oral language",
+    "program": "Curiosity Corner",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 369
+  },
+  {
+    "id": 397,
+    "title": "Effect of Curiosity Corner on phonological processing",
+    "program": "Curiosity Corner",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 204
+  },
+  {
+    "id": 397,
+    "title": "Effect of Curiosity Corner on print knowledge",
+    "program": "Curiosity Corner",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 200
+  },
+  {
+    "id": 416,
+    "title": "Effect of Ready, Set, Leap! on early reading and writing",
+    "program": "Ready, Set, Leap!",
+    "review": "Early Childhood Education",
+    "outcome": "Early reading/writing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 254
+  },
+  {
+    "id": 416,
+    "title": "Effect of Ready, Set, Leap! on math",
+    "program": "Ready, Set, Leap!",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 274
+  },
+  {
+    "id": 416,
+    "title": "Effect of Ready, Set, Leap! on oral language",
+    "program": "Ready, Set, Leap!",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 514
+  },
+  {
+    "id": 416,
+    "title": "Effect of Ready, Set, Leap! on phonological processing",
+    "program": "Ready, Set, Leap!",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 516
+  },
+  {
+    "id": 416,
+    "title": "Effect of Ready, Set, Leap! on print knowledge",
+    "program": "Ready, Set, Leap!",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 511
+  },
+  {
+    "id": 418,
+    "title": "Effect of Literacy Express on cognition",
+    "program": "Literacy Express",
+    "review": "Early Childhood Education",
+    "outcome": "Cognition",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 722
+  },
+  {
+    "id": 418,
+    "title": "Effect of Literacy Express on math",
+    "program": "Literacy Express",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 185
+  },
+  {
+    "id": 418,
+    "title": "Effect of Literacy Express on oral language",
+    "program": "Literacy Express",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 1002
+  },
+  {
+    "id": 418,
+    "title": "Effect of Literacy Express on phonological processing",
+    "program": "Literacy Express",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 1004
+  },
+  {
+    "id": 418,
+    "title": "Effect of Literacy Express on print knowledge",
+    "program": "Literacy Express",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 999
+  },
+  {
+    "id": 425,
+    "title": "Effect of Pre-K Mathematics on math (young children)",
+    "program": "Pre-K Mathematics",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 575
+  },
+  {
+    "id": 425,
+    "title": "Effect of Pre-K Mathematics on oral language",
+    "program": "Pre-K Mathematics",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 296
+  },
+  {
+    "id": 425,
+    "title": "Effect of Pre-K Mathematics on phonological processing",
+    "program": "Pre-K Mathematics",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 270
+  },
+  {
+    "id": 425,
+    "title": "Effect of Pre-K Mathematics on print knowledge",
+    "program": "Pre-K Mathematics",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 297
+  },
+  {
+    "id": 425,
+    "title": "Effect of Pre-K Mathematics on math (Preparing Young Children for School)",
+    "program": "Pre-K Mathematics",
+    "review": "Preparing Young Children for School",
+    "outcome": "Mathematics",
+    "rating": "Positive Effects",
+    "studies": 5,
+    "students": 2913
+  },
+  {
+    "id": 430,
+    "title": "Effect of Let's Begin with the Letter People on oral language",
+    "program": "Let's Begin with the Letter People",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 3,
+    "students": 879
+  },
+  {
+    "id": 430,
+    "title": "Effect of Let's Begin with the Letter People on phonological processing",
+    "program": "Let's Begin with the Letter People",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 184
+  },
+  {
+    "id": 430,
+    "title": "Effect of Let's Begin with the Letter People on print knowledge",
+    "program": "Let's Begin with the Letter People",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 881
+  },
+  {
+    "id": 434,
+    "title": "Effect of Summer Training and Education Program (STEP) on moving up through school",
+    "program": "Summer Training and Education Program (STEP)",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1326
+  },
+  {
+    "id": 434,
+    "title": "Effect of Summer Training and Education Program (STEP) on staying in school",
+    "program": "Summer Training and Education Program (STEP)",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 1334
+  },
+  {
+    "id": 440,
+    "title": "Effect of Sound Partners on knowledge of letters and sounds",
+    "program": "Sound Partners",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Positive Effects",
+    "studies": 7,
+    "students": 442
+  },
+  {
+    "id": 440,
+    "title": "Effect of Sound Partners on reading comprehension",
+    "program": "Sound Partners",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 4,
+    "students": 309
+  },
+  {
+    "id": 440,
+    "title": "Effect of Sound Partners on reading fluency",
+    "program": "Sound Partners",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Positive Effects",
+    "studies": 7,
+    "students": 442
+  },
+  {
+    "id": 440,
+    "title": "Effect of Sound Partners on reading",
+    "program": "Sound Partners",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 47
+  },
+  {
+    "id": 460,
+    "title": "Effect of Project GRAD on finishing high school",
+    "program": "Project GRAD",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 13
+  },
+  {
+    "id": 460,
+    "title": "Effect of Project GRAD on moving up through school",
+    "program": "Project GRAD",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 13
+  },
+  {
+    "id": 461,
+    "title": "Effect of Talent Development High Schools on moving up through school",
+    "program": "Talent Development High Schools",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 11
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on knowledge of letters and sounds (older students)",
+    "program": "Fast ForWord",
+    "review": "Adolescent Literacy",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 161
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on reading comprehension (older students)",
+    "program": "Fast ForWord",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 6,
+    "students": 1376
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on reading and writing skills",
+    "program": "Fast ForWord",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 5,
+    "students": 873
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on reading fluency (older students)",
+    "program": "Fast ForWord",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 24
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on knowledge of letters and sounds (beginning readers)",
+    "program": "Fast ForWord",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Mixed Effects",
+    "studies": 5,
+    "students": 784
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on reading comprehension (beginning readers)",
+    "program": "Fast ForWord",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 4,
+    "students": 702
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on reading fluency (beginning readers)",
+    "program": "Fast ForWord",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 308
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on learning English",
+    "program": "Fast ForWord",
+    "review": "English Language Learners",
+    "outcome": "English language development",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 81
+  },
+  {
+    "id": 464,
+    "title": "Effect of Fast ForWord on reading",
+    "program": "Fast ForWord",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 168
+  },
+  {
+    "id": 465,
+    "title": "Effect of Waterford Early Reading Level One on oral language",
+    "program": "Waterford Early Reading Level One",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 270
+  },
+  {
+    "id": 465,
+    "title": "Effect of Waterford Early Reading Level One on print knowledge",
+    "program": "Waterford Early Reading Level One",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 270
+  },
+  {
+    "id": 480,
+    "title": "Effect of Bright Beginnings on math",
+    "program": "Bright Beginnings",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 198
+  },
+  {
+    "id": 480,
+    "title": "Effect of Bright Beginnings on oral language",
+    "program": "Bright Beginnings",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 197
+  },
+  {
+    "id": 480,
+    "title": "Effect of Bright Beginnings on phonological processing",
+    "program": "Bright Beginnings",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 198
+  },
+  {
+    "id": 480,
+    "title": "Effect of Bright Beginnings on print knowledge",
+    "program": "Bright Beginnings",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 198
+  },
+  {
+    "id": 483,
+    "title": "Effect of Creative Curriculum for Preschool on math",
+    "program": "Creative Curriculum for Preschool",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 363
+  },
+  {
+    "id": 483,
+    "title": "Effect of Creative Curriculum for Preschool on oral language",
+    "program": "Creative Curriculum for Preschool",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 362
+  },
+  {
+    "id": 483,
+    "title": "Effect of Creative Curriculum for Preschool on phonological processing",
+    "program": "Creative Curriculum for Preschool",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 364
+  },
+  {
+    "id": 483,
+    "title": "Effect of Creative Curriculum for Preschool on print knowledge",
+    "program": "Creative Curriculum for Preschool",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 363
+  },
+  {
+    "id": 529,
+    "title": "Effect of Successmaker on reading comprehension",
+    "program": "Successmaker",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 641
+  },
+  {
+    "id": 529,
+    "title": "Effect of Successmaker on reading fluency",
+    "program": "Successmaker",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 639
+  },
+  {
+    "id": 536,
+    "title": "Effect of Building Blocks for Math/SRA Real Math Building Blocks on math",
+    "program": "Building Blocks for Math/SRA Real Math Building Blocks",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 263
+  },
+  {
+    "id": 541,
+    "title": "Effect of ClassWide Peer Tutoring on reading",
+    "program": "ClassWide Peer Tutoring",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 218
+  },
+  {
+    "id": 550,
+    "title": "Effect of Doors to Discovery on math",
+    "program": "Doors to Discovery",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 183
+  },
+  {
+    "id": 550,
+    "title": "Effect of Doors to Discovery on oral language",
+    "program": "Doors to Discovery",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 37
+  },
+  {
+    "id": 550,
+    "title": "Effect of Doors to Discovery on phonological processing",
+    "program": "Doors to Discovery",
+    "review": "Early Childhood Education",
+    "outcome": "Phonological processing",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 182
+  },
+  {
+    "id": 550,
+    "title": "Effect of Doors to Discovery on print knowledge",
+    "program": "Doors to Discovery",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 402
+  },
+  {
+    "id": 552,
+    "title": "Effect of Earobics on knowledge of letters and sounds",
+    "program": "Earobics",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Positive Effects",
+    "studies": 4,
+    "students": 165
+  },
+  {
+    "id": 552,
+    "title": "Effect of Earobics on reading fluency",
+    "program": "Earobics",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 99
+  },
+  {
+    "id": 570,
+    "title": "Effect of SpellRead on knowledge of letters and sounds (older students)",
+    "program": "SpellRead",
+    "review": "Adolescent Literacy",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 137
+  },
+  {
+    "id": 570,
+    "title": "Effect of SpellRead on reading comprehension (older students)",
+    "program": "SpellRead",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 137
+  },
+  {
+    "id": 570,
+    "title": "Effect of SpellRead on reading fluency (older students)",
+    "program": "SpellRead",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 137
+  },
+  {
+    "id": 570,
+    "title": "Effect of SpellRead on knowledge of letters and sounds (beginning readers)",
+    "program": "SpellRead",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 139
+  },
+  {
+    "id": 570,
+    "title": "Effect of SpellRead on reading comprehension (beginning readers)",
+    "program": "SpellRead",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 139
+  },
+  {
+    "id": 570,
+    "title": "Effect of SpellRead on reading fluency (beginning readers)",
+    "program": "SpellRead",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 112
+  },
+  {
+    "id": 611,
+    "title": "Effect of Talent Development Middle Grades Program on reading comprehension",
+    "program": "Talent Development Middle Grades Program",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 24
+  },
+  {
+    "id": 616,
+    "title": "Effect of Waterford Early Reading Program on knowledge of letters and sounds",
+    "program": "Waterford Early Reading Program",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 76
+  },
+  {
+    "id": 616,
+    "title": "Effect of Waterford Early Reading Program on reading comprehension",
+    "program": "Waterford Early Reading Program",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 76
+  },
+  {
+    "id": 620,
+    "title": "Effect of First Things First on staying in school",
+    "program": "First Things First",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 14
+  },
+  {
+    "id": 621,
+    "title": "Effect of New Chance on finishing high school",
+    "program": "New Chance",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2079
+  },
+  {
+    "id": 623,
+    "title": "Effect of JOBSTART on finishing high school",
+    "program": "JOBSTART",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1941
+  },
+  {
+    "id": 624,
+    "title": "Effect of Job Corps on finishing high school",
+    "program": "Job Corps",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 8596
+  },
+  {
+    "id": 624,
+    "title": "Effect of Job Corps on moving up through school",
+    "program": "Job Corps",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 11313
+  },
+  {
+    "id": 646,
+    "title": "Effect of Accelerated Middle Schools on moving up through school",
+    "program": "Accelerated Middle Schools",
+    "review": "Dropout Prevention",
+    "outcome": "Progressing in school",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 848
+  },
+  {
+    "id": 646,
+    "title": "Effect of Accelerated Middle Schools on staying in school",
+    "program": "Accelerated Middle Schools",
+    "review": "Dropout Prevention",
+    "outcome": "Staying in School",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 848
+  },
+  {
+    "id": 652,
+    "title": "Effect of Odyssey Math on math",
+    "program": "Odyssey Math",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 3,
+    "students": 2768
+  },
+  {
+    "id": 665,
+    "title": "Effect of Lindamood Phoneme Sequencing (LiPS) on knowledge of letters and sounds (beginning readers)",
+    "program": "Lindamood Phoneme Sequencing (LiPS)",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Mixed Effects",
+    "studies": 2,
+    "students": 97
+  },
+  {
+    "id": 665,
+    "title": "Effect of Lindamood Phoneme Sequencing (LiPS) on reading comprehension (beginning readers)",
+    "program": "Lindamood Phoneme Sequencing (LiPS)",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 74
+  },
+  {
+    "id": 665,
+    "title": "Effect of Lindamood Phoneme Sequencing (LiPS) on knowledge of letters and sounds (students with a learning disability)",
+    "program": "Lindamood Phoneme Sequencing (LiPS)",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 50
+  },
+  {
+    "id": 665,
+    "title": "Effect of Lindamood Phoneme Sequencing (LiPS) on reading comprehension (students with a learning disability)",
+    "program": "Lindamood Phoneme Sequencing (LiPS)",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 50
+  },
+  {
+    "id": 665,
+    "title": "Effect of Lindamood Phoneme Sequencing (LiPS) on math",
+    "program": "Lindamood Phoneme Sequencing (LiPS)",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 50
+  },
+  {
+    "id": 665,
+    "title": "Effect of Lindamood Phoneme Sequencing (LiPS) on reading fluency",
+    "program": "Lindamood Phoneme Sequencing (LiPS)",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 50
+  },
+  {
+    "id": 665,
+    "title": "Effect of Lindamood Phoneme Sequencing (LiPS) on writing",
+    "program": "Lindamood Phoneme Sequencing (LiPS)",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Writing achievement",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 50
+  },
+  {
+    "id": 686,
+    "title": "Effect of Tools of the Mind on cognition",
+    "program": "Tools of the Mind",
+    "review": "Early Childhood Education",
+    "outcome": "Cognition",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 200
+  },
+  {
+    "id": 686,
+    "title": "Effect of Tools of the Mind on math",
+    "program": "Tools of the Mind",
+    "review": "Early Childhood Education",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 202
+  },
+  {
+    "id": 686,
+    "title": "Effect of Tools of the Mind on oral language",
+    "program": "Tools of the Mind",
+    "review": "Early Childhood Education",
+    "outcome": "Oral language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 198
+  },
+  {
+    "id": 686,
+    "title": "Effect of Tools of the Mind on print knowledge",
+    "program": "Tools of the Mind",
+    "review": "Early Childhood Education",
+    "outcome": "Print knowledge",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 220
+  },
+  {
+    "id": 718,
+    "title": "Effect of Service and Conservation Corps on finishing high school",
+    "program": "Service and Conservation Corps",
+    "review": "Dropout Prevention",
+    "outcome": "Completing school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 626
+  },
+  {
+    "id": 726,
+    "title": "Effect of Project CRISS on reading comprehension",
+    "program": "Project CRISS",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 2450
+  },
+  {
+    "id": 727,
+    "title": "Effect of Reciprocal Teaching on reading comprehension",
+    "program": "Reciprocal Teaching",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 6,
+    "students": 280
+  },
+  {
+    "id": 728,
+    "title": "Effect of Reading Apprenticeship on reading comprehension",
+    "program": "Reading Apprenticeship",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1140
+  },
+  {
+    "id": 728,
+    "title": "Effect of Reading Apprenticeship on academic achievement",
+    "program": "Reading Apprenticeship",
+    "review": "English Language Arts Interventions",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2563
+  },
+  {
+    "id": 728,
+    "title": "Effect of Reading Apprenticeship on science",
+    "program": "Reading Apprenticeship",
+    "review": "English Language Arts Interventions",
+    "outcome": "General science achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1151
+  },
+  {
+    "id": 729,
+    "title": "Effect of Reading Mastery on reading comprehension (older students)",
+    "program": "Reading Mastery",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 162
+  },
+  {
+    "id": 729,
+    "title": "Effect of Reading Mastery on reading fluency",
+    "program": "Reading Mastery",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 57
+  },
+  {
+    "id": 729,
+    "title": "Effect of Reading Mastery on reading",
+    "program": "Reading Mastery",
+    "review": "English Language Learners",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 16
+  },
+  {
+    "id": 729,
+    "title": "Effect of Reading Mastery on knowledge of letters and sounds",
+    "program": "Reading Mastery",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 30
+  },
+  {
+    "id": 729,
+    "title": "Effect of Reading Mastery on reading comprehension (students with a learning disability)",
+    "program": "Reading Mastery",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 30
+  },
+  {
+    "id": 733,
+    "title": "Effect of Reading Plus on reading comprehension",
+    "program": "Reading Plus",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 13128
+  },
+  {
+    "id": 738,
+    "title": "Effect of Wilson Reading System on knowledge of letters and sounds",
+    "program": "Wilson Reading System",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 71
+  },
+  {
+    "id": 738,
+    "title": "Effect of Wilson Reading System on reading comprehension",
+    "program": "Wilson Reading System",
+    "review": "Beginning Reading",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 71
+  },
+  {
+    "id": 738,
+    "title": "Effect of Wilson Reading System on reading fluency",
+    "program": "Wilson Reading System",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 71
+  },
+  {
+    "id": 742,
+    "title": "Effect of READ 180 on knowledge of letters and sounds",
+    "program": "READ 180",
+    "review": "Adolescent Literacy",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 746
+  },
+  {
+    "id": 742,
+    "title": "Effect of READ 180 on reading comprehension",
+    "program": "READ 180",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Positive Effects",
+    "studies": 6,
+    "students": 3882
+  },
+  {
+    "id": 742,
+    "title": "Effect of READ 180 on reading and writing skills",
+    "program": "READ 180",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "Positive Effects",
+    "studies": 6,
+    "students": 6235
+  },
+  {
+    "id": 742,
+    "title": "Effect of READ 180 on reading fluency",
+    "program": "READ 180",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 561
+  },
+  {
+    "id": 743,
+    "title": "Effect of Lovaas Model of Applied Behavior Analysis on cognition",
+    "program": "Lovaas Model of Applied Behavior Analysis",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Cognition",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 28
+  },
+  {
+    "id": 743,
+    "title": "Effect of Lovaas Model of Applied Behavior Analysis on communication and language",
+    "program": "Lovaas Model of Applied Behavior Analysis",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Communication/ Language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 23
+  },
+  {
+    "id": 743,
+    "title": "Effect of Lovaas Model of Applied Behavior Analysis on functional abilities",
+    "program": "Lovaas Model of Applied Behavior Analysis",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Functional abilities",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 23
+  },
+  {
+    "id": 743,
+    "title": "Effect of Lovaas Model of Applied Behavior Analysis on social-emotional development",
+    "program": "Lovaas Model of Applied Behavior Analysis",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Social-emotional development",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 23
+  },
+  {
+    "id": 745,
+    "title": "Effect of Advancement via Individual Determination (AVID) program on reading comprehension",
+    "program": "Advancement via Individual Determination (AVID) program",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 96
+  },
+  {
+    "id": 750,
+    "title": "Effect of Core-Plus Mathematics on math",
+    "program": "Core-Plus Mathematics",
+    "review": "High School Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1050
+  },
+  {
+    "id": 752,
+    "title": "Effect of First Step to Success on emotional problems",
+    "program": "First Step to Success",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Emotional/internal behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 46
+  },
+  {
+    "id": 752,
+    "title": "Effect of First Step to Success on disruptive behavior",
+    "program": "First Step to Success",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "External behavior",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 243
+  },
+  {
+    "id": 752,
+    "title": "Effect of First Step to Success on other academic performance",
+    "program": "First Step to Success",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Other academic performance",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 194
+  },
+  {
+    "id": 752,
+    "title": "Effect of First Step to Success on reading",
+    "program": "First Step to Success",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 193
+  },
+  {
+    "id": 752,
+    "title": "Effect of First Step to Success on social outcomes",
+    "program": "First Step to Success",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Social outcomes",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 197
+  },
+  {
+    "id": 753,
+    "title": "Effect of I CAN Learn on math",
+    "program": "I CAN Learn",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 9886
+  },
+  {
+    "id": 759,
+    "title": "Effect of Repeated Reading on knowledge of letters and sounds",
+    "program": "Repeated Reading",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 62
+  },
+  {
+    "id": 759,
+    "title": "Effect of Repeated Reading on reading comprehension",
+    "program": "Repeated Reading",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 78
+  },
+  {
+    "id": 759,
+    "title": "Effect of Repeated Reading on reading fluency",
+    "program": "Repeated Reading",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 62
+  },
+  {
+    "id": 759,
+    "title": "Effect of Repeated Reading on reading",
+    "program": "Repeated Reading",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Reading achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 62
+  },
+  {
+    "id": 762,
+    "title": "Effect of Spelling Mastery on writing",
+    "program": "Spelling Mastery",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Writing achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 70
+  },
+  {
+    "id": 763,
+    "title": "Effect of Social Skills Training on cognition",
+    "program": "Social Skills Training",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Cognition",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 65
+  },
+  {
+    "id": 763,
+    "title": "Effect of Social Skills Training on social-emotional development",
+    "program": "Social Skills Training",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Social-emotional development",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 135
+  },
+  {
+    "id": 764,
+    "title": "Effect of Milieu Teaching on communication and language",
+    "program": "Milieu Teaching",
+    "review": "Early Childhood Education for Children with Disabilities",
+    "outcome": "Communication/ Language",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 40
+  },
+  {
+    "id": 766,
+    "title": "Effect of The Incredible Years on disruptive behavior",
+    "program": "The Incredible Years",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "External behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 51
+  },
+  {
+    "id": 766,
+    "title": "Effect of The Incredible Years on social outcomes",
+    "program": "The Incredible Years",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Social outcomes",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 51
+  },
+  {
+    "id": 767,
+    "title": "Effect of Coping Power on disruptive behavior",
+    "program": "Coping Power",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "External behavior",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 650
+  },
+  {
+    "id": 767,
+    "title": "Effect of Coping Power on social outcomes",
+    "program": "Coping Power",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Social outcomes",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 332
+  },
+  {
+    "id": 773,
+    "title": "Effect of Student Team Reading and Writing (STRW) on reading comprehension",
+    "program": "Student Team Reading and Writing (STRW)",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 5209
+  },
+  {
+    "id": 773,
+    "title": "Effect of Student Team Reading and Writing (STRW) on reading and writing skills",
+    "program": "Student Team Reading and Writing (STRW)",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 3986
+  },
+  {
+    "id": 776,
+    "title": "Effect of Chemistry That Applies on science",
+    "program": "Chemistry That Applies",
+    "review": "Science",
+    "outcome": "Science Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2280
+  },
+  {
+    "id": 780,
+    "title": "Effect of Astronomy Resources for Intercurricular Elementary Science (ARIES): Exploring Motion and Forces on science",
+    "program": "Astronomy Resources for Intercurricular Elementary Science (ARIES): Exploring Motion and Forces",
+    "review": "Science",
+    "outcome": "Science Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 2381
+  },
+  {
+    "id": 781,
+    "title": "Effect of Technology Enhanced Elementary and Middle School Science (TEEMSS) on science",
+    "program": "Technology Enhanced Elementary and Middle School Science (TEEMSS)",
+    "review": "Science",
+    "outcome": "Science Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 181
+  },
+  {
+    "id": 783,
+    "title": "Effect of Early Risers on academic achievement",
+    "program": "Early Risers",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 389
+  },
+  {
+    "id": 783,
+    "title": "Effect of Early Risers on emotional problems",
+    "program": "Early Risers",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Emotional/internal behavior",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 181
+  },
+  {
+    "id": 783,
+    "title": "Effect of Early Risers on disruptive behavior",
+    "program": "Early Risers",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "External behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 380
+  },
+  {
+    "id": 783,
+    "title": "Effect of Early Risers on social outcomes",
+    "program": "Early Risers",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Social outcomes",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 380
+  },
+  {
+    "id": 784,
+    "title": "Effect of Great Explorations in Math and Science (GEMS) Space Science Sequence on science",
+    "program": "Great Explorations in Math and Science (GEMS) Space Science Sequence",
+    "review": "Science",
+    "outcome": "Science Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2594
+  },
+  {
+    "id": 789,
+    "title": "Effect of Great Explorations in Math and Science (GEMS) The Real Reasons for Seasons on science",
+    "program": "Great Explorations in Math and Science (GEMS) The Real Reasons for Seasons",
+    "review": "Science",
+    "outcome": "Science Achievement",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 2408
+  },
+  {
+    "id": 790,
+    "title": "Effect of LANGUAGE! on reading comprehension",
+    "program": "LANGUAGE!",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 632
+  },
+  {
+    "id": 790,
+    "title": "Effect of LANGUAGE! on reading fluency",
+    "program": "LANGUAGE!",
+    "review": "Adolescent Literacy",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 640
+  },
+  {
+    "id": 794,
+    "title": "Effect of DreamBox Learning on math",
+    "program": "DreamBox Learning",
+    "review": "Elementary School Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 557
+  },
+  {
+    "id": 795,
+    "title": "Effect of Fast Track: Elementary School on emotional problems",
+    "program": "Fast Track: Elementary School",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Emotional/internal behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 855
+  },
+  {
+    "id": 795,
+    "title": "Effect of Fast Track: Elementary School on disruptive behavior",
+    "program": "Fast Track: Elementary School",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "External behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 860
+  },
+  {
+    "id": 795,
+    "title": "Effect of Fast Track: Elementary School on reading",
+    "program": "Fast Track: Elementary School",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Reading achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 551
+  },
+  {
+    "id": 795,
+    "title": "Effect of Fast Track: Elementary School on social outcomes",
+    "program": "Fast Track: Elementary School",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Social outcomes",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 844
+  },
+  {
+    "id": 797,
+    "title": "Effect of Linked Learning Communities on academic achievement",
+    "program": "Linked Learning Communities",
+    "review": "Developmental Education",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 2241
+  },
+  {
+    "id": 797,
+    "title": "Effect of Linked Learning Communities on enrolling in college",
+    "program": "Linked Learning Communities",
+    "review": "Developmental Education",
+    "outcome": "Access and enrollment",
+    "rating": "No Discernible Effects",
+    "studies": 4,
+    "students": 5302
+  },
+  {
+    "id": 797,
+    "title": "Effect of Linked Learning Communities on finishing college",
+    "program": "Linked Learning Communities",
+    "review": "Developmental Education",
+    "outcome": "Attainment",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1534
+  },
+  {
+    "id": 797,
+    "title": "Effect of Linked Learning Communities on earning credits and staying in college",
+    "program": "Linked Learning Communities",
+    "review": "Developmental Education",
+    "outcome": "Credit accumulation and persistence",
+    "rating": "No Discernible Effects",
+    "studies": 4,
+    "students": 5302
+  },
+  {
+    "id": 797,
+    "title": "Effect of Linked Learning Communities on progress in catch-up courses",
+    "program": "Linked Learning Communities",
+    "review": "Developmental Education",
+    "outcome": "Progress in developmental education",
+    "rating": "No Discernible Effects",
+    "studies": 4,
+    "students": 5302
+  },
+  {
+    "id": 798,
+    "title": "Effect of Developmental Summer Bridge Programs on academic achievement",
+    "program": "Developmental Summer Bridge Programs",
+    "review": "Developmental Education",
+    "outcome": "Academic achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1318
+  },
+  {
+    "id": 798,
+    "title": "Effect of Developmental Summer Bridge Programs on enrolling in college",
+    "program": "Developmental Summer Bridge Programs",
+    "review": "Developmental Education",
+    "outcome": "Access and enrollment",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1318
+  },
+  {
+    "id": 798,
+    "title": "Effect of Developmental Summer Bridge Programs on earning credits and staying in college",
+    "program": "Developmental Summer Bridge Programs",
+    "review": "Developmental Education",
+    "outcome": "Credit accumulation and persistence",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1318
+  },
+  {
+    "id": 801,
+    "title": "Effect of My Teaching Partner-Secondary (MPT-S) on academic achievement",
+    "program": "My Teaching Partner-Secondary (MPT-S)",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1267
+  },
+  {
+    "id": 803,
+    "title": "Effect of TAP: The System for Teacher and Student Advancement on academic achievement",
+    "program": "TAP: The System for Teacher and Student Advancement",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Academic achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 28
+  },
+  {
+    "id": 804,
+    "title": "Effect of New Teacher Center Induction Model on keeping teachers at a school",
+    "program": "New Teacher Center Induction Model",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Teacher retention at the school",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 413
+  },
+  {
+    "id": 804,
+    "title": "Effect of New Teacher Center Induction Model on keeping teachers in the profession",
+    "program": "New Teacher Center Induction Model",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Teacher retention in the profession",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 413
+  },
+  {
+    "id": 804,
+    "title": "Effect of New Teacher Center Induction Model on keeping teachers in a district",
+    "program": "New Teacher Center Induction Model",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Teacher retention in the school district",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 413
+  },
+  {
+    "id": 806,
+    "title": "Effect of University of Chicago School Mathematics Project (UCSMP) Multiple Courses on math",
+    "program": "University of Chicago School Mathematics Project (UCSMP) Multiple Courses",
+    "review": "Secondary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 62
+  },
+  {
+    "id": 814,
+    "title": "Effect of Summer Counseling on enrolling in college",
+    "program": "Summer Counseling",
+    "review": "Transition to College",
+    "outcome": "Access and enrollment",
+    "rating": "Mixed Effects",
+    "studies": 5,
+    "students": 13614
+  },
+  {
+    "id": 814,
+    "title": "Effect of Summer Counseling on earning credits",
+    "program": "Summer Counseling",
+    "review": "Transition to College",
+    "outcome": "Credit accumulation",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1397
+  },
+  {
+    "id": 815,
+    "title": "Effect of First Year Experience Courses for Students in Developmental Education on academic achievement",
+    "program": "First Year Experience Courses for Students in Developmental Education",
+    "review": "Developmental Education",
+    "outcome": "Academic achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 911
+  },
+  {
+    "id": 815,
+    "title": "Effect of First Year Experience Courses for Students in Developmental Education on earning credits and staying in college",
+    "program": "First Year Experience Courses for Students in Developmental Education",
+    "review": "Developmental Education",
+    "outcome": "Credit accumulation and persistence",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 911
+  },
+  {
+    "id": 815,
+    "title": "Effect of First Year Experience Courses for Students in Developmental Education on progress in catch-up courses",
+    "program": "First Year Experience Courses for Students in Developmental Education",
+    "review": "Developmental Education",
+    "outcome": "Progress in developmental education",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 911
+  },
+  {
+    "id": 816,
+    "title": "Effect of Saxon Algebra I on algebra",
+    "program": "Saxon Algebra I",
+    "review": "Secondary Mathematics",
+    "outcome": "Algebra",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 198
+  },
+  {
+    "id": 818,
+    "title": "Effect of Cognitive Tutor Algebra I on algebra",
+    "program": "Cognitive Tutor Algebra I",
+    "review": "Secondary Mathematics",
+    "outcome": "Algebra",
+    "rating": "Positive Effects",
+    "studies": 5,
+    "students": 6854
+  },
+  {
+    "id": 818,
+    "title": "Effect of Cognitive Tutor Algebra I on math",
+    "program": "Cognitive Tutor Algebra I",
+    "review": "Secondary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 658
+  },
+  {
+    "id": 819,
+    "title": "Effect of Cognitive Tutor Geometry on geometry",
+    "program": "Cognitive Tutor Geometry",
+    "review": "Secondary Mathematics",
+    "outcome": "Geometry",
+    "rating": "Potentially Negative Effects",
+    "studies": 1,
+    "students": 669
+  },
+  {
+    "id": 824,
+    "title": "Effect of Summer bridge programs on finishing college",
+    "program": "Summer bridge programs",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Attainment",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2222
+  },
+  {
+    "id": 825,
+    "title": "Effect of First year experience courses on academic achievement",
+    "program": "First year experience courses",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 2505
+  },
+  {
+    "id": 825,
+    "title": "Effect of First year experience courses on finishing college",
+    "program": "First year experience courses",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Attainment",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 8290
+  },
+  {
+    "id": 825,
+    "title": "Effect of First year experience courses on earning credits and staying in college",
+    "program": "First year experience courses",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Credit accumulation and persistence",
+    "rating": "Potentially Positive Effects",
+    "studies": 3,
+    "students": 11455
+  },
+  {
+    "id": 1022,
+    "title": "Effect of Word Generation on reading comprehension",
+    "program": "Word Generation",
+    "review": "English Language Learners",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 241
+  },
+  {
+    "id": 1022,
+    "title": "Effect of Word Generation on command of English",
+    "program": "Word Generation",
+    "review": "English Language Learners",
+    "outcome": "English language proficiency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 241
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on enrolling in college",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "Access and enrollment",
+    "rating": "Positive Effects",
+    "studies": 4,
+    "students": 67474
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on finishing college",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "Attainment",
+    "rating": "Positive Effects",
+    "studies": 5,
+    "students": 77249
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on high school attendance",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "Attendance (high school)",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1554
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on being ready for college",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "College Readiness",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1355
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on finishing high school",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "Completing school",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 4052
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on earning credits",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "Credit accumulation",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 56370
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on grades in college",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "General academic achievement (college)",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 455
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on academic achievement in high school",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "General academic achievement (high school)",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 2817
+  },
+  {
+    "id": 1043,
+    "title": "Effect of Dual Enrollment Programs on staying in school",
+    "program": "Dual Enrollment Programs",
+    "review": "Transition to College",
+    "outcome": "Staying in School",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 676
+  },
+  {
+    "id": 1072,
+    "title": "Effect of Accelerated Study in Associate Programs (ASAP) on enrolling in college",
+    "program": "Accelerated Study in Associate Programs (ASAP)",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Access and enrollment",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 2397
+  },
+  {
+    "id": 1072,
+    "title": "Effect of Accelerated Study in Associate Programs (ASAP) on finishing college",
+    "program": "Accelerated Study in Associate Programs (ASAP)",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Attainment",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 2397
+  },
+  {
+    "id": 1072,
+    "title": "Effect of Accelerated Study in Associate Programs (ASAP) on earning credits and staying in college",
+    "program": "Accelerated Study in Associate Programs (ASAP)",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Credit accumulation and persistence",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 2397
+  },
+  {
+    "id": 1077,
+    "title": "Effect of Xtreme Reading on reading comprehension",
+    "program": "Xtreme Reading",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 2329
+  },
+  {
+    "id": 1077,
+    "title": "Effect of Xtreme Reading on reading and writing skills",
+    "program": "Xtreme Reading",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 1870
+  },
+  {
+    "id": 1092,
+    "title": "Effect of TNTP Teaching Fellows on math",
+    "program": "TNTP Teaching Fellows",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 4116
+  },
+  {
+    "id": 1117,
+    "title": "Effect of Social Belonging on academic achievement",
+    "program": "Social Belonging",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Academic achievement",
+    "rating": "Mixed Effects",
+    "studies": 6,
+    "students": 3640
+  },
+  {
+    "id": 1117,
+    "title": "Effect of Social Belonging on enrolling in college",
+    "program": "Social Belonging",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "College Enrollment",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 1893
+  },
+  {
+    "id": 1117,
+    "title": "Effect of Social Belonging on progress in college",
+    "program": "Social Belonging",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Progressing in College",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 2484
+  },
+  {
+    "id": 1166,
+    "title": "Effect of National Board for Professional Teaching Standards (NBPTS) Certification on reading and writing",
+    "program": "National Board for Professional Teaching Standards (NBPTS) Certification",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "English language arts achievement",
+    "rating": "No Discernible Effects",
+    "studies": 4,
+    "students": 1242454
+  },
+  {
+    "id": 1166,
+    "title": "Effect of National Board for Professional Teaching Standards (NBPTS) Certification on math",
+    "program": "National Board for Professional Teaching Standards (NBPTS) Certification",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 1316146
+  },
+  {
+    "id": 1175,
+    "title": "Effect of Math Expressions on math",
+    "program": "Math Expressions",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 4202
+  },
+  {
+    "id": 1181,
+    "title": "Effect of Literacy Design Collaborative (LDC) on reading and writing skills",
+    "program": "Literacy Design Collaborative (LDC)",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Literacy Achievement",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 31003
+  },
+  {
+    "id": 1181,
+    "title": "Effect of Literacy Design Collaborative (LDC) on social studies",
+    "program": "Literacy Design Collaborative (LDC)",
+    "review": "Teacher Training, Evaluation, and Compensation",
+    "outcome": "Social Studies Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 19962
+  },
+  {
+    "id": 1193,
+    "title": "Effect of Intelligent Tutoring for Structure Strategy (ITSS) on reading comprehension",
+    "program": "Intelligent Tutoring for Structure Strategy (ITSS)",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 6724
+  },
+  {
+    "id": 1194,
+    "title": "Effect of Integrated Basic Education and Skills Training (I-BEST) on earning credits",
+    "program": "Integrated Basic Education and Skills Training (I-BEST)",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Credit accumulation",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 42894
+  },
+  {
+    "id": 1194,
+    "title": "Effect of Integrated Basic Education and Skills Training (I-BEST) on earning a job credential",
+    "program": "Integrated Basic Education and Skills Training (I-BEST)",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Industry-recognized credential, certificate, or license completion",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 44367
+  },
+  {
+    "id": 1194,
+    "title": "Effect of Integrated Basic Education and Skills Training (I-BEST) on short-term earnings",
+    "program": "Integrated Basic Education and Skills Training (I-BEST)",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Short-Term Earnings",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 2519
+  },
+  {
+    "id": 1194,
+    "title": "Effect of Integrated Basic Education and Skills Training (I-BEST) on short-term employment",
+    "program": "Integrated Basic Education and Skills Training (I-BEST)",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Short-Term Employment",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2064
+  },
+  {
+    "id": 1195,
+    "title": "Effect of InsideTrack Coaching on finishing college",
+    "program": "InsideTrack Coaching",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Attainment",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1346
+  },
+  {
+    "id": 1195,
+    "title": "Effect of InsideTrack Coaching on earning credits and staying in college",
+    "program": "InsideTrack Coaching",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Credit accumulation and persistence",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 3527
+  },
+  {
+    "id": 1209,
+    "title": "Effect of Fraction Face-Off! on math",
+    "program": "Fraction Face-Off!",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1152
+  },
+  {
+    "id": 1209,
+    "title": "Effect of Fraction Face-Off! on geometry and measurement",
+    "program": "Fraction Face-Off!",
+    "review": "Primary Mathematics",
+    "outcome": "Geometry and Measurement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 212
+  },
+  {
+    "id": 1209,
+    "title": "Effect of Fraction Face-Off! on number and operations",
+    "program": "Fraction Face-Off!",
+    "review": "Primary Mathematics",
+    "outcome": "Number and Operations",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1152
+  },
+  {
+    "id": 1241,
+    "title": "Effect of Functional Behavioral Assessment-based Interventions on problem behavior",
+    "program": "Functional Behavioral Assessment-based Interventions",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "Problem behavior",
+    "rating": "Potentially Positive Effects",
+    "studies": 8,
+    "students": 21
+  },
+  {
+    "id": 1241,
+    "title": "Effect of Functional Behavioral Assessment-based Interventions on school engagement",
+    "program": "Functional Behavioral Assessment-based Interventions",
+    "review": "Children Identified With Or At Risk For An Emotional Disturbance",
+    "outcome": "School engagement",
+    "rating": "Potentially Positive Effects",
+    "studies": 15,
+    "students": 32
+  },
+  {
+    "id": 1242,
+    "title": "Effect of Pivotal Response Training on communication and language",
+    "program": "Pivotal Response Training",
+    "review": "Children and Students with an Autism Spectrum Disorder",
+    "outcome": "Communication/ Language",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 85
+  },
+  {
+    "id": 1279,
+    "title": "Effect of Prentice Hall/Pearson Literature (2007-15) on reading comprehension",
+    "program": "Prentice Hall/Pearson Literature (2007-15)",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "No Discernible Effects",
+    "studies": 3,
+    "students": 4149
+  },
+  {
+    "id": 1279,
+    "title": "Effect of Prentice Hall/Pearson Literature (2007-15) on reading and writing skills",
+    "program": "Prentice Hall/Pearson Literature (2007-15)",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 2558
+  },
+  {
+    "id": 1284,
+    "title": "Effect of Achieve3000 on reading comprehension",
+    "program": "Achieve3000",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 12698
+  },
+  {
+    "id": 1284,
+    "title": "Effect of Achieve3000 on reading and writing skills",
+    "program": "Achieve3000",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 32110
+  },
+  {
+    "id": 1284,
+    "title": "Effect of Achieve3000 on reading fluency",
+    "program": "Achieve3000",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 14493
+  },
+  {
+    "id": 1287,
+    "title": "Effect of Leveled Literacy Intervention on knowledge of letters and sounds",
+    "program": "Leveled Literacy Intervention",
+    "review": "Beginning Reading",
+    "outcome": "Alphabetics",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 422
+  },
+  {
+    "id": 1287,
+    "title": "Effect of Leveled Literacy Intervention on reading fluency",
+    "program": "Leveled Literacy Intervention",
+    "review": "Beginning Reading",
+    "outcome": "Reading Fluency",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 281
+  },
+  {
+    "id": 1287,
+    "title": "Effect of Leveled Literacy Intervention on reading",
+    "program": "Leveled Literacy Intervention",
+    "review": "Beginning Reading",
+    "outcome": "Reading achievement",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 797
+  },
+  {
+    "id": 1291,
+    "title": "Effect of Green Dot Public Schools on reading and writing",
+    "program": "Green Dot Public Schools",
+    "review": "Charter Schools",
+    "outcome": "English language arts achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1865
+  },
+  {
+    "id": 1291,
+    "title": "Effect of Green Dot Public Schools on math",
+    "program": "Green Dot Public Schools",
+    "review": "Charter Schools",
+    "outcome": "General Mathematics Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2645
+  },
+  {
+    "id": 1291,
+    "title": "Effect of Green Dot Public Schools on school attendance",
+    "program": "Green Dot Public Schools",
+    "review": "Charter Schools",
+    "outcome": "School Attendance",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1578
+  },
+  {
+    "id": 1291,
+    "title": "Effect of Green Dot Public Schools on progress of students",
+    "program": "Green Dot Public Schools",
+    "review": "Charter Schools",
+    "outcome": "Student progression",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1024
+  },
+  {
+    "id": 1292,
+    "title": "Effect of Self-Regulated Strategy Development (SRSD) on writing",
+    "program": "Self-Regulated Strategy Development (SRSD)",
+    "review": "Students with a Specific Learning Disability",
+    "outcome": "Writing achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 9,
+    "students": 40
+  },
+  {
+    "id": 1326,
+    "title": "Effect of I CAN Learn Algebra on math",
+    "program": "I CAN Learn Algebra",
+    "review": "Secondary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 32
+  },
+  {
+    "id": 1370,
+    "title": "Effect of Class-Wide Function-Related Intervention Teams (CW-FIT) on student behavior",
+    "program": "Class-Wide Function-Related Intervention Teams (CW-FIT)",
+    "review": "Social, Emotional, and Behavioral Interventions",
+    "outcome": "Student Behavior",
+    "rating": "Positive Effects",
+    "studies": 6,
+    "students": 1000
+  },
+  {
+    "id": 1370,
+    "title": "Effect of Class-Wide Function-Related Intervention Teams (CW-FIT) on how teachers teach",
+    "program": "Class-Wide Function-Related Intervention Teams (CW-FIT)",
+    "review": "Social, Emotional, and Behavioral Interventions",
+    "outcome": "Teacher Practice",
+    "rating": "Positive Effects",
+    "studies": 5,
+    "students": 335
+  },
+  {
+    "id": 1373,
+    "title": "Effect of Science Teachers Learning through Lesson Analysis (STeLLA) on science",
+    "program": "Science Teachers Learning through Lesson Analysis (STeLLA)",
+    "review": "Science",
+    "outcome": "Science Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2823
+  },
+  {
+    "id": 1448,
+    "title": "Effect of Passport Reading Journeys on reading comprehension",
+    "program": "Passport Reading Journeys",
+    "review": "Adolescent Literacy",
+    "outcome": "Comprehension",
+    "rating": "Mixed Effects",
+    "studies": 3,
+    "students": 2001
+  },
+  {
+    "id": 1448,
+    "title": "Effect of Passport Reading Journeys on reading and writing skills",
+    "program": "Passport Reading Journeys",
+    "review": "Adolescent Literacy",
+    "outcome": "Literacy Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 3,
+    "students": 2316
+  },
+  {
+    "id": 1461,
+    "title": "Effect of Dual language programs on reading and writing",
+    "program": "Dual language programs",
+    "review": "English Language Arts Interventions",
+    "outcome": "General Literacy Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 844
+  },
+  {
+    "id": 1487,
+    "title": "Effect of Promoting Alternative THinking Strategies (PATHS) on academic achievement",
+    "program": "Promoting Alternative THinking Strategies (PATHS)",
+    "review": "Supportive Learning Environment Interventions",
+    "outcome": "Academic achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 1582
+  },
+  {
+    "id": 1487,
+    "title": "Effect of Promoting Alternative THinking Strategies (PATHS) on observed behavior",
+    "program": "Promoting Alternative THinking Strategies (PATHS)",
+    "review": "Supportive Learning Environment Interventions",
+    "outcome": "Observed individual behavior",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 113
+  },
+  {
+    "id": 1487,
+    "title": "Effect of Promoting Alternative THinking Strategies (PATHS) on student emotional status",
+    "program": "Promoting Alternative THinking Strategies (PATHS)",
+    "review": "Supportive Learning Environment Interventions",
+    "outcome": "Student emotional status",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 133
+  },
+  {
+    "id": 1487,
+    "title": "Effect of Promoting Alternative THinking Strategies (PATHS) on student social interaction",
+    "program": "Promoting Alternative THinking Strategies (PATHS)",
+    "review": "Supportive Learning Environment Interventions",
+    "outcome": "Student social interaction",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 133
+  },
+  {
+    "id": 1488,
+    "title": "Effect of Good Behavior Game on student behavior",
+    "program": "Good Behavior Game",
+    "review": "Social, Emotional, and Behavioral Interventions",
+    "outcome": "Student Behavior",
+    "rating": "Positive Effects",
+    "studies": 10,
+    "students": 3901
+  },
+  {
+    "id": 1488,
+    "title": "Effect of Good Behavior Game on how teachers teach",
+    "program": "Good Behavior Game",
+    "review": "Social, Emotional, and Behavioral Interventions",
+    "outcome": "Teacher Practice",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 8
+  },
+  {
+    "id": 1488,
+    "title": "Effect of Good Behavior Game on spelling and grammar in writing",
+    "program": "Good Behavior Game",
+    "review": "Social, Emotional, and Behavioral Interventions",
+    "outcome": "Writing Conventions",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 6
+  },
+  {
+    "id": 1488,
+    "title": "Effect of Good Behavior Game on how much students write",
+    "program": "Good Behavior Game",
+    "review": "Social, Emotional, and Behavioral Interventions",
+    "outcome": "Writing productivity",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 6
+  },
+  {
+    "id": 1489,
+    "title": "Effect of McREL Balanced Leadership on keeping school leaders",
+    "program": "McREL Balanced Leadership",
+    "review": "School Leadership",
+    "outcome": "School leader retention at the school",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 124
+  },
+  {
+    "id": 1517,
+    "title": "Effect of Bottom Line on enrolling in college",
+    "program": "Bottom Line",
+    "review": "Transition to College",
+    "outcome": "College Enrollment",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2422
+  },
+  {
+    "id": 1517,
+    "title": "Effect of Bottom Line on progress in college",
+    "program": "Bottom Line",
+    "review": "Transition to College",
+    "outcome": "Progressing in College",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 1429
+  },
+  {
+    "id": 1571,
+    "title": "Effect of University of Chicago School Mathematics Project (UCSMP) Transitions/Pre-transitions Math on algebra",
+    "program": "University of Chicago School Mathematics Project (UCSMP) Transitions/Pre-transitions Math",
+    "review": "Primary Mathematics",
+    "outcome": "Algebra",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 282
+  },
+  {
+    "id": 1571,
+    "title": "Effect of University of Chicago School Mathematics Project (UCSMP) Transitions/Pre-transitions Math on math",
+    "program": "University of Chicago School Mathematics Project (UCSMP) Transitions/Pre-transitions Math",
+    "review": "Primary Mathematics",
+    "outcome": "General Mathematics Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 3,
+    "students": 637
+  },
+  {
+    "id": 1572,
+    "title": "Effect of Leadership and Assistance for Science Education Reform (LASER) on science",
+    "program": "Leadership and Assistance for Science Education Reform (LASER)",
+    "review": "Science",
+    "outcome": "Science Achievement",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 6291
+  },
+  {
+    "id": 1581,
+    "title": "Effect of Year Up on earning a job credential",
+    "program": "Year Up",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Industry-recognized credential, certificate, or license completion",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 143
+  },
+  {
+    "id": 1581,
+    "title": "Effect of Year Up on medium-term earnings",
+    "program": "Year Up",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Medium-Term Earnings",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 135
+  },
+  {
+    "id": 1581,
+    "title": "Effect of Year Up on medium-term employment",
+    "program": "Year Up",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Medium-Term Employment",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 143
+  },
+  {
+    "id": 1581,
+    "title": "Effect of Year Up on short-term earnings",
+    "program": "Year Up",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Short-Term Earnings",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 1988
+  },
+  {
+    "id": 1581,
+    "title": "Effect of Year Up on short-term employment",
+    "program": "Year Up",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Short-Term Employment",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 143
+  },
+  {
+    "id": 1602,
+    "title": "Effect of Dana Center Mathematics Pathways on progress in college",
+    "program": "Dana Center Mathematics Pathways",
+    "review": "Developmental Education",
+    "outcome": "Progressing in College",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 11163
+  },
+  {
+    "id": 1602,
+    "title": "Effect of Dana Center Mathematics Pathways on progress in catch-up courses",
+    "program": "Dana Center Mathematics Pathways",
+    "review": "Developmental Education",
+    "outcome": "Progressing in Developmental Education",
+    "rating": "Positive Effects",
+    "studies": 3,
+    "students": 46012
+  },
+  {
+    "id": 1618,
+    "title": "Effect of Success Boston Coaching on academic achievement",
+    "program": "Success Boston Coaching",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 5543
+  },
+  {
+    "id": 1618,
+    "title": "Effect of Success Boston Coaching on progress in college",
+    "program": "Success Boston Coaching",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Progressing in College",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 8375
+  },
+  {
+    "id": 1623,
+    "title": "Effect of Single Stop on academic achievement",
+    "program": "Single Stop",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 10213
+  },
+  {
+    "id": 1623,
+    "title": "Effect of Single Stop on progress in college",
+    "program": "Single Stop",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Progressing in College",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 10231
+  },
+  {
+    "id": 1629,
+    "title": "Effect of Growth Mindset on academic achievement",
+    "program": "Growth Mindset",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Academic achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 5,
+    "students": 5301
+  },
+  {
+    "id": 1629,
+    "title": "Effect of Growth Mindset on enrolling in college",
+    "program": "Growth Mindset",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "College Enrollment",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 8194
+  },
+  {
+    "id": 1629,
+    "title": "Effect of Growth Mindset on progress in college",
+    "program": "Growth Mindset",
+    "review": "Supporting Postsecondary Success",
+    "outcome": "Progressing in College",
+    "rating": "No Discernible Effects",
+    "studies": 3,
+    "students": 8351
+  },
+  {
+    "id": 1846,
+    "title": "Effect of Pathway to Academic Success (Pathway Project) on reading and writing",
+    "program": "Pathway to Academic Success (Pathway Project)",
+    "review": "English Language Learners",
+    "outcome": "General Literacy Achievement",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2726
+  },
+  {
+    "id": 1846,
+    "title": "Effect of Pathway to Academic Success (Pathway Project) on spelling and grammar in writing",
+    "program": "Pathway to Academic Success (Pathway Project)",
+    "review": "English Language Learners",
+    "outcome": "Writing Conventions",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 2721
+  },
+  {
+    "id": 1846,
+    "title": "Effect of Pathway to Academic Success (Pathway Project) on quality of writing",
+    "program": "Pathway to Academic Success (Pathway Project)",
+    "review": "English Language Learners",
+    "outcome": "Writing Quality",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 444
+  },
+  {
+    "id": 1860,
+    "title": "Effect of Red Light, Purple Light (RLPL) on self-regulation",
+    "program": "Red Light, Purple Light (RLPL)",
+    "review": "Preparing Young Children for School",
+    "outcome": "Self-regulation",
+    "rating": "Potentially Positive Effects",
+    "studies": 2,
+    "students": 433
+  },
+  {
+    "id": 1882,
+    "title": "Effect of World of Words (WOW) on language skills",
+    "program": "World of Words (WOW)",
+    "review": "Preparing Young Children for School",
+    "outcome": "Language",
+    "rating": "Positive Effects",
+    "studies": 4,
+    "students": 992
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on earning credits",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Credit accumulation",
+    "rating": "Potentially Positive Effects",
+    "studies": 1,
+    "students": 958
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on earning a job credential",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Industry-recognized credential, certificate, or license completion",
+    "rating": "Positive Effects",
+    "studies": 2,
+    "students": 1301
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on long-term earnings",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Long-Term Earnings",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 410
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on medium-term earnings",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Medium-Term Earnings",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 410
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on medium-term employment",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Medium-Term Employment",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 343
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on earning a degree",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Postsecondary degree attainment",
+    "rating": "Potentially Negative Effects",
+    "studies": 2,
+    "students": 1301
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on short-term earnings",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Short-Term Earnings",
+    "rating": "No Discernible Effects",
+    "studies": 1,
+    "students": 410
+  },
+  {
+    "id": 1946,
+    "title": "Effect of Project QUEST on short-term employment",
+    "program": "Project QUEST",
+    "review": "Postsecondary Career and Technical Education (CTE) Interventions",
+    "outcome": "Short-Term Employment",
+    "rating": "No Discernible Effects",
+    "studies": 2,
+    "students": 1555
+  },
+  {
+    "id": 2151,
+    "title": "Effect of Building Blocks on math",
+    "program": "Building Blocks",
+    "review": "Preparing Young Children for School",
+    "outcome": "Mathematics",
+    "rating": "Potentially Positive Effects",
+    "studies": 3,
+    "students": 3221
+  }
+]

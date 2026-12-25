@@ -530,8 +530,8 @@ A second outside review suggested more sources, mostly for fields with little th
 | Source | Adapter | What it gives | Trap |
 | --- | --- | --- | --- |
 | [US Preventive Services Task Force](https://uspstf.ahrq.gov/uspstf/topic_search_results?topic_status=P) ([may be reproduced unchanged, with credit](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/copyright-notice)) | `uspstf` | Grades for screening, counseling and preventive medicines, one page for each group of people. A and B are confirmed, C is mixed, D is not found, and I is open. The question is whether the benefits outweigh the harms | Its API needs approval, so the pages are read, five seconds apart. A topic can grade two services for the same people. They share a page, or have none when the grades differ. The text of a recommendation is not kept, because some name doses |
-| [Community Preventive Services Task Force](https://thecommunityguide.cdc.gov/media/pdf/cpstf-finding-lists/CPSTF-All-Findings-508.pdf) (public domain) | `community-guide` | 215 findings on what improves the health of a community, such as helmet laws and water fluoridation, as of November 2024. Copied once | **`thecommunityguide.org` now belongs to somebody else** and shows other content. The findings moved to [CDC Stacks](https://stacks.cdc.gov/collection_community_guide). 10 findings on schools are left out |
-| 43 reviews under CC BY, 25 of them from the Campbell Collaboration, found through Europe PMC | `policy-reviews` | 65 questions on energy, climate policy, nature, farming, road safety, crime and social policy. Copied once | Each quotes the sentence that decides it. "Insufficient" evidence is open, and an effect that was looked for and is absent is not found. Reviews of schools' teaching and of medicine, preprints and protocols are left out |
+| [Community Preventive Services Task Force](https://thecommunityguide.cdc.gov/media/pdf/cpstf-finding-lists/CPSTF-All-Findings-508.pdf) (public domain) | `community-guide` | 225 findings on what improves the health of a community, such as helmet laws and water fluoridation, as of November 2024. Copied once | **`thecommunityguide.org` now belongs to somebody else** and shows other content. The findings moved to [CDC Stacks](https://stacks.cdc.gov/collection_community_guide). |
+| 43 reviews under CC BY, 25 of them from the Campbell Collaboration, found through Europe PMC | `policy-reviews` | 65 questions on energy, climate policy, nature, farming, road safety, crime and social policy. Copied once | Each quotes the sentence that decides it. "Insufficient" evidence is open, and an effect that was looked for and is absent is not found. Reviews of medicine, preprints and protocols are left out |
 | [RTA List of Open Problems](https://www.cs.tau.ac.il/~nachum/rtaloop/) in rewriting (no license, no `robots.txt`) | `rtaloop` | 58 of 107 problems: those that can be answered with yes or no | Not kept up. Seven open entries have an answer, or part of one, in the comments on their own page, and one has it in a later paper, so they get no page. The rest are "listed as open", which says that we have not checked |
 | [TLCA List of Open Problems](https://tlca.di.unito.it/opltlca/) in lambda calculus (no license) | `tlca` | 13 of 26 problems, chosen the same way | Last edited in 2014. Formulas are pictures with a description |
 
@@ -554,9 +554,18 @@ A second outside review suggested more sources, mostly for fields with little th
 - **[What Works Climate Solutions](https://www.pik-potsdam.de/en/output/projects/all/1145).** The project began in 2026 and has no data yet. Its first review, on energy at home, is in `policy-reviews`.
 - **TCS questions on Stack Exchange.** `robots.txt` closes the whole site.
 
-**Could be added:**
+### Education
 
-- **[What Works Clearinghouse](https://ies.ed.gov/ncee/wwc/StudyFindings).** What works in schools, from the US Department of Education, with an open download and a rating for each finding. Education is not a field of the site for now.
+The owner asked for education on the same day, once it had a field of its own.
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [What Works Clearinghouse practice guides](https://ies.ed.gov/ncee/wwc/PracticeGuides) of the US Department of Education ([public domain](https://ies.ed.gov/ncee/wwc/PermissionsAndDisclaimers)) | `wwc-guides` | About 150 pieces of advice for teachers and schools. Strong evidence is confirmed, moderate evidence is a candidate, and minimal evidence is open | A guide that a newer one replaced stays on the site with a note, and gets no page. Our short word for what a guide is about is in the adapter. A new guide shows its full title instead |
+| [What Works Clearinghouse program reviews](https://ies.ed.gov/ncee/wwc/StudyFindings) (the same) | `wwc-programs` | 468 ratings of 189 programs, one for each outcome. Copied once from the download of December 2026 | "Potentially positive" often rests on one study, so it is a candidate. The 405 entries without a study that counts have no rating and no page. The entries differ only by name, so they count in groups |
+| 25 more reviews under CC BY, 20 of them from the Campbell Collaboration | `policy-reviews` | 29 questions, such as class size, homework and learning styles | The review on [centre-based early education](https://doi.org/10.1002/cl2.1363) is left out, because its verdicts differ by comparison and are of low certainty |
+| Community Preventive Services Task Force | `community-guide` | Its 10 findings on schools, such as full-day kindergarten | |
+
+**Not usable:** the [Teaching and Learning Toolkit](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit) of the Education Endowment Foundation turns away programs.
 
 ## Settled questions outside mathematics
 

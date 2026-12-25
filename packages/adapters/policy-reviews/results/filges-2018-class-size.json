@@ -1,0 +1,26 @@
+{
+  "doi": "10.4073/csr.2018.10",
+  "published": "2018-10-11",
+  "title": "Small class sizes for improving student achievement in primary and secondary schools: a systematic review",
+  "authors": "Filges et al. (2018)",
+  "results": {
+    "reading": {
+      "title": "Do smaller classes improve reading?",
+      "topic": "Class size",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "an effect of reducing class size on reading achievement",
+      "finding": "There is some evidence to suggest that there is an effect of reducing class size on reading achievement, although the effect is very small",
+      "effect": "SMD 0.11 (95% CI 0.05 to 0.16)"
+    },
+    "mathematics": {
+      "title": "Do smaller classes improve math?",
+      "topic": "Class size",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "no significant effect on mathematics achievement",
+      "finding": "There is no significant effect on mathematics achievement, though the average is negative",
+      "effect": "SMD −0.03 (95% CI −0.22 to 0.16)"
+    }
+  }
+}

@@ -31,6 +31,8 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'uniprot',
   'uspstf',
   'vista-enhancers',
+  'wwc-guides',
+  'wwc-programs',
 ]);
 
 /** The problems whose wording comes from one of these sources. */

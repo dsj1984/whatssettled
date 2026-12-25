@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/cl2.1059",
+  "published": "2019-11-07",
+  "title": "The effect of linguistic comprehension instruction on generalized language and reading comprehension skills: A systematic review",
+  "authors": "Rogde et al. (2019)",
+  "results": {
+    "reading": {
+      "title": "Does teaching vocabulary and spoken language improve reading comprehension?",
+      "topic": "Reading",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "no immediate effects",
+      "finding": "Linguistic comprehension instruction has no immediate effects on generalized outcomes of reading comprehension"
+    }
+  }
+}

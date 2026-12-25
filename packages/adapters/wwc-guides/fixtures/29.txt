@@ -1,0 +1,93 @@
+<strong>Released: </strong>March 2022
+</span>
+<br />
+<br />
+<br />
+</div>
+</div>
+<div class="page-header underGuide" style="width: 65%; margin-bottom: 27px;">Providing Reading Interventions for Students in Grades 4–9</div>
+</div>
+<!-- tabs -->
+<ul id="practiceGuideTabs" class="nav nav-tabs">
+<li class="active"><a href="#tab-summary" aria-label="summary" aria-current="page" data-toggle="tab">Recommendations</a></li>
+<li><a href="#tab-details" aria-label="details" data-toggle="tab">Details</a></li>
+<li><a href="#tab-panel" aria-label="panel" data-toggle="tab">Panel</a></li>
+<li><a href="#tab-resource" aria-controls="panel" data-toggle="tab">Related Resources</a></li>
+</ul>
+<!-- tab panels -->
+<div id="practiceGuideTabContent" class="tab-content">
+<!-- summary -->
+<div role="tabpanel" class="tab-pane active" id="tab-summary">
+<div class="wwc-info-block glossary-tooltip">
+This practice guide provides four evidence-based recommendations that teachers can use to deliver reading interventions to meet the needs of their students.
+</div>
+<!-- recommendations -->
+<div class="row pgrContainer" style="margin-left: 0px; margin-right: 0px;">
+<div id="pgr1" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">1</div>
+<div class="pull-right">
+<div class="tier-t1"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt90" style="display:block; cursor: pointer;" data-toggle="tooltip" name="Strong Evidence" data-original-title="" title="">
+</span>
+</div>
+<div class="pgrText">
+Build students' decoding skills so they can read complex multisyllabic words
+</div>
+</div>
+<div id="pgr1DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr2" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">2</div>
+<div class="pull-right">
+<div class="tier-t1"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt90" style="display:block; cursor: pointer;" data-toggle="tooltip" name="Strong Evidence" data-original-title="" title="">
+</span>
+</div>
+<div class="pgrText">
+Provide purposeful fluency-building activities to help students read effortlessly
+</div>
+</div>
+<div id="pgr2DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr3" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">3</div>
+<div class="pull-right">
+<div class="tier-t1"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt90" style="display:block; cursor: pointer;" data-toggle="tooltip" name="Strong Evidence" data-original-title="" title="">
+</span>
+</div>
+<div class="pgrText">
+<p style="margin-bottom:3px;">
+Routinely use a set of comprehension-building practices to help students make sense of the text
+</p>
+<ul style="list-style-type:none;margin-bottom:2px;">
+<li>Part 3A.	Build students’ world and word knowledge so they can make sense of the text</li>
+<li>Part 3B.	Consistently provide students with opportunities to ask and answer questions to better understand the
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; text they read</li>
+<li>Part 3C.	Teach students a routine for determining the gist of a short section of text</li>
+<li>Part 3D.	Teach students to monitor their comprehension as they read </li>
+</ul>
+<br>
+</div>
+</div>
+<div id="pgr3DetailContainer" class="pgrDetailContainer col-md-12"></div>
+<div id="pgr4" class="pgr col-md-12" style="width:100%;height:auto;">
+<div class="pgrNumber pull-left">4</div>
+<div class="pull-right">
+<div class="tier-t2"></div>
+</div>
+<div class="pull-right">
+<a class="glossary-term tt71" style="display: block; cursor: pointer;" data-toggle="tooltip" name="Moderate Evidence" data-original-title="" title="">
+</div>
+<div class="pgrText">
+Provide students with opportunities to practice making sense of stretch text (i.e., challenging text) that will expose them to complex ideas and information
+</div>
+</div>
+<div id="pgr4DetailContainer" class="pgrDetailContainer col-md-12"></div>
+</div>
+<!-- recommendation details -->
+<div
