@@ -12,11 +12,11 @@ import type { CurrentVersions } from './versions.ts';
 
 /**
  * How many problems may have an explanation. In mathematics, the first 26 and the 100
- * well-known ones that the owner approved on 2026-12-24. In other fields, a first few of
- * the 150 approved on 2026-12-25. Raise a number in a pull request, once the latest texts
+ * well-known ones that the owner approved on 2026-12-24. In other fields, the 150 well-known
+ * ones approved on 2026-12-25. Raise a number in a pull request, once the latest texts
  * have been read and the cost of more is approved.
  */
-const MAX_BY_WORDING: Readonly<Record<Wording, number>> = { formal: 126, words: 12 };
+const MAX_BY_WORDING: Readonly<Record<Wording, number>> = { formal: 126, words: 150 };
 export const MAX_EXPLAINED = MAX_BY_WORDING.formal + MAX_BY_WORDING.words;
 
 export interface Candidate {
