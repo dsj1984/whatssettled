@@ -499,6 +499,7 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
   grammar: { name: 'Grammar', field: 'linguistics' },
   'language-families': { name: 'Language families', field: 'linguistics' },
   'writing-systems': { name: 'Writing systems', field: 'linguistics', tier: 'interpretive' },
+  'research-on-research': { name: 'Research on research', field: '33' },
 };
 
 /**

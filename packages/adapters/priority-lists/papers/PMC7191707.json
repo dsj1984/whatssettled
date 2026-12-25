@@ -1,0 +1,23 @@
+{
+  "year": "2020",
+  "doi": "10.1186/s41073-020-00092-1",
+  "title": "The limitations to our understanding of peer review",
+  "authors": "Tennant and Ross-Hellauer",
+  "published": "2020-04-30",
+  "license": "CC-BY-4.0",
+  "word": "outstanding issues",
+  "topic": "Peer review",
+  "subfield": "own:research-on-research",
+  "questions": {
+    "2": "Which specific [open peer review] systems (run via journals or third-party services) do users (within differing disciplines) most prefer?",
+    "3": "What measures might further incentivise uptake of [open peer review]?",
+    "4": "How fixed are attitudes to the various facets of [open peer review] and how might they be changed?",
+    "5": "How might shifting attitudes towards [open peer review] impact willingness to engage with the process?",
+    "6": "What are attitudes to [open peer review] for research outputs other than journal articles (e.g. data, software, conference submissions, project proposals, etc.)?",
+    "7": "How have attitudes [towards open peer review] changed over time?",
+    "8": "To what extent are attitudes and practices regarding [open peer review] consistent?",
+    "9": "Is an openly participatory process more attractive to reviewers, and is it more effective than traditional peer review?",
+    "10": "Does openness change the demographic participation in peer review, for authors, editors, and reviewers?",
+    "11": "[Does] knowledge that review reports will be publicised deter reviewers from accepting requests for review?"
+  }
+}

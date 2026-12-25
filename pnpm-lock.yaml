@@ -692,6 +692,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/research-methods:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/roman-roads:
     dependencies:
       '@whatssettled/adapter-kit':

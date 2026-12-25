@@ -1,0 +1,23 @@
+{
+  "year": "2018",
+  "doi": "10.21428/62b3421f",
+  "title": "A Grand Challenges-Based Research Agenda for Scholarly Communication and Information Science",
+  "authors": "Altman et al.",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research agenda",
+  "topic": "Scholarly knowledge",
+  "subfield": "own:research-on-research",
+  "questions": {
+    "2": "How can we develop theories and methods that could reliably summarize the strength of evidence for scholarly knowledge claims?",
+    "3": "What are the determinants of scholarly and public trust in scholarly knowledge claims—and how do these relate to the strength of evidence?",
+    "5": "What are the drivers for engagement and participation in scholarly knowledge creation, discovery and curation?",
+    "6": "What approaches to describe, preserve, and transmit tacit knowledge and other non-textual knowledge can be generalized and scaled?",
+    "7": "What measures and algorithms are most effective for summarizing scholarly outputs at scale?",
+    "8": "What information architecture, semantic analysis, and computational infrastructure is needed to meaningfully link scholarly knowledge across sources and fields of study?",
+    "10": "What changes in the scholarly ecosystem would enable sustainable intergenerational open access to knowledge?",
+    "11": "What are the most effective modalities for sharing knowledge across different regions and communities, and promoting mutual learning across community boundaries?",
+    "12": "How has the discovery and hosting of open-access content on proprietary infrastructure (e.g. SSRN, bepress, Google Scholar) created or mitigated barriers to accessing that content?",
+    "13": "What creates incentives for stakeholders to use open software, interoperable standards, and [programming interfaces]?"
+  }
+}

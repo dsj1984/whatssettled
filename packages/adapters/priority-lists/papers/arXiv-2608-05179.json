@@ -1,0 +1,20 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2608.05179",
+  "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+  "authors": "Ding et al.",
+  "published": "2026-06-29",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "AI that does research",
+  "subfield": "own:research-on-research",
+  "tasks": true,
+  "questions": {
+    "1": "AI scientists: when [an internal metric] tracks scientific validity and how to detect when it does not",
+    "2": "AI scientists: evaluators that test whether results actually revise hypotheses, not merely whether a pipeline re-ran",
+    "3": "AI scientists: methods that verify [the novelty of] a claim against the literature at the rate agents generate ideas",
+    "4": "AI scientists: reviewers that are separate from the generator and robust to prompt injection and self-preference",
+    "5": "AI scientists: benchmarks whose validity survives train–test overlap and search-time leakage",
+    "6": "AI scientists: a shared record [of hypotheses, made before testing them,] that curbs result selection and metric-driven problem selection"
+  }
+}

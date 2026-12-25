@@ -633,6 +633,41 @@ The rules of grammar are quoted from tables S2 and S4 of the supplement, and the
 - **Papers called "challenges" or "open questions"** at Europe PMC, about 230 under CC BY. Going by their titles, and the text of four, all but one describe work to be done, or are about patients or software.
 - **Every one of the 8,600 languages of Glottolog.** That a language belongs to a family was hardly ever a question.
 
+### Research on research
+
+Checked 2026-12-25. How research is reviewed, checked, repeated and combined, and how far AI can do it. All of it is CC BY 4.0.
+
+**Open questions,** in `priority-lists`:
+
+| Source | What it gives |
+| --- | --- |
+| [Tennant and Ross-Hellauer (2020)](https://doi.org/10.1186/s41073-020-00092-1) | 10 questions about open peer review, and 25 of the 46 topics in its table 1. The others repeat a question or say too little alone |
+| [Ross-Hellauer et al. (2023)](https://doi.org/10.1371/journal.pbio.3002255) | 3 on open peer review |
+| [Valdez et al. (2020)](https://doi.org/10.12688/f1000research.26594.1) | 10 on errors and transparency |
+| [Beecher et al. (2022)](https://doi.org/10.1016/j.jclinepi.2022.08.002) | 10 on rapid reviews. The license is the one Europe PMC and OpenAlex give, because the copy at PubMed Central shows only a notice of the publisher |
+| [Healy et al. (2018)](https://doi.org/10.1186/s13063-018-2544-4) and [Brunsdon et al. (2019)](https://doi.org/10.1186/s13063-019-3687-7) | 31 on joining a clinical trial and staying in it |
+| [Kearney et al. (2017)](https://doi.org/10.1111/hex.12583) | 3 on patients who help to run trials. Its other topics are not worded as questions |
+| [Altman et al. (2018)](https://doi.org/10.21428/62b3421f) | 10 on scholarly knowledge, such as how to summarize the strength of evidence |
+| [Ding et al. (2026)](https://doi.org/10.48550/arXiv.2608.05179) | 6 open problems of AI that does research, such as independent review |
+
+**Questions that were tested,** in `research-methods`. Each review pools the experiments of others. Titles are in our words, and the finding is quoted.
+
+| Source | What it gives | How it is read |
+| --- | --- | --- |
+| [Parker et al. (2026)](https://doi.org/10.1002/14651858.MR000013.pub7), Cochrane | 12 of 65 ways to get people to join a trial | "High" certainty is confirmed, or not found where it says "little or no difference". "Very uncertain" is open. Results of low and moderate certainty have no page |
+| [Edwards et al. (2023)](https://doi.org/10.1002/14651858.MR000008.pub5), Cochrane | 24 ways to get a questionnaire answered | Only results pooled from ten trials or more. An effect is confirmed when its 95% interval leaves out 1. Without one it was not found, or is mixed when I² is 75% or more. Left out are results with signs of selection bias, two whose interval ends at 1, and one whose words and number disagree |
+| [Bruce et al. (2016)](https://doi.org/10.1186/s12916-016-0631-5) | 7 changes to peer review, such as training and hidden names | As its text puts it. The gain from a statistician is open, because the review asks for it to be repeated elsewhere. Reviewing time is left out, because the abstract and the discussion disagree |
+
+Edwards et al. warn that an average may mean little where trials differ much, so each page shows that difference.
+
+**Looked at and not used:**
+
+- **Without a license that allows quoting:** Dalmia's "Empirical Questions in Metascience", the Trial Forge questions of 2024, the SWAT Store, and Cochrane's reviews on retention (2021) and on training reviewers (2023).
+- **With a license that is too narrow:** arXiv 2606.25057 and 2509.14189 (CC BY-NC-SA), 2405.06563 (CC BY-SA), and 2604.27924, 2605.03202 and 2111.07533 (arXiv's own license).
+- **Closed to automated readers:** the top 20 on co-production (2026), the open-science list of health psychology, the Royal Society's "Science in the age of AI", and a report from Mainz.
+- **Topics and no questions:** the agendas for trial methods (PMC13884582), global health trials (PMC5798175) and reproducibility (PMC13330243).
+- **Single experiments** on peer review, such as the one on language models at ICML 2026. One experiment does not settle a question.
+
 ### History
 
 Checked 2026-12-25. Only questions that evidence can settle: who wrote something, what a coded document says, where a thing is, whether a find is real.

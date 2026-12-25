@@ -61,3 +61,11 @@ it('has astronomy as a field with parts, which OpenAlex files under physics', ()
   expect(placeOfCode('3106')?.rows[0]).toMatchObject({ id: 'physics', name: 'Physics' });
   expect(OPEN_FIELDS.has('astronomy')).toBe(true);
 });
+
+it('files research on research as a part of the social sciences', () => {
+  expect(placeOfCode('own:research-on-research')).toMatchObject({
+    field: '33',
+    tier: 'empirical',
+    rows: [{ parent_id: null }, { name: 'Research on research' }],
+  });
+});
