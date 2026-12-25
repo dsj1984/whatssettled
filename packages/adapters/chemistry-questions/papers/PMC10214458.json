@@ -1,0 +1,17 @@
+{
+  "doi": "10.1021/acs.chemrev.2c00751",
+  "title": "Nanoporous Gold: From Structure Evolution to Functional Properties in Catalysis and Electrochemistry",
+  "authors": "Wittstock and others",
+  "year": "2023",
+  "published": "2023-05-03",
+  "license": "CC-BY-4.0",
+  "topic": "Nanoporous gold",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "How does nanoporous gold activate oxygen?",
+      "quote": "In spite of extensive research efforts, the detailed molecular-level mechanism of O2 activation on NPG remains a matter of debate.",
+      "word": "a matter of debate"
+    }
+  }
+}

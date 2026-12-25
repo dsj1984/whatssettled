@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/jmicro/dfaf053",
+  "title": "Radiation-induced short-range order in ceramics",
+  "authors": "Ishimaru",
+  "year": "2025",
+  "published": "2025-12-02",
+  "license": "CC-BY-4.0",
+  "topic": "Boron carbide",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "How does boron carbide lose its crystal order under radiation?",
+      "quote": "Although the amorphization mechanism of B4C in radiation environments has been extensively studied, it remains unclear due to limited knowledge of amorphous structures.",
+      "word": "remains unclear"
+    }
+  }
+}

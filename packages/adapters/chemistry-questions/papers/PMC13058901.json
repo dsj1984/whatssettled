@@ -1,0 +1,17 @@
+{
+  "doi": "10.1107/S205252062600003X",
+  "title": "The Ammann–Kramer–Neri tiling model of a P-ZnMgEr Bergman-type quasicrystal based on in-house X-ray diffraction",
+  "authors": "Buganski and others",
+  "year": "2026",
+  "published": "2026-02-10",
+  "license": "CC-BY-4.0",
+  "topic": "Quasicrystals",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Do clusters of atoms hold quasicrystals together, or are they only a way to describe them?",
+      "quote": "Whether clusters truly act as structure-stabilizing units remains unresolved.",
+      "word": "remains unresolved"
+    }
+  }
+}

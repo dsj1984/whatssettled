@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano16110693",
+  "title": "Research Progress and Prospects of Ultra-High-Temperature Ceramics: Experimentation, Multiscale Simulation and Data-Driven Design",
+  "authors": "Qu and others",
+  "year": "2026",
+  "published": "2026-06-01",
+  "license": "CC-BY-4.0",
+  "topic": "Ceramics for extreme heat",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "Does entropy really stabilize high-entropy ceramics?",
+      "quote": "However, the applicability of the term “high-entropy” has been widely debated because the precise role of entropy in stabilizing these systems remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

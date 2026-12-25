@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma15217862",
+  "title": "Effect of Air Storage on Stress Corrosion Cracking of ZK60 Alloy Induced by Preliminary Immersion in NaCl-Based Corrosion Solution",
+  "authors": "Merson and others",
+  "year": "2022",
+  "published": "2022-11-07",
+  "license": "CC-BY-4.0",
+  "topic": "Magnesium alloys",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "What is the nature of stress corrosion cracking in magnesium alloys?",
+      "quote": "Nevertheless, understanding the mechanisms governing PESCC is of great importance because it sheds light on the nature of SCC, which is still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

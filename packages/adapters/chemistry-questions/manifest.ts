@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'chemistry-questions',
-  name: 'Open questions in papers on chemistry',
+  name: 'Open questions in papers on chemistry and materials',
   homeUrl: 'https://europepmc.org',
   role: 'reference',
   kind: 'file',

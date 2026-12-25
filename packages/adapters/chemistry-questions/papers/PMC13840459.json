@@ -1,0 +1,27 @@
+{
+  "doi": "10.1140/epje/s10189-026-00651-2",
+  "title": "Roadmap for adaptive wetting",
+  "authors": "Aland and others",
+  "year": "2026",
+  "published": "2026-12-05",
+  "license": "CC-BY-4.0",
+  "topic": "Wetting of soft surfaces",
+  "subfield": "2508",
+  "questions": {
+    "1": {
+      "title": "Does the surface stress of silicone rubber depend strongly on how far it is stretched?",
+      "quote": "Despite extensive theoretical and experimental work, it remains unresolved whether the surface stress of PDMS-based materials exhibits substantial strain dependence under typical wetting conditions.",
+      "word": "remains unresolved"
+    },
+    "2": {
+      "title": "How small can a drop on a soft surface be before continuum models fail?",
+      "quote": "A key open question for the field, however, is to what extent the continuum models are reliable for experimental soft matter systems; in particular at small scales where stress and deformation become significant.",
+      "word": "open question"
+    },
+    "3": {
+      "title": "Where does the energy go when drops slide on liquid-like silicone layers?",
+      "quote": "Some work has examined the slipperiness on liquid-like PDMS layers, but it is still unclear which dissipation mechanism dominates.",
+      "word": "is still unclear"
+    }
+  }
+}

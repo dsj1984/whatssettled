@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/adma.202105844",
+  "title": "Tin Halide Perovskites: From Fundamental Properties to Solar Cells",
+  "authors": "Pitaro and others",
+  "year": "2021",
+  "published": "2021-10-28",
+  "license": "CC-BY-4.0",
+  "topic": "Perovskite solar cells",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Why do tin perovskites of the same composition take on different crystal structures?",
+      "quote": "Nonetheless, it remains unclear how and when exotic structures are formed, alongside the question why Sn-based structures show polymorphs with the same chemical composition.",
+      "word": "remains unclear"
+    }
+  }
+}

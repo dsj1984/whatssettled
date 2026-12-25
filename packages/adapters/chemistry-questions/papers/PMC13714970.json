@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fchem.2026.1928154",
+  "title": "Advances in catalytic hydrogen storage materials: progress, breakthroughs, and challenges toward scalable applications",
+  "authors": "Shulin and others",
+  "year": "2026",
+  "published": "2026-10-14",
+  "license": "CC-BY-4.0",
+  "topic": "Storing hydrogen",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "How much does spillover add to the hydrogen that materials can store?",
+      "quote": "Despite experimental evidence of spillover in several material systems, the exact extent of its contribution remains under debate since it is difficult to isolate and quantify independently of other hydrogen transport and adsorption mechanisms.",
+      "word": "remains under debate"
+    }
+  }
+}

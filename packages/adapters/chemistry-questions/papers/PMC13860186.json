@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma19234960",
+  "title": "Tensile-Induced Polymorphic Transformation of Isotactic Polybutene-1: Multiscale Structural Evolution, Mechanisms and Performance Regulation",
+  "authors": "Wang and others",
+  "year": "2026",
+  "published": "2026-11-23",
+  "license": "CC-BY-4.0",
+  "topic": "Polymer crystals",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "Can stretching polybutene-1 give its stable crystal form directly, also in thick melt-processed parts?",
+      "quote": "Whether such bypassing can be reproduced in bulk melt-processed articles, and whether tensile or shear flow can stabilize form I′ during deformation, remains the central open question.",
+      "word": "open question"
+    }
+  }
+}

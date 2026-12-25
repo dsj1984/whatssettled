@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma12182927",
+  "title": "Functional Ferroic Domain Walls for Nanoelectronics",
+  "authors": "Sharma and others",
+  "year": "2019",
+  "published": "2019-09-10",
+  "license": "CC-BY-4.0",
+  "topic": "Ferroelectrics",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "How do domain walls in ferroelectrics produce a voltage under light?",
+      "quote": "So far, it has been only established that ferroelectric domain walls play an important role in the PV effect, but their exact mechanism is still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

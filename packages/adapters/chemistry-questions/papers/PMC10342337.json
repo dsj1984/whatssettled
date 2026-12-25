@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16134562",
+  "title": "A Review on Controlling Grain Boundary Character Distribution during Twinning-Related Grain Boundary Engineering of Face-Centered Cubic Materials",
+  "authors": "Zhang and others",
+  "year": "2023",
+  "published": "2023-06-24",
+  "license": "CC-BY-4.0",
+  "topic": "Twins in annealed metals",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "How do twins form in metals when they are annealed?",
+      "quote": "Although the growth accident theory has been widely accepted by many researchers, there is still no consensus on the formation mechanisms of annealing twins.",
+      "word": "no consensus"
+    }
+  }
+}

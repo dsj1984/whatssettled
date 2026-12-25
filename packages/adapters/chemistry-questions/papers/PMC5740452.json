@@ -1,0 +1,25 @@
+{
+  "doi": "10.1107/S2053273317016540",
+  "title": "Quasicrystals: What do we know? What do we want to know? What can we know?",
+  "authors": "Steurer",
+  "year": "2018",
+  "published": "2018-01-01",
+  "license": "CC-BY-2.0",
+  "word": "Open questions",
+  "topic": "Quasicrystals",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Can stable QCs [quasicrystals] with symmetries other than five-, eight-, ten- and 12-fold symmetries exist in intermetallics or in other chemical compounds?"
+    },
+    "2": {
+      "title": "Do true quaternary and higher multinary QCs [quasicrystals] exist?"
+    },
+    "3": {
+      "title": "Are unary QCs [quasicrystals of one element] possible under extreme pressure?"
+    },
+    "4": {
+      "title": "Why are almost all known crystal structures periodic and only a few quasiperiodic?"
+    }
+  }
+}

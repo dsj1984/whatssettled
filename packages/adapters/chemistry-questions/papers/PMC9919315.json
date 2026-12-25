@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16031276",
+  "title": "Functionalized Fullerenes and Their Applications in Electrochemistry, Solar Cells, and Nanoelectronics",
+  "authors": "Paukov and others",
+  "year": "2023",
+  "published": "2023-02-02",
+  "license": "CC-BY-4.0",
+  "topic": "Fullerenes",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "How do fullerenes form in flames?",
+      "quote": "However, the actual mechanism of fullerene creation in flames is as yet unknown.",
+      "word": "unknown"
+    }
+  }
+}

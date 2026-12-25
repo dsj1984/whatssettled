@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41467-022-35711-6",
+  "title": "Revealing the relationship between liquid fragility and medium-range order in silicate glasses",
+  "authors": "Shi and others",
+  "year": "2023",
+  "published": "2023-01-03",
+  "license": "CC-BY-4.0",
+  "topic": "Silicate glass",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "Why do two standard ways of measuring the fragility of molten silicate glass disagree?",
+      "quote": "An empirical equation (mvis = 1.289mDSC – 4.326) has been proposed to correct the measured mDSC values to mvis values for silicate glasses, even though there is no consensus on the origin of the discrepancy.",
+      "word": "no consensus"
+    }
+  }
+}

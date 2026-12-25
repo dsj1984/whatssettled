@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16247677",
+  "title": "Review and Assessment of Fatigue Delamination Damage of Laminated Composite Structures",
+  "authors": "Deng and others",
+  "year": "2023",
+  "published": "2023-12-16",
+  "license": "CC-BY-4.0",
+  "topic": "Layered composites",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "How does the order of light and heavy loads change the way cracks grow between the layers of a composite?",
+      "quote": "There is no consensus on the mechanism and effect of fatigue load sequence for delamination propagation.",
+      "word": "no consensus"
+    }
+  }
+}

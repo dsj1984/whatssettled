@@ -1,0 +1,26 @@
+{
+  "doi": "10.1039/d6ra05306h",
+  "title": "Cold sintering of ceramics: interfacial mechanisms, structure–property relationships, and multifunctional applications",
+  "authors": "Rahimi Mamaghani and Parvin",
+  "year": "2026",
+  "published": "2026-08-14",
+  "license": "CC-BY-3.0",
+  "word": "unresolved",
+  "topic": "Cold sintering",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "Which way of moving matter dominates when ceramics are sintered cold, below 300 °C?",
+      "quote": "However, the literature does not yet provide a consensus regarding the dominant transport mechanism governing all cold-sintered ceramics."
+    },
+    "2": {
+      "title": "Do the grain boundaries of cold-sintered ceramics settle toward equilibrium during long use?",
+      "quote": "A critical unresolved question concerns whether the nonequilibrium grain boundaries generated during CSP evolve toward equilibrium configurations during long-term operation.",
+      "word": "unresolved question"
+    },
+    "3": {
+      "title": "Why do cold-sintered dielectrics withstand higher electric fields?",
+      "quote": "Although enhanced breakdown strength is one of the most frequently reported advantages of CSP-derived dielectrics, the governing mechanisms remain under active debate."
+    }
+  }
+}

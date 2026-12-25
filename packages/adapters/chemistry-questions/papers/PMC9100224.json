@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma15092990",
+  "title": "Fabrication and Optical Characterization of VO2-Based Thin Films Deposited on Practical Float Glass by Magnetron Sputtering and Professional Annealing",
+  "authors": "Chu and others",
+  "year": "2022",
+  "published": "2022-04-20",
+  "license": "CC-BY-4.0",
+  "topic": "Smart windows",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Do electrons or the crystal lattice drive the change of vanadium dioxide from insulator to metal?",
+      "quote": "The mechanism of W doping to reduce the phase transition temperature of VO2 is still under debate, just like the debate between Peierls mechanism and Mott mechanism for the intrinsic phase transition of pure VO2.",
+      "word": "still under debate"
+    }
+  }
+}

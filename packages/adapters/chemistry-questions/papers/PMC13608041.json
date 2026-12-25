@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma19183873",
+  "title": "Current Development of Geological Disposal Facilities: A Comprehensive Review of Corrosion and Microbially Influenced Corrosion of Nuclear Waste Canisters",
+  "authors": "Mumford and others",
+  "year": "2026",
+  "published": "2026-09-11",
+  "license": "CC-BY-4.0",
+  "topic": "Containers for nuclear waste",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Do sulfides that form on titanium weaken its resistance to corrosion?",
+      "quote": "Additionally, the extent to which TiS2 and TiOS formation enhances or weakens titanium’s corrosion resistance is still debated.",
+      "word": "is still debated"
+    }
+  }
+}

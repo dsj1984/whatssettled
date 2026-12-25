@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s11671-016-1769-y",
+  "title": "XPS Depth Profile Analysis of Zn3N2 Thin Films Grown at Different N2/Ar Gas Flow Rates by RF Magnetron Sputtering",
+  "authors": "Haider",
+  "year": "2017",
+  "published": "2017-01-04",
+  "license": "CC-BY-4.0",
+  "topic": "Zinc nitride",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "What is the optical band gap of zinc nitride?",
+      "quote": "The optical band gap varies between 1.23 and 3.2 eV which is still controversial.",
+      "word": "is still controversial"
+    }
+  }
+}

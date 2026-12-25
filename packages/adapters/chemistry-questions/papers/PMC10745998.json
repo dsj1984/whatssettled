@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/molecules28248134",
+  "title": "A Review of Dual-Emission Carbon Dots and Their Applications",
+  "authors": "Ma and others",
+  "year": "2023",
+  "published": "2023-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Carbon dots",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "Why do carbon dots glow?",
+      "quote": "Because various CDs can be synthesized through different routes using multiple raw materials, the PL mechanism of CDs is still under debate among researchers.",
+      "word": "still under debate"
+    }
+  }
+}

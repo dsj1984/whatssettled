@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/nsr/nwaf081",
+  "title": "How to accelerate the inorganic materials synthesis: from computational guidelines to data-driven method?",
+  "authors": "Wu and others",
+  "year": "2025",
+  "published": "2025-03-04",
+  "license": "CC-BY-4.0",
+  "topic": "Making inorganic materials",
+  "subfield": "2505",
+  "questions": {
+    "1": {
+      "title": "How do inorganic compounds form in reactions between solids?",
+      "quote": "Unlike organic synthesis, the mechanisms involved in inorganic solid-state synthesis processes remain unclear.",
+      "word": "remain unclear"
+    }
+  }
+}

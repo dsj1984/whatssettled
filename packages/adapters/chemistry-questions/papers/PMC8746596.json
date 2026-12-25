@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano12010140",
+  "title": "Investigation of Fast-Charging and Degradation Processes in 3D Silicon–Graphite Anodes",
+  "authors": "Zheng and others",
+  "year": "2021",
+  "published": "2021-12-31",
+  "license": "CC-BY-4.0",
+  "topic": "Silicon anodes",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Which lithium silicide forms while a silicon anode is charged?",
+      "quote": "Whether a-Li3.5Si or Li3.16Si is formed in this voltage range is still debated in the literature.",
+      "word": "is still debated"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano11030723",
+  "title": "Recent Developments in Lanthanide-Doped Alkaline Earth Aluminate Phosphors with Enhanced and Long-Persistent Luminescence",
+  "authors": "Kim and Grzyb",
+  "year": "2021",
+  "published": "2021-03-13",
+  "license": "CC-BY-4.0",
+  "topic": "Materials that glow in the dark",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "What does dysprosium do in materials that glow in the dark?",
+      "quote": "Although codoping with lanthanide ions is known to significantly improve the luminescence, the exact role of Dy3+ in host materials remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

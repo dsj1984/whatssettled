@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16134614",
+  "title": "Research Progress of Electroplated Nanotwinned Copper in Microelectronic Packaging",
+  "authors": "Chen and others",
+  "year": "2023",
+  "published": "2023-06-26",
+  "license": "CC-BY-4.0",
+  "topic": "Nanotwinned copper",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "How does copper with nanometer-sized twins form during electroplating?",
+      "quote": "Although many researchers have worked hard to find out the formation mechanism (as mentioned in Section 3.1 and Section 3.2), the root cause remains unknown due to its difficulty of observation.",
+      "word": "remains unknown"
+    }
+  }
+}

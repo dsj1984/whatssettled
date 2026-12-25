@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s11671-017-2308-1",
+  "title": "Fermi Level Tuning of ZnO Films Through Supercycled Atomic Layer Deposition",
+  "authors": "Huang and others",
+  "year": "2017",
+  "published": "2017-09-19",
+  "license": "CC-BY-4.0",
+  "topic": "Zinc oxide",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Why does zinc oxide conduct electrons even when nothing was added to it?",
+      "quote": "The origin of the intrinsic n-type conductivity in ZnO films is still controversial.",
+      "word": "is still controversial"
+    }
+  }
+}

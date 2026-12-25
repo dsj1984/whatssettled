@@ -1,0 +1,22 @@
+{
+  "doi": "10.3390/polym18233017",
+  "title": "Delamination in CFRP and GFRP Composites Under Low- and High-Velocity Impact: A Comparative Review (2022–2026)",
+  "authors": "Demiral and others",
+  "year": "2026",
+  "published": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "topic": "Layered composites",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "Does a slanted impact do more or less damage to the layers of a fiber composite than a straight one?",
+      "quote": "Open questions include whether obliquity raises or lowers resistance, whether delamination area rises monotonically with velocity, whether FEM or particle methods should be preferred, and how much delamination matters at hypervelocity.",
+      "word": "Open questions"
+    },
+    "2": {
+      "title": "Does the area where layers separate shrink again at higher impact speeds, whatever the projectile?",
+      "quote": "Open questions include whether delamination area is non-monotonic with velocity for all projectile types, since evidence comes mainly from brittle projectiles, and how curvature can raise resistance while producing extensive delamination.",
+      "word": "Open questions"
+    }
+  }
+}

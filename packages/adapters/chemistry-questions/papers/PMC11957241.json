@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/nsr/nwaf079",
+  "title": "Rekindling hopes for lithium-sulfur batteries",
+  "authors": "Qu and Su",
+  "year": "2025",
+  "published": "2025-02-28",
+  "license": "CC-BY-4.0",
+  "topic": "Lithium-sulfur batteries",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Does sulfur turn directly into lithium sulfide in solid-state batteries?",
+      "quote": "In ASSLSBs, it remains debated whether S₈ undergoes a direct conversion to Li₂S without forming polysulfide intermediates, which partially results in sluggish sulfur redox kinetics compared to liquid-state systems.",
+      "word": "remains debated"
+    }
+  }
+}

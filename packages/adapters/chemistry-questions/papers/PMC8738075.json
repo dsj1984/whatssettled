@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fchem.2021.803509",
+  "title": "Progress in Synthesis of Conductive Polymer Poly(3,4-Ethylenedioxythiophene)",
+  "authors": "Nie and others",
+  "year": "2021",
+  "published": "2021-12-24",
+  "license": "CC-BY-4.0",
+  "topic": "Conducting polymers",
+  "subfield": "2507",
+  "questions": {
+    "1": {
+      "title": "Does a PEDOT film grow from the bottom up or from the top down?",
+      "quote": "The PEDOT film-forming mechanism could be “bottom-up” when the oxidant mixture diffuses upward or “top-down” when the monomer diffuses downward, but this speculation is still debated.",
+      "word": "is still debated"
+    }
+  }
+}

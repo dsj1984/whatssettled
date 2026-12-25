@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ijms272210469",
+  "title": "Degradation of Perovskite Solar Cells at the Molecular Level Under Terrestrial and Space Conditions: From Bond Chemistry and Defect Dynamics to Device Failure",
+  "authors": "Akylbayeva and others",
+  "year": "2026",
+  "published": "2026-11-20",
+  "license": "CC-BY-4.0",
+  "topic": "Perovskite solar cells",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Which ion causes most of the hysteresis of perovskite solar cells?",
+      "quote": "The studies probed different devices and time windows; which ion dominates hysteresis remains open.",
+      "word": "remains open"
+    }
+  }
+}

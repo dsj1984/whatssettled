@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-024-54852-w",
+  "title": "Combined effect of interstitial-substitutional elements on dislocation dynamics in nitrogen-added austenitic stainless steels",
+  "authors": "Kawahara and others",
+  "year": "2024",
+  "published": "2024-02-22",
+  "license": "CC-BY-4.0",
+  "topic": "Stainless steel with nitrogen",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Do chromium and nitrogen atoms form pairs in stainless steel?",
+      "quote": "There have been several studies of Cr–N pairs by TEM, APT, mechanical testing and extended X-ray absorption fine structure investigations, while the presence of Cr–N pairs is still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

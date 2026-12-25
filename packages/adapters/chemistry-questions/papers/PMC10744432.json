@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma16247541",
+  "title": "A Narrative Review on Polycrystalline Ceramics for Dental Applications and Proposed Update of a Classification System",
+  "authors": "Benalcázar-Jalkh and others",
+  "year": "2023",
+  "published": "2023-12-07",
+  "license": "CC-BY-4.0",
+  "topic": "Zirconia for teeth",
+  "subfield": "2503",
+  "questions": {
+    "1": {
+      "title": "Why does water slowly weaken zirconia ceramics?",
+      "quote": "Theories based on the interaction between water molecules and zirconia grains increasing the tension in the material have been proposed as the mechanism by which LTD occurs in 3Y-TZP, but there is no consensus in the literature.",
+      "word": "no consensus"
+    }
+  }
+}
