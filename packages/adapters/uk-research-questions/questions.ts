@@ -42,7 +42,7 @@ export function standsAlone(question: string): boolean {
   );
 }
 
-/** The first line that fits decides. The subjects are those of OpenAlex. */
+/** The first line that fits decides. The subjects are those of OpenAlex, or parts of our own. */
 const BY_WORDS: readonly (readonly [RegExp, string])[] = [
   [/\b(?:touris\w+|visitors?|sports?|leisure)\b/i, '1409'],
   [/\b(?:arts|culture|cultural|heritage|museums?|music|creative)\b/i, '3316'],
@@ -61,7 +61,7 @@ const BY_WORDS: readonly (readonly [RegExp, string])[] = [
   [/\b(?:soils?|crops?|farm\w*|agricultur\w+|livestock)\b/i, '1102'],
   [/\b(?:pollut\w+|air quality|emissions|chemicals?|waste)\b/i, '2310'],
   [/\b(?:climate|flood\w*|net zero|carbon)\b/i, '2306'],
-  [/\b(?:AI|artificial intelligence|machine learning|algorithm\w*)\b/i, '1702'],
+  [/\b(?:AI|artificial intelligence|machine learning|algorithm\w*)\b/i, 'own:ai-in-society'],
   [/\b(?:cyber\w*|encryption)\b/i, '1705'],
   [
     /\b(?:fraud|corrupt\w*|crim\w+|offend\w*|reoffend\w*|prison\w*|courts?|justice|victims?|violence|knife|drugs?|traffick\w+|abuse|exploitation|illicit|laundering)\b/i,
@@ -117,7 +117,7 @@ const BY_OFFICE: Readonly<Record<string, string>> = {
   'Food Standards Scotland': '1106',
 };
 
-/** The subfield of OpenAlex, or null when nothing says what the question is about. */
+/** The code of the subject, or null when nothing says what the question is about. */
 export function subfieldOf(question: string, department: string): string | null {
   return BY_WORDS.find(([words]) => words.test(question))?.[1] ?? BY_OFFICE[department] ?? null;
 }

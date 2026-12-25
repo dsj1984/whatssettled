@@ -1440,7 +1440,7 @@ body[data-area="all"] {
 
   /* home */
   /*
-   * The page is about 71rem tall on a desktop. A taller window shares its spare
+   * The page is about 73rem tall on a desktop. A taller window shares its spare
    * height between the parts. A shorter one gets none, to keep scrolling low.
    */
   main:has(.hero) {
@@ -1448,7 +1448,7 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 71rem) * 0.18, 3.5rem);
+      --air: clamp(0rem, (100vh - 73rem) * 0.18, 3.5rem);
     }
   }
   .hero {

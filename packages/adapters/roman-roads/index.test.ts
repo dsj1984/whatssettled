@@ -28,7 +28,7 @@ it.each([
   const record = readItem(adapter, item).find(({ native_id }) => native_id === id);
   if (!record) throw new Error(`${id} is missing`);
   expect(emitFacts(adapter, record)).toMatchObject({
-    page: { key: `roman-road:${id}`, title, subfields: ['1204'] },
+    page: { key: `roman-road:${id}`, title, subfields: ['own:roman-roads'] },
     positions: [{ value }],
   });
 });

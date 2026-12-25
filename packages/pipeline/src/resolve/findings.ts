@@ -38,6 +38,15 @@ const PSYCHOLOGY = '32';
 /** Fields where a second subject that is medical makes the paper medical too. */
 const NEAR_HEALTH: readonly string[] = ['11', '15', '16', '22', '23', '25'];
 
+/**
+ * Broad subfields of OpenAlex, and the narrower ones that say better where a paper belongs
+ * when OpenAlex names both. Such as a paper on how children develop, and on schools.
+ */
+const NARROWER: Readonly<Record<string, readonly string[]>> = {
+  '3204': ['3304'],
+  '3312': ['3308', '3320', '3321'],
+};
+
 const subjectsSchema = z.array(
   z.object({ field: z.string(), subfield: z.string(), name: z.string() }),
 );
@@ -57,18 +66,19 @@ export function placeOf(
     ({ field, subfield }) =>
       isMedicalSubject(`fields/${field}`) || isMedicalSubject(`subfields/${subfield}`),
   );
-  for (const { field, subfield } of subjects) {
+  for (const { field, subfield: broad } of subjects) {
+    const subfield =
+      subjects.find((each) => NARROWER[broad]?.includes(each.subfield))?.subfield ?? broad;
     const place = placeOfSubfield(subfield);
     const mind = subfield === COGNITIVE_NEUROSCIENCE ? fieldByNumber(PSYCHOLOGY) : null;
     const [parent, part] = mind ? [mind, place?.rows[1]] : (place?.rows ?? []);
-    if (!place || !parent || !tiers.includes(parent.tier)) continue;
+    if (!place || !parent || !tiers.includes(mind ? parent.tier : place.tier)) continue;
     if (!isOpen(mind ? PSYCHOLOGY : place.field)) continue;
     if (!mind && isMedical && NEAR_HEALTH.includes(field)) continue;
-    // A subfield that is a whole field here.
-    if (!part) return place;
+    if (!mind || !part) return place;
     const id = `${parent.id}/${part.id.split('/').at(-1)}`;
     return {
-      field: mind ? PSYCHOLOGY : field,
+      field: PSYCHOLOGY,
       tier: parent.tier,
       rows: [parent, { ...part, id, parent_id: parent.id }],
     };

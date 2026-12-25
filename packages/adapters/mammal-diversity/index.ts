@@ -104,7 +104,7 @@ export const adapter = defineAdapter({
         names: [common, name],
         label: 'The species',
         // Ecology, Evolution, Behavior and Systematics.
-        subfields: ['1105'],
+        subfields: ['own:species'],
         opens: true,
       },
       statements: [

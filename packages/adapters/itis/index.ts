@@ -140,7 +140,7 @@ export const adapter = defineAdapter({
         title: `Is ${name} a species of its own?`,
         names: [name],
         label: 'The species',
-        subfields: ['1105'],
+        subfields: ['own:species'],
         opens: false,
       },
       statements: [

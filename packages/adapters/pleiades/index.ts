@@ -50,7 +50,7 @@ export const adapter = defineAdapter({
       names: [name],
       label: 'The place',
       question: null,
-      subfield: '1204',
+      subfield: 'own:lost-places',
       tier: 'interpretive',
       value: 'stated_open',
       word: 'unlocated',
