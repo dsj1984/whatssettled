@@ -9,6 +9,7 @@ import {
   sha256Hex,
 } from '@whatssettled/core';
 import type { ExtraReading } from './extra-reading.ts';
+import { ABOUT_NOT, meaningOfNot, refutedIn } from './negation.ts';
 import { isReadable, type ReferenceReader, wikipediaTitle } from './references.ts';
 import type { CurrentVersions } from './versions.ts';
 
@@ -104,20 +105,22 @@ export function shorten(text: string, limit: number): string {
   return `${cut.slice(0, Math.max(cut.lastIndexOf('\n'), limit / 2))}\n[The rest is left out.]`;
 }
 
-function textOf(part: PackPart): string {
+function textOf(part: PackPart, refuted: ReadonlySet<string>): string {
   const { context_json: context, lean_name, body } = part.version;
   const variables = Array.isArray(context.variables) ? context.variables.map(String) : [];
+  const not = meaningOfNot(part.statement, part.version, refuted);
   return [
     `Statement ${part.statement.id}: ${part.statement.label}`,
     ...variables.map((line) => `variable ${line}`),
     `${lean_name ?? ''} ${body ?? ''}`.trim(),
+    ...(not ? [ABOUT_NOT[not]] : []),
   ].join('\n');
 }
 
 /** Statements from one page are one entry, so that a paragraph does not cite it three times. */
 async function formalEntries(
   parts: readonly PackPart[],
-  data: Pick<Dataset, 'sources' | 'source_records'>,
+  data: Pick<Dataset, 'sources' | 'source_records' | 'positions'>,
   versions: CurrentVersions,
   reader: ReferenceReader,
 ): Promise<(PackEntry & { text: string })[]> {
@@ -137,12 +140,13 @@ async function formalEntries(
     group.parts.push(part);
     byUrl.set(record.url, group);
   }
+  const refuted = refutedIn(data);
   const entries: (PackEntry & { text: string })[] = [];
   for (const [url, group] of byUrl) {
     // The file holds the definitions, without which a line of Lean says little.
     const file = await reader.readSourceFile(url, group.commit);
     const text = [
-      group.parts.map(textOf).join('\n\n'),
+      group.parts.map((part) => textOf(part, refuted)).join('\n\n'),
       ...(file ? [`The whole file:\n${shorten(file, SOURCE_FILE_CHARS)}`] : []),
     ].join('\n\n');
     entries.push({
