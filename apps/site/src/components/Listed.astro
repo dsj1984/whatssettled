@@ -4,7 +4,6 @@ import { statementToHtml } from '../lib/text.ts';
 import Answer from './Answer.astro';
 import Mark from './Mark.astro';
 import Section from './Section.astro';
-import Unchecked from './Unchecked.astro';
 
 interface Props {
   listed: Listed;
@@ -14,7 +13,7 @@ interface Props {
 const { listed, id } = Astro.props;
 const { says, lines, facts, papers, reading, isQuestion } = listed;
 ---
-<Answer id={id} verdict={{ status: listed.status, text: listed.headline }}><Unchecked /></Answer>
+<Answer id={id} verdict={{ status: listed.status, text: listed.headline }} />
 {
   says && isQuestion && (
     <Section title="The question" prose>
