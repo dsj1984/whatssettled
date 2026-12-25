@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/advs.202103948",
+  "title": "Beyond the Phase Segregation: Probing the Irreversible Phase Reconstruction of Mixed-Halide Perovskites",
+  "authors": "Li and others",
+  "year": "2021",
+  "published": "2021-12-19",
+  "license": "CC-BY-4.0",
+  "topic": "Perovskite solar cells",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "How do ions move through halide perovskites?",
+      "quote": "Although the mechanism of anionic migration is still under debate, a possible reason is due to the ability of halides to migrate through halide defects in the perovskite structure.",
+      "word": "still under debate"
+    }
+  }
+}

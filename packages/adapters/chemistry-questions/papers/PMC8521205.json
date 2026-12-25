@@ -1,0 +1,17 @@
+{
+  "doi": "10.1039/d1cy00922b",
+  "title": "Mechanistic and multiscale aspects of thermo-catalytic CO2 conversion to C1 products",
+  "authors": "Alam and others",
+  "year": "2021",
+  "published": "2021-10-18",
+  "license": "CC-BY-3.0",
+  "topic": "Making methanol",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "By which steps does a copper catalyst make methanol, and which step is the slowest?",
+      "quote": "The reaction mechanism and RDS for methanol production over Cu are still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

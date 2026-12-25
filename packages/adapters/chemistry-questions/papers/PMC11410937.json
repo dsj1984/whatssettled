@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41467-024-52412-4",
+  "title": "Understanding the origin of lithium dendrite branching in Li6.5La3Zr1.5Ta0.5O12 solid-state electrolyte via microscopy measurements",
+  "authors": "Yildirim and others",
+  "year": "2024",
+  "published": "2024-09-18",
+  "license": "CC-BY-4.0",
+  "topic": "Solid-state batteries",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Does lithium crack a solid electrolyte, or does it fill cracks that open first?",
+      "quote": "The exact mechanism of the fracture is still not fully answered and there are open questions such as whether the electrolyte cracks open first, creating more space for lithium metal to fill and allowing the dendrite to continue, or if the growing dendrite ruptures the electrolyte as it progresses.",
+      "word": "not fully"
+    }
+  }
+}

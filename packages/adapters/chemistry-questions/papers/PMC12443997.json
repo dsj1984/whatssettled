@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41467-025-63409-y",
+  "title": "Magnetic microscopy for operando imaging of battery dynamics",
+  "authors": "Pollok and others",
+  "year": "2025",
+  "published": "2025-09-17",
+  "license": "CC-BY-4.0",
+  "topic": "Imaging batteries",
+  "subfield": "1602",
+  "questions": {
+    "1": {
+      "title": "Can magnetic resonance show the inside of a battery at the nanoscale?",
+      "quote": "However, the spatial resolution in magnetic resonance imaging is preventing the nanoscale imaging of batteries, and although nanoscale NMR is being developed, its use for battery characterization remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

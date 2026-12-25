@@ -1,0 +1,22 @@
+{
+  "doi": "10.3389/fceng.2020.00001",
+  "title": "Specialty Grand Challenges in Separation Processes",
+  "authors": "Favre",
+  "year": "2020",
+  "published": "2020-03-13",
+  "license": "CC-BY-4.0",
+  "topic": "Separation processes",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Which driving force separates a mixture with the least energy: heat, pressure or something else?",
+      "quote": "The question of an optimal driving force for separation (such as heat or pressure for absorption, adsorption, or membrane processes, for instance) is of particular interest but remains largely unexplored.",
+      "word": "question"
+    },
+    "2": {
+      "title": "Can one model follow a separation process from molecules to the whole plant?",
+      "quote": "The resulting multiscale modeling challenge is far from achieved today, especially when complex fluids (polymers, ion systems, etc.) and/or complex separation systems (porous media, reacting fluids, etc.) are involved.",
+      "word": "challenge"
+    }
+  }
+}

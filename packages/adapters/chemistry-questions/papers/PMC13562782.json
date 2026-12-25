@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/advs.77619",
+  "title": "Tri-Functional Electrocatalysis for Zinc–Air Battery Coupled Water Splitting: A Catalyst-Electrode-Device-System Perspective",
+  "authors": "Di and others",
+  "year": "2026",
+  "published": "2026-09-10",
+  "license": "CC-BY-4.0",
+  "word": "unresolved",
+  "topic": "Catalysts for zinc–air batteries and water splitting",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "What are the intrinsic descriptors that can simultaneously predict HER, OER, and ORR activity [for making hydrogen, making oxygen and using oxygen] across different material families?"
+    },
+    "2": {
+      "title": "Electrocatalysts: How do the actual active phases evolve dynamically as a function of applied potential, electrolyte composition, and reaction time?"
+    },
+    "3": {
+      "title": "Zinc–air batteries: How can transient discharge behavior, internal resistance growth, and Faradaic efficiency be dynamically modeled to optimize overall energy efficiency?"
+    },
+    "4": {
+      "title": "How do catalyst layer properties (porosity, binder distribution, hydrophilicity/hydrophobicity, bubble dynamics, oxygen transport) couple with intrinsic activity to determine device‑level performance?",
+      "subfield": "1503"
+    }
+  }
+}

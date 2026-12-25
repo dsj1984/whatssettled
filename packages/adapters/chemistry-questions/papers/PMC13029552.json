@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/molecules31061029",
+  "title": "Room-Temperature Air-Only Catalytic Oxidation of Indoor Volatile Organic Compounds: Mechanistic Insights and Emerging Catalysts",
+  "authors": "Zhao and others",
+  "year": "2026",
+  "published": "2026-03-19",
+  "license": "CC-BY-4.0",
+  "topic": "Cleaning indoor air",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "How do catalysts break down aromatic vapors at room temperature with air alone?",
+      "quote": "In contrast, the oxidation of non-formaldehyde VOCs, particularly aromatic hydrocarbons and esters, has been less systematically summarized, and their room-temperature air-only reaction mechanisms are still not fully understood.",
+      "word": "still not fully understood"
+    }
+  }
+}

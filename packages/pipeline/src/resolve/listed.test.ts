@@ -147,7 +147,7 @@ beforeEach(async () => {
 });
 afterEach(() => rm(folder, { recursive: true }));
 
-async function run() {
+async function run(closed?: string) {
   day += 1;
   const now = () => new Date(Date.UTC(2027, 0, 1 + day, 6));
   const adapters = [list(first, () => one, true), list('two', () => two, true)];
@@ -165,6 +165,7 @@ async function run() {
     adapters,
     curation: { featured: [], answers: [] },
     now,
+    ...(closed ? { isOpen: (field: string) => field !== closed } : {}),
   });
   await linkClaims({ store, adapters, curation: { actors: [], links: [] }, now });
   await derive(store, now());
@@ -219,9 +220,10 @@ describe('pages that sources ask for', () => {
 
   it('wait for their field to open', async () => {
     one = [{ id: 'a', key: 'x:a', value: 'reported', subfields: ['1503'], tier: 'empirical' }];
-    const { active, listed } = await run();
+    const { active, listed } = await run('15');
     expect(active).toEqual([]);
     expect(listed.heldBack).toEqual({ 'a field that is not open': 1 });
+    expect((await run()).active).toHaveLength(1);
   });
 
   it('refuse a verdict from another tier', async () => {

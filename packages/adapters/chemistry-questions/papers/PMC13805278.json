@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma19224830",
+  "title": "Fabrication, Mechanical, Corrosion and Electrocatalytic Properties Performance of Medium/High-Entropy Alloys and Their Applications",
+  "authors": "Qin and others",
+  "year": "2026",
+  "published": "2026-11-13",
+  "license": "CC-BY-4.0",
+  "topic": "High-entropy alloys",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "Does slow diffusion protect high-entropy alloys from corrosion?",
+      "quote": "Sluggish diffusion inhibiting corrosion propagation is the third defense mechanism; however, its experimental evidence remains controversial, and its quantitative contribution requires further validation.",
+      "word": "remains controversial"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41597-021-00986-9",
+  "title": "Quantum chemical calculations of lithium-ion battery electrolyte and interphase species",
+  "authors": "Spotte-Smith and others",
+  "year": "2021",
+  "published": "2021-08-05",
+  "license": "CC-BY-4.0",
+  "topic": "Lithium-ion batteries",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "How does the protective layer on the electrode of a lithium-ion battery form?",
+      "quote": "In spite of the SEI’s central importance to battery performance and lifespan, much remains unknown regarding the formation mechanisms of the SEI in LIBs.",
+      "word": "remains unknown"
+    }
+  }
+}

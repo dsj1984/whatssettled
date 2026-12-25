@@ -1,0 +1,28 @@
+{
+  "doi": "10.1038/s42004-020-00408-8",
+  "title": "Open questions in low oxidation state group 2 chemistry",
+  "authors": "Jones",
+  "year": "2020",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "topic": "Magnesium and its group in low oxidation states",
+  "subfield": "1604",
+  "questions": {
+    "1": {
+      "title": "How do Grignard reagents form?",
+      "quote": "Similar to the only reported, but ill-defined, example of such a compound, [Mg16Cp*8Br4K]−, these could shed light on the mechanism of formation of Grignard reagents, which after more than 100 years, is still unknown.",
+      "subfield": "1605",
+      "word": "is still unknown"
+    },
+    "2": {
+      "title": "Can a stable radical of magnesium(I) be made?",
+      "quote": "Some success has also been had with the generation of transient magnesium(I) radical complexes via reduction of extremely bulky magnesium(II) halides, e.g., LMgI (L = very bulky ligand), although to date, stable magnesium(I) radicals remain elusive.",
+      "word": "remain elusive"
+    },
+    "3": {
+      "title": "Can compounds of magnesium and its group in a low oxidation state be redox catalysts?",
+      "quote": "Although many such activations have been achieved with stoichiometric amounts of MgI–MgI bonded compounds, incorporating those activation events into catalytic cycles in which a low oxidation-state Ae compound is an ‘on cycle’ redox catalyst remains a ‘grand challenge’ in s-block chemistry.",
+      "word": "grand challenge"
+    }
+  }
+}

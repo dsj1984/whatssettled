@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/adma.202513056",
+  "title": "From Molecules to Modules: Advanced Characterization of Membrane Systems",
+  "authors": "Zhu and others",
+  "year": "2025",
+  "published": "2025-09-12",
+  "license": "CC-BY-4.0",
+  "topic": "Membranes",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "What limits the passage of ions through a membrane: entering the pore, or moving along it?",
+      "quote": "However, it remains an open question whether partitioning into the pore entrance (which involves dehydration) or diffusion (including intrapore interactions) dominates transmembrane ion transport in various membrane materials.",
+      "word": "open question"
+    }
+  }
+}

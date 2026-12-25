@@ -1,0 +1,17 @@
+{
+  "doi": "10.1039/d1sc01981c",
+  "title": "Nanoporous ultra-high-entropy alloys containing fourteen elements for water splitting electrocatalysis",
+  "authors": "Cai and others",
+  "year": "2021",
+  "published": "2021-08-20",
+  "license": "CC-BY-3.0",
+  "topic": "High-entropy alloys",
+  "subfield": "2506",
+  "questions": {
+    "1": {
+      "title": "How many elements can one high-entropy alloy hold?",
+      "quote": "To date, the maximum number of constituent elements in HEAs remains an open question, and it is unknown whether a nanostructured HEA containing diverse atoms would deliver an omnipotent catalyst owing to its elemental diversity and functionality.",
+      "word": "open question"
+    }
+  }
+}

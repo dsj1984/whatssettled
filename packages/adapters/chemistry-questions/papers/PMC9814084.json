@@ -1,0 +1,27 @@
+{
+  "doi": "10.1038/s42004-021-00466-6",
+  "title": "Open questions on the transition between nanoscale and bulk properties of metals",
+  "authors": "Jin and Higaki",
+  "year": "2021",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Metals between nanoparticle and bulk",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "Gold clusters turning metallic: to what extent does the detailed atom-packing structure [of the cluster] influence the transition?"
+    },
+    "2": {
+      "title": "How much do the molecules on its surface affect the size at which a gold nanoparticle becomes metallic?",
+      "quote": "Second, it remains elusive to what extent the surface ligands affect the transition.",
+      "word": "remains elusive"
+    },
+    "3": {
+      "title": "Where are the true active sites of metal nanoparticle catalysts, and how does one more or one fewer atom matter?",
+      "quote": "Many open questions remain, such as the precise size effect at the atomic level, the true active-sites in catalytic processes, and the fundamental mechanistic steps.",
+      "subfield": "1503",
+      "word": "open questions"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "doi": "10.3389/fchem.2022.1033255",
+  "title": "Recent progress in performance optimization of Cu-SSZ-13 catalyst for selective catalytic reduction of NO x",
+  "authors": "Li and others",
+  "year": "2022",
+  "published": "2022-10-17",
+  "license": "CC-BY-4.0",
+  "topic": "Cleaning diesel exhaust",
+  "subfield": "1503",
+  "questions": {
+    "1": {
+      "title": "Do alkali ions help copper zeolites that clean diesel exhaust to withstand hot steam?",
+      "quote": "However, the effect of alkali ions on the hydrothermal stability of Al-rich Cu-SSZ-13 catalyst is still under debate.",
+      "word": "still under debate"
+    },
+    "2": {
+      "title": "How does severe aging in hot steam change copper zeolites that clean diesel exhaust?",
+      "quote": "Nevertheless, the effects of severe hydrothermal aging on the SCR performance of Cu-SSZ-13 catalyst remains controversial.",
+      "word": "remains controversial"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/advs.76682",
+  "title": "Metal Battery Anode: Rich in Electrons, Rich in Problems: A Critical Review from Industrial Perspectives",
+  "authors": "Pan and others",
+  "year": "2026",
+  "published": "2026-07-30",
+  "license": "CC-BY-4.0",
+  "topic": "Lithium metal batteries",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Does lithium fluoride in the protective layer make lithium metal batteries better?",
+      "quote": "Despite widespread reports of abundant LiF in the SEI and many high-performance LMB designs focusing on increasing fluorine content, the exact role and importance of LiF remain debated.",
+      "word": "remain debated"
+    }
+  }
+}

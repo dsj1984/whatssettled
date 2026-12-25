@@ -1,0 +1,49 @@
+{
+  "doi": "10.3762/bjnano.17.31",
+  "title": "Defects and defect-mediated engineering of two-dimensional materials: challenges and open questions",
+  "authors": "Krasheninnikov and others",
+  "year": "2026",
+  "published": "2026-03-31",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Defects in two-dimensional materials",
+  "subfield": "2504",
+  "questions": {
+    "1": {
+      "title": "Can the defect concentration in epitaxial 2D materials be as low as in 2D materials exfoliated from their bulk counterparts?"
+    },
+    "2": {
+      "title": "Are defect complexes in sub-stoichiometric/impurity-doped 2D materials more frequent than in bulk materials?"
+    },
+    "3": {
+      "title": "What are the oxidation mechanisms and kinetics of defective surfaces in 2D materials?"
+    },
+    "4": {
+      "title": "Does high-temperature annealing increase or decrease the concentration of defects in 2D materials?"
+    },
+    "5": {
+      "title": "Can Raman spectroscopy be used to not only assess defect concentration but also to differentiate between different kinds of defects [in 2D materials]?"
+    },
+    "6": {
+      "title": "Can optical spectra from individual defects be measured at the atomic scale and correlated with the local atomic and electronic structure [in 2D materials]?"
+    },
+    "7": {
+      "title": "Do shallow defect states exist in 2D semiconductor materials?"
+    },
+    "8": {
+      "title": "What is the origin of n-type doping in MoS2 and p-type doping in WSe2?"
+    },
+    "9": {
+      "title": "Defects in 2D materials: Can magnetic moments of individual defects be measured?"
+    },
+    "10": {
+      "title": "Do we fully understand the mechanism of the neutralization of highly charged ions after passing through 2D materials?"
+    },
+    "11": {
+      "title": "Can holes with controllable sizes be produced [in 2D materials] using energetic ions?"
+    },
+    "12": {
+      "title": "How far can we go with machine learning potentials for 2D materials, given their often extreme anisotropy in properties?"
+    }
+  }
+}

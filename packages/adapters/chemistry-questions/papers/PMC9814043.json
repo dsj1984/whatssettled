@@ -1,0 +1,28 @@
+{
+  "doi": "10.1038/s42004-021-00544-9",
+  "title": "Open questions on water confined in nanoporous materials",
+  "authors": "Coudert and others",
+  "year": "2021",
+  "published": "2021-07-14",
+  "license": "CC-BY-4.0",
+  "topic": "Water in nanopores",
+  "subfield": "1606",
+  "questions": {
+    "1": {
+      "title": "How does water enter soft, water-repelling porous crystals under high pressure?",
+      "quote": "One of the areas where the effect of the host flexibility is perhaps the strongest, and not yet fully understood, is in the intrusion of water at high pressure in hydrophobic soft porous crystals.",
+      "word": "not yet fully understood"
+    },
+    "2": {
+      "title": "How does confinement in nanopores change the reactivity of liquid water?",
+      "quote": "However, there remain many open questions about the impact of confinement on liquid water.",
+      "word": "open questions"
+    },
+    "3": {
+      "title": "How do porous materials that count as stable age in the presence of water?",
+      "quote": "Even for materials that are considered structurally stable, the impact of aging in presence of water is typically not well characterized, and still poorly understood.",
+      "subfield": "2505",
+      "word": "not well characterized"
+    }
+  }
+}

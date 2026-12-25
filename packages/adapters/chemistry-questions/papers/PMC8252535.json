@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cssc.202100364",
+  "title": "Electrochemical Reduction of O2 in Ca2+-Containing DMSO: Role of Roughness and Single Crystal Structure",
+  "authors": "Köllisch‐Mirbach and others",
+  "year": "2021",
+  "published": "2021-05-13",
+  "license": "CC-BY-4.0",
+  "topic": "Calcium–oxygen batteries",
+  "subfield": "1603",
+  "questions": {
+    "1": {
+      "title": "Can a calcium–oxygen battery make peroxide directly?",
+      "quote": "The question remains whether a catalyst or another solvent could be found for a possible calcium/oxygen battery allowing the direct 2-electron reduction to peroxide at a more positive potential than to superoxide in Ca containing electrolytes.",
+      "word": "question remains"
+    }
+  }
+}

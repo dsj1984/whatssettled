@@ -1,0 +1,27 @@
+{
+  "doi": "10.3389/frmst.2023.1357625",
+  "title": "Grand challenges in membrane transport, modeling and simulation",
+  "authors": "Monroe and others",
+  "year": "2024",
+  "published": "2024-01-12",
+  "license": "CC-BY-4.0",
+  "topic": "Computer models of membranes",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Can models of membranes at different scales be joined in one simulation?",
+      "quote": "No single model can capture all relevant physics within a membrane, indicating a grand challenge in rigorously linking models within multiscale frameworks, where, ideally, models at different scales interact.",
+      "word": "grand challenge"
+    },
+    "2": {
+      "title": "How large must a simulated membrane be to behave like a real one?",
+      "quote": "Currently, it is not well-appreciated what size is necessary for these fluctuations to appear “bulk-like,” or reach the macroscopic limit.",
+      "word": "not well-appreciated"
+    },
+    "3": {
+      "title": "How do molecules foul a membrane, and which features of its surface could stop them?",
+      "quote": "Despite extensive literature, strategies for reducing fouling are still limited by lack of molecular-level mechanistic knowledge and strategies for manipulating features at this same scale to tune solute-surface interactions.",
+      "word": "lack"
+    }
+  }
+}

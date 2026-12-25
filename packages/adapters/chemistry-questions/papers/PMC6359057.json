@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/membranes9010008",
+  "title": "Modelling Mixed-Gas Sorption in Glassy Polymers for CO2 Removal: A Sensitivity Analysis of the Dual Mode Sorption Model",
+  "authors": "Ricci and De Angelis",
+  "year": "2019",
+  "published": "2019-01-04",
+  "license": "CC-BY-4.0",
+  "topic": "Gas separation membranes",
+  "subfield": "1506",
+  "questions": {
+    "1": {
+      "title": "Do the most open polymers still behave as dense membranes?",
+      "quote": "Whether ultra-high free volume polymers can still be regarded as dense materials is an open question, however, there have been reports of successful modelling studies relying on this hypothesis.",
+      "word": "open question"
+    }
+  }
+}

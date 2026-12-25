@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/anie.202526128",
+  "title": "Navigating Nitration Chemistry: A Practical Guide to Reagents, Mechanisms, and Selectivity",
+  "authors": "Lecomte and others",
+  "year": "2026",
+  "published": "2026-03-25",
+  "license": "CC-BY-4.0",
+  "topic": "Adding nitro groups",
+  "subfield": "1605",
+  "questions": {
+    "1": {
+      "title": "Can a nitro group replace hydrogen directly on a saturated carbon?",
+      "quote": "Despite rapid advances in Csp3–H functionalization chemistry leveraging HAT or metal-catalysis concepts, direct nitrative Csp3–H functionalization remains elusive.",
+      "word": "remains elusive"
+    }
+  }
+}

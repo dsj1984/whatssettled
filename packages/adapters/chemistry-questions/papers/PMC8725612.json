@@ -1,0 +1,17 @@
+{
+  "doi": "10.1039/d1cc04851a",
+  "title": "High-energy resolution X-ray spectroscopy at actinide M4,5 and ligand K edges: what we know, what we want to know, and what we can know",
+  "authors": "Kvashnina and Butorin",
+  "year": "2021",
+  "published": "2021-11-16",
+  "license": "CC-BY-3.0",
+  "topic": "X-ray spectroscopy of actinides",
+  "subfield": "1607",
+  "questions": {
+    "1": {
+      "title": "What sets the widths and positions of the lines in X-ray spectra of actinides?",
+      "quote": "The main problem in the HERFD data analysis is that the width of the spectra, the energy positions of the absorption features and the occupation numbers of the 5f levels are not yet fully understood.",
+      "word": "main problem"
+    }
+  }
+}
