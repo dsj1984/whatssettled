@@ -1,0 +1,15 @@
+{
+  "year": "2020",
+  "title": "Transformative Manufacturing",
+  "url": "https://science.osti.gov/-/media/bes/pdf/reports/2020/Transformative_Mfg_Brochure.pdf",
+  "topic": "Manufacturing",
+  "subfield": "2209",
+  "questions": {
+    "1": "What are the mechanisms needed for manufacturing multiscale, atomically and molecularly precise materials?",
+    "2": "Manufacturing: how can chemical processes readily be scaled from laboratory results?",
+    "3": "What are the frameworks required to model, monitor, and ultimately control manufacturing processes that tightly couple physics and chemistry across scales?",
+    "4": "How can manufacturing processes and products be “visualized” at the atomic level, in real time, and under operating conditions to reveal the intricate details of underlying physical or chemical events?",
+    "5": "What are the methodologies to achieve atom and energy efficiency for sustainable manufacturing?",
+    "6": "How can science enable adaptive and resilient manufacturing across scales to exploit renewable or recycled feedstocks?"
+  }
+}

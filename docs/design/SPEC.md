@@ -1538,7 +1538,8 @@ As built on 2026-12-24:
 
 - **Two kinds of page are live.** Whether a predicted material can be made (107), and crystal structures that were withdrawn (151). The A-Lab robot laboratory and a review of its results disagree about 30 of the materials.
 - **Chemistry and materials passed the entry gate** except conditions 3 and 4, which the owner put off. The golden set is in `packages/pipeline/src/resolve/golden-materials.test.ts`. A paper of chemistry or materials that OpenAlex also files under a medical subject is held back with the health papers.
-- **Energy, engineering and chemical engineering are not open.** The one source found for energy, the best confirmed efficiency of each type of solar cell, gives 28 pages. The gate asks for 50, and for a second source. Its terms are also with the owner.
+- **Energy and engineering are open** since 2026-12-25, with questions that NASA, the US Department of Energy and published research agendas list as open. The [audit](data-source-audit.md#energy-and-engineering) names the lists. No page is matched by its wording, so condition 2 asks for no golden set of their own. Conditions 3 and 4 follow later, as in other fields. A paper of engineering that OpenAlex also files under a medical subject belongs to medicine.
+- **Chemical engineering is not open.** 14 questions were found, and the gate asks for 50. The best confirmed efficiency of each type of solar cell would add 28 pages to energy, and its terms are with the owner.
 - **A prediction is known by its database entry or by the paper that tried it**, never by its formula, because one formula can have several structures.
 - **Failing once is not proof.** A material that did not form is `not_replicated`, and the page shows the words of the paper. It says nothing about other ways to make it.
 - **A withdrawn structure gets a page because a database holds it and marks it.** That is not a page for every retracted paper, which phase 1 rules out.

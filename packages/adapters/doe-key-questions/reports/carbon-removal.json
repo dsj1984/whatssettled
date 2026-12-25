@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "title": "Foundational Science for Carbon Dioxide Removal Technologies",
+  "url": "https://science.osti.gov/-/media/bes/pdf/brochures/2022/CDR_RT_Brochure.pdf",
+  "topic": "Taking carbon dioxide out of the air",
+  "subfield": "2304",
+  "questions": {
+    "1": "Carbon removal: how can we exploit the coupling across interfaces between disparate phases to enhance CO2 reactivity and mass and energy transport?",
+    "2": "Carbon removal: what design principles and synthetic methods can generate materials that simultaneously exhibit high binding affinity, low energy barrier to release or chemical conversion, and durability?",
+    "3": "Carbon removal: how can unconventional thermodynamics and kinetics be exploited to drive CO2 binding and release or reactivity with low energy consumption?",
+    "4": "What are the key multiphase interfacial structures, chemistries, and phenomena that control kinetics and mechanisms of CO2 transformation into minerals and materials?",
+    "5": "How can we integrate experimental and ambient data with physics-based modeling across time and length scales to understand and discover geochemical-geomechanical processes and create predictive models for long-term CO2 storage security?"
+  }
+}

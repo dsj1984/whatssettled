@@ -1,0 +1,290 @@
+{
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/03/2026-civil-space-shortfalls.pdf",
+  "released": "2026-01-12",
+  "shortfalls": [
+    {
+      "name": "Perform safe, Earth-independent Extravehicular Activities on the lunar surface",
+      "needs": {
+        "1.01": "Provide lunar spacesuits compatible with lunar surface gravity, dust, thermal environment, and atmosphere, capable of mission relevant [spacewalk] duration, dwell time, frequency, and use life",
+        "1.03": "Provide lunar spacesuits with variable and adjustable sizing to fit the astronaut population",
+        "1.04": "Spacewalks on the Moon: provide crew ingress/egress capabilities that protect the crew, habitat, and suits",
+        "1.05": "Provide crew mobility for traverses on lunar surface",
+        "1.06": "Provide in-situ decision support tools to address identified [spacewalk] hazards and risks on the lunar surface"
+      }
+    },
+    {
+      "name": "Develop infrastructure and capabilities for assets to operate for extended duration in the lunar environment",
+      "needs": {
+        "2.02": "On the Moon: provide low power, thermal management, and actuation for distributed surface assets to survive and operate in the lunar environment",
+        "2.03": "Provide scalable, multi-kWe-scale power generation and storage capable of supporting crew safety and exploration activities in lunar temperatures, dust, and solar availability conditions",
+        "2.04": "On the Moon: provide robust and low-mass power management and distribution solutions for long-duration operations in extreme environments",
+        "2.05": "On the Moon: operate surface assets efficiently for required durations, preventing extreme wear and tear to systems or mechanisms from lunar dust and regolith",
+        "2.06": "Provide extreme cold-tolerant robotic and mobility capabilities to enable use cases for surveying and accessing permanently shadowed regions for sample retrieval",
+        "2.07": "On the Moon: perform high-performance computing in extreme temperature, high radiation, and dusty environments",
+        "2.08": "On the Moon: provide electrical charge dissipation sufficient to ensure hardware and crew safety",
+        "2.09": "Mitigate and survive high velocity impacts of small particles on lunar surface assets"
+      }
+    },
+    {
+      "name": "Safely, routinely, and precisely land large systems on the lunar surface",
+      "needs": {
+        "3.01": "Predict plume surface interaction (PSI) surface erosion, crater width/depth, and ejecta energy flux during landing",
+        "3.02": "Land on lunar south pole exploration sites in various illumination conditions with appropriate accuracy",
+        "3.03": "Perform stable touchdown and operation of large vehicles on uneven, sloped, and undulating lunar surfaces",
+        "3.04": "Provide surface support infrastructure to routinely land on and ascend from the lunar surface"
+      }
+    },
+    {
+      "name": "Deploy, assemble, and construct complex structures on the lunar surface",
+      "needs": {
+        "4.01": "Perform site preparation and bulk regolith manipulation for infrastructure construction, including landing pads, berms, regolith overburden for radiation protection",
+        "4.02": "Deploy load-bearing structures on the lunar surface",
+        "4.03": "Autonomously assemble and construct structures on the lunar surface",
+        "4.04": "Construct structures on the lunar surface through advanced manufacturing techniques"
+      }
+    },
+    {
+      "name": "Produce propellant, consumables, and other usable materials from lunar resources to support human exploration and commercial activities",
+      "needs": {
+        "5.01": "Locate, characterize, and map the useful resources on the lunar surface",
+        "5.02": "Excavate and transport lunar regolith at a scale relevant for a demonstration mission",
+        "5.03": "Extract metal and manufacturing feedstock from lunar regolith at a scale relevant for a demonstration mission",
+        "5.04": "Produce oxygen from lunar regolith at a scale relevant for a demonstration mission",
+        "5.05": "Produce water from icy lunar regolith at a scale relevant for a demonstration mission",
+        "5.06": "On the Moon: produce power components derived from in-situ resources",
+        "5.07": "Excavate and transport lunar regolith at a scale relevant for sustained lunar exploration",
+        "5.08": "On the Moon: produce metals, oxygen, and water at a scale relevant for sustained lunar exploration",
+        "5.10": "On the Moon: manage conversion, storage, and handling of oxygen into breathing air sufficient to support sustained lunar exploration mission needs"
+      }
+    },
+    {
+      "name": "Develop infrastructure and capabilities for assets to operate for extended duration in the Martian environment",
+      "needs": {
+        "6.01": "On Mars: provide robust and low-mass power management and distribution solutions for long-duration operations in extreme environments",
+        "6.03": "Mitigate and survive high velocity impacts of small particles on Martian surface assets",
+        "6.04": "Provide scalable, multi-kWe-scale power generation and storage capable of supporting assets and crew safety in Martian temperatures, dust, and solar availability conditions",
+        "6.05": "On Mars: perform high-performance computing in extreme temperature, high radiation, and dusty environments"
+      }
+    },
+    {
+      "name": "Provide communication solutions to assets and crew during missions to Mars",
+      "needs": {
+        "7.01": "Provide reliable uplink and downlink solutions that prevent or mitigate data disruptions between Earth and Mars",
+        "7.02": "Transfer data at sufficient rates to supply high-definition streaming and still imagery between Earth and Mars"
+      }
+    },
+    {
+      "name": "Perform safe, Earth-independent Extravehicular Activities on the Martian surface",
+      "needs": {
+        "8.01": "Provide Martian spacesuits compatible with Mars surface gravity, dust, thermal environment, and atmosphere, capable of mission relevant [spacewalk] duration, dwell time, frequency, and use life",
+        "8.03": "Provide Martian spacesuits with variable and adjustable sizing to fit the astronaut population",
+        "8.04": "Provide ingress and egress between surface habitat, other surface elements, and the Martian surface",
+        "8.05": "Provide appropriate water purity, oxygen, and power needed for Martian spacesuits",
+        "8.06": "Provide in-situ decision support tools to address identified [spacewalk] hazards and risks on the Martian surface",
+        "8.07": "Provide crew mobility for long traverses on Martian surface"
+      }
+    },
+    {
+      "name": "Safely, reliably, and precisely land large systems on the Martian surface",
+      "needs": {
+        "9.01": "Characterize and predict plume surface interaction (PSI) surface erosion, crater width/depth, and ejecta energy flux, and mitigate effects of PSI ejecta on Martian surface assets",
+        "9.03": "Decelerate large payloads to the Martian surface",
+        "9.04": "Land large payloads within an intended target range on Mars while detecting and avoiding obstacles"
+      }
+    },
+    {
+      "name": "Produce propellant, consumables, and other usable materials from Martian resources to support human exploration",
+      "needs": {
+        "10.01": "Locate, characterize, and map the useful resources on the Martian surface",
+        "10.02": "Excavate/accumulate, manipulate, and transport Martian resources at mission relevant scale",
+        "10.03": "Produce consumables, propellant, and other usable materials at mission relevant scale to support human Mars missions"
+      }
+    },
+    {
+      "name": "Land science payloads on planetary surfaces",
+      "needs": {
+        "11.02": "Landing on planets: develop low cost, high performance entry systems",
+        "11.03": "Landing on planets: develop new atmospheric entry systems to reduce risk and mass requirements for precision landing",
+        "11.05": "Landing on planets: perform stable touchdown, deployment, and operation of science payloads on uneven, sloped, and undulating surfaces"
+      }
+    },
+    {
+      "name": "Transport crew and cargo from Earth to the Moon and Mars and back",
+      "needs": {
+        "12.01": "Transport crew and cargo from near Earth to near Mars and return crew safely back to near Earth",
+        "12.03": "Efficiently store propellant for appropriate durations in microgravity environments while minimizing boil-off",
+        "12.04": "Transfer Earth-storable propellant and pressurized gases between exploration assets in space",
+        "12.05": "Transfer low-loss cryogenic fluid between spacecraft in microgravity environments at scales sufficient for human exploration missions",
+        "12.06": "Robotically assemble modular flight elements for large transportation systems",
+        "12.07": "Ascend with crew and cargo from the surface of Mars to Mars-orbit",
+        "12.08": "Reliably and safely land crew and cargo return vehicles at designated landing sites on Earth"
+      }
+    },
+    {
+      "name": "Perform advanced remote sensing and science measurements with improved sensing capabilities and autonomy",
+      "needs": {
+        "13.01": "Increase sensitivity and resolution of science instruments by orders of magnitude with quantum technologies",
+        "13.06": "Detect biosignatures at exoplanets",
+        "13.07": "Deliver non-imaging science measurement capabilities for particle and field sensors needed in distributed spacecraft systems conducting multi-point solar observations",
+        "13.08": "Autonomously perform science operations on commercial [low Earth orbit] destinations and lunar surface laboratories"
+      }
+    },
+    {
+      "name": "Perform missions with small spacecraft beyond low Earth orbit",
+      "needs": {
+        "14.01": "Miniaturize sensors and instrumentation on small spacecraft",
+        "14.02": "Increase power generation and storage systems for small spacecraft",
+        "14.03": "Efficiently reject heat in small spacecraft",
+        "14.04": "Provide reliable transportation for small spacecraft to destinations beyond cislunar space",
+        "14.05": "Perform entry, descent, and/or landing for small spacecraft efficiently and cost effectively"
+      }
+    },
+    {
+      "name": "Operate multi-agent robotic and crewed systems in cooperative planetary surface activities",
+      "needs": {
+        "15.01": "Provide scalable, reliable surface-to-surface communications between assets on the lunar surface that is usable by all participating elements",
+        "15.02": "Provide dust-tolerant docking and berthing systems and utility connections that enable transfer of crew, cargo, and commodities between modules for cooperative surface operations",
+        "15.04": "Perform Earth-independent cooperative tasks on planetary bodies using autonomous software tools in multi-agent robotic systems"
+      }
+    },
+    {
+      "name": "Provide surface mobility and logistics for crew and assets on planetary surfaces",
+      "needs": {
+        "16.01": "On the Moon and Mars: autonomously maneuver and navigate to achieve faster mobility with an order of magnitude greater range",
+        "16.02": "Offload, handle, and manipulate payloads from elevated heights on planetary surfaces",
+        "16.03": "Relocate large assets on planetary surfaces",
+        "16.04": "Efficiently store propellant for appropriate durations in partial gravity environments while minimizing boil-off",
+        "16.05": "Transfer low-loss cryogenic fluid between spacecraft in partial gravity environments at scales sufficient for human exploration missions",
+        "16.06": "Store Earth-storable fluids in extreme thermal environments",
+        "16.07": "Transfer Earth-storable propellant between exploration assets on planetary surfaces",
+        "16.09": "Minimize crew manual labor through efficient tools to enable fluid transfer on a planetary surface"
+      }
+    },
+    {
+      "name": "Provide robotic access to subsurface and atmospheric regimes",
+      "needs": {
+        "17.01": "On other worlds: autonomously perform deep drilling operations in sub-surface regions beyond current capability for pristine/unmodified materials",
+        "17.02": "On other worlds: provide autonomous mobility in subsurface applications (solid, granular, and fluid)",
+        "17.03": "Provide aerial mobility on Mars",
+        "17.04": "Provide aerial mobility on Venus",
+        "17.05": "Provide aerial mobility on Titan"
+      }
+    },
+    {
+      "name": "Efficiently and responsibly manage waste streams during long duration missions",
+      "needs": {
+        "18.01": "Long space missions: manage logistics and waste streams to maximize reuse, minimize logistics footprint and waste, and prevent microbial and volatile releases that contaminate the vehicle and planetary surfaces",
+        "18.03": "Long space missions: recycle metabolic waste in-situ",
+        "18.04": "Utilize recycled material as feedstock in space-based manufacturing",
+        "18.05": "Long space missions: manage the thermal energy waste stream"
+      }
+    },
+    {
+      "name": "Provide efficient, outfitted habitation capable of long duration missions",
+      "needs": {
+        "19.01": "Long space missions: monitor atmospheric quality, microbes, airborne particles, trace contaminants, and acoustics to prevent health/operational issues and guide off-nominal responses, without Earth sample return and with minimal consumables and crew time",
+        "19.02": "Long space missions: provide mass-efficient habitat structures capable of supporting mission relevant crew size and duration",
+        "19.03": "Manage the thermal environment of habitation systems for long duration missions",
+        "19.04": "Provide Earth-independent planning, scheduling, and troubleshooting capabilities for long duration missions"
+      }
+    },
+    {
+      "name": "Provide adequate food, water, and supplies to ensure crew mental and physical wellbeing during long duration missions",
+      "needs": {
+        "20.01": "Provide potable water systems with safe and effective long-term maintenance and recovery that meet the chemical and microbial potable water requirements during long duration missions",
+        "20.02": "Long space missions: monitor water quality, microbes, and trace contaminants to prevent health/operational issues and guide off-nominal responses without Earth sample return and with minimal consumables and crew time",
+        "20.03": "Long space missions: deliver food, supplements, and supplies in low-mass, interoperable containers—both conditioned and unconditioned—that are human-robotic compatible, transportable, thermally stable, recyclable/reusable, and maintainable for year+ missions",
+        "20.04": "Provide a variety of food systems that are safe and palatable during long duration missions, contain nutritional shelf life, and can withstand the environment within the habitat",
+        "20.05": "Grow crops for long-duration missions"
+      }
+    },
+    {
+      "name": "Provide Earth-independent safety and crew health and performance countermeasures during long duration missions",
+      "needs": {
+        "21.01": "Spaceflight: increase crew safety from fire hazards in low and partial gravity environments at reduced pressures and increased oxygen levels",
+        "21.02": "Monitor and forecast space and planetary weather sufficient to ensure safety of crew and assets for mission relevant durations",
+        "21.09": "Spaceflight: operate crewed missions without Earth-based instruction during safety critical operations that require immediate response"
+      }
+    },
+    {
+      "name": "Transport and maneuver uncrewed spacecraft for missions in cislunar and deep space",
+      "needs": {
+        "23.01": "Access atmospheric planetary bodies with resiliency to launch date using aerocapture",
+        "23.02": "Provide low-cost science observations from orbits requiring continuous propulsive activity",
+        "23.03": "Transfer storable propellant between science, communication, or other satellites in near-Earth space",
+        "23.04": "Develop novel power and propulsion technologies for rapid and efficient in-space transportation across the solar system",
+        "23.05": "Provide in-space diagnostics for electric propulsion",
+        "23.06": "Provide magnetically shielded, human-rated electric propulsion",
+        "23.07": "Transfer electric propulsion propellant between assets in space"
+      }
+    },
+    {
+      "name": "Provide tracking and navigation of crew and assets in space",
+      "needs": {
+        "24.01": "Achieve absolute localization of crew, mobile, and other surface assets in the lunar surface environment",
+        "24.02": "Provide high-availability, Earth-independent tracking of position, navigation, and timing targeting continued coverage despite disruptions and/or blackout periods, for deep space surface missions",
+        "24.03": "Provide autonomous orbit determination, navigation, and pointing of operating spacecraft in deep space",
+        "24.04": "Extend U.S. space situational awareness capabilities to cislunar space",
+        "24.05": "Develop a lunar position, navigation, and timing architecture capable of scaling to long term operational needs"
+      }
+    },
+    {
+      "name": "Provide on-board advanced computing capabilities for space operations",
+      "needs": {
+        "25.01": "Spaceflight: provide radiation-tolerant onboard computing operations to support autonomy, navigation, and other high-performance use cases in relevant environments"
+      }
+    },
+    {
+      "name": "Collect and return preserved science samples and other products to Earth facilities",
+      "needs": {
+        "26.01": "Collect, manipulate, and verify samples and products from planetary bodies, while preserving sample integrity",
+        "26.02": "Identify and classify samples of scientific interest on planetary bodies",
+        "26.03": "Store and process conditioned samples for return to Earth",
+        "26.04": "Store and process cryogenically cold samples for return to Earth"
+      }
+    },
+    {
+      "name": "Emplace and maintain large, stable space platforms and observatories",
+      "needs": {
+        "27.01": "Provide precise attitude control for ultra-stable observatories",
+        "27.02": "Reduce spacecraft exposure to vibration to enable high precision pointing accuracy",
+        "27.03": "Achieve required structural accuracy and stability for space structures of varying magnitudes and precision requirements",
+        "27.04": "Space telescopes: robotically upgrade large space observatory instruments and avionics",
+        "27.05": "Create and evolve systems beyond current launch size limitations"
+      }
+    },
+    {
+      "name": "Autonomously monitor, inspect, maintain, and repair space assets",
+      "needs": {
+        "28.01": "Spaceflight: implement space-based manufacturing techniques for in-situ repairs and replacement of hardware components",
+        "28.02": "Spaceflight: provide robotic systems capable of inspection, maintenance, and repair operations that function autonomously and as part of a human-robot team",
+        "28.04": "Spaceflight: autonomously monitor systems and crew that support human exploration including during Mars-distance communication delays and blackouts",
+        "28.05": "Spaceflight: autonomously detect and diagnose off-nominal conditions and events; safe, reliable, autonomous control of systems; and automated control and safing sequences"
+      }
+    },
+    {
+      "name": "Protect Earth from destructive impacts from naturally occurring objects near Earth",
+      "needs": {
+        "29.01": "Detect, track, and characterize Near Earth Objects",
+        "29.03": "Near Earth Objects: deflect and disrupt collision paths"
+      }
+    },
+    {
+      "name": "Reduce likelihood and consequence of impacts with in-space objects",
+      "needs": {
+        "30.01": "Characterize small debris in [low Earth orbit] and cis-lunar space",
+        "30.02": "Protect payloads in high micrometeoroid flux locations from micrometeoroid impacts",
+        "30.03": "Detect, attribute, and characterize orbital debris strikes and effects upon spacecraft on orbit",
+        "30.04": "Autonomously generate feasible close approach mitigation and maneuver instructions consistent with the physics-based and operational constraints of spacecraft and operators",
+        "30.05": "Remediate large debris in space"
+      }
+    },
+    {
+      "name": "Develop an affordable and resilient supply chain for space exploration",
+      "needs": {
+        "32.01": "Spaceflight: manufacture low-cost, mass-efficient, large flight components",
+        "32.03": "Spaceflight: provide high-efficiency power conversion using alternative radioisotopes to maximize the effectiveness of existing plutonium sources"
+      }
+    }
+  ]
+}

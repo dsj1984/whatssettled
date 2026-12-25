@@ -248,6 +248,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/doe-key-questions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/epoch:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -429,6 +438,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/nasa-exoplanets:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/nasa-shortfalls:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*

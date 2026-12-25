@@ -54,3 +54,22 @@ it('takes no paper whose license forbids sharing', () => {
     expect(() => adapter.parse({ ...item, body })).toThrow('license');
   }
 });
+
+it('files a question with another subject than the rest of its paper', () => {
+  const subfieldOf = (id: string) => {
+    const record = records.find(({ native_id }) => native_id === id);
+    return record && emitFacts(adapter, record).page?.subfields;
+  };
+  expect(subfieldOf('rser-2023-113729-10')).toEqual(['2312']);
+  expect(subfieldOf('rser-2023-113729-73')).toEqual(['2105']);
+});
+
+it('refuses a sentence that is no question, unless the whole paper lists things to do', () => {
+  const [item] = items;
+  if (!item) throw new Error('No paper');
+  const paper: unknown = JSON.parse(item.body);
+  const body = JSON.stringify({ ...Object(paper), questions: { 1: 'Develop a test' } });
+  expect(() => adapter.parse({ ...item, body })).toThrow('not worded as a question');
+  const tasks = JSON.stringify({ ...JSON.parse(body), tasks: true });
+  expect(adapter.parse({ ...item, body: tasks })).toHaveLength(1);
+});
