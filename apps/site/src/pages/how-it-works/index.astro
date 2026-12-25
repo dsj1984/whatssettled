@@ -159,13 +159,14 @@ const contents = [
       <li>A problem that belongs to two fields counts in both.</li>
       <li>On the home page, the bar under the name of a field shows its settled share.</li>
     </ul>
-    <p>
-      <strong>Large collections count for less.</strong> Some lists ask the same question thousands
-      of times and change only the name, such as whether a planet is real. Each of these counts as at
-      most {MOST_OF_SERIES} problems, in proportion to how many of its entries are settled. Otherwise
-      a few of them would decide the number of a whole area. The number of problems beside a ring is
-      always the real one, and each collection has its own ring on the page of its field. These are
-      the collections:{' '}
+    <p id="percentages">
+      <strong>Percentages with an asterisk</strong> are not a plain division. Some lists ask the
+      same question thousands of times and change only the name, such as whether a planet is
+      real. Such a collection counts as at most {MOST_OF_SERIES} problems, so that a few of them do
+      not decide the number of a whole area. If 90% of its entries are settled, it counts as
+      {MOST_OF_SERIES} problems with {MOST_OF_SERIES * 0.9} settled. Everything else counts as one problem
+      each. The number of problems beside a ring is always the real one, and each collection has
+      its own ring on the page of its field. These are the collections:{' '}
       {SERIES.map(({ slug, name }, i) => (
         <Fragment>{i > 0 && ', '}<a href={`/browse?kind=${slug}`}>{name}</a></Fragment>
       ))}.
