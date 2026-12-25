@@ -419,6 +419,42 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/high-entropy-borides:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/high-entropy-carbides:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/high-entropy-ceramics:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/high-entropy-oxides:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/historical-ciphers:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -701,6 +737,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/predicted-superconductors:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/priority-lists:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -729,6 +774,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/reprodb:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/research-methods:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*

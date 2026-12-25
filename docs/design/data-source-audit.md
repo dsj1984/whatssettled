@@ -559,7 +559,7 @@ An entry that its article drops loses its position on the next weekly run. A new
 
 - **Medicine.** Wikipedia's list names areas such as cancer and hardly any question.
 - **[NASA's gaps in what is known about health in space](https://humanresearchroadmap.nasa.gov/Gaps/).** 174 entries. Its robots.txt answers with an error, which counts as no. Most entries are tasks for engineers, and "closed" can also mean handed to another office.
-- **Dentistry, chemical engineering and materials.** No list with a license that allows quoting, or fewer questions than a field needs to open. Energy and engineering have lists since the search of 2026-12-25, below.
+- **Dentistry and chemical engineering.** No list with a license that allows quoting, or fewer questions than a field needs to open. Energy and engineering have lists since the search of 2026-12-25, below.
 - **Fair division.** Mostly problems of mathematics that have a page already.
 
 ### Astronomy
@@ -608,6 +608,20 @@ None of these lists says when a question is settled, so both fields have open qu
 - **Papers named "grand challenges".** Most describe areas of work and ask no question that could be settled.
 - **UK public bodies.** Of their live questions, one about energy stands on its own.
 - **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, and a field needs 50. They are filed under chemistry, materials and environment.
+
+### Discovering materials
+
+Checked 2026-12-25. No long list of open questions about finding new materials was found, so these are short. All are quoted, and copied once.
+
+| List | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| [Data and benchmarks for AI-driven materials discovery](https://arxiv.org/abs/2612.27911), 2026 | `priority-lists` | CC BY 4.0 | 4 questions, such as why materials that AI recommends are hard to reproduce |
+| [Making materials with AI](https://arxiv.org/abs/2605.00313), 2026 | `priority-lists` | CC BY 4.0 | 3 questions |
+| [Growing crystals from a melt](https://doi.org/10.1038/s42004-021-00571-6), 2021 | `priority-lists` | CC BY 4.0 | 3 questions |
+| [Defects in atom-thin materials](https://doi.org/10.3762/bjnano.17.31), 2026 | `priority-lists` | CC BY 4.0 | 1 question |
+| Two more [workshops](https://science.osti.gov/bes/Community-Resources/Reports) of the US Department of Energy, on experimental tools and on AI at its laboratories | `doe-key-questions` | Public domain | 6 key questions |
+
+Not used: the [workshop report on autonomous materials laboratories](https://www.mgi.gov/sites/mgi/files/MGI_Autonomous_Materials_Innovation_Infrastructure_Workshop_Report.pdf) of the US Materials Genome Initiative, which lists needs such as reference data and asks few questions that could be settled.
 
 ### Fusion and climate models
 
@@ -696,6 +710,41 @@ The rules of grammar are quoted from tables S2 and S4 of the supplement, and the
 - **A copy of Wikipedia's deleted list** at EverybodyWiki. Wikipedia removed it, and much of it has no source.
 - **Papers called "challenges" or "open questions"** at Europe PMC, about 230 under CC BY. Going by their titles, and the text of four, all but one describe work to be done, or are about patients or software.
 - **Every one of the 8,600 languages of Glottolog.** That a language belongs to a family was hardly ever a question.
+
+### Research on research
+
+Checked 2026-12-25. How research is reviewed, checked, repeated and combined, and how far AI can do it. All of it is CC BY 4.0.
+
+**Open questions,** in `priority-lists`:
+
+| Source | What it gives |
+| --- | --- |
+| [Tennant and Ross-Hellauer (2020)](https://doi.org/10.1186/s41073-020-00092-1) | 10 questions about open peer review, and 25 of the 46 topics in its table 1. The others repeat a question or say too little alone |
+| [Ross-Hellauer et al. (2023)](https://doi.org/10.1371/journal.pbio.3002255) | 3 on open peer review |
+| [Valdez et al. (2020)](https://doi.org/10.12688/f1000research.26594.1) | 10 on errors and transparency |
+| [Beecher et al. (2022)](https://doi.org/10.1016/j.jclinepi.2022.08.002) | 10 on rapid reviews. The license is the one Europe PMC and OpenAlex give, because the copy at PubMed Central shows only a notice of the publisher |
+| [Healy et al. (2018)](https://doi.org/10.1186/s13063-018-2544-4) and [Brunsdon et al. (2019)](https://doi.org/10.1186/s13063-019-3687-7) | 31 on joining a clinical trial and staying in it |
+| [Kearney et al. (2017)](https://doi.org/10.1111/hex.12583) | 3 on patients who help to run trials. Its other topics are not worded as questions |
+| [Altman et al. (2018)](https://doi.org/10.21428/62b3421f) | 10 on scholarly knowledge, such as how to summarize the strength of evidence |
+| [Ding et al. (2026)](https://doi.org/10.48550/arXiv.2608.05179) | 6 open problems of AI that does research, such as independent review |
+
+**Questions that were tested,** in `research-methods`. Each review pools the experiments of others. Titles are in our words, and the finding is quoted.
+
+| Source | What it gives | How it is read |
+| --- | --- | --- |
+| [Parker et al. (2026)](https://doi.org/10.1002/14651858.MR000013.pub7), Cochrane | 12 of 65 ways to get people to join a trial | "High" certainty is confirmed, or not found where it says "little or no difference". "Very uncertain" is open. Results of low and moderate certainty have no page |
+| [Edwards et al. (2023)](https://doi.org/10.1002/14651858.MR000008.pub5), Cochrane | 24 ways to get a questionnaire answered | Only results pooled from ten trials or more. An effect is confirmed when its 95% interval leaves out 1. Without one it was not found, or is mixed when I² is 75% or more. Left out are results with signs of selection bias, two whose interval ends at 1, and one whose words and number disagree |
+| [Bruce et al. (2016)](https://doi.org/10.1186/s12916-016-0631-5) | 7 changes to peer review, such as training and hidden names | As its text puts it. The gain from a statistician is open, because the review asks for it to be repeated elsewhere. Reviewing time is left out, because the abstract and the discussion disagree |
+
+Edwards et al. warn that an average may mean little where trials differ much, so each page shows that difference.
+
+**Looked at and not used:**
+
+- **Without a license that allows quoting:** Dalmia's "Empirical Questions in Metascience", the Trial Forge questions of 2024, the SWAT Store, and Cochrane's reviews on retention (2021) and on training reviewers (2023).
+- **With a license that is too narrow:** arXiv 2606.25057 and 2509.14189 (CC BY-NC-SA), 2405.06563 (CC BY-SA), and 2604.27924, 2605.03202 and 2111.07533 (arXiv's own license).
+- **Closed to automated readers:** the top 20 on co-production (2026), the open-science list of health psychology, the Royal Society's "Science in the age of AI", and a report from Mainz.
+- **Topics and no questions:** the agendas for trial methods (PMC13884582), global health trials (PMC5798175) and reproducibility (PMC13330243).
+- **Single experiments** on peer review, such as the one on language models at ICML 2026. One experiment does not settle a question.
 
 ### History
 
@@ -822,13 +871,28 @@ Read on 2026-12-24 for field phase 6. Counts are [measured].
 | [Review of the A-Lab results](https://doi.org/10.1103/PRXEnergy.3.011002) | `alab-review` | One table, copied once. CC BY 4.0 | 36 compounds. It disputes 32 of them, 31 of which are still in the A-Lab paper |
 | [Arc-melting trials](https://arxiv.org/abs/2611.09671) | `arc-melting` | Two tables, copied once. CC BY 4.0 | 34 predicted compounds. 5 formed as predicted |
 | [Synthesis trials](https://arxiv.org/abs/2511.01790) | `synthesizability` | One table, copied once. CC BY 4.0 | 16 predicted compounds. 7 formed as predicted, 2 with another structure |
+| [High-entropy carbides](https://doi.org/10.1038/s41467-018-07160-7), 2018 | `high-entropy-carbides` | One table, copied once. CC BY 4.0 | All 56 carbides of five out of eight metals, ranked by calculation. 9 were tried and 6 mixed evenly |
+| [High-entropy ceramics](https://doi.org/10.1038/s41586-023-06786-y), 2024 | `high-entropy-ceramics` | One table, copied once. CC BY 4.0 | 64 carbides, carbonitrides and borides. 44 uniform, 16 not, 4 with mixed reports. The authors tried 17, and the rest is from older papers |
+| [High-entropy borides](https://arxiv.org/abs/2606.30540), 2026 | `high-entropy-borides` | One table, copied once. CC BY 4.0 | All 126 borides of five out of nine metals, ranked by calculation. 3 were tried, and 1 was known |
+| [Corundum high-entropy oxides](https://arxiv.org/abs/2608.20596), 2026 | `high-entropy-oxides` | One table, copied once. CC BY 4.0 | 16 tried, 3 uniform, 1 with its metals in order |
+| [Superconductors designed by an AI model](https://arxiv.org/abs/2509.25186), 2025 | `predicted-superconductors` | One table, copied once. CC BY 4.0 | 18 tried. 9 superconduct, and in general none had the predicted structure |
 
-The four papers are finished, so their tables are files in this repository and nobody has to keep them up. Figure 2 of the A-Lab paper shows one label twice (MgTi2NiO6) and leaves out KNaTi2(PO5)2, which the supplement lists. Both bars mean "made", so the result is the same.
+The papers about high-entropy materials share pages: a compound is known by its kind and its metals. 33 compounds are in two of them, and no two contradict each other. A compound that a paper only ranked is `candidate`, never open, because the paper does not say that nobody has made it. Added 2026-12-25.
+
+These papers are finished, so their tables are files in this repository and nobody has to keep them up. Figure 2 of the A-Lab paper shows one label twice (MgTi2NiO6) and leaves out KNaTi2(PO5)2, which the supplement lists. Both bars mean "made", so the result is the same.
 
 **Looked at and not used:**
 
 - **[Best research-cell efficiencies](https://www.nlr.gov/pv/cell-efficiency)**, National Laboratory of the Rockies (formerly NREL). An Excel file, open to robots, with 567 measurements of 28 types of solar cell since 1976. [Its terms](https://www.nlr.gov/disclaimer) allow copies that carry the whole notice, and ask users to indemnify the laboratory. The owner has yet to decide on that. Energy would also need a second source and 50 pages.
-- **[Materials Project](https://next-gen.materialsproject.org/)** has the flag that says whether a structure was ever made. Its open OPTIMADE interface leaves that flag out, and its own API needs a key from a personal account.
+- **[Materials Project](https://next-gen.materialsproject.org/)** has a flag, `theoretical`, for structures that match no known experiment. Its API needs a key from a personal account, and the same data is [free to download without one](https://registry.opendata.aws/materials-project/). Read on 2026-12-25 (release of 2026-09-28): of 163,211 entries that we may use, 6,614 stable ones have the flag and no sign of an experiment under any entry with their formula. Many were made long ago all the same, such as yttrium bromide (YBr3), which is sold as a chemical. So the flag means "we know of no experiment", and a page that calls the compound unmade would often be wrong. A further 3,288 stable entries have the flag beside a number from a database of experiments. GNoME's predictions in it are CC BY-NC.
+- **[GNoME](https://doi.org/10.1038/s41586-023-06735-9)**, Google DeepMind's predicted crystals: CC BY-NC.
+- **[C2DB](https://c2db.fysik.dtu.dk) and [OQMD](https://oqmd.org)**, two databases of predicted materials: their robots.txt refuses readers it does not name.
+- **[X2DB](https://arxiv.org/abs/2603.05083)**, 370 atom-thin materials that were made: no license for its data was found.
+- **MAX phases** ([383 predicted, 46 made](https://doi.org/10.1039/d2nr02414d)): the lists are in files that the publisher's site does not give to automated readers.
+- **[Ternary nitrides](https://arxiv.org/abs/1809.09202)**: arXiv's own license, which does not allow copies.
+- **[Ultrafast synthesis of oxides](https://arxiv.org/abs/2506.18542)** and **[robot synthesis of 35 oxides](https://arxiv.org/abs/2304.00743)**: CC BY-NC-ND.
+- **[NASICON](https://doi.org/10.1038/s41467-021-26006-3)**, six predicted and five made: CC BY, but the text names only some of the six.
+- **[ProblemHive](https://problemhive.org)**: questions written by AI agents, not by a source we could name.
 - **[Repeat syntheses of 130 metal-organic frameworks](https://doi.org/10.1021/acs.jpcc.5c08003).** The article is CC BY, but the list that pairs each repeat with an original is [CC BY-NC](https://acs.figshare.com/articles/journal_contribution/Examination_of_Replicate_Syntheses_of_Metal_Organic_Frameworks_as_a_Window_into_Reproducibility_in_Materials_Chemistry/31061987).
 - **[FORRT](https://forrt.org/replication-hub/flora/)** has 13 papers whose first subject is engineering, energy or materials. Most are about walking, running or health.
 - **Records for whole solar modules** are published as a picture only.

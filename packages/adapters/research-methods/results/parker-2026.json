@@ -1,0 +1,140 @@
+{
+  "doi": "10.1002/14651858.MR000013.pub7",
+  "published": "2026-09-15",
+  "title": "Strategies to improve recruitment to randomised trials",
+  "authors": "Parker et al. (2026)",
+  "results": {
+    "1.1": {
+      "title": "Do more people join a clinical trial when they will know which treatment they get?",
+      "topic": "Joining a clinical trial",
+      "result": "confirmed",
+      "word": "large increase in recruitment",
+      "finding": "An open-label design compared to a blinded, placebo-controlled design results in a large increase in recruitment",
+      "effect": "10% (95% CI 8% to 12%)",
+      "trials": 3,
+      "participants": 9004,
+      "certainty": "high"
+    },
+    "7.1": {
+      "title": "Do more people join a clinical trial when those who do not answer the invitation get a phone call?",
+      "topic": "Joining a clinical trial",
+      "result": "confirmed",
+      "word": "increases recruitment",
+      "finding": "Using a telephone reminder to contact non-responders to a postal invitation increases recruitment",
+      "effect": "6% (95% CI 3% to 9%)",
+      "trials": 2,
+      "participants": 1450,
+      "certainty": "high"
+    },
+    "27.1": {
+      "title": "Do more people join a clinical trial when its leaflet was improved by testing it with readers?",
+      "topic": "Joining a clinical trial",
+      "result": "not_replicated",
+      "word": "little or no difference to recruitment",
+      "finding": "Optimised [leaflets] (bespoke and user-tested) tailored for a specific trial and refined through formal user testing make little or no difference to recruitment",
+      "effect": "0% (95% CI 0% to 1%)",
+      "trials": 6,
+      "participants": 27805,
+      "certainty": "high"
+    },
+    "28.1": {
+      "title": "Do more people join a clinical trial when a letter or leaflet announces the invitation?",
+      "topic": "Joining a clinical trial",
+      "result": "not_replicated",
+      "word": "little or no difference to recruitment",
+      "finding": "Sending a recruitment primer letter/leaflet makes little or no difference to recruitment",
+      "effect": "1% (95% CI −1% to 2%)",
+      "trials": 2,
+      "participants": 5376,
+      "certainty": "high"
+    },
+    "49.1": {
+      "title": "Do more people join a clinical trial when the leaflet comes with a link to videos and other media?",
+      "topic": "Joining a clinical trial",
+      "result": "not_replicated",
+      "word": "little or no difference to recruitment",
+      "finding": "Providing multimedia information in the form of a link or QR code alongside a paper [leaflet] makes little or no difference to recruitment",
+      "effect": "0% (95% CI −1% to 1%)",
+      "trials": 7,
+      "participants": 11612,
+      "certainty": "high"
+    },
+    "13.1": {
+      "title": "Does it change how many people join a clinical trial if a researcher reads the consent details aloud?",
+      "topic": "Joining a clinical trial",
+      "result": "stated_open",
+      "word": "very uncertain",
+      "finding": "It is very uncertain whether a researcher reading out the consent details affects recruitment",
+      "effect": "6% (95% CI −13% to 25%)",
+      "trials": 1,
+      "participants": 104,
+      "certainty": "very low"
+    },
+    "23.1": {
+      "title": "Does it change how many people join a clinical trial if they get a recording of the talk about it?",
+      "topic": "Joining a clinical trial",
+      "result": "stated_open",
+      "word": "very uncertain",
+      "finding": "It is very uncertain whether providing an audio record of the discussion about the trial affects recruitment",
+      "effect": "−3% (reduced recruitment) (95% CI −19% to 13%)",
+      "trials": 1,
+      "participants": 130,
+      "certainty": "very low"
+    },
+    "24.1": {
+      "title": "Does it change how many people join a clinical trial if they get a booklet about trials?",
+      "topic": "Joining a clinical trial",
+      "result": "stated_open",
+      "word": "very uncertain",
+      "finding": "It is very uncertain whether providing a clinical trial booklet together with standard information affects recruitment",
+      "effect": "20% (95% CI −5% to 46%)",
+      "trials": 1,
+      "participants": 31,
+      "certainty": "very low"
+    },
+    "25.1": {
+      "title": "Does it change how many people join a clinical trial if they are always told everything about it?",
+      "topic": "Joining a clinical trial",
+      "result": "stated_open",
+      "word": "very uncertain",
+      "finding": "It is very uncertain whether providing total information disclosure rather than leaving it to recruiters as to what to reveal affects recruitment",
+      "effect": "11% (95% CI −6% to 28%)",
+      "trials": 1,
+      "participants": 57,
+      "certainty": "very low"
+    },
+    "30.1": {
+      "title": "Does it change how many people join a clinical trial if a video explains it?",
+      "topic": "Joining a clinical trial",
+      "result": "stated_open",
+      "word": "very uncertain",
+      "finding": "It is very uncertain whether providing trial information by video affects recruitment compared to standard information",
+      "effect": "−4% (reduced recruitment) (95% CI −23% to 15%)",
+      "trials": 5,
+      "participants": 1634,
+      "certainty": "very low"
+    },
+    "43.1": {
+      "title": "Does it change how many people join a clinical trial if patients helped to design the leaflet?",
+      "topic": "Joining a clinical trial",
+      "result": "stated_open",
+      "word": "very uncertain",
+      "finding": "It is very uncertain whether a [leaflet designed with patients and the public] affects recruitment compared to a standard researcher-designed [leaflet]",
+      "effect": "−2% (reduced recruitment) (95% CI −15% to 12%)",
+      "trials": 1,
+      "participants": 207,
+      "certainty": "very low"
+    },
+    "64.1": {
+      "title": "Do more people join a clinical trial when they are offered more money?",
+      "topic": "Joining a clinical trial",
+      "result": "stated_open",
+      "word": "very uncertain",
+      "finding": "It is very uncertain whether offering a higher value of monetary incentive affects recruitment compared to a lower monetary incentive",
+      "effect": "3% (95% CI −13% to 19%)",
+      "trials": 2,
+      "participants": 864,
+      "certainty": "very low"
+    }
+  }
+}

@@ -35,7 +35,7 @@ const reportOf = (item: RawItem) => reportSchema.parse(JSON.parse(item.body));
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
     const id = path.basename(item.name, '.json');

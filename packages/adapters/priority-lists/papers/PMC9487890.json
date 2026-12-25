@@ -1,0 +1,23 @@
+{
+  "year": "2022",
+  "doi": "10.1016/j.jclinepi.2022.08.002",
+  "title": "Priority III: top 10 rapid review methodology research priorities identified using a James Lind Alliance Priority Setting Partnership",
+  "authors": "Beecher et al.",
+  "published": "2022-08-28",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Rapid reviews of research",
+  "subfield": "own:research-on-research",
+  "questions": {
+    "1": "What are the best approaches to identify people or groups who will use the results of a rapid review (e.g. stakeholders such as patients and the public, clinicians, policymakers), and how can they have meaningful (i.e., purposeful, relevant) involvement in planning and doing a rapid review, and in reporting and sharing the findings?",
+    "2": "Do rapid reviews generate similar findings to full systematic reviews, and should the findings from all rapid reviews be considered at lower certainty compared to full systematic reviews?",
+    "3": "How best can underserved stakeholder groups (e.g. ethnic minorities, socio-economically disadvantaged) and stakeholders from under represented countries (e.g. countries of different income levels) be identified and have meaningful (i.e., purposeful, relevant) involvement in planning and doing rapid reviews, and in sharing the results?",
+    "4": "When deciding if a research question would benefit from being the focus of a rapid review, rather than a full systematic review, what criteria are helpful?",
+    "5": "What simplified or omitted methods of a systematic review (e.g. single versus dual screening of citations for inclusion, restrictions on types of studies included) are appropriate to apply in a rapid review, and what are the effects of these simplifications or omissions (e.g. effect on the methods, conclusions, funding available)?",
+    "6": "What are the best approaches to assess the quality of studies included in a rapid review, and if a quality assessment is either limited or excluded, how should the findings be interpreted?",
+    "7": "How best can information on ongoing and completed rapid reviews be shared in a way that minimises research waste?",
+    "8": "What are the best approaches for developing a search strategy for use in a rapid review, and what is the impact of applying restrictions (e.g. years of inclusion, language, phase of study)?",
+    "9": "What are the best approaches for reporting the findings of a rapid review in a clear, succinct way without limiting information on the complete methods, findings and strength of the evidence?",
+    "10": "What are the most useful processes to use when developing a rapid review research question?"
+  }
+}

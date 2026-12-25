@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2605.00313",
+  "title": "Beyond Structure: Revolutionising Materials Discovery via AI-Driven Synthesis Protocol-Property Relationships",
+  "authors": "Lambard",
+  "published": "2026-05-01",
+  "license": "CC-BY-4.0",
+  "word": "research directions",
+  "topic": "Discovering materials with AI",
+  "subfield": "2505",
+  "questions": {
+    "1": "Can generative AI be constrained to obey green chemistry metrics [when it writes a recipe for a material]?",
+    "2": "Can there be a foundation model for [recipes for materials]?",
+    "3": "Can synthesis [of a material] be simulated from “structure-first” models?"
+  }
+}

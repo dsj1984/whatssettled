@@ -146,9 +146,10 @@ const scheme: Read = ({ family, category, primitive }) => [
 
 /** In nearly every compound, so they connect nothing. */
 const COMMON_ELEMENTS = new Set(['C', 'H', 'N', 'O', 'P', 'S', 'F', 'Cl', 'Br', 'I']);
-const compound: Read = ({ elements, formula }) => {
+const compound: Read = ({ elements, formula, metals }) => {
   const listed = textsOf(elements);
-  const found = listed.length > 0 ? listed : (textOf(formula)?.match(/[A-Z][a-z]?/g) ?? []);
+  const found =
+    listed.length > 0 ? listed : ((textOf(formula) ?? textOf(metals))?.match(/[A-Z][a-z]?/g) ?? []);
   return [...new Set(found)]
     .filter((element) => !COMMON_ELEMENTS.has(element))
     .map((element) => shared('element', element, 0.5, () => `Also contains ${element}`));
@@ -191,6 +192,11 @@ const READERS: Readonly<Record<string, Read>> = {
   alab: compound,
   'arc-melting': compound,
   synthesizability: compound,
+  'high-entropy-borides': compound,
+  'high-entropy-carbides': compound,
+  'high-entropy-ceramics': compound,
+  'high-entropy-oxides': compound,
+  'predicted-superconductors': compound,
   epoch: testScore,
   'hugging-face': testScore,
   'llm-stats': testScore,
@@ -244,6 +250,11 @@ export const NAMES_ONLY: ReadonlySet<string> = new Set([
   'alab-review',
   'arc-melting',
   'synthesizability',
+  'high-entropy-borides',
+  'high-entropy-carbides',
+  'high-entropy-ceramics',
+  'high-entropy-oxides',
+  'predicted-superconductors',
   'ngcc-dev',
   'pqc-zoo',
   'fermi-lat',

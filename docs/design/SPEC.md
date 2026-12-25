@@ -156,6 +156,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `historical-problems` | One page of a repository on GitHub | Once a week | Pages for unnamed diaries, logbooks, letters and unread ciphers, positions | Root |
 | `history-lists` | Wikipedia's lists of missing ships and treasures, and four of its categories | Once a week | Pages for lost things, disputed authorship and doubtful finds, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
+| `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
 | `computing-questions` | Wikipedia's list of unsolved problems in computer science, and its category of the same name | Once a week | Pages for open problems of computer science, positions | Root |
 | `fermi-lat` | NASA's list of gamma-ray sources seen by the Fermi telescope, one FITS file | Once a week | Pages for gamma-ray sources, explained or not, positions | Root |
 | `nasa-sentry` | The interface of NASA's Sentry, two requests | Every day | Pages for asteroids that might hit Earth or were cleared, positions | Root |
@@ -1438,6 +1439,7 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **The field has parts of its own,** "Security and privacy", "Computer systems", "Theory of computing" and "Games". OpenAlex has no such subjects, and ReproDB sorts its conferences this way.
 - **Artificial intelligence is a field of its own** since 2026-12-25, because readers look for it by that name. OpenAlex has it as a part of computer science, so its subfield 1702 is mapped to our field in `packages/core/src/fields.ts`.
 - **Linguistics is a field of its own** since 2026-12-25. OpenAlex has it twice, as 1203 under the humanities and 3310 under the social sciences, and both are mapped to our field. Its parts are "Language families", "Grammar" and "Writing systems". The last is in the `interpretive` tier, because scholars argue for a reading of a script, and the others are `empirical`.
+- **Social sciences has a part of our own,** "Research on research", since 2026-12-25: how research is reviewed, checked, repeated and combined, and how far AI can do it. OpenAlex spreads the subject over several subfields.
 - **History is a field of its own** since 2026-12-25, for questions that evidence can settle. "Why did Rome fall?" is not one. OpenAlex has it as subfield 1202 of the humanities, which is mapped to our field. Its parts are "Authorship", "Coded documents", "Lost ships and treasures" and "Doubtful finds". Archaeology, with its lost places, periods and Roman roads, stays in the humanities, and ancient scripts are in linguistics.
 - **Genetics and molecular biology has two parts of our own** since 2026-12-25, "Gene regulation" and "Genome and protein design". OpenAlex spreads both over several subfields. They follow the rules for medicine, like the rest of the field.
 - **Class 68 of mathematics is in both fields.** The problems of theoretical computer science, such as P versus NP, are in mathematics and in "Theory of computing", a part of computer science in the `formal` tier. The resolver adds the second place, so no source has to.
@@ -1563,11 +1565,11 @@ Since 2026-12-25 the settled part of these registries has pages too: a gene link
 
 As built on 2026-12-24:
 
-- **Two kinds of page are live.** Whether a predicted material can be made (107), and crystal structures that were withdrawn (151). The A-Lab robot laboratory and a review of its results disagree about 30 of the materials.
+- **Two kinds of page are live.** Whether a predicted material can be made (354 since 2026-12-25), and crystal structures that were withdrawn (151). Most of the newer ones are mixtures of four or five metals, known by their kind and their metals. The A-Lab robot laboratory and a review of its results disagree about 30 of the materials.
 - **Chemistry and materials passed the entry gate** except conditions 3 and 4, which the owner put off. The golden set is in `packages/pipeline/src/resolve/golden-materials.test.ts`. A paper of chemistry or materials that OpenAlex also files under a medical subject is held back with the health papers.
 - **Energy and engineering are open** since 2026-12-25, with questions that NASA, the US Department of Energy and published research agendas list as open. The [audit](data-source-audit.md#energy-and-engineering) names the lists. No page is matched by its wording, so condition 2 asks for no golden set of their own. Conditions 3 and 4 follow later, as in other fields. A paper of engineering that OpenAlex also files under a medical subject belongs to medicine.
 - **Chemical engineering is not open.** 14 questions were found, and the gate asks for 50. The best confirmed efficiency of each type of solar cell would add 28 pages to energy, and its terms are with the owner.
-- **A prediction is known by its database entry or by the paper that tried it**, never by its formula, because one formula can have several structures.
+- **Any other prediction is known by its database entry or by the paper that tried it**, never by its formula, because one formula can have several structures.
 - **Failing once is not proof.** A material that did not form is `not_replicated`, and the page shows the words of the paper. It says nothing about other ways to make it.
 - **A withdrawn structure gets a page because a database holds it and marks it.** That is not a page for every retracted paper, which phase 1 rules out.
 - **No recipes.** Pages say what was tried and what formed. Ingredients, temperatures and times in the sources are not stored.

@@ -1,0 +1,65 @@
+kind,metals,deed,outcome,tried
+carbide,HfNbTaZr,65,single-phase,earlier papers
+carbide,HfNbTaTiZr,53,single-phase,earlier papers
+carbide,HfTaTiZr,44,single-phase,earlier papers
+carbide,HfScTaTiZr,37,single-phase,earlier papers
+carbide,HfNbTaTiV,37,single-phase,earlier papers
+carbide,HfMoNbTaTi,32,single-phase,earlier papers
+carbide,MoNbTaTiV,31,single-phase,earlier papers
+carbide,NbTaTiVZr,30,single-phase,earlier papers
+carbide,HfNbTaTiW,28,single-phase,earlier papers
+carbide,HfNbTaVZr,27,single-phase,earlier papers
+carbide,HfTaTiVZr,26,single-phase,earlier papers
+carbide,HfNbTiVZr,26,single-phase,earlier papers
+carbide,MoNbTaVW,26,single-phase,earlier papers
+carbide,NbTaTiVW,26,single-phase,earlier papers
+carbide,HfMoTaTiZr,25,single-phase,earlier papers
+carbide,NbTaTiWZr,25,single-phase,earlier papers
+carbide,HfTaTiWZr,23,single-phase,earlier papers
+carbide,CrMoNbTaW,22,single-phase,earlier papers
+carbide,CrMoNbVW,22,single-phase,earlier papers
+carbide,CrMoTaVW,21,single-phase,earlier papers
+carbide,CrMoTiVW,19,single-phase,earlier papers
+carbide,HfMoTaWZr,17,multi-phase,earlier papers
+carbide,HfMoTiWZr,17,multi-phase,earlier papers
+carbide,CrHfMoTiW,14,multi-phase,earlier papers
+carbide,HfMoVWZr,14,multi-phase,earlier papers
+carbide,CrHfTaWZr,14,multi-phase,earlier papers
+carbide,CrMoTiWZr,13,multi-phase,earlier papers
+carbonitride,HfTiZr,36,single-phase,earlier papers
+carbonitride,CrNbTaTiV,16,single-phase,earlier papers
+carbonitride,HfNbTiZr,16,single-phase,earlier papers
+carbonitride,HfNbTaTiZr,15,single-phase,earlier papers
+carbonitride,HfNbTiVZr,15,single-phase,this paper
+carbonitride,HfNbTaTiV,15,single-phase,this paper
+carbonitride,CrHfNbTiZr,14,single-phase,earlier papers
+carbonitride,NbTaTiVZr,14,single-phase,this paper
+carbonitride,CrHfNbTaTi,14,multi-phase,earlier papers
+carbonitride,HfTaTiVZr,14,single-phase,this paper
+carbonitride,CrHfTaTiZr,13,single-phase,earlier papers
+carbonitride,MoNbTaTiZr,12,single-phase,this paper
+carbonitride,CrMoTaVW,10,multi-phase,earlier papers
+carbonitride,HfTaTiWZr,10,multi-phase,this paper
+carbonitride,MoNbTiWZr,10,multi-phase,this paper
+carbonitride,HfTiVWZr,10,multi-phase,this paper
+carbonitride,HfMoNbTaW,10,multi-phase,this paper
+boride,HfNbTaTi,175,single-phase,earlier papers
+boride,HfNbTaTiZr,126,single-phase,earlier papers
+boride,HfMoNbTaZr,89,single-phase,this paper
+boride,HfNbTaTiV,89,single-phase,this paper
+boride,HfMoNbTaTi,75,single-phase,earlier papers
+boride,MoNbTaTiZr,71,single-phase,earlier papers
+boride,HfMoNbTiZr,67,mixed reports,earlier papers
+boride,HfMoTaTiZr,64,single-phase,earlier papers
+boride,HfNbTaWZr,62,mixed reports,earlier papers
+boride,HfTaTiVZr,55,single-phase,earlier papers
+boride,HfTaTiWZr,47,single-phase,earlier papers
+boride,CrMoTiVW,40,single-phase,this paper
+boride,CrMoTaTiW,37,mixed reports,earlier papers
+boride,CrHfTaTiZr,36,single-phase,earlier papers
+boride,HfMoTiWZr,35,mixed reports,earlier papers
+boride,CrHfNbTiZr,35,single-phase,this paper
+boride,CrHfMoTaW,34,multi-phase,this paper
+boride,HfMnTiVZr,17,multi-phase,this paper
+boride,CrHfTiYZr,17,multi-phase,this paper
+boride,CrHfNbVY,17,multi-phase,this paper
