@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1038/s42004-021-00571-6",
+  "title": "Open questions on physical chemistry of crystal growth from congruent melts",
+  "authors": "Hou",
+  "published": "2021-09-16",
+  "license": "CC-BY-4.0",
+  "word": "Open questions",
+  "topic": "Growing crystals from a melt",
+  "subfield": "2505",
+  "questions": {
+    "1": "What is the rate of crystal growth [from a melt] at a certain temperature for a given substance?",
+    "2": "For substances with [several crystal forms], which [form grows] from the melt under a given condition?",
+    "3": "What will be the structure of the crystals grown from a material synthesis?"
+  }
+}

@@ -1,0 +1,17 @@
+metals,structure,solid_state,combustion
+AlCrFeGa,corundum,Mixture of phases,Phase pure HEO
+AlCrFeSc,corundum,Mixture of phases,Mixture of phases
+AlFeGaSc,corundum,Ordered phase,Ordered phase
+CrFeGaIn,bixbyite,Mixture of phases,Mixture of phases
+CrFeGaRh,corundum,Redox reaction,Not attempted
+CrFeGaSc,bixbyite,Mixture of phases,Mixture of phases
+CrFeInSc,bixbyite,Mixture of phases,Mixture of phases
+CrFeRhSc,corundum,Redox reaction,Not attempted
+AlCrFeGaIn,bixbyite,Mixture of phases,Mixture of phases
+AlCrFeGaRh,corundum,Redox reaction,Redox reaction
+AlCrFeGaSc,corundum,Mixture of phases,Mixture of phases
+AlCrFeRhSc,corundum,Phase pure HEO,Not attempted
+CrFeGaInRh,bixbyite,Mixture of phases,Not attempted
+CrFeGaInSc,bixbyite,Mixture of phases,Mixture of phases
+CrFeGaRhSc,corundum,Phase pure HEO,Not attempted
+CrFeGaScY,bixbyite,Mixture of phases,Mixture of phases

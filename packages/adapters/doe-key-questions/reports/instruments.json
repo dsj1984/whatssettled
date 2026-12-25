@@ -1,0 +1,13 @@
+{
+  "year": "2017",
+  "title": "Basic Research Needs for Transformative Experimental Tools",
+  "url": "https://science.osti.gov/-/media/bes/pdf/brochures/2017/Instrumentation_Brochure.pdf",
+  "topic": "Instruments for studying materials",
+  "subfield": "2505",
+  "questions": {
+    "1": "How can instrumentation break through current resolution barriers to characterize and control chemical and material systems at the finest time, length, and energy scales?",
+    "2": "What revolutionary new approaches are needed to provide insights into materials synthesis and complex chemical transformations of functioning systems in real-world environments that go beyond the use of model systems in idealized environments?",
+    "3": "How can methods be integrated to simultaneously interrogate a material or chemical system to understand, control, and correlate collective behavior and properties across the relevant time, length, and energy scales?",
+    "4": "How can computational modeling/theory be integrated in the design of an experiment or new instrument to optimize measurements and enable physical insights not previously attainable?"
+  }
+}
