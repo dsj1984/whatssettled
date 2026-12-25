@@ -7,13 +7,16 @@ import {
   readStatus,
 } from '@whatssettled/adapter-kit';
 import { z } from 'zod';
-import { manifest } from './manifest.ts';
+import { kindsOf, MONDO } from './kinds.ts';
+import { manifest, VERDICTS_URL } from './manifest.ts';
 
 const fieldsSchema = z.object({
   gene: z.string().min(1),
   gene_id: z.string().regex(/^HGNC:\d+$/),
   disease: z.string().min(1),
   disease_id: z.string().regex(/^MONDO:\d+$/),
+  /** The disease and the wider kinds it belongs to, the narrowest first. For the rings. */
+  kinds: z.array(z.string()),
   inheritance: z.string().min(1),
   inheritance_id: z.string().regex(/^HP:\d+$/),
   group: z.string().min(1),
@@ -23,6 +26,7 @@ const fieldsSchema = z.object({
   opens: z.boolean(),
 });
 type Fields = z.output<typeof fieldsSchema>;
+const kindsSchema = z.record(z.string(), z.array(z.string()));
 
 /**
  * The scale all groups share. "Supportive" is for groups that do not grade the evidence.
@@ -61,6 +65,7 @@ function urlOf(row: Row): string {
 
 /** One entry for each verdict, on links that more than one group judged or one is sure about. */
 function parseVerdicts(item: RawItem): ParsedRecord[] {
+  const kinds = new Map(Object.entries(kindsSchema.parse(JSON.parse(item.context.kinds ?? '{}'))));
   const links = new Map<string, Row[]>();
   for (const row of parseCsv(item.body)) {
     links.set(linkOf(row), [...(links.get(linkOf(row)) ?? []), row]);
@@ -76,6 +81,7 @@ function parseVerdicts(item: RawItem): ParsedRecord[] {
         gene_id: row.gene_curie ?? '',
         disease: row.disease_title ?? '',
         disease_id: row.disease_curie ?? '',
+        kinds: kinds.get(row.disease_curie ?? '') ?? [],
         inheritance: row.moi_title ?? '',
         inheritance_id: row.moi_curie ?? '',
         group: row.submitter_title ?? '',
@@ -107,10 +113,18 @@ function inheritanceOf({ inheritance }: Fields): string | null {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   // Asking for the version counts as a download, and there is a limit of 20 a day.
   probe: async () => null,
+  async *fetch({ http }) {
+    const { body } = await http.get(VERDICTS_URL);
+    const diseases = parseCsv(body).map((row) => row.disease_curie ?? '');
+    const kinds = kindsOf((await http.get(MONDO)).body, diseases);
+    // Only the part of the ontology that these diseases need, which is 2% of it.
+    const context = { kinds: JSON.stringify(Object.fromEntries(kinds)) };
+    yield { name: 'submissions-export-csv', url: VERDICTS_URL, body, context };
+  },
   parse: parseVerdicts,
 
   emit(record) {

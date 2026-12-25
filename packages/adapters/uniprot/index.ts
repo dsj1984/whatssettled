@@ -15,12 +15,15 @@ const rowSchema = z.object({
   'Gene Names (primary)': z.string(),
   'Protein existence': z.string(),
   Caution: z.string(),
+  'Protein families': z.string(),
+  Proteomes: z.string(),
+  Length: z.coerce.number().int().positive(),
 });
 
 // Every human protein that a curator has read, 500 a page. The address that sends all of them
 // at once, `/uniprotkb/stream`, is closed to robots.
 const PROTEINS =
-  'https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(reviewed:true)&fields=accession,protein_name,gene_primary,protein_existence,cc_caution&format=tsv&size=500';
+  'https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(reviewed:true)&fields=accession,protein_name,gene_primary,protein_existence,cc_caution,protein_families,xref_proteomes,length&format=tsv&size=500';
 
 /** How UniProt knows of a protein. https://www.uniprot.org/help/protein_existence */
 const EXISTENCE = {
@@ -37,6 +40,11 @@ const fieldsSchema = z.object({
   gene: z.string().nullable(),
   existence: z.string(),
   caution: z.string().nullable(),
+  // These sort the proteins into groups for the rings.
+  family: z.string().nullable(),
+  chromosome: z.string().nullable(),
+  /** In amino acids. */
+  length: z.number(),
 });
 
 /** Tabs between the cells and nothing quoted, so this is no CSV. */
@@ -62,7 +70,7 @@ async function* fetchPages(http: HttpClient): AsyncIterable<RawItem> {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   probe: async () => null,
   fetch: ({ http }) => fetchPages(http),
@@ -76,6 +84,10 @@ export const adapter = defineAdapter({
         gene: row['Gene Names (primary)'] || null,
         existence: row['Protein existence'],
         caution: cautionAbout(row.Caution),
+        family: row['Protein families'].split('; ')[0] || null,
+        // "UP000005640: Chromosome 22"
+        chromosome: /: Chromosome (\w+)/.exec(row.Proteomes)?.[1] ?? null,
+        length: row.Length,
       },
     })),
 
