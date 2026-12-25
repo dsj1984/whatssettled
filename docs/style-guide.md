@@ -18,7 +18,9 @@ A well-kept public record: calm, exact, readable. Nothing moves.
 
 Colors, fonts and widths are variables at the top of
 `apps/site/src/styles/global.css`, with light and dark values. Use the variables
-and never a literal color. There is no green and no red.
+and never a literal color. There is no red, and the only
+green is the dot of a source that is up to date on `/sources`, which the owner asked for. It
+speaks of our own checks and never of a problem.
 
 Color means the area of science, and nothing else. The logo alone has all four. `data-area` on an element gives it
 `--area` for fills and `--area-ink` for text. Always put the name of the field or area
