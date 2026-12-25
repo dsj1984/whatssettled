@@ -34,7 +34,6 @@ const SUBJECTS: Readonly<Record<string, string>> = {
   3: 'young students who struggle with reading',
   4: 'behavior in elementary school',
   5: 'girls in math and science',
-  6: 'English learners in elementary school',
   7: 'turning around failing schools',
   8: 'reading in middle and high school',
   10: 'programs outside school hours',
