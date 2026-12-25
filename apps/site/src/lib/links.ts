@@ -12,6 +12,12 @@ export const DONATE_URL = 'https://donate.stripe.com/fZudR90oI63d1ggeu8cbC00';
  */
 export const ANALYTICS_TOKEN = '6fd2218de1804a889a2cc955eeca4de6';
 
+/** Opens an email that names the page, for the same thing without an account. */
+export function reportEmail(path: string): string {
+  const subject = `Error on https://whatssettled.com${path}`;
+  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
+}
+
 /** Opens the error form with the page filled in. */
 export function reportUrl(path: string): string {
   const url = new URL(`${REPOSITORY}/issues/new`);

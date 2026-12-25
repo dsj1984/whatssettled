@@ -41,6 +41,16 @@ it('says when a puzzle was solved, and files it by its heading', () => {
   expect(factsOf('Proton radius puzzle').positions[0]?.original_word).toBe('solved');
 });
 
+it('shares the page of the prize that honors the same answer', () => {
+  expect(factsOf('Existence of gravitational waves').page).toMatchObject({
+    key: 'nobel-physics:2017-941',
+    opens: 'alone',
+  });
+  expect(factsOf('Origin of mass of most elementary particles').page?.key).toBe(
+    'nobel-physics:2013-887',
+  );
+});
+
 it('leaves out recent answers', () => {
   expect(item.body).toContain('2001–2026');
   expect(item.body).toContain('Solar abundance problem');

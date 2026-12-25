@@ -27,6 +27,11 @@ const RAPID: Readonly<Record<string, string>> = {
   'Faster-than-light neutrino anomaly': '3106',
 };
 const ASTRONOMY = '3103';
+/** Puzzles that a prize answered, which has the page. Read side by side by hand. */
+const PRIZED: Readonly<Record<string, string>> = {
+  'existence-of-gravitational-waves': 'nobel-physics:2017-941',
+  'origin-of-mass-of-most-elementary-particles': 'nobel-physics:2013-887',
+};
 
 const fieldsSchema = z.object({ years: z.string().nullable(), section: z.string() });
 
@@ -68,6 +73,7 @@ export const adapter = defineAdapter({
     const subfield = SUBFIELDS.find(([heading]) => heading.test(section))?.[1];
     return listedFacts({
       key: `physics:${record.native_id}`,
+      page: PRIZED[record.native_id],
       title,
       label: 'The puzzle',
       question: null,

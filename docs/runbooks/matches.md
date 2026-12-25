@@ -24,6 +24,14 @@ An item that nobody answers for 60 days is dropped.
 Add an answer to `curation/matches.yaml` in the form shown at its top. It works for
 any entry that no rule attaches.
 
+## Join two pages that lists brought
+
+A page of `solved-physics`, `nobel-physics` or another list has a key, such as
+`nobel-physics:2017-941`. To join a second list's page to it, make that key the
+`page` of the second record in its adapter, as `PRIZED` in
+`packages/adapters/solved-physics/index.ts` does. The old address then leads to the
+page they share.
+
 ## Attach a claim to a problem
 
 A claim is joined by itself when Formal Conjectures links to its proof. To join

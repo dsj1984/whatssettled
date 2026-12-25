@@ -148,8 +148,13 @@ export function pagesOfLists(
         continue;
       }
     }
+    // Those that had a page of their own under the key they still give their statement.
+    const absorbs = group
+      .flatMap((entry) => entry.facts.statements.map((statement) => pageKey(statement.key)))
+      .filter((each) => each !== key && ledger.find(each) !== null);
     pages.push({
       key,
+      absorbs,
       // Elsewhere a dollar sign is money.
       title: tier === 'formal' ? plainMath(page.title) : page.title,
       label: page.label,
