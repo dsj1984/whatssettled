@@ -1697,6 +1697,10 @@ body[data-area="all"] {
     font-weight: 700;
     letter-spacing: -0.04em;
   }
+  .share .star {
+    font-size: 0.85em;
+    font-weight: 600;
+  }
   /* Smaller rings side by side, one for each part of a field. */
   .ring-row {
     display: grid;
@@ -1773,7 +1777,7 @@ body[data-area="all"] {
   .ring-card:hover .ring-all {
     text-decoration: underline;
   }
-  .ring-card :is(.title, .fields, .ring-parts, .dim) a {
+  .ring-card :is(.title, .fields, .ring-parts, .ring-note, .dim) a {
     position: relative;
     z-index: 1;
   }
@@ -1835,6 +1839,15 @@ body[data-area="all"] {
   }
   .ring-parts path {
     stroke-width: 2;
+  }
+  p.ring-note {
+    margin: 0;
+    font-size: 0.8125rem;
+    line-height: 1.5rem;
+    color: var(--ink-2);
+  }
+  .ring-note a {
+    color: inherit;
   }
 
   /* waits: a line from the question to its answer */

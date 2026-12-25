@@ -2,7 +2,7 @@
 import { percentSettled, type SettledShare } from '../lib/settled-share.ts';
 
 interface Props {
-  share: Pick<SettledShare, 'settled' | 'fresh' | 'total' | 'parts'>;
+  share: Pick<SettledShare, 'settled' | 'fresh' | 'total' | 'parts' | 'isAdjusted'>;
   /** Different for each ring of a page. */
   id: string;
   /** Drawn small, so the stripes have to be wider to be seen. */
@@ -43,5 +43,5 @@ const done = settled - fresh - (fresh > 0 ? GAP : 0);
       <a {...to('fresh')}><circle cx="100" cy="100" r="84" pathLength="100" stroke={`url(#${pattern})`} stroke-dasharray={`${fresh.toFixed(2)} 100`} stroke-dashoffset={(fresh - settled).toFixed(2)} /></a>
     )}
   </g>
-  <text x="100" y="115" text-anchor="middle">{percent}%</text>
+  <text x="100" y="115" text-anchor="middle">{percent}%{share.isAdjusted && <tspan class="star" dy="-0.1em">*</tspan>}</text>
 </svg>
