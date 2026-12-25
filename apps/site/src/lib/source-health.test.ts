@@ -1,7 +1,7 @@
 import type { Run, Source } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { must } from './dataset.ts';
-import { healthOf, sourceStatuses, summaryOf } from './source-health.ts';
+import { healthOf, sourceStatuses, sourcesRead, summaryOf } from './source-health.ts';
 import { states } from './testing.ts';
 
 const [template] = states.data.runs;
@@ -51,4 +51,9 @@ it('counts the current records of a source, and those that a page uses', () => {
 it('sums up without the sources that we stopped reading', () => {
   expect(summaryOf(['good', 'good', 'retired'])).toBe('All 2 sources are up to date');
   expect(summaryOf(['good', 'late', 'held', 'retired'])).toBe('1 of 3 sources are up to date');
+});
+
+it('counts the sources that the Sources page speaks of', () => {
+  const all = sourceStatuses(states).map(({ health }) => health);
+  expect(summaryOf(all)).toContain(`${sourcesRead(states)} sources are`);
 });
