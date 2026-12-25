@@ -493,6 +493,7 @@ An outside reviewer suggested about 30 sources. Each was checked against the sam
 | [International Chronostratigraphic Chart](https://github.com/i-c-stratigraphy/chart) and [table of boundary points](https://stratigraphy.org/gssps/) (CC BY 4.0) | `ics-chart` | 111 ages, and periods before the Cambrian. 89 have an agreed start | The chart flags only boundaries marked at a place. Ten older ones are a number of years, and only the table calls them ratified |
 | [Global Volcanism Program](https://volcano.si.edu) of the Smithsonian ([CC0 unless marked](https://volcano.si.edu/gvp_termsofuse.cfm)) | `smithsonian-volcanoes` | 1,206 volcanoes of the past 11,700 years with the kind of evidence. 655 get a page | Its web pages refuse programs. The web service it documents for them answers |
 | [Pleiades](https://pleiades.stoa.org) (CC BY 3.0) | `pleiades` | 379 ancient places whose site is lost | "Unlocated" is also used for peoples, for things nobody looked for, and for bare names from an atlas |
+| [UniProt](https://www.uniprot.org) (CC BY 4.0) | `uniprot` | Whether each of 20,429 human proteins is known to exist: 18,668 were seen, 1,172 have other evidence, 589 are predicted or doubtful | Its `robots.txt` closes the address that sends all of them at once, so the search is read in 41 pages. What a protein does is not read, because much of it is about illness |
 | [bbchallenge](https://wiki.bbchallenge.org/wiki/Holdouts_lists) (CC BY 4.0) | `busy-beaver` | 14 sizes of machine, with how many machines are undecided | Two sizes have a page from Formal Conjectures, joined in `curation/matches.yaml` |
 
 **Closed to automated readers**, by `robots.txt` or by refusing them:
@@ -516,7 +517,6 @@ An outside reviewer suggested about 30 sources. Each was checked against the sam
 
 **Could be added, and waits:**
 
-- **[UniProt](https://www.uniprot.org)** (CC BY 4.0) says whether a protein is known to exist. For human proteins, 18,668 entries are proved and 1,761 are not. They are obscure, and the field already has thousands of pages.
 - **[PhilPapers Survey](https://survey2020.philpeople.org).** What philosophers think on about 100 questions. According to the reviewer its data is CC BY-NC, which does not fit our license. It needs permission.
 - **bioRxiv, medRxiv and EarthArXiv for new papers.** Of 2,267 papers from December 2026, none named a problem we list. ChemRxiv was not measured. Finding papers by meaning would need a model to read each one.
 
