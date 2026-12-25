@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { emitFacts, readItem } from '@whatssettled/adapter-kit';
 import { expect, it } from 'vitest';
 import { adapter } from './index.ts';
 import { kindsOf, MONDO } from './kinds.ts';
@@ -46,4 +49,12 @@ it('reads the ontology with the list, and keeps only what the list needs', async
   expect(items).toMatchObject([
     { body: csv, context: { kinds: '{"MONDO:3":["tooth disorder","disease"]}' } },
   ]);
+});
+
+it('still reads a record that was saved without kinds', () => {
+  const body = readFileSync(path.join(import.meta.dirname, 'fixtures/submissions.csv'), 'utf8');
+  const [record] = readItem(adapter, { name: 'list', url: MONDO, body, context: {} });
+  if (!record) return expect.fail('no record');
+  const { kinds: _, ...fields } = record.fields;
+  expect(emitFacts(adapter, { ...record, fields }).page?.key).toMatch(/^gene-disease:/);
 });

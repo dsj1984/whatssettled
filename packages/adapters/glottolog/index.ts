@@ -19,8 +19,9 @@ const fieldsSchema = z.object({
   /** How many languages a family has. */
   languages: z.number().int().nullable(),
   where: z.string(),
-  /** The part of the world, for families and single languages alike. For the rings. */
-  area: z.string(),
+  /** The part of the world, for families and single languages alike. For the rings.
+   * Records from before 2026-12-25 lack it. */
+  area: z.string().default(''),
 });
 type Kind = z.output<typeof fieldsSchema>['kind'];
 

@@ -15,8 +15,9 @@ const fieldsSchema = z.object({
   gene_id: z.string().regex(/^HGNC:\d+$/),
   disease: z.string().min(1),
   disease_id: z.string().regex(/^MONDO:\d+$/),
-  /** The disease and the wider kinds it belongs to, the narrowest first. For the rings. */
-  kinds: z.array(z.string()),
+  /** The disease and the wider kinds it belongs to, the narrowest first. For the rings.
+   * Records from before 2026-12-25 lack it. */
+  kinds: z.array(z.string()).default([]),
   inheritance: z.string().min(1),
   inheritance_id: z.string().regex(/^HP:\d+$/),
   group: z.string().min(1),

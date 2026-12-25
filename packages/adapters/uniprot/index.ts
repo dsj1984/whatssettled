@@ -40,11 +40,6 @@ const fieldsSchema = z.object({
   gene: z.string().nullable(),
   existence: z.string(),
   caution: z.string().nullable(),
-  // These sort the proteins into groups for the rings.
-  family: z.string().nullable(),
-  chromosome: z.string().nullable(),
-  /** In amino acids. */
-  length: z.number(),
 });
 
 /** Tabs between the cells and nothing quoted, so this is no CSV. */
@@ -84,9 +79,11 @@ export const adapter = defineAdapter({
         gene: row['Gene Names (primary)'] || null,
         existence: row['Protein existence'],
         caution: cautionAbout(row.Caution),
+        // The next three sort the proteins into groups for the rings, and no page shows them.
         family: row['Protein families'].split('; ')[0] || null,
         // "UP000005640: Chromosome 22"
         chromosome: /: Chromosome (\w+)/.exec(row.Proteomes)?.[1] ?? null,
+        /** In amino acids. */
         length: row.Length,
       },
     })),
