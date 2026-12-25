@@ -1,0 +1,15 @@
+{
+  "year": "2018",
+  "doi": "10.1016/j.tig.2017.11.001",
+  "title": "Mitochondrial Genome Engineering: The Revolution May Not Be CRISPR-Ized",
+  "authors": "Gammage et al.",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Editing the DNA of mitochondria",
+  "subfield": "own:biological-design",
+  "questions": {
+    "1": "Can RNA be imported into mammalian mitochondria?",
+    "3": "How could [guide RNA] be delivered to mammalian mitochondria in a manner compatible with efficient CRISPR/Cas9-mediated gene editing?"
+  }
+}

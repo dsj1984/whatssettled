@@ -640,6 +640,39 @@ Checked 2026-12-25. Everything was copied once, so nothing needs upkeep. The que
 - **Other reports of the Department of Energy**, on measuring rain in models, mountains, plants and the southeast coast. Their questions need the text around them.
 - **The department's reports on laser fusion as a power source (2022) and on the frontiers of plasma science.** Their links return a web page in place of the report.
 
+### Gene regulation and genome design
+
+Checked 2026-12-25. Two sources are read every week. The others were copied once, so nothing needs upkeep. The quoted questions follow the rules of "Open questions outside mathematics".
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| [VISTA enhancers](https://enhancer.lbl.gov/vista/), from the [UCSC Genome Browser](https://api.genome.ucsc.edu/getData/track?genome=hg38&track=vistaEnhancersBb) | `vista-enhancers` | [UCSC](https://genome.ucsc.edu/license/) lets anyone use the data of the browser. Facts only | 3,989 stretches of DNA, each tested in mouse embryos: 2,143 switched a gene on and 1,846 did not |
+| [Jolma et al.](https://doi.org/10.1038/s41586-026-10798-9), Nature 2026, Supplementary Table 14 | `gene-control-proteins` | CC BY 4.0 | 1,639 human proteins that may control genes. The DNA that each recognizes is known for 1,317, worked out from a relative for 104 and unknown for 135. The other 83 probably recognize none |
+| [Breuer et al.](https://doi.org/10.7554/eLife.36842), eLife 2019, Supplementary file 3 | `minimal-cell` | CC BY 4.0 | 91 genes of unclear function in JCVI-syn3A, a cell with a genome made in the laboratory |
+| [Overath et al.](https://doi.org/10.5281/zenodo.15722219), 2025 | `designed-binders` | CC BY 4.0 | 13 targets that a protein designed by computer has bound |
+| [The Millennium Problems for Biology](https://millenniumproblems.bio/) | `biology-millennium` | All rights reserved, so only names and links are kept, and the questions are in our words | 11 of its 12 open challenges. The origin of life has a page already |
+| 17 papers, most of them reviews with a box of open questions | `priority-lists` | CC BY 2.0 or 4.0 | 95 questions on gene regulation, CRISPR and synthetic cells |
+
+**Traps:**
+
+- **A negative VISTA test refutes nothing.** The DNA may work at another age or in another tissue, so it is "not found", and the page says why.
+- **VISTA's own tables are closed to us.** They are on gitlab.com, whose robots.txt closes `/raw` and `/api`, and have no license. Its 2025 paper is CC BY-NC.
+- **The letters in `gene-control-proteins` are our summary of the measured motifs.** A letter is given where it has more than half of the weight and twice that of the next one. N stands for the rest.
+- **Most genes of the minimal cell with a named function were named by likeness to a known gene.** That is not settled, so they get no page.
+- **The binder table seems to hold only a share of the designs that failed.** The pages count the designs that worked and give no rate. Left out: the contest entries for EGFR, which may start from a known antibody, and two targets named only by a code.
+- **The minimal cell paper is from 2019.** It does not say which of its genes were explained since.
+
+**Looked at and not used:**
+
+- **ENCODE.** Its robots.txt closes the search, and its lists of candidate switches come from signals, not from a test of each.
+- **[Human Transcription Factors](https://humantfs.ccbr.utoronto.ca/)**, 2018. The 2026 census replaces it.
+- **Proteinbase** of Adaptyv, results of protein design contests. It states no terms.
+- **"Building a synthetic cell together"** (CC BY-NC-ND) and **a list on synthetic biology from 2011** (CC BY-NC).
+- **"Enhancers: five essential questions", "Emerging questions in transcriptional regulation" and "The past, present and future of de novo protein design".** None has an open license.
+- **"Ten future challenges for synthetic biology".** It describes areas and asks no questions.
+- **The Synthetic Yeast Genome Project.** Papers say that all 16 chromosomes have been made, and that putting them in one cell has not been done. No list of their state can be read by a program, so there is no page.
+- **Designing whole genomes with AI.** No list of tested claims was found. The questions above are the nearest.
+
 ### Linguistics
 
 Checked 2026-12-25. Wikipedia deleted its list of unsolved problems in linguistics, and a deeper search found these.

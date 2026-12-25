@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.1038/s44319-026-00893-3",
+  "title": "A transcription factor by any other name - function beyond DNA binding and transactivation",
+  "authors": "Schuh and Brickman",
+  "published": "2026-09-10",
+  "license": "CC-BY-4.0",
+  "word": "in need of answers",
+  "topic": "Proteins that control genes",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "How do signaling pathways regulate properties of local transcriptional microenvironments within chromatin to control specific transcriptional events?",
+    "2": "Do [disordered regions] within [transcription factors] encode a compositional grammar that regulates the specificity of transcriptional outcomes?",
+    "3": "How do signaling-dependent [modifications] within [the disordered regions of transcription factors] modulate their specific interactions with cofactors?",
+    "4": "How do [the disordered regions of transcription factors] act combinatorially to produce apparent cooperativity or synergy at specific regulatory elements?",
+    "5": "Do [interactions between the disordered regions of transcription factors] contribute to transcriptional plasticity and cell-state transitions?"
+  }
+}

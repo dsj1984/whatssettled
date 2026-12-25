@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1371/journal.pbio.3003874",
+  "title": "The G-force in the genome: Unknowns on the functional flairs of DNA G-quadruplexes",
+  "authors": "Gallina and Richter",
+  "published": "2026-07-16",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Unusual shapes of DNA",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "When and where do [DNA G-quadruplexes] actually form?",
+    "2": "How do proteins recognize the right [DNA G-quadruplexes]?",
+    "3": "Are [DNA G-quadruplexes] just transcriptional regulators or epigenetic features?",
+    "4": "How much of a threat are [DNA G-quadruplexes] to DNA replication?"
+  }
+}

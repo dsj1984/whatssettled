@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.1038/s44319-024-00199-2",
+  "title": "Emerging toolkits for decoding the co-occurrence of modified histones and chromatin proteins",
+  "authors": "Pepin et al.",
+  "published": "2024-08-02",
+  "license": "CC-BY-4.0",
+  "word": "in need of answers",
+  "topic": "The packaging of DNA",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "How does the co-occurrence of chromatin features fine-tune gene expression?",
+    "2": "What is the functional relevance of the combinatorial occurrence of histone [modifications], DNA-binding proteins, and/or chromatin proteins?",
+    "3": "How do the distinct levels of co-occurrence (spatial, cellular, allelic, nucleosomal, and histone) contribute to the regulation of biological processes?"
+  }
+}

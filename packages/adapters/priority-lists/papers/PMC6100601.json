@@ -1,0 +1,22 @@
+{
+  "year": "2018",
+  "doi": "10.1016/j.tibtech.2018.03.008",
+  "title": "Mastering Complexity: Towards Bottom-up Construction of Multifunctional Eukaryotic Synthetic Cells",
+  "authors": "Göpfrich et al.",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Synthetic cells",
+  "subfield": "own:biological-design",
+  "questions": {
+    "1": "What technologies, apart from microfluidics, allow for the sequential assembly of synthetic cells?",
+    "2": "Is there a universal ‘synthetic intracellular buffer’ that can be used for the assembly of all types of functional modules?",
+    "3": "Which functional modules [of a synthetic cell] could or should be replaced with fully synthetic building blocks assembled, for example, using DNA nanotechnology?",
+    "4": "How will it be possible [to] interface synthetic and natural cells and to create symbiotic cell communities?",
+    "5": "How can synthetic cells be integrated into a compartment hierarchy analogous to the organelle – cell – tissue – organ structure of multicellular systems?",
+    "6": "How can open-ended evolution be achieved in a synthetic cellular system?",
+    "7": "Will it be possible to achieve a fully synthetic cell which departs from nature’s own blueprint of cellular life and uses only artificial materials?",
+    "8": "Will it be possible to boot a genome inside a synthetic compartment?",
+    "9": "Which ethical principles should be established for artificial forms of cellular life?"
+  }
+}

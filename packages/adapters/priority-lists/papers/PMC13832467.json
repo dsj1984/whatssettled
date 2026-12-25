@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.1093/evlett/qrag043",
+  "title": "Unsolved mysteries about the evolution of sex chromosome regulation",
+  "authors": "Mank et al.",
+  "published": "2026-11-04",
+  "license": "CC-BY-4.0",
+  "word": "unsolved mysteries",
+  "topic": "Sex chromosomes",
+  "subfield": "own:gene-regulation",
+  "questions": {
+    "1": "What are [the balancing of sex chromosome activity] and germline downregulation for?",
+    "2": "Where do targeted sex chromosome regulatory mechanisms come from?",
+    "3": "What drives the evolution of partial versus chromosome-wide regulation?",
+    "4": "Are [the balancing of sex chromosome activity] and germline downregulation mechanistically and evolutionarily linked?",
+    "5": "How constrained are sex chromosome regulatory mechanisms, and how much of a constraint are they on sex chromosome evolution?",
+    "6": "What is the fate of redundant sex chromosome regulatory systems?"
+  }
+}

@@ -42,6 +42,9 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'roman-roads': 'roads',
   'fermi-lat': 'gamma-rays',
   'nasa-sentry': 'asteroids',
+  'vista-enhancers': 'enhancers',
+  'gene-control-proteins': 'motifs',
+  'minimal-cell': 'cell-genes',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */
