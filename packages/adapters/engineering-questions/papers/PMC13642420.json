@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s10494-026-00799-z",
+  "title": "Novel Low-y⁺ Roughness Correlation for Hydrogen-Fired Jet Burners Validated Under Isothermal and Reacting Conditions",
+  "authors": "Vivoli and others",
+  "year": "2026",
+  "published": "2026-10-06",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogen",
+  "subfield": "2103",
+  "questions": {
+    "1": "How do heat and the chosen chemistry change predictions of hydrogen burners?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Significant differences in sensitivity are observed between RANS and DES approaches, with complex turbulence–chemistry interactions likely contributing; the influence of alternative chemical mechanisms and thermal effects remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

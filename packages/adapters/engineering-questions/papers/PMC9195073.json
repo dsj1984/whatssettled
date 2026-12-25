@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/jrfm15050191",
+  "title": "Distributed Renewable Energy Management: A Gap Analysis and Proposed Blockchain-Based Architecture",
+  "authors": "Henninger and Mashatan",
+  "year": "2022",
+  "published": "2022-04-20",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2102",
+  "questions": {
+    "1": "Which type of blockchain suits local energy trading best?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While there is strong support for using blockchain to support P2P networks and microgrids, there is no consensus on the most suitable type of blockchain.",
+      "word": "no consensus"
+    }
+  }
+}

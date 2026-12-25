@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/gels12100931",
+  "title": "Hydrogel and Organogel-Based Flexible Wearable Sensors: Synthesis, Sensing Mechanisms, Performance Optimization, and Applications",
+  "authors": "Wang and others",
+  "year": "2026",
+  "published": "2026-10-15",
+  "license": "CC-BY-4.0",
+  "topic": "Wearable sensors",
+  "subfield": "2204",
+  "questions": {
+    "1": "Can a soft sensor heal itself while it is being worn and stretched?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Across all four, the open problem is healing under load: virtually all reported systems heal quiescently, with the fracture surfaces held in contact and unstressed, whereas field damage occurs while the device is worn, stretched, and moving.",
+      "word": "open problem"
+    }
+  }
+}

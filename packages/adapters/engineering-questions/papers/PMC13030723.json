@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s26061842",
+  "title": "A Psychoacoustic Feature Extraction and Spatio-Temporal Analysis Framework for Continuous Aircraft Noise Monitoring",
+  "authors": "He and others",
+  "year": "2026",
+  "published": "2026-03-14",
+  "license": "CC-BY-4.0",
+  "topic": "Aircraft noise",
+  "subfield": "2202",
+  "questions": {
+    "1": "How much of aircraft noise is lost when it is described by a single number?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the extent to which such scalar descriptors preserve the structural variability embedded in complex, non-stationary aircraft noise remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

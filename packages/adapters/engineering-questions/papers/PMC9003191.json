@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym14071340",
+  "title": "Design and Analysis of CFRP Drilling by Electrical Discharge Machining",
+  "authors": "Roldan-Jimenez and others",
+  "year": "2022",
+  "published": "2022-03-25",
+  "license": "CC-BY-4.0",
+  "topic": "Machining",
+  "subfield": "2209",
+  "questions": {
+    "1": "Which settings drill the best holes in carbon fiber with electric sparks?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Due to the novelty of EDM machining as a drilling operation for composite materials, there is no consensus on the influence of the parameters that optimize the final quality.",
+      "word": "no consensus"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s19051212",
+  "title": "Linear Tapered Slot Antenna for Ultra-Wideband Radar Sensor: Design Consideration and Recommendation",
+  "authors": "Tseng and Chang",
+  "year": "2019",
+  "published": "2019-03-09",
+  "license": "CC-BY-4.0",
+  "topic": "Antennas",
+  "subfield": "2208",
+  "questions": {
+    "1": "How thick should the base of a tapered slot antenna be?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is no consensus on what the thickness range should be",
+      "word": "no consensus"
+    }
+  }
+}

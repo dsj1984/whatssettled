@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma16237316",
+  "title": "Mechanisms of Heat-Treatment-Induced Cracking in Additively Manufactured IN738 Alloy",
+  "authors": "Miao and others",
+  "year": "2023",
+  "published": "2023-11-24",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "How does heat treatment afterward affect a 3D-printed nickel alloy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the effect of postheat treatment is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}

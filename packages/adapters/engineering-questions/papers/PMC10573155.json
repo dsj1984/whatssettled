@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma16196370",
+  "title": "Metallographic Evaluation of Increased Susceptibility to Intermediate Embrittlement of Engine Valve Forgings Made of NCF 3015 High Nickel and Chromium Steel",
+  "authors": "Lachowicz and others",
+  "year": "2023",
+  "published": "2023-09-23",
+  "license": "CC-BY-4.0",
+  "topic": "Welding",
+  "subfield": "2211",
+  "questions": {
+    "1": "How do carbides affect cracking in nickel alloys when they are welded?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is no consensus on the exact role of carbides and their effect on DDC sensitivity.",
+      "word": "no consensus"
+    }
+  }
+}

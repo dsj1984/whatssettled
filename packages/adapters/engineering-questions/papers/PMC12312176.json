@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acs.est.4c14368",
+  "title": "The Potential Role of Hydrogen in Decarbonization: Exploring Global Supply Chain Impacts and Hydrogen Use in the United Kingdom",
+  "authors": "Bennett and Cabrera Serrenho",
+  "year": "2025",
+  "published": "2025-07-15",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogen",
+  "subfield": "2100",
+  "questions": {
+    "1": "Will Britain have enough clean power to make the hydrogen it wants?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Given the current deployment rates of nonemitting electricity in the UK, it is unclear whether enough power supply will be available to produce this amount of green hydrogen domestically and enable extensive electrification.",
+      "word": "it is unclear whether"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma13225147",
+  "title": "Interface Behavior and Interface Tensile Strength of a Hardened Concrete Mixture with a Coarse Aggregate for Additive Manufacturing",
+  "authors": "Vespalec and others",
+  "year": "2020",
+  "published": "2020-11-15",
+  "license": "CC-BY-4.0",
+  "topic": "3D-printed concrete",
+  "subfield": "2205",
+  "questions": {
+    "1": "How should the bond between layers of printed concrete be tested?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Note that which testing method to use to determine the interface strength of the printed concrete is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}

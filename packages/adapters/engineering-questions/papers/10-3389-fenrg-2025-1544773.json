@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fenrg.2025.1544773",
+  "title": "Editorial: Multiphysics, multiphase and multiscale modeling and characterization of porous media in electrochemical energy systems",
+  "authors": "García-Salaberri and others",
+  "year": "2025",
+  "published": "2025-04-02",
+  "license": "CC-BY-4.0",
+  "topic": "Fuel cells and batteries",
+  "subfield": "2102",
+  "questions": {
+    "1": "How should the inside of a porous electrode be laid out so that it performs well and lasts?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Additionally, determining the optimal distribution of these effective transport properties to maximize performance and durability remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

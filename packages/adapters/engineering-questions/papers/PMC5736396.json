@@ -1,0 +1,19 @@
+{
+  "doi": "10.1063/1.4996409",
+  "title": "Charge separation and carrier dynamics in donor-acceptor heterojunction photovoltaic systems",
+  "authors": "Teuscher and others",
+  "year": "2017",
+  "published": "2017-12-19",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "How do charges escape each other in organic and perovskite solar cells?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The exact mechanism by which electrons and holes overcome trapping and fast recombination to yield free carriers in materials at the base of OPV and perovskite devices is still debated.",
+      "word": "still debated"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/advs.202513771",
+  "title": "Highly Efficient Discovery of 3D Mechanical Metamaterials via Monte Carlo Tree Search",
+  "authors": "Liu and others",
+  "year": "2025",
+  "published": "2025-09-23",
+  "license": "CC-BY-4.0",
+  "topic": "Metamaterials",
+  "subfield": "2211",
+  "questions": {
+    "1": "How far can this search by AI improve the stiffness of engineered lattices?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While MCTS‐AL demonstrated success in optimizing specific stiffness, its performance ceiling remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

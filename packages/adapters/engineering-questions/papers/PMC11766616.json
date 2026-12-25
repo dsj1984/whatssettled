@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma18020276",
+  "title": "Review of the Microstructural Impact on Creep Mechanisms and Performance for Laser Powder Bed Fusion Inconel 718",
+  "authors": "Bryndza and others",
+  "year": "2025",
+  "published": "2025-01-09",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Which inner structure helps 3D-printed superalloys resist slow stretching at high heat?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Currently, there is no universally accepted HT, and the microstructural features that optimize creep resistance are still debated.",
+      "word": "still debated"
+    }
+  }
+}

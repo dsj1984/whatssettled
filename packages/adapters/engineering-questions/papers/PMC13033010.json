@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s40820-026-02134-7",
+  "title": "High-Performance Perovskite Solar Cells and Modules via Slot-Die Coating: Engineering Advances, Photoluminescence Insights, and Future Perspectives",
+  "authors": "Peng and others",
+  "year": "2026",
+  "published": "2026-03-28",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "What makes ingredients separate in printed perovskite solar cells?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While its presence is common, the cause of its segregation—whether due to stoichiometric deviation, solvation disparity, or interfacial energy driving—is still debated.",
+      "word": "still debated"
+    }
+  }
+}

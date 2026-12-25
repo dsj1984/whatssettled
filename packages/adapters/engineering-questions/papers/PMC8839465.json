@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/nano12030507",
+  "title": "Hybrid Nanofluids—Next-Generation Fluids for Spray-Cooling-Based Thermal Management of High-Heat-Flux Devices",
+  "authors": "Asim and Siddiqui",
+  "year": "2022",
+  "published": "2022-02-01",
+  "license": "CC-BY-4.0",
+  "topic": "Heat transfer",
+  "subfield": "2210",
+  "questions": {
+    "1": "How does the amount of nanoparticles in a coolant change spray cooling?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Moreover, the effect of nanoparticle loading on the spray-cooling performance of mono nanofluids is still unclear.",
+      "word": "still unclear"
+    }
+  }
+}

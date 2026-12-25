@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s24134405",
+  "title": "Smart Buildings: A Comprehensive Systematic Literature Review on Data-Driven Building Management Systems",
+  "authors": "Taboada-Orozco and others",
+  "year": "2024",
+  "published": "2024-07-07",
+  "license": "CC-BY-4.0",
+  "topic": "Buildings and energy",
+  "subfield": "2215",
+  "questions": {
+    "1": "How can data on who uses a building be worked into its digital model?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The unresolved question is how to integrate data from other sources such as occupancy and accessibility (limitation of access) into the pathway construction.",
+      "word": "unresolved question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma15062156",
+  "title": "Effect of Residual Stresses on Fatigue Crack Growth: A Numerical Study Based on Cumulative Plastic Strain at the Crack Tip",
+  "authors": "Neto and others",
+  "year": "2022",
+  "published": "2022-03-15",
+  "license": "CC-BY-4.0",
+  "topic": "Metal fatigue",
+  "subfield": "2211",
+  "questions": {
+    "1": "How can the closing of a fatigue crack be measured?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The approach based on crack closure is interesting; however, there is no consensus about the quantification of the crack closure level.",
+      "word": "no consensus"
+    }
+  }
+}

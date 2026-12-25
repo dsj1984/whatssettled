@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma16196591",
+  "title": "Study on the Dynamic Mechanical Properties of Ultrahigh-Performance Concrete under Triaxial Constraints",
+  "authors": "Zhang and others",
+  "year": "2023",
+  "published": "2023-10-07",
+  "license": "CC-BY-4.0",
+  "topic": "Concrete",
+  "subfield": "2205",
+  "questions": {
+    "1": "Why does squeezed concrete get stronger when it is loaded fast?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is still no consensus on the mechanism of the concrete strain rate effect when considering the confining pressure.",
+      "word": "no consensus"
+    }
+  }
+}

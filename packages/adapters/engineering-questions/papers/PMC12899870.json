@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s26030920",
+  "title": "Motion-Induced Errors in Buoy-Based Wind Measurements: Mechanisms, Compensation Methods, and Future Perspectives for Offshore Applications",
+  "authors": "Cao and others",
+  "year": "2026",
+  "published": "2026-01-31",
+  "license": "CC-BY-4.0",
+  "topic": "Ocean instruments",
+  "subfield": "2212",
+  "questions": {
+    "1": "How can wind be measured correctly from a buoy in every kind of sea?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "translating laboratory demonstrations and fair-weather validations into systems that perform reliably across all sea states remains an open problem.",
+      "word": "remains an open problem"
+    }
+  }
+}

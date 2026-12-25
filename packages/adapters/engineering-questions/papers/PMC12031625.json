@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/toxics13040276",
+  "title": "Emission Characteristics of Volatile Organic Compounds from Material Extrusion Printers Using Acrylonitrile–Butadiene–Styrene and Polylactic Acid Filaments in Printing Environments and Their Toxicological Concerns",
+  "authors": "Gao and others",
+  "year": "2025",
+  "published": "2025-04-04",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Will newer 3D printers and filaments give off fewer fumes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it is still unclear whether the evolution of 3D printers and filaments will result in a reduction in VOC emissions.",
+      "word": "still unclear whether"
+    }
+  }
+}

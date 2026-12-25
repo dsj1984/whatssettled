@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s26175638",
+  "title": "Advances and Challenges in Non-Contact Acoustic Signal-Based Bearing Fault Diagnosis: A Review",
+  "authors": "Zhao and others",
+  "year": "2026",
+  "published": "2026-09-04",
+  "license": "CC-BY-4.0",
+  "topic": "Machine monitoring",
+  "subfield": "2210",
+  "questions": {
+    "1": "Can systems that listen for failing bearings cope with a noisy, echoing factory?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether such generalization gains persist under reverberant, multi-source industrial acoustic conditions remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

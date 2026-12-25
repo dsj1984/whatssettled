@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s10494-017-9854-6",
+  "title": "Dispersion of Entropy Perturbations Transporting through an Industrial Gas Turbine Combustor",
+  "authors": "Xia and others",
+  "year": "2017",
+  "published": "2017-09-21",
+  "license": "CC-BY-4.0",
+  "topic": "Engines",
+  "subfield": "2210",
+  "questions": {
+    "1": "Is uneven temperature in the exhaust the main source of combustion noise?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, a recent analysis suggested that direct combustion noise in fact dominates and so whether entropy noise is the dominant combustion noise source remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

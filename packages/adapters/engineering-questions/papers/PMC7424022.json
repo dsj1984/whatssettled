@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fbioe.2020.00776",
+  "title": "Hydrogels for Bioprinting: A Systematic Review of Hydrogels Synthesis, Bioprinting Parameters, and Bioprinted Structures Behavior",
+  "authors": "Mancha Sánchez and others",
+  "year": "2020",
+  "published": "2020-08-06",
+  "license": "CC-BY-4.0",
+  "topic": "Tissue engineering",
+  "subfield": "2204",
+  "questions": {
+    "1": "Which mechanical property matters most in a bioprinted structure?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Regarding mechanical tests, the Young modulus is widely used in bioprinting, although there is no consensus on the most important mechanical property of each bioprinted structure.",
+      "word": "no consensus"
+    }
+  }
+}

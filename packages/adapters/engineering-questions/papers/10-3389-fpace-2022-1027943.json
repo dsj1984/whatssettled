@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fpace.2022.1027943",
+  "title": "Grand challenges in aerospace propulsion",
+  "authors": "Oehlschlaeger",
+  "year": "2022",
+  "published": "2022-09-15",
+  "license": "CC-BY-4.0",
+  "topic": "Jet engines",
+  "subfield": "2202",
+  "questions": {
+    "1": "How does fuel mix and burn in an engine above its critical pressure?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Fuel injection, mixing, and combustion under supercritical conditions is still not well understood, presenting a research challenge that requires fundamental research as well as technological developments to enable and control supercritical combustion in aeropropulsion systems.",
+      "word": "not well understood"
+    }
+  }
+}

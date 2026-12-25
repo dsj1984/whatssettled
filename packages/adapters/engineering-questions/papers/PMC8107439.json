@@ -1,0 +1,39 @@
+{
+  "doi": "10.3389/frobt.2021.548444",
+  "title": "Root Systems Research for Bioinspired Resilient Design: A Concept Framework for Foundation and Coastal Engineering",
+  "authors": "Stachew and others",
+  "year": "2021",
+  "published": "2021-04-26",
+  "license": "CC-BY-4.0",
+  "topic": "Foundations",
+  "subfield": "2205",
+  "questions": {
+    "1": "Which features of tree roots would let foundations carry more without getting heavier?",
+    "2": "How can branching foundations be put into soil without disturbing it much?",
+    "3": "How can a foundation adapt to changing loads the way roots do?",
+    "4": "What else could a foundation do besides hold a building in place?",
+    "5": "How could living organisms be built into foundations, and what would that bring?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "With this biomimetic approach to foundation design, multiple research questions arise: Which design parameters informed by root systems would increase the loading capacity of foundations without adding weight?",
+      "word": "research questions arise"
+    },
+    "2": {
+      "quote": "How can complex branched structures be inserted in soil with minimal disturbance?",
+      "word": "How can"
+    },
+    "3": {
+      "quote": "How can a foundation actively or passively adapt to changing external internal loads as informed by root adaptation mechanisms?",
+      "word": "How can"
+    },
+    "4": {
+      "quote": "Which additional functions could be fulfilled by foundations other than anchoring a building in place?",
+      "word": "Which additional functions"
+    },
+    "5": {
+      "quote": "How could biological organisms be integrated into bio-hybrid foundation designs and to what benefit?",
+      "word": "How could"
+    }
+  }
+}

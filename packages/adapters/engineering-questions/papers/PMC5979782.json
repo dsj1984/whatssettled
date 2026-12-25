@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/advs.201700387",
+  "title": "Recent Progress on the Long‐Term Stability of Perovskite Solar Cells",
+  "authors": "Fu and others",
+  "year": "2018",
+  "published": "2018-02-22",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "Do perovskite solar cells need a porous scaffold to perform well and last?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite some work mentioned above, it remains controversial whether the presence of a scaffold is a prerequisite to improve the performance and the stability of PVSCs.",
+      "word": "remains controversial"
+    }
+  }
+}

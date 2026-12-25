@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-020-19732-7",
+  "title": "Open database analysis of scaling and spatio-temporal properties of power grid frequencies",
+  "authors": "Rydin Gorjão and others",
+  "year": "2020",
+  "published": "2020-12-11",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2102",
+  "questions": {
+    "1": "Why does the frequency of small power grids jump around in ways a simple bell curve does not explain?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Why this is the case and how a fully non-Gaussian scaling law could capture this even better remain open questions for future work.",
+      "word": "remain open questions"
+    }
+  }
+}

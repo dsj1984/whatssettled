@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/mi16070818",
+  "title": "Memristor Emulator Circuits: Recent Advances in Design Methodologies, Healthcare Applications, and Future Prospects",
+  "authors": "Neifar and others",
+  "year": "2025",
+  "published": "2025-07-17",
+  "license": "CC-BY-4.0",
+  "topic": "Electronic circuits",
+  "subfield": "2208",
+  "questions": {
+    "1": "How can a circuit that imitates a memristor keep its memory without power?",
+    "2": "How should circuits that imitate memristors be judged?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Emulating the non-volatile nature of physical memristors remains an unsolved challenge for most circuit implementations.",
+      "word": "unsolved challenge"
+    },
+    "2": {
+      "quote": "There is no consensus on critical parameters such as acceptable hysteresis error, minimum operational frequency range, or power efficiency benchmarks.",
+      "word": "no consensus"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym18233089",
+  "title": "Machine Learning for Porosity Prediction and Process Optimization in Laser Powder Bed Fusion of PA12",
+  "authors": "Du and others",
+  "year": "2026",
+  "published": "2026-12-07",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Can sensors in a 3D printer guide changes that leave fewer pores in the metal?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The particular open question for the direct predictors is whether their measured process observations can guide a subsequently tested change in the retained pore field.",
+      "word": "open question"
+    }
+  }
+}

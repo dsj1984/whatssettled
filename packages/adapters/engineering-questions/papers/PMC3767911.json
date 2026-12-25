@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/fnins.2013.00118",
+  "title": "Finding a roadmap to achieve large neuromorphic hardware systems",
+  "authors": "Hasler and Marr",
+  "year": "2013",
+  "published": "2013-09-10",
+  "license": "CC-BY-3.0",
+  "topic": "Computing hardware",
+  "subfield": "2208",
+  "questions": {
+    "1": "Are simple integrate-and-fire neurons the right starting point for brain-like chips?",
+    "2": "How can brain-like chips use branching dendrites that communicate with spikes?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The question of whether integrate and fire neurons is the correct zeroth order computation is still an open question.",
+      "word": "still an open question"
+    },
+    "2": {
+      "quote": "Development with dendrites with spike representation is an open question, and an exciting area of research.",
+      "word": "open question"
+    }
+  }
+}

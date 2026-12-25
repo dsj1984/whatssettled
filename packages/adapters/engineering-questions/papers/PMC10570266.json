@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41467-023-41779-5",
+  "title": "Process integration and future outlook of 2D transistors",
+  "authors": "O’Brien and others",
+  "year": "2023",
+  "published": "2023-10-12",
+  "license": "CC-BY-4.0",
+  "topic": "Transistors",
+  "subfield": "2208",
+  "questions": {
+    "1": "Can contacts made of bismuth or antimony meet the targets for the tiniest transistors?",
+    "2": "What is the best way to stack ultrathin transistors on top of each other?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it is still unknown whether these semi-metals can meet the rigorous contact resistivity targets at the required physical contact dimensions of 10–20 nm.",
+      "word": "still unknown whether"
+    },
+    "2": {
+      "quote": "The optimal design of these structures remains an open question because of trade-offs between drive current and cell capacitance.",
+      "word": "remains an open question"
+    }
+  }
+}

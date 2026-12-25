@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2610.22227",
+  "title": "Stability Analysis in IBR-Dominated Grids: Model-Based and Data-Driven Methodologies",
+  "authors": "Cecati and others",
+  "year": "2026",
+  "published": "2026-10-15",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2102",
+  "questions": {
+    "1": "Can one model learned from data capture every way a grid with many inverters becomes unstable?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Overall, identifying data-driven nonlinear IBR models able to fully capture the interplay among static, small- and large-signal phenomena as discussed in Section II remains still an open issue.",
+      "word": "still an open issue"
+    }
+  }
+}

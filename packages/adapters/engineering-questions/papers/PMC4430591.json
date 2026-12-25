@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s11948-014-9565-5",
+  "title": "Responsibility for Crashes of Autonomous Vehicles: An Ethical Analysis",
+  "authors": "Hevelke and Nida-Rümelin",
+  "year": "2014",
+  "published": "2014-06-11",
+  "license": "CC-BY-4.0",
+  "topic": "Automated vehicles",
+  "subfield": "2203",
+  "questions": {
+    "1": "How does automation change a driver’s attention?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The effect of automation on a driver’s attention level remains an open question, but early research suggests that a driver cannot immediately take over control of the vehicle safely.",
+      "word": "remains an open question"
+    }
+  }
+}

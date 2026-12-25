@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-020-15807-7",
+  "title": "High density mechanical energy storage with carbon nanothread bundle",
+  "authors": "Zhan and others",
+  "year": "2020",
+  "published": "2020-04-20",
+  "license": "CC-BY-4.0",
+  "topic": "Energy storage",
+  "subfield": "2102",
+  "questions": {
+    "1": "Can twisted bundles of carbon nanotubes store more energy than bundles of diamond nanothreads?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, considering the large varieties of nanothreads, it is still an open question whether CNT bundles can outperform nanothread bundles at finite temperature, especially for the bundles constructed from thinner CNTs.",
+      "word": "still an open question"
+    }
+  }
+}

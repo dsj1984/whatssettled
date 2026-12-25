@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym18222819",
+  "title": "Stiffness and Failure of Carbon/Epoxy Sandwich Beams with Body- and Face-Centred Z-Strut (BFCZ) Lattice Cores at Elevated Temperature and Under One-Sided Heat Flux: A Numerical Study with Validation on Pyramidal-Core Beams",
+  "authors": "Kesserwani and others",
+  "year": "2026",
+  "published": "2026-11-11",
+  "license": "CC-BY-4.0",
+  "topic": "Composites",
+  "subfield": "2211",
+  "questions": {
+    "1": "How does the strength of a lattice joint grow with the thickness of its struts?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The scaling of the node capacity with strut diameter is the main open question of the equal-mass comparison and motivates pull-out tests on joints with different strut diameters.",
+      "word": "open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acsaem.3c00101",
+  "title": "3D Perovskite Passivation with a Benzotriazole-Based 2D Interlayer for High-Efficiency Solar Cells",
+  "authors": "Caiazzo and others",
+  "year": "2023",
+  "published": "2023-03-27",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "How does a two-dimensional layer improve a perovskite solar cell?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the large number of studies published on this topic, no consensus has been reached on the nature of the 2D interlayer found at the perovskite/Spiro-OMeTAD interface, its uniformity, and the mechanism behind commonly reported performance enhancement.",
+      "word": "no consensus"
+    }
+  }
+}

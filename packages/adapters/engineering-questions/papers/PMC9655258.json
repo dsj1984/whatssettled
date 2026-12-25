@@ -1,0 +1,29 @@
+{
+  "doi": "10.3390/s22218134",
+  "title": "Myoelectric Control Systems for Upper Limb Wearable Robotic Exoskeletons and Exosuits—A Systematic Review",
+  "authors": "Fu and others",
+  "year": "2022",
+  "published": "2022-10-24",
+  "license": "CC-BY-4.0",
+  "topic": "Artificial limbs",
+  "subfield": "2204",
+  "questions": {
+    "1": "How can muscle signals control a robotic arm more reliably?",
+    "2": "How can muscle signals control an arm exoskeleton with many joints?",
+    "3": "How can safety be built into robots controlled by muscle signals?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How Can We Improve the Robustness of Machine Learning-Based Myoelectric Control Systems?",
+      "word": "How Can We Improve"
+    },
+    "2": {
+      "quote": "How Can We Implement Myoelectric Control Systems for High Degree-of-Freedom (DOF) Upper Limb Exoskeletons?",
+      "word": "How Can We Implement"
+    },
+    "3": {
+      "quote": "How to Incorporate Safety Requirements in Myoelectric Control Systems?",
+      "word": "How to Incorporate"
+    }
+  }
+}

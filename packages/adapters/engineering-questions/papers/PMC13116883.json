@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ijms27083459",
+  "title": "Stability and Degradation of Perovskite Solar Cells in Space Environments: Mechanisms and Protocols",
+  "authors": "Akylbayeva and others",
+  "year": "2026",
+  "published": "2026-04-12",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "Do radiation tests on the ground show how perovskite solar cells will hold up in orbit?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A further unresolved question concerns the transferability of ground-based irradiation results to real orbital conditions.",
+      "word": "unresolved question"
+    }
+  }
+}

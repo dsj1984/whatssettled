@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma16031109",
+  "title": "Finite Element Analysis of Split Sleeve Cold Expansion Process on Multiple Hole Aluminum Alloy",
+  "authors": "Lv and others",
+  "year": "2023",
+  "published": "2023-01-27",
+  "license": "CC-BY-4.0",
+  "topic": "Metal forming",
+  "subfield": "2209",
+  "questions": {
+    "1": "Does stretching holes with a split sleeve work for metals other than aluminum?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Moreover, the paper is focused on aerospace aluminum alloy plate, but it is still unknown whether this process is applicable for other materials.",
+      "word": "still unknown"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-026-68337-z",
+  "title": "Towards high resolution, validated and open global wind power assessments",
+  "authors": "Peña-Sánchez and others",
+  "year": "2026",
+  "published": "2026-01-14",
+  "license": "CC-BY-4.0",
+  "topic": "Wind power",
+  "subfield": "2105",
+  "questions": {
+    "1": "How reliable are the models that estimate wind power around the world?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Consequently, an evaluation of the models’ reliability and performance on a global scale remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}
