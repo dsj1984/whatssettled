@@ -8,7 +8,7 @@ import {
 } from '@whatssettled/core';
 import { ABOUT_NOT, type MeaningOfNot, meaningOfNot, refutedIn } from '../negation.ts';
 import { shorten } from '../pack.ts';
-import type { ReferenceReader } from '../references.ts';
+import { arxivId, type ReferenceReader } from '../references.ts';
 import type { CurrentVersions } from '../versions.ts';
 
 /** One line cannot cover more. The main statements come first. */
@@ -87,12 +87,17 @@ export function headOf(problem: Problem, names: ProblemNames): string[] {
   ];
 }
 
+const ABOUT_ABSTRACT = `The statement is what the abstract below says is open. It can be one \
+sentence that makes no sense alone, so the abstract tells you what it is about. Ask about \
+that open problem, and not about what the paper proves. If the abstract only names a \
+conjecture or an open question and never says what it is, the wording does not say enough.`;
+
 /** Everything the model gets about one problem. Read once, and never stored. */
 export async function describeProblem(
   problem: Problem,
   wordings: readonly Wording[],
   names: ProblemNames,
-  reader: Pick<ReferenceReader, 'readSourceFile'>,
+  reader: Pick<ReferenceReader, 'readSourceFile'> & Partial<Pick<ReferenceReader, 'read'>>,
 ): Promise<string> {
   const main = wordings[0]?.version;
   const { url, commit, line } = main?.context_json ?? ({} as StatementVersion['context_json']);
@@ -101,9 +106,14 @@ export async function describeProblem(
     main?.kind === 'formal' && typeof url === 'string'
       ? await reader.readSourceFile(url, typeof commit === 'string' ? commit : null)
       : null;
+  const paper =
+    main?.kind === 'natural' && typeof url === 'string' && arxivId(url) !== null
+      ? await reader.read?.(url)
+      : null;
   return [
     ...headOf(problem, names),
     `<statements>\n${wordings.map(textOf).join('\n\n')}\n</statements>`,
     ...(file ? [`<file>\n${excerpt(file, typeof line === 'number' ? line : 0)}\n</file>`] : []),
+    ...(paper ? [ABOUT_ABSTRACT, `<abstract>\n${paper.text}\n</abstract>`] : []),
   ].join('\n\n');
 }

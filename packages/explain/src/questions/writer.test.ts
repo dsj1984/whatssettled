@@ -4,6 +4,7 @@ import type { BatchModel, ModelReply, ModelRequest } from '../model.ts';
 import { spentInMonth } from '../money.ts';
 import { ReferenceUnavailable } from '../references.ts';
 import { addVersion, fakeReader, sampleData } from '../testing.ts';
+import arxivPapers from './arxiv-papers.json' with { type: 'json' };
 import { emptyQuestionState, type QuestionState } from './state.ts';
 import { parseWriters, spread, Trial } from './trial.ts';
 import { QuestionWriter, WRITER } from './writer.ts';
@@ -274,6 +275,68 @@ describe('QuestionWriter', () => {
     await finish(writer);
     expect(model.batches).toEqual([]);
     expect(state.dropped.map((each) => each.problem_id)).toEqual(['P2']);
+  });
+
+  it('reads the abstract behind a chosen problem from arXiv, and pays from its round', async () => {
+    const data = sampleData(3);
+    // The most cited paper, and one that nobody chose.
+    for (const [problem, paper] of [
+      [1, arxivPapers[0]],
+      [2, '9999.99999'],
+    ] as const) {
+      const ids = data.statements.flatMap((row) =>
+        row.problem_id === `P${problem}` ? row.id : [],
+      );
+      data.positions.push(listedBy('left-to-solve', data, problem));
+      for (const [index, row] of data.statement_versions.entries()) {
+        if (!ids.includes(row.statement_id)) continue;
+        data.statement_versions[index] = {
+          ...row,
+          kind: 'natural',
+          language: 'en',
+          lean_name: null,
+          body: 'We conjecture that this bound is sharp.',
+          context_json: { url: `https://arxiv.org/abs/${paper}` },
+          source_record_version_id: `arxiv-problems:${paper}@1`,
+        };
+      }
+    }
+    const read = async (url: string) => ({
+      origin: 'arxiv' as const,
+      title: '',
+      url,
+      revision: '',
+      text: 'We bound the number of primes.',
+    });
+    const reader = { ...fakeReader(), read };
+    const { state, model, writer } = setup({ data, more: { reader } });
+    await finish(writer);
+    expect(model.ids.filter((id) => !id.startsWith('P3'))).toEqual([
+      'P1-question-1',
+      'P1-question-check-1',
+    ]);
+    const request = model.batches.flat().find(({ id }) => id === 'P1-question-1');
+    expect(request?.user).toContain('We bound the number of primes.');
+    expect(state.batches.filter((batch) => batch.round === 'arxiv')).toHaveLength(2);
+  });
+
+  it('stays under the ceiling over all spending until it ends', async () => {
+    const sentOn = async (day: string) => {
+      const now = new Date(day);
+      const others = [
+        {
+          submitted_at: '2026-12-26T00:00:00Z',
+          reserved_usd: 110,
+          settled: { usd: 109.99 },
+          round: 'texts' as const,
+        },
+      ];
+      const { model, writer } = setup({ more: { now: () => now, otherCharges: () => others } });
+      await finish(writer);
+      return model.batches.length;
+    };
+    expect(await sentOn('2027-01-10T00:00:00Z')).toBe(0);
+    expect(await sentOn('2027-01-20T00:00:00Z')).toBeGreaterThan(0);
   });
 
   it('stops when the round is spent, and goes on with other problems', async () => {

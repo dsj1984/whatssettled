@@ -1,6 +1,7 @@
 import { type Dataset, medicalProblems, parseId } from '@whatssettled/core';
 import type { Round } from '../money.ts';
 import type { CurrentVersions } from '../versions.ts';
+import arxivPapers from './arxiv-papers.json' with { type: 'json' };
 import { NAME_LISTS } from './named.ts';
 import type { QuestionState } from './state.ts';
 
@@ -34,11 +35,35 @@ const LISTS: ReadonlyMap<string, Round> = new Map([
 ]);
 
 /**
+ * The place of each arXiv paper whose problem gets a question. These are the 1,500 most
+ * cited, by OpenAlex on 2026-12-25, of the 2,352 whose problem was listed as open. The list
+ * is fixed, so that a new paper costs nothing until someone approves it.
+ */
+const ARXIV_PLACES: ReadonlyMap<string, number> = new Map(
+  arxivPapers.map((paper, place) => [paper, place]),
+);
+
+/** The chosen problems from arXiv, each with its place. */
+function arxivPlaces(
+  data: Pick<Dataset, 'statements' | 'statement_versions'>,
+): ReadonlyMap<string, number> {
+  const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
+  const places = new Map<string, number>();
+  for (const { source_record_version_id, statement_id } of data.statement_versions) {
+    const paper = /^arxiv-problems:([^@]+)@/.exec(source_record_version_id ?? '')?.[1];
+    const place = paper === undefined ? undefined : ARXIV_PLACES.get(paper);
+    const problem = problemOf.get(statement_id);
+    if (place !== undefined && problem) places.set(problem, place);
+  }
+  return places;
+}
+
+/**
  * Problems that are here because a list asked for a page (rule A9). The value is the round
  * that pays for their questions, or null while nobody has approved the cost.
  */
 export function listedProblems(
-  data: Pick<Dataset, 'positions' | 'statements'>,
+  data: Pick<Dataset, 'positions' | 'statements' | 'statement_versions'>,
 ): ReadonlyMap<string, Round | null> {
   const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
   const listed = new Map<string, Round | null>();
@@ -48,6 +73,7 @@ export function listedProblems(
     const paid = listed.get(problem) === null ? null : LISTS.get(source_id);
     listed.set(problem, paid ?? null);
   }
+  for (const problem of arxivPlaces(data).keys()) listed.set(problem, 'arxiv');
   return listed;
 }
 
@@ -58,7 +84,8 @@ export interface QuestionCandidate {
 
 /**
  * Every problem that needs a question, most wanted first: questions whose
- * statement changed, problems on which sources disagree, and the rest in order.
+ * statement changed, problems on which sources disagree, the rest in order, and
+ * those from arXiv by how often their paper is cited.
  * An explanation has an opening question of its own.
  */
 export function selectQuestions(
@@ -91,7 +118,9 @@ export function selectQuestions(
   const medical = medicalProblems(data);
   const paid = inPaidFields(data);
   const listed = listedProblems(data);
-  const rank = (id: string) => (written.has(id) ? 0 : disputed.has(id) ? 1 : 2);
+  const places = arxivPlaces(data);
+  const rank = (id: string) =>
+    written.has(id) ? 0 : disputed.has(id) ? 1 : places.has(id) ? 3 : 2;
 
   return data.problems
     .filter(({ id, lifecycle }) => {
@@ -107,7 +136,11 @@ export function selectQuestions(
       // A withdrawn question stays withdrawn until someone decides otherwise.
       return !row || row.state === 'out_of_date';
     })
-    .map(({ id }) => ({ id, rank: rank(id), number: parseId('problem', id) ?? 0 }))
+    .map(({ id }) => ({
+      id,
+      rank: rank(id),
+      number: places.get(id) ?? parseId('problem', id) ?? 0,
+    }))
     .sort((a, b) => a.rank - b.rank || a.number - b.number)
     .map(({ id }) => ({ problem_id: id, based_on: basis.get(id) ?? [] }));
 }

@@ -35,7 +35,7 @@ export const CHECKER: ModelSettings = {
 };
 
 /** What the writer and the checker read about a problem. */
-export type QuestionReader = Pick<ReferenceReader, 'readSourceFile'> & ArticleReader;
+export type QuestionReader = Pick<ReferenceReader, 'read' | 'readSourceFile'> & ArticleReader;
 
 export interface QuestionWork {
   readonly data: Dataset;
@@ -316,6 +316,7 @@ export class QuestionWriter {
     await this.#submitFor(undefined);
     await this.#submitFor('lists');
     await this.#submitFor('settled');
+    await this.#submitFor('arxiv');
   }
 
   /** One batch for the problems that this round pays for, or that the monthly cap covers. */

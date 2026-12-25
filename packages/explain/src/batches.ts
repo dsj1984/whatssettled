@@ -3,6 +3,7 @@ import {
   addUsage,
   type Charge,
   leftInRound,
+  leftUnderCeiling,
   MONTHLY_CAP_USD,
   NO_USAGE,
   type Round,
@@ -91,13 +92,18 @@ export class Batches<R = ModelRequest> {
 
   /** Whether this much more is sure to stay under the cap, or within the round that pays. */
   hasRoomFor(usd: number, round?: Round): boolean {
+    const everything = [...this.#options.batches, ...(this.#options.otherCharges?.() ?? [])];
+    if (usd > leftUnderCeiling(everything, this.#now)) {
+      this.#log('The ceiling over all spending is reached. The rest waits.');
+      return false;
+    }
     if (round) {
       if (usd <= leftInRound(this.#options.batches, round)) return true;
       this.#log(`The money for the round "${round}" does not cover more now. The rest waits.`);
       return false;
     }
-    const { batches, otherCharges, capUsd = MONTHLY_CAP_USD } = this.#options;
-    const spent = spentInMonth([...batches, ...(otherCharges?.() ?? [])], this.#now);
+    const { capUsd = MONTHLY_CAP_USD } = this.#options;
+    const spent = spentInMonth(everything, this.#now);
     if (spent + usd <= capUsd) return true;
     this.#log(`The monthly limit of $${capUsd} is reached. The rest waits.`);
     return false;
