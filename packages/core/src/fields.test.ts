@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest';
 import { OPEN_FIELDS, placeOfCode, placeOfOwnField, placeOfSubfield } from './fields.ts';
+import { isMedicalSubject } from './medical.ts';
 
 it('files a part that OpenAlex lacks under the field that it belongs to', () => {
   const place = placeOfOwnField('security');
@@ -24,13 +25,13 @@ it('has artificial intelligence as a field, which OpenAlex files under computer 
   expect(OPEN_FIELDS.has(place?.field ?? '')).toBe(true);
 });
 
-it('has history as a field with parts of our own, and leaves archaeology in the humanities', () => {
+it('has history as a field with parts of our own, and archaeology beside it', () => {
   expect(placeOfSubfield('1202')?.rows).toMatchObject([{ id: 'history' }]);
   expect(placeOfOwnField('coded-documents')?.rows).toMatchObject([
     { id: 'history' },
     { id: 'history/coded-documents', parent_id: 'history' },
   ]);
-  expect(placeOfSubfield('1204')?.rows[0].id).toBe('arts-and-humanities');
+  expect(placeOfSubfield('1204')).toMatchObject({ field: 'archaeology', tier: 'interpretive' });
   expect(OPEN_FIELDS.has('history')).toBe(true);
 });
 
@@ -73,4 +74,44 @@ it('files research on research as a part of the social sciences', () => {
     tier: 'empirical',
     rows: [{ parent_id: null }, { name: 'Research on research' }],
   });
+});
+
+it('files small fields about care as parts of a larger one, which keep the rules for medicine', () => {
+  const parts = {
+    '2910': 'medicine/nursing',
+    '3004': 'medicine/drugs',
+    '3404': 'agriculture-and-biology/veterinary-medicine',
+    '3500': 'medicine/dentistry',
+    '3616': 'medicine/health-professions',
+    '2713': 'public-health/epidemiology',
+    '2739': 'public-health/population-health',
+    '2916': 'public-health/nutrition',
+    '3306': 'public-health/social-care',
+  };
+  for (const [subfield, id] of Object.entries(parts)) {
+    const place = placeOfSubfield(subfield);
+    const part = place?.rows.at(-1);
+    expect(part?.id).toBe(id);
+    expect(isMedicalSubject(part?.openalex_id ?? null), id).toBe(true);
+    expect(OPEN_FIELDS.has(place?.field ?? ''), id).toBe(true);
+  }
+});
+
+it('has an open field for every one of our own that a subfield leads to', () => {
+  const expected = {
+    '1105': 'ecology',
+    '1902': 'climate',
+    '2303': 'ecology',
+    '2306': 'climate',
+    '3304': 'education',
+    '3308': 'law-and-politics',
+    '1800': 'psychology',
+    '1804': 'statistics',
+  };
+  for (const [subfield, field] of Object.entries(expected)) {
+    expect(placeOfSubfield(subfield)?.rows[0].id).toBe(field);
+    expect(OPEN_FIELDS.has(placeOfSubfield(subfield)?.field ?? ''), field).toBe(true);
+  }
+  // Scholars argue about dates, and test a claim about people.
+  expect(placeOfSubfield('3314')).toMatchObject({ field: 'archaeology', tier: 'empirical' });
 });

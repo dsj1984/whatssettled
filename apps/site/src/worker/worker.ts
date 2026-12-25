@@ -2,6 +2,7 @@ import { Hono } from 'hono';
 import { secureHeaders } from 'hono/secure-headers';
 import { type ApiBindings, api } from '../api/app.ts';
 import { type DownloadBindings, downloads } from '../api/downloads.ts';
+import { mcp } from '../api/mcp.ts';
 import type { RenderProblem } from '../problem-pages/render.ts';
 import { type PageBindings, problemPages } from '../problem-pages/serve.ts';
 import { oldAssets } from './old-assets.ts';
@@ -14,12 +15,16 @@ export function createWorker(render: RenderProblem) {
 
   // Cloudflare applies public/_headers to files, but not to what a Worker returns.
   // Pages take the same headers from the file itself, in problem-pages/serve.ts.
-  const secure = secureHeaders({ strictTransportSecurity: false, xFrameOptions: 'DENY' });
-  app.use('/api/*', secure);
+  const options = { strictTransportSecurity: false, xFrameOptions: 'DENY' };
+  const secure = secureHeaders(options);
+  // Any site may read the answers, and browsers show a badge elsewhere only with this.
+  app.use('/api/*', secureHeaders({ ...options, crossOriginResourcePolicy: 'cross-origin' }));
   app.use('/downloads/*', secure);
   app.use('/_astro/*', secure);
+  app.use('/mcp', secure);
 
   app.route('/', api);
+  app.route('/', mcp);
   app.route('/', downloads);
   app.route('/', oldAssets);
   app.route('/', problemPages(render));

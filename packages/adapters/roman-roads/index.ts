@@ -49,7 +49,7 @@ export const adapter = defineAdapter({
       names: [record.title ?? ''],
       label: 'The road',
       question: null,
-      subfield: '1204',
+      subfield: 'own:roman-roads',
       tier: 'interpretive',
       value: readStatus(CERTAINTY, certainty),
       word: certainty,

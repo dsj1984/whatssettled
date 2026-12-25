@@ -97,6 +97,14 @@ it('counts a large collection as at most 100 problems, and says how many there a
   expect(small.total).toBe(without.total + 40);
 });
 
+it('marks a percentage only where a large collection counts for less than the rest', () => {
+  const field = 'mathematics/number-theory';
+  expect(fieldShares(withPlanets(40, field), field).own?.isAdjusted).toBe(false);
+  const large = fieldShares(withPlanets(400, field), field);
+  expect(large.own?.isAdjusted).toBe(true);
+  expect(large.collections[0]?.isAdjusted).toBe(false);
+});
+
 it('shows a large collection on the page of its field', () => {
   const field = 'mathematics/number-theory';
   expect(fieldShares(withPlanets(40, field), field).collections).toEqual([]);

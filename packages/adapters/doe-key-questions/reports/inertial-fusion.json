@@ -3,7 +3,7 @@
   "title": "Scientific Grand Challenges: Fusion Energy Sciences and the Role of Computing at the Extreme Scale",
   "url": "https://science.osti.gov/-/media/fes/pdf/workshop-reports/FES_Grand_Challenges_Report_final.pdf",
   "topic": "Inertial fusion",
-  "subfield": "3106",
+  "subfield": "own:plasma",
   "word": "Science question",
   "questions": {
     "1": "Inertial fusion: how do laser-plasma instabilities in high-energy density plasmas scatter and reflect light, how [do] they generate energetic electrons, and how can they be controlled?",

@@ -377,12 +377,6 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Why do the largest pieces rise to the top when a mix of grains is shaken?',
       ],
       [
-        'langmuirs-paradox',
-        'paradox: In low-pressure plasmas',
-        'Langmuir’s paradox',
-        'Why do electrons in a thin plasma settle into an even spread of speeds so quickly?',
-      ],
-      [
         'injection-problem',
         'The injection problem',
         'Injection problem',
@@ -407,6 +401,14 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Topological qubits',
         'Topological qubits',
         'Can a quantum computer be built from states that protect themselves from errors?',
+      ],
+    ]),
+    ...list('own:plasma', [
+      [
+        'langmuirs-paradox',
+        'paradox: In low-pressure plasmas',
+        'Langmuir’s paradox',
+        'Why do electrons in a thin plasma settle into an even spread of speeds so quickly?',
       ],
       [
         'fusion-power',

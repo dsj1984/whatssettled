@@ -30,6 +30,8 @@ export interface SettledShare {
   /** The part of it that was settled recently. */
   fresh: number;
   total: number;
+  /** Some entries count as less than others, so the percentage is not a plain division. */
+  isAdjusted: boolean;
   /** How many problems there really are, in words. */
   problems: string;
   /** What "recently" means here, such as "in 2026". */
@@ -328,6 +330,7 @@ function shareOf(
   return {
     href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
     ...share,
+    isAdjusted: new Set(entries.map(({ weight }) => weight)).size > 1,
     problems: inProblems(entries.length),
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({

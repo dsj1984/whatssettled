@@ -3,6 +3,13 @@ import { placesOfCode } from './subjects.ts';
 
 const leaves = (code: string) => placesOfCode(code).map(({ rows }) => rows.at(-1)?.id);
 
+it('files probability and statistics in mathematics first, and in their own field too', () => {
+  expect(leaves('msc:60')).toEqual(['mathematics/probability', 'statistics/probability']);
+  expect(leaves('msc:62')).toEqual(['mathematics/statistics', 'statistics/statistical-theory']);
+  for (const code of ['msc:60', 'msc:62'])
+    expect(new Set(placesOfCode(code).map(({ tier }) => tier))).toEqual(new Set(['formal']));
+});
+
 it('files theoretical computer science in mathematics first, and in computer science too', () => {
   const both = ['mathematics/computer-science', 'computer-science/theory'];
   expect(leaves('msc:68')).toEqual(both);

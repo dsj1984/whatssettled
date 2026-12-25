@@ -25,7 +25,7 @@ describeAdapterContract(adapter, { fixtures: [item], unknownStatus: null, comple
 
 it('confirms the way that gave more energy than went in', () => {
   expect(factsOf('laser-indirect-drive')).toMatchObject({
-    page: { key: 'fusion-gain:laser-indirect-drive', subfields: ['3106'] },
+    page: { key: 'fusion-gain:laser-indirect-drive', subfields: ['own:plasma'] },
     statements: [
       {
         context_json: {

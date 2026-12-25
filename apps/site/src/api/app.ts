@@ -2,6 +2,7 @@ import { type Context, Hono } from 'hono';
 import { cors } from 'hono/cors';
 import type { Assets } from '../packs/read.ts';
 import { ADVICE, LICENSE } from './advice.ts';
+import { badgeSvg } from './badge.ts';
 import type { ClaimOut, ProblemOut } from './contract.ts';
 import { ApiError } from './errors.ts';
 import { page, readPage } from './pages.ts';
@@ -64,6 +65,13 @@ function knownFilter(
   throw new ApiError('bad-request', `${value} is not a ${name}.${shown}`);
 }
 
+type Asked = Pick<Context<{ Bindings: ApiBindings }>, 'env' | 'req'>;
+/** There are no accounts, so an address is all there is to count by. */
+export async function isOverLimit({ env, req }: Asked): Promise<boolean> {
+  const key = req.header('CF-Connecting-IP');
+  return Boolean(key && env.API_LIMIT && !(await env.API_LIMIT.limit({ key })).success);
+}
+
 const api = new Hono<ApiEnv>().basePath('/api/v1');
 
 api.use(
@@ -71,9 +79,7 @@ api.use(
 );
 
 api.use(async (c, next) => {
-  // There are no accounts, so an address is all there is to count by.
-  const key = c.req.header('CF-Connecting-IP');
-  if (key && c.env.API_LIMIT && !(await c.env.API_LIMIT.limit({ key })).success) {
+  if (await isOverLimit(c)) {
     const response = new ApiError(
       'too-many-requests',
       'The limit is 20 requests in 10 seconds. To read everything, use https://whatssettled.com/api#downloads',
@@ -151,6 +157,13 @@ api.get('/status', async (c) => {
 api.get('/problems/:id', async (c) => {
   const [target, problem] = await byId(c, 'P');
   return reply(c, { ...problem, redirected_from: target.redirected_from ?? null });
+});
+
+api.get('/problems/:id/badge.svg', async (c) => {
+  const [, problem] = await byId(c, 'P');
+  return c.body(badgeSvg(problem.short_status.text), 200, {
+    'Content-Type': 'image/svg+xml; charset=utf-8',
+  });
 });
 
 api.get('/statements/:id', async (c) => {

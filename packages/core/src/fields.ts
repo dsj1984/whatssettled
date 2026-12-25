@@ -15,7 +15,7 @@ const FIELDS: Readonly<
 > = {
   '11': {
     id: 'agriculture-and-biology',
-    name: 'Agriculture and organisms',
+    name: 'Agriculture and veterinary science',
     tier: 'empirical',
     subfields: {
       '1100': 'General Agricultural and Biological Sciences',
@@ -33,7 +33,7 @@ const FIELDS: Readonly<
   },
   '12': {
     id: 'arts-and-humanities',
-    name: 'Arts and humanities',
+    name: 'Philosophy and humanities',
     tier: 'interpretive',
     subfields: {
       '1200': 'General Arts and Humanities',
@@ -456,29 +456,74 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
     tier: 'computational',
     openalex_id: 'subfields/1702',
   },
+  // OpenAlex has archaeology twice, under the humanities and under the social sciences.
+  archaeology: { name: 'Archaeology and anthropology', tier: 'interpretive' },
   astronomy: { name: 'Astronomy', tier: 'empirical', openalex_id: 'subfields/3103' },
+  climate: { name: 'Climate science', tier: 'empirical' },
   cryptography: { name: 'Cryptography', tier: 'security' },
+  ecology: { name: 'Ecology and evolution', tier: 'empirical' },
+  education: { name: 'Education', tier: 'empirical', openalex_id: 'subfields/3304' },
   history: { name: 'History', tier: 'interpretive', openalex_id: 'subfields/1202' },
+  'law-and-politics': { name: 'Law and politics', tier: 'empirical' },
   // OpenAlex has it twice, under the humanities and under the social sciences.
   linguistics: { name: 'Linguistics', tier: 'empirical', openalex_id: 'subfields/1203' },
+  'public-health': { name: 'Public health and nutrition', tier: 'empirical' },
+  statistics: { name: 'Statistics and probability', tier: 'formal' },
   'verified-software': { name: 'Verified software', tier: 'formal' },
 };
 
 /** Subfields of OpenAlex that are a field of our own here, or a part of one. */
 const OWN_ID_OF_SUBFIELD: Readonly<Record<string, string>> = {
+  '1103': 'animals',
+  '1105': 'evolution',
+  '1109': 'animals',
   '1202': 'history',
   '1203': 'linguistics',
+  '1204': 'archaeology',
   '1702': 'artificial-intelligence',
+  '1804': 'statistical-methods',
+  '1902': 'atmosphere',
+  '1911': 'ancient-life',
   '1912': 'solar-system',
+  '2302': 'ecosystems',
+  '2303': 'ecosystems',
+  '2306': 'climate-change',
+  '2713': 'epidemiology',
+  '2736': 'drugs',
+  '2739': 'population-health',
+  '2916': 'nutrition',
   '3103': 'astronomy',
+  '3302': 'anthropology',
+  '3304': 'education',
+  '3306': 'social-care',
+  '3308': 'law',
   '3310': 'linguistics',
+  '3314': 'anthropology',
+  '3320': 'politics',
+  '3321': 'public-policy',
 };
 
 /**
- * Parts that OpenAlex lacks, by their ID, with the number of the field, or the ID of one of our
- * own, and the tier where it is not that of the field.
+ * Fields of OpenAlex that do not stand alone here, by number, and the part of a larger field
+ * that holds them. Most are too small, and the papers on decisions are about how people judge. A subfield named above goes there instead.
  */
-const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: Tier }>> = {
+const FOLDED_FIELDS: Readonly<Record<string, string>> = {
+  '18': 'decisions',
+  '29': 'nursing',
+  '30': 'drugs',
+  '34': 'veterinary-medicine',
+  '35': 'dentistry',
+  '36': 'health-professions',
+};
+
+/**
+ * Parts that OpenAlex lacks or files elsewhere, by their ID, with the number of the field, or
+ * the ID of one of our own, and the tier where it is not that of the field. The rules for
+ * medicine go by `openalex_id`, so a part about health needs one.
+ */
+const OWN_PARTS: Readonly<
+  Record<string, { name: string; field: string; tier?: Tier; openalex_id?: string }>
+> = {
   theory: { name: 'Theory of computing', field: '17', tier: 'formal' },
   games: { name: 'Games', field: '17' },
   security: { name: 'Security and privacy', field: '17' },
@@ -501,7 +546,74 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
   grammar: { name: 'Grammar', field: 'linguistics' },
   'language-families': { name: 'Language families', field: 'linguistics' },
   'writing-systems': { name: 'Writing systems', field: 'linguistics', tier: 'interpretive' },
+  decisions: { name: 'Judgment and decisions', field: '32', openalex_id: 'fields/18' },
   'research-on-research': { name: 'Research on research', field: '33' },
+  plasma: { name: 'Plasma and fusion', field: '31' },
+  'ai-abilities': { name: 'Abilities and scaling', field: 'artificial-intelligence' },
+  'ai-inner-workings': { name: 'How models work inside', field: 'artificial-intelligence' },
+  'ai-safety': { name: 'Safety and alignment', field: 'artificial-intelligence' },
+  'ai-tests': { name: 'Tests and scores', field: 'artificial-intelligence' },
+  'ai-in-society': { name: 'AI in society', field: 'artificial-intelligence' },
+  probability: { name: 'Probability', field: 'statistics' },
+  'statistical-theory': { name: 'Statistical theory', field: 'statistics' },
+  'statistical-methods': {
+    name: 'Statistical methods',
+    field: 'statistics',
+    tier: 'empirical',
+    openalex_id: 'subfields/1804',
+  },
+  'climate-change': { name: 'Climate change', field: 'climate', openalex_id: 'subfields/2306' },
+  atmosphere: { name: 'Weather and atmosphere', field: 'climate', openalex_id: 'subfields/1902' },
+  species: { name: 'Mammal species', field: 'ecology' },
+  evolution: { name: 'Evolution and behavior', field: 'ecology', openalex_id: 'subfields/1105' },
+  ecosystems: { name: 'Ecosystems', field: 'ecology', openalex_id: 'subfields/2303' },
+  animals: { name: 'Animals', field: 'ecology', openalex_id: 'subfields/1103' },
+  'ancient-life': {
+    name: 'Fossils and ancient life',
+    field: 'ecology',
+    openalex_id: 'subfields/1911',
+  },
+  'veterinary-medicine': {
+    name: 'Veterinary medicine',
+    field: '11',
+    openalex_id: 'fields/34',
+  },
+  drugs: { name: 'Drugs and toxicology', field: '27', openalex_id: 'fields/30' },
+  nursing: { name: 'Nursing', field: '27', openalex_id: 'fields/29' },
+  dentistry: { name: 'Dentistry', field: '27', openalex_id: 'fields/35' },
+  'health-professions': {
+    name: 'Therapies and other care',
+    field: '27',
+    openalex_id: 'fields/36',
+  },
+  epidemiology: { name: 'Epidemiology', field: 'public-health', openalex_id: 'subfields/2713' },
+  'population-health': {
+    name: 'Health of the public',
+    field: 'public-health',
+    openalex_id: 'subfields/2739',
+  },
+  nutrition: { name: 'Nutrition', field: 'public-health', openalex_id: 'subfields/2916' },
+  'social-care': {
+    name: 'Health and social care',
+    field: 'public-health',
+    openalex_id: 'subfields/3306',
+  },
+  law: { name: 'Law and crime', field: 'law-and-politics', openalex_id: 'subfields/3308' },
+  politics: { name: 'Politics', field: 'law-and-politics', openalex_id: 'subfields/3320' },
+  'public-policy': {
+    name: 'Public policy',
+    field: 'law-and-politics',
+    openalex_id: 'subfields/3321',
+  },
+  periods: { name: 'Periods and dates', field: 'archaeology' },
+  'lost-places': { name: 'Lost places', field: 'archaeology' },
+  'roman-roads': { name: 'Roman roads', field: 'archaeology' },
+  anthropology: {
+    name: 'Anthropology',
+    field: 'archaeology',
+    tier: 'empirical',
+    openalex_id: 'subfields/3314',
+  },
 };
 
 /**
@@ -510,13 +622,12 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
  * counts them.
  */
 export const OPEN_FIELDS: ReadonlySet<string> = new Set([
-  '11', // Agriculture and organisms
-  '12', // Arts and humanities
+  '11', // Agriculture and veterinary science
+  '12', // Philosophy and humanities
   '13', // Genetics and molecular biology
   '14', // Business
   '16', // Chemistry
   '17', // Computer science
-  '18', // Decision sciences
   '19', // Earth and planetary science
   '20', // Economics
   '21', // Energy
@@ -527,19 +638,21 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '26', // Mathematics
   '27', // Medicine
   '28', // Neuroscience
-  '29', // Nursing
-  '30', // Pharmacology
   '31', // Physics
   '32', // Psychology
   '33', // Social sciences
-  '34', // Veterinary medicine
-  '35', // Dentistry
-  '36', // Health professions
+  'archaeology',
   'artificial-intelligence',
   'astronomy',
+  'climate',
   'cryptography',
+  'ecology',
+  'education',
   'history',
+  'law-and-politics',
   'linguistics',
+  'public-health',
+  'statistics',
 ]);
 
 export interface Place {
@@ -578,6 +691,8 @@ export function placeOfSubfield(subfield: string): Place | null {
     const name = subfields[subfield];
     const parent = fieldByNumber(number);
     if (name === undefined || !parent) continue;
+    const folded = FOLDED_FIELDS[number];
+    if (folded !== undefined) return placeOfOwnField(folded);
     const part: Field = {
       ...parent,
       id: `${parent.id}/${slugify(name)}`,
@@ -601,7 +716,7 @@ export function placeOfOwnField(id: string): Place | null {
       id: `${parent.id}/${id}`,
       parent_id: parent.id,
       name: part.name,
-      openalex_id: null,
+      openalex_id: part.openalex_id ?? null,
       tier,
     };
     return { field: part.field, tier, rows: [parent, row] };

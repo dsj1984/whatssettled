@@ -47,7 +47,7 @@ it('files a question with another subject than the rest of its report', () => {
     return record && emitFacts(adapter, record);
   };
   expect(factsOf('magnetic-fusion-1')).toMatchObject({
-    page: { subfields: ['3106'] },
+    page: { subfields: ['own:plasma'] },
     positions: [{ original_word: 'Question' }],
   });
   expect(factsOf('magnetic-fusion-30')?.page?.subfields).toEqual(['2104']);

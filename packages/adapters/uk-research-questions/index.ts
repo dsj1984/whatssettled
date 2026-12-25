@@ -1,5 +1,5 @@
 import { defineAdapter, listedFacts } from '@whatssettled/adapter-kit';
-import { placeOfSubfield, slugify } from '@whatssettled/core';
+import { placeOfCode, slugify } from '@whatssettled/core';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 import { plainQuestion, standsAlone, subfieldOf } from './questions.ts';
@@ -37,7 +37,7 @@ const fieldsSchema = z.object({
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     return pageSchema.parse(JSON.parse(item.body)).data.flatMap((entry) => {
@@ -65,7 +65,7 @@ export const adapter = defineAdapter({
   emit(record) {
     const { department, published, subfield } = fieldsSchema.parse(record.fields);
     const name = OFFICES[department] ?? department;
-    const place = placeOfSubfield(subfield);
+    const place = placeOfCode(subfield);
     if (!place) throw new Error(`There is no subfield ${subfield}`);
     return listedFacts({
       key: `uk-question:${record.native_id}`,

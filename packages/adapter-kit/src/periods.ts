@@ -56,8 +56,7 @@ export function periodFacts(view: PeriodView): FactsInput {
       key,
       title: `${name} (${where})`,
       names: [name],
-      // Archeology, among the arts and humanities.
-      subfields: ['1204'],
+      subfields: ['own:periods'],
       opens: view.opens,
     },
     statements: [

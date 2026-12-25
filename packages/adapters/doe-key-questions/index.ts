@@ -1,6 +1,6 @@
 import path from 'node:path';
 import { defineAdapter, listedFacts, type RawItem } from '@whatssettled/adapter-kit';
-import { placeOfSubfield } from '@whatssettled/core';
+import { placeOfCode } from '@whatssettled/core';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 
@@ -35,7 +35,7 @@ const reportOf = (item: RawItem) => reportSchema.parse(JSON.parse(item.body));
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
 
   parse(item) {
     const id = path.basename(item.name, '.json');
@@ -50,8 +50,8 @@ export const adapter = defineAdapter({
 
   emit(record) {
     const { report, subfield, topic, word, year } = fieldsSchema.parse(record.fields);
-    const place = placeOfSubfield(subfield);
-    if (!place) throw new Error(`There is no subfield ${subfield}`);
+    const place = placeOfCode(subfield);
+    if (!place) throw new Error(`There is no subject ${subfield}`);
     return listedFacts({
       key: `doe-question:${record.native_id}`,
       title: record.title ?? '',

@@ -90,7 +90,7 @@ export function reportedScoreFacts(reported: ReportedScore, spdx: string | null)
       key: `benchmark:${test}/${model_key}`,
       title: `${model} on the ${name} test`,
       label: 'The score',
-      subfields: ['1702'],
+      subfields: ['own:ai-tests'],
     },
     statements: [
       {

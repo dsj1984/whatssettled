@@ -263,6 +263,9 @@ export const problemItem = problemLink.extend({
   headlines: z
     .array(z.strictObject({ statement: statementId, label: text, ...headline.shape }))
     .describe('One for each main statement'),
+  short_status: z
+    .strictObject({ text, note: text.nullable() })
+    .describe('The status in two or three words, as lists on the site show it'),
   statements: z.int().positive(),
   discrepancies: z.array(discrepancyType),
 });
