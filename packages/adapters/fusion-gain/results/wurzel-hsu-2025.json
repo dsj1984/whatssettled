@@ -1,0 +1,24 @@
+{
+  "doi": "10.1063/5.0297357",
+  "published": "2025-11-05",
+  "ways": {
+    "laser-indirect-drive": {
+      "gain": 4.13,
+      "experiment": "National Ignition Facility, US",
+      "date": "2025-04-07",
+      "first": { "gain": 1.51, "date": "2022-12-05" }
+    },
+    "laser-direct-drive": {
+      "gain": 0.03,
+      "experiment": "OMEGA laser, US",
+      "date": "2022-04-14",
+      "first": null
+    },
+    "tokamak": {
+      "gain": 0.63,
+      "experiment": "Joint European Torus, UK",
+      "date": "1997-10-31",
+      "first": null
+    }
+  }
+}

@@ -350,6 +350,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/fusion-gain:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/gencc:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -831,6 +840,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/uniprot:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/weatherbench:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*

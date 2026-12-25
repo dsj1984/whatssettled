@@ -1,0 +1,24 @@
+{
+  "year": "2024",
+  "title": "Observing Marine Aerosols and Clouds from Ships",
+  "url": "https://science.osti.gov/-/media/ber/pdf/workshop-reports/2024/BER-ShipObservationsReport_final.pdf",
+  "topic": "Particles and clouds over the ocean",
+  "subfield": "1902",
+  "word": "Science question",
+  "questions": {
+    "1": "Clouds over the ocean: how do boundary-layer thermodynamic and dynamic decoupling vary with cloud, precipitation, and surface meteorological fields?",
+    "2": "Clouds over the ocean: how do boundary-layer conditions and surface fluxes influence moisture aggregation at the mesoscale and what are the resulting effects on cloud and precipitation fields?",
+    "3": "Particles in sea air: what are the dominant sources, sinks, life cycles, processes, properties, and quantities of aerosol within the marine boundary layer?",
+    "4": "What fraction of aerosol in the marine boundary layer is associated with transported continental, coastal, and/or shipping sources?",
+    "5": "Clouds over the ocean: what are the relative contributions of cloud-forming aerosol from local/regional marine sources and from transported terrestrial sources over the open ocean?",
+    "6": "What are the seasonal and diurnal cycles of marine aerosol and how do they vary with environmental conditions, e.g., clear sky versus cloudy, before and after precipitation, etc.?",
+    "7": "What factors control the stratocumulus-to-cumulus transition and how do thermodynamics, aerosol, and cloud properties change during the transition?",
+    "8": "Particles in sea air: where and when do we see evidence of newly formed particles?",
+    "9": "What are the relative roles of sea surface temperature, wind speed, salinity, and whitecap coverage in the production of sea spray aerosol?",
+    "10": "Particles in sea air: under what conditions do particles grow to [cloud condensation nuclei] in the marine boundary layer and what is the survival probability for very small particles?",
+    "11": "How does the susceptibility of clouds to changes in aerosol vary with both synoptic meteorological conditions and aerosol background state?",
+    "12": "How do clouds change aerosol size distributions?",
+    "13": "Clouds over the ocean: which aerosol particles activate to form cloud drops and is “closure” met?",
+    "14": "Clouds over the ocean: what supersaturation is consistent with the observed cloud processing and when is supersaturation controlled by aerosol concentrations?"
+  }
+}
