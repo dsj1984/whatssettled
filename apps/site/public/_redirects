@@ -9,3 +9,5 @@
 /browse/field/arts-and-humanities/language-and-linguistics/* /browse/field/linguistics/:splat 301
 /browse/field/social-sciences/linguistics-and-language /browse/field/linguistics 301
 /browse/field/social-sciences/linguistics-and-language/* /browse/field/linguistics/:splat 301
+/browse/field/arts-and-humanities/history /browse/field/history 301
+/browse/field/arts-and-humanities/history/* /browse/field/history/:splat 301

@@ -1,0 +1,2130 @@
+{
+  "url": "https://doi.org/10.5281/zenodo.17122148",
+  "published": "2025-09-15",
+  "roads": [
+    {
+      "from": "Cottae",
+      "to": "Zilil",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tingi",
+      "to": "Cottae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Volubilis",
+      "to": "Tocolosida",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Tamuda",
+      "to": "Septem",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tabernae",
+      "to": "Ad Novas",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Nea Paphos",
+      "to": "Drepanon",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Thronoi",
+      "to": "Cape Greco",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Zeus Diktaios",
+      "to": "Tholos",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Heraklion",
+      "to": "Lappa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Chersonasos",
+      "to": "Olous",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Chersonasos",
+      "to": "Hierapytna",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Cartili",
+      "to": "Gunugu",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Tipasa",
+      "to": "Casae Calventi",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Iol Caesarea",
+      "to": "Tipasa",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Rusuccuru",
+      "to": "Iomnium",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Saldae",
+      "to": "Muslubium",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Muslubium",
+      "to": "Choba",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Zabi",
+      "to": "Bou Saada",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ain Khermane",
+      "to": "Bou Saada",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Boghar",
+      "to": "Djelfa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ferma Romanette",
+      "to": "Kherba des Ouled Hellal",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Boghar",
+      "to": "Ferme Romanette",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bou Saada",
+      "to": "Medjedel",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ain Grimidi",
+      "to": "Medjedel",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Thubunae",
+      "to": "Centenarium Aqua Viva",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Centenarium Aqua Viva",
+      "to": "Ad Aquas Herculis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Hippo Regius",
+      "to": "Hippo Akra",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Rusicade",
+      "to": "Paratianis",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Thubunae",
+      "to": "Mesarfelta",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Thabudeos",
+      "to": "Gemellae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Medjedel",
+      "to": "Djelfa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ain Khermane",
+      "to": "Castellum Dimmidi",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mcif",
+      "to": "El Gahra",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "El Gahra",
+      "to": "Ain Rich",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ausum",
+      "to": "El Gahra",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Centenarium Aqua Viva",
+      "to": "Ausum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ausum",
+      "to": "Gemellae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gemellae",
+      "to": "Doucen",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Doucen",
+      "to": "Sidi Khaled",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gemellae",
+      "to": "Vescera",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gemellae",
+      "to": "Mesarfelta",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Aggarsel",
+      "to": "Touggourt",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Badias",
+      "to": "El Oued",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ad Maiores",
+      "to": "El Oued",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ad Medias",
+      "to": "Henchir Hammaja",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Touggourt",
+      "to": "Mesarfilta",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Touggourt",
+      "to": "Ouargla",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Numerus Syrorum",
+      "to": "Volubilis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bou Saada",
+      "to": "Djelfa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Cartennas",
+      "to": "Flatters",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Thiges",
+      "to": "Ad Maiores",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Castellum Dimmidi",
+      "to": "Djelfa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "El Oued",
+      "to": "Touggourt",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Djenndel",
+      "to": "Midili",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Musti",
+      "to": "Bulla Regia",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Thacia",
+      "to": "Thubursicu Bure",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Agbia",
+      "to": "Uchi Maius",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Thugga",
+      "to": "Musti",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Thysdrus",
+      "to": "Sullecthum",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Ad Speculum",
+      "to": "Ad Turres",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Thugga",
+      "to": "Oued Khalled",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Agbia",
+      "to": "Aunobaris",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Djebel ech Cheidi",
+      "to": "Aquae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Paratouron",
+      "to": "Capsa Iustiniana",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Aggarsel Nepte",
+      "to": "Bezereos",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Kriz",
+      "to": "Capsa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Turris Tamalleni",
+      "to": "Tusuros",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Siwa Amonium",
+      "to": "Jaghbub",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mandis",
+      "to": "el Mechili",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Paliuros",
+      "to": "el Mechili",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "el Tailimun",
+      "to": "Zawiyet Msus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Zawiyet Msus",
+      "to": "el Mechili",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Zawiyet Msus",
+      "to": "Corniclanum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "el Benia",
+      "to": "Zawiyet Msus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Jaghbub",
+      "to": "Catabathmus Maior",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Jaghbub",
+      "to": "Antipyrgos",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Jaghbub",
+      "to": "Augila",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Augila",
+      "to": "Corniclanum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Lepcis Magna",
+      "to": "Gasr Bularkan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sabratha",
+      "to": "Thamascaltin",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mizda",
+      "to": "Gasr Bularkan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gasr Bularkan",
+      "to": "Gholaia",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Auxiqua",
+      "to": "Ghirza",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ghirza",
+      "to": "Ghariyat el Gharbiyah",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mesphe",
+      "to": "Gasr Bularkan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Thenadassa",
+      "to": "Gasr Bularkan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tillabari",
+      "to": "Cydama Ghadames",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Nalut",
+      "to": "Cydama Ghadames",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Augila",
+      "to": "Waddan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Anabucis",
+      "to": "Marada",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gholaia",
+      "to": "Waddan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Macomades",
+      "to": "Waddan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Macomades",
+      "to": "Tagrifet",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gholaia",
+      "to": "Bir esc Sciueref",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gheriat esh Shergia",
+      "to": "Bir esc Sciueref",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bir esc Sciueref",
+      "to": "Sabae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Waddan",
+      "to": "Sabae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sabae",
+      "to": "Garama",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Baracum",
+      "to": "Dedris",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Garama",
+      "to": "Dedris",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Waddan",
+      "to": "Baracum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gholaia",
+      "to": "Sabae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Garama",
+      "to": "Murzuq",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sabae",
+      "to": "Murzuq",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Murzuq",
+      "to": "Zuweila",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ghuddwa",
+      "to": "Zuweila",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Rugheba",
+      "to": "Murzuq",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Waddan",
+      "to": "Zuweila",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Zuweila",
+      "to": "Zella",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Waddan",
+      "to": "Zella",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Zella",
+      "to": "Tagrifet",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Zella",
+      "to": "Marada",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Dedris",
+      "to": "Cydamus Ghadames",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tacape",
+      "to": "Aquae Tacapitanae",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Qasrawet",
+      "to": "Cleopatris Clysma",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Qasrawet",
+      "to": "Nessana",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Qasrawet",
+      "to": "Quseima",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Qasrawet",
+      "to": "Gypsaria",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Aila",
+      "to": "Seratib el Khadim",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gypsaria",
+      "to": "Pharan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Aila",
+      "to": "Gypsaria",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Memphis",
+      "to": "Ain Soukhna",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Al Kuraymat",
+      "to": "Zafarana",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tiberiane",
+      "to": "Mons Claudianus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mons Porphyrites",
+      "to": "Mons Claudianus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mons Claudianus",
+      "to": "Mons Ophiates",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Wadi el Hudi",
+      "to": "Abraq",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Cleopatris Clysma",
+      "to": "Via Hadriana",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Memphis",
+      "to": "Heracleopolis Magna",
+      "certainty": "Hypothetical",
+      "named_in": ["Itinerarium Antonini", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Alexandria",
+      "to": "Paraetonium",
+      "certainty": "Hypothetical",
+      "named_in": ["Itinerarium Antonini", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Siwa Amonium",
+      "to": "Qara",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Siwa Amonium",
+      "to": "Al Bisri",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Catabathmus Maior",
+      "to": "Siwa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Siwa Amonium",
+      "to": "Memphis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Siwa Amonium",
+      "to": "Terenuthis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Siwa Amonium",
+      "to": "Alexandria",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Siwa Amonium",
+      "to": "Maryut",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Alexandria",
+      "to": "Memphis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bahariya Oasis Parva",
+      "to": "Tebtynis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bahariya Oasis Parva",
+      "to": "Giza",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mothis",
+      "to": "Kellis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Oasis Magna Baris",
+      "to": "Teneida",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Dakhla el Qasr",
+      "to": "Lycopolis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Oasis Magna Hibis",
+      "to": "Lycopolis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Oasis Magna Hibis",
+      "to": "Diospolis Parva",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Abydus",
+      "to": "Oasis Magna Hibis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Oasis Magna Dush",
+      "to": "Latopolis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Kurkur",
+      "to": "Dunqul",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bir Nakheila",
+      "to": "Dunqul",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Dunqul",
+      "to": "Qasr Ibrim Primis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Latopolis",
+      "to": "Qasr Ibrim Primis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Panopolis",
+      "to": "Oasis Magna Hibis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Kurkur",
+      "to": "Farshut",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Kyparissia",
+      "to": "Asopos",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Sparta",
+      "to": "Amyklai",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Messene",
+      "to": "Kyparissia",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tegea",
+      "to": "Mantineia",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Alea",
+      "to": "Argos",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Orchomenos",
+      "to": "Pheneos",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Stymphalia",
+      "to": "Pheneos",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Athens",
+      "to": "Peiraieus",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Athens",
+      "to": "Phaleron",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Hadrianoupolis",
+      "to": "Bergoule",
+      "certainty": "Certain",
+      "named_in": [
+        "Tabula Peutingeriana",
+        "Itinerarium Antonini",
+        "Via Militaris",
+        "Itinerarium Burdigalense"
+      ]
+    },
+    {
+      "from": "Legio",
+      "to": "Scythopolis",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Caesara Maritima",
+      "to": "Gaba",
+      "certainty": "Hypothetical",
+      "named_in": ["Eusebius"]
+    },
+    {
+      "from": "Legio",
+      "to": "Sepphoris",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Julias",
+      "to": "Caesarea Paneas",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Scythopolis",
+      "to": "Hippos",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Scythopolis",
+      "to": "Gadara",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Tiberias",
+      "to": "Gadara",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Golan",
+      "to": "Tell Ashtara",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Gadara",
+      "to": "Capitolias",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Capitolias",
+      "to": "Adraha",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Muzeirib",
+      "to": "Capitolias",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Scythopolis",
+      "to": "Neapolis",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Scythopolis",
+      "to": "Ginae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Neapolis",
+      "to": "Sebaste",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Scythopolis",
+      "to": "Pella",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Pella",
+      "to": "Gerasa",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Ptolemais",
+      "to": "Tyre",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Pella",
+      "to": "Amathous",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Gerasa",
+      "to": "Philadelphia",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Neapolis",
+      "to": "Pella",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gophna",
+      "to": "Jerusalem",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Antipatris",
+      "to": "Diospolis",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Diospolis",
+      "to": "Ioppe",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Antipatris",
+      "to": "Gophna",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Emmaus",
+      "to": "Jerusalem",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Jerusalem",
+      "to": "Jericho",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Adraha",
+      "to": "Bostra",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Bostra",
+      "to": "Thantia",
+      "certainty": "Certain",
+      "named_in": ["Via Nova Traiana", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Jerusalem",
+      "to": "Hebron",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Eleutheropolis",
+      "to": "Hebron",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Oboda",
+      "to": "Moyet Awad",
+      "certainty": "Certain",
+      "named_in": ["Incense Road"]
+    },
+    {
+      "from": "Sobata",
+      "to": "Elusa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Elusa",
+      "to": "Mampsis",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Oboda",
+      "to": "Quseima",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Oboda",
+      "to": "Petra",
+      "certainty": "Certain",
+      "named_in": ["Incense Road"]
+    },
+    {
+      "from": "Esbus",
+      "to": "Madaba",
+      "certainty": "Certain",
+      "named_in": ["Via Nova Traiana", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Madaba",
+      "to": "Dibon",
+      "certainty": "Certain",
+      "named_in": ["Via Nova Traiana", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Negla",
+      "to": "Petra",
+      "certainty": "Certain",
+      "named_in": ["Via Nova Traiana", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Petra",
+      "to": "Zodocatha",
+      "certainty": "Certain",
+      "named_in": ["Via Nova Traiana", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Auara",
+      "to": "Aila",
+      "certainty": "Certain",
+      "named_in": ["Via Nova Traiana", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Tayyibe",
+      "to": "Lyssa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tamara",
+      "to": "Moyet Awad",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tayyibe",
+      "to": "Gypsaria",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Umm el Jimal",
+      "to": "Qasr Hallabat",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Umm el Jimal",
+      "to": "Umm el Quttein",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Umm el Quttein",
+      "to": "Bostra",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Umm el Quttein",
+      "to": "Azraq",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bostra",
+      "to": "Tricomia",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Bostra",
+      "to": "Dionysias",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Dionysias",
+      "to": "Philippopolis",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Dionysias",
+      "to": "Phaena",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Phaena",
+      "to": "Damascus",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Bostra",
+      "to": "el Kafr",
+      "certainty": "Certain"
+    },
+    {
+      "from": "el Kafr",
+      "to": "Neela",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Dionysias",
+      "to": "Neela",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Canatha",
+      "to": "Dionysias",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Canatha",
+      "to": "Neela",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Sounoua",
+      "to": "Nemara",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Philippopolis",
+      "to": "Neela",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Tricomia",
+      "to": "Orman",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Orman",
+      "to": "Mellah",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sounoua",
+      "to": "el Kafr",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Dionysias",
+      "to": "Rusheideh",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Umm ez Zeitun",
+      "to": "Maximianopolis",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Philippopolis",
+      "to": "Maximianopolis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bostra",
+      "to": "Inkhil",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Maximianopolis",
+      "to": "Khirbet Umbashi",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Khirbet Umbashi",
+      "to": "Nemara",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Khirbet Umbashi",
+      "to": "Bir Qesab",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Maximianopolis",
+      "to": "Bir Qesab",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bir Qesab",
+      "to": "Damascus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Hippos",
+      "to": "Julias",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Capitolias",
+      "to": "Gerasa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gadara",
+      "to": "Abila",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Abila",
+      "to": "Muzeirib",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Abu Ghosh",
+      "to": "Gabaon",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Diospolis",
+      "to": "Abu Ghosh",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Characmoba",
+      "to": "Negla",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Dibon",
+      "to": "Umm er Rasas",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Beer Menuha",
+      "to": "Aila",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Beer Menuha",
+      "to": "Moyet Awad",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Neapolis",
+      "to": "Philadelphia",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Gorni Domljan",
+      "to": "Kalofer",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Augusta Traiana",
+      "to": "Kabyle",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Libida",
+      "to": "Râmnicu de Jos",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Sintia",
+      "to": "Tiberia",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mezdra",
+      "to": "Vratza",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Lyutibrod",
+      "to": "Vratza",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Omurtag",
+      "to": "Targovishte",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sevlievo",
+      "to": "Trojan",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Margum",
+      "to": "Ad Octavum",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Lissus",
+      "to": "Ulpiana",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mokranskie Stene",
+      "to": "Negotin",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mokranskie stene",
+      "to": "Bukovče",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Prahovo",
+      "to": "Dorticum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Makresh",
+      "to": "Rabisha",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mountains shortcut Lece",
+      "to": "Leskovac",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Mursella",
+      "to": "Bassiana",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Tyre",
+      "to": "Sidon",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Sidon",
+      "to": "Beirut",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Sidon",
+      "to": "Caesarea Paneas",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Beirut",
+      "to": "Byblos",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Byblos",
+      "to": "Tripolis",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Damascus",
+      "to": "Abila Lysaniou",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Damascus",
+      "to": "Beirut",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sidon",
+      "to": "Damascus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sidon",
+      "to": "Heliopolis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tripolis",
+      "to": "Orthosia",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Orthosia",
+      "to": "Arca",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Antaradus",
+      "to": "Balanea",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Balanea",
+      "to": "Gabala",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Gabala",
+      "to": "Laodicea ad Mare",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Laodicea ad Libanum",
+      "to": "Emesa",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Balanea",
+      "to": "Apamea",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Raphaneae",
+      "to": "Baitokaike",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Baitokaike",
+      "to": "Antaradus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Damascus",
+      "to": "Thelseae",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Bir Qesab",
+      "to": "Thelseae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Emesa",
+      "to": "Damascus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Danova",
+      "to": "Deleda",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Androna",
+      "to": "Emesa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Barbalissus",
+      "to": "Ressafa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Seriane",
+      "to": "Oriza",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Seriane",
+      "to": "Palmyra",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bathnae",
+      "to": "Hierapolis",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Chalcis ad Belum",
+      "to": "Barbalissus",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Zeugma",
+      "to": "Apamea",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Oresa",
+      "to": "Callinicum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Palmyra",
+      "to": "Dura Europos",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Rhosos",
+      "to": "Antioch",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Adana",
+      "to": "Mopsouhestia",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Burdigalense"]
+    },
+    {
+      "from": "Baiae",
+      "to": "Meleagrum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Elaiussa Sebaste",
+      "to": "Korykos",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Diokaisareia Olba",
+      "to": "Otanada",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Nicaea",
+      "to": "Prusias ad Mare",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Chalcedon",
+      "to": "Nicomedia",
+      "certainty": "Certain",
+      "named_in": [
+        "Tabula Peutingeriana",
+        "Itinerarium Antonini",
+        "Itinerarium Burdigalense",
+        "Procopius De Aedificiis"
+      ]
+    },
+    {
+      "from": "Neoclaudiopolis",
+      "to": "Oymaağaç",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Neoclaudiopolis",
+      "to": "Güldere",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Neocaesarea",
+      "to": "Nicopolis",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Adada",
+      "to": "Prostanna",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Myra",
+      "to": "Arneai",
+      "certainty": "Hypothetical",
+      "named_in": ["Stadiasmus Patarensis 58"]
+    },
+    {
+      "from": "Myra",
+      "to": "Zeytin",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Xanthos",
+      "to": "Tlos",
+      "certainty": "Hypothetical",
+      "named_in": ["Stadiasmus Patarensis 5"]
+    },
+    {
+      "from": "Pasanda",
+      "to": "Kaunos",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Oinoanda",
+      "to": "Choma",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sagalassos",
+      "to": "Conana",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sagalassos",
+      "to": "Prostanna",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Iconium",
+      "to": "Cana",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Iconium",
+      "to": "Laranda",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Amorion",
+      "to": "Congussus",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Pessinous",
+      "to": "Amorion",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Faustinopolis",
+      "to": "Tyana",
+      "certainty": "Hypothetical",
+      "named_in": [
+        "Tabula Peutingeriana",
+        "Itinerarium Antonini",
+        "Itinerarium Burdigalense",
+        "Via Tauri"
+      ]
+    },
+    {
+      "from": "Podandos",
+      "to": "Caesarea Mazaka",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Comana",
+      "to": "Kokousos",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Kokousos",
+      "to": "Arabissos",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Arabissos",
+      "to": "Osdara",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Colonia Archelais",
+      "to": "Caesarea Mazaka",
+      "certainty": "Hypothetical",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Colonia Archelais",
+      "to": "Nyssa",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Germanicea",
+      "to": "Adatha",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Sebastopolis",
+      "to": "Zela",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Amaseia",
+      "to": "Gazioura",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Eumeneia",
+      "to": "Dionysoupolis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Colophon",
+      "to": "Notium Colophon ad Mare",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Notium Colophon ad Mare",
+      "to": "Ephesus",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Daldis",
+      "to": "Sardis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Corduba",
+      "to": "Castulo",
+      "certainty": "Certain",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Onuba",
+      "to": "Villa del Río",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Arunda",
+      "to": "Carteia",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Iluro",
+      "to": "Arunda",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Keswick",
+      "to": "Troutbeck",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Derventio",
+      "to": "Bulmer",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Populi",
+      "to": "Aquae Lasae",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Urbate",
+      "to": "Servitium",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bigeste",
+      "to": "Martari",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Humagum",
+      "to": "Neapolis",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Forum Iulii",
+      "to": "Aquileia",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Longaticum",
+      "to": "Fluvio Frigido",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Maastricht",
+      "to": "Heerlen",
+      "certainty": "Hypothetical",
+      "named_in": [
+        "Via Belgica",
+        "Chaussée Brunehaut",
+        "Tabula Peutingeriana",
+        "Itinerarium Antonini"
+      ]
+    },
+    {
+      "from": "Coriovallum",
+      "to": "Iuliacum",
+      "certainty": "Hypothetical",
+      "named_in": [
+        "Via Belgica",
+        "Chaussée Brunehaut",
+        "Tabula Peutingeriana",
+        "Itinerarium Antonini"
+      ]
+    },
+    {
+      "from": "Heel",
+      "to": "Blerick",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Maastricht",
+      "to": "Dilsen",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Dilsen",
+      "to": "Heel",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Blerick",
+      "to": "Cuijk",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Melick",
+      "to": "Venlo",
+      "certainty": "Hypothetical",
+      "named_in": ["Itinerarium Antonini"]
+    },
+    {
+      "from": "Maastricht",
+      "to": "Tüddern",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Tüddern",
+      "to": "Melick",
+      "certainty": "Hypothetical",
+      "named_in": ["Via Traiana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Oost",
+      "to": "Maarland",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Leiden Roomburg",
+      "to": "Alphen",
+      "certainty": "Certain",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Den Haag Ockenburgh",
+      "to": "Scheveningen",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Voorburg",
+      "to": "Naaldwijk",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Nijmegen",
+      "to": "Xanten",
+      "certainty": "Certain",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Cuijk",
+      "to": "Nijmegen",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Mook",
+      "to": "Wijchen",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Nijmegen",
+      "to": "Herwen",
+      "certainty": "Hypothetical",
+      "named_in": ["Limesweg", "Tabula Peutingeriana"]
+    },
+    {
+      "from": "Nijmegen",
+      "to": "Elst",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Nijmegen",
+      "to": "Druten",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Arnhem Meinerswijk",
+      "to": "Huissen",
+      "certainty": "Hypothetical",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Driel",
+      "to": "Arnhem Meinerswijk",
+      "certainty": "Hypothetical",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Randwijk",
+      "to": "Driel",
+      "certainty": "Hypothetical",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Kesteren",
+      "to": "Randwijk",
+      "certainty": "Hypothetical",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Maurik",
+      "to": "Kesteren",
+      "certainty": "Hypothetical",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Huissen",
+      "to": "Herwen",
+      "certainty": "Hypothetical",
+      "named_in": ["Limesweg", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Elst",
+      "to": "Randwijk",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Druten",
+      "to": "Kesteren",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Rossum",
+      "to": "Wamel",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Wamel",
+      "to": "Druten",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Wijk en Aalburg",
+      "to": "Rossum",
+      "certainty": "Hypothetical",
+      "named_in": ["Tabula Peutingeriana"]
+    },
+    {
+      "from": "Rossum",
+      "to": "Tongeren",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Rossum",
+      "to": "Schalkwijk",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Voorburg",
+      "to": "Monster",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Ockenburgh",
+      "to": "Naaldwijk",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Obbicht",
+      "to": "Grevenbicht",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Bagacum",
+      "to": "Vervigium",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Ciney",
+      "to": "Furfooz",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Namur",
+      "to": "Ciney",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Huy",
+      "to": "Ciney",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Andenne",
+      "to": "Ciney",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Sorinne la Longue",
+      "to": "Riviere",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Sorinne la Longue",
+      "to": "Profondeville",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Atuatuca",
+      "to": "Rossum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Camaracum",
+      "to": "Bagacum",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Bagacum",
+      "to": "Atuatuca",
+      "certainty": "Certain",
+      "named_in": ["Via Belgica", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Bagacum",
+      "to": "Bücquy",
+      "certainty": "Certain"
+    },
+    {
+      "from": "Verbinum Vironum",
+      "to": "Ciney",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Vervigium",
+      "to": "Colonia Claudia Ara Agrippinensium",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Atuatuca",
+      "to": "Traiectus",
+      "certainty": "Certain",
+      "named_in": ["Via Belgica", "Tabula Peutingeriana", "Itinerarium Antonini"]
+    },
+    {
+      "from": "Aalburg",
+      "to": "Doeveren",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Alesia",
+      "to": "Cabilonum",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Rome",
+      "to": "Tusculum",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Via Latina"]
+    },
+    {
+      "from": "Tarracinae",
+      "to": "Rome",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Via Appia", "Via Latina"]
+    },
+    {
+      "from": "Uria",
+      "to": "Diria",
+      "certainty": "Hypothetical"
+    },
+    {
+      "from": "Rome",
+      "to": "Ostia",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Via Ostiensis"]
+    },
+    {
+      "from": "Rome",
+      "to": "Praeneste",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Itinerarium Antonini", "Via Praenestina"]
+    },
+    {
+      "from": "Rome",
+      "to": "Nomentum",
+      "certainty": "Certain",
+      "named_in": ["Tabula Peutingeriana", "Via Nomentana"]
+    },
+    {
+      "from": "Firmum Picenum",
+      "to": "Castellum Firmanorum",
+      "certainty": "Hypothetical"
+    }
+  ]
+}

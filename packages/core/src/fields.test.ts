@@ -24,6 +24,16 @@ it('has artificial intelligence as a field, which OpenAlex files under computer 
   expect(OPEN_FIELDS.has(place?.field ?? '')).toBe(true);
 });
 
+it('has history as a field with parts of our own, and leaves archaeology in the humanities', () => {
+  expect(placeOfSubfield('1202')?.rows).toMatchObject([{ id: 'history' }]);
+  expect(placeOfOwnField('coded-documents')?.rows).toMatchObject([
+    { id: 'history' },
+    { id: 'history/coded-documents', parent_id: 'history' },
+  ]);
+  expect(placeOfSubfield('1204')?.rows[0].id).toBe('arts-and-humanities');
+  expect(OPEN_FIELDS.has('history')).toBe(true);
+});
+
 it('has linguistics as one field, which OpenAlex files in two places', () => {
   for (const subfield of ['1203', '3310'])
     expect(placeOfSubfield(subfield)?.rows).toMatchObject([{ id: 'linguistics' }]);

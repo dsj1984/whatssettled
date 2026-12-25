@@ -458,6 +458,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
   },
   astronomy: { name: 'Astronomy', tier: 'empirical', openalex_id: 'subfields/3103' },
   cryptography: { name: 'Cryptography', tier: 'security' },
+  history: { name: 'History', tier: 'interpretive', openalex_id: 'subfields/1202' },
   // OpenAlex has it twice, under the humanities and under the social sciences.
   linguistics: { name: 'Linguistics', tier: 'empirical', openalex_id: 'subfields/1203' },
   'verified-software': { name: 'Verified software', tier: 'formal' },
@@ -465,6 +466,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
 
 /** Subfields of OpenAlex that are a field of our own here, or a part of one. */
 const OWN_ID_OF_SUBFIELD: Readonly<Record<string, string>> = {
+  '1202': 'history',
   '1203': 'linguistics',
   '1702': 'artificial-intelligence',
   '1912': 'solar-system',
@@ -490,6 +492,10 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
   'gravitational-waves': { name: 'Gravitational waves', field: 'astronomy' },
   'space-signals': { name: 'Signals from space', field: 'astronomy' },
   'life-beyond-earth': { name: 'Life beyond Earth', field: 'astronomy' },
+  authorship: { name: 'Authorship', field: 'history' },
+  'coded-documents': { name: 'Coded documents', field: 'history' },
+  'doubtful-finds': { name: 'Doubtful finds', field: 'history' },
+  'lost-things': { name: 'Lost ships and treasures', field: 'history' },
   grammar: { name: 'Grammar', field: 'linguistics' },
   'language-families': { name: 'Language families', field: 'linguistics' },
   'writing-systems': { name: 'Writing systems', field: 'linguistics', tier: 'interpretive' },
@@ -529,6 +535,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   'artificial-intelligence',
   'astronomy',
   'cryptography',
+  'history',
   'linguistics',
 ]);
 
