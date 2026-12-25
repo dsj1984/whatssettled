@@ -3,12 +3,6 @@ import { SERIES, type SeriesSlug } from '../explore/series.ts';
 import type { SiteIndex } from './dataset.ts';
 
 /**
- * In a ring, a collection counts as at most this many problems. More would let the largest ones
- * decide the number of a whole area. One would hide what they settle.
- */
-export const MOST_OF_SERIES = 100;
-
-/**
  * The sources of each collection. One belongs here when all its entries ask the same question and
  * only the name changes. Lists of theorems, open questions or studies do not.
  */

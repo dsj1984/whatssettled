@@ -1,0 +1,176 @@
+import type { JsonObject, Problem } from '@whatssettled/core';
+import { SERIES, type SeriesSlug } from '../explore/series.ts';
+import type { SiteIndex } from './dataset.ts';
+import { perIndex } from './per-index.ts';
+
+/**
+ * In a ring, a collection counts in small groups of related entries, such as the proteins of one
+ * family. A group is one problem, and it is settled when all its entries are. What sorts them is
+ * something they had from the start, and that tends to settle them together. It is never a word
+ * about how settled they are, because the percentage would then be arranged and not measured.
+ */
+
+/** Smaller groups join the next wider one, so that single entries do not count as a problem each. */
+export const LEAST_IN_GROUP = 5;
+
+/** What a collection counts as when nothing we hold sorts its entries: at most this many problems. */
+export const MOST_WITHOUT_GROUPS = 100;
+
+/** What the sources hold about one entry of a collection. */
+interface Facts {
+  /** The ID in the first source that has it. */
+  id: string;
+  /** A field as text, from the first source that fills it in. Empty when none does. */
+  text(name: string): string;
+}
+
+const before = (text: string, sign: string) => text.split(sign)[0]?.trim() ?? '';
+const firstMatch = (text: string, pattern: RegExp) => pattern.exec(text)?.[1] ?? '';
+
+/** The first step that a number stays below, in words. */
+function step(value: string, steps: readonly number[], unit: string): string {
+  if (value === '') return `unknown ${unit}`;
+  const at = steps.find((each) => Number(value) < each);
+  return at === undefined ? `more ${unit}` : `under ${at} ${unit}`;
+}
+
+/** "Peptidase C19 family, USP17 subfamily", and then "Peptidase C19 family". */
+function families(name: string): string[] {
+  const parts = name === '' ? [] : name.split(', ');
+  return parts.map((_, i) => parts.slice(0, parts.length - i).join(', '));
+}
+
+/** 30 by 15 degrees of the sky, from a text such as "1.7° east, 52.7° south". */
+function patchOfSky(position: string): string {
+  const [, across, side, up, pole] =
+    /^([\d.]+)° (east|west), ([\d.]+)° (north|south)$/.exec(position) ?? [];
+  if (!across || !up) return '';
+  const x = Math.floor((side === 'west' ? -Number(across) : Number(across)) / 30);
+  const y = Math.floor((pole === 'south' ? -Number(up) : Number(up)) / 15);
+  return `${x} ${y}`;
+}
+
+/** When each geologic period began, in millions of years. The chart rounds in the same places. */
+const PERIODS = [2.6, 23.1, 66.1, 145.5, 201.5, 252, 299, 359.5, 420, 444, 487.5, 540] as const;
+
+/** The kinds of mathematics that encryption rests on, which the lists spell in several ways. */
+const HARD_PROBLEMS = ['lattice', 'code', 'multivariate', 'symmetric', 'isogen', 'mpc', 'hash'];
+
+/** What sorts the entries of each collection, the narrowest first. */
+const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
+  proteins: ({ text }) => [
+    ...families(text('family')),
+    `chromosome ${text('chromosome')}, ${step(text('length'), [150, 300, 600], 'amino acids')}`,
+    `chromosome ${text('chromosome')}`,
+  ],
+  genes: ({ text }) => text('kinds').split('\n'),
+  planets({ text }) {
+    // Two lists name the same method in two ways.
+    const found = `${before(text('method').replace('Primary ', ''), ',')} ${text('year')}`;
+    return [`${found}, ${step(text('period_days'), [10, 100], 'days')}`, found, text('year')];
+  },
+  species: ({ text }) => [text('family'), text('order')],
+  'gamma-rays': ({ text }) => [patchOfSky(text('position'))],
+  // "2000 UK11" was found in the second half of October 2000.
+  asteroids: ({ id }) => [firstMatch(id, /^(\d{4} [A-Z])/), firstMatch(id, /^(\d{4}) /)],
+  enhancers: ({ text }) => [`chromosome ${text('chromosome')}`],
+  ciphers: ({ text }) => [
+    text('place').split(',').slice(0, 3).join(','),
+    before(text('place'), ','),
+  ],
+  motifs: ({ text }) => [text('domain')],
+  reruns: ({ text }) => [`${text('conference')} ${text('year')}`],
+  // The first digits of its number are its region.
+  volcanoes: ({ id }) => [id.slice(0, 3), id.slice(0, 2)],
+  languages: ({ text }) => [text('area')],
+  detections: ({ id }) => [firstMatch(id, /^[A-Z]+(\d{4})/), firstMatch(id, /^[A-Z]+(\d\d)/)],
+  particles: ({ text }) => [text('group')],
+  approvals: ({ text }) => [text('approved_on').slice(0, 4)],
+  periods: ({ text }) => [before(text('places'), '\n')],
+  schemes({ text }) {
+    const kind = (text('category') || text('family')).toLowerCase();
+    return [HARD_PROBLEMS.find((each) => kind.includes(each)) ?? (kind || 'in use today')];
+  },
+  crystals: ({ text }) => [text('authors'), text('year')],
+  ages: ({ text }) => [
+    `period ${PERIODS.findIndex((start) => Number.parseFloat(text('starts')) <= start)}`,
+  ],
+  'cell-genes': ({ text }) => [text('needed')],
+};
+
+/** Each source record as it is now. A position keeps the version it was read from. */
+const newestVersions = perIndex((index) => {
+  const newest = new Map<string, { observed_at: string; fields_json: JsonObject }>();
+  for (const version of index.data.source_record_versions) {
+    const known = newest.get(version.source_record_id);
+    if (!known || known.observed_at <= version.observed_at)
+      newest.set(version.source_record_id, version);
+  }
+  return newest;
+});
+
+function factsOf(index: SiteIndex, problem: Problem): Facts & { source: string } {
+  const versions = (index.statementsByProblem.get(problem.id) ?? []).flatMap(({ id }) =>
+    [
+      ...(index.positionsByStatement.get(id) ?? []),
+      ...(index.versionsByStatement.get(id) ?? []),
+    ].map((row) => row.source_record_version_id ?? ''),
+  );
+  const records = [
+    ...new Set(versions.flatMap((id) => index.recordVersions.get(id)?.source_record_id ?? [])),
+  ];
+  const fields = records.flatMap((id) => {
+    const version = newestVersions(index).get(id);
+    return version ? [version.fields_json] : [];
+  });
+  const [first = ''] = records;
+  return {
+    source: before(first, ':'),
+    id: first.slice(first.indexOf(':') + 1),
+    text(name) {
+      const values = fields.map((each) => each[name] ?? '');
+      const value = values.find((each) => each !== '' && String(each) !== '') ?? '';
+      return Array.isArray(value) ? value.join('\n') : String(value);
+    },
+  };
+}
+
+/** For each entry, the narrowest of its keys that enough others share. The rest are one group. */
+export function sortIntoGroups(keys: readonly (readonly string[])[]): string[] {
+  const at = keys.map(() => 0);
+  const keyOf = (i: number) => keys[i]?.[at[i] ?? 0];
+  for (let isMoving = true; isMoving; ) {
+    const sizes = new Map<string, number>();
+    for (const i of at.keys()) {
+      const key = keyOf(i);
+      if (key !== undefined) sizes.set(key, (sizes.get(key) ?? 0) + 1);
+    }
+    isMoving = false;
+    for (const i of at.keys()) {
+      const key = keyOf(i);
+      if (key === undefined || (sizes.get(key) ?? 0) >= LEAST_IN_GROUP) continue;
+      at[i] = (at[i] ?? 0) + 1;
+      isMoving = true;
+    }
+  }
+  return keys.map((_, i) => keyOf(i) ?? 'the rest');
+}
+
+/**
+ * The group of each entry of one collection, or null when we hold nothing to sort them by.
+ * `series` is the place of the collection as `seriesOf` gives it.
+ */
+export function groupsOf(
+  index: SiteIndex,
+  series: number,
+  entries: readonly Problem[],
+): string[] | null {
+  const slug = SERIES[series - 1]?.slug;
+  if (!slug) return null;
+  const facts = entries.map((problem) => factsOf(index, problem));
+  // These come from several labs, and each tried one family of materials.
+  const keysOf = slug === 'materials' ? ({ source }: { source: string }) => [source] : KEYS[slug];
+  if (!keysOf) return null;
+  const groups = sortIntoGroups(facts.map((each) => keysOf(each).filter((key) => key !== '')));
+  return groups.map((group) => `${slug}: ${group}`);
+}

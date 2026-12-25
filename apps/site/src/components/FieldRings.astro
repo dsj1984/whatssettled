@@ -1,6 +1,5 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
-import { MOST_OF_SERIES } from '../lib/series.ts';
 import { fieldShares, percentSettled } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import Ring from './Ring.astro';
@@ -24,7 +23,7 @@ const hasCollections = collections.length > 0;
         <RingParts share={own} />
         <RingNote share={own} />
         <p class="dim">
-          This counts the problems on this site{hasCollections && `, and a large collection of similar entries as at most ${MOST_OF_SERIES}`}. Recently means {own.period}.{!own.isAdjusted && <Fragment> <a href="/how-it-works#how-much-is-settled">How we count</a></Fragment>}
+          This counts the problems on this site. Recently means {own.period}.{!own.isAdjusted && <Fragment> <a href="/how-it-works#how-much-is-settled">How we count</a></Fragment>}
         </p>
         {own.medical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
       </div>

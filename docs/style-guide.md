@@ -135,8 +135,8 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
 - Never add marks up: no totals, percentages or progress bars. The exceptions, the
   rings, the bars under the fields on the home page and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
-  field. Say near it that it counts our problems, not a whole science, and that a large
-  collection counts as at most 100. Where one does, the percentage has an asterisk, and
+  field. Say near it that it counts our problems, not a whole science, and that
+  collections count in small groups. Where they do, the percentage has an asterisk, and
   `RingNote` below the key links to the explanation. The solid part is
   settled, the striped part was settled recently, and the color is the area.
 - Every ring has its own key beside it (`RingParts`), and `whatARingIs` stands before

@@ -6,6 +6,7 @@ import Section from '../../components/Section.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
 import { SERIES } from '../../explore/series.ts';
 import Page from '../../layouts/Page.astro';
+import { LEAST_IN_GROUP, MOST_WITHOUT_GROUPS } from '../../lib/groups.ts';
 import {
   COMPUTED_HEADLINE_TABLE,
   FINDING_HEADLINE_TABLE,
@@ -16,7 +17,6 @@ import {
 } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
-import { MOST_OF_SERIES } from '../../lib/series.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS } from '../../lib/status-groups.ts';
 import { FAMILY_NOTES, kindOf } from '../../lib/status-kinds.ts';
@@ -162,10 +162,20 @@ const contents = [
     <p id="percentages">
       <strong>Percentages with an asterisk</strong> are not a plain division. Some lists ask the
       same question thousands of times and change only the name, such as whether a planet is
-      real. Such a collection counts as at most {MOST_OF_SERIES} problems, so that a few of them do
-      not decide the number of a whole area. If 90% of its entries are settled, it counts as
-      {MOST_OF_SERIES} problems with {MOST_OF_SERIES * 0.9} settled. Everything else counts as one problem
-      each. The number of problems beside a ring is always the real one, and each collection has
+      real. We sort such a collection into small groups that belong together. Each group counts as
+      one problem, and it is settled when all its entries are. Otherwise a few collections would
+      decide the number of a whole area.
+    </p>
+    <p>
+      A group shares something its entries had from the start, and never how settled they are.
+      Proteins go by family, links between a gene and a disease by the kind of disease, species by
+      animal family, planets by how and when they were found, and asteroids by when they were
+      found. A group has at least {LEAST_IN_GROUP} entries, and smaller ones join a wider group. For two
+      collections, Roman roads and lost ancient places, we have nothing to sort by. Each counts as
+      at most {MOST_WITHOUT_GROUPS} problems, in proportion to how many entries are settled.
+    </p>
+    <p>
+      The number of problems beside a ring is always the real one, and each collection has
       its own ring on the page of its field. These are the collections:{' '}
       {SERIES.map(({ slug, name }, i) => (
         <Fragment>{i > 0 && ', '}<a href={`/browse?kind=${slug}`}>{name}</a></Fragment>
