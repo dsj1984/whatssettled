@@ -10,7 +10,7 @@
       "result": "confirmed",
       "word": "almost doubled",
       "finding": "The odds of response were almost doubled using monetary incentives",
-      "effect": "1.86; 95% confidence interval (CI) 1.73 to 1.99",
+      "effect": "Odds ratio 1.86; 95% confidence interval (CI) 1.73 to 1.99",
       "trials": 111,
       "participants": 226209,
       "spread": 85
@@ -21,7 +21,7 @@
       "result": "confirmed",
       "word": "a quarter higher",
       "finding": "The odds of response were a quarter higher when a larger monetary incentive was used",
-      "effect": "1.24; 95% CI 1.15 to 1.33",
+      "effect": "Odds ratio 1.24; 95% CI 1.15 to 1.33",
       "trials": 50,
       "participants": 137457,
       "spread": 82
@@ -32,7 +32,7 @@
       "result": "confirmed",
       "word": "increased by over half",
       "finding": "The odds of response were increased by over half when a monetary incentive rather than a non-monetary incentive was used",
-      "effect": "1.67; 95% CI 1.47 to 1.90",
+      "effect": "Odds ratio 1.67; 95% CI 1.47 to 1.90",
       "trials": 17,
       "participants": 28212,
       "spread": 75
@@ -43,7 +43,7 @@
       "result": "confirmed",
       "word": "increased by over a tenth",
       "finding": "The odds of response were increased by over a tenth when a non-monetary incentive was used",
-      "effect": "1.16; 95% CI 1.11 to 1.21",
+      "effect": "Odds ratio 1.16; 95% CI 1.11 to 1.21",
       "trials": 146,
       "participants": 277802,
       "spread": 80
@@ -54,7 +54,7 @@
       "result": "confirmed",
       "word": "increased by more than a half",
       "finding": "The odds of response increased by more than a half when incentives were given with questionnaires (i.e. unconditional) rather than when only given after participants had returned their questionnaires (i.e. conditional on response)",
-      "effect": "1.53; 95% CI 1.35 to 1.74",
+      "effect": "Odds ratio 1.53; 95% CI 1.35 to 1.74",
       "trials": 35,
       "participants": 48850,
       "spread": 89
@@ -65,7 +65,7 @@
       "result": "mixed",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of offering the study results",
-      "effect": "0.91; 95% CI 0.78 to 1.05",
+      "effect": "Odds ratio 0.91; 95% CI 0.78 to 1.05",
       "trials": 13,
       "participants": 20052,
       "spread": 76
@@ -76,7 +76,7 @@
       "result": "confirmed",
       "word": "increased by a third",
       "finding": "The odds of response were increased by a third when a pen was included",
-      "effect": "1.32; 95% CI 1.14 to 1.53",
+      "effect": "Odds ratio 1.32; 95% CI 1.14 to 1.53",
       "trials": 14,
       "participants": 46096,
       "spread": 89
@@ -87,7 +87,7 @@
       "result": "not_replicated",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of including a study brochure",
-      "effect": "0.97; 95% CI 0.83 to 1.13",
+      "effect": "Odds ratio 0.97; 95% CI 0.83 to 1.13",
       "trials": 11,
       "participants": 19981,
       "spread": 64
@@ -98,7 +98,7 @@
       "result": "mixed",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of using a larger non-monetary incentive",
-      "effect": "1.07; 95% CI 0.87 to 1.32",
+      "effect": "Odds ratio 1.07; 95% CI 0.87 to 1.32",
       "trials": 10,
       "participants": 37382,
       "spread": 89
@@ -109,7 +109,7 @@
       "result": "confirmed",
       "word": "increased by more than a tenth",
       "finding": "The odds of response were increased by more than a tenth with a more personalised approach to participants",
-      "effect": "1.15; 95% CI 1.09 to 1.21",
+      "effect": "Odds ratio 1.15; 95% CI 1.09 to 1.21",
       "trials": 74,
       "participants": 97674,
       "spread": 57
@@ -120,7 +120,7 @@
       "result": "confirmed",
       "word": "increased by a quarter",
       "finding": "The odds of response increased by a quarter using handwritten signatures",
-      "effect": "1.24; 95% CI 1.08 to 1.41",
+      "effect": "Odds ratio 1.24; 95% CI 1.08 to 1.41",
       "trials": 14,
       "participants": 15006
     },
@@ -130,7 +130,7 @@
       "result": "not_replicated",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of using an identifying feature",
-      "effect": "1.03; 95% CI 0.81 to 1.32",
+      "effect": "Odds ratio 1.03; 95% CI 0.81 to 1.32",
       "trials": 10,
       "participants": 5297,
       "spread": 71
@@ -141,7 +141,7 @@
       "result": "not_replicated",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of using a coloured questionnaire",
-      "effect": "1.03; 95% CI 0.98 to 1.09",
+      "effect": "Odds ratio 1.03; 95% CI 0.98 to 1.09",
       "trials": 15,
       "participants": 43754
     },
@@ -151,7 +151,7 @@
       "result": "confirmed",
       "word": "increased by about a quarter",
       "finding": "The odds of response were increased by about a quarter when a personalised approach was adopted",
-      "effect": "1.24; 95% CI 1.17 to 1.32",
+      "effect": "Odds ratio 1.24; 95% CI 1.17 to 1.32",
       "trials": 12,
       "participants": 48910,
       "spread": 41
@@ -162,7 +162,7 @@
       "result": "confirmed",
       "word": "increased by more than half",
       "finding": "The odds of response increased by more than half when special delivery was used",
-      "effect": "1.68; 95% CI 1.36 to 2.08",
+      "effect": "Odds ratio 1.68; 95% CI 1.36 to 2.08",
       "trials": 19,
       "participants": 30492,
       "spread": 87
@@ -173,7 +173,7 @@
       "result": "confirmed",
       "word": "increased by a quarter",
       "finding": "The odds of response increased by a quarter when stamps were used",
-      "effect": "1.23; 95% CI 1.13 to 1.33",
+      "effect": "Odds ratio 1.23; 95% CI 1.13 to 1.33",
       "trials": 28,
       "participants": 55550,
       "spread": 69
@@ -184,7 +184,7 @@
       "result": "confirmed",
       "word": "almost doubled",
       "finding": "The odds of response were almost doubled using a postal questionnaire",
-      "effect": "1.76; 95% CI 1.34 to 2.32",
+      "effect": "Odds ratio 1.76; 95% CI 1.34 to 2.32",
       "trials": 27,
       "participants": 66118,
       "spread": 98
@@ -195,7 +195,7 @@
       "result": "confirmed",
       "word": "increased",
       "finding": "Response was increased when providing a choice of response modes (electronic or postal response) compared to electronic only",
-      "effect": "1.63; 95% CI 1.18 to 2.26",
+      "effect": "Odds ratio 1.63; 95% CI 1.18 to 2.26",
       "trials": 10,
       "participants": 39523,
       "spread": 97
@@ -206,7 +206,7 @@
       "result": "confirmed",
       "word": "increased by a third",
       "finding": "The odds of response were increased by a third when participants were pre-notified",
-      "effect": "1.36; 95% CI 1.23 to 1.51",
+      "effect": "Odds ratio 1.36; 95% CI 1.23 to 1.51",
       "trials": 59,
       "participants": 89146,
       "spread": 87
@@ -217,7 +217,7 @@
       "result": "confirmed",
       "word": "increased by nearly a half",
       "finding": "The odds of response were increased by nearly a half when questionnaires were included during postal follow-up",
-      "effect": "1.41; 95% CI 1.13 to 1.77",
+      "effect": "Odds ratio 1.41; 95% CI 1.13 to 1.77",
       "trials": 13,
       "participants": 11456,
       "spread": 82
@@ -228,7 +228,7 @@
       "result": "confirmed",
       "word": "increased by more than a quarter",
       "finding": "The odds of response were increased by more than a quarter when questionnaires originated from a university rather than an alternative source, such as a government department or commercial organisation",
-      "effect": "1.32; 95% CI 1.13 to 1.54",
+      "effect": "Odds ratio 1.32; 95% CI 1.13 to 1.54",
       "trials": 14,
       "participants": 21628,
       "spread": 83
@@ -239,7 +239,7 @@
       "result": "not_replicated",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response when a more senior or well-known person sent or signed the questionnaire",
-      "effect": "1.05; 95% CI 0.90 to 1.23",
+      "effect": "Odds ratio 1.05; 95% CI 0.90 to 1.23",
       "trials": 11,
       "participants": 5686,
       "spread": 41
@@ -250,7 +250,7 @@
       "result": "mixed",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response when stressing the benefits to participants",
-      "effect": "1.00; 95% CI 0.85 to 1.17",
+      "effect": "Odds ratio 1.00; 95% CI 0.85 to 1.17",
       "trials": 10,
       "participants": 15159,
       "spread": 78
@@ -261,7 +261,7 @@
       "result": "confirmed",
       "word": "increased by more than half",
       "finding": "The odds of response increased by more than half using shorter questionnaires",
-      "effect": "1.58; 95% CI 1.40 to 1.78",
+      "effect": "Odds ratio 1.58; 95% CI 1.40 to 1.78",
       "trials": 72,
       "participants": 84954,
       "spread": 93

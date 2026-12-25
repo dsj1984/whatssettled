@@ -13,7 +13,7 @@ const resultSchema = z.strictObject({
   word: z.string().min(1),
   /** The sentence of the review. Square brackets are ours. */
   finding: z.string().min(1),
-  /** The average effect, as the review prints it. */
+  /** The kind of effect and its average, with the numbers as the review prints them. */
   effect: z.string().min(1).optional(),
   trials: z.number().int().positive().optional(),
   participants: z.number().int().positive().optional(),
@@ -58,7 +58,7 @@ const fact = (name: string, value: string | number | undefined) =>
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const id = idOf(item.name);
