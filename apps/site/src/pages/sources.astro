@@ -93,7 +93,7 @@ function usedText({ records, used }: SourceStatus): string | null {
     groups.map(({ id, title, note, rows }) => (
       <Section title={title} note={note} id={id}>
         <table class="stack checks" role="table">
-          <caption class="vh">{title}</caption>
+          <caption class="vh">When we last read each source: {title}</caption>
           <thead role="rowgroup">
             <tr role="row">
               <th role="columnheader" scope="col">Source</th>

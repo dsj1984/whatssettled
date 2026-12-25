@@ -1966,6 +1966,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 #### How it works ([mockup](mockups/how-it-works.html))
 
+- First a list of contents and a link to About, because the page is long. What each status means comes before the rest.
 - What we claim and do not claim, the marks, the headline rules in full, how matching works, how explanations are made, corrections, how to report, how sources can reach us.
 
 ### 6.6 The ten-second test
