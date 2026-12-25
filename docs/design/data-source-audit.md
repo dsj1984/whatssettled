@@ -609,7 +609,7 @@ An entry that its article drops loses its position on the next weekly run. A new
 
 - **Medicine.** Wikipedia's list names areas such as cancer and hardly any question.
 - **[NASA's gaps in what is known about health in space](https://humanresearchroadmap.nasa.gov/Gaps/).** 174 entries. Its robots.txt answers with an error, which counts as no. Most entries are tasks for engineers, and "closed" can also mean handed to another office.
-- **Dentistry.** No list with a license that allows quoting. Energy, engineering and chemical engineering have lists since the searches of 2026-12-25, below.
+- **Dentistry, energy, engineering and chemical engineering.** They had no list here. Deeper searches on 2026-12-25 found lists for all four, below.
 - **Fair division.** Mostly problems of mathematics that have a page already.
 
 ### Astronomy
