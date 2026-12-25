@@ -1,0 +1,47 @@
+---
+import { count } from '../../explore/view.ts';
+import Page from '../../layouts/Page.astro';
+import { ownUpdates } from '../../lib/lists.ts';
+import { siteIndex } from '../../lib/site-data.ts';
+
+const MOST_UPDATES = 50;
+const updates = ownUpdates(siteIndex()).slice(0, MOST_UPDATES);
+---
+<Page
+  title="Our own updates | What’s Settled"
+  description="Statuses that changed because of our own work, and not because of news."
+>
+  <div class="band">
+    <h1>Our own updates</h1>
+    <p class="ask">
+      Statuses that changed because we read a source for the first time or named it differently.
+      Nothing new happened to these problems. <a href="/changes">See recent changes</a>
+    </p>
+  </div>
+  <section>
+    <h2 class="vh">Updates</h2>
+    {updates.length === 0 && <p>None on record.</p>}
+    <ol class="time">
+      {
+        updates.map(({ date, iso, before, after, others, total, examples }) => (
+          <li>
+            <time class="when" datetime={iso}>{date}</time>
+            <div>
+              <b>{count(total)} {total === 1 ? 'part of a problem' : 'parts of problems'}</b>
+              <p class="dim">
+                {before && <>Before: “{before}” </>}Now: “{after}”
+                {others > 0 && ` And ${count(others)} other ${others === 1 ? 'wording' : 'wordings'}.`}
+              </p>
+              <p class="dim">
+                {total > examples.length ? 'Such as ' : ''}
+                {examples.map(({ title, path }, i) => (
+                  <>{i > 0 && ', '}<a href={path}>{title}</a></>
+                ))}
+              </p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</Page>

@@ -1,7 +1,8 @@
 /**
- * Kinds of pages that a list supplies by the hundred, one for each thing it names. In a search
- * they would push the pages about a question out of sight, so a few stand for all of them.
- * The catalog keeps the place of each kind plus one in 8 bits.
+ * Collections: entries that a list supplies by the hundred, and that all ask the same question of
+ * another thing, such as "Is this planet real?". A search shows a few of each, and in a ring each
+ * counts as a few. Which sources they come from, and as how many they count, is in lib/series.ts.
+ * The catalog keeps the place of each kind plus one in 8 bits, so new ones go at the end.
  */
 export const SERIES = [
   { slug: 'detections', name: 'gravitational wave detections' },
@@ -11,5 +12,21 @@ export const SERIES = [
   { slug: 'species', name: 'mammal species' },
   { slug: 'volcanoes', name: 'volcanoes' },
   { slug: 'proteins', name: 'human proteins' },
+  { slug: 'places', name: 'lost ancient places' },
+  { slug: 'ages', name: 'geologic ages' },
+  { slug: 'periods', name: 'dated periods' },
+  { slug: 'materials', name: 'predicted materials' },
+  { slug: 'crystals', name: 'withdrawn crystal structures' },
+  { slug: 'schemes', name: 'encryption schemes' },
+  { slug: 'approvals', name: 'early drug approvals' },
+  { slug: 'reruns', name: 'computing papers run again' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
+
+/** The title of each of these says what it is about, so a search shows them all. */
+const TELLING: ReadonlySet<SeriesSlug> = new Set(['approvals', 'reruns']);
+/** By the place of its kind plus one. */
+export const isFoldable = (kind: number) => {
+  const slug = SERIES[kind - 1]?.slug;
+  return slug !== undefined && !TELLING.has(slug);
+};

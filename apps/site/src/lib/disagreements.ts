@@ -9,15 +9,7 @@ import {
 import { must, type SiteIndex } from './dataset.ts';
 import { perIndex } from './per-index.ts';
 import { claimSentences } from './sentences.ts';
-import {
-  capitalize,
-  countWord,
-  formatDate,
-  type Rich,
-  type RichPart,
-  shortVersion,
-  withPart,
-} from './text.ts';
+import { capitalize, countWord, type Rich, type RichPart, shortVersion, withPart } from './text.ts';
 
 /** Reader wording and order for each type. The order is the ranking in SPEC 3.7. */
 export const DISAGREEMENT_TYPES = [
@@ -86,7 +78,8 @@ export interface Disagreement {
   kind: string;
   left: Rich;
   right: Rich;
-  since: string;
+  /** The day we first saw it. The sources may have differed for years before. */
+  seen: string;
   sourceIds: string[];
 }
 
@@ -313,7 +306,7 @@ export function buildDisagreement(index: SiteIndex, rows: readonly Discrepancy[]
       : rightPosition
         ? positionSentence(index, rightPosition)
         : [],
-    since: formatDate(rows.map((r) => r.first_seen).toSorted()[0] ?? row.first_seen),
+    seen: rows.map((r) => r.first_seen).toSorted()[0] ?? row.first_seen,
     sourceIds: [...new Set(sources.map((p) => p.source_id))],
   };
 }
@@ -340,6 +333,36 @@ export const listDisagreements = perIndex((index): Disagreement[] => {
     );
   return groupRows(index, rows).map((group) => buildDisagreement(index, group));
 });
+
+/** Everything that sources say differently about one problem. */
+export interface SplitProblem {
+  id: string;
+  title: string;
+  reasons: Disagreement[];
+  seen: string;
+}
+
+/**
+ * One entry for each problem, those that are featured first. After them the whole fields take
+ * turns, because one list can bring hundreds and would fill the first pages alone.
+ */
+export function byProblem(index: SiteIndex, all: readonly Disagreement[]): SplitProblem[] {
+  const featured: SplitProblem[] = [];
+  const turns = new Map<string, SplitProblem[]>();
+  for (const [id, reasons] of Map.groupBy(all, (d) => d.problemId)) {
+    const problem = must(index.problems, id);
+    const seen = reasons.map((d) => d.seen).toSorted()[0] ?? '';
+    const entry = { id, title: problem.title, reasons, seen };
+    const field = index.fieldsByProblem.get(id)?.[0]?.field_id.split('/')[0] ?? '';
+    if (problem.featured_rank !== null) featured.push(entry);
+    else turns.set(field, [...(turns.get(field) ?? []), entry]);
+  }
+  const longest = Math.max(0, ...[...turns.values()].map((entries) => entries.length));
+  const mixed = Array.from({ length: longest }, (_, i) =>
+    [...turns.values()].flatMap((entries) => entries[i] ?? []),
+  );
+  return [...featured, ...mixed.flat()];
+}
 
 export interface StaleGroup {
   sourceId: string;

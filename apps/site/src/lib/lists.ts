@@ -1,11 +1,19 @@
-import { minorProblems, type Problem, problemPath, statementPath } from '@whatssettled/core';
+import {
+  type Change,
+  minorProblems,
+  type Problem,
+  problemPath,
+  statementPath,
+} from '@whatssettled/core';
 import type { CatalogEntry } from '../explore/build.ts';
+import { isFoldable } from '../explore/series.ts';
 import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
 import type { FieldCount, Row } from '../explore/view.ts';
 import { areaOf } from './areas.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import { authorsOf, buildFinding } from './finding.ts';
 import { isListed } from './listed.ts';
+import { isMovement } from './movement.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { disagreementNote, rowState } from './row-state.ts';
@@ -85,7 +93,7 @@ export const activeProblems = perIndex((index): Problem[] => {
     if (explanationOf(index, p.id)) return 3;
     if (isWellKnown(index, p)) return 2;
     if (questionOf(index, p.id)) return 1;
-    return seriesOf(index, p) > 0 ? -1 : 0;
+    return isFoldable(seriesOf(index, p)) ? -1 : 0;
   };
   const rank = (p: Problem) => p.featured_rank ?? Number.MAX_SAFE_INTEGER - interest(p);
   return index.data.problems
@@ -249,6 +257,23 @@ export interface ChangeItem {
   url: string;
 }
 
+const newestFirst = (a: Change, b: Change) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id);
+
+function changeItem(index: SiteIndex, change: Change): ChangeItem {
+  const statement = must(index.statements, change.statement_id);
+  const problem = must(index.problems, statement.problem_id);
+  const several = (index.statementsByProblem.get(problem.id) ?? []).length > 1;
+  return {
+    date: formatDate(change.at),
+    iso: change.at,
+    title: withPart(problem.title, several ? statement.label : null),
+    path: statementPath(problem, statement.id),
+    text: change.after_text,
+    url: change.source_url,
+  };
+}
+
+/** What happened in the world, newest first. Our own updates are in `ownUpdates`. */
 export function recentChanges(
   index: SiteIndex,
   most: number,
@@ -257,25 +282,58 @@ export function recentChanges(
   quietSince: string | null;
 } {
   const items = index.data.changes
-    .toSorted((a, b) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id))
+    .toSorted(newestFirst)
+    .filter((change) => isMovement(index, change))
     .slice(0, most)
-    .map((change) => {
-      const statement = must(index.statements, change.statement_id);
-      const problem = must(index.problems, statement.problem_id);
-      const several = (index.statementsByProblem.get(problem.id) ?? []).length > 1;
-      return {
-        date: formatDate(change.at),
-        iso: change.at,
-        title: withPart(problem.title, several ? statement.label : null),
-        path: statementPath(problem, statement.id),
-        text: change.after_text,
-        url: change.source_url,
-      };
-    });
+    .map((change) => changeItem(index, change));
   const newest = items[0];
   const quietFrom = new Date(index.asOf).getTime() - QUIET_AFTER_DAYS * 86_400_000;
   const quiet = newest !== undefined && new Date(newest.iso).getTime() < quietFrom;
   return { items, quietSince: quiet ? newest.date : null };
+}
+
+export interface OwnUpdate {
+  date: string;
+  iso: string;
+  /** What the status said before. */
+  before: string | null;
+  /** What most of them say now. */
+  after: string;
+  /** How many other new wordings there are. */
+  others: number;
+  total: number;
+  /** A few of the problems. */
+  examples: ChangeItem[];
+}
+
+const MOST_EXAMPLES = 3;
+
+/** Statuses that changed because of our own work. Those that said the same are one entry a day. */
+export function ownUpdates(index: SiteIndex): OwnUpdate[] {
+  const own = index.data.changes
+    .toSorted(newestFirst)
+    .filter((change) => !isMovement(index, change));
+  const groups = Map.groupBy(own, (change) =>
+    JSON.stringify([change.at.slice(0, 10), change.before_text]),
+  );
+  return [...groups.values()]
+    .flatMap((changes): OwnUpdate[] => {
+      const wordings = [...Map.groupBy(changes, (change) => change.after_text).values()];
+      const [first] = wordings.toSorted((a, b) => b.length - a.length)[0] ?? [];
+      if (!first) return [];
+      return [
+        {
+          date: formatDate(first.at),
+          iso: first.at.slice(0, 10),
+          before: first.before_text,
+          after: first.after_text,
+          others: wordings.length - 1,
+          total: changes.length,
+          examples: changes.slice(0, MOST_EXAMPLES).map((change) => changeItem(index, change)),
+        },
+      ];
+    })
+    .toSorted((a, b) => b.iso.localeCompare(a.iso) || b.total - a.total);
 }
 
 export interface PageSlice<T> {

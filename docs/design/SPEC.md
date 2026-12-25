@@ -1874,8 +1874,8 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 - **Purpose:** get a visitor to a problem, and show why this exists.
 - **Order:** the question "What do we really know?" and one line on what to do here, search box with three well-known problems to try, one argued about, one answered and one open, each with a plain question, one card for each of the four areas, then links to disagreements, long waits and recent changes with one example each.
 - **Area card:** the ring with the words that name its list, then the largest fields, with the rest folded. The owner asked for a shorter page on 2026-12-24 and picked this one out of three. Nothing new goes on it unless something leaves.
-- **Recent changes** have their own page, `/changes`, with the latest 50.
-- **Empty:** if nothing changed in 14 days, that page says "No status changes since {date}".
+- **Recent changes** have their own page, `/changes`, with the latest 50. It and the card hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
+- **Empty:** if nothing changed in 14 days, that page says "Nothing has moved since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
 #### Search ([mockup](mockups/search.html))
@@ -1885,7 +1885,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 - **One status per problem** (`lib/row-state.ts`). When the main parts differ and one is open, the status says "in part", with a count below it: "Settled in part. 1 part proved, 2 open." No record says which part is the best known, so none of them speaks for the whole. When none is open, the least certain one leads. The filters still find a problem by the status of any main part.
 - **Which way it went:** "Settled: yes" or "no" beside a yes-or-no question, and otherwise "proved", "disproved", "discarded" or "undecidable". Only where a source says so. Most say just "solved", and then so do we.
 - **Order:** exact alias, then title, then text. Featured problems win ties.
-- **Many of a kind:** detections, planets, particles, gene links, mammal species, volcanoes and human proteins come by the hundred. A search that also finds other pages shows the first three of a kind and one link to the rest. Fields without a result are not offered.
+- **Many of a kind:** detections, planets, particles, gene links, species and other collections (`src/explore/series.ts`) come by the hundred. Drug approvals and rerun papers do not fold, because each title says what it is about. A search that also finds other pages shows the first three of a kind and one link to the rest. Fields without a result are not offered.
 - **Questions:** when nothing has every word, words that only ask, such as "why does", are left out.
 - **Loading:** the box works at once. After 0.2 seconds the page says "Searching…" and hides the old list, which would read as the answer to the new question.
 - **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." Then up to ten closest matches, which share the rarest words of the search, with a line that they may not answer it. When too little is shared there are none, only the single words that would find something. Then a link to report a missing problem.
@@ -1927,8 +1927,9 @@ Pages about a finding or an entry on a list follow the same order with their own
 #### Disagreements ([mockup](mockups/disagreements.html))
 
 - **Purpose:** the headline feature. Something to cite, and useful to the sources themselves.
-- **Each entry:** problem, statement, what each side says with links and dates, the type in plain words, how long it has stood.
-- **Filters:** type and source, as links to static pages, so they work without JavaScript.
+- **Each entry:** one problem with every reason that its sources differ, each with the part it is about, the type in plain words and what each side says with links. The date is the day we first saw it, and says so, because the sources may have differed for years.
+- **Order:** featured problems, then the whole fields in turns, so that no single list fills the first pages.
+- **Filters:** field with a count, type and source, as links to static pages, so they work without JavaScript. The number of problems is shown, with a link to search them under `/browse/with/a-disagreement`.
 - **Groups:** stale copies are collapsed to one line per source with a count and a download.
 - **Empty:** "No open disagreements of this type."
 - Also shows two cases that look like disagreements and are not, because that is where readers go wrong.
@@ -1945,6 +1946,8 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **What the number is:** the share of the problems on this site with a clear answer, yes or no, in an area, a field or a part of one. The owner asked on 2026-12-25 for rings that count every problem we have. That replaced rings that each stood for one list, which confused readers.
 - **What it is not:** a share of a whole science. It moves with the lists we read, so each page says that it counts the problems on this site, and nothing ranks fields by it.
 - **Settled:** the families "Settled", "Held up" and "Did not hold up" of `lib/status-groups.ts`. Open, waiting for a check, disputed or mixed, and under review are not settled. Neither is a question that any list we read still calls open or only claimed, even with a computer-checked proof: otherwise the Riemann hypothesis would count. A problem with several main parts is settled when all of them are.
+- **Large collections:** when a source supplies more than 100 entries that ask the same question and change only the name, such as "Is this planet real?", they count as 100 problems together, in proportion to how many are settled. The owner chose this on 2026-12-25, because the site should hold every entry and yet no collection should decide the number of an area. The cap (`MOST_OF_SERIES`) and the sources of each collection are in `apps/site/src/lib/series.ts`, their names in `src/explore/series.ts`. Search folds most of the same collections. A list whose entries ask different things, such as theorems, open questions or psychology findings, is no collection. Several sources of one kind are one collection.
+- **Numbers beside a ring:** the parts are percentages, because a settled count over the total would not give the percentage of the ring. The number of problems is always the real one, and links open all of them. A large collection has its own ring on the page of its field.
 - **Two fields:** a problem counts in each field and area it belongs to, as in the lists.
 - **Where:** one ring in each area card of the home page, one on the first page of each field and its part, with up to four of its largest parts below, and one for each whole field on `/settled`. A field with fewer than five problems has none. All of it is computed in `apps/site/src/lib/settled-share.ts` with every update.
 - **Filters:** the rings belong to a plain field list. Any other filter hides them, and the script takes them from the page of the field.
@@ -1965,6 +1968,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 #### How it works ([mockup](mockups/how-it-works.html))
 
+- First a list of contents and a link to About, because the page is long. What each status means comes before the rest.
 - What we claim and do not claim, the marks, the headline rules in full, how matching works, how explanations are made, corrections, how to report, how sources can reach us.
 
 ### 6.6 The ten-second test

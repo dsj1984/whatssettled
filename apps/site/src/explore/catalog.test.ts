@@ -221,11 +221,12 @@ describe('the parts of a ring', () => {
   ];
 
   it.each(shares)('$name opens as many problems as it counts', async ({ share }) => {
-    expect((await open(share.href)).total).toBe(share.total);
-    for (const { text, href } of share.parts) {
-      const counted = Number(text.split(' ')[0]?.replaceAll(',', ''));
-      expect(href === null).toBe(counted === 0);
-      if (href) expect([text, (await open(href)).total]).toEqual([text, counted]);
+    expect(share.parts.reduce((sum, { count }) => sum + count, 0)).toBe(
+      (await open(share.href)).total,
+    );
+    for (const { count, href } of share.parts) {
+      expect(href === null).toBe(count === 0);
+      if (href) expect((await open(href)).total).toBe(count);
     }
   });
 

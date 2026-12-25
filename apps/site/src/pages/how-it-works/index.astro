@@ -4,6 +4,7 @@ import ContactEmail from '../../components/ContactEmail.astro';
 import MarkKey from '../../components/MarkKey.astro';
 import Section from '../../components/Section.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
+import { SERIES } from '../../explore/series.ts';
 import Page from '../../layouts/Page.astro';
 import {
   COMPUTED_HEADLINE_TABLE,
@@ -15,6 +16,7 @@ import {
 } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
+import { MOST_OF_SERIES } from '../../lib/series.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS } from '../../lib/status-groups.ts';
 import { FAMILY_NOTES, kindOf } from '../../lib/status-kinds.ts';
@@ -32,6 +34,24 @@ const families = STATUS_FAMILIES.map((family) => ({
   ...family,
   shown: groups.filter(({ slug }) => family.groups.includes(slug)),
 })).filter(({ shown }) => shown.length > 0);
+/** The sections in their order. The page is long, so readers need a way to one of them. */
+const contents = [
+  { id: 'statuses', text: 'What each status means' },
+  { id: 'marks', text: 'The marks and the kinds of check' },
+  { id: 'how-much-is-settled', text: 'How much is settled' },
+  { id: 'headlines', text: 'The sentence on each problem' },
+  ...(hasFindings ? [{ id: 'findings', text: 'Psychology and social science' }] : []),
+  ...(siteIndex().medical.size > 0 ? [{ id: 'medicine', text: 'Medicine and health' }] : []),
+  ...(hasFindings && hasLists ? [{ id: 'lists', text: 'Pages that rest on lists' }] : []),
+  ...(hasResults ? [{ id: 'results', text: 'Computing and AI' }] : []),
+  ...(tiers.has('security') ? [{ id: 'security', text: 'Cryptography' }] : []),
+  ...(tiers.has('interpretive') ? [{ id: 'periods', text: 'Dates in archaeology' }] : []),
+  { id: 'matching', text: 'Matching problems across sites' },
+  { id: 'papers', text: 'Finding new results' },
+  { id: 'explanations', text: 'How explanations are written' },
+  { id: 'identifiers', text: 'Identifiers' },
+  { id: 'errors', text: 'Errors and corrections' },
+];
 ---
 <Page
   title="How it works | What’s Settled"
@@ -42,6 +62,13 @@ const families = STATUS_FAMILIES.map((family) => ({
     <h1>How it works</h1>
     <p class="ask">We record who said what, when, and where. We do not decide what is true.</p>
   </div>
+  <nav class="contents" aria-labelledby="contents">
+    <h2 id="contents">On this page</h2>
+    <ul>
+      {contents.map(({ id, text }) => <li><a href={`#${id}`}>{text}</a></li>)}
+    </ul>
+    <p>Who runs the site, and how to reach them: <a href="/about">About</a></p>
+  </nav>
   <section>
     <div class="two">
       <div>
@@ -61,23 +88,17 @@ const families = STATUS_FAMILIES.map((family) => ({
       </div>
     </div>
   </section>
-  <Section title="Why “solved” is not one thing" prose>
-    <p>
-      A computer can check every step of a proof and still be checking the wrong statement. An
-      expert can read a proof and miss a gap. So we keep a separate record of each kind of check, and
-      show you which are empty.
-    </p>
-    <h3 id="marks">The marks</h3>
-    <MarkKey />
-    <h3>The status in a list</h3>
-    <p>
-      A problem with several parts can show more than one. The picture says what was done, and the
-      circle around it still says who did it. A bookmark or a flag appears only here, for what a source says.
-    </p>
-    <p>
-      <strong>Settled</strong> means that a source we name lists the problem as proved, disproved or
-      solved, and that no source we read says otherwise. We repeat its word and do not judge the proof.
-    </p>
+  <Section title="What each status means" id="statuses">
+    <div class="prose">
+      <p>
+        A problem with several parts can show more than one. The picture says what was done, and the
+        circle around it still says who did it. A bookmark or a flag appears only here, for what a source says.
+      </p>
+      <p>
+        <strong>Settled</strong> means that a source we name lists the problem as proved, disproved or
+        solved, and that no source we read says otherwise. We repeat its word and do not judge the proof.
+      </p>
+    </div>
     <table class="stack" role="table">
       <caption>Status words, in the seven groups of the filter</caption>
       <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Meaning</th></tr></thead>
@@ -101,12 +122,21 @@ const families = STATUS_FAMILIES.map((family) => ({
       }
     </table>
   </Section>
+  <Section title="Why “solved” is not one thing" id="marks" prose>
+    <p>
+      A computer can check every step of a proof and still be checking the wrong statement. An
+      expert can read a proof and miss a gap. So we keep a separate record of each kind of check, and
+      show you which are empty.
+    </p>
+    <h3>The marks</h3>
+    <MarkKey />
+  </Section>
   <Section title="How much is settled" id="how-much-is-settled" prose>
     <p>
       <a href="/settled">The rings</a> count every problem on this site, in each area and each
       field. They do not say how much of a science is settled, because nobody can count that. The
       share also depends on which lists we read. A list of open questions makes it smaller, and
-      a list of confirmed planets makes it larger.
+      a list of known theorems makes it larger.
     </p>
     <ul>
       <li>
@@ -123,11 +153,22 @@ const families = STATUS_FAMILIES.map((family) => ({
       <li>A problem that belongs to two fields counts in both.</li>
     </ul>
     <p>
+      <strong>Large collections count for less.</strong> Some lists ask the same question thousands
+      of times and change only the name, such as whether a planet is real. Each of these counts as at
+      most {MOST_OF_SERIES} problems, in proportion to how many of its entries are settled. Otherwise
+      a few of them would decide the number of a whole area. The number of problems beside a ring is
+      always the real one, and each collection has its own ring on the page of its field. These are
+      the collections:{' '}
+      {SERIES.map(({ slug, name }, i) => (
+        <Fragment>{i > 0 && ', '}<a href={`/browse?kind=${slug}`}>{name}</a></Fragment>
+      ))}.
+    </p>
+    <p>
       The striped part was settled recently. Rings on the same page use the same period, and
-      the page names it. It is the last 90 days if at least 3% of the problems were settled in
+      the page names it. It is the last 90 days if at least 3% of the ring was settled in
       that time and we know the day of each recent answer. Otherwise it is this year, and until
-      the end of March last year too. A stripe too thin to see is drawn a little wider, and the
-      number beside it is exact.
+      the end of March last year too. A stripe too thin to see is drawn a little wider than
+      it should be. The percentage beside it is right.
     </p>
     <p>
       The dates come from the sources: the day a proof was checked, a study was repeated or a
@@ -137,7 +178,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       small. When we see such a list settle a question that it had open, we use that day.
     </p>
   </Section>
-  <Section title="The sentence at the top of each problem">
+  <Section title="The sentence at the top of each problem" id="headlines">
     <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
     <table class="stack" role="table">
       <caption>Headline rules, version {HEADLINE_RULE_VERSION}</caption>
@@ -318,7 +359,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       </table>
     </Section>
   )}
-  <Section title="How we match problems across sites" prose>
+  <Section title="How we match problems across sites" id="matching" prose>
     <p>
       Only exact identifiers and direct links can join two records automatically. Similar titles are
       never enough, because “the BSD conjecture” can mean at least four different statements.
@@ -344,7 +385,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       miss those that describe a problem without naming it.
     </p>
   </Section>
-  <Section title="How explanations are written" prose>
+  <Section title="How explanations are written" id="explanations" prose>
     <p>
       An AI model drafts each one from a fixed set of sources. A second pass tries to find mistakes.
       The label on the page says whether a person has read it. Explanations never state whether a
@@ -356,7 +397,7 @@ const families = STATUS_FAMILIES.map((family) => ({
       checks it against the same text.
     </p>
   </Section>
-  <Section title="Identifiers last" prose>
+  <Section title="Identifiers last" id="identifiers" prose>
     <p>
       Every identifier we have published will lead to the thing, to whatever replaced it, or to a
       page that explains why it was removed.

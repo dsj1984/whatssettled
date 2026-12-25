@@ -90,6 +90,9 @@ is for reading. A long list shows its first few lines and folds the rest.
 
 ## Glass
 
+The page fades out under the header as it scrolls (`.top::before`), so that no letters show
+between its parts. At the top of a page nothing is covered.
+
 Glass is for what floats over the page: the three parts of the header, menus, search
 suggestions, and the answer card. Nothing else is glass, so that it keeps its meaning.
 
@@ -126,7 +129,8 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
 - Never add marks up: no totals, percentages or progress bars. The two exceptions, the
   rings and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
-  field. Say near it that it counts our problems, not a whole science. The solid part is
+  field. Say near it that it counts our problems, not a whole science, and that a large
+  collection counts as at most 100. The solid part is
   settled, the striped part was settled recently, and the color is the area.
 - Every ring has its own key beside it (`RingParts`), and `whatARingIs` stands before
   the first one of a page. The home page leaves that
