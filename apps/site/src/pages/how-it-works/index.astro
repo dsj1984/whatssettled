@@ -15,7 +15,6 @@ import {
 } from '../../lib/headline-rules.ts';
 import { reportUrl } from '../../lib/links.ts';
 import { isListed } from '../../lib/listed.ts';
-import { LEAST_ENTRIES, settledShares } from '../../lib/settled-share.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS } from '../../lib/status-groups.ts';
 import { FAMILY_NOTES, kindOf } from '../../lib/status-kinds.ts';
@@ -25,7 +24,6 @@ const tiers = new Set(siteIndex().data.fields.map((field) => field.tier));
 const hasFindings = tiers.has('empirical');
 const hasResults = tiers.has('computational');
 const hasLists = siteIndex().data.problems.some((problem) => isListed(siteIndex(), problem));
-const shares = settledShares(siteIndex());
 const groups = STATUS_GROUPS.filter((group) => {
   const { finding, tier } = kindOf(group);
   return tier ? tiers.has(tier) : hasFindings || hasResults || !finding;
@@ -103,71 +101,42 @@ const families = STATUS_FAMILIES.map((family) => ({
       }
     </table>
   </Section>
-  {shares.length > 0 && (
-    <Section title="How much is settled" id="how-much-is-settled" prose>
-      <p>
-        <a href="/settled">The rings</a> do not say how much of a science is settled.
-        Nobody can count that. Each one takes a single list that keeps its open entries beside its
-        settled ones, and shows the share with a clear answer, yes or no. A field gets a ring when at
-        least {LEAST_ENTRIES} entries of a list belong to it.
-      </p>
-      <ul>
-        <li>
-          <strong>Mathematics:</strong> the problems of Paul Erdős, as the
-          <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a> lists them.
-          Some are marked as solved without saying which way, and a few cannot be proved or
-          disproved. Both count as solved. A problem whose proof only a computer has checked is
-          still open there, so it does not count yet.
-        </li>
-        <li>
-          <strong>Physical world:</strong> every planet around another star in the
-          <a href="https://exoplanet.eu/home/">Extrasolar Planets Encyclopaedia</a>. Settled means
-          confirmed or withdrawn. Most of them have no page here. The page on physics adds the
-          particles that the <a href="https://pdg.lbl.gov/">Particle Data Group</a> lists. Settled
-          means that it calls them established.
-        </li>
-        <li>
-          <strong>Life and health:</strong> drugs that the
-          <a href="https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program">FDA</a>
-          approved early, each for one use. Settled means that the benefit was confirmed or the
-          approval was withdrawn. The lists do not say why one was withdrawn. The pages on genetics
-          use the links between a gene and a disease that several groups judged, or that one
-          doubts, from <a href="https://thegencc.org/">GenCC</a>. Settled means that a group calls
-          the evidence strong and none objects, or that all reject the link.
-        </li>
-        <li>
-          <strong>Mind and society:</strong> studies that somebody tried to repeat, from the
-          <a href="https://forrt.org/replication-hub/flora/">FORRT library of repeat studies</a>.
-          Settled means that repeats by other people all found the same, or all did not. One repeat
-          is enough, and it can be wrong too.
-        </li>
-      </ul>
-      <p>
-        The striped part was settled recently. Rings on the same page always use the same period,
-        and the page names it. It is the last 90 days if every list there knows the day and at
-        least 3% of the entries were settled in that time. Otherwise it is this year, and until the
-        end of March last year too. A stripe too thin to see is drawn a little wider, and the number
-        beside it is exact.
-      </p>
-      <p>
-        The dates come from the lists. For Erdős problems it is the day from which the database
-        gives the status, which can be later than the proof. A planet counts in the year it was
-        found, a study in the year of its first repeat with a clear answer, and a gene on the day of
-        the first clear verdict. The list of particles has no dates, so it gets a striped part once
-        we have watched it for long enough.
-      </p>
-      <p>
-        Settled can mean yes or no. On the home page:{' '}
-        {shares.map(({ unit, split }) => `${unit}, ${split}`).join('; ')}.
-      </p>
-      <p>
-        On the home page, one list stands in for each area. Computing, cryptography, chemistry, materials, climate, species and archaeology have no
-        ring. Each list we read there holds almost only settled entries, only open ones, or
-        none that are ever closed. A percentage would describe our choice of lists, and not what is
-        known.
-      </p>
-    </Section>
-  )}
+  <Section title="How much is settled" id="how-much-is-settled" prose>
+    <p>
+      <a href="/settled">The rings</a> count every problem on this site, in each area and each
+      field. They do not say how much of a science is settled, because nobody can count that. The
+      share also depends on which lists we read. A list of open questions makes it smaller, and
+      a list of confirmed planets makes it larger.
+    </p>
+    <ul>
+      <li>
+        <strong>Settled</strong> means a clear answer, yes or no: every status under “Settled”,
+        “Held up” and “Did not hold up” in the table above. Someone other than the person who
+        claimed it has checked it, or a list that we name says so.
+      </li>
+      <li>
+        <strong>Not settled</strong> is everything else: open, waiting for a check, disputed or
+        mixed, and under review. As long as one list still calls a question open, it is not
+        settled either, even if a computer has checked a proof that someone claims.
+      </li>
+      <li>A problem with several main parts is settled only when all of them are.</li>
+      <li>A problem that belongs to two fields counts in both.</li>
+    </ul>
+    <p>
+      The striped part was settled recently. Rings on the same page use the same period, and
+      the page names it. It is the last 90 days if at least 3% of the problems were settled in
+      that time and we know the day of each recent answer. Otherwise it is this year, and until
+      the end of March last year too. A stripe too thin to see is drawn a little wider, and the
+      number beside it is exact.
+    </p>
+    <p>
+      The dates come from the sources: the day a proof was checked, a study was repeated or a
+      decision was made, the year a planet was found, or the day from which a list gives the
+      answer. That day can be later than the answer itself. Many lists give no date. What they had
+      settled when we first read them counts as settled earlier, so the recent part can be too
+      small. When we see such a list settle a question that it had open, we use that day.
+    </p>
+  </Section>
   <Section title="The sentence at the top of each problem">
     <p>It comes from this table. The first row that fits is used. People do not edit it.</p>
     <table class="stack" role="table">

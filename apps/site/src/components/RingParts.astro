@@ -4,7 +4,7 @@ import type { SettledShare } from '../lib/settled-share.ts';
 // The key of one ring, with the same three lines everywhere. Every ring has one beside it,
 // because a shared key further down was missed.
 interface Props {
-  share: Pick<SettledShare, 'parts' | 'unit'>;
+  share: Pick<SettledShare, 'parts'>;
 }
 const { share } = Astro.props;
 ---
@@ -16,7 +16,7 @@ const { share } = Astro.props;
           <rect class={part} x="1" y="1" width="14" height="14" rx="4" />
           {part === 'fresh' && <path d="M3 13 13 3M2 7 7 2M9 14l5-5" />}
         </svg>
-        {href ? <a href={href}>{text}<span class="vh"> {share.unit}</span></a> : <span class="text">{text}</span>}
+        {href ? <a href={href}>{text}</a> : <span class="text">{text}</span>}
       </li>
     ))
   }

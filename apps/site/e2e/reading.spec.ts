@@ -256,23 +256,26 @@ test('the rings of a field leave when another filter joins, and come back', asyn
 
 test('a ring, its parts and its key open the problems they count', async ({ page }) => {
   await page.goto('/browse/field/physics');
-  const panel = page.locator('#explore-settled');
+  const panel = page.locator('#explore-settled .one');
   const ring = await panel.locator('.share .done').boundingBox();
   if (!ring) throw new Error('The ring has no settled part');
-  await page.mouse.click(ring.x + ring.width * 0.08, ring.y + ring.height / 2);
-  await expect(page).toHaveURL(/ring=planets\.earlier$/);
-  await expect(page.locator('#explore-title')).toHaveText('Reported planets, settled earlier');
-  await expect(page.locator('#explore-note')).toContainText('have no page here');
+  await page.mouse.click(ring.x + ring.width * 0.92, ring.y + ring.height / 2);
+  await expect(page).toHaveURL(/ring=earlier$/);
+  await expect(page.locator('#explore-title')).toHaveText(/: Settled earlier$/);
   await page.goBack();
-  await panel.getByRole('link', { name: /recently settled/ }).press('Enter');
-  await expect(page).toHaveURL(/ring=planets\.recent$/);
+  const open = panel.getByRole('link', { name: /not settled/ });
+  const counted = Number.parseInt((await open.textContent()) ?? '', 10);
+  await open.press('Enter');
+  await expect(page).toHaveURL(/ring=open$/);
+  await expect(page.locator('#explore-count')).toHaveText(`${counted} problems`);
 
   await page.goto('/');
   const card = page.locator('.ring-card').first();
+  const total = /of (\d+) problems/.exec((await card.textContent()) ?? '')?.[1];
   // The link of the card lies above its title.
   await card.locator('h3').click({ force: true });
-  await expect(page).toHaveURL(/ring=erdos\.all\.math$/);
-  await expect(page.locator('#explore-count')).toHaveText('7 problems');
+  await expect(page).toHaveURL(/ring=all\.math$/);
+  await expect(page.locator('#explore-count')).toHaveText(`${total} problems`);
   await page.goBack();
   await card.locator('.fields a').first().click();
   await expect(page).toHaveURL(/browse\/field\/mathematics$/);

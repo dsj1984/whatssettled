@@ -1,71 +1,58 @@
-import type { Position, Problem } from '@whatssettled/core';
+import type { Position, Problem, Statement } from '@whatssettled/core';
 import { z } from 'zod';
-import { type RingFile, toGaps } from '../explore/files.ts';
+import type { RingFile } from '../explore/files.ts';
 import { EVERYTHING, hrefOf } from '../explore/state.ts';
 import type { AreaSlug } from './area-names.ts';
 import { AREAS, areaOf } from './areas.ts';
 import { must, type SiteIndex } from './dataset.ts';
-import { fieldGroups, fieldsWithParents } from './lists.ts';
+import { activeProblems, fieldGroups, fieldsWithParents } from './lists.ts';
 import { perIndex } from './per-index.ts';
+import { headlineOf, leadStatements } from './status.ts';
+import { familyOf } from './status-groups.ts';
+import { statusOfRule } from './status-kinds.ts';
 
 /** Settled earlier, recently settled, or not settled. */
 type Part = 'done' | 'fresh' | 'rest';
 
 /** Said once before the first ring of a page. The words beside each ring do the rest. */
 export const whatARingIs = (period: string) =>
-  `In each ring, solid is settled, striped is recently settled (${period}), and pale is not settled.`;
+  `Each ring counts every problem on this site in that field. Solid is settled, striped is recently settled (${period}), and pale is not settled.`;
 
-/**
- * How much of one list has a clear answer. Only a list that keeps its open entries beside
- * its settled ones can say that, so most of our sources cannot carry a share.
- */
+/** How many of the problems on this site have a clear answer, in an area or a field. */
 export interface SettledShare {
-  area: AreaSlug;
   /** Everything with a clear answer, yes or no. */
   settled: number;
   /** The part of it that was settled recently. */
   fresh: number;
   total: number;
-  /** The entries in a few words, such as "early drug approvals". */
-  unit: string;
   /** What the percentage is a percentage of. It follows the number. */
   of: string;
   /** What "recently" means here, such as "in 2026". */
   period: string;
   /** The list of everything it counts. */
   href: string;
-  /** The parts of the ring, in the same words for every list. */
+  /** The parts of the ring, in the same words everywhere. */
   parts: { part: Part; text: string; href: string | null }[];
-  /** How many answers were yes and how many no. */
-  split: string;
-  /** Some entries are about health, so the page has to say that it gives no advice. */
+  /** Some problems are about health, so the page has to say that it gives no advice. */
   medical: boolean;
 }
 
-/** One entry of a list. */
+export interface AreaShare extends SettledShare {
+  area: AreaSlug;
+}
+
+export interface FieldShare extends SettledShare {
+  field: string;
+  name: string;
+}
+
 interface Entry {
-  /** The problem whose page is about it. Null when it has none. */
-  problem: string | null;
-  result: 'held' | 'fell' | 'open';
+  isSettled: boolean;
+  /** The day or the year it was settled. Null when nobody says. */
+  on: string | null;
   /** Its fields and every field above them. */
   fields: ReadonlySet<string>;
   medical: boolean;
-  /** The day or the year it was settled, or found. Null when nobody says. */
-  on?: string | null;
-}
-
-interface Yardstick {
-  /** Its name in an address. */
-  slug: string;
-  /** Where to find the entries that have no page here. */
-  elsewhere?: string;
-  unit: string;
-  entries: readonly Entry[];
-  split: (held: string, fell: string) => string;
-  /** The list gives years and no days. */
-  onlyYears?: boolean;
-  /** When we first read a list without dates. We date only the answers that came since. */
-  watchedFrom?: string;
 }
 
 const number = (n: number) => n.toLocaleString('en-US');
@@ -83,261 +70,167 @@ interface Period {
   text: string;
   /** What came earlier, in words. */
   before: string;
-  isDays: boolean;
 }
 
-/** What a source says now about each problem with a page. */
-function saidBy(index: SiteIndex, source: string) {
-  return [...index.positionsByStatement].flatMap(([id, all]) => {
-    const statement = must(index.statements, id);
-    const problem = must(index.problems, statement.problem_id);
-    const positions = all.filter((position) => position.source_id === source);
-    return statement.lifecycle === 'active' &&
-      problem.lifecycle === 'active' &&
-      positions.length > 0
-      ? [{ positions, ...placeOf(index, problem) }]
-      : [];
-  });
-}
+/** The families of statuses that mean a clear answer, yes or no. */
+const SETTLED: ReadonlySet<string | undefined> = new Set(['settled', 'held-up', 'did-not-hold-up']);
 
-const placeOf = (index: SiteIndex, problem: Problem) => ({
-  problem: problem.id,
-  fields: fieldsWithParents(index, problem),
-  medical: index.medical.has(problem.id),
-});
+const statusOf = (index: SiteIndex, statement: Statement) =>
+  statusOfRule(headlineOf(index, statement).headline_rule).slug;
 
-/** The day on which we saw a source settle a question that it had open, if we did. */
-function daySeen(index: SiteIndex, current: Position, isSettled: (value: string) => boolean) {
-  const before = (allPositions(index).get(current.statement_id) ?? []).filter(
-    ({ source_id, observed_at }) =>
-      source_id === current.source_id && observed_at < current.observed_at,
+/** What a list says of a question that waits for an answer, or for someone to accept one. */
+const STILL_OPEN = ['open', 'stated_open', 'claimed', 'prize_undecided'];
+
+/** What a source says as long as it does not call a question settled. */
+const UNSETTLED = new Set([
+  ...STILL_OPEN,
+  'candidate',
+  'disputed',
+  'argued',
+  'reported',
+  'mixed',
+  'approved_early',
+  'no_attack_listed',
+]);
+
+/**
+ * A computer can pass a proof of something else than the question, so a checked claim does not
+ * settle what a list still calls open. The Riemann hypothesis is one of these.
+ */
+function isSettledPart(index: SiteIndex, statement: Statement): boolean {
+  const positions = index.positionsByStatement.get(statement.id) ?? [];
+  return (
+    SETTLED.has(familyOf(statusOf(index, statement))?.slug) &&
+    !positions.some(({ value }) => STILL_OPEN.includes(value))
   );
-  return isSettled(current.value) &&
-    before.length > 0 &&
-    !before.some(({ value }) => isSettled(value))
-    ? current.observed_at.slice(0, 10)
-    : null;
 }
+
+const planet = z.object({ year: z.string().nullable() });
+const notebook = z.object({ solution: z.string().nullable() });
+const approval = z.object({ decided_on: z.iso.date().nullable() });
+const SOLVED_IN = /\b(\d{4})$/;
+
+type DateOf = (position: Position, fields: unknown) => string | null;
+const itsOwnDate: DateOf = ({ asserted_at }) => asserted_at?.slice(0, 10) ?? null;
+
+/**
+ * The sources that say when a question was settled. The dates of the others are missing, or
+ * are those of the last edit, so what they settled counts as earlier.
+ */
+const DATES: Readonly<Record<string, DateOf>> = {
+  // The day from which the database gives this status. Not always the day of the proof.
+  'erdos-db': itsOwnDate,
+  gencc: itsOwnDate,
+  'ngcc-dev': itsOwnDate,
+  'nobel-physics': itsOwnDate,
+  'nobel-chemistry': itsOwnDate,
+  'nobel-medicine': itsOwnDate,
+  alab: itsOwnDate,
+  'arc-melting': itsOwnDate,
+  synthesizability: itsOwnDate,
+  'exoplanet-eu': ({ value }, fields) => (value === 'confirmed' ? planet.parse(fields).year : null),
+  'fda-early-approvals': (_, fields) => approval.parse(fields).decided_on,
+  kourovka: (_, fields) => SOLVED_IN.exec(notebook.parse(fields).solution ?? '')?.[1] ?? null,
+};
+
+/** The first of some dates. Without all of them we cannot tell which came first. */
+const firstOf = (dates: readonly (string | null)[]) =>
+  dates.every((date) => date) ? (dates.toSorted()[0] ?? null) : null;
 
 const allPositions = perIndex((index) => Map.groupBy(index.data.positions, (p) => p.statement_id));
 
-const firstRead = (index: SiteIndex, source: string) =>
-  index.runsBySource.get(source)?.at(-1)?.started_at ?? index.asOf;
-
-/** The first of some dates. Without all of them we cannot tell which came first. */
-const firstOf = (dates: readonly (string | null | undefined)[]) =>
-  dates.every((date) => date) ? (dates.toSorted()[0] ?? null) : null;
-
-const PROVED = new Set(['proved', 'solved_unspecified', 'independent']);
-const isSolved = (value: string) => PROVED.has(value) || value === 'disproved';
-
-const erdosProblems = (index: SiteIndex): Yardstick => ({
-  slug: 'erdos',
-  unit: 'Erdős problems',
-  entries: saidBy(index, 'erdos-db').map(({ positions, ...place }) => {
-    const values = positions.map(({ value }) => value);
-    return {
-      ...place,
-      result: values.some((value) => PROVED.has(value))
-        ? 'held'
-        : values.includes('disproved')
-          ? 'fell'
-          : 'open',
-      // The day from which the database gives the entry this status. Not always the day of the proof.
-      on: firstOf(
-        positions.filter(({ value }) => isSolved(value)).map(({ asserted_at }) => asserted_at),
-      ),
-    };
-  }),
-  split: (held, fell) => `${held} proved or solved, ${fell} disproved`,
-});
-
-const PLANET_FIELDS = ['physics', 'physics/astronomy-and-astrophysics'];
-const planet = z.object({ status: z.string(), year: z.string().nullable() });
-
-function planets(index: SiteIndex): Yardstick {
-  // Most planets have no page here, so this reads the list itself.
-  const records = new Set(
-    index.data.source_records
-      .filter(({ source_id, gone_at }) => source_id === 'exoplanet-eu' && gone_at === null)
-      .map(({ id }) => id),
+/** The day on which we saw a source settle a question that it had open, if we did. */
+function daySeen(index: SiteIndex, now: Position): string | null {
+  const before = (allPositions(index).get(now.statement_id) ?? []).filter(
+    ({ source_id, observed_at }) => source_id === now.source_id && observed_at < now.observed_at,
   );
-  const latest = new Map<string, SiteIndex['data']['source_record_versions'][number]>();
-  for (const version of index.data.source_record_versions) {
-    if (!records.has(version.source_record_id)) continue;
-    const known = latest.get(version.source_record_id);
-    if (!known || known.observed_at < version.observed_at) {
-      latest.set(version.source_record_id, version);
-    }
-  }
-  const fields = new Set(PLANET_FIELDS);
-  const pages = new Map(
-    saidBy(index, 'exoplanet-eu').flatMap(({ positions, problem }) =>
-      positions.map((position) => [
-        index.recordVersions.get(position.source_record_version_id ?? '')?.source_record_id,
-        problem,
-      ]),
-    ),
-  );
-  return {
-    slug: 'planets',
-    elsewhere: 'in the Extrasolar Planets Encyclopaedia at exoplanet.eu',
-    unit: 'reported planets',
-    onlyYears: true,
-    entries: [...latest.values()].map(({ source_record_id, fields_json }) => {
-      const { status, year } = planet.parse(fields_json);
-      const isConfirmed = status === 'Confirmed';
-      return {
-        result: isConfirmed ? 'held' : status === 'Retracted' ? 'fell' : 'open',
-        problem: pages.get(source_record_id) ?? null,
-        fields,
-        medical: false,
-        on: isConfirmed ? year : null,
-      };
-    }),
-    split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
-  };
+  return before.length > 0 && before.every(({ value }) => UNSETTLED.has(value))
+    ? now.observed_at.slice(0, 10)
+    : null;
 }
 
-const isEstablished = (value: string) => value === 'confirmed';
+function datesInLists(index: SiteIndex, statement: Statement): string[] {
+  const settling = (index.positionsByStatement.get(statement.id) ?? []).filter(
+    ({ value }) => !UNSETTLED.has(value),
+  );
+  return [...Map.groupBy(settling, ({ source_id }) => source_id)].flatMap(([source, positions]) => {
+    const dateOf = DATES[source];
+    const dates = positions.map((position) =>
+      dateOf
+        ? dateOf(
+            position,
+            index.recordVersions.get(position.source_record_version_id ?? '')?.fields_json,
+          )
+        : daySeen(index, position),
+    );
+    return firstOf(dates) ?? [];
+  });
+}
 
-const particles = (index: SiteIndex): Yardstick => ({
-  slug: 'particles',
-  unit: 'listed particles',
-  entries: saidBy(index, 'particle-data-group').map(({ positions, ...place }) => ({
-    ...place,
-    on: positions.map((p) => daySeen(index, p, isEstablished)).find(Boolean) ?? null,
-    result: positions.some(({ value }) => isEstablished(value)) ? 'held' : 'open',
-  })),
-  watchedFrom: firstRead(index, 'particle-data-group'),
-  split: (held) => `${held} established. The list does not mark the ones that were ruled out`,
-});
-
-const approval = z.object({ decided_on: z.iso.date().nullable() });
-
-const earlyApprovals = (index: SiteIndex): Yardstick => ({
-  slug: 'approvals',
-  unit: 'early drug approvals',
-  entries: saidBy(index, 'fda-early-approvals').map(({ positions, ...place }) => {
-    const values = positions.map(({ value }) => value);
-    const version = index.recordVersions.get(positions[0]?.source_record_version_id ?? '');
-    const date = version && approval.parse(version.fields_json).decided_on;
-    return {
-      ...place,
-      result: values.includes('benefit_verified')
-        ? 'held'
-        : values.includes('approval_withdrawn')
-          ? 'fell'
-          : 'open',
-      on: date,
-    };
-  }),
-  split: (held, fell) => `${held} confirmed, ${fell} withdrawn`,
-});
-
-const geneLinks = (index: SiteIndex): Yardstick => ({
-  slug: 'genes',
-  unit: 'links between a gene and a disease',
-  entries: saidBy(index, 'gencc').map(({ positions, ...place }) => {
-    const values = new Set(positions.map(({ value }) => value));
-    const isDoubted = values.has('refuted') || values.has('disputed');
-    return {
-      ...place,
-      result:
-        values.has('confirmed') && !isDoubted
-          ? 'held'
-          : values.size === 1 && values.has('refuted')
-            ? 'fell'
-            : 'open',
-      on: firstOf(
-        positions
-          .filter(({ value }) => value === 'confirmed' || value === 'refuted')
-          .map(({ asserted_at }) => asserted_at),
-      ),
-    };
-  }),
-  split: (held, fell) => `${held} well supported, ${fell} ruled out`,
-});
+/** What settles a question that no list has to settle, by its status. */
+const CHECKS: Readonly<Record<string, readonly string[]>> = {
+  'independently-checked': ['machine_checked passed'],
+  'found-again': ['replicated passed', 'reproduced passed'],
+  'not-found-again': ['replicated failed', 'reproduced failed'],
+  retracted: ['retracted retracted'],
+};
 
 const repeatStudy = z.object({ repeat: z.string(), shares_authors: z.boolean().nullable() });
 
-function repeatedStudies(index: SiteIndex): Yardstick {
-  const entries: Entry[] = [];
-  for (const problem of index.data.problems) {
-    if (problem.lifecycle !== 'active') continue;
-    for (const statement of index.statementsByProblem.get(problem.id) ?? []) {
-      const links = index.claimLinksByStatement.get(statement.id) ?? [];
-      const repeats = links.flatMap(({ claim_id }) =>
-        (index.evidenceByClaim.get(claim_id) ?? []).flatMap(({ id, details_json }) => {
-          const read = repeatStudy.safeParse(details_json);
-          return read.success ? [{ id, ...read.data }] : [];
-        }),
-      );
-      if (repeats.length === 0) continue;
-      const rule = index.status.get(statement.id)?.headline_rule;
-      // Computed results are run again too, but their list holds almost only those that passed.
-      if (!rule?.startsWith('E')) continue;
-      const place = placeOf(index, problem);
-      if (rule !== 'E4' && rule !== 'E5') {
-        entries.push({ ...place, result: 'open' });
-        continue;
-      }
+function datesOfChecks(index: SiteIndex, statement: Statement, status: string): string[] {
+  const wanted = CHECKS[status];
+  if (!wanted) return [];
+  const claims = (index.claimLinksByStatement.get(statement.id) ?? []).map((l) => l.claim_id);
+  const dates = claims.flatMap((claim) => {
+    const claimants = new Set((index.actorsByClaim.get(claim) ?? []).map((a) => a.actor_id));
+    const repeats = new Map(
+      (index.evidenceByClaim.get(claim) ?? []).flatMap(({ id, details_json }) => {
+        const read = repeatStudy.safeParse(details_json);
+        return read.success ? [[id, read.data]] : [];
+      }),
+    );
+    return (index.assertionsByClaim.get(claim) ?? []).flatMap((assertion) => {
+      const { dimension, value, actor_id, evidence_id, asserted_at } = assertion;
+      if (!wanted.includes(`${dimension} ${value}`)) return [];
+      if (dimension === 'machine_checked' && claimants.has(actor_id)) return [];
+      const repeat = repeats.get(evidence_id ?? '');
       // The headline leaves out repeats by the study's own authors, so this does too.
-      const outside = new Set(
-        repeats
-          .filter(({ repeat, shares_authors }) => repeat === 'replicated' && !shares_authors)
-          .map(({ id }) => id),
-      );
-      const years = links
-        .flatMap(({ claim_id }) => index.assertionsByClaim.get(claim_id) ?? [])
-        .filter(({ dimension, evidence_id }) => {
-          return dimension === 'replicated' && outside.has(evidence_id ?? '');
-        })
-        .map(({ asserted_at }) => asserted_at?.slice(0, 4));
-      entries.push({
-        ...place,
-        result: rule === 'E5' ? 'held' : 'fell',
-        on: firstOf(years),
-      });
-    }
-  }
+      if (repeat?.shares_authors) return [];
+      // The list of repeated studies gives only years.
+      return [asserted_at?.slice(0, repeat ? 4 : 10) ?? null];
+    });
+  });
+  return [firstOf(dates) ?? []].flat();
+}
+
+function settledOn(index: SiteIndex, statement: Statement): string | null {
+  const checks = datesOfChecks(index, statement, statusOf(index, statement));
+  return [...checks, ...datesInLists(index, statement)].toSorted()[0] ?? null;
+}
+
+function entryOf(index: SiteIndex, problem: Problem): Entry {
+  const parts = leadStatements(index, problem.id);
+  // A problem with several main parts is settled when the last one is.
+  const isSettled = parts.length > 0 && parts.every((part) => isSettledPart(index, part));
+  const dates = isSettled ? parts.map((part) => settledOn(index, part)) : [];
   return {
-    slug: 'studies',
-    unit: 'repeated studies',
-    onlyYears: true,
-    entries,
-    split: (held, fell) => `${held} found again, ${fell} not found again`,
+    isSettled,
+    on: dates.every((date) => date) ? (dates.toSorted().at(-1) ?? null) : null,
+    fields: fieldsWithParents(index, problem),
+    medical: index.medical.has(problem.id),
   };
 }
 
-const yardsticks = perIndex((index) => ({
-  erdos: erdosProblems(index),
-  planets: planets(index),
-  particles: particles(index),
-  approvals: earlyApprovals(index),
-  genes: geneLinks(index),
-  studies: repeatedStudies(index),
-}));
+/** Every problem with a page, in the order of the catalog. */
+const allEntries = perIndex((index) => activeProblems(index).map((p) => entryOf(index, p)));
 
-/** A ring before we know which period it shares with the others. */
-interface Draft {
-  area: AreaSlug;
-  /** Null for the ring of a whole area. */
-  field: string | null;
-  list: Yardstick;
-  entries: readonly Entry[];
-}
-
-const isRecent = ({ result, on }: Entry, { from }: Period) =>
-  result !== 'open' && !!on && on >= from.slice(0, on.length);
+const isRecent = ({ on }: Entry, { from }: Period) => !!on && on >= from.slice(0, on.length);
 
 function daysOf(index: SiteIndex): Period {
-  const from = new Date(Date.parse(index.asOf) - RECENT_DAYS * DAY).toISOString().slice(0, 10);
   return {
-    from,
+    from: new Date(Date.parse(index.asOf) - RECENT_DAYS * DAY).toISOString().slice(0, 10),
     text: `in the last ${RECENT_DAYS} days`,
     before: `more than ${RECENT_DAYS} days ago`,
-    isDays: true,
   };
 }
 
@@ -352,234 +245,165 @@ function yearOf(index: SiteIndex): Period {
     from: `${year}-01-01`,
     text: isThisYear ? `in ${year}` : `since January ${year}`,
     before: `before ${year}`,
-    isDays: false,
   };
 }
+
+const isOnlyYear = ({ on }: Entry) => on?.length === 4;
 
 /**
- * The last 90 days when every list knows the day and enough was settled, and otherwise
- * this year.
+ * The last 90 days when enough was settled in them and every recent answer has a day, and
+ * otherwise this year.
  */
-function periodFor(index: SiteIndex, drafts: readonly Draft[]): Period {
-  const days = daysOf(index);
-  const entries = drafts.flatMap((draft) => draft.entries);
-  const recent = entries.filter((entry) => isRecent(entry, days)).length;
-  const knowsDays = drafts.every(
-    ({ list }) => !list.onlyYears && (!list.watchedFrom || list.watchedFrom <= days.from),
-  );
-  return knowsDays && recent >= MOVEMENT * entries.length ? days : yearOf(index);
+function periodFor(index: SiteIndex, entries: readonly Entry[]): Period {
+  const [days, year] = [daysOf(index), yearOf(index)];
+  const recent = entries.filter((entry) => isRecent(entry, days));
+  const knowsDays = !entries.some((entry) => isOnlyYear(entry) && isRecent(entry, year));
+  return knowsDays && recent.length >= MOVEMENT * entries.length ? days : year;
 }
 
-/** Which entries each list has, so that a part of a ring can open the problems it counts. */
-export function ringFiles(index: SiteIndex, rowOf: ReadonlyMap<string, number>) {
+/** The part of a ring that each problem of the catalog belongs to. */
+export function ringFile(index: SiteIndex): RingFile {
   const [days, year] = [daysOf(index), yearOf(index)];
-  // See `RingFile` for the numbers.
   const codeOf = (entry: Entry) => {
-    if (entry.result === 'open') return 0;
-    if (isRecent(entry, days)) return 3;
+    if (!entry.isSettled) return 0;
+    // A year alone cannot say that it was in the last 90 days.
+    if (isRecent(entry, days) && !isOnlyYear(entry)) return 3;
     return isRecent(entry, year) ? 2 : 1;
   };
-  return Object.values(yardsticks(index)).map(({ slug, unit, elsewhere, entries }) => {
-    const missing = [0, 0, 0, 0];
-    const rows: [number, number][] = [];
-    for (const entry of entries) {
-      const code = codeOf(entry);
-      const row = rowOf.get(entry.problem ?? '');
-      if (row === undefined) missing[code] = (missing[code] ?? 0) + 1;
-      else rows.push([row, code]);
-    }
-    rows.sort(([a], [b]) => a - b);
-    const file: RingFile = {
-      unit,
-      rows: toGaps(rows.map(([row]) => row)),
-      codes: rows.map(([, code]) => code).join(''),
-      periods: [year, days].map(({ text, before }) => ({ text, before })),
-      missing,
-      elsewhere: elsewhere ?? null,
-    };
-    return { slug, file };
-  });
+  return {
+    codes: allEntries(index).map(codeOf).join(''),
+    periods: [year, days].map(({ text, before }) => ({ text, before })),
+  };
 }
 
-function shareOf({ area, field, list, entries }: Draft, period: Period): SettledShare {
-  const { unit, split, watchedFrom } = list;
-  const held = entries.filter(({ result }) => result === 'held').length;
-  const fell = entries.filter(({ result }) => result === 'fell').length;
-  const settled = held + fell;
+function shareOf(
+  entries: readonly Entry[],
+  period: Period,
+  place: { field: string } | { area: AreaSlug },
+): SettledShare {
+  const settled = entries.filter(({ isSettled }) => isSettled).length;
   const fresh = entries.filter((entry) => isRecent(entry, period)).length;
-  // What a list without dates settled before we first read it, nobody can place.
-  const isDated = !watchedFrom || watchedFrom <= period.from;
-  // The ring of an area leaves out the entries of others, so its lists have to as well.
-  const to = (part?: string) =>
+  const to = (part: string) =>
     hrefOf({
       ...EVERYTHING,
-      field,
-      ring: [list.slug, ...(part || !field ? [part ?? 'all'] : []), ...(field ? [] : [area])].join(
-        '.',
-      ),
+      ...('field' in place
+        ? { field: place.field, ring: part }
+        : { ring: `${part}.${place.area}` }),
     });
-  const days = period.isDays ? '90' : '';
+  const days = period.text.includes('days') ? '90' : '';
   const parts = [
-    isDated
-      ? (['done', settled - fresh, 'settled earlier', `earlier${days}`] as const)
-      : (['done', settled, 'settled', 'settled'] as const),
-    ['fresh', isDated ? fresh : null, 'recently settled', `recent${days}`] as const,
-    ['rest', entries.length - settled, 'not settled', 'open'] as const,
-  ];
+    ['done', settled - fresh, 'settled earlier', `earlier${days}`],
+    ['fresh', fresh, 'recently settled', `recent${days}`],
+    ['rest', entries.length - settled, 'not settled', 'open'],
+  ] as const;
   return {
-    area,
-    href: to(),
+    href: 'field' in place ? hrefOf({ ...EVERYTHING, field: place.field }) : to('all'),
     settled,
-    fresh: isDated ? fresh : 0,
+    fresh,
     total: entries.length,
-    unit,
-    of: `of ${number(entries.length)} ${unit}`,
+    of: `of ${number(entries.length)} problem${entries.length === 1 ? '' : 's'}`,
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({
       part,
-      text: n === null ? 'no recent dates yet' : `${number(n)} ${words}`,
-      href: n ? to(slug) : null,
+      text: `${number(n)} ${words}`,
+      href: n > 0 ? to(slug) : null,
     })),
-    split: split(number(held), number(fell)),
     medical: entries.some(({ medical }) => medical),
   };
 }
 
-/** One list for each area. An area whose list has not been read is left out. */
-export const settledShares = perIndex((index): SettledShare[] => {
-  const { erdos, planets, approvals, studies } = yardsticks(index);
-  const lists = [
-    ['math', erdos],
-    ['physical', planets],
-    ['life', approvals],
-    ['society', studies],
-  ] as const;
-  const drafts = lists
-    .map(([area, list]) => ({
-      area,
-      field: null,
-      list,
-      entries: list.entries.filter(({ fields }) =>
-        [...fields].some((id) => areaOf(id)?.slug === area),
-      ),
-    }))
-    .filter(({ entries }) => entries.length > 0);
-  const period = periodFor(index, drafts);
-  return drafts.map((draft) => shareOf(draft, period));
+/** The four rings of the home page. A problem in two areas counts in both, as in the lists. */
+export const areaShares = perIndex((index): AreaShare[] => {
+  const all = allEntries(index);
+  const period = periodFor(index, all);
+  return AREAS.map(({ slug }) => ({
+    area: slug,
+    entries: all.filter(({ fields }) => [...fields].some((id) => areaOf(id)?.slug === slug)),
+  }))
+    .filter(({ entries }) => entries.length > 0)
+    .map(({ area, entries }) => ({ area, ...shareOf(entries, period, { area }) }));
 });
 
-/** A percentage of fewer entries than this would mislead. */
-export const LEAST_ENTRIES = 50;
+/** A percentage of fewer problems than this would say nothing. */
+export const LEAST_PROBLEMS = 5;
+/** More rings than this in one field would hide its list. */
+export const MOST_PARTS = 4;
 
-export interface FieldShare extends SettledShare {
-  field: string;
-  name: string;
-}
+const entriesByField = perIndex((index) => {
+  const byField = new Map<string, Entry[]>();
+  for (const entry of allEntries(index)) {
+    for (const id of entry.fields) {
+      const list = byField.get(id);
+      if (list) list.push(entry);
+      else byField.set(id, [entry]);
+    }
+  }
+  return byField;
+});
 
-interface FieldDraft extends Draft {
-  field: string;
-  name: string;
-}
-
-const largestFirst = (a: FieldDraft, b: FieldDraft) =>
-  b.entries.length - a.entries.length || a.name.localeCompare(b.name);
-
-function draftsIn(index: SiteIndex, field: string, least: number): FieldDraft[] {
-  const area = areaOf(field)?.slug;
-  if (!area) return [];
-  const { name } = must(index.fields, field);
-  return Object.values(yardsticks(index))
-    .map((list) => ({
-      area,
-      list,
-      entries: list.entries.filter(({ fields }) => fields.has(field)),
-      field,
-      name,
-    }))
-    .filter(({ entries }) => entries.length >= Math.max(1, least));
-}
-
-/**
- * The rings of a field: its own first, and then those of its parts. Where one part holds
- * every entry, only the part is shown, because it says more.
- */
-function fieldDrafts(index: SiteIndex, field: string, least = LEAST_ENTRIES): FieldDraft[] {
-  const parts = fieldGroups(index)
-    .flatMap(({ filter }) => filter.field ?? [])
-    .filter((id) => index.fields.get(id)?.parent_id === field)
-    .flatMap((id) => draftsIn(index, id, least))
-    .toSorted(largestFirst);
-  const own = draftsIn(index, field, least).filter(
-    ({ list, entries }) =>
-      !parts.some((part) => part.list === list && part.entries.length === entries.length),
-  );
-  return [...own.toSorted(largestFirst), ...parts];
-}
-
-const inWords = (drafts: readonly FieldDraft[], period: Period): FieldShare[] =>
-  drafts.map((draft) => ({
-    ...shareOf(draft, period),
-    field: draft.field,
-    name: draft.name,
+function sharesOf(index: SiteIndex, fields: readonly string[], period: Period): FieldShare[] {
+  return fields.map((field) => ({
+    field,
+    name: must(index.fields, field).name,
+    ...shareOf(entriesByField(index).get(field) ?? [], period, { field }),
   }));
-
-export function fieldShares(index: SiteIndex, field: string, least?: number): FieldShare[] {
-  const drafts = fieldDrafts(index, field, least);
-  return inWords(drafts, periodFor(index, drafts));
 }
 
-const NOT_BOTH = 'No list we read holds both open and settled questions.';
-
-/** Why a whole field has no ring. */
-const REASONS: Readonly<Record<string, string>> = {
-  'computer-science': 'The lists we read hold almost only results that passed.',
-  cryptography: 'A scheme can be broken, but it is never settled as safe.',
-  chemistry: NOT_BOTH,
-  materials: NOT_BOTH,
-  'earth-science': 'Assessments say how sure they are, and close no question.',
-  environment: 'Assessments say how sure they are, and close no question.',
-  'agriculture-and-biology': NOT_BOTH,
-  'arts-and-humanities': NOT_BOTH,
-};
-
-const TOO_FEW = 'The lists we read have too few entries here.';
-
-/** Null for a field that has a ring, and for a part of a field. */
-export function whyNoShare(index: SiteIndex, field: string): string | null {
-  if (field.includes('/') || fieldDrafts(index, field).length > 0) return null;
-  return REASONS[field] ?? TOO_FEW;
+interface FieldShares {
+  own: FieldShare | null;
+  /** Its largest parts. */
+  parts: FieldShare[];
+  /** Every part is there. */
+  isComplete: boolean;
 }
 
-interface AreaShares {
-  slug: AreaSlug;
-  name: string;
-  shares: FieldShare[];
+/** The ring of a field, and those of its parts. A part that holds the whole field adds nothing. */
+export function fieldShares(index: SiteIndex, field: string): FieldShares {
+  const own = entriesByField(index).get(field) ?? [];
+  if (own.length < LEAST_PROBLEMS) return { own: null, parts: [], isComplete: true };
+  const period = periodFor(index, own);
+  const parts = fieldGroups(index).flatMap(({ filter, problems }) =>
+    filter.field &&
+    index.fields.get(filter.field)?.parent_id === field &&
+    problems.length < own.length
+      ? [{ id: filter.field, isLarge: problems.length >= LEAST_PROBLEMS }]
+      : [],
+  );
+  const shown = parts.filter(({ isLarge }) => isLarge).slice(0, MOST_PARTS);
+  return {
+    own: sharesOf(index, [field], period)[0] ?? null,
+    parts: sharesOf(
+      index,
+      shown.map(({ id }) => id),
+      period,
+    ),
+    isComplete: shown.length === parts.length,
+  };
 }
 
-/** Every ring of the site, by area. A list that belongs to two fields shows once. */
+/** The ring of every whole field, by area and the largest first. */
 export const allShares = perIndex((index) => {
-  const present = new Set(fieldGroups(index).map(({ filter }) => filter.field));
-  const byField = new Map([...present].flatMap((id) => (id ? [[id, fieldDrafts(index, id)]] : [])));
-  const period = periodFor(index, [...byField.values()].flat());
-  const areas = AREAS.map(({ slug, name, fields }): AreaShares => {
-    const seen = new Set<string>();
-    const shares = fields
-      .flatMap((id) => inWords(byField.get(id) ?? [], period))
-      .filter(({ unit, settled, fresh, total }) => {
-        const key = [unit, settled, fresh, total].join();
-        return !seen.has(key) && seen.add(key);
-      });
-    return { slug, name, shares };
-  }).filter(({ shares }) => shares.length > 0);
-  const without = AREAS.flatMap(({ fields }) => fields).flatMap((id) => {
-    const why = present.has(id) && whyNoShare(index, id);
-    return why ? [{ id, name: must(index.fields, id).name, why }] : [];
-  });
+  const present = fieldGroups(index).flatMap(({ filter, problems }) =>
+    filter.field && !filter.field.includes('/')
+      ? [{ id: filter.field, isLarge: problems.length >= LEAST_PROBLEMS }]
+      : [],
+  );
+  const period = periodFor(index, allEntries(index));
+  const areas = AREAS.map(({ slug, name }) => ({
+    slug,
+    name,
+    shares: sharesOf(
+      index,
+      present.filter(({ id, isLarge }) => isLarge && areaOf(id)?.slug === slug).map(({ id }) => id),
+      period,
+    ),
+  })).filter(({ shares }) => shares.length > 0);
   return {
     period: period.text,
     areas,
-    without: without.filter(({ why }) => why !== TOO_FEW),
-    tooFew: without.filter(({ why }) => why === TOO_FEW),
+    tooFew: present
+      .filter(({ isLarge }) => !isLarge)
+      .map(({ id }) => ({ id, name: must(index.fields, id).name })),
   };
 });
 

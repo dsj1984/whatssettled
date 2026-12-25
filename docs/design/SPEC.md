@@ -1926,20 +1926,18 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 #### How much is settled
 
-- **Purpose:** show at a glance that science settles things, and that settled can also mean "no". The owner asked for percentages on 2026-12-24 and picked rings, which ends the rule against them for this one use.
-- **Home:** one ring in each area card, computed in `apps/site/src/lib/settled-share.ts` with every update.
-- **What the number is:** the share of one list that has a clear answer, yes or no. It is never a share of our pages, because that would mostly show which lists we read.
-- **Which lists:** a list needs its open entries beside its settled ones, keeps an entry once it is settled, is read whole, and says in its own words what is settled. Today: `erdos-db`, `exoplanet-eu`, `fda-early-approvals`, and the repeat studies of `flora`.
-- **Field pages:** the first page of a field shows its own ring and one for each of its parts. A part shows only its own. These also use `particle-data-group` and `gencc`. The owner picked this on 2026-12-24.
-- **At least 50 entries:** a field with fewer on a list gets no ring from it, because the percentage would mislead.
-- **Page `/settled`:** every ring by area, and the fields without a fair number with the reason.
-- **No ring:** computing, cryptography, chemistry, materials, climate, species and archaeology have no such list yet. Their pages show a dotted ring and say why.
+- **Purpose:** show at a glance how much is settled and what moved. The owner asked for percentages on 2026-12-24 and picked rings, which ends the rule against them for this one use.
+- **What the number is:** the share of the problems on this site with a clear answer, yes or no, in an area, a field or a part of one. The owner asked on 2026-12-25 for rings that count every problem we have. That replaced rings that each stood for one list, which confused readers.
+- **What it is not:** a share of a whole science. It moves with the lists we read, so each page says that it counts the problems on this site, and nothing ranks fields by it.
+- **Settled:** the families "Settled", "Held up" and "Did not hold up" of `lib/status-groups.ts`. Open, waiting for a check, disputed or mixed, and under review are not settled. Neither is a question that any list we read still calls open or only claimed, even with a computer-checked proof: otherwise the Riemann hypothesis would count. A problem with several main parts is settled when all of them are.
+- **Two fields:** a problem counts in each field and area it belongs to, as in the lists.
+- **Where:** one ring in each area card of the home page, one on the first page of each field and its part, with up to four of its largest parts below, and one for each whole field on `/settled`. A field with fewer than five problems has none. All of it is computed in `apps/site/src/lib/settled-share.ts` with every update.
 - **Filters:** the rings belong to a plain field list. Any other filter hides them, and the script takes them from the page of the field.
-- **Recently settled:** the striped part. The owner asked on 2026-12-24 for progress in place of the split into yes and no, and for one period per page: the last 90 days if there was significant movement, otherwise this year. Significant means that at least 3% of all entries shown were settled in 90 days, and every list shown must know the day. `exoplanet-eu` and `flora` give only years, so pages with them use the year. Until a year is 90 days old, the one before counts too.
-- **Dates:** `erdos-db` gives the day from which its status holds. It can be later than the proof, and a few dates may come from edits. A new Lean proof does not move it when the entry was settled before. `particle-data-group` has no dates, so its key says so until we have watched it for the whole period.
+- **Recently settled:** the striped part, for one period per page: the last 90 days if there was significant movement, otherwise this year. Significant means that at least 3% of the problems shown were settled in 90 days. If a recent answer has only a year, the page uses the year. Until a year is 90 days old, the one before counts too.
+- **Dates:** only from sources whose dates mean "settled then", listed in `DATES`, and from checks, repeats and retractions. A date of an edit does not count. What has no date counts as settled earlier, unless we saw its source change from open to settled. A first import never counts as new.
 - **Home cards:** every field of an area is listed as a small link, with dividers and nothing folded away. The owner asked for this and for calm cards on 2026-12-24.
-- **Links:** a card opens every problem that its ring counts. Each part of the ring, and its line in the key, opens exactly those it counts. Most planets have no page here, so their lists say how many are missing and where to find them. The owner asked for this on 2026-12-24.
-- **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there, such as computer-checked problems. The list is named beside the number, and "How we count" leads to How it works. Rings of different lists are never ranked.
+- **Links:** a card opens every problem that its ring counts. Each part of the ring, and its line in the key, opens exactly those it counts. The owner asked for this on 2026-12-24.
+- **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there.
 
 #### How long an answer takes
 

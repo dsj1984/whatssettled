@@ -28,7 +28,7 @@ export interface ExploreState {
   group: string | null;
   status: string | null;
   with: readonly WithSlug[];
-  /** A list with a ring, and a part of it, such as "erdos.recent". See `RingFile`. */
+  /** A part of a ring, such as "recent", or "recent.math" for an area. See `RING_PARTS`. */
   ring: string | null;
   sort: Sort;
   page: number;

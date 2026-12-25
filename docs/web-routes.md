@@ -22,7 +22,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/disagreements` | Where sources differ |
 | `/disagreements/reason/{reason}` | The same, for one kind of disagreement |
 | `/disagreements/source/{source}` | The same, for one source |
-| `/settled` | How much is settled: a ring for each field and part of one that a list can speak for |
+| `/settled` | How much is settled: a ring for each whole field |
 | `/waits` | How long answers took, and what became of early drug approvals |
 | `/changes` | The latest changes of status, newest first |
 | `/how-it-works` | Methods, marks and headline rules |
@@ -39,7 +39,7 @@ fields below it.
 A list has at most 50 pages as files. Combined filters, sorting and later pages use a
 query, and need JavaScript: `/browse?field=…&group=…&status=…&with=…&ring=…&sort=…&page=…`. `/search`
 takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
-`ring` is a list with a ring and a part of it, such as `erdos.recent`. The parts are in
+`ring` is a part of a ring, such as `recent`, or `recent.math` for an area. The parts are in
 `RING_PARTS` in `apps/site/src/explore/files.ts`.
 
 `/sitemap.xml`, which lists `/sitemap/{n}.xml`, and `/robots.txt` are also built, and so

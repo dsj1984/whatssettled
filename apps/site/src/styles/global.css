@@ -1548,14 +1548,6 @@ body[data-area="all"] {
     font-weight: 700;
     letter-spacing: -0.04em;
   }
-  .share.none circle {
-    stroke: var(--edge);
-    stroke-width: 2;
-    stroke-dasharray: 3 7;
-  }
-  .share.none text {
-    fill: var(--ink-2);
-  }
   /* Smaller rings side by side, one for each part of a field. */
   .ring-row {
     display: grid;
@@ -1592,11 +1584,6 @@ body[data-area="all"] {
   }
   .settled h2 {
     font-size: 1.25rem;
-  }
-  .settled .head + p {
-    max-width: none;
-    margin: -0.5rem 0 1.25rem;
-    font-size: 0.9375rem;
   }
   .settled .fine {
     max-width: none;
