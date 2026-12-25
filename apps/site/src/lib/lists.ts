@@ -10,6 +10,7 @@ import { isFoldable } from '../explore/series.ts';
 import { type ExploreState, MAX_LIST_PAGES, PAGE_SIZE } from '../explore/state.ts';
 import type { FieldCount, Row } from '../explore/view.ts';
 import { areaOf } from './areas.ts';
+import { whatHappened } from './change-text.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import { authorsOf, buildFinding } from './finding.ts';
 import { isListed } from './listed.ts';
@@ -269,7 +270,7 @@ function changeItem(index: SiteIndex, change: Change): ChangeItem {
     iso: change.at,
     title: withPart(problem.title, several ? statement.label : null),
     path: statementPath(problem, statement.id),
-    text: change.after_text,
+    text: whatHappened(index, change),
     url: change.source_url,
   };
 }

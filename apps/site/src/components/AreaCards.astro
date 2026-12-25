@@ -65,9 +65,6 @@ const cards = Astro.props.areas.map((area) => ({
     }
   </ul>
   <p class="areas-note">
-    Browse <a class="total" href="/browse">all {count(total)} problems</a>, or see <a href="/settled">how many are settled</a> in each field. Bars show the settled share.
-    {shares[0] && `Recently means ${shares[0].period}.`}
-    {shares.some(({ medical }) => medical) && 'Not medical advice.'}
-    <a href="/how-it-works#how-much-is-settled">How we count</a>
+    Browse <a class="total" href="/browse">all {count(total)} problems</a> or see <a href="/settled">how many are settled</a> in each field.
   </p>
 </section>
