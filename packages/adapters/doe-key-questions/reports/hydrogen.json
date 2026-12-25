@@ -1,0 +1,13 @@
+{
+  "year": "2021",
+  "title": "Foundational Science for Carbon-Neutral Hydrogen Technologies",
+  "url": "https://science.osti.gov/-/media/bes/pdf/reports/2021/Hydrogen_Roundtable_Brochure.pdf",
+  "topic": "Hydrogen",
+  "subfield": "2102",
+  "questions": {
+    "1": "How do we codesign multiple components that work together to enable stable, efficient electrolysis for carbon-free production of hydrogen from water?",
+    "2": "What fundamental insights are needed to control and selectively tune hydrogen interactions with molecules and materials?",
+    "3": "How can interacting, evolving interfaces be tailored at multiple length scales and timescales to achieve energy-efficient, selective processes and enable carbon-neutral hydrogen technologies?",
+    "4": "Hydrogen: how can we identify and understand the complex mechanisms of degradation to obtain foundational knowledge that enables the predictive design of robust hydrogen systems?"
+  }
+}

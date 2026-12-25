@@ -1,0 +1,14 @@
+{
+  "year": "2017",
+  "title": "Basic Research Needs for Catalysis Science",
+  "url": "https://science.osti.gov/-/media/bes/pdf/brochures/2017/Catalysis_Science_brochure.pdf",
+  "topic": "Catalysts",
+  "subfield": "1606",
+  "questions": {
+    "1": "How do we elucidate the cooperative interactions among the binding site, reacting molecules, and the surrounding environment to enable the design of catalyst structures that precisely control chemical reactions?",
+    "2": "How do we monitor and direct changes in catalysts during their life cycles and relate them to varying reactivity and selectivity?",
+    "3": "How do we design catalysts that adapt to varying feed composition and reaction conditions and ultimately can be reactivated?",
+    "4": "Catalysts: how do we control the kinetics of multiple reactions at all relevant length scales to direct reaction pathways in catalytic reaction cascades, especially for multicomponent mixtures?",
+    "5": "How do we design selective, efficient electron-driven chemical processes at electrically conducting interfaces and use mechanistic understanding of those processes to discover new electrocatalytic systems with high energy efficiencies?"
+  }
+}

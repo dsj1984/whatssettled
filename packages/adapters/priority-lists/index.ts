@@ -15,8 +15,12 @@ const paperSchema = z.strictObject({
   word: z.string().min(1),
   topic: z.string().min(1),
   subfield: z.string(),
+  /** The questions that belong to another subfield than the rest, by their place. */
+  elsewhere: z.record(z.string(), z.string()).default({}),
+  /** True for a paper that words its questions as things to do, such as "develop a test". */
+  tasks: z.boolean().default(false),
   /** By their place in the list, which is part of the key of a page. Never renumber them. */
-  questions: z.record(z.string().regex(/^\d+$/), z.string().endsWith('?')),
+  questions: z.record(z.string().regex(/^\d+$/), z.string().min(1)),
 });
 
 const fieldsSchema = z.object({
@@ -32,20 +36,30 @@ const fieldsSchema = z.object({
 
 const paperOf = (item: RawItem) => paperSchema.parse(JSON.parse(item.body));
 
+/** The number of the paper at PubMed Central, or its file name where it has none there. */
+function idOf(name: string): string {
+  const [, id] = /([\w-]+)\.json$/.exec(name) ?? [];
+  if (!id) throw new Error(`${name} does not start with the number of a paper`);
+  return id;
+}
+
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
-    const id = /PMC\d+|arXiv-\d+\.\d+/.exec(item.name)?.[0];
-    if (!id) throw new Error(`${item.name} does not start with the number of a paper`);
-    const { questions, title: paper, license: _, ...about } = paperOf(item);
-    return Object.entries(questions).map(([place, title]) => ({
-      native_id: `${id}-${place}`,
-      url: `https://doi.org/${about.doi}`,
-      title,
-      fields: { ...about, paper },
-    }));
+    const id = idOf(item.name);
+    const { questions, title: paper, license: _, elsewhere, tasks, ...about } = paperOf(item);
+    return Object.entries(questions).map(([place, title]) => {
+      if (title.endsWith('?') === tasks)
+        throw new Error(`${id}-${place} is not worded as a question`);
+      return {
+        native_id: `${id}-${place}`,
+        url: `https://doi.org/${about.doi}`,
+        title,
+        fields: { ...about, subfield: elsewhere[place] ?? about.subfield, paper },
+      };
+    });
   },
 
   emit(record) {
@@ -76,5 +90,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => [paperOf(item)],
-  guards: { minRecords: 1300, maxChangePct: 5, maxGonePct: 5 },
+  guards: { minRecords: 1500, maxChangePct: 10, maxGonePct: 5 },
 });

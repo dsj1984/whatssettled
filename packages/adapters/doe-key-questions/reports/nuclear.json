@@ -1,0 +1,13 @@
+{
+  "year": "2017",
+  "title": "Basic Research Needs for Future Nuclear Energy",
+  "url": "https://science.osti.gov/-/media/bes/pdf/brochures/2017/Future_Nuclear_Energy_Brochure.pdf",
+  "topic": "Nuclear reactors",
+  "subfield": "2104",
+  "questions": {
+    "1": "How can we characterize and predict the structure, dynamics, and energetics of molten salts—including an evolving chemical composition across length and time scales?",
+    "2": "How do we design, synthesize, and process superior materials able to function and perform over decades in the extreme environments of advanced nuclear reactors?",
+    "3": "Nuclear reactors: how can the multitude of inextricably linked chemical and physical processes that occur at interfaces be controlled?",
+    "4": "Nuclear reactors: how do we identify, anticipate and control rare events that initiate cascading processes and cause aberrant properties and materials' responses?"
+  }
+}

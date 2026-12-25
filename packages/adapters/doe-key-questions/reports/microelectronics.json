@@ -1,0 +1,14 @@
+{
+  "year": "2018",
+  "title": "Basic Research Needs for Microelectronics",
+  "url": "https://science.osti.gov/-/media/bes/pdf/reports/2018/Microelectronics_Brochure.pdf",
+  "topic": "Computer chips",
+  "subfield": "2208",
+  "questions": {
+    "1": "Computer chips: how do we link physics, materials, architectures, and algorithms to overcome current physical limits on access and retention times for memory and storage?",
+    "2": "Computer chips: what innovations will minimize data movement and reduce energy consumption by orders of magnitude?",
+    "3": "Computer chips: what novel electronic/optical states of matter can be discovered and manipulated to design non-traditional interconnects at the atomic, micro, and macro scales?",
+    "4": "What unexplored materials, phenomena, or alternative computing models could perform computation far more efficiently than today’s technology?",
+    "5": "Using a co-design approach, how do we create novel devices based on new materials to enable revolutionary breakthroughs in the performance, reliability, and security of power conversion systems?"
+  }
+}

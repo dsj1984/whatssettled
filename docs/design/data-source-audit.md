@@ -550,7 +550,7 @@ Checked 2026-12-24. Wikipedia is CC BY-SA 4.0, so only the name of an entry and 
 | [Unsolved historical mysteries](https://en.wikipedia.org/wiki/List_of_unsolved_historical_mysteries_and_proposed_explanations) | `open-questions` | About 17 questions | Rumors and crimes against people of our time are left out |
 | [Computer science](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science), and the category of the same name | `computing-questions` | 39 problems, such as P versus PSPACE and the unique games conjecture | About ten more have a page from another source, such as P versus NP, factoring and graph isomorphism. Those are left out by hand in `names.ts` |
 | [Foundational Challenges in Assuring Alignment and Safety of Large Language Models](https://arxiv.org/abs/2404.09932) (CC BY 4.0) | `priority-lists` | 78 of its more than 200 research questions, in its words | Many need the text around them to make sense, and several ask what a government should do. A question of 2024 may have an answer by now, as with every list |
-| Lists of research priorities in 71 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `priority-lists` | 1,351 questions that patients, clinicians or scientists agreed on, in their words: most of medicine, ecology, pollution, biofilms, veterinary medicine | A copy of finished papers, so nothing needs upkeep. Questions that a stranger could not follow were left out, and ten about doses are held back. The site of the [James Lind Alliance](https://www.jla.nihr.ac.uk) itself refuses automated readers. Some papers print their list only as a picture |
+| Lists of research priorities in 76 papers and reports under CC BY, most of them found through [Europe PMC](https://europepmc.org) | `priority-lists` | 1,576 questions that patients, clinicians or scientists agreed on, in their words: most of medicine, ecology, pollution, biofilms, veterinary medicine | A copy of finished papers, so nothing needs upkeep. Questions that a stranger could not follow were left out, and ten about doses are held back. The site of the [James Lind Alliance](https://www.jla.nihr.ac.uk) itself refuses automated readers. Some papers print their list only as a picture |
 | [Areas of Research Interest](https://ari.org.uk) of UK public bodies (Open Government Licence 3.0) | `uk-research-questions` | About 500 questions in the words of who asked: justice, education, economics, environment, culture | 5,092 questions, and most are about the work of one office. Only live ones since 2023 that a stranger understands and a study could answer get a page. The rules are in `questions.ts` |
 
 An entry that its article drops loses its position on the next weekly run. A new entry waits until somebody words it, and nothing breaks until then.
@@ -560,8 +560,36 @@ An entry that its article drops loses its position on the next weekly run. A new
 - **Linguistics.** Wikipedia no longer has a list.
 - **Medicine.** Wikipedia's list names areas such as cancer and hardly any question.
 - **[NASA's gaps in what is known about health in space](https://humanresearchroadmap.nasa.gov/Gaps/).** 174 entries. Its robots.txt answers with an error, which counts as no. Most entries are tasks for engineers, and "closed" can also mean handed to another office.
-- **Dentistry, energy, engineering, chemical engineering and materials.** No list with a license that allows quoting, or fewer questions than a field needs to open.
+- **Dentistry, chemical engineering and materials.** No list with a license that allows quoting, or fewer questions than a field needs to open. Energy and engineering have lists since the search of 2026-12-25, below.
 - **Fair division.** Mostly problems of mathematics that have a page already.
+
+### Energy and engineering
+
+Checked 2026-12-25. Each list was copied once, so nothing needs upkeep, and each page names the date of its list. Every question is in the words of its source. A subject before a colon is ours, and square brackets replace an abbreviation.
+
+| List | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| [2026 Civil Space Shortfalls](https://www.nasa.gov/wp-content/uploads/2026/03/2026-civil-space-shortfalls.pdf), NASA, 12 January 2026 | `nasa-shortfalls` | Work of the US government. [NASA's guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) call its content generally free of copyright in the US, for non-commercial use | 134 of 182 needs, such as flying on Titan. Left out: the health of crews, and what only NASA's offices can settle, such as launch schedules and suppliers |
+| [Summaries of 13 workshops](https://science.osti.gov/bes/Community-Resources/Reports) of the US Department of Energy, 2017 to 2026 | `doe-key-questions` | [Government information on its sites is in the public domain](https://www.energy.gov/web-policies) | 57 "key questions": batteries, reactors, hydrogen, manufacturing, chips, and some for chemistry, materials and environment |
+| [Research agenda of the European Academy of Wind Energy](https://doi.org/10.5194/wes-1-1-2016), 2016 | `priority-lists` | CC BY 3.0 | 48 questions |
+| [100 questions on renewable energy and society](https://doi.org/10.5281/zenodo.7716469), 2020 | `priority-lists` | CC BY 4.0 on Zenodo. The later article is CC BY-NC-ND, so it is not the one we quote | 55 questions |
+| [100 questions on hydropeaking](https://doi.org/10.1016/j.rser.2023.113729), 2023 | `priority-lists` | CC BY 4.0, read from an author's repository | 93 questions. Those about electricity are filed under energy, and those about rivers under water science |
+| [100 questions on energy efficiency](https://doi.org/10.1057/s41599-022-01243-z), 2022 | `priority-lists` | CC BY 4.0 | Its 65 questions were here before, under environmental policy. OpenAlex files the paper under energy, and so do we now |
+| [Research needs for cement and concrete](https://doi.org/10.21809/rilemtechlett.2022.165), 2023 | `priority-lists` | CC BY 4.0 | 22 of 30. The paper calls them questions and words them as things to do |
+| [Ten open questions about laser-made ripples](https://doi.org/10.3390/nano11123326), 2021 | `priority-lists` | CC BY 4.0 | 7 questions |
+
+None of these lists says when a question is settled, so both fields have open questions almost only.
+
+**Looked at and not used:**
+
+- **[One hundred grand challenges in petroleum science](https://doi.org/10.1016/j.petsci.2026.06.013)** (CC BY 4.0). ScienceDirect's robots.txt refuses readers it does not name, and the other copy found, at SciOpen, shows only the abstract.
+- **[100 questions on smart energy use](https://doi.org/10.1016/j.jclepro.2023.137946).** The article is CC BY and does not print the questions. No license was found for the report that does.
+- **[Technical targets of the Department of Energy](https://www.energy.gov/eere/fuelcells/doe-technical-targets-hydrogen-production-electrolysis/)**, such as the cost of an electrolyzer. Public domain, and they would show what was reached. But the values are from 2022, and whether a target was met would be our own judgment.
+- **NASA's 187 shortfalls of 2024.** The list of 2026 replaces them.
+- **Ten questions concerning …**, a series in the journal Building and Environment. Its papers answer their questions.
+- **Papers named "grand challenges".** Most describe areas of work and ask no question that could be settled.
+- **UK public bodies.** Of their live questions, one about energy stands on its own.
+- **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, and a field needs 50. They are filed under chemistry, materials and environment.
 
 ## Key solved problems of any age
 

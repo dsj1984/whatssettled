@@ -490,6 +490,8 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '18', // Decision sciences
   '19', // Earth and planetary science
   '20', // Economics
+  '21', // Energy
+  '22', // Engineering
   '23', // Environmental science
   '24', // Immunology and microbiology
   '25', // Materials
