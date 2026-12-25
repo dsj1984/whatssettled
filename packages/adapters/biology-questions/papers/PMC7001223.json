@@ -1,0 +1,17 @@
+{
+  "year": "2020",
+  "doi": "10.1186/s40462-020-0192-2",
+  "title": "The physiology of movement",
+  "authors": "Goossens et al.",
+  "published": "2020-02-04",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "The physiology of animal movement",
+  "subfield": "1314",
+  "questions": {
+    "0": "How variable are body-condition dependent thresholds across contexts and environments, and to which degree do they underlie heterogeneity in movement strategies within and across populations?",
+    "2": "How do [animals' movement strategies] correlate with life histories and other behaviour?",
+    "3": "Are there generic molecular pathways that underly many different movement strategies and are they regulated by the same genes and hormones in different species?",
+    "4": "Is there a common genetic background for movement syndromes, and strategies across all life stages?"
+  }
+}

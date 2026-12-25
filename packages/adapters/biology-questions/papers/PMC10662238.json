@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.1093/jxb/erad310",
+  "title": "Cell wall dynamics: novel tools and research questions",
+  "authors": "Alonso Baez and Bacete",
+  "published": "2023-11-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding biological questions",
+  "topic": "Plant cell walls",
+  "subfield": "1110",
+  "questions": {
+    "0": "What is the biological reason behind the diversity of [plant] cell wall composition and structure in different tissues and developmental stages?",
+    "1": "How do the different [plant] cell wall building blocks interact with each other?",
+    "5": "How do cell wall composition and structure determine mechanical properties of plant tissues such as cell wall stiffness and viscosity?"
+  }
+}

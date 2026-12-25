@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.1186/s40168-026-02390-0",
+  "title": "What do we know about the seed microbiome?",
+  "authors": "Qi et al.",
+  "published": "2026-04-04",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Microbes in seeds",
+  "subfield": "2404",
+  "questions": {
+    "0": "How exactly do microbes enter seeds?",
+    "1": "How can microbes remain dormant together with the plant host, and what triggers their activation during germination?",
+    "2": "Microbes in seeds: how do host metabolites and immune recognition mechanisms shape the selection of core microbial taxa?",
+    "3": "Microbes in seeds: why do embryos and cotyledons harbor higher microbial loads than seed coats, and how does the dominance of bacteria in roots versus fungi in shoots arise during seedling development?",
+    "4": "How many viable microbes are present in individual seeds, and how does seed size influence microbial load?"
+  }
+}

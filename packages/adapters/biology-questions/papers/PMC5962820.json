@@ -1,0 +1,17 @@
+{
+  "year": "2018",
+  "doi": "10.1016/j.tics.2018.03.003",
+  "title": "Interpreting and Utilising Intersubject Variability in Brain Function",
+  "authors": "Seghier and Price",
+  "published": "2018-03-30",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Differences between brains",
+  "subfield": "2805",
+  "questions": {
+    "0": "What are the factors that impact upon the strategy selected by subjects to perform a given task?",
+    "1": "How is switching between different cognitive strategies governed by top-down and bottom-up processing?",
+    "3": "How does functional and structural variability between humans compare to that seen in animals?",
+    "4": "What are the links between variability in functional connectivity and behaviour?"
+  }
+}

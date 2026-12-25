@@ -1,0 +1,15 @@
+{
+  "year": "2018",
+  "doi": "10.1002/ece3.4128",
+  "title": "Why does the magnitude of genotype-by-environment interaction vary?",
+  "authors": "Saltz et al.",
+  "published": "2018-05-08",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Genes and environment together",
+  "subfield": "1105",
+  "questions": {
+    "0": "Which types of genes and mutations are most likely to produce [genotype-by-environment interaction]?",
+    "2": "Is [genotype-by-environment interaction] typically greater or smaller in evolutionarily novel environments?"
+  }
+}

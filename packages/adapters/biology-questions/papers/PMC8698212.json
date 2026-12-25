@@ -1,0 +1,17 @@
+{
+  "year": "2021",
+  "doi": "10.1099/mic.0.001091",
+  "title": "Microbe Profile: Xylella fastidiosa - a devastating agricultural pathogen with an endophytic lifestyle",
+  "authors": "Burbank and Roper",
+  "published": "2021-10-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Xylella fastidiosa, a killer of olive trees",
+  "subfield": "2404",
+  "questions": {
+    "0": "What determines the host range of genetic lineages and specific strains of X. fastidiosa?",
+    "1": "Xylella fastidiosa, a killer of olive trees: where does strain recombination occur (plant, insect)?",
+    "3": "Xylella fastidiosa, a killer of olive trees: do naturally occurring plasmids convey fitness benefits?",
+    "4": "To what extent does environmental adaptation of X. fastidiosa play a role in pathogen range and disease?"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.7554/elife.91839",
+  "title": "Fundamental processes in sensorimotor learning: Reasoning, refinement, and retrieval",
+  "authors": "Tsay et al.",
+  "published": "2024-08-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Learning to move",
+  "subfield": "2805",
+  "questions": {
+    "2": "What are the behavioral and neural constraints underlying the transition of motor skills from being deliberate to automatic, from being explicit to implicit?",
+    "5": "How do reasoning, recall, and refinement contribute to motor learning in amnesia, as observed in cases like H.M., where explicit memory of the task is absent?"
+  }
+}

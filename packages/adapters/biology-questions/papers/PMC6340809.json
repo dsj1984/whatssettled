@@ -1,0 +1,17 @@
+{
+  "year": "2019",
+  "doi": "10.1016/j.tibtech.2018.11.002",
+  "title": "Synthetic Biology Tools to Engineer Microbial Communities for Biotechnology",
+  "authors": "McCarty and Ledesma-Amaro",
+  "published": "2018-11-26",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Building communities of microbes",
+  "subfield": "2402",
+  "questions": {
+    "0": "How can we best learn from natural communities to facilitate the design and engineering of ad hoc synthetic consortia with desirable features?",
+    "1": "Building communities of microbes: how many members of a community can be engineered while maintaining predictability and control?",
+    "5": "How can we best apply synthetic microbial consortia to study natural communities and organisms that cannot survive in monocultures?",
+    "7": "Building communities of microbes: will we be able to design and implement general principles to establish interspecies communities, or will the tools used to engineer consortia vary between species and domains?"
+  }
+}

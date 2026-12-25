@@ -1,0 +1,21 @@
+{
+  "year": "2024",
+  "doi": "10.1093/plcell/koae203",
+  "title": "Lighting the way: Compelling open questions in photosynthesis research",
+  "authors": "Eckardt et al.",
+  "published": "2024-10-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Photosynthesis",
+  "subfield": "1110",
+  "questions": {
+    "a": "How do protein networks control light harvesting [in photosynthesis]?",
+    "b": "Why do diatoms have so many different light-harvesting proteins?",
+    "c": "Are the photosystems [the light-capturing machines of photosynthesis] evolvable?",
+    "d": "How fluid are thylakoid membranes [where photosynthesis takes place]?",
+    "e": "How does alternative electron flow contribute to the maintenance of robust photosynthesis?",
+    "f": "Do flavodiiron proteins have multiple physiological roles in photosynthetic organisms?",
+    "g": "How is photosynthesis regulated during light fluctuations?",
+    "h": "How can photorespiration impact stomatal opening?"
+  }
+}

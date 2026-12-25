@@ -1,0 +1,15 @@
+{
+  "year": "2021",
+  "doi": "10.1523/eneuro.0009-21.2021",
+  "title": "Mechanisms of Network Interactions for Flexible Cortico-Basal Ganglia-Mediated Action Control",
+  "authors": "Fischer",
+  "published": "2021-05-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How the brain starts and stops a movement",
+  "subfield": "2804",
+  "questions": {
+    "3": "What is the cascade of activity changes during rapid stopping?",
+    "6": "How the brain starts and stops a movement: how do cortical inputs from associative, limbic and sensorimotor regions, interact to coordinate different behaviors?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year": "2020",
+  "doi": "10.1016/j.pt.2020.05.011",
+  "title": "When Is a Plasmodium-Infected Mosquito an Infectious Mosquito?",
+  "authors": "Graumans et al.",
+  "published": "2020-07-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Which mosquitoes pass on malaria",
+  "subfield": "2405",
+  "questions": {
+    "0": "How diverse are Anopheles vector species in their transmission potential, due to malaria innate susceptibility and blood feeding physiology?",
+    "1": "Which mosquitoes pass on malaria: what is the efficiency with which oocyst sporozoites infect salivary glands? How does oocyst number correlate to salivary gland load?",
+    "3": "Which mosquitoes pass on malaria: what human populations give rise to the most infectious mosquitoes?",
+    "4": "Which mosquitoes pass on malaria: to what extent does mosquito feeding or probing on multiple hosts contribute to transmission dynamics?"
+  }
+}

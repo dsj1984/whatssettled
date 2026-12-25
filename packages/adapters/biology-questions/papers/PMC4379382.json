@@ -1,0 +1,15 @@
+{
+  "year": "2015",
+  "doi": "10.1016/j.tics.2015.01.002",
+  "title": "Neural population coding: combining insights from microscopic and mass signals",
+  "authors": "Panzeri et al.",
+  "published": "2015-02-07",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How groups of nerve cells carry information",
+  "subfield": "2804",
+  "questions": {
+    "0": "How is it possible that mass signals carry sensory information given that only a small fraction of neurons are informative?",
+    "1": "How do microscopic-level neural coding mechanisms interact with macroscopic scale aspects of neural activity?"
+  }
+}

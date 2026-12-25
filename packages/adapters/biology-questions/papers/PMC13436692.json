@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1093/plphys/kiag524",
+  "title": "Light-dependent processes in algae across scales: from cellular physiology to ecological organization",
+  "authors": "Hallmann",
+  "published": "2026-08-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How algae sense light",
+  "subfield": "1104",
+  "questions": {
+    "0": "How algae sense light: how are intensity, spectral quality, direction, and temporal light signals integrated into coherent cellular decisions?",
+    "1": "What is the full diversity of algal photoreceptors? Do additional sensor families remain undiscovered in poorly sampled lineages or extreme environments?",
+    "2": "How algae sense light: how are chloroplast redox signals mechanistically and quantitatively coupled to photoreceptor signaling pathways?",
+    "4": "What are the minimal design principles of light-sensing networks that generate robustness, plasticity, and evolvability across fluctuating environments?"
+  }
+}

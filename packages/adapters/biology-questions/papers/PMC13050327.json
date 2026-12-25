@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1038/s44298-026-00187-4",
+  "title": "Rage against the mean: a perspective on measuring fitness of individual phage particles",
+  "authors": "Antani and Turner",
+  "published": "2026-04-04",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Viruses of bacteria",
+  "subfield": "2406",
+  "questions": {
+    "1": "In the proverbial gram of soil or drop of seawater, how much does individual [phage] particle performance vary within the same population?",
+    "2": "Viruses of bacteria: is phenotypic variation relatively narrow (canalized) for some fitness components (e.g., certain stages of the phage replication cycle) but broad for others?",
+    "4": "Do phages evolve to exploit cell-surface receptors based on their numerical abundance, spatial configuration, and/or structural invariance on host bacterial cells?",
+    "5": "Viruses of bacteria: how does particle stability (often termed as half-life) affect infection ability across all replication stages, from entry through progeny release?"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "year": "2013",
+  "doi": "10.1016/j.tins.2012.12.008",
+  "title": "Hypothalamic tanycytes: potential roles in the control of feeding and energy balance",
+  "authors": "Bolborea and Dale",
+  "published": "2013-01-17",
+  "license": "CC-BY-3.0",
+  "word": "outstanding questions",
+  "topic": "Tanycytes, cells deep in the brain",
+  "subfield": "2804",
+  "questions": {
+    "0": "Are there functional subtypes of tanycytes [cells that line a cavity of the brain]?",
+    "3": "How do tanycytes ‘know’ when to proliferate?",
+    "5": "Which types of neuron are generated from tanycytes?",
+    "9": "Do tanycytes communicate with neurons?",
+    "11": "Are tanycytes inhibitory, excitatory, or both?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2015",
+  "doi": "10.1038/cddiscovery.2015.36",
+  "title": "Current questions and possible controversies in autophagy",
+  "authors": "Lindqvist et al.",
+  "published": "2015-11-09",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Autophagy, how a cell digests its own parts",
+  "subfield": "1307",
+  "questions": {
+    "0": "When is [the cell's digestion of its own parts] either a pro-survival or a cell death process?",
+    "7": "Autophagy, how a cell digests its own parts: can autophagy also kill by necrosis?",
+    "10": "Autophagy, how a cell digests its own parts: how do cell death pathways regulate autophagy?"
+  }
+}

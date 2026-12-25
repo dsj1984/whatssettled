@@ -1,0 +1,18 @@
+{
+  "year": "2024",
+  "doi": "10.1016/j.tcsw.2024.100121",
+  "title": "Top five unanswered questions in plant cell surface research",
+  "authors": "Boerjan et al.",
+  "published": "2024-02-13",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "The wall around plant cells",
+  "subfield": "1110",
+  "questions": {
+    "a": "What is the structure–function relationship of cell wall polymers [in plants]?",
+    "b": "What is the [plant cell] wall architecture and how is this assembled in distinct species and cell types at different growth stages in changing environments?",
+    "c": "How do the physical properties of the [plant cell] wall relate to wall expansion?",
+    "d": "How does the [plant] cell wall contribute to signalling?",
+    "e": "How are cell wall synthesis and modification regulated [in plants]?"
+  }
+}

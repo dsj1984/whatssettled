@@ -1,0 +1,17 @@
+{
+  "year": "2025",
+  "doi": "10.1016/j.tins.2025.08.003",
+  "title": "Sensory signals for nausea",
+  "authors": "Hu et al.",
+  "published": "2025-09-18",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Nausea",
+  "subfield": "1314",
+  "questions": {
+    "0": "Which vagal sensory neurons detect nausea-related signals?",
+    "1": "Are there other endocrine factors beyond GDF15 that contribute to the sensation of nausea during pregnancy?",
+    "2": "What mechanisms drive the neuron–immune interactions that cause nausea during food allergy and other inflammatory conditions?",
+    "3": "What are the signaling mechanisms in other nausea contexts, such as anesthesia, migraine, and digestive diseases?"
+  }
+}

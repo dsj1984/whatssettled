@@ -1,0 +1,21 @@
+{
+  "year": "2016",
+  "doi": "10.3389/fmicb.2016.01475",
+  "title": "Beyond 16S rRNA Community Profiling: Intra-Species Diversity in the Gut Microbiota",
+  "authors": "Ellegaard and Engel",
+  "published": "2016-09-21",
+  "license": "CC-BY-4.0",
+  "word": "key questions",
+  "topic": "Strains of bacteria in the gut",
+  "subfield": "2404",
+  "questions": {
+    "0": "How do strains diversify in the gut?",
+    "1": "Strains of bacteria in the gut: how do strains adapt to specific host environments?",
+    "3": "Do specific strains contribute distinct complementary functions in the gut?",
+    "4": "Strains of bacteria in the gut: does the functional contribution of specific strains depend on host-specific factors or the presence of other community members?",
+    "5": "Does a high level of intra-species diversity benefit the host, i.e., by increased productivity or by providing robustness against disturbances?",
+    "6": "How are communities with high levels of intra-species diversity established and maintained?",
+    "7": "Do strains of the same species group occupy distinct niches in the gut?",
+    "8": "Do strains of the same species group [of gut bacteria] compete or collaborate?"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "year": "2024",
+  "doi": "10.1098/rsbl.2023.0407",
+  "title": "Why do dogs wag their tails?",
+  "authors": "Leonetti et al.",
+  "published": "2024-01-17",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Why dogs wag their tails",
+  "subfield": "1103",
+  "questions": {
+    "0": "Are different tail wagging parameters associated with different arousal levels and/or physiological mechanisms [in dogs]?",
+    "1": "How much inter-individual phenotypic variation is there in tail wagging? How much of that variation can be explained by genetics?",
+    "2": "Does tail wagging behaviour in the same individual change from puppyhood to adulthood?",
+    "3": "Context: how do dog tail movements differ in social versus non-social contexts?",
+    "4": "Audience: are there systematic differences in tail wagging behaviour when dogs are interacting with humans versus with conspecifics?",
+    "5": "Which features of dog tail wagging are shared with other members of the class (mammals), suborder (caniforms) and family (canids)?",
+    "6": "Perception: do humans and dogs have a preference for more rhythmically regular tail movements?"
+  }
+}

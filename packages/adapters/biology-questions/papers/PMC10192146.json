@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.1016/j.tins.2023.03.006",
+  "title": "Polar angle asymmetries in visual perception and neural architecture",
+  "authors": "Himmelberg et al.",
+  "published": "2023-04-06",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Why we see better in some directions",
+  "subfield": "2809",
+  "questions": {
+    "0": "Why are perceptual and cortical polar angle asymmetries [seeing better in some directions from the center of gaze] strongest at the cardinal meridians, rather than occurring as hemifield effects?",
+    "1": "What computations underlie the variation in visual performance throughout the visual field?",
+    "5": "Are there ecological reasons for polar angle asymmetries [seeing better in some directions from the center of gaze]?"
+  }
+}

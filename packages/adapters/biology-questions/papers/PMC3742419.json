@@ -1,0 +1,17 @@
+{
+  "year": "2013",
+  "doi": "10.1007/s00265-013-1565-y",
+  "title": "Ten unanswered questions in multimodal communication",
+  "authors": "Partan",
+  "published": "2013-06-21",
+  "license": "CC-BY-2.0",
+  "word": "unanswered questions",
+  "topic": "Animals that signal in several ways at once",
+  "subfield": "1105",
+  "questions": {
+    "1": "Are multimodal signals more likely than unimodal signals to facilitate speciation?",
+    "2": "Is there a common mechanism for multisensory integration across channels?",
+    "3": "How do temporal factors in signal production, transmission, and perception affect multimodal communication?",
+    "4": "How does multimodal communication develop and is there a common developmental trajectory across taxa?"
+  }
+}

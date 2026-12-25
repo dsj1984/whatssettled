@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.1093/jleuko/qiag064",
+  "title": "Tissue adaptation of eosinophils",
+  "authors": "Lacroix et al.",
+  "published": "2026-06-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Eosinophils, a kind of white blood cell",
+  "subfield": "2403",
+  "questions": {
+    "0": "Which factors in the microenvironment trigger the adaptation of eosinophils in different tissues?",
+    "2": "What is the relative importance of systemic versus local factors for eosinophil function?",
+    "3": "Is the tissue-adapted eosinophil phenotype stable or can it be reversed or altered in the context of infection or inflammation?"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "year": "2018",
+  "doi": "10.3390/genes9050254",
+  "title": "The Role of Transposable Elements in Speciation",
+  "authors": "Serrato-Capuchina and Matute",
+  "published": "2018-05-15",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "Jumping genes and new species",
+  "subfield": "1311",
+  "questions": {
+    "0": "Are interspecific differences in flowering time disproportionately caused by [transposable elements]?",
+    "1": "Do transposons play a significant role in pathogen adaptation to new hosts?",
+    "2": "How commonly are [transposable elements] involved in antibiotic resistance?",
+    "4": "What is the role of [transposable elements] in causing hybrid breakdown?",
+    "6": "What is the taxonomical distribution of [transposable elements]?",
+    "7": "Do [transposable elements] cause changes in the net rates of diversification across the tree of life?",
+    "8": "Can [transposable elements] be deleterious enough to cause extinction?"
+  }
+}

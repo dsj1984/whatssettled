@@ -1,0 +1,17 @@
+{
+  "year": "2017",
+  "doi": "10.1016/j.tcb.2016.08.002",
+  "title": "The Cilium: Cellular Antenna and Central Processing Unit",
+  "authors": "Malicki and Johnson",
+  "published": "2016-09-12",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Cilia, the antennae of cells",
+  "subfield": "1307",
+  "questions": {
+    "0": "What is the structural basis of selective permeability at the ciliary gate?",
+    "1": "How do signaling cascades regulate cilia formation and function?",
+    "2": "What is the mechanistic basis of ciliary mechanosensation?",
+    "4": "What underlies the tissue-specific spatial and temporal differences in ciliogenesis and ciliary function?"
+  }
+}

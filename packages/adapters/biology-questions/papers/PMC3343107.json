@@ -1,0 +1,18 @@
+{
+  "year": "2012",
+  "doi": "10.1371/journal.pcbi.1002481",
+  "title": "Modeling planarian regeneration: a primer for reverse-engineering the worm",
+  "authors": "Lobo et al.",
+  "published": "2012-04-26",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Flatworms that regrow their bodies",
+  "subfield": "1309",
+  "questions": {
+    "0": "What is the signaling mechanism that triggers the regeneration of only the exact missing regions, structures, and organs [in planarian flatworms]?",
+    "1": "What signals trigger growth and cause remodeling to cease when regeneration is completed [in planarian flatworms]?",
+    "2": "How are planarians able to remodel existing tissues to maintain the correct internal organ proportions as size changes due to available cell number?",
+    "5": "Once cells are committed to a given cell type, what is the process that orchestrates their development into specific organs [in planarian flatworms]?",
+    "6": "What is the mechanism that specifies target morphology during regeneration [in planarian flatworms]?"
+  }
+}

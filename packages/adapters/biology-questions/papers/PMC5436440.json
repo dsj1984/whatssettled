@@ -1,0 +1,18 @@
+{
+  "year": "2017",
+  "doi": "10.1186/s12915-017-0385-3",
+  "title": "Open Questions: We don't really know anything, do we? Open questions in sensory biology",
+  "authors": "Johnsen",
+  "published": "2017-05-17",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "The senses of animals",
+  "subfield": "2809",
+  "questions": {
+    "a": "To what extent do senses and signals co-evolve?",
+    "b": "How are senses of different modalities combined?",
+    "c": "What are the design principles and capabilities of distributed sensory systems?",
+    "d": "What are the relative influences of phylogeny and physics on the evolution of sensory systems?",
+    "e": "How does magnetoreception work?"
+  }
+}

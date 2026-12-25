@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.1080/19382014.2022.2030649",
+  "title": "Determinants and dynamics of pancreatic islet architecture",
+  "authors": "Adams and Blum",
+  "published": "2022-12-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "The islets of the pancreas",
+  "subfield": "1309",
+  "questions": {
+    "0": "The islets of the pancreas: are determinants of islet architecture conserved between different species?",
+    "2": "The islets of the pancreas: does architecture determine islet cell type composition, or does cell type composition determine the architecture?"
+  }
+}

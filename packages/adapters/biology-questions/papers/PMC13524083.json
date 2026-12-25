@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.1093/plphys/kiag312",
+  "title": "The red and blue light dialog of stomatal regulation for water-efficient crops",
+  "authors": "Pelech et al.",
+  "published": "2026-08-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Leaf pores",
+  "subfield": "1110",
+  "questions": {
+    "0": "Leaf pores: what drives diurnal variation in the magnitude of the [blue light] response?",
+    "1": "Leaf pores: how much does [guard cell] photosynthesis contribute to stomatal function and to which stimuli?",
+    "3": "If one stomatal pathway was manipulated, would the other compensate?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1093/plcell/koaf240",
+  "title": "Nonphotochemical quenching in plants: Mechanisms and mysteries",
+  "authors": "van Amerongen and Croce",
+  "published": "2025-10-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "How plants shed excess light",
+  "subfield": "1110",
+  "questions": {
+    "2": "How plants shed excess light: does [photosystem I] need to be quenched?",
+    "6": "How plants shed excess light: are carotenoids the quenchers?",
+    "8": "How plants shed excess light: is more than one quenching mechanism active in the membrane?"
+  }
+}

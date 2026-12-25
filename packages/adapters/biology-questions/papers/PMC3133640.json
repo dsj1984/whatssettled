@@ -1,0 +1,15 @@
+{
+  "year": "2011",
+  "doi": "10.1016/j.tins.2011.03.002",
+  "title": "Shaping the synaptic signal: molecular mobility inside and outside the cleft",
+  "authors": "Rusakov et al.",
+  "published": "2011-04-04",
+  "license": "CC-BY-3.0",
+  "word": "outstanding questions",
+  "topic": "The gap between nerve cells",
+  "subfield": "2804",
+  "questions": {
+    "0": "Signalling molecules move rapidly between adjacent cell membranes, but do they move as fast as in a free medium? How long do they dwell inside the synaptic cleft?",
+    "4": "How do dynamic changes in neuronal membrane shape, such as local curvature, influence the lateral diffusion of receptors?"
+  }
+}

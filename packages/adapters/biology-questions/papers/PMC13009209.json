@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.1038/s42003-026-09781-x",
+  "title": "When dreams feel real: the MÖBIUS model",
+  "authors": "Rosenzweig",
+  "published": "2026-03-23",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Dreams that feel real",
+  "subfield": "2805",
+  "questions": {
+    "0": "What are the precise neurophysiological signatures of epic dreaming states, and how do they differ from typical REM sleep?",
+    "1": "Can we identify electrophysiological or neurochemical biomarkers that predict susceptibility to persistent dream-reality confusion?",
+    "3": "To what extent does epic dreaming contribute to memory misattribution, false memories, or overgeneralized autobiographical memory?"
+  }
+}

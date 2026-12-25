@@ -1,0 +1,23 @@
+{
+  "year": "2024",
+  "doi": "10.1093/plcell/koae193",
+  "title": "The lowdown on breakdown: Open questions in plant proteolysis",
+  "authors": "Eckardt et al.",
+  "published": "2024-09-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "How plants break down their proteins",
+  "subfield": "1110",
+  "questions": {
+    "a": "Is autophagy a key process in the plant DNA damage response?",
+    "b": "How do proteolytic networks regulate mitochondrial function [in plants]?",
+    "c": "What is the effect of N-terminal acetylation on protein half-life [in plants]?",
+    "d": "How do plants use ubiquitin-mediated proteolysis to regulate photomorphogenesis?",
+    "e": "What is the role of proteolysis in fruit ripening regulation?",
+    "f": "How is chloroplast-associated protein degradation regulated in response to developmental and environmental cues?",
+    "g": "How does autophagy contribute to drought tolerance [in plants]?",
+    "h": "Why is the proteasome manipulated during plant-microbe interactions?",
+    "i": "Does proteasome activation balance growth-defense trade-offs [in plants]?",
+    "j": "Why are there so many peptidases in plants, particularly in the subtilase family?"
+  }
+}

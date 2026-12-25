@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.1098/rstb.2020.0236",
+  "title": "The multi-dimensional nature of vocal learning",
+  "authors": "Vernes et al.",
+  "published": "2021-09-06",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Animals that learn sounds",
+  "subfield": "1103",
+  "questions": {
+    "0": "How widespread is learning to use calls in a new sequence [among animals]?",
+    "1": "Can the production of specific vocal rhythms be learned by animals?",
+    "4": "Animals that learn sounds: to what extent do usage learning and production learning share neural mechanisms?",
+    "8": "What neural and physiological constraints determine the vocal learning abilities of each species?",
+    "10": "How widespread are different types of vocal learning and how conserved over evolution are the mechanisms and circuits driving vocal learning in birds and mammals?",
+    "11": "What are the selection processes (e.g. group member or individual recognition, kin selection, inter- and intra-sexual selection) that shaped vocal learning abilities in different species?"
+  }
+}

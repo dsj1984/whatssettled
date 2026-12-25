@@ -1,0 +1,17 @@
+{
+  "year": "2021",
+  "doi": "10.3390/pathogens10091163",
+  "title": "Enteric Tuft Cells in Host-Parasite Interactions",
+  "authors": "Rajeev et al.",
+  "published": "2021-09-09",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Tuft cells of the gut",
+  "subfield": "2403",
+  "questions": {
+    "4": "What role, if any, do tuft cells play in chronic parasitic infections?",
+    "5": "How important are tuft cells in concomitant immunity to other infections, and the regulation of auto-inflammatory disease?",
+    "7": "Are there are sex-related differences in tuft cells: baseline numbers, subtypes, induceability, and response to infection?",
+    "8": "How representative of human tuft cells are murine tuft cells?"
+  }
+}

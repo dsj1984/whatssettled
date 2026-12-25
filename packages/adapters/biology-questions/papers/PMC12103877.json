@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1016/j.tics.2024.11.008",
+  "title": "Memory updating and the structure of event representations",
+  "authors": "Wahlheim and Zacks",
+  "published": "2024-12-11",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How memories are updated",
+  "subfield": "2805",
+  "questions": {
+    "1": "How does memory updating relate to event segmentation?",
+    "2": "How do semantic and episodic memory interact in guiding predictions?",
+    "4": "What happens to the neural patterns associated with event components that trigger retrieval and the subsequent event components that conflict with a previous memory?"
+  }
+}

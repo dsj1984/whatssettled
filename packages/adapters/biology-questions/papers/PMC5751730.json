@@ -1,0 +1,15 @@
+{
+  "year": "2018",
+  "doi": "10.1016/j.tibs.2017.10.006",
+  "title": "How Are Proteins Reduced in the Endoplasmic Reticulum?",
+  "authors": "Ellgaard et al.",
+  "published": "2017-11-15",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Making and correcting proteins in the cell",
+  "subfield": "1303",
+  "questions": {
+    "1": "What are the identities of all the components of the reductive pathway(s) linking NADPH to thiol reduction in the [endoplasmic reticulum]?",
+    "2": "Making and correcting proteins in the cell: are some reductases selective for specific substrates, and/or are there general reductases that act on a broader range of substrates?"
+  }
+}

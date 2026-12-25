@@ -1,0 +1,16 @@
+{
+  "year": "2018",
+  "doi": "10.1016/j.tics.2018.08.009",
+  "title": "Connectivity Fingerprints: From Areal Descriptions to Abstract Spaces",
+  "authors": "Mars et al.",
+  "published": "2018-09-18",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Maps of the brain's connections",
+  "subfield": "2805",
+  "questions": {
+    "0": "How do we reconcile areal models [of the brain] and within-area organization?",
+    "1": "How does variation in the topography of connections at the subareal level contribute to individual differences in behavior?",
+    "2": "Can differences in connectivity across individuals be related to complex, multidimensional phenomena such as psychiatric disorders?"
+  }
+}

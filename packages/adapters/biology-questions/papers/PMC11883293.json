@@ -1,0 +1,19 @@
+{
+  "year": "2025",
+  "doi": "10.1242/jeb.247981",
+  "title": "Integrating animal tracking and trait data to facilitate global ecological discoveries",
+  "authors": "Beltran et al.",
+  "published": "2025-02-20",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Animal migration",
+  "subfield": "1103",
+  "questions": {
+    "1": "Animal migration: how do responses to climate change (indexed by northern range bounds across years) relate to body size?",
+    "2": "Animal migration: how do physiological and biomechanical traits (metabolic rates, leg length, wingspan) relate to migration distances?",
+    "4": "Which traits drive an individual's propensity to migrate in partially migrating species?",
+    "6": "Animal migration: how does brain size relate to the degree of phenological compensation (moderating speed based on distance)?",
+    "7": "Animal migration: how does the cost per step/stroke relate to body size, transport modality and movement distance?",
+    "11": "How do migration distance and migration duration influence lifespan and lifetime reproductive output?"
+  }
+}

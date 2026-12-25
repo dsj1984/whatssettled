@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1099/mic.0.001809",
+  "title": "Plasmid competition: an overlooked driver of plasmid ecology and evolution",
+  "authors": "Ares-Arroyo and Benz",
+  "published": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Plasmids, loops of DNA that bacteria share",
+  "subfield": "2404",
+  "questions": {
+    "0": "Which plasmid families [loops of DNA in bacteria] or genetic determinants preferentially coexist or exclude one another?",
+    "1": "What is the role of the anti-phage defence repertoire in plasmid competition?",
+    "5": "Plasmids, loops of DNA that bacteria share: in which conditions do competition systems provide plasmids with a selective advantage?",
+    "6": "To what extent does plasmid competition shape the spread of [antimicrobial resistance]?"
+  }
+}

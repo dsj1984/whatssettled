@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.3390/v18020173",
+  "title": "Antiviral Inflammasomes and How to Find Them",
+  "authors": "Wuerth and Schmidt",
+  "published": "2026-01-28",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Inflammasomes, alarms inside a cell",
+  "subfield": "2403",
+  "questions": {
+    "0": "Which cell types can assemble (antiviral) inflammasomes?",
+    "1": "Inflammasomes, alarms inside a cell: how are viral intermediates distinguished from cellular components?",
+    "7": "How are virus-specific adaptive immune responses shaped by inflammasomes?"
+  }
+}

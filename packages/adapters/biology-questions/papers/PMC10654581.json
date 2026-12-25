@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.1016/j.tcsw.2023.100114",
+  "title": "Top five unanswered questions in fungal cell surface research",
+  "authors": "Gow et al.",
+  "published": "2023-11-03",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "The wall around fungal cells",
+  "subfield": "2404",
+  "questions": {
+    "a": "How do fungal walls adapt to changing environments and imposed stresses by reorganising their cell walls?",
+    "b": "How is cell wall rigidity and permeability controlled [in fungi]?",
+    "c": "How can cell wall polysaccharide synthesis be targeted by antifungals and vaccines?",
+    "d": "How does the fungal cell wall interact with environmental organisms and molecules?"
+  }
+}

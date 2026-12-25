@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1016/j.bbih.2021.100373",
+  "title": "Phagocytic microglia in development: Are they what they eat?",
+  "authors": "VanRyzin",
+  "published": "2021-10-20",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Immune cells that shape the growing brain",
+  "subfield": "2806",
+  "questions": {
+    "0": "To what extent does microglial phagocytosis happen across the brain?",
+    "1": "Are all regions susceptible to microglia-mediated pruning throughout development?",
+    "2": "Immune cells that shape the growing brain: does phagocytosis feed back and instruct further microglia function to influence development?"
+  }
+}

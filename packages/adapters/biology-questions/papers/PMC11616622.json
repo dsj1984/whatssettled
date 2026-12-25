@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.1016/j.tem.2024.04.015",
+  "title": "Why cells need iron: a compendium of iron utilisation",
+  "authors": "Teh et al.",
+  "published": "2024-05-17",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Iron in the body's cells",
+  "subfield": "1303",
+  "questions": {
+    "0": "What tissues and cell types are most sensitive to iron deficiency in humans?",
+    "1": "What is the hierarchy of sensitivity of cellular processes to iron deficiency and what factors (e.g., iron affinity, protein turnover, redundancy, iron trafficking, and localisation) drive this?",
+    "2": "Given the role of iron in epigenetic processes, how does iron deficiency impact cell fate and function?"
+  }
+}

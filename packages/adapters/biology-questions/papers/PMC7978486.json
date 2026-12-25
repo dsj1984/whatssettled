@@ -1,0 +1,16 @@
+{
+  "year": "2018",
+  "doi": "10.1016/j.tics.2018.01.010",
+  "title": "How to Characterize the Function of a Brain Region",
+  "authors": "Genon et al.",
+  "published": "2018-02-28",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "What a brain region does",
+  "subfield": "2805",
+  "questions": {
+    "0": "To what extent do mental functions reflect regional specialization of individual brain regions, and the integration thereof into large-scale networks?",
+    "2": "How could we characterize the function of a brain region by accounting for both segregation implemented in the local structure and integration supported by the connectivity pattern?",
+    "3": "Can currently available cognitive ontologies be mapped onto the brain?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2019",
+  "doi": "10.1093/trstmh/trz002",
+  "title": "The rise and fall of long-latency Plasmodium vivax",
+  "authors": "White",
+  "published": "2019-04-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Malaria that sleeps for months",
+  "subfield": "2405",
+  "questions": {
+    "0": "What is the current geographic distribution of long-latency P. vivax?",
+    "1": "What is the molecular basis for latency [of the malaria parasite P. vivax]?",
+    "2": "What is the nature of the biological clock that results in an interval of >8 months between blood stage infections [with the malaria parasite P. vivax]?",
+    "3": "Malaria that sleeps for months: how do long-latency hypnozoites avoid death from hepatocyte apoptosis?",
+    "4": "Malaria that sleeps for months: is there an intermediate-latency (duration: 3–6 months) phenotype?",
+    "6": "Are the anopheline vectors similar for long-latency and short-latency strains of P. vivax?"
+  }
+}

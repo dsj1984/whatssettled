@@ -1,0 +1,26 @@
+{
+  "year": "2023",
+  "doi": "10.1093/plcell/koac263",
+  "title": "Burning questions for a warming and changing world: 15 unknowns in plant abiotic stress",
+  "authors": "Verslues et al.",
+  "published": "2023-01-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Plants under stress",
+  "subfield": "1110",
+  "questions": {
+    "a": "Can plasticity in traits beneficial in both wet and dry soils be recognized and used to limit crop yield loss?",
+    "b": "How do plants sense and communicate water deficit?",
+    "c": "How, where, and when are water deficit signals integrated during floral transition?",
+    "d": "How do plants integrate climate signals?",
+    "e": "How do trade-offs impact abiotic stress responses and climate adaptation [in plants]?",
+    "f": "How does the circadian clock \"gate\" plant responses to abiotic stress?",
+    "g": "How do lipid-derived second messengers translate abiotic stress information into cellular responses for stress acclimation [in plants]?",
+    "h": "How can laboratory stress research be applied to continuously stressed plants in the field?",
+    "i": "Where is the plant most hydraulically vulnerable?",
+    "j": "How does the continuing rise in [carbon dioxide] affect the regulation of stomatal apertures and water-use efficiency of plants?",
+    "k": "How can one aquaporin [a water channel] have so many roles in a plant?",
+    "l": "How do plants balance growth and abiotic stress responses?",
+    "m": "Temperature sensing: how do plants adapt to different climates?"
+  }
+}

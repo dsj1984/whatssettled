@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.3389/fcell.2023.1063843",
+  "title": "Astrocyte development-More questions than answers",
+  "authors": "Markey et al.",
+  "published": "2023-03-27",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Astrocytes, star-shaped cells of the brain",
+  "subfield": "2806",
+  "questions": {
+    "0": "How does the brain achieve the proper number and distribution of astrocytes?",
+    "3": "How does astrocyte diversity arise?"
+  }
+}

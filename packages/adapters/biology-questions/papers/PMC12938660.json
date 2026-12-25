@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.3390/brainsci16020190",
+  "title": "Multiple Roles of Cannabinoids in the Olfactory System",
+  "authors": "Heinbockel and Brown",
+  "published": "2026-02-05",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "Cannabinoids and smell",
+  "subfield": "2809",
+  "questions": {
+    "0": "Where and when are endocannabinoids released during real odor sampling?",
+    "2": "How does the metabolic state recruit the endocannabinoid system in olfactory circuits?",
+    "4": "Does the endocannabinoid system regulate adult-born neuron integration into olfactory bulb circuits in a functionally meaningful way?",
+    "5": "How does the endocannabinoid system shape network rhythms and synchrony relevant to odor coding?"
+  }
+}

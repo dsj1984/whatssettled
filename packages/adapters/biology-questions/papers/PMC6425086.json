@@ -1,0 +1,16 @@
+{
+  "year": "2019",
+  "doi": "10.1016/j.tem.2019.01.008",
+  "title": "Mathematical Modelling of Endocrine Systems",
+  "authors": "Zavala et al.",
+  "published": "2019-02-21",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Hormones that come in pulses",
+  "subfield": "1310",
+  "questions": {
+    "0": "Is there an energetic advantage in the reduced amount of hormone needed for pulsatile signalling?",
+    "1": "At a cellular level, how are chromatin responses determined by the pattern of nuclear receptor activation?",
+    "2": "How does chronodisruption, especially between different local and central pacemakers, cause disease?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.1093/plphys/kiad167",
+  "title": "It's only natural: Plant respiration in unmanaged systems",
+  "authors": "Schmiege et al.",
+  "published": "2023-05-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How plants breathe",
+  "subfield": "1110",
+  "questions": {
+    "0": "How well do respiration measurements from healthy, mature sun leaves represent the broader range of leaves found in natural systems?",
+    "1": "Do stem and root respiration rates follow global patterns similar to leaf respiration?",
+    "3": "How plants breathe: how will climate change, including warming, rising CO2 concentrations, and drought, impact respiration in natural ecosystems?"
+  }
+}

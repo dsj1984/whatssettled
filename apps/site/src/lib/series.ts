@@ -45,6 +45,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'gene-control-proteins': 'motifs',
   'minimal-cell': 'cell-genes',
   'wwc-programs': 'programs',
+  'rediscovered-species': 'lost-species',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

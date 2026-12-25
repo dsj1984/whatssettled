@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1016/j.it.2021.09.004",
+  "title": "Staggered starts in the race to T cell activation",
+  "authors": "Richard et al.",
+  "published": "2021-10-11",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "How T cells wake up",
+  "subfield": "2403",
+  "questions": {
+    "1": "Are T cell fates and activities downstream of activation also governed by conserved molecular programs regulated in a probabilistic fashion?",
+    "2": "What is the molecular switch that turns on T cell activation?",
+    "3": "How do co-stimulatory signals feed into the intracellular processes of T cell activation?"
+  }
+}

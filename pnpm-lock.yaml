@@ -158,6 +158,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/adapters/biology-questions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/busy-beaver:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -809,6 +815,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/rediscovered-species:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/reprodb:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -823,6 +838,18 @@ importers:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
+
+  packages/adapters/rewild-lost-species:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
 
   packages/adapters/roman-roads:
     dependencies:

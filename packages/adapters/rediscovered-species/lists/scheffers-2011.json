@@ -1,0 +1,2459 @@
+{
+  "doi": "10.1371/journal.pone.0022531",
+  "paper": "The World's Rediscovered Species: Back from the Brink?",
+  "authors": "Scheffers et al.",
+  "year": "2011",
+  "published": "2011-07-27",
+  "species": [
+    {
+      "name": "Adenomus kandianus",
+      "kind": "amphibian",
+      "last_seen": "1872",
+      "found": "2009",
+      "lost": "type"
+    },
+    {
+      "name": "Allobates humilis",
+      "kind": "amphibian",
+      "last_seen": "1980",
+      "found": "2002",
+      "lost": "type"
+    },
+    {
+      "name": "Alsodes montanus",
+      "kind": "amphibian",
+      "last_seen": "1902",
+      "found": "1964",
+      "lost": "type"
+    },
+    {
+      "name": "Ameerega boliviana",
+      "kind": "amphibian",
+      "last_seen": "1902",
+      "found": "1998",
+      "lost": "type"
+    },
+    {
+      "name": "Ameerega planipaleae",
+      "kind": "amphibian",
+      "last_seen": "1996",
+      "found": "2007",
+      "lost": "type"
+    },
+    {
+      "name": "Anaxyrus baxteri",
+      "kind": "amphibian",
+      "last_seen": "1980",
+      "found": "1987",
+      "lost": "extinct"
+    },
+    {
+      "name": "Ansonia ornata",
+      "kind": "amphibian",
+      "last_seen": "1890",
+      "found": "1990",
+      "lost": "type"
+    },
+    {
+      "name": "Atelopus bomolochos",
+      "kind": "amphibian",
+      "last_seen": "1991",
+      "found": "2002",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus carrikeri",
+      "kind": "amphibian",
+      "last_seen": "1994",
+      "found": "2008",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus cruciger",
+      "kind": "amphibian",
+      "last_seen": "1982",
+      "found": "2003",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus ebenoides",
+      "kind": "amphibian",
+      "last_seen": "1995",
+      "found": "2006",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus eusebianus",
+      "kind": "amphibian",
+      "last_seen": "1991",
+      "found": "2004",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus laetissimus",
+      "kind": "amphibian",
+      "last_seen": "1992",
+      "found": "2006",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus mucubajiensis",
+      "kind": "amphibian",
+      "last_seen": "1994",
+      "found": "2004",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus nahumae",
+      "kind": "amphibian",
+      "last_seen": "1992",
+      "found": "2006",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus palmatus",
+      "kind": "amphibian",
+      "last_seen": "1937",
+      "found": "2008",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atelopus seminiferus",
+      "kind": "amphibian",
+      "last_seen": "1874",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Atelopus varius",
+      "kind": "amphibian",
+      "last_seen": "1996",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Austrochaperina brevipes",
+      "kind": "amphibian",
+      "last_seen": "1896",
+      "found": "1986",
+      "lost": "type"
+    },
+    {
+      "name": "Austrochaperina yelaensis",
+      "kind": "amphibian",
+      "last_seen": "1960",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Barbourula busuangensis",
+      "kind": "amphibian",
+      "last_seen": "1923",
+      "found": "1940",
+      "lost": "time"
+    },
+    {
+      "name": "Barbourula kalimantanensis",
+      "kind": "amphibian",
+      "last_seen": "1995",
+      "found": "2007",
+      "lost": "time"
+    },
+    {
+      "name": "Bolitoglossa capitana",
+      "kind": "amphibian",
+      "last_seen": "1971",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Boophis williamsi",
+      "kind": "amphibian",
+      "last_seen": "1979",
+      "found": "2001",
+      "lost": "extinct"
+    },
+    {
+      "name": "Bradytriton silus",
+      "kind": "amphibian",
+      "last_seen": "1976",
+      "found": "2009",
+      "lost": "extinct"
+    },
+    {
+      "name": "Bufo sumatranus",
+      "kind": "amphibian",
+      "last_seen": "1860",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Calluella volzi",
+      "kind": "amphibian",
+      "last_seen": "1905",
+      "found": "1999",
+      "lost": "extinct"
+    },
+    {
+      "name": "Cardioglossa aureoli",
+      "kind": "amphibian",
+      "last_seen": "1963",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Chiromantis simus",
+      "kind": "amphibian",
+      "last_seen": "1911",
+      "found": "1999",
+      "lost": "extinct"
+    },
+    {
+      "name": "Chiropterotriton magnipes",
+      "kind": "amphibian",
+      "last_seen": null,
+      "found": "2005",
+      "lost": "extinct"
+    },
+    {
+      "name": "Conraua derooi",
+      "kind": "amphibian",
+      "last_seen": "1980",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Craugastor gulosus",
+      "kind": "amphibian",
+      "last_seen": "1875",
+      "found": "1976",
+      "lost": "extinct"
+    },
+    {
+      "name": "Craugastor milesi",
+      "kind": "amphibian",
+      "last_seen": "1992",
+      "found": "2009",
+      "lost": "type"
+    },
+    {
+      "name": "Dendropsophus ruschii",
+      "kind": "amphibian",
+      "last_seen": "1987",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Dendrotriton cuchumatanus",
+      "kind": "amphibian",
+      "last_seen": "1975",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Eleutherodactylus cubanus",
+      "kind": "amphibian",
+      "last_seen": "1936",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Eleutherodactylus turquinensis",
+      "kind": "amphibian",
+      "last_seen": "1936",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Excidobates captivus",
+      "kind": "amphibian",
+      "last_seen": "1929",
+      "found": "2006",
+      "lost": "type"
+    },
+    {
+      "name": "Excidobates mysteriosus",
+      "kind": "amphibian",
+      "last_seen": "1929",
+      "found": "1982",
+      "lost": "type"
+    },
+    {
+      "name": "Gastrotheca splendens",
+      "kind": "amphibian",
+      "last_seen": "1857",
+      "found": "1997",
+      "lost": "type"
+    },
+    {
+      "name": "Gegeneophis seshachari",
+      "kind": "amphibian",
+      "last_seen": "1967",
+      "found": "2003",
+      "lost": "time"
+    },
+    {
+      "name": "Holoaden luederwaldti",
+      "kind": "amphibian",
+      "last_seen": "1967",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Hyalinobatrachium talamancae",
+      "kind": "amphibian",
+      "last_seen": "1952",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Hylarana igorota",
+      "kind": "amphibian",
+      "last_seen": "1920",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Hyloscirtus charazani",
+      "kind": "amphibian",
+      "last_seen": "1970",
+      "found": "1997",
+      "lost": "type"
+    },
+    {
+      "name": "Hyophryne histrio",
+      "kind": "amphibian",
+      "last_seen": "1954",
+      "found": "2000",
+      "lost": "type"
+    },
+    {
+      "name": "Hypsiboas melanopleura",
+      "kind": "amphibian",
+      "last_seen": "1912",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Ichthyophis hypocyaneus",
+      "kind": "amphibian",
+      "last_seen": "1827",
+      "found": "2000",
+      "lost": "extinct"
+    },
+    {
+      "name": "Incilius cristatus",
+      "kind": "amphibian",
+      "last_seen": null,
+      "found": "1998",
+      "lost": "extinct"
+    },
+    {
+      "name": "Isthmohyla rivularis",
+      "kind": "amphibian",
+      "last_seen": "1988",
+      "found": "2007",
+      "lost": "type"
+    },
+    {
+      "name": "Ixalus lateralis",
+      "kind": "amphibian",
+      "last_seen": "1871",
+      "found": "2008",
+      "lost": "extinct"
+    },
+    {
+      "name": "Kurixalus naso",
+      "kind": "amphibian",
+      "last_seen": "1912",
+      "found": "2000",
+      "lost": "extinct"
+    },
+    {
+      "name": "Lechriodus papuanus",
+      "kind": "amphibian",
+      "last_seen": "1927",
+      "found": "1956",
+      "lost": "extinct"
+    },
+    {
+      "name": "Lithobates onca",
+      "kind": "amphibian",
+      "last_seen": "1950",
+      "found": "1995",
+      "lost": "extinct"
+    },
+    {
+      "name": "Lithobates sevosus",
+      "kind": "amphibian",
+      "last_seen": null,
+      "found": "1987",
+      "lost": "extinct"
+    },
+    {
+      "name": "Lithobates vibicarius",
+      "kind": "amphibian",
+      "last_seen": "1990",
+      "found": "2002",
+      "lost": "type"
+    },
+    {
+      "name": "Litoria aurea",
+      "kind": "amphibian",
+      "last_seen": "1981",
+      "found": "1999",
+      "lost": "time"
+    },
+    {
+      "name": "Litoria castanea",
+      "kind": "amphibian",
+      "last_seen": "1975",
+      "found": "2010",
+      "lost": "extinct"
+    },
+    {
+      "name": "Litoria dorsalis",
+      "kind": "amphibian",
+      "last_seen": "1877",
+      "found": "1956",
+      "lost": "extinct"
+    },
+    {
+      "name": "Litoria leucova",
+      "kind": "amphibian",
+      "last_seen": null,
+      "found": "1993",
+      "lost": "type"
+    },
+    {
+      "name": "Litoria lorica",
+      "kind": "amphibian",
+      "last_seen": "1991",
+      "found": "2008",
+      "lost": "type"
+    },
+    {
+      "name": "Liuixalus romeri",
+      "kind": "amphibian",
+      "last_seen": "1953",
+      "found": "1984",
+      "lost": "type"
+    },
+    {
+      "name": "Mantella manery",
+      "kind": "amphibian",
+      "last_seen": "1999",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Mantidactylus pauliani",
+      "kind": "amphibian",
+      "last_seen": "1979",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Melanobatrachus indicus",
+      "kind": "amphibian",
+      "last_seen": "1878",
+      "found": "1997",
+      "lost": null
+    },
+    {
+      "name": "Melanophryniscus macrogranulosus",
+      "kind": "amphibian",
+      "last_seen": "1973",
+      "found": "2004",
+      "lost": "extinct"
+    },
+    {
+      "name": "Melanophryniscus pachyrhynus",
+      "kind": "amphibian",
+      "last_seen": "1905",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Micrixalus kottigeharensis",
+      "kind": "amphibian",
+      "last_seen": "1937",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Nanorana fansipani",
+      "kind": "amphibian",
+      "last_seen": "1938",
+      "found": "2000",
+      "lost": "type"
+    },
+    {
+      "name": "Nimbaphrynoides liberiensis",
+      "kind": "amphibian",
+      "last_seen": "1978",
+      "found": "2010",
+      "lost": "type"
+    },
+    {
+      "name": "Nyctixalus margaritifer",
+      "kind": "amphibian",
+      "last_seen": null,
+      "found": "1997",
+      "lost": "type"
+    },
+    {
+      "name": "Oreobates granulosus",
+      "kind": "amphibian",
+      "last_seen": "1903",
+      "found": "2008",
+      "lost": "type"
+    },
+    {
+      "name": "Oreobates heterodactylus",
+      "kind": "amphibian",
+      "last_seen": "1937",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Oreophryne insulana",
+      "kind": "amphibian",
+      "last_seen": null,
+      "found": "1998",
+      "lost": "time"
+    },
+    {
+      "name": "Oscaecilia osae",
+      "kind": "amphibian",
+      "last_seen": "1990",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Paratelmatobius gaigeae",
+      "kind": "amphibian",
+      "last_seen": "1931",
+      "found": "2003",
+      "lost": "time"
+    },
+    {
+      "name": "Paratelmatobius mantiqueira",
+      "kind": "amphibian",
+      "last_seen": "1953",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Peltophryne lemur",
+      "kind": "amphibian",
+      "last_seen": "1930",
+      "found": "1966",
+      "lost": "type"
+    },
+    {
+      "name": "Philautus chalazodes",
+      "kind": "amphibian",
+      "last_seen": "1878",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Philautus stellatus",
+      "kind": "amphibian",
+      "last_seen": "1853",
+      "found": "2009",
+      "lost": "extinct"
+    },
+    {
+      "name": "Philautus travancoricus",
+      "kind": "amphibian",
+      "last_seen": "1910",
+      "found": "2010",
+      "lost": "type"
+    },
+    {
+      "name": "Phrynopus peruanus",
+      "kind": "amphibian",
+      "last_seen": "1874",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Phyllodytes wuchereri",
+      "kind": "amphibian",
+      "last_seen": "1873",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Pingia granulosus",
+      "kind": "amphibian",
+      "last_seen": "1933",
+      "found": "2009",
+      "lost": "type"
+    },
+    {
+      "name": "Platymantis cornutus",
+      "kind": "amphibian",
+      "last_seen": "1922",
+      "found": "1998",
+      "lost": "type"
+    },
+    {
+      "name": "Platymantis hazelae",
+      "kind": "amphibian",
+      "last_seen": "1922",
+      "found": "1998",
+      "lost": "type"
+    },
+    {
+      "name": "Plethodon neomexicanus",
+      "kind": "amphibian",
+      "last_seen": "1913",
+      "found": "1950",
+      "lost": "type"
+    },
+    {
+      "name": "Protohynobius puxiongensis",
+      "kind": "amphibian",
+      "last_seen": "1965",
+      "found": "2009",
+      "lost": "type"
+    },
+    {
+      "name": "Pseudoeurycea nigra",
+      "kind": "amphibian",
+      "last_seen": null,
+      "found": "2000",
+      "lost": "type"
+    },
+    {
+      "name": "Pseudoeurycea nigromaculata",
+      "kind": "amphibian",
+      "last_seen": "1985",
+      "found": "2006",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pseudoeurycea parva",
+      "kind": "amphibian",
+      "last_seen": "1985",
+      "found": "2007",
+      "lost": "time"
+    },
+    {
+      "name": "Rhacophorus bifasciatus",
+      "kind": "amphibian",
+      "last_seen": "1926",
+      "found": "2006",
+      "lost": "extinct"
+    },
+    {
+      "name": "Rhacophorus lateralis",
+      "kind": "amphibian",
+      "last_seen": "1883",
+      "found": "2000",
+      "lost": "type"
+    },
+    {
+      "name": "Rhacophorus poecilonotus",
+      "kind": "amphibian",
+      "last_seen": "1920",
+      "found": "2000",
+      "lost": "type"
+    },
+    {
+      "name": "Rhinella boulengeri",
+      "kind": "amphibian",
+      "last_seen": "1936",
+      "found": "2000",
+      "lost": "type"
+    },
+    {
+      "name": "Rhinella leptoscelis",
+      "kind": "amphibian",
+      "last_seen": "1912",
+      "found": "2006",
+      "lost": "type"
+    },
+    {
+      "name": "Sphaenorhynchus pauloalvini",
+      "kind": "amphibian",
+      "last_seen": "1973",
+      "found": "2007",
+      "lost": "type"
+    },
+    {
+      "name": "Taudactylus acutirostris",
+      "kind": "amphibian",
+      "last_seen": "1857",
+      "found": "1996",
+      "lost": "extinct"
+    },
+    {
+      "name": "Taudactylus eungellensis",
+      "kind": "amphibian",
+      "last_seen": "1987",
+      "found": "1992",
+      "lost": "time"
+    },
+    {
+      "name": "Taudactylus rheophilus",
+      "kind": "amphibian",
+      "last_seen": "1991",
+      "found": "1996",
+      "lost": "extinct"
+    },
+    {
+      "name": "Telmatobius gigas",
+      "kind": "amphibian",
+      "last_seen": "1966",
+      "found": "1998",
+      "lost": "type"
+    },
+    {
+      "name": "Telmatobufo venustus",
+      "kind": "amphibian",
+      "last_seen": "1899",
+      "found": "1999",
+      "lost": "extinct"
+    },
+    {
+      "name": "Thorius magnipes",
+      "kind": "amphibian",
+      "last_seen": "1983",
+      "found": "2003",
+      "lost": "time"
+    },
+    {
+      "name": "Thorius minutissimus",
+      "kind": "amphibian",
+      "last_seen": "1949",
+      "found": "2001",
+      "lost": "extinct"
+    },
+    {
+      "name": "Acrocephalus orinus",
+      "kind": "bird",
+      "last_seen": "1867",
+      "found": "2006",
+      "lost": "type"
+    },
+    {
+      "name": "Actenoides bougainvillei",
+      "kind": "bird",
+      "last_seen": "1953",
+      "found": "1994",
+      "lost": "time"
+    },
+    {
+      "name": "Aegotheles savesi",
+      "kind": "bird",
+      "last_seen": "1880",
+      "found": "1998",
+      "lost": "type"
+    },
+    {
+      "name": "Aegotheles tatei",
+      "kind": "bird",
+      "last_seen": "1969",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Aepypodius bruijnii",
+      "kind": "bird",
+      "last_seen": "1938",
+      "found": "2002",
+      "lost": "time"
+    },
+    {
+      "name": "Amaurocichla bocagei",
+      "kind": "bird",
+      "last_seen": "1928",
+      "found": "1990",
+      "lost": "time"
+    },
+    {
+      "name": "Amaurospiza carrizalensis",
+      "kind": "bird",
+      "last_seen": "2003",
+      "found": "2008",
+      "lost": "time"
+    },
+    {
+      "name": "Amazilia castaneiventris",
+      "kind": "bird",
+      "last_seen": "1979",
+      "found": "2004",
+      "lost": "time"
+    },
+    {
+      "name": "Amazilia luciae",
+      "kind": "bird",
+      "last_seen": "1950",
+      "found": "1988",
+      "lost": "time"
+    },
+    {
+      "name": "Amblyornis flavifrons",
+      "kind": "bird",
+      "last_seen": "1895",
+      "found": "1981",
+      "lost": "type"
+    },
+    {
+      "name": "Anas nesiotis",
+      "kind": "bird",
+      "last_seen": "1886",
+      "found": "1975",
+      "lost": "extinct"
+    },
+    {
+      "name": "Anodorhynchus leari",
+      "kind": "bird",
+      "last_seen": "1856",
+      "found": "1978",
+      "lost": "type"
+    },
+    {
+      "name": "Aplonis pelzelni",
+      "kind": "bird",
+      "last_seen": "1956",
+      "found": "1995",
+      "lost": "extinct"
+    },
+    {
+      "name": "Arborophila davidi",
+      "kind": "bird",
+      "last_seen": "1927",
+      "found": "1991",
+      "lost": "type"
+    },
+    {
+      "name": "Atlapetes pallidiceps",
+      "kind": "bird",
+      "last_seen": "1969",
+      "found": "1998",
+      "lost": "extinct"
+    },
+    {
+      "name": "Atrichornis clamosus",
+      "kind": "bird",
+      "last_seen": "1889",
+      "found": "1961",
+      "lost": "extinct"
+    },
+    {
+      "name": "Aythya innotata",
+      "kind": "bird",
+      "last_seen": "1991",
+      "found": "2006",
+      "lost": "extinct"
+    },
+    {
+      "name": "Bangsia melanochlamys",
+      "kind": "bird",
+      "last_seen": "1948",
+      "found": "1999",
+      "lost": "time"
+    },
+    {
+      "name": "Bostrychia bocagei",
+      "kind": "bird",
+      "last_seen": "1920",
+      "found": "1990",
+      "lost": "time"
+    },
+    {
+      "name": "Bradypterus seebohmi",
+      "kind": "bird",
+      "last_seen": "1894",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Cacicus koepckeae",
+      "kind": "bird",
+      "last_seen": "1965",
+      "found": "1998",
+      "lost": "type"
+    },
+    {
+      "name": "Calyptura cristata",
+      "kind": "bird",
+      "last_seen": "1890",
+      "found": "1996",
+      "lost": "time"
+    },
+    {
+      "name": "Caprimulgus noctitherus",
+      "kind": "bird",
+      "last_seen": "1911",
+      "found": "1961",
+      "lost": "extinct"
+    },
+    {
+      "name": "Caprimulgus solala",
+      "kind": "bird",
+      "last_seen": "1989",
+      "found": "2009",
+      "lost": "type"
+    },
+    {
+      "name": "Carpococcyx viridis",
+      "kind": "bird",
+      "last_seen": "1916",
+      "found": "1997",
+      "lost": "time"
+    },
+    {
+      "name": "Celeus obrieni",
+      "kind": "bird",
+      "last_seen": "1926",
+      "found": "2006",
+      "lost": "type"
+    },
+    {
+      "name": "Chlorospingus flavovirens",
+      "kind": "bird",
+      "last_seen": "1935",
+      "found": "1972",
+      "lost": "type"
+    },
+    {
+      "name": "Chondrohierax wilsonii",
+      "kind": "bird",
+      "last_seen": "2001",
+      "found": "2009",
+      "lost": "time"
+    },
+    {
+      "name": "Cisticola melanurus",
+      "kind": "bird",
+      "last_seen": "1972",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Clytoctantes alixii",
+      "kind": "bird",
+      "last_seen": "1965",
+      "found": "2004",
+      "lost": "time"
+    },
+    {
+      "name": "Clytoctantes atrogularis",
+      "kind": "bird",
+      "last_seen": "1986",
+      "found": "2004",
+      "lost": "time"
+    },
+    {
+      "name": "Clytorhynchus sanctaecrucis",
+      "kind": "bird",
+      "last_seen": "1927",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Coeligena orina",
+      "kind": "bird",
+      "last_seen": "1951",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Colluricincla sanghirensis",
+      "kind": "bird",
+      "last_seen": "1881",
+      "found": "1995",
+      "lost": "type"
+    },
+    {
+      "name": "Columba argentina",
+      "kind": "bird",
+      "last_seen": "1931",
+      "found": "2008",
+      "lost": "time"
+    },
+    {
+      "name": "Conothraupis mesoleuca",
+      "kind": "bird",
+      "last_seen": "1938",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Copsychus cebuensis",
+      "kind": "bird",
+      "last_seen": "1965",
+      "found": "1981",
+      "lost": "time"
+    },
+    {
+      "name": "Corvus unicolor",
+      "kind": "bird",
+      "last_seen": "1900",
+      "found": "2007",
+      "lost": "type"
+    },
+    {
+      "name": "Cossypha heinrichi",
+      "kind": "bird",
+      "last_seen": "1957",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Crocias langbianis",
+      "kind": "bird",
+      "last_seen": "1938",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Dicaeum quadricolor",
+      "kind": "bird",
+      "last_seen": "1906",
+      "found": "1992",
+      "lost": "extinct"
+    },
+    {
+      "name": "Diglossa gloriosissima",
+      "kind": "bird",
+      "last_seen": "1965",
+      "found": "2003",
+      "lost": "time"
+    },
+    {
+      "name": "Dysithamnus occidentalis",
+      "kind": "bird",
+      "last_seen": "1941",
+      "found": "1991",
+      "lost": "time"
+    },
+    {
+      "name": "Eleoscytalopus psychopompus",
+      "kind": "bird",
+      "last_seen": "1983",
+      "found": "2004",
+      "lost": "extinct"
+    },
+    {
+      "name": "Embernagra longicauda",
+      "kind": "bird",
+      "last_seen": "1918",
+      "found": "1928",
+      "lost": "type"
+    },
+    {
+      "name": "Eriocnemis mirabilis",
+      "kind": "bird",
+      "last_seen": "1987",
+      "found": "1997",
+      "lost": "time"
+    },
+    {
+      "name": "Estrilda poliopareia",
+      "kind": "bird",
+      "last_seen": "1987",
+      "found": "2002",
+      "lost": "extinct"
+    },
+    {
+      "name": "Eurostopodus diabolicus",
+      "kind": "bird",
+      "last_seen": "1931",
+      "found": "1996",
+      "lost": "type"
+    },
+    {
+      "name": "Eutrichomyias rowleyi",
+      "kind": "bird",
+      "last_seen": "1878",
+      "found": "1998",
+      "lost": "type"
+    },
+    {
+      "name": "Eutriorchis astur",
+      "kind": "bird",
+      "last_seen": "1950",
+      "found": "1993",
+      "lost": "extinct"
+    },
+    {
+      "name": "Ficedula bonthaina",
+      "kind": "bird",
+      "last_seen": "1935",
+      "found": "1995",
+      "lost": "time"
+    },
+    {
+      "name": "Ficedula disposita",
+      "kind": "bird",
+      "last_seen": "1967",
+      "found": "1991",
+      "lost": "type"
+    },
+    {
+      "name": "Ficedula henrici",
+      "kind": "bird",
+      "last_seen": "1898",
+      "found": "2001",
+      "lost": "time"
+    },
+    {
+      "name": "Formicarius rufifrons",
+      "kind": "bird",
+      "last_seen": "1955",
+      "found": "1995",
+      "lost": "time"
+    },
+    {
+      "name": "Formicivora erythronotos",
+      "kind": "bird",
+      "last_seen": "1850",
+      "found": "1987",
+      "lost": "time"
+    },
+    {
+      "name": "Gallicolumba hoedtii",
+      "kind": "bird",
+      "last_seen": "1898",
+      "found": "2008",
+      "lost": "time"
+    },
+    {
+      "name": "Garrulax bieti",
+      "kind": "bird",
+      "last_seen": "1989",
+      "found": "2008",
+      "lost": "time"
+    },
+    {
+      "name": "Garrulax courtoisi",
+      "kind": "bird",
+      "last_seen": "1919",
+      "found": "2000",
+      "lost": "type"
+    },
+    {
+      "name": "Grallaria alleni",
+      "kind": "bird",
+      "last_seen": "1979",
+      "found": "1990",
+      "lost": "extinct"
+    },
+    {
+      "name": "Grallaria milleri",
+      "kind": "bird",
+      "last_seen": "1942",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Hapalopsittaca fuertesi",
+      "kind": "bird",
+      "last_seen": "1911",
+      "found": "2002",
+      "lost": "type"
+    },
+    {
+      "name": "Hemignathus ellisianus",
+      "kind": "bird",
+      "last_seen": "1895",
+      "found": "1960",
+      "lost": "extinct"
+    },
+    {
+      "name": "Hemitriccus inornatus",
+      "kind": "bird",
+      "last_seen": "1831",
+      "found": "1992",
+      "lost": "type"
+    },
+    {
+      "name": "Hemitriccus kaempferi",
+      "kind": "bird",
+      "last_seen": "1929",
+      "found": "1991",
+      "lost": "time"
+    },
+    {
+      "name": "Heteroglaux blewitti",
+      "kind": "bird",
+      "last_seen": "1884",
+      "found": "1997",
+      "lost": "extinct"
+    },
+    {
+      "name": "Hylopezus auricularis",
+      "kind": "bird",
+      "last_seen": "1937",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Laniarius brauni",
+      "kind": "bird",
+      "last_seen": "1957",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Lanius newtoni",
+      "kind": "bird",
+      "last_seen": "1928",
+      "found": "1990",
+      "lost": "time"
+    },
+    {
+      "name": "Lepidothrix vilasboasi",
+      "kind": "bird",
+      "last_seen": "1957",
+      "found": "2002",
+      "lost": "type"
+    },
+    {
+      "name": "Leptodon forbesi",
+      "kind": "bird",
+      "last_seen": "1922",
+      "found": "1987",
+      "lost": "type"
+    },
+    {
+      "name": "Loddigesia mirabilis",
+      "kind": "bird",
+      "last_seen": "1835",
+      "found": "1965",
+      "lost": "time"
+    },
+    {
+      "name": "Lophura edwardsi",
+      "kind": "bird",
+      "last_seen": "1928",
+      "found": "1996",
+      "lost": "extinct"
+    },
+    {
+      "name": "Lophura inornata",
+      "kind": "bird",
+      "last_seen": "1950",
+      "found": "1985",
+      "lost": "time"
+    },
+    {
+      "name": "Luscinia ruficeps",
+      "kind": "bird",
+      "last_seen": "1905",
+      "found": "1963",
+      "lost": "type"
+    },
+    {
+      "name": "Macroagelaius subalaris",
+      "kind": "bird",
+      "last_seen": "1953",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Madanga ruficollis",
+      "kind": "bird",
+      "last_seen": "1923",
+      "found": "1995",
+      "lost": "type"
+    },
+    {
+      "name": "Malaconotus kupeensis",
+      "kind": "bird",
+      "last_seen": "1951",
+      "found": "1989",
+      "lost": "type"
+    },
+    {
+      "name": "Melanocharis arfakiana",
+      "kind": "bird",
+      "last_seen": "1933",
+      "found": "1992",
+      "lost": "time"
+    },
+    {
+      "name": "Melanospiza richardsoni",
+      "kind": "bird",
+      "last_seen": "1886",
+      "found": "1929",
+      "lost": "type"
+    },
+    {
+      "name": "Merulaxis stresemanni",
+      "kind": "bird",
+      "last_seen": "1945",
+      "found": "1995",
+      "lost": "time"
+    },
+    {
+      "name": "Moho bishopi",
+      "kind": "bird",
+      "last_seen": "1904",
+      "found": "1981",
+      "lost": "time"
+    },
+    {
+      "name": "Moho braccatus",
+      "kind": "bird",
+      "last_seen": "1945",
+      "found": "1960",
+      "lost": "extinct"
+    },
+    {
+      "name": "Monarcha boanensis",
+      "kind": "bird",
+      "last_seen": "1918",
+      "found": "1991",
+      "lost": "type"
+    },
+    {
+      "name": "Monarcha julianae",
+      "kind": "bird",
+      "last_seen": "1955",
+      "found": "1986",
+      "lost": "type"
+    },
+    {
+      "name": "Myrmotherula fluminensis",
+      "kind": "bird",
+      "last_seen": "1988",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Nemosia rourei",
+      "kind": "bird",
+      "last_seen": "1941",
+      "found": "1998",
+      "lost": "time"
+    },
+    {
+      "name": "Neospiza concolor",
+      "kind": "bird",
+      "last_seen": "1888",
+      "found": "1991",
+      "lost": "type"
+    },
+    {
+      "name": "Newtonia fanovanae",
+      "kind": "bird",
+      "last_seen": "1933",
+      "found": "1989",
+      "lost": "type"
+    },
+    {
+      "name": "Nipponia nippon",
+      "kind": "bird",
+      "last_seen": "1978",
+      "found": "1981",
+      "lost": "time"
+    },
+    {
+      "name": "Nyctibius leucopterus",
+      "kind": "bird",
+      "last_seen": "1817",
+      "found": "1993",
+      "lost": "type"
+    },
+    {
+      "name": "Oceanites maorianus",
+      "kind": "bird",
+      "last_seen": "1850",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Ognorhynchus icterotis",
+      "kind": "bird",
+      "last_seen": "1919",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Otus alfredi",
+      "kind": "bird",
+      "last_seen": "1897",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Otus capnodes",
+      "kind": "bird",
+      "last_seen": "1886",
+      "found": "1992",
+      "lost": "extinct"
+    },
+    {
+      "name": "Otus insularis",
+      "kind": "bird",
+      "last_seen": "1906",
+      "found": "1959",
+      "lost": "extinct"
+    },
+    {
+      "name": "Otus pauliani",
+      "kind": "bird",
+      "last_seen": "1886",
+      "found": "1989",
+      "lost": "time"
+    },
+    {
+      "name": "Parotia berlepschi",
+      "kind": "bird",
+      "last_seen": "1981",
+      "found": "2005",
+      "lost": "type"
+    },
+    {
+      "name": "Penelope albipennis",
+      "kind": "bird",
+      "last_seen": "1876",
+      "found": "1977",
+      "lost": "type"
+    },
+    {
+      "name": "Perdicula manipurensis",
+      "kind": "bird",
+      "last_seen": "1932",
+      "found": "2006",
+      "lost": "time"
+    },
+    {
+      "name": "Pezoporus occidentalis",
+      "kind": "bird",
+      "last_seen": "1912",
+      "found": "1979",
+      "lost": "extinct"
+    },
+    {
+      "name": "Phodilus prigoginei",
+      "kind": "bird",
+      "last_seen": "1951",
+      "found": "1996",
+      "lost": "type"
+    },
+    {
+      "name": "Pithys castaneus",
+      "kind": "bird",
+      "last_seen": "1937",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Pitta gurneyi",
+      "kind": "bird",
+      "last_seen": "1952",
+      "found": "1986",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pitta schneideri",
+      "kind": "bird",
+      "last_seen": "1918",
+      "found": "1988",
+      "lost": "time"
+    },
+    {
+      "name": "Pitta venusta",
+      "kind": "bird",
+      "last_seen": "1918",
+      "found": "1988",
+      "lost": "time"
+    },
+    {
+      "name": "Ploceus aureonucha",
+      "kind": "bird",
+      "last_seen": "1993",
+      "found": "2006",
+      "lost": "time"
+    },
+    {
+      "name": "Ploceus megarhynchus",
+      "kind": "bird",
+      "last_seen": "1869",
+      "found": "1889",
+      "lost": "type"
+    },
+    {
+      "name": "Ploceus ruweti",
+      "kind": "bird",
+      "last_seen": "1960",
+      "found": "2009",
+      "lost": "type"
+    },
+    {
+      "name": "Poecilotriccus senex",
+      "kind": "bird",
+      "last_seen": "1830",
+      "found": "1993",
+      "lost": "type"
+    },
+    {
+      "name": "Porphyrio hochstetteri",
+      "kind": "bird",
+      "last_seen": "1898",
+      "found": "1948",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pseudobulweria becki",
+      "kind": "bird",
+      "last_seen": "1929",
+      "found": "2007",
+      "lost": "type"
+    },
+    {
+      "name": "Pseudobulweria macgillivrayi",
+      "kind": "bird",
+      "last_seen": "1855",
+      "found": "1984",
+      "lost": "type"
+    },
+    {
+      "name": "Pseudocalyptomena graueri",
+      "kind": "bird",
+      "last_seen": "1909",
+      "found": "1929",
+      "lost": "time"
+    },
+    {
+      "name": "Pseudonestor xanthophrys",
+      "kind": "bird",
+      "last_seen": "1895",
+      "found": "1950",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pterodroma cahow",
+      "kind": "bird",
+      "last_seen": "1620",
+      "found": "1951",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pterodroma madeira",
+      "kind": "bird",
+      "last_seen": "1965",
+      "found": "1969",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pterodroma magentae",
+      "kind": "bird",
+      "last_seen": "1869",
+      "found": "1978",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pycnonotus nieuwenhuisii",
+      "kind": "bird",
+      "last_seen": "1937",
+      "found": "1992",
+      "lost": "time"
+    },
+    {
+      "name": "Pyrrhula murina",
+      "kind": "bird",
+      "last_seen": "1932",
+      "found": "1967",
+      "lost": "time"
+    },
+    {
+      "name": "Rallus antarcticus",
+      "kind": "bird",
+      "last_seen": "1959",
+      "found": "1998",
+      "lost": "time"
+    },
+    {
+      "name": "Rhinomyias additus",
+      "kind": "bird",
+      "last_seen": "1925",
+      "found": "1995",
+      "lost": "time"
+    },
+    {
+      "name": "Rhinoptilus bitorquatus",
+      "kind": "bird",
+      "last_seen": "1848",
+      "found": "1986",
+      "lost": "extinct"
+    },
+    {
+      "name": "Rhipidura malaitae",
+      "kind": "bird",
+      "last_seen": "1930",
+      "found": "1990",
+      "lost": "time"
+    },
+    {
+      "name": "Sarothrura watersi",
+      "kind": "bird",
+      "last_seen": "1930",
+      "found": "1987",
+      "lost": "type"
+    },
+    {
+      "name": "Serinus flavigula",
+      "kind": "bird",
+      "last_seen": "1886",
+      "found": "1989",
+      "lost": "time"
+    },
+    {
+      "name": "Simoxenops striatus",
+      "kind": "bird",
+      "last_seen": "1935",
+      "found": "1989",
+      "lost": "type"
+    },
+    {
+      "name": "Siphonorhis brewsteri",
+      "kind": "bird",
+      "last_seen": "1928",
+      "found": "1969",
+      "lost": "extinct"
+    },
+    {
+      "name": "Spelaeornis badeigularis",
+      "kind": "bird",
+      "last_seen": "1947",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Stachyris herberti",
+      "kind": "bird",
+      "last_seen": "1920",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Sterna bernsteini",
+      "kind": "bird",
+      "last_seen": "1991",
+      "found": "2001",
+      "lost": "extinct"
+    },
+    {
+      "name": "Synallaxis kollari",
+      "kind": "bird",
+      "last_seen": "1832",
+      "found": "1966",
+      "lost": "type"
+    },
+    {
+      "name": "Tanygnathus gramineus",
+      "kind": "bird",
+      "last_seen": "1922",
+      "found": "1980",
+      "lost": "type"
+    },
+    {
+      "name": "Thamnophilus praecox",
+      "kind": "bird",
+      "last_seen": "1937",
+      "found": "1991",
+      "lost": "type"
+    },
+    {
+      "name": "Thaumatibis gigantea",
+      "kind": "bird",
+      "last_seen": "1962",
+      "found": "1993",
+      "lost": "time"
+    },
+    {
+      "name": "Tijuca condita",
+      "kind": "bird",
+      "last_seen": "1942",
+      "found": "1980",
+      "lost": "type"
+    },
+    {
+      "name": "Toxostoma guttatum",
+      "kind": "bird",
+      "last_seen": "1995",
+      "found": "2004",
+      "lost": "time"
+    },
+    {
+      "name": "Trichocichla rufa",
+      "kind": "bird",
+      "last_seen": "1894",
+      "found": "2003",
+      "lost": "time"
+    },
+    {
+      "name": "Turnix worcesteri",
+      "kind": "bird",
+      "last_seen": "1902",
+      "found": "2009",
+      "lost": "extinct"
+    },
+    {
+      "name": "Tyto sororcula",
+      "kind": "bird",
+      "last_seen": "1923",
+      "found": "1996",
+      "lost": "time"
+    },
+    {
+      "name": "Tyto soumagnei",
+      "kind": "bird",
+      "last_seen": "1973",
+      "found": "1993",
+      "lost": "time"
+    },
+    {
+      "name": "Vermivora bachmanii",
+      "kind": "bird",
+      "last_seen": "1833",
+      "found": "1901",
+      "lost": "type"
+    },
+    {
+      "name": "Xenoglaux loweryi",
+      "kind": "bird",
+      "last_seen": "1976",
+      "found": "2007",
+      "lost": "time"
+    },
+    {
+      "name": "Zosterops meeki",
+      "kind": "bird",
+      "last_seen": "1990",
+      "found": "2004",
+      "lost": "time"
+    },
+    {
+      "name": "Acerodon humilis",
+      "kind": "mammal",
+      "last_seen": "1899",
+      "found": "1999",
+      "lost": "extinct"
+    },
+    {
+      "name": "Acomys nesiotes",
+      "kind": "mammal",
+      "last_seen": "1980",
+      "found": "2007",
+      "lost": "time"
+    },
+    {
+      "name": "Allocebus trichotis",
+      "kind": "mammal",
+      "last_seen": "1875",
+      "found": "1989",
+      "lost": "type"
+    },
+    {
+      "name": "Arctocephalus philippii",
+      "kind": "mammal",
+      "last_seen": "1900",
+      "found": "1965",
+      "lost": "extinct"
+    },
+    {
+      "name": "Arctocephalus townsendi",
+      "kind": "mammal",
+      "last_seen": "1850",
+      "found": "1954",
+      "lost": "extinct"
+    },
+    {
+      "name": "Balantiopteryx infusca",
+      "kind": "mammal",
+      "last_seen": "1891",
+      "found": "1991",
+      "lost": "type"
+    },
+    {
+      "name": "Brachytarsomys villosa",
+      "kind": "mammal",
+      "last_seen": "1962",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Bunolagus monticularis",
+      "kind": "mammal",
+      "last_seen": "1902",
+      "found": "1929",
+      "lost": "type"
+    },
+    {
+      "name": "Carpomys melanurus",
+      "kind": "mammal",
+      "last_seen": "1896",
+      "found": "2008",
+      "lost": "extinct"
+    },
+    {
+      "name": "Cebus flavius",
+      "kind": "mammal",
+      "last_seen": "1774",
+      "found": "2006",
+      "lost": "type"
+    },
+    {
+      "name": "Cercopithecus sclateri",
+      "kind": "mammal",
+      "last_seen": null,
+      "found": "1988",
+      "lost": "extinct"
+    },
+    {
+      "name": "Chacodelphys formosa",
+      "kind": "mammal",
+      "last_seen": "1920",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Chaetomys subspinosus",
+      "kind": "mammal",
+      "last_seen": null,
+      "found": "1989",
+      "lost": null
+    },
+    {
+      "name": "Cheirogaleus sibreei",
+      "kind": "mammal",
+      "last_seen": "1894",
+      "found": "2001",
+      "lost": null
+    },
+    {
+      "name": "Chinchilla chinchilla",
+      "kind": "mammal",
+      "last_seen": "1953",
+      "found": "2001",
+      "lost": "extinct"
+    },
+    {
+      "name": "Chinchilla lanigera",
+      "kind": "mammal",
+      "last_seen": "1955",
+      "found": "1978",
+      "lost": "extinct"
+    },
+    {
+      "name": "Chodsigoa sodalis",
+      "kind": "mammal",
+      "last_seen": "1913",
+      "found": "1997",
+      "lost": "type"
+    },
+    {
+      "name": "Crocidura andamanensis",
+      "kind": "mammal",
+      "last_seen": "1902",
+      "found": "1999",
+      "lost": "type"
+    },
+    {
+      "name": "Crocidura caliginea",
+      "kind": "mammal",
+      "last_seen": null,
+      "found": "1990",
+      "lost": "time"
+    },
+    {
+      "name": "Crocidura dhofarensis",
+      "kind": "mammal",
+      "last_seen": "1977",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Crocidura jenkinsi",
+      "kind": "mammal",
+      "last_seen": "1978",
+      "found": "1999",
+      "lost": "type"
+    },
+    {
+      "name": "Crocidura macmillani",
+      "kind": "mammal",
+      "last_seen": "1915",
+      "found": "2002",
+      "lost": "type"
+    },
+    {
+      "name": "Crocidura picea",
+      "kind": "mammal",
+      "last_seen": "1940",
+      "found": "1999",
+      "lost": "type"
+    },
+    {
+      "name": "Crocidura trichura",
+      "kind": "mammal",
+      "last_seen": "1908",
+      "found": "1985",
+      "lost": "extinct"
+    },
+    {
+      "name": "Cryptochloris zyli",
+      "kind": "mammal",
+      "last_seen": "1938",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Cryptotis endersi",
+      "kind": "mammal",
+      "last_seen": "1941",
+      "found": "1980",
+      "lost": "type"
+    },
+    {
+      "name": "Cryptotis nelsoni",
+      "kind": "mammal",
+      "last_seen": "1900",
+      "found": "2009",
+      "lost": "extinct"
+    },
+    {
+      "name": "Dactylopsila tatei",
+      "kind": "mammal",
+      "last_seen": "1932",
+      "found": "1992",
+      "lost": "time"
+    },
+    {
+      "name": "Diplogale hosei",
+      "kind": "mammal",
+      "last_seen": "1955",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Dipodomys insularis",
+      "kind": "mammal",
+      "last_seen": "1989",
+      "found": "2005",
+      "lost": "extinct"
+    },
+    {
+      "name": "Dobsonia chapmani",
+      "kind": "mammal",
+      "last_seen": "1975",
+      "found": "2001",
+      "lost": "extinct"
+    },
+    {
+      "name": "Ectophylla alba",
+      "kind": "mammal",
+      "last_seen": "1885",
+      "found": "1961",
+      "lost": "type"
+    },
+    {
+      "name": "Eupetaurus cinereus",
+      "kind": "mammal",
+      "last_seen": "1924",
+      "found": "1994",
+      "lost": "extinct"
+    },
+    {
+      "name": "Funisciurus duchaillui",
+      "kind": "mammal",
+      "last_seen": "1952",
+      "found": "1993",
+      "lost": "type"
+    },
+    {
+      "name": "Geocapromys ingrahami",
+      "kind": "mammal",
+      "last_seen": null,
+      "found": "1966",
+      "lost": "extinct"
+    },
+    {
+      "name": "Glischropus javanus",
+      "kind": "mammal",
+      "last_seen": "1939",
+      "found": "2004",
+      "lost": "time"
+    },
+    {
+      "name": "Gymnobelideus leadbeateri",
+      "kind": "mammal",
+      "last_seen": "1910",
+      "found": "1961",
+      "lost": "time"
+    },
+    {
+      "name": "Harpiola grisea",
+      "kind": "mammal",
+      "last_seen": "1872",
+      "found": "2002",
+      "lost": "type"
+    },
+    {
+      "name": "Hipposideros coronatus",
+      "kind": "mammal",
+      "last_seen": "1871",
+      "found": "2002",
+      "lost": "type"
+    },
+    {
+      "name": "Hipposideros marisae",
+      "kind": "mammal",
+      "last_seen": "1989",
+      "found": "2009",
+      "lost": "time"
+    },
+    {
+      "name": "Hipposideros ridleyi",
+      "kind": "mammal",
+      "last_seen": "1910",
+      "found": "1974",
+      "lost": "time"
+    },
+    {
+      "name": "Kerivoula africana",
+      "kind": "mammal",
+      "last_seen": null,
+      "found": "2000",
+      "lost": "time"
+    },
+    {
+      "name": "Latidens salimalii",
+      "kind": "mammal",
+      "last_seen": "1948",
+      "found": "1993",
+      "lost": "type"
+    },
+    {
+      "name": "Leptomys signatus",
+      "kind": "mammal",
+      "last_seen": "1936",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Macropus parma",
+      "kind": "mammal",
+      "last_seen": "1932",
+      "found": "1966",
+      "lost": "extinct"
+    },
+    {
+      "name": "Marmosa andersoni",
+      "kind": "mammal",
+      "last_seen": "1954",
+      "found": "1997",
+      "lost": "type"
+    },
+    {
+      "name": "Mesocapromys angelcabrerai",
+      "kind": "mammal",
+      "last_seen": "1979",
+      "found": "2004",
+      "lost": "extinct"
+    },
+    {
+      "name": "Microakodontomys transitorius",
+      "kind": "mammal",
+      "last_seen": "1993",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Microcebus myoxinus",
+      "kind": "mammal",
+      "last_seen": "1893",
+      "found": "1993",
+      "lost": "extinct"
+    },
+    {
+      "name": "Microtus bavaricus",
+      "kind": "mammal",
+      "last_seen": "1976",
+      "found": "2004",
+      "lost": "extinct"
+    },
+    {
+      "name": "Muntiacus montanus",
+      "kind": "mammal",
+      "last_seen": "1930",
+      "found": "2008",
+      "lost": "extinct"
+    },
+    {
+      "name": "Muntiacus rooseveltorum",
+      "kind": "mammal",
+      "last_seen": "1929",
+      "found": "1994",
+      "lost": "extinct"
+    },
+    {
+      "name": "Mustela nigripes",
+      "kind": "mammal",
+      "last_seen": "1975",
+      "found": "1981",
+      "lost": "extinct"
+    },
+    {
+      "name": "Myotis planiceps",
+      "kind": "mammal",
+      "last_seen": "1970",
+      "found": "2004",
+      "lost": "extinct"
+    },
+    {
+      "name": "Natalus primus",
+      "kind": "mammal",
+      "last_seen": "1919",
+      "found": "1992",
+      "lost": "extinct"
+    },
+    {
+      "name": "Neopteryx frosti",
+      "kind": "mammal",
+      "last_seen": "1939",
+      "found": "1985",
+      "lost": "type"
+    },
+    {
+      "name": "Nesolagus netscheri",
+      "kind": "mammal",
+      "last_seen": "1972",
+      "found": "2000",
+      "lost": null
+    },
+    {
+      "name": "Nesoromys ceramicus",
+      "kind": "mammal",
+      "last_seen": "1920",
+      "found": "1987",
+      "lost": "type"
+    },
+    {
+      "name": "Nesoryzomys fernandinae",
+      "kind": "mammal",
+      "last_seen": "1979",
+      "found": "1995",
+      "lost": "time"
+    },
+    {
+      "name": "Nesoryzomys swarthi",
+      "kind": "mammal",
+      "last_seen": "1906",
+      "found": "1997",
+      "lost": "extinct"
+    },
+    {
+      "name": "Nomascus nasutus",
+      "kind": "mammal",
+      "last_seen": "1965",
+      "found": "2002",
+      "lost": "extinct"
+    },
+    {
+      "name": "Nyctimene malaitensis",
+      "kind": "mammal",
+      "last_seen": "1968",
+      "found": "2004",
+      "lost": null
+    },
+    {
+      "name": "Onychogalea fraenata",
+      "kind": "mammal",
+      "last_seen": "1944",
+      "found": "1974",
+      "lost": "extinct"
+    },
+    {
+      "name": "Oreonax flavicauda",
+      "kind": "mammal",
+      "last_seen": "1926",
+      "found": "1974",
+      "lost": "extinct"
+    },
+    {
+      "name": "Oryzomys gorgasi",
+      "kind": "mammal",
+      "last_seen": "1971",
+      "found": "2001",
+      "lost": "type"
+    },
+    {
+      "name": "Otomops formosus",
+      "kind": "mammal",
+      "last_seen": "1939",
+      "found": "1990",
+      "lost": "type"
+    },
+    {
+      "name": "Parantechinus apicalis",
+      "kind": "mammal",
+      "last_seen": "1884",
+      "found": "1967",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pardofelis badia",
+      "kind": "mammal",
+      "last_seen": "1928",
+      "found": "1992",
+      "lost": "time"
+    },
+    {
+      "name": "Petaurus gracilis",
+      "kind": "mammal",
+      "last_seen": "1886",
+      "found": "1989",
+      "lost": null
+    },
+    {
+      "name": "Petinomys fuscocapillus",
+      "kind": "mammal",
+      "last_seen": "1889",
+      "found": "1989",
+      "lost": "type"
+    },
+    {
+      "name": "Phaenomys ferrugineus",
+      "kind": "mammal",
+      "last_seen": "1940",
+      "found": "1998",
+      "lost": "time"
+    },
+    {
+      "name": "Phoniscus papuensis",
+      "kind": "mammal",
+      "last_seen": "1897",
+      "found": "1981",
+      "lost": "time"
+    },
+    {
+      "name": "Phyllomys unicolor",
+      "kind": "mammal",
+      "last_seen": "1824",
+      "found": "2004",
+      "lost": "type"
+    },
+    {
+      "name": "Phyllonycteris aphylla",
+      "kind": "mammal",
+      "last_seen": "1898",
+      "found": "1957",
+      "lost": "extinct"
+    },
+    {
+      "name": "Plagiodontia aedium",
+      "kind": "mammal",
+      "last_seen": "1836",
+      "found": "1948",
+      "lost": "extinct"
+    },
+    {
+      "name": "Porcula salvania",
+      "kind": "mammal",
+      "last_seen": "1965",
+      "found": "1971",
+      "lost": "extinct"
+    },
+    {
+      "name": "Potorous gilbertii",
+      "kind": "mammal",
+      "last_seen": "1900",
+      "found": "1994",
+      "lost": "extinct"
+    },
+    {
+      "name": "Prionailurus planiceps",
+      "kind": "mammal",
+      "last_seen": "1985",
+      "found": "1995",
+      "lost": "time"
+    },
+    {
+      "name": "Prolemur simus",
+      "kind": "mammal",
+      "last_seen": "1955",
+      "found": "1986",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pseudantechinus mimulus",
+      "kind": "mammal",
+      "last_seen": "1906",
+      "found": "1967",
+      "lost": "type"
+    },
+    {
+      "name": "Pseudomys novaehollandiae",
+      "kind": "mammal",
+      "last_seen": "1887",
+      "found": "1967",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pteralopex anceps",
+      "kind": "mammal",
+      "last_seen": "1925",
+      "found": "1995",
+      "lost": "extinct"
+    },
+    {
+      "name": "Pteropus gilliardorum",
+      "kind": "mammal",
+      "last_seen": "1959",
+      "found": "1994",
+      "lost": "type"
+    },
+    {
+      "name": "Pteropus nitendiensis",
+      "kind": "mammal",
+      "last_seen": "1926",
+      "found": "2001",
+      "lost": null
+    },
+    {
+      "name": "Rattus giluwensis",
+      "kind": "mammal",
+      "last_seen": "1983",
+      "found": "2005",
+      "lost": "time"
+    },
+    {
+      "name": "Rhagomys rufescens",
+      "kind": "mammal",
+      "last_seen": "1917",
+      "found": "2003",
+      "lost": "extinct"
+    },
+    {
+      "name": "Rhinolophus maclaudi",
+      "kind": "mammal",
+      "last_seen": "1967",
+      "found": "2007",
+      "lost": "time"
+    },
+    {
+      "name": "Rhinolophus osgoodi",
+      "kind": "mammal",
+      "last_seen": "1939",
+      "found": "2003",
+      "lost": "type"
+    },
+    {
+      "name": "Rhinopithecus avunculus",
+      "kind": "mammal",
+      "last_seen": "1912",
+      "found": "1992",
+      "lost": "type"
+    },
+    {
+      "name": "Rhynchomys isarogensis",
+      "kind": "mammal",
+      "last_seen": "1981",
+      "found": "1988",
+      "lost": "time"
+    },
+    {
+      "name": "Rucervus eldii",
+      "kind": "mammal",
+      "last_seen": null,
+      "found": "1975",
+      "lost": "extinct"
+    },
+    {
+      "name": "Santamartamys rufodorsalis",
+      "kind": "mammal",
+      "last_seen": "1899",
+      "found": "2008",
+      "lost": "type"
+    },
+    {
+      "name": "Sminthopsis longicaudata",
+      "kind": "mammal",
+      "last_seen": "1935",
+      "found": "1984",
+      "lost": "extinct"
+    },
+    {
+      "name": "Sminthopsis psammophila",
+      "kind": "mammal",
+      "last_seen": "1894",
+      "found": "1969",
+      "lost": "extinct"
+    },
+    {
+      "name": "Solenodon cubanus",
+      "kind": "mammal",
+      "last_seen": "1890",
+      "found": "1975",
+      "lost": "extinct"
+    },
+    {
+      "name": "Solenodon paradoxus",
+      "kind": "mammal",
+      "last_seen": null,
+      "found": "2007",
+      "lost": "extinct"
+    },
+    {
+      "name": "Sus bucculentus",
+      "kind": "mammal",
+      "last_seen": "1892",
+      "found": "1995",
+      "lost": "type"
+    },
+    {
+      "name": "Tarsius pumilus",
+      "kind": "mammal",
+      "last_seen": "1921",
+      "found": "2009",
+      "lost": "extinct"
+    },
+    {
+      "name": "Tokudaia muenninki",
+      "kind": "mammal",
+      "last_seen": "1978",
+      "found": "2008",
+      "lost": "time"
+    },
+    {
+      "name": "Tolypeutes tricinctus",
+      "kind": "mammal",
+      "last_seen": "1973",
+      "found": "1993",
+      "lost": "extinct"
+    },
+    {
+      "name": "Viverra civettina",
+      "kind": "mammal",
+      "last_seen": "1971",
+      "found": "1987",
+      "lost": "extinct"
+    },
+    {
+      "name": "Zaglossus attenboroughi",
+      "kind": "mammal",
+      "last_seen": "1961",
+      "found": "2007",
+      "lost": "type"
+    },
+    {
+      "name": "Zyzomys pedunculatus",
+      "kind": "mammal",
+      "last_seen": "1966",
+      "found": "1996",
+      "lost": "extinct"
+    }
+  ]
+}

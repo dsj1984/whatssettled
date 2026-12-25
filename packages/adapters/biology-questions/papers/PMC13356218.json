@@ -1,0 +1,24 @@
+{
+  "year": "2026",
+  "doi": "10.1007/s11357-025-01964-4",
+  "title": "Open problems in ageing science: a roadmap for biogerontology",
+  "authors": "Talay et al.",
+  "published": "2025-11-08",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Aging",
+  "subfield": "1302",
+  "questions": {
+    "0": "Do fundamental ageing processes exist and if so, how do they synchronise ageing changes and promote age-related diseases?",
+    "1": "Which tissues, organs or cell types contribute more to ageing?",
+    "2": "Does somatic mutation accumulation cause ageing?",
+    "3": "What molecular and cellular processes modulate the pace of ageing in mammals?",
+    "4": "Which and when are senescent cells beneficial or detrimental?",
+    "5": "What mechanisms determine the longevity of long-lived species?",
+    "6": "Which ageing changes in model organisms also change in a similar way in humans?",
+    "7": "How can we reverse or restore cell function lost during ageing?",
+    "8": "How can we measure the extent and pace of changes in the homeodynamic space during ageing?",
+    "9": "How can we break through the current human lifespan ceiling of 122 years?",
+    "11": "Can we apply stem cell therapy based on our own young stem cells (e.g., from cord blood) to modulate ageing?"
+  }
+}

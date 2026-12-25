@@ -569,6 +569,7 @@ const OWN_PARTS: Readonly<
   species: { name: 'Mammal species', field: 'ecology' },
   evolution: { name: 'Evolution and behavior', field: 'ecology', openalex_id: 'subfields/1105' },
   ecosystems: { name: 'Ecosystems', field: 'ecology', openalex_id: 'subfields/2303' },
+  'lost-species': { name: 'Lost and rediscovered species', field: 'ecology' },
   animals: { name: 'Animals', field: 'ecology', openalex_id: 'subfields/1103' },
   'ancient-life': {
     name: 'Fossils and ancient life',
