@@ -224,7 +224,7 @@ test('a reader can report an error with or without a GitHub account', async ({ p
   await page.goto(PAGES.sources);
   const report = page.getByRole('link', { name: 'Report an error' });
   await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fsources$/);
-  const email = page.getByRole('link', { name: 'Report by email' });
+  const email = page.getByRole('link', { name: 'send an email' });
   await expect(email).toHaveAttribute('href', /^mailto:.*\?subject=.*%2Fsources$/);
   await page.goto(PAGES.about);
   await expect(page.locator('main a[href^="mailto:"]')).toBeVisible();

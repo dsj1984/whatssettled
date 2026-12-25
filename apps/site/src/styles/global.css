@@ -582,11 +582,21 @@ body[data-area="all"] {
     font-size: 0.875rem;
     color: var(--ink-2);
   }
+  /* The links on one side, the facts on the other, below each other on a phone. */
+  footer .wrap,
   footer ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 1.5rem;
-    margin-bottom: 0.25rem;
+    align-items: baseline;
+    gap: 0.25rem 1.5rem;
+  }
+  footer .wrap {
+    justify-content: space-between;
+  }
+  footer ul,
+  footer li,
+  footer p {
+    margin: 0;
   }
   footer li a {
     display: inline-block;
@@ -596,11 +606,6 @@ body[data-area="all"] {
   }
   footer li a:hover {
     text-decoration: underline;
-  }
-  footer .small {
-    margin: 0;
-    font-size: 0.875rem;
-    max-width: none;
   }
   /* A section's title, with the way to more of it on the other side. */
   .head {
@@ -1435,7 +1440,7 @@ body[data-area="all"] {
 
   /* home */
   /*
-   * The page is about 73rem tall on a desktop. A taller window shares its spare
+   * The page is about 71rem tall on a desktop. A taller window shares its spare
    * height between the parts. A shorter one gets none, to keep scrolling low.
    */
   main:has(.hero) {
@@ -1443,7 +1448,7 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 73rem) * 0.18, 3.5rem);
+      --air: clamp(0rem, (100vh - 71rem) * 0.18, 3.5rem);
     }
   }
   .hero {
