@@ -1872,8 +1872,9 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box with three well-known problems to try, one argued about, one answered and one open, each with a plain question, one card for each of the four areas, then links to disagreements, long waits and recent changes with one example each.
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the four areas, one short line with the number of problems, then links to disagreements, long waits and recent changes with one example each.
 - **Area card:** the ring with the words that name its list, then the largest fields, with the rest folded. The owner asked for a shorter page on 2026-12-24 and picked this one out of three. Nothing new goes on it unless something leaves.
+- **Top and note:** the owner asked on 2026-12-25 for a lower top part without examples under the search box, and for a short line under the cards that holds the total. It speaks of the problems on this site, names the period that "recently" means, and says that this is not medical advice. The rest is behind "How we count".
 - **Recent changes** have their own page, `/changes`, with the latest 50. It and the card hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
 - **Empty:** if nothing changed in 14 days, that page says "Nothing has moved since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
