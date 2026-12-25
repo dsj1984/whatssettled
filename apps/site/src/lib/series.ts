@@ -11,6 +11,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   gencc: 'genes',
   'mammal-diversity': 'species',
   itis: 'species',
+  'smithsonian-volcanoes': 'volcanoes',
+  uniprot: 'proteins',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

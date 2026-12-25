@@ -59,6 +59,13 @@ describe('createHttpClient', () => {
     expect((await http.get(URL_A)).body).toBe('id,title\n1,Ištunda');
   });
 
+  it('names the next page', async () => {
+    const link = '</list?page=1>; rel="prev", </list?page=3>; rel="next"';
+    const { http } = client([status(200, { link }), status(200)]);
+    expect((await http.get(URL_A)).next).toBe('https://a.example/list?page=3');
+    expect((await http.get(URL_A)).next).toBeNull();
+  });
+
   it('refuses a redirect to another host', async () => {
     const moved = status(200);
     Object.defineProperty(moved, 'url', { value: 'https://b.example/list' });

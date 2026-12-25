@@ -153,6 +153,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `smithsonian-volcanoes` | The web service of the Smithsonian's Global Volcanism Program, one request | Once a week | Pages for volcanoes that nobody saw erupt, positions | Root |
 | `pleiades` | The daily dump of the Pleiades gazetteer, one packed CSV | Once a week | Pages for ancient places whose site is lost, positions | Root |
 | `busy-beaver` | The table of holdouts on the wiki of bbchallenge, one page | Once a week | Pages for busy beaver numbers, positions | Root |
+| `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins that nobody has seen yet, positions | Root |
 | `arxiv-problems` | The API of DataCite, which holds arXiv's descriptions, 100 papers a request, for the papers that Left to Solve lists | Once a week | Pages for the problems those papers pose | Root |
 | `mathoverflow` | The API of Stack Exchange, about 50 requests, for the questions that Left to Solve lists | Once a week | Pages for well-regarded questions | Root |
 | `oeis` | None | Never fetched | Links only | None |
@@ -1527,6 +1528,8 @@ New results arrive without manual work: the planet catalogs are read every day, 
 
 As built on 2026-12-24: two lists of mammals for a third kind of page, "is this animal a species of its own?", and GenCC for genes and diseases. GenCC, the species pages, and the papers in fields 11, 13 and 28 are open. The maintainer approved gene pages on 2026-12-24. Conservation Evidence is out, because its license forbids commercial reuse. The two repeat projects cannot be read automatically, and FORRT lists many of the cancer repeats. All papers in genetics (field 13) and neuroscience (field 28) follow the rules for medicine, because several link genes to an illness and no subject of theirs says so. A paper about ecology or organisms is held back when any of its subjects is medical. The [audit](data-source-audit.md#gencc) has the numbers and the sources that were turned down.
 
+Since 2026-12-25 UniProt adds "Does the human protein X exist?". Evidence at protein level is `confirmed`. Evidence from the gene at work, or from related species, is `candidate`, because UniProt says that neither proves the protein. "Predicted" and "Uncertain" are `stated_open`. All 20,429 proteins are read, and the 1,761 that nobody has seen get a page. When one of them is seen, its page changes to confirmed. The owner wants the other 18,668 too. They wait until the rings of 6.5 count a large set of like entries as a group, and then `OPENS_SEEN` in the adapter is set to `true`. A trial on 2026-12-25 with all of them built 54,115 problems in 9,310 files, and a search loaded up to 11 KB more.
+
 **Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
 As built on 2026-12-24:
@@ -1882,7 +1885,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 - **One status per problem** (`lib/row-state.ts`). When the main parts differ and one is open, the status says "in part", with a count below it: "Settled in part. 1 part proved, 2 open." No record says which part is the best known, so none of them speaks for the whole. When none is open, the least certain one leads. The filters still find a problem by the status of any main part.
 - **Which way it went:** "Settled: yes" or "no" beside a yes-or-no question, and otherwise "proved", "disproved", "discarded" or "undecidable". Only where a source says so. Most say just "solved", and then so do we.
 - **Order:** exact alias, then title, then text. Featured problems win ties.
-- **Many of a kind:** detections, planets, particles, gene links and mammal species come by the hundred. A search that also finds other pages shows the first three of a kind and one link to the rest. Fields without a result are not offered.
+- **Many of a kind:** detections, planets, particles, gene links, mammal species, volcanoes and human proteins come by the hundred. A search that also finds other pages shows the first three of a kind and one link to the rest. Fields without a result are not offered.
 - **Questions:** when nothing has every word, words that only ask, such as "why does", are left out.
 - **Loading:** the box works at once. After 0.2 seconds the page says "Searching…" and hides the old list, which would read as the answer to the new question.
 - **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." Then up to ten closest matches, which share the rarest words of the search, with a line that they may not answer it. When too little is shared there are none, only the single words that would find something. Then a link to report a missing problem.
@@ -2063,6 +2066,7 @@ What each source's terms allow us to do:
 | ChronOntology | Names, places and dates (CC BY 4.0) | With credit | |
 | Stratigraphy chart, bbchallenge's wiki | Everything we read (CC BY 4.0) | With credit | |
 | Pleiades | Names and descriptions (CC BY 3.0) | With credit | |
+| UniProt | Names, genes, evidence and warnings (CC BY 4.0) | With credit | Copy what a protein does, or use the addresses that `robots.txt` closes |
 | Smithsonian's volcano list | Names, places, evidence (CC0) | With credit anyway | Fetch its web pages, which refuse programs. Use its web service |
 | PQShield's zoo, ngcc.dev | Names, counts, dates and severity | The same, with a link | Copy the text of an entry or a finding (CC BY-SA, and no license) |
 

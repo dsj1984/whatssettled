@@ -33,6 +33,8 @@ export interface HttpResponse {
   readonly status: number;
   readonly body: string;
   readonly etag: string | null;
+  /** The next page, where the server names it in a `Link` header. */
+  readonly next?: string | null;
 }
 
 export interface HttpClient {
@@ -89,6 +91,7 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
               status: response.status,
               body: await readBody(response, url),
               etag: response.headers.get('etag'),
+              next: nextPage(response.headers.get('link'), url),
             };
           }
           await response.body?.cancel();
@@ -105,6 +108,12 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
       }
     },
   };
+}
+
+/** `<https://a.example/list?cursor=b>; rel="next"`, the way RFC 8288 writes it. */
+function nextPage(link: string | null, url: string): string | null {
+  const target = /<([^>]*)>\s*;[^,]*\brel="?next"?/.exec(link ?? '')?.[1];
+  return target === undefined ? null : new URL(target, url).href;
 }
 
 /** `fetch` reports network failures as TypeError and timeouts as TimeoutError. */

@@ -11,6 +11,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'priority-lists',
   'smithsonian-volcanoes',
   'uk-research-questions',
+  'uniprot',
 ]);
 
 /** The problems whose wording comes from one of these sources. */
