@@ -1445,20 +1445,19 @@ body[data-area="all"] {
     max-width: 42rem;
     margin-inline: auto;
   }
-  /* home: an area, how much of one of its lists is settled, and its fields */
+  /* home: an area, how much of it is settled, and its fields */
   .areas {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
   }
-  /* The rows are shared, so rings, words and fields line up across the cards. */
   .areas > li {
     display: grid;
-    grid-row: span 4;
-    grid-template-rows: subgrid;
-    row-gap: 0;
+    grid-template: auto auto 1fr / 7.5rem minmax(0, 1fr);
+    column-gap: 1.125rem;
+    align-items: center;
     margin: 0;
-    padding: 1.5rem;
+    padding: 1.25rem 1.375rem;
     border: 1px solid color-mix(in srgb, var(--area) 24%, var(--card));
     border-radius: 1.75rem;
     background: linear-gradient(
@@ -1468,54 +1467,78 @@ body[data-area="all"] {
     );
   }
   .areas h3 {
-    margin: 0;
+    grid-column: 1 / -1;
+    margin: 0 0 0.75rem;
     font-size: 1.25rem;
     line-height: 1.2;
     letter-spacing: -0.02em;
     color: var(--area-ink);
   }
-  .areas .share {
-    max-width: 9.5rem;
-    margin-block: 0.75rem 1rem;
-  }
   /* The card has a color of its own, so the part that is not settled needs more of it. */
+  .areas .rest,
+  .areas .track {
+    --track: color-mix(in srgb, var(--area) 24%, var(--card));
+  }
   .areas .share .rest {
-    stroke: color-mix(in srgb, var(--area) 24%, var(--card));
+    stroke: var(--track);
   }
   .areas p {
     margin: 0;
     font-size: 0.9375rem;
     line-height: 1.4;
   }
-  .areas .says .small {
-    margin-top: 0.375rem;
-    font-size: 0.875rem;
-  }
-  /* Each divider is on the left of a link, and the edge cuts off the first of a line. */
   .areas .fields {
-    display: flex;
-    flex-wrap: wrap;
-    grid-row: 4;
-    align-content: start;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(5.625rem, 1fr));
+    grid-column: 1 / -1;
+    align-self: start;
+    gap: 0.375rem 0.875rem;
     margin-top: 1rem;
     padding-top: 0.75rem;
-    overflow: hidden;
     border-top: 1px solid color-mix(in srgb, var(--area) 24%, var(--card));
   }
   .areas .fields li {
-    position: relative;
-    left: -0.625rem;
-    margin: 0.3125rem 0;
-    padding-inline: 0.5625rem;
-    border-left: 1px solid color-mix(in srgb, var(--area) 45%, var(--card));
-    font-size: 0.8125rem;
-    line-height: 1.2;
+    align-self: end;
+    margin: 0;
   }
   .areas .fields a {
+    display: block;
+    padding-top: 0.125rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.25;
     color: var(--area-ink);
+    text-decoration: none;
+  }
+  .areas .fields a:hover {
     text-decoration: underline;
-    text-decoration-color: color-mix(in srgb, currentcolor 40%, transparent);
-    text-underline-offset: 0.25em;
+    text-underline-offset: 0.2em;
+  }
+  .areas .fields svg {
+    display: block;
+    width: 100%;
+    height: 3px;
+    margin-top: 0.1875rem;
+  }
+  .areas .track {
+    fill: var(--track);
+  }
+  .areas .settled-part {
+    fill: var(--area);
+  }
+  /* Wide enough for the fields beside the ring. */
+  @media (min-width: 72rem) {
+    .areas > li {
+      grid-template: auto 1fr / 7.5rem 9.5rem minmax(0, 1fr);
+    }
+    .areas .fields {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-column: 3;
+      align-self: center;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
   }
   .areas-note {
     max-width: none;
@@ -2171,9 +2194,6 @@ body[data-area="all"] {
     .waits-axis svg {
       grid-column: 1;
     }
-    .areas {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
     .band > .pattern {
       right: -4rem;
       width: 15rem;
@@ -2347,26 +2367,13 @@ body[data-area="all"] {
       margin: -0.25rem;
     }
     .areas > li {
-      grid-row: auto;
-      grid-template-rows: none;
       grid-template-columns: 6.25rem minmax(0, 1fr);
-      gap: 0 1rem;
+      column-gap: 1rem;
       padding: 1.125rem;
       border-radius: 1.375rem;
     }
     .areas h3 {
-      grid-column: 1 / -1;
       margin-bottom: 0.5rem;
-    }
-    .areas .share {
-      align-self: center;
-      margin: 0;
-    }
-    .areas > li > .says {
-      align-self: center;
-    }
-    .areas .fields {
-      grid-area: auto / 1 / auto / -1;
     }
     .two > div,
     .answer,

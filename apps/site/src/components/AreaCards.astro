@@ -1,7 +1,8 @@
 ---
 import { count } from '../explore/view.ts';
+import { SHORT_NAMES } from '../lib/areas.ts';
 import { activeProblems } from '../lib/lists.ts';
-import { areaShares, percentSettled } from '../lib/settled-share.ts';
+import { allShares, areaShares, percentSettled } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import Ring from './Ring.astro';
@@ -12,9 +13,21 @@ interface Props {
 }
 const total = activeProblems(siteIndex()).length;
 const shares = areaShares(siteIndex());
+const settledIn = new Map(
+  allShares(siteIndex()).areas.flatMap(({ shares }) =>
+    shares.map((share) => [share.field, percentSettled(share)]),
+  ),
+);
 const cards = Astro.props.areas.map((area) => ({
   ...area,
   share: shares.find((share) => share.area === area.slug),
+  fields: area.fields.map(({ id, name }) => ({
+    id,
+    name,
+    short: SHORT_NAMES[id] ?? name,
+    // Missing for a field with too few problems for a percentage.
+    percent: settledIn.get(id),
+  })),
 }));
 ---
 <section>
@@ -34,8 +47,17 @@ const cards = Astro.props.areas.map((area) => ({
             </>
           )}
           <ul class="fields">
-            {fields.map((field) => (
-              <li><a href={`/browse/field/${field.id}`}>{field.name}</a></li>
+            {fields.map(({ id, name, short, percent }) => (
+              <li>
+                <a href={`/browse/field/${id}`} title={short === name ? undefined : name}>
+                  {short}<span class="vh">{short !== name && ` (${name})`}{percent !== undefined && `, ${percent}% settled`}</span>
+                  <svg viewBox="0 0 100 3" preserveAspectRatio="none" aria-hidden="true">
+                    {percent === undefined
+                      ? <rect class="track" y="2" width="100" height="1" />
+                      : <><rect class="track" width="100" height="3" /><rect class="settled-part" width={percent} height="3" /></>}
+                  </svg>
+                </a>
+              </li>
             ))}
           </ul>
         </li>
@@ -43,7 +65,7 @@ const cards = Astro.props.areas.map((area) => ({
     }
   </ul>
   <p class="areas-note">
-    Browse <a class="total" href="/browse">all {count(total)} problems</a>, or see <a href="/settled">how many are settled</a> in each field.
+    Browse <a class="total" href="/browse">all {count(total)} problems</a>, or see <a href="/settled">how many are settled</a> in each field. Bars show the settled share.
     {shares[0] && `Recently means ${shares[0].period}.`}
     {shares.some(({ medical }) => medical) && 'Not medical advice.'}
     <a href="/how-it-works#how-much-is-settled">How we count</a>

@@ -60,6 +60,26 @@ export const AREAS: readonly Area[] = [
   },
 ];
 
+/** For the cards of the home page, where a field has the width of one word. */
+export const SHORT_NAMES: Readonly<Record<string, string>> = {
+  'computer-science': 'Computing',
+  physics: 'Physics',
+  materials: 'Materials',
+  'earth-science': 'Earth',
+  environment: 'Environment',
+  biology: 'Genetics',
+  'agriculture-and-biology': 'Agriculture',
+  pharmacology: 'Pharmacology',
+  'immunology-and-microbiology': 'Immunology',
+  'health-professions': 'Health care',
+  'veterinary-medicine': 'Veterinary',
+  'social-sciences': 'Social science',
+  'arts-and-humanities': 'Humanities',
+  business: 'Business',
+  'decision-sciences': 'Decisions',
+  economics: 'Economics',
+};
+
 /** The area of a field or a part of one, such as `mathematics/number-theory`. */
 export function areaOf(field: string | null | undefined): Area | null {
   const whole = field?.split('/')[0] ?? '';
