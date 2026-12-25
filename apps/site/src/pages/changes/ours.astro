@@ -1,4 +1,5 @@
 ---
+import DateLine from '../../components/DateLine.astro';
 import { count } from '../../explore/view.ts';
 import Page from '../../layouts/Page.astro';
 import { ownUpdates } from '../../lib/lists.ts';
@@ -17,6 +18,7 @@ const updates = ownUpdates(siteIndex()).slice(0, MOST_UPDATES);
       Statuses that changed because we read a source for the first time or named it differently.
       Nothing new happened to these problems. <a href="/changes">See recent changes</a>
     </p>
+    <DateLine asOf={siteIndex().asOf} />
   </div>
   <section>
     <h2 class="vh">Updates</h2>

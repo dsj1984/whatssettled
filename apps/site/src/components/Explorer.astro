@@ -13,6 +13,7 @@ import {
 } from '../explore/view.ts';
 import { buildRow, fieldCounts, type PageSlice, statusGroups } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
+import DateLine from './DateLine.astro';
 import FieldRings from './FieldRings.astro';
 import Pagination from './Pagination.astro';
 import SearchForm from './SearchForm.astro';
@@ -40,6 +41,7 @@ const fields = fieldCounts(index);
     <h1 id="explore-title">{title}</h1>
     <p id="explore-note" class="ask" hidden={!note}>{note}</p>
     <SearchForm big suggest={false} />
+    <DateLine asOf={index.asOf} />
   </div>
   <div id="explore-settled">
     {state.field && state.page === 1 && <FieldRings field={state.field} />}

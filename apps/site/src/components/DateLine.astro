@@ -1,0 +1,19 @@
+---
+import type { SourceCheck } from '../lib/page-dates.ts';
+import { formatDate, formatDateTime } from '../lib/text.ts';
+
+interface Props {
+  /** On a page about one problem: its sources, the one checked longest ago first. */
+  checks?: readonly SourceCheck[];
+  lastChanged?: string;
+  /** On every other page: when the last run finished. */
+  asOf?: string;
+}
+const { checks = [], lastChanged, asOf } = Astro.props;
+const oldest = checks[0]?.at;
+---
+<p class="dates">
+  {asOf && <span>Site last checked for updates <a href="/sources"><time datetime={asOf}>{formatDateTime(asOf)}</time></a></span>}
+  {oldest && <span><a href="#checked">Checked</a> <time datetime={oldest}>{formatDate(oldest)}</time></span>}
+  {lastChanged && <span>Changed <time datetime={lastChanged}>{formatDate(lastChanged)}</time></span>}
+</p>

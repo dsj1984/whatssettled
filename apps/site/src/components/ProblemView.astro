@@ -3,11 +3,13 @@ import { SITE_ORIGIN } from '@whatssettled/core';
 import Shell from '../layouts/Shell.astro';
 import { areaOf } from '../lib/areas.ts';
 import { reportUrl } from '../lib/links.ts';
+import { checksOf } from '../lib/page-dates.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
-import { formatDate, inlineToText } from '../lib/text.ts';
+import { formatDate, formatDateTime, inlineToText } from '../lib/text.ts';
 import type { ProblemView } from '../problem-pages/stored.ts';
 import Answer from './Answer.astro';
 import ContactEmail from './ContactEmail.astro';
+import DateLine from './DateLine.astro';
 import DifferNotes from './DifferNotes.astro';
 import Explanation from './Explanation.astro';
 import Finding from './Finding.astro';
@@ -47,6 +49,7 @@ const summary = page.question
       ? `${page.title}: ${listed.headline}`
       : `What has been claimed about ${page.title}, who checked it, and what is still open.`;
 const description = page.caution ? `${summary} ${page.caution}` : summary;
+const checks = checksOf(info.checks, page.dates.sources);
 /** More than this would push the rest of the page out of sight. */
 const MOST_ROWS = 4;
 const groups = [
@@ -126,6 +129,7 @@ const ENOUGH_TO_JUMP = 4;
       </p>
     )}
     {page.questionNote && <p class="small dim">{page.questionNote}</p>}
+    <DateLine checks={checks} lastChanged={page.dates.lastChanged} />
     </div>
 
     {finding && <Finding finding={finding} id={page.statements[0]?.id} />}
@@ -243,6 +247,17 @@ const ENOUGH_TO_JUMP = 4;
           </dd>
         </div>
         {page.credits && <div><dt>Facts from</dt><dd>{page.credits}</dd></div>}
+        {
+          checks.length > 0 && (
+            <div id="checked">
+              <dt>Last checked for updates</dt>
+              {checks.map(({ name, at }) => (
+                <dd>{name}: <time datetime={at}>{formatDateTime(at)}</time></dd>
+              ))}
+              <dd><a href="/sources">How often we check each source</a></dd>
+            </div>
+          )
+        }
       </dl>
       <p class="report">
         <a class="btn" href={reportUrl(page.path)}>Report an error</a>

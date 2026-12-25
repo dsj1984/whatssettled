@@ -2,6 +2,7 @@ import type { AreaSlug } from './area-names.ts';
 import { AREAS } from './areas.ts';
 import type { DataInfo, SiteIndex } from './dataset.ts';
 import { fieldGroups } from './lists.ts';
+import { type SourceCheck, sourceChecks } from './page-dates.ts';
 import { perIndex } from './per-index.ts';
 
 export interface AreaMenu {
@@ -36,9 +37,11 @@ export interface SiteInfo extends DataInfo {
   hasClaims: boolean;
   /** The fields in the header. */
   menu: AreaMenu[];
+  /** By source ID. A problem page names its sources and finds their dates here. */
+  checks: Record<string, SourceCheck>;
 }
 
 export function siteInfo(index: SiteIndex): SiteInfo {
   const { asOf, sample, hasClaims } = index;
-  return { asOf, sample, hasClaims, menu: areaMenu(index) };
+  return { asOf, sample, hasClaims, menu: areaMenu(index), checks: sourceChecks(index) };
 }

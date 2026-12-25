@@ -1,5 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import DateLine from '../components/DateLine.astro';
 import Section from '../components/Section.astro';
 import WaitBars from '../components/WaitBars.astro';
 import WaitList from '../components/WaitList.astro';
@@ -76,6 +77,7 @@ const outcomes = [
     <p class="ask">
       From the year a question was asked, or a drug was approved early, to the year it was answered.
     </p>
+    <DateLine asOf={siteIndex().asOf} />
   </div>
   <section class="prose">
     <p class="dim">

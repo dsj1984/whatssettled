@@ -317,3 +317,15 @@ test('a ring, its parts and its key open the problems they count', async ({ page
   await card.locator('.fields a').first().click();
   await expect(page).toHaveURL(/browse\/field\/mathematics$/);
 });
+
+test('a page says when its sources were checked and when it last changed', async ({ page }) => {
+  await page.goto(PAGES.problem);
+  const dates = page.locator('.dates');
+  await expect(dates).toContainText(/Checked \w{3} \d+, \d{4}/);
+  await expect(dates).toContainText(/Changed \w{3} \d+, \d{4}/);
+  await dates.getByRole('link').click();
+  await expect(page.locator('#checked')).toContainText('Formal Conjectures: ');
+
+  await page.goto(PAGES.field);
+  await expect(page.locator('.dates')).toContainText('Site last checked for updates');
+});
