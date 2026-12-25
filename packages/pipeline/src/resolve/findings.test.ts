@@ -280,7 +280,7 @@ describe('the field of a paper', () => {
   it('is medicine and not engineering when a paper is about both', () => {
     const biomedical = subject('22', '2204');
     expect(fieldIds(biomedical)[0]).toBe('engineering');
-    expect(fieldIds(biomedical, subject('27'))[0]).toBe('medicine');
+    expect(fieldIds(biomedical, subject('27', '2738'))[0]).toBe('medicine');
   });
 
   it('is held back in a field that is not open', () => {
