@@ -12,7 +12,7 @@ const { shares } = Astro.props;
   {
     shares.map((share) => (
       <li class="ring-card">
-        <Ring small share={share} id={`${share.field}-${share.unit.replaceAll(' ', '-')}`} />
+        <Ring small share={share} id={share.field} />
         <a class="title" href={`/browse/field/${share.field}`}>{share.name}</a>
         <a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% </span>{share.of}</a>
         <RingParts share={share} />

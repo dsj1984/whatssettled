@@ -8,7 +8,7 @@ import {
   statusGroups,
   withGroups,
 } from '../lib/lists.ts';
-import { allShares, ringFiles, settledShares } from '../lib/settled-share.ts';
+import { allShares, areaShares, fieldShares, ringFile } from '../lib/settled-share.ts';
 import { STATUS_GROUPS } from '../lib/status-groups.ts';
 import { states } from '../lib/testing.ts';
 import { buildCatalogFiles, type CatalogEntry } from './build.ts';
@@ -39,8 +39,7 @@ it('keeps every one of the 32 statuses there is room for', () => {
 });
 
 const entries = catalogEntries(states, fields);
-const rings = ringFiles(states, new Map(entries.map(({ row }, i) => [row.id, i])));
-const catalog = await serve(buildCatalogFiles(entries, fields, rings));
+const catalog = await serve(buildCatalogFiles(entries, fields, ringFile(states)));
 const view = (change: Partial<ExploreState>) => catalog.explore({ ...EVERYTHING, ...change });
 const find = async (q: string) => (await view({ q })).rows.map((row) => row.id);
 
@@ -150,24 +149,35 @@ describe('the parts of a ring', () => {
   const ids = new Set(fields.map(({ id }) => id));
   const open = (href: string) =>
     catalog.explore(parseState(new URL(href, 'https://site.invalid'), ids));
-  const shares = [...settledShares(states), ...allShares(states).areas.flatMap((a) => a.shares)];
+  const shares = [
+    ...areaShares(states).map((share) => ({ name: share.area, share })),
+    ...allShares(states).areas.flatMap(({ shares }) =>
+      shares.map((share) => ({ name: share.name, share })),
+    ),
+    ...fieldShares(states, 'mathematics').parts.map((share) => ({ name: share.name, share })),
+  ];
 
-  it.each(shares.map((share) => [share.unit, share.area, share] as const))(
-    '%s in %s open as many problems as they count',
-    async (_, __, share) => {
-      for (const { text, href } of share.parts) {
-        const counted = Number(text.split(' ')[0]?.replaceAll(',', ''));
-        if (!href) continue;
-        const { total, heading } = await open(href);
-        // Entries without a page are counted in the note above the list.
-        const elsewhere = Number(/(\d+) more have no page/.exec(heading.text)?.[1] ?? 0);
-        expect([text, total + elsewhere]).toEqual([text, counted]);
-      }
-    },
-  );
+  it.each(shares)('$name opens as many problems as it counts', async ({ share }) => {
+    expect((await open(share.href)).total).toBe(share.total);
+    for (const { text, href } of share.parts) {
+      const counted = Number(text.split(' ')[0]?.replaceAll(',', ''));
+      expect(href === null).toBe(counted === 0);
+      if (href) expect([text, (await open(href)).total]).toEqual([text, counted]);
+    }
+  });
 
-  it('ignores a ring that does not exist', async () => {
-    for (const ring of ['x', 'erdos.x', 'constructor', 'erdos.constructor']) {
+  it('are named after their place', async () => {
+    const { heading, ring } = await view({ ring: 'open.math' });
+    expect([heading.name, ring]).toEqual(Array(2).fill('Mathematics and computing: Not settled'));
+    const inField = await view({ ring: 'open', field: 'mathematics' });
+    expect([inField.heading.name, inField.ring]).toEqual([
+      'Mathematics: Not settled',
+      'Not settled',
+    ]);
+  });
+
+  it('are ignored when they do not exist', async () => {
+    for (const ring of ['x', 'constructor', '.math']) {
       expect((await view({ ring })).total).toBe((await view({})).total);
     }
   });

@@ -1,62 +1,135 @@
 import { expect, it } from 'vitest';
-import { SAMPLE_AS_OF } from '../fixtures/sample.ts';
 import { buildStates } from '../fixtures/states.ts';
 import { indexDataset } from './dataset.ts';
-import {
-  allShares,
-  fieldShares,
-  percentSettled,
-  settledShares,
-  whyNoShare,
-} from './settled-share.ts';
+import { activeProblems, familyGroups } from './lists.ts';
+import { allShares, areaShares, fieldShares, percentSettled, ringFile } from './settled-share.ts';
 import { states } from './testing.ts';
 
 const at = (area: string, index = states) =>
-  settledShares(index).find((share) => share.area === area) ?? expect.fail(`no ${area}`);
+  areaShares(index).find((share) => share.area === area) ?? expect.fail(`no ${area}`);
+const indexAt = (asOf: string, data = buildStates()) => indexDataset(data, { asOf, sample: true });
 
-it('counts yes and no as settled, and a proof nobody has read as open', () => {
-  expect(at('math')).toMatchObject({ settled: 3, fresh: 0, total: 7 });
-});
-
-it('counts planets that have no page', () => {
-  expect(at('physical')).toMatchObject({ settled: 54, fresh: 2, total: 55 });
-  expect(at('physical').parts).toEqual([
-    { part: 'done', text: '52 settled earlier', href: '/browse?ring=planets.earlier.physical' },
-    { part: 'fresh', text: '2 recently settled', href: '/browse?ring=planets.recent.physical' },
-    { part: 'rest', text: '1 not settled', href: '/browse?ring=planets.open.physical' },
+it('puts every problem of the site in a ring', () => {
+  const fields = allShares(states).areas.flatMap(({ shares }) => shares);
+  const inFields = new Set(fields.map(({ field }) => field));
+  expect(inFields).toContain('mathematics');
+  expect(ringFile(states).codes).toHaveLength(activeProblems(states).length);
+  expect(areaShares(states).map(({ area }) => area)).toEqual([
+    'math',
+    'physical',
+    'life',
+    'society',
   ]);
 });
 
-it('reads only the latest version of an entry, and none that left the list', () => {
+it('counts a clear yes or no as settled, and nothing else', () => {
+  const codes = ringFile(states).codes;
+  const settled = new Set(
+    activeProblems(states)
+      .filter((_, i) => codes[i] !== '0')
+      .map(({ id }) => id),
+  );
+  const inFamily = (slug: string) =>
+    familyGroups(states).find(({ filter }) => filter.group === slug)?.problems ?? [];
+  const clear = ['settled', 'held-up', 'did-not-hold-up'].flatMap(inFamily);
+  const unclear = new Set(
+    ['open', 'waiting', 'disputed', 'under-review'].flatMap(inFamily).map(({ id }) => id),
+  );
+  // A problem in both has a main part that is not settled.
+  expect(clear.some(({ id }) => unclear.has(id))).toBe(true);
+  for (const id of settled) expect([id, unclear.has(id)]).toEqual([id, false]);
+  const left = clear.filter(({ id }) => !unclear.has(id) && !settled.has(id));
+  // Someone claims a checked proof of each, and a list still calls it open.
+  expect(left.map(({ title }) => title)).toContain('Riemann hypothesis');
+  expect(left.every(({ id }) => ['P2', 'P3', 'P4', 'P8', 'P921'].includes(id))).toBe(true);
+});
+
+it('adds up, with the same three lines and one period for every ring', () => {
+  for (const share of areaShares(states)) {
+    const [done = 0, fresh = 0, rest = 0] = share.parts.map(({ text }) =>
+      Number.parseInt(text.replaceAll(',', ''), 10),
+    );
+    expect([done + fresh, fresh, done + fresh + rest]).toEqual([
+      share.settled,
+      share.fresh,
+      share.total,
+    ]);
+    expect(share.parts.map(({ text }) => text.replace(/^[\d,]+ /, ''))).toEqual([
+      'settled earlier',
+      'recently settled',
+      'not settled',
+    ]);
+    expect(share.period).toBe(at('math').period);
+  }
+});
+
+/** The answers of the Erdős list with a date, or read from a list without dates. */
+function solvedOn(date: string | null, asOf: string, openBefore = false) {
   const data = buildStates();
-  const [first, second] = data.source_records.filter((r) => r.source_id === 'exoplanet-eu');
-  const version = data.source_record_versions.find((v) => v.source_record_id === first?.id);
-  if (!first || !second || !version) expect.fail('no planets');
-  second.gone_at = SAMPLE_AS_OF;
-  data.source_record_versions.unshift({
-    ...version,
-    id: `${version.id}-newer`,
-    fields_json: { status: 'Retracted', year: '2026' },
-    observed_at: '2099-01-01T00:00:00Z',
-  });
-  const index = indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true });
-  expect(at('physical', index)).toMatchObject({ settled: 53, total: 54 });
-});
+  const solved = data.positions.filter(
+    (p) => p.source_id === 'erdos-db' && ['proved', 'disproved'].includes(p.value),
+  );
+  expect(solved).toHaveLength(2);
+  for (const position of solved) {
+    position.asserted_at = date;
+    if (date === null) position.source_id = 'formal-conjectures';
+    if (openBefore) {
+      const observed_at = '2020-01-01T00:00:00Z';
+      data.positions.push({ ...position, id: `${position.id}-old`, value: 'open', observed_at });
+    }
+  }
+  return at('math', indexAt(asOf, data));
+}
+const DAY = '2026-12-24T00:00:00Z';
 
-it('counts early approvals with a decision', () => {
-  expect(at('life')).toMatchObject({ settled: 2, fresh: 0, total: 4 });
-});
-
-it('counts a study as settled only when repeats by others agree', () => {
-  expect(at('society')).toMatchObject({ settled: 2, fresh: 0 });
-  expect(at('society').total).toBeGreaterThan(5);
+it('counts what was settled this year as recent', () => {
+  const { fresh } = solvedOn('2025-12-31', DAY);
+  expect(solvedOn('2026-02-01', DAY)).toMatchObject({ fresh: fresh + 2, period: 'in 2026' });
 });
 
 it('keeps last year as recent until the new one is 90 days old', () => {
-  const january = indexDataset(buildStates(), { asOf: '2027-01-02T00:00:00Z', sample: true });
-  expect(at('physical', january)).toMatchObject({ fresh: 2, period: 'since January 2026' });
-  const later = indexDataset(buildStates(), { asOf: '2027-05-02T00:00:00Z', sample: true });
-  expect(at('physical', later)).toMatchObject({ fresh: 0, period: 'in 2027' });
+  const january = solvedOn('2026-02-01', '2027-01-02T00:00:00Z');
+  expect(january).toMatchObject({ period: 'since January 2026' });
+  expect(january.fresh).toBeGreaterThanOrEqual(2);
+  expect(solvedOn('2026-02-01', '2027-05-02T00:00:00Z')).toMatchObject({
+    fresh: 0,
+    period: 'in 2027',
+  });
+});
+
+it('takes 90 days when enough was settled in them', () => {
+  const data = buildStates();
+  for (const position of data.positions.filter(({ value }) => value === 'proved')) {
+    position.source_id = 'erdos-db';
+    position.asserted_at = '2026-12-01';
+  }
+  const { own } = fieldShares(indexAt(DAY, data), 'mathematics/number-theory');
+  expect(own?.period).toBe('in the last 90 days');
+});
+
+it('dates an answer from a list without dates only when we saw it change', () => {
+  const { fresh } = solvedOn('2025-12-31', DAY);
+  const undated = solvedOn(null, DAY);
+  expect(undated.fresh).toBe(fresh);
+  expect(solvedOn(null, DAY, true)).toMatchObject({
+    settled: undated.settled,
+    fresh: fresh + 2,
+  });
+});
+
+it('gives a field its own ring and those of its parts', () => {
+  const { own, parts } = fieldShares(states, 'mathematics');
+  expect(own?.total).toBeGreaterThan(0);
+  expect(parts.length).toBeGreaterThan(0);
+  for (const part of parts) {
+    expect(part.field).toMatch(/^mathematics\//);
+    expect(part.total).toBeLessThan(own?.total ?? 0);
+  }
+});
+
+it('marks the rings that are about health', () => {
+  expect(at('life').medical).toBe(true);
+  expect(at('math').medical).toBe(false);
 });
 
 it('never rounds up to everything or down to nothing', () => {
@@ -64,61 +137,4 @@ it('never rounds up to everything or down to nothing', () => {
   expect(percentSettled({ settled: 1, total: 1000 })).toBe(1);
   expect(percentSettled({ settled: 0, total: 9 })).toBe(0);
   expect(percentSettled({ settled: 9, total: 9 })).toBe(100);
-});
-
-it('gives a field a ring only when a list has enough entries in it', () => {
-  expect(fieldShares(states, 'physics')).toMatchObject([
-    { field: 'physics', unit: 'reported planets', total: 55, medical: false },
-  ]);
-  expect(fieldShares(states, 'mathematics')).toEqual([]);
-  expect(whyNoShare(states, 'physics')).toBeNull();
-  expect(whyNoShare(states, 'mathematics')).toMatch(/too few/);
-  // A part without a ring says nothing, or every small list would.
-  expect(whyNoShare(states, 'mathematics/number-theory')).toBeNull();
-});
-
-it('shows a part in place of a field when the part holds every entry', () => {
-  const shares = fieldShares(states, 'mathematics', 5);
-  expect(shares.map(({ field }) => field)).toEqual(['mathematics/number-theory']);
-});
-
-it('marks the rings that are about health', () => {
-  expect(fieldShares(states, 'medicine', 1).some(({ medical }) => medical)).toBe(true);
-});
-
-it('puts every field either under its area or under those without a number', () => {
-  const { areas, without, tooFew } = allShares(states);
-  expect(areas.map(({ slug }) => slug)).toEqual(['physical']);
-  expect(without.map(({ id }) => id)).toContain('computer-science');
-  expect(tooFew.map(({ id }) => id)).toContain('mathematics');
-  expect([...without, ...tooFew].map(({ id }) => id)).not.toContain('physics');
-});
-
-it('leaves out computed results, whose list keeps almost only those that passed', () => {
-  expect(fieldShares(states, 'computer-science', 1)).toEqual([]);
-});
-
-it('uses the same three lines and one period for every list', () => {
-  const shares = settledShares(states);
-  for (const { parts } of shares) {
-    expect(parts.map(({ text }) => text.replace(/^[\d,]+ /, ''))).toEqual([
-      'settled earlier',
-      'recently settled',
-      'not settled',
-    ]);
-  }
-  expect(new Set(shares.map(({ period }) => period)).size).toBe(1);
-});
-
-it('takes 90 days when enough was settled in them, and the year otherwise', () => {
-  const data = buildStates();
-  const solved = data.positions.filter((p) => p.source_id === 'erdos-db' && p.value !== 'open');
-  const on = (date: string) => {
-    for (const position of solved) position.asserted_at = date;
-    const index = indexDataset(data, { asOf: '2026-12-24T00:00:00Z', sample: true });
-    return fieldShares(index, 'mathematics', 5)[0];
-  };
-  expect(on('2026-12-01')).toMatchObject({ fresh: 3, period: 'in the last 90 days' });
-  expect(on('2026-03-01')).toMatchObject({ fresh: 3, period: 'in 2026' });
-  expect(on('2025-12-31')).toMatchObject({ fresh: 0, period: 'in 2026' });
 });

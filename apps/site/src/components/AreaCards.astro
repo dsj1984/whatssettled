@@ -1,6 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
-import { percentSettled, settledShares } from '../lib/settled-share.ts';
+import { areaShares, percentSettled } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import Ring from './Ring.astro';
@@ -9,7 +9,7 @@ import RingParts from './RingParts.astro';
 interface Props {
   areas: readonly AreaMenu[];
 }
-const shares = settledShares(siteIndex());
+const shares = areaShares(siteIndex());
 const cards = Astro.props.areas.map((area) => ({
   ...area,
   share: shares.find((share) => share.area === area.slug),
@@ -44,8 +44,8 @@ const cards = Astro.props.areas.map((area) => ({
     shares.length > 0 && (
       <div class="areas-note">
         <p>
-          Each ring is one list, not the whole area. Settled can mean yes or no, and
-          recently means {shares[0]?.period}.
+          Each ring counts every problem on this site in that area, not all of science.
+          Settled can mean yes or no, and recently means {shares[0]?.period}.
           <a href="/settled">All fields</a>, <a href="/how-it-works#how-much-is-settled">how we count</a>.
           {shares.some(({ medical }) => medical) && ` ${NOT_MEDICAL_ADVICE}`}
         </p>

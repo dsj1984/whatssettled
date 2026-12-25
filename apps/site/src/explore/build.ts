@@ -95,7 +95,7 @@ function exactFiles(entries: readonly CatalogEntry[]): ExactFile[] {
 export function buildCatalogFiles(
   entries: readonly CatalogEntry[],
   fields: CatalogMeta['fields'],
-  rings: readonly { slug: string; file: RingFile }[] = [],
+  rings?: RingFile,
 ): Map<string, string | Uint8Array> {
   const files = new Map<string, string | Uint8Array>();
   for (let n = 0; n * ROWS_PER_FILE < entries.length; n++) {
@@ -110,7 +110,7 @@ export function buildCatalogFiles(
     files.set(`exact/${i}.json`, JSON.stringify(file));
   });
 
-  for (const { slug, file } of rings) files.set(`rings/${slug}.json`, JSON.stringify(file));
+  if (rings) files.set('rings.json', JSON.stringify(rings));
 
   const { compare } = new Intl.Collator('en', { numeric: true });
   const byName = new Int32Array(entries.length);
@@ -155,7 +155,6 @@ export function buildCatalogFiles(
       ...Object.entries(FAMILY_NOTES).map(([slug, note]) => [`group/${slug}`, note]),
     ]),
     exactFiles: exact.length,
-    rings: rings.map(({ slug }) => slug),
     split: words.split,
   };
   return new Map<string, string | Uint8Array>([

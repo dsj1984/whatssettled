@@ -123,13 +123,12 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   color.
 - Never add marks up: no totals, percentages or progress bars. The two exceptions, the
   rings and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
-- A ring (`Ring`) shows how much of one list is settled. It needs a list that keeps its
-  open entries, at least 50 of them in that field, and words beside it that name the list.
-  A whole field without one shows the dotted ring (`NoRing`) and the reason. The solid
-  part is settled, the striped part was settled recently, and the color is the area.
+- A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
+  field. Say near it that it counts our problems, not a whole science. The solid part is
+  settled, the striped part was settled recently, and the color is the area.
 - Every ring has its own key beside it (`RingParts`), and `whatARingIs` stands before
   the first one of a page. The home page leaves that
-  sentence out, to stay calm. The key has the same three lines for every list.
+  sentence out, to stay calm. The key has the same three lines everywhere.
 - Always show the empty ones. What is missing is information.
 - Headlines come from `packages/core`. Do not write one by hand.
 

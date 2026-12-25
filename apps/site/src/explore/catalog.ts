@@ -1,4 +1,5 @@
 import { normalizeAlias } from '@whatssettled/core/text';
+import { AREA_NAMES, type AreaSlug } from '../lib/area-names.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
 import {
   CATALOG,
@@ -16,7 +17,7 @@ import {
   wordsOf,
 } from './files.ts';
 import { type ExploreState, hrefOf, PAGE_SIZE } from './state.ts';
-import { count, type FieldCount, type Row, resultsFor } from './view.ts';
+import { type FieldCount, type Row, resultsFor } from './view.ts';
 
 export interface ExploreResult {
   total: number;
@@ -179,39 +180,26 @@ export class Catalog {
 
   /** The problems behind a part of a ring, and what to call them. */
   async #ring(state: ExploreState) {
-    const [slug = '', part = 'all', area] = state.ring?.split('.') ?? [];
-    const codes = Object.hasOwn(RING_PARTS, part) && RING_PARTS[part];
-    if (!codes || !this.meta.rings.includes(slug)) return null;
-    const file = await this.#json<RingFile>(`rings/${slug}.json`);
-    const rows = new Set<number>();
-    let row = 0;
-    file.rows.forEach((gap, i) => {
-      row += gap;
-      if (codes.includes(file.codes[i] ?? '')) rows.add(row);
-    });
-    const period = file.periods[part.endsWith('90') ? 1 : 0];
-    const words = part.startsWith('recent')
-      ? ['recently settled', `Settled ${period?.text}.`]
+    const [part = '', area] = state.ring?.split('.') ?? [];
+    const wanted = Object.hasOwn(RING_PARTS, part) && RING_PARTS[part];
+    if (!wanted) return null;
+    const { codes, periods } = await this.#json<RingFile>('rings.json');
+    const period = periods[part.endsWith('90') ? 1 : 0];
+    const [words, text] = part.startsWith('recent')
+      ? ['Recently settled', `Settled ${period?.text}.`]
       : part.startsWith('earlier')
-        ? ['settled earlier', `Settled ${period?.before}, or without a date.`]
-        : part === 'open'
-          ? ['not settled', '']
-          : [part === 'settled' ? 'settled' : '', ''];
-    const missing = [...codes].reduce((sum, code) => sum + (file.missing[Number(code)] ?? 0), 0);
-    const isAlone = !state.q && !state.group && !state.status && state.with.length === 0;
-    const unit = `${file.unit.charAt(0).toUpperCase()}${file.unit.slice(1)}`;
+        ? ['Settled earlier', `Settled ${period?.before}, or without a date.`]
+        : [{ open: 'Not settled', settled: 'Settled' }[part] ?? '', ''];
+    const inArea = Object.hasOwn(AREA_NAMES, area ?? '') && AREA_NAMES[area as AreaSlug];
+    const field = this.meta.fields.find(({ id }) => id === state.field)?.name;
+    const named = (place: string | false | undefined) => [place, words].filter(Boolean).join(': ');
     return {
-      rows,
+      has: (row: number) => wanted.includes(codes[row] ?? ''),
       area,
-      name: words[0] ? `${unit}, ${words[0]}` : unit,
-      text: [
-        words[1],
-        missing > 0 && file.elsewhere && isAlone
-          ? `${count(missing)} more have no page here. They are ${file.elsewhere}.`
-          : '',
-      ]
-        .filter(Boolean)
-        .join(' '),
+      name: named(inArea || field) || 'All problems',
+      // The field has a chip of its own.
+      chip: named(inArea),
+      text,
     };
   }
 
@@ -240,7 +228,7 @@ export class Catalog {
     let seenStatuses = 0;
     const shown = candidates.filter((row) => {
       if (((having[row] ?? 0) & wanted) !== wanted) return false;
-      if (ring && !ring.rows.has(row)) return false;
+      if (ring && !ring.has(row)) return false;
       const own = columns.fields.subarray(fieldStart[row], fieldStart[row + 1]);
       if (ring?.area && !own.some((f) => fields[f]?.area === ring.area)) return false;
       const inField = field < 0 || own.includes(field);
@@ -263,7 +251,7 @@ export class Catalog {
       pages,
       heading:
         ring && !state.q ? { name: ring.name, text: ring.text } : headingOf(state, this.meta),
-      ring: ring?.name,
+      ring: ring?.chip,
       fields: fields.map((f, i) => ({ ...f, count: perField[i] ?? 0 })),
       emptyStatuses: new Set(
         STATUS_GROUPS.filter((_, i) => (seenStatuses & (1 << i)) === 0).map((g) => g.slug),
