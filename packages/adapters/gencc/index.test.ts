@@ -35,13 +35,15 @@ describe('gencc', () => {
     expect(facts.every((each) => each.page?.subfields.includes('2716'))).toBe(true);
   });
 
-  it('leaves out a link that one group alone supports, and keeps one that it rejects', () => {
+  it('leaves out a link that one group alone finds likely, and keeps one that it is sure about', () => {
     const alone = facts.filter(
       (each) => facts.filter((other) => other.page?.key === each.page?.key).length === 1,
     );
     expect(alone.length).toBeGreaterThan(0);
     for (const { positions } of alone) {
-      expect(positions[0]?.original_word).toMatch(/^(?:Refuted|Disputed) Evidence$/);
+      expect(positions[0]?.original_word).toMatch(
+        /^(?:Definitive|Strong|(?:Refuted|Disputed) Evidence)$/,
+      );
     }
   });
 

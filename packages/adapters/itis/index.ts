@@ -109,7 +109,7 @@ function animalKeyOfTarget(species: string | null, docs: readonly Name[]): strin
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   // Which names to look for changes on our side, so there is nothing to compare.
   probe: async () => null,
@@ -172,5 +172,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => namesIn(item).docs,
-  guards: { minRecords: 500, maxChangePct: 10, maxGonePct: 10 },
+  guards: { minRecords: 4000, maxChangePct: 10, maxGonePct: 10 },
 });

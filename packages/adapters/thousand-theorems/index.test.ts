@@ -50,7 +50,7 @@ it('keeps two theorems of one Wikidata entry apart', () => {
   expect(factsOf(itemOf('Q4724004A')).page?.key).toBe('theorem:Q4724004A');
 });
 
-it('opens no page for a theorem about the world, unless it has a formal proof', () => {
+it('says what a proof covers when the theorem is about the world, unless it is a formal one', () => {
   const item = itemOf('Q184410');
   const as = (subject: string, body = item.body) =>
     factsOf({
@@ -58,7 +58,14 @@ it('opens no page for a theorem about the world, unless it has a formal proof', 
       body: body.replace(/msc_classification: .*/, `msc_classification: ${subject}`),
     });
   const bare = item.body.replace(/^rocq:[\s\S]*?(?=^---|(?![\s\S]))/m, '');
-  expect(as('"81"').page).not.toBeNull();
-  expect(as('"81"', bare).page).toBeNull();
-  expect(as("'05'", bare).page).not.toBeNull();
+  const contextOf = (facts: ReturnType<typeof factsOf>) => facts.statements[0]?.context_json;
+  expect(contextOf(as('"81"', bare))).toMatchObject({
+    facts: [{ value: expect.stringContaining('model') }],
+  });
+  expect(contextOf(as('"81"'))).toEqual({});
+  expect(contextOf(as("'05'", bare))).toEqual({});
+  expect(as('"00"', bare).page?.subfields).toEqual(['2610']);
+  // The Coase theorem.
+  const argued = bare.replace('Q184410', 'Q1050037');
+  expect(as('"91"', argued).page).toBeNull();
 });

@@ -26,8 +26,11 @@ function factsOf(id: string) {
 }
 
 describe('exoplanet-eu', () => {
-  it('adds to the page of a confirmed planet, and opens one only for a planet in doubt', () => {
-    expect(factsOf('51 Peg b').page?.opens).toBe(false);
+  it('opens a page for a planet that no other catalog has, unless it is only a candidate', () => {
+    expect(factsOf('51 Peg b').page?.opens).toBe('alone');
+    const candidate = records.find((each) => each.fields.status === 'Candidate');
+    if (!candidate) throw new Error('No candidate');
+    expect(emitFacts(adapter, candidate).page?.opens).toBe(false);
     expect(factsOf('GJ 581 g').page?.opens).toBe('alone');
   });
 

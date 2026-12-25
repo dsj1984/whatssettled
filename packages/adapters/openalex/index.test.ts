@@ -25,6 +25,15 @@ describe('openalex', () => {
     expect(JSON.stringify(work)).not.toContain('score');
   });
 
+  it('knows a paper by the number it had before two entries were joined', () => {
+    const page = JSON.parse(item.body);
+    const [work] = page.results;
+    const merged_ids = [{ id: 'https://openalex.org/W1', merge_into_id: work.id }];
+    const body = JSON.stringify({ meta: { merged_ids }, results: [work] });
+    const [now, old] = readItem(adapter, { ...item, body });
+    expect(old).toMatchObject({ native_id: 'W1', url: work.id, fields: now?.fields });
+  });
+
   it('asks about a hundred papers at a time, and only about those we list', async () => {
     const asked: URL[] = [];
     const http = {

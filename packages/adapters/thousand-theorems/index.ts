@@ -37,14 +37,43 @@ const fieldsSchema = z.object({
 
 /**
  * Physics, economics and engineering, and `00`, which the list uses for physics too.
- * A theorem there rests on a model of the world, so "proved" would say too much about it.
- * One with a formal proof is exact enough. Information theory, `94`, is mathematics.
+ * A theorem there follows from a model of the world, and its page says so. One with a formal
+ * proof is exact enough. Information theory, `94`, is mathematics.
  */
 const RESTS_ON_A_MODEL = /^(?:00|7\d|8\d|9[0-3])$/;
 
+const ABOUT_THE_MODEL =
+  'It follows from the assumptions of a model. The proof does not show that the world always meets them.';
+
+/**
+ * Called theorems, and argued about: a principle, a rule of thumb, or a proof that covers only
+ * part of what the name stands for. With a formal proof one gets a page all the same.
+ */
+const NOT_QUITE_PROVED: ReadonlySet<string> = new Set([
+  'Q1050037', // Coase theorem
+  'Q1376515', // No-hair theorem
+  'Q17002391', // Arrow-Lind theorem
+  'Q2733672', // Price's theorem
+  'Q4713046', // Alchian–Allen theorem
+  'Q5136698', // Cluster decomposition theorem
+  'Q6760432', // Marginal value theorem
+  'Q7644264', // Supersymmetry nonrenormalization theorems
+  'Q899853', // H-theorem
+]);
+
+/** OpenAlex: Mathematical Physics. The list files most of physics under "general". */
+const PHYSICS = '2610';
+/** The one in `00` that is about something else, which is optimization. */
+const NO_FREE_LUNCH = 'Q7045226';
+
+function subfieldOf(id: string, subject: string): string {
+  if (id === NO_FREE_LUNCH) return 'msc:90';
+  return subject === '00' ? PHYSICS : `msc:${subject}`;
+}
+
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const [, head = ''] = /^---\r?\n(.*?)\r?\n---\s*$/s.exec(item.body.trim()) ?? [];
@@ -74,8 +103,9 @@ export const adapter = defineAdapter({
 
   emit(record) {
     const { article, subject, formalized } = fieldsSchema.parse(record.fields);
-    if (RESTS_ON_A_MODEL.test(subject) && formalized.length === 0) return {};
     const key = record.native_id;
+    const isAboutAModel = RESTS_ON_A_MODEL.test(subject) && formalized.length === 0;
+    if (isAboutAModel && NOT_QUITE_PROVED.has(key)) return {};
     const name = record.title ?? key;
     // Several theorems share a name, and the article says which one it is.
     const title = article?.startsWith(`${name} (`) ? article : name;
@@ -90,7 +120,7 @@ export const adapter = defineAdapter({
         title,
         names: [...names],
         label: 'The theorem',
-        subfields: [`msc:${subject}`],
+        subfields: [subfieldOf(key, subject)],
       },
       statements: [
         {
@@ -103,7 +133,12 @@ export const adapter = defineAdapter({
           body: null,
           identity_text: `theorem:${key}`,
           lean_name: null,
-          context_json: {},
+          context_json: isAboutAModel
+            ? {
+                facts: [{ name: 'What the proof covers', value: ABOUT_THE_MODEL }],
+                our_words: true,
+              }
+            : {},
           license_spdx: null,
         },
       ],

@@ -35,8 +35,11 @@ it('repeats how good the evidence is', () => {
   expect(named('Chaine des Puys').positions).toMatchObject([{ value: 'confirmed' }]);
 });
 
-it('opens no page for a volcano that somebody saw erupt', () => {
-  expect(named('Vesuvius').page).toMatchObject({ opens: false });
+it('counts an eruption that somebody saw as confirmed', () => {
+  expect(named('Vesuvius')).toMatchObject({
+    page: { opens: true },
+    positions: [{ value: 'confirmed', original_word: 'Eruption Observed' }],
+  });
 });
 
 it('puts a name in its usual order, and leaves claims to a territory out of the title', () => {

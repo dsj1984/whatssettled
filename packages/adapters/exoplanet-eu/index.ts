@@ -21,8 +21,11 @@ const POSITIONS = {
   Retracted: 'refuted',
 } as const;
 
-/** Words that give a planet a page of its own. The others add to a page that is there. */
-const QUESTIONED: readonly string[] = ['Unconfirmed', 'Controversial', 'Retracted'];
+/**
+ * Words that give a planet a page of its own when NASA does not list it. There are thousands
+ * of candidates, and those only add to a page that is there.
+ */
+const OPENS: readonly string[] = ['Confirmed', 'Unconfirmed', 'Controversial', 'Retracted'];
 
 /** Comets, moons and visitors from other stars are listed too, and are no planets. */
 const NO_PLANET = /^(?:Exocomet|Exomoon|ISO) /;
@@ -46,7 +49,7 @@ const list = (value: string | undefined) =>
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   probe: async () => null,
 
   parse(item) {
@@ -111,7 +114,7 @@ export const adapter = defineAdapter({
       keys,
       star,
       period_days,
-      opens: QUESTIONED.includes(status) ? 'alone' : false,
+      opens: OPENS.includes(status) ? 'alone' : false,
       facts: [
         ['How it was found', method],
         ['First reported', year],

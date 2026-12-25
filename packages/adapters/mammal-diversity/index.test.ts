@@ -23,9 +23,13 @@ describeAdapterContract(adapter, {
 });
 
 describe('mammal-diversity', () => {
-  it('keeps only species whose standing is or was in question', () => {
-    expect(find('Giraffa reticulata')).toBeDefined();
-    expect(find('Panthera leo')).toBeUndefined();
+  it('reads species in question and those that nobody doubts', () => {
+    const verdictOn = (name: string) => {
+      const record = find(name);
+      return record && emitFacts(adapter, record).positions[0]?.value;
+    };
+    expect(verdictOn('Giraffa reticulata')).toBeDefined();
+    expect(verdictOn('Panthera leo')).toBe('confirmed');
   });
 
   it('leaves out two species that share author, year, family and last word', () => {
