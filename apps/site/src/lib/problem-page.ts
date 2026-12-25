@@ -26,6 +26,7 @@ import { buildFinding, evidenceNotice, type Finding, type Notice } from './findi
 import { buildListed, type Listed } from './listed.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
+import { headlineText } from './settled-answer.ts';
 import {
   actorName,
   buildCell,
@@ -496,7 +497,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       id: s.id,
       label: s.label,
       plain: plain.get(s.id) ?? null,
-      headline: headlineOf(index, s).headline_text,
+      headline: headlineText(index, s),
       status: groupOf(s),
       formal: formalTexts(index, s),
       claims: links.map((l) => {

@@ -34,7 +34,10 @@ describe('a page that rests on lists', () => {
   it('has no second box about the disagreement, and still counts as one', () => {
     const page = buildProblemPage(states, problemOf('P1200'));
     expect(page).toMatchObject({ finding: null, differ: [] });
-    expect(buildRow(states, problemOf('P1200'))).toMatchObject({ by: null, disagreement: true });
+    expect(buildRow(states, problemOf('P1200'))).toMatchObject({
+      by: null,
+      disagreement: 'Sources disagree',
+    });
   });
 
   it('gives the wording of a question, or says that we may not copy it', () => {

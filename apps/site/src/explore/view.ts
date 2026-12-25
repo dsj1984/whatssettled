@@ -19,9 +19,12 @@ export interface Row {
   question: string | null;
   /** Who reported a finding, and when. Null for a question that nobody owns. */
   by: string | null;
-  /** Places in STATUS_GROUPS. A problem with several parts can have several. */
+  /** Places in STATUS_GROUPS, for the filters. A problem with several parts can have several. */
   statuses: number[];
-  disagreement: boolean;
+  /** The one status that the list shows: a slug in STATUS_GROUPS, its words, and a line below. */
+  state: { icon: string; text: string; note: string | null };
+  /** Why its sources differ, in a few words. Null when they do not. */
+  disagreement: string | null;
   fields: string[];
   /** Where its first field belongs. Null for a field that no area has. */
   area: AreaSlug | null;
@@ -64,12 +67,12 @@ export function areaDot(area: AreaSlug | null): string {
 }
 
 function statesHtml(row: Row): string {
-  const statuses = row.statuses.flatMap((i) => {
-    const group = STATUS_GROUPS[i];
-    return group ? [`<li>${iconSvg(group.slug)}${escapeHtml(group.short)}</li>`] : [];
-  });
-  return `<ul class="states" aria-label="Status">${statuses.join('')}${
-    row.disagreement ? `<li class="kind">${iconSvg('a-disagreement')}Sources disagree</li>` : ''
+  const { icon, text, note } = row.state;
+  const below = note ? `<small>${escapeHtml(note)}</small>` : '';
+  return `<ul class="states" aria-label="Status"><li>${iconSvg(icon)}<span>${escapeHtml(text)}${below}</span></li>${
+    row.disagreement
+      ? `<li class="kind">${iconSvg('a-disagreement')}${escapeHtml(row.disagreement)}</li>`
+      : ''
   }</ul>`;
 }
 

@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest';
-import { STATUS_GROUPS } from '../lib/status-groups.ts';
 import { EVERYTHING } from './state.ts';
 import {
   chipsHtml,
@@ -27,7 +26,8 @@ const row: Row = {
   title: '<img src=x>',
   question: 'Is "a" < b?',
   statuses: [5, 10],
-  disagreement: true,
+  state: { icon: 'settled', text: 'Settled in part', note: '1 part proved, 2 open' },
+  disagreement: '2 lists still say open',
   fields: ['Logic & sets'],
   area: 'math',
   science: 'm',
@@ -36,13 +36,13 @@ const row: Row = {
 };
 
 describe('a row', () => {
-  it('escapes text and names every status in words', () => {
+  it('escapes text and says one status, with a word on its parts', () => {
     const html = rowHtml(row);
     expect(html).not.toContain('<img');
     expect(html).toContain('Is &quot;a&quot; &lt; b?');
     expect(html).toContain('Logic &amp; sets');
-    for (const i of row.statuses) expect(html).toContain(STATUS_GROUPS[i]?.short);
-    expect(html).toContain('Sources disagree');
+    expect(html).toContain('Settled in part<small>1 part proved, 2 open</small>');
+    expect(html).toContain('2 lists still say open');
   });
 });
 

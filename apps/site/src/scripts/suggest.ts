@@ -1,6 +1,5 @@
 import type { Catalog } from '../explore/catalog.ts';
 import { areaDot, iconSvg, type Row } from '../explore/view.ts';
-import { STATUS_GROUPS } from '../lib/status-groups.ts';
 
 // Offers problems below the search box while the reader types.
 
@@ -37,12 +36,11 @@ function option(text: string, path: string, row?: Row): HTMLLIElement {
     name.append(field);
   }
   item.append(name);
-  const group = STATUS_GROUPS[row?.statuses[0] ?? -1];
-  if (row && group) {
+  if (row) {
     const state = document.createElement('span');
     state.className = 'state';
-    state.innerHTML = iconSvg(group.slug);
-    state.append(row.statuses.length > 1 ? `${group.short}, in part` : group.short);
+    state.innerHTML = iconSvg(row.state.icon);
+    state.append(row.state.text);
     item.append(state);
   }
   return item;

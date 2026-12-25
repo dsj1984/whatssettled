@@ -796,6 +796,13 @@ body[data-area="all"] {
     line-height: 1.35;
     color: var(--ink-2);
   }
+  .states li:has(small) {
+    align-items: start;
+  }
+  .states small {
+    display: block;
+    font-size: inherit;
+  }
   .kind,
   .states .kind {
     color: var(--ink);

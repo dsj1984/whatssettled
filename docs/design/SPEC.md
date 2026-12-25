@@ -1870,7 +1870,9 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Search ([mockup](mockups/search.html))
 
 - **Purpose:** find the right problem, and separate problems with similar names.
-- **Each result:** title, one-line question, field, and the status of its main parts as marks with words. Disagreement note if any.
+- **Each result:** title, one-line question, field, one status as a mark with words, and why its sources differ if they do.
+- **One status per problem** (`lib/row-state.ts`). When the main parts differ and one is open, the status says "in part", with a count below it: "Settled in part. 1 part proved, 2 open." No record says which part is the best known, so none of them speaks for the whole. When none is open, the least certain one leads. The filters still find a problem by the status of any main part.
+- **Which way it went:** "Settled: yes" or "no" beside a yes-or-no question, and otherwise "proved", "disproved", "discarded" or "undecidable". Only where a source says so. Most say just "solved", and then so do we.
 - **Order:** exact alias, then title, then text. Featured problems win ties.
 - **Loading:** the box works at once, and the old list fades until the new one is there.
 - **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." Then links to browse, and to report a missing problem.

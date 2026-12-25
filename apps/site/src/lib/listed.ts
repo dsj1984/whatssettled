@@ -2,6 +2,7 @@ import { factsOf, type Problem, type StatementFact, type Tier } from '@whatssett
 import { must, type SiteIndex } from './dataset.ts';
 import { currentPositions, positionWord, speakerName } from './disagreements.ts';
 import { type Finding, noticeOf } from './finding.ts';
+import { headlineText } from './settled-answer.ts';
 import { headlineOf, partyOf } from './status.ts';
 import { type StatusMark, statusOfRule } from './status-kinds.ts';
 import { capitalize, formatDate } from './text.ts';
@@ -155,7 +156,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const [statement] = index.statementsByProblem.get(problem.id) ?? [];
   if (!statement || !isListed(index, problem)) return null;
   const tier = tierOf(index, problem);
-  const { headline_rule, headline_text } = headlineOf(index, statement);
+  const { headline_rule } = headlineOf(index, statement);
   const wording = (index.versionsByStatement.get(statement.id) ?? []).at(-1);
   const record = index.recordVersions.get(wording?.source_record_version_id ?? '');
   const source = index.sources.get(record?.source_record_id.split(':')[0] ?? '');
@@ -173,7 +174,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
             ? READING[tier as keyof typeof READING]
             : READING.empirical,
     status,
-    headline: headline_text,
+    headline: headlineText(index, statement),
     says:
       text !== null || isQuestion
         ? {
