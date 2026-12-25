@@ -353,7 +353,7 @@ const FIELDS: Readonly<
   },
   '31': {
     id: 'physics',
-    name: 'Physics and astronomy',
+    name: 'Physics',
     tier: 'empirical',
     subfields: {
       '3102': 'Acoustics and Ultrasonics',
@@ -456,6 +456,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
     tier: 'computational',
     openalex_id: 'subfields/1702',
   },
+  astronomy: { name: 'Astronomy', tier: 'empirical', openalex_id: 'subfields/3103' },
   cryptography: { name: 'Cryptography', tier: 'security' },
   history: { name: 'History', tier: 'interpretive', openalex_id: 'subfields/1202' },
   // OpenAlex has it twice, under the humanities and under the social sciences.
@@ -463,11 +464,13 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
   'verified-software': { name: 'Verified software', tier: 'formal' },
 };
 
-/** Subfields of OpenAlex that are whole fields here. */
-const FIELD_OF_SUBFIELD: Readonly<Record<string, string>> = {
+/** Subfields of OpenAlex that are a field of our own here, or a part of one. */
+const OWN_ID_OF_SUBFIELD: Readonly<Record<string, string>> = {
   '1202': 'history',
   '1203': 'linguistics',
   '1702': 'artificial-intelligence',
+  '1912': 'solar-system',
+  '3103': 'astronomy',
   '3310': 'linguistics',
 };
 
@@ -481,6 +484,14 @@ const OWN_PARTS: Readonly<Record<string, { name: string; field: string; tier?: T
   security: { name: 'Security and privacy', field: '17' },
   systems: { name: 'Computer systems', field: '17' },
   'general-physics': { name: 'General physics', field: '31' },
+  'solar-system': { name: 'Solar System', field: 'astronomy' },
+  stars: { name: 'The Sun and other stars', field: 'astronomy' },
+  exoplanets: { name: 'Planets of other stars', field: 'astronomy' },
+  galaxies: { name: 'Galaxies and black holes', field: 'astronomy' },
+  cosmology: { name: 'Cosmology', field: 'astronomy' },
+  'gravitational-waves': { name: 'Gravitational waves', field: 'astronomy' },
+  'space-signals': { name: 'Signals from space', field: 'astronomy' },
+  'life-beyond-earth': { name: 'Life beyond Earth', field: 'astronomy' },
   authorship: { name: 'Authorship', field: 'history' },
   'coded-documents': { name: 'Coded documents', field: 'history' },
   'doubtful-finds': { name: 'Doubtful finds', field: 'history' },
@@ -515,13 +526,14 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '28', // Neuroscience
   '29', // Nursing
   '30', // Pharmacology
-  '31', // Physics and astronomy
+  '31', // Physics
   '32', // Psychology
   '33', // Social sciences
   '34', // Veterinary medicine
   '35', // Dentistry
   '36', // Health professions
   'artificial-intelligence',
+  'astronomy',
   'cryptography',
   'history',
   'linguistics',
@@ -550,10 +562,15 @@ export function fieldByNumber(number: string): Field | null {
   };
 }
 
-/** Where a subfield such as `3103` belongs, or null when OpenAlex has no such number. */
+function ownField(id: string): Field | null {
+  const own = OWN_FIELDS[id];
+  return own ? { id, parent_id: null, scheme_code: null, openalex_id: null, ...own } : null;
+}
+
+/** Where a subfield such as `3106` belongs, or null when OpenAlex has no such number. */
 export function placeOfSubfield(subfield: string): Place | null {
-  const whole = FIELD_OF_SUBFIELD[subfield];
-  if (whole !== undefined) return placeOfOwnField(whole);
+  const own = OWN_ID_OF_SUBFIELD[subfield];
+  if (own !== undefined) return placeOfOwnField(own);
   for (const [number, { subfields }] of Object.entries(FIELDS)) {
     const name = subfields[subfield];
     const parent = fieldByNumber(number);
@@ -568,11 +585,6 @@ export function placeOfSubfield(subfield: string): Place | null {
     return { field: number, tier: parent.tier, rows: [parent, part] };
   }
   return null;
-}
-
-function ownField(id: string): Field | null {
-  const own = OWN_FIELDS[id];
-  return own ? { id, parent_id: null, scheme_code: null, openalex_id: null, ...own } : null;
 }
 
 /** One of the fields that OpenAlex does not have, or a part that it lacks, or null. */
@@ -593,4 +605,9 @@ export function placeOfOwnField(id: string): Place | null {
   }
   const own = ownField(id);
   return own ? { field: id, tier: own.tier, rows: [own] } : null;
+}
+
+/** Where a code of an adapter belongs: a subfield such as `3106`, or `own:` and one of our IDs. */
+export function placeOfCode(code: string): Place | null {
+  return code.startsWith('own:') ? placeOfOwnField(code.slice(4)) : placeOfSubfield(code);
 }

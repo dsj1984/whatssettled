@@ -1,0 +1,24 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2209.04165",
+  "title": "Open questions in massive star research",
+  "authors": "Langer",
+  "published": "2022-09-09",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Massive stars",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "How do massive stars form?",
+    "2": "Which fraction of binaries merge as pre-main sequence stars?",
+    "3": "What causes large scale magnetic fields in stars?",
+    "4": "Are young very massive stars embedded?",
+    "7": "Are Luminous Blue Variable stars near their Eddington limit?",
+    "9": "Pairs of massive stars: How efficient is mass transfer?",
+    "10": "Pairs of massive stars: Do mass gainers rejuvenate?",
+    "11": "Which fraction of the Wolf-Rayet stars were stripped by a companion?",
+    "12": "What is the origin of peculiar supernovae?",
+    "13": "Where are the pair-instability supernovae?",
+    "14": "What causes superluminous supernovae?"
+  }
+}

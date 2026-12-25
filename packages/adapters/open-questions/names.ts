@@ -5,14 +5,15 @@
  * its page. A new one gets none until it is added here, and nobody has to keep up.
  *
  * Left out: questions that mathematics or other sources already have a page for, wishes for
- * a better product, and entries that are several questions at once.
+ * a better product, entries that are several questions at once, and riddles that have been
+ * solved since, such as the signal BLC1.
  */
 export interface Entry {
   readonly find: string;
   readonly title: string;
   /** Null under the rules for medicine, where we word nothing, and where the title is the question. */
   readonly question: string | null;
-  /** A number of OpenAlex. */
+  /** A number of OpenAlex, or `own:` and one of our IDs. */
   readonly subfield: string;
 }
 
@@ -208,7 +209,7 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'What exactly binds protons and neutrons into nuclei, and which nuclei can exist?',
       ],
     ]),
-    ...list('3103', [
+    ...list('own:cosmology', [
       [
         'dark-matter',
         'Dark matter: What is',
@@ -264,6 +265,20 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Why do two ways of measuring how fast the universe expands give different answers?',
       ],
       [
+        'cosmic-magnetic-fields',
+        'Origin of cosmic magnetic fields',
+        'Origin of cosmic magnetic fields',
+        'Where did the magnetic fields in and between galaxies come from?',
+      ],
+      [
+        'lithium-problem',
+        'The lithium problem',
+        'Cosmological lithium problem',
+        'Why do old stars hold less lithium than the Big Bang should have made?',
+      ],
+    ]),
+    ...list('own:galaxies', [
+      [
         'astrophysical-jets',
         'Astrophysical jet',
         'Astrophysical jets',
@@ -275,6 +290,8 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Diffuse interstellar bands',
         'Which molecules between the stars leave hundreds of unexplained marks in starlight?',
       ],
+    ]),
+    ...list('own:solar-system', [
       [
         'kuiper-cliff',
         'Kuiper cliff',
@@ -287,23 +304,13 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Flyby anomaly',
         'Why did some spacecraft gain slightly more speed than expected when they flew past Earth?',
       ],
+    ]),
+    ...list('own:stars', [
       [
         'magnetar-field',
         'Origin of magnetar magnetic field',
         'Magnetic fields of magnetars',
         'How do some dead stars get the strongest magnetic fields known?',
-      ],
-      [
-        'cosmic-magnetic-fields',
-        'Origin of cosmic magnetic fields',
-        'Origin of cosmic magnetic fields',
-        'Where did the magnetic fields in and between galaxies come from?',
-      ],
-      [
-        'lithium-problem',
-        'The lithium problem',
-        'Cosmological lithium problem',
-        'Why do old stars hold less lithium than the Big Bang should have made?',
       ],
     ]),
     ...list('3104', [
@@ -409,8 +416,133 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
       ],
     ]),
   ]),
-  List_of_unsolved_problems_in_astronomy: Object.fromEntries(
-    list('3103', [
+  List_of_unsolved_problems_in_astronomy: Object.fromEntries([
+    ...list('own:cosmology', [
+      [
+        'cosmological-principle',
+        'Is the universe homogeneous and isotropic at sufficiently',
+        'Cosmological principle',
+        'Does the universe look the same everywhere and in every direction at the largest scales?',
+      ],
+      [
+        'horizon-problem',
+        'Why is the distant universe so homogeneous',
+        'Horizon problem',
+        'Why do opposite ends of the sky look so alike, when light has had no time to pass between them?',
+      ],
+      [
+        'axis-of-evil',
+        'Axis of evil',
+        'Axis of evil in the cosmic microwave background',
+        'Why do large patterns in the oldest light seem to line up with the Solar System?',
+      ],
+      ['fate-of-the-universe', 'Big Freeze', 'Fate of the universe', 'How will the universe end?'],
+      [
+        'multiverse',
+        'Is there a multiverse',
+        'Multiverse',
+        'Are there other universes, and could we ever tell?',
+      ],
+      [
+        'cosmic-microwave-dipole',
+        'Is the CMB dipole purely kinematic',
+        'Warm side of the microwave background',
+        'Is the oldest light warmer on one side of the sky only because we move, or is the universe itself lopsided?',
+      ],
+      [
+        'constancy-of-dark-energy',
+        'Is dark energy a pure cosmological constant',
+        'Whether dark energy changes',
+        'Has dark energy always been equally strong, or does it change over time?',
+      ],
+      [
+        'cosmic-dawn',
+        'evolve from cosmic dawn',
+        'Cosmic dawn',
+        'How did the first stars and galaxies change the gas that filled the early universe?',
+      ],
+      [
+        'cause-of-the-big-bang',
+        'What set the hot Big Bang in motion',
+        'Cause of the Big Bang',
+        'What set the Big Bang in motion?',
+      ],
+    ]),
+    ...list('own:galaxies', [
+      [
+        'galaxy-rotation',
+        'Galaxy rotation problem',
+        'Rotation of galaxies',
+        'Is dark matter the only reason why the outer parts of galaxies turn so fast?',
+      ],
+      [
+        'age-metallicity-relation',
+        'Age–metallicity relation',
+        'Age and metals of stars in the Milky Way',
+        'Do older stars in the disk of our galaxy always hold fewer heavy elements?',
+      ],
+      [
+        'little-red-dots',
+        'Little Red Dots',
+        'Little red dots',
+        'What are the small, red, very distant objects that the Webb telescope keeps finding?',
+      ],
+      [
+        'black-hole-singularities',
+        'Gravitational singularities',
+        'What is inside a black hole',
+        'Does general relativity break down at the center of a black hole, and what is there instead?',
+      ],
+      [
+        'm-sigma-relation',
+        'M–sigma relation',
+        'Black holes and their galaxies',
+        'Why does the mass of a giant black hole go hand in hand with the motion of stars in its galaxy?',
+      ],
+      [
+        'seeds-of-supermassive-black-holes',
+        'What seeds supermassive black holes',
+        'Origin of supermassive black holes',
+        'What did the giant black holes at the centers of galaxies grow from?',
+      ],
+      [
+        'early-quasars',
+        'How do the most distant quasars grow',
+        'Giant black holes in the early universe',
+        'How did some black holes reach billions of solar masses so soon after the Big Bang?',
+      ],
+      [
+        'black-hole-information-paradox',
+        'what happens to the informatio',
+        'Black hole information paradox',
+        'When a black hole evaporates, is what fell into it lost for good?',
+      ],
+      [
+        'firewalls',
+        'Firewalls: Do firewalls exist',
+        'Black hole firewalls',
+        'Would anything crossing the edge of a black hole be burned up at once?',
+      ],
+      [
+        'final-parsec-problem',
+        'Final parsec problem',
+        'Final parsec problem',
+        'How do two giant black holes get close enough to merge?',
+      ],
+      [
+        'structure-of-black-holes',
+        'Do black holes have an internal structure',
+        'Structure of black holes',
+        'Is there more to a black hole than its mass, spin and charge?',
+      ],
+      [
+        'origin-of-merging-black-holes',
+        'formation channels behind the binary black hole',
+        'Origin of merging black holes',
+        'How do the pairs of black holes form that we detect when they merge?',
+      ],
+    ]),
+    ...list('own:solar-system', [
       [
         'planets-beyond-neptune',
         'non-dwarf planets beyond Neptune',
@@ -430,17 +562,25 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'What made the tall mountain ridge along the equator of this moon of Saturn?',
       ],
       [
-        'systems-like-ours',
-        'How common are Solar System-like',
-        'Planetary systems like ours',
-        'How common are planetary systems that look like the Solar System?',
+        'ibex-ribbon',
+        'IBEX ribbon',
+        'IBEX ribbon',
+        'What causes the bright band that a satellite saw at the edge of the Solar System?',
       ],
       [
-        'jupiter-mass-binary-objects',
-        'JuMBOs',
-        'Pairs of free-floating planets',
-        'Do planets the size of Jupiter drift through space in pairs, without a star?',
+        'orbits-beyond-neptune',
+        'Why do extreme trans-Neptunian',
+        'Stretched orbits beyond Neptune',
+        'Why do some of the most distant icy bodies we know have such long, stretched orbits?',
       ],
+      [
+        'magnetosphere-of-saturn',
+        'Why does the magnetosphere of Saturn',
+        'Spin of Saturn’s magnetic field',
+        'Why does the magnetic field around Saturn turn at nearly the same rate as its clouds?',
+      ],
+    ]),
+    ...list('own:stars', [
       [
         'solar-cycle',
         'How does the Sun generate its periodically',
@@ -502,6 +642,40 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Where are certain rare, proton-rich atoms made?',
       ],
       [
+        'tabbys-star',
+        'KIC 8462852',
+        'Tabby’s Star',
+        'Why does the light of this star dip so irregularly?',
+      ],
+      [
+        'cycles-of-other-stars',
+        'How do other Sun-like stars generate',
+        'Magnetic cycles of other stars',
+        'Do other stars like the Sun make their magnetic fields the way the Sun does, with similar cycles?',
+      ],
+    ]),
+    ...list('own:exoplanets', [
+      [
+        'systems-like-ours',
+        'How common are Solar System-like',
+        'Planetary systems like ours',
+        'How common are planetary systems that look like the Solar System?',
+      ],
+      [
+        'jupiter-mass-binary-objects',
+        'JuMBOs',
+        'Pairs of free-floating planets',
+        'Do planets the size of Jupiter drift through space in pairs, without a star?',
+      ],
+      [
+        'speed-of-planet-formation',
+        'Is planetary formation fast or slow',
+        'How fast planets form',
+        'Do planets form quickly or slowly?',
+      ],
+    ]),
+    ...list('own:space-signals', [
+      [
         'fast-radio-bursts',
         'Fast radio bursts',
         'Fast radio bursts',
@@ -512,30 +686,6 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Oh-My-God particle',
         'Highest-energy cosmic rays',
         'What gives a few particles from space so much more energy than seems possible?',
-      ],
-      [
-        'tabbys-star',
-        'KIC 8462852',
-        'Tabby’s Star',
-        'Why does the light of this star dip so irregularly?',
-      ],
-      [
-        'ibex-ribbon',
-        'IBEX ribbon',
-        'IBEX ribbon',
-        'What causes the bright band that a satellite saw at the edge of the Solar System?',
-      ],
-      [
-        'galaxy-rotation',
-        'Galaxy rotation problem',
-        'Rotation of galaxies',
-        'Is dark matter the only reason why the outer parts of galaxies turn so fast?',
-      ],
-      [
-        'age-metallicity-relation',
-        'Age–metallicity relation',
-        'Age and metals of stars in the Milky Way',
-        'Do older stars in the disk of our galaxy always hold fewer heavy elements?',
       ],
       [
         'ultraluminous-x-ray-sources',
@@ -550,78 +700,19 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Does the extra gamma-ray light come from dark matter or from many faint pulsars?',
       ],
       [
-        'little-red-dots',
-        'Little Red Dots',
-        'Little red dots',
-        'What are the small, red, very distant objects that the Webb telescope keeps finding?',
+        'wow-signal',
+        'Was this singular event a result',
+        'Wow! signal',
+        'What caused the strong radio signal that a telescope caught once in 1977?',
       ],
       [
-        'black-hole-singularities',
-        'Gravitational singularities',
-        'What is inside a black hole',
-        'Does general relativity break down at the center of a black hole, and what is there instead?',
+        'infrared-tev-crisis',
+        'infrared/TeV crisis',
+        'Gamma rays that should not reach us',
+        'Why do very energetic gamma rays arrive from far away, when light on their way should stop them?',
       ],
-      [
-        'm-sigma-relation',
-        'M–sigma relation',
-        'Black holes and their galaxies',
-        'Why does the mass of a giant black hole go hand in hand with the motion of stars in its galaxy?',
-      ],
-      [
-        'seeds-of-supermassive-black-holes',
-        'What seeds supermassive black holes',
-        'Origin of supermassive black holes',
-        'What did the giant black holes at the centers of galaxies grow from?',
-      ],
-      [
-        'early-quasars',
-        'How do the most distant quasars grow',
-        'Giant black holes in the early universe',
-        'How did some black holes reach billions of solar masses so soon after the Big Bang?',
-      ],
-      [
-        'black-hole-information-paradox',
-        'what happens to the informatio',
-        'Black hole information paradox',
-        'When a black hole evaporates, is what fell into it lost for good?',
-      ],
-      [
-        'firewalls',
-        'Firewalls: Do firewalls exist',
-        'Black hole firewalls',
-        'Would anything crossing the edge of a black hole be burned up at once?',
-      ],
-      [
-        'final-parsec-problem',
-        'Final parsec problem',
-        'Final parsec problem',
-        'How do two giant black holes get close enough to merge?',
-      ],
-      [
-        'cosmological-principle',
-        'Is the universe homogeneous and isotropic at sufficiently',
-        'Cosmological principle',
-        'Does the universe look the same everywhere and in every direction at the largest scales?',
-      ],
-      [
-        'horizon-problem',
-        'Why is the distant universe so homogeneous',
-        'Horizon problem',
-        'Why do opposite ends of the sky look so alike, when light has had no time to pass between them?',
-      ],
-      [
-        'axis-of-evil',
-        'Axis of evil',
-        'Axis of evil in the cosmic microwave background',
-        'Why do large patterns in the oldest light seem to line up with the Solar System?',
-      ],
-      ['fate-of-the-universe', 'Big Freeze', 'Fate of the universe', 'How will the universe end?'],
-      [
-        'multiverse',
-        'Is there a multiverse',
-        'Multiverse',
-        'Are there other universes, and could we ever tell?',
-      ],
+    ]),
+    ...list('own:life-beyond-earth', [
       ['life-on-mars', 'life on Mars', 'Life on Mars', 'Is there life on Mars, or was there once?'],
       [
         'life-on-icy-moons',
@@ -635,14 +726,137 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Intelligent life elsewhere',
         'Is there intelligent life anywhere else in the universe?',
       ],
+    ]),
+  ]),
+  /** Its entries are articles, some of them about one star or one signal. */
+  'Category:Unsolved_problems_in_astronomy': Object.fromEntries([
+    ...list('own:solar-system', [
       [
-        'wow-signal',
-        'Was this singular event a result',
-        'Wow! signal',
-        'What caused the strong radio signal that a telescope caught once in 1977?',
+        'faint-young-sun',
+        'Faint young Sun paradox',
+        'Faint young Sun paradox',
+        'How did the early Earth stay warm enough for liquid water when the Sun was much fainter?',
+      ],
+      [
+        'lunar-swirls',
+        'Lunar swirls',
+        'Lunar swirls',
+        'What made the bright, winding patterns on the surface of the Moon?',
+      ],
+      [
+        'lights-on-the-moon',
+        'Transient lunar phenomenon',
+        'Brief lights on the Moon',
+        'Are the short flashes and color changes that people report on the Moon real, and what causes them?',
       ],
     ]),
-  ),
+    ...list('own:stars', [
+      [
+        'g-dwarf-problem',
+        'G-dwarf problem',
+        'G-dwarf problem',
+        'Why does our part of the galaxy have so few old stars that are poor in heavy elements?',
+      ],
+      [
+        'oconnell-effect',
+        "O'Connell effect",
+        'O’Connell effect',
+        'Why are the two brightest moments of some double stars not equally bright?',
+      ],
+      [
+        'przybylskis-star',
+        "Przybylski's Star",
+        'Przybylski’s Star',
+        'Does this star really hold elements that should have decayed long ago, and how?',
+      ],
+      [
+        'epic-204376071',
+        'EPIC 204376071',
+        'EPIC 204376071',
+        'What hid most of the light of this young star for about a day?',
+      ],
+      [
+        'vvv-wit-07',
+        'VVV-WIT-07',
+        'VVV-WIT-07',
+        'What makes the light of this star fade so deeply and irregularly?',
+      ],
+      [
+        'hd-139139',
+        'HD 139139',
+        'HD 139139',
+        'What caused the 28 short dips in the light of this star, which follow no pattern?',
+      ],
+      [
+        'iptf14hls',
+        'IPTF14hls',
+        'iPTF14hls',
+        'How could this exploding star fade and brighten again several times in about two years?',
+      ],
+    ]),
+    ...list('own:galaxies', [
+      [
+        'unidentified-infrared-emission',
+        'Unidentified infrared emission',
+        'Unidentified infrared emission',
+        'What kind of matter between the stars gives off this infrared glow?',
+      ],
+      [
+        'baldwin-effect',
+        'Baldwin effect',
+        'Baldwin effect',
+        'Why do brighter quasars have relatively weaker emission lines?',
+      ],
+    ]),
+    ...list('own:cosmology', [
+      [
+        'cmb-cold-spot',
+        'CMB cold spot',
+        'Cold spot in the microwave background',
+        'What caused a large, unusually cold patch in the oldest light of the universe?',
+      ],
+      [
+        'photon-underproduction-crisis',
+        'Photon underproduction crisis',
+        'Photon underproduction crisis',
+        'Why does there seem to be more ultraviolet light between galaxies than known sources can make?',
+      ],
+      [
+        'modified-newtonian-dynamics',
+        'Modified Newtonian dynamics',
+        'Modified Newtonian dynamics',
+        'Does gravity work differently where it is very weak, so that galaxies need no dark matter?',
+      ],
+    ]),
+    ...list('own:space-signals', [
+      [
+        'odd-radio-circles',
+        'Odd radio circle',
+        'Odd radio circles',
+        'What are the huge, faint rings in the sky that only radio telescopes see?',
+      ],
+      [
+        'fast-blue-optical-transients',
+        'Fast blue optical transient',
+        'Fast blue optical transients',
+        'What explodes in a blue flash that rises and fades much faster than a normal supernova?',
+      ],
+      [
+        'gpm-j1839-10',
+        'GPM J1839',
+        'GPM J1839−10',
+        'What has sent out a pulse of radio waves about every 22 minutes for decades?',
+      ],
+    ]),
+    ...list('own:life-beyond-earth', [
+      [
+        'fermi-paradox',
+        'Fermi paradox',
+        'Fermi paradox',
+        'If other civilizations are likely, why have we seen no sign of them?',
+      ],
+    ]),
+  ]),
   List_of_unsolved_problems_in_biology: Object.fromEntries([
     ...list('1105', [
       [

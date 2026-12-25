@@ -157,6 +157,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `history-lists` | Wikipedia's lists of missing ships and treasures, and four of its categories | Once a week | Pages for lost things, disputed authorship and doubtful finds, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `computing-questions` | Wikipedia's list of unsolved problems in computer science, and its category of the same name | Once a week | Pages for open problems of computer science, positions | Root |
+| `fermi-lat` | NASA's list of gamma-ray sources seen by the Fermi telescope, one FITS file | Once a week | Pages for gamma-ray sources, explained or not, positions | Root |
+| `nasa-sentry` | The interface of NASA's Sentry, two requests | Every day | Pages for asteroids that might hit Earth or were cleared, positions | Root |
 | `ics-chart` | Git, the International Chronostratigraphic Chart, with the table of boundary points from stratigraphy.org | Once a week | Pages for the start of each geologic age, positions | Root |
 | `smithsonian-volcanoes` | The web service of the Smithsonian's Global Volcanism Program, one request | Once a week | Pages for volcanoes that nobody saw erupt, positions | Root |
 | `pleiades` | The daily dump of the Pleiades gazetteer, one packed CSV | Once a week | Pages for ancient places whose site is lost, positions | Root |
@@ -1531,6 +1533,13 @@ As built on 2026-12-24, and live since the same day:
 - **Particles.** The Particle Data Group rates 416. It is the only list of its kind, so these pages have one source.
 - **Gravitational waves.** The LIGO, Virgo and KAGRA teams list 521 signals, and an outside group searched the same data and lists 42. Their "confident" only means that the signal is more likely real than not. We therefore say `confirmed` only at 99% or more, and `candidate` below that. That line is ours, and the page shows the chance that the teams give.
 - **Condensed matter is left out.** It has no registry, and curated entries such as [LK-99](https://physicsworld.com/a/room-temperature-superconductor-lk-99-fails-replication-tests/), the supposed room-temperature superconductor, would each need a new check every 90 days. The retraction layer covers its papers.
+
+Astronomy is a field of its own since 2026-12-25, because readers look for it by that name:
+
+- **Eight parts of our own,** such as "Solar System", "Cosmology" and "Signals from space". OpenAlex has one subject for all of them, 3103, which it files under physics. Both are mapped in `packages/core/src/fields.ts`. Problems keep their numbers and addresses, and the old list address redirects.
+- **Gamma-ray sources.** The Fermi telescope sees 7,220, and for 2,114 of them nobody knows an object that could be the origin. A page says "settled" only when the list calls the object identified. One that merely lies in the right place is a candidate.
+- **Asteroids.** Sentry lists about 2,280 for which an impact is not ruled out, and 3,620 that were cleared. A page shows the odds, because the question alone would alarm people. When NASA removes an asteroid, its page becomes settled on that day.
+- **Both count as at most 100 problems** in the rings, like every collection of near-identical entries.
 
 New results arrive without manual work: the planet catalogs are read every day, the list of the gravitational-wave teams every week, and the slower lists every month.
 

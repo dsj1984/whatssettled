@@ -2,8 +2,8 @@ import {
   type Field,
   OPEN_FIELDS,
   type Place,
+  placeOfCode,
   placeOfOwnField,
-  placeOfSubfield,
 } from '@whatssettled/core';
 
 /** Whether a field, by its number, may have pages. */
@@ -158,11 +158,10 @@ export function placesOfSubject(subject: Subject): Place[] {
 
 /** Where a page belongs, from what an adapter gives under `page.subfields`. */
 export function placesOfCode(code: string): Place[] {
-  const [, scheme, value = ''] = /^(own|msc):(.+)$/.exec(code) ?? [];
-  const mscClass = scheme === 'msc' ? value : SUBFIELD_CLASSES[code];
+  const mscClass = code.startsWith('msc:') ? code.slice(4) : SUBFIELD_CLASSES[code];
   const subject = mscClass === undefined ? null : subjectOf(mscClass);
   if (subject) return placesOfSubject(subject);
-  const place = scheme === 'own' ? placeOfOwnField(value) : scheme ? null : placeOfSubfield(code);
+  const place = placeOfCode(code);
   if (!place) throw new Error(`There is no subject called ${code}`);
   // Mathematics had its row before it had a number, and that row stays as it is.
   return [place.field === '26' ? { ...place, rows: [ROOT_FIELD, ...place.rows.slice(1)] } : place];

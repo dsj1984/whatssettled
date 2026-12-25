@@ -140,5 +140,8 @@ async function readBody(response: Response, url: string): Promise<string> {
   const body = Buffer.concat(chunks);
   // A file that was packed before it was put on the server, such as `places.csv.gz`.
   const isPacked = body[0] === 0x1f && body[1] === 0x8b;
-  return (isPacked ? gunzipSync(body, { maxOutputLength: MAX_BYTES }) : body).toString('utf8');
+  const content = isPacked ? gunzipSync(body, { maxOutputLength: MAX_BYTES }) : body;
+  // FITS, the format of astronomy, is no text. One character for each byte keeps it whole.
+  const isFits = content.subarray(0, 9).toString('latin1') === 'SIMPLE  =';
+  return content.toString(isFits ? 'latin1' : 'utf8');
 }

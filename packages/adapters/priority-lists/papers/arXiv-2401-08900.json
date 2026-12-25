@@ -1,0 +1,20 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2401.08900",
+  "title": "Atmospheric Science Questions for a Uranian Probe",
+  "authors": "Dahl et al.",
+  "published": "2024-01-17",
+  "license": "CC-BY-4.0",
+  "word": "science questions",
+  "topic": "Uranus",
+  "subfield": "own:solar-system",
+  "questions": {
+    "1": "What does Uranus’s atmospheric composition reveal about its migration and formation history?",
+    "2": "How has the atmosphere of Uranus regulated its long-term thermal evolution?",
+    "3": "Why does Uranus appear to exhibit negligible internal heat release?",
+    "4": "What is the role of moist convection in vertical heat transport in the Uranian atmosphere?",
+    "5": "What drives the long- and short-term chemical and photochemical processes that affect Uranus’s atmospheric composition and temperature profile at the top of the atmosphere?",
+    "6": "Uranus: How are meridional and zonal circulation patterns coupled, and how do they transport material and energy?",
+    "7": "How does periodic seasonal forcing affect the state of the Ice Giant atmospheres, especially in the case of Uranus’s extreme axial tilt?"
+  }
+}

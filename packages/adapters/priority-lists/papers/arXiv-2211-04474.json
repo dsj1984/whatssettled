@@ -1,0 +1,28 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2211.04474",
+  "title": "Planetary Exploration Horizon 2061 Report, Chapter 3: From science questions to Solar System exploration",
+  "authors": "Dehant et al.",
+  "published": "2022-11-08",
+  "license": "CC-BY-4.0",
+  "word": "fundamental questions",
+  "topic": "Exploration of the Solar System",
+  "subfield": "own:solar-system",
+  "elsewhere": {
+    "11": "own:life-beyond-earth"
+  },
+  "questions": {
+    "1": "What are the bulk compositions of Solar System planets?",
+    "2": "Planets of the Solar System: Are their interiors separated into well-distinguished chemically differentiated layers, or only partially differentiated with smooth composition and dynamical transitions?",
+    "3": "Planets of the Solar System: What are the dominant heat transport mechanisms within each planet?",
+    "4": "What is the compositional diversity among outer (>5 [times as far from the Sun as Earth]) Solar System bodies?",
+    "5": "What types of volatiles and organics are present on the surfaces of inner Solar System small bodies (main belt asteroids and Jupiter Trojans)?",
+    "6": "What was the shape of planetesimals at the end of the accretion process?",
+    "7": "What are the collisional histories of main belt asteroids, Jupiter Trojans and transNeptunian objects and their influence on small bodies’ shapes?",
+    "8": "What is the bulk density of large (D>100km) small bodies and is there a relationship with their surface composition?",
+    "9": "Can we find unambiguous evidence of cores in chondritic asteroids?",
+    "10": "Rocky planets of the Solar System: Where did the water go?",
+    "11": "Could life flourish or even exist for extended periods of time on a planet without plate tectonics?",
+    "12": "What causes a planet to have plate tectonics?"
+  }
+}

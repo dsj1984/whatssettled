@@ -144,7 +144,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1936-42': {
     title: 'Cosmic rays',
     question: 'Does radiation reach the Earth from space?',
-    subfield: '3103',
+    subfield: 'own:space-signals',
   },
   '1936-43': {
     title: 'Positron',
@@ -250,7 +250,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1967-88': {
     title: 'Where stars get their energy',
     question: 'What makes the Sun and the stars shine?',
-    subfield: '3103',
+    subfield: 'own:stars',
   },
   '1968-89': {
     title: 'Resonance states of particles',
@@ -291,7 +291,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1974-100': {
     title: 'Pulsars',
     question: 'Are there stars that send out regular radio pulses?',
-    subfield: '3103',
+    subfield: 'own:stars',
   },
   '1975-102': {
     title: 'Structure of the atomic nucleus',
@@ -311,7 +311,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1978-111': {
     title: 'Cosmic microwave background',
     question: 'Is there radiation left over from the early universe?',
-    subfield: '3103',
+    subfield: 'own:cosmology',
   },
   '1979-113': {
     title: 'Electroweak theory',
@@ -332,12 +332,12 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1983-122': {
     title: 'Structure and evolution of the stars',
     question: 'What decides how a star lives and how it ends?',
-    subfield: '3103',
+    subfield: 'own:stars',
   },
   '1983-123': {
     title: 'Origin of the chemical elements',
     question: 'Where do the chemical elements come from?',
-    subfield: '3103',
+    subfield: 'own:stars',
   },
   '1984-124': {
     title: 'W and Z particles',
@@ -373,7 +373,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1993-143': {
     title: 'Binary pulsar',
     question: 'Do two stars in orbit lose energy as general relativity says?',
-    subfield: '3103',
+    subfield: 'own:stars',
   },
   '1995-147': {
     title: 'Tau lepton',
@@ -408,12 +408,12 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '2002-753': {
     title: 'Neutrinos from space',
     question: 'Can neutrinos from the Sun and from exploding stars be caught?',
-    subfield: '3103',
+    subfield: 'own:space-signals',
   },
   '2002-755': {
     title: 'Cosmic X-ray sources',
     question: 'Are there sources of X-rays in the sky beyond the Sun?',
-    subfield: '3103',
+    subfield: 'own:space-signals',
   },
   '2003-766': {
     title: 'Theory of superconductors and superfluids',
@@ -429,7 +429,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '2006-804': {
     title: 'Form and ripples of the microwave background',
     question: 'Does the cosmic microwave background look as the Big Bang theory says?',
-    subfield: '3103',
+    subfield: 'own:cosmology',
   },
   '2007-814': {
     title: 'Giant magnetoresistance',
@@ -454,7 +454,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '2011-864': {
     title: 'Accelerating expansion of the universe',
     question: 'Is the expansion of the universe slowing down or speeding up?',
-    subfield: '3103',
+    subfield: 'own:cosmology',
   },
   '2013-887': {
     title: 'Origin of the mass of particles',
@@ -474,27 +474,27 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '2017-941': {
     title: 'Observation of gravitational waves',
     question: 'Do gravitational waves exist, and can they be measured on Earth?',
-    subfield: '3103',
+    subfield: 'own:gravitational-waves',
   },
   '2019-973': {
     title: 'Theory of physical cosmology',
     question: 'How did the universe grow from the Big Bang to what we see today?',
-    subfield: '3103',
+    subfield: 'own:cosmology',
   },
   '2019-974': {
     title: 'Planet around a Sun-like star',
     question: 'Do other stars like the Sun have planets?',
-    subfield: '3103',
+    subfield: 'own:exoplanets',
   },
   '2020-988': {
     title: 'Black holes follow from general relativity',
     question: 'Does general relativity say that black holes must form?',
-    subfield: '3103',
+    subfield: 'own:galaxies',
   },
   '2020-989': {
     title: 'Object at the center of our galaxy',
     question: 'What is the heavy, dark object at the center of the Milky Way?',
-    subfield: '3103',
+    subfield: 'own:galaxies',
   },
   '2021-999': {
     title: 'Physical model of the climate',
@@ -519,6 +519,6 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '2026-1064': {
     title: 'High-energy neutrinos from space',
     question: 'Do neutrinos of very high energy reach us from far outside the solar system?',
-    subfield: '3103',
+    subfield: 'own:space-signals',
   },
 };

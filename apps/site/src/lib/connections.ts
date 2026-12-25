@@ -80,6 +80,39 @@ const wave: Read = (_, title) => {
   return [{ key: 'wave', why: 'Detected around the same time', strength: 0.5, at }];
 };
 
+/** Those that nobody explained have that in common, and the others what they are. */
+const gammaRays: Read = ({ kind, sigma }) => {
+  const at = typeof sigma === 'number' ? sigma : undefined;
+  return textOf(kind) === null
+    ? [
+        {
+          key: 'gamma:none',
+          why: 'Also a gamma-ray source without a known origin',
+          strength: 0.5,
+          at,
+        },
+      ]
+    : [
+        shared(
+          'gamma',
+          textOf(kind)?.toLowerCase(),
+          0.3,
+          () => 'A gamma-ray source of the same kind',
+          at,
+        ),
+      ];
+};
+
+/** Named after the year they were found in, such as "2024 YR4". */
+const asteroid: Read = ({ removed }, title) => [
+  {
+    key: textOf(removed) === null ? 'asteroid:open' : 'asteroid:cleared',
+    why: textOf(removed) === null ? 'Also not ruled out yet' : 'Another asteroid that was cleared',
+    strength: 0.3,
+    at: yearOf(/\b(?:19|20)\d\d\b/.exec(title)?.[0]),
+  },
+];
+
 const period: Read = ({ places, span }) =>
   textsOf(places).map((place) =>
     shared('place', place, 0.8, (name) => `Also about ${name}`, startOfSpan(span)),
@@ -130,6 +163,8 @@ const READERS: Readonly<Record<string, Read>> = {
   'exoplanet-eu': planet,
   gwosc: wave,
   'ias-gravitational-waves': wave,
+  'fermi-lat': gammaRays,
+  'nasa-sentry': asteroid,
   'particle-data-group': ({ group }) => [
     shared('particles', group, 0.7, (name) => `In the same group: ${name}`),
   ],
@@ -211,6 +246,8 @@ export const NAMES_ONLY: ReadonlySet<string> = new Set([
   'synthesizability',
   'ngcc-dev',
   'pqc-zoo',
+  'fermi-lat',
+  'nasa-sentry',
 ]);
 
 export function connectionsOf(source: string, fields: JsonObject, title: string): Connection[] {

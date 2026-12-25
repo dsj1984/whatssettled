@@ -21,6 +21,7 @@ export const AREAS: readonly Area[] = [
     name: AREA_NAMES.physical,
     fields: [
       'physics',
+      'astronomy',
       'chemistry',
       'materials',
       'earth-science',
@@ -66,7 +67,6 @@ export const AREAS: readonly Area[] = [
 export const SHORT_NAMES: Readonly<Record<string, string>> = {
   'computer-science': 'Computing',
   'artificial-intelligence': 'AI',
-  physics: 'Physics',
   materials: 'Materials',
   'earth-science': 'Earth',
   environment: 'Environment',

@@ -1,0 +1,21 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2403.02907",
+  "title": "The Future of Primordial Black Holes: Open Questions and Roadmap",
+  "authors": "Riotto and Silk",
+  "published": "2024-03-05",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Black holes from the first moments of the universe",
+  "subfield": "own:cosmology",
+  "elsewhere": {
+    "5": "own:galaxies"
+  },
+  "questions": {
+    "1": "What is the abundance of [primordial black holes]?",
+    "2": "What is the effect of [primordial black hole] clustering?",
+    "3": "What fraction of the currently observed [gravitational-wave] events can be ascribed to [primordial black holes]?",
+    "4": "Are [primordial black holes] the Dark Matter?",
+    "5": "Which came first: supermassive black holes or galaxies?"
+  }
+}

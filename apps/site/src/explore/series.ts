@@ -23,6 +23,8 @@ export const SERIES = [
   { slug: 'languages', name: 'language families and isolates' },
   { slug: 'ciphers', name: 'coded historical documents' },
   { slug: 'roads', name: 'Roman roads' },
+  { slug: 'gamma-rays', name: 'gamma-ray sources' },
+  { slug: 'asteroids', name: 'asteroids that might hit Earth' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 
