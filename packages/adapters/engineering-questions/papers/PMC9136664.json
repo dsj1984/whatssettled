@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.isci.2022.104376",
+  "title": "Electrification of transportation means a lot more than a lot more electric vehicles",
+  "authors": "Tamor and Stechel",
+  "year": "2022",
+  "published": "2022-06-17",
+  "license": "CC-BY-4.0",
+  "topic": "Electric vehicles",
+  "subfield": "2203",
+  "questions": {
+    "1": "Is it worth building highways that power electric trucks as they drive?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Both are approaching commercialization and the trade-off between the large capital expense of an extensive in-road power system and higher efficiency of highway electrification is not yet clear.",
+      "word": "not yet clear"
+    }
+  }
+}

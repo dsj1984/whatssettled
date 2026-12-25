@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/bios15110762",
+  "title": "Emerging Implantable Sensor Technologies at the Intersection of Engineering and Brain Science",
+  "authors": "Qi and others",
+  "year": "2025",
+  "published": "2025-11-17",
+  "license": "CC-BY-4.0",
+  "topic": "Implanted sensors",
+  "subfield": "2204",
+  "questions": {
+    "1": "How well do soft implanted sensors work in people over many years?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Many soft materials and hydrogels exhibit favorable short-term profiles, but their performance in long-term human applications remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s21155037",
+  "title": "Sensorless Speed Estimation for the Diagnosis of Induction Motors via MCSA. Review and Commercial Devices Analysis †",
+  "authors": "Bonet-Jara and others",
+  "year": "2021",
+  "published": "2021-07-25",
+  "license": "CC-BY-4.0",
+  "topic": "Electric motors",
+  "subfield": "2208",
+  "questions": {
+    "1": "What is the best way to estimate a motor’s speed without a speed sensor?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Yet, it is still debated which may be the best observer for the IM speed estimation problem.",
+      "word": "still debated"
+    }
+  }
+}

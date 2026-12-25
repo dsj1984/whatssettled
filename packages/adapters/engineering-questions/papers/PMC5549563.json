@@ -1,0 +1,19 @@
+{
+  "doi": "10.1098/rspa.2016.0606",
+  "title": "A phase-plane analysis of localized frictional waves",
+  "authors": "Putelat and others",
+  "year": "2017",
+  "published": "2017-07-05",
+  "license": "CC-BY-4.0",
+  "topic": "Friction",
+  "subfield": "2210",
+  "questions": {
+    "1": "What equation describes how a sliding contact changes over time?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In the rate-and-state framework of friction, the time evolution of the interfacial state ϕ(t) is determined by an empirical evolution equation whose precise mathematical expression remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

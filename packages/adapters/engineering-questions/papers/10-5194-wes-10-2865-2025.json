@@ -1,0 +1,19 @@
+{
+  "doi": "10.5194/wes-10-2865-2025",
+  "title": "Data-driven probabilistic surrogate model for floating wind turbine lifetime damage equivalent load prediction",
+  "authors": "Singh and others",
+  "year": "2025",
+  "published": "2025-12-05",
+  "license": "CC-BY-4.0",
+  "topic": "Wind power",
+  "subfield": "2105",
+  "questions": {
+    "1": "Which conditions matter most for wear on floating wind turbines?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Moreover, choosing the right input features driving fatigue in floating wind systems and appropriately binning them still remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

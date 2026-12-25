@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/ma8125442",
+  "title": "Advances on the Failure Analysis of the Dam—Foundation Interface of Concrete Dams",
+  "authors": "Altarejos-García and others",
+  "year": "2015",
+  "published": "2015-12-02",
+  "license": "CC-BY-4.0",
+  "topic": "Dams and foundations",
+  "subfield": "2205",
+  "questions": {
+    "1": "Why do foundations and dams fail less often than calculated?",
+    "2": "How much do soil and rock really vary from place to place?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The first three questions were: Why are failures less frequent than predicted?",
+      "word": "Why are failures less frequent"
+    },
+    "2": {
+      "quote": "What is the actual variability of soil and rock properties?",
+      "word": "What is the actual variability"
+    }
+  }
+}

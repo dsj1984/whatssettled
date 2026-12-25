@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/mi12020147",
+  "title": "Optical Monitoring of the Production Quality of Si-Nanoribbon Chips Intended for the Detection of ASD-Associated Oligonucleotides",
+  "authors": "Malsagova and others",
+  "year": "2021",
+  "published": "2021-02-03",
+  "license": "CC-BY-4.0",
+  "topic": "Sensors",
+  "subfield": "2208",
+  "questions": {
+    "1": "Why are silicon nanoribbon sensors so sensitive?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "To date, the possible cause of such a high sensitivity of Si-NR chip-based biosensors remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

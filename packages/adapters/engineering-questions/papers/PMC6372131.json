@@ -1,0 +1,19 @@
+{
+  "doi": "10.1088/1741-2552/aadd55",
+  "title": "A head mounted device stimulator for optogenetic retinal prosthesis",
+  "authors": "Soltan and others",
+  "year": "2018",
+  "published": "2018-08-29",
+  "license": "CC-BY-3.0",
+  "topic": "Artificial vision",
+  "subfield": "2204",
+  "questions": {
+    "1": "Do light safety limits for a healthy eye apply to a damaged retina?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Furthermore, there is an open question as to how relevant photochemical damage profiles on a healthy retina are to a degenerate one.",
+      "word": "open question"
+    }
+  }
+}

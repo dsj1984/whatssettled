@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s24020450",
+  "title": "Durability Assessment of Bonded Piezoelectric Wafer Active Sensors for Aircraft Health Monitoring Applications",
+  "authors": "Eiras and others",
+  "year": "2024",
+  "published": "2024-01-11",
+  "license": "CC-BY-4.0",
+  "topic": "Structural monitoring",
+  "subfield": "2205",
+  "questions": {
+    "1": "How can you show that a structure’s built-in sensors still work well enough?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Currently, there is no consensus on features or standard experimental procedures to establish deemed-to-satisfy criteria for assessing the remaining performance of SHM systems.",
+      "word": "no consensus"
+    }
+  }
+}

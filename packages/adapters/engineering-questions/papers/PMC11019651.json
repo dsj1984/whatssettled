@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acsenergylett.4c00262",
+  "title": "Si Nanowires: From Model System to Practical Li-Ion Anode Material and Beyond",
+  "authors": "Ahad and others",
+  "year": "2024",
+  "published": "2024-03-17",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "2102",
+  "questions": {
+    "1": "Do silicon nanowires beat larger silicon grains in solid-state batteries?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "At this stage, it is unclear if Si NWs have any distinct advantages over micrometer-sized Si within SSBs.",
+      "word": "it is unclear if"
+    }
+  }
+}

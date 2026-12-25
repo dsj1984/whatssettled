@@ -1,0 +1,29 @@
+{
+  "doi": "10.1021/acs.chemrev.5c00782",
+  "title": "Interfacial Energetics in Metal Halide Perovskite Solar Cells",
+  "authors": "Molenda and others",
+  "year": "2026",
+  "published": "2026-08-26",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "How much do the layers around a perovskite limit the voltage of a solar cell?",
+    "2": "Does a thin two-dimensional layer on a perovskite solar cell pass electrons or holes?",
+    "3": "Do the molecular layers in perovskite solar cells break down inside a finished cell as they do in liquid?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In summary, although it is evident that the QFLS sets the upper limit for the attainable V OC, there is still no consensus on the extent to which the energy levels of the charge transport layers contribute to this limit.",
+      "word": "no consensus"
+    },
+    "2": {
+      "quote": "While it is evident that LD phases have generally higher band gaps than their 3D counterparts, it is unclear whether the 3D/2D band alignment is hole- or electron-selective, with the literature offering examples supporting both sides of the debate.",
+      "word": "it is unclear whether"
+    },
+    "3": {
+      "quote": "While it is still under debate whether such behavior is reproduced in solid-state devices, the electrochemical instability of SAMs can indeed be a complication.",
+      "word": "still under debate"
+    }
+  }
+}

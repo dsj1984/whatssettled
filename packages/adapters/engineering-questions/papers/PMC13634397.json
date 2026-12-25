@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.isci.2026.117584",
+  "title": "Local electricity price effects of Bitcoin mining in renewable-rich energy systems",
+  "authors": "Gill and others",
+  "year": "2026",
+  "published": "2026-10-16",
+  "license": "CC-BY-4.0",
+  "topic": "Renewable energy",
+  "subfield": "2105",
+  "questions": {
+    "1": "Does Bitcoin mining lead to more renewable energy being built?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An open question is whether mining activity induces additional renewable energy investment and, if so, whether this expansion displaces fossil generation or merely adds capacity on top of the existing mix.",
+      "word": "open question"
+    }
+  }
+}

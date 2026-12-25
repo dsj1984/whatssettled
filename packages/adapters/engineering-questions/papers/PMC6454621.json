@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s12938-019-0659-9",
+  "title": "Microneurography as a tool to develop decoding algorithms for peripheral neuro-controlled hand prostheses",
+  "authors": "Petrini and others",
+  "year": "2019",
+  "published": "2019-04-08",
+  "license": "CC-BY-4.0",
+  "topic": "Artificial limbs",
+  "subfield": "2204",
+  "questions": {
+    "1": "Can electrodes in the nerves of the arm control an artificial hand?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Peripheral neural interfaces are currently mainly used for sensory feedback restoration, while their use for prosthesis movement control is still debated.",
+      "word": "still debated"
+    }
+  }
+}

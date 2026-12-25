@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-024-58072-0",
+  "title": "Roadway rock burst prediction based on catastrophe theory",
+  "authors": "Pan and others",
+  "year": "2024",
+  "published": "2024-03-27",
+  "license": "CC-BY-4.0",
+  "topic": "Mines and tunnels",
+  "subfield": "2205",
+  "questions": {
+    "1": "How deep must a mine be before rock starts to burst?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, to date, there is no consensus on the critical depth for rock burst mines, as research findings present a variety of depth ranges.",
+      "word": "no consensus"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma19204345",
+  "title": "Sustainable Approaches to Corrosion Protection in Reinforced Concrete: A Critical Review of Green Inhibitors, Surface Treatments, Self-Healing Systems, Nanomaterials, Smart Coatings, and Life-Cycle-Based Design",
+  "authors": "Arifuzzaman and others",
+  "year": "2026",
+  "published": "2026-10-15",
+  "license": "CC-BY-4.0",
+  "topic": "Concrete",
+  "subfield": "2205",
+  "questions": {
+    "1": "Does a self-healed crack protect the steel inside concrete again?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "For self-healing, the open question is whether a healed crack restores alkalinity at the bar.",
+      "word": "open question"
+    }
+  }
+}

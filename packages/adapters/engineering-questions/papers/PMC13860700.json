@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma19234954",
+  "title": "Material Extrusion of Metals (MEX/M): Relationships Between Processing, Structure and Properties in Sinterable Filament-Based Additive Manufacturing",
+  "authors": "Procovanu and others",
+  "year": "2026",
+  "published": "2026-11-22",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Do pores make 3D-printed steel more or less prone to cracking from corrosion?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The open question is therefore not whether porosity matters, but which of the two competing effects dominates for a given service environment and stress state—and that question is currently answerable only for 316L in chloride media.",
+      "word": "open question"
+    }
+  }
+}

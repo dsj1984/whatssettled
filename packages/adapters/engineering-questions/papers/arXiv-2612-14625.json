@@ -1,0 +1,39 @@
+{
+  "doi": "10.48550/arXiv.2612.14625",
+  "title": "Advances in Transonic Shock Buffet: A Review Integrating Experiments, Simulations, and Data-Driven Methods",
+  "authors": "Sansica and others",
+  "year": "2026",
+  "published": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "topic": "Aircraft wings",
+  "subfield": "2202",
+  "questions": {
+    "1": "What makes the shock wave on a wing swing back and forth near the speed of sound?",
+    "2": "Is the shaking of a full wing near the speed of sound the same thing as that of a flat wing section?",
+    "3": "Are detailed flow simulations ready to predict this shaking on real aircraft?",
+    "4": "Which kind of detailed simulation best predicts the flow over a whole aircraft near the speed of sound?",
+    "5": "What causes the slow, long waves seen on wings near the speed of sound?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A definitive consensus on the aerofoil buffet mechanism therefore remains elusive.",
+      "word": "remains elusive"
+    },
+    "2": {
+      "quote": "Whether these structures should be regarded as the finite-wing counterpart of the classical 2D aerofoil mode remains unresolved, although several studies suggest a possible connection modified by finite-span effects and spanwise-varying geometry.",
+      "word": "remains unresolved"
+    },
+    "3": {
+      "quote": "A critical open question is the readiness of scale-resolving methods for predicting and characterising transonic buffet on industrial applications.",
+      "word": "critical open question"
+    },
+    "4": {
+      "quote": "At present, it remains unclear which scale-resolving approach will ultimately provide the most effective balance of accuracy, robustness and computational cost beyond the RANS capability for challenging industrial aircraft configurations.",
+      "word": "remains unclear"
+    },
+    "5": {
+      "quote": "A secondary low-frequency, long-wavelength disturbance is also reported in both experiments and simulations, but its physical interpretation remains unresolved.",
+      "word": "remains unresolved"
+    }
+  }
+}

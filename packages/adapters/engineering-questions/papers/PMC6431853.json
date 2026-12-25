@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym8080308",
+  "title": "A Retrofit Theory to Prevent Fatigue Crack Initiation in Aging Riveted Bridges Using Carbon Fiber-Reinforced Polymer Materials",
+  "authors": "Ghafoori and Motavalli",
+  "year": "2016",
+  "published": "2016-08-18",
+  "license": "CC-BY-4.0",
+  "topic": "Bridges",
+  "subfield": "2205",
+  "questions": {
+    "1": "How tight must carbon fiber plates be to stop cracks in an old riveted bridge?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there remains an open question about the minimum required CFRP pre-stress level and stiffness that are required.",
+      "word": "open question"
+    }
+  }
+}

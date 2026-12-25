@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/polym15092209",
+  "title": "Effect of 3D Printing Process Parameters and Heat Treatment Conditions on the Mechanical Properties and Microstructure of PEEK Parts",
+  "authors": "Zhen and others",
+  "year": "2023",
+  "published": "2023-05-06",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Which filling angles make a 3D-printed part strongest?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "There still is much room for further fine-tuning angle combinations for better properties, and continuous filling angle optimization remains an open problem.",
+      "word": "remains an open problem"
+    }
+  }
+}

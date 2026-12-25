@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/frobt.2021.787253",
+  "title": "Toward Long-Term Sailing Robots: State of the Art From Energy Perspectives",
+  "authors": "Sun and others",
+  "year": "2022",
+  "published": "2022-01-05",
+  "license": "CC-BY-4.0",
+  "topic": "Ships",
+  "subfield": "2212",
+  "questions": {
+    "1": "How can sailing robots manage their energy on long trips?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, effective energy management is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}

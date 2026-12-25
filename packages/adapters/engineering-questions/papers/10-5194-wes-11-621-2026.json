@@ -1,0 +1,24 @@
+{
+  "doi": "10.5194/wes-11-621-2026",
+  "title": "Added value of site load measurements in probabilistic lifetime extension: a Lillgrund case study",
+  "authors": "Mozafari and others",
+  "year": "2026",
+  "published": "2026-02-20",
+  "license": "CC-BY-4.0",
+  "topic": "Wind power",
+  "subfield": "2105",
+  "questions": {
+    "1": "How can the wear on each turbine of a wind farm be tracked over its life?",
+    "2": "What is the best way to estimate a turbine’s lifetime wear from short measurements?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Determining turbine-specific fatigue accumulation throughout the operational lifetime under such constraints remains a critical open question.",
+      "word": "open question"
+    },
+    "2": {
+      "quote": "Despite different statistical approaches and the guidelines given in International Electrotechnical Commission (2019), the best procedure to statistically extrapolate fatigue loads remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.7554/eLife.84296",
+  "title": "Using adversarial networks to extend brain computer interface decoding accuracy over time",
+  "authors": "Kemere",
+  "year": "2023",
+  "published": "2023-08-23",
+  "license": "CC-BY-4.0",
+  "topic": "Brain-computer links",
+  "subfield": "2204",
+  "questions": {
+    "1": "Which way of keeping a brain-computer link accurate works best in live use?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A weakness of all of these studies is that it is all done offline, what approach wins best online is an open question.",
+      "word": "open question"
+    }
+  }
+}

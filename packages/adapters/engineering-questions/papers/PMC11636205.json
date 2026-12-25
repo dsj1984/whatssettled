@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acs.estlett.4c00792",
+  "title": "Airborne Tire Wear Particles: A Critical Reanalysis of the Literature Reveals Emission Factors Lower than Expected",
+  "authors": "Saladin and others",
+  "year": "2024",
+  "published": "2024-11-24",
+  "license": "CC-BY-4.0",
+  "topic": "Tires",
+  "subfield": "2203",
+  "questions": {
+    "1": "How do larger airborne particles from tires affect health and the environment?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although TWP are believed to contribute significantly to bigger airborne particles, the environmental and health impacts of these bigger particles remain unclear.",
+      "word": "remain unclear"
+    }
+  }
+}

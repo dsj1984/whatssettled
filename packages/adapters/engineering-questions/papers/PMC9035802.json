@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fbioe.2022.824156",
+  "title": "3D Bioprinted Scaffolds for Bone Tissue Engineering: State-Of-The-Art and Emerging Technologies",
+  "authors": "Yazdanpanah and others",
+  "year": "2022",
+  "published": "2022-04-11",
+  "license": "CC-BY-4.0",
+  "topic": "Tissue engineering",
+  "subfield": "2204",
+  "questions": {
+    "1": "What size should the pores of a scaffold for growing bone be?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is no consensus on the optimal pore size for a bone scaffold.",
+      "word": "no consensus"
+    }
+  }
+}

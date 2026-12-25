@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/mi14071451",
+  "title": "A Review of the Complex Flow and Heat Transfer Characteristics in Microchannels",
+  "authors": "Zhang and others",
+  "year": "2023",
+  "published": "2023-07-19",
+  "license": "CC-BY-4.0",
+  "topic": "Heat transfer",
+  "subfield": "2210",
+  "questions": {
+    "1": "How do supercritical fluids carry heat in general?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Yoo also suggested that there is no consensus on the general trends of heat transfer in supercritical fluids, especially in terms of turbulence, and highlighted the importance of studying the turbulent structure of supercritical fluids in depth.",
+      "word": "no consensus"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s40518-026-00287-y",
+  "title": "Designing a Policy Mechanism for Long-Duration Energy Storage: The British Experience",
+  "authors": "Spyrou and others",
+  "year": "2026",
+  "published": "2026-04-01",
+  "license": "CC-BY-4.0",
+  "topic": "Energy storage",
+  "subfield": "2102",
+  "questions": {
+    "1": "Will long-duration energy storage follow market prices, or set them, in Britain’s market for backup power?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "For instance, it is unclear whether LDES will participate as a price-taker in the capacity market.",
+      "word": "it is unclear whether"
+    }
+  }
+}

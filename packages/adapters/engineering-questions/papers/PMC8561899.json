@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s12984-021-00946-9",
+  "title": "Learning to walk with a wearable robot in 880 simple steps: a pilot study on motor adaptation",
+  "authors": "Haufe and others",
+  "year": "2021",
+  "published": "2021-11-01",
+  "license": "CC-BY-4.0",
+  "topic": "Exoskeletons",
+  "subfield": "2204",
+  "questions": {
+    "1": "Has anyone yet learned to use a wearable robot to its full potential?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Until then, it remains unclear if anyone has yet learned to fully utilize the potential of wearable robots—in this instance, indeed only time, or more steps, will tell.",
+      "word": "remains unclear if"
+    }
+  }
+}

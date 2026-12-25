@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s26196234",
+  "title": "In–Situ Acoustic Process Monitoring of Interfacial Events in a Moving–Tool Ultrasound–Assisted Additive Manufacturing Process",
+  "authors": "Meshki Zadeh and others",
+  "year": "2026",
+  "published": "2026-09-30",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "How can the sounds of a 3D printer be read to spot what happens where layers join?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How these signals should be analyzed to isolate and characterize interfacial events in a moving–tool process nevertheless remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

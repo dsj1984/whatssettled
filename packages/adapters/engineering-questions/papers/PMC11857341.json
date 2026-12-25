@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma18040862",
+  "title": "Experimental Study on the Compressive Behavior of Fiber-Reinforced Ceramsite Concrete",
+  "authors": "Gu and others",
+  "year": "2025",
+  "published": "2025-02-16",
+  "license": "CC-BY-4.0",
+  "topic": "Concrete",
+  "subfield": "2205",
+  "questions": {
+    "1": "What equation describes how light, fiber-reinforced concrete behaves when crushed?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is still no consensus on the expression of its uniaxial compression constitutive model.",
+      "word": "no consensus"
+    }
+  }
+}

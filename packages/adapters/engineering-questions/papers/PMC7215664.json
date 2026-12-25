@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma13081913",
+  "title": "Hydrogen Embrittlement and Oxide Layer Effect in the Cathodically Charged Zircaloy-2",
+  "authors": "Gajowiec and others",
+  "year": "2020",
+  "published": "2020-04-18",
+  "license": "CC-BY-4.0",
+  "topic": "Hydrogen damage",
+  "subfield": "2211",
+  "questions": {
+    "1": "How does oxidation at different temperatures change the hydrogen a zirconium alloy takes up?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The first open question is how the oxidation at different temperatures may affect the high fugacity hydrogen uptake by the bare alloy, as determined by the oxide layer thickness, microstructure, and hydrogen diffusion paths.",
+      "word": "open question"
+    }
+  }
+}

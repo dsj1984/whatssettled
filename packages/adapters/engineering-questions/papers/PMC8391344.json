@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/e23081095",
+  "title": "The Problem of Engines in Statistical Physics",
+  "authors": "Alicki and others",
+  "year": "2021",
+  "published": "2021-08-22",
+  "license": "CC-BY-4.0",
+  "topic": "Wind power",
+  "subfield": "2210",
+  "questions": {
+    "1": "How does feedback between wind and blades keep a windmill turning?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Windmills are turned by aerodynamic lift, an active force that depends on the air’s viscosity and for which the details of the feedback are still debated by experts.",
+      "word": "still debated"
+    }
+  }
+}

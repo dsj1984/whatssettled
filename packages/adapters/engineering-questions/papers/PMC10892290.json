@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/nano14040332",
+  "title": "Advancements and Prospects in Perovskite Solar Cells: From Hybrid to All-Inorganic Materials",
+  "authors": "Maziviero and others",
+  "year": "2024",
+  "published": "2024-02-08",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "2105",
+  "questions": {
+    "1": "How toxic is the lead in perovskite solar cells?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the low amount of lead used, there is still no consensus in the scientific community regarding the real toxicity of Pb-containing PSCs.",
+      "word": "no consensus"
+    }
+  }
+}

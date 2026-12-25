@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma13204576",
+  "title": "Fast Detection of Heat Accumulation in Powder Bed Fusion Using Computationally Efficient Thermal Models",
+  "authors": "Ranjan and others",
+  "year": "2020",
+  "published": "2020-10-14",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "How much heat does a 3D-printed metal part lose through its top surface?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the relative importance of heat losses through convection and radiation as compared to the conduction within the part is still debated in the literature.",
+      "word": "still debated"
+    }
+  }
+}

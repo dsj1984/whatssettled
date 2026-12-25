@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma18174203",
+  "title": "The Interference Mechanism and Regularity Analysis of Gas Pipelines Affected by High-Speed Rail Based on Field Testing and Numerical Simulation",
+  "authors": "Zhang and others",
+  "year": "2025",
+  "published": "2025-09-08",
+  "license": "CC-BY-4.0",
+  "topic": "Pipelines",
+  "subfield": "2205",
+  "questions": {
+    "1": "How do high-speed trains mainly disturb the gas pipelines beside them?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Based on the discussions above, it is evident that there are different viewpoints regarding the main forms of interference caused by high-speed railways. and the dominant role of resistive coupling versus inductive coupling remains controversial.",
+      "word": "remains controversial"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s22197590",
+  "title": "An Interoperable Digital Twin with the IEEE 1451 Standards",
+  "authors": "da Rocha and others",
+  "year": "2022",
+  "published": "2022-10-07",
+  "license": "CC-BY-4.0",
+  "topic": "Digital twins",
+  "subfield": "2209",
+  "questions": {
+    "1": "What exactly is a digital twin, and how should one be built?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "There is no consensus on DT development, and each author introduces a different concept.",
+      "word": "no consensus"
+    }
+  }
+}

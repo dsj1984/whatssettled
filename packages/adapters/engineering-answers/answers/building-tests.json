@@ -1,0 +1,362 @@
+{
+  "by": {
+    "id": "us-gsa",
+    "name": "US General Services Administration"
+  },
+  "list": "Emerging building technology evaluations",
+  "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations",
+  "topic": "Building technology",
+  "decided": null,
+  "subfield": "2215",
+  "answers": {
+    "advanced-lighting-controls": {
+      "title": "Do automatic controls save enough on LED lighting to pay for themselves?",
+      "verdict": "mixed",
+      "word": "did not cover the added expense",
+      "quote": "At the test-bed site, the added savings from controls did not cover the added expense of the controls themselves.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/lighting/advanced-lighting-controls"
+    },
+    "advanced-power-strips": {
+      "title": "Do power strips with timers save electricity in offices?",
+      "verdict": "found",
+      "word": "significantly reduce power usage",
+      "quote": "A National Renewable Energy Laboratory technology assessment found that advanced power strips or APS that employ pre-programmed timers to de-energize such devices significantly reduce power usage: 26% at workstations and 50% in printer rooms and kitchens.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/advanced-power-strips"
+    },
+    "automated-building-envelope-sealing": {
+      "title": "Can a sprayed mist seal the air leaks of a building?",
+      "verdict": "found",
+      "word": "increased airtightness by more than 50%",
+      "quote": "Researchers found that the technology increased airtightness by more than 50% from an already airtight envelope.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/automated-building-envelope-sealing"
+    },
+    "awt-advanced-oxidation-process": {
+      "title": "Can light instead of chemicals keep the water of a cooling tower clean?",
+      "verdict": "found",
+      "word": "met GSA water standards",
+      "quote": "Researchers from the National Renewable Energy Laboratory found that the AOP technology met GSA water standards.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/water/awt-advanced-oxidation-process"
+    },
+    "awt-blowdown-recovery-system": {
+      "title": "Does recycling the water that cooling towers flush out save water?",
+      "verdict": "found",
+      "word": "reduced blowdown by 53%",
+      "quote": "Researchers from the National Renewable Energy Laboratory found that the blowdown recovery system at the testbed reduced blowdown by 53% and overall water use by 16%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/water/awt-blowdown-recovery-system"
+    },
+    "awt-catalystbased-scale-prevention": {
+      "title": "Can a catalyst stop limescale in hot water pipes without salt?",
+      "verdict": "found",
+      "word": "dramatically reduced calcite buildup",
+      "quote": "the technology dramatically reduced calcite buildup and had immediate payback when compared to a chemical salt-based system.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/water/awt-catalystbased-scale-prevention"
+    },
+    "awt-electrochemical": {
+      "title": "Can electricity replace chemicals in treating the water of a cooling tower?",
+      "verdict": "found",
+      "word": "effectively treated the water",
+      "quote": "Researchers found that the system effectively treated the water without the expense of added chemicals.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/water/awt-electrochemical"
+    },
+    "awt-monitoring-partial-softening": {
+      "title": "Does monitoring and partly softening the water of a cooling tower save water?",
+      "verdict": "found",
+      "word": "saved 15% water",
+      "quote": "Researchers found that the system saved 15% water.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/water/awt-monitoring-partial-softening"
+    },
+    "awt-saltbased-chemical-inhibition": {
+      "title": "Do salt-based and scale-stopping treatments keep the water of a cooling tower good enough?",
+      "verdict": "mixed",
+      "word": "Two out of the three",
+      "quote": "Two out of the three AWTs were found to: Maintain adequate water quality.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/water/awt-saltbased-chemical-inhibition"
+    },
+    "chiller-plant-control-optimization": {
+      "title": "Does running all the parts of a cooling plant as one system save energy?",
+      "verdict": "found",
+      "word": "35% energy savings",
+      "quote": "A Pacific Northwest National Laboratory study found a 35% energy savings and payback of five years, assuming a national average energy rate of $0.11/kWh.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/chiller-plant-control-optimization"
+    },
+    "chromogenic-windows": {
+      "title": "Do windows that tint themselves cut the cooling a building needs?",
+      "verdict": "found",
+      "word": "significantly reduced heat gain",
+      "quote": "In a 2014 evaluation in Denver, Colorado, chromogenic windows significantly reduced heat gain over the baseline low-e window, reducing annual HVAC cooling electricity use by 10%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/chromogenic-windows"
+    },
+    "condensing-boilers": {
+      "title": "Do condensing boilers save energy in large buildings?",
+      "verdict": "found",
+      "word": "Savings ranged between 14% and 24%",
+      "quote": "Savings ranged between 14% and 24%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/condensing-boilers"
+    },
+    "ec-windows-for-lpoe": {
+      "title": "Do windows that tint with electricity cut glare for border officers?",
+      "verdict": "found",
+      "word": "significant reduction in glare",
+      "quote": "Researchers found a significant reduction in glare, along with high user satisfaction.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/ec-windows-for-lpoe"
+    },
+    "ec-windows-for-office-space": {
+      "title": "Do office workers like windows that tint with electricity?",
+      "verdict": "found",
+      "word": "occupants preferred EC windows",
+      "quote": "At both locations occupants preferred EC windows over the existing low-e windows.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/ec-windows-for-office-space"
+    },
+    "energy-management-information-system-with-automated-system-optimization": {
+      "title": "Does machine learning that steers a building’s air system save energy?",
+      "verdict": "found",
+      "word": "saved between 5% and 11%",
+      "quote": "Researchers found that using machine learning to optimize air handling units informed by weather and occupancy saved between 5% and 11% of whole-building energy.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/energy-management-information-system-with-automated-system-optimization"
+    },
+    "fan-belts": {
+      "title": "Do notched and toothed fan belts save energy?",
+      "verdict": "found",
+      "word": "significant energy savings",
+      "quote": "The National Renewable Energy Laboratory, Rocky Mountain Region, put both belts to the test on two different fans in Denver, Colorado, and found significant energy savings with a simple payback of less than four years.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/fan-belts",
+      "subfield": "2210"
+    },
+    "geb-software-with-supervisory-control": {
+      "title": "Can software learn to run a building so that it helps the power grid?",
+      "verdict": "found",
+      "word": "increased energy efficiency",
+      "quote": "The software demonstrated accurate predictive capability, initiated supervisory control, responded to simulated automated demand response events, and increased energy efficiency.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/geb-software-with-supervisory-control",
+      "subfield": "2208"
+    },
+    "highperforming-rtus": {
+      "title": "Do high-performance rooftop units save energy?",
+      "verdict": "found",
+      "word": "energy savings of 26%",
+      "quote": "Results from a warehouse in Fort Worth, Texas showed energy savings of 26%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/highperforming-rtus"
+    },
+    "hir-window-system": {
+      "title": "Do insulating panels fitted over old windows cut heating?",
+      "verdict": "found",
+      "word": "reduced heating loads by up to 41%",
+      "quote": "At a GSA test bed location in Provo, Utah, Hi-R panel retrofits, which are installed on top of existing windows, reduced heating loads by up to 41%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/hir-window-system"
+    },
+    "honeycomb-solar-thermal-collector": {
+      "title": "Does a honeycomb layer make solar water heaters more efficient?",
+      "verdict": "found",
+      "word": "more efficient than typical flat-plate collectors",
+      "quote": "Researchers found that, for standard domestic hot water applications where water is heated by an array of solar collectors and stored in a tank, the HSTC technology was up to 8% more efficient than typical flat-plate collectors.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/onsite-power-and-renewables/honeycomb-solar-thermal-collector",
+      "subfield": "2105"
+    },
+    "indirect-evaporative-cooler": {
+      "title": "Can cooling by evaporation use less energy and still keep people comfortable?",
+      "verdict": "found",
+      "word": "reduced energy use while maintaining thermal comfort",
+      "quote": "The National Renewable Energy Laboratory found that they reduced energy use while maintaining thermal comfort.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/indirect-evaporative-cooler"
+    },
+    "insulating-window-panels": {
+      "title": "Do light panels on existing windows make them insulate better?",
+      "verdict": "found",
+      "word": "improved the center-of-glass U-factor by 52%",
+      "quote": "They found that the technology was easy to install and improved the center-of-glass U-factor by 52%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/insulating-window-panels"
+    },
+    "integrated-daylighting": {
+      "title": "Does dimming the lights when the sun shines save energy in offices?",
+      "verdict": "found",
+      "word": "average annual energy savings of 27%",
+      "quote": "Lawrence Berkeley National Laboratory assessed the performance of daylight harvesting at five federal building sites, and found an average annual energy savings of 27% and simple payback as low as four years.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/lighting/integrated-daylighting"
+    },
+    "led-downlight-lamps": {
+      "title": "Can LED lamps replace plug-in fluorescent lamps without losing light?",
+      "verdict": "found",
+      "word": "matching light levels and quality",
+      "quote": "Results showed energy savings between 40–50%, matching light levels and quality and payback under 3 years.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/lighting/led-downlight-lamps"
+    },
+    "led-fixtures-with-integrated-controls": {
+      "title": "Do LED lights with built-in sensors save energy and still light well?",
+      "verdict": "found",
+      "word": "achieved lighting energy savings of 69%",
+      "quote": "maintained lighting quality, achieved lighting energy savings of 69% over the GSA average, and yielded a 40% return on investment.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/lighting/led-fixtures-with-integrated-controls"
+    },
+    "lorawan": {
+      "title": "Can low-power radio carry sensor data through floors of concrete?",
+      "verdict": "found",
+      "word": "transmitted data consistently",
+      "quote": "For 200+ IAQ and energy alerts, LoRaWAN transmitted data consistently from the basement up two floors of concrete with no signal interference.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/lorawan",
+      "subfield": "2208"
+    },
+    "lowe-window-film": {
+      "title": "Does a thin film on old windows save heating and cooling?",
+      "verdict": "found",
+      "word": "29% average perimeter HVAC savings",
+      "quote": "Researchers from Lawrence Berkeley National Laboratory found 29% average perimeter HVAC savings compared to single-pane clear glass.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/lowe-window-film"
+    },
+    "nonmetalized-window-film": {
+      "title": "Does a sun-blocking film work better outside a window than inside?",
+      "verdict": "found",
+      "word": "significantly shorter payback than interior film",
+      "quote": "Non-metalized exterior solar control films saved energy and improved comfort with a significantly shorter payback than interior film, but ROI is best in warm climates.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/nonmetalized-window-film"
+    },
+    "occupant-responsive-lighting": {
+      "title": "Does lighting that follows where people are save energy?",
+      "verdict": "found",
+      "word": "showed energy savings",
+      "quote": "A Lawrence Berkeley Laboratory assessment of occupant responsive lighting technology used in five federal buildings in the Pacific Rim Region showed energy savings over baseline conditions: 27% for spaces illuminated 12 hours a day, five days a week, with regular occupancy patterns, to 63%, for a call center illuminated 18 hours a day, 7 days a week.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/lighting/occupant-responsive-lighting"
+    },
+    "operatorintheloop-geb": {
+      "title": "Can software predict when a building’s power use will set its yearly charge?",
+      "verdict": "found",
+      "word": "successfully predicted",
+      "quote": "The GEB operator-in-the-loop technology successfully predicted when installed capacity charges would be calculated.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/operatorintheloop-geb",
+      "subfield": "2208"
+    },
+    "photovoltaic-system-performance": {
+      "title": "Do solar panels work well where winters are cold and skies are cloudy?",
+      "verdict": "found",
+      "word": "effective even in four-season climates",
+      "quote": "PV is effective even in four-season climates with cloudy skies.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/onsite-power-and-renewables/photovoltaic-system-performance",
+      "subfield": "2105"
+    },
+    "poe-dc-distribution": {
+      "title": "Is it more efficient to power lights through network cables?",
+      "verdict": "mixed",
+      "word": "less efficient",
+      "quote": "The gateway-based system without PSO had the most standby losses and was 9% less efficient than the equivalent AC system. The node-based system was 6% more efficient than AC, and the system optimized for lighting only was 18% more efficient with the fewest standby losses.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/poe-dc-distribution",
+      "subfield": "2208"
+    },
+    "quadpane-windows": {
+      "title": "Do light windows with four panes save more than good double-pane windows?",
+      "verdict": "found",
+      "word": "24% average HVAC savings",
+      "quote": "Researchers from the National Renewable Energy Laboratory found 24% average HVAC savings compared to high-performing double-pane windows.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/quadpane-windows"
+    },
+    "secondary-windows": {
+      "title": "Do light second windows save energy in buildings with single panes?",
+      "verdict": "found",
+      "word": "15% average whole-building savings",
+      "quote": "Researchers from the National Renewable Energy Laboratory found 15% average whole-building savings compared to single-pane windows.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/secondary-windows"
+    },
+    "small-circulator-pumps": {
+      "title": "Do small water pumps that adjust themselves save energy?",
+      "verdict": "found",
+      "word": "reduced energy use 26% to 96%",
+      "quote": "They found that the pumps reduced energy use 26% to 96%, with payback of less than 6 years.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/small-circulator-pumps",
+      "subfield": "2210"
+    },
+    "socially-driven-hvac": {
+      "title": "Does letting people vote on the temperature save cooling and please them?",
+      "verdict": "found",
+      "word": "20% cooling savings",
+      "quote": "Results showed 20% cooling savings, a 59% reduction in hot and cold calls and 83% of occupants more satisfied with their thermal conditions.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/socially-driven-hvac"
+    },
+    "softwarecontrolled-switched-reluctance-motor": {
+      "title": "Is a motor run by software more efficient than the best ordinary motor?",
+      "verdict": "found",
+      "word": "4% more efficient",
+      "quote": "Researchers from Oak Ridge National Laboratory found that the smart motor was on average 4% more efficient than a premium motor combined with a VFD, and cost about half as much.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/softwarecontrolled-switched-reluctance-motor",
+      "subfield": "2208"
+    },
+    "solar-control-films": {
+      "title": "Does film that reflects the sun save energy in hot climates?",
+      "verdict": "found",
+      "word": "29% heating and cooling energy savings",
+      "quote": "LBNL found up to 29% heating and cooling energy savings in hot climates.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/solar-control-films"
+    },
+    "submeters-and-analytics-singlecircuit-meter": {
+      "title": "Are cheap electricity meters for single circuits accurate?",
+      "verdict": "found",
+      "word": "highly accurate",
+      "quote": "They found it was easy to install and highly accurate.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/submeters-and-analytics-singlecircuit-meter",
+      "subfield": "2208"
+    },
+    "submeters-and-analytics-wireless-cts": {
+      "title": "Can clip-on sensors without batteries find faults in a building’s equipment?",
+      "verdict": "found",
+      "word": "could detect and diagnose faults",
+      "quote": "Researchers from the National Renewable Energy Laboratory or NREL found that the easy-to-install technology could detect and diagnose faults.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/submeters-and-analytics-wireless-cts",
+      "subfield": "2208"
+    },
+    "tled-lighting-retrofits": {
+      "title": "Do LED tubes with their own drivers save energy and keep people satisfied?",
+      "verdict": "found",
+      "word": "energy savings between 27–29%",
+      "quote": "Results showed energy savings between 27–29%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/lighting/tled-lighting-retrofits"
+    },
+    "vacuum-insulated-panels": {
+      "title": "Are vacuum panels tough enough to insulate a roof?",
+      "verdict": "found",
+      "word": "robust if carefully installed",
+      "quote": "Oak Ridge National Laboratory researchers found that VIPs were robust if carefully installed.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/building-envelope/vacuum-insulated-panels"
+    },
+    "variable-refrigerant-flow": {
+      "title": "Does sending refrigerant to each room save energy over older systems?",
+      "verdict": "found",
+      "word": "34% energy savings",
+      "quote": "VRF can achieve 34% energy savings compared to older systems.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/variable-refrigerant-flow"
+    },
+    "variablespeed-maglev-chiller": {
+      "title": "Do cooling machines with magnetic bearings save energy?",
+      "verdict": "found",
+      "word": "overall energy savings of 42%",
+      "quote": "A Pacific Northwest National Laboratory evaluation found overall energy savings of 42%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/variablespeed-maglev-chiller",
+      "subfield": "2210"
+    },
+    "variablespeed-screw-chiller": {
+      "title": "Can a variable-speed screw chiller keep up with one on magnetic bearings?",
+      "verdict": "found",
+      "word": "similar performance for both chillers",
+      "quote": "Results showed similar performance for both chillers.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/hvac-technology/variablespeed-screw-chiller",
+      "subfield": "2210"
+    },
+    "weather-station-for-irrigation": {
+      "title": "Does watering lawns by the local weather save water?",
+      "verdict": "found",
+      "word": "potential water savings of up to 66%",
+      "quote": "GSA embarked on a pioneering effort to tie this irrigation control system to the building automation system at the Hart-Dole-Inouye Federal Center in Battle Creek, MI, and found potential water savings of up to 66%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/water/weather-station-for-irrigation"
+    },
+    "wireless-advanced-lighting-controls": {
+      "title": "Do wireless lighting controls save energy in offices?",
+      "verdict": "found",
+      "word": "54% energy savings",
+      "quote": "Assessments in two federal sites in Northern California showed 54% energy savings when fluorescent lamps with dimmable ballasts were retrofitted with wireless ALC, and 78% when the wireless ALC retrofit was coupled with new LED fixtures.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/lighting/wireless-advanced-lighting-controls"
+    },
+    "wireless-sensor-networks": {
+      "title": "Can a network of sensors cut the energy a data center uses for cooling?",
+      "verdict": "found",
+      "word": "reduced non-IT cooling loads by 48%",
+      "quote": "These changes reduced non-IT cooling loads by 48% and overall power usage by 17%.",
+      "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations/energy-management/wireless-sensor-networks"
+    }
+  }
+}

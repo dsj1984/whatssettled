@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-024-65768-w",
+  "title": "Indoor environmental quality in WELL-certified and LEED-certified buildings",
+  "authors": "Kent and others",
+  "year": "2024",
+  "published": "2024-07-02",
+  "license": "CC-BY-4.0",
+  "topic": "Buildings and comfort",
+  "subfield": "2215",
+  "questions": {
+    "1": "Are people happier in WELL-certified buildings that earn more points for indoor quality?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although no evidence has been found to suggest occupant satisfaction increased according to the total number of IEQ points earned in LEED-certified buildings, it is unclear whether this also occurs in WELL-certified buildings.",
+      "word": "it is unclear whether"
+    }
+  }
+}

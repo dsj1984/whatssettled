@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma14040909",
+  "title": "Powder Bed Fusion Additive Manufacturing Using Critical Raw Materials: A Review",
+  "authors": "Popov and others",
+  "year": "2021",
+  "published": "2021-02-14",
+  "license": "CC-BY-4.0",
+  "topic": "3D printing",
+  "subfield": "2209",
+  "questions": {
+    "1": "Should used metal powder be mixed with new powder or used up batch by batch?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, there is no consensus on which of the first two options should be preferred and in which cases.",
+      "word": "no consensus"
+    }
+  }
+}

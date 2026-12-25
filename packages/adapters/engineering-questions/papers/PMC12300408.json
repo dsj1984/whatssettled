@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma18143379",
+  "title": "Study on Mechanical Properties of Composite Basalt Fiber 3D-Printed Concrete Based on 3D Meso-Structure",
+  "authors": "Ding and others",
+  "year": "2025",
+  "published": "2025-07-18",
+  "license": "CC-BY-4.0",
+  "topic": "3D-printed concrete",
+  "subfield": "2205",
+  "questions": {
+    "1": "Do recipes for printed concrete from the lab work on a building site?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Another open question is the applicability of lab-scale optimization strategies under on-site environmental conditions, where humidity, temperature, and equipment variability may limit repeatability.",
+      "word": "open question"
+    }
+  }
+}

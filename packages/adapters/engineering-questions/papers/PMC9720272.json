@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fpubh.2022.1039680",
+  "title": "Industrial exoskeletons from bench to field: Human-machine interface and user experience in occupational settings and tasks",
+  "authors": "Baldassarre and others",
+  "year": "2022",
+  "published": "2022-11-21",
+  "license": "CC-BY-4.0",
+  "topic": "Exoskeletons",
+  "subfield": "2204",
+  "questions": {
+    "1": "Do men and women need exoskeletons that work differently?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Differences in kinematics wearing exoskeletons between men and women were already found, but it is still unknown if they can have a relevant meaning.",
+      "word": "still unknown"
+    }
+  }
+}

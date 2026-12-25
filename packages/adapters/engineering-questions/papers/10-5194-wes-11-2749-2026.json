@@ -1,0 +1,29 @@
+{
+  "doi": "10.5194/wes-11-2749-2026",
+  "title": "Grand challenges in designing resilient wind energy systems in areas prone to tropical cyclones",
+  "authors": "Deskos and others",
+  "year": "2026",
+  "published": "2026-08-03",
+  "license": "CC-BY-4.0",
+  "topic": "Wind power",
+  "subfield": "2105",
+  "questions": {
+    "1": "How does the wind of a hurricane change across the height of a turbine’s rotor?",
+    "2": "How much do conditions outside a hurricane shape the waves at a wind farm?",
+    "3": "How should the danger of hurricanes to wind farms be measured?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Exploring how these spatial gradients translate into the mean wind structure across the turbine rotor layer is still an open question.",
+      "word": "still an open question"
+    },
+    "2": {
+      "quote": "In particular, the extent to which environmental conditions outside of the local TC wind field (e.g., external wind conditions, swell) influence the sea state conditions is an open question that influences the effectiveness of parametric wave models.",
+      "word": "open question"
+    },
+    "3": {
+      "quote": "There is currently no consensus on the preferred methodology for characterizing hazard and calculations must be done on an ad hoc basis.",
+      "word": "no consensus"
+    }
+  }
+}

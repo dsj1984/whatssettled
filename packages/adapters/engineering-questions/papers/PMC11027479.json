@@ -1,0 +1,19 @@
+{
+  "doi": "10.1039/d4ra01380h",
+  "title": "Treatment of carbon electrodes with Ti3C2Tx MXene coating and thermal method for vanadium redox flow batteries: a comparative study",
+  "authors": "Teenakul and others",
+  "year": "2024",
+  "published": "2024-04-19",
+  "license": "CC-BY-3.0",
+  "topic": "Batteries",
+  "subfield": "2102",
+  "questions": {
+    "1": "Which chemical groups on carbon electrodes make vanadium flow batteries work better?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it is important to note that there is no consensus on the detailed mechanism or the specific functional groups responsible for these effects.",
+      "word": "no consensus"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1371/journal.pone.0123727",
+  "title": "Individually Adapted Imagery Improves Brain-Computer Interface Performance in End-Users with Disability",
+  "authors": "Scherer and others",
+  "year": "2015",
+  "published": "2015-05-18",
+  "license": "CC-BY-4.0",
+  "topic": "Brain-computer links",
+  "subfield": "2204",
+  "questions": {
+    "1": "Do people learn to use a brain-computer link better with quick or with accurate feedback?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "One open question in the context of temporal dynamics is whether “more frequent but less accurate” (update rate > 10 Hz) or “less frequent but more accurate” (≤ 1 Hz) feedback is more beneficial for BCI skill acquisition.",
+      "word": "open question"
+    }
+  }
+}

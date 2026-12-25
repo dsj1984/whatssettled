@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acsomega.6c01204",
+  "title": "Technical Perspective of Landfill Leachate Treatment via Membrane Distillation Using Waste Heat from Biogas Combustion for Power Generation",
+  "authors": "V M da Silva and others",
+  "year": "2026",
+  "published": "2026-07-10",
+  "license": "CC-BY-4.0",
+  "topic": "Waste treatment",
+  "subfield": "2205",
+  "questions": {
+    "1": "Is there enough heat at a landfill to clean its own wastewater?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the application of biogas-derived waste heat in the MD process has not been evaluated, and it remains unclear whether the heat generated on-site is suitable for landfill leachate treatment.",
+      "word": "remains unclear"
+    }
+  }
+}

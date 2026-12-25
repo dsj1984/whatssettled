@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arXiv.2612.08391",
+  "title": "Intermittency of turbulent inflow persists in short-lived wind turbine load extremes",
+  "authors": "Friedrich and others",
+  "year": "2026",
+  "published": "2026-12-04",
+  "license": "CC-BY-4.0",
+  "topic": "Wind power",
+  "subfield": "2105",
+  "questions": {
+    "1": "Do sudden small gusts matter for the loads on a wind turbine?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In conclusion, it remains an open question whether small-scale non-Gaussian fluctuations in atmospheric inflow turbulence affect structural turbine loads.",
+      "word": "remains an open question"
+    }
+  }
+}

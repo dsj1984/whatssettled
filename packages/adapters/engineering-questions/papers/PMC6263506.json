@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s18113931",
+  "title": "A Method for Fault Detection and Diagnostics in Ventilation Units Using Virtual Sensors †",
+  "authors": "Mattera and others",
+  "year": "2018",
+  "published": "2018-11-14",
+  "license": "CC-BY-4.0",
+  "topic": "Ventilation",
+  "subfield": "2215",
+  "questions": {
+    "1": "Which sensors should a ventilation unit have?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In modern buildings, what sensors should be included in a ventilation unit is currently an open question.",
+      "word": "open question"
+    }
+  }
+}

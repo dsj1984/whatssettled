@@ -638,7 +638,7 @@ Left out: questions that the paper answers itself, those that have a page alread
 
 ### Energy and engineering
 
-Checked 2026-12-25. Each list was copied once, so nothing needs upkeep, and each page names the date of its list. Every question is in the words of its source. A subject before a colon is ours, and square brackets replace an abbreviation.
+Checked 2026-12-25. Each list was copied once, so nothing needs upkeep, and each page names the date of its list. Every question is in the words of its source, unless the table is followed by a note that says otherwise. A subject before a colon is ours, and square brackets replace an abbreviation.
 
 | List | Adapter | Terms | What it gives |
 | --- | --- | --- | --- |
@@ -651,7 +651,14 @@ Checked 2026-12-25. Each list was copied once, so nothing needs upkeep, and each
 | [Research needs for cement and concrete](https://doi.org/10.21809/rilemtechlett.2022.165), 2023 | `priority-lists` | CC BY 4.0 | 22 of 30. The paper calls them questions and words them as things to do |
 | [Ten open questions about laser-made ripples](https://doi.org/10.3390/nano11123326), 2021 | `priority-lists` | CC BY 4.0 | 7 questions |
 
-None of these lists says when a question is settled, so both fields have open questions almost only.
+| 180 papers, found through [Europe PMC](https://europepmc.org), OpenAlex and arXiv, most of them reviews | `engineering-questions` | CC BY 2.0 to 4.0, named in each file | 206 questions: 33 on renewable energy, 27 on structures and roads, 25 on power grids and batteries, 21 on manufacturing, 20 on devices for the body, 16 on electronics, 15 on machines, 10 each on buildings and on the strength of materials, and some on aircraft, ships, vehicles, fuels and safety |
+| [Tests of building technology](https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations) of the US General Services Administration | `engineering-answers` | Work of the US government | 48 tests in its buildings, 45 that found what was hoped for and 3 with mixed results. Left out: guides, and tests whose page gives no result |
+| [A Prioritization of Generic Safety Issues](https://www.osti.gov/servlets/purl/1255445), US Nuclear Regulatory Commission, June 1996 | `engineering-answers` | Work of the US government | 83 issues that it resolved, with or without new rules. The names in the scan have slips, so they were corrected by hand |
+| [Centennial Challenges](https://www.nasa.gov/prizes-challenges-and-crowdsourcing/centennial-challenges/winners/) of NASA | `engineering-answers` | Work of the US government | 8 prizes whose goal can be put as a question and that were won |
+
+The papers of `engineering-questions` were read on 2026-12-25: about 14,000 under CC BY by program, and the sentences that call something open by Claude. The questions are ours, and each page shows the sentence of its paper. Questions that the paper goes on to answer were left out. The key of a page holds the place of the question in its paper, so never renumber them.
+
+The other lists do not say when a question is settled. Only `engineering-answers` does.
 
 **Looked at and not used:**
 
@@ -661,6 +668,9 @@ None of these lists says when a question is settled, so both fields have open qu
 - **NASA's 187 shortfalls of 2024.** The list of 2026 replaces them.
 - **Ten questions concerning …**, a series in the journal Building and Environment. Its papers answer their questions.
 - **Papers named "grand challenges".** Most describe areas of work and ask no question that could be settled.
+- **Nuclear safety issues that came back.** The cooling pumps' sumps, hydrogen, earthquakes, floods, loss of all power, spent fuel pools and steam generator tubes were resolved by 1996 and taken up again later. The same report ranks others as low priority or dropped, which does not settle them.
+- **The commission's own website** and the highway research of the US Department of Transportation refuse automated readers. The clearinghouse for crash safety measures could not be reached over a trusted connection.
+- **NASA's five prizes that nobody won**, such as the one for oxygen from moon soil. They ended years ago, and some of the goals have been reached since.
 - **UK public bodies.** Of their live questions, one about energy stands on its own.
 - **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, filed under chemistry, materials and environment. A later search found enough elsewhere, see [Chemistry, by branch](#chemistry-by-branch).
 

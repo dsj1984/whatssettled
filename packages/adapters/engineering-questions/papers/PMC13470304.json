@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/advs.77116",
+  "title": "Neuromorphic Devices and Computing for Sensing, Memory, and Control",
+  "authors": "Zhu and others",
+  "year": "2026",
+  "published": "2026-08-13",
+  "license": "CC-BY-4.0",
+  "topic": "Computing hardware",
+  "subfield": "2208",
+  "questions": {
+    "1": "Can lab-grown brain tissue learn a task by changing its synapses?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Learning through molecular synaptic plasticity and internal representation formation in organoids during an intelligence task has not yet been demonstrated and remains an important open question.",
+      "word": "open question"
+    }
+  }
+}
