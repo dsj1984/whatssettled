@@ -53,9 +53,9 @@ it('calls a protein a candidate when only its gene is seen at work', () => {
   ]);
 });
 
-it('reads proteins that were seen, and opens no page for them yet', () => {
+it('calls a protein that was seen confirmed', () => {
   expect(factsOf('P01308')).toMatchObject({
-    page: { opens: false },
+    page: { opens: true },
     positions: [{ value: 'confirmed' }],
   });
 });
