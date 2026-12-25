@@ -114,7 +114,7 @@ function questionAbout(
     key: `question:${id}`,
     title,
     question: entry.question,
-    subfield: entry.subfield ?? about.subfield,
+    subfield: about.subfield,
     value: about.value,
     word: about.word,
     ...(about.answer ? { facts: [{ name: 'The answer', value: about.answer }] } : {}),

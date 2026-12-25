@@ -123,7 +123,7 @@ interface Category {
   /** What its place on the page says about an entry. */
   readonly word: string;
   readonly answer?: string;
-  readonly entries: Readonly<Record<string, Entry & { readonly subfield?: string }>>;
+  readonly entries: Readonly<Record<string, Entry>>;
 }
 
 export const QUESTIONS: Readonly<Record<string, Category>> = {

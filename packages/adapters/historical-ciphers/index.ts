@@ -50,7 +50,7 @@ export function yearsOf(text: string): string | null {
 
 /** The person alone: no years of life, office or guess, and nobody in place of a blank. */
 export function authorOf(text: string): string | null {
-  const name = text.replace(/[(,:].*$/, '').trim();
+  const name = (text.split(/[(,:]/)[0] ?? '').trim();
   return /^\p{Lu}[^?[\]]*\p{L}\.?$/u.test(name) && !/\.\.\.|secretariat|manuscripts/i.test(name)
     ? name
     : null;
