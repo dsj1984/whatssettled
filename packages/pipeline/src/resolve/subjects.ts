@@ -147,7 +147,11 @@ export function fieldRow({ id, name, code }: Subject): Field {
  * Classes that readers also look for in another field, by the ID of its part. Their
  * problems are in both.
  */
-const ALSO_IN: Readonly<Record<string, string>> = { '68': 'theory' };
+const ALSO_IN: Readonly<Record<string, string>> = {
+  '60': 'probability',
+  '62': 'statistical-theory',
+  '68': 'theory',
+};
 
 /** Every place of a class of mathematics, that class first. */
 export function placesOfSubject(subject: Subject): Place[] {

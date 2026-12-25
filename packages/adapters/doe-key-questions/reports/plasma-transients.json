@@ -3,7 +3,7 @@
   "title": "Fusion Energy Sciences Workshop on Transients in Tokamak Plasmas",
   "url": "https://science.osti.gov/-/media/fes/pdf/program-news/Transients_Report.pdf",
   "topic": "Sudden events in fusion plasma",
-  "subfield": "3106",
+  "subfield": "own:plasma",
   "word": "Question",
   "questions": {
     "1": "Sudden collapses of fusion plasma: how can disruption prediction be further improved to bridge from approximately 4% disruptivity down to 2%, 1%, and below?",

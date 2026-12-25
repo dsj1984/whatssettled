@@ -57,7 +57,7 @@ export const adapter = defineAdapter({
       title: record.title ?? '',
       label: 'The question',
       question: null,
-      subfield: '3106',
+      subfield: 'own:plasma',
       tier: 'empirical',
       value: gain > 1 ? 'confirmed' : 'stated_open',
       word: `highest gain ${gain}`,

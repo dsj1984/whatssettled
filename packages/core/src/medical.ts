@@ -21,8 +21,11 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
   'subfields/1311', // Genetics, for pages about genes and diseases
   'subfields/1313', // Molecular medicine
   'subfields/2307', // Health, toxicology and mutagenesis
+  'subfields/2713', // Epidemiology
+  'subfields/2739', // Public health
   'subfields/2803', // Biological psychiatry
   'subfields/2808', // Neurology
+  'subfields/2916', // Nutrition
   'subfields/3203', // Clinical psychology
   'subfields/3306', // Health, as a social science
 ]);

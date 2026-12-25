@@ -3,7 +3,7 @@
   "title": "Advancing Fusion with Machine Learning Research Needs Workshop Report",
   "url": "https://science.osti.gov/-/media/fes/pdf/workshop-reports/FES_ASCR_Machine_Learning_Report.pdf",
   "topic": "Machine learning for fusion",
-  "subfield": "3106",
+  "subfield": "own:plasma",
   "word": "Question",
   "questions": {
     "1": "What fusion plasma control problems are most effectively addressed or accelerated by nonlinear, data-driven approaches in the [machine learning] domain?",

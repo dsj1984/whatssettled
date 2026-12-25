@@ -28,7 +28,7 @@ it('asks where a place was, and repeats what is known', () => {
   const [first] = records;
   if (!first) throw new Error('There are no records');
   expect(factsOf(first.native_id)).toMatchObject({
-    page: { key: `ancient-place:${first.native_id}`, subfields: ['1204'] },
+    page: { key: `ancient-place:${first.native_id}`, subfields: ['own:lost-places'] },
     statements: [{ context_json: { facts: [{ name: 'What Pleiades says' }] } }],
     positions: [{ value: 'stated_open', original_word: 'unlocated' }],
   });

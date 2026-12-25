@@ -283,6 +283,16 @@ describe('the field of a paper', () => {
     expect(fieldIds(biomedical, subject('27', '2738'))[0]).toBe('medicine');
   });
 
+  it('is the narrower of two subjects when the first is a broad one', () => {
+    expect(fieldIds(subject('32', '3204'))[0]).toBe('psychology');
+    expect(fieldIds(subject('32', '3204'), subject('33', '3304'))).toEqual(['education']);
+    expect(fieldIds(subject('33', '3312'), subject('32', '3207'))[0]).toBe('social-sciences');
+    expect(fieldIds(subject('33', '3312'), subject('33', '3320'))).toEqual([
+      'law-and-politics',
+      'law-and-politics/politics',
+    ]);
+  });
+
   it('is held back in a field that is not open', () => {
     expect(fieldIds(subject('15'))).toBe('another field');
     // Statistics is open, for theorems.
@@ -291,7 +301,7 @@ describe('the field of a paper', () => {
   });
 
   it('is held back when a paper on farming or the environment is about health too', () => {
-    expect(fieldIds(subject('23', '2303', 'Ecology'))[0]).toBe('environment');
+    expect(fieldIds(subject('23', '2303', 'Ecology'))[0]).toBe('ecology');
     expect(fieldIds(subject('23', '2303', 'Ecology'), subject('23', '2307'))).toBe('another field');
     expect(fieldIds(subject('11', '1102'), subject('27'))).toBe('another field');
   });
