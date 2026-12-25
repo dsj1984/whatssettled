@@ -2,10 +2,10 @@ import { expect, it } from 'vitest';
 import { buildStates } from '../fixtures/states.ts';
 import { indexDataset } from './dataset.ts';
 import { activeProblems, familyGroups } from './lists.ts';
-import { MOST_OF_SERIES } from './series.ts';
 import { allShares, areaShares, fieldShares, percentSettled, ringFile } from './settled-share.ts';
 import { states } from './testing.ts';
 
+const DAY = '2026-12-24T00:00:00Z';
 const at = (area: string, index = states) =>
   areaShares(index).find((share) => share.area === area) ?? expect.fail(`no ${area}`);
 const indexAt = (asOf: string, data = buildStates()) => indexDataset(data, { asOf, sample: true });
@@ -87,27 +87,38 @@ function withPlanets(copies: number, field = 'physics') {
   return indexAt('2026-12-24T00:00:00Z', data);
 }
 
-it('counts a large collection as at most 100 problems, and says how many there are', () => {
+it('counts a group of a collection as one problem, and says how many problems there are', () => {
   const without = at('physical', withPlanets(0));
+  // Nothing tells the copies apart, so all of them are one group.
   const large = at('physical', withPlanets(400));
-  expect(large.total).toBeCloseTo(without.total + MOST_OF_SERIES);
-  expect(large.settled).toBeCloseTo(without.settled + MOST_OF_SERIES);
+  expect(large.total).toBe(without.total + 1);
+  expect(large.settled).toBe(without.settled + 1);
   expect(large.problems).toBe(`${without.total + 400} problems`);
-  const small = at('physical', withPlanets(40));
-  expect(small.total).toBe(without.total + 40);
 });
 
-it('marks a percentage only where a large collection counts for less than the rest', () => {
-  const field = 'mathematics/number-theory';
-  expect(fieldShares(withPlanets(40, field), field).own?.isAdjusted).toBe(false);
-  const large = fieldShares(withPlanets(400, field), field);
-  expect(large.own?.isAdjusted).toBe(true);
-  expect(large.collections[0]?.isAdjusted).toBe(false);
+it('calls a group settled only when all its entries are', () => {
+  const planets = withPlanets(400);
+  const position = planets.data.positions.find(({ statement_id }) => statement_id === 'SP91000');
+  if (!position) return expect.fail('no copy');
+  position.value = 'stated_open';
+  const { settled, total } = at('physical', indexAt(DAY, planets.data));
+  const complete = at('physical', withPlanets(400));
+  expect(settled).toBe(complete.settled - 1);
+  expect(total).toBe(complete.total);
 });
 
-it('shows a large collection on the page of its field', () => {
+it('marks a percentage only where a group counts as one', () => {
   const field = 'mathematics/number-theory';
-  expect(fieldShares(withPlanets(40, field), field).collections).toEqual([]);
+  expect(fieldShares(states, field).own?.isAdjusted).toBe(false);
+  const { own, collections } = fieldShares(withPlanets(400, field), field);
+  expect(own?.isAdjusted).toBe(true);
+  // The ring of a collection is about its entries.
+  expect(collections[0]).toMatchObject({ isAdjusted: false, total: 400 });
+});
+
+it('shows a collection on the page of its field', () => {
+  const field = 'mathematics/number-theory';
+  expect(fieldShares(states, field).collections).toEqual([]);
   const index = withPlanets(400, field);
   expect(fieldShares(index, field).collections).toMatchObject([
     { name: 'Planets around other stars', href: `/browse?field=${field}&kind=planets` },
@@ -132,7 +143,6 @@ function solvedOn(date: string | null, asOf: string, openBefore = false) {
   }
   return at('math', indexAt(asOf, data));
 }
-const DAY = '2026-12-24T00:00:00Z';
 
 it('counts what was settled this year as recent', () => {
   const { fresh } = solvedOn('2025-12-31', DAY);

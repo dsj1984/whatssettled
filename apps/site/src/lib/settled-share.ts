@@ -6,9 +6,10 @@ import { EVERYTHING, hrefOf } from '../explore/state.ts';
 import type { AreaSlug } from './area-names.ts';
 import { AREAS, areaOf } from './areas.ts';
 import { must, type SiteIndex } from './dataset.ts';
+import { groupsOf, MOST_WITHOUT_GROUPS } from './groups.ts';
 import { activeProblems, fieldGroups, fieldsWithParents } from './lists.ts';
 import { perIndex } from './per-index.ts';
-import { MOST_OF_SERIES, seriesOf } from './series.ts';
+import { seriesOf } from './series.ts';
 import { headlineOf, leadStatements } from './status.ts';
 import { familyOf } from './status-groups.ts';
 import { statusOfRule } from './status-kinds.ts';
@@ -23,14 +24,14 @@ export const whatARingIs = (period: string) =>
 /** How many of the problems on this site have a clear answer, in an area or a field. */
 export interface SettledShare {
   /**
-   * Everything with a clear answer, yes or no. Like `fresh` and `total`, this counts a large
-   * collection as `MOST_OF_SERIES` problems, so it is only good for a percentage.
+   * Everything with a clear answer, yes or no. Like `fresh` and `total`, this counts the
+   * collections in groups, so it is only good for a percentage.
    */
   settled: number;
   /** The part of it that was settled recently. */
   fresh: number;
   total: number;
-  /** Some entries count as less than others, so the percentage is not a plain division. */
+  /** Some problems count together, so the percentage is not a plain division. */
   isAdjusted: boolean;
   /** How many problems there really are, in words. */
   problems: string;
@@ -62,9 +63,14 @@ interface Entry {
   medical: boolean;
   /** The collection it belongs to, as `seriesOf` gives it. */
   series: number;
-  /** As how much of a problem it counts. */
+  /** The group of its collection that counts as one problem. */
+  group: string | null;
+  /** As how much of a problem it counts when it has no group. */
   weight: number;
 }
+
+/** What a ring counts: one problem, or one group of a collection. */
+type Unit = Pick<Entry, 'isSettled' | 'on' | 'weight'>;
 
 export const inProblems = (n: number) =>
   `${n.toLocaleString('en-US')} problem${n === 1 ? '' : 's'}`;
@@ -227,7 +233,7 @@ function settledOn(index: SiteIndex, statement: Statement): string | null {
   return [...checks, ...datesInLists(index, statement)].toSorted()[0] ?? null;
 }
 
-function entryOf(index: SiteIndex, problem: Problem): Omit<Entry, 'weight'> {
+function entryOf(index: SiteIndex, problem: Problem): Omit<Entry, 'group' | 'weight'> {
   const parts = leadStatements(index, problem.id);
   // A problem with several main parts is settled when the last one is.
   const isSettled = parts.length > 0 && parts.every((part) => isSettledPart(index, part));
@@ -243,18 +249,44 @@ function entryOf(index: SiteIndex, problem: Problem): Omit<Entry, 'weight'> {
 
 /** Every problem with a page, in the order of the catalog. */
 const allEntries = perIndex((index): Entry[] => {
-  const entries = activeProblems(index).map((p) => entryOf(index, p));
-  const sizes = new Map<number, number>();
-  for (const { series } of entries) sizes.set(series, (sizes.get(series) ?? 0) + 1);
-  return entries.map((entry) => ({
-    ...entry,
-    weight: entry.series ? Math.min(1, MOST_OF_SERIES / (sizes.get(entry.series) ?? 1)) : 1,
+  const problems = activeProblems(index);
+  const entries: Entry[] = problems.map((problem) => ({
+    ...entryOf(index, problem),
+    group: null,
+    weight: 1,
   }));
+  const places = Map.groupBy(entries.keys(), (i) => entries[i]?.series ?? 0);
+  for (const [series, members] of places) {
+    if (series === 0) continue;
+    const groups = groupsOf(
+      index,
+      series,
+      members.flatMap((i) => problems[i] ?? []),
+    );
+    for (const [at, i] of members.entries()) {
+      const entry = entries[i];
+      if (!entry) continue;
+      entry.group = groups?.[at] ?? null;
+      if (!groups) entry.weight = Math.min(1, MOST_WITHOUT_GROUPS / members.length);
+    }
+  }
+  return entries;
 });
 
-const weigh = (entries: readonly Entry[]) => entries.reduce((sum, { weight }) => sum + weight, 0);
+/** A group is settled when all its entries are, and was so on the last day that anybody gives. */
+function unitsOf(entries: readonly Entry[]): Unit[] {
+  const groups = Map.groupBy(entries, ({ group }) => group);
+  return [...groups].flatMap(([group, members]) => {
+    if (group === null) return members;
+    const isSettled = members.every((entry) => entry.isSettled);
+    const days = members.flatMap(({ on }) => on ?? []).toSorted();
+    return { isSettled, on: isSettled ? (days.at(-1) ?? null) : null, weight: 1 };
+  });
+}
 
-const isRecent = ({ on }: Entry, { from }: Period) => !!on && on >= from.slice(0, on.length);
+const weigh = (units: readonly Unit[]) => units.reduce((sum, { weight }) => sum + weight, 0);
+
+const isRecent = ({ on }: Unit, { from }: Period) => !!on && on >= from.slice(0, on.length);
 
 function daysOf(index: SiteIndex): Period {
   return {
@@ -278,7 +310,7 @@ function yearOf(index: SiteIndex): Period {
   };
 }
 
-const isOnlyYear = ({ on }: Entry) => on?.length === 4;
+const isOnlyYear = ({ on }: Unit) => on?.length === 4;
 
 /**
  * The last 90 days when enough was settled in them and every recent answer has a day, and
@@ -286,9 +318,10 @@ const isOnlyYear = ({ on }: Entry) => on?.length === 4;
  */
 function periodFor(index: SiteIndex, entries: readonly Entry[]): Period {
   const [days, year] = [daysOf(index), yearOf(index)];
-  const recent = entries.filter((entry) => isRecent(entry, days));
-  const knowsDays = !entries.some((entry) => isOnlyYear(entry) && isRecent(entry, year));
-  return knowsDays && weigh(recent) >= MOVEMENT * weigh(entries) ? days : year;
+  const units = unitsOf(entries);
+  const recent = units.filter((unit) => isRecent(unit, days));
+  const knowsDays = !units.some((unit) => isOnlyYear(unit) && isRecent(unit, year));
+  return knowsDays && weigh(recent) >= MOVEMENT * weigh(units) ? days : year;
 }
 
 /** The part of a ring that each problem of the catalog belongs to. */
@@ -313,7 +346,15 @@ function shareOf(
 ): SettledShare {
   const settled = entries.filter(({ isSettled }) => isSettled);
   const fresh = settled.filter((entry) => isRecent(entry, period));
-  const share = { settled: weigh(settled), fresh: weigh(fresh), total: weigh(entries) };
+  // The ring of one collection is about its entries, so there each of them counts.
+  const isCollection = 'kind' in place;
+  const units = isCollection ? entries.map((entry) => ({ ...entry, weight: 1 })) : unitsOf(entries);
+  const settledUnits = units.filter(({ isSettled }) => isSettled);
+  const share = {
+    settled: weigh(settledUnits),
+    fresh: weigh(settledUnits.filter((unit) => isRecent(unit, period))),
+    total: weigh(units),
+  };
   const to = (part: string) =>
     hrefOf({
       ...EVERYTHING,
@@ -327,15 +368,17 @@ function shareOf(
     ['rest', entries.length - settled.length, 'not settled', 'open'],
   ] as const;
   const percents = percentsOf(share);
+  const { settled: done, fresh: recent, total } = share;
+  const sizes = { done: done - recent, fresh: recent, rest: total - done };
   return {
     href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
     ...share,
-    isAdjusted: new Set(entries.map(({ weight }) => weight)).size > 1,
+    isAdjusted: share.total !== entries.length,
     problems: inProblems(entries.length),
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({
       part,
-      text: `${n > 0 && percents[part] === 0 ? 'under 1' : percents[part]}% ${words}`,
+      text: `${sizes[part] > 0 && percents[part] === 0 ? 'under 1' : percents[part]}% ${words}`,
       count: n,
       href: n > 0 ? to(slug) : null,
     })),
@@ -390,14 +433,14 @@ interface FieldShares {
   collections: FieldShare[];
 }
 
-/** The rings of the collections that count as fewer problems than they have. */
+/** The rings of the collections in a field, which show the share of their entries. */
 function collectionsIn(field: string, own: readonly Entry[], period: Period): FieldShare[] {
   return [...Map.groupBy(own, ({ series }) => series)]
-    .filter(([, entries]) => (entries[0]?.weight ?? 1) < 1 && entries.length < own.length)
+    .filter(([series, entries]) => series > 0 && entries.length >= LEAST_PROBLEMS)
     .toSorted(([, a], [, b]) => b.length - a.length)
     .flatMap(([series, entries]) => {
       const kind = SERIES[series - 1];
-      if (!kind || entries.length < LEAST_PROBLEMS) return [];
+      if (!kind) return [];
       const name = `${kind.name.charAt(0).toUpperCase()}${kind.name.slice(1)}`;
       return [{ field, name, ...shareOf(entries, period, { field, kind: kind.slug }) }];
     });

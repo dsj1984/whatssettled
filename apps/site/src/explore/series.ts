@@ -1,7 +1,7 @@
 /**
  * Collections: entries that a list supplies by the hundred, and that all ask the same question of
- * another thing, such as "Is this planet real?". A search shows a few of each, and in a ring each
- * counts as a few. Which sources they come from, and as how many they count, is in lib/series.ts.
+ * another thing, such as "Is this planet real?". A search shows a few of each, and in a ring they
+ * count in small groups (lib/groups.ts). Which sources they come from is in lib/series.ts.
  * The catalog keeps the place of each kind plus one in 8 bits, so new ones go at the end.
  */
 export const SERIES = [
