@@ -28,8 +28,8 @@ export const MONTHLY_CAP_USD = 10;
  * once, approved the same day for settled problems that a list knows only by name. `arxiv`
  * is $42, once, approved on 2026-12-25 for 1,500 open problems from arXiv papers, and
  * `arxiv-rest` is $37, once, for all others from there: $32 approved the same day, and $5
- * more later that day for the last 185. `field-texts` is $23, once, approved the same day for full explanations of about 150 well-known
- * problems outside mathematics.
+ * more later that day for the last 185. `field-texts` is $23, once, approved the same day
+ * for full explanations of about 150 well-known problems outside mathematics.
  */
 const ROUNDS_USD = {
   lists: 12,
