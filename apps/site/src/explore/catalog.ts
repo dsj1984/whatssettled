@@ -170,6 +170,12 @@ export class Catalog {
     return Int32Array.from(tiers.flat());
   }
 
+  /** For a search without a match: what shares its most telling words, best first. */
+  async closest(query: string) {
+    const { closest } = await searching();
+    return closest(query, this.meta.total, (word) => this.#withWord(word, false));
+  }
+
   /** The rows of these problems, in the same order. */
   async rows(numbers: ArrayLike<number>): Promise<Row[]> {
     return Promise.all(
@@ -230,10 +236,7 @@ export class Catalog {
       state.q ? this.search(state.q) : Int32Array.from({ length: total }, (_, i) => i),
     ]);
     const search = state.q ? await searching() : null;
-    const near =
-      search && matches.length === 0
-        ? await search.closest(state.q, this.meta.total, (word) => this.#withWord(word, false))
-        : null;
+    const near = search && matches.length === 0 ? await this.closest(state.q) : null;
     const candidates = near ? near.rows : matches;
     const kind = SERIES.findIndex(({ slug }) => slug === state.kind) + 1;
     const { statuses, having, series, changed, byName, fieldStart } = columns;

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { MAX_LIST_PAGES } from '../explore/state.ts';
+import { areaOf } from './areas.ts';
 import { ALL_HEADLINES } from './headline-rules.ts';
 import {
   activeProblems,
@@ -122,6 +123,21 @@ describe('the changes on the home page', () => {
     const moved = all.filter(({ path }) => !isOpen(rule(path) ?? ''));
     expect(moved.length).toBeGreaterThan(0);
     expect(first).toEqual(moved[0]);
+  });
+
+  it('show each area with recent news before any area has two', () => {
+    const areaOfItem = ({ sciences }: { sciences: string[] }) => areaOf(sciences[0])?.slug;
+    const finding = activeProblems(states).find((p) => p.id === 'P941');
+    const [statement] = states.statementsByProblem.get(finding?.id ?? '') ?? [];
+    const [change] = states.data.changes;
+    if (!statement || !change) throw new Error('The fixtures are empty');
+    // Older than all others, and of a kind that is always news.
+    const at = new Date(Date.parse(states.asOf) - 20 * 86_400_000).toISOString();
+    const other = { ...change, id: 'h_x', statement_id: statement.id, at, kind: 'correction' };
+    const changes = [...states.data.changes, other as typeof change];
+    const items = topChanges({ ...states, data: { ...states.data, changes } }, 3);
+    expect(items.map(areaOfItem)).toContain('society');
+    expect(items.map(areaOfItem)).toContain('math');
   });
 
   it('are none when nothing has happened', () => {

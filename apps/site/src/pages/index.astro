@@ -1,6 +1,7 @@
 ---
 import AreaCards from '../components/AreaCards.astro';
 import SearchForm from '../components/SearchForm.astro';
+import StatusIcon from '../components/StatusIcon.astro';
 import Page from '../layouts/Page.astro';
 import { INTRO, INTRO_LINE } from '../lib/intro.ts';
 import { topChanges } from '../lib/lists.ts';
@@ -27,10 +28,11 @@ const changes = topChanges(index, 3);
     {changes.length === 0 && <p class="dim">Nothing has moved since we began to watch.</p>}
     <ul class="news">
       {
-        changes.map(({ iso, date, title, path, text }) => (
+        changes.map(({ iso, date, title, path, text, state }) => (
           <li>
             <a class="title" href={path}>{title}</a>
             <span class="dim">{text}</span>
+            <span class="now"><StatusIcon slug={state.icon} />{state.text}</span>
             <time class="when" datetime={iso}>{date}</time>
           </li>
         ))

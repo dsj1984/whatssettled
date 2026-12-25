@@ -12,6 +12,10 @@
 /speculation-rules.json
   Content-Type: application/speculationrules+json
 
+# Feed readers go by the type, and the ending alone says only that it is XML.
+/changes/feed/*
+  Content-Type: application/atom+xml; charset=utf-8
+
 # File names here contain a hash of the content.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable

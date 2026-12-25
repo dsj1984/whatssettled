@@ -32,6 +32,7 @@ const { areas, current, others } = Astro.props;
     }
     <ul class="mega-end">
       <li><a href="/browse">All problems</a></li>
+      <li class="small dim">Some problems are in more than one field.</li>
       {others.map(({ id, text }) => <li class="narrow"><a href={`/${id}`}>{text}</a></li>)}
     </ul>
   </div>
