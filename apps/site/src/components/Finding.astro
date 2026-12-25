@@ -4,7 +4,6 @@ import Answer from './Answer.astro';
 import Mark from './Mark.astro';
 import MarkKey from './MarkKey.astro';
 import Section from './Section.astro';
-import Unchecked from './Unchecked.astro';
 
 interface Props {
   finding: Finding;
@@ -16,7 +15,6 @@ const { words, notice, says, repeats } = finding;
 ---
 <Answer id={id} verdict={{ status: finding.status, text: finding.headline }}>
   {notice && <p>{notice.text} <a href={notice.url}>Read the notice</a></p>}
-  <Unchecked />
 </Answer>
 {
   says && (

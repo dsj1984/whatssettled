@@ -22,12 +22,6 @@ const rowSchema = z.object({
 const PROTEINS =
   'https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(reviewed:true)&fields=accession,protein_name,gene_primary,protein_existence,cc_caution&format=tsv&size=500';
 
-/**
- * Whether the 18,700 or so proteins that somebody has seen get a page too. All are read either
- * way. They wait for a rule that keeps so many alike from deciding how much of biology is settled.
- */
-const OPENS_SEEN = false;
-
 /** How UniProt knows of a protein. https://www.uniprot.org/help/protein_existence */
 const EXISTENCE = {
   'Evidence at protein level': 'confirmed',
@@ -88,7 +82,6 @@ export const adapter = defineAdapter({
   emit(record) {
     const { gene, existence, caution } = fieldsSchema.parse(record.fields);
     const name = record.title ?? '';
-    const value = readStatus(EXISTENCE, existence);
     return listedFacts({
       key: `protein:${record.native_id}`,
       title: `Does the human protein ${name} exist?`,
@@ -97,12 +90,10 @@ export const adapter = defineAdapter({
       question: `Does the human body really make the protein ${name}, or do we only know a gene that looks as if it could?`,
       subfield: '1312',
       tier: 'empirical',
-      value,
+      value: readStatus(EXISTENCE, existence),
       word: existence,
       url: record.url,
       article: record.url,
-      // A protein that is seen from now on has its page already, and that page changes.
-      opens: OPENS_SEEN || value !== 'confirmed',
       facts: [
         ...(gene ? [{ name: 'Gene', value: gene }] : []),
         ...(caution ? [{ name: 'What UniProt warns', value: caution }] : []),

@@ -19,15 +19,15 @@ it. Commit what they change in the data repository, then run its deploy.
 ## A text is right but reads badly
 
 `pnpm explain rewrite P7.en.v1 --data ../whatssettled-data` asks for a new
-version. The old one stays on the page, labeled out of date, until the next run
+version. The old one stays on the page, marked out of date, until the next run
 replaces it, or gives up and keeps the old one. Change the prompt first, or the new text may have the same fault.
 
 ## A person has read a text
 
 `pnpm explain review P7.en.v1 --by <actor> --data ../whatssettled-data`
 
-The actor must be a person in the `actors` table. The label on the page then
-names them. A later version starts again as unreviewed.
+The actor must be a person in the `actors` table. The data then
+names them, and the page shows nothing about it. A later version starts again as unreviewed.
 
 ## A problem has no text
 

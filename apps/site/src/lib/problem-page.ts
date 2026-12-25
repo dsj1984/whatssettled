@@ -121,8 +121,8 @@ export interface ProblemPage {
   /** Printed above everything else, on a page about medicine. */
   caution: string | null;
   question: string | null;
-  /** Who wrote the question, when no explanation says so further down. */
-  questionLabel: string | null;
+  /** Set when the question describes an earlier version of the statement. */
+  questionNote: string | null;
   /** Set for a finding of a study. The parts of the page about proofs then do not apply. */
   finding: Finding | null;
   /** Set for a page that rests on lists. Parts about proofs do not apply here either. */
@@ -138,7 +138,7 @@ export interface ProblemPage {
   contested: boolean;
   differ: DifferNote[];
   explanation: {
-    label: string;
+    note: string | null;
     body: ExplanationBody;
     citations: readonly Citation[];
   } | null;
@@ -188,40 +188,29 @@ export function questionOf(index: SiteIndex, problemId: string): string | null {
   );
 }
 
-function explanationLabel(index: SiteIndex, row: Explanation): string {
-  if (row.state === 'out_of_date') {
-    const based = new Set(
-      row.based_on_json.flatMap((id) => index.statementVersions.get(id)?.statement_id ?? []),
-    );
-    const changed = [...based]
-      .flatMap((id) => index.versionsByStatement.get(id) ?? [])
-      .filter((v) => v.kind === 'formal' && v.created_at > row.created_at)
-      .map((v) => v.created_at)
-      .toSorted()
-      .at(-1);
-    return changed
-      ? `The statement changed on ${formatDate(changed)}. This text describes the earlier version.`
-      : 'The statement has changed. This text describes the earlier version.';
-  }
-  if (row.state === 'human_reviewed' && row.reviewer_id) {
-    return `Written by AI and reviewed by ${actorName(index, row.reviewer_id)}.`;
-  }
-  return 'Written by AI and checked against the sources. Not yet reviewed by a person.';
+/** Only a text that describes an earlier statement needs a note. How it works says who writes them. */
+function explanationNote(index: SiteIndex, row: Explanation): string | null {
+  if (row.state !== 'out_of_date') return null;
+  const based = new Set(
+    row.based_on_json.flatMap((id) => index.statementVersions.get(id)?.statement_id ?? []),
+  );
+  const changed = [...based]
+    .flatMap((id) => index.versionsByStatement.get(id) ?? [])
+    .filter((v) => v.kind === 'formal' && v.created_at > row.created_at)
+    .map((v) => v.created_at)
+    .toSorted()
+    .at(-1);
+  return changed
+    ? `The statement changed on ${formatDate(changed)}. This text describes the earlier version.`
+    : 'The statement has changed. This text describes the earlier version.';
 }
 
-/** Null when there is an explanation, whose own label covers its opening line. */
-function questionLabel(index: SiteIndex, problemId: string): string | null {
+/** Null when there is an explanation, whose own note covers its opening line. */
+function questionNote(index: SiteIndex, problemId: string): string | null {
   const row = explanationOf(index, problemId) ? null : writtenQuestion(index, problemId);
-  if (!row) return null;
-  if (row.state === 'out_of_date') {
-    return 'Question written by AI for an earlier version of the statement.';
-  }
-  // Where a list gives only a name, the writer read the article instead.
-  const isNameOnly = row.based_on_json.every(
-    (id) => index.statementVersions.get(id)?.body === null,
-  );
-  const read = isNameOnly ? 'the Wikipedia article' : 'the statement';
-  return `Question written by AI and checked against ${read}. Not reviewed by a person.`;
+  return row?.state === 'out_of_date'
+    ? 'The statement has changed. This question describes the earlier version.'
+    : null;
 }
 
 function formalTexts(index: SiteIndex, statement: Statement): FormalText[] {
@@ -530,7 +519,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     fields: fields.map((f) => ({ id: f.id, name: f.name })),
     caution: index.medical.has(problem.id) ? NOT_MEDICAL_ADVICE : null,
     question: questionOf(index, problem.id),
-    questionLabel: questionLabel(index, problem.id),
+    questionNote: questionNote(index, problem.id),
     finding: listed ? null : buildFinding(index, problem),
     listed,
     claimedTitle: claimedTitle(
@@ -558,7 +547,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       : groupRows(index, discrepancies).map((rows) => buildDifferNote(index, rows)),
     explanation: explanation
       ? {
-          label: explanationLabel(index, explanation),
+          note: explanationNote(index, explanation),
           body: explanation.body_json,
           citations: explanation.citations_json,
         }

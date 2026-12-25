@@ -153,7 +153,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `smithsonian-volcanoes` | The web service of the Smithsonian's Global Volcanism Program, one request | Once a week | Pages for volcanoes that nobody saw erupt, positions | Root |
 | `pleiades` | The daily dump of the Pleiades gazetteer, one packed CSV | Once a week | Pages for ancient places whose site is lost, positions | Root |
 | `busy-beaver` | The table of holdouts on the wiki of bbchallenge, one page | Once a week | Pages for busy beaver numbers, positions | Root |
-| `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins that nobody has seen yet, positions | Root |
+| `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |
 | `arxiv-problems` | The API of DataCite, which holds arXiv's descriptions, 100 papers a request, for the papers that Left to Solve lists | Once a week | Pages for the problems those papers pose | Root |
 | `mathoverflow` | The API of Stack Exchange, about 50 requests, for the questions that Left to Solve lists | Once a week | Pages for well-regarded questions | Root |
 | `oeis` | None | Never fetched | Links only | None |
@@ -1128,7 +1128,7 @@ Per build: `whatssettled.sqlite.gz`, one `.ndjson.gz` per table, and `index.json
 2. **Pack.** Build the source pack: the formal statements, the file they come from, labels of all parts, and up to five reference extracts. References are Wikipedia articles and arXiv abstracts (read through DataCite), taken from the links our sources give or from `curation/references.yaml`. All texts are input only and never republished, so what is stored is the pack's hash and each text's address, revision and hash, not the text.
 3. **Draft.** `claude-opus-5-6`, Batch API, structured output, effort `medium`. Output is the section schema below. Every factual sentence names a source in the pack.
 4. **Check.** A second request sees only the draft, the pack and the formal statement. It returns a list of problems by type: wrong statement, unsupported fact, overclaim, status leak, invented application, unclear question, reading level. An unclear question is a one-line question that needs more than school mathematics, because that line decides the ten-second test (section 6.6). Any item of a type other than reading level blocks publication; reading level is measured in code instead. The rules that code can check, such as length, citations, banned words and status words, run before this request, so a draft that breaks one is not paid for twice. Two automatic redrafts, then the item is dropped and the page shows no explanation. It is tried again only when a statement or the prompt changes.
-5. **Publish** as `ai_checked`, or `human_reviewed` once a named person has read it.
+5. **Publish** as `ai_checked`, or `human_reviewed` once a named person has read it. The state stays in the data. A page shows no note about it (owner's decision, 2026-12-24): How it works says once that a model writes these texts, no page may suggest that a person wrote or read one, and every page has "Report an error".
 
 Handle `refusal` and `schema_enforcement_failed` stop reasons as "no draft", and retry once.
 
@@ -1168,7 +1168,7 @@ There is **no field for status**. "What is still open" on the page is rendered f
 
 So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. The round of 100 has $15 outside that cap. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
-**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It is labeled as written by AI, never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them, without the pages that lists asked for (rule A9), until the cost of others is approved. Three lists have that approval: `qiqcop`, `open-quantum` and `topp` share $12, once, outside the monthly cap. Settled problems that a list knows only by name have $50, once: those of `thousand-theorems`, `solved-conjectures`, `solved-physics` and `discarded-theories`. For these the model reads the Wikipedia article instead of a statement, and only the address of the article is on record. A change of the article does not cause a new question. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. Any other problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
+**One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them, without the pages that lists asked for (rule A9), until the cost of others is approved. Three lists have that approval: `qiqcop`, `open-quantum` and `topp` share $12, once, outside the monthly cap. Settled problems that a list knows only by name have $50, once: those of `thousand-theorems`, `solved-conjectures`, `solved-physics` and `discarded-theories`. For these the model reads the Wikipedia article instead of a statement, and only the address of the article is on record. A change of the article does not cause a new question. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. Any other problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1258,7 +1258,7 @@ interface ReviewRequest {
 | A lab rewrites its repository history | Broken links | Links carry commit hashes. Snapshots hold what we saw |
 | Spam and gaming, once submissions open | False claims look official | Unverified submissions stay at level 1 and out of lists. See 7.5 |
 | Explanation states something false | Reader misled | Cited sentences, second pass, label, one-click report, withdrawn within a day |
-| A paper is misread as settling a problem | A false hope on a page | It never leaves the open column. Two readers must agree, the quote must be in the paper, and the page says that nobody checked it |
+| A paper is misread as settling a problem | A false hope on a page | It never leaves the open column. Two readers must agree, the quote must be in the paper, and the page says that it does not count as evidence |
 | Cost runs away | Unwanted bill | No metered service without a cap. See 5.9 |
 | The owner is away for a month | Queue grows | Queue is capped. Everything else runs by itself |
 
@@ -1505,7 +1505,7 @@ As built for the three subjects on 2026-12-24:
 - Three lists open pages, each read without manual work: the QIQCOP Zoo (quantum information), Open Problems in Quantum Mechanics (quantum information and mathematical physics) and The Open Problems Project (computing theory). OpenFrontiers is not used, because it copies lists under mixed licenses.
 - From Open Problems in Quantum Mechanics, only entries marked "Sharp" get a page. The others are programs of research, which nobody can call solved. "Improved" counts as open, and "Claimed solved" as a claim.
 - The Open Problems Project has no license, so a page gives the title, the status and a link. An entry whose status is a story and not a word gets no page.
-- A page that rests on such lists looks like the pages of other fields: the headline, the question as its source wrote it, and what each source says. It has the note that no researcher has checked it. When a claim is joined to it, it becomes a page about proofs.
+- A page that rests on such lists looks like the pages of other fields: the headline, the question as its source wrote it, and what each source says. When a claim is joined to it, it becomes a page about proofs.
 - Once a week Crossref is asked about every paper that a page is about or gives as evidence, about 4,600 in December 2026. References that a source only cites are left out, because no page shows them. Papers on arXiv have no notices at Crossref.
 - The same question in two lists has one page only where Claude read both wordings and they agree. The lists link to each other far more often, but such a link can mean "related". The pairs are in `packages/adapters/open-quantum/same.ts` and `curation/matches.yaml`, and 111 labeled pairs test them. A pair that is missing costs a second page and nothing else, so nobody has to keep the list up to date.
 
@@ -1528,7 +1528,7 @@ New results arrive without manual work: the planet catalogs are read every day, 
 
 As built on 2026-12-24: two lists of mammals for a third kind of page, "is this animal a species of its own?", and GenCC for genes and diseases. GenCC, the species pages, and the papers in fields 11, 13 and 28 are open. The maintainer approved gene pages on 2026-12-24. Conservation Evidence is out, because its license forbids commercial reuse. The two repeat projects cannot be read automatically, and FORRT lists many of the cancer repeats. All papers in genetics (field 13) and neuroscience (field 28) follow the rules for medicine, because several link genes to an illness and no subject of theirs says so. A paper about ecology or organisms is held back when any of its subjects is medical. The [audit](data-source-audit.md#gencc) has the numbers and the sources that were turned down.
 
-Since 2026-12-25 UniProt adds "Does the human protein X exist?". Evidence at protein level is `confirmed`. Evidence from the gene at work, or from related species, is `candidate`, because UniProt says that neither proves the protein. "Predicted" and "Uncertain" are `stated_open`. All 20,429 proteins are read, and the 1,761 that nobody has seen get a page. When one of them is seen, its page changes to confirmed. The owner wants the other 18,668 too. They wait until the rings of 6.5 count a large set of like entries as a group, and then `OPENS_SEEN` in the adapter is set to `true`. A trial on 2026-12-25 with all of them built 54,115 problems in 9,310 files, and a search loaded up to 11 KB more.
+Since 2026-12-25 UniProt adds "Does the human protein X exist?". Evidence at protein level is `confirmed`. Evidence from the gene at work, or from related species, is `candidate`, because UniProt says that neither proves the protein. "Predicted" and "Uncertain" are `stated_open`. All 20,429 proteins get a page. Nobody has seen 1,761 of them, and when one is seen, its page changes to confirmed. The rings of 6.5 count them as one large collection.
 
 Since 2026-12-25 the settled part of these registries has pages too: a gene link that a single group calls definitive or strong, and the 5,860 mammals that nobody doubts. The rule for all fields is under "Settled entries" below.
 
@@ -1573,7 +1573,7 @@ All must be true before a field goes live:
 4. A person who works in the field has read 20 pages and found no wrong status. They are named if they agree. **This is the one new recurring ask on the owner's time**, once per field.
 5. At least 50 pages would exist on the first day.
 
-Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that, with a note on every page that no researcher has checked it. The note stays until condition 4 is met. On the same day the owner extended this to every other field except medicine and pages about genes: conditions 3 and 4 follow later there, and the rest hold.
+Psychology and the social sciences went live on 2026-12-24 without conditions 3 and 4, and without the seven days in shadow. The owner chose that. A note on every page said that no researcher had checked it, until the owner had such notes removed from the whole site later that day. On the same day the owner extended this to every other field except medicine and pages about genes: conditions 3 and 4 follow later there, and the rest hold.
 
 Agriculture, earth science and environmental science opened on the same day. Their two climate assessments went live without the seven days in shadow, because both are finished reports that no longer change.
 
@@ -1590,7 +1590,7 @@ As built on 2026-12-24, in `packages/core/src/medical.ts`:
 - **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
 - **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
-- **Publishing** a medical field needs the owner's explicit yes. The owner gave it on 2026-12-24 for medicine and for genes, after seeing pictures of the pages. Conditions 3 and 4 of the entry gate and the seven days in shadow were not met. The note on every page says that no researcher has checked it.
+- **Publishing** a medical field needs the owner's explicit yes. The owner gave it on 2026-12-24 for medicine and for genes, after seeing pictures of the pages. Conditions 3 and 4 of the entry gate and the seven days in shadow were not met.
 
 #### Settled entries
 
@@ -1632,7 +1632,7 @@ Only titles and aliases that contain a real name are used, about 300 of them. A 
 
 **What the paper says.** A model reads the title and abstract beside our statements and answers with one of `settles`, `partial`, `about`, `mentions` or `different`, the statements that are settled in full, whether the result rests on something unproved, and one quote. Code rejects a quote that is not in the paper word for word. When the answer is `settles` or `partial`, a second request looks for the reason why it could be wrong. The weaker of the two answers counts, and only the statements that both name.
 
-**What it can change.** The page lists the paper with its own words, and says that nobody has checked it. An open statement gets headline H15, which shows up in the list of recent changes. Nothing else moves: a paper found here is no claim, has no level, takes no part in disagreements, and never moves a statement out of "Still open". That takes a source that records it, as in 3.6. A paper that a claim already rests on is not repeated.
+**What it can change.** The page lists the paper with its own words, and says that it does not count as evidence. An open statement gets headline H15, which shows up in the list of recent changes. Nothing else moves: a paper found here is no claim, has no level, takes no part in disagreements, and never moves a statement out of "Still open". That takes a source that records it, as in 3.6. A paper that a claim already rests on is not repeated.
 
 **Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$5 a month** in code. That limit was set by the owner on 2026-12-24 and is separate from the $10 for explanations. Requests of one run are answered in the next.
 
@@ -1883,8 +1883,9 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box with three well-known problems to try, one argued about, one answered and one open, each with a plain question, one card for each of the four areas, then links to disagreements, long waits and recent changes with one example each.
-- **Area card:** the ring with the words that name its list, then the largest fields, with the rest folded. The owner asked for a shorter page on 2026-12-24 and picked this one out of three. Nothing new goes on it unless something leaves.
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the four areas, one short line with the number of problems, then links to disagreements, long waits and recent changes with one example each.
+- **Area card:** the ring with its key, and every field of the area. The owner asked for a shorter page on 2026-12-24 and picked cards that join ring and fields. On 2026-12-25 they picked wide ones, two in a row, with the fields beside the ring. Nothing new goes on it unless something leaves.
+- **Top and note:** the owner asked on 2026-12-25 for a lower top part without examples under the search box, and for a short line under the cards that holds the total. It speaks of the problems on this site, names the period that "recently" means, and says that this is not medical advice. The rest is behind "How we count".
 - **Recent changes** have their own page, `/changes`, with the latest 50. It and the card hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
 - **Empty:** if nothing changed in 14 days, that page says "Nothing has moved since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
@@ -1912,7 +1913,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 3. **How far it has been checked:** six marks for the leading claim
 4. **Where sources disagree**, if they do
 5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label. Then **words used here**
-6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that nobody has checked them
+6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that they do not count as evidence
 7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
 8. **Timeline**, newest first, with older events folded
 9. **Related:** up to six other problems in up to three groups, each headed by its reason, with status and question. The rules are below
@@ -1927,8 +1928,8 @@ Pages about a finding or an entry on a list follow the same order with their own
 | Contested | The disagreement note moves above the checks. H1 and H2 wording |
 | No claims | A line says "Nothing is claimed yet, as far as we know." The checks are left out. When another version has a claim, the line says so |
 | No explanation | "We have not written a plain-language explanation yet." The formal statement moves up |
-| AI-checked explanation | Label: "Written by AI and checked against the sources. Not yet reviewed by a person." |
-| Out of date | Label: "The statement changed on {date}. This text describes the earlier version." |
+| AI-checked explanation | No note |
+| Out of date | Note: "The statement changed on {date}. This text describes the earlier version." |
 | Merged | Redirect to the other page at `#from-P90`, which shows a line: "You followed a link to P90, which is the same problem as this one." Other visitors do not see it |
 | Source unreachable | The position stays, with "last confirmed {date}" |
 | Withdrawn claim | Stays in the timeline, struck out, with the reason |
@@ -1964,7 +1965,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Filters:** the rings belong to a plain field list. Any other filter hides them, and the script takes them from the page of the field.
 - **Recently settled:** the striped part, for one period per page: the last 90 days if there was significant movement, otherwise this year. Significant means that at least 3% of the problems shown were settled in 90 days. If a recent answer has only a year, the page uses the year. Until a year is 90 days old, the one before counts too.
 - **Dates:** only from sources whose dates mean "settled then", listed in `DATES`, and from checks, repeats and retractions. A date of an edit does not count. What has no date counts as settled earlier, unless we saw its source change from open to settled. A first import never counts as new.
-- **Home cards:** every field of an area is listed as a small link, with dividers and nothing folded away. The owner asked for this and for calm cards on 2026-12-24.
+- **Home cards:** every field of an area is a small link, with nothing folded away, over a bar that shows its settled share. The bar takes the place of the dividers that the owner asked for on 2026-12-24, and they picked it on 2026-12-25. A field with fewer than five problems has a thin line and no share. The fields stay in the order of the menu and are never sorted by share. The names are short (`SHORT_NAMES` in `lib/areas.ts`), and the full one is in the link for screen readers.
 - **Links:** a card opens every problem that its ring counts. Each part of the ring, and its line in the key, opens exactly those it counts. The owner asked for this on 2026-12-24.
 - **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there.
 

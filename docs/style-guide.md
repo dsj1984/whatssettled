@@ -82,6 +82,9 @@ Every page about something is built the same way, whatever its field.
 6. "About this page", always last: how to cite it, where its facts are from, and how to
    report an error.
 
+Add no notes about our own process, such as who wrote a text or that nobody has reviewed a
+page. How it works says it once, and every page has "Report an error".
+
 Leave out a section that has nothing to show, unless its absence is information. Keep the
 order, which is in [SPEC 6.5](design/SPEC.md#65-pages). Do not draw a section by hand.
 
@@ -126,8 +129,8 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   shows its exact status. A new status needs a group.
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
-- Never add marks up: no totals, percentages or progress bars. The two exceptions, the
-  rings and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
+- Never add marks up: no totals, percentages or progress bars. The exceptions, the
+  rings, the bars under the fields on the home page and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
   field. Say near it that it counts our problems, not a whole science, and that a large
   collection counts as at most 100. The solid part is
@@ -162,7 +165,7 @@ These are in `apps/site/src/components/`.
 | `StatementDetail` | Everything on record about one part |
 | `ClaimTable` | The nine dimensions of one claim |
 | `FormalStatement` | Lean code with its source, license and version |
-| `Explanation` | A plain-language explanation with its label |
+| `Explanation` | A plain-language explanation, with a note when it is out of date |
 
 View models in `apps/site/src/lib/` decide what a page says. Templates only lay
 it out, so wording is tested without a browser.

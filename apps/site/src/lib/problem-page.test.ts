@@ -191,28 +191,32 @@ describe('the rest of the page', () => {
     expect(pageOf('P920').statements[0]?.formal[0]?.body).toBe('1 < 2');
   });
 
-  it('labels an explanation no person has read', () => {
-    expect(pageOf('P7').explanation?.label).toContain('Not yet reviewed by a person');
-  });
-
-  it('names the article when the question does not rest on a statement', () => {
-    const version = states.statementVersions.get('S2.v1');
-    if (!version) throw new Error('The sample has no S2.v1');
-    const versions = new Map(states.statementVersions).set(version.id, { ...version, body: null });
-    const index = { ...states, statementVersions: versions };
-    const page = buildProblemPage(index, must(index.problems, 'P2'));
-    expect(page.questionLabel).toContain('checked against the Wikipedia article');
-    expect(pageOf('P2').questionLabel).toContain('checked against the statement');
-  });
-
-  it('says once who wrote the question', () => {
+  it('adds no note about who wrote a text that is up to date', () => {
+    expect(pageOf('P7')).toMatchObject({ explanation: { note: null }, questionNote: null });
     expect(pageOf('P2')).toMatchObject({
       question: expect.stringContaining('prime numbers'),
-      questionLabel: expect.stringContaining('written by AI'),
+      questionNote: null,
       explanation: null,
     });
-    expect(pageOf('P7').questionLabel).toBeNull();
-    expect(pageOf('P3')).toMatchObject({ question: null, questionLabel: null });
+    expect(pageOf('P3')).toMatchObject({ question: null, questionNote: null });
+  });
+
+  it('says when a text describes an earlier statement', () => {
+    const explanations = new Map(
+      [...states.explanationsByProblem].map(([id, rows]) => [
+        id,
+        rows.map((row) => ({ ...row, state: 'out_of_date' as const })),
+      ]),
+    );
+    const question = must(states.questionByProblem, 'P2');
+    const questionByProblem = new Map(states.questionByProblem).set('P2', {
+      ...question,
+      state: 'out_of_date',
+    });
+    const index = { ...states, explanationsByProblem: explanations, questionByProblem };
+    const page = (id: string) => buildProblemPage(index, must(index.problems, id));
+    expect(page('P7').explanation?.note).toContain('describes the earlier version');
+    expect(page('P2').questionNote).toContain('describes the earlier version');
   });
 });
 
@@ -222,7 +226,7 @@ describe('a page about medicine', () => {
     expect(pageOf('P949')).toMatchObject({
       caution: expect.stringContaining('not medical advice'),
       question: null,
-      questionLabel: null,
+      questionNote: null,
       explanation: null,
     });
     expect(pageOf('P941').caution).toBeNull();
