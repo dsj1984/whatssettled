@@ -9,8 +9,10 @@ import {
   prizesOf,
   recentChanges,
   statusGroups,
+  topChanges,
   withGroups,
 } from './lists.ts';
+import { isOpen } from './status.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS } from './status-groups.ts';
 import { FAMILY_NOTES, kindOf, STATUS_KINDS } from './status-kinds.ts';
 import { states } from './testing.ts';
@@ -100,6 +102,30 @@ describe('recent changes', () => {
     expect(recentChanges({ ...states, asOf: '2027-01-20T00:00:00Z' }, 5).quietSince).toBe(
       'Dec 23, 2026',
     );
+  });
+});
+
+describe('the changes on the home page', () => {
+  it('are few, newest first, and never name a problem twice', () => {
+    const items = topChanges(states, 3);
+    expect(items).toHaveLength(3);
+    expect(new Set(items.map(({ title }) => title)).size).toBe(3);
+    const dates = items.map(({ iso }) => iso);
+    expect(dates).toEqual(dates.toSorted().reverse());
+  });
+
+  it('prefer an answer that moved to a newer claim nobody has checked', () => {
+    const all = topChanges(states, 99);
+    const [first] = topChanges(states, 1);
+    const rule = (path: string) =>
+      states.data.statement_status.find((s) => path.endsWith(`#${s.statement_id}`))?.headline_rule;
+    const moved = all.filter(({ path }) => !isOpen(rule(path) ?? ''));
+    expect(moved.length).toBeGreaterThan(0);
+    expect(first).toEqual(moved[0]);
+  });
+
+  it('are none when nothing has happened', () => {
+    expect(topChanges({ ...states, data: { ...states.data, changes: [] } }, 3)).toEqual([]);
   });
 });
 

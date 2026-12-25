@@ -154,6 +154,9 @@ body[data-area="all"] {
   }
   body {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
     margin: 0;
     background: var(--paper);
     color: var(--ink);
@@ -171,6 +174,8 @@ body[data-area="all"] {
   }
   /* The drawing in a band may run off the side of a phone. */
   main {
+    /* On a short page the footer still rests at the bottom of the window. */
+    flex: 1 0 auto;
     overflow-x: clip;
   }
   .wrap {
@@ -572,8 +577,8 @@ body[data-area="all"] {
   }
   footer {
     border-top: 1px solid var(--line);
-    margin-top: 1.5rem;
-    padding-block: 1rem;
+    margin-top: 2rem;
+    padding-block: 1.75rem;
     font-size: 0.875rem;
     color: var(--ink-2);
   }
@@ -1429,8 +1434,20 @@ body[data-area="all"] {
   }
 
   /* home */
+  /*
+   * The page is about 71rem tall on a desktop. A taller window shares its spare
+   * height between the parts. A shorter one gets none, to keep scrolling low.
+   */
+  main:has(.hero) {
+    --air: 0rem;
+  }
+  @media (min-width: 72rem) {
+    main:has(.hero) {
+      --air: clamp(0rem, (100vh - 71rem) * 0.18, 3.5rem);
+    }
+  }
   .hero {
-    padding-block: clamp(1.25rem, 2.5vw, 2rem) 0;
+    padding-block: calc(clamp(1.25rem, 2.5vw, 2rem) + var(--air)) var(--air);
     text-align: center;
   }
   .hero h1 {
@@ -1442,7 +1459,7 @@ body[data-area="all"] {
   }
   .hero p {
     max-width: none;
-    margin: 0.875rem auto 1.375rem;
+    margin: 0.875rem auto calc(1.375rem + var(--air) * 0.5);
     font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
     line-height: 1.4;
     text-wrap: balance;
@@ -1452,7 +1469,7 @@ body[data-area="all"] {
     padding-bottom: 0;
   }
   .hero ~ section:last-child {
-    padding-block: 1.25rem 0;
+    padding-block: calc(1.25rem + var(--air)) var(--air);
   }
   .hero form {
     max-width: 42rem;
@@ -1564,52 +1581,44 @@ body[data-area="all"] {
   .areas-note .total {
     font-weight: 650;
   }
-  .more-links {
+  /* home: the latest changes, one line each where there is room */
+  .news-head {
+    margin-bottom: 0.25rem;
+  }
+  .news-head h2 {
+    font-size: 1.1875rem;
+  }
+  .news li {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-  }
-  .more-links li {
-    position: relative;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 1.5rem;
+    align-items: baseline;
     margin: 0;
-    padding: 0.875rem 1.25rem;
-    border: 1px solid var(--line);
-    border-radius: 1.25rem;
-    background: var(--card);
-  }
-  .more-links h3 {
-    margin: 0 0 0.125rem;
-    font-size: 1.0625rem;
-  }
-  .more-links h3 a {
-    display: flex;
-    justify-content: space-between;
-    color: var(--ink);
-    text-decoration: none;
-  }
-  .more-links h3 a::after {
-    content: "→" / "";
-    font-weight: 400;
-    color: var(--ink-2);
-  }
-  /* The whole card leads to the page. */
-  .more-links h3 a::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 1.25rem;
-  }
-  .more-links li:hover {
-    border-color: var(--edge);
-  }
-  .more-links p {
-    margin: 0;
-    overflow: hidden;
+    padding-block: 0.4375rem;
+    border-top: 1px solid var(--line);
     font-size: 0.9375rem;
     line-height: 1.45;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    color: var(--ink-2);
+  }
+  .news li:first-child {
+    border-top: 0;
+  }
+  .news .dim {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+  @media (min-width: 72rem) {
+    .news li {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) auto;
+    }
+    .news .title {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .news .dim {
+      grid-row: 1;
+      grid-column: 2;
+    }
   }
   .missing {
     display: block;
@@ -2347,13 +2356,9 @@ body[data-area="all"] {
     .two {
       gap: 0.625rem;
     }
-    .areas,
-    .more-links {
+    .areas {
       grid-template-columns: minmax(0, 1fr);
       gap: 0.625rem;
-    }
-    .more-links li {
-      padding: 0.75rem 1.125rem;
     }
     .settled {
       padding: 1rem 1.125rem;
@@ -2624,6 +2629,10 @@ body[data-area="all"] {
     }
   }
   @media print {
+    body {
+      display: block;
+      min-height: 0;
+    }
     .top {
       position: static;
     }

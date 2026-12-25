@@ -143,6 +143,19 @@ test('the parts of the header never touch', async ({ page }) => {
   }
 });
 
+test('the footer rests at the bottom of a window taller than the page', async ({ page }) => {
+  await page.setViewportSize({ width: 1711, height: 1600 });
+  for (const path of ['/', '/not-a-page']) {
+    await page.goto(path);
+    const [below, scroll] = await page.evaluate(() => [
+      window.innerHeight - (document.querySelector('footer')?.getBoundingClientRect().bottom ?? 0),
+      document.documentElement.scrollHeight - window.innerHeight,
+    ]);
+    expect(Math.abs(below ?? 99), path).toBeLessThan(1);
+    expect(scroll, path).toBe(0);
+  }
+});
+
 test('one link opens every section', async ({ page }) => {
   await page.goto(PAGES.problem);
   const total = await page.locator('main details').count();

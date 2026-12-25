@@ -1883,10 +1883,10 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the four areas, one short line with the number of problems, then links to disagreements, long waits and recent changes, each with the name of one example on one line.
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the four areas, one short line with the number of problems, then three recent changes with a link to the rest. Disagreements are in the menu and long waits are linked from `/settled`, so neither is here.
 - **Area card:** the ring with its key, and every field of the area. The owner asked for a shorter page on 2026-12-24 and picked cards that join ring and fields. On 2026-12-25 they picked wide ones, two in a row, with the fields beside the ring. Nothing new goes on it unless something leaves.
 - **Top and note:** the owner asked on 2026-12-25 for a lower top part without examples under the search box, and for a short line under the cards that holds the total. It speaks of the problems on this site, names the period that "recently" means, and says that this is not medical advice. The rest is behind "How we count".
-- **Recent changes** have their own page, `/changes`, with the latest 50. It and the card hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
+- **Recent changes** have their own page, `/changes`, with the latest 50. The home page shows three, one per problem (`topChanges` in `lib/lists.ts`): those of the last 30 days that took a problem out of "Open" first, then the newest. Both hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
 - **Empty:** if nothing changed in 14 days, that page says "Nothing has moved since {date}".
 - **Error:** none at run time, because the page is static. Stale data shows a bar: "Our last successful update was {time}."
 
@@ -1972,7 +1972,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 #### How long an answer takes
 
 - **Purpose:** show progress without a score. A line runs from the year a question was asked to the year it was answered.
-- **Home:** a link with the longest answered wait, chosen by rule in `apps/site/src/lib/waits.ts`, so nobody keeps a list.
+- **Way in:** a link on `/settled`. The home page had one until 2026-12-25, when the owner found it of little use there, because few fields have both years.
 - **Page `/waits`:** for each field, how long waits were and the longest ones. Then what became of the drugs that the FDA approved early.
 - **Counts:** the page counts early approvals by outcome. The owner approved this as the first exception to "no solved totals" on 2026-12-24. The counts are decisions of one regulator, not a score for a field or a lab.
 - **Which sources:** only those that give both years: `solved-physics`, `kourovka` and `fda-early-approvals`. `flora` is left out, because it holds only some repeats, and "first repeated in" would often be wrong.
