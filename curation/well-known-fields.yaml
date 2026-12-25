@@ -72,7 +72,7 @@
 
 - problem: "Hubble tension"
   read:
-    - https://en.wikipedia.org/wiki/Hubble's_law
+    - https://en.wikipedia.org/wiki/Hubble's_law#Precision_cosmology_and_the_Hubble_tension
 
 - problem: "Fermi paradox"
   read:
@@ -679,10 +679,11 @@
 
 - problem: "Monarch butterfly migration"
   read:
-    - https://en.wikipedia.org/wiki/Monarch_butterfly_migration
+    - https://en.wikipedia.org/wiki/Monarch_butterfly_migration#Navigational_mechanisms
 
 - problem: "Flocking"
   read:
+    - https://en.wikipedia.org/wiki/Flocking
     - https://en.wikipedia.org/wiki/Flock_(birds)
     - https://en.wikipedia.org/wiki/Collective_animal_behavior
 

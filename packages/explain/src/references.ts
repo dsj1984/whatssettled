@@ -1,5 +1,6 @@
 import { type HttpClient, HttpError } from '@whatssettled/adapter-kit';
 import { z } from 'zod';
+import { articleText } from './article-text.ts';
 
 /** A text the model may read and cite. Only its address and hash are ever stored. */
 export interface Reference {
@@ -23,20 +24,6 @@ export interface ReferenceReader {
   readSourceFile(url: string, commit: string | null): Promise<string | null>;
 }
 
-const wikipediaReply = z.object({
-  query: z.object({
-    pages: z.array(
-      z.object({
-        title: z.string(),
-        missing: z.boolean().optional(),
-        extract: z.string().optional(),
-        pageprops: z.object({ disambiguation: z.string().optional() }).optional(),
-        revisions: z.array(z.object({ revid: z.int() })).optional(),
-      }),
-    ),
-  }),
-});
-
 const dataciteReply = z.object({
   data: z.object({
     attributes: z.object({
@@ -47,21 +34,43 @@ const dataciteReply = z.object({
   }),
 });
 
+function decoded(text: string): string | null {
+  try {
+    return decodeURIComponent(text);
+  } catch {
+    return null;
+  }
+}
+
 /** The article a link names, or null for other sites and for lists of problems. */
 export function wikipediaTitle(link: string): string | null {
   const url = URL.parse(link);
   if (url?.hostname !== 'en.wikipedia.org' && url?.hostname !== 'wikipedia.org') return null;
   let title = /^\/wiki\/(.+)$/.exec(url.pathname)?.[1];
   if (!title) return null;
-  try {
-    title = decodeURIComponent(title);
-  } catch {
-    return null;
-  }
-  title = title.replaceAll('_', ' ');
+  title = decoded(title)?.replaceAll('_', ' ');
+  if (!title) return null;
   if (/^(?:List of|Category:|Talk:|User:|File:)/i.test(title)) return null;
   // Links copied out of Markdown often lose a closing bracket.
   return title.includes('(') && !title.includes(')') ? `${title})` : title;
+}
+
+/** The page itself, because Wikipedia's robots.txt closes its API to programs. */
+export function wikipediaAddress(title: string): string {
+  const path = encodeURIComponent(title.replaceAll(' ', '_')).replaceAll('%2C', ',');
+  return `https://en.wikipedia.org/wiki/${path}`;
+}
+
+const OPENING_CHARS = 3_000;
+
+/**
+ * The opening of an article and the section that a link names. A long article is cut, and
+ * the section about the question can stand far down.
+ */
+function fromSection(text: string, link: string): string {
+  const name = decoded(URL.parse(link)?.hash.slice(1) ?? '')?.replaceAll('_', ' ');
+  const at = name ? text.indexOf(`\n# ${name}\n`) : -1;
+  return at <= OPENING_CHARS ? text : `${text.slice(0, OPENING_CHARS)}\n[…]${text.slice(at)}`;
 }
 
 export function arxivId(link: string): string | null {
@@ -92,30 +101,21 @@ export function createReferenceReader(http: HttpClient): ReferenceReader {
     }
   }
 
-  async function readWikipedia(title: string): Promise<Reference | null> {
-    const query = new URLSearchParams({
-      action: 'query',
-      format: 'json',
-      formatversion: '2',
-      prop: 'extracts|revisions|pageprops',
-      rvprop: 'ids',
-      ppprop: 'disambiguation',
-      explaintext: '1',
-      redirects: '1',
-      titles: title,
-    });
-    const body = await get(`https://en.wikipedia.org/w/api.php?${query}`);
-    if (body === null) return null;
-    const page = wikipediaReply.parse(JSON.parse(body)).query.pages[0];
-    const revision = page?.revisions?.[0]?.revid;
-    if (!page?.extract || page.missing || page.pageprops || revision === undefined) return null;
-    const path = encodeURIComponent(page.title.replaceAll(' ', '_')).replaceAll('%2C', ',');
+  async function readWikipedia(title: string, link: string): Promise<Reference | null> {
+    const html = await get(wikipediaAddress(title));
+    const text = html && articleText(html);
+    if (!html || !text) return null;
+    // A redirect shows the article it leads to, so only the page knows its own name.
+    const name = /"wgPageName":("(?:[^"\\]|\\.)*")/.exec(html)?.[1];
+    const revision = /"wgRevisionId":(\d+)/.exec(html)?.[1];
+    if (!name || !revision) throw new ReferenceUnavailable(`${title} does not say its revision`);
+    const article = z.string().parse(JSON.parse(name)).replaceAll('_', ' ');
     return {
       origin: 'wikipedia',
-      title: `Wikipedia: ${page.title}`,
-      url: `https://en.wikipedia.org/wiki/${path}`,
-      revision: String(revision),
-      text: page.extract,
+      title: `Wikipedia: ${article}`,
+      url: wikipediaAddress(article),
+      revision,
+      text: fromSection(text, link),
     };
   }
 
@@ -149,7 +149,7 @@ export function createReferenceReader(http: HttpClient): ReferenceReader {
   return {
     async read(url) {
       const title = wikipediaTitle(url);
-      if (title) return readWikipedia(title);
+      if (title) return readWikipedia(title, url);
       const id = arxivId(url);
       return id ? readArxiv(id) : null;
     },

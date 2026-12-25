@@ -38,6 +38,8 @@ anything.
 - **Given up on:** the third draft failed too. It is tried again when the
   statement or a prompt changes. If the draft lacked facts, add reading to
   `curation/references.yaml`. `pnpm explain pack P7` shows what the model gets.
+  Long articles are cut. A link to a section, such as `…/wiki/Law#History`, gives the
+  opening and that section.
 - **Not in the plan:** it has no formal statement, or it is past the limit
   `MAX_EXPLAINED` in `packages/explain/src/select.ts`. Featured problems come
   first, then those in `curation/well-known.yaml`, in that order. Outside mathematics,

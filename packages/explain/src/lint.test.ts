@@ -31,6 +31,12 @@ describe('lintDraft', () => {
     expect(lint(withSentence(text)).join()).toContain('not allowed');
   });
 
+  it('refuses our own word for the material the model was given', () => {
+    const wrong = withSentence('The pack of early picture signs from Uruk is younger.');
+    expect(lint(wrong).join()).toContain('readers do not know');
+    expect(lint(withSentence('A wolf may leave its pack.'))).toEqual([]);
+  });
+
   it.each([
     'The question remains open.',
     'It is still unknown.',
