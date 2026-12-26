@@ -1,7 +1,7 @@
 ---
 import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
-import { AREAS } from '../lib/areas.ts';
+import { AREAS, SHORT_NAMES } from '../lib/areas.ts';
 import { must } from '../lib/dataset.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import {
@@ -15,9 +15,6 @@ import {
   summaryOf,
 } from '../lib/source-health.ts';
 import { formatDate, formatDateTime } from '../lib/text.ts';
-
-/** More would make the row of a source with many fields very tall. */
-const FIRST_FIELDS = 3;
 
 const index = siteIndex();
 const fieldsOf = fieldsBySource(index);
@@ -61,8 +58,8 @@ function subjectsOf({ fields }: (typeof rows)[number]): string {
 /** Words that the search box finds, beside those that the row shows. */
 function wordsOf({ source, kind, fields }: (typeof rows)[number]): string {
   const host = new URL(source.home_url).hostname;
-  const rest = fields.slice(FIRST_FIELDS).map(({ name }) => name);
-  return [host, KINDS.find(({ slug }) => slug === kind)?.name, ...rest].join(' ');
+  const names = fields.map(({ name }) => name);
+  return [host, KINDS.find(({ slug }) => slug === kind)?.name, ...names].join(' ');
 }
 
 /** Who to credit, on what terms, and whose word it repeats. */
@@ -80,7 +77,9 @@ function termsOf({ source }: SourceStatus): string {
 
 function usedText({ records, used }: SourceStatus): string | null {
   if (used === 0) return null;
-  return used === records ? 'all on our pages' : `${count(used)} on our pages`;
+  return used === records
+    ? 'All of its records are on our pages'
+    : `${count(used)} of its ${count(records)} records are on our pages`;
 }
 ---
 <Page
@@ -156,9 +155,10 @@ function usedText({ records, used }: SourceStatus): string | null {
         <th role="columnheader" scope="col">Source</th>
         <th role="columnheader" scope="col">Fields</th>
         <th role="columnheader" scope="col">Health</th>
-        <th role="columnheader" scope="col">Last good check</th>
+        <th role="columnheader" scope="col">Last check</th>
         <th role="columnheader" scope="col">Last new data</th>
         <th role="columnheader" scope="col">Records</th>
+        <th role="columnheader" scope="col"><span class="vh">License and credit</span></th>
       </tr>
     </thead>
     <tbody role="rowgroup" id="source-rows">
@@ -175,32 +175,37 @@ function usedText({ records, used }: SourceStatus): string | null {
           >
             <th role="rowheader" scope="row">
               <a href={source.home_url}>{source.name}</a>
-              <span class="fine dim">{termsOf(row)}</span>
-            </th>
+                          </th>
             <td role="cell" data-l={fields.length > 0 ? 'Fields' : undefined}>
-              {fields.slice(0, FIRST_FIELDS).map(({ id, name }, i) => (
-                <Fragment>{i > 0 && ', '}<a href={`/browse/field/${id}`}>{name}</a></Fragment>
+              {fields.slice(0, 1).map(({ id, name }) => (
+                <a href={`/browse/field/${id}`}>{SHORT_NAMES[id] ?? name}</a>
               ))}
-              {fields.length > FIRST_FIELDS && ` and ${fields.length - FIRST_FIELDS} more`}
+              {fields.length > 1 && ` and ${fields.length - 1} more`}
               {fields.length === 0 && (
-                <span class="dim">{kind === 'news' ? 'Watched for news in every field' : 'Used to look things up'}</span>
+                <span class="dim">{kind === 'news' ? 'Watched for news' : 'Used to look things up'}</span>
               )}
             </td>
             <td role="cell" data-l="Health">
               <span class="health"><span class="light" data-light={LEVEL_OF[health]} /><span data-health={health} data-late-at={lateAt}>{HEALTH_TEXT[health]}</span></span>
             </td>
-            <td role="cell" data-l="Last good check">
-              {lastGood ? <time datetime={lastGood}>{formatDateTime(lastGood)}</time> : 'None yet'}
-              {source.cadence && health !== 'retired' && (
-                <span class="fine dim">{CADENCE_TEXT[source.cadence]}</span>
-              )}
+            <td role="cell" data-l="Last check">
+              {lastGood ? <time datetime={lastGood}>{formatDate(lastGood)}</time> : 'None yet'}
             </td>
             <td role="cell" data-l="Last new data">
               {lastNew ? <time datetime={lastNew}>{formatDate(lastNew)}</time> : 'None yet'}
             </td>
             <td role="cell" data-l={kind === 'news' ? undefined : 'Records'}>
               {kind !== 'news' && count(records)}
-              {usedText(row) && <span class="fine dim">{usedText(row)}</span>}
+            </td>
+            <td role="cell">
+              <details class="license" name="license">
+                <summary>License<span class="vh"> and credit of {source.name}</span></summary>
+                <div>
+                  <p>{termsOf(row)}.</p>
+                  {source.cadence && health !== 'retired' && <p>We check it {CADENCE_TEXT[source.cadence]}.</p>}
+                  {usedText(row) && <p>{usedText(row)}.</p>}
+                </div>
+              </details>
             </td>
           </tr>
         );

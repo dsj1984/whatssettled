@@ -1,5 +1,4 @@
 ---
-import DateLine from '../components/DateLine.astro';
 import MonthBars from '../components/MonthBars.astro';
 import Section from '../components/Section.astro';
 import WaitBars from '../components/WaitBars.astro';
@@ -50,7 +49,6 @@ const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No da
     </p>
     <div class="band-links">
       <p>Mathematics only, from <a href="https://vibemathed.com/">VibeMathed</a>. We found no such record for other fields.</p>
-      <DateLine asOf={index.asOf} />
     </div>
   </div>
   {claims.count > 0 && (
@@ -80,22 +78,6 @@ const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No da
           question, so somebody still has to read what it proves.
         </p>
       </Section>
-      <Section title="The large releases" id="releases">
-        {release.papers > 0 && release.claims > 0 && (
-          <p>
-            <b>OpenAI</b> has published {count(release.papers)} papers on {count(release.topics)} topics since October 2026.
-            Several papers can be about one question, and some answer only a part of one. We count the {count(release.claims)}{' '}
-            questions that they claim to answer in full, and they are among the {count(claims.count)}.
-          </p>
-        )}
-        {agents.count > 0 && (
-          <p>
-            <b>Left to Solve</b> lists {count(agents.count)} more open problems as solved, with proofs that AI agents sent in
-            and a computer checked. We keep them apart, because {count(agents.sequences)} are small conjectures about number
-            sequences.
-          </p>
-        )}
-      </Section>
       <Section title="By branch of mathematics" id="branches">
         <table class="stack" role="table">
           <thead role="rowgroup">
@@ -121,76 +103,107 @@ const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No da
           Someone else is a named expert or the people who keep VibeMathed. An answer can have both kinds of check.
         </p>
       </Section>
-      {compared.count > 0 && (
-        <Section title="With and without AI: the Erdős problems" id="erdos">
-          <p class="dim">
-            Paul Erdős left more than a thousand questions, and one database dates when each was marked as settled.
-            Of the {count(compared.count)} marked since {monthName(compared.first ?? '')}, {count(compared.withAi)} ({share}%) have a
-            checked answer that AI helped find.
-          </p>
-          <MonthBars
-            months={compared.byMonth}
-            label="Erdős problems marked as settled"
-            partLabel="with a checked answer that AI helped find"
-          />
-          <p class="fine dim">
-            Dark: AI helped, and the answer was checked. Pale: no checked part of AI is on record. The month is when
-            the database marked it, which can be long after the answer was found. No record shows which answers
-            people would have found without AI, or how soon.
-          </p>
-        </Section>
-      )}
-      {waits.length > 0 && (
-        <Section title="How long the questions had waited" id="waits">
-          <p class="dim">
-            Years from question to answer, for the {count(waits.length)} settled answers with both years on record.
-            Many are famous old questions, so long waits are no surprise.
-          </p>
-          <WaitBars waits={waits} longest={longest} />
-          {groupTheory.length > 0 && (
-            <>
-              <h3 class="mt-6 mb-2">For comparison: group theory</h3>
-              <p class="dim">
-                {count(groupTheory.length)} solved problems from the Kourovka Notebook, a list that mathematicians
-                have kept since 1965. Nearly all were solved before AI could help.
-              </p>
-              <WaitBars waits={groupTheory} longest={longest} />
-            </>
+      <Section title="In more detail" id="more">
+        <details class="fold" id="releases">
+          <summary><h3>The large releases</h3></summary>
+          <div>
+          {release.papers > 0 && release.claims > 0 && (
+            <p>
+              <b>OpenAI</b> has published {count(release.papers)} papers on {count(release.topics)} topics since October 2026.
+              Several papers can be about one question, and some answer only a part of one. We count the {count(release.claims)}{' '}
+              questions that they claim to answer in full, and they are among the {count(claims.count)}.
+            </p>
           )}
-          <p class="fine dim">
-            Left to right: years waited. The higher the bar, the more waits of that length. Each chart has its own
-            height scale.
-          </p>
-          <h3 class="mt-6 mb-2">The longest waits that AI helped end</h3>
-          <WaitList waits={waits.slice(0, MOST_LISTED)} />
-          {physics.length > 0 && (
-            <>
-              <h3 class="mt-6 mb-2">The longest waits in physics, for comparison</h3>
-              <WaitList waits={physics.slice(0, MOST_LISTED)} />
-            </>
+          {agents.count > 0 && (
+            <p>
+              <b>Left to Solve</b> lists {count(agents.count)} more open problems as solved, with proofs that AI agents sent in
+              and a computer checked. We keep them apart, because {count(agents.sequences)} are small conjectures about number
+              sequences.
+            </p>
           )}
-        </Section>
-      )}
-      <Section title="Checked and settled" id="answers">
-        <p class="dim">
-          The {count(answers.length)} answers that somebody else has checked and that count as settled on this site. For the
-          other {count(claims.byOthers - answers.length)} checked ones another source does not agree yet, or our page asks a
-          wider question.
-        </p>
-        {months.map(([month, list], i) => (
-          <details class="part" open={i === 0}>
-            <summary>{month}: {count(list.length)} {plural(list.length, 'answer')}</summary>
-            <ul class="answers">
-              {list.map(({ title, path, branch, model, checked }) => (
-                <li>
-                  <a class="title" href={path}>{title}</a>
-                  <span class="dim">{branch}{model && `. AI: ${model}`}. {saysOf.get(checked)}.</span>
-                </li>
-              ))}
-            </ul>
+          </div>
+        </details>
+        {compared.count > 0 && (
+          <details class="fold" id="erdos">
+            <summary><h3>With and without AI: the Erdős problems</h3></summary>
+            <div>
+            <p class="dim">
+              Paul Erdős left more than a thousand questions, and one database dates when each was marked as settled.
+              Of the {count(compared.count)} marked since {monthName(compared.first ?? '')}, {count(compared.withAi)} ({share}%) have a
+              checked answer that AI helped find.
+            </p>
+            <MonthBars
+              months={compared.byMonth}
+              label="Erdős problems marked as settled"
+              partLabel="with a checked answer that AI helped find"
+            />
+            <p class="fine dim">
+              Dark: AI helped, and the answer was checked. Pale: no checked part of AI is on record. The month is when
+              the database marked it, which can be long after the answer was found. No record shows which answers
+              people would have found without AI, or how soon.
+            </p>
+            </div>
           </details>
-        ))}
+        )}
+        {waits.length > 0 && (
+          <details class="fold" id="waits">
+            <summary><h3>How long the questions had waited</h3></summary>
+            <div>
+            <p class="dim">
+              Years from question to answer, for the {count(waits.length)} settled answers with both years on record.
+              Many are famous old questions, so long waits are no surprise.
+            </p>
+            <WaitBars waits={waits} longest={longest} />
+            {groupTheory.length > 0 && (
+              <>
+                <h4 class="mt-6 mb-2">For comparison: group theory</h4>
+                <p class="dim">
+                  {count(groupTheory.length)} solved problems from the Kourovka Notebook, a list that mathematicians
+                  have kept since 1965. Nearly all were solved before AI could help.
+                </p>
+                <WaitBars waits={groupTheory} longest={longest} />
+              </>
+            )}
+            <p class="fine dim">
+              Left to right: years waited. The higher the bar, the more waits of that length. Each chart has its own
+              height scale.
+            </p>
+            <h4 class="mt-6 mb-2">The longest waits that AI helped end</h4>
+            <WaitList waits={waits.slice(0, MOST_LISTED)} />
+            {physics.length > 0 && (
+              <>
+                <h4 class="mt-6 mb-2">The longest waits in physics, for comparison</h4>
+                <WaitList waits={physics.slice(0, MOST_LISTED)} />
+              </>
+            )}
+            </div>
+          </details>
+        )}
+        <details class="fold" id="answers">
+          <summary><h3>Checked and settled</h3></summary>
+          <div>
+          <p class="dim">
+            The {count(answers.length)} answers that somebody else has checked and that count as settled on this site. For the
+            other {count(claims.byOthers - answers.length)} checked ones another source does not agree yet, or our page asks a
+            wider question.
+          </p>
+          {months.map(([month, list], i) => (
+            <details class="part" open={i === 0}>
+              <summary>{month}: {count(list.length)} {plural(list.length, 'answer')}</summary>
+              <ul class="answers">
+                {list.map(({ title, path, branch, model, checked }) => (
+                  <li>
+                    <a class="title" href={path}>{title}</a>
+                    <span class="dim">{branch}{model && `. AI: ${model}`}. {saysOf.get(checked)}.</span>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          ))}
+          </div>
+        </details>
       </Section>
     </>
   )}
+  <script src="../scripts/details.ts"></script>
 </Page>

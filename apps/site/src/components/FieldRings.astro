@@ -10,35 +10,24 @@ import RingRow from './RingRow.astro';
 interface Props {
   field: string;
 }
-const { own, parts, isComplete, collections } = fieldShares(siteIndex(), Astro.props.field);
-const hasCollections = collections.length > 0;
+const { own, collections } = fieldShares(siteIndex(), Astro.props.field);
 ---
 {
   own && (
     <section class="settled one ring-card">
       <Ring small share={own} id={own.field} />
       <div>
-        <h2>How much is settled here?</h2>
-        <p><a class="ring-all" href={own.href}>{percentSettled(own)}% settled, {own.problems}</a></p>
+        <h2>How much is settled here<span class="vh">: {percentSettled(own)}%</span></h2>
         <RingParts share={own} />
-        <p class="dim">
-          This counts the problems on this site. Recently means {own.period}.{' '}<RingNote />
+        <p class="fine dim">
+          Recently means {own.period}.{' '}<RingNote />{own.medical && ` ${NOT_MEDICAL_ADVICE}`}
         </p>
-        {own.medical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
       </div>
     </section>
   )
 }
 {
-  parts.length > 0 && (
-    <section class="settled">
-      <h2>{isComplete ? 'Its parts' : 'Its largest parts'}</h2>
-      <RingRow shares={parts} />
-    </section>
-  )
-}
-{
-  hasCollections && (
+  collections.length > 0 && (
     <section class="settled">
       <h2>Large collections here</h2>
       <RingRow shares={collections} />

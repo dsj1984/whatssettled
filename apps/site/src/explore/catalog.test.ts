@@ -11,7 +11,7 @@ import {
   statusGroups,
   withGroups,
 } from '../lib/lists.ts';
-import { allShares, areaShares, fieldShares, ringFile } from '../lib/settled-share.ts';
+import { allShares, areaShares, ringFile } from '../lib/settled-share.ts';
 import { STATUS_GROUPS } from '../lib/status-groups.ts';
 import { states } from '../lib/testing.ts';
 import { buildCatalogFiles, type CatalogEntry } from './build.ts';
@@ -241,7 +241,6 @@ describe('the parts of a ring', () => {
     ...allShares(states).areas.flatMap(({ shares }) =>
       shares.map((share) => ({ name: share.name, share })),
     ),
-    ...fieldShares(states, 'mathematics').parts.map((share) => ({ name: share.name, share })),
   ];
 
   it.each(shares)('$name opens as many problems as it counts', async ({ share }) => {
@@ -252,6 +251,8 @@ describe('the parts of a ring', () => {
       expect(href === null).toBe(count === 0);
       if (href) expect((await open(href)).total).toBe(count);
     }
+    const rest = share.parts.find(({ part }) => part === 'rest')?.count ?? 0;
+    expect((await open(share.settledHref)).total).toBe((await open(share.href)).total - rest);
   });
 
   it('are named after their place', async () => {

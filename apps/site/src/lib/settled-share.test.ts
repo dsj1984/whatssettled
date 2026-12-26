@@ -186,14 +186,10 @@ it('dates an answer from a list without dates only when we saw it change', () =>
   });
 });
 
-it('gives a field its own ring and those of its parts', () => {
-  const { own, parts } = fieldShares(states, 'mathematics');
+it('gives a field one ring, without its parts', () => {
+  const { own, collections } = fieldShares(states, 'mathematics');
   expect(own?.total).toBeGreaterThan(0);
-  expect(parts.length).toBeGreaterThan(0);
-  for (const part of parts) {
-    expect(part.field).toMatch(/^mathematics\//);
-    expect(part.total).toBeLessThan(own?.total ?? 0);
-  }
+  expect(collections).toEqual([]);
 });
 
 it('marks the rings that are about health', () => {
