@@ -17,3 +17,18 @@ it('files theoretical computer science in mathematics first, and in computer sci
   expect(new Set(placesOfCode('msc:68').map(({ tier }) => tier))).toEqual(new Set(['formal']));
   expect(leaves('msc:11')).toEqual(['mathematics/number-theory']);
 });
+
+it('files operations research in mathematics first, and with the science of decisions too', () => {
+  expect(leaves('msc:90')).toEqual([
+    'mathematics/operations-research',
+    'decision-sciences/optimization',
+  ]);
+  expect(new Set(placesOfCode('msc:90').map(({ tier }) => tier))).toEqual(new Set(['formal']));
+});
+
+it('files questions of cognitive neuroscience beside the papers, which are in psychology', () => {
+  expect(leaves('2805')).toEqual([
+    'neuroscience/cognitive-neuroscience',
+    'psychology/cognitive-neuroscience',
+  ]);
+});
