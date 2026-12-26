@@ -1,0 +1,47 @@
+/**
+ * What the word of a source rests on, where that is more than a list of what specialists have
+ * found. A review of studies, the advice of a panel and the decision of an office are different
+ * kinds of knowledge, so a page says which it is. See SPEC 4.11.
+ */
+export type VerdictKind =
+  /** Somebody weighed the studies together and says how strong they are. */
+  | 'evidence'
+  /** A panel of experts tells people what to do. */
+  | 'advice'
+  /** An office allows something, or refuses it. */
+  | 'regulator';
+
+/** By the ID of the source. A source that is not here keeps a list. */
+const KINDS: Readonly<Record<string, VerdictKind>> = {
+  'community-guide': 'advice',
+  'crime-solutions': 'evidence',
+  'crypto-status': 'regulator',
+  'environment-reviews': 'evidence',
+  'family-programs': 'evidence',
+  'job-programs': 'evidence',
+  'policy-reviews': 'evidence',
+  'research-methods': 'evidence',
+  uspstf: 'advice',
+  'wwc-guides': 'evidence',
+  'wwc-programs': 'evidence',
+  'youth-violence': 'evidence',
+};
+
+export function verdictKindOf(source: string): VerdictKind | null {
+  return Object.hasOwn(KINDS, source) ? (KINDS[source] ?? null) : null;
+}
+
+/** Our word for what such a source says, by our word for what a list says. */
+export const VERDICT_WORDS: Readonly<Record<VerdictKind, Readonly<Record<string, string>>>> = {
+  evidence: {
+    confirmed: 'supported by the evidence',
+    candidate: 'supported by some evidence',
+    stated_open: 'too little evidence to say',
+  },
+  advice: {
+    confirmed: 'recommended',
+    not_replicated: 'advised against',
+    stated_open: 'too little evidence to say',
+  },
+  regulator: { confirmed: 'approved', refuted: 'rejected' },
+};

@@ -31,10 +31,17 @@ const GLYPHS = {
   hall: '<path d="M6.3 10.1l5-3.3a1.3 1.3 0 0 1 1.4 0l5 3.3zM8 12.5v3M12 12.5v3M16 12.5v3M6.3 17.8h11.4"/>',
   hourglass:
     '<path d="M7.8 6.2h8.4M7.8 17.8h8.4M8.9 6.2c0 3.6 6.2 4.7 6.2 11.6M15.1 6.2c0 3.6-6.2 4.7-6.2 11.6"/>',
+  lens: '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M8.9 10.9h4"/>',
+  lensCheck:
+    '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M8.8 11l1.5 1.5 2.7-3.1"/>',
   list: '<path d="M6.5 8h11M6.5 12h4.3M6.5 16h3M12.3 15l2.2 2.2 3.9-4.5"/>',
   lock: '<rect x="7" y="11" width="10" height="7" rx="2"/><path d="M9.1 11V8.9a2.9 2.9 0 0 1 5.8 0V11"/>',
   paper:
     '<path d="M9.5 5.8h3.7l3.6 3.6v7a1.8 1.8 0 0 1-1.8 1.8H9a1.8 1.8 0 0 1-1.8-1.8V7.6A1.8 1.8 0 0 1 9 5.8zM12.9 6v3.7h3.7"/>',
+  paperCheck:
+    '<path d="M9.5 5.8h3.7l3.6 3.6v7a1.8 1.8 0 0 1-1.8 1.8H9a1.8 1.8 0 0 1-1.8-1.8V7.6A1.8 1.8 0 0 1 9 5.8zM9.7 13.2l1.7 1.7 3-3.4"/>',
+  paperCross:
+    '<path d="M9.5 5.8h3.7l3.6 3.6v7a1.8 1.8 0 0 1-1.8 1.8H9a1.8 1.8 0 0 1-1.8-1.8V7.6A1.8 1.8 0 0 1 9 5.8zM10.1 11.4l3.8 3.8M13.9 11.4l-3.8 3.8"/>',
   person:
     '<circle cx="12" cy="9" r="2.9"/><path d="M6.5 17.9c.7-2.9 2.6-4.3 5.5-4.3s4.8 1.4 5.5 4.3"/>',
   pill: '<path d="M7.6 16.4a3.5 3.5 0 0 1 0-5l3.8-3.8a3.5 3.5 0 0 1 5 5l-3.8 3.8a3.5 3.5 0 0 1-5 0zM9.5 9.5l5 5"/>',
@@ -56,6 +63,10 @@ const GLYPHS = {
   stamp:
     '<path d="M10.2 11.9c0-1.6-1.2-2-1.2-3.5a3 3 0 0 1 6 0c0 1.5-1.2 1.9-1.2 3.5M8.3 11.9h7.4a1.3 1.3 0 0 1 1.3 1.3v1.5H7v-1.5a1.3 1.3 0 0 1 1.3-1.3zM7 17.8h10"/>',
   strike: '<path d="M7 12h10" stroke-width="2"/>',
+  thumbDown:
+    '<path d="M9.4 12.9l2.4 4.9a1.8 1.8 0 0 0 1.7-1.9v-2.6h3a1.4 1.4 0 0 0 1.4-1.6l-.7-4a1.4 1.4 0 0 0-1.4-1.2H9.4zM6.4 6.5v6.4"/>',
+  thumbUp:
+    '<path d="M9.4 11.1l2.4-4.9a1.8 1.8 0 0 1 1.7 1.9v2.6h3a1.4 1.4 0 0 1 1.4 1.6l-.7 4a1.4 1.4 0 0 1-1.4 1.2H9.4zM6.4 17.5v-6.4"/>',
   undo: '<path d="M9.3 6.5L6 9.8l3.3 3.3M6 9.8h7.9a3.9 3.9 0 0 1 0 7.8H9.2"/>',
   waves:
     '<path d="M5.5 9.7c2.2-2.4 4.3-2.4 6.5 0s4.3 2.4 6.5 0M5.5 14.7c2.2-2.4 4.3-2.4 6.5 0s4.3 2.4 6.5 0"/>',
@@ -138,6 +149,12 @@ const ABOUT: Record<string, Glyph> = {
   'disputed-in-lists': 'split',
   'listed-as-refuted': 'strike',
   'listed-as-confirmed': 'list',
+  'evidence-supports': 'lensCheck',
+  'some-evidence': 'lens',
+  recommended: 'thumbUp',
+  'advised-against': 'thumbDown',
+  approved: 'paperCheck',
+  rejected: 'paperCross',
   candidate: 'hourglass',
   rated: 'gauge',
   'approval-withdrawn': 'pillOff',

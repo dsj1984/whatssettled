@@ -3,6 +3,7 @@ import {
   fieldByNumber,
   isDimensionValue,
   isMedicalSubject,
+  narrowedByTitle,
   type Place,
   placeOfSubfield,
   type Tier,
@@ -155,7 +156,7 @@ export function pagesOfFindings(
         { alias: label, kind: 'name' },
         ...(doi === null ? [] : [{ alias: doi, kind: 'external_id' } as const]),
       ],
-      places: [place],
+      places: [narrowedByTitle(place, entry.record.title ?? '')],
       wording: described,
     });
   }

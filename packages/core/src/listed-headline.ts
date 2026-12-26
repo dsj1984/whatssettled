@@ -1,5 +1,6 @@
 import type { Headline, HeadlineInput, Listed } from './headline.ts';
 import { dissentSentence, listNames } from './names.ts';
+import type { VerdictKind } from './verdict-kinds.ts';
 
 /** How a sentence reports each word. The order is the one they are named in. */
 const SAYS = {
@@ -32,6 +33,25 @@ const SETTLED = [
   ['solved_unspecified', 'E22', 'Settled'],
 ] as const;
 
+/** What a yes and a no are called where they rest on more than a list. */
+const OF_KIND: Readonly<
+  Record<VerdictKind, Readonly<Record<string, readonly [Headline['rule'], string]>>>
+> = {
+  evidence: { confirmed: ['E26', 'Supported by the evidence, according to'] },
+  advice: {
+    confirmed: ['E28', 'Recommended by'],
+    not_replicated: ['E29', 'Advised against by'],
+  },
+  regulator: { confirmed: ['E30', 'Approved by'], refuted: ['E31', 'Rejected by'] },
+};
+
+/** What the sources that say this rest on, or null when they differ or only keep lists. */
+function kindBehind(listed: readonly Listed[], value: string): VerdictKind | null {
+  const kinds = new Set(listed.filter((each) => each.value === value).map(({ kind }) => kind));
+  const [kind] = kinds;
+  return kinds.size === 1 ? (kind ?? null) : null;
+}
+
 function namesFor(listed: readonly Listed[], value: string): string[] {
   return [...new Set(listed.filter((each) => each.value === value).map(({ name }) => name))].sort();
 }
@@ -62,6 +82,10 @@ export function settledByLists(listed: readonly Listed[], rule: Headline['rule']
 export function openByLists(listed: readonly Listed[], rule: Headline['rule']): Headline | null {
   const names = namesFor(listed, 'stated_open');
   if (names.length === 0) return null;
+  if (kindBehind(listed, 'stated_open') !== null) {
+    const text = `Too little evidence to say, according to ${listNames(names)}.`;
+    return { rule: 'E32', text, best_claim: null };
+  }
   const text = `Listed as open by ${listNames(names)}. We have not checked whether it still is.`;
   return { rule, text, best_claim: null };
 }
@@ -115,6 +139,10 @@ export function listedHeadline({
     return headline('E24', `Recognized with the ${listNames(by('awarded'))}.`);
   }
   const [doubt] = doubts;
+  const answer = said.includes('confirmed') ? 'confirmed' : doubt;
+  const kind = answer ? kindBehind(listed, answer) : null;
+  const ofKind = kind && answer ? OF_KIND[kind][answer] : undefined;
+  if (answer && ofKind) return headline(ofKind[0], `${ofKind[1]} ${listNames(by(answer))}.`);
   if (said.includes('confirmed')) {
     return headline('E8', `Listed as confirmed by ${listNames(by('confirmed'))}.`);
   }
@@ -140,6 +168,10 @@ export function listedHeadline({
   });
   if (ratings.length > 0) return headline('E18', `Stated ${ratings.join(', and ')}.`);
 
+  if (by('candidate').length > 0 && kindBehind(listed, 'candidate') === 'evidence') {
+    const text = `Some evidence supports it, according to ${listNames(by('candidate'))}. That is not enough to be sure.`;
+    return { rule: 'E27', text, best_claim: null };
+  }
   // Every list is waiting, so none of them is behind another.
   if (by('candidate').length > 0) {
     const text = `Listed as a candidate by ${listNames(by('candidate'))}. Not confirmed yet.`;

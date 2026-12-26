@@ -10,6 +10,7 @@ import {
   packColumns,
   type RingFile,
   ROWS_PER_FILE,
+  statusBits,
   toGaps,
   type WordFile,
   wordFile,
@@ -127,9 +128,7 @@ export function buildCatalogFiles(
     fieldStart[n + 1] = (fieldStart[n] ?? 0) + entry.fields.length;
   });
   const columns = packColumns({
-    statuses: Uint32Array.from(entries, ({ row }) =>
-      row.statuses.reduce((bits, i) => bits | (1 << i), 0),
-    ),
+    statuses: Uint32Array.from(entries.flatMap(({ row }) => [...statusBits(row.statuses)])),
     having: Uint8Array.from(entries, (entry) => entry.having),
     series: Uint8Array.from(entries, (entry) => entry.series),
     changed: Uint16Array.from(entries, ({ changedAt }) =>

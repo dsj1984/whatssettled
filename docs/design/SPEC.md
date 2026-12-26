@@ -1389,14 +1389,23 @@ These rules come first when a source with a list of its own takes a position:
 | E23 | Listed as `discarded` | Discarded by science, according to {source}. |
 | E22 | Listed as `solved_unspecified` | Settled, according to {source}. |
 | E24 | `awarded` | Recognized with the {prize}. |
+| E26 | `confirmed` by reviews of the evidence only | Supported by the evidence, according to {source}. |
+| E28 | `confirmed` by panels that give advice only | Recommended by {source}. |
+| E29 | `not_replicated` by such panels only | Advised against by {source}. |
+| E30 | `confirmed` by regulators only | Approved by {source}. |
+| E31 | `refuted` by regulators only | Rejected by {source}. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
 | E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
+| E27 | `candidate` by reviews of the evidence only, and nothing above | Some evidence supports it, according to {source}. That is not enough to be sure. |
 | E12 | Listed as `candidate`, and nothing above | Listed as a candidate by {source}. Not confirmed yet. |
 | E25 | Only listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
+| E32 | Only listed as `stated_open`, by reviews or panels | Too little evidence to say, according to {source}. |
+
+What a source's word rests on is in `packages/core/src/verdict-kinds.ts`, since 2026-12-26, after an outside review: a review of the evidence, the advice of a panel, or the decision of a regulator. A source without a line there keeps a list. The positions stay the same, so the rings, the disagreements and the API do not depend on it. The consensus of experts who rate how sure they are is E18, and early approvals of drugs are E19 to E21.
 
 A source that only says `reported` leaves the page to the rules about papers above. A source can pass on the verdict of somebody else, such as an expert group. The position then names that party in `said_by`, and two parties in one source can disagree.
 
@@ -1472,6 +1481,7 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **History is a field of its own** since 2026-12-25, for questions that evidence can settle. "Why did Rome fall?" is not one. OpenAlex has it as subfield 1202 of the humanities, which is mapped to our field. Its parts are "Authorship", "Coded documents", "Lost ships and treasures" and "Doubtful finds". Archaeology, with its lost places, periods and Roman roads, is a field beside it, and ancient scripts are in linguistics.
 - **Fields follow what readers look for, and not only OpenAlex,** since 2026-12-25, after an outside review. Climate science, ecology and evolution, public health and nutrition, education, law and politics, archaeology and anthropology, and statistics and probability are fields of their own. Each takes over subfields that OpenAlex files in up to three places. The mapping is in `packages/core/src/fields.ts`, and old list addresses redirect.
 - **A field that is too small stands inside a larger one.** Nursing, dentistry, the health professions and pharmacology are parts of medicine, and veterinary medicine is a part of agriculture. They keep the rules for medicine, which go by the OpenAlex number of the part. Decision sciences is a part of psychology, "Judgment and decisions", because nearly all of its papers test how people judge and choose. To give one its own place again, take it out of `FOLDED_FIELDS`.
+- **Education and crime are sorted by the words of a title,** since 2026-12-26, because their sources name only the whole subject. The rules are in `packages/core/src/parts-by-title.ts`, narrowest first. A title that fits none stays in the field itself.
 - **A broad subject gives way to a narrow one.** When OpenAlex files a paper under "Developmental and Educational Psychology" and also under "Education", it is in education. Papers under "Sociology and Political Science" move to law, politics or public policy in the same way.
 - **Artificial intelligence has eight parts of our own:** abilities and scaling, how models work inside, safety and alignment, tests and scores, AI in society, machine learning, language and speech, and computer vision. The last takes over OpenAlex subfield 1707. The questions were sorted once, by hand, by the sections of the paper that lists them.
 - **Statistics is in both fields,** like class 68 below. Classes 60 and 62 stay in mathematics.

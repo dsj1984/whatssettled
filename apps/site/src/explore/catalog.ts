@@ -11,6 +11,8 @@ import {
   RING_PARTS,
   type RingFile,
   ROWS_PER_FILE,
+  STATUS_WORDS,
+  statusBits,
   unpackColumns,
   type WordFile,
   wordFile,
@@ -246,10 +248,7 @@ export class Catalog {
     const chosen = state.status
       ? [state.status]
       : (STATUS_FAMILIES.find((f) => f.slug === state.group)?.groups ?? []);
-    const mask = STATUS_GROUPS.reduce(
-      (bits, g, i) => (chosen.includes(g.slug) ? bits | (1 << i) : bits),
-      0,
-    );
+    const mask = statusBits(STATUS_GROUPS.flatMap((g, i) => (chosen.includes(g.slug) ? [i] : [])));
     const wanted = WITH_GROUPS.reduce(
       (bits, g, i) => (state.with.includes(g.slug) ? bits | (1 << i) : bits),
       0,
@@ -257,7 +256,7 @@ export class Catalog {
     const field = state.field ? fields.findIndex((f) => f.id === state.field) : -1;
 
     const perField = new Uint32Array(fields.length);
-    let seenStatuses = 0;
+    const seenStatuses = new Uint32Array(STATUS_WORDS);
     const shown = candidates.filter((row) => {
       if (((having[row] ?? 0) & wanted) !== wanted) return false;
       if (ring && !ring.has(row)) return false;
@@ -265,8 +264,12 @@ export class Catalog {
       const own = columns.fields.subarray(fieldStart[row], fieldStart[row + 1]);
       if (ring?.area && !own.some((f) => fields[f]?.area === ring.area)) return false;
       const inField = field < 0 || own.includes(field);
-      const inStatus = mask === 0 || ((statuses[row] ?? 0) & mask) !== 0;
-      if (inField) seenStatuses |= statuses[row] ?? 0;
+      let inStatus = chosen.length === 0;
+      for (let word = 0; word < STATUS_WORDS; word++) {
+        const bits = statuses[row * STATUS_WORDS + word] ?? 0;
+        if ((bits & (mask[word] ?? 0)) !== 0) inStatus = true;
+        if (inField) seenStatuses[word] = (seenStatuses[word] ?? 0) | bits;
+      }
       if (inStatus) for (const f of own) perField[f] = (perField[f] ?? 0) + 1;
       return inField && inStatus;
     });
@@ -298,7 +301,9 @@ export class Catalog {
       kind: kindName && `${kindName.charAt(0).toUpperCase()}${kindName.slice(1)}`,
       fields: fields.map((f, i) => ({ ...f, count: perField[i] ?? 0 })),
       emptyStatuses: new Set(
-        STATUS_GROUPS.filter((_, i) => (seenStatuses & (1 << i)) === 0).map((g) => g.slug),
+        STATUS_GROUPS.filter((_, i) => ((seenStatuses[i >> 5] ?? 0) & (1 << (i & 31))) === 0).map(
+          (g) => g.slug,
+        ),
       ),
     };
   }

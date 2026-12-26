@@ -15,7 +15,7 @@ import { STATUS_GROUPS } from '../lib/status-groups.ts';
 import { states } from '../lib/testing.ts';
 import { buildCatalogFiles, type CatalogEntry } from './build.ts';
 import { Catalog } from './catalog.ts';
-import { COLUMNS, unpackColumns } from './files.ts';
+import { COLUMNS, STATUS_WORDS, unpackColumns } from './files.ts';
 import { EVERYTHING, type ExploreState, PAGE_SIZE, parseState } from './state.ts';
 
 const fields = fieldCounts(states).map(({ count, ...field }) => field);
@@ -27,17 +27,19 @@ function serve(files: ReadonlyMap<string, string | Uint8Array>): Promise<Catalog
   });
 }
 
-it('keeps every one of the 32 statuses there is room for', () => {
+it('keeps every status there is room for', () => {
   const [entry] = catalogEntries(states, fields);
   if (!entry) throw new Error('The fixtures have no problem');
-  const all = Array.from({ length: 32 }, (_, i) => i);
+  const all = Array.from({ length: 32 * STATUS_WORDS }, (_, i) => i);
   const entries = all.map((i) => ({ ...entry, row: { ...entry.row, statuses: [i] } }));
   const files = [...buildCatalogFiles(entries, fields)];
   const packed = files.find(([path]) => path.endsWith(COLUMNS))?.[1] as Uint8Array;
   const { buffer } = Uint8Array.from(gunzipSync(packed));
   const { statuses } = unpackColumns(buffer, entries.length);
-  expect(all.map((i) => ((statuses[i] ?? 0) & (1 << i)) !== 0)).toEqual(all.map(() => true));
-  expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32);
+  expect(
+    all.map((i) => ((statuses[STATUS_WORDS * i + (i >> 5)] ?? 0) & (1 << (i & 31))) !== 0),
+  ).toEqual(all.map(() => true));
+  expect(STATUS_GROUPS.length).toBeLessThanOrEqual(all.length);
 });
 
 const entries = catalogEntries(states, fields);
