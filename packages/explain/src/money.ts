@@ -45,8 +45,8 @@ const ROUNDS_USD = {
   arxiv: 42,
   'arxiv-rest': 37,
   'field-texts': 23,
-  mathoverflow: 42,
-  checkable: 15,
+  mathoverflow: 43.5,
+  checkable: 13.5,
   'more-texts': 133,
   answers: 10,
 } as const;
