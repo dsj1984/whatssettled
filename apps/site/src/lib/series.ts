@@ -12,6 +12,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'nasa-exoplanets': 'planets',
   'exoplanet-eu': 'planets',
   'particle-data-group': 'particles',
+  'particle-measurements': 'measurements',
   gencc: 'genes',
   'mammal-diversity': 'species',
   itis: 'species',

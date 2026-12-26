@@ -1,0 +1,529 @@
+{
+  "edition": "2026",
+  "quantities": {
+    "b021w": {
+      "title": "Do experiments agree on how fast the particle Ξ(1620) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "32 +8 −9 MeV",
+      "scale": 2.2,
+      "measurements": 4,
+      "years": "1972 to 2019",
+      "lowest": "21 ± 7",
+      "highest": "59.9 ± 4.8 +2.8 −7.1"
+    },
+    "b043m-minus": {
+      "title": "Do experiments agree on the mass of the particle Σ(1385)⁻?",
+      "quantity": "Mass",
+      "average": "1387.2 ± 0.5 MeV",
+      "scale": 2.2,
+      "measurements": 9,
+      "years": "1964 to 1981",
+      "lowest": "1383 ± 2",
+      "highest": "1390.7 ± 1.2"
+    },
+    "b043w0": {
+      "title": "Do experiments agree on how fast the particle Σ(1385)⁰ decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "44 ± 8 MeV",
+      "scale": 2.0,
+      "measurements": 3,
+      "years": "1973 to 2025",
+      "lowest": "34.8 ± 5.6",
+      "highest": "60.5 ± 3.6 ± 6.3"
+    },
+    "b130m-plus": {
+      "title": "Do experiments agree on the mass of the particle Ξc(2970)⁺?",
+      "quantity": "Mass",
+      "average": "2965.2 ± 1.0 MeV",
+      "scale": 2.9,
+      "measurements": 5,
+      "years": "2008 to 2025"
+    },
+    "b130m0": {
+      "title": "Do experiments agree on the mass of the particle Ξc(2970)⁰?",
+      "quantity": "Mass",
+      "average": "2967.3 ± 1.9 MeV",
+      "scale": 7.2,
+      "measurements": 5,
+      "years": "2006 to 2020",
+      "lowest": "2964.88 ± 0.26 ± 0.20",
+      "highest": "2977.1 ± 8.8 ± 3.5"
+    },
+    "b157m-plus": {
+      "title": "Do experiments agree on the mass of the particle Ξc(3055)⁺?",
+      "quantity": "Mass",
+      "average": "3055.2 ± 0.7 MeV",
+      "scale": 2.4,
+      "measurements": 2,
+      "years": "2016 to 2025",
+      "lowest": "3054.52 ± 0.36 ± 0.17",
+      "highest": "3055.9 ± 0.4"
+    },
+    "b183m": {
+      "title": "Do experiments agree on the mass of the particle Σ(2110)?",
+      "quantity": "Mass",
+      "average": "2110 ± 50 MeV",
+      "scale": 3.4,
+      "measurements": 2,
+      "years": "2013 to 2019",
+      "lowest": "2060 ± 20",
+      "highest": "2165 ± 23"
+    },
+    "m001m": {
+      "title": "Do experiments agree on the mass of the particle ω(782)?",
+      "quantity": "Mass",
+      "average": "782.66 ± 0.13 MeV",
+      "scale": 2.0,
+      "measurements": 9,
+      "years": "1976 to 2020",
+      "lowest": "777.9 ± 2.2 +4.3 −2.2",
+      "highest": "783.20 ± 0.13 ± 0.16"
+    },
+    "m006m2": {
+      "title": "Do experiments agree on the mass of the particle f₁(1420)?",
+      "quantity": "Mass",
+      "average": "1427.7 +1.7 −1.4 MeV",
+      "scale": 2.1,
+      "measurements": 19,
+      "years": "1967 to 2025",
+      "lowest": "1417 ± 13",
+      "highest": "1462 ± 20"
+    },
+    "m009w0": {
+      "title": "Do experiments agree on how fast the particle ρ(770)⁰ decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "147.4 ± 0.8 MeV",
+      "scale": 2.0,
+      "measurements": 8,
+      "years": "1985 to 2021",
+      "lowest": "143.85 ± 1.33 ± 0.80",
+      "highest": "151.1 ± 2.6 ± 3.0"
+    },
+    "m013mx": {
+      "title": "Do experiments agree on the mass of the particle f₂′(1525)?",
+      "quantity": "Mass",
+      "average": "1517.3 ± 2.4 MeV",
+      "scale": 2.8
+    },
+    "m013w3": {
+      "title": "Do experiments agree on how fast the particle f₂′(1525) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "86 ± 4 MeV",
+      "scale": 2.4,
+      "measurements": 13,
+      "years": "1987 to 2023",
+      "lowest": "60 ± 20 ± 19",
+      "highest": "103 ± 30"
+    },
+    "m016m": {
+      "title": "Do experiments agree on the mass of the particle f₄(2050)?",
+      "quantity": "Mass",
+      "average": "2018 ± 11 MeV",
+      "scale": 2.1,
+      "measurements": 12,
+      "years": "1975 to 2006",
+      "lowest": "1960 ± 15",
+      "highest": "2086 ± 15"
+    },
+    "m017m": {
+      "title": "Do experiments agree on the mass of the particle a₄(1970)?",
+      "quantity": "Mass",
+      "average": "1967 ± 16 MeV",
+      "scale": 2.1,
+      "measurements": 7,
+      "years": "1982 to 2018",
+      "lowest": "1900 +80 −20",
+      "highest": "2040 ± 30"
+    },
+    "m018w1": {
+      "title": "Do experiments agree on how fast the particle K*(892)⁺ decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "48.5 ± 1.2 MeV",
+      "scale": 2.1,
+      "measurements": 13,
+      "years": "1964 to 2025",
+      "lowest": "45.6 ± 0.8 ± 0.1",
+      "highest": "56 ± 4"
+    },
+    "m018w2": {
+      "title": "Do experiments agree on how fast the particle K*(892)⁰ decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "47.1 ± 0.5 MeV",
+      "scale": 2.0,
+      "measurements": 23,
+      "years": "1967 to 2025",
+      "lowest": "44 ± 5.5",
+      "highest": "55.8 +4.2 −3.4"
+    },
+    "m027mx": {
+      "title": "Do experiments agree on the mass of the particle η(1405)?",
+      "quantity": "Mass",
+      "average": "1408.0 +1.8 −1.2 MeV",
+      "scale": 2.1
+    },
+    "m027w4": {
+      "title": "Do experiments agree on how fast the particle η(1405) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "49 ± 4 MeV",
+      "scale": 2.0,
+      "measurements": 9,
+      "years": "1989 to 2023",
+      "lowest": "19 ± 7",
+      "highest": "91 +67 −31 +15 −38"
+    },
+    "m028mx": {
+      "title": "Do experiments agree on the mass of the particle K₁(1270)?",
+      "quantity": "Mass",
+      "average": "1256 ± 6 MeV",
+      "scale": 2.2
+    },
+    "m028w1": {
+      "title": "Do experiments agree on how fast the particle K₁(1270) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "126 ± 16 MeV",
+      "scale": 2.0,
+      "measurements": 2,
+      "years": "2011 to 2025",
+      "lowest": "119.5 ± 5.2 ± 6.7",
+      "highest": "168 ± 10 ± 20"
+    },
+    "m053m": {
+      "title": "Do experiments agree on the mass of the particle ψ(3770)?",
+      "quantity": "Mass",
+      "average": "3773.7 ± 0.7 MeV",
+      "scale": 2.3,
+      "measurements": 5,
+      "years": "2007 to 2019"
+    },
+    "m074w": {
+      "title": "Do experiments agree on how fast the particle ψ(4230) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "51 ± 7 MeV",
+      "scale": 3.4,
+      "measurements": 14,
+      "years": "2017 to 2025",
+      "lowest": "17.6 ± 18.1 ± 0.9",
+      "highest": "115 +38 −26 ± 12"
+    },
+    "m075m": {
+      "title": "Do experiments agree on the mass of the particle π(1800)?",
+      "quantity": "Mass",
+      "average": "1810 +9 −11 MeV",
+      "scale": 2.2,
+      "measurements": 10,
+      "years": "1982 to 2018",
+      "lowest": "1770 ± 30",
+      "highest": "1876 ± 18 ± 16"
+    },
+    "m084w": {
+      "title": "Do experiments agree on how fast the particle f₁(1510) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "73 ± 25 MeV",
+      "scale": 2.5,
+      "measurements": 3,
+      "years": "1982 to 1988",
+      "lowest": "35 ± 15",
+      "highest": "107 ± 15"
+    },
+    "m085w": {
+      "title": "Do experiments agree on how fast the particle X(1835) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "130 ± 50 MeV",
+      "scale": 6.4,
+      "measurements": 4,
+      "years": "2015 to 2025",
+      "lowest": "80.7 ± 5.2 ± 7.7",
+      "highest": "245.2 ± 13.1 +4.6 −9.6"
+    },
+    "m089m": {
+      "title": "Do experiments agree on the mass of the particle f₆(2510)?",
+      "quantity": "Mass",
+      "average": "2470 ± 50 MeV",
+      "scale": 2.1,
+      "measurements": 2,
+      "years": "1984 to 1998",
+      "lowest": "2420 ± 30",
+      "highest": "2510 ± 30"
+    },
+    "m095w": {
+      "title": "Do experiments agree on how fast the particle K*(1680) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "320 ± 110 MeV",
+      "scale": 4.2,
+      "measurements": 3,
+      "years": "1987 to 2017",
+      "lowest": "205 ± 16 ± 34",
+      "highest": "423 ± 18 ± 30"
+    },
+    "m103w": {
+      "title": "Do experiments agree on how fast the particle φ(2170) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "88 +26 −21 MeV",
+      "scale": 2.5,
+      "measurements": 6,
+      "years": "2020 to 2024",
+      "lowest": "31.1 +21.1 −11.6 ± 1.1",
+      "highest": "191 ± 28 ± 60"
+    },
+    "m104m": {
+      "title": "Do experiments agree on the mass of the particle K₂*(1980)?",
+      "quantity": "Mass",
+      "average": "1990 +60 −50 MeV",
+      "scale": 2.8,
+      "measurements": 3,
+      "years": "1987 to 2020",
+      "lowest": "1868 ± 8 +40 −57",
+      "highest": "2046 +17 −16 +67 −15"
+    },
+    "m117w": {
+      "title": "Do experiments agree on how fast the particle f₂(1640) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "100 +60 −40 MeV",
+      "scale": 2.9,
+      "measurements": 2,
+      "years": "1992 to 1995",
+      "lowest": "58 ± 20",
+      "highest": "140 +60 −20"
+    },
+    "m134w": {
+      "title": "Do experiments agree on how fast the particle K₀*(1950) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "170 ± 50 MeV",
+      "scale": 2.2,
+      "measurements": 3,
+      "years": "1988 to 2023",
+      "lowest": "80 ± 32 ± 20",
+      "highest": "229 ± 26 ± 16"
+    },
+    "m148m": {
+      "title": "Do experiments agree on the mass of the particle Ds₂*(2573)?",
+      "quantity": "Mass",
+      "average": "2569.1 ± 0.8 MeV",
+      "scale": 2.4,
+      "measurements": 6,
+      "years": "1994 to 2019",
+      "lowest": "2568.39 ± 0.29 ± 0.26",
+      "highest": "2574.5 ± 3.3 ± 1.6"
+    },
+    "m162w": {
+      "title": "Do experiments agree on how fast the particle a₂(1700) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "380 +60 −50 MeV",
+      "scale": 3.9,
+      "measurements": 4,
+      "years": "1999 to 2018",
+      "lowest": "190 ± 18 ± 30",
+      "highest": "436 +20 −16"
+    },
+    "m181m": {
+      "title": "Do experiments agree on the mass of the particle ψ(4360)?",
+      "quantity": "Mass",
+      "average": "4373 ± 7 MeV",
+      "scale": 2.3,
+      "measurements": 9,
+      "years": "2014 to 2025",
+      "lowest": "4298 ± 12 ± 26",
+      "highest": "4391.5 +6.3 −6.8 ± 1.0"
+    },
+    "m181w": {
+      "title": "Do experiments agree on how fast the particle ψ(4360) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "124 ± 13 MeV",
+      "scale": 2.4,
+      "measurements": 9,
+      "years": "2014 to 2025",
+      "lowest": "51.1 ± 17.6 ± 1.9",
+      "highest": "244.1 +34.0 −27.1 +24.2 −18.3"
+    },
+    "m189m": {
+      "title": "Do experiments agree on the mass of the particle ψ(4660)?",
+      "quantity": "Mass",
+      "average": "4623 ± 10 MeV",
+      "scale": 3.7,
+      "measurements": 11,
+      "years": "2008 to 2024",
+      "lowest": "4584 ± 14 ± 80",
+      "highest": "4708 +17 −15 ± 21"
+    },
+    "m198m": {
+      "title": "Do experiments agree on the mass of the particle D₀(2550)⁰?",
+      "quantity": "Mass",
+      "average": "2549 ± 19 MeV",
+      "scale": 4.6,
+      "measurements": 3,
+      "years": "2010 to 2020",
+      "lowest": "2518 ± 2 ± 7",
+      "highest": "2579.5 ± 3.4 ± 5.5"
+    },
+    "m199m": {
+      "title": "Do experiments agree on the mass of the particle D₁*(2600)⁰?",
+      "quantity": "Mass",
+      "average": "2627 ± 10 MeV",
+      "scale": 4.4,
+      "measurements": 5,
+      "years": "2010 to 2020",
+      "lowest": "2608.7 ± 2.4 ± 2.5",
+      "highest": "2681.1 ± 5.6 ± 14.0"
+    },
+    "m199w": {
+      "title": "Do experiments agree on how fast the particle D₁*(2600)⁰ decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "141 ± 23 MeV",
+      "scale": 2.7,
+      "measurements": 4,
+      "years": "2010 to 2020",
+      "lowest": "93 ± 6 ± 13",
+      "highest": "186.7 ± 8.5 ± 11.9"
+    },
+    "m203m": {
+      "title": "Do experiments agree on the mass of the particle D₃*(2750)?",
+      "quantity": "Mass",
+      "average": "2763.1 ± 3.2 MeV",
+      "scale": 2.1,
+      "measurements": 9,
+      "years": "2010 to 2020",
+      "lowest": "2752.4 ± 1.7 ± 2.7",
+      "highest": "2798 ± 7 ± 7"
+    },
+    "m234m": {
+      "title": "Do experiments agree on the mass of the particle χc₀(4500)?",
+      "quantity": "Mass",
+      "average": "4484 ± 12 MeV",
+      "scale": 3.4,
+      "measurements": 3,
+      "years": "2021 to 2025",
+      "lowest": "4474 ± 3 ± 3",
+      "highest": "4512.5 +6.0 −6.2 +3.2 −2.7"
+    },
+    "m234w": {
+      "title": "Do experiments agree on how fast the particle χc₀(4500) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "87 +30 −24 MeV",
+      "scale": 2.9,
+      "measurements": 3,
+      "years": "2021 to 2025",
+      "lowest": "65 +20 −16 +24 −9",
+      "highest": "231 ± 19 ± 32"
+    },
+    "m245w-plus": {
+      "title": "Do experiments agree on how fast the particle B₂*(5747)⁺ decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "20 ± 5 MeV",
+      "scale": 2.2,
+      "measurements": 2,
+      "years": "2014 to 2015",
+      "lowest": "11 +4 −3 +3 −4",
+      "highest": "23.6 ± 2.0 ± 2.1"
+    },
+    "m253w": {
+      "title": "Do experiments agree on how fast the particle D₁(2420) decays?",
+      "quantity": "Width, which is larger when it decays faster",
+      "average": "31.3 ± 1.9 MeV",
+      "scale": 2.8,
+      "measurements": 15,
+      "years": "1989 to 2020",
+      "lowest": "13 ± 6 +10 −5",
+      "highest": "41 ± 19 ± 8"
+    },
+    "m254m": {
+      "title": "Do experiments agree on the mass of the particle D₂*(2460)?",
+      "quantity": "Mass",
+      "average": "2461.1 ± 0.8 MeV",
+      "scale": 6.3,
+      "measurements": 23,
+      "years": "1989 to 2016",
+      "lowest": "2453 ± 3 ± 2",
+      "highest": "2469 ± 4 ± 6"
+    },
+    "m263m": {
+      "title": "Do experiments agree on the mass of the particle a₀(1710)?",
+      "quantity": "Mass",
+      "average": "1713 ± 19 MeV",
+      "scale": 3.8,
+      "measurements": 3,
+      "years": "2021 to 2023",
+      "lowest": "1704 ± 5 ± 2",
+      "highest": "1817 ± 8 ± 20"
+    },
+    "s010m": {
+      "title": "Do experiments agree on the mass of the particle K⁺?",
+      "quantity": "Mass",
+      "average": "493.677 ± 0.015 MeV",
+      "scale": 2.8,
+      "measurements": 6,
+      "years": "1973 to 1991",
+      "lowest": "493.636 ± 0.011",
+      "highest": "493.696 ± 0.007"
+    },
+    "s019m": {
+      "title": "Do experiments agree on the mass of the particle Σ⁺?",
+      "quantity": "Mass",
+      "average": "1189.37 ± 0.07 MeV",
+      "scale": 2.2,
+      "measurements": 5,
+      "years": "1963 to 1972",
+      "lowest": "1189.16 ± 0.12",
+      "highest": "1189.61 ± 0.08"
+    },
+    "s087m": {
+      "title": "Do experiments agree on the mass of the particle Bs*?",
+      "quantity": "Mass",
+      "average": "5415.4 ± 1.4 MeV",
+      "scale": 2.6,
+      "measurements": 2,
+      "years": "2006 to 2009",
+      "lowest": "5411.7 ± 1.6 ± 0.6",
+      "highest": "5416.4 ± 0.4 ± 0.5"
+    },
+    "s019mm": {
+      "title": "Do experiments agree on how strong a magnet the particle Σ⁺ is?",
+      "quantity": "Magnetic moment of the Σ⁺",
+      "average": "2.458 ± 0.010 nuclear magnetons",
+      "scale": 2.1,
+      "measurements": 4,
+      "years": "1983 to 1993",
+      "lowest": "2.4040 ± 0.0198",
+      "highest": "2.479 ± 0.012 ± 0.022"
+    },
+    "s017av": {
+      "title": "Do experiments agree on the force that makes a neutron decay?",
+      "quantity": "Ratio of the axial to the vector coupling, λ",
+      "average": "−1.2753 ± 0.0013",
+      "scale": 2.7,
+      "measurements": 10,
+      "years": "1986 to 2024",
+      "lowest": "−1.2772 ± 0.0020",
+      "highest": "−1.2594 ± 0.0038"
+    },
+    "s018a-minus": {
+      "title": "Do experiments agree on which way the pieces of a decaying Λ particle fly?",
+      "quantity": "Decay parameter α of Λ → p π⁻",
+      "average": "0.748 ± 0.008",
+      "scale": 2.4,
+      "measurements": 5,
+      "years": "2019 to 2024",
+      "lowest": "0.717 ± 0.017 ± 0.009",
+      "highest": "0.764 ± 0.008 +0.005 −0.006"
+    },
+    "s033a": {
+      "title": "Do experiments agree on which way the pieces of a decaying Λc⁺ particle fly?",
+      "quantity": "Decay parameter α of Λc⁺ → Λ π⁺",
+      "average": "−0.768 ± 0.015",
+      "scale": 3.4,
+      "measurements": 7,
+      "years": "1990 to 2024",
+      "lowest": "−1.1 ± 0.4",
+      "highest": "−0.755 ± 0.005 ± 0.003"
+    },
+    "s044chg": {
+      "title": "Do experiments agree on how many charged particles a decaying Z boson makes?",
+      "quantity": "Mean number of charged particles in a hadronic Z decay",
+      "average": "20.76 ± 0.16",
+      "scale": 2.1,
+      "measurements": 8,
+      "years": "1990 to 2003",
+      "lowest": "20.1 ± 1.0 ± 0.9",
+      "highest": "21.40 ± 0.43"
+    }
+  }
+}

@@ -5,6 +5,7 @@ import {
   CATALOG,
   type CatalogMeta,
   COLUMNS,
+  type EvidenceFile,
   type ExactFile,
   exactFile,
   packColumns,
@@ -99,6 +100,7 @@ export function buildCatalogFiles(
   entries: readonly CatalogEntry[],
   fields: CatalogMeta['fields'],
   rings?: RingFile,
+  evidence?: EvidenceFile,
 ): Map<string, string | Uint8Array> {
   const files = new Map<string, string | Uint8Array>();
   for (let n = 0; n * ROWS_PER_FILE < entries.length; n++) {
@@ -114,6 +116,7 @@ export function buildCatalogFiles(
   });
 
   if (rings) files.set('rings.json', JSON.stringify(rings));
+  if (evidence) files.set('evidence.json', JSON.stringify(evidence));
 
   const { compare } = new Intl.Collator('en', { numeric: true });
   const byName = new Int32Array(entries.length);

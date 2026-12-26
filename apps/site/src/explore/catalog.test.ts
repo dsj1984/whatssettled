@@ -1,5 +1,6 @@
 import { gunzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
+import { evidenceFile } from '../lib/evidence.ts';
 import {
   catalogEntries,
   everything,
@@ -43,7 +44,9 @@ it('keeps every status there is room for', () => {
 });
 
 const entries = catalogEntries(states, fields);
-const catalog = await serve(buildCatalogFiles(entries, fields, ringFile(states)));
+const catalog = await serve(
+  buildCatalogFiles(entries, fields, ringFile(states), evidenceFile(states)),
+);
 const view = (change: Partial<ExploreState>) => catalog.explore({ ...EVERYTHING, ...change });
 const find = async (q: string) => (await view({ q })).rows.map((row) => row.id);
 
@@ -259,5 +262,22 @@ describe('the parts of a ring', () => {
     for (const ring of ['x', 'constructor', '.math']) {
       expect((await view({ ring })).total).toBe((await view({})).total);
     }
+  });
+});
+
+describe('the groups of /evidence', () => {
+  it('open as a list with a name, and combine with a field', async () => {
+    const all = await view({ evidence: 'retracted' });
+    expect(all.heading.name).toBe('Retracted findings');
+    expect(all.total).toBeGreaterThan(0);
+    const [field] = all.fields.filter(({ count }) => count > 0);
+    if (!field) throw new Error('No field has a retracted finding');
+    const some = await view({ evidence: 'retracted', field: field.id });
+    expect(some).toMatchObject({ total: field.count, evidence: 'Retracted findings' });
+  });
+
+  it('are ignored when they do not exist', async () => {
+    const { total } = await view({});
+    expect(await view({ evidence: 'constructor' })).toMatchObject({ total, evidence: undefined });
   });
 });

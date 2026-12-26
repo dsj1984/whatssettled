@@ -38,6 +38,7 @@ const KINDS: Readonly<Record<string, VerdictKind>> = {
   'job-programs': 'evidence',
   'life-reviews': 'evidence',
   livertox: 'evidence',
+  'medical-reversals': 'evidence',
   medlineplus: 'cure',
   'ntp-carcinogens': 'evidence',
   orphanet: 'medicine',

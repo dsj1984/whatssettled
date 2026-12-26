@@ -32,6 +32,8 @@ export interface ExploreState {
   ring: string | null;
   /** A slug of SERIES. Only the catalog knows them, which keeps their names out of every list page. */
   kind: string | null;
+  /** A group of /evidence. Only the catalog knows them, too. */
+  evidence: string | null;
   sort: Sort;
   page: number;
 }
@@ -44,6 +46,7 @@ export const EVERYTHING: ExploreState = {
   with: [],
   ring: null,
   kind: null,
+  evidence: null,
   sort: 'suggested',
   page: 1,
 };
@@ -54,6 +57,7 @@ function listPath(state: ExploreState): string | null {
     state.q ||
     state.ring ||
     state.kind ||
+    state.evidence ||
     state.sort !== 'suggested' ||
     state.page > MAX_LIST_PAGES
   )
@@ -80,6 +84,7 @@ export function hrefOf(state: ExploreState): string {
     ...state.with.map((slug) => ['with', slug]),
     ['ring', state.ring],
     ['kind', state.kind],
+    ['evidence', state.evidence],
     ['sort', state.sort === 'suggested' ? '' : state.sort],
     ['page', state.page > 1 ? String(state.page) : ''],
   ]
@@ -113,6 +118,7 @@ export function parseState(url: URL, fields: ReadonlySet<string>): ExploreState 
     with: WITH_GROUPS.map((g) => g.slug).filter((slug) => having.includes(slug)),
     ring: query.get('ring'),
     kind: query.get('kind'),
+    evidence: query.get('evidence'),
     sort: SORTS.find((s) => s.slug === query.get('sort'))?.slug ?? 'suggested',
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,
   };

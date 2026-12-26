@@ -228,6 +228,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `road-safety` | Two US reviews of what prevents crashes, in this repository | Copied once | Pages for traffic laws, programs and road designs, positions | Root |
 | `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
 | `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
+| `medical-reversals` | A table in one review of more than 3,000 trials, [Herrera-Perez et al. (2019)](https://doi.org/10.7554/eLife.45183), in this repository | Copied once | Pages for 300 medical practices that a trial overturned, positions | Root |
+| `particle-measurements` | The database of the [Review of Particle Physics](https://pdg.lbl.gov/2026/api/index.html), in this repository | Copied once | Pages for 54 properties of particles on which experiments do not agree, positions | Root |
 | `physical-reviews` | The conclusions of 98 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
 | `accident-investigations` | The causes in 131 reports of the US National Transportation Safety Board, in this repository | Copied once | Pages for what caused crashes, fires, collapses and leaks of planes, ships, trains, roads, bridges and pipelines, positions | Root |
 | `power-failures` | The causes of 35 large blackouts, from Wikipedia, in this repository | Copied once | Pages for why the power failed, positions | Root |
@@ -2162,6 +2164,16 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Only mathematics:** no other source we read records the part that AI had in an answer.
 - **How long the questions had waited:** the best of the old page. The solved problems of the Kourovka Notebook and of physics stand beside it for comparison. Early drug approvals left the page, because they have nothing to do with AI. Their statuses still have lists.
 - **Counts:** these are an exception to "no solved totals", like the rings. The page never ranks AI models or labs.
+
+#### Research, evidence and discovery
+
+- **Purpose:** show across all fields what held up, what was overturned, what is in dispute and what is still to be found. An outside review proposed it on 2026-12-26 as a seventh domain. It is a collection instead, because a problem belongs to a subject whatever happened to its evidence.
+- **No copies:** a group is a rule about problems we have (`lib/evidence.ts`), by their headline and their sources. Each opens as a list, `/browse?evidence={group}`, that combines with fields and statuses. A new source joins a group by its name in the rule.
+- **Way in:** a link on `/settled`. It is not in the menu and not on the home page, which the owner wants short.
+- **Groups:** results others tried to repeat, predictions put to the test, conjectures that turned out false, bets on the future; overturned medical practices, discoveries that were not there, retracted findings, abandoned theories; disputed findings, rival dates and places, measurements that do not agree, old puzzles that were settled; unconfirmed discoveries, claimed proofs without a check; research priorities, benchmarks nobody has beaten, historical mysteries. One without problems is not shown.
+- **Left out:** rival explanations of the same finding. No list that we may read records them. Names of species that lists spell differently are not disputed findings. Withdrawn drug approvals are not overturned practices, because the regulator does not say why.
+- **Counts:** each group says how many problems its list has. They are not totals of what is settled, and nothing compares the groups.
+- **Examples:** three for each group, from different fields where it has some. For a few groups the page names well-known ones, and falls back when one leaves the group.
 
 #### How it works ([mockup](mockups/how-it-works.html))
 

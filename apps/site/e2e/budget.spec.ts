@@ -5,7 +5,7 @@ test.skip(({ viewport }) => viewport?.width !== 390, 'Both sizes load the same f
 
 for (const [name, path] of Object.entries(PAGES)) {
   // These read the catalog on top, which SPEC 5.8 allows.
-  if (name === 'search' || name === 'combined') continue;
+  if (['search', 'combined', 'evidenceGroup'].includes(name)) continue;
   test(`${name} stays inside the page and script budgets`, async ({ page }) => {
     const client = await page.context().newCDPSession(page);
     await client.send('Network.enable');

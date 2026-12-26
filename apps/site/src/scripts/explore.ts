@@ -94,7 +94,7 @@ async function show(url: URL): Promise<void> {
       result.isNear || (result.total === 0 && state.q)
         ? `No problem matches “${state.q}”${result.isNear ? '' : ' with these filters'}. That does not mean it is open or unknown.`
         : `${count(result.total)} ${result.total === 1 ? 'problem' : 'problems'}`;
-    chips.innerHTML = chipsHtml(state, result.fields, result.ring, result.kind);
+    chips.innerHTML = chipsHtml(state, result.fields, result.ring, result.kind, result.evidence);
     const search = state.q ? await import('../explore/searching.ts') : null;
     if (turn !== newest) return;
     rows.innerHTML = result.rows.map(rowHtml).join('');
