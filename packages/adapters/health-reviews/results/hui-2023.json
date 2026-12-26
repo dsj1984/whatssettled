@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd013611.pub2",
+  "published": "2023-07-17",
+  "title": "Vedolizumab for induction and maintenance of remission in Crohn's disease",
+  "authors": "Hui et al. (2023)",
+  "results": {
+    "crohns": {
+      "title": "Does vedolizumab bring Crohn's disease into remission?",
+      "topic": "Bowels",
+      "subfield": "2715",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "Vedolizumab was superior to placebo for the induction of clinical remission (71 more per 1000 with clinical remission with vedolizumab; risk ratio (RR) 1.61, 95% confidence interval (CI) 1.20 to 2.17; number needed to treat for an additional beneficial outcome (NNTB) 13; 4 studies; high-certainty evidence) and superior to placebo for inducing clinical response.",
+      "certainty": "high"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015245.pub2",
+  "published": "2023-02-27",
+  "title": "Intratympanic corticosteroids for Ménière's disease",
+  "authors": "Webster et al. (2023)",
+  "results": {
+    "menieres-steroids": {
+      "title": "Do steroids injected into the ear relieve Ménière's disease?",
+      "topic": "Balance and hearing",
+      "subfield": "2733",
+      "result": "stated_open",
+      "word": "very low-certainty",
+      "finding": "The evidence comparing intratympanic corticosteroids to placebo or no treatment is therefore all low- or very low-certainty.",
+      "certainty": "very low"
+    }
+  }
+}

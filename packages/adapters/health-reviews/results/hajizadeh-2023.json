@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/14651858.cd000031.pub6",
+  "published": "2023-05-24",
+  "title": "Antidepressants for smoking cessation",
+  "authors": "Hajizadeh et al. (2023)",
+  "results": {
+    "bupropion": {
+      "title": "Does bupropion help people quit smoking?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "There was high-certainty evidence that bupropion increased smoking cessation rates when compared to placebo or no pharmacological treatment.",
+      "certainty": "high"
+    },
+    "bupropion-dropouts": {
+      "title": "Do more people stop treatment because of side effects with bupropion than without it?",
+      "topic": "Quitting smoking",
+      "subfield": "2736",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "There was high-certainty evidence that bupropion resulted in more trial dropouts due to AEs than placebo or no pharmacological treatment.",
+      "certainty": "high"
+    }
+  }
+}

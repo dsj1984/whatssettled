@@ -228,7 +228,10 @@ async function ingestSource(
   const startedAt = now();
   const runId = ulid(startedAt);
   const context: FetchContext = {
-    http: createHttpClient({ minIntervalMs: manifest.minIntervalMs }),
+    http: createHttpClient({
+      minIntervalMs: manifest.minIntervalMs,
+      timeoutMs: manifest.timeoutMs,
+    }),
     repoRoot: options.repoRoot,
     known: (scheme, withEvidence = false) =>
       knownRefs(tables, options.adapters ?? [], scheme, withEvidence),

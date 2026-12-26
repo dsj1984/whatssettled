@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015322.pub2",
+  "published": "2023-04-12",
+  "title": "Pharmacological interventions for acute attacks of vestibular migraine",
+  "authors": "Webster et al. (2023)",
+  "results": {
+    "vestibular-triptans": {
+      "title": "Do triptans relieve attacks of vestibular migraine?",
+      "topic": "Migraine",
+      "subfield": "2728",
+      "result": "stated_open",
+      "word": "very low-certainty",
+      "finding": "We rated all the evidence as very low-certainty, meaning that we have little confidence in the effect estimates and cannot be sure if triptans have any effect on the symptoms of vestibular migraine.",
+      "certainty": "very low"
+    }
+  }
+}

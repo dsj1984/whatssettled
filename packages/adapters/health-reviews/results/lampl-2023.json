@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s10194-023-01594-1",
+  "published": "2023-05-19",
+  "title": "The comparative effectiveness of migraine preventive drugs: a systematic review and network meta-analysis",
+  "authors": "Lampl et al. (2023)",
+  "results": {
+    "cgrp": {
+      "title": "Do gepants, topiramate and antibodies against CGRP prevent migraine?",
+      "topic": "Migraine",
+      "subfield": "2728",
+      "result": "confirmed",
+      "word": "high certainty evidence",
+      "finding": "We found high certainty evidence that monoclonal antibodies acting on the calcitonin gene related peptide or its receptor (CGRP(r)mAbs), gepants, and topiramate increase the proportion of patients who experience a 50% or more reduction in monthly migraine days, compared to placebo.",
+      "certainty": "high"
+    }
+  }
+}

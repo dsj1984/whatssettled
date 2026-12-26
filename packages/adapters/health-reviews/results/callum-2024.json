@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/aas.14497",
+  "published": "2024-07-21",
+  "title": "Small-volume blood sample collection tubes in adult intensive care units: A rapid practice guideline",
+  "authors": "Callum et al. (2024)",
+  "results": {
+    "blood-tubes": {
+      "title": "Do smaller sample tubes reduce the blood that intensive care patients lose to testing?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "confirmed",
+      "word": "high certainty evidence",
+      "finding": "We had high certainty evidence that small-volume tubes reduce daily and cumulative blood sampling volume; and moderate certainty evidence that they reduce the risk of transfusion and mean number of red blood cell units transfused, but these estimates were limited by imprecision.",
+      "certainty": "high"
+    }
+  }
+}

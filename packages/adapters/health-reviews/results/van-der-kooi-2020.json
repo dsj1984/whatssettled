@@ -1,0 +1,26 @@
+{
+  "doi": "10.1016/j.ajog.2020.05.058",
+  "published": "2020-06-02",
+  "title": "Counseling and surveillance of obstetrical risks for female childhood, adolescent, and young adult cancer survivors: recommendations from the International Late Effects of Childhood Cancer Guideline Harmonization Group",
+  "authors": "van der Kooi et al. (2020)",
+  "results": {
+    "childhood-cancer-anomalies": {
+      "title": "Are birth defects more common among the children of women who survived childhood cancer?",
+      "topic": "Cancer survivors",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "high-quality evidence",
+      "finding": "Healthcare providers should be aware that there is no evidence to support an increased risk of giving birth to a child with congenital anomalies (high-quality evidence).",
+      "certainty": "high"
+    },
+    "childhood-cancer-premature": {
+      "title": "Does radiation to the uterus in childhood raise the risk of a premature birth later?",
+      "topic": "Cancer survivors",
+      "subfield": "2729",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Survivors treated with radiotherapy to volumes exposing the uterus and their healthcare providers should be aware of the risk of adverse obstetrical outcomes such as miscarriage (moderate-quality evidence), premature birth (high-quality evidence), and low birthweight (high-quality evidence); therefore, high-risk obstetrical surveillance is recommended.",
+      "certainty": "high"
+    }
+  }
+}

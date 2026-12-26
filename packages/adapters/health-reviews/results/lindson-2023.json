@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015226.pub2",
+  "published": "2023-09-12",
+  "title": "Pharmacological and electronic cigarette interventions for smoking cessation in adults: component network meta-analyses",
+  "authors": "Lindson et al. (2023)",
+  "results": {
+    "quit-rates": {
+      "title": "Do e-cigarettes with nicotine, varenicline and cytisine help people quit smoking?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "We found high-certainty evidence that nicotine e-cigarettes (OR 2.37, 95% CrI 1.73 to 3.24; 16 RCTs, 3828 participants), varenicline (OR 2.33, 95% CrI 2.02 to 2.68; 67 RCTs, 16,430 participants) and cytisine (OR 2.21, 95% CrI 1.66 to 2.97; 7 RCTs, 3848 participants) were associated with higher quit rates than control.",
+      "certainty": "high"
+    }
+  }
+}

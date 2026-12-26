@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2023.20351",
+  "published": "2023-06-01",
+  "title": "Janus Kinase Inhibitors for Alopecia Areata: A Systematic Review and Meta-Analysis",
+  "authors": "Liu et al. (2023)",
+  "results": {
+    "severe-side-effects": {
+      "title": "Do JAK inhibitors for alopecia areata cause more severe side effects than a placebo?",
+      "topic": "Skin",
+      "subfield": "2708",
+      "result": "not_replicated",
+      "word": "High certainty of evidence",
+      "finding": "High certainty of evidence showed that JAK inhibitors may not be associated with more severe AEs compared with placebo (RR, 0.77; 95% CI, 0.41-1.43).",
+      "certainty": "high"
+    }
+  }
+}

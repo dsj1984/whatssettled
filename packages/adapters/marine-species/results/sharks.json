@@ -1,0 +1,5246 @@
+{
+  "105787": {
+    "name": "Carcharhinus altimus",
+    "kind": "shark",
+    "authority": "(Springer, 1950)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105788": {
+    "name": "Carcharhinus brevipinna",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105789": {
+    "name": "Carcharhinus falciformis",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105790": {
+    "name": "Carcharhinus galapagensis",
+    "kind": "shark",
+    "authority": "(Snodgrass & Heller, 1905)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105791": {
+    "name": "Carcharhinus isodon",
+    "kind": "shark",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2024-06-19"
+  },
+  "105792": {
+    "name": "Carcharhinus leucas",
+    "kind": "shark",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2024-06-19"
+  },
+  "105793": {
+    "name": "Carcharhinus limbatus",
+    "kind": "shark",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2024-06-19"
+  },
+  "105794": {
+    "name": "Carcharhinus longimanus",
+    "kind": "shark",
+    "authority": "(Poey, 1861)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105795": {
+    "name": "Carcharhinus melanopterus",
+    "kind": "shark",
+    "authority": "(Quoy & Gaimard, 1824)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105796": {
+    "name": "Carcharhinus obscurus",
+    "kind": "shark",
+    "authority": "(Lesueur, 1818)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105797": {
+    "name": "Carcharhinus plumbeus",
+    "kind": "shark",
+    "authority": "(Nardo, 1827)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105798": {
+    "name": "Carcharhinus signatus",
+    "kind": "shark",
+    "authority": "(Poey, 1868)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105799": {
+    "name": "Galeocerdo cuvier",
+    "kind": "shark",
+    "authority": "(Péron & Lesueur, 1822)",
+    "family": "Galeocerdonidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105800": {
+    "name": "Negaprion brevirostris",
+    "kind": "shark",
+    "authority": "(Poey, 1868)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105801": {
+    "name": "Prionace glauca",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "105802": {
+    "name": "Rhizoprionodon acutus",
+    "kind": "shark",
+    "authority": "(Rüppell, 1837)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105803": {
+    "name": "Paragaleus pectoralis",
+    "kind": "shark",
+    "authority": "(Garman, 1906)",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105804": {
+    "name": "Leptocharias smithii",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Leptochariidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105805": {
+    "name": "Pseudotriakis microdon",
+    "kind": "shark",
+    "authority": "de Brito Capello, 1868",
+    "family": "Pseudotriakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105806": {
+    "name": "Apristurus aphyodes",
+    "kind": "shark",
+    "authority": "Nakaya & Stehmann, 1998",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105807": {
+    "name": "Apristurus laurussonii",
+    "kind": "shark",
+    "authority": "(Saemundsson, 1922)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105808": {
+    "name": "Apristurus manis",
+    "kind": "shark",
+    "authority": "(Springer, 1979)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105809": {
+    "name": "Apristurus microps",
+    "kind": "shark",
+    "authority": "(Gilchrist, 1922)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105810": {
+    "name": "Apristurus nasutus",
+    "kind": "shark",
+    "authority": "de Buen, 1959",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105811": {
+    "name": "Galeus atlanticus",
+    "kind": "shark",
+    "authority": "(Vaillant, 1888)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105812": {
+    "name": "Galeus melastomus",
+    "kind": "shark",
+    "authority": "Rafinesque, 1810",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105813": {
+    "name": "Galeus murinus",
+    "kind": "shark",
+    "authority": "(Collett, 1904)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105814": {
+    "name": "Scyliorhinus canicula",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105815": {
+    "name": "Scyliorhinus stellaris",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105816": {
+    "name": "Sphyrna lewini",
+    "kind": "shark",
+    "authority": "(Griffith & Smith, 1834)",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105817": {
+    "name": "Sphyrna mokarran",
+    "kind": "shark",
+    "authority": "(Rüppell, 1837)",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105818": {
+    "name": "Sphyrna tudes",
+    "kind": "shark",
+    "authority": "(Valenciennes, 1822)",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105819": {
+    "name": "Sphyrna zygaena",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105820": {
+    "name": "Galeorhinus galeus",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105821": {
+    "name": "Mustelus asterias",
+    "kind": "shark",
+    "authority": "Cloquet, 1821",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "105822": {
+    "name": "Mustelus mustelus",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105823": {
+    "name": "Mustelus punctulatus",
+    "kind": "shark",
+    "authority": "Risso, 1827",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105831": {
+    "name": "Chlamydoselachus anguineus",
+    "kind": "shark",
+    "authority": "Garman, 1884",
+    "family": "Chlamydoselachidae",
+    "order": "Hexanchiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105832": {
+    "name": "Heptranchias perlo",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Hexanchidae",
+    "order": "Hexanchiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105833": {
+    "name": "Hexanchus griseus",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Hexanchidae",
+    "order": "Hexanchiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105834": {
+    "name": "Hexanchus nakamurai",
+    "kind": "shark",
+    "authority": "Teng, 1962",
+    "family": "Hexanchidae",
+    "order": "Hexanchiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105835": {
+    "name": "Alopias superciliosus",
+    "kind": "shark",
+    "authority": "Lowe, 1841",
+    "family": "Alopiidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "105836": {
+    "name": "Alopias vulpinus",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Alopiidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105837": {
+    "name": "Cetorhinus maximus",
+    "kind": "shark",
+    "authority": "(Gunnerus, 1765)",
+    "family": "Cetorhinidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2017-08-08"
+  },
+  "105838": {
+    "name": "Carcharodon carcharias",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Lamnidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105839": {
+    "name": "Isurus oxyrinchus",
+    "kind": "shark",
+    "authority": "Rafinesque, 1810",
+    "family": "Lamnidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105840": {
+    "name": "Isurus paucus",
+    "kind": "shark",
+    "authority": "Guitart, 1966",
+    "family": "Lamnidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "105841": {
+    "name": "Lamna nasus",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Lamnidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105842": {
+    "name": "Mitsukurina owstoni",
+    "kind": "shark",
+    "authority": "Jordan, 1898",
+    "family": "Mitsukurinidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105843": {
+    "name": "Carcharias taurus",
+    "kind": "shark",
+    "authority": "Rafinesque, 1810",
+    "family": "Odontaspididae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105844": {
+    "name": "Odontaspis ferox",
+    "kind": "shark",
+    "authority": "(Risso, 1810)",
+    "family": "Odontaspididae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105845": {
+    "name": "Odontaspis noronhai",
+    "kind": "shark",
+    "authority": "(Maul, 1955)",
+    "family": "Odontaspididae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105846": {
+    "name": "Ginglymostoma cirratum",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Ginglymostomatidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105847": {
+    "name": "Rhincodon typus",
+    "kind": "shark",
+    "authority": "Smith, 1828",
+    "family": "Rhincodontidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105899": {
+    "name": "Centrophorus granulosus",
+    "kind": "shark",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105900": {
+    "name": "Centrophorus lusitanicus",
+    "kind": "shark",
+    "authority": "Barbosa du Bocage & de Brito Capello, 1864",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105901": {
+    "name": "Centrophorus squamosus",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105902": {
+    "name": "Centrophorus uyato",
+    "kind": "shark",
+    "authority": "(Rafinesque, 1810)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2020-04-23"
+  },
+  "105904": {
+    "name": "Deania hystricosa",
+    "kind": "shark",
+    "authority": "(Garman, 1906)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105905": {
+    "name": "Deania profundorum",
+    "kind": "shark",
+    "authority": "(Smith & Radcliffe, 1912)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105906": {
+    "name": "Centroscyllium fabricii",
+    "kind": "shark",
+    "authority": "(Reinhardt, 1825)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105907": {
+    "name": "Centroscymnus coelolepis",
+    "kind": "shark",
+    "authority": "Barbosa du Bocage & de Brito Capello, 1864",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105910": {
+    "name": "Dalatias licha",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105911": {
+    "name": "Etmopterus princeps",
+    "kind": "shark",
+    "authority": "Collett, 1904",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105912": {
+    "name": "Etmopterus pusillus",
+    "kind": "shark",
+    "authority": "(Lowe, 1839)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105913": {
+    "name": "Etmopterus spinax",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105914": {
+    "name": "Oxynotus centrina",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Oxynotidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105915": {
+    "name": "Oxynotus paradoxus",
+    "kind": "shark",
+    "authority": "Frade, 1929",
+    "family": "Oxynotidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105916": {
+    "name": "Scymnodalatias garricki",
+    "kind": "shark",
+    "authority": "Kukuev & Konovalenko, 1988",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "105918": {
+    "name": "Scymnodon ringens",
+    "kind": "shark",
+    "authority": "Barbosa du Bocage & de Brito Capello, 1864",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105919": {
+    "name": "Somniosus microcephalus",
+    "kind": "shark",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105920": {
+    "name": "Somniosus rostratus",
+    "kind": "shark",
+    "authority": "(Risso, 1827)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105921": {
+    "name": "Squaliolus laticaudus",
+    "kind": "shark",
+    "authority": "Smith & Radcliffe, 1912",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105922": {
+    "name": "Echinorhinus brucus",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Echinorhinidae",
+    "order": "Echinorhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105923": {
+    "name": "Squalus acanthias",
+    "kind": "shark",
+    "authority": "Linnaeus, 1758",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105924": {
+    "name": "Squalus blainville",
+    "kind": "shark",
+    "authority": "(Risso, 1827)",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105925": {
+    "name": "Squalus megalops",
+    "kind": "shark",
+    "authority": "(MacLeay, 1881)",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105926": {
+    "name": "Squatina aculeata",
+    "kind": "shark",
+    "authority": "Cuvier, 1829",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105927": {
+    "name": "Squatina oculata",
+    "kind": "shark",
+    "authority": "Bonaparte, 1840",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105928": {
+    "name": "Squatina squatina",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "158508": {
+    "name": "Carcharhinus acronotus",
+    "kind": "shark",
+    "authority": "(Poey, 1860)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158510": {
+    "name": "Rhizoprionodon terraenovae",
+    "kind": "shark",
+    "authority": "(Richardson, 1836)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158512": {
+    "name": "Apristurus brunneus",
+    "kind": "shark",
+    "authority": "(Gilbert, 1892)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158513": {
+    "name": "Apristurus profundorum",
+    "kind": "shark",
+    "authority": "(Goode & Bean, 1896)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158514": {
+    "name": "Apristurus riveri",
+    "kind": "shark",
+    "authority": "Bigelow & Schroeder, 1944",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158515": {
+    "name": "Scyliorhinus meadi",
+    "kind": "shark",
+    "authority": "Springer, 1966",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158516": {
+    "name": "Scyliorhinus retifer",
+    "kind": "shark",
+    "authority": "(Garman, 1881)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158517": {
+    "name": "Sphyrna tiburo",
+    "kind": "shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158518": {
+    "name": "Mustelus canis",
+    "kind": "shark",
+    "authority": "(Mitchill, 1815)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158521": {
+    "name": "Etmopterus bullisi",
+    "kind": "shark",
+    "authority": "Bigelow & Schroeder, 1957",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158522": {
+    "name": "Etmopterus hillianus",
+    "kind": "shark",
+    "authority": "(Poey, 1861)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158523": {
+    "name": "Etmopterus gracilispinis",
+    "kind": "shark",
+    "authority": "Krefft, 1968",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158524": {
+    "name": "Squalus cubensis",
+    "kind": "shark",
+    "authority": "Howell Rivero, 1936",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158525": {
+    "name": "Squatina dumeril",
+    "kind": "shark",
+    "authority": "Lesueur, 1818",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "209411": {
+    "name": "Carcharias tricuspidatus",
+    "kind": "shark",
+    "authority": "Day, 1878",
+    "family": "Odontaspididae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "214557": {
+    "name": "Triaenodon obesus",
+    "kind": "shark",
+    "authority": "(Rüppell, 1837)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "214558": {
+    "name": "Mustelus mosis",
+    "kind": "shark",
+    "authority": "Hemprich & Ehrenberg, 1899",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "214560": {
+    "name": "Mustelus palumbes",
+    "kind": "shark",
+    "authority": "Smith, 1957",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "214561": {
+    "name": "Mustelus manazo",
+    "kind": "shark",
+    "authority": "Bleeker, 1854",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "215598": {
+    "name": "Centrophorus moluccensis",
+    "kind": "shark",
+    "authority": "Bleeker, 1860",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215601": {
+    "name": "Etmopterus sentosus",
+    "kind": "shark",
+    "authority": "Bass, D'Aubrey & Kistnasamy, 1976",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215602": {
+    "name": "Etmopterus compagnoi",
+    "kind": "shark",
+    "authority": "Fricke & Koch, 1990",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215603": {
+    "name": "Etmopterus molleri",
+    "kind": "shark",
+    "authority": "(Whitley, 1939)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215604": {
+    "name": "Etmopterus lucifer",
+    "kind": "shark",
+    "authority": "Jordan & Snyder, 1902",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215605": {
+    "name": "Etmopterus bigelowi",
+    "kind": "shark",
+    "authority": "Shirai & Tachikawa, 1993",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215606": {
+    "name": "Etmopterus brachyurus",
+    "kind": "shark",
+    "authority": "Smith & Radcliffe, 1912",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215607": {
+    "name": "Etmopterus granulosus",
+    "kind": "shark",
+    "authority": "(Günther, 1880)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215608": {
+    "name": "Euprotomicrus bispinatus",
+    "kind": "shark",
+    "authority": "(Quoy & Gaimard, 1824)",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215612": {
+    "name": "Isistius brasiliensis",
+    "kind": "shark",
+    "authority": "(Quoy & Gaimard, 1824)",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217335": {
+    "name": "Carcharhinus macloti",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217336": {
+    "name": "Carcharhinus sealei",
+    "kind": "shark",
+    "authority": "(Pietschmann, 1913)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217337": {
+    "name": "Carcharhinus amblyrhynchos",
+    "kind": "shark",
+    "authority": "(Bleeker, 1856)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217339": {
+    "name": "Carcharhinus sorrah",
+    "kind": "shark",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2024-06-19"
+  },
+  "217340": {
+    "name": "Carcharhinus amboinensis",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217341": {
+    "name": "Carcharhinus brachyurus",
+    "kind": "shark",
+    "authority": "(Günther, 1870)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217342": {
+    "name": "Carcharhinus porosus",
+    "kind": "shark",
+    "authority": "(Ranzani, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217347": {
+    "name": "Carcharhinus dussumieri",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217348": {
+    "name": "Carcharhinus tjutjot",
+    "kind": "shark",
+    "authority": "(Bleeker, 1852)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2020-04-23"
+  },
+  "217350": {
+    "name": "Carcharhinus amblyrhynchoides",
+    "kind": "shark",
+    "authority": "(Whitley, 1934)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217352": {
+    "name": "Carcharhinus albimarginatus",
+    "kind": "shark",
+    "authority": "(Rüppell, 1837)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217355": {
+    "name": "Loxodon macrorhinus",
+    "kind": "shark",
+    "authority": "Müller & Henle, 1839",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217356": {
+    "name": "Negaprion acutidens",
+    "kind": "shark",
+    "authority": "(Rüppell, 1837)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217359": {
+    "name": "Rhizoprionodon oligolinx",
+    "kind": "shark",
+    "authority": "Springer, 1964",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217364": {
+    "name": "Scoliodon laticaudus",
+    "kind": "shark",
+    "authority": "Müller & Henle, 1838",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217366": {
+    "name": "Cirrhigaleus asper",
+    "kind": "shark",
+    "authority": "(Merrett, 1973)",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217367": {
+    "name": "Deania quadrispinosa",
+    "kind": "shark",
+    "authority": "(McCulloch, 1915)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "217371": {
+    "name": "Squalus mitsukurii",
+    "kind": "shark",
+    "authority": "Jordan & Snyder, 1903",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217372": {
+    "name": "Pliotrema warreni",
+    "kind": "shark",
+    "authority": "Regan, 1906",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217373": {
+    "name": "Squatina africana",
+    "kind": "shark",
+    "authority": "Regan, 1908",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217626": {
+    "name": "Heterodontus ramalheira",
+    "kind": "shark",
+    "authority": "(Smith, 1949)",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217627": {
+    "name": "Hexanchus vitulus",
+    "kind": "shark",
+    "authority": "Springer & Waller, 1969",
+    "family": "Hexanchidae",
+    "order": "Hexanchiformes",
+    "status": "accepted",
+    "updated": "2025-04-23"
+  },
+  "217628": {
+    "name": "Notorynchus cepedianus",
+    "kind": "shark",
+    "authority": "(Péron, 1807)",
+    "family": "Hexanchidae",
+    "order": "Hexanchiformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "217632": {
+    "name": "Pseudocarcharias kamoharai",
+    "kind": "shark",
+    "authority": "(Matsubara, 1936)",
+    "family": "Pseudocarchariidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217634": {
+    "name": "Apristurus longicephalus",
+    "kind": "shark",
+    "authority": "Nakaya, 1975",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217635": {
+    "name": "Apristurus indicus",
+    "kind": "shark",
+    "authority": "(Brauer, 1906)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217636": {
+    "name": "Apristurus saldanha",
+    "kind": "shark",
+    "authority": "(Barnard, 1925)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217637": {
+    "name": "Cephaloscyllium sufflans",
+    "kind": "shark",
+    "authority": "(Regan, 1921)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217638": {
+    "name": "Halaelurus boesemani",
+    "kind": "shark",
+    "authority": "Springer & D'Aubrey, 1972",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217640": {
+    "name": "Halaelurus quagga",
+    "kind": "shark",
+    "authority": "(Alcock, 1899)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217641": {
+    "name": "Halaelurus lineatus",
+    "kind": "shark",
+    "authority": "Bass, D'Aubrey & Kistnasamy, 1975",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217643": {
+    "name": "Halaelurus natalensis",
+    "kind": "shark",
+    "authority": "(Regan, 1904)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217644": {
+    "name": "Haploblepharus fuscus",
+    "kind": "shark",
+    "authority": "Smith, 1950",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217645": {
+    "name": "Haploblepharus pictus",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1838)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217646": {
+    "name": "Haploblepharus edwardsii",
+    "kind": "shark",
+    "authority": "(Schinz, 1822)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217647": {
+    "name": "Holohalaelurus punctatus",
+    "kind": "shark",
+    "authority": "(Gilchrist, 1914)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217648": {
+    "name": "Holohalaelurus regani",
+    "kind": "shark",
+    "authority": "(Gilchrist, 1922)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217649": {
+    "name": "Poroderma africanum",
+    "kind": "shark",
+    "authority": "(Gmelin, 1789)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217650": {
+    "name": "Poroderma pantherinum",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1838)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217651": {
+    "name": "Scyliorhinus comoroensis",
+    "kind": "shark",
+    "authority": "Compagno, 1988",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217652": {
+    "name": "Scyliorhinus capensis",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1838)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220019": {
+    "name": "Alopias pelagicus",
+    "kind": "shark",
+    "authority": "Nakamura, 1935",
+    "family": "Alopiidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220020": {
+    "name": "Hypogaleus hyugaensis",
+    "kind": "shark",
+    "authority": "(Miyosi, 1939)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220021": {
+    "name": "Iago omanensis",
+    "kind": "shark",
+    "authority": "(Norman, 1939)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220022": {
+    "name": "Scylliogaleus quecketti",
+    "kind": "shark",
+    "authority": "Boulenger, 1902",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220023": {
+    "name": "Triakis megalopterus",
+    "kind": "shark",
+    "authority": "(Smith, 1839)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220025": {
+    "name": "Paragaleus leucolomatus",
+    "kind": "shark",
+    "authority": "Compagno & Smale, 1985",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220030": {
+    "name": "Nebrius ferrugineus",
+    "kind": "shark",
+    "authority": "(Lesson, 1831)",
+    "family": "Ginglymostomatidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220031": {
+    "name": "Pseudoginglymostoma brevicaudatum",
+    "kind": "shark",
+    "authority": "(Günther, 1867)",
+    "family": "Ginglymostomatidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220033": {
+    "name": "Ctenacis fehlmanni",
+    "kind": "shark",
+    "authority": "(Springer, 1968)",
+    "family": "Proscylliidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220034": {
+    "name": "Eridacnis radcliffei",
+    "kind": "shark",
+    "authority": "Smith, 1913",
+    "family": "Proscylliidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220035": {
+    "name": "Eridacnis sinuans",
+    "kind": "shark",
+    "authority": "(Smith, 1957)",
+    "family": "Proscylliidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221457": {
+    "name": "Euprotomicroides zantedeschia",
+    "kind": "shark",
+    "authority": "Hulley & Penrith, 1966",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221458": {
+    "name": "Heteroscymnoides marleyi",
+    "kind": "shark",
+    "authority": "Fowler, 1934",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271319": {
+    "name": "Carcharhinus borneensis",
+    "kind": "shark",
+    "authority": "(Bleeker, 1858)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271320": {
+    "name": "Carcharhinus cautus",
+    "kind": "shark",
+    "authority": "(Whitley, 1945)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "271321": {
+    "name": "Carcharhinus fitzroyensis",
+    "kind": "shark",
+    "authority": "(Whitley, 1943)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271322": {
+    "name": "Carcharhinus hemiodon",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271323": {
+    "name": "Carcharhinus leiodon",
+    "kind": "shark",
+    "authority": "Garrick, 1985",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271324": {
+    "name": "Carcharhinus perezii",
+    "kind": "shark",
+    "authority": "(Poey, 1876)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-08-05"
+  },
+  "271325": {
+    "name": "Carcharhinus tilstoni",
+    "kind": "shark",
+    "authority": "(Whitley, 1950)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "271326": {
+    "name": "Rhizoprionodon lalandii",
+    "kind": "shark",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2024-06-19"
+  },
+  "271327": {
+    "name": "Rhizoprionodon longurio",
+    "kind": "shark",
+    "authority": "(Jordan & Gilbert, 1882)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271328": {
+    "name": "Rhizoprionodon porosus",
+    "kind": "shark",
+    "authority": "(Poey, 1861)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271329": {
+    "name": "Rhizoprionodon taylori",
+    "kind": "shark",
+    "authority": "(Ogilby, 1915)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271331": {
+    "name": "Paragaleus tengi",
+    "kind": "shark",
+    "authority": "(Chen, 1963)",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271333": {
+    "name": "Apristurus albisoma",
+    "kind": "shark",
+    "authority": "Nakaya & Séret, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271334": {
+    "name": "Apristurus canutus",
+    "kind": "shark",
+    "authority": "Springer & Heemstra, 1979",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271335": {
+    "name": "Apristurus exsanguis",
+    "kind": "shark",
+    "authority": "Sato, Nakaya & Stewart, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271336": {
+    "name": "Apristurus fedorovi",
+    "kind": "shark",
+    "authority": "Dolganov, 1983",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271337": {
+    "name": "Apristurus gibbosus",
+    "kind": "shark",
+    "authority": "Meng, Chu & Li, 1985",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271338": {
+    "name": "Apristurus herklotsi",
+    "kind": "shark",
+    "authority": "(Fowler, 1934)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271339": {
+    "name": "Apristurus internatus",
+    "kind": "shark",
+    "authority": "Deng, Xiong & Zhan, 1988",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271340": {
+    "name": "Apristurus investigatoris",
+    "kind": "shark",
+    "authority": "(Misra, 1962)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271341": {
+    "name": "Apristurus japonicus",
+    "kind": "shark",
+    "authority": "Nakaya, 1975",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271342": {
+    "name": "Apristurus kampae",
+    "kind": "shark",
+    "authority": "Taylor, 1972",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271343": {
+    "name": "Apristurus macrorhynchus",
+    "kind": "shark",
+    "authority": "(Tanaka, 1909)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271344": {
+    "name": "Apristurus macrostomus",
+    "kind": "shark",
+    "authority": "Chu, Meng & Li, 1985",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "271345": {
+    "name": "Apristurus melanoasper",
+    "kind": "shark",
+    "authority": "Iglésias, Nakaya & Stehmann, 2004",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271346": {
+    "name": "Apristurus micropterygeus",
+    "kind": "shark",
+    "authority": "Meng, Chu & Li, 1986",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271347": {
+    "name": "Apristurus parvipinnis",
+    "kind": "shark",
+    "authority": "Springer & Heemstra, 1979",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271348": {
+    "name": "Apristurus pinguis",
+    "kind": "shark",
+    "authority": "Deng, Xiong & Zhan, 1983",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271349": {
+    "name": "Apristurus platyrhynchus",
+    "kind": "shark",
+    "authority": "(Tanaka, 1909)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271350": {
+    "name": "Apristurus sibogae",
+    "kind": "shark",
+    "authority": "(Weber, 1913)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271351": {
+    "name": "Apristurus sinensis",
+    "kind": "shark",
+    "authority": "Chu & Hu, 1981",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271352": {
+    "name": "Apristurus spongiceps",
+    "kind": "shark",
+    "authority": "(Gilbert, 1905)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271353": {
+    "name": "Apristurus stenseni",
+    "kind": "shark",
+    "authority": "(Springer, 1979)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271354": {
+    "name": "Galeus antillensis",
+    "kind": "shark",
+    "authority": "Springer, 1979",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271355": {
+    "name": "Galeus arae",
+    "kind": "shark",
+    "authority": "(Nichols, 1927)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271357": {
+    "name": "Galeus cadenati",
+    "kind": "shark",
+    "authority": "Springer, 1966",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271358": {
+    "name": "Galeus eastmani",
+    "kind": "shark",
+    "authority": "(Jordan & Snyder, 1904)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271359": {
+    "name": "Galeus gracilis",
+    "kind": "shark",
+    "authority": "Compagno & Stevens, 1993",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271360": {
+    "name": "Galeus longirostris",
+    "kind": "shark",
+    "authority": "Tachikawa & Taniuchi, 1987",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271361": {
+    "name": "Galeus mincaronei",
+    "kind": "shark",
+    "authority": "Soto, 2001",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271362": {
+    "name": "Galeus nipponensis",
+    "kind": "shark",
+    "authority": "Nakaya, 1975",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271363": {
+    "name": "Galeus piperatus",
+    "kind": "shark",
+    "authority": "Springer & Wagner, 1966",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271364": {
+    "name": "Galeus polli",
+    "kind": "shark",
+    "authority": "Cadenat, 1959",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271365": {
+    "name": "Galeus sauteri",
+    "kind": "shark",
+    "authority": "(Jordan & Richardson, 1909)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271366": {
+    "name": "Galeus schultzi",
+    "kind": "shark",
+    "authority": "Springer, 1979",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271367": {
+    "name": "Galeus springeri",
+    "kind": "shark",
+    "authority": "Konstantinou & Cozzi, 1998",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271368": {
+    "name": "Scyliorhinus besnardi",
+    "kind": "shark",
+    "authority": "Springer & Sadowsky, 1970",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271369": {
+    "name": "Scyliorhinus boa",
+    "kind": "shark",
+    "authority": "Goode & Bean, 1896",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271370": {
+    "name": "Scyliorhinus cervigoni",
+    "kind": "shark",
+    "authority": "Maurin & Bonnet, 1970",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271371": {
+    "name": "Scyliorhinus garmani",
+    "kind": "shark",
+    "authority": "(Fowler, 1934)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271372": {
+    "name": "Scyliorhinus haeckelii",
+    "kind": "shark",
+    "authority": "(Miranda Ribeiro, 1907)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271373": {
+    "name": "Scyliorhinus hesperius",
+    "kind": "shark",
+    "authority": "Springer, 1966",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271375": {
+    "name": "Scyliorhinus torazame",
+    "kind": "shark",
+    "authority": "(Tanaka, 1908)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271376": {
+    "name": "Scyliorhinus torrei",
+    "kind": "shark",
+    "authority": "Howell Rivero, 1936",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271377": {
+    "name": "Sphyrna corona",
+    "kind": "shark",
+    "authority": "Springer, 1940",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "271378": {
+    "name": "Sphyrna couardi",
+    "kind": "shark",
+    "authority": "Cadenat, 1951",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271379": {
+    "name": "Sphyrna media",
+    "kind": "shark",
+    "authority": "Springer, 1940",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271380": {
+    "name": "Mustelus antarcticus",
+    "kind": "shark",
+    "authority": "Günther, 1870",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271381": {
+    "name": "Mustelus californicus",
+    "kind": "shark",
+    "authority": "Gill, 1864",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271382": {
+    "name": "Mustelus dorsalis",
+    "kind": "shark",
+    "authority": "Gill, 1864",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271383": {
+    "name": "Mustelus fasciatus",
+    "kind": "shark",
+    "authority": "(Garman, 1913)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271384": {
+    "name": "Mustelus griseus",
+    "kind": "shark",
+    "authority": "Pietschmann, 1908",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271386": {
+    "name": "Mustelus henlei",
+    "kind": "shark",
+    "authority": "(Gill, 1863)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271387": {
+    "name": "Mustelus higmani",
+    "kind": "shark",
+    "authority": "Springer & Lowe, 1963",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271388": {
+    "name": "Mustelus lenticulatus",
+    "kind": "shark",
+    "authority": "Phillipps, 1932",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271389": {
+    "name": "Mustelus lunulatus",
+    "kind": "shark",
+    "authority": "Jordan & Gilbert, 1882",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271390": {
+    "name": "Mustelus mento",
+    "kind": "shark",
+    "authority": "Cope, 1877",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271391": {
+    "name": "Mustelus minicanis",
+    "kind": "shark",
+    "authority": "Heemstra, 1997",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271392": {
+    "name": "Mustelus norrisi",
+    "kind": "shark",
+    "authority": "Springer, 1939",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "271393": {
+    "name": "Mustelus schmitti",
+    "kind": "shark",
+    "authority": "Springer, 1939",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271394": {
+    "name": "Mustelus sinusmexicanus",
+    "kind": "shark",
+    "authority": "Heemstra, 1997",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271395": {
+    "name": "Mustelus whitneyi",
+    "kind": "shark",
+    "authority": "Chirichigno F., 1973",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271421": {
+    "name": "Lamna ditropis",
+    "kind": "shark",
+    "authority": "Hubbs & Follett, 1947",
+    "family": "Lamnidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271616": {
+    "name": "Centrophorus atromarginatus",
+    "kind": "shark",
+    "authority": "Garman, 1913",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271617": {
+    "name": "Centrophorus harrissoni",
+    "kind": "shark",
+    "authority": "McCulloch, 1915",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271618": {
+    "name": "Centrophorus isodon",
+    "kind": "shark",
+    "authority": "(Chu, Meng & Liu, 1981)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271619": {
+    "name": "Centrophorus tessellatus",
+    "kind": "shark",
+    "authority": "Garman, 1906",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271620": {
+    "name": "Centroscyllium excelsum",
+    "kind": "shark",
+    "authority": "Shirai & Nakaya, 1990",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271621": {
+    "name": "Centroscyllium granulatum",
+    "kind": "shark",
+    "authority": "Günther, 1887",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271622": {
+    "name": "Centroscyllium kamoharai",
+    "kind": "shark",
+    "authority": "Abe, 1966",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271623": {
+    "name": "Centroscyllium nigrum",
+    "kind": "shark",
+    "authority": "Garman, 1899",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271624": {
+    "name": "Centroscyllium ornatum",
+    "kind": "shark",
+    "authority": "(Alcock, 1889)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271625": {
+    "name": "Centroscyllium ritteri",
+    "kind": "shark",
+    "authority": "Jordan & Fowler, 1903",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271628": {
+    "name": "Etmopterus burgessi",
+    "kind": "shark",
+    "authority": "Schaaf-Da Silva & Ebert, 2006",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271629": {
+    "name": "Etmopterus carteri",
+    "kind": "shark",
+    "authority": "Springer & Burgess, 1985",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271630": {
+    "name": "Etmopterus caudistigmus",
+    "kind": "shark",
+    "authority": "Last, Burgess & Séret, 2002",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271631": {
+    "name": "Etmopterus decacuspidatus",
+    "kind": "shark",
+    "authority": "Chan, 1966",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271632": {
+    "name": "Etmopterus dianthus",
+    "kind": "shark",
+    "authority": "Last, Burgess & Séret, 2002",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271633": {
+    "name": "Etmopterus dislineatus",
+    "kind": "shark",
+    "authority": "Last, Burgess & Séret, 2002",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271634": {
+    "name": "Etmopterus evansi",
+    "kind": "shark",
+    "authority": "Last, Burgess & Séret, 2002",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271635": {
+    "name": "Etmopterus fusus",
+    "kind": "shark",
+    "authority": "Last, Burgess & Séret, 2002",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271636": {
+    "name": "Etmopterus litvinovi",
+    "kind": "shark",
+    "authority": "Parin & Kotlyar, 1990",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271637": {
+    "name": "Etmopterus perryi",
+    "kind": "shark",
+    "authority": "Springer & Burgess, 1985",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271638": {
+    "name": "Etmopterus polli",
+    "kind": "shark",
+    "authority": "Bigelow, Schroeder & Springer, 1953",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271639": {
+    "name": "Etmopterus pseudosqualiolus",
+    "kind": "shark",
+    "authority": "Last, Burgess & Séret, 2002",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271640": {
+    "name": "Etmopterus pycnolepis",
+    "kind": "shark",
+    "authority": "Kotlyar, 1990",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "271641": {
+    "name": "Etmopterus robinsi",
+    "kind": "shark",
+    "authority": "Schofield & Burgess, 1997",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271642": {
+    "name": "Etmopterus schultzi",
+    "kind": "shark",
+    "authority": "Bigelow, Schroeder & Springer, 1953",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271643": {
+    "name": "Etmopterus splendidus",
+    "kind": "shark",
+    "authority": "Yano, 1988",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271645": {
+    "name": "Etmopterus unicolor",
+    "kind": "shark",
+    "authority": "(Engelhardt, 1912)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271646": {
+    "name": "Etmopterus villosus",
+    "kind": "shark",
+    "authority": "Gilbert, 1905",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271647": {
+    "name": "Etmopterus virens",
+    "kind": "shark",
+    "authority": "Bigelow, Schroeder & Springer, 1953",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271648": {
+    "name": "Oxynotus bruniensis",
+    "kind": "shark",
+    "authority": "(Ogilby, 1893)",
+    "family": "Oxynotidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271649": {
+    "name": "Oxynotus caribbaeus",
+    "kind": "shark",
+    "authority": "Cervigón, 1961",
+    "family": "Oxynotidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271650": {
+    "name": "Oxynotus japonicus",
+    "kind": "shark",
+    "authority": "Yano & Murofushi, 1985",
+    "family": "Oxynotidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271651": {
+    "name": "Scymnodalatias albicauda",
+    "kind": "shark",
+    "authority": "Taniuchi & Garrick, 1986",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271652": {
+    "name": "Scymnodalatias oligodon",
+    "kind": "shark",
+    "authority": "Kukuev & Konovalenko, 1988",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "271653": {
+    "name": "Scymnodalatias sherwoodi",
+    "kind": "shark",
+    "authority": "(Archey, 1921)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271654": {
+    "name": "Somniosus pacificus",
+    "kind": "shark",
+    "authority": "Bigelow & Schroeder, 1944",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271655": {
+    "name": "Squaliolus aliae",
+    "kind": "shark",
+    "authority": "Teng, 1959",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271656": {
+    "name": "Echinorhinus cookei",
+    "kind": "shark",
+    "authority": "Pietschmann, 1928",
+    "family": "Echinorhinidae",
+    "order": "Echinorhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271658": {
+    "name": "Squalus brevirostris",
+    "kind": "shark",
+    "authority": "Tanaka, 1917",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271659": {
+    "name": "Squalus bucephalus",
+    "kind": "shark",
+    "authority": "Last, Séret & Pogonoski, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271660": {
+    "name": "Squalus crassispinus",
+    "kind": "shark",
+    "authority": "Last, Edmunds & Yearsley, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271661": {
+    "name": "Squalus japonicus",
+    "kind": "shark",
+    "authority": "Ishikawa, 1908",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271662": {
+    "name": "Squalus melanurus",
+    "kind": "shark",
+    "authority": "Fourmanoir & Rivaton, 1979",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271663": {
+    "name": "Squalus rancureli",
+    "kind": "shark",
+    "authority": "Fourmanoir & Rivaton, 1979",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271664": {
+    "name": "Squatina argentina",
+    "kind": "shark",
+    "authority": "(Marini, 1930)",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271665": {
+    "name": "Squatina armata",
+    "kind": "shark",
+    "authority": "(Philippi, 1887)",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271666": {
+    "name": "Squatina australis",
+    "kind": "shark",
+    "authority": "Regan, 1906",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271667": {
+    "name": "Squatina californica",
+    "kind": "shark",
+    "authority": "Ayres, 1859",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271668": {
+    "name": "Squatina formosa",
+    "kind": "shark",
+    "authority": "Shen & Ting, 1972",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271669": {
+    "name": "Squatina guggenheim",
+    "kind": "shark",
+    "authority": "Marini, 1936",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271670": {
+    "name": "Squatina japonica",
+    "kind": "shark",
+    "authority": "Bleeker, 1858",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271671": {
+    "name": "Squatina nebulosa",
+    "kind": "shark",
+    "authority": "Regan, 1906",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271672": {
+    "name": "Squatina occulta",
+    "kind": "shark",
+    "authority": "Vooren & da Silva, 1991",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2022-06-01"
+  },
+  "271673": {
+    "name": "Squatina punctata",
+    "kind": "shark",
+    "authority": "Marini, 1936",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271674": {
+    "name": "Squatina tergocellata",
+    "kind": "shark",
+    "authority": "McCulloch, 1914",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271675": {
+    "name": "Squatina tergocellatoides",
+    "kind": "shark",
+    "authority": "Chen, 1963",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276694": {
+    "name": "Heterodontus francisci",
+    "kind": "shark",
+    "authority": "(Girard, 1855)",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276695": {
+    "name": "Heterodontus galeatus",
+    "kind": "shark",
+    "authority": "(Günther, 1870)",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276696": {
+    "name": "Heterodontus japonicus",
+    "kind": "shark",
+    "authority": "Miklouho-Maclay & MacLeay, 1884",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "276697": {
+    "name": "Heterodontus mexicanus",
+    "kind": "shark",
+    "authority": "Taylor & Castro-Aguirre, 1972",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276698": {
+    "name": "Heterodontus omanensis",
+    "kind": "shark",
+    "authority": "Baldwin, 2005",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276699": {
+    "name": "Heterodontus portusjacksoni",
+    "kind": "shark",
+    "authority": "(Meyer, 1793)",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276700": {
+    "name": "Heterodontus quoyi",
+    "kind": "shark",
+    "authority": "(Fréminville, 1840)",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276701": {
+    "name": "Heterodontus zebra",
+    "kind": "shark",
+    "authority": "(Gray, 1831)",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277100": {
+    "name": "Cephaloscyllium fasciatum",
+    "kind": "shark",
+    "authority": "Chan, 1966",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277102": {
+    "name": "Cephaloscyllium laticeps",
+    "kind": "shark",
+    "authority": "(Duméril, 1853)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277103": {
+    "name": "Cephaloscyllium silasi",
+    "kind": "shark",
+    "authority": "(Talwar, 1974)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277104": {
+    "name": "Cephaloscyllium umbratile",
+    "kind": "shark",
+    "authority": "Jordan & Fowler, 1903",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277105": {
+    "name": "Cephaloscyllium ventriosum",
+    "kind": "shark",
+    "authority": "(Garman, 1880)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277183": {
+    "name": "Glyphis gangeticus",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "277184": {
+    "name": "Glyphis glyphis",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "277185": {
+    "name": "Glyphis siamensis",
+    "kind": "shark",
+    "authority": "(Steindachner, 1896)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "277427": {
+    "name": "Hemipristis elongata",
+    "kind": "shark",
+    "authority": "(Klunzinger, 1871)",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277768": {
+    "name": "Isistius plutodus",
+    "kind": "shark",
+    "authority": "Garrick & Springer, 1964",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277827": {
+    "name": "Chiloscyllium arabicum",
+    "kind": "shark",
+    "authority": "Gubanov, 1980",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277828": {
+    "name": "Chiloscyllium burmense",
+    "kind": "shark",
+    "authority": "Dingerkus & DeFino, 1983",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2021-08-06"
+  },
+  "277829": {
+    "name": "Chiloscyllium griseum",
+    "kind": "shark",
+    "authority": "Müller & Henle, 1838",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277830": {
+    "name": "Chiloscyllium hasseltii",
+    "kind": "shark",
+    "authority": "Bleeker, 1852",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277832": {
+    "name": "Chiloscyllium plagiosum",
+    "kind": "shark",
+    "authority": "(Anonymous [Bennett], 1830)",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "277833": {
+    "name": "Chiloscyllium punctatum",
+    "kind": "shark",
+    "authority": "Müller & Henle, 1838",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278052": {
+    "name": "Iago garricki",
+    "kind": "shark",
+    "authority": "Fourmanoir & Rivaton, 1979",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278697": {
+    "name": "Halaelurus buergeri",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1838)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278800": {
+    "name": "Eridacnis barbouri",
+    "kind": "shark",
+    "authority": "(Bigelow & Schroeder, 1944)",
+    "family": "Proscylliidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279057": {
+    "name": "Triakis acutipinna",
+    "kind": "shark",
+    "authority": "Kato, 1968",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279058": {
+    "name": "Triakis maculata",
+    "kind": "shark",
+    "authority": "Kner & Steindachner, 1867",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279059": {
+    "name": "Triakis scyllium",
+    "kind": "shark",
+    "authority": "Müller & Henle, 1839",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279060": {
+    "name": "Triakis semifasciata",
+    "kind": "shark",
+    "authority": "Girard, 1855",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279156": {
+    "name": "Cirrhigaleus australis",
+    "kind": "shark",
+    "authority": "White, Last & Stevens, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279157": {
+    "name": "Cirrhigaleus barbifer",
+    "kind": "shark",
+    "authority": "Tanaka, 1912",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279502": {
+    "name": "Aculeola nigra",
+    "kind": "shark",
+    "authority": "de Buen, 1959",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279779": {
+    "name": "Asymbolus analis",
+    "kind": "shark",
+    "authority": "(Ogilby, 1885)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279780": {
+    "name": "Asymbolus funebris",
+    "kind": "shark",
+    "authority": "Compagno, Stevens & Last, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279781": {
+    "name": "Asymbolus occiduus",
+    "kind": "shark",
+    "authority": "Last, Gomon & Gledhill, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279782": {
+    "name": "Asymbolus pallidus",
+    "kind": "shark",
+    "authority": "Last, Gomon & Gledhill, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279783": {
+    "name": "Asymbolus parvus",
+    "kind": "shark",
+    "authority": "Compagno, Stevens & Last, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279784": {
+    "name": "Asymbolus rubiginosus",
+    "kind": "shark",
+    "authority": "Last, Gomon & Gledhill, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279785": {
+    "name": "Asymbolus submaculatus",
+    "kind": "shark",
+    "authority": "Compagno, Stevens & Last, 1999",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279786": {
+    "name": "Asymbolus vincenti",
+    "kind": "shark",
+    "authority": "(Zietz, 1908)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279787": {
+    "name": "Atelomycterus baliensis",
+    "kind": "shark",
+    "authority": "White, Last & Dharmadi, 2005",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279788": {
+    "name": "Atelomycterus fasciatus",
+    "kind": "shark",
+    "authority": "Compagno & Stevens, 1993",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279789": {
+    "name": "Atelomycterus macleayi",
+    "kind": "shark",
+    "authority": "Whitley, 1939",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279790": {
+    "name": "Atelomycterus marmoratus",
+    "kind": "shark",
+    "authority": "(Anonymous [Bennett], 1830)",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "279834": {
+    "name": "Aulohalaelurus kanakorum",
+    "kind": "shark",
+    "authority": "Séret, 1990",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279835": {
+    "name": "Aulohalaelurus labiosus",
+    "kind": "shark",
+    "authority": "(Waite, 1905)",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279950": {
+    "name": "Brachaelurus waddi",
+    "kind": "shark",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Brachaeluridae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280071": {
+    "name": "Centroselachus crepidater",
+    "kind": "shark",
+    "authority": "(Barbosa du Bocage & de Brito Capello, 1864)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "280077": {
+    "name": "Cephalurus cephalus",
+    "kind": "shark",
+    "authority": "(Gilbert, 1892)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280095": {
+    "name": "Chaenogaleus macrostoma",
+    "kind": "shark",
+    "authority": "(Bleeker, 1852)",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280193": {
+    "name": "Cirrhoscyllium expolitum",
+    "kind": "shark",
+    "authority": "Smith & Radcliffe, 1913",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280194": {
+    "name": "Cirrhoscyllium formosanum",
+    "kind": "shark",
+    "authority": "Teng, 1959",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280195": {
+    "name": "Cirrhoscyllium japonicum",
+    "kind": "shark",
+    "authority": "Kamohara, 1943",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280757": {
+    "name": "Eusphyra blochii",
+    "kind": "shark",
+    "authority": "(Cuvier, 1816)",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280805": {
+    "name": "Furgaleus macki",
+    "kind": "shark",
+    "authority": "(Whitley, 1943)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280911": {
+    "name": "Gogolia filewoodi",
+    "kind": "shark",
+    "authority": "Compagno, 1973",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280912": {
+    "name": "Gollum attenuatus",
+    "kind": "shark",
+    "authority": "(Garrick, 1954)",
+    "family": "Pseudotriakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281023": {
+    "name": "Hemigaleus australiensis",
+    "kind": "shark",
+    "authority": "White, Last & Compagno, 2005",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281024": {
+    "name": "Hemigaleus microstoma",
+    "kind": "shark",
+    "authority": "Bleeker, 1852",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281035": {
+    "name": "Hemiscyllium freycineti",
+    "kind": "shark",
+    "authority": "(Quoy & Gaimard, 1824)",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "281036": {
+    "name": "Hemiscyllium hallstromi",
+    "kind": "shark",
+    "authority": "Whitley, 1967",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281037": {
+    "name": "Hemiscyllium ocellatum",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281038": {
+    "name": "Hemiscyllium strahani",
+    "kind": "shark",
+    "authority": "Whitley, 1967",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281039": {
+    "name": "Hemiscyllium trispeculare",
+    "kind": "shark",
+    "authority": "Richardson, 1843",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281040": {
+    "name": "Hemitriakis abdita",
+    "kind": "shark",
+    "authority": "Compagno & Stevens, 1993",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281041": {
+    "name": "Hemitriakis falcata",
+    "kind": "shark",
+    "authority": "Compagno & Stevens, 1993",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281042": {
+    "name": "Hemitriakis japanica",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281043": {
+    "name": "Hemitriakis leucoperiptera",
+    "kind": "shark",
+    "authority": "Herre, 1923",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281270": {
+    "name": "Lamiopsis temminckii",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281542": {
+    "name": "Megachasma pelagios",
+    "kind": "shark",
+    "authority": "Taylor, Compagno & Struhsaker, 1983",
+    "family": "Megachasmidae",
+    "order": "Lamniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281588": {
+    "name": "Mollisquama parini",
+    "kind": "shark",
+    "authority": "Dolganov, 1984",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281637": {
+    "name": "Nasolamia velox",
+    "kind": "shark",
+    "authority": "(Gilbert, 1898)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281929": {
+    "name": "Orectolobus hutchinsi",
+    "kind": "shark",
+    "authority": "Last, Chidlow & Compagno, 2006",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281930": {
+    "name": "Orectolobus japonicus",
+    "kind": "shark",
+    "authority": "Regan, 1906",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281931": {
+    "name": "Orectolobus maculatus",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281932": {
+    "name": "Orectolobus ornatus",
+    "kind": "shark",
+    "authority": "(De Vis, 1883)",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281933": {
+    "name": "Orectolobus wardi",
+    "kind": "shark",
+    "authority": "Whitley, 1939",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282108": {
+    "name": "Parascyllium collare",
+    "kind": "shark",
+    "authority": "Ramsay & Ogilby, 1888",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282109": {
+    "name": "Parascyllium ferrugineum",
+    "kind": "shark",
+    "authority": "McCulloch, 1911",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282110": {
+    "name": "Parascyllium sparsimaculatum",
+    "kind": "shark",
+    "authority": "Goto & Last, 2002",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282111": {
+    "name": "Parascyllium variolatum",
+    "kind": "shark",
+    "authority": "(Duméril, 1853)",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282162": {
+    "name": "Parmaturus campechiensis",
+    "kind": "shark",
+    "authority": "Springer, 1979",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282163": {
+    "name": "Parmaturus macmillani",
+    "kind": "shark",
+    "authority": "Hardy, 1985",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "282165": {
+    "name": "Parmaturus pilosus",
+    "kind": "shark",
+    "authority": "Garman, 1906",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282166": {
+    "name": "Parmaturus xaniurus",
+    "kind": "shark",
+    "authority": "(Gilbert, 1892)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282201": {
+    "name": "Pentanchus profundicolus",
+    "kind": "shark",
+    "authority": "Smith & Radcliffe, 1912",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282352": {
+    "name": "Pristiophorus cirratus",
+    "kind": "shark",
+    "authority": "(Latham, 1794)",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282353": {
+    "name": "Pristiophorus japonicus",
+    "kind": "shark",
+    "authority": "Günther, 1870",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282354": {
+    "name": "Pristiophorus nudipinnis",
+    "kind": "shark",
+    "authority": "Günther, 1870",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282355": {
+    "name": "Pristiophorus schroederi",
+    "kind": "shark",
+    "authority": "Springer & Bullis, 1960",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282368": {
+    "name": "Proscyllium habereri",
+    "kind": "shark",
+    "authority": "Hilgendorf, 1904",
+    "family": "Proscylliidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282369": {
+    "name": "Proscyllium magnificum",
+    "kind": "shark",
+    "authority": "Last & Vongpanich, 2004",
+    "family": "Proscylliidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282370": {
+    "name": "Proscyllium venustum",
+    "kind": "shark",
+    "authority": "(Tanaka, 1912)",
+    "family": "Proscylliidae",
+    "order": "Carcharhiniformes",
+    "status": "taxon inquirendum",
+    "reason": "synonym of Proscyllium habereri or valid",
+    "updated": "2026-09-12"
+  },
+  "282684": {
+    "name": "Schroederichthys bivius",
+    "kind": "shark",
+    "authority": "(Müller & Henle, 1838)",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282685": {
+    "name": "Schroederichthys chilensis",
+    "kind": "shark",
+    "authority": "(Guichenot, 1848)",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282686": {
+    "name": "Schroederichthys maculatus",
+    "kind": "shark",
+    "authority": "Springer, 1966",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282687": {
+    "name": "Schroederichthys saurisqualus",
+    "kind": "shark",
+    "authority": "Soto, 2001",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282688": {
+    "name": "Schroederichthys tenuis",
+    "kind": "shark",
+    "authority": "Springer, 1966",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282913": {
+    "name": "Sutorectus tentaculatus",
+    "kind": "shark",
+    "authority": "(Peters, 1864)",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283050": {
+    "name": "Trigonognathus kabeyai",
+    "kind": "shark",
+    "authority": "Mochizuki & Ohe, 1990",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283206": {
+    "name": "Zameus squamulosus",
+    "kind": "shark",
+    "authority": "(Günther, 1877)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "295747": {
+    "name": "Haploblepharus kistnasamyi",
+    "kind": "shark",
+    "authority": "Human & Compagno, 2006",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "298163": {
+    "name": "Eucrossorhinus dasypogon",
+    "kind": "shark",
+    "authority": "(Bleeker, 1867)",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "298167": {
+    "name": "Deania calceus",
+    "kind": "shark",
+    "authority": "(Lowe, 1839)",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "298238": {
+    "name": "Cephaloscyllium isabella",
+    "kind": "shark",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2023-01-10"
+  },
+  "298418": {
+    "name": "Carcharhinus acarenatus",
+    "kind": "shark",
+    "authority": "Moreno & Hoyos, 1983",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "taxon inquirendum",
+    "reason": "synonym of Carcharhinus brachyurus or valid",
+    "updated": "2026-09-12"
+  },
+  "298424": {
+    "name": "Carcharhinus cerdale",
+    "kind": "shark",
+    "authority": "Gilbert, 1898",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-17"
+  },
+  "298437": {
+    "name": "Carcharhinus oxyrhynchus",
+    "kind": "shark",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2026-08-17"
+  },
+  "298456": {
+    "name": "Negaprion fronto",
+    "kind": "shark",
+    "authority": "(Jordan & Gilbert, 1882)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "taxon inquirendum",
+    "reason": "synonym of Negaprion brevirostris or valid",
+    "updated": "2026-09-12"
+  },
+  "298507": {
+    "name": "Sphyrna vespertina",
+    "kind": "shark",
+    "authority": "Springer, 1940",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2026-02-16"
+  },
+  "299066": {
+    "name": "Centrophorus machiquensis",
+    "kind": "shark",
+    "authority": "Maul, 1955",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2022-06-01"
+  },
+  "299089": {
+    "name": "Centroscymnus owstonii",
+    "kind": "shark",
+    "authority": "Garman, 1906",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "299099": {
+    "name": "Scymnodon ichiharai",
+    "kind": "shark",
+    "authority": "Yano & Tanaka, 1984",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2019-10-22"
+  },
+  "299100": {
+    "name": "Scymnodon macracanthus",
+    "kind": "shark",
+    "authority": "(Regan, 1906)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2023-01-10"
+  },
+  "299106": {
+    "name": "Somniosus longus",
+    "kind": "shark",
+    "authority": "(Tanaka, 1912)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "299112": {
+    "name": "Squalus acutipinnis",
+    "kind": "shark",
+    "authority": "Regan, 1908",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2024-10-21"
+  },
+  "299159": {
+    "name": "Squalus griffini",
+    "kind": "shark",
+    "authority": "Phillipps, 1931",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "299179": {
+    "name": "Squalus maculatus",
+    "kind": "shark",
+    "authority": "Bloch & Schneider, 1801",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "nomen dubium",
+    "reason": "uncertain in the genus",
+    "updated": "2024-11-07"
+  },
+  "299184": {
+    "name": "Squalus montalbani",
+    "kind": "shark",
+    "authority": "Whitley, 1931",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2024-11-07"
+  },
+  "299224": {
+    "name": "Squalus suckleyi",
+    "kind": "shark",
+    "authority": "(Girard, 1855)",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "299247": {
+    "name": "Squatina fimbriata",
+    "kind": "shark",
+    "authority": "Müller & Henle, 1839",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "taxon inquirendum",
+    "updated": "2024-10-31"
+  },
+  "310539": {
+    "name": "Holohalaelurus melanostigma",
+    "kind": "shark",
+    "authority": "(Norman, 1939)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "313100": {
+    "name": "Stegostoma tigrinum",
+    "kind": "shark",
+    "authority": "(Forster, 1781)",
+    "family": "Stegostomatidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "313932": {
+    "name": "Brachaelurus colcloughi",
+    "kind": "shark",
+    "authority": "Ogilby, 1908",
+    "family": "Brachaeluridae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "316762": {
+    "name": "Bythaelurus canescens",
+    "kind": "shark",
+    "authority": "(Günther, 1878)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "316763": {
+    "name": "Bythaelurus clevai",
+    "kind": "shark",
+    "authority": "(Séret, 1987)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "316764": {
+    "name": "Bythaelurus dawsoni",
+    "kind": "shark",
+    "authority": "(Springer, 1971)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "316765": {
+    "name": "Bythaelurus hispidus",
+    "kind": "shark",
+    "authority": "(Alcock, 1891)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "316766": {
+    "name": "Bythaelurus immaculatus",
+    "kind": "shark",
+    "authority": "(Chu & Meng, 1982)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "316767": {
+    "name": "Bythaelurus lutarius",
+    "kind": "shark",
+    "authority": "(Springer & D'Aubrey, 1972)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "317756": {
+    "name": "Dichichthys melanobranchus",
+    "kind": "shark",
+    "authority": "Chan, 1966",
+    "family": "Dichichthyidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-11-10"
+  },
+  "318064": {
+    "name": "Figaro boardmani",
+    "kind": "shark",
+    "authority": "(Whitley, 1928)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "344688": {
+    "name": "Somniosus antarcticus",
+    "kind": "shark",
+    "authority": "Whitley, 1939",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "367212": {
+    "name": "Chiloscyllium indicum",
+    "kind": "shark",
+    "authority": "(Gmelin, 1789)",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "388405": {
+    "name": "Centrophorus seychellorum",
+    "kind": "shark",
+    "authority": "Baranes, 2003",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "388425": {
+    "name": "Squalus lalannei",
+    "kind": "shark",
+    "authority": "Baranes, 2003",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "389060": {
+    "name": "Hemitriakis complicofasciata",
+    "kind": "shark",
+    "authority": "Takahashi & Nakaya, 2004",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "390077": {
+    "name": "Holohalaelurus favus",
+    "kind": "shark",
+    "authority": "Human, 2006",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "390078": {
+    "name": "Holohalaelurus grennian",
+    "kind": "shark",
+    "authority": "Human, 2006",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "390092": {
+    "name": "Mustelus widodoi",
+    "kind": "shark",
+    "authority": "White & Last, 2006",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "390093": {
+    "name": "Mustelus ravidus",
+    "kind": "shark",
+    "authority": "White & Last, 2006",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "398227": {
+    "name": "Parascyllium elongatum",
+    "kind": "shark",
+    "authority": "Last & Stevens, 2008",
+    "family": "Parascylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398228": {
+    "name": "Orectolobus floridus",
+    "kind": "shark",
+    "authority": "Last & Chidlow, 2008",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398229": {
+    "name": "Orectolobus halei",
+    "kind": "shark",
+    "authority": "Whitley, 1940",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398230": {
+    "name": "Orectolobus parvimaculatus",
+    "kind": "shark",
+    "authority": "Last & Chidlow, 2008",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398231": {
+    "name": "Orectolobus reticulatus",
+    "kind": "shark",
+    "authority": "Last, Pogonoski & White, 2008",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398233": {
+    "name": "Hemiscyllium galei",
+    "kind": "shark",
+    "authority": "Allen & Erdmann, 2008",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398234": {
+    "name": "Hemiscyllium henryi",
+    "kind": "shark",
+    "authority": "Allen & Erdmann, 2008",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398235": {
+    "name": "Apristurus ampliceps",
+    "kind": "shark",
+    "authority": "Sasahara, Sato & Nakaya, 2008",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398236": {
+    "name": "Apristurus australis",
+    "kind": "shark",
+    "authority": "Sato, Nakaya & Yorozu, 2008",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398237": {
+    "name": "Apristurus bucephalus",
+    "kind": "shark",
+    "authority": "White, Last & Pogonoski, 2008",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398238": {
+    "name": "Asymbolus galacticus",
+    "kind": "shark",
+    "authority": "Séret & Last, 2008",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398239": {
+    "name": "Atelomycterus marnkalha",
+    "kind": "shark",
+    "authority": "Jacobsen & Bennett, 2007",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398240": {
+    "name": "Bythaelurus incanus",
+    "kind": "shark",
+    "authority": "Last & Stevens, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398241": {
+    "name": "Cephaloscyllium albipinnum",
+    "kind": "shark",
+    "authority": "Last, Motomura & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398243": {
+    "name": "Cephaloscyllium cooki",
+    "kind": "shark",
+    "authority": "Last, Séret & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398244": {
+    "name": "Cephaloscyllium hiscosellum",
+    "kind": "shark",
+    "authority": "White & Ebert, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398245": {
+    "name": "Cephaloscyllium pictum",
+    "kind": "shark",
+    "authority": "Last, Séret & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398246": {
+    "name": "Cephaloscyllium sarawakense",
+    "kind": "shark",
+    "authority": "Yano, Ahmad & Gambang, 2005",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-08-06"
+  },
+  "398247": {
+    "name": "Cephaloscyllium signourum",
+    "kind": "shark",
+    "authority": "Last, Séret & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398248": {
+    "name": "Cephaloscyllium speccum",
+    "kind": "shark",
+    "authority": "Last, Séret & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398249": {
+    "name": "Cephaloscyllium variegatum",
+    "kind": "shark",
+    "authority": "Last & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398250": {
+    "name": "Cephaloscyllium zebrum",
+    "kind": "shark",
+    "authority": "Last & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398251": {
+    "name": "Figaro striatus",
+    "kind": "shark",
+    "authority": "Gledhill, Last & White, 2008",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398252": {
+    "name": "Galeus priapus",
+    "kind": "shark",
+    "authority": "Séret & Last, 2008",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "398253": {
+    "name": "Halaelurus maculosus",
+    "kind": "shark",
+    "authority": "White, Last & Stevens, 2007",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398254": {
+    "name": "Halaelurus sellus",
+    "kind": "shark",
+    "authority": "White, Last & Stevens, 2007",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398256": {
+    "name": "Parmaturus albipenis",
+    "kind": "shark",
+    "authority": "Séret & Last, 2007",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398258": {
+    "name": "Parmaturus lanatus",
+    "kind": "shark",
+    "authority": "Séret & Last, 2007",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398259": {
+    "name": "Mustelus albipinnis",
+    "kind": "shark",
+    "authority": "Castro-Aguirre, Antuna-Mendiola, González-Acosta & de la Cruz-Agüero, 2005",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "398260": {
+    "name": "Mustelus stevensi",
+    "kind": "shark",
+    "authority": "White & Last, 2008",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398262": {
+    "name": "Carcharhinus macrops",
+    "kind": "shark",
+    "authority": "Liu, 1983",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "uncertain",
+    "reason": "synonym of Carcharhinus obscurus or C. galapagensis",
+    "updated": "2026-09-12"
+  },
+  "398263": {
+    "name": "Glyphis garricki",
+    "kind": "shark",
+    "authority": "Compagno, White & Last, 2008",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398265": {
+    "name": "Centrophorus westraliensis",
+    "kind": "shark",
+    "authority": "White, Ebert & Compagno, 2008",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398266": {
+    "name": "Centrophorus zeehaani",
+    "kind": "shark",
+    "authority": "White, Ebert & Compagno, 2008",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398267": {
+    "name": "Squalus albifrons",
+    "kind": "shark",
+    "authority": "Last, White & Stevens, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398268": {
+    "name": "Squalus altipinnis",
+    "kind": "shark",
+    "authority": "Last, White & Stevens, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398269": {
+    "name": "Squalus chloroculus",
+    "kind": "shark",
+    "authority": "Last, White & Motomura, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398270": {
+    "name": "Squalus edmundsi",
+    "kind": "shark",
+    "authority": "White, Last & Stevens, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398271": {
+    "name": "Squalus grahami",
+    "kind": "shark",
+    "authority": "White, Last & Stevens, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398272": {
+    "name": "Squalus hemipinnis",
+    "kind": "shark",
+    "authority": "White, Last & Yearsley, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398273": {
+    "name": "Squalus nasutus",
+    "kind": "shark",
+    "authority": "Last, Marshall & White, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398274": {
+    "name": "Squalus notocaudatus",
+    "kind": "shark",
+    "authority": "Last, White & Stevens, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398275": {
+    "name": "Squalus raoulensis",
+    "kind": "shark",
+    "authority": "Duffy & Last, 2007",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398276": {
+    "name": "Pristiophorus delicatus",
+    "kind": "shark",
+    "authority": "Yearsley, Last & White, 2008",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398277": {
+    "name": "Squatina albipunctata",
+    "kind": "shark",
+    "authority": "Last & White, 2008",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398278": {
+    "name": "Squatina legnota",
+    "kind": "shark",
+    "authority": "Last & White, 2008",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398279": {
+    "name": "Squatina pseudocellata",
+    "kind": "shark",
+    "authority": "Last & White, 2008",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "399526": {
+    "name": "Chiloscyllium caeruleopunctatum",
+    "kind": "shark",
+    "authority": "Pellegrin, 1914",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2020-01-21"
+  },
+  "474887": {
+    "name": "Chlamydoselachus africana",
+    "kind": "shark",
+    "authority": "Ebert & Compagno, 2009",
+    "family": "Chlamydoselachidae",
+    "order": "Hexanchiformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "474888": {
+    "name": "Hemiscyllium michaeli",
+    "kind": "shark",
+    "authority": "Allen & Dudgeon, 2010",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2017-08-17"
+  },
+  "475053": {
+    "name": "Bythaelurus alcockii",
+    "kind": "shark",
+    "authority": "(Garman, 1913)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "596347": {
+    "name": "Bythaelurus giddingsi",
+    "kind": "shark",
+    "authority": "McCosker, Long & Baldwin, 2012",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2012-03-08"
+  },
+  "712374": {
+    "name": "Orectolobus leptolineatus",
+    "kind": "shark",
+    "authority": "Last, Pogonoski & White, 2010",
+    "family": "Orectolobidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712375": {
+    "name": "Cephaloscyllium stevensi",
+    "kind": "shark",
+    "authority": "Clark & Randall, 2011",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712376": {
+    "name": "Gollum suluensis",
+    "kind": "shark",
+    "authority": "Last & Gaudiano, 2011",
+    "family": "Pseudotriakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712377": {
+    "name": "Hemitriakis indroyonoi",
+    "kind": "shark",
+    "authority": "White, Compagno & Dharmadi, 2009",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712379": {
+    "name": "Lamiopsis tephrodes",
+    "kind": "shark",
+    "authority": "(Fowler, 1905)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712380": {
+    "name": "Etmopterus joungi",
+    "kind": "shark",
+    "authority": "Knuckey, Ebert & Burgess, 2011",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712381": {
+    "name": "Etmopterus sculptus",
+    "kind": "shark",
+    "authority": "Ebert, Compagno & De Vries, 2011",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712382": {
+    "name": "Etmopterus viator",
+    "kind": "shark",
+    "authority": "Straube, 2011",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712383": {
+    "name": "Squalus formosus",
+    "kind": "shark",
+    "authority": "White & Iglésias, 2011",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712384": {
+    "name": "Pristiophorus nancyae",
+    "kind": "shark",
+    "authority": "Ebert & Cailliet, 2011",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712385": {
+    "name": "Squatina caillieti",
+    "kind": "shark",
+    "authority": "Walsh, Ebert & Compagno, 2011",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "739293": {
+    "name": "Hemiscyllium halmahera",
+    "kind": "shark",
+    "authority": "Allen, Erdmann & Dudgeon, 2013",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "834595": {
+    "name": "Sphyrna gilberti",
+    "kind": "shark",
+    "authority": "Quattro, Driggers, Grady, Ulrich & Roberts, 2013",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "834879": {
+    "name": "Carcharhinus humani",
+    "kind": "shark",
+    "authority": "White & Weigmann, 2014",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "834880": {
+    "name": "Apristurus nakayai",
+    "kind": "shark",
+    "authority": "Iglésias, 2013",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "834881": {
+    "name": "Apristurus garricki",
+    "kind": "shark",
+    "authority": "Sato, Stewart & Nakaya, 2013",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "834882": {
+    "name": "Apristurus breviventralis",
+    "kind": "shark",
+    "authority": "Kawauchi, Weigmann & Nakaya, 2014",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "835148": {
+    "name": "Planonasus parini",
+    "kind": "shark",
+    "authority": "Weigmann, Stehmann & Thiel, 2013",
+    "family": "Pseudotriakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "835218": {
+    "name": "Pristiophorus lanae",
+    "kind": "shark",
+    "authority": "Ebert & Wilms, 2013",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "835225": {
+    "name": "Glyphis fowlerae",
+    "kind": "shark",
+    "authority": "Compagno, White & Cavanagh, 2010",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2015-03-02"
+  },
+  "1006774": {
+    "name": "Bythaelurus bachi",
+    "kind": "shark",
+    "authority": "Weigmann, Ebert, Clerkin, Stehmann & Naylor, 2016",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006799": {
+    "name": "Squalus bahiensis",
+    "kind": "shark",
+    "authority": "Viana, Carvalho & Gomes, 2016",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006800": {
+    "name": "Squalus lobularis",
+    "kind": "shark",
+    "authority": "Viana, Carvalho & Gomes, 2016",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006810": {
+    "name": "Bythaelurus tenuicephalus",
+    "kind": "shark",
+    "authority": "Kaschner, Weigmann & Thiel, 2015",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "1006815": {
+    "name": "Scyliorhinus cabofriensis",
+    "kind": "shark",
+    "authority": "Soares, Gomes & Carvalho, 2016",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006832": {
+    "name": "Ginglymostoma unami",
+    "kind": "shark",
+    "authority": "Del Moral-Flores, Ramírez-Antonio, Angulo & Pérez-Ponce de León, 2015",
+    "family": "Ginglymostomatidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "1006938": {
+    "name": "Etmopterus benchleyi",
+    "kind": "shark",
+    "authority": "Vásquez, Ebert & Long, 2015",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006939": {
+    "name": "Scyliorhinus ugoi",
+    "kind": "shark",
+    "authority": "Soares, Gadig & Gomes, 2015",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006964": {
+    "name": "Atelomycterus erdmanni",
+    "kind": "shark",
+    "authority": "Fahmi & White, 2015",
+    "family": "Atelomycteridae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1014961": {
+    "name": "Carcharhinus coatesi",
+    "kind": "shark",
+    "authority": "(Whitley, 1939)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1021742": {
+    "name": "Scoliodon macrorhynchos",
+    "kind": "shark",
+    "authority": "(Bleeker, 1852)",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-07-19"
+  },
+  "1023351": {
+    "name": "Etmopterus lailae",
+    "kind": "shark",
+    "authority": "Ebert, Papastamatiou, Kajiura & Wetherbee, 2017",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2021-08-03"
+  },
+  "1042794": {
+    "name": "Apristurus yangi",
+    "kind": "shark",
+    "authority": "White, Mana & Naylor, 2017",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042795": {
+    "name": "Etmopterus samadiae",
+    "kind": "shark",
+    "authority": "White, Ebert, Mana & Corrigan, 2017",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042799": {
+    "name": "Squalus bassi",
+    "kind": "shark",
+    "authority": "Viana, Carvalho & Ebert, 2017",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "1042800": {
+    "name": "Squalus mahia",
+    "kind": "shark",
+    "authority": "Viana, Lisher & Carvalho, 2017",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042801": {
+    "name": "Squalus margaretsmithae",
+    "kind": "shark",
+    "authority": "Viana, Lisher & Carvalho, 2017",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042809": {
+    "name": "Bythaelurus naylori",
+    "kind": "shark",
+    "authority": "Ebert & Clerkin, 2015",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1043608": {
+    "name": "Squatina david",
+    "kind": "shark",
+    "authority": "Acero P., Tavera, Anguila & Hernández, 2016",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "1043612": {
+    "name": "Etmopterus alphus",
+    "kind": "shark",
+    "authority": "Ebert, Straube, Leslie & Weigmann, 2016",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1043644": {
+    "name": "Squalus albicaudus",
+    "kind": "shark",
+    "authority": "Viana, Carvalho & Gomes, 2016",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1043645": {
+    "name": "Squalus quasimodo",
+    "kind": "shark",
+    "authority": "Viana, Carvalho & Gomes, 2016",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1043646": {
+    "name": "Bythaelurus vivaldii",
+    "kind": "shark",
+    "authority": "Weigmann & Kaschner, 2017",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1287298": {
+    "name": "Squalus clarkae",
+    "kind": "shark",
+    "authority": "Pfleger, Grubbs, Cotton & Daly-Engel, 2018",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2018-07-17"
+  },
+  "1307329": {
+    "name": "Etmopterus marshae",
+    "kind": "shark",
+    "authority": "Ebert & Van Hees, 2018",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2018-10-31"
+  },
+  "1320613": {
+    "name": "Squalus hawaiiensis",
+    "kind": "shark",
+    "authority": "Daly-Engel, Koch, Anderson, Cotton & Grubbs, 2018",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2019-01-09"
+  },
+  "1385040": {
+    "name": "Galeus corriganae",
+    "kind": "shark",
+    "authority": "White, Mana & Naylor, 2016",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385217": {
+    "name": "Centrophorus lesliei",
+    "kind": "shark",
+    "authority": "White, Ebert & Naylor, 2017",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385219": {
+    "name": "Centrophorus longipinnis",
+    "kind": "shark",
+    "authority": "White, Ebert & Naylor, 2017",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385424": {
+    "name": "Squatina varii",
+    "kind": "shark",
+    "authority": "Vaz & Carvalho, 2018",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385432": {
+    "name": "Planonasus indicus",
+    "kind": "shark",
+    "authority": "Ebert, Akhilesh & Weigmann, 2018",
+    "family": "Pseudotriakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1429729": {
+    "name": "Pliotrema kajae",
+    "kind": "shark",
+    "authority": "Weigmann, Gon, Leeney & Temple, 2020",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "1429733": {
+    "name": "Pliotrema annae",
+    "kind": "shark",
+    "authority": "Weigmann, Gon, Leeney & Temple, 2020",
+    "family": "Pristiophoridae",
+    "order": "Pristiophoriformes",
+    "status": "accepted",
+    "updated": "2020-04-01"
+  },
+  "1447975": {
+    "name": "Squalus shiraii",
+    "kind": "shark",
+    "authority": "Viana & Carvalho, 2020",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "1493135": {
+    "name": "Akheilos suwartanai",
+    "kind": "shark",
+    "authority": "White, Fahmi & Weigmann, 2019",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-03-23"
+  },
+  "1493485": {
+    "name": "Etmopterus parini",
+    "kind": "shark",
+    "authority": "Dolganov & Balanov, 2018",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1493851": {
+    "name": "Mollisquama mississippiensis",
+    "kind": "shark",
+    "authority": "Grace, Doosey, Denton, Naylor, Bart & Maisey, 2019",
+    "family": "Dalatiidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1493960": {
+    "name": "Parmaturus angelae",
+    "kind": "shark",
+    "authority": "Soares, Carvalho, Schwingel & Gadig, 2019",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1494182": {
+    "name": "Squalus boretzi",
+    "kind": "shark",
+    "authority": "Dolganov, 2019",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1498117": {
+    "name": "Scyliorhinus duhameli",
+    "kind": "shark",
+    "authority": "(Garman, 1913)",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2022-06-01"
+  },
+  "1523902": {
+    "name": "Carcharhinus obsoletus",
+    "kind": "shark",
+    "authority": "White, Kyne & Harris, 2019",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-08-02"
+  },
+  "1524222": {
+    "name": "Bythaelurus stewarti",
+    "kind": "shark",
+    "authority": "Weigmann, Kaschner & Thiel, 2018",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-08-03"
+  },
+  "1525035": {
+    "name": "Iago mangalorensis",
+    "kind": "shark",
+    "authority": "(Cubelio, Remya & Kurup, 2011)",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "uncertain",
+    "reason": "needs confirmation as Iago mangalorensis",
+    "updated": "2026-09-12"
+  },
+  "1536470": {
+    "name": "Mustelus andamanensis",
+    "kind": "shark",
+    "authority": "White, Arunrugstichai & Naylor, 2021",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536520": {
+    "name": "Etmopterus brosei",
+    "kind": "shark",
+    "authority": "Ebert, Leslie & Weigmann, 2021",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536561": {
+    "name": "Apristurus manocheriani",
+    "kind": "shark",
+    "authority": "Cordova & Ebert, 2021",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1577307": {
+    "name": "Somniosus cheni",
+    "kind": "shark",
+    "authority": "Hsu, Lin & Joung, 2020",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2022-04-12"
+  },
+  "1577308": {
+    "name": "Squatina mapama",
+    "kind": "shark",
+    "authority": "Long, Ebert, Tavera, Acero P. & Robertson, 2021",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2022-04-12"
+  },
+  "1577336": {
+    "name": "Etmopterus sheikoi",
+    "kind": "shark",
+    "authority": "(Dolganov, 1986)",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2022-06-01"
+  },
+  "1577342": {
+    "name": "Paragaleus longicaudatus",
+    "kind": "shark",
+    "authority": "(Bessednov, 1966)",
+    "family": "Hemigaleidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2022-06-01"
+  },
+  "1605304": {
+    "name": "Eusphyra laticeps",
+    "kind": "shark",
+    "authority": "(Cantor, 1837)",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2023-01-10"
+  },
+  "1818790": {
+    "name": "Heterodontus marshallae",
+    "kind": "shark",
+    "authority": "White, Mollen, O'Neill, Yang & Naylor, 2023",
+    "family": "Heterodontidae",
+    "order": "Heterodontiformes",
+    "status": "accepted",
+    "updated": "2025-06-17"
+  },
+  "1830939": {
+    "name": "Apristurus iterum",
+    "kind": "shark",
+    "authority": "White, O'Neil & Jayasinghe, 2025",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-09-02"
+  },
+  "1831320": {
+    "name": "Iago gopalakrishnani",
+    "kind": "shark",
+    "authority": "Bineesh, Beura & Akhilesh, 2025",
+    "family": "Triakidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-10-15"
+  },
+  "1833205": {
+    "name": "Etmopterus westraliensis",
+    "kind": "shark",
+    "authority": "Ng, White, Liu & Joung, 2025",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2025-09-19"
+  },
+  "1845491": {
+    "name": "Squalus hima",
+    "kind": "shark",
+    "authority": "Beura & Bineesh, 2024",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2026-08-14"
+  },
+  "1845493": {
+    "name": "Etmopterus lii",
+    "kind": "shark",
+    "authority": "Ng, Liu & Joung, 2024",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2025-11-04"
+  },
+  "1845494": {
+    "name": "Sphyrna alleni",
+    "kind": "shark",
+    "authority": "Gonzalez, Postaire, Driggers, Caballero & Chapman, 2024",
+    "family": "Sphyrnidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-11-04"
+  },
+  "1846222": {
+    "name": "Dichichthys albimarginatus",
+    "kind": "shark",
+    "authority": "(Séret & Last, 2007)",
+    "family": "Dichichthyidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-11-10"
+  },
+  "1846223": {
+    "name": "Dichichthys bigus",
+    "kind": "shark",
+    "authority": "(Séret & Last, 2007)",
+    "family": "Dichichthyidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-11-10"
+  },
+  "1846224": {
+    "name": "Dichichthys nigripalatum",
+    "kind": "shark",
+    "authority": "(Fahmi & Ebert, 2018)",
+    "family": "Dichichthyidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-11-10"
+  },
+  "1846225": {
+    "name": "Dichichthys satoi",
+    "kind": "shark",
+    "authority": "White, Stewart, O'Neill & Naylor, 2024",
+    "family": "Dichichthyidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2025-11-10"
+  },
+  "1896313": {
+    "name": "Apristurus drona",
+    "kind": "shark",
+    "authority": "Sweta & Bineesh, 2026",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2026-08-17"
+  },
+  "1899703": {
+    "name": "Hemiscyllium dudgeonae",
+    "kind": "shark",
+    "authority": "Allen, Erdmann & Blakeway, 2026",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "status": "accepted",
+    "updated": "2026-07-07"
+  },
+  "1904764": {
+    "name": "Etmopterus heterodontus",
+    "kind": "shark",
+    "authority": "Ng & Lin, 2026",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2026-08-21"
+  },
+  "1904765": {
+    "name": "Etmopterus maschalis",
+    "kind": "shark",
+    "authority": "Ng & Lin, 2026",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2026-08-21"
+  },
+  "1904766": {
+    "name": "Etmopterus prostigmus",
+    "kind": "shark",
+    "authority": "Ng & Lin, 2026",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2026-08-21"
+  },
+  "1909662": {
+    "name": "Etmopterus bulbosus",
+    "kind": "shark",
+    "authority": "Ebert, Leslie, Bogorodsky, Sithole, Kaully, Seetohul, & van Staden, 2026",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2026-10-06"
+  },
+  "1913223": {
+    "name": "Apristurus ovicorrugatus",
+    "kind": "shark",
+    "authority": "White, O'Neill, Devloo-Delva, Nakaya & Iglésias, 2023",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2026-10-12"
+  },
+  "1913224": {
+    "name": "Squalus longispinis",
+    "kind": "shark",
+    "authority": "Fricke, Durville, Potin & Mulochau, 2023",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2026-10-12"
+  },
+  "1913225": {
+    "name": "Squatina leae",
+    "kind": "shark",
+    "authority": "Weigmann, Vaz, Akhilesh, Leeney & Naylor, 2023",
+    "family": "Squatinidae",
+    "order": "Squatiniformes",
+    "status": "accepted",
+    "updated": "2026-10-12"
+  },
+  "1913274": {
+    "name": "Galeus friedrichi",
+    "kind": "shark",
+    "authority": "Ebert & Jang, 2022",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2026-10-12"
+  },
+  "1913275": {
+    "name": "Scyliorhinus hachijoensis",
+    "kind": "shark",
+    "authority": "Ito, Fujii, Nohara & Tanaka, 2022",
+    "family": "Scyliorhinidae",
+    "order": "Carcharhiniformes",
+    "status": "accepted",
+    "updated": "2026-10-12"
+  },
+  "1919662": {
+    "name": "Etmopterus schmidti",
+    "kind": "shark",
+    "authority": "Dolganov, 1986",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "status": "accepted",
+    "updated": "2026-11-21"
+  },
+  "1921220": {
+    "name": "Echinorhinus roinee",
+    "kind": "shark",
+    "authority": "Bineesh,  Rozario,  Akhilesh  &  Banerjee, 2026",
+    "family": "Echinorhinidae",
+    "order": "Echinorhiniformes",
+    "status": "accepted",
+    "updated": "2026-12-01"
+  }
+}

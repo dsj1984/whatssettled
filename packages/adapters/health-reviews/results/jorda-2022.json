@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fimmu.2022.817829",
+  "published": "2022-02-07",
+  "title": "Convalescent Plasma Treatment in Patients with Covid-19: A Systematic Review and Meta-Analysis",
+  "authors": "Jorda et al. (2022)",
+  "results": {
+    "deaths": {
+      "title": "Does convalescent plasma reduce deaths from COVID-19?",
+      "topic": "COVID-19",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "high-certainty evidence",
+      "finding": "In the overall population, the all-cause mortality was 23.8% (2025 of 8524) with convalescent plasma and 24.4% (1903 of 7769) with standard of care (risk ratio (RR) 0.97, 95% CI 0.90-1.04) (high-certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

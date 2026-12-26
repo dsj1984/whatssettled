@@ -29,9 +29,11 @@ export async function buildDatabase(dataset: Dataset, path: string): Promise<voi
   const client = createClient({ url: `file:${partial}` });
   try {
     await client.executeMultiple(await readFile(new URL('../schema.sql', import.meta.url), 'utf8'));
+    // Rows can refer to later rows, such as a problem to its successor. With the
+    // checks on, SQLite would then search whole tables for each row it adds. One
+    // check of every reference comes at the end. This has no effect in a transaction.
+    await client.execute('PRAGMA foreign_keys = OFF');
     await drizzle(client).transaction(async (tx) => {
-      // Rows can refer to later rows, such as a problem to its successor.
-      await tx.run(sql`PRAGMA defer_foreign_keys = ON`);
       for (const name of TABLE_NAMES) {
         const table: SQLiteTable = tables[name];
         const columns = Object.keys(getTableColumns(table)).length;

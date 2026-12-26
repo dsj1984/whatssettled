@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/prp2.925",
+  "published": "2022-04-01",
+  "title": "Nonsteroidal anti-inflammatory drugs in acute viral respiratory tract infections: An updated systematic review",
+  "authors": "Azh et al. (2022)",
+  "results": {
+    "fever": {
+      "title": "Do anti-inflammatory drugs reduce fever in respiratory infections?",
+      "topic": "Infections",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Our findings suggest that high-quality evidence supports the use of NSAIDs to reduce fever in both adults and children.",
+      "certainty": "high"
+    }
+  }
+}

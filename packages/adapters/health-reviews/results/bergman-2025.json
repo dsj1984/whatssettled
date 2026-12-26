@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015364.pub2",
+  "published": "2025-11-24",
+  "title": "Human papillomavirus (HPV) vaccination for the prevention of cervical cancer and other HPV-related diseases: a network meta-analysis",
+  "authors": "Bergman et al. (2025)",
+  "results": {
+    "serious-side-effects": {
+      "title": "Do HPV vaccines cause more serious adverse events than a control injection?",
+      "topic": "Vaccines",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "high-certainty",
+      "finding": "In a pairwise analysis of serious adverse events in 39 studies across all vaccine types with 97,272 participants, there was little to no difference in the HPV vaccine groups compared with the control group at up to 72 months follow-up (RR 0.99, 95% CI 0.94 to 1.04) (high-certainty).",
+      "certainty": "high"
+    }
+  }
+}

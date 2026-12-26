@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s00068-022-02185-6",
+  "published": "2022-12-16",
+  "title": "Systemic hemostatic agents initiated in trauma patients in the pre-hospital setting: a systematic review",
+  "authors": "Biffi et al. (2022)",
+  "results": {
+    "trauma-deaths": {
+      "title": "Does tranexamic acid given before hospital reduce deaths after serious injury?",
+      "topic": "Emergency care",
+      "subfield": "2711",
+      "result": "confirmed",
+      "word": "high certainty of evidence",
+      "finding": "With a high certainty of evidence, when compared to placebo TXA reduced mortality at 24 h (relative risk = 0.83, 95% confidence interval = 0.73-0.94) and at 1 month among trauma patients (0.91, 0.85-0.97).",
+      "certainty": "high"
+    }
+  }
+}

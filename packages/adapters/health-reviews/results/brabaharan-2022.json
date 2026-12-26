@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2021.43730",
+  "published": "2022-01-04",
+  "title": "Association of Hormonal Contraceptive Use With Adverse Health Outcomes: An Umbrella Review of Meta-analyses of Randomized Clinical Trials and Cohort Studies",
+  "authors": "Brabaharan et al. (2022)",
+  "results": {
+    "polyps": {
+      "title": "Do hormonal IUDs prevent endometrial polyps in women on tamoxifen?",
+      "topic": "Women's health",
+      "subfield": "2729",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "The association between the use of a levonorgestrel-releasing intrauterine system and reductions in endometrial polyps associated with tamoxifen use (odds ratio [OR], 0.22; 95% CI, 0.13-0.38) was graded as having high-quality evidence, and this evidence ranking was retained in the subgroup analysis.",
+      "certainty": "high"
+    }
+  }
+}

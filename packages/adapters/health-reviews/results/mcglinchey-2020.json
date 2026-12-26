@@ -1,0 +1,17 @@
+{
+  "doi": "10.1136/bmjopen-2019-033642",
+  "published": "2020-02-05",
+  "title": "The effect of rehabilitation interventions on physical function and immobility-related complications in severe stroke: a systematic review",
+  "authors": "McGlinchey et al. (2020)",
+  "results": {
+    "early-mobilization": {
+      "title": "Does getting up within 24 hours after a severe stroke improve recovery?",
+      "topic": "Stroke",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "high-quality evidence",
+      "finding": "There was high-quality evidence that very early mobilisation (ie, mobilisation with 24 hours poststroke) and occupational therapy in care homes were no more effective than usual care.",
+      "certainty": "high"
+    }
+  }
+}

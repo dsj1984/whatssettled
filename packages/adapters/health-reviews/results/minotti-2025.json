@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/s2352-4642(25)00130-0",
+  "published": "2025-05-26",
+  "title": "All-cause mortality and infection-related outcomes of hospital-initiated kangaroo care versus conventional neonatal care for low-birthweight infants: a systematic review and meta-analysis",
+  "authors": "Minotti et al. (2025)",
+  "results": {
+    "infection-deaths": {
+      "title": "Does kangaroo care reduce deaths from infection among babies with a low birth weight?",
+      "topic": "Newborn care",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Kangaroo care was associated with a significant reduction in the odds of sepsis-related or invasive infection-related mortality (OR 0·63 [95% CI 0·47-0·84], I 2 =0%, high-quality evidence), hypothermia (0·28 [0·16-0·46], I 2 =72%, moderate-quality evidence), and apnoea (0·46 [0·25-0·85], I 2 =45%, moderate-quality evidence).",
+      "certainty": "high"
+    }
+  }
+}

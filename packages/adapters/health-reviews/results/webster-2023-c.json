@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015246.pub2",
+  "published": "2023-02-27",
+  "title": "Intratympanic gentamicin for Ménière's disease",
+  "authors": "Webster et al. (2023)",
+  "results": {
+    "menieres-gentamicin": {
+      "title": "Does gentamicin injected into the ear relieve Ménière's disease?",
+      "topic": "Balance and hearing",
+      "subfield": "2733",
+      "result": "stated_open",
+      "word": "very low-certainty",
+      "finding": "Due to the very small numbers of participants in these trials, and concerns over the conduct and reporting of some studies, we considered all the evidence in this review to be very low-certainty.",
+      "certainty": "very low"
+    }
+  }
+}

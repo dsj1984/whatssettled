@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2023.8050",
+  "published": "2023-04-03",
+  "title": "Prehabilitation for Patients Undergoing Orthopedic Surgery: A Systematic Review and Meta-analysis",
+  "authors": "Punnoose et al. (2023)",
+  "results": {
+    "back-pain": {
+      "title": "Does training before lumbar surgery reduce back pain?",
+      "topic": "Surgery",
+      "subfield": "2732",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "In this systematic review and meta-analysis of RCTs, moderate-certainty evidence supported prehabilitation over usual care in improving preoperative function and strength in TKR and HRQOL and muscle strength in THR, high-certainty evidence in reducing back pain, and moderate-certainty evidence in improving HRQOL in lumbar surgery.",
+      "certainty": "high"
+    }
+  }
+}

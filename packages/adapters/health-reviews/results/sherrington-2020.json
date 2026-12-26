@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12966-020-01041-3",
+  "published": "2020-11-26",
+  "title": "Evidence on physical activity and falls prevention for people aged 65+ years: systematic review to inform the WHO guidelines on physical activity and sedentary behaviour",
+  "authors": "Sherrington et al. (2020)",
+  "results": {
+    "falls": {
+      "title": "Does exercise reduce falls in people aged 65 or older?",
+      "topic": "Exercise",
+      "subfield": "2717",
+      "result": "confirmed",
+      "word": "high certainty evidence",
+      "finding": "Exercise reduces the rate of falls by 23% (pooled rate ratio (RaR) 0.77, 95% confidence interval (CI) 0.71 to 0.83, 64 studies, high certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

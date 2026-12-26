@@ -175,6 +175,16 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `bible-places` | One file of OpenBible.info on GitHub | Once a month | Pages for places in the Bible that are not plain to find, positions | Root |
 | `museum-paintings` | The open data of the Met and the National Gallery of Art, in this repository | Copied once | Pages for paintings whose painter is in doubt, positions | Root |
 | `uspstf` | The pages of the US Preventive Services Task Force, about 115 requests | Once a month | Pages for preventive care, by group of people, positions | Root |
+| `health-reviews` | The conclusions of 94 reviews of studies, in this repository | Copied once | Pages for what works in health, positions | Root |
+| `activity-guidelines`, `dietary-guidelines` | The conclusions of the expert panels behind the US guidelines on exercise (2018) and diet (2025), in this repository | Copied once | Pages for what exercise and food do, positions | Root |
+| `ipbes` | The rated statements of the global assessment of nature (2019), in this repository | Copied once | Pages for the state of nature, positions | Root |
+| `epa-lead` | The verdicts of the EPA's assessment of lead (2024), in this repository | Copied once | Pages for what lead does, positions | Root |
+| `epa-iris`, `ntp-carcinogens` | The cancer ratings of two US agencies, in this repository | Copied once | Pages for chemicals that may cause cancer, shared by both, positions | Root |
+| `eu-health-claims` | The EU register of health claims, one file | Once a month | Pages for what a food is said to do, positions | Root |
+| `ema-decisions` | The European Medicines Agency's list of medicines, one file | Once a week | Pages for drugs approved early or turned down in Europe, positions | Root |
+| `clingen-variants` | ClinGen's Evidence Repository, one file | Once a month | Pages for changes in a gene that may cause a disease, positions | Root |
+| `bird-lists` | The comparison of four world lists of birds by the IOC (version 15.2), in this repository | Copied once | Pages for birds, with one position for each list | Root |
+| `marine-species` | Four groups of the World Register of Marine Species, in this repository | Copied once | Pages for sharks, rays, squids and octopuses, positions | Root |
 | `rtaloop` | One page of the RTA List of Open Problems | Once a week | Pages for problems in rewriting, positions | Root |
 | `tlca` | One page of the TLCA List of Open Problems | Once a week | Pages for problems in lambda calculus, positions | Root |
 | `computing-questions` | Wikipedia's list of unsolved problems in computer science, and its category of the same name | Once a week | Pages for open problems of computer science, positions | Root |

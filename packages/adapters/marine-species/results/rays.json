@@ -1,0 +1,6591 @@
+{
+  "105848": {
+    "name": "Pristis pectinata",
+    "kind": "ray",
+    "authority": "Latham, 1794",
+    "family": "Pristidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105849": {
+    "name": "Pristis pristis",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Pristidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105851": {
+    "name": "Dasyatis pastinaca",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105852": {
+    "name": "Dasyatis tortonesei",
+    "kind": "ray",
+    "authority": "Capapé, 1975",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105854": {
+    "name": "Himantura uarnak",
+    "kind": "ray",
+    "authority": "(Gmelin, 1789)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "105856": {
+    "name": "Gymnura altavela",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105858": {
+    "name": "Mobula mobular",
+    "kind": "ray",
+    "authority": "(Bonnaterre, 1788)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105859": {
+    "name": "Mobula tarapacana",
+    "kind": "ray",
+    "authority": "(Philippi, 1892)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105860": {
+    "name": "Myliobatis aquila",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "105862": {
+    "name": "Rhinoptera marginata",
+    "kind": "ray",
+    "authority": "(Geoffroy Saint-Hilaire, 1817)",
+    "family": "Rhinopteridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105863": {
+    "name": "Amblyraja hyperborea",
+    "kind": "ray",
+    "authority": "(Collett, 1879)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105864": {
+    "name": "Amblyraja jenseni",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1950)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105865": {
+    "name": "Amblyraja radiata",
+    "kind": "ray",
+    "authority": "(Donovan, 1808)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105866": {
+    "name": "Bathyraja pallida",
+    "kind": "ray",
+    "authority": "(Forster, 1967)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105867": {
+    "name": "Bathyraja richardsoni",
+    "kind": "ray",
+    "authority": "(Garrick, 1961)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105868": {
+    "name": "Bathyraja spinicauda",
+    "kind": "ray",
+    "authority": "(Jensen, 1914)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105869": {
+    "name": "Dipturus batis",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105871": {
+    "name": "Dipturus nidarosiensis",
+    "kind": "ray",
+    "authority": "(Storm, 1881)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105872": {
+    "name": "Dipturus oxyrinchus",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105873": {
+    "name": "Leucoraja circularis",
+    "kind": "ray",
+    "authority": "(Couch, 1838)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105874": {
+    "name": "Leucoraja fullonica",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105875": {
+    "name": "Leucoraja melitensis",
+    "kind": "ray",
+    "authority": "(Clark, 1926)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105876": {
+    "name": "Leucoraja naevus",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105877": {
+    "name": "Malacoraja kreffti",
+    "kind": "ray",
+    "authority": "(Stehmann, 1978)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "105878": {
+    "name": "Malacoraja spinacidermis",
+    "kind": "ray",
+    "authority": "(Barnard, 1923)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105879": {
+    "name": "Neoraja caerulea",
+    "kind": "ray",
+    "authority": "(Stehmann, 1976)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105881": {
+    "name": "Raja asterias",
+    "kind": "ray",
+    "authority": "Delaroche, 1809",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105883": {
+    "name": "Raja clavata",
+    "kind": "ray",
+    "authority": "Linnaeus, 1758",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105884": {
+    "name": "Raja maderensis",
+    "kind": "ray",
+    "authority": "Lowe, 1838",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105885": {
+    "name": "Raja microocellata",
+    "kind": "ray",
+    "authority": "Montagu, 1818",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105886": {
+    "name": "Raja miraletus",
+    "kind": "ray",
+    "authority": "Linnaeus, 1758",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105887": {
+    "name": "Raja montagui",
+    "kind": "ray",
+    "authority": "Fowler, 1910",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105888": {
+    "name": "Raja polystigma",
+    "kind": "ray",
+    "authority": "Regan, 1923",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105889": {
+    "name": "Raja radula",
+    "kind": "ray",
+    "authority": "Delaroche, 1809",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105890": {
+    "name": "Raja rondeleti",
+    "kind": "ray",
+    "authority": "Bougis, 1959",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105891": {
+    "name": "Raja undulata",
+    "kind": "ray",
+    "authority": "Lacepède, 1802",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105892": {
+    "name": "Rajella bathyphila",
+    "kind": "ray",
+    "authority": "(Holt & Byrne, 1908)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105893": {
+    "name": "Rajella bigelowi",
+    "kind": "ray",
+    "authority": "(Stehmann, 1978)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105894": {
+    "name": "Rajella fyllae",
+    "kind": "ray",
+    "authority": "(Lütken, 1887)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105895": {
+    "name": "Rajella kukujevi",
+    "kind": "ray",
+    "authority": "(Dolganov, 1985)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105896": {
+    "name": "Rostroraja alba",
+    "kind": "ray",
+    "authority": "(Lacepède, 1803)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105898": {
+    "name": "Rhinobatos rhinobatos",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "148846": {
+    "name": "Rhina ancylostomus",
+    "kind": "ray",
+    "authority": "Bloch & Schneider, 1801",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "157866": {
+    "name": "Narcine brasiliensis",
+    "kind": "ray",
+    "authority": "(Olfers, 1831)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158529": {
+    "name": "Gymnura micrura",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158530": {
+    "name": "Mobula hypostoma",
+    "kind": "ray",
+    "authority": "(Bancroft, 1831)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158540": {
+    "name": "Pteroplatytrygon violacea",
+    "kind": "ray",
+    "authority": "(Bonaparte, 1832)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158544": {
+    "name": "Rhinoptera bonasus",
+    "kind": "ray",
+    "authority": "(Mitchill, 1815)",
+    "family": "Rhinopteridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158547": {
+    "name": "Breviraja spinosa",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1950",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158548": {
+    "name": "Dipturus laevis",
+    "kind": "ray",
+    "authority": "(Mitchill, 1818)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158550": {
+    "name": "Fenestraja plutonia",
+    "kind": "ray",
+    "authority": "(Garman, 1881)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158552": {
+    "name": "Leucoraja garmani",
+    "kind": "ray",
+    "authority": "(Whitley, 1939)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158553": {
+    "name": "Leucoraja ocellata",
+    "kind": "ray",
+    "authority": "(Mitchill, 1815)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "158554": {
+    "name": "Malacoraja senta",
+    "kind": "ray",
+    "authority": "(Garman, 1885)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "212250": {
+    "name": "Dasyatis chrysonota",
+    "kind": "ray",
+    "authority": "(Smith, 1828)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "213640": {
+    "name": "Rhinobatos schlegelii",
+    "kind": "ray",
+    "authority": "Müller & Henle, 1841",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "213641": {
+    "name": "Rhinobatos punctifer",
+    "kind": "ray",
+    "authority": "Compagno & Randall, 1987",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "213642": {
+    "name": "Rhinobatos holcorhynchus",
+    "kind": "ray",
+    "authority": "Norman, 1922",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215609": {
+    "name": "Gymnura japonica",
+    "kind": "ray",
+    "authority": "(Temminck & Schlegel, 1850)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215610": {
+    "name": "Gymnura natalensis",
+    "kind": "ray",
+    "authority": "(Gilchrist & Thompson, 1911)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "215611": {
+    "name": "Gymnura poecilura",
+    "kind": "ray",
+    "authority": "(Shaw, 1804)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217374": {
+    "name": "Anoxypristis cuspidata",
+    "kind": "ray",
+    "authority": "(Latham, 1794)",
+    "family": "Pristidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217375": {
+    "name": "Pristis zijsron",
+    "kind": "ray",
+    "authority": "Bleeker, 1851",
+    "family": "Pristidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217378": {
+    "name": "Rhynchobatus djiddensis",
+    "kind": "ray",
+    "authority": "(Forsskål, 1775)",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217379": {
+    "name": "Torpedo fuscomaculata",
+    "kind": "ray",
+    "authority": "Peters, 1855",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217380": {
+    "name": "Torpedo sinuspersici",
+    "kind": "ray",
+    "authority": "Olfers, 1831",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217381": {
+    "name": "Torpedo panthera",
+    "kind": "ray",
+    "authority": "Olfers, 1831",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217383": {
+    "name": "Bathyraja smithii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217384": {
+    "name": "Cruriraja parcomaculata",
+    "kind": "ray",
+    "authority": "(von Bonde & Swart, 1923)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217385": {
+    "name": "Cruriraja andamanica",
+    "kind": "ray",
+    "authority": "(Lloyd, 1909)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217386": {
+    "name": "Cruriraja durbanensis",
+    "kind": "ray",
+    "authority": "(von Bonde & Swart, 1923)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217388": {
+    "name": "Dipturus crosnieri",
+    "kind": "ray",
+    "authority": "(Séret, 1989)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217389": {
+    "name": "Dipturus pullopunctatus",
+    "kind": "ray",
+    "authority": "(Smith, 1964)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "217390": {
+    "name": "Dipturus doutrei",
+    "kind": "ray",
+    "authority": "(Cadenat, 1960)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217391": {
+    "name": "Dipturus stenorhynchus",
+    "kind": "ray",
+    "authority": "(Wallace, 1967)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217392": {
+    "name": "Dipturus springeri",
+    "kind": "ray",
+    "authority": "(Wallace, 1967)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217393": {
+    "name": "Dipturus campbelli",
+    "kind": "ray",
+    "authority": "(Wallace, 1967)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217394": {
+    "name": "Dipturus lanceorostratus",
+    "kind": "ray",
+    "authority": "(Wallace, 1967)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217395": {
+    "name": "Fenestraja maceachrani",
+    "kind": "ray",
+    "authority": "(Séret, 1989)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217396": {
+    "name": "Leucoraja wallacei",
+    "kind": "ray",
+    "authority": "(Hulley, 1970)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217397": {
+    "name": "Leucoraja compagnoi",
+    "kind": "ray",
+    "authority": "(Stehmann, 1995)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217398": {
+    "name": "Neoraja stehmanni",
+    "kind": "ray",
+    "authority": "(Hulley, 1972)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217399": {
+    "name": "Okamejei heemstrai",
+    "kind": "ray",
+    "authority": "(McEachran & Fechhelm, 1982)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217400": {
+    "name": "Raja straeleni",
+    "kind": "ray",
+    "authority": "Poll, 1951",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "217407": {
+    "name": "Rajella leopardus",
+    "kind": "ray",
+    "authority": "(von Bonde & Swart, 1923)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2025-04-03"
+  },
+  "217408": {
+    "name": "Rajella ravidula",
+    "kind": "ray",
+    "authority": "(Hulley, 1970)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217409": {
+    "name": "Rajella caudaspinosa",
+    "kind": "ray",
+    "authority": "(von Bonde & Swart, 1923)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217410": {
+    "name": "Rajella barnardi",
+    "kind": "ray",
+    "authority": "(Norman, 1935)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217411": {
+    "name": "Rajella dissimilis",
+    "kind": "ray",
+    "authority": "(Hulley, 1970)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217413": {
+    "name": "Himantura undulata",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217419": {
+    "name": "Pastinachus sephen",
+    "kind": "ray",
+    "authority": "(Forsskål, 1775)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217422": {
+    "name": "Taeniura lymma",
+    "kind": "ray",
+    "authority": "(Fabricius, 1775)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2024-04-28"
+  },
+  "217424": {
+    "name": "Urogymnus asperrimus",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217426": {
+    "name": "Aetobatus narinari",
+    "kind": "ray",
+    "authority": "(Euphrasen, 1790)",
+    "family": "Aetobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217427": {
+    "name": "Aetomylaeus vespertilio",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217428": {
+    "name": "Aetomylaeus maculatus",
+    "kind": "ray",
+    "authority": "(Gray, 1834)",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217429": {
+    "name": "Rhinoptera javanica",
+    "kind": "ray",
+    "authority": "Müller & Henle, 1841",
+    "family": "Rhinopteridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217430": {
+    "name": "Mobula thurstoni",
+    "kind": "ray",
+    "authority": "(Lloyd, 1908)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217434": {
+    "name": "Mobula eregoodootenkee",
+    "kind": "ray",
+    "authority": "(Bleeker, 1859)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "217436": {
+    "name": "Mobula kuhlii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220089": {
+    "name": "Plesiobatis daviesi",
+    "kind": "ray",
+    "authority": "(Wallace, 1967)",
+    "family": "Plesiobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "220971": {
+    "name": "Heteronarce garmani",
+    "kind": "ray",
+    "authority": "Regan, 1921",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221343": {
+    "name": "Narcine rierai",
+    "kind": "ray",
+    "authority": "(Lloris & Rucabado, 1991)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221344": {
+    "name": "Narke capensis",
+    "kind": "ray",
+    "authority": "(Gmelin, 1789)",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221455": {
+    "name": "Hexatrygon bickelli",
+    "kind": "ray",
+    "authority": "Heemstra & Smith, 1980",
+    "family": "Hexatrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "234586": {
+    "name": "Bathyraja griseocauda",
+    "kind": "ray",
+    "authority": "(Norman, 1937)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "234607": {
+    "name": "Amblyraja georgiana",
+    "kind": "ray",
+    "authority": "(Norman, 1938)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "234675": {
+    "name": "Bathyraja maccaini",
+    "kind": "ray",
+    "authority": "Springer, 1971",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "234763": {
+    "name": "Bathyraja murrayi",
+    "kind": "ray",
+    "authority": "(Günther, 1880)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "234766": {
+    "name": "Amblyraja taaf",
+    "kind": "ray",
+    "authority": "(Meisner, 1987)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "234785": {
+    "name": "Bathyraja irrasa",
+    "kind": "ray",
+    "authority": "Hureau & Ozouf-Costaz, 1980",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "234792": {
+    "name": "Bathyraja meridionalis",
+    "kind": "ray",
+    "authority": "Stehmann, 1987",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "234813": {
+    "name": "Bathyraja eatonii",
+    "kind": "ray",
+    "authority": "(Günther, 1876)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271422": {
+    "name": "Pristis clavata",
+    "kind": "ray",
+    "authority": "Garman, 1906",
+    "family": "Pristidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271433": {
+    "name": "Dasyatis gigantea",
+    "kind": "ray",
+    "authority": "(Lindberg, 1930)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271435": {
+    "name": "Dasyatis hastata",
+    "kind": "ray",
+    "authority": "(DeKay, 1842)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271436": {
+    "name": "Dasyatis hypostigma",
+    "kind": "ray",
+    "authority": "Santos & Carvalho, 2004",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271445": {
+    "name": "Dasyatis marmorata",
+    "kind": "ray",
+    "authority": "(Steindachner, 1892)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "271448": {
+    "name": "Dasyatis multispinosa",
+    "kind": "ray",
+    "authority": "(Tokarev, 1959)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271455": {
+    "name": "Himantura alcockii",
+    "kind": "ray",
+    "authority": "(Annandale, 1909)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271458": {
+    "name": "Himantura fluviatilis",
+    "kind": "ray",
+    "authority": "(Hamilton, 1822)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271460": {
+    "name": "Himantura krempfi",
+    "kind": "ray",
+    "authority": "(Chabanaud, 1923)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271463": {
+    "name": "Himantura microphthalma",
+    "kind": "ray",
+    "authority": "(Chen, 1948)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271466": {
+    "name": "Himantura pareh",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271473": {
+    "name": "Gymnura afuerae",
+    "kind": "ray",
+    "authority": "(Hildebrand, 1946)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271474": {
+    "name": "Gymnura australis",
+    "kind": "ray",
+    "authority": "(Ramsay & Ogilby, 1886)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271475": {
+    "name": "Gymnura bimaculata",
+    "kind": "ray",
+    "authority": "(Norman, 1925)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271476": {
+    "name": "Gymnura crebripunctata",
+    "kind": "ray",
+    "authority": "(Peters, 1869)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271477": {
+    "name": "Gymnura crooki",
+    "kind": "ray",
+    "authority": "Fowler, 1934",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271478": {
+    "name": "Gymnura hirundo",
+    "kind": "ray",
+    "authority": "(Lowe, 1843)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271479": {
+    "name": "Gymnura marmorata",
+    "kind": "ray",
+    "authority": "(Cooper, 1864)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271482": {
+    "name": "Mobula munkiana",
+    "kind": "ray",
+    "authority": "Notarbartolo-di-Sciara, 1987",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271484": {
+    "name": "Myliobatis australis",
+    "kind": "ray",
+    "authority": "MacLeay, 1881",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271485": {
+    "name": "Myliobatis californica",
+    "kind": "ray",
+    "authority": "Gill, 1865",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271486": {
+    "name": "Myliobatis chilensis",
+    "kind": "ray",
+    "authority": "Philippi, 1892",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271487": {
+    "name": "Myliobatis goodei",
+    "kind": "ray",
+    "authority": "Garman, 1885",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271488": {
+    "name": "Myliobatis hamlyni",
+    "kind": "ray",
+    "authority": "Ogilby, 1911",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271489": {
+    "name": "Myliobatis longirostris",
+    "kind": "ray",
+    "authority": "Applegate & Fitch, 1964",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271491": {
+    "name": "Myliobatis tenuicaudatus",
+    "kind": "ray",
+    "authority": "Hector, 1877",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-18"
+  },
+  "271492": {
+    "name": "Myliobatis tobijei",
+    "kind": "ray",
+    "authority": "Bleeker, 1854",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271495": {
+    "name": "Rhinoptera brasiliensis",
+    "kind": "ray",
+    "authority": "Müller, 1836",
+    "family": "Rhinopteridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271496": {
+    "name": "Rhinoptera jayakari",
+    "kind": "ray",
+    "authority": "Boulenger, 1895",
+    "family": "Rhinopteridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271497": {
+    "name": "Rhinoptera neglecta",
+    "kind": "ray",
+    "authority": "Ogilby, 1912",
+    "family": "Rhinopteridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271498": {
+    "name": "Rhinoptera steindachneri",
+    "kind": "ray",
+    "authority": "Evermann & Jenkins, 1891",
+    "family": "Rhinopteridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271500": {
+    "name": "Amblyraja doellojuradoi",
+    "kind": "ray",
+    "authority": "(Pozzi, 1935)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271501": {
+    "name": "Amblyraja frerichsi",
+    "kind": "ray",
+    "authority": "(Krefft, 1968)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271502": {
+    "name": "Amblyraja reversa",
+    "kind": "ray",
+    "authority": "(Lloyd, 1906)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271503": {
+    "name": "Bathyraja abyssicola",
+    "kind": "ray",
+    "authority": "(Gilbert, 1896)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271504": {
+    "name": "Bathyraja aguja",
+    "kind": "ray",
+    "authority": "(Kendall & Radcliffe, 1912)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271505": {
+    "name": "Bathyraja albomaculata",
+    "kind": "ray",
+    "authority": "(Norman, 1937)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271506": {
+    "name": "Bathyraja aleutica",
+    "kind": "ray",
+    "authority": "(Gilbert, 1896)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271507": {
+    "name": "Bathyraja andriashevi",
+    "kind": "ray",
+    "authority": "Dolganov, 1983",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271508": {
+    "name": "Bathyraja bergi",
+    "kind": "ray",
+    "authority": "Dolganov, 1983",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271509": {
+    "name": "Bathyraja brachyurops",
+    "kind": "ray",
+    "authority": "(Fowler, 1910)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271510": {
+    "name": "Bathyraja caeluronigricans",
+    "kind": "ray",
+    "authority": "Ishiyama & Ishihara, 1977",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271511": {
+    "name": "Bathyraja diplotaenia",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1952)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271512": {
+    "name": "Bathyraja fedorovi",
+    "kind": "ray",
+    "authority": "Dolganov, 1983",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271513": {
+    "name": "Bathyraja hesperafricana",
+    "kind": "ray",
+    "authority": "Stehmann, 1995",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271515": {
+    "name": "Bathyraja interrupta",
+    "kind": "ray",
+    "authority": "(Gill & Townsend, 1897)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271516": {
+    "name": "Bathyraja isotrachys",
+    "kind": "ray",
+    "authority": "(Günther, 1877)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271517": {
+    "name": "Bathyraja lindbergi",
+    "kind": "ray",
+    "authority": "Ishiyama & Ishihara, 1977",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271518": {
+    "name": "Bathyraja longicauda",
+    "kind": "ray",
+    "authority": "(de Buen, 1959)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271519": {
+    "name": "Bathyraja macloviana",
+    "kind": "ray",
+    "authority": "(Norman, 1937)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271520": {
+    "name": "Bathyraja maculata",
+    "kind": "ray",
+    "authority": "Ishiyama & Ishihara, 1977",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271521": {
+    "name": "Bathyraja magellanica",
+    "kind": "ray",
+    "authority": "(Philippi, 1902)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271522": {
+    "name": "Bathyraja mariposa",
+    "kind": "ray",
+    "authority": "Stevenson, Orr, Hoff & McEachran, 2004",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271523": {
+    "name": "Bathyraja matsubarai",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1952)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271524": {
+    "name": "Bathyraja minispinosa",
+    "kind": "ray",
+    "authority": "Ishiyama & Ishihara, 1977",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271525": {
+    "name": "Bathyraja multispinis",
+    "kind": "ray",
+    "authority": "(Norman, 1937)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271526": {
+    "name": "Bathyraja notoroensis",
+    "kind": "ray",
+    "authority": "Ishiyama & Ishihara, 1977",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271527": {
+    "name": "Bathyraja papilionifera",
+    "kind": "ray",
+    "authority": "Stehmann, 1985",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271529": {
+    "name": "Bathyraja peruana",
+    "kind": "ray",
+    "authority": "McEachran & Miyake, 1984",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271530": {
+    "name": "Bathyraja pseudoisotrachys",
+    "kind": "ray",
+    "authority": "Ishihara & Ishiyama, 1985",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271531": {
+    "name": "Bathyraja scaphiops",
+    "kind": "ray",
+    "authority": "(Norman, 1937)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271532": {
+    "name": "Bathyraja schroederi",
+    "kind": "ray",
+    "authority": "(Krefft, 1968)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271533": {
+    "name": "Bathyraja shuntovi",
+    "kind": "ray",
+    "authority": "Dolganov, 1985",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271535": {
+    "name": "Bathyraja smirnovi",
+    "kind": "ray",
+    "authority": "(Soldatov & Pavlenko, 1915)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271536": {
+    "name": "Bathyraja spinosissima",
+    "kind": "ray",
+    "authority": "(Beebe & Tee-Van, 1941)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271537": {
+    "name": "Bathyraja trachouros",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1958)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271538": {
+    "name": "Bathyraja trachura",
+    "kind": "ray",
+    "authority": "(Gilbert, 1892)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271539": {
+    "name": "Bathyraja tzinovskii",
+    "kind": "ray",
+    "authority": "Dolganov, 1983",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271540": {
+    "name": "Bathyraja violacea",
+    "kind": "ray",
+    "authority": "(Suvorov, 1935)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271541": {
+    "name": "Dipturus bullisi",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1962)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271542": {
+    "name": "Dipturus chilensis",
+    "kind": "ray",
+    "authority": "(Guichenot, 1848)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "271543": {
+    "name": "Dipturus diehli",
+    "kind": "ray",
+    "authority": "Soto & Mincarone, 2001",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271544": {
+    "name": "Dipturus ecuadoriensis",
+    "kind": "ray",
+    "authority": "(Beebe & Tee-Van, 1941)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271545": {
+    "name": "Dipturus flavirostris",
+    "kind": "ray",
+    "authority": "(Philippi, 1892)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271546": {
+    "name": "Dipturus garricki",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1958)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271547": {
+    "name": "Dipturus gigas",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1958)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271548": {
+    "name": "Dipturus gudgeri",
+    "kind": "ray",
+    "authority": "(Whitley, 1940)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271549": {
+    "name": "Dipturus innominatus",
+    "kind": "ray",
+    "authority": "(Garrick & Paul, 1974)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271550": {
+    "name": "Dipturus johannisdavisi",
+    "kind": "ray",
+    "authority": "(Alcock, 1899)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271551": {
+    "name": "Dipturus kwangtungensis",
+    "kind": "ray",
+    "authority": "(Chu, 1960)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271552": {
+    "name": "Dipturus leptocauda",
+    "kind": "ray",
+    "authority": "(Krefft & Stehmann, 1975)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271553": {
+    "name": "Dipturus macrocauda",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1955)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271554": {
+    "name": "Dipturus mennii",
+    "kind": "ray",
+    "authority": "Gomes & Paragó, 2001",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "271555": {
+    "name": "Dipturus nasutus",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "271556": {
+    "name": "Dipturus olseni",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1951)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271557": {
+    "name": "Dipturus oregoni",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1958)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271560": {
+    "name": "Dipturus teevani",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1951)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271561": {
+    "name": "Dipturus tengu",
+    "kind": "ray",
+    "authority": "(Jordan & Fowler, 1903)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271562": {
+    "name": "Dipturus trachyderma",
+    "kind": "ray",
+    "authority": "(Krefft & Stehmann, 1975)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271563": {
+    "name": "Leucoraja caribbaea",
+    "kind": "ray",
+    "authority": "(McEachran, 1977)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "271564": {
+    "name": "Leucoraja lentiginosa",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1951)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271565": {
+    "name": "Leucoraja leucosticta",
+    "kind": "ray",
+    "authority": "(Stehmann, 1971)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271566": {
+    "name": "Leucoraja virginica",
+    "kind": "ray",
+    "authority": "(McEachran, 1977)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "271567": {
+    "name": "Leucoraja yucatanensis",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1950)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271568": {
+    "name": "Neoraja africana",
+    "kind": "ray",
+    "authority": "(Stehmann & Séret, 1983)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271569": {
+    "name": "Neoraja carolinensis",
+    "kind": "ray",
+    "authority": "McEachran & Stehmann, 1984",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271577": {
+    "name": "Raja herwigi",
+    "kind": "ray",
+    "authority": "Krefft, 1965",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271582": {
+    "name": "Raja rouxi",
+    "kind": "ray",
+    "authority": "Capapé, 1977",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271587": {
+    "name": "Rajella annandalei",
+    "kind": "ray",
+    "authority": "(Weber, 1913)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271588": {
+    "name": "Rajella eisenhardti",
+    "kind": "ray",
+    "authority": "Long & McCosker, 1999",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271589": {
+    "name": "Rajella fuliginea",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1954)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271590": {
+    "name": "Rajella nigerrima",
+    "kind": "ray",
+    "authority": "(de Buen, 1960)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271591": {
+    "name": "Rajella purpuriventralis",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1962)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271592": {
+    "name": "Rajella sadowskii",
+    "kind": "ray",
+    "authority": "(Krefft & Stehmann, 1974)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271593": {
+    "name": "Rhinobatos albomaculatus",
+    "kind": "ray",
+    "authority": "Norman, 1930",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271594": {
+    "name": "Rhinobatos annandalei",
+    "kind": "ray",
+    "authority": "Norman, 1926",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271598": {
+    "name": "Rhinobatos hynnicephalus",
+    "kind": "ray",
+    "authority": "Richardson, 1846",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271599": {
+    "name": "Rhinobatos irvinei",
+    "kind": "ray",
+    "authority": "Norman, 1931",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271601": {
+    "name": "Rhinobatos lionotus",
+    "kind": "ray",
+    "authority": "Norman, 1926",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271603": {
+    "name": "Rhinobatos nudidorsalis",
+    "kind": "ray",
+    "authority": "Last, Compagno & Nakaya, 2004",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271609": {
+    "name": "Rhinobatos sainsburyi",
+    "kind": "ray",
+    "authority": "Last, 2004",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271676": {
+    "name": "Torpedo adenensis",
+    "kind": "ray",
+    "authority": "Carvalho, Stehmann & Manilo, 2002",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271677": {
+    "name": "Torpedo alexandrinsis",
+    "kind": "ray",
+    "authority": "Mazhar, 1987",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271678": {
+    "name": "Torpedo andersoni",
+    "kind": "ray",
+    "authority": "Bullis, 1962",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271679": {
+    "name": "Torpedo bauchotae",
+    "kind": "ray",
+    "authority": "Cadenat, Capapé & Desoutter, 1978",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271682": {
+    "name": "Torpedo mackayana",
+    "kind": "ray",
+    "authority": "Metzelaar, 1919",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271684": {
+    "name": "Torpedo marmorata",
+    "kind": "ray",
+    "authority": "Risso, 1810",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "271689": {
+    "name": "Torpedo suessii",
+    "kind": "ray",
+    "authority": "Steindachner, 1898",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271691": {
+    "name": "Torpedo torpedo",
+    "kind": "ray",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "275385": {
+    "name": "Narcine atzi",
+    "kind": "ray",
+    "authority": "Carvalho & Randall, 2003",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275386": {
+    "name": "Narcine bancroftii",
+    "kind": "ray",
+    "authority": "(Griffith & Smith, 1834)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275387": {
+    "name": "Narcine brevilabiata",
+    "kind": "ray",
+    "authority": "Bessednov, 1966",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275388": {
+    "name": "Narcine brunnea",
+    "kind": "ray",
+    "authority": "Annandale, 1909",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275389": {
+    "name": "Narcine entemedor",
+    "kind": "ray",
+    "authority": "Jordan & Starks, 1895",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275391": {
+    "name": "Narcine insolita",
+    "kind": "ray",
+    "authority": "Carvalho, Séret & Compagno, 2002",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275393": {
+    "name": "Narcine leoparda",
+    "kind": "ray",
+    "authority": "Carvalho, 2001",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275394": {
+    "name": "Narcine lingula",
+    "kind": "ray",
+    "authority": "Richardson, 1846",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275396": {
+    "name": "Narcine oculifera",
+    "kind": "ray",
+    "authority": "Carvalho, Compagno & Mee, 2002",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275397": {
+    "name": "Narcine prodorsalis",
+    "kind": "ray",
+    "authority": "Bessednov, 1966",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275399": {
+    "name": "Narcine timlei",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275410": {
+    "name": "Breviraja claramaculata",
+    "kind": "ray",
+    "authority": "McEachran & Matheson, 1985",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275411": {
+    "name": "Breviraja colesi",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1948",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275412": {
+    "name": "Breviraja mouldi",
+    "kind": "ray",
+    "authority": "McEachran & Matheson, 1995",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275413": {
+    "name": "Breviraja nigriventralis",
+    "kind": "ray",
+    "authority": "McEachran & Matheson, 1985",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275414": {
+    "name": "Fenestraja atripinna",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1950)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275415": {
+    "name": "Fenestraja cubensis",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1950)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275416": {
+    "name": "Fenestraja ishiyamai",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1962)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275417": {
+    "name": "Fenestraja mamillidens",
+    "kind": "ray",
+    "authority": "(Alcock, 1889)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275418": {
+    "name": "Fenestraja sibogae",
+    "kind": "ray",
+    "authority": "(Weber, 1913)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "275419": {
+    "name": "Fenestraja sinusmexicanus",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1950)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277288": {
+    "name": "Cruriraja atlantis",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1948",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277289": {
+    "name": "Cruriraja cadenati",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1962",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277290": {
+    "name": "Cruriraja poeyi",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1948",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277291": {
+    "name": "Cruriraja rugosa",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1958",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277940": {
+    "name": "Anacanthobatis donghaiensis",
+    "kind": "ray",
+    "authority": "(Deng, Xiong & Zhan, 1983)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "277944": {
+    "name": "Anacanthobatis nanhaiensis",
+    "kind": "ray",
+    "authority": "(Meng & Li, 1981)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278217": {
+    "name": "Rhynchobatus australiae",
+    "kind": "ray",
+    "authority": "Whitley, 1939",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278218": {
+    "name": "Rhynchobatus laevis",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278219": {
+    "name": "Rhynchobatus luebberti",
+    "kind": "ray",
+    "authority": "Ehrenbaum, 1915",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "278241": {
+    "name": "Aetobatus flagellum",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Aetobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278243": {
+    "name": "Aetobatus ocellatus",
+    "kind": "ray",
+    "authority": "(Kuhl, 1823)",
+    "family": "Aetobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-08-06"
+  },
+  "278252": {
+    "name": "Pastinachus solocirostris",
+    "kind": "ray",
+    "authority": "Last, Manjaji & Yearsley, 2005",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278300": {
+    "name": "Heteronarce bentuviai",
+    "kind": "ray",
+    "authority": "(Baranes & Randall, 1989)",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278301": {
+    "name": "Heteronarce mollis",
+    "kind": "ray",
+    "authority": "(Lloyd, 1907)",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278302": {
+    "name": "Heteronarce prabhui",
+    "kind": "ray",
+    "authority": "Talwar, 1981",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278474": {
+    "name": "Aetomylaeus milvus",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278475": {
+    "name": "Aetomylaeus nichofii",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278821": {
+    "name": "Narke dipterygia",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278822": {
+    "name": "Narke japonica",
+    "kind": "ray",
+    "authority": "(Temminck & Schlegel, 1850)",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279178": {
+    "name": "Okamejei acutispina",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1958)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279180": {
+    "name": "Okamejei boesemani",
+    "kind": "ray",
+    "authority": "(Ishihara, 1987)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279182": {
+    "name": "Okamejei hollandi",
+    "kind": "ray",
+    "authority": "(Jordan & Richardson, 1909)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279183": {
+    "name": "Okamejei kenojei",
+    "kind": "ray",
+    "authority": "(Bürger in Müller & Henle, 1841)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-10-11"
+  },
+  "279185": {
+    "name": "Okamejei meerdervoortii",
+    "kind": "ray",
+    "authority": "(Bleeker, 1860)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279188": {
+    "name": "Okamejei schmidti",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1958)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279673": {
+    "name": "Aptychotrema rostrata",
+    "kind": "ray",
+    "authority": "(Shaw, 1794)",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279674": {
+    "name": "Aptychotrema timorensis",
+    "kind": "ray",
+    "authority": "Last, 2004",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279675": {
+    "name": "Aptychotrema vincentiana",
+    "kind": "ray",
+    "authority": "(Haacke, 1885)",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279690": {
+    "name": "Arhynchobatis asperrimus",
+    "kind": "ray",
+    "authority": "Waite, 1909",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279816": {
+    "name": "Atlantoraja castelnaui",
+    "kind": "ray",
+    "authority": "(Miranda Ribeiro, 1907)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279817": {
+    "name": "Atlantoraja cyclophora",
+    "kind": "ray",
+    "authority": "(Regan, 1903)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279818": {
+    "name": "Atlantoraja platana",
+    "kind": "ray",
+    "authority": "(Günther, 1880)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279902": {
+    "name": "Benthobatis kreffti",
+    "kind": "ray",
+    "authority": "Rincón, Stehmann & Vooren, 2001",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "279903": {
+    "name": "Benthobatis marcida",
+    "kind": "ray",
+    "authority": "Bean & Weed, 1909",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279904": {
+    "name": "Benthobatis moresbyi",
+    "kind": "ray",
+    "authority": "Alcock, 1898",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279992": {
+    "name": "Brochiraja aenigma",
+    "kind": "ray",
+    "authority": "Last & McEachran, 2006",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279993": {
+    "name": "Brochiraja albilabiata",
+    "kind": "ray",
+    "authority": "Last & McEachran, 2006",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279994": {
+    "name": "Brochiraja asperula",
+    "kind": "ray",
+    "authority": "(Garrick & Paul, 1974)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279995": {
+    "name": "Brochiraja leviveneta",
+    "kind": "ray",
+    "authority": "Last & McEachran, 2006",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279996": {
+    "name": "Brochiraja microspinifera",
+    "kind": "ray",
+    "authority": "Last & McEachran, 2006",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "279997": {
+    "name": "Brochiraja spinifera",
+    "kind": "ray",
+    "authority": "(Garrick & Paul, 1974)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280474": {
+    "name": "Dactylobatus armatus",
+    "kind": "ray",
+    "authority": "Bean & Weed, 1909",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280475": {
+    "name": "Dactylobatus clarkii",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1958)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280549": {
+    "name": "Diplobatis colombiensis",
+    "kind": "ray",
+    "authority": "Fechhelm & McEachran, 1984",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2017-08-17"
+  },
+  "280550": {
+    "name": "Diplobatis guamachensis",
+    "kind": "ray",
+    "authority": "Martín Salazar, 1957",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280551": {
+    "name": "Diplobatis ommata",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1890)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280568": {
+    "name": "Discopyge tschudii",
+    "kind": "ray",
+    "authority": "Heckel, 1846",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "280873": {
+    "name": "Glaucostegus granulatus",
+    "kind": "ray",
+    "authority": "(Cuvier, 1829)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280874": {
+    "name": "Glaucostegus halavi",
+    "kind": "ray",
+    "authority": "(Forsskål, 1775)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280875": {
+    "name": "Glaucostegus typus",
+    "kind": "ray",
+    "authority": "(Anonymous [Bennett], 1830)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "280949": {
+    "name": "Gurgesiella atlantica",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1962)",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280950": {
+    "name": "Gurgesiella dorsalifera",
+    "kind": "ray",
+    "authority": "McEachran & Compagno, 1980",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "280951": {
+    "name": "Gurgesiella furvescens",
+    "kind": "ray",
+    "authority": "de Buen, 1959",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281181": {
+    "name": "Insentiraja subtilispinosa",
+    "kind": "ray",
+    "authority": "(Stehmann, 1989)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281183": {
+    "name": "Irolita waitii",
+    "kind": "ray",
+    "authority": "(McCulloch, 1911)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281797": {
+    "name": "Notoraja ochroderma",
+    "kind": "ray",
+    "authority": "McEachran & Last, 1994",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "281798": {
+    "name": "Notoraja tobitukai",
+    "kind": "ray",
+    "authority": "(Hiyama, 1940)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282180": {
+    "name": "Pavoraja alleni",
+    "kind": "ray",
+    "authority": "McEachran & Fechhelm, 1982",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282181": {
+    "name": "Pavoraja nitida",
+    "kind": "ray",
+    "authority": "(Günther, 1880)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282279": {
+    "name": "Platyrhina sinensis",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Platyrhinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282280": {
+    "name": "Platyrhinoidis triseriata",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1880)",
+    "family": "Platyrhinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282387": {
+    "name": "Psammobatis bergi",
+    "kind": "ray",
+    "authority": "Marini, 1932",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282388": {
+    "name": "Psammobatis extenta",
+    "kind": "ray",
+    "authority": "(Garman, 1913)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282389": {
+    "name": "Psammobatis lentiginosa",
+    "kind": "ray",
+    "authority": "McEachran, 1983",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282390": {
+    "name": "Psammobatis normani",
+    "kind": "ray",
+    "authority": "McEachran, 1983",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282391": {
+    "name": "Psammobatis parvacauda",
+    "kind": "ray",
+    "authority": "McEachran, 1983",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282392": {
+    "name": "Psammobatis rudis",
+    "kind": "ray",
+    "authority": "Günther, 1870",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282393": {
+    "name": "Psammobatis rutrum",
+    "kind": "ray",
+    "authority": "Jordan, 1891",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282394": {
+    "name": "Psammobatis scobina",
+    "kind": "ray",
+    "authority": "(Philippi, 1857)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282471": {
+    "name": "Pseudoraja fischeri",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1954",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282590": {
+    "name": "Rhinoraja kujiensis",
+    "kind": "ray",
+    "authority": "(Tanaka, 1916)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282592": {
+    "name": "Rhinoraja longicauda",
+    "kind": "ray",
+    "authority": "Ishiyama, 1952",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282594": {
+    "name": "Rhinoraja odai",
+    "kind": "ray",
+    "authority": "Ishiyama, 1958",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282619": {
+    "name": "Rioraja agassizii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282916": {
+    "name": "Sympterygia acuta",
+    "kind": "ray",
+    "authority": "Garman, 1877",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282917": {
+    "name": "Sympterygia bonapartii",
+    "kind": "ray",
+    "authority": "Müller & Henle, 1841",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282919": {
+    "name": "Sympterygia lima",
+    "kind": "ray",
+    "authority": "(Poeppig, 1835)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "282938": {
+    "name": "Temera hardwickii",
+    "kind": "ray",
+    "authority": "Gray, 1831",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283060": {
+    "name": "Trygonoptera mucosa",
+    "kind": "ray",
+    "authority": "(Whitley, 1939)",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-08-17"
+  },
+  "283061": {
+    "name": "Trygonoptera ovalis",
+    "kind": "ray",
+    "authority": "Last & Gomon, 1987",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283062": {
+    "name": "Trygonoptera personata",
+    "kind": "ray",
+    "authority": "Last & Gomon, 1987",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283063": {
+    "name": "Trygonoptera testacea",
+    "kind": "ray",
+    "authority": "Müller & Henle, 1841",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283064": {
+    "name": "Trygonorrhina fasciata",
+    "kind": "ray",
+    "authority": "Müller & Henle, 1841",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283076": {
+    "name": "Typhlonarke aysoni",
+    "kind": "ray",
+    "authority": "(Hamilton, 1902)",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283077": {
+    "name": "Typhlonarke tarakea",
+    "kind": "ray",
+    "authority": "Phillipps, 1929",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283084": {
+    "name": "Urobatis concentricus",
+    "kind": "ray",
+    "authority": "Osburn & Nichols, 1916",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283085": {
+    "name": "Urobatis halleri",
+    "kind": "ray",
+    "authority": "(Cooper, 1863)",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "283086": {
+    "name": "Urobatis jamaicensis",
+    "kind": "ray",
+    "authority": "(Cuvier, 1816)",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283087": {
+    "name": "Urobatis maculatus",
+    "kind": "ray",
+    "authority": "Garman, 1913",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-14"
+  },
+  "283088": {
+    "name": "Urobatis marmoratus",
+    "kind": "ray",
+    "authority": "(Philippi, 1892)",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283089": {
+    "name": "Urobatis tumbesensis",
+    "kind": "ray",
+    "authority": "(Chirichigno F. & McEachran, 1979)",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-08-03"
+  },
+  "283093": {
+    "name": "Urolophus aurantiacus",
+    "kind": "ray",
+    "authority": "Müller & Henle, 1841",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283094": {
+    "name": "Urolophus bucculentus",
+    "kind": "ray",
+    "authority": "MacLeay, 1884",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283095": {
+    "name": "Urolophus circularis",
+    "kind": "ray",
+    "authority": "McKay, 1966",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283096": {
+    "name": "Urolophus cruciatus",
+    "kind": "ray",
+    "authority": "(Lacepède, 1804)",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283097": {
+    "name": "Urolophus deforgesi",
+    "kind": "ray",
+    "authority": "Séret & Last, 2003",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283098": {
+    "name": "Urolophus expansus",
+    "kind": "ray",
+    "authority": "McCulloch, 1916",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283099": {
+    "name": "Urolophus flavomosaicus",
+    "kind": "ray",
+    "authority": "Last & Gomon, 1987",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283100": {
+    "name": "Urolophus gigas",
+    "kind": "ray",
+    "authority": "Scott, 1954",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283101": {
+    "name": "Urolophus javanicus",
+    "kind": "ray",
+    "authority": "(Martens, 1864)",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283102": {
+    "name": "Urolophus kaianus",
+    "kind": "ray",
+    "authority": "Günther, 1880",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283103": {
+    "name": "Urolophus lobatus",
+    "kind": "ray",
+    "authority": "McKay, 1966",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283104": {
+    "name": "Urolophus mitosis",
+    "kind": "ray",
+    "authority": "Last & Gomon, 1987",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283105": {
+    "name": "Urolophus neocaledoniensis",
+    "kind": "ray",
+    "authority": "Séret & Last, 2003",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283106": {
+    "name": "Urolophus orarius",
+    "kind": "ray",
+    "authority": "Last & Gomon, 1987",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283107": {
+    "name": "Urolophus papilio",
+    "kind": "ray",
+    "authority": "Séret & Last, 2003",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283108": {
+    "name": "Urolophus paucimaculatus",
+    "kind": "ray",
+    "authority": "Dixon, 1969",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283109": {
+    "name": "Urolophus piperatus",
+    "kind": "ray",
+    "authority": "Séret & Last, 2003",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283110": {
+    "name": "Urolophus sufflavus",
+    "kind": "ray",
+    "authority": "Whitley, 1929",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283111": {
+    "name": "Urolophus viridis",
+    "kind": "ray",
+    "authority": "McCulloch, 1916",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283112": {
+    "name": "Urolophus westraliensis",
+    "kind": "ray",
+    "authority": "Last & Gomon, 1987",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283113": {
+    "name": "Urotrygon aspidura",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1882)",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283114": {
+    "name": "Urotrygon caudispinosus",
+    "kind": "ray",
+    "authority": "Hildebrand, 1946",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283115": {
+    "name": "Urotrygon chilensis",
+    "kind": "ray",
+    "authority": "(Günther, 1872)",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283116": {
+    "name": "Urotrygon cimar",
+    "kind": "ray",
+    "authority": "López S. & Bussing, 1998",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283117": {
+    "name": "Urotrygon microphthalmum",
+    "kind": "ray",
+    "authority": "Delsman, 1941",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283118": {
+    "name": "Urotrygon munda",
+    "kind": "ray",
+    "authority": "Gill, 1863",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283119": {
+    "name": "Urotrygon nana",
+    "kind": "ray",
+    "authority": "Miyake & McEachran, 1988",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283120": {
+    "name": "Urotrygon peruanus",
+    "kind": "ray",
+    "authority": "Hildebrand, 1946",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283121": {
+    "name": "Urotrygon reticulata",
+    "kind": "ray",
+    "authority": "Miyake & McEachran, 1988",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283122": {
+    "name": "Urotrygon rogersi",
+    "kind": "ray",
+    "authority": "(Jordan & Starks, 1895)",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283123": {
+    "name": "Urotrygon serrula",
+    "kind": "ray",
+    "authority": "Hildebrand, 1946",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283124": {
+    "name": "Urotrygon simulatrix",
+    "kind": "ray",
+    "authority": "Miyake & McEachran, 1988",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283125": {
+    "name": "Urotrygon venezuelae",
+    "kind": "ray",
+    "authority": "Schultz, 1949",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283210": {
+    "name": "Zanobatus schoenleinii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Zanobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283212": {
+    "name": "Zapteryx brevirostris",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283213": {
+    "name": "Zapteryx exasperata",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1880)",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "283214": {
+    "name": "Zapteryx xyster",
+    "kind": "ray",
+    "authority": "Jordan & Evermann, 1896",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "298783": {
+    "name": "Himantura fava",
+    "kind": "ray",
+    "authority": "(Annandale, 1909)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "298785": {
+    "name": "Himantura marginata",
+    "kind": "ray",
+    "authority": "(Blyth, 1860)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "298791": {
+    "name": "Gymnura tentaculata",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "298793": {
+    "name": "Gymnura zonurus",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-08-17"
+  },
+  "298828": {
+    "name": "Bathyraja kincaidii",
+    "kind": "ray",
+    "authority": "(Garman, 1908)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-04-25"
+  },
+  "298829": {
+    "name": "Bathyraja microtrachys",
+    "kind": "ray",
+    "authority": "(Osburn & Nichols, 1916)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2023-12-05"
+  },
+  "298834": {
+    "name": "Bathyraja taranetzi",
+    "kind": "ray",
+    "authority": "(Dolganov, 1983)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-03"
+  },
+  "298995": {
+    "name": "Raja pita",
+    "kind": "ray",
+    "authority": "Fricke & Al-Hassan, 1995",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-06"
+  },
+  "314648": {
+    "name": "Hypnos monopterygius",
+    "kind": "ray",
+    "authority": "(Shaw, 1795)",
+    "family": "Hypnidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2009-06-15"
+  },
+  "315723": {
+    "name": "Sympterygia brevicaudata",
+    "kind": "ray",
+    "authority": "(Cope, 1877)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "316399": {
+    "name": "Arctoraja simoterus",
+    "kind": "ray",
+    "authority": "(Ishiyama, 1967)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2008-02-28"
+  },
+  "316573": {
+    "name": "Bathytoshia brevicaudata",
+    "kind": "ray",
+    "authority": "(Hutton, 1875)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-04-23"
+  },
+  "321650": {
+    "name": "Springeria folirostris",
+    "kind": "ray",
+    "authority": "Bigelow & Schroeder, 1951",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2019-10-21"
+  },
+  "321911": {
+    "name": "Tetronarce nobiliana",
+    "kind": "ray",
+    "authority": "(Bonaparte, 1835)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2015-04-27"
+  },
+  "321912": {
+    "name": "Tetronarce puelcha",
+    "kind": "ray",
+    "authority": "(Lahille, 1926)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2015-04-27"
+  },
+  "367293": {
+    "name": "Narcine maculata",
+    "kind": "ray",
+    "authority": "(Shaw, 1804)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "367297": {
+    "name": "Raja brachyura",
+    "kind": "ray",
+    "authority": "Lafont, 1871",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "388404": {
+    "name": "Benthobatis yangi",
+    "kind": "ray",
+    "authority": "Carvalho, Compagno & Ebert, 2003",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "388675": {
+    "name": "Bathyraja cousseauae",
+    "kind": "ray",
+    "authority": "Díaz de Astarloa & Mabragaña, 2004",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "389265": {
+    "name": "Malacoraja obscura",
+    "kind": "ray",
+    "authority": "Carvalho, Gomes & Gadig, 2005",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "390098": {
+    "name": "Rhinobatos jimbaranensis",
+    "kind": "ray",
+    "authority": "Last, White & Fahmi, 2006",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "390099": {
+    "name": "Rhinobatos penggali",
+    "kind": "ray",
+    "authority": "Last, White & Fahmi, 2006",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "390271": {
+    "name": "Urolophus kapalensis",
+    "kind": "ray",
+    "authority": "Yearsley & Last, 2006",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "390371": {
+    "name": "Notoraja hirticauda",
+    "kind": "ray",
+    "authority": "Last & McEachran, 2006",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-16"
+  },
+  "398282": {
+    "name": "Electrolux addisoni",
+    "kind": "ray",
+    "authority": "Compagno & Heemstra, 2007",
+    "family": "Narkidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398283": {
+    "name": "Rhynchobatus palpebratus",
+    "kind": "ray",
+    "authority": "Compagno & Last, 2008",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398284": {
+    "name": "Bathyraja ishiharai",
+    "kind": "ray",
+    "authority": "Stehmann, 2005",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398285": {
+    "name": "Bathyraja tunae",
+    "kind": "ray",
+    "authority": "Stehmann, 2005",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398286": {
+    "name": "Dentiraja flindersi",
+    "kind": "ray",
+    "authority": "Last & Gledhill, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "398287": {
+    "name": "Dipturus acrobelus",
+    "kind": "ray",
+    "authority": "Last, White & Pogonoski, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398288": {
+    "name": "Dipturus apricus",
+    "kind": "ray",
+    "authority": "Last, White & Pogonoski, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398289": {
+    "name": "Dipturus argentinensis",
+    "kind": "ray",
+    "authority": "Díaz de Astarloa, Mabragaña, Hanner & Figueroa, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398291": {
+    "name": "Dipturus canutus",
+    "kind": "ray",
+    "authority": "Last, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398298": {
+    "name": "Dipturus melanospilus",
+    "kind": "ray",
+    "authority": "Last, White & Pogonoski, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398300": {
+    "name": "Dipturus queenslandicus",
+    "kind": "ray",
+    "authority": "Last, White & Pogonoski, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398301": {
+    "name": "Dipturus wengi",
+    "kind": "ray",
+    "authority": "Séret & Last, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398303": {
+    "name": "Dipturus wuhanlingi",
+    "kind": "ray",
+    "authority": "Jeong & Nakabo, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398304": {
+    "name": "Irolita westraliensis",
+    "kind": "ray",
+    "authority": "Last & Gledhill, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398305": {
+    "name": "Leucoraja pristispina",
+    "kind": "ray",
+    "authority": "Last, Stehmann & Séret, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398306": {
+    "name": "Neoraja iberica",
+    "kind": "ray",
+    "authority": "Stehmann, Séret, Costa & Baro, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398307": {
+    "name": "Notoraja azurea",
+    "kind": "ray",
+    "authority": "McEachran & Last, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398308": {
+    "name": "Notoraja lira",
+    "kind": "ray",
+    "authority": "McEachran & Last, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398309": {
+    "name": "Notoraja sticta",
+    "kind": "ray",
+    "authority": "McEachran & Last, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398310": {
+    "name": "Okamejei arafurensis",
+    "kind": "ray",
+    "authority": "Last & Gledhill, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398311": {
+    "name": "Okamejei leptoura",
+    "kind": "ray",
+    "authority": "Last & Gledhill, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-08-17"
+  },
+  "398312": {
+    "name": "Okamejei mengae",
+    "kind": "ray",
+    "authority": "Jeong, Nakabo & Wu, 2007",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398313": {
+    "name": "Pavoraja arenaria",
+    "kind": "ray",
+    "authority": "Last, Mallick & Yearsley, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398314": {
+    "name": "Pavoraja mosaica",
+    "kind": "ray",
+    "authority": "Last, Mallick & Yearsley, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398315": {
+    "name": "Pavoraja pseudonitida",
+    "kind": "ray",
+    "authority": "Last, Mallick & Yearsley, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398316": {
+    "name": "Pavoraja umbrosa",
+    "kind": "ray",
+    "authority": "Last, Mallick & Yearsley, 2008",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398318": {
+    "name": "Rajella challengeri",
+    "kind": "ray",
+    "authority": "Last & Stehmann, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398320": {
+    "name": "Sinobatis borneensis",
+    "kind": "ray",
+    "authority": "(Chan, 1965)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398321": {
+    "name": "Sinobatis bulbicauda",
+    "kind": "ray",
+    "authority": "Last & Séret, 2008",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398322": {
+    "name": "Sinobatis caerulea",
+    "kind": "ray",
+    "authority": "Last & Séret, 2008",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398323": {
+    "name": "Sinobatis filicauda",
+    "kind": "ray",
+    "authority": "Last & Séret, 2008",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398324": {
+    "name": "Sinobatis melanosoma",
+    "kind": "ray",
+    "authority": "(Chan, 1965)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398328": {
+    "name": "Himantura leoparda",
+    "kind": "ray",
+    "authority": "Manjaji-Matsumoto & Last, 2008",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398329": {
+    "name": "Neotrygon annotata",
+    "kind": "ray",
+    "authority": "(Last, 1987)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398330": {
+    "name": "Neotrygon kuhlii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398331": {
+    "name": "Neotrygon leylandi",
+    "kind": "ray",
+    "authority": "(Last, 1987)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398332": {
+    "name": "Neotrygon picta",
+    "kind": "ray",
+    "authority": "Last & White, 2008",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398333": {
+    "name": "Trygonoptera galba",
+    "kind": "ray",
+    "authority": "Last & Yearsley, 2008",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398334": {
+    "name": "Trygonoptera imitata",
+    "kind": "ray",
+    "authority": "Yearsley, Last & Gomon, 2008",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "399668": {
+    "name": "Diplobatis picta",
+    "kind": "ray",
+    "authority": "Palmer, 1950",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "399783": {
+    "name": "Myliobatis freminvillei",
+    "kind": "ray",
+    "authority": "Lesueur, 1824",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "474891": {
+    "name": "Discopyge castelloi",
+    "kind": "ray",
+    "authority": "Menni, Rincón & García, 2008",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2013-01-08"
+  },
+  "474892": {
+    "name": "Notoraja sapphira",
+    "kind": "ray",
+    "authority": "Séret & Last, 2009",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "711846": {
+    "name": "Dipturus intermedius",
+    "kind": "ray",
+    "authority": "(Parnell, 1837)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "711847": {
+    "name": "Dipturus flossada",
+    "kind": "ray",
+    "authority": "(Risso, 1827)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "taxon inquirendum",
+    "updated": "2024-10-31"
+  },
+  "712386": {
+    "name": "Platyrhina hyugaensis",
+    "kind": "ray",
+    "authority": "Iwatsuki, Miyamoto & Nakaya, 2011",
+    "family": "Platyrhinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712387": {
+    "name": "Platyrhina tangi",
+    "kind": "ray",
+    "authority": "Iwatsuki, Zhang & Nakaya, 2011",
+    "family": "Platyrhinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712388": {
+    "name": "Rhynchobatus springeri",
+    "kind": "ray",
+    "authority": "Compagno & Last, 2010",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712389": {
+    "name": "Bathyraja leucomelanos",
+    "kind": "ray",
+    "authority": "Iglésias & Lévy-Hartmann, 2012",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712390": {
+    "name": "Bathyraja panthera",
+    "kind": "ray",
+    "authority": "Orr, Stevenson, Hoff, Spies & McEachran, 2011",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712391": {
+    "name": "Brochiraja heuresa",
+    "kind": "ray",
+    "authority": "Last & Séret, 2012",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712392": {
+    "name": "Brochiraja vittacauda",
+    "kind": "ray",
+    "authority": "Last & Séret, 2012",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712393": {
+    "name": "Insentiraja laxipella",
+    "kind": "ray",
+    "authority": "(Yearsley & Last, 1992)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712394": {
+    "name": "Cruriraja hulleyi",
+    "kind": "ray",
+    "authority": "Aschliman, Ebert & Compagno, 2010",
+    "family": "Gurgesiellidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712395": {
+    "name": "Dentiraja lemprieri",
+    "kind": "ray",
+    "authority": "(Richardson, 1845)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712397": {
+    "name": "Hongeo koreanus",
+    "kind": "ray",
+    "authority": "(Jeong & Nakabo, 1997)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-06"
+  },
+  "712398": {
+    "name": "Okamejei cairae",
+    "kind": "ray",
+    "authority": "Last, Fahmi & Ishihara, 2010",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712402": {
+    "name": "Neotrygon ningalooensis",
+    "kind": "ray",
+    "authority": "Last, White & Puckridge, 2010",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712404": {
+    "name": "Pastinachus gracilicaudus",
+    "kind": "ray",
+    "authority": "Last & Manjaji-Matsumoto, 2010",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712954": {
+    "name": "Glaucostegus thouin",
+    "kind": "ray",
+    "authority": "(Anonymous [Lacepède], 1798)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "712958": {
+    "name": "Spiniraja whitleyi",
+    "kind": "ray",
+    "authority": "(Iredale, 1938)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2020-04-23"
+  },
+  "712972": {
+    "name": "Taeniurops meyeni",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2024-06-19"
+  },
+  "712980": {
+    "name": "Aetobatus laticeps",
+    "kind": "ray",
+    "authority": "Gill, 1865",
+    "family": "Aetobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-04-23"
+  },
+  "835027": {
+    "name": "Myliobatis ridens",
+    "kind": "ray",
+    "authority": "Ruocco, Lucifora, Díaz de Astarloa, Mabragaña & Delpiani, 2012",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "835028": {
+    "name": "Notoraja alisae",
+    "kind": "ray",
+    "authority": "Séret & Last, 2012",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "835029": {
+    "name": "Notoraja fijiensis",
+    "kind": "ray",
+    "authority": "Séret & Last, 2012",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "835030": {
+    "name": "Notoraja longiventralis",
+    "kind": "ray",
+    "authority": "Séret & Last, 2012",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "835151": {
+    "name": "Himantura tutul",
+    "kind": "ray",
+    "authority": "Borsa, Durand, Shen, Alyza, Solihin & Berrebi, 2013",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "835213": {
+    "name": "Rajella paucispinosa",
+    "kind": "ray",
+    "authority": "Weigmann, Stehmann & Thiel, 2014",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "835214": {
+    "name": "Rhinobatos whitei",
+    "kind": "ray",
+    "authority": "Last, Corrigan & Naylor, 2014",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "835219": {
+    "name": "Notoraja inusitata",
+    "kind": "ray",
+    "authority": "Séret & Last, 2012",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2019-10-25"
+  },
+  "835220": {
+    "name": "Dipturus amphispinus",
+    "kind": "ray",
+    "authority": "Last & Alava, 2013",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "835221": {
+    "name": "Pastinachus stellurostris",
+    "kind": "ray",
+    "authority": "Last, Fahmi & Naylor, 2010",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-04"
+  },
+  "835222": {
+    "name": "Aetobatus narutobiei",
+    "kind": "ray",
+    "authority": "White, Furumitsu & Yamaguchi, 2013",
+    "family": "Aetobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "835223": {
+    "name": "Heliotrygon gomesi",
+    "kind": "ray",
+    "authority": "Carvalho & Lovejoy, 2011",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2015-03-02"
+  },
+  "835224": {
+    "name": "Heliotrygon rosai",
+    "kind": "ray",
+    "authority": "Carvalho & Lovejoy, 2011",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-08-17"
+  },
+  "835226": {
+    "name": "Plesiotrygon nana",
+    "kind": "ray",
+    "authority": "Carvalho & Ragno, 2011",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2015-03-02"
+  },
+  "835227": {
+    "name": "Potamotrygon amandae",
+    "kind": "ray",
+    "authority": "Loboda & Carvalho, 2013",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-08-17"
+  },
+  "835228": {
+    "name": "Potamotrygon boesemani",
+    "kind": "ray",
+    "authority": "Rosa, Carvalho & Almeida Wanderley, 2008",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2015-03-02"
+  },
+  "835229": {
+    "name": "Potamotrygon limai",
+    "kind": "ray",
+    "authority": "Fontenelle, Da Silva & Carvalho, 2014",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "835230": {
+    "name": "Potamotrygon pantanensis",
+    "kind": "ray",
+    "authority": "Loboda & Carvalho, 2013",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-08-17"
+  },
+  "835231": {
+    "name": "Potamotrygon tatianae",
+    "kind": "ray",
+    "authority": "Silva & Carvalho, 2011",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2015-03-02"
+  },
+  "835232": {
+    "name": "Potamotrygon tigrina",
+    "kind": "ray",
+    "authority": "Carvalho, Sabaj Pérez & Lovejoy, 2011",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2015-03-02"
+  },
+  "835233": {
+    "name": "Rhynchobatus immaculatus",
+    "kind": "ray",
+    "authority": "Last, ho & Chen, 2013",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2022-05-31"
+  },
+  "845703": {
+    "name": "Tetronarce californica",
+    "kind": "ray",
+    "authority": "(Ayres, 1855)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2020-10-01"
+  },
+  "845704": {
+    "name": "Tetronarce fairchildi",
+    "kind": "ray",
+    "authority": "(Hutton, 1872)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2020-10-23"
+  },
+  "845705": {
+    "name": "Tetronarce formosa",
+    "kind": "ray",
+    "authority": "(Haas & Ebert, 2006)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "845706": {
+    "name": "Tetronarce macneilli",
+    "kind": "ray",
+    "authority": "(Whitley, 1932)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "845707": {
+    "name": "Tetronarce peruana",
+    "kind": "ray",
+    "authority": "(Chirichigno F., 1963)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "845708": {
+    "name": "Tetronarce tokionis",
+    "kind": "ray",
+    "authority": "(Tanaka, 1908)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-08-05"
+  },
+  "845709": {
+    "name": "Tetronarce tremens",
+    "kind": "ray",
+    "authority": "(de Buen, 1959)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "871951": {
+    "name": "Aetomylaeus bovinus",
+    "kind": "ray",
+    "authority": "(Geoffroy Saint-Hilaire, 1817)",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2016-03-16"
+  },
+  "871953": {
+    "name": "Acroteriobatus annulatus",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "881606": {
+    "name": "Potamotrygon magdalenae",
+    "kind": "ray",
+    "authority": "(Duméril, 1865)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2016-07-15"
+  },
+  "881721": {
+    "name": "Potamotrygon constellata",
+    "kind": "ray",
+    "authority": "(Vaillant, 1880)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-17"
+  },
+  "882142": {
+    "name": "Potamotrygon motoro",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-17"
+  },
+  "882205": {
+    "name": "Potamotrygon orbignyi",
+    "kind": "ray",
+    "authority": "(Castelnau, 1855)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-17"
+  },
+  "989371": {
+    "name": "Urogymnus granulatus",
+    "kind": "ray",
+    "authority": "(Macleay, 1883)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-04-13"
+  },
+  "1006775": {
+    "name": "Sinobatis kotlyari",
+    "kind": "ray",
+    "authority": "Stehmann & Weigmann, 2016",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006793": {
+    "name": "Urogymnus acanthobothrium",
+    "kind": "ray",
+    "authority": "Last, White & Kyne, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006795": {
+    "name": "Himantura australis",
+    "kind": "ray",
+    "authority": "Last, White & Naylor, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1006797": {
+    "name": "Raja parva",
+    "kind": "ray",
+    "authority": "Last & Séret, 2016",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006801": {
+    "name": "Sinobatis brevicauda",
+    "kind": "ray",
+    "authority": "Weigmann & Stehmann, 2016",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006825": {
+    "name": "Urobatis pardalis",
+    "kind": "ray",
+    "authority": "Del Moral-Flores, Angula, López & Bussing, 2015",
+    "family": "Urotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006868": {
+    "name": "Tetronarce cowleyi",
+    "kind": "ray",
+    "authority": "Ebert, Haas & de Carvalho, 2015",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1006884": {
+    "name": "Aetomylaeus caeruleofasciatus",
+    "kind": "ray",
+    "authority": "White, Last & Baje, 2015",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-03"
+  },
+  "1007554": {
+    "name": "Makararaja chindwinensis",
+    "kind": "ray",
+    "authority": "Roberts, 2007",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-05"
+  },
+  "1007750": {
+    "name": "Potamotrygon yepezi",
+    "kind": "ray",
+    "authority": "Castex & Castello, 1970",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-10"
+  },
+  "1009023": {
+    "name": "Potamotrygon marinae",
+    "kind": "ray",
+    "authority": "Deynat, 2006",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-05"
+  },
+  "1011468": {
+    "name": "Urogymnus polylepis",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-06"
+  },
+  "1011629": {
+    "name": "Plesiotrygon iwamae",
+    "kind": "ray",
+    "authority": "Rosa, Castello & Thorson, 1987",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-06"
+  },
+  "1011768": {
+    "name": "Potamotrygon leopoldi",
+    "kind": "ray",
+    "authority": "Castex & Castello, 1970",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-10"
+  },
+  "1011795": {
+    "name": "Telatrygon acutirostra",
+    "kind": "ray",
+    "authority": "(Nishida & Nakaya, 1988)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1011972": {
+    "name": "Tetronarce microdiscus",
+    "kind": "ray",
+    "authority": "(Parin & Kotlyar, 1985)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1011973": {
+    "name": "Tetronarce semipelagica",
+    "kind": "ray",
+    "authority": "(Parin & Kotlyar, 1985)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1012270": {
+    "name": "Sinobatis stenosoma",
+    "kind": "ray",
+    "authority": "(Li & Hu, 1982)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1012968": {
+    "name": "Acroteriobatus variegatus",
+    "kind": "ray",
+    "authority": "(Nair & Lal Mohan, 1973)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-07"
+  },
+  "1013265": {
+    "name": "Potamotrygon falkneri",
+    "kind": "ray",
+    "authority": "Castex & Maciel, 1963",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-10"
+  },
+  "1013325": {
+    "name": "Indobatis ori",
+    "kind": "ray",
+    "authority": "(Wallace, 1967)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1013515": {
+    "name": "Potamotrygon schuhmacheri",
+    "kind": "ray",
+    "authority": "Castex, 1964",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-10"
+  },
+  "1013687": {
+    "name": "Telatrygon zugei",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-10"
+  },
+  "1013898": {
+    "name": "Potamotrygon schroederi",
+    "kind": "ray",
+    "authority": "Fernández-Yépez, 1958",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-10"
+  },
+  "1014676": {
+    "name": "Potamotrygon brachyura",
+    "kind": "ray",
+    "authority": "(Günther, 1880)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-17"
+  },
+  "1014949": {
+    "name": "Dentiraja cerva",
+    "kind": "ray",
+    "authority": "(Whitley, 1939)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1015739": {
+    "name": "Beringraja pulchra",
+    "kind": "ray",
+    "authority": "(Liu, 1932)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1016062": {
+    "name": "Glaucostegus cemiculus",
+    "kind": "ray",
+    "authority": "(Geoffroy Saint-Hilaire, 1817)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "1016263": {
+    "name": "Acroteriobatus zanzibarensis",
+    "kind": "ray",
+    "authority": "(Norman, 1926)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-13"
+  },
+  "1016275": {
+    "name": "Acroteriobatus ocellatus",
+    "kind": "ray",
+    "authority": "(Norman, 1926)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-13"
+  },
+  "1016293": {
+    "name": "Acroteriobatus leucospilus",
+    "kind": "ray",
+    "authority": "(Norman, 1926)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-13"
+  },
+  "1016599": {
+    "name": "Anacanthobatis marmorata",
+    "kind": "ray",
+    "authority": "(von Bonde & Swart, 1923)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-14"
+  },
+  "1017360": {
+    "name": "Potamotrygon scobina",
+    "kind": "ray",
+    "authority": "Garman, 1913",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-14"
+  },
+  "1017389": {
+    "name": "Bathytoshia centroura",
+    "kind": "ray",
+    "authority": "(Mitchill, 1815)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-14"
+  },
+  "1017391": {
+    "name": "Potamotrygon signata",
+    "kind": "ray",
+    "authority": "Garman, 1913",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-14"
+  },
+  "1017392": {
+    "name": "Potamotrygon humerosa",
+    "kind": "ray",
+    "authority": "Garman, 1913",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-14"
+  },
+  "1017854": {
+    "name": "Dentiraja polyommata",
+    "kind": "ray",
+    "authority": "(Ogilby, 1910)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1018707": {
+    "name": "Bathytoshia lata",
+    "kind": "ray",
+    "authority": "(Garman, 1880)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "1019159": {
+    "name": "Rajella lintea",
+    "kind": "ray",
+    "authority": "(Fries, 1838)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-17"
+  },
+  "1019180": {
+    "name": "Aetomylaeus asperrimus",
+    "kind": "ray",
+    "authority": "(Gilbert, 1898)",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-07-17"
+  },
+  "1019871": {
+    "name": "Dentiraja australis",
+    "kind": "ray",
+    "authority": "(Macleay, 1884)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2020-12-16"
+  },
+  "1019891": {
+    "name": "Pastinachus ater",
+    "kind": "ray",
+    "authority": "(Macleay, 1883)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "1020469": {
+    "name": "Trygonorrhina dumerilii",
+    "kind": "ray",
+    "authority": "(Castelnau, 1873)",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-18"
+  },
+  "1021330": {
+    "name": "Beringraja binoculata",
+    "kind": "ray",
+    "authority": "(Girard, 1855)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-07-19"
+  },
+  "1022262": {
+    "name": "Acroteriobatus blochii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-19"
+  },
+  "1022265": {
+    "name": "Glaucostegus obtusus",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "1022437": {
+    "name": "Platyrhina psomadakisi",
+    "kind": "ray",
+    "authority": "White & Last, 2016",
+    "family": "Platyrhinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2017-07-20"
+  },
+  "1022438": {
+    "name": "Rhinobatos borneensis",
+    "kind": "ray",
+    "authority": "Last, Séret & Naylor, 2016",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-20"
+  },
+  "1022440": {
+    "name": "Acroteriobatus omanensis",
+    "kind": "ray",
+    "authority": "Last, Henderson & Naylor, 2016",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-20"
+  },
+  "1022441": {
+    "name": "Rhynchobatus cooki",
+    "kind": "ray",
+    "authority": "Last, Kyne & Compagno, 2016",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-07-20"
+  },
+  "1022993": {
+    "name": "Paratrygon aiereba",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-17"
+  },
+  "1026118": {
+    "name": "Mobula birostris",
+    "kind": "ray",
+    "authority": "(Walbaum, 1792)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-23"
+  },
+  "1042728": {
+    "name": "Maculabatis ambigua",
+    "kind": "ray",
+    "authority": "Last, Bogorodsky & Alpermann, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042747": {
+    "name": "Maculabatis arabica",
+    "kind": "ray",
+    "authority": "Manjaji-Matsumoto & Last, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042748": {
+    "name": "Maculabatis bineeshi",
+    "kind": "ray",
+    "authority": "Manjaji-Matsumoto & Last, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042796": {
+    "name": "Rhinobatos austini",
+    "kind": "ray",
+    "authority": "Ebert & Gon, 2017",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042802": {
+    "name": "Notoraja sereti",
+    "kind": "ray",
+    "authority": "White, Last & Mana, 2017",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042822": {
+    "name": "Brevitrygon heterura",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042823": {
+    "name": "Brevitrygon imbricata",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "1042825": {
+    "name": "Brevitrygon javaensis",
+    "kind": "ray",
+    "authority": "(Last & White, 2013)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042826": {
+    "name": "Brevitrygon walga",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042836": {
+    "name": "Fontitrygon colarensis",
+    "kind": "ray",
+    "authority": "(Santos, Gomes & Charvet-Almeida, 2004)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042837": {
+    "name": "Fontitrygon geijskesi",
+    "kind": "ray",
+    "authority": "(Boeseman, 1948)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042838": {
+    "name": "Fontitrygon margarita",
+    "kind": "ray",
+    "authority": "(Günther, 1870)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042839": {
+    "name": "Fontitrygon margaritella",
+    "kind": "ray",
+    "authority": "(Compagno & Roberts, 1984)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042845": {
+    "name": "Hemitrygon akajei",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042846": {
+    "name": "Hemitrygon bennettii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042847": {
+    "name": "Hemitrygon fluviorum",
+    "kind": "ray",
+    "authority": "(Ogilby, 1908)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042848": {
+    "name": "Hemitrygon izuensis",
+    "kind": "ray",
+    "authority": "(Nishida & Nakaya, 1988)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042850": {
+    "name": "Hemitrygon laevigata",
+    "kind": "ray",
+    "authority": "(Chu, 1960)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042851": {
+    "name": "Hemitrygon longicauda",
+    "kind": "ray",
+    "authority": "(Last & White, 2013)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042852": {
+    "name": "Hemitrygon navarrae",
+    "kind": "ray",
+    "authority": "(Steindachner, 1892)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042853": {
+    "name": "Hemitrygon parvonigra",
+    "kind": "ray",
+    "authority": "(Last & White, 2008)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042854": {
+    "name": "Hemitrygon sinensis",
+    "kind": "ray",
+    "authority": "(Steindachner, 1892)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042856": {
+    "name": "Hypanus americanus",
+    "kind": "ray",
+    "authority": "(Hildebrand & Schroeder, 1928)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042857": {
+    "name": "Hypanus dipterurus",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1880)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042858": {
+    "name": "Hypanus guttatus",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042860": {
+    "name": "Hypanus longus",
+    "kind": "ray",
+    "authority": "(Garman, 1880)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042862": {
+    "name": "Hypanus marianae",
+    "kind": "ray",
+    "authority": "(Gomes, Rosa & Gadig, 2000)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042863": {
+    "name": "Hypanus rudis",
+    "kind": "ray",
+    "authority": "(Günther, 1870)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042864": {
+    "name": "Hypanus sabinus",
+    "kind": "ray",
+    "authority": "(Lesueur, 1824)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042865": {
+    "name": "Hypanus say",
+    "kind": "ray",
+    "authority": "(Lesueur, 1817)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "1042866": {
+    "name": "Maculabatis astra",
+    "kind": "ray",
+    "authority": "(Last, Manjaji-Matsumoto & Pogonoski, 2008)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042867": {
+    "name": "Maculabatis gerrardi",
+    "kind": "ray",
+    "authority": "(Gray, 1851)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042868": {
+    "name": "Maculabatis pastinacoides",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042869": {
+    "name": "Maculabatis toshi",
+    "kind": "ray",
+    "authority": "(Whitley, 1939)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042870": {
+    "name": "Megatrygon microps",
+    "kind": "ray",
+    "authority": "(Annandale, 1908)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042871": {
+    "name": "Mobula alfredi",
+    "kind": "ray",
+    "authority": "(Krefft, 1868)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042877": {
+    "name": "Orbiraja powelli",
+    "kind": "ray",
+    "authority": "(Alcock, 1898)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1043412": {
+    "name": "Pateobatis uarnacoides",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043413": {
+    "name": "Pateobatis bleekeri",
+    "kind": "ray",
+    "authority": "(Blyth, 1860)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043414": {
+    "name": "Urogymnus lobistoma",
+    "kind": "ray",
+    "authority": "(Manjaji-Matsumoto & Last, 2006)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043415": {
+    "name": "Urogymnus dalyensis",
+    "kind": "ray",
+    "authority": "(Last & Manjaji-Matsumoto, 2008)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043416": {
+    "name": "Pateobatis fai",
+    "kind": "ray",
+    "authority": "(Jordan & Seale, 1906)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043417": {
+    "name": "Pateobatis hortlei",
+    "kind": "ray",
+    "authority": "(Last, Manjaji-Matsumoto & Kailola, 2006)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043418": {
+    "name": "Pateobatis jenkinsii",
+    "kind": "ray",
+    "authority": "(Annandale, 1909)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043460": {
+    "name": "Okamejei ornata",
+    "kind": "ray",
+    "authority": "Weigmann, Stehmann & Thiel, 2015",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043465": {
+    "name": "Pseudobatos prahli",
+    "kind": "ray",
+    "authority": "(Acero P. & Franke, 1995)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043469": {
+    "name": "Pseudobatos productus",
+    "kind": "ray",
+    "authority": "(Ayres, 1854)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043479": {
+    "name": "Pseudobatos lentiginosus",
+    "kind": "ray",
+    "authority": "(Garman, 1880)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043480": {
+    "name": "Pseudobatos planiceps",
+    "kind": "ray",
+    "authority": "(Garman, 1880)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043484": {
+    "name": "Pseudobatos leucorhynchus",
+    "kind": "ray",
+    "authority": "(Günther, 1867)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043486": {
+    "name": "Orbiraja jensenae",
+    "kind": "ray",
+    "authority": "(Last & Lim, 2010)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043487": {
+    "name": "Dentiraja confusa",
+    "kind": "ray",
+    "authority": "(Last, 2008)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043488": {
+    "name": "Dentiraja falloargus",
+    "kind": "ray",
+    "authority": "(Last, 2008)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-06"
+  },
+  "1043489": {
+    "name": "Dentiraja healdi",
+    "kind": "ray",
+    "authority": "(Last, White & Pogonoski, 2008)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043490": {
+    "name": "Pseudobatos horkelii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043493": {
+    "name": "Spinilophus armatus",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-08"
+  },
+  "1043598": {
+    "name": "Acroteriobatus salalah",
+    "kind": "ray",
+    "authority": "(Randall & Compagno, 1995)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1043607": {
+    "name": "Pseudobatos percellens",
+    "kind": "ray",
+    "authority": "(Walbaum, 1792)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1043626": {
+    "name": "Telatrygon biasa",
+    "kind": "ray",
+    "authority": "Last, White & Naylor, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1043629": {
+    "name": "Taeniura lessoni",
+    "kind": "ray",
+    "authority": "Last, White & Naylor, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1043636": {
+    "name": "Rhynchorhina mauritaniensis",
+    "kind": "ray",
+    "authority": "Séret & Naylor, 2016",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2017-11-09"
+  },
+  "1297575": {
+    "name": "Styracura schmardae",
+    "kind": "ray",
+    "authority": "(Werner, 1904)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2018-09-13"
+  },
+  "1297576": {
+    "name": "Styracura pacifica",
+    "kind": "ray",
+    "authority": "(Beebe & Tee-Van, 1941)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2018-09-13"
+  },
+  "1338682": {
+    "name": "Neotrygon trigonoides",
+    "kind": "ray",
+    "authority": "(Castelnau, 1873)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-04-04"
+  },
+  "1374498": {
+    "name": "Pseudobatos buthi",
+    "kind": "ray",
+    "authority": "Rutledge, 2019",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2019-09-02"
+  },
+  "1382142": {
+    "name": "Neotrygon australiae",
+    "kind": "ray",
+    "authority": "Last, White & Serét, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1382143": {
+    "name": "Neotrygon caeruleopunctata",
+    "kind": "ray",
+    "authority": "Last, White & Serét, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1382144": {
+    "name": "Neotrygon orientalis",
+    "kind": "ray",
+    "authority": "Last, White & Serét, 2016",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-08-06"
+  },
+  "1383530": {
+    "name": "Neotrygon vali",
+    "kind": "ray",
+    "authority": "Borsa, 2017",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-21"
+  },
+  "1385022": {
+    "name": "Potamotrygon albimaculata",
+    "kind": "ray",
+    "authority": "Carvalho, 2016",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385023": {
+    "name": "Potamotrygon jabuti",
+    "kind": "ray",
+    "authority": "Carvalho, 2016",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385024": {
+    "name": "Potamotrygon rex",
+    "kind": "ray",
+    "authority": "Carvalho, 2016",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385025": {
+    "name": "Potamotrygon wallacei",
+    "kind": "ray",
+    "authority": "Carvalho, Rosa & Araújo, 2016",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385041": {
+    "name": "Zanobatus maculatus",
+    "kind": "ray",
+    "authority": "Séret, 2016",
+    "family": "Zanobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385050": {
+    "name": "Rhinobatos manai",
+    "kind": "ray",
+    "authority": "White, Last & Naylor, 2016",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385051": {
+    "name": "Notoraja martinezi",
+    "kind": "ray",
+    "authority": "Concha, Ebert & Long, 2016",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385052": {
+    "name": "Sinobatis andamanensis",
+    "kind": "ray",
+    "authority": "Last & Bussarawit, 2016",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1385174": {
+    "name": "Narcine baliensis",
+    "kind": "ray",
+    "authority": "Carvalho & White, 2016",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385179": {
+    "name": "Bathyraja pacifica",
+    "kind": "ray",
+    "authority": "Last, Stewart & Séret, 2016",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385198": {
+    "name": "Gymnura lessae",
+    "kind": "ray",
+    "authority": "Yokota & Carvalho, 2017",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385211": {
+    "name": "Potamotrygon adamastor",
+    "kind": "ray",
+    "authority": "Fontenelle & Carvalho, 2017",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385212": {
+    "name": "Potamotrygon amazona",
+    "kind": "ray",
+    "authority": "Fontenelle & Carvalho, 2017",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1385213": {
+    "name": "Potamotrygon garmani",
+    "kind": "ray",
+    "authority": "Fontenelle & Carvalho, 2017",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1418560": {
+    "name": "Tetronarce occidentalis",
+    "kind": "ray",
+    "authority": "(Storer, 1843)",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2020-12-15"
+  },
+  "1419280": {
+    "name": "Potamotrygon henlei",
+    "kind": "ray",
+    "authority": "(Castelnau, 1855)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-17"
+  },
+  "1419311": {
+    "name": "Dipturus chinensis",
+    "kind": "ray",
+    "authority": "(Basilewsky, 1855)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2020-10-04"
+  },
+  "1420096": {
+    "name": "Fontitrygon ukpam",
+    "kind": "ray",
+    "authority": "(Smith, 1863)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-16"
+  },
+  "1423356": {
+    "name": "Fluvitrygon oxyrhynchus",
+    "kind": "ray",
+    "authority": "(Sauvage, 1878)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-12-16"
+  },
+  "1456340": {
+    "name": "Gymnura sereti",
+    "kind": "ray",
+    "authority": "Yokota & Carvalho, 2017",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-08-26"
+  },
+  "1460141": {
+    "name": "Rostroraja eglanteria",
+    "kind": "ray",
+    "authority": "(Bosc, 1800)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1460171": {
+    "name": "Narcinops tasmaniensis",
+    "kind": "ray",
+    "authority": "(Richardson, 1841)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1468723": {
+    "name": "Maculabatis macrura",
+    "kind": "ray",
+    "authority": "(Bleeker, 1852)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-11-25"
+  },
+  "1468727": {
+    "name": "Maculabatis randalli",
+    "kind": "ray",
+    "authority": "(Last, Manjaji-Matsumoto & Moore, 2012)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2020-11-25"
+  },
+  "1470546": {
+    "name": "Raja ocellifera",
+    "kind": "ray",
+    "authority": "Regan, 1906",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2020-12-08"
+  },
+  "1483524": {
+    "name": "Bathyraja arctowskii",
+    "kind": "ray",
+    "authority": "(Dollo, 1904)",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-05"
+  },
+  "1486841": {
+    "name": "Schroederobatis americana",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1962)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "1486845": {
+    "name": "Narcine vermiculata",
+    "kind": "ray",
+    "authority": "Breder, 1928",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-03-05"
+  },
+  "1486851": {
+    "name": "Narcinops lasti",
+    "kind": "ray",
+    "authority": "(Carvalho & Séret, 2002)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-03-02"
+  },
+  "1486852": {
+    "name": "Narcinops nelsoni",
+    "kind": "ray",
+    "authority": "(Carvalho, 2008)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "1486853": {
+    "name": "Narcinops ornatus",
+    "kind": "ray",
+    "authority": "(Carvalho, 2008)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "1486855": {
+    "name": "Narcinops westraliensis",
+    "kind": "ray",
+    "authority": "(McKay, 1966)",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2021-03-02"
+  },
+  "1486856": {
+    "name": "Dentiraja oculus",
+    "kind": "ray",
+    "authority": "(Last, 2008)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-03-02"
+  },
+  "1486867": {
+    "name": "Springeria longirostris",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1962)",
+    "family": "Anacanthobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-03-02"
+  },
+  "1493631": {
+    "name": "Hemitrygon yemenensis",
+    "kind": "ray",
+    "authority": "Moore, Last & Naylor, 2020",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1493649": {
+    "name": "Hypanus berthalutzae",
+    "kind": "ray",
+    "authority": "Petean, Naylor & Lima, 2020",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1493872": {
+    "name": "Neotrygon bobwardi",
+    "kind": "ray",
+    "authority": "Borsa, Arlyza, Hoareau & Shen, 2017",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1493873": {
+    "name": "Neotrygon malaccensis",
+    "kind": "ray",
+    "authority": "Borsa, Arlyza, Hoareau & Shen, 2017",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1493874": {
+    "name": "Neotrygon moluccensis",
+    "kind": "ray",
+    "authority": "Borsa, Arlyza, Hoareau & Shen, 2017",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1493875": {
+    "name": "Neotrygon westpapuensis",
+    "kind": "ray",
+    "authority": "Borsa, Arlyza, Hoareau & Shen, 2017",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1494024": {
+    "name": "Potamotrygon marquesi",
+    "kind": "ray",
+    "authority": "Silva & Loboda, 2019",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-20"
+  },
+  "1494072": {
+    "name": "Rhinobatos ranongensis",
+    "kind": "ray",
+    "authority": "Last, Séret & Naylor, 2019",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2021-08-03"
+  },
+  "1495454": {
+    "name": "Neotrygon varidens",
+    "kind": "ray",
+    "authority": "(Garman, 1885)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-23"
+  },
+  "1495472": {
+    "name": "Potamotrygon histrix",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1839)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-03-23"
+  },
+  "1498345": {
+    "name": "Notoraja hesperindica",
+    "kind": "ray",
+    "authority": "Weigmann, Séret & Stehmann, 2021",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-02"
+  },
+  "1523828": {
+    "name": "Rhynchobatus mononoke",
+    "kind": "ray",
+    "authority": "Koeda, Itou, Yamada & Motomura, 2020",
+    "family": "Rhinidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2021-08-02"
+  },
+  "1523884": {
+    "name": "Leucoraja elaineae",
+    "kind": "ray",
+    "authority": "Ebert & Leslie, 2019",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-02"
+  },
+  "1523924": {
+    "name": "Dipturus lamillai",
+    "kind": "ray",
+    "authority": "Concha, Caira, Ebert & Pompert, 2019",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-02"
+  },
+  "1524126": {
+    "name": "Hemitrygon laosensis",
+    "kind": "ray",
+    "authority": "(Roberts & Karnasuta, 1987)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-03-09"
+  },
+  "1524177": {
+    "name": "Fluvitrygon signifer",
+    "kind": "ray",
+    "authority": "(Compagno & Roberts, 1982)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1524223": {
+    "name": "Neotrygon indica",
+    "kind": "ray",
+    "authority": "Pavan-Kumar, Kumar, Pitale, Shen & Borsa, 2018",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-08-03"
+  },
+  "1524748": {
+    "name": "Fontitrygon garouaensis",
+    "kind": "ray",
+    "authority": "(Stauch & Blanc, 1962)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-03-09"
+  },
+  "1524856": {
+    "name": "Glaucostegus microphthalmus",
+    "kind": "ray",
+    "authority": "(Teng, 1959)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1525184": {
+    "name": "Dentiraja endeavouri",
+    "kind": "ray",
+    "authority": "(Last, 2008)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1525188": {
+    "name": "Dipturus grahamorum",
+    "kind": "ray",
+    "authority": "Last, 2008",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-04"
+  },
+  "1525297": {
+    "name": "Fluvitrygon kittipongi",
+    "kind": "ray",
+    "authority": "(Vidthayanon & Roberts, 2005)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-03-09"
+  },
+  "1525990": {
+    "name": "Potamotrygon ocellata",
+    "kind": "ray",
+    "authority": "(Engelhardt, 1912)",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-03-09"
+  },
+  "1526035": {
+    "name": "Telatrygon crozieri",
+    "kind": "ray",
+    "authority": "(Blyth, 1860)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-03-02"
+  },
+  "1536388": {
+    "name": "Potamotrygon roulini",
+    "kind": "ray",
+    "authority": "Roberts, 2021",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "taxon inquirendum",
+    "reason": "likely a synonym of Potamotrygon orbignyi (Castelnau, 1855)",
+    "updated": "2026-05-09"
+  },
+  "1536446": {
+    "name": "Notoraja yurii",
+    "kind": "ray",
+    "authority": "Dolganov, 2020",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536503": {
+    "name": "Raja mauritaniensis",
+    "kind": "ray",
+    "authority": "White & Fricke, 2021",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536527": {
+    "name": "Paratrygon parvaspina",
+    "kind": "ray",
+    "authority": "Loboda, Lasso, Rosa & Carvalho, 2021",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536528": {
+    "name": "Paratrygon orinocensis",
+    "kind": "ray",
+    "authority": "Loboda, Lasso, Rosa & Carvalho, 2021",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536534": {
+    "name": "Acroteriobatus stehmanni",
+    "kind": "ray",
+    "authority": "Weigmann, Ebert & Séret, 2021",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536535": {
+    "name": "Acroteriobatus andysabini",
+    "kind": "ray",
+    "authority": "Weigmann, Ebert & Séret, 2021",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2021-08-30"
+  },
+  "1536543": {
+    "name": "Glaucostegus younholeei",
+    "kind": "ray",
+    "authority": "Habib & Islam, 2001",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2022-06-01"
+  },
+  "1577324": {
+    "name": "Arctoraja parmifera",
+    "kind": "ray",
+    "authority": "(Bean, 1881)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-04-12"
+  },
+  "1577337": {
+    "name": "Glaucostegus spinosus",
+    "kind": "ray",
+    "authority": "(Günther, 1870)",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "1577339": {
+    "name": "Leucoraja erinaceus",
+    "kind": "ray",
+    "authority": "(Mitchill, 1825)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-07-05"
+  },
+  "1577351": {
+    "name": "Pseudobatos glaucostigma",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1883)",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "1592597": {
+    "name": "Dipturus maugeanus",
+    "kind": "ray",
+    "authority": "(Last & Gledhill, 2007)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-07-06"
+  },
+  "1605275": {
+    "name": "Taeniurops grabatus",
+    "kind": "ray",
+    "authority": "(Geoffroy Saint-Hilaire, 1817)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2022-10-13"
+  },
+  "1605277": {
+    "name": "Rostroraja velezi",
+    "kind": "ray",
+    "authority": "(Chirichigno F., 1973)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2022-10-13"
+  },
+  "1643836": {
+    "name": "Bathyraja chapmani",
+    "kind": "ray",
+    "authority": "Ebert, Alfaro-Shigueto, Velez-Zuazo, Pajuelo & Mangel, 2022",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-04-15"
+  },
+  "1667997": {
+    "name": "Rostroraja cervigoni",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1964)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2023-06-27"
+  },
+  "1670923": {
+    "name": "Rostroraja ackleyi",
+    "kind": "ray",
+    "authority": "(Garman, 1881)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2023-07-24"
+  },
+  "1670924": {
+    "name": "Rostroraja equatorialis",
+    "kind": "ray",
+    "authority": "(Jordan & Bollman, 1890)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2023-07-24"
+  },
+  "1670925": {
+    "name": "Rostroraja texana",
+    "kind": "ray",
+    "authority": "(Chandler, 1921)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2023-07-24"
+  },
+  "1776468": {
+    "name": "Urolophus fuscus",
+    "kind": "ray",
+    "authority": "Garman, 1885",
+    "family": "Urolophidae",
+    "order": "Myliobatiformes",
+    "status": "taxon inquirendum",
+    "updated": "2024-10-27"
+  },
+  "1803739": {
+    "name": "Caliraja cortezensis",
+    "kind": "ray",
+    "authority": "(McEachran & Miyake, 1988)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2025-03-12"
+  },
+  "1803740": {
+    "name": "Caliraja stellulata",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1880)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2025-03-12"
+  },
+  "1806821": {
+    "name": "Brevitrygon manjajiae",
+    "kind": "ray",
+    "authority": "Last, Weigmann & Naylor, 2023",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2025-04-07"
+  },
+  "1830940": {
+    "name": "Mobula yarae",
+    "kind": "ray",
+    "authority": "Bucair & Marshall, 2025",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2025-09-02"
+  },
+  "1830942": {
+    "name": "Bathyraja nansei",
+    "kind": "ray",
+    "authority": "Misawa, Moteki & Endo, 2025",
+    "family": "Arhynchobatidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2025-09-02"
+  },
+  "1831117": {
+    "name": "Neotrygon romeoi",
+    "kind": "ray",
+    "authority": "Glaus, White, O'Neill, Thurnheer & Appleyard, 2025",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2025-09-03"
+  },
+  "1831299": {
+    "name": "Neotrygon yakkoei",
+    "kind": "ray",
+    "authority": "Hata & Motomura, 2024",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2025-09-03"
+  },
+  "1832262": {
+    "name": "Hypanus rubioi",
+    "kind": "ray",
+    "authority": "Mejía-Falla, Navia, Cardeñosa & Tavera, 2025",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2025-09-11"
+  },
+  "1841067": {
+    "name": "Myliobatis peruviana",
+    "kind": "ray",
+    "authority": "Garman, 1913",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2025-10-22"
+  },
+  "1845490": {
+    "name": "Leucoraja longirostris",
+    "kind": "ray",
+    "authority": "Weigmann, Stehmann, Séret & Ishihara, 2024",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2025-11-04"
+  },
+  "1865411": {
+    "name": "Hemitrygon ariakensis",
+    "kind": "ray",
+    "authority": "Furumitsu & Yamaguchi, 2025",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-01-13"
+  },
+  "1865513": {
+    "name": "Zearaja brevicaudata",
+    "kind": "ray",
+    "authority": "(Marini, 1933)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-01-14"
+  },
+  "1865535": {
+    "name": "Orbiraja philipi",
+    "kind": "ray",
+    "authority": "(Lloyd, 1906)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-01-14"
+  },
+  "1878060": {
+    "name": "Aetomylaeus wafickii",
+    "kind": "ray",
+    "authority": "Jabado, Ebert & Al Dhaheri, 2022",
+    "family": "Myliobatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-04-16"
+  },
+  "1888541": {
+    "name": "Potamotrygon siponinmorok",
+    "kind": "ray",
+    "authority": "Hemraj-Naraine et al., 2026",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-05-09"
+  },
+  "1892379": {
+    "name": "Paratrygon araguaia",
+    "kind": "ray",
+    "authority": "Loboda, 2026",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-05-21"
+  },
+  "1892381": {
+    "name": "Paratrygon lucindai",
+    "kind": "ray",
+    "authority": "Loboda, 2026",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-05-21"
+  },
+  "1892382": {
+    "name": "Paratrygon munduruku",
+    "kind": "ray",
+    "authority": "Loboda, 2026",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-05-21"
+  },
+  "1892383": {
+    "name": "Paratrygon raonii",
+    "kind": "ray",
+    "authority": "Loboda, 2026",
+    "family": "Potamotrygonidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-05-21"
+  },
+  "1904763": {
+    "name": "Himantura arlyzae",
+    "kind": "ray",
+    "authority": "Borsa, Hernawan, Hocdé & Pouyaud, 2026",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-08-21"
+  },
+  "1906230": {
+    "name": "Dipturus dhritiae",
+    "kind": "ray",
+    "authority": "Bineesh, Kasinath, Akhilesh & Ebert, 2026",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-11-02"
+  },
+  "1908818": {
+    "name": "Arctoraja sexoculata",
+    "kind": "ray",
+    "authority": "(Misawa, Orlov, Orlova, Gordeev & Ishihara, 2020)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-09-27"
+  },
+  "1909031": {
+    "name": "Rostroraja bahamensis",
+    "kind": "ray",
+    "authority": "(Bigelow & Schroeder, 1965)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-09-29"
+  },
+  "1909033": {
+    "name": "Caliraja inornata",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1881)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-09-29"
+  },
+  "1909036": {
+    "name": "Caliraja rhina",
+    "kind": "ray",
+    "authority": "(Jordan & Gilbert, 1880)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-09-29"
+  },
+  "1913226": {
+    "name": "Raja cyanoplax",
+    "kind": "ray",
+    "authority": "Koerber & Kast, 2023",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-10-12"
+  },
+  "1913276": {
+    "name": "Okamejei panayensis",
+    "kind": "ray",
+    "authority": "Misawa, Babaran & Motomura, 2022",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "status": "accepted",
+    "updated": "2026-10-12"
+  },
+  "1915209": {
+    "name": "Tetronarce ramanamurthyi",
+    "kind": "ray",
+    "authority": "Bineesh, Kasinath & Ebert, 2026",
+    "family": "Torpedinidae",
+    "order": "Torpediniformes",
+    "status": "accepted",
+    "updated": "2026-10-24"
+  },
+  "1921205": {
+    "name": "Gymnura indicus",
+    "kind": "ray",
+    "authority": "Kasinath & Bineesh, 2026",
+    "family": "Gymnuridae",
+    "order": "Myliobatiformes",
+    "status": "accepted",
+    "updated": "2026-12-01"
+  }
+}

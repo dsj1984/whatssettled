@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/humrep/deag066",
+  "published": "2026-07-01",
+  "title": "Does intracytoplasmic sperm injection outperform conventional in vitro fertilization in couples without severe male factor infertility? A systematic review and meta-analysis of randomized controlled trials",
+  "authors": "Kayimu et al. (2026)",
+  "results": {
+    "live-birth": {
+      "title": "Does injecting sperm into the egg lead to more live births than standard IVF when the man has no severe infertility?",
+      "topic": "Infertility",
+      "subfield": "2743",
+      "result": "not_replicated",
+      "word": "High-quality evidence",
+      "finding": "High-quality evidence showed no benefit of ICSI over cIVF in improving live birth or cumulative live birth rates among couples without severe male factor infertility.",
+      "certainty": "high"
+    }
+  }
+}

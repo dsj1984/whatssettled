@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd001920.pub4",
+  "published": "2025-02-11",
+  "title": "Physical rehabilitation approaches for the recovery of function and mobility following stroke",
+  "authors": "Todhunter-Brown et al. (2025)",
+  "results": {
+    "gait": {
+      "title": "Does physical rehabilitation improve walking speed after a stroke?",
+      "topic": "Stroke",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "likely improves",
+      "finding": "Physical rehabilitation likely improves gait speed when compared to attention control (SMD 0.34, 95% CI 0.14 to 0.54; 7 studies, 405 participants; moderate-certainty evidence).",
+      "certainty": "moderate"
+    }
+  }
+}

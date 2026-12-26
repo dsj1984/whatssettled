@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2022.53552",
+  "published": "2023-01-03",
+  "title": "Assessment of Microfinance Interventions and Intimate Partner Violence: A Systematic Review and Meta-analysis",
+  "authors": "Allan-Blitz et al. (2023)",
+  "results": {
+    "microfinance": {
+      "title": "Does microfinance reduce emotional violence and controlling behavior by partners?",
+      "topic": "Violence prevention",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high certainty evidence",
+      "finding": "This systematic review and meta-analysis of microfinance interventions found a reduction in exposure to psychological and emotional IPV as well as controlling behaviors among participants receiving microfinance interventions, with high certainty evidence.",
+      "certainty": "high"
+    }
+  }
+}

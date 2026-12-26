@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/25195",
+  "published": "2021-09-01",
+  "title": "The Effect of Telehealth on Hospital Services Use: Systematic Review and Meta-analysis",
+  "authors": "Peters et al. (2021)",
+  "results": {
+    "hospital-stays": {
+      "title": "Does telehealth reduce hospital stays?",
+      "topic": "Health care",
+      "subfield": "2718",
+      "result": "confirmed",
+      "word": "High-quality evidence",
+      "finding": "High-quality evidence shows that telehealth reduces the risk of all-cause or condition-related hospitalization by 18 (95% CI 0-30) and 37 (95% CI 20-60) per 1000 patients, respectively.",
+      "certainty": "high"
+    }
+  }
+}

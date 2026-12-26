@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12888-024-05870-5",
+  "published": "2024-06-04",
+  "title": "The effect of non-pharmacological prenatal interventions on fear of childbirth: an overview of systematic reviews and meta-analysis",
+  "authors": "Alizadeh-Dibazari et al. (2024)",
+  "results": {
+    "fear-of-childbirth": {
+      "title": "Do distraction techniques reduce fear of childbirth?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "result": "confirmed",
+      "word": "high certainty of evidence",
+      "finding": "Distraction techniques lead to a significant reduction in FoC relative to prenatal usual care with high certainty of evidence (SMD -0.75, 95% CI -1.18 to -0.33, 4 trials, 329 participants, I 2 = 69%), but enhanced cares do not result in a significant decrease FoC relative to prenatal usual care with very low certainty of evidence (SMD -1.14, 95% CI -2.85 to 0.58, 3 trials, 232 participants, I 2 = 97%).",
+      "certainty": "high"
+    }
+  }
+}

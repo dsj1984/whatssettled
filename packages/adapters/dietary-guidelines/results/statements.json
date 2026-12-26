@@ -1,0 +1,378 @@
+{
+  "report": "Scientific Report of the 2025 Dietary Guidelines Advisory Committee",
+  "published": "2024-12-10",
+  "url": "https://www.dietaryguidelines.gov/2025-advisory-committee-report",
+  "statements": {
+    "sugary-drinks-children": {
+      "title": "Are sugary drinks linked to obesity in children?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Sugar-sweetened beverage consumption by infants, children, and adolescents is associated with unfavorable growth patterns and body composition, and higher risk of obesity in childhood up to early adulthood."
+    },
+    "sugary-drinks-adults": {
+      "title": "Are sugary drinks linked to obesity in adults?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Sugar-sweetened beverage consumption by adults and older adults is associated with higher risk of obesity."
+    },
+    "sugary-drinks-diabetes": {
+      "title": "Are sugary drinks linked to type 2 diabetes?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Sugar-sweetened beverage consumption by adults and older adults may be associated with higher risk of type 2 diabetes."
+    },
+    "pattern-adults-weight": {
+      "title": "Is a diet rich in vegetables, whole grains and nuts linked to less obesity in adults?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Dietary patterns consumed by adults and older adults that are characterized by higher intakes of vegetables, fruits, legumes, nuts, whole grains, and fish/seafood and lower intakes of meats (including red and processed meats), refined grains and sugar-sweetened foods and beverages are associated with lower adiposity (body fat, body weight, BMI, and/or waist circumference) and lower risk of obesity. These dietary patterns also included higher intakes of unsaturated fats and lower intakes of saturated fats and sodium."
+    },
+    "pattern-children-weight": {
+      "title": "Is a diet rich in vegetables, whole grains and nuts linked to less obesity in children?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Dietary patterns consumed by children and adolescents that are characterized by higher intakes of vegetables, fruit, legumes, nuts, whole grains, fish/seafood, and dairy (low-fat, unsweetened) and lower intakes of red and processed meats, sugar-sweetened beverages, and sugar-sweetened or savory/salty snack foods are associated with favorable growth patterns, lower adiposity, and lower risk of obesity later in childhood and early adulthood."
+    },
+    "pattern-pregnancy-weight": {
+      "title": "Is the way women eat in pregnancy linked to excessive weight gain?",
+      "topic": "Pregnancy",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Dietary patterns consumed during pregnancy may be associated with a lower risk of excessive gestational weight gain. These patterns tend to emphasize higher intakes of vegetables, fruits, legumes, nuts, whole grains, fish, and dairy and lower intakes of added sugars."
+    },
+    "pattern-children-blood-pressure": {
+      "title": "Is what children eat linked to their blood pressure later in life?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Dietary patterns consumed by children and adolescents that are characterized by higher intakes of vegetables, fruits, legumes, nuts, whole grains, fish and/or seafood, and unsaturated fats and oils and lower intakes of red and processed meats and sugar-sweetened foods and beverages are associated with lower systolic and diastolic blood pressure and triglycerides later in life."
+    },
+    "pattern-heart": {
+      "title": "Is a diet rich in vegetables, whole grains and nuts linked to less heart disease?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Strong",
+      "finding": "Dietary patterns consumed by adults and older adults that are characterized by higher intakes of vegetables, fruits, legumes, nuts, whole grains, unsaturated relative to saturated fats and lower sodium, and lower intakes of red and processed meat, refined grains, and sugar-sweetened foods and beverages are associated with lower risk of cardiovascular disease, including clinically meaningful improvements in blood lipids and blood pressure. Some of these dietary patterns also included low-fat dairy and seafood. These findings were consistent across diverse racial/ethnic groups and socioeconomic positions."
+    },
+    "pattern-children-diabetes": {
+      "title": "Is what children eat linked to type 2 diabetes?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Grade not assignable",
+      "finding": "A conclusion statement cannot be drawn about the relationship between dietary patterns consumed by children and adolescents and risk of type 2 diabetes because of substantial concerns with directness."
+    },
+    "pattern-diabetes": {
+      "title": "Is a diet rich in vegetables, whole grains and nuts linked to less type 2 diabetes?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Strong",
+      "finding": "Dietary patterns consumed by adults and older adults that are characterized by higher intakes of vegetables, fruits, legumes, nuts, whole grains, and fish/seafood and lower intakes of red and processed meats, high-fat dairy products, refined grains, and sugar-sweetened foods and beverages are associated with lower risk of type 2 diabetes."
+    },
+    "ultra-processed-infants": {
+      "title": "Is ultra-processed food linked to obesity in infants?",
+      "topic": "Ultra-processed food",
+      "subfield": "2916",
+      "grade": "Grade not assignable",
+      "finding": "A conclusion statement cannot be drawn about the relationship between dietary patterns consumed by infants and young children up to age 24 months with varying amounts of ultra-processed food and growth, body composition, and risk of obesity because of substantial concerns with consistency and directness in the body of evidence."
+    },
+    "ultra-processed-children": {
+      "title": "Is ultra-processed food linked to more body fat in children?",
+      "topic": "Ultra-processed food",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Dietary patterns consumed by children and adolescents with higher amounts of food classified as ultra-processed food are associated with greater adiposity (fat mass, waist circumference, BMI) and greater risk of overweight."
+    },
+    "ultra-processed-adults": {
+      "title": "Is ultra-processed food linked to obesity in adults?",
+      "topic": "Ultra-processed food",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Dietary patterns consumed by adults and older adults with higher amounts of food classified as ultra-processed food are associated with greater adiposity (fat mass, waist circumference, BMI) and greater risk of obesity and/or overweight."
+    },
+    "ultra-processed-pregnancy": {
+      "title": "Is ultra-processed food in pregnancy linked to weight gain?",
+      "topic": "Ultra-processed food",
+      "subfield": "2916",
+      "grade": "Grade not assignable",
+      "finding": "A conclusion statement cannot be drawn about the relationship between dietary patterns consumed during pregnancy with varying amounts of ultra-processed food and gestational weight gain because there is not enough evidence available."
+    },
+    "pattern-breast-cancer": {
+      "title": "Is a diet rich in vegetables and whole grains linked to less breast cancer after menopause?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Dietary patterns consumed by adults and older adults that are characterized by higher intakes of vegetables, fruits, legumes and nuts, and whole grains and lower intakes of red and processed meats, refined grains, and sugar-sweetened foods and beverages are associated with lower risk of postmenopausal breast cancer relative to other dietary patterns. The data regarding dietary patterns and risk of premenopausal breast cancer point in the same direction, but the evidence is less consistent."
+    },
+    "pattern-colorectal-cancer": {
+      "title": "Is a diet rich in vegetables and whole grains linked to less colorectal cancer?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Dietary patterns consumed by adults and older adults that are characterized by higher intakes of vegetables, fruits, legumes and nuts, and whole grains and lower intakes of red and processed meats, refined grains, fried potatoes, saturated fat, and sugar-sweetened foods and beverages are associated with lower risk of colon and rectal cancer. Some of these dietary patterns also included fish, low-fat dairy, tea and coffee."
+    },
+    "pattern-dementia": {
+      "title": "Is a diet rich in vegetables, fish and nuts linked to less dementia?",
+      "topic": "Eating patterns",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Dietary patterns consumed by adults and older adults that are characterized by higher intakes of vegetables, fruits, legumes or beans, nuts, fish and/or seafood, and unsaturated vegetable oils/fats and lower in red and processed meats and sugar-sweetened beverages, are associated with lower risk of age-related cognitive decline, mild cognitive impairment, dementia and/or Alzheimer's disease."
+    },
+    "pattern-gestational-diabetes": {
+      "title": "Is a diet rich in vegetables and whole grains linked to less gestational diabetes?",
+      "topic": "Pregnancy",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Dietary patterns consumed during pregnancy that are characterized by higher intakes of vegetables, fruits, legumes, nuts and seeds, whole grains, fish/seafood, and unsaturated fats, and lower intakes of red and processed meat, added sugars, and saturated fats are associated with lower risk of gestational diabetes mellitus."
+    },
+    "pattern-preterm": {
+      "title": "Is the way women eat in pregnancy linked to preterm birth?",
+      "topic": "Pregnancy",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Dietary patterns consumed during pregnancy may not be associated with risk of preterm birth."
+    },
+    "pattern-birth-size": {
+      "title": "Is the way women eat in pregnancy linked to small babies?",
+      "topic": "Pregnancy",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Dietary patterns consumed during pregnancy that are characterized by higher intakes of vegetables, fruits, legumes, nuts and seeds, grains, fish/seafood, dairy, and unsaturated fats, and lower intakes of red and processed meat, added sugars, and saturated fats may be associated with lower risk of small-for-gestational age in infants."
+    },
+    "milk-young-children": {
+      "title": "Is drinking milk linked to healthy growth in young children?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Total milk consumption by younger children may be associated with favorable growth and body composition, and lower risk of obesity during childhood."
+    },
+    "milk-older-children": {
+      "title": "Is drinking milk linked to growth in older children?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Grade not assignable",
+      "finding": "A conclusion statement cannot be drawn about the relationship between total milk consumption by older children and adolescents and growth, body composition, and risk of obesity because of substantial concerns with directness, consistency, and risk of bias in the body of evidence."
+    },
+    "milk-fat-children": {
+      "title": "Does it matter for children's weight how much fat their milk has?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Grade not assignable",
+      "finding": "A conclusion statement cannot be drawn about the relationship between consumption of milk with different fat content by older children and adolescents and growth, body composition, and risk of obesity because of substantial concerns with consistency, quantity, and risk of bias in the body of evidence."
+    },
+    "milk-adults": {
+      "title": "Is drinking milk linked to obesity in adults?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Total milk consumption by adults and older adults is not associated with measures of body composition or risk of obesity."
+    },
+    "milk-alternatives-adults": {
+      "title": "Are plant drinks in place of milk linked to obesity in adults?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Grade not assignable",
+      "finding": "A conclusion statement cannot be drawn about the relationship between consumption of milk alternatives by adults and older adults and body composition and risk of obesity because there is not enough evidence available."
+    },
+    "juice-adults": {
+      "title": "Is drinking 100% juice linked to more body fat in adults?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "100% juice consumption by adults and older adults is not associated with body composition."
+    },
+    "diet-drinks-children": {
+      "title": "Are low-calorie sweetened drinks linked to obesity in children?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Low- and no-calorie sweetened beverage consumption by children and adolescents may not be associated with growth, body composition, and risk of obesity."
+    },
+    "diet-drinks-adults": {
+      "title": "Are low-calorie sweetened drinks linked to obesity in adults?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Low- and no-calorie sweetened beverage consumption by adults and older adults, compared with water or lower amounts of low- and no-calorie sweetened beverages, is not associated with a change in body composition and risk of obesity."
+    },
+    "diet-drinks-diabetes": {
+      "title": "Are low-calorie sweetened drinks linked to type 2 diabetes?",
+      "topic": "Drinks",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Low- and no-calorie sweetened beverage consumption by adults and older adults may not be associated with risk of type 2 diabetes."
+    },
+    "butter-cholesterol": {
+      "title": "Does replacing butter with plant oils lower LDL cholesterol?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Strong",
+      "finding": "Replacing butter with plant-based oils and spreads, with predominantly unsaturated fatty acids, by adults and older adults decreases LDL-C levels but does not affect HDL-C or triglyceride levels."
+    },
+    "butter-heart": {
+      "title": "Is replacing butter with plant oils linked to less heart disease?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Substituting butter with plant-based oils and spreads, with predominantly unsaturated fatty acids, by adults and older adults may be associated with a decreased risk of cardiovascular disease morbidity and mortality."
+    },
+    "meat-dairy": {
+      "title": "Is replacing red meat with dairy linked to less heart disease?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Substituting processed meat and red meat with dairy by adults and older adults is associated with a lower risk of cardiovascular disease morbidity."
+    },
+    "meat-plants": {
+      "title": "Is replacing red meat with beans, nuts or soy linked to less heart disease?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Substituting processed or unprocessed red meat with plant sources of protein (such as beans, peas, lentils, nuts, seeds, or soy) by adults and older adults is associated with lower risk of cardiovascular disease morbidity."
+    },
+    "coconut-oil": {
+      "title": "Does replacing coconut and palm oil with other vegetable oils lower LDL cholesterol?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Replacing plant sources higher in saturated fat, including coconut oil, cocoa butter, and palm oil, with vegetable oils higher in unsaturated fat, by adults and older adults decreases LDL-C and has no effect on blood pressure."
+    },
+    "dairy-forms": {
+      "title": "Does it matter for heart disease which kind of dairy people eat?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Substituting or replacing one form of dairy (including milk, yogurt, cheese, butter,b and buttermilk) with another form of dairy by adults and older adults is not associated with a difference in risk of cardiovascular disease."
+    },
+    "white-meat-lipids": {
+      "title": "Does replacing lean red meat with lean white meat change blood lipids?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Replacing consumption of lean, unprocessed red meat with lean, unprocessed white meat by adults and older adults may not affect blood lipids or blood pressure."
+    },
+    "white-meat-heart": {
+      "title": "Is replacing red meat with white meat linked to less heart disease?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Substituting processed or unprocessed red meat with white meat by adults and older adults is not associated with risk of cardiovascular disease morbidity."
+    },
+    "fish-heart": {
+      "title": "Is replacing red meat with fish linked to less heart disease?",
+      "topic": "Fats",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Substituting processed or unprocessed red meat with fish or seafood by adults and older adults may not be associated with risk of cardiovascular disease morbidity."
+    },
+    "early-grains": {
+      "title": "Is giving babies grains by 4 months linked to more weight later in childhood?",
+      "topic": "Feeding children",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Introducing grains at or before age 4 months is associated with higher BMI z-score during childhood."
+    },
+    "taste-vegetables-babies": {
+      "title": "Do babies come to accept a vegetable after tasting it again and again?",
+      "topic": "Feeding children",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Repeated taste exposure to a single or multiple novel or familiar vegetable(s) is likely to increase acceptance of the target vegetable(s) by infants and young children ages 4 to 24 months."
+    },
+    "taste-fruit-babies": {
+      "title": "Do babies come to accept a fruit after tasting it again and again?",
+      "topic": "Feeding children",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Repeated taste exposure to a single fruit is likely to increase acceptance of the target fruit by infants and young children ages 4 to 24 months."
+    },
+    "taste-vegetables-children": {
+      "title": "Do children aged 2 to 6 come to accept a vegetable after tasting it again and again?",
+      "topic": "Feeding children",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Repeated taste exposure to a single or multiple novel or familiar vegetable(s) is likely to increase acceptance of the target vegetable(s) by children ages 2 to 6 years."
+    },
+    "family-meals": {
+      "title": "Are routines such as family meals linked to children eating more fruit and vegetables?",
+      "topic": "Feeding children",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Food parenting practices by caregivers of children ages 2 to 6 years that structure children’s physical and social eating environments (e.g., availability and accessibility of healthy foods, monitoring children’s eating, modeling of healthy eating behaviors, meal routines such as eating together as a family) are associated with higher intake of fruits and vegetables."
+    },
+    "monitoring": {
+      "title": "Is keeping an eye on what small children eat linked to their growth?",
+      "topic": "Feeding children",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Food parenting practices involving monitoring of children's eating by caregivers of children ages 2 to 6 years is not associated with outcomes related to growth."
+    },
+    "breakfast-children": {
+      "title": "Is regular breakfast linked to less obesity in children?",
+      "topic": "Meals and snacks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Regular breakfast consumption by children and adolescents may be associated with favorable outcomes related to growth, body composition, and/or lower risk of obesity."
+    },
+    "breakfast-adults": {
+      "title": "Does skipping breakfast help adults with their weight?",
+      "topic": "Meals and snacks",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Breakfast skipping in adults and older adults is not associated with favorable outcomes related to body weight and composition and risk of obesity."
+    },
+    "snacks-children": {
+      "title": "Is snacking linked to obesity in children?",
+      "topic": "Meals and snacks",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Frequency of daily snacking during childhood may not be associated with outcomes related to growth, body composition, and/or risk of obesity."
+    },
+    "snacks-adults": {
+      "title": "Is snacking linked to obesity in adults?",
+      "topic": "Meals and snacks",
+      "subfield": "2916",
+      "grade": "Limited",
+      "finding": "Overall snacking in adults may not be associated with outcomes related to body composition and risk of obesity. However, after dinner/evening snacking in adults may be associated with less favorable outcomes related to body composition and risk of obesity."
+    },
+    "meals-adults": {
+      "title": "Does it matter for adults' weight how often they eat in a day?",
+      "topic": "Meals and snacks",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Number of eating occasions per day in adults is not associated with outcomes related to change in body composition and weight."
+    },
+    "portions-children": {
+      "title": "Do larger portions make children eat more calories?",
+      "topic": "Portions",
+      "subfield": "2916",
+      "grade": "Strong",
+      "finding": "Serving larger portions of energy dense foods increases energy intake in children."
+    },
+    "portions-vegetables": {
+      "title": "Do larger portions get children to eat more vegetables and fruit?",
+      "topic": "Portions",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Serving larger portions of vegetables and fruits increases intake of those foods without increasing energy intake in children."
+    },
+    "portions-adults": {
+      "title": "Do larger portions make adults eat more?",
+      "topic": "Portions",
+      "subfield": "2916",
+      "grade": "Strong",
+      "finding": "Serving larger portions of foods increases food and energy intake in adults and older adults."
+    },
+    "small-packs": {
+      "title": "Does serving food in small packs cut how much adults eat?",
+      "topic": "Portions",
+      "subfield": "2916",
+      "grade": "Moderate",
+      "finding": "Serving foods as smaller pre-portioned amounts decreases energy intake in adults and older adults."
+    }
+  }
+}

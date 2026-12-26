@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/49357",
+  "published": "2023-10-19",
+  "title": "Effects of Using Websites on Physical Activity and Diet Quality for Adults Living With Chronic Health Conditions: Systematic Review and Meta-Analysis",
+  "authors": "Pogrebnoy et al. (2023)",
+  "results": {
+    "processed-meat": {
+      "title": "Do health websites help people with chronic conditions eat less processed meat?",
+      "topic": "Diet",
+      "subfield": "2916",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "There was moderate-certainty evidence that using websites with health information increased levels of moderate to vigorous physical activity (MD=39 min/wk, 95% CI 18.60-58.47), quality of life (SMD=0.36, 95% CI 0.12-0.59), and self-efficacy (SMD=0.26, 95% CI 0.05-0.48) and high-certainty evidence for reduction in processed meat consumption (MD=1.1 portions/wk, 95% CI 0.70-1.58) when compared with usual care.",
+      "certainty": "high"
+    }
+  }
+}

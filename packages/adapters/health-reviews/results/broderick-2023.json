@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd014884.pub2",
+  "published": "2023-01-25",
+  "title": "Intravenous immunoglobulin for the treatment of Kawasaki disease",
+  "authors": "Broderick et al. (2023)",
+  "results": {
+    "kawasaki": {
+      "title": "Does intravenous immunoglobulin protect the coronary arteries in Kawasaki disease?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "assessed_medium",
+      "word": "probably reduces",
+      "finding": "Primary treatment with IVIG compared to ASA for people with KD Compared to ASA treatment, IVIG probably reduces the incidence of CAAs in people with KD up to 30 days (odds ratio (OR) 0.60, 95% confidence interval (CI) 0.41 to 0.87; 11 studies, 1437 participants; moderate-certainty evidence).",
+      "certainty": "moderate"
+    }
+  }
+}

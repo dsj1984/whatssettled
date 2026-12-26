@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.tvjl.2023.106054",
+  "published": "2023-12-02",
+  "title": "Efficacy of antimicrobial and nutraceutical treatment for canine acute diarrhoea: A systematic review and meta-analysis for European Network for Optimization of Antimicrobial Therapy (ENOVAT) guidelines",
+  "authors": "Scahill et al. (2023)",
+  "results": {
+    "dogs": {
+      "title": "Do antibiotics help dogs with mild or moderate acute diarrhea?",
+      "topic": "Animal health",
+      "subfield": "3404",
+      "result": "not_replicated",
+      "word": "High certainty evidence",
+      "finding": "High certainty evidence showed that antimicrobial treatment did not have a clinically relevant effect on any outcome in dogs with mild or moderate disease.",
+      "certainty": "high"
+    }
+  }
+}

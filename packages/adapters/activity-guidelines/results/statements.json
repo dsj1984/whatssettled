@@ -1,0 +1,553 @@
+{
+  "report": "2018 Physical Activity Guidelines Advisory Committee Scientific Report",
+  "published": "2018-02-01",
+  "url": "https://odphp.health.gov/sites/default/files/2019-09/PAG_Advisory_Committee_Report.pdf",
+  "statements": {
+    "steps-heart": {
+      "title": "Are more steps a day linked to less heart disease and type 2 diabetes?",
+      "topic": "Heart",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that step count per day is associated with reduced incidence of cardiovascular disease events and risk of type 2 diabetes."
+    },
+    "interval-training": {
+      "title": "Does high-intensity interval training improve blood pressure and insulin sensitivity?",
+      "topic": "Heart",
+      "subfield": "2732",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that high intensity interval training can effectively improve insulin sensitivity, blood pressure, and body composition in adults."
+    },
+    "sitting-death": {
+      "title": "Is more time spent sitting linked to a higher risk of death?",
+      "topic": "Sitting",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates a significant relationship between greater time spent in sedentary behavior and higher all-cause mortality rates."
+    },
+    "sitting-cancer-death": {
+      "title": "Is more time spent sitting linked to more deaths from cancer?",
+      "topic": "Sitting",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests a direct relationship between greater time spent in sedentary behavior and higher mortality rates from cancer."
+    },
+    "sitting-diabetes": {
+      "title": "Is more time spent sitting linked to type 2 diabetes?",
+      "topic": "Sitting",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates a significant relationship between greater time spent in sedentary behavior and higher risk of type 2 diabetes."
+    },
+    "sitting-weight": {
+      "title": "Is more time spent sitting linked to more body fat?",
+      "topic": "Sitting",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests a positive relationship between greater time spent in sedentary behavior and higher levels of adiposity and indicators of weight status."
+    },
+    "sitting-cancer": {
+      "title": "Is more time spent sitting linked to cancers of the womb, colon and lung?",
+      "topic": "Sitting",
+      "subfield": "2739",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates a significant relationship between greater time spent in sedentary behavior and higher risk of incident endometrial, colon, and lung cancers."
+    },
+    "cognition": {
+      "title": "Is physical activity linked to better thinking?",
+      "topic": "Brain",
+      "subfield": "2739",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates a consistent association between greater amounts of physical activity and improvements in cognition, including performance on academic achievement tests; performance on neuropsychological tests, such as those involving processing speed, memory, and executive function; and risk of dementia."
+    },
+    "one-workout-cognition": {
+      "title": "Does a single workout briefly sharpen thinking?",
+      "topic": "Brain",
+      "subfield": "2732",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that acute bouts of moderate-to-vigorous physical activity have a transient benefit for cognition, including attention, memory, crystalized intelligence, processing speed, and executive control during the post-recovery period following a bout of exercise."
+    },
+    "cognition-over-50": {
+      "title": "Does long-term exercise improve thinking after age 50?",
+      "topic": "Brain",
+      "subfield": "2717",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates an effect of long-term moderate-to-vigorous physical activity interventions on cognitive and brain outcomes in adults ages 50 years and older."
+    },
+    "dementia": {
+      "title": "Is physical activity linked to a lower risk of dementia?",
+      "topic": "Brain",
+      "subfield": "2717",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that greater amounts of physical activity are associated with a reduced risk of developing cognitive impairment, including Alzheimer’s disease."
+    },
+    "cognition-in-dementia": {
+      "title": "Does exercise improve thinking in people with dementia?",
+      "topic": "Brain",
+      "subfield": "2717",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that moderate-to-vigorous physical activity interventions can improve cognition in individuals with dementia."
+    },
+    "quality-of-life-adults": {
+      "title": "Does physical activity improve quality of life in adults under 65?",
+      "topic": "Quality of life",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that, for adults ages 18 to 65 years, physical activity improves health-related quality of life when compared with minimal or no-treatment controls."
+    },
+    "quality-of-life-older": {
+      "title": "Does physical activity improve quality of life in older adults?",
+      "topic": "Quality of life",
+      "subfield": "2717",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that, for older adults (older than age 50 years; primarily 65 years and older), physical activity improves health-related quality of life when compared with minimal or no-treatment controls."
+    },
+    "schizophrenia": {
+      "title": "Does physical activity improve quality of life for people with schizophrenia?",
+      "topic": "Quality of life",
+      "subfield": "2738",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that physical activity improves quality of life in individuals with schizophrenia."
+    },
+    "depression-quality-of-life": {
+      "title": "Does physical activity improve quality of life for adults with major depression?",
+      "topic": "Quality of life",
+      "subfield": "2738",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that physical activity improves quality of life for adults with major clinical depression."
+    },
+    "pleasure": {
+      "title": "Does high-intensity exercise feel less pleasant while doing it?",
+      "topic": "Mood",
+      "subfield": "2732",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that experimentally imposed high-intensity physical activity reduces pleasure while exercising."
+    },
+    "anxiety-depression": {
+      "title": "Does physical activity ease anxiety disorders and major depression?",
+      "topic": "Mood",
+      "subfield": "2738",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that physical activity reduces anxiety symptoms in individuals with anxiety disorders and reduces depressive symptoms in individuals with major depression."
+    },
+    "sleep": {
+      "title": "Does physical activity improve sleep in adults?",
+      "topic": "Sleep",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that both acute bouts of physical activity and regular physical activity improve sleep outcomes in adults."
+    },
+    "sleep-problems": {
+      "title": "Does physical activity help adults with insomnia or sleep apnea?",
+      "topic": "Sleep",
+      "subfield": "2739",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that greater amounts of moderate-to-vigorous physical activity improves sleep in adults who report sleep problems, primarily symptoms of insomnia, and for obstructive sleep apnea."
+    },
+    "bladder-cancer": {
+      "title": "Is physical activity linked to less bladder cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that greater amounts of physical activity are associated with reduced risk of developing bladder cancer."
+    },
+    "colon-cancer": {
+      "title": "Is physical activity linked to less colon cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that greater amounts of recreational, occupational, or total physical activity are associated with a lower risk of developing colon cancer."
+    },
+    "stomach-cancer": {
+      "title": "Is physical activity linked to less stomach cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that as levels of physical activity increase, risk of gastric cancer decreases."
+    },
+    "lung-cancer": {
+      "title": "Is physical activity linked to less lung cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that greater amounts of physical activity are associated with a lower risk of lung cancer."
+    },
+    "leukemia": {
+      "title": "Is physical activity linked to less leukemia?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests a null relationship between physical activity and leukemia incidence."
+    },
+    "head-neck-cancer": {
+      "title": "Is physical activity linked to less head and neck cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that greater amounts of physical activity are associated with a lower risk of head and neck cancer incidence."
+    },
+    "ovarian-cancer": {
+      "title": "Is physical activity linked to less ovarian cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests a weak relationship between greater levels of physical activity and lower risk of ovarian cancer."
+    },
+    "weight-gain": {
+      "title": "Is physical activity linked to less weight gain in adults?",
+      "topic": "Weight",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates a relationship between greater amounts of physical activity and attenuated weight gain in adults, with some evidence to support that this relationship is most pronounced when physical activity exposure is above 150 minutes per week."
+    },
+    "blood-pressure": {
+      "title": "Does physical activity lower blood pressure in adults without hypertension?",
+      "topic": "Heart",
+      "subfield": "2705",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that physical activity reduces blood pressure among adults with prehypertension and normal blood pressure."
+    },
+    "diabetes": {
+      "title": "Is physical activity linked to less type 2 diabetes?",
+      "topic": "Diabetes",
+      "subfield": "2712",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates a significant relationship between a higher volume of physical activity and lower incidence of type 2 diabetes."
+    },
+    "bones-small-children": {
+      "title": "Is physical activity linked to stronger bones at ages 3 to 6?",
+      "topic": "Children",
+      "subfield": "2735",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that higher amounts of physical activity are associated with favorable indicators of bone health in children ages 3 to 6 years."
+    },
+    "weight-small-children": {
+      "title": "Is physical activity linked to less excess weight at ages 3 to 6?",
+      "topic": "Children",
+      "subfield": "2735",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that higher amounts of physical activity are associated with a reduced risk of excessive increases in body weight and adiposity in children ages 3 to 6 years."
+    },
+    "cardiometabolic-children": {
+      "title": "Is physical activity linked to better heart and metabolic health in children?",
+      "topic": "Children",
+      "subfield": "2735",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that physical activity is positively associated with cardiometabolic health in children and adolescents."
+    },
+    "fitness-children": {
+      "title": "Does more physical activity make children fitter?",
+      "topic": "Children",
+      "subfield": "2735",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that increased moderate-to-vigorous physical activity increases cardiorespiratory fitness and that increased resistance exercise increases muscular fitness in children and adolescents."
+    },
+    "bones-children": {
+      "title": "Do active children have stronger bones?",
+      "topic": "Children",
+      "subfield": "2735",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that children and youth who are more physically active than their peers have higher bone mass, improved bone structure, and greater bone strength."
+    },
+    "sitting-children": {
+      "title": "Is time spent sitting linked to poorer health in children?",
+      "topic": "Children",
+      "subfield": "2735",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that greater time spent in sedentary behavior is related to poorer health outcomes in children and adolescents."
+    },
+    "sitting-bones": {
+      "title": "Is time spent sitting linked to bone health in children?",
+      "topic": "Children",
+      "subfield": "2735",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that sedentary behavior is not related to bone health in children and adolescents."
+    },
+    "pregnancy-weight": {
+      "title": "Is physical activity linked to less weight gain in pregnancy?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates a significant inverse relationship between physical activity and weight gain during pregnancy."
+    },
+    "gestational-diabetes": {
+      "title": "Is physical activity linked to less gestational diabetes?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates a significant inverse relationship between physical activity and risk of gestational diabetes mellitus."
+    },
+    "preeclampsia": {
+      "title": "Does exercise lower the risk of preeclampsia?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that leisure-time physical activity or exercise training lowers the risk of preeclampsia."
+    },
+    "pregnancy-anxiety": {
+      "title": "Is physical activity linked to less anxiety during pregnancy?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that higher levels of physical activity are associated with reduced symptoms of anxiety during pregnancy."
+    },
+    "pregnancy-depression": {
+      "title": "Is physical activity linked to less depression during pregnancy?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that higher levels of physical activity are associated with reduced symptoms of depression during pregnancy."
+    },
+    "postpartum-depression": {
+      "title": "Is physical activity linked to less depression after childbirth?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates an inverse relationship between physical activity and reduced symptoms of depression during postpartum."
+    },
+    "fall-injuries": {
+      "title": "Do exercise programs prevent injuries from falls in older adults?",
+      "topic": "Older people",
+      "subfield": "2717",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that participation by community-dwelling older adults in multicomponent group or home-based fall prevention physical activity and exercise programs can significantly reduce the risk of injury from falls, including severe falls that result in bone fracture, head trauma, open wound soft tissue injury, or any other injury requiring medical care or admission to hospital."
+    },
+    "balance": {
+      "title": "Does balance training improve physical function in older adults?",
+      "topic": "Older people",
+      "subfield": "2717",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that balance training improves physical function in the general aging population."
+    },
+    "tai-chi": {
+      "title": "Do tai chi and dance improve physical function in older adults?",
+      "topic": "Older people",
+      "subfield": "2717",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that tai chi exercise, dance training, active video gaming, and dual-task training improve physical function in the general aging population."
+    },
+    "function-cognitive-impairment": {
+      "title": "Do exercise programs help people with cognitive impairment with daily activities?",
+      "topic": "Older people",
+      "subfield": "2717",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that for individuals with cognitive impairment, physical activity programs improve physical function, including measures of activities of daily living."
+    },
+    "frailty": {
+      "title": "Does physical activity improve physical function in frail older people?",
+      "topic": "Older people",
+      "subfield": "2717",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that physical activity improves measures of physical function in older people with frailty."
+    },
+    "hip-fracture": {
+      "title": "Do long exercise programs help older adults recover from a hip fracture?",
+      "topic": "Older people",
+      "subfield": "3612",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that for community-dwelling older adults who sustain a hip fracture, extended exercise programs (which begin after formal hip fracture rehabilitation ends) are effective for improving physical function."
+    },
+    "parkinsons": {
+      "title": "Does physical activity improve walking and balance in Parkinson's disease?",
+      "topic": "Living with an illness",
+      "subfield": "3612",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that physical activity improves a number of physical function outcomes, including walking, balance, strength, and disease-specific motor scores in individuals with Parkinson’s disease."
+    },
+    "stroke-walking": {
+      "title": "Does physical activity improve walking after a stroke?",
+      "topic": "Living with an illness",
+      "subfield": "3612",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that that mobility-oriented physical activity improves walking function for individuals after a stroke."
+    },
+    "breast-cancer-survival": {
+      "title": "Is physical activity after breast cancer linked to longer survival?",
+      "topic": "Living with an illness",
+      "subfield": "2730",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that greater amounts of physical activity after diagnosis are associated with lower risks of breast cancer-specific mortality and all-cause mortality in female breast cancer survivors."
+    },
+    "colorectal-cancer-survival": {
+      "title": "Is physical activity after colorectal cancer linked to longer survival?",
+      "topic": "Living with an illness",
+      "subfield": "2730",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that greater amounts of physical activity after diagnosis are associated with lower risks of colorectal cancer-specific mortality and all-cause mortality in colorectal cancer survivors."
+    },
+    "prostate-cancer-survival": {
+      "title": "Is physical activity after prostate cancer linked to longer survival?",
+      "topic": "Living with an illness",
+      "subfield": "2730",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests an inverse association between highest versus lowest levels of physical activity after diagnosis and all-cause mortality in prostate cancer survivors."
+    },
+    "hypertension-progression": {
+      "title": "Does physical activity slow heart disease in people with hypertension?",
+      "topic": "Living with an illness",
+      "subfield": "2705",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that physical activity reduces the risk of progression of cardiovascular disease among adults with hypertension."
+    },
+    "multiple-sclerosis": {
+      "title": "Does physical activity improve walking in adults with multiple sclerosis?",
+      "topic": "Living with an illness",
+      "subfield": "3612",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that physical activity—particularly aerobic and muscle-strengthening activities—improves physical function, including walking speed and endurance, in adults with multiple sclerosis."
+    },
+    "spinal-cord": {
+      "title": "Does physical activity improve walking and strength after a spinal cord injury?",
+      "topic": "Living with an illness",
+      "subfield": "3612",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that physical activity improves walking function, muscular strength, and upper extremity function for persons with spinal cord injury."
+    },
+    "intellectual-disability": {
+      "title": "Does physical activity improve physical function in people with intellectual disabilities?",
+      "topic": "Living with an illness",
+      "subfield": "3612",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that physical activity improves physical function in children and adults with intellectual disabilities."
+    },
+    "postnatal-programs": {
+      "title": "Do programs after childbirth get women to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that postnatal interventions are effective for increasing physical activity in postnatal women compared with minimal or no-treatment control conditions."
+    },
+    "behavior-techniques": {
+      "title": "Do behavior change techniques get adults to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that behavior change theories and techniques are effective for increasing physical activity levels in general adult populations."
+    },
+    "peer-led": {
+      "title": "Do programs led by peers get older adults to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that peer-led behavioral self-management interventions are effective in older adults and individuals with chronic disease and produce small but meaningful increases in physical activity when compared with minimal or no-treatment control conditions, particularly over short time periods (i.e., 6 to 12 weeks)."
+    },
+    "child-care": {
+      "title": "Do programs in child care get young children to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that interventions occurring in child care or preschool settings are effective for increasing physical activity in children ages 6 years and younger."
+    },
+    "faith": {
+      "title": "Do programs in places of worship get people to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that interventions that are either faith-based or faith-placed may be effective for promoting physical activity."
+    },
+    "nurses": {
+      "title": "Do programs led by nurses get adults to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that nurse-delivered interventions in community settings are effective for increasing physical activity in adults."
+    },
+    "schools": {
+      "title": "Do programs across a whole school get children to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that interventions that affect multiple components of schools are effective for increasing physical activity during school hours in primary school-aged (typically ages 5 to 12 years) and adolescent youth."
+    },
+    "physical-education": {
+      "title": "Does changing how physical education is taught make pupils more active in class?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that interventions that revise the structure of physical education classes are effective for increasing in-class physical activity in primary school-aged and adolescent youth."
+    },
+    "worksites": {
+      "title": "Do programs at work get adults to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests overall that worksite interventions are effective for increasing physical activity in adults, particularly over medium (i.e., 6 to 11 months) and longer periods (i.e., 12 or more months)."
+    },
+    "wearables": {
+      "title": "Do step counters and other wearables get people to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that wearable activity monitors, including step counters (pedometers) and accelerometers, when used in conjunction with goal-setting and other behavioral strategies, can help increase physical activity in the general population of adults as well as in those who have type 2 diabetes."
+    },
+    "telephone": {
+      "title": "Do programs by telephone get adults to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that telephone-assisted interventions, including those lasting 1 year or longer, are a safe and effective means for increasing physical activity in general adult populations, including older adults."
+    },
+    "internet": {
+      "title": "Do programs on the Internet get adults to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that Internet-delivered interventions that include educational components have a small but consistently positive effect in increasing physical activity levels in the general adult population, particularly in the shorter-term (i.e., less than 6 months), when compared with interventions that do not include Internet-delivered materials."
+    },
+    "apps-children": {
+      "title": "Do smartphone apps get children to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that the use of smartphone applications increases regular physical activity in children and adolescents."
+    },
+    "apps-adults": {
+      "title": "Do smartphone apps get adults to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that smartphone applications increase regular physical activity in the general populations of adults."
+    },
+    "social-media": {
+      "title": "Do programs on social media get people to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that physical activity interventions based on or including social media are effective for increasing physical activity in adults or youth."
+    },
+    "video-games": {
+      "title": "Do active video games get children to be more active?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Limited",
+      "finding": "Limited evidence suggests that active video game interventions used in structured community-based programs are effective for increasing physical activity in healthy children."
+    },
+    "stairs": {
+      "title": "Do signs beside escalators get people to use the stairs?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Strong",
+      "finding": "Strong evidence demonstrates that interventions that target point-of-decision prompts to use stairs versus escalators or elevators are effective over the short term in increasing stair use among adults."
+    },
+    "parks": {
+      "title": "Is access to parks and gyms linked to more physical activity?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that having access to indoor (e.g., gyms) and/or outdoor recreation facilities or outlets, including parks, trails, and natural or green spaces, is positively associated with greater physical activity among adults and children compared to environments that do not have these features."
+    },
+    "screen-time": {
+      "title": "Do programs in schools cut the time children spend in front of screens?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that interventions targeting youth, primarily through reductions in television viewing and other screen-time behaviors in primarily school-based settings, have small but consistent effects on reducing sedentary behavior."
+    },
+    "sitting-at-work": {
+      "title": "Do programs at work cut the time people spend sitting?",
+      "topic": "Getting people active",
+      "subfield": "2739",
+      "grade": "Moderate",
+      "finding": "Moderate evidence indicates that interventions targeting sedentary behavior in worksites—particularly among workers who perform their job duties primarily while seated—have moderate to large short- term effects in reducing sedentary behavior."
+    }
+  }
+}

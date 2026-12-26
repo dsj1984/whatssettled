@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0331913",
+  "published": "2025-09-25",
+  "title": "Effects of digital health counseling and behavioral interventions on weight management during pregnancy and postpartum: A systematic review and meta-analysis of randomized controlled trials",
+  "authors": "Khademioore et al. (2025)",
+  "results": {
+    "birthweight": {
+      "title": "Do digital programs to manage weight in pregnancy change the baby's birth weight?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "High-certainty evidence",
+      "finding": "High-certainty evidence showed that digital health weight management interventions have little to no effect on birthweight (MD = 0.00; 95% CI: -0.08 to 0.08).",
+      "certainty": "high"
+    }
+  }
+}

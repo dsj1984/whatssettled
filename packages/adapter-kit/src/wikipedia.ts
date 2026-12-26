@@ -102,7 +102,11 @@ export interface ListedQuestion {
     | 'confirmed'
     | 'mixed'
     | 'not_replicated'
-    | 'candidate';
+    | 'refuted'
+    | 'candidate'
+    | 'assessed_high'
+    | 'assessed_medium'
+    | 'assessed_low';
   /** What the list says, such as "strongly solved, 1995". */
   readonly word: string;
   readonly url: string;

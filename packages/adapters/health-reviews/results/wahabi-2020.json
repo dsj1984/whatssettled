@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0237571",
+  "published": "2020-08-18",
+  "title": "Systematic review and meta-analysis of the effectiveness of pre-pregnancy care for women with diabetes for improving maternal and perinatal outcomes",
+  "authors": "Wahabi et al. (2020)",
+  "results": {
+    "malformations": {
+      "title": "Does care before pregnancy reduce birth defects among babies of women with diabetes?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "The meta-analysis results show that PCC reduced congenital malformations risk by 71%, (Risk ratio (RR) 0.29; 95% CI: 0.21-0.40, 25 studies; 5903 women; high-certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

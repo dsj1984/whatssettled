@@ -13,13 +13,22 @@ export type VerdictKind =
 
 /** By the ID of the source. A source that is not here keeps a list. */
 const KINDS: Readonly<Record<string, VerdictKind>> = {
+  'activity-guidelines': 'evidence',
+  'clingen-variants': 'evidence',
   'community-guide': 'advice',
   'crime-solutions': 'evidence',
   'crypto-status': 'regulator',
+  'dietary-guidelines': 'evidence',
+  'ema-decisions': 'regulator',
   'environment-reviews': 'evidence',
+  'epa-iris': 'evidence',
+  'epa-lead': 'evidence',
+  'eu-health-claims': 'regulator',
   'family-programs': 'evidence',
   'forensic-methods': 'evidence',
+  'health-reviews': 'evidence',
   'job-programs': 'evidence',
+  'ntp-carcinogens': 'evidence',
   'physical-reviews': 'evidence',
   'policy-reviews': 'evidence',
   'research-methods': 'evidence',

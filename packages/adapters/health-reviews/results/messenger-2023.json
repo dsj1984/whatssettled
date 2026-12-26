@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/s2214-109x(23)00044-x",
+  "published": "2023-04-01",
+  "title": "Vector control for malaria prevention during humanitarian emergencies: a systematic review and meta-analysis",
+  "authors": "Messenger et al. (2023)",
+  "results": {
+    "nets": {
+      "title": "Do insecticide-treated nets prevent malaria in humanitarian emergencies?",
+      "topic": "Malaria",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high certainty",
+      "finding": "Insecticide-treated nets significantly decreased Plasmodium falciparum incidence (RR 0·55 [95% CI 0·37-0·79]; high certainty) and Plasmodium vivax incidence (RR 0·69 [0·51-0·94]; high certainty).",
+      "certainty": "high"
+    }
+  }
+}

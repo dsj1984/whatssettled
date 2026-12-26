@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.arr.2024.102237",
+  "published": "2024-02-16",
+  "title": "Efficacy of deprescribing on health outcomes: An umbrella review of systematic reviews with meta-analysis of randomized controlled trials",
+  "authors": "Veronese et al. (2024)",
+  "results": {
+    "falls": {
+      "title": "Does stopping unneeded medicines reduce falls among older people living at home?",
+      "topic": "Older people",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "high certainty of evidence",
+      "finding": "In community, supported by a high certainty of evidence, deprescribing was not more effective than standard care in decreasing injurious falls, any falls or number of fallers.",
+      "certainty": "high"
+    }
+  }
+}

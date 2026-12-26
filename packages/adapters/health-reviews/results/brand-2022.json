@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015207",
+  "published": "2022-08-10",
+  "title": "Replacing salt with low-sodium salt substitutes (LSSS) for cardiovascular health in adults, children and pregnant women",
+  "authors": "Brand et al. (2022)",
+  "results": {
+    "blood-pressure": {
+      "title": "Do salt substitutes low in sodium lower blood pressure more than regular salt?",
+      "topic": "Diet",
+      "subfield": "2705",
+      "result": "assessed_medium",
+      "word": "probably reduce",
+      "finding": "LSSS compared to regular salt in adults: LSSS compared to regular salt probably reduce DBP on average (mean difference (MD) -2.43 mmHg, 95% confidence interval (CI) -3.50 to -1.36; 20,830 participants, 19 RCTs, moderate-certainty evidence) and SBP (MD -4.76 mmHg, 95% CI -6.01 to -3.50; 21,414 participants, 20 RCTs, moderate-certainty evidence) slightly.",
+      "certainty": "moderate"
+    }
+  }
+}

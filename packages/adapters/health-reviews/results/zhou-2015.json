@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/srep13976",
+  "published": "2015-09-09",
+  "title": "An Updated Meta-Analysis of Laparoscopic Versus Open Repair for Perforated Peptic Ulcer",
+  "authors": "Zhou et al. (2015)",
+  "results": {
+    "peptic-ulcer": {
+      "title": "Does keyhole surgery for a perforated ulcer have fewer complications than open surgery?",
+      "topic": "Surgery",
+      "subfield": "2746",
+      "result": "confirmed",
+      "word": "high quality",
+      "finding": "In the analysis of high quality NRS and RCTs, compared with OR, high quality evidence suggested that LR was associated with a lower incidence of overall postoperative complications; moderate evidence showed that the two procedures had the similar reoperation rate; based on the low quality evidence, LR had reduced hospital mortality and similar operative time.",
+      "certainty": "high"
+    }
+  }
+}
