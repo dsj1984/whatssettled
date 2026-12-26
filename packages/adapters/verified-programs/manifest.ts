@@ -16,7 +16,7 @@ export const manifest = defineManifest({
   file: { dir: 'packages/adapters/verified-programs/programs', extensions: ['.json'] },
   license: {
     spdx: null,
-    note: 'BSD or LGPL, by entry, and CC BY-SA 4.0 for the seL4 pages. Names, dates and links only. The sentences are ours',
+    note: 'BSD or LGPL, by entry. Names, dates and links only. The sentences are ours',
     checkedAt: '2026-12-26',
   },
   access: {

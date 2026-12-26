@@ -50,13 +50,14 @@ export const adapter = defineAdapter({
   parse(item) {
     const { instance_set: set, solutions } = fileOf(item);
     const jobs = Number(set.slice(1));
-    return [...Map.groupBy(solutions, ({ parameter }) => parameter)].map(([parameter, ten]) => ({
-      native_id: `${set}-${parameter}`,
+    return [...new Set(solutions.map(({ parameter }) => parameter))].map((setting) => ({
+      native_id: `${set}-${setting}`,
       url: `${manifest.homeUrl}getdata_sm.php`,
-      title: `${set}-${parameter}`,
+      title: `${set}-${setting}`,
       fields: {
         jobs,
-        projects: ten
+        projects: solutions
+          .filter(({ parameter }) => parameter === setting)
           .map(({ instance, upper_bound, lower_bound, is_proven_optimal }) => ({
             number: instance,
             shortest: upper_bound,

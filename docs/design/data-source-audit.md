@@ -648,6 +648,39 @@ A third outside review asked for sources that record answers in medicine, health
 - **How to read GBIF:** its search hangs when a page starts beyond about 10,000 results, so ask group by group. The register's own archive is marked as restricted to GBIF.
 - **ClinGen's gene validity file:** not used. `robots.txt` of its site closes it to programs. GenCC already gives us the same verdicts: of 2,406 definitive or refuted links, 9 were missing on 2026-12-26, and most of those were new that month.
 
+### Planning, software and forecasts, from the fourth review of 2026-12-26
+
+Checked 2026-12-26. The review asked for decision science, software verification, data and search, computing in science, and forecasting. Sources that record answers came first.
+
+| Source | Terms | What it gives |
+| --- | --- | --- |
+| [PSPLIB](https://www.om-db.wi.tum.de/psplib/) | No license stated. Facts only | 2,040 projects in 204 sets of ten. A set is settled when the best plan of all ten is known |
+| [QAPLIB](https://coral.ise.lehigh.edu/data-sets/qaplib/) | No license stated. Facts only | 134 layouts, 102 of them with a proof that nothing is cheaper |
+| [SteinLib](http://steinlib.zib.de/) | No license stated. Facts only | 1,194 networks in 43 sets |
+| [Complexity results for scheduling](http://www2.informatik.uni-osnabrueck.de/knust/class/) | No license stated. Facts only | 373 kinds of schedules: 110 with a fast method, 133 without, 130 open |
+| [Verify Rust Standard Library](https://model-checking.github.io/verify-rust-std/) | Apache 2.0 or MIT | 31 parts of the library, about ten of them proved |
+| [Archive of Formal Proofs](https://www.isa-afp.org/) | BSD or LGPL, by entry | 78 well-known methods and programs with a checked proof |
+| [seL4](https://docs.sel4.systems/projects/sel4/verified-configurations.html) | Facts only | What is proved of an operating system kernel, and what is not yet |
+| [Long Bets](https://longbets.org/bets/) | No terms stated. Facts only: who bet, the years and who won. The questions are ours | 48 bets, read once a month, so an answer comes by itself |
+| [ReScience C](https://rescience.github.io/) | CC BY 4.0 | 58 papers that built or ran a computer model again |
+| 74 papers under CC BY, found through [OpenAlex](https://openalex.org) | CC BY | 79 findings, added to `computing-reviews` |
+
+**Traps:**
+
+- **The three old tables do not change.** QAPLIB, SteinLib and the scheduling tables are copied, and an open entry says "Listed as open by", because newer papers may have solved it.
+- **An open bet is not a forecast of ours.** Bets on sport, shares and elections are left out.
+- **"Proved correct" covers the method and the stated property,** and not each program that uses the method.
+- **The scheduling tables are served without encryption,** so the record links the page of the department, and the table is a second link.
+
+**Looked at and not used:**
+
+- **RobinX** (sports timetables) answers with an error for its robots.txt, which we read as a no.
+- **CVRPLIB** (delivery routes) is for research use only.
+- **SV-COMP and the hardware checking contest** test the tools. The answers are known in advance.
+- **QPLIB** overlaps with MINLPLib. **SNDlib** shows its results only through a program in the page.
+- **Metaculus and Manifold** do not allow their questions to be copied into another collection without permission.
+- **The other papers of ReScience C,** about 150, are not read yet. They can be added to `rebuilt-models` in the same form.
+
 ### Mathematics and computing, from the third review of 2026-12-26
 
 The part of the same review on mathematics and computing was checked the same day. Lists that record answers came first, because more open questions alone would lower the share that is settled.
