@@ -1,0 +1,16 @@
+{
+  "doi": "10.3168/jds.2025-26960",
+  "published": "2025-08-05",
+  "title": "A meta-analysis of effects of seaweed and other bromoform-containing feed ingredients on methane production, yield, and intensity in cattle",
+  "authors": "Kebreab et al. (2025)",
+  "results": {
+    "seaweed-methane": {
+      "title": "Does seaweed in feed cut the methane that cattle release?",
+      "topic": "Methane from cattle",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "highlights the CH4-mitigating potential of feed ingredients containing CHBr3",
+      "finding": "This study highlights the CH4-mitigating potential of feed ingredients containing CHBr3, providing predictive models to optimize CH4 reduction strategies under diverse production conditions."
+    }
+  }
+}

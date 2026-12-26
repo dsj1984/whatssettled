@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12913-016-1705-y",
+  "published": "2016-09-01",
+  "title": "Use of safety-engineered devices by healthcare workers for intravenous and/or phlebotomy procedures in healthcare settings: a systematic review and meta-analysis",
+  "authors": "Ballout et al. (2016)",
+  "results": {
+    "safe-needles": {
+      "title": "Do safety needles prevent needle injuries of health workers?",
+      "topic": "Hazards at work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "0.28 [0.13, 0.59] (moderate quality evidence)",
+      "finding": "For safety-engineered intravenous devices, the pooled relative risk for NSI per HCW was 0.28 [0.13, 0.59] (moderate quality evidence).",
+      "certainty": "moderate"
+    }
+  }
+}

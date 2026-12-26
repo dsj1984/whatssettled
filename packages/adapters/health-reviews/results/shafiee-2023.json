@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12877-023-04302-5",
+  "published": "2023-10-19",
+  "title": "Frailty as a predictor of adverse outcomes in burn patients: a systematic review",
+  "authors": "Shafiee et al. (2023)",
+  "results": {
+    "frailty-burns": {
+      "title": "Do frail people die more often from burns?",
+      "topic": "Frailty",
+      "subfield": "2717",
+      "result": "confirmed",
+      "word": "independent predictor of mortality",
+      "finding": "The CFS was an independent predictor of mortality among the burn population with high certainty of evidence.",
+      "certainty": "high"
+    }
+  }
+}

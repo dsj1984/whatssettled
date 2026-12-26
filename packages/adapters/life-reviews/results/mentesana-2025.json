@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.70100",
+  "published": "2025-03-01",
+  "title": "Do Egg Hormones Have Fitness Consequences in Wild Birds? A Systematic Review and Meta-Analysis",
+  "authors": "Mentesana et al. (2025)",
+  "results": {
+    "egg-hormones": {
+      "title": "Do hormones in the egg change how well wild birds do?",
+      "topic": "Life of birds",
+      "subfield": "own:birds",
+      "result": "not_replicated",
+      "word": "overall near-zero mean effect",
+      "finding": "Egg androgens, glucocorticoids, and thyroid hormones showed an overall near-zero mean effect for both maternal and offspring fitness proxies."
+    }
+  }
+}

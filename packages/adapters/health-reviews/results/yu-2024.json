@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.bas.2024.102806",
+  "published": "2024-04-16",
+  "title": "Effectiveness of postsurgical rehabilitation following lumbar disc herniation surgery: A systematic review",
+  "authors": "Yu et al. (2024)",
+  "results": {
+    "pilates-back-surgery": {
+      "title": "Does Pilates improve movement after surgery for a slipped disc?",
+      "topic": "Back pain",
+      "subfield": "3612",
+      "result": "confirmed",
+      "word": "adding Pilates exercise to routine care and cognitive behavioral therapy may improve function",
+      "finding": "The high certainty evidence suggests that adding Pilates exercise to routine care and cognitive behavioral therapy may improve function immediately post-intervention (1 RCT), and that adding whole-body magnetic therapy to exercise, pharmacological and aquatic therapy may reduce low back pain intensity (1 RCT) immediately post-intervention.",
+      "certainty": "high"
+    }
+  }
+}

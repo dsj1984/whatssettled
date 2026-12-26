@@ -1,0 +1,115 @@
+{
+  "guideline": "Primary Care Management of Chronic Kidney Disease",
+  "published": "2025",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/ckd/CKD-CPG_2025-Provider-Summary_final_20250509.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does testing people at risk for kidney disease help?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "We suggest testing for chronic kidney disease (i.e., urine albumin/creatinine ratio and estimated glomerular filtration rate [eGFR]) in patients with one or more of the following associated risk factors: Age over 60 years; Diabetes; Hypertension; Cardiovascular disease, including heart failure."
+    },
+    "2": {
+      "title": "Do urine and blood tests predict how kidney disease will develop?",
+      "subfield": "2727",
+      "strength": "Strong for",
+      "text": "We recommend using urine albumin-to-creatinine ratio and estimated glomerular filtration rate for predicting chronic kidney disease progression."
+    },
+    "3": {
+      "title": "Does adding cystatin C make the estimate of kidney function better?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "In patients with an estimated glomerular filtration rate <60 mL/minute/1.73 m², we suggest estimating glomerular filtration rate with a combined creatinine and cystatin C formula for risk prediction."
+    },
+    "4": {
+      "title": "Do risk calculators predict kidney failure?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "We suggest the use of a validated end-stage kidney disease risk prediction model (e.g., kidney failure risk equation [KFRE]) for the management of stage G3-G5 chronic kidney disease."
+    },
+    "5": {
+      "title": "Is one way of teaching about kidney disease better than another?",
+      "subfield": "2727",
+      "strength": "Neither for nor against",
+      "text": "When providing patient education about chronic kidney disease, there is insufficient evidence to recommend for or against any specific health education program or mode of delivery."
+    },
+    "6": {
+      "title": "Does care by a team help people with kidney disease?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "We suggest interdisciplinary care (e.g., including dietitians, pharmacists, social workers, providers, nurses, and palliative care) for patients with chronic kidney disease."
+    },
+    "7": {
+      "title": "Are PICC lines safe for people who may need dialysis?",
+      "subfield": "2727",
+      "strength": "Weak against",
+      "text": "For patients who need long-term venous access and are at high risk for requiring kidney replacement therapy, we suggest against peripherally inserted central catheter (PICC) lines to optimize success of future dialysis vascular access, while considering patient values and preferences."
+    },
+    "10": {
+      "title": "Does dialysis improve life for frail people with kidney failure?",
+      "subfield": "2727",
+      "strength": "Neither for nor against",
+      "text": "In patients with high co-occurring conditions/low functional status approaching the need for dialysis, there is insufficient evidence to recommend for or against dialysis to improve quality of life."
+    },
+    "11": {
+      "title": "Does strict blood pressure control help people with kidney disease?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "We suggest intensive blood pressure management to reduce mortality and major adverse cardiovascular events in patients with estimated glomerular filtration rate below 60 mL/minute/1.73 m²."
+    },
+    "12": {
+      "title": "Do ACE inhibitors or ARBs slow kidney disease?",
+      "subfield": "2727",
+      "strength": "Strong for",
+      "text": "In patients with hypertension and albuminuria (i.e., urine albumin-to-creatinine ratio [UACR] >30 mg/g), we recommend the use of either an angiotensin-converting enzyme inhibitor or angiotensin II receptor blocker to slow the progression of chronic kidney disease."
+    },
+    "15": {
+      "title": "Do SGLT2 inhibitors slow kidney disease?",
+      "subfield": "2727",
+      "strength": "Strong for",
+      "text": "We recommend the addition of sodium-glucose co-transporter 2 inhibitors to maximally tolerated angiotensin-converting enzyme inhibitors or angiotensin II receptor blockers, in patients with chronic kidney disease who have one or more of the following: Type 2 diabetes; Albuminuria (UACR >200 mg/g); Heart failure to reduce the risk of major adverse cardiovascular events, heart failure, progression of kidney disease, and mortality, and continuing sodium-glucose co-transporter 2 inhibitors until start of dialysis."
+    },
+    "16": {
+      "title": "Do GLP-1 drugs slow kidney disease in people with diabetes?",
+      "subfield": "2727",
+      "strength": "Strong for",
+      "text": "We recommend adding a glucagon-like peptide-1 receptor agonist to an angiotensin-converting enzyme inhibitor or angiotensin II receptor blocker in patients with type 2 diabetes and albuminuric chronic kidney disease to reduce the progression of chronic kidney disease, major adverse cardiovascular events, and all-cause mortality."
+    },
+    "17": {
+      "title": "Does sacubitril/valsartan help people with kidney disease and heart failure?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "In patients with chronic kidney disease and heart failure, we suggest sacubitril/valsartan as an alternative to monotherapy with angiotensin-converting enzyme inhibitors or angiotensin II receptor blockers."
+    },
+    "18": {
+      "title": "Does finerenone help people with kidney disease?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "We suggest the addition of a non-steroidal mineralocorticoid receptor antagonist (e.g., finerenone) in individuals on maximally tolerated angiotensin-converting enzyme inhibitor or angiotensin II receptor blocker who meet all the following criteria: Type 2 diabetes; Albuminuria >30 mg/g; eGFR ≥25 mL/min/1.73 m2; Potassium <4.8 mEq/L for the purpose of decreasing major adverse cardiovascular events and slowing progression of chronic kidney disease."
+    },
+    "19": {
+      "title": "Do statins protect the heart in people with kidney disease?",
+      "subfield": "2727",
+      "strength": "Strong for",
+      "text": "In patients with chronic kidney disease not on dialysis, we recommend the initiation of statins to reduce major adverse cardiovascular events and mortality."
+    },
+    "21": {
+      "title": "Do potassium binders help people with kidney disease?",
+      "subfield": "2727",
+      "strength": "Weak for",
+      "text": "In patients with chronic kidney disease, we suggest using potassium binders in the management of persistent, non-life-threatening hyperkalemia."
+    },
+    "22": {
+      "title": "Do fluids into a vein protect kidneys from contrast dye?",
+      "subfield": "2727",
+      "strength": "Strong for",
+      "text": "For patients with chronic kidney disease undergoing imaging utilizing iodinated contrast media who are at increased risk for iodinated contrast-associated acute kidney injury, we recommend intravenous volume expansion with isotonic crystalloid."
+    },
+    "23": {
+      "title": "Does N-acetylcysteine protect kidneys from contrast dye?",
+      "subfield": "2727",
+      "strength": "Strong against",
+      "text": "We recommend against the administration of N-acetylcysteine for prevention of iodinated contrast-associated acute kidney injury."
+    }
+  }
+}

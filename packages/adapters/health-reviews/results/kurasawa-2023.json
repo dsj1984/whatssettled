@@ -1,0 +1,17 @@
+{
+  "doi": "10.7759/cureus.50476",
+  "published": "2023-12-13",
+  "title": "Safety and Effectiveness of Exercise-Based Cardiac Rehabilitation for Patients With Atrial Fibrillation Following Radiofrequency Catheter Ablation Therapy: A Systematic Review and Meta-Analysis",
+  "authors": "Kurasawa et al. (2023)",
+  "results": {
+    "rehab-fibrillation": {
+      "title": "Does cardiac rehabilitation improve fitness in people with atrial fibrillation?",
+      "topic": "Cardiac rehabilitation",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "with moderate-certainty evidence",
+      "finding": "Significant improvements were observed in VO2 peak and 6MWT outcomes (VO2 peak; MD = 2.53 (0.78-4.28), 6MWT; MD = 38.81 (0.65-76.97)), with moderate-certainty evidence.",
+      "certainty": "moderate"
+    }
+  }
+}

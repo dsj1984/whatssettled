@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s13071-021-05135-0",
+  "published": "2022-01-10",
+  "title": "Global prevalence and epidemiology of Strongyloides stercoralis in dogs: a systematic review and meta-analysis",
+  "authors": "Eslahi et al. (2022)",
+  "results": {
+    "strongyloides-strays": {
+      "title": "Do stray dogs carry the threadworm Strongyloides more often than pets?",
+      "topic": "Parasites of dogs",
+      "subfield": "3404",
+      "result": "confirmed",
+      "word": "Prevalence was higher in stray and shelter dogs",
+      "finding": "Prevalence was higher in stray and shelter dogs (11%; 95% CI 1-26%) than in owned dogs (3%; 95% CI 1-7%)."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s10926-026-10410-x",
+  "published": "2026-06-19",
+  "title": "Effectiveness of the Participatory Approach on Return-to-Work of Sick-Listed Workers: A Systematic Review and Meta-analysis",
+  "authors": "de Smalen et al. (2026)",
+  "results": {
+    "return-work": {
+      "title": "Do workers with back pain return sooner when they help plan it?",
+      "topic": "Return to work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "effective in reducing time to full and lasting RTW",
+      "finding": "The evidence provides moderate certainty that the PA is effective in reducing time to full and lasting RTW for sick-listed workers with LBP compared to usual care.",
+      "certainty": "moderate"
+    }
+  }
+}

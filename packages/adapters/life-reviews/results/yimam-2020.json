@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0238601",
+  "published": "2020-09-03",
+  "title": "Effectiveness of insecticide-impregnated dog collars in reducing incidence rate of canine visceral leishmaniasis: A systematic review and meta-analysis",
+  "authors": "Yimam and Mohebali (2020)",
+  "results": {
+    "dog-collars": {
+      "title": "Do insecticide collars protect dogs from leishmaniasis?",
+      "topic": "Parasites of dogs",
+      "subfield": "3404",
+      "result": "confirmed",
+      "word": "can reduce the risk of CanL",
+      "finding": "The current evidence indicates that using insecticide-impregnated dog collars can reduce the risk of CanL caused by L. infantum."
+    }
+  }
+}

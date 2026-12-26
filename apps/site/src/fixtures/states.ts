@@ -765,6 +765,8 @@ function addVerdicts(b: DatasetBuilder): void {
     ['that a panel advises against', 'community-guide', 'not_replicated', 'Recommended against'],
     ['that an office approved', 'crypto-status', 'confirmed', 'authorised'],
     ['that an office rejected', 'crypto-status', 'refuted', 'non-authorised'],
+    ['that a panel weakly recommends', 'community-guide', 'candidate', 'Weak for'],
+    ['that a panel weakly advises against', 'community-guide', 'disputed', 'Weak against'],
   ] as const;
   verdicts.forEach(([name, source, value, word], i) => {
     const id = `S${1280 + i}`;

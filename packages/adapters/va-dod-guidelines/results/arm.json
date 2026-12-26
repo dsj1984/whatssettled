@@ -1,0 +1,79 @@
+{
+  "guideline": "Management of Upper Limb Amputation Rehabilitation",
+  "published": "2022",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/ULA/VADODULACPG_ProviderSummary_Final_508.pdf",
+  "recommendations": {
+    "3": {
+      "title": "Do newer surgeries and sensors for prosthetic arms work better?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of any particular recent treatment advances including hardware, software, surgical, technology, or supplemental surgical interventions, such as: targeted muscle reinnervation (TMR); regenerative peripheral nerve interfaces (RPNI); vascularized composite allotransplantation (VCA); agonist-antagonist myoneural interface (AMI); implantable myoelectric sensor system (IMES); osseointegration (OI)"
+    },
+    "4": {
+      "title": "Is one training program for people with a lost arm better than another?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any particular training protocol to improve function and outcomes."
+    },
+    "5": {
+      "title": "Does mirror therapy ease phantom pain in a lost arm for a short time?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest the use of mirror therapy for the short-term reduction of phantom limb pain."
+    },
+    "6": {
+      "title": "Does the place or intensity of rehabilitation matter after losing an arm?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any particular treatment setting, intensity, or service delivery model."
+    },
+    "7": {
+      "title": "Does a prosthesis help people who lost an arm live on their own?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "For patients with major unilateral upper limb amputation (i.e., through or proximal to the wrist), we suggest use of a body-powered or externally powered prosthesis to improve independence and reduce disability."
+    },
+    "8": {
+      "title": "Is one design of a prosthetic arm better than another?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any specific control strategy, socket design, suspension method, or component."
+    },
+    "9": {
+      "title": "Can phantom pain in a lost arm be prevented?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against a particular intervention for the prevention of phantom and/or residual limb pain."
+    },
+    "10": {
+      "title": "Does any medicine ease phantom pain in a lost arm?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any particular pharmacologic intervention for the management of phantom and/or residual limb pain."
+    },
+    "11": {
+      "title": "Does magnetic or electric brain stimulation ease phantom limb pain?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of non-invasive brain stimulation for the management of phantom limb pain."
+    },
+    "12": {
+      "title": "Is there a test that shows who will benefit from a prosthetic arm?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of any specific assessment tool to guide the determination of prosthetic candidacy, the need for therapy, or for identifying improvement or worsening of function and quality of life."
+    },
+    "13": {
+      "title": "Does screening for mental health and pain help after losing an arm?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest screening patients for cognition, mental health conditions such as posttraumatic stress disorder and depression, and pain during the initial evaluation and across the continuum of care."
+    },
+    "14": {
+      "title": "Do peer support services help people who lost an arm?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest offering peer support services."
+    }
+  }
+}

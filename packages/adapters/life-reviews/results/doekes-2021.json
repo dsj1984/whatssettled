@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/genes12060926",
+  "published": "2021-06-18",
+  "title": "How Depressing Is Inbreeding? A Meta-Analysis of 30 Years of Research on the Effects of Inbreeding in Livestock",
+  "authors": "Doekes et al. (2021)",
+  "results": {
+    "inbreeding": {
+      "title": "Does inbreeding harm the traits of farm animals?",
+      "topic": "Breeding of farm animals",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "Inbreeding had an unfavorable effect on all sorts of traits",
+      "finding": "Inbreeding had an unfavorable effect on all sorts of traits and there was no evidence for a stronger effect on primary fitness traits (e.g., reproduction/survival traits) than on other traits (e.g., production traits or morphological traits). p-values of inbreeding depression estimates were smaller for SNP-based inbreeding measures than for pedigree inbreeding, suggesting more power for SNP-based measures."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.14139",
+  "published": "2022-11-06",
+  "title": "Resetting our expectations for parasites and their effects on species interactions: a meta-analysis",
+  "authors": "Hasik et al. (2022)",
+  "results": {
+    "parasite-interactions": {
+      "title": "Do parasites on average change how species affect each other?",
+      "topic": "Parasites",
+      "subfield": "1105",
+      "result": "not_replicated",
+      "word": "parasitism did not significantly affect the mean or variance",
+      "finding": "Overall, parasitism did not significantly affect the mean or variance of host-species interaction outcomes, nor did the shared evolutionary histories of hosts and parasites have an effect."
+    }
+  }
+}

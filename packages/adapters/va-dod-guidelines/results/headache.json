@@ -1,0 +1,301 @@
+{
+  "guideline": "Management of Headache",
+  "published": "2023",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/pain/headache/VA-DOD-CPG-Headache-Provider-Summary.pdf",
+  "recommendations": {
+    "2": {
+      "title": "Do vitamin B2, melatonin or feverfew prevent headaches?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against coenzyme Q10, feverfew, melatonin, omega-3, vitamin B2, or vitamin B6 for the prevention of headache."
+    },
+    "3": {
+      "title": "Do fluoxetine or venlafaxine prevent headaches?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against fluoxetine or venlafaxine for the prevention of headache."
+    },
+    "4": {
+      "title": "Do candesartan or telmisartan prevent migraine?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "We recommend candesartan or telmisartan for the prevention of episodic migraine."
+    },
+    "5": {
+      "title": "Do antibodies against CGRP prevent migraine?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "We recommend erenumab, fremanezumab, or galcanezumab for the prevention of episodic or chronic migraine."
+    },
+    "6": {
+      "title": "Does eptinezumab prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest intravenous eptinezumab for the prevention of episodic or chronic migraine."
+    },
+    "7": {
+      "title": "Does lisinopril prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest lisinopril for the prevention of episodic migraine."
+    },
+    "8": {
+      "title": "Does magnesium prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest oral magnesium for the prevention of migraine."
+    },
+    "9": {
+      "title": "Does topiramate prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest topiramate for the prevention of episodic and chronic migraine."
+    },
+    "10": {
+      "title": "Does propranolol prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest propranolol for the prevention of migraine."
+    },
+    "11": {
+      "title": "Does valproate prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest valproate for the prevention of episodic migraine."
+    },
+    "12": {
+      "title": "Does memantine prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest memantine for the prevention of episodic migraine."
+    },
+    "13": {
+      "title": "Does atogepant prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest atogepant for the prevention of episodic migraine."
+    },
+    "14": {
+      "title": "Does botulinum toxin prevent chronic migraine?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest onabotulinumtoxinA injection for the prevention of chronic migraine."
+    },
+    "15": {
+      "title": "Does botulinum toxin prevent episodic migraine?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against abobotulinumtoxinA or onabotulinumtoxinA injection for the prevention of episodic migraine."
+    },
+    "16": {
+      "title": "Does rimegepant prevent migraine?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against rimegepant for the prevention of episodic migraine."
+    },
+    "17": {
+      "title": "Does gabapentin prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against the use of gabapentin for the prevention of episodic migraine."
+    },
+    "18": {
+      "title": "Does levetiracetam prevent migraine?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against levetiracetam for the prevention of episodic migraine."
+    },
+    "19": {
+      "title": "Do triptans help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "We recommend eletriptan, frovatriptan, rizatriptan, sumatriptan (oral or subcutaneous), the combination of sumatriptan and naproxen, or zolmitriptan (oral or intranasal) for the acute treatment of migraine."
+    },
+    "20": {
+      "title": "Do aspirin, acetaminophen and caffeine together help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "We recommend aspirin/acetaminophen/caffeine for the acute treatment of migraine."
+    },
+    "21": {
+      "title": "Do common painkillers help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest acetaminophen, aspirin, ibuprofen, or naproxen for the acute treatment of migraine."
+    },
+    "22": {
+      "title": "Do rimegepant or ubrogepant help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest rimegepant or ubrogepant for the acute treatment of migraine."
+    },
+    "23": {
+      "title": "Does ketamine help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against intravenous ketamine for the acute treatment of migraine."
+    },
+    "24": {
+      "title": "Does lasmiditan help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against lasmiditan for the acute treatment of migraine."
+    },
+    "25": {
+      "title": "Does amitriptyline prevent chronic tension headache?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest amitriptyline for the prevention of chronic tension-type headache."
+    },
+    "26": {
+      "title": "Does botulinum toxin prevent chronic tension headache?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against botulinum/neurotoxin injection for the prevention of chronic tension-type headache."
+    },
+    "28": {
+      "title": "Does galcanezumab prevent episodic cluster headache?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest galcanezumab for the prevention of episodic cluster headache."
+    },
+    "29": {
+      "title": "Does galcanezumab prevent chronic cluster headache?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against galcanezumab for the prevention of chronic cluster headache."
+    },
+    "30": {
+      "title": "Does verapamil prevent cluster headache?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against verapamil for the prevention of episodic or chronic cluster headache."
+    },
+    "32": {
+      "title": "Does breathing oxygen help during a cluster headache attack?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest the use of normobaric oxygen therapy for the acute treatment of cluster headache."
+    },
+    "33": {
+      "title": "Is there a best way to treat headache from too many painkillers?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the addition of any specific preventive agent or withdrawal strategy to guide the treatment of medication overuse headache."
+    },
+    "34": {
+      "title": "Does a nerve block at the back of the head help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest greater occipital nerve block for the acute treatment of migraine."
+    },
+    "35": {
+      "title": "Does a nerve block at the back of the head prevent chronic migraine?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against greater occipital nerve block for the prevention of chronic migraine."
+    },
+    "36": {
+      "title": "Does a nerve block above the eye help during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against supra orbital nerve block for acute treatment of migraine."
+    },
+    "37": {
+      "title": "Do medicines for nausea given into a vein help with headache?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against intravenous antiemetics (i.e., intravenous chlorpromazine, intravenous metoclopramide, intravenous prochlorperazine), intravenous magnesium, or intranasal lidocaine for the acute treatment of headache."
+    },
+    "38": {
+      "title": "Does treating neck nerves with radio waves help with chronic migraine?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against pulsed radiofrequency procedure of the upper cervical nerves or sphenopalatine ganglion block for the treatment of chronic migraine."
+    },
+    "39": {
+      "title": "Does an implanted nerve stimulator help with cluster headache?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against an implantable sphenopalatine ganglion stimulator for the treatment of cluster headache."
+    },
+    "40": {
+      "title": "Does closing a small hole in the heart prevent migraine?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against patent foramen ovale closure for the treatment or prevention of migraine."
+    },
+    "41": {
+      "title": "Does vagus nerve stimulation help during a cluster headache attack?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest non-invasive vagus nerve stimulation for the acute treatment of episodic cluster headache."
+    },
+    "42": {
+      "title": "Does physical therapy help with headache?",
+      "subfield": "3612",
+      "strength": "Weak for",
+      "text": "We suggest physical therapy for the management of tension-type, migraine, or cervicogenic headache."
+    },
+    "43": {
+      "title": "Does exercise prevent migraine and tension headache?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest aerobic exercise or progressive strength training for the prevention of tension-type and migraine headache."
+    },
+    "44": {
+      "title": "Do biofeedback, relaxation or cognitive behavioral therapy help with headache?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following behavioral interventions for the treatment and/or prevention of headache: Biofeedback and Smartphone application-based heartrate variability monitoring; Cognitive behavioral therapy; Mindfulness-based therapies; Progressive muscle relaxation."
+    },
+    "45": {
+      "title": "Do acupuncture, dry needling or yoga help with headache?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against acupuncture, dry needling, or yoga for the treatment and/or prevention of headache."
+    },
+    "46": {
+      "title": "Does avoiding trigger foods prevent headaches?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against dietary trigger avoidance for the prevention of headache."
+    },
+    "47": {
+      "title": "Do IgG antibody tests find foods that trigger headaches?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against immunoglobulin G antibody testing for dietary trigger avoidance for the prevention of headache."
+    },
+    "48": {
+      "title": "Does nerve or brain stimulation prevent migraine?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any form of neuromodulation for the treatment and/or prevention of migraine: Non-invasive vagus nerve stimulation; Supraorbital, or external trigeminal, nerve stimulation; Remote electrical neurostimulation; External combined occipital and trigeminal neurostimulation system; Repetitive transcranial magnetic stimulation; Transcranial direct current stimulation."
+    },
+    "49": {
+      "title": "Is there a treatment for headache after a head injury?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against choosing a specific treatment strategy for posttraumatic headache."
+    },
+    "50": {
+      "title": "Is one medicine best during a migraine attack?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any specific medication over another for the acute treatment of migraine."
+    },
+    "51": {
+      "title": "Is one medicine best to prevent migraine?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any specific medication over another for the prevention of migraine headache, tension headache, or cluster headache."
+    },
+    "52": {
+      "title": "Does combining treatments prevent headaches better?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any specific combination of therapies for the prevention of headache."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/phrs.2026.1609825",
+  "published": "2026-09-14",
+  "title": "Smoking cessation in pregnancy: a systematic review and meta-analysis of vulnerability approaches and expectant father involvement",
+  "authors": "Barrera et al. (2026)",
+  "results": {
+    "fathers-quit": {
+      "title": "Can programs for fathers help them quit smoking during a pregnancy?",
+      "topic": "Smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "highly effective for paternal cessation",
+      "finding": "Father involvement did not significantly improve maternal cessation (OR = 1.12), but father-directed interventions were highly effective for paternal cessation (OR = 2.18; high-certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

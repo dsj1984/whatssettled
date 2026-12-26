@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0326868",
+  "published": "2025-07-23",
+  "title": "Effects of physical exercise during pregnancy on delivery outcomes: Systematic review and meta-analysis of randomized controlled trials",
+  "authors": "Andargie et al. (2025)",
+  "results": {
+    "pregnancy-cesarean": {
+      "title": "Does exercise in pregnancy make a cesarean less likely?",
+      "topic": "Exercise in pregnancy",
+      "subfield": "2729",
+      "result": "confirmed",
+      "word": "high certainty of evidence",
+      "finding": "Compared to the control group, pregnant women with exercise interventions had a higher rate of normal vaginal delivery (RR = 1.14, 95% CI: 1.08-1.21, I² = 25.6%, moderate certainty of evidence) and a significantly lower rate of cesarean delivery (RR = 0.66, 95% CI: 0.55-0.80, I² = 22.47%, high certainty of evidence).",
+      "certainty": "high"
+    }
+  }
+}

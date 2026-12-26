@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rspb.2023.2885",
+  "published": "2024-03-20",
+  "title": "Dung beetles increase plant growth: a meta-analysis",
+  "authors": "Anderson et al. (2024)",
+  "results": {
+    "dung-beetles": {
+      "title": "Do dung beetles make plants grow more?",
+      "topic": "Beetles",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "dung beetles increased plant growth by 17%",
+      "finding": "Overall, we found that dung beetles increased plant growth by 17%; the 95% CI for possible values for the true increase in plant growth that were most compatible with our data, given our statistical model, ranged from 1% to 35%."
+    }
+  }
+}

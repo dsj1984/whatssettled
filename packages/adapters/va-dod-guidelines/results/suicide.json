@@ -1,0 +1,145 @@
+{
+  "guideline": "Assessment and Management of Patients at Risk for Suicide",
+  "published": "2024",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/srb/VADOD-CPG-Suicide-Risk-Provider-Summary-2024_Final_508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does screening for suicide risk prevent suicides?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against suicide risk screening programs to reduce the risk of suicide or suicide attempts."
+    },
+    "2": {
+      "title": "Do questionnaires find people at risk of suicide?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "When selecting a screening tool, we suggest the use of a validated measure to identify patients at risk for suicide-related behavior. Tools with evidence and support of use, by population, include the following.; General population; Columbia Suicide Severity Rating Scale Screener; Suicide Cognition Scale – Revised; Patient Health Questionnaire-9; Populations at increased risk; Beck Suicide Intent Scale/Beck Scale for Suicidal Ideation; Columbia Suicide Severity Rating Scale Screener."
+    },
+    "4": {
+      "title": "Can any tool sort people by their risk of suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "While risk stratification is an expected component of routine care, there is insufficient evidence to recommend for or against the use of a specific tool or method to determine the level of suicide risk."
+    },
+    "5": {
+      "title": "Does cognitive behavioral therapy prevent suicide attempts?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest cognitive behavioral therapy–based psychotherapy focused on suicide prevention to reduce the risk of suicide attempts in patients with a history of suicidal behavior within the past six months."
+    },
+    "6": {
+      "title": "Does cognitive behavioral therapy reduce thoughts of suicide?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest offering cognitive behavioral therapy (including problem solving–based psychotherapies) focused on suicide prevention to reduce suicidal ideation for patients with a history of self-directed violence."
+    },
+    "7": {
+      "title": "Do safety plans prevent suicide attempts?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against completing a crisis response plan or safety planning intervention to reduce the risk of suicide attempts in patients with recent suicidal ideation, a lifetime history of suicide attempts, or both."
+    },
+    "8": {
+      "title": "Does the CAMS program reduce thoughts of suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against Collaborative Assessment and Management of Suicidality to reduce suicidal ideation."
+    },
+    "9": {
+      "title": "Does dialectical behavior therapy prevent suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering dialectical behavior therapy to reduce suicidal ideation and the risk of suicide attempts or suicide."
+    },
+    "10": {
+      "title": "Do programs led by peers reduce thoughts of suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against peer-to-peer programs to reduce suicidal ideation."
+    },
+    "11": {
+      "title": "Does clozapine prevent suicide attempts in people with schizophrenia?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest clozapine to reduce the risk of suicide attempts for patients with schizophrenia or schizoaffective disorder and either suicidal ideation or a history of suicide attempt(s)."
+    },
+    "12": {
+      "title": "Does ketamine reduce thoughts of suicide for a short time?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest offering ketamine infusion as an adjunctive treatment for short-term reduction in suicidal ideation in patients with the presence of suicidal ideation and major depressive disorder."
+    },
+    "13": {
+      "title": "Does ketamine prevent suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against ketamine infusions or esketamine to reduce the risk of suicide or suicide attempts."
+    },
+    "14": {
+      "title": "Does lithium prevent suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against lithium to reduce the risk of suicide or suicide attempts for patients with mood disorders."
+    },
+    "15": {
+      "title": "Does magnetic brain stimulation prevent suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against repetitive transcranial magnetic stimulation to reduce the risk of suicide or suicide attempts."
+    },
+    "16": {
+      "title": "Do caring letters or texts prevent suicide attempts?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest sending patients periodic caring communications (e.g., postal mail, text messages), in addition to usual care, for 12 months following hospitalization related to suicide risk to reduce the risk of suicide attempts."
+    },
+    "17": {
+      "title": "Do short calls after an emergency visit prevent suicide attempts?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering brief contact interventions (e.g., telephonic interventions, crisis cards, World Health Organization Brief Intervention and Contact treatment modality) in addition to usual care following discharge from the emergency department to reduce the risk of suicide attempts."
+    },
+    "18": {
+      "title": "Do self-help apps reduce thoughts of suicide for a short time?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest the use of self-guided digital interventions (app or web) that include, but are not limited to, cognitive behavioral–based therapeutic content for short-term reduction in suicidal ideation."
+    },
+    "19": {
+      "title": "Do apps prevent suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of standalone or adjunctive technology-based tools (e.g., mobile and web apps, automated telephone-based) to reduce the risk of suicide attempts or suicide."
+    },
+    "20": {
+      "title": "Do community programs prevent suicide?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest multi-component community interventions to reduce the risk of suicide. Common components include but are not limited to: training on mental/behavioral health topics and/or suicide risk factors; local networking and/or community facilitation; and providing mental/behavioral health and/or suicide prevention materials."
+    },
+    "21": {
+      "title": "Does limiting access to firearms and other means prevent suicide?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest reducing access to lethal means to reduce the risk of suicide by firearms, jumping, or medication overdose."
+    },
+    "22": {
+      "title": "Do messages to people at risk reduce thoughts of suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of targeted messaging to at-risk populations to reduce suicidal ideation and improve help-seeking behavior."
+    },
+    "23": {
+      "title": "Does training people to spot warning signs prevent suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against standalone gatekeeper training to reduce the risk of suicide."
+    },
+    "24": {
+      "title": "Do crisis lines prevent suicide?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against crisis lines to reduce suicidal ideation or the risk of suicide attempts or suicide."
+    }
+  }
+}

@@ -252,6 +252,16 @@ export const LISTED_HEADLINE_TABLE = [
     when: 'The same, and the panel advises against it',
   },
   {
+    rule: 'E42',
+    say: 'Weakly recommended by (source).',
+    when: 'The panel suggests it, on evidence that new studies may still overturn',
+  },
+  {
+    rule: 'E43',
+    say: 'Weakly advised against by (source).',
+    when: 'The same, and the panel suggests not to do it',
+  },
+  {
     rule: 'E30',
     say: 'Approved by (source).',
     when: 'An office allows it. That is a decision, and not a study',

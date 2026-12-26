@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s00268-023-06908-7",
+  "published": "2023-01-19",
+  "title": "Does Prophylactic Negative-Pressure Wound Therapy Prevent Surgical Site Infection After Laparotomy? A Systematic Review and Meta-analysis of Randomized Controlled trials",
+  "authors": "Meyer et al. (2023)",
+  "results": {
+    "vacuum-belly": {
+      "title": "Do vacuum dressings prevent infection after abdominal surgery?",
+      "topic": "Wound care",
+      "subfield": "2746",
+      "result": "confirmed",
+      "word": "is confirmed by high-quality pooled evidence",
+      "finding": "The protective effect of pNPWT against SSI after laparotomy is confirmed by high-quality pooled evidence.",
+      "certainty": "high"
+    }
+  }
+}

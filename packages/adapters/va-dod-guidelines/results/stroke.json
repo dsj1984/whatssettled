@@ -1,0 +1,283 @@
+{
+  "guideline": "Management of Stroke Rehabilitation",
+  "published": "2024",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/stroke/VADOD-2024-Stroke-Rehab-CPG-Provider_Summary_final_508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does a case manager help people live on their own after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest using case management services at time of discharge from the acute care hospital or post-acute care facility to improve activities of daily living and functional independence."
+    },
+    "2": {
+      "title": "Does counseling and education help stroke survivors and their caregivers?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest the following interventions for patients and their caregivers; Behavioral health/psychosocial interventions to improve patient and caregiver depression; Psychoeducation to improve family function, patient functional independence, and quality of life."
+    },
+    "3": {
+      "title": "Does rehabilitation at home after leaving the hospital help stroke survivors?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against implementing transitional care rehabilitation interventions (e.g., home-based services after hospital discharge) or early supported discharge to improve activities of daily living or functional disability following stroke."
+    },
+    "4": {
+      "title": "Do community activities help stroke survivors take part in life again?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against community participation interventions to improve community engagement for survivors of stroke."
+    },
+    "5": {
+      "title": "Does practicing everyday tasks improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Strong for",
+      "text": "We recommend task-specific practice (also known as task-oriented practice or repetitive task practice) to improve motor function, gait, posture, and activities of daily living."
+    },
+    "6": {
+      "title": "Does mirror therapy improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest mirror therapy to improve motor outcomes and activities of daily living."
+    },
+    "7": {
+      "title": "Does mirror therapy help people who ignore one side of space after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest mirror therapy to improve unilateral spatial neglect."
+    },
+    "9": {
+      "title": "Does moving to a rhythm improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest rhythmic auditory stimulation as an adjunct intervention to improve motor outcomes."
+    },
+    "10": {
+      "title": "Does hard interval training restore walking after a stroke better than steady training?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of high intensity interval training over moderate intensity continuous training to enhance gait recovery."
+    },
+    "11": {
+      "title": "Does holding back the good arm help the weak arm recover after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against constraint-induced movement therapy to improve upper extremity motor outcomes for individuals with some movement in the paretic limb."
+    },
+    "12": {
+      "title": "Do antidepressants improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against selective serotonin reuptake inhibitors to improve motor outcomes in patients with or without depression."
+    },
+    "13": {
+      "title": "Is exercise in water better than exercise on land after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against aquatic therapy, as compared to land-based therapy, to improve mobility, balance, and activities of daily living."
+    },
+    "14": {
+      "title": "Does biofeedback improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against biofeedback as an adjunct intervention to improve motor outcomes."
+    },
+    "15": {
+      "title": "Does imagining a movement help people move after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against motor imagery to improve motor function."
+    },
+    "16": {
+      "title": "Does acupuncture improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against acupuncture to improve motor function."
+    },
+    "17": {
+      "title": "Does electrical stimulation of muscles improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest neuromuscular electrical stimulation to improve motor outcomes."
+    },
+    "18": {
+      "title": "Does training with a robot improve movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against robot-assisted therapy to improve upper or lower extremity motor outcomes."
+    },
+    "19": {
+      "title": "Does virtual reality improve balance and walking after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against virtual reality to improve balance or enhance gait recovery."
+    },
+    "20": {
+      "title": "Do serious games in virtual reality improve arm movement after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of virtual reality/serious gaming for improving upper extremity motor outcomes, activities of daily living or quality of life."
+    },
+    "21": {
+      "title": "Does stimulation steered by the good hand help the weak arm after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against contralaterally controlled functional electrical stimulation to improve upper extremity motor outcomes and activities of daily living."
+    },
+    "22": {
+      "title": "Do brain-computer interfaces help the arm recover after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against non-invasive brain-computer interface to improve upper extremity motor outcomes and activities of daily living."
+    },
+    "23": {
+      "title": "Does stimulating the vagus nerve help movement recover after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against vagus nerve stimulation as an adjunct intervention for rehabilitation of acute and chronic motor deficits."
+    },
+    "24": {
+      "title": "Does botulinum toxin help with stiff muscles after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest botulinum toxin for patients with focal spasticity depending on patient characteristics and preferences."
+    },
+    "25": {
+      "title": "Does acupuncture or dry needling ease stiff muscles after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of acupuncture or dry needling for spasticity management."
+    },
+    "26": {
+      "title": "Does vibration ease stiff muscles after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against whole body or localized muscle vibration for spasticity management."
+    },
+    "27": {
+      "title": "Does shock wave therapy ease stiff muscles after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against extracorporeal shock wave therapy for spasticity management."
+    },
+    "28": {
+      "title": "Do chin tuck exercises help people swallow after a stroke?",
+      "subfield": "3616",
+      "strength": "Weak for",
+      "text": "We suggest chin tuck against resistance exercises for patients with dysphagia."
+    },
+    "29": {
+      "title": "Does training the breathing muscles help people swallow after a stroke?",
+      "subfield": "3616",
+      "strength": "Weak for",
+      "text": "We suggest respiratory muscle strength training for dysphagia in patients without a tracheostomy."
+    },
+    "30": {
+      "title": "Does training the tongue help people swallow after a stroke?",
+      "subfield": "3616",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against tongue pressure resistance training for dysphagia."
+    },
+    "31": {
+      "title": "Does electrical stimulation help people swallow after a stroke?",
+      "subfield": "3616",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against neuromuscular electrical stimulation and pharyngeal electrical stimulation for dysphagia."
+    },
+    "32": {
+      "title": "Does measuring muscle signals help people swallow after a stroke?",
+      "subfield": "3616",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against surface electromyography for dysphagia."
+    },
+    "33": {
+      "title": "Do antidepressants improve thinking after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of selective serotonin reuptake inhibitors to improve cognitive outcomes."
+    },
+    "34": {
+      "title": "Does computer training improve thinking after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against computer assisted cognitive rehabilitation to improve cognitive outcomes."
+    },
+    "35": {
+      "title": "How intense does language therapy need to be after a stroke?",
+      "subfield": "3616",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against a specific intensity of language therapy for aphasia."
+    },
+    "36": {
+      "title": "Does an eye patch help people who ignore one side of space after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against hemifield eye patching in addition to traditional therapy to improve functional outcomes in patients with unilateral spatial neglect."
+    },
+    "37": {
+      "title": "Do prism glasses help people who ignore one side of space after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of prism adaptation therapy for patients with unilateral spatial neglect."
+    },
+    "38": {
+      "title": "Can talking therapy prevent depression after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against solution-focused psychological interventions (e.g., motivational interviewing, problem-solving therapy) to prevent the development of depression."
+    },
+    "39": {
+      "title": "Do antidepressants prevent depression after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak against",
+      "text": "We suggest against the use of anti-depressants for the prevention of post-stroke depression."
+    },
+    "40": {
+      "title": "Do antidepressants help with depression after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest a selective serotonin reuptake inhibitor or a serotonin norepinephrine reuptake inhibitor for depression symptoms."
+    },
+    "41": {
+      "title": "Does psychotherapy help with depression after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest psychotherapy (e.g., cognitive behavioral therapy) for depression following stroke."
+    },
+    "42": {
+      "title": "Does mindfulness help with depression after a stroke?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest mindfulness-based therapies for treatment of depression following stroke."
+    },
+    "43": {
+      "title": "Does acupuncture help with depression after a stroke?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against acupuncture, either alone or as an adjunct to pharmacotherapy, for depression following stroke."
+    },
+    "44": {
+      "title": "Is stroke rehabilitation by video as good as in person?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest face-to-face therapy or telerehabilitation, depending on patient characteristics and preferences."
+    },
+    "45": {
+      "title": "Does online therapy help with speech or swallowing after a stroke?",
+      "subfield": "3616",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of telerehabilitation and technology-based interventions to improve stroke-related dysphagia or aphasia outcomes or both."
+    },
+    "46": {
+      "title": "Does online support help the caregivers of stroke survivors?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against technology-based caregiver support/education interventions to improve caregiver quality of life."
+    },
+    "47": {
+      "title": "Does magnetic or electric brain stimulation help stroke survivors recover?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against non-invasive brain stimulation (e.g., repetitive transcranial magnetic stimulation, transcranial direct current stimulation, and continuous theta burst stimulation) for patients in stroke rehabilitation."
+    }
+  }
+}

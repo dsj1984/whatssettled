@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.14090",
+  "published": "2022-08-11",
+  "title": "Meta-analysis of elevational changes in the intensity of trophic interactions: Similarities and dissimilarities with latitudinal patterns",
+  "authors": "Zvereva and Kozlov (2022)",
+  "results": {
+    "mountain-herbivory": {
+      "title": "Do animals eat fewer plants and prey higher up on mountains?",
+      "topic": "Patterns of life",
+      "subfield": "1105",
+      "result": "confirmed",
+      "word": "decrease in the intensity of herbivory, carnivory and parasitism with increasing elevation",
+      "finding": "Meta-analysis of 226 effect sizes calculated from 134 publications demonstrated a significant but interaction-specific decrease in the intensity of herbivory, carnivory and parasitism with increasing elevation."
+    }
+  }
+}

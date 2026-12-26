@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.14241",
+  "published": "2023-05-10",
+  "title": "Early-life food stress hits females harder than males in insects: A meta-analysis of sex differences in environmental sensitivity",
+  "authors": "Teder and Kaasik (2023)",
+  "results": {
+    "insect-sex-food": {
+      "title": "Do female insects suffer more from lack of food than males?",
+      "topic": "Insects",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "females are generally more sensitive to food stress than males",
+      "finding": "Using literature-derived data for 85 species with broad phylogenetic and ecological coverage, we show that females are generally more sensitive to food stress than males."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/idh.70003",
+  "published": "2025-12-18",
+  "title": "The Effect of Diabetes on Outcomes of Non-Surgical Periodontal Therapy: A Systematic Review With a Meta-Analysis and Trial Sequential Analysis",
+  "authors": "Weijdijk et al. (2025)",
+  "results": {
+    "diabetes-gums": {
+      "title": "Does gum treatment work as well in people with diabetes?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "assessed_medium",
+      "word": "is insignificant",
+      "finding": "Based on the evidence profile, it can be stated with moderate certainty that the difference in treatment outcomes of periodontitis patients following NSPT between the DM and NDM groups is insignificant.",
+      "certainty": "moderate"
+    }
+  }
+}

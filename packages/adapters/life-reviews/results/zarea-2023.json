@@ -1,0 +1,16 @@
+{
+  "doi": "10.1155/2023/7867562",
+  "published": "2023-11-08",
+  "title": "The Global Molecular Prevalence of Bartonella spp. in Cats and Dogs: A Systematic Review and Meta-Analysis",
+  "authors": "Zarea et al. (2023)",
+  "results": {
+    "bartonella-young": {
+      "title": "Are young cats and dogs infected with Bartonella more often?",
+      "topic": "Diseases of cats and dogs",
+      "subfield": "3404",
+      "result": "confirmed",
+      "word": "prevalence was higher in animals of young age",
+      "finding": "The heterogeneity was significantly high in both species, with I 2 = 95.8%, p-value I 2 = 87.7%, p-value Bartonella spp. prevalence was higher in animals of young age (p-value = 0.001), with a free roaming lifestyle (p-value p-value = 0.004)."
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "guideline": "Management of Bipolar Disorder",
+  "published": "2023",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/bd/VA-DOD-CPG-BD-Provider-SummaryFinal508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does routine screening of everybody for bipolar disorder help?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against routine screening for bipolar disorder in a general medical population."
+    },
+    "2": {
+      "title": "Do questionnaires help recognize bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "In specialty mental health care, when there is suspicion for bipolar disorder from a clinical interaction, we suggest using a validated instrument (e.g., Bipolar Spectrum Diagnostic Scale, Hypomania Checklist, Mood Disorder Questionnaire) to support decision making about the diagnosis."
+    },
+    "4": {
+      "title": "Do regular questionnaires improve the treatment of bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For individuals with bipolar disorder, there is insufficient evidence to recommend for or against any specific treatment outcome measures to guide measurement-based care."
+    },
+    "5": {
+      "title": "Do lithium or quetiapine help with acute mania?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest lithium or quetiapine as monotherapy for acute mania."
+    },
+    "6": {
+      "title": "Do olanzapine, paliperidone or risperidone help with acute mania?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "If lithium or quetiapine is not selected based on patient preference and characteristics, we suggest olanzapine, paliperidone, or risperidone as monotherapy for acute mania."
+    },
+    "8": {
+      "title": "Does joining two medicines help with mania when one is not enough?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest lithium or valproate in combination with haloperidol, asenapine, quetiapine, olanzapine, or risperidone for acute mania symptoms in individuals who had an unsatisfactory response or a breakthrough episode on monotherapy."
+    },
+    "9": {
+      "title": "Do topiramate or lamotrigine alone help with acute mania?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against brexpiprazole, topiramate, or lamotrigine as a monotherapy for acute mania."
+    },
+    "11": {
+      "title": "Do gabapentin or benzodiazepines help with acute mania?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against other first-generation antipsychotics or second-generation antipsychotics, gabapentin, oxcarbazepine, or benzodiazepines as monotherapy or in combination for acute mania."
+    },
+    "12": {
+      "title": "Does quetiapine help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend quetiapine as monotherapy for acute bipolar depression."
+    },
+    "13": {
+      "title": "Do cariprazine, lurasidone or similar drugs help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "If quetiapine is not selected based on patient preference and characteristics, we suggest cariprazine, lumateperone, lurasidone, or olanzapine as monotherapy for acute bipolar depression."
+    },
+    "14": {
+      "title": "Do antidepressants alone help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against antidepressants or lamotrigine as monotherapy for acute bipolar depression."
+    },
+    "15": {
+      "title": "Does lamotrigine added to lithium help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest lamotrigine in combination with lithium or quetiapine for acute bipolar depression."
+    },
+    "16": {
+      "title": "Does ketamine help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against ketamine or esketamine as either a monotherapy or an adjunctive therapy for acute bipolar depression."
+    },
+    "17": {
+      "title": "Do antidepressants help when added to mood stabilizers in bipolar depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against antidepressants to augment treatment with second-generation antipsychotics or mood stabilizers for acute bipolar depression."
+    },
+    "18": {
+      "title": "Do lithium or quetiapine prevent the return of mania?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend lithium or quetiapine for the prevention of recurrence of mania."
+    },
+    "21": {
+      "title": "Does lamotrigine alone prevent the return of mania?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against lamotrigine as monotherapy for the prevention of recurrence of mania."
+    },
+    "23": {
+      "title": "Does lamotrigine prevent the return of bipolar depression?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend lamotrigine for the prevention of recurrence of bipolar depressive episodes."
+    },
+    "24": {
+      "title": "Do lithium or quetiapine prevent the return of bipolar depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest lithium or quetiapine as monotherapy for the prevention of recurrence of bipolar depressive episodes."
+    },
+    "31": {
+      "title": "Does electroconvulsive therapy help with severe mania?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with bipolar 1 disorder with acute severe manic symptoms, we suggest electroconvulsive therapy in combination with pharmacotherapy when there is a need for rapid control of symptoms."
+    },
+    "32": {
+      "title": "Does light therapy help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "In individuals with bipolar 1 or bipolar 2 disorder, we suggest offering short-term light therapy as augmentation to pharmacotherapy for treatment of bipolar depression."
+    },
+    "33": {
+      "title": "Does magnetic brain stimulation help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with bipolar disorder who have demonstrated partial or no response to pharmacologic treatment for depressive symptoms, we suggest offering repetitive transcranial magnetic stimulation as an adjunctive treatment."
+    },
+    "34": {
+      "title": "Does psychotherapy along with medicine help people with bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with bipolar 1 or bipolar 2 disorder who are not acutely manic, we suggest offering psychotherapy as an adjunct to pharmacotherapy, including cognitive behavioral therapy, family or conjoint therapy, interpersonal and social rhythm therapy, and non-brief psychoeducation (not ranked)."
+    },
+    "35": {
+      "title": "Is one kind of psychotherapy better for bipolar disorder than another?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For individuals with bipolar 1 or bipolar 2 disorder, there is insufficient evidence to recommend for or against any one specific psychotherapy among cognitive behavioral therapy, family or conjoint therapy, interpersonal and social rhythm therapy, and non-brief psychoeducation."
+    },
+    "36": {
+      "title": "Does meditation help with bipolar depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For individuals with bipolar 2 disorder, there is insufficient evidence to recommend for or against meditation as an adjunct to other effective treatments for depressive episodes or symptoms."
+    },
+    "37": {
+      "title": "Do vitamins or probiotics help with bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "In individuals with bipolar disorder, there is insufficient evidence to recommend for or against augmenting with nutritional supplements, including nutraceuticals, probiotics, and vitamins, for reduction of depressive or manic symptoms."
+    },
+    "38": {
+      "title": "Do apps help people with bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For individuals with bipolar disorder, there is insufficient evidence to recommend for or against any particular phone application or computer-or web-based intervention."
+    },
+    "39": {
+      "title": "Does supported housing help people with bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend any specific supported housing intervention over another for individuals with bipolar disorder experiencing housing insecurity."
+    },
+    "40": {
+      "title": "Does coaching on the job help people with bipolar disorder work?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with bipolar disorder who require vocational or educational support, we suggest Individual Placement and Support or Individual Placement and Support Enhanced."
+    },
+    "41": {
+      "title": "Do programs for caregivers help people with bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with bipolar disorder, we suggest caregiver support programs to improve mental health outcomes."
+    },
+    "42": {
+      "title": "Does care by a coordinated team help people with bipolar disorder?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with bipolar disorder, we suggest that clinical management should be based on the collaborative care model."
+    },
+    "43": {
+      "title": "Does varenicline help people with bipolar disorder quit smoking?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with bipolar 1 or bipolar 2 disorder and tobacco use disorder, we suggest offering varenicline for tobacco cessation, with monitoring for increased depression and suicidal behavior."
+    },
+    "44": {
+      "title": "Is there a treatment for bipolar disorder together with addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For individuals with bipolar 1 or bipolar 2 disorder and co-occurring substance use disorder, there is insufficient evidence to recommend for or against any specific pharmacotherapy or psychotherapy intervention. See VA/DoD Clinical Practice Guideline for the Management of Substance Use Disorder."
+    },
+    "45": {
+      "title": "Does cognitive behavioral therapy ease anxiety that bipolar disorder leaves?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For individuals with fully or partially remitted bipolar disorder and with residual anxiety symptoms, we suggest cognitive behavioral therapy."
+    }
+  }
+}

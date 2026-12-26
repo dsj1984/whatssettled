@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/obr.70020",
+  "published": "2025-09-16",
+  "title": "Is Obesity a Risk Factor for Periodontitis? A Systematic Review and Meta-Analysis",
+  "authors": "Esperouz et al. (2025)",
+  "results": {
+    "obesity-gums": {
+      "title": "Does obesity raise the risk of gum disease?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "candidate",
+      "word": "confirming that obesity is a risk factor",
+      "finding": "The meta-analysis showed a significant association between obesity and an increased risk of periodontitis (OR = 1.31 95% CI: 1.22-1.41) confirming that obesity is a risk factor for periodontal disease."
+    }
+  }
+}

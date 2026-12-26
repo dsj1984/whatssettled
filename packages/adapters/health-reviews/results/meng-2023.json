@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12916-023-03029-9",
+  "published": "2023-08-25",
+  "title": "Vestibular rehabilitation therapy on balance and gait in patients after stroke: a systematic review and meta-analysis",
+  "authors": "Meng et al. (2023)",
+  "results": {
+    "balance-stroke": {
+      "title": "Does balance training for the inner ear help after a stroke?",
+      "topic": "Stroke rehabilitation",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "VRT was effective in improving balance",
+      "finding": "VRT was effective in improving balance for patients after stroke (SMD = 0.59, 95% CI (0.40, 0.78), p < 0.00001), particularly for patients after stroke that occurred within 6 months (SMD = 0.56, 95% CI (0.33, 0.79), p < 0.00001) with moderate certainty of evidence.",
+      "certainty": "moderate"
+    }
+  }
+}

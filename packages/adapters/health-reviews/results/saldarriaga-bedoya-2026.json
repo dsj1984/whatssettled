@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.pmedr.2026.103633",
+  "published": "2026-09-23",
+  "title": "Telemedicine for cardiometabolic disease control in Latin America and the Caribbean: A systematic review and meta-analysis",
+  "authors": "Saldarriaga-Bedoya et al. (2026)",
+  "results": {
+    "telemedicine-pressure": {
+      "title": "Does telemedicine lower blood pressure in Latin America?",
+      "topic": "Telemedicine",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "-3.71; high certainty",
+      "finding": "Pooled estimates favoured telemedicine for HbA1c (MD -0.62%, 95% CI -1.02, -0.22; low certainty), systolic blood pressure (MD -6.60 mmHg, 95% CI -9.49, -3.71; high certainty), and diastolic blood pressure (MD -4.25 mmHg, 95% CI -6.53, -1.98; moderate certainty).",
+      "certainty": "high"
+    }
+  }
+}

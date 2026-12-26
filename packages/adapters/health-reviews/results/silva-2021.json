@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s13012-021-01164-6",
+  "published": "2021-10-24",
+  "title": "Dissemination interventions to improve healthcare workers' adherence with infection prevention and control guidelines: a systematic review and meta-analysis",
+  "authors": "Silva et al. (2021)",
+  "results": {
+    "vaccinated-staff": {
+      "title": "Do combined campaigns get more health workers vaccinated?",
+      "topic": "Protection at work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "improve vaccination uptake",
+      "finding": "Combined dissemination strategies compared to usual routine improve vaccination uptake (risk ratio [RR] 1.59, 95% confidence interval [CI] 1.54 to 1.81, moderate-certainty evidence), and may improve hand hygiene compliance (RR 1.70; 95% CI 1.03 to 2.83, moderate-certainty).",
+      "certainty": "moderate"
+    }
+  }
+}

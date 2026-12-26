@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.eclinm.2025.103433",
+  "published": "2025-08-20",
+  "title": "Impact of pulmonary rehabilitation programme design on effectiveness in COPD: a systematic review and component network meta-analysis",
+  "authors": "Ward et al. (2025)",
+  "results": {
+    "supervised-copd": {
+      "title": "Does a therapist in the room make lung rehabilitation work better?",
+      "topic": "Lung rehabilitation",
+      "subfield": "3612",
+      "result": "assessed_medium",
+      "word": "In-person supervision enhanced gains",
+      "finding": "In-person supervision enhanced gains in exercise capacity (Standardised mean difference (SMD) 0.41, 95% CrI 0.20; 0.63), HRQoL (0.43 95% CrI 0.19; 0.68) and breathlessness (0.31 95% CrI 0.04; 0.58) over exercise training alone with moderate to high certainty.",
+      "certainty": "moderate"
+    }
+  }
+}

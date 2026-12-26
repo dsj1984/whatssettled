@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-023-38169-8",
+  "published": "2023-07-06",
+  "title": "Interventions to reduce burnout among clinical nurses: systematic review and meta-analysis",
+  "authors": "Lee and Cha (2023)",
+  "results": {
+    "nurse-burnout": {
+      "title": "Can programs lower burnout among nurses?",
+      "topic": "Burnout",
+      "subfield": "2911",
+      "result": "candidate",
+      "word": "interventions could reduce emotional exhaustion",
+      "finding": "The meta-analysis of 11 articles that viewed burnout as three dimensions revealed that interventions could reduce emotional exhaustion (SMD = - 0.752, CI = - 1.044, - 0.460, p 2 = 68.3%) and depersonalization (SMD = - 0.822, CI = - 1.088, - 0.557, p 2 = 60.0%) but could not improve low personal accomplishment."
+    }
+  }
+}

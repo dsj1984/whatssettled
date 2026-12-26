@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/78568",
+  "published": "2026-06-03",
+  "title": "Effectiveness of eHealth Interventions in Alleviating Burden on Informal Caregivers of People With Dementia: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+  "authors": "Liang et al. (2026)",
+  "results": {
+    "caregivers-online": {
+      "title": "Do online programs ease the burden of people who care for someone with dementia?",
+      "topic": "Caregivers",
+      "subfield": "2911",
+      "result": "assessed_medium",
+      "word": "modest but variable benefits in reducing burden",
+      "finding": "Conclusions eHealth interventions provide modest but variable benefits in reducing burden and depressive symptoms among informal caregivers of people with dementia.",
+      "certainty": "moderate"
+    }
+  }
+}

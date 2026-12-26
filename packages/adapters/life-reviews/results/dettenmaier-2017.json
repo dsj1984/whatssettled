@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.3287",
+  "published": "2017-08-17",
+  "title": "Effects of livestock grazing on rangeland biodiversity: A meta-analysis of grouse populations",
+  "authors": "Dettenmaier et al. (2017)",
+  "results": {
+    "grouse-grazing": {
+      "title": "Does livestock grazing harm grouse?",
+      "topic": "Grazing",
+      "subfield": "own:birds",
+      "result": "confirmed",
+      "word": "overall negative effect of livestock grazing on grouse populations",
+      "finding": "Our meta-analysis revealed an overall negative effect of livestock grazing on grouse populations."
+    }
+  }
+}

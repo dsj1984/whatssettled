@@ -1,0 +1,151 @@
+{
+  "guideline": "Management of Pregnancy",
+  "published": "2023",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Provider-Summary_final_508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Is a blood test of fetal DNA the best first screening for Down syndrome?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend offering non-invasive prenatal testing as the prenatal screening test of choice for all patients with singleton pregnancies who choose aneuploidy screening."
+    },
+    "2": {
+      "title": "Does a blood test of fetal DNA work for twins?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest non-invasive prenatal testing for patients with twin pregnancies who choose aneuploidy screening."
+    },
+    "4": {
+      "title": "Do breastfeeding classes help mothers start and go on breastfeeding?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest individual or group lactation education delivered via in-person, telemedicine, or multimedia modalities be provided for all pregnant and postpartum patients to improve the probability of initiating and continuing lactation."
+    },
+    "5": {
+      "title": "Do pelvic floor exercises in pregnancy prevent bladder leaks?",
+      "subfield": "3612",
+      "strength": "Weak for",
+      "text": "We suggest all patients have an early prenatal evaluation of pelvic floor muscle function and receive pelvic floor muscle exercise instruction during pregnancy for the prevention of urinary incontinence in late pregnancy and up to 6 months postpartum."
+    },
+    "6": {
+      "title": "Does pelvic floor therapy help with bladder leaks after birth?",
+      "subfield": "3612",
+      "strength": "Weak for",
+      "text": "We suggest referral to pelvic health rehabilitation for patients with reported urinary incontinence in the postpartum period."
+    },
+    "7": {
+      "title": "Is planned delivery best once a pregnancy reaches 41 weeks?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend offering scheduled delivery to patients who reach 41 weeks and 0/7 days undelivered. Antepartum fetal testing should begin at 41 weeks and 0/7 days if not delivered."
+    },
+    "8": {
+      "title": "Can women with a normal pregnancy go on working?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest that patients with uncomplicated pregnancies may continue a standard work schedule throughout their pregnancy."
+    },
+    "9": {
+      "title": "Do video visits work as a part of pregnancy care?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest offering telemedicine as a complement to usual perinatal care."
+    },
+    "10": {
+      "title": "How can differences in care around birth be reduced?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against specific interventions that would diminish disparities in perinatal care access and maternal and childbirth outcomes."
+    },
+    "11": {
+      "title": "Does a fibronectin test help when early labor is suspected?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend considering fetal fibronectin testing as a part of the evaluation strategy in patients between 24 0/7 and 34 6/7 weeks’ gestation with signs and symptoms of preterm labor, particularly in facilities where the result might affect management of delivery."
+    },
+    "12": {
+      "title": "Do progesterone or a stitch in the cervix prevent early birth?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest vaginal progesterone or cerclage for singleton pregnancy with short cervix, history of spontaneous preterm birth, or both depending on patient characteristics and preferences."
+    },
+    "13": {
+      "title": "Does aspirin prevent another early birth?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of aspirin to reduce recurrent spontaneous preterm birth."
+    },
+    "14": {
+      "title": "Does aspirin prevent preeclampsia?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend initiating aspirin therapy at or before 16 weeks’ gestation in patients at risk of developing preeclampsia."
+    },
+    "16": {
+      "title": "Does the DASH diet help pregnant women with high blood pressure or diabetes?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest patients with cardiometabolic disorders (e.g., gestational diabetes mellitus, hypertension, and obesity) be counseled on the benefits of following the Dietary Approaches to Stop Hypertension diet."
+    },
+    "17": {
+      "title": "Does measuring blood pressure at home help in pregnancy?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against self-monitoring for blood pressure during pregnancy and the postpartum period."
+    },
+    "19": {
+      "title": "Do extra vitamins A, D, E or K help in pregnancy after weight loss surgery?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the routine supplementation of vitamins A, D, E, or K for pregnant patients who have undergone bariatric surgery."
+    },
+    "20": {
+      "title": "Does screening for tobacco, alcohol and drugs in pregnancy help?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend screening for use of tobacco and nicotine products, alcohol, cannabis, illicit drugs, and inappropriate use of prescription medication. See VA/DoD Substance Use Disorders CPG."
+    },
+    "21": {
+      "title": "Does screening for depression during and after pregnancy help?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend screening for depression periodically using a standardized tool, such as the Edinburgh Postnatal Depression Scale or the 9-item Patient Health Questionnaire, during pregnancy and postpartum."
+    },
+    "23": {
+      "title": "Does talking therapy prevent depression around birth?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend offering individual or group Interpersonal Psychotherapy or cognitive behavioral therapy for pregnant patients at risk of perinatal depression."
+    },
+    "24": {
+      "title": "Does interpersonal therapy help with depression during and after pregnancy?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend offering Interpersonal Psychotherapy for treating depression during pregnancy or postpartum."
+    },
+    "25": {
+      "title": "Does cognitive behavioral therapy help with depression during and after pregnancy?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest offering cognitive behavioral therapy for treating depression during pregnancy or postpartum."
+    },
+    "26": {
+      "title": "Does support from peers help with depression around birth?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest offering peer support for people with perinatal depression or risk of perinatal depression to improve depressive symptoms."
+    },
+    "27": {
+      "title": "Do exercise, yoga or mindfulness help with depression around birth?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest exercise, mindfulness, yoga, or any combination of these interventions for depressive symptoms in perinatal patients."
+    },
+    "28": {
+      "title": "Do talking therapies or yoga help with anxiety around birth?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest offering psychotherapies (e.g., cognitive behavioral therapy, Interpersonal Psychotherapy) or yoga or both for anxiety symptoms during and after pregnancy."
+    }
+  }
+}

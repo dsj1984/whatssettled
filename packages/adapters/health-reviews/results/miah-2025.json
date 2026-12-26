@@ -1,0 +1,17 @@
+{
+  "doi": "10.7759/cureus.96408",
+  "published": "2025-11-09",
+  "title": "Effectiveness of Nurse-Led Cardiac Rehabilitation Compared to Routine Care: A Systematic Review",
+  "authors": "Miah et al. (2025)",
+  "results": {
+    "nurse-heart-rehab": {
+      "title": "Does cardiac rehabilitation led by nurses improve quality of life?",
+      "topic": "Nursing care",
+      "subfield": "2911",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "Nurse-led CR consistently produced significant, clinically meaningful improvements in quality of life (QoL) (moderate-certainty evidence), observed across both generic (SF-36, EuroQol) and disease-specific (MLHFQ, SAQ, MacNew) instruments, with benefits sustained up to seven months.",
+      "certainty": "moderate"
+    }
+  }
+}

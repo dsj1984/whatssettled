@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ijerph17155601",
+  "published": "2020-08-03",
+  "title": "Mechanical Debridement with Antibiotics in the Treatment of Chronic Periodontitis: Effect on Systemic Biomarkers-A Systematic Review",
+  "authors": "Munasur et al. (2020)",
+  "results": {
+    "antibiotics-gums": {
+      "title": "Do antibiotics add to the cleaning of deep gum pockets?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "assessed_medium",
+      "word": "in favor of the antibiotics",
+      "finding": "A meta-analysis of eight studies demonstrated a mean reduction of 0.26 mm in the periodontal pockets at three months (mean difference [MD] -0.26, 95%CI: -0.36 to -0.17, n = 372 participants, moderate certainty of evidence) in favor of the antibiotics.",
+      "certainty": "moderate"
+    }
+  }
+}

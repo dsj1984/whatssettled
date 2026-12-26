@@ -1,0 +1,205 @@
+{
+  "guideline": "Menopause",
+  "published": "2026",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Provider-Summary_v1_20260910.pdf",
+  "recommendations": {
+    "2": {
+      "title": "Do estrogen and progesterone help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "In women with a uterus, we recommend systemic estradiol and progesterone for the treatment of vasomotor symptoms."
+    },
+    "3": {
+      "title": "Does estrogen with bazedoxifene help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "In women with a uterus, we suggest the use of conjugated estrogen with bazedoxifene for the treatment of vasomotor symptoms."
+    },
+    "4": {
+      "title": "Does estrogen alone help with hot flashes in women without a uterus?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "In women without a uterus, we suggest the use of systemic estradiol monotherapy for the treatment of vasomotor symptoms."
+    },
+    "5": {
+      "title": "Does progestogen alone help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Weak against",
+      "text": "For the treatment of vasomotor symptoms of menopause, we suggest against the use of progestogen monotherapy."
+    },
+    "6": {
+      "title": "Does cognitive behavioral therapy help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend cognitive behavioral therapy (CBT) to manage vasomotor symptoms related to menopause."
+    },
+    "7": {
+      "title": "Do elinzanetant or fezolinetant help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest elinzanetant or fezolinetant for vasomotor symptoms in menopausal women."
+    },
+    "8": {
+      "title": "Are the new hot flash drugs better than hormones?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to favor fezolinetant or elinzanetant versus hormone therapy for vasomotor symptoms."
+    },
+    "9": {
+      "title": "Do antidepressants or gabapentin help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest selective serotonin reuptake inhibitors (SSRIs)/serotonin-norepinephrine reuptake inhibitors (SNRIs) or gabapentin as non-hormonal options for menopausal vasomotor symptoms based on patient characteristics and preferences."
+    },
+    "10": {
+      "title": "Are hormones better than venlafaxine or gabapentin for hot flashes?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "For menopausal vasomotor symptoms, in patients without a contraindication to hormone therapy, we suggest hormone therapy over either venlafaxine or gabapentin."
+    },
+    "11": {
+      "title": "Do acupuncture or yoga help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following complementary and integrative health (CIH) interventions for menopausal vasomotor symptoms: Acupressure; Acupuncture; Tai Chi/Qigong Yoga."
+    },
+    "12": {
+      "title": "Do black cohosh, soy or other supplements help with hot flashes?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following supplements and nutraceuticals for menopausal vasomotor symptoms: Amino Acids; Black Cohosh; Danggwijagyaksan; Fenugreek; Giant Fennel; Ginseng; Kamishoyosan; Maca; Magnesium; Melatonin; Probiotics; Red Clover; Resveratrol + Equol; Salvia; Soy Supplements Succinate."
+    },
+    "14": {
+      "title": "Does cognitive behavioral therapy help with low mood in menopause?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend cognitive behavioral therapy (CBT) to treat depressive and/or anxiety symptoms during perimenopause and menopause."
+    },
+    "15": {
+      "title": "Does mindfulness help with low mood in menopause?",
+      "subfield": "2729",
+      "strength": "Strong for",
+      "text": "We recommend mindfulness-based stress reduction (MBSR) for menopause-related depressive and/or anxiety symptoms (See VA/DOD CPG for Major Depressive Disorder [MDD])."
+    },
+    "16": {
+      "title": "Do hormones help with low mood around menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "In perimenopausal women, we suggest menopausal hormone therapy to treat depressive symptoms, depending on patient characteristics and preferences (For patients with Major Depressive Disorder [MDD], see VA/DOD CPG for MDD)."
+    },
+    "17": {
+      "title": "Does exercise help with low mood in menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "For depressive symptoms during perimenopause or menopause, we suggest exercise (e.g., mind-body exercise, aerobic activity, or combination)."
+    },
+    "18": {
+      "title": "Do soy supplements help with low mood in menopause?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "For depressive symptoms during perimenopause or menopause, there is insufficient evidence to recommend for or against the use of phytoestrogens (e.g., soy supplements)"
+    },
+    "19": {
+      "title": "Do hormones after menopause prevent dementia?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against menopausal hormonal therapy (MHT) used solely for the prevention of dementia."
+    },
+    "21": {
+      "title": "Does estrogen help with sexual problems after menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest local (non-systemic) vaginal and/or systemic estrogen therapy, for the management of sexual dysfunction in menopause, especially related to vaginal dryness and dyspareunia."
+    },
+    "22": {
+      "title": "Does vaginal estrogen help with dryness and irritation after menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "For genitourinary syndrome of menopause (GSM), we suggest treatment with local (non-systemic) vaginal estrogen."
+    },
+    "23": {
+      "title": "Is vaginal estrogen an option after breast cancer?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "For breast cancer survivors, we suggest local (non-systemic) vaginal estrogen therapy for the treatment of genitourinary syndrome of menopause (GSM)."
+    },
+    "26": {
+      "title": "Does testosterone help women with low desire after menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "We suggest transdermal testosterone for the treatment of sexual dysfunction in menopause, especially related to interest, desire, and/or arousal."
+    },
+    "27": {
+      "title": "Does flibanserin help women with low desire around menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "For the treatment of Hypoactive Sexual Desire Disorder (reclassified in the DSM-5 as Female Sexual Interest/Arousal Disorder) in perimenopause and menopause, we suggest flibanserin."
+    },
+    "28": {
+      "title": "Do vaginal moisturizers help with painful sex after menopause?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "For dyspareunia, there is insufficient evidence to recommend for or against the use of vaginal moisturizers."
+    },
+    "29": {
+      "title": "Do vaginal lasers help after menopause?",
+      "subfield": "2729",
+      "strength": "Weak against",
+      "text": "For genitourinary syndrome of menopause (GSM), we suggest against the use of vaginal lasers."
+    },
+    "30": {
+      "title": "Does estrogen with bazedoxifene strengthen bones after menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "In post-menopausal women with risk factors for osteoporosis, we suggest conjugated estrogen/bazedoxifene as an option to increase bone mineral density based on patient characteristics and preferences."
+    },
+    "31": {
+      "title": "Does calcium strengthen bones after menopause?",
+      "subfield": "2729",
+      "strength": "Weak for",
+      "text": "In post-menopausal patients, we suggest dietary calcium and/or calcium supplementation to increase bone mineral density."
+    },
+    "32": {
+      "title": "Does vitamin D prevent fractures after menopause?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "In post-menopausal patients without osteoporosis, there is insufficient evidence to recommend for or against Vitamin D3 for primary improvement of decreased bone mineral density or fracture."
+    },
+    "34": {
+      "title": "Does raloxifene help women whose bones are only slightly thin?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "In post-menopausal patients with osteopenia, there is insufficient evidence to recommend for or against raloxifene to reduce fracture risk and improve bone mineral density."
+    },
+    "37": {
+      "title": "Is one diet better for controlling weight after menopause?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "In post-menopausal women, there is insufficient evidence to recommend for or against any of the following dietary approaches for weight management: High protein; Intermittent fasting Low fat; Mediterranean; Paleolithic; Vegan (with soy supplementation)"
+    },
+    "38": {
+      "title": "Do estrogen pills prevent strokes after menopause?",
+      "subfield": "2729",
+      "strength": "Strong against",
+      "text": "For the primary prevention of post-menopausal cerebrovascular events, we recommend against oral estrogen or estrogen and progestogen."
+    },
+    "41": {
+      "title": "Are hormones safe after hormone-sensitive breast cancer?",
+      "subfield": "2729",
+      "strength": "Weak against",
+      "text": "For hormone-positive breast cancer survivors, we suggest against the use of systemic hormone therapy."
+    },
+    "42": {
+      "title": "Does the kind of progestogen change the risk of breast cancer?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "For women with an intact uterus taking systemic estrogen, there is insufficient evidence to recommend for or against any one of the following progestogen formulations over another to modify breast cancer risk: Oral Drospirenone; Transdermal, or 52 mg levonorgestrel intrauterine device (LNG IUD); Oral micronized progesterone; Oral medroxyprogesterone acetate (MPA); Oral or transdermal Norethindrone acetate."
+    },
+    "43": {
+      "title": "Which progestogen best protects the uterus from cancer?",
+      "subfield": "2729",
+      "strength": "Neither for nor against",
+      "text": "When selecting a progestogen in women with an intact uterus taking systemic estrogen, there is insufficient evidence to recommend any one of the following progestogen formulations over another for protection against endometrial cancer: Oral Drospirenone; Transdermal, or 52 mg levonorgestrel intrauterine device (LNG IUD); Oral micronized progesterone; Oral medroxyprogesterone acetate (MPA); Oral or transdermal Norethindrone acetate."
+    }
+  }
+}

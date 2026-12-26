@@ -163,6 +163,8 @@ const ABOUT: Record<string, Glyph> = {
   'some-evidence': 'lens',
   recommended: 'thumbUp',
   'advised-against': 'thumbDown',
+  'weakly-recommended': 'thumbUp',
+  'weakly-advised-against': 'thumbDown',
   approved: 'paperCheck',
   rejected: 'paperCross',
   candidate: 'hourglass',

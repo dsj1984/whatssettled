@@ -1,0 +1,17 @@
+{
+  "doi": "10.1183/16000617.0088-2026",
+  "published": "2026-10-01",
+  "title": "Which elements of pulmonary rehabilitation improve physical activity and sleep in COPD? A systematic review and component network meta-analysis",
+  "authors": "Orme et al. (2026)",
+  "results": {
+    "walking-copd": {
+      "title": "Does leg training make people with COPD more active?",
+      "topic": "Lung rehabilitation",
+      "subfield": "3612",
+      "result": "confirmed",
+      "word": "695 steps",
+      "finding": "PA increased following lower limb aerobic exercise (695 steps·day-1, 95% credible interval (CrI) 510-898; high certainty), strength training (390 steps·day-1, 95% CrI 63-811; low certainty), PA tracking (e.g. pedometers; 938 steps·day-1, 95% CrI 688-1480; low certainty).",
+      "certainty": "high"
+    }
+  }
+}

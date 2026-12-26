@@ -1,0 +1,17 @@
+{
+  "doi": "10.7759/cureus.95273",
+  "published": "2025-10-23",
+  "title": "Systemic Health Associations of Apical Periodontitis: A Systematic Review of Observational Studies",
+  "authors": "Venugopal et al. (2025)",
+  "results": {
+    "root-infection": {
+      "title": "Are infected tooth roots linked to heart disease?",
+      "topic": "Tooth roots",
+      "subfield": "3500",
+      "result": "assessed_medium",
+      "word": "linking AP to increased cardiovascular risk",
+      "finding": "Findings showed moderate-certainty evidence linking AP to increased cardiovascular risk, poorer glycemic control in diabetics, adverse pregnancy outcomes (e.g., preeclampsia, low birth weight), higher AP prevalence in osteoporotic patients, and greater persistence of AP in autoimmune disease cohorts.",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1590/1807-3107bor-2025.vol39.122",
+  "published": "2025-11-17",
+  "title": "Sugar consumption and early childhood caries: a systematic review and meta-analysis of cohort studies",
+  "authors": "Echeverria et al. (2025)",
+  "results": {
+    "sugar-decay": {
+      "title": "Do children who eat more sugar early in life get more tooth decay?",
+      "topic": "Children's teeth",
+      "subfield": "3500",
+      "result": "candidate",
+      "word": "59% more likely to develop caries",
+      "finding": "The pooled effect estimate from the meta-analysis yielded an OR of 1.59 and a 95% CI (1.50-1.68), indicating that children who consumed sugar in early childhood were 59% more likely to develop caries compared to those who did not consume sugar."
+    }
+  }
+}

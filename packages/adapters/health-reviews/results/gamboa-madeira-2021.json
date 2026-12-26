@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ijerph18136738",
+  "published": "2021-06-23",
+  "title": "The Impact of Different Types of Shift Work on Blood Pressure and Hypertension: A Systematic Review and Meta-Analysis",
+  "authors": "Gamboa Madeira et al. (2021)",
+  "results": {
+    "night-pressure": {
+      "title": "Does permanent night work raise blood pressure?",
+      "topic": "Shift work",
+      "subfield": "2739",
+      "result": "candidate",
+      "word": "significant increase in both SBD and DBP among permanent night workers",
+      "finding": "We found a significant increase in both SBD and DBP among permanent night workers (2.52 mmHg, 95% CI 0.75-4.29 and 1.76 mmHg, 95% CI 0.41-3.12, respectively)."
+    }
+  }
+}

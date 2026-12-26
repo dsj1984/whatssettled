@@ -1,0 +1,16 @@
+{
+  "doi": "10.1001/jamapediatrics.2024.0814",
+  "published": "2024-06-01",
+  "title": "Relaxation Therapy and Human Milk Feeding Outcomes: A Systematic Review and Meta-Analysis",
+  "authors": "Levene et al. (2024)",
+  "results": {
+    "relaxation-milk": {
+      "title": "Does relaxation help mothers make more milk?",
+      "topic": "Breastfeeding",
+      "subfield": "2911",
+      "result": "candidate",
+      "word": "Provision of relaxation was associated with an increase in human milk quantity",
+      "finding": "Provision of relaxation was associated with an increase in human milk quantity (standardized mean difference [SMD], 0.73; 95% CI, 0.57-0.89; 464 participants), increased infant weight gain in breastfeeding infants (MD, z score change = 0.51; 95% CI, 0.30-0.72; 226 participants), and a slight reduction in stress and anxiety (SMD stress score, -0.49; 95% CI, -0.70 to -0.27; 355 participants; SMD anxiety score, -0.45; 95% CI, -0.67 to -0.22; 410 participants)."
+    }
+  }
+}

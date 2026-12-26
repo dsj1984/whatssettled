@@ -1,0 +1,97 @@
+{
+  "guideline": "Management of Chronic Obstructive Pulmonary Disease",
+  "published": "2026",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-Provider-Summary_final_20261007.pdf",
+  "recommendations": {
+    "4": {
+      "title": "Does quitting smoking prevent COPD?",
+      "subfield": "2740",
+      "strength": "Strong for",
+      "text": "We recommend smoking cessation with a goal of sustained abstinence for prevention and risk reduction of chronic obstructive pulmonary disease (COPD)."
+    },
+    "5": {
+      "title": "Do e-cigarettes lower the risk of COPD in smokers?",
+      "subfield": "2740",
+      "strength": "Weak against",
+      "text": "We suggest against electronic nicotine delivery systems (ENDS) as an alternative to tobacco smoking cessation for the reduction of chronic obstructive pulmonary disease (COPD) risk and exacerbation."
+    },
+    "6": {
+      "title": "Do vaccines prevent flare-ups of COPD?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest respiratory vaccinations with influenza, pneumococcal pneumonia, and coronavirus disease to reduce the risk of exacerbations of chronic obstructive pulmonary disease (COPD)."
+    },
+    "7": {
+      "title": "Do long-acting muscarinic inhalers help with COPD?",
+      "subfield": "2740",
+      "strength": "Strong for",
+      "text": "We recommend inhaled long-acting muscarinic antagonists (LAMA) as initial therapy for patients with mild symptoms of chronic obstructive pulmonary disease (COPD)"
+    },
+    "8": {
+      "title": "Are two inhaled drugs better than one for marked COPD?",
+      "subfield": "2740",
+      "strength": "Strong for",
+      "text": "In patients with moderate to severe symptom burden, we recommend initiating therapy with a long-acting beta-agonist and long-acting muscarinic antagonist (LABA/LAMA) over monotherapy."
+    },
+    "9": {
+      "title": "Do three inhaled drugs prevent flare-ups of COPD?",
+      "subfield": "2740",
+      "strength": "Strong for",
+      "text": "In patients with chronic obstructive pulmonary disease (COPD) and a history of exacerbations requiring systemic corticosteroids and/or antibiotics in the past year, we recommend triple therapy with an inhaled corticosteroid, a long-acting beta-agonist, and a long-acting muscarinic antagonist (ICS/LABA/LAMA) for reducing exacerbations."
+    },
+    "10": {
+      "title": "Is an inhaler with a steroid and a beta agonist enough for COPD?",
+      "subfield": "2740",
+      "strength": "Strong against",
+      "text": "We recommend against long-acting beta agonists with inhaled corticosteroids (LABA/ICS) as standalone therapy for patients with chronic obstructive pulmonary disease (COPD)"
+    },
+    "12": {
+      "title": "Are beta-blockers safe with COPD when the heart needs them?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "In patients with chronic obstructive pulmonary disease (COPD), we suggest starting or continuing cardio-selective beta-blockers only in those who have a cardiovascular indication for beta-blockers (e.g., heart failure with reduced ejection fraction or recent myocardial infarction)"
+    },
+    "13": {
+      "title": "Do steroid pills help in a flare-up of COPD?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "In outpatients experiencing an acute chronic obstructive pulmonary disease (COPD) exacerbation, we suggest selectively prescribing a short course of systemic corticosteroids based on clinical exacerbation severity and patient characteristics."
+    },
+    "14": {
+      "title": "Do antibiotics help in a flare-up of COPD?",
+      "subfield": "2740",
+      "strength": "Strong for",
+      "text": "In outpatients experiencing an acute chronic obstructive pulmonary disease (COPD) exacerbation, we recommend short-term antibiotics depending on patient characteristics."
+    },
+    "15": {
+      "title": "Does long-term oxygen help people with COPD and low oxygen at rest?",
+      "subfield": "2740",
+      "strength": "Strong for",
+      "text": "In outpatients with chronic obstructive pulmonary disease (COPD) and chronic severe resting hypoxemia or moderate resting hypoxemia with signs of chronic hypoxia-related cardiopulmonary or hematologic complications, we recommend providing long-term oxygen therapy."
+    },
+    "16": {
+      "title": "Does long-term oxygen help people with COPD and low oxygen only in exercise?",
+      "subfield": "2740",
+      "strength": "Weak against",
+      "text": "In outpatients with chronic obstructive pulmonary disease (COPD) and isolated exercise hypoxemia, we suggest against providing long-term oxygen therapy."
+    },
+    "17": {
+      "title": "Does pulmonary rehabilitation help people with COPD?",
+      "subfield": "3612",
+      "strength": "Strong for",
+      "text": "We recommend offering pulmonary rehabilitation to stable, symptomatic patients on pharmacotherapy or post-hospitalization for chronic obstructive pulmonary disease (COPD) exacerbation."
+    },
+    "18": {
+      "title": "Does pulmonary rehabilitation by video work as well as in person?",
+      "subfield": "3612",
+      "strength": "Weak for",
+      "text": "We suggest offering telepulmonary rehabilitation as a clinically effective alternative to in-person pulmonary rehabilitation."
+    },
+    "19": {
+      "title": "Does support by phone or app help people with COPD?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest offering telehealth support (e.g., telemonitoring and/or mobile applications)"
+    }
+  }
+}

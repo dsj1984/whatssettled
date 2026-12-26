@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.9784",
+  "published": "2023-02-01",
+  "title": "Tropical bat ectoparasitism in continuous versus fragmented forests: A gap analysis and preliminary meta-analysis",
+  "authors": "Heckley and Becker (2023)",
+  "results": {
+    "bat-parasites": {
+      "title": "Do bats in broken-up tropical forests carry parasites more often?",
+      "topic": "Bats",
+      "subfield": "2309",
+      "result": "candidate",
+      "word": "higher in fragments than in continuous forests",
+      "finding": "Our preliminary meta-analysis suggested that ectoparasite prevalence (but not the mean or variance in intensity) was higher in fragments than in continuous forests."
+    }
+  }
+}

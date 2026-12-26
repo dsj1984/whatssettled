@@ -127,6 +127,16 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Experts advise against it',
   },
   {
+    slug: 'weakly-recommended',
+    name: 'Weakly recommended by an expert panel',
+    short: 'Weakly recommended',
+  },
+  {
+    slug: 'weakly-advised-against',
+    name: 'Weakly advised against by an expert panel',
+    short: 'Weakly advised against',
+  },
+  {
     slug: 'approved',
     name: 'Approved by a regulator',
     short: 'Regulator approved it',
@@ -289,6 +299,8 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
       'not-public',
       'candidate',
       'some-evidence',
+      'weakly-recommended',
+      'weakly-advised-against',
       'approved-early',
     ],
   },

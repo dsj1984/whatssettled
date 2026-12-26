@@ -1,0 +1,109 @@
+{
+  "guideline": "Diagnosis and Treatment of Hypertension in Primary Care",
+  "published": "2026",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Provider-Summary_final_20260824.pdf",
+  "recommendations": {
+    "2": {
+      "title": "Do blood pressure readings at home help confirm high blood pressure?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "We suggest using home blood pressure monitoring (HBPM), ambulatory blood pressure monitoring (ABPM), or office blood pressure monitoring (OBPM) when necessary to further inform the diagnosis and/or management of hypertension."
+    },
+    "3": {
+      "title": "Does measuring blood pressure at home help people stay on treatment?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "We suggest offering home blood pressure self-monitoring with co-interventions (e.g., nurse or pharmacist-led educational interventions; or the use of various mobile apps) to improve adherence to therapy."
+    },
+    "4": {
+      "title": "Does lowering the upper blood pressure value below 130 prevent heart disease?",
+      "subfield": "2705",
+      "strength": "Strong for",
+      "text": "For individuals with hypertension, we recommend treating to a target systolic blood pressure goal of <130 mmHg to reduce adverse cardiovascular outcomes, depending on patient characteristics and preferences."
+    },
+    "6": {
+      "title": "Is a lower blood pressure value under 80 better than under 90?",
+      "subfield": "2705",
+      "strength": "Neither for nor against",
+      "text": "For individuals with hypertension, there is insufficient evidence to recommend for or against treating to a target diastolic blood pressure goal of <80 mmHg, versus a target of <90 mmHg."
+    },
+    "7": {
+      "title": "Do pharmacists help people control their blood pressure?",
+      "subfield": "3611",
+      "strength": "Weak for",
+      "text": "We suggest offering pharmacist-led medication management to achieve blood pressure goals."
+    },
+    "8": {
+      "title": "Do nurses help people control their blood pressure?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest offering nurse-led interventions as an option for blood pressure management."
+    },
+    "9": {
+      "title": "Do dietitians help people control their blood pressure?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "We suggest offering registered dietitian-led nutrition interventions as an option for blood pressure management."
+    },
+    "10": {
+      "title": "Do apps and text messages help people control their blood pressure?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "We suggest offering one or more of the following digital health technologies, as an adjunct to usual care to improve blood pressure control: App or text-supported remote home blood pressure monitoring system,; Patient messaging,; Smartphone applications,; Web-based platforms for management."
+    },
+    "11": {
+      "title": "Do the main blood pressure drugs prevent heart disease?",
+      "subfield": "2705",
+      "strength": "Strong for",
+      "text": "For individuals with hypertension, we recommend a thiazide-type diuretic, dihydropyridine calcium channel blocker, or either an angiotensin-converting enzyme inhibitor or an angiotensin II receptor blocker, as primary pharmacologic therapy to reduce adverse cardiovascular outcomes."
+    },
+    "12": {
+      "title": "Do diuretics prevent heart disease in older people with high blood pressure?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "For individuals with hypertension 65 years and older, we suggest a thiazide-type diuretic to reduce adverse cardiovascular outcomes."
+    },
+    "14": {
+      "title": "Is it better to start blood pressure treatment with two drugs than with one?",
+      "subfield": "2705",
+      "strength": "Neither for nor against",
+      "text": "For initiation of pharmacological hypertension treatment, there is insufficient evidence to recommend starting combination therapy over monotherapy with sequential addition of another medication to reduce adverse cardiovascular outcomes."
+    },
+    "15": {
+      "title": "Does losing weight lower blood pressure?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "For individuals with hypertension and co-occurring overweight/obesity, we suggest weight loss to lower blood pressure. (See VA/DOD CPG for Management of Overweight/Obesity)"
+    },
+    "16": {
+      "title": "Do GLP-1 drugs lower blood pressure in people with obesity?",
+      "subfield": "2705",
+      "strength": "Strong for",
+      "text": "In individuals with hypertension and co-occurring overweight/obesity, we recommend Glucagon-like Peptide 1 (GLP-1) receptor agonist-based medications for weight loss and lowering blood pressure. (See VA/DOD CPG for Management of Overweight/Obesity)"
+    },
+    "17": {
+      "title": "Does weight loss surgery lower blood pressure?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "In select individuals with hypertension and co-occurring obesity, we suggest referral for evaluation for bariatric surgery for weight loss and lowering blood pressure, depending on patient characteristics and preferences. (See VA/DOD CPG for Management of Overweight/Obesity)"
+    },
+    "18": {
+      "title": "Do orlistat or phentermine lower blood pressure?",
+      "subfield": "2705",
+      "strength": "Neither for nor against",
+      "text": "In individuals with hypertension and co-occurring overweight/obesity, there is insufficient evidence to recommend for or against orlistat or phentermine/topiramate for weight loss and lowering blood pressure. (See VA/DOD CPG for Management of Overweight/Obesity)"
+    },
+    "20": {
+      "title": "Are medicines better than opening a narrowed kidney artery?",
+      "subfield": "2705",
+      "strength": "Strong for",
+      "text": "In individuals with hypertension and co-occurring renal artery stenosis, we recommend pharmacotherapy over renal artery angioplasty or stenting."
+    },
+    "21": {
+      "title": "Does renal denervation lower blood pressure that resists drugs?",
+      "subfield": "2705",
+      "strength": "Weak for",
+      "text": "In select individuals with resistant or uncontrolled hypertension, who have an estimated glomerular filtration rate (eGFR) above 40 mL/min/1.73m2, we suggest renal artery denervation to lower blood pressure, depending on patient characteristics and preferences."
+    }
+  }
+}

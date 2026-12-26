@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.joca.2025.03.003",
+  "published": "2025-03-31",
+  "title": "Risk factors for the development of knee osteoarthritis across the lifespan: A systematic review and meta-analysis",
+  "authors": "Duong et al. (2025)",
+  "results": {
+    "knee-injury-arthritis": {
+      "title": "Does an old knee injury lead to arthritis?",
+      "topic": "Knee arthritis",
+      "subfield": "2745",
+      "result": "candidate",
+      "word": "were associated with an increased risk of incident radiographic KOA",
+      "finding": "Previous knee injury, older age and high bone mineral density were associated with an increased risk of incident radiographic KOA based on the pooled analysis [OR (95% CI): 2.67 (1.41, 5.05), 1.15 (1.00, 1.33) and 1.82 (1.12, 2.94), respectively], with moderate-to-high certainty."
+    }
+  }
+}

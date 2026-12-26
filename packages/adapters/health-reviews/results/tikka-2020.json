@@ -1,0 +1,17 @@
+{
+  "doi": "10.1590/2317-1782/20192019127",
+  "published": "2020-04-03",
+  "title": "Cochrane method for systematic review and meta-analysis of interventions to prevent occupational noise-induced hearing loss - abridged",
+  "authors": "Tikka et al. (2020)",
+  "results": {
+    "earplug-training": {
+      "title": "Does showing workers how to insert earplugs protect their hearing better?",
+      "topic": "Hazards at work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "Training of earplug insertion reduces noise exposure",
+      "finding": "Training of earplug insertion reduces noise exposure at short term follow-up (moderate quality evidence).",
+      "certainty": "moderate"
+    }
+  }
+}

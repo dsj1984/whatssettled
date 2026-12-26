@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani12162136",
+  "published": "2022-08-19",
+  "title": "Evidence-Based Approaches for Determining Effective Target Antigens to Develop Vaccines against Post-Weaning Diarrhea Caused by Enterotoxigenic Escherichia coli in Pigs: A Systematic Review and Network Meta-Analysis",
+  "authors": "Ntakiyisumba et al. (2022)",
+  "results": {
+    "ecoli-pig-vaccine": {
+      "title": "Do vaccines against E. coli prevent diarrhea in weaned pigs?",
+      "topic": "Pig health",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "the vaccinated group showed a significant decrease in diarrhea",
+      "finding": "In pairwise MA, the vaccinated group showed a significant decrease in diarrhea (OR = 0.124 [0.056, 0.275]) and mortality (OR = 0.273 [0.165, 0.451]), and a significant increase in ADWG (SMD = 0.699 [0.107, 1.290]) compared with those in controls."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/pmrj.70006",
+  "published": "2025-11-11",
+  "title": "Group rehabilitation for adults with acquired neurological disorders: A systematic review of mono- and interdisciplinary interventions in physical and speech-language therapy",
+  "authors": "Greiner et al. (2025)",
+  "results": {
+    "group-speech": {
+      "title": "Does group speech therapy help after a stroke?",
+      "topic": "Speech therapy",
+      "subfield": "3616",
+      "result": "assessed_medium",
+      "word": "group speech-language therapy improves quality of life",
+      "finding": "However, moderate-certainty evidence supports that group speech-language therapy improves quality of life, communication, and language in stroke survivors, especially when interventions emphasize verbal production in communicative settings with multimodal materials and cueing.",
+      "certainty": "moderate"
+    }
+  }
+}

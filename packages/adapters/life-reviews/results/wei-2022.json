@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani12121505",
+  "published": "2022-06-09",
+  "title": "Meta-Analysis of Rumen-Protected Methionine in Milk Production and Composition of Dairy Cows",
+  "authors": "Wei et al. (2022)",
+  "results": {
+    "methionine-cows": {
+      "title": "Does protected methionine raise the protein in cow milk?",
+      "topic": "Cattle feed",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "significantly increased the percentages of milk fat",
+      "finding": "Compared with the basal diet, the RPM supplement significantly increased the percentages of milk fat (SMD (95% CI): 1.017% [0.388, 1.646]) and milk protein (SMD (95% CI): 0.884 [0.392, 1.377])."
+    }
+  }
+}

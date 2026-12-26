@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2019.2810",
+  "published": "2019-04-05",
+  "title": "Assessment of Outcomes of Inpatient or Clinic-Based vs Home-Based Rehabilitation After Total Knee Arthroplasty: A Systematic Review and Meta-analysis",
+  "authors": "Buhagiar et al. (2019)",
+  "results": {
+    "home-knee": {
+      "title": "Is rehabilitation at home as good as in a clinic after a knee replacement?",
+      "topic": "Rehabilitation at home",
+      "subfield": "3612",
+      "result": "assessed_medium",
+      "word": "Moderate-quality evidence showed no clinically important difference",
+      "finding": "Moderate-quality evidence showed no clinically important difference between clinic- and home-based programs for patient-reported pain and function at 10 weeks (OKS MD, -0.15 [95% CI, -0.35 to 0.05]) and 52 weeks (OKS MD, 0.10 [95% CI, -0.14 to 0.34]).",
+      "certainty": "moderate"
+    }
+  }
+}

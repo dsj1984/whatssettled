@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12903-023-03257-8",
+  "published": "2023-08-27",
+  "title": "White spot lesions, plaque accumulation and salivary caries-associated bacteria in clear aligners compared to fixed orthodontic treatment. A systematic review and meta- analysis",
+  "authors": "Raghavan et al. (2023)",
+  "results": {
+    "aligner-plaque": {
+      "title": "Does less plaque build up with clear aligners than with fixed braces?",
+      "topic": "Braces",
+      "subfield": "3505",
+      "result": "assessed_medium",
+      "word": "less plaque accumulation",
+      "finding": "A moderate-quality evidence reveals less plaque accumulation and less SCB in CA, which might be related to the reduced incidence and severity of WSLs associated with CA when compared with CF appliances.",
+      "certainty": "moderate"
+    }
+  }
+}

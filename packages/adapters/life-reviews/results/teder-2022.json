@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/evl3.299",
+  "published": "2022-11-02",
+  "title": "Limited sex differences in plastic responses suggest evolutionary conservatism of thermal reaction norms: A meta-analysis in insects",
+  "authors": "Teder et al. (2022)",
+  "results": {
+    "insect-sex-heat": {
+      "title": "Do male and female insects respond differently to temperature?",
+      "topic": "Insects",
+      "subfield": "1109",
+      "result": "not_replicated",
+      "word": "are broadly similar",
+      "finding": "We show that sex-specific responses of development times to temperature variation are broadly similar."
+    }
+  }
+}
