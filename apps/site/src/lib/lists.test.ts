@@ -100,6 +100,10 @@ describe('recent changes', () => {
     expect(quietSince).toBeNull();
   });
 
+  it('link to the page of the problem, not to a part of it', () => {
+    for (const { path } of recentChanges(states, 50).items) expect(path).toMatch(/^\/p\/[^#]+$/);
+  });
+
   it('say so when nothing has changed for two weeks', () => {
     expect(recentChanges({ ...states, asOf: '2027-01-20T00:00:00Z' }, 5).quietSince).toBe(
       'Dec 23, 2026',
@@ -119,9 +123,12 @@ describe('the changes on the home page', () => {
   it('prefer an answer that moved to a newer claim nobody has checked', () => {
     const all = topChanges(states, 99);
     const [first] = topChanges(states, 1);
-    const rule = (path: string) =>
-      states.data.statement_status.find((s) => path.endsWith(`#${s.statement_id}`))?.headline_rule;
-    const moved = all.filter(({ path }) => !isOpen(rule(path) ?? ''));
+    const rule = (id: string) => {
+      const change = states.data.changes.find((each) => each.id === id);
+      return states.data.statement_status.find((s) => s.statement_id === change?.statement_id)
+        ?.headline_rule;
+    };
+    const moved = all.filter(({ id }) => !isOpen(rule(id) ?? ''));
     expect(moved.length).toBeGreaterThan(0);
     expect(first).toEqual(moved[0]);
   });
