@@ -21,16 +21,22 @@ export interface BestSolution {
   /** What is known of the best value, as a sentence. */
   readonly answer: string | null;
   readonly facts: NonNullable<ListedQuestion['facts']>;
+  /** The library is no longer kept up, so somebody may have settled an open entry since. */
+  readonly isOldList?: boolean;
+  /** The entries, for a page about a set of planning problems. */
+  readonly topic?: ListedQuestion['topic'];
 }
 
 /** Nobody knows the best plan until somebody proves that no other plan can beat it. */
 export function bestSolutionFacts(problem: BestSolution): FactsInput {
-  const { isSolved, answer, facts, ...rest } = problem;
+  const { isSolved, answer, facts, isOldList, topic, ...rest } = problem;
+  const open = isOldList ? 'stated_open' : 'open';
   return listedFacts({
     ...rest,
+    ...(topic ? { topic } : {}),
     label: 'The question',
     tier: 'formal',
-    value: isSolved ? 'solved_unspecified' : 'open',
+    value: isSolved ? 'solved_unspecified' : open,
     article: problem.url,
     facts: [
       ...(answer ? [{ name: isSolved ? 'The answer' : 'Best known so far', value: answer }] : []),

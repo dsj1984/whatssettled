@@ -1,0 +1,3732 @@
+[
+  {
+    "machines": "1",
+    "rules": ["prec", "ri"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Lawler (1973)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["prec", "pi=p", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Simons (1978)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["prec", "ri", "pmtn"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Blazewicz (1976), Baker et al. (1983)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["prec", "pi=p", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Simons (1983)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["prec", "pmtn", "pi=p", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["ri", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Baker (1974)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiCi",
+    "answer": "fast",
+    "shown_by": "Baptiste (2000)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["sp-graph"],
+    "goal": "sum wiCi",
+    "answer": "fast",
+    "shown_by": "Lawler (1978)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["ri", "pmtn"],
+    "goal": "sum Ui",
+    "answer": "fast",
+    "shown_by": "Lawler (1990)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Baptiste (1999)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pmtn", "pi=p", "ri"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Baptiste (1999)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum Ti",
+    "answer": "fast",
+    "shown_by": "Baptiste (2000)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pmtn", "pi=p", "ri"],
+    "goal": "sum Ti",
+    "answer": "fast",
+    "shown_by": "Tian et al. (2006)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pi=1", "ri"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Assignment-problem",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": [],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Lawler (1977), Du & Leung (1990)",
+    "small_numbers": true,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["ri"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Lenstra et al. (1977)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["chains", "ri", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["prec"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lawler (1978), Lenstra & Rinnooy Kan (1978)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["ri"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra et al. (1977)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["chains", "pi=1", "ri"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Lenstra & Rinnooy Kan (1980)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["prec", "pi=1"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Lawler (1978), Lenstra & Rinnooy Kan (1978)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["ri", "pmtn"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Labetoulle et al. (1984)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["chains", "pi=1"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Lenstra & Rinnooy Kan (1980)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": [],
+    "goal": "sum wiUi",
+    "answer": "hard",
+    "shown_by": "Lawler & Moore (1969), Karp (1972)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["chains", "pi=1"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Leung & Young (1990)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": [],
+    "goal": "sum wiTi",
+    "answer": "hard",
+    "shown_by": "Lawler (1977), Lenstra et al. (1977)",
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pmtn", "pi=p", "ri"],
+    "goal": "sum wiCi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "1",
+    "rules": ["pmtn", "pi=p", "ri"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "ein_ma",
+    "on": "2006-07-03"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "outtree", "ri"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1977)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "tree"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Hu (1961), Davida & Linton (1976)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "ri"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Assignment-problem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "chains"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1999)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "chains", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Dror et al. (1998), Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "intree"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1977), Monma (1982)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "prec"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Garey & Johnson (1976)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "prec", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Garey & Johnson (1977)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "outtree", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (2002), Huo & Leung (2005)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "outtree"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Hu (1961)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "prec", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Baptiste & Timkovsky (2004)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "prec"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Coffman & Graham (1972)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=p", "tree"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Dessouky et al. (1990)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "R",
+    "rules": [],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Horn (1973), Bruno et al. (1974)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiCi",
+    "answer": "fast",
+    "shown_by": "Brucker & Kravchenko (2008)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "ri"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Networkflowproblem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Assignment-problem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum Ti",
+    "answer": "fast",
+    "shown_by": "Brucker & Kravchenko (2005)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "ri"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Networkflowproblem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Assignment-problem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra et al. (1977)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Garey & Johnson (1978)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "intree", "ri"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Brucker et al. (1977)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "prec"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Ullman (1975)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["chains"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Du et al. (1991)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "chains"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Kubiak (1988)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "outtree"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Brucker et al. (1977)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "intree", "ri"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "prec"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra & Rinnooy Kan (1978)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["chains"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Du et al. (1991)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["ri"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Single-machine problem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": [],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Bruno et al. (1974)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": [],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "chains"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "chains"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Single-machine problem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "chains"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Single-machine problem",
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "intree", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "intree", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "prec"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "chains", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "intree"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "outtree"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "chains"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "chains", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "outtree"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "chains"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "intree"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "chains", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "intree", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "prec"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "chains"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiCi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum Ui",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "chains", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "prec", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "outtree", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "tree"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "prec", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiUi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "ri"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_nop",
+    "on": "2006-04-06"
+  },
+  {
+    "machines": "P",
+    "rules": ["outtree", "pmtn", "ri"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Lawler (1982)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["tree", "pmtn"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Muntz & Coffman (1970), Gonzalez & Johnson (1980)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["chains", "pmtn"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Horvath et al. (1977)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["intree", "pmtn"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Lawler (1982)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["prec", "pmtn", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Lawler (1982)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "R",
+    "rules": ["pmtn", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Lawler & Labetoulle (1978)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "prec", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Coffman et al. (2003)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "outtree", "pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Lushchakova (2006)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "outtree", "pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (2002), Huo & Leung (2005)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "outtree", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (2002)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Kravchenko & Werner (2009)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pmtn"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Labetoulle et al. (1984)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum wiCi",
+    "answer": "fast",
+    "shown_by": "McNaughton (1959)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum Ui",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pmtn"],
+    "goal": "sum Ui",
+    "answer": "fast",
+    "shown_by": "Lawler (1979), Lawler & Martel (1989)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "pmtn", "ri"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (2003)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Baptiste (2000B)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum Ti",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "pmtn", "ri"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Baptiste (2002)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["intree", "pmtn", "ri"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=1", "prec", "pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Ullman (1976)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "R2",
+    "rules": ["chains", "pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["outtree", "pmtn"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Du et al. (1990)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Brucker & Kravchenko (2004)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["chains", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Du et al. (1991)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "R",
+    "rules": ["pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Sitters (2001)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pmtn"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Bruno et al. (1974)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Leung & Young (1990A)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pmtn"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "chains", "pmtn"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003), Du et al. (1991)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pmtn", "ri"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Labetoulle et al. (1984)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pmtn"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Lawler (1983)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pmtn", "ri"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Du et al. (1992)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "chains", "pmtn"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "R",
+    "rules": ["pmtn"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Sitters (2001)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum wiUi",
+    "answer": "hard",
+    "shown_by": "Brucker & Kravchenko (1999)",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pmtn"],
+    "goal": "sum wiUi",
+    "answer": "hard",
+    "shown_by": "Single-machine problem",
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "intree", "pmtn", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "prec", "pmtn"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "chains", "pmtn", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "intree", "pmtn"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "outtree", "pmtn"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "chains", "pmtn", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "outtree", "pmtn"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "chains", "pmtn"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "intree", "pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=p", "chains", "pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Pm",
+    "rules": ["pi=1", "intree", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "chains", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "R2",
+    "rules": ["pmtn"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum wiCi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum wiCi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum Ui",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "R2",
+    "rules": ["pmtn"],
+    "goal": "sum Ui",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum wiUi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=1", "chains", "pmtn"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pmtn"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q2",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "P2",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["outtree", "pmtn", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["tree", "pmtn"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["chains", "pmtn", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["intree", "pmtn"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["prec", "pmtn", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "prec", "pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum Ui",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Rm",
+    "rules": ["pmtn"],
+    "goal": "sum Ui",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum wiUi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "tree", "pmtn", "ri"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pmtn"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "prec", "pmtn", "ri"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Rm",
+    "rules": ["pmtn"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Q",
+    "rules": ["pi=p", "pmtn"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "Qm",
+    "rules": ["pi=p", "pmtn", "ri"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "pqr_pmt",
+    "on": "2006-07-27"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "outtree", "ri"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Bruno et al. (1980)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "tree"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Bruno et al. (1980)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Johnson (1954)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "intree"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Bruno et al. (1980)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pij=1", "prec", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Bruno et al. (1980)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "outtree", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Brucker & Knust (1999)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pij=1", "prec", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Baptiste & Timkovsky (2004)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "Fm",
+    "rules": ["pij=1", "intree"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Averbakh et al. (2005)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Single-machine problem",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Single-machine problem",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "intree", "ri"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Brucker & Knust (1999)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "prec"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Leung et al. (1984), Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["chains"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra et al. (1977)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["ri"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra et al. (1977)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Garey et al. (1976)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "outtree"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Brucker & Knust (1999)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": [],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Lenstra et al. (1977)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": [],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Garey et al. (1976)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Tanaev et al. (1994)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Tanaev et al. (1994)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Brucker & Knust (1999)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Brucker & Knust (1999)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Brucker & Knust (1999)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Brucker & Knust (1999)",
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "intree", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "prec"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "chains", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "outtree"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "intree"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "intree", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pij=1", "tree"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "chains", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "Fm",
+    "rules": ["pij=1", "prec", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F",
+    "rules": ["pij=1", "prec", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_nop",
+    "on": "2006-03-06"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pmtn"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Gonzalez & Sahni (1978), Cho & Sahni (1981)",
+    "small_numbers": false,
+    "page": "f_pmt",
+    "on": "2003-09-29"
+  },
+  {
+    "machines": "F2",
+    "rules": ["chains", "pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "f_pmt",
+    "on": "2003-09-29"
+  },
+  {
+    "machines": "F2",
+    "rules": ["ri", "pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Gonzalez & Sahni (1978), Cho & Sahni (1981)",
+    "small_numbers": false,
+    "page": "f_pmt",
+    "on": "2003-09-29"
+  },
+  {
+    "machines": "F3",
+    "rules": ["pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Gonzalez & Sahni (1978), Cho & Sahni (1981)",
+    "small_numbers": false,
+    "page": "f_pmt",
+    "on": "2003-09-29"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pmtn"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Gonzalez & Sahni (1978), Cho & Sahni (1981)",
+    "small_numbers": false,
+    "page": "f_pmt",
+    "on": "2003-09-29"
+  },
+  {
+    "machines": "F2",
+    "rules": ["pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Du & Leung (1993)",
+    "small_numbers": false,
+    "page": "f_pmt",
+    "on": "2003-09-29"
+  },
+  {
+    "machines": "F2",
+    "rules": ["no-wait"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Gilmore & Gomory (1964), Reddi & Ramamoorthy (1972)",
+    "small_numbers": false,
+    "page": "f_now",
+    "on": "1999-09-23"
+  },
+  {
+    "machines": "F2",
+    "rules": ["ri", "no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Roeck (1984)",
+    "small_numbers": false,
+    "page": "f_now",
+    "on": "1999-09-23"
+  },
+  {
+    "machines": "F3",
+    "rules": ["no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Roeck (1984A)",
+    "small_numbers": false,
+    "page": "f_now",
+    "on": "1999-09-23"
+  },
+  {
+    "machines": "F2",
+    "rules": ["no-wait"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Roeck (1984)",
+    "small_numbers": false,
+    "page": "f_now",
+    "on": "1999-09-23"
+  },
+  {
+    "machines": "F2",
+    "rules": ["no-wait"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Roeck (1984)",
+    "small_numbers": false,
+    "page": "f_now",
+    "on": "1999-09-23"
+  },
+  {
+    "machines": "F2",
+    "rules": ["chains", "no-wait"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_now",
+    "on": "1999-09-23"
+  },
+  {
+    "machines": "F2",
+    "rules": ["prec", "no-wait"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "f_now",
+    "on": "1999-09-23"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "tree"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Braesel et al. (1994)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Gonzalez & Sahni (1976)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "intree"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993), Brucker (1998)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "chains", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "prec", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993), Brucker (1998)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "outtree"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Braesel et al. (1995)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "outtree", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Lushchakova (2006)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "prec"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Coffman et al. (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Brucker & Kravchenko (2004)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1"],
+    "goal": "sum wiCi",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1"],
+    "goal": "sum Ui",
+    "answer": "fast",
+    "shown_by": "Liu & Bulfin (1988)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Baptiste (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1"],
+    "goal": "sum Ti",
+    "answer": "fast",
+    "shown_by": "Liu & Bulfin (1988)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Gonzalez & Sahni (1976)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "outtree", "ri"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "prec"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["chains"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Tanaev et al. (1994)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["ri"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lawler et al. (1981,1982)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "outtree"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": [],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Lawler et al. (1981,1982)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": [],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Achugbue & Chin (1982)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Kravchenko (1999)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "intree", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "outtree", "ri"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "prec"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "outtree"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "intree", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "intree"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum wiCi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum wiCi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1"],
+    "goal": "sum wiUi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "intree", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "prec", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "prec", "ri"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_nop",
+    "on": "2006-03-18"
+  },
+  {
+    "machines": "O",
+    "rules": ["pmtn", "ri"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Cho & Sahni (1981)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O2",
+    "rules": ["chains", "pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Du & Leung (1993)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O2",
+    "rules": ["chains", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pmtn", "ri"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Sriskandarajah & Wagneur (1994)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Liu & Bulfin (1985)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pmtn"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pmtn"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Lawler et al. (1981,1982)",
+    "small_numbers": false,
+    "page": "o_pmt",
+    "on": "2002-11-15"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "tree", "no-wait"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993), Hu (1961)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains", "ri", "no-wait"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "prec", "no-wait"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993), Coffman & Graham (1972)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "intree", "no-wait"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993), Brucker et al. (1977)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "Lmax",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993), Simons (1983)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "outtree", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993), Hu (1961)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "prec", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "intree", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum wiCi",
+    "answer": "fast",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Kubiak et al. (1991)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum Ti",
+    "answer": "fast",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1993)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "prec", "no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Ullman (1975)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Sahni & Cho (1979)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "outtree", "no-wait"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Brucker et al. (1977)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "prec", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra & Rinnooy Kan (1978)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["no-wait"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Kubiak et al. (1991)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains", "no-wait"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains", "no-wait"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains", "no-wait"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains", "no-wait"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains", "no-wait"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains", "no-wait"],
+    "goal": "sum Ti",
+    "answer": "hard",
+    "shown_by": "Timkovsky (2003)",
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "intree", "ri", "no-wait"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "outtree", "ri", "no-wait"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains", "ri", "no-wait"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "prec", "no-wait"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "chains", "ri", "no-wait"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "outtree", "no-wait"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "outtree", "no-wait"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "intree", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "outtree", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "chains", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "tree", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "intree", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum wiCi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum Ui",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O2",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O3",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "tree", "ri", "no-wait"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "intree", "ri", "no-wait"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "prec", "ri", "no-wait"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "tree", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "Om",
+    "rules": ["pij=1", "prec", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum wiUi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "O",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "o_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "ri"],
+    "goal": "Cmax",
+    "answer": "fast",
+    "shown_by": "Timkovsky (1997)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Kubiak & Timkovsky (1996)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1"],
+    "goal": "sum Ui",
+    "answer": "fast",
+    "shown_by": "Kravchenko (1999A)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "pij=1", "ri", "n=k"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Brucker & Kraemer (1996)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "ri", "n=2"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Sotskov (1991)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["n=k"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1997A)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "pij=1", "ri", "n=k"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Brucker & Kraemer (1996)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "ri", "n=2"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Sotskov (1991)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["n=k"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Brucker et al. (1997A)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1"],
+    "goal": "sum wiUi",
+    "answer": "hard",
+    "shown_by": "Kravchenko (1999A)",
+    "small_numbers": true,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J3",
+    "rules": ["n=3"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Sotskov & Shakhlevich (1995)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": [],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra & Rinnooy Kan (1979)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["chains", "pij=1"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1985)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J3",
+    "rules": ["pij=1"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra & Rinnooy Kan (1979)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J3",
+    "rules": ["n=3"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Sotskov & Shakhlevich (1995)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": [],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Garey et al. (1976)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["chains", "pij=1"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J3",
+    "rules": ["pij=1"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "ri"],
+    "goal": "sum Ui",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1"],
+    "goal": "sum wiTi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["chains", "n=3"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["ri", "n=3"],
+    "goal": "Cmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["chains", "n=3"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["ri", "n=3"],
+    "goal": "sum Ci",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "ri"],
+    "goal": "Lmax",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1"],
+    "goal": "sum Ti",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["prec", "ri", "n=k"],
+    "goal": "sum wiUi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["prec", "ri", "n=k"],
+    "goal": "sum wiTi",
+    "answer": "open",
+    "shown_by": null,
+    "small_numbers": false,
+    "page": "j_nop",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "ri", "n=2", "pmtn"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Sotskov (1991)",
+    "small_numbers": false,
+    "page": "j_pmt",
+    "on": "1998-11-17"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "ri", "n=2", "pmtn"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Sotskov (1991)",
+    "small_numbers": false,
+    "page": "j_pmt",
+    "on": "1998-11-17"
+  },
+  {
+    "machines": "J2",
+    "rules": ["n=3", "pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Brucker et al. (1999B)",
+    "small_numbers": false,
+    "page": "j_pmt",
+    "on": "1998-11-17"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pmtn"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Lenstra & Rinnooy Kan (1979)",
+    "small_numbers": false,
+    "page": "j_pmt",
+    "on": "1998-11-17"
+  },
+  {
+    "machines": "J2",
+    "rules": ["n=3", "pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Brucker et al. (1999B)",
+    "small_numbers": false,
+    "page": "j_pmt",
+    "on": "1998-11-17"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pmtn"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Lenstra (-)",
+    "small_numbers": false,
+    "page": "j_pmt",
+    "on": "1998-11-17"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "fast",
+    "shown_by": "Kravchenko (1998)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "ri", "n=k", "no-wait"],
+    "goal": "sum wiUi",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J",
+    "rules": ["prec", "ri", "n=k", "no-wait"],
+    "goal": "sum wiTi",
+    "answer": "fast",
+    "shown_by": "Baptiste et al. (2004)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1985), Kubiak (1989)",
+    "small_numbers": true,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["chains", "pij=1", "no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Sahni & Cho (1979)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J3",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "Cmax",
+    "answer": "hard",
+    "shown_by": "Sriskandarajah & Ladet (1986)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "Lmax",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["chains", "pij=1", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["no-wait"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Roeck (1984)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "ri", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J3",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "sum Ci",
+    "answer": "hard",
+    "shown_by": "Sriskandarajah & Ladet (1986)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "sum wiCi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  },
+  {
+    "machines": "J2",
+    "rules": ["pij=1", "no-wait"],
+    "goal": "sum wiTi",
+    "answer": "hard",
+    "shown_by": "Timkovsky (1998)",
+    "small_numbers": false,
+    "page": "j_now",
+    "on": "2004-10-14"
+  }
+]
