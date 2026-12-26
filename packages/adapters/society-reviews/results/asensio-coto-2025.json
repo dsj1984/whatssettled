@@ -1,0 +1,16 @@
+{
+  "doi": "10.20944/preprints202512.2169.v1",
+  "published": "2025-12-24",
+  "title": "Effects of the Minimum Wage: A Systematic Review of the Evidence for Spain",
+  "authors": "Asensio-Coto et al. (2025)",
+  "results": {
+    "spain": {
+      "title": "Did the higher minimum wage in Spain cost many jobs?",
+      "topic": "Minimum wage",
+      "subfield": "own:jobs",
+      "result": "not_replicated",
+      "word": "without substantial adverse effects on employment",
+      "finding": "The results reveal an increase in the lowest wages and less wage inequality, without substantial adverse effects on employment"
+    }
+  }
+}

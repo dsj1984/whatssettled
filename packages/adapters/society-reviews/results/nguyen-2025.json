@@ -1,0 +1,16 @@
+{
+  "doi": "10.1037/bul0000498",
+  "published": "2025-09-01",
+  "title": "Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use.",
+  "authors": "Nguyen et al. (2025)",
+  "results": {
+    "attention": {
+      "title": "Do people who watch many short videos have a shorter attention span?",
+      "topic": "Social media",
+      "subfield": "3315",
+      "result": "confirmed",
+      "word": "associated with poorer cognition",
+      "finding": "Increased SFV use was associated with poorer cognition (moderate mean effect size, r = -.34), with attention (r = -.38) and inhibitory control (r = -.41) yielding the strongest associations"
+    }
+  }
+}

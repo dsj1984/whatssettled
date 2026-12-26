@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.joep.2020.102329",
+  "published": "2020-12-01",
+  "title": "Sex differences in trust and trustworthiness: A meta-analysis of the trust game and the gift-exchange game",
+  "authors": "van den Akker et al. (2020)",
+  "results": {
+    "trust": {
+      "title": "Are men more willing than women to trust a stranger with money?",
+      "topic": "Trust",
+      "subfield": "own:behavioral-economics",
+      "result": "mixed",
+      "word": "men were more trusting in the trust game",
+      "finding": "Indeed, men were more trusting in the trust game (g = 0.22), yet we found no significant sex difference in trust in the gift-exchange game (g = 0.15)"
+    }
+  }
+}

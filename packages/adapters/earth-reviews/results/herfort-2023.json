@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-023-39698-6",
+  "published": "2023-07-06",
+  "title": "A spatio-temporal analysis investigating completeness and inequalities of global urban building data in OpenStreetMap",
+  "authors": "Herfort et al. (2023)",
+  "results": {
+    "cities": {
+      "title": "Are the buildings of most cities on OpenStreetMap?",
+      "topic": "Maps",
+      "subfield": "3305",
+      "result": "not_replicated",
+      "word": "completeness remains lower than 20% for 9,163 cities",
+      "finding": "For 1,848 urban centres (16% of the urban population), OSM building footprint data exceeds 80% completeness, but completeness remains lower than 20% for 9,163 cities (48% of the urban population)."
+    }
+  }
+}

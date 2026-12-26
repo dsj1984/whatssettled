@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.hrmr.2026.101135",
+  "published": "2026-06-01",
+  "title": "A meta-analysis on reactions to algorithmic decision-making in human resource management",
+  "authors": "Moritz et al. (2026)",
+  "results": {
+    "reactions": {
+      "title": "Do people react badly when an algorithm decides about hiring or promotion?",
+      "topic": "Hiring",
+      "subfield": "1407",
+      "result": "confirmed",
+      "word": "negatively associated with system-related",
+      "finding": "Our meta-analysis includes 365 effect sizes from 73 samples in 53 studies ( N = 24,578) and reveals that ADM is negatively associated with system-related (i.e., justice, fairness, trust, trustworthiness) and organization-related (i.e., organizational attractiveness, job pursuit intention) reactions, which depend on boundary conditions (i.e., type of interaction, extent of decision)"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.econmod.2023.106259",
+  "published": "2023-06-01",
+  "title": "The cyclical behaviour of fiscal policy: A meta-analysis",
+  "authors": "Heimberger (2023)",
+  "results": {
+    "rich": {
+      "title": "Do rich countries spend more in bad times and less in good ones?",
+      "topic": "Public spending",
+      "subfield": "3321",
+      "result": "confirmed",
+      "word": "fiscal policy in advanced countries is countercyclical",
+      "finding": "Our main findings are: on average, fiscal policy in advanced countries is countercyclical, but developing countries lean towards procyclicality"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.strueco.2025.09.003",
+  "published": "2025-12-01",
+  "title": "Robots and wages: A meta-analysis",
+  "authors": "Jurkat et al. (2025)",
+  "results": {
+    "wages": {
+      "title": "Do industrial robots push wages down?",
+      "topic": "Robots and work",
+      "subfield": "own:jobs",
+      "result": "not_replicated",
+      "word": "close to zero and statistically insignificant",
+      "finding": "The overall effect of industrial robots on wages is close to zero and statistically insignificant"
+    }
+  }
+}

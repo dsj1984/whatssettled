@@ -1,0 +1,32 @@
+{
+  "doi": "10.1016/j.aap.2026.108547",
+  "published": "2026-04-18",
+  "title": "Exploring the heterogeneity in impacts of 30 km/h speed interventions: A subgroup meta-analysis based on a systematic international review",
+  "authors": "Ambros et al. (2026)",
+  "results": {
+    "thirty-crashes": {
+      "title": "Do 30 km/h limits prevent crashes?",
+      "topic": "Speed limits",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "crash reduction (17%)",
+      "finding": "This approach provided more robust effect sizes for crash reduction (17%), injury reduction (18%), and speed reduction (-4.68 km/h), also showing that effects on traffic volume were not statistically significant."
+    },
+    "thirty-traffic": {
+      "title": "Does a 30 km/h limit lower the amount of traffic?",
+      "topic": "City traffic",
+      "subfield": "3313",
+      "result": "not_replicated",
+      "word": "effects on traffic volume were not statistically significant",
+      "finding": "This approach provided more robust effect sizes for crash reduction (17%), injury reduction (18%), and speed reduction (-4.68 km/h), also showing that effects on traffic volume were not statistically significant."
+    },
+    "thirty-noise": {
+      "title": "Does a 30 km/h limit make a street noticeably quieter?",
+      "topic": "City traffic",
+      "subfield": "3313",
+      "result": "not_replicated",
+      "word": "which is generally not noticeable",
+      "finding": "This could be the case for traffic noise, where this meta-analysis estimate was approximately -1 dB, which is generally not noticeable."
+    }
+  }
+}

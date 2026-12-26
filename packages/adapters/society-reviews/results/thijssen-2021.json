@@ -1,0 +1,16 @@
+{
+  "doi": "10.1177/01979183211045044",
+  "published": "2021-11-22",
+  "title": "Discrimination of Black and Muslim Minority Groups in Western Societies: Evidence From a Meta-Analysis of Field Experiments",
+  "authors": "Thijssen et al. (2021)",
+  "results": {
+    "black": {
+      "title": "Are Black applicants discriminated against more than other minorities?",
+      "topic": "Hiring",
+      "subfield": "3312",
+      "result": "confirmed",
+      "word": "black minority groups are more strongly discriminated",
+      "finding": "Using meta-analysis, we find that black minority groups are more strongly discriminated against than non-black minority groups"
+    }
+  }
+}

@@ -34,6 +34,7 @@ export const manifest = defineManifest({
     'group',
     'model',
     'people',
+    'release',
     'result',
     'settled_on',
     'source',

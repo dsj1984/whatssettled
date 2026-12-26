@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0256822",
+  "published": "2021-08-27",
+  "title": "Privacy nudges for disclosure of personal information: A systematic literature review and meta-analysis",
+  "authors": "Ioannou et al. (2021)",
+  "results": {
+    "privacy": {
+      "title": "Can small design changes alter how much people reveal about themselves online?",
+      "topic": "Nudges",
+      "subfield": "own:behavioral-economics",
+      "result": "confirmed",
+      "word": "significant small-to-medium sized effect of the nudge",
+      "finding": "A meta-analysis on a subset of papers with available data (n = 54) revealed a significant small-to-medium sized effect of the nudge interventions on disclosure (Hedges' g = 0.32)"
+    }
+  }
+}

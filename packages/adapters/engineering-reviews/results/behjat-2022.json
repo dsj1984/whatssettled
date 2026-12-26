@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.jclepro.2022.133307",
+  "published": "2022-08-04",
+  "title": "A meta-analysis of LCAs for environmental assessment of a conceptual system: Phosphorus recovery from dairy wastewater",
+  "authors": "Behjat et al. (2022)",
+  "results": {
+    "dairy-water": {
+      "title": "Does treating the wastewater of dairies keep it from feeding algae in lakes and rivers?",
+      "topic": "Wastewater",
+      "subfield": "2311",
+      "result": "mixed",
+      "word": "still contributes significantly to eutrophication",
+      "finding": "The results show that despite its intended effect, normal dairy wastewater treatment in many cases still contributes significantly to eutrophication."
+    }
+  }
+}

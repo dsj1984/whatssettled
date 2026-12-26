@@ -1,0 +1,16 @@
+{
+  "doi": "10.4073/csr.2014.8",
+  "published": "2014-11-03",
+  "title": "The Effects of Microcredit on Women's Control over Household Spending in Developing Countries: A Systematic Review and Meta-analysis",
+  "authors": "Vaessen et al. (2014)",
+  "results": {
+    "women": {
+      "title": "Do small loans give women in poorer countries more control over household spending?",
+      "topic": "Small loans",
+      "subfield": "own:poverty",
+      "result": "not_replicated",
+      "word": "effects of microcredit on women's control over household",
+      "finding": "The main objective of this Campbell systematic review was to provide a systematic review of the evidence on the effects of microcredit on women's control over household spending in developing countries"
+    }
+  }
+}

@@ -110,6 +110,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/accident-investigations:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/activity-guidelines:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -281,6 +287,12 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/climate-science-report:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/clingen-variants:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -434,7 +446,19 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/earth-answers:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/earth-questions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
+  packages/adapters/earth-reviews:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -459,6 +483,12 @@ importers:
         version: link:../../adapter-kit
 
   packages/adapters/engineering-questions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
+  packages/adapters/engineering-reviews:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -1187,6 +1217,12 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/power-failures:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/pqc-zoo:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1336,6 +1372,21 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/society-questions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/society-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/solar-cells:
     dependencies:

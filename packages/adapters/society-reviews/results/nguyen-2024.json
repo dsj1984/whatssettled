@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.socscimed.2024.117340",
+  "published": "2024-11-01",
+  "title": "Loneliness and social isolation amongst refugees resettled in high-income countries: A systematic review",
+  "authors": "Nguyen et al. (2024)",
+  "results": {
+    "lonely": {
+      "title": "Are resettled refugees lonelier than other people?",
+      "topic": "Refugees",
+      "subfield": "own:migration",
+      "result": "candidate",
+      "word": "higher than population norms",
+      "finding": "From the included studies, it was found that the reported range of prevalence rates of loneliness (15.9-47.7%) and social isolation (9.8-61.2%) were higher than population norms"
+    }
+  }
+}

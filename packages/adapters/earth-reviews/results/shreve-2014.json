@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.ijdrr.2014.08.004",
+  "published": "2014-08-23",
+  "title": "Does mitigation save? Reviewing cost-benefit analyses of disaster risk reduction",
+  "authors": "Shreve and Kelman (2014)",
+  "results": {
+    "money": {
+      "title": "Does preparing for disasters save money?",
+      "topic": "Preparing for disasters",
+      "subfield": "own:disaster-prevention",
+      "result": "mixed",
+      "word": "supporting the economic effectiveness of DRR, however, key limitations were identified",
+      "finding": "Many results were identified supporting the economic effectiveness of DRR, however, key limitations were identified, including a lack of: sensitivity analyses, meta-analyses which critique the literature, consideration of climate change, evaluation of the duration of benefits, broader consideration of the process of vulnerability, and potential disbenefits of DRR measures."
+    }
+  }
+}

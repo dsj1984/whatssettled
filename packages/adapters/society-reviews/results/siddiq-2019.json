@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.edurev.2019.03.007",
+  "published": "2019-06-01",
+  "title": "Is there a gender gap? A meta-analysis of the gender differences in students' ICT literacy",
+  "authors": "Siddiq and Scherer (2019)",
+  "results": {
+    "computers": {
+      "title": "Are girls worse with computers than boys at school?",
+      "topic": "Boys and girls",
+      "subfield": "3318",
+      "result": "not_replicated",
+      "word": "significant, positive, and favored girls",
+      "finding": "Overall, the gender differences in ICT literacy were significant, positive, and favored girls (g = + 0.12, 95 % CI = [0.08, 0.16])"
+    }
+  }
+}

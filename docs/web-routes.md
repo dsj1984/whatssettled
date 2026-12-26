@@ -19,7 +19,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/browse/group/{group}` | Problems in one of the seven groups of statuses, such as `held-up` |
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
 | `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize`, `an-explanation` or `good-for-ai` |
-| `/settled` | How much is settled: a ring for each whole field |
+| `/settled` | How much is settled: a ring for each whole field, and how many subjects we cover well |
 | `/ai` | Whether AI speeds up answers: what it helped answer, by month, and who checked it |
 | `/evidence` | Research, evidence and discovery: groups of problems across all fields, such as retracted findings or measurements that do not agree |
 | `/changes` | Statuses that moved because of news, newest first |

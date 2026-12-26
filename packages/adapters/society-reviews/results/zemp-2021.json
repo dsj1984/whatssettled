@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0257874",
+  "published": "2021-09-28",
+  "title": "A systematic review and meta-analysis of the associations between interparental and sibling relationships: Positive or negative?",
+  "authors": "Zemp et al. (2021)",
+  "results": {
+    "siblings": {
+      "title": "Do siblings get on better when their parents do?",
+      "topic": "Families",
+      "subfield": "own:families",
+      "result": "confirmed",
+      "word": "small positive correlation between interparental and sibling",
+      "finding": "Based on 47 studies reporting 234 effect sizes (N = 29,746 from six nations; 6-12 years; 49% boys), meta-analytic results suggest a small positive correlation between interparental and sibling relationship quality (r = .14)"
+    }
+  }
+}

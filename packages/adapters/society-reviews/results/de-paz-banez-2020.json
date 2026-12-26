@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/su12229459",
+  "published": "2020-11-13",
+  "title": "Is There Empirical Evidence on How the Implementation of a Universal Basic Income (UBI) Affects Labour Supply? A Systematic Review",
+  "authors": "de Paz-Báñez et al. (2020)",
+  "results": {
+    "basic": {
+      "title": "Do people stop working when they get a basic income?",
+      "topic": "Basic income",
+      "subfield": "own:jobs",
+      "result": "not_replicated",
+      "word": "not found any evidence of a significant reduction",
+      "finding": "The results speak for themselves: Despite a detailed search, we have not found any evidence of a significant reduction in labour supply"
+    }
+  }
+}

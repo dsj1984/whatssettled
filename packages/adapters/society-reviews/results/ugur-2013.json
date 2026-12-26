@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/joes.12035",
+  "published": "2013-06-12",
+  "title": "Corruption's direct effects on per-capita income growth: A meta-analysis",
+  "authors": "Ugur (2013)",
+  "results": {
+    "corruption": {
+      "title": "Does corruption slow economic growth?",
+      "topic": "Corruption",
+      "subfield": "3321",
+      "result": "mixed",
+      "word": "not robust to inclusion of moderating variables",
+      "finding": "However, multivariate meta‐regression analysis results indicate that the overall effect is not robust to inclusion of moderating variables through a general‐to‐specific procedure for model specification"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.apergo.2026.104757",
+  "published": "2026-09-01",
+  "title": "Automated vehicle's human-machine interfaces design with haptic feedback: A meta-analysis",
+  "authors": "Lan et al. (2026)",
+  "results": {
+    "vibration": {
+      "title": "Do vibrations alert drivers of automated cars better than a display?",
+      "topic": "Warnings",
+      "subfield": "3307",
+      "result": "confirmed",
+      "word": "haptic feedback generally outperforms visual feedback",
+      "finding": "Results showed that haptic feedback generally outperforms visual feedback, particularly when drivers are engaged in visual-demanding NDRTs, and that multimodal feedback can further improve performance compared to haptic feedback alone"
+    }
+  }
+}

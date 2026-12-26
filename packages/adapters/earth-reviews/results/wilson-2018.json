@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/bg-15-5891-2018",
+  "published": "2018-10-05",
+  "title": "An intercomparison of oceanic methane and nitrous oxide measurements",
+  "authors": "Wilson et al. (2018)",
+  "results": {
+    "gases": {
+      "title": "Do laboratories agree on how much methane is in seawater?",
+      "topic": "Ocean measurements",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "the variability between the different laboratories was higher: 36 % for methane",
+      "finding": "In comparison, while the analytical precision for samples with the highest concentrations of trace gases was better, the variability between the different laboratories was higher: 36 % for methane and 27 % for nitrous oxide."
+    }
+  }
+}

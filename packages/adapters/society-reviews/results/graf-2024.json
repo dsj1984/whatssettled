@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10648-024-09893-y",
+  "published": "2024-07-10",
+  "title": "The Associations Between Discrete Emotions and Political Learning: A Cross-Disciplinary Systematic Review and Meta-Analysis",
+  "authors": "Graf et al. (2024)",
+  "results": {
+    "anger": {
+      "title": "Do people who are angry about politics learn more about it?",
+      "topic": "Political talk",
+      "subfield": "3320",
+      "result": "candidate",
+      "word": "small positive associations",
+      "finding": "We uncovered small positive associations (r = .05 to .13) for activating emotions, of both negative (especially anger) and positive valence (e.g., enthusiasm, only in cross-sectional designs), but no associations for negative-deactivating emotions"
+    }
+  }
+}

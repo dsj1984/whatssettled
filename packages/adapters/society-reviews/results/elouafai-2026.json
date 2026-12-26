@@ -1,0 +1,24 @@
+{
+  "doi": "10.19044/esj.2026.v22n4p141",
+  "published": "2026-02-28",
+  "title": "Organizational Modes and Water Service Performance: A 1995–2025 Meta-Analysis and Implications for PPPs and Regional Multiservice Companies (SRMs) in Morocco",
+  "authors": "Elouafai and Azegagh (2026)",
+  "results": {
+    "water": {
+      "title": "Are water services more efficient under private management?",
+      "topic": "Public services",
+      "subfield": "3321",
+      "result": "candidate",
+      "word": "associated with higher efficiency outcomes",
+      "finding": "The results indicate that delegated management and PPPs are associated with higher efficiency outcomes (g ≈ 0.22) and modest improvements in access and service quality, while equity-related outcomes tend to be negative and environmental effects remain statistically weak"
+    },
+    "poor": {
+      "title": "Do poorer people gain when private companies run the water supply?",
+      "topic": "Public services",
+      "subfield": "3321",
+      "result": "not_replicated",
+      "word": "equity-related outcomes tend to be negative",
+      "finding": "The results indicate that delegated management and PPPs are associated with higher efficiency outcomes (g ≈ 0.22) and modest improvements in access and service quality, while equity-related outcomes tend to be negative and environmental effects remain statistically weak"
+    }
+  }
+}

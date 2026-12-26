@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/1471-2148-13-208",
+  "published": "2013-09-25",
+  "title": "Integration of molecules and new fossils supports a Triassic origin for Lepidosauria (lizards, snakes, and tuatara)",
+  "authors": "Jones et al. (2013)",
+  "results": {
+    "lizards": {
+      "title": "Did the group of lizards and snakes arise in the Triassic?",
+      "topic": "Origins of animal groups",
+      "subfield": "own:ancient-life",
+      "result": "candidate",
+      "word": "at least 242 Mya",
+      "finding": "Using RAG1 sequence data from 76 extant taxa and the new fossil specimens two of several calibrations, we estimate that the most recent common ancestor of Lepidosauria lived at least 242 Mya (238-249.5), and crown-group Squamata originated around 193 Mya (176-213)."
+    }
+  }
+}

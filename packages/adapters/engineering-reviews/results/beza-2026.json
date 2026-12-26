@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s43939-026-00742-z",
+  "published": "2026-06-08",
+  "title": "Effective use of agricultural by products in cement and concrete a comprehensive bibliometric and systematic review of their potential to promote a circular economy",
+  "authors": "Beza et al. (2026)",
+  "results": {
+    "farm-waste-cement": {
+      "title": "Can ash from farm waste replace some of the cement without weakening concrete?",
+      "topic": "Concrete",
+      "subfield": "2205",
+      "result": "confirmed",
+      "word": "improves compressive, tensile, and flexural strength",
+      "finding": "Findings consistently indicate that partial cement replacement, typically within the range of 5–20% by mass, improves compressive, tensile, and flexural strength through pozzolanic reactions and filler effects, leading to refined pore structures and increased formation of secondary calcium silicate hydrate (C–S–H) gel."
+    }
+  }
+}

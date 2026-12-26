@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/apps.12205",
+  "published": "2019-07-01",
+  "title": "Psychological Research on Organisational Democracy: A Meta‐Analysis of Individual, Organisational, and Societal Outcomes",
+  "authors": "Weber et al. (2019)",
+  "results": {
+    "satisfaction": {
+      "title": "Are employees more satisfied when they have a say in decisions?",
+      "topic": "Working life",
+      "subfield": "1407",
+      "result": "confirmed",
+      "word": "stronger relation to job satisfaction",
+      "finding": "employees’ individually perceived participation in organisational decision making (IPD) had a stronger relation to job satisfaction (ρ = .25), job involvement/work motivation (ρ = .36), prosocial work behaviours (ρ = .24), civic and democratic behaviours (ρ = .21) and perceived supportive climate (ρ = .44) than the other two OD indicators"
+    }
+  }
+}

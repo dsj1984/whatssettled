@@ -149,6 +149,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'family-programs': ({ text }) => [text('subject')],
   // By the year of the accident, which ends its ID, and then by the decade.
   accidents: ({ id }) => [firstMatch(id, /(\d{4})$/), firstMatch(id, /(\d{3})\d$/)],
+  // What failed, such as "Railroads", by the decade of the report.
+  investigations: ({ text }) => [`${text('topic')}, ${text('decided').slice(0, 3)}`, text('topic')],
   paintings: ({ text }) => [`${text('museum')}, ${text('culture')}`, text('museum')],
   // The two libraries name the family, or else who sent it in and the kind of mathematics.
   plans({ text }) {

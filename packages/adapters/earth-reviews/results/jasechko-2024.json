@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41586-023-06879-8",
+  "published": "2024-01-24",
+  "title": "Rapid groundwater decline and some cases of recovery in aquifers globally",
+  "authors": "Jasechko et al. (2024)",
+  "results": {
+    "decline": {
+      "title": "Is groundwater falling quickly in many parts of the world?",
+      "topic": "Groundwater",
+      "subfield": "own:groundwater",
+      "result": "confirmed",
+      "word": "rapid groundwater-level declines (>0.5 m year-1) are widespread",
+      "finding": "We show that rapid groundwater-level declines (>0.5 m year-1) are widespread in the twenty-first century, especially in dry regions with extensive croplands."
+    },
+    "recovery": {
+      "title": "Can an aquifer recover after it has been drained?",
+      "topic": "Groundwater",
+      "subfield": "own:groundwater",
+      "result": "confirmed",
+      "word": "demonstrating the potential for depleted aquifer systems to recover",
+      "finding": "Our analysis also reveals specific cases in which depletion trends have reversed following policy changes, managed aquifer recharge and surface-water diversions, demonstrating the potential for depleted aquifer systems to recover."
+    }
+  }
+}

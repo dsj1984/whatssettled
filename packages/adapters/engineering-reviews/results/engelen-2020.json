@@ -1,0 +1,32 @@
+{
+  "doi": "10.3390/ijerph17249228",
+  "published": "2020-12-10",
+  "title": "Does Active Design Influence Activity, Sitting, Wellbeing and Productivity in the Workplace? A Systematic Review",
+  "authors": "Engelen (2020)",
+  "results": {
+    "active-sitting": {
+      "title": "Do offices designed for movement get people to sit less?",
+      "topic": "Offices",
+      "subfield": "2216",
+      "result": "candidate",
+      "word": "promising evidence of active design aiding a reduction in sitting",
+      "finding": "The papers provided promising evidence of active design aiding a reduction in sitting and increase in standing time."
+    },
+    "active-work": {
+      "title": "Do people work better in offices designed for movement?",
+      "topic": "Offices",
+      "subfield": "2216",
+      "result": "stated_open",
+      "word": "No conclusive evidence was found on associations between active design features and work performance",
+      "finding": "No conclusive evidence was found on associations between active design features and work performance."
+    },
+    "active-light": {
+      "title": "Do offices designed for movement have better light and air?",
+      "topic": "Offices",
+      "subfield": "2216",
+      "result": "confirmed",
+      "word": "consistent evidence for better light and air quality",
+      "finding": "There was consistent evidence for better light and air quality, but no evidence for other features of the workplace environment."
+    }
+  }
+}

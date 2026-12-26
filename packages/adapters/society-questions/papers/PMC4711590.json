@@ -1,0 +1,19 @@
+{
+  "doi": "10.1371/journal.pone.0145406",
+  "title": "Online and Social Media Data As an Imperfect Continuous Panel Survey",
+  "authors": "Diaz et al.",
+  "year": "2016",
+  "published": "2016-01-05",
+  "license": "CC-BY-4.0",
+  "topic": "Elections",
+  "subfield": "3320",
+  "questions": {
+    "1": "How should social media posts be combined with opinion polls?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Exactly how these data should be utilized to complement existing polls and surveys is an open question.",
+      "word": "is an open question"
+    }
+  }
+}

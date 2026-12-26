@@ -1,0 +1,46 @@
+import { defineManifest } from '@whatssettled/adapter-kit';
+
+export const manifest = defineManifest({
+  id: 'society-reviews',
+  name: 'Reviews of studies on work, money, cities, media and politics',
+  homeUrl: 'https://openalex.org',
+  role: 'reference',
+  kind: 'file',
+  state: 'live',
+  cadence: 'monthly',
+  minIntervalMs: 0,
+  staleAfterHours: 1500,
+  upstream: null,
+  tiers: ['empirical'],
+  // The conclusions of finished reviews, copied once. Nothing needs to be kept up.
+  file: { dir: 'packages/adapters/society-reviews/results', extensions: ['.json'] },
+  license: {
+    spdx: 'CC-BY-4.0',
+    note: 'The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review',
+    checkedAt: '2026-12-26',
+  },
+  access: {
+    termsUrl: 'https://www.crossref.org/documentation/retrieve-metadata/rest-api/',
+    robotsAllowed: true,
+    checkedAt: '2026-12-26',
+  },
+  attribution: 'The authors of 305 reviews, each named on its page',
+  stores: [
+    'title',
+    'authors',
+    'certainty',
+    'doi',
+    'effect',
+    'finding',
+    'participants',
+    'published',
+    'result',
+    'review',
+    'spread',
+    'studies',
+    'subfield',
+    'topic',
+    'trials',
+    'word',
+  ],
+});

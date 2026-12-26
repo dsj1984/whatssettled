@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/jmse9090988",
+  "published": "2021-09-10",
+  "title": "Round Robin Laboratory Testing of a Scaled 10 MW Floating Horizontal Axis Wind Turbine",
+  "authors": "Gueydon et al. (2021)",
+  "results": {
+    "floating-turbine": {
+      "title": "Do test basins agree on how far waves push a floating wind turbine back and forth?",
+      "topic": "Floating wind turbines",
+      "subfield": "2212",
+      "result": "not_replicated",
+      "word": "large differences in these RAOs between all basins",
+      "finding": "Surge motions were significantly impacted by reflections leading to large differences in these RAOs between all basins."
+    }
+  }
+}

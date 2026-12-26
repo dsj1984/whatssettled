@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/pr14223734",
+  "published": "2026-11-20",
+  "title": "Secondary Metabolites as Bio-Derived Functional Additives in Perovskite Solar Cell Processing: Molecular Mechanisms, Process–Structure Relationships, and Computational Design—A Systematic Review",
+  "authors": "Valdez-Calderón et al. (2026)",
+  "results": {
+    "plant-additives": {
+      "title": "Do additives from plants make perovskite solar cells more efficient?",
+      "topic": "Solar cells",
+      "subfield": "2208",
+      "result": "candidate",
+      "word": "the median efficiency gain relative to each study’s reference device was 11%",
+      "finding": "Across 39 studies with paired values, the median efficiency gain relative to each study’s reference device was 11% (interquartile range 8–15%); larger trap-density reductions accompanied larger open-circuit-voltage gains, whereas grain enlargement did not predict the gain."
+    }
+  }
+}

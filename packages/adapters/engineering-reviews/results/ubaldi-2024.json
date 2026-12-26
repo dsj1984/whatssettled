@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/coatings14010092",
+  "published": "2024-01-10",
+  "title": "Antimicrobial Activity of Photocatalytic Coatings on Surfaces: A Systematic Review and Meta-Analysis",
+  "authors": "Ubaldi et al. (2024)",
+  "results": {
+    "titanium-coating": {
+      "title": "Do coatings of titanium dioxide kill bacteria on surfaces?",
+      "topic": "Coatings",
+      "subfield": "2204",
+      "result": "confirmed",
+      "word": "substantial effect in decreasing bacteria strains",
+      "finding": "Based on the pooled data analysis, the TiO2 coating exhibited a substantial effect in decreasing bacteria strains, both Gram-positive and -negative (99.4%)."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1748-9326/abae9f",
+  "published": "2020-12-01",
+  "title": "The health impacts of waste-to-energy emissions: a systematic review of the literature",
+  "authors": "Cole‐Hunter et al. (2020)",
+  "results": {
+    "waste-to-energy": {
+      "title": "Is burning sorted waste for energy less harmful to health than burying it?",
+      "topic": "Burning waste",
+      "subfield": "2311",
+      "result": "candidate",
+      "word": "limited evidence suggests that well-designed and operated WtE facilities",
+      "finding": "The limited evidence suggests that well-designed and operated WtE facilities using sorted feedstock (RDF) are critical to reduce potential adverse health (cancer and non-cancer) impacts, due to lower hazardous combustion-related emissions, compared to landfill or unsorted incineration."
+    }
+  }
+}

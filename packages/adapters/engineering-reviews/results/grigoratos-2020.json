@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/atmos11121309",
+  "published": "2020-12-02",
+  "title": "Statistical Assessment and Temperature Study from the Interlaboratory Application of the WLTP–Brake Cycle",
+  "authors": "Grigoratos et al. (2020)",
+  "results": {
+    "brake-test": {
+      "title": "Which is harder for laboratories to keep to in a brake test, the speed or the braking?",
+      "topic": "Brake tests",
+      "subfield": "2203",
+      "result": "confirmed",
+      "word": "Speed control turned out to be more accurate and precise than deceleration control",
+      "finding": "Speed control turned out to be more accurate and precise than deceleration control."
+    }
+  }
+}

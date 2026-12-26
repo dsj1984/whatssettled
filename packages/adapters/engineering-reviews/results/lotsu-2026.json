@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/mining6030045",
+  "published": "2026-06-26",
+  "title": "Geometric and Operational Design Principles for Autonomous Haulage Systems in Open-Pit Mining: A Systematic Review",
+  "authors": "Lotsu et al. (2026)",
+  "results": {
+    "haul-roads": {
+      "title": "Do computer-optimized haul roads make autonomous mining trucks more productive?",
+      "topic": "Mining trucks",
+      "subfield": "2209",
+      "result": "confirmed",
+      "word": "consistently improve haulage performance",
+      "finding": "The findings indicate that GIS-based and integrated optimization approaches consistently improve haulage performance, with reported productivity gains of 5–20%."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1755-1315/1582/1/012051",
+  "published": "2026-02-01",
+  "title": "Energy performance of Personal Comfort Systems on modifying comfort temperature toward energy savings in heating and cooling modes: A Meta-Analysis",
+  "authors": "Appuhamilage & Rijal (2026)",
+  "results": {
+    "personal-comfort": {
+      "title": "Can heating or cooling one person instead of the whole room save energy?",
+      "topic": "Heating and cooling",
+      "subfield": "2215",
+      "result": "confirmed",
+      "word": "significantly enhance perceived comfort at lower power than HVAC systems",
+      "finding": "Crucially, PCS minimally affect environmental conditions but significantly enhance perceived comfort at lower power than HVAC systems."
+    }
+  }
+}

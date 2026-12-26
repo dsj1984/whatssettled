@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/atmos12081013",
+  "published": "2021-08-07",
+  "title": "The UAE Cloud Seeding Program: A Statistical and Physical Evaluation",
+  "authors": "Hosary et al. (2021)",
+  "results": {
+    "rain": {
+      "title": "Does cloud seeding bring more rain to the United Arab Emirates?",
+      "topic": "Cloud seeding",
+      "subfield": "own:atmosphere",
+      "result": "candidate",
+      "word": "average increase of 23% in annual surface rainfall",
+      "finding": "Results indicate an average increase of 23% in annual surface rainfall over the seeded target area, along with statistically significant change points detected during 2011 with decreasing/increasing rainfall trends for pre-/post-change point periods, respectively."
+    }
+  }
+}

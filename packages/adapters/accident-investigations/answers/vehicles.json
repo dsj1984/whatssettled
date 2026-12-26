@@ -1,0 +1,93 @@
+{
+  "by": {
+    "id": "us-ntsb",
+    "name": "US National Transportation Safety Board"
+  },
+  "list": "Investigation reports",
+  "url": "https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx",
+  "topic": "Vehicles",
+  "decided": null,
+  "subfield": "2203",
+  "answers": {
+    "vans-tires": {
+      "title": "Why did two church and school vans roll over in Texas and North Carolina in 2001?",
+      "verdict": "settled",
+      "word": "tire failure",
+      "quote": "[The NTSB] determines that the probable cause of the accidents was tire failure, the drivers’ response to that failure, and the drivers’ inability to maintain control of their vans.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0303.pdf",
+      "decided": "2003"
+    },
+    "hewitt-bus": {
+      "title": "Why did a bus lose control on a wet highway near Hewitt, Texas, in 2003?",
+      "verdict": "settled",
+      "word": "low wet cornering capability",
+      "quote": "[The NTSB] determines that the probable cause of the accident was the low wet cornering capability of the marginal, yet “legal,” rear bus tires and the low frictional quality of the wet pavement, which combined to produce loss of rear tire traction and vehicle control as the bus was being operated at or near the posted 55 mph speed limit.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0502.pdf",
+      "decided": "2005"
+    },
+    "wilmer-bus-fire": {
+      "title": "What set fire to a bus of evacuees near Wilmer, Texas, in 2005?",
+      "verdict": "settled",
+      "word": "insufficient lubrication in the right-side tag axle wheel bearing assembly",
+      "quote": "[The NTSB] determines that the probable cause of the accident was insufficient lubrication in the right-side tag axle wheel bearing assembly of the motorcoach, resulting in increased temperatures and subsequent failed wheel bearings, which led to ignition of the tire and the catastrophic fire.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0701.pdf",
+      "decided": "2007"
+    },
+    "sherman-bus": {
+      "title": "Why did a bus fall from a bridge in Sherman, Texas, in 2008?",
+      "verdict": "settled",
+      "word": "failure of the right steer axle tire",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the failure of the right steer axle tire, due to an extended period of low-pressure operation, which resulted in sidewall, belting, and body ply separation within the tire, leading to loss of vehicle control.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0902.pdf",
+      "decided": "2009"
+    },
+    "duck-6": {
+      "title": "Why did an amphibious tour vehicle veer into a bus in Seattle in 2015?",
+      "verdict": "settled",
+      "word": "mechanical failure, due to improper manufacturing",
+      "quote": "[The NTSB] determines that the probable cause of the Seattle, Washington, crash was the mechanical failure, due to improper manufacturing by Ride the Ducks International (vehicle manufacturer) and inadequate maintenance by Ride the Ducks of Seattle (operator), of the left front axle housing of the stretch amphibious passenger vehicle (APV) DUCK 6, which resulted in loss of vehicle control.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1602.pdf",
+      "decided": "2016"
+    },
+    "tesla-williston": {
+      "title": "Why did a car on Autopilot hit a truck near Williston, Florida, in 2016?",
+      "verdict": "settled",
+      "word": "overreliance on vehicle automation",
+      "quote": "[The NTSB] determines that the probable cause of the Williston, Florida, crash was the truck driver’s failure to yield the right of way to the car, combined with the car driver’s inattention due to overreliance on vehicle automation, which resulted in the car driver’s lack of reaction to the presence of the truck.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1702.pdf",
+      "decided": "2017"
+    },
+    "tesla-mountain-view": {
+      "title": "Why did a Tesla on Autopilot hit a barrier in Mountain View, California, in 2018?",
+      "verdict": "settled",
+      "word": "system steering the sport utility vehicle into a highway gore area due to system limitations",
+      "quote": "[The NTSB] determines that the probable cause of the Mountain View, California, crash was the Tesla Autopilot system steering the sport utility vehicle into a highway gore area due to system limitations, and the driver’s lack of response due to distraction likely from a cell phone game application and overreliance on the Autopilot partial driving automation system.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR2001.pdf",
+      "decided": "2020"
+    },
+    "hamden-bus-battery": {
+      "title": "What set fire to a battery electric bus in Hamden, Connecticut, in 2022?",
+      "verdict": "settled",
+      "word": "moisture in the high-voltage lithium-ion battery system",
+      "quote": "[The NTSB] determines that the probable cause of the Hamden, Connecticut, fire on a battery electric transit bus was moisture in the high-voltage lithium-ion battery system, which led to battery damage resulting in the fire.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2403.pdf",
+      "decided": "2024"
+    },
+    "wawayanda-bus": {
+      "title": "Why did a bus of students run off a highway in Wawayanda, New York, in 2023?",
+      "verdict": "settled",
+      "word": "tread/belt detachment and casing rupture of the left steer axle tire",
+      "quote": "[The NTSB] determines that the probable cause of the Wawayanda, New York, roadway departure crash was the tread/belt detachment and casing rupture of the left steer axle tire on the motorcoach due to prolonged operation in an underinflated condition combined with previous impact damage to the tire interior.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2504.pdf",
+      "decided": "2025"
+    },
+    "vicksburg-bus": {
+      "title": "Why did a bus run off a highway near Vicksburg, Mississippi, and overturn in 2024?",
+      "verdict": "settled",
+      "word": "catastrophic failure of the left steer axle tire",
+      "quote": "[The NTSB] determines that the probable cause of the Vicksburg, Mississippi, roadway departure and overturn crash was the catastrophic failure of the left steer axle tire on the motorcoach due to previous impact damage to the tire’s internal structure.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2607.pdf",
+      "decided": "2026"
+    }
+  }
+}

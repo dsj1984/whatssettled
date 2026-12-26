@@ -75,7 +75,7 @@ export const adapter = defineAdapter({
       names: [name],
       label: 'The volcano',
       question: `Has the volcano ${name} erupted since the last ice age ended, about 11,700 years ago?`,
-      subfield: '1907',
+      subfield: 'own:volcanoes',
       tier: 'empirical',
       value: readStatus(EVIDENCE, evidence),
       word: evidence,

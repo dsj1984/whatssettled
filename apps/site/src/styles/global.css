@@ -2120,9 +2120,34 @@ body[data-area="all"] {
   .bars .hit {
     fill: transparent;
   }
+  .bars .middle-part {
+    fill: color-mix(in srgb, var(--ink) 55%, var(--paper));
+  }
   .bars .n {
     font-weight: 600;
     fill: var(--ink);
+  }
+  /* What the parts of the bars are, in the order they stand on each other. */
+  .bars-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9375rem;
+  }
+  .bars-key li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+  }
+  .bars-key svg {
+    display: block;
+    flex: none;
+    width: 0.875rem;
+    height: 0.875rem;
   }
   .answers li {
     margin: 0;

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/forecast8060101",
+  "published": "2026-10-27",
+  "title": "Wind Power Forecasting Architectures in Complex Terrain and Coastal Environments: A Systematic Review and Meta-Analysis of Comparative Performance",
+  "authors": "Carrillo-Reales et al. (2026)",
+  "results": {
+    "ai-wind": {
+      "title": "Do AI models forecast wind power in rough terrain better than classical models?",
+      "topic": "Wind power forecasts",
+      "subfield": "2208",
+      "result": "stated_open",
+      "word": "the superiority of any architectural class is not established",
+      "finding": "Proposed models outperform their baselines; the superiority of any architectural class is not established."
+    }
+  }
+}

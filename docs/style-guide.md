@@ -163,7 +163,7 @@ These are in `apps/site/src/components/`.
 | `DateLine` | When a page was last checked. On a problem page, the source that was checked longest ago counts. On a list, the last run of the site does |
 | `WaitList` | Lines from the year a question was asked to the year it was answered |
 | `WaitBars` | How many waits lasted each number of years |
-| `MonthBars` | How many answers came in each month, with a dark part where two are compared |
+| `MonthBars` | How many answers came in each month, in up to three parts |
 | `Section` | Every section of a page: name and note, then content |
 | `Answer` | "Where it stands", at the top of a page |
 | `Related` | The last links of a page: problems worth reading next, grouped by the reason |

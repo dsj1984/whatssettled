@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/rs16091504",
+  "published": "2024-04-24",
+  "title": "Accuracy Assessment and Comparison of National, European and Global Land Use Land Cover Maps at the National Scale—Case Study: Portugal",
+  "authors": "Fonte et al. (2024)",
+  "results": {
+    "maps": {
+      "title": "Are maps of land use as accurate as their makers say?",
+      "topic": "Maps",
+      "subfield": "3305",
+      "result": "not_replicated",
+      "word": "have lower accuracy metrics values for all maps",
+      "finding": "When comparing the obtained results with the ones reported by the map producers for Portugal, Europe or globally (depending on what is available) the results obtained in this study have lower accuracy metrics values for all maps."
+    }
+  }
+}

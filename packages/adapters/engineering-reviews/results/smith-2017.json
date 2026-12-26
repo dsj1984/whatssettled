@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.ijpvp.2017.09.003",
+  "published": "2017-10-04",
+  "title": "The NeT Task Group 4 residual stress measurement and analysis round robin on a three-pass slot-welded plate specimen",
+  "authors": "Smith et al. (2017)",
+  "results": {
+    "weld-specimens": {
+      "title": "Do steel plates welded in the same way end up with the same internal stresses?",
+      "topic": "Welds",
+      "subfield": "2210",
+      "result": "confirmed",
+      "word": "there is no statistically significant difference in the residual stress field",
+      "finding": "The diffraction measurements database alone is large enough to generate reliable mean profiles, to identify clear outliers, and to establish that there is no statistically significant difference in the residual stress field in the specimens used for the non-destructive measurements."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-018-27847-7",
+  "published": "2018-06-22",
+  "title": "Precisely dating the Frasnian–Famennian boundary: implications for the cause of the Late Devonian mass extinction",
+  "authors": "Percival et al. (2018)",
+  "results": {
+    "impact": {
+      "title": "Did an asteroid or volcanoes cause the Late Devonian extinction?",
+      "topic": "Mass extinctions",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "no apparent correlation between the extinction and either phenomenon",
+      "finding": "When compared with published ages of the Siljan impact crater and basalts produced by large-scale volcanism, there is no apparent correlation between the extinction and either phenomenon, not clearly supporting them as a direct cause for the Frasnian-Famennian event."
+    }
+  }
+}

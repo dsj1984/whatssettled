@@ -1,0 +1,24 @@
+{
+  "doi": "10.1371/journal.pone.0294222",
+  "published": "2026-01-16",
+  "title": "Exploring the association between housing insecurity and mental health among renters: A systematic review of quantitative primary and secondary studies",
+  "authors": "Talmatzky et al. (2026)",
+  "results": {
+    "rent": {
+      "title": "Does rent that people cannot afford harm their state of mind?",
+      "topic": "Rent",
+      "subfield": "own:housing",
+      "result": "candidate",
+      "word": "six reported significant associations between unaffordable rent",
+      "finding": "Among the nine studies examining housing affordability, six reported significant associations between unaffordable rent and poor mental health in low-income renters"
+    },
+    "moves": {
+      "title": "Does having to move again and again harm the state of mind of renters?",
+      "topic": "Rent",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "12 out of 14 studies reported",
+      "finding": "Regarding housing instability, 12 out of 14 studies reported significant associations between unstable housing and renters' mental health issues"
+    }
+  }
+}

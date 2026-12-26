@@ -1,0 +1,16 @@
+{
+  "doi": "10.54782/001c.132945",
+  "published": "2001-04-01",
+  "title": "Review of Downwind Extra-Area Effects of Precipitation Enhancement",
+  "authors": "Long (2001)",
+  "results": {
+    "downwind": {
+      "title": "Does cloud seeding steal rain from places downwind?",
+      "topic": "Cloud seeding",
+      "subfield": "own:atmosphere",
+      "result": "not_replicated",
+      "word": "little evidence for decreases in precipitation downwind",
+      "finding": "There was evidence of effects at long distances well beyond where errors in seeding targeting might be expected and little evidence for decreases in precipitation downwind."
+    }
+  }
+}

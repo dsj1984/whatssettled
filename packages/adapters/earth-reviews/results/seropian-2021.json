@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-021-21166-8",
+  "published": "2021-02-12",
+  "title": "A review framework of how earthquakes trigger volcanic eruptions",
+  "authors": "Seropian et al. (2021)",
+  "results": {
+    "triggers": {
+      "title": "Can an earthquake set off a volcano that was not already close to erupting?",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes",
+      "result": "not_replicated",
+      "word": "triggering is unlikely unless the system is primed for eruption",
+      "finding": "Our classification illustrates that most types of volcanoes may be seismically-triggered, though require different combinations of volcanic and seismic conditions, and triggering is unlikely unless the system is primed for eruption."
+    }
+  }
+}

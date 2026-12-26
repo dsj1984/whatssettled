@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0069119",
+  "published": "2013-07-10",
+  "title": "Homo floresiensis Contextualized: A Geometric Morphometric Comparative Analysis of Fossil and Pathological Human Samples",
+  "authors": "Baab et al. (2013)",
+  "results": {
+    "skull": {
+      "title": "Was the small human of Flores a modern person with an illness?",
+      "topic": "Human origins",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "clearly distinct from healthy modern humans and from those exhibiting hypothyroidism",
+      "finding": "Geometric morphometric analyses of landmark data show that the sole Flores cranium (LB1) is clearly distinct from healthy modern humans and from those exhibiting hypothyroidism and Laron syndrome."
+    }
+  }
+}
