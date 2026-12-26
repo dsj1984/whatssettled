@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.egyr.2025.08.042",
+  "published": "2025-09-04",
+  "title": "Smart materials in building façades: A systematic review of applications and impacts on energy efficiency",
+  "authors": "Fathi & Fakhraeimanesh (2025)",
+  "results": {
+    "solar-facades": {
+      "title": "Do solar panels and switchable windows in a facade cut the energy use of a building?",
+      "topic": "Windows",
+      "subfield": "2215",
+      "result": "confirmed",
+      "word": "significantly reduce total energy consumption",
+      "finding": "For active measures, photovoltaic (PV) systems in both transparent and opaque façade elements, as along with electrochromic (EC) windows, were found to significantly reduce total energy consumption as well as heating and cooling demands."
+    }
+  }
+}

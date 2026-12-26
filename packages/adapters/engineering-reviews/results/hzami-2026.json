@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/buildings16091724",
+  "published": "2026-04-27",
+  "title": "Expanded Perlite as a Sustainable Building Material: A Systematic Review of Properties and Performance",
+  "authors": "Hzami & Abu-Rayash (2026)",
+  "results": {
+    "perlite": {
+      "title": "Does expanded perlite make concrete a better insulator?",
+      "topic": "Building materials",
+      "subfield": "2215",
+      "result": "confirmed",
+      "word": "significantly reduces thermal conductivity",
+      "finding": "According to the literature, the incorporation of expanded perlite significantly reduces thermal conductivity, from 1.81 W/m·K in conventional concrete to 0.69 W/m·K and further to 0.034–0.06 W/m·K in insulation-oriented mixes."
+    }
+  }
+}

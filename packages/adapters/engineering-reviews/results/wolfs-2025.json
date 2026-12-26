@@ -1,0 +1,24 @@
+{
+  "doi": "10.1617/s11527-025-02687-w",
+  "published": "2025-06-24",
+  "title": "Mechanical properties of 3D printed concrete: a RILEM TC 304-ADC interlaboratory study — flexural and tensile strength",
+  "authors": "Wolfs et al. (2025)",
+  "results": {
+    "printed-layers": {
+      "title": "Is 3D printed concrete weaker between its layers?",
+      "topic": "3D printed concrete",
+      "subfield": "2205",
+      "result": "confirmed",
+      "word": "the strength can reduce significantly when the main tensile stress is acting perpendicular to the interface between layers",
+      "finding": "As expected, the strength can reduce significantly when the main tensile stress is acting perpendicular to the interface between layers."
+    },
+    "printed-curing": {
+      "title": "Does it matter how 3D printed concrete is cured for its strength next to cast concrete?",
+      "topic": "3D printed concrete",
+      "subfield": "2205",
+      "result": "not_replicated",
+      "word": "does not seem to have a clear-cut effect on the strength ratios",
+      "finding": "While the increased time interval significantly impacts the strength in the critical direction, the use of variable curing conditions does not seem to have a clear-cut effect on the strength ratios of the printed to cast specimens."
+    }
+  }
+}

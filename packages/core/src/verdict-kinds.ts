@@ -25,6 +25,7 @@ const KINDS: Readonly<Record<string, VerdictKind>> = {
   'crypto-status': 'regulator',
   'dietary-guidelines': 'evidence',
   'ema-decisions': 'regulator',
+  'engineering-reviews': 'evidence',
   'environment-reviews': 'evidence',
   'epa-iris': 'evidence',
   'epa-lead': 'evidence',

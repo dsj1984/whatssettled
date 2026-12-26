@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fther.2026.1896370",
+  "published": "2026-10-14",
+  "title": "Systematic review of exergy performance in natural refrigerant cycles with internal heat exchangers",
+  "authors": "Sison & Honra (2026)",
+  "results": {
+    "heat-exchangers": {
+      "title": "Does an internal heat exchanger make refrigerators with natural refrigerants more efficient?",
+      "topic": "Refrigeration",
+      "subfield": "2210",
+      "result": "confirmed",
+      "word": "most consistently improve performance in hydrocarbon-based single- and multi-evaporator systems",
+      "finding": "The analysis shows that IHXs most consistently improve performance in hydrocarbon-based single- and multi-evaporator systems using propane (R290), isobutane (R600a), and their mixtures, with reported increases of 10%–20% in coefficient of performance (COP) and 1%–8% increases in exergy efficiency at moderate evaporating temperatures."
+    }
+  }
+}

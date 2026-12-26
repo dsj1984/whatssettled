@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1757-899x/46/1/012020",
+  "published": "2013-06-06",
+  "title": "Meta-analysis of the relationship between TQM and Business Performance",
+  "authors": "Ahmad et al. (2013)",
+  "results": {
+    "quality-countries": {
+      "title": "Does total quality management pay off differently in rich and in poorer countries?",
+      "topic": "Factory management",
+      "subfield": "2209",
+      "result": "not_replicated",
+      "word": "there is no significant difference amongst type of country",
+      "finding": "However, the analysis of ANOVA and t-test show that there is no significant difference amongst type of country (developed and developing countries) and regions at p=0.05."
+    }
+  }
+}

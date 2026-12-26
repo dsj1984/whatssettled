@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/en19246266",
+  "published": "2026-12-21",
+  "title": "Smart Glazing for Indian Buildings: A Hybrid Systematic Review of Building-Level Energy Performance and Its Transferability Across Climate Zones",
+  "authors": "Chandra et al. (2026)",
+  "results": {
+    "smart-glass": {
+      "title": "Which saves more energy in Indian buildings, glass that a switch darkens or glass that heat darkens?",
+      "topic": "Windows",
+      "subfield": "2215",
+      "result": "not_replicated",
+      "word": "did not differ significantly",
+      "finding": "Electrochromic and thermochromic glazing performed alike and hot–dry (23.8%) and warm–humid climates (19.0%) did not differ significantly (p = 0.29)."
+    }
+  }
+}

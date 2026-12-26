@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ijerph16101839",
+  "published": "2019-05-23",
+  "title": "Active Commuting to and from School, Cognitive Performance, and Academic Achievement in Children and Adolescents: A Systematic Review and Meta-Analysis of Observational Studies",
+  "authors": "Hermosa et al. (2019)",
+  "results": {
+    "school-walk": {
+      "title": "Do children who walk or cycle to school do better in class?",
+      "topic": "Walking and cycling",
+      "subfield": "3313",
+      "result": "not_replicated",
+      "word": "not significantly associated with cognitive performance",
+      "finding": "Our findings suggest that ACS was not significantly associated with cognitive performance (ES= -0.02; 95% CI: -0.06 to 0.03) or academic achievement (ES= -0.33; 95% CI: -0.83 to 0.17 for mathematics-related skills; ES= -0.37; 95% CI: -0.88 to 0.15 for language-related skills)."
+    }
+  }
+}

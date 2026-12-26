@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.rser.2021.111115",
+  "published": "2021-04-23",
+  "title": "Factors influencing the economic success of grid-to-vehicle and vehicle-to-grid applications—A review and meta-analysis",
+  "authors": "Heilmann & Friedl (2021)",
+  "results": {
+    "charging-back": {
+      "title": "Do electric cars earn more on the power market when they can also feed power back?",
+      "topic": "Electric cars and the grid",
+      "subfield": "2208",
+      "result": "confirmed",
+      "word": "significantly improve the economic benefits",
+      "finding": "Increased charging power and efficiency as well as bi-directional charging capability significantly improve the economic benefits even when taking battery degradation into account."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.rser.2025.115697",
+  "published": "2025-04-07",
+  "title": "Determinants of the long-term degradation rate of photovoltaic modules: A meta-analysis",
+  "authors": "Straub-Mück et al. (2025)",
+  "results": {
+    "panel-ageing": {
+      "title": "How much power does a solar panel lose each year?",
+      "topic": "Solar panels",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "a median degradation rate of 0.94 %/year",
+      "finding": "The analysis of 80 primary studies, reporting 610 degradation rate observations, revealed a median degradation rate of 0.94 %/year and indicated that cell technology, mounting location, and methodological choices in the study design significantly influence reported degradation rates."
+    }
+  }
+}

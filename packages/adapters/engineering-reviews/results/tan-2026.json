@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/os.70369",
+  "published": "2026-07-02",
+  "title": "Clinical Outcomes of Bone-Anchored Versus Socket-Suspended Prostheses in Individuals With Transfemoral Amputation: A Systematic Review and Meta-Analysis of Two-Arm Comparative Studies",
+  "authors": "Tan et al. (2026)",
+  "results": {
+    "bone-anchored": {
+      "title": "Do people with an artificial leg stand up and walk faster when it is anchored in the bone?",
+      "topic": "Artificial limbs",
+      "subfield": "2204",
+      "result": "not_replicated",
+      "word": "no significant differences for TUG",
+      "finding": "Pooled analyses showed no significant differences for TUG (MD 0.16 s, 95% CI -2.09 to 2.41; I2 = 0%), ABC (MD 0.05, 95% CI -22.19 to 22.29; I2 = 76.3), Q-TFA Global (MD 1.14, 95% CI -22.02 to 24.30), Q-TFA Prosthetic Mobility (MD 0.37, 95% CI -9.93 to 10.68), Q-TFA Problems (MD -6.29, 95% CI -18.77 to 6.19), Q-TFA Prosthesis Use (MD 1.18, 95% CI -2.36 to 4.71), and gait speed (MD -0.03 m/s, 95% CI -0.31 to 0.25)."
+    }
+  }
+}
