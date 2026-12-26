@@ -4,6 +4,9 @@ import { parseArgs } from 'node:util';
 import { createHttpClient } from '@whatssettled/adapter-kit';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { Explainer } from './advance.ts';
+import { ANSWERS_USAGE, answersCommand } from './answers/cli.ts';
+import { createPaperSearch } from './answers/papers.ts';
+import { answerState } from './answers/state.ts';
 import { createArticleReader } from './article.ts';
 import { CHECKABLE_USAGE, checkableCommand } from './checkable/cli.ts';
 import { checkableState } from './checkable/state.ts';
@@ -32,6 +35,7 @@ const USAGE = `Usage:
   pnpm explain withdraw <explanation>              takes it off its page
 ${QUESTIONS_USAGE}
 ${CHECKABLE_USAGE}
+${ANSWERS_USAGE}
 
 --data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
 $${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.`;
@@ -44,6 +48,8 @@ const FILE_INTERVAL_MS = 300;
 /** DataCite allows 500 requests in five minutes. */
 const PAPER_INTERVAL_MS = 700;
 const ARTICLE_INTERVAL_MS = 1_000;
+/** OpenAlex allows one search by meaning a second. */
+const SEARCH_INTERVAL_MS = 1_500;
 
 const repoRoot = path.resolve(import.meta.dirname, '../../..');
 
@@ -97,6 +103,18 @@ async function main(): Promise<void> {
   const texts = await explainState.read(values.data);
   const questions = await questionState.read(values.data);
   const checkable = await checkableState.read(values.data);
+  const answers = await answerState.read(values.data);
+  if (command === 'answers') {
+    await answersCommand(subject, {
+      store,
+      root: values.data,
+      papers: createPaperSearch(createHttpClient({ minIntervalMs: SEARCH_INTERVAL_MS })),
+      limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
+      otherCharges: () => [...texts.batches, ...questions.batches, ...checkable.batches],
+      keepGoing,
+    });
+    return;
+  }
   if (command === 'questions' || command === 'checkable') {
     const common = {
       store,
@@ -114,11 +132,11 @@ async function main(): Promise<void> {
       keepGoing,
     };
     if (command === 'checkable') {
-      const otherCharges = () => [...texts.batches, ...questions.batches];
+      const otherCharges = () => [...texts.batches, ...questions.batches, ...answers.batches];
       await checkableCommand(subject, { ...common, reader: readOnce(common.reader), otherCharges });
       return;
     }
-    const otherCharges = () => [...texts.batches, ...checkable.batches];
+    const otherCharges = () => [...texts.batches, ...checkable.batches, ...answers.batches];
     await questionsCommand(subject, third, { ...common, writers: values.writers, otherCharges });
     return;
   }
@@ -201,7 +219,7 @@ async function main(): Promise<void> {
     wellKnown: wellKnown.ids,
     more,
     rounds: { formal: 'texts', words: 'field-texts', more: 'more-texts' },
-    otherCharges: () => [...questions.batches, ...checkable.batches],
+    otherCharges: () => [...questions.batches, ...checkable.batches, ...answers.batches],
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.
     save: async () => {

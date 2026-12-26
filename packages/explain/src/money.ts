@@ -35,7 +35,8 @@ export const MONTHLY_CAP_USD = 10;
  * 2026-12-26 on a key of its own. Two of them can run at the same time without seeing each
  * other's costs, so together they must not come to more than `EXTRA_KEY_USD`. `mathoverflow`
  * is for plain questions, and `checkable` for finding problems that a computer could settle.
- * `more-texts` is for the explanations of about 1,000 more well-known problems.
+ * `more-texts` is for the explanations of about 1,000 more well-known problems, and `answers`
+ * for a trial that looks for published answers to 100 open questions.
  */
 const ROUNDS_USD = {
   lists: 12,
@@ -45,8 +46,9 @@ const ROUNDS_USD = {
   'arxiv-rest': 37,
   'field-texts': 23,
   mathoverflow: 42,
-  checkable: 25,
+  checkable: 15,
   'more-texts': 133,
+  answers: 10,
 } as const;
 export type Round = keyof typeof ROUNDS_USD;
 
@@ -60,6 +62,7 @@ const EXTRA_KEY_ROUNDS: ReadonlySet<Round | undefined> = new Set([
   'mathoverflow',
   'checkable',
   'more-texts',
+  'answers',
 ] as const);
 
 /** The key that pays for a round. Without a round it is the monthly money, on the usual key. */
