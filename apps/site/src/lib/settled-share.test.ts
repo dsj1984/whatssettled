@@ -60,7 +60,7 @@ it('adds up to 100%, with the same three lines and one period for every ring', (
     );
     expect([done + fresh, done + fresh + rest]).toEqual([percentSettled(share), 100]);
     expect(share.parts.map(({ text }) => text.replace(/^(under )?\d+% /, ''))).toEqual([
-      'settled earlier',
+      'previously settled',
       'recently settled',
       'not settled',
     ]);

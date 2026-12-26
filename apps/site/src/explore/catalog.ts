@@ -222,7 +222,7 @@ export class Catalog {
     const [words, text] = part.startsWith('recent')
       ? ['Recently settled', `Settled ${period?.text}.`]
       : part.startsWith('earlier')
-        ? ['Settled earlier', `Settled ${period?.before}, or without a date.`]
+        ? ['Previously settled', `Settled ${period?.before}, or without a date.`]
         : [{ open: 'Not settled', settled: 'Settled' }[part] ?? '', ''];
     const inArea = Object.hasOwn(AREA_NAMES, area ?? '') && AREA_NAMES[area as AreaSlug];
     const field = this.meta.fields.find(({ id }) => id === state.field)?.name;
