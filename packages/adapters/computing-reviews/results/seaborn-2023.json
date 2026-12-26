@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s12369-023-00968-4",
+  "published": "2023-03-08",
+  "title": "Not Only WEIRD but \"Uncanny\"? A Systematic Review of Diversity in Human-Robot Interaction Research",
+  "authors": "Seaborn et al. (2023)",
+  "results": {
+    "participants": {
+      "title": "Are most people in experiments with robots from rich Western countries?",
+      "topic": "People and machines",
+      "subfield": "3207",
+      "result": "confirmed",
+      "word": "tend to be drawn from WEIRD",
+      "finding": "Findings from 827 studies across 749 papers confirm that participants in HRI [human-robot interaction] research also tend to be drawn from WEIRD [Western, educated, industrialized, rich and democratic] populations.",
+      "studies": 827
+    }
+  }
+}

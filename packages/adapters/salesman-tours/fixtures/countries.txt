@@ -1,0 +1,242 @@
+<table COLS=4 WIDTH=725 BGCOLOR="#d60c0c" CELLSPACING="0" CELLPADDING="0" BORDER=0>
+<tr>
+<td width="15" border=0 align=left><font color="#d60c0c">....</font></td>
+<td ALIGN=LEFT VALIGN=center height=32 border=0><img SRC="../resources/stsp.gif" ALT="Solving TSPs" BORDER=0 height=23 width=148></td>
+<td ALIGN=right VALIGN=center height=32 border=0>
+<table cols=5 nosave cellpadding=10>
+<td ALIGN=center VALIGN=center border=0 width=46>
+<a href="../index.html" onmouseover="changeImages('homeg', 'homeon')" onmouseout="changeImages('homeg', 'homeoff')"><img name="homeg" src="../resources/homewhite.gif" alt="" border=0 height=13 width=46></a></td>
+<td ALIGN=center VALIGN=center width=58>
+<a href="../histmain.html" onmouseover="changeImages('historyg', 'historyon')" onmouseout="changeImages('historyg', 'historyoff')"><img name="historyg" src="../resources/historywhite.gif" alt="" border=0 height=16 width=58></a></td>
+<td ALIGN=center VALIGN=center width=55>
+<a href="../gallery/index.html" onmouseover="changeImages('galleryg', 'galleryon')" onmouseout="changeImages ('galleryg', 'galleryoff')"><img name="galleryg" src="../resources/gallerywhite.gif" alt="" border=0 height=16 width=55></a></td>
+<td ALIGN=center VALIGN=center width=101>
+<a href="../apps/index.html" onmouseover="changeImages('applg', 'applon')" onmouseout="changeImages('applg', 'apploff')"><img name="applg" src="../resources/applwhite.gif" alt="" border=0 height=16 width=101></a></td>
+<td ALIGN=center VALIGN=center width=73>
+<a href="../methods.html" onmouseover="changeImages('methodsg', 'methodson')" onmouseout="changeImages('methodsg', 'methodsoff')"><img name="methodsg" src="../resources/methodswhite.gif" alt="" border=0 height=13 width=73></a></td></table>
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR>
+<TD WIDTH="15">
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="15" HEIGHT="1"></TD>
+<TD WIDTH="125" VALIGN="TOP">
+<FACE="TIMES NEW ROMAN, TIMES ROMAN, TIMES, SERIF">
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="125" HEIGHT="1"><BR>
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="70"><BR>
+<a href="./index.html">World TSP</a><BR>
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="1" VSPACE="2"><BR>
+<a href="countries.html">National TSPs</a><BR>
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="1" VSPACE="2"><BR>
+<a href="../index.html">TSP Home Page</a><BR>
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="20"><BR>
+<IMG SRC="earth2.gif" ALT="Earth" WIDTH="80" HEIGHT="80"><br>
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="24"><BR>
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="24"><BR>
+<B>TSP Links</B><br>
+<TABLE CELLSPACING="0" CELLPADDING="0">
+<TR>
+<TD WIDTH="5"><IMG SRC="../resources/pixel.gif" ALT="" WIDTH="5" HEIGHT="1" VSPACE="3"></TD>
+<TD WIDTH="120"><FACE="TIMES NEW ROMAN, TIMES ROMAN, TIMES, SERIF">
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="1" VSPACE="2"><BR>
+<a href="http://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95/">TSPLIB</a><BR>
+<IMG SRC="../resources/pixel.gif" ALT="" WIDTH="1" HEIGHT="1" VSPACE="2"><BR>
+<a href="../index.html">Home page</a><br>
+</FONT></TD></TR></TABLE>
+<table BORDER="0" COLS=5 WIDTH=560 CELLSPACING="5">
+<tr>
+<b>
+<td ALIGN=LEFT VALIGN=CENTER WIDTH=50><font color="#FFFFFF">Name</font></td>
+<td ALIGN=LEFT VALIGN=CENTER WIDTH=50><font color="#FFFFFF">Gap</font></td>
+<td ALIGN=LEFT VALIGN=CENTER WIDTH=60><font color="#FFFFFF">Bound</font></td>
+<td ALIGN=LEFT VALIGN=CENTER WIDTH=60><font color="#FFFFFF">Tour</font></td>
+<td ALIGN=LEFT VALIGN=CENTER WIDTH=200><font color="#FFFFFF">Source of Tour</font></td>
+</b>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="arlog.html">ar9152</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>837,479</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>837,479</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Hung Dinh Nguyen</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="bmlog.html">bm33708</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>0.031%</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>959,011</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>959,289 </td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Yuichi Nagata</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="calog.html">ca4663</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>1,290,319</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>1,290,319</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="chlog.html">ch71009</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>0.024%</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>4,565,452</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>4,566,506</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Yuichi Nagata</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="djlog.html">dj38</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>6,656</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>6,656</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="eglog.html">eg7146</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>172,386</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>172,386</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200><a href="http://www.dat.ruc.dk/~keld/">Keld Helsgaun</a></td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="filog.html">fi10639</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>520,527</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>520,527</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>LKH + tmerge</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="grlog.html">gr9882</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>300,899</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>300,899 </td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>LKH + tmerge</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="holog.html">ho14473</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>177,092</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>177,092</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Yuichi Nagata</td>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="eilog.html">ei8246</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>206,171</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>206,171</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>LKH</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="itlog.html">it16862</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>557,315</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>557,315</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>LKH + tmerge</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="jalog.html">ja9847</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>491,924</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>491,924</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200><a href="http://www.dat.ruc.dk/~keld/">Keld Helsgaun</a></td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="kzlog.html">kz9976</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>1,061,881</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>1,061,881</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200><a href="http://www.dat.ruc.dk/~keld/">Keld Helsgaun</a></td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="lulog.html">lu980</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>11,340</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>11,340</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="molog.html">mo14185</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>427,377</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>427,377</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200><a href="http://www.dat.ruc.dk/~keld/">Keld Helsgaun</a></td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="nulog.html">nu3496</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>96,132</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>96,132</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="mulog.html">mu1979</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>86,891</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>86,891</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="pmlog.html">pm8079</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>114,855</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>114,855</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Yuichi Nagata</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="qalog.html">qa194</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>9,352</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>9.352</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="rwlog.html">rw1621</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>26,051</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>26,051</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="swlog.html">sw24978</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>855,597</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>855,597</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200><a href="http://www.dat.ruc.dk/~keld/">Keld Helsgaun</a></td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="tzlog.html">tz6117</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>394,718</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>394,718</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>LKH + tmerge</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="uylog.html">uy734</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>79,114</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>79,114</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="vmlog.html">vm22775</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>569,288</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>569,288</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200><a href="http://www.dat.ruc.dk/~keld/">Keld Helsgaun</a></td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="wilog.html">wi29</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>27,603</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>27,603</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="ymlog.html">ym7663</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>238,314</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>238,314</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>LKH + tmerge</td>
+</tr>
+<tr>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50><a href="zilog.html">zi929</a></td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=50>Optimal</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>95,345</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=60>95,345</td>
+<td ALIGN=LEFT VALIGN=TOP WIDTH=200>Concorde</td>
+</tr>
+</table>

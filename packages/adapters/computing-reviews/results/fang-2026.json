@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpsyg.2026.1832451",
+  "published": "2026-09-24",
+  "title": "Effects of generative artificial intelligence on students' learning motivation: evidence from a meta-analysis",
+  "authors": "Fang et al. (2026)",
+  "results": {
+    "motivation": {
+      "title": "Does generative AI make students more motivated to learn?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "positive average effect",
+      "finding": "The random-effects model showed a positive average effect of GenAI on students' learning motivation (Hedges' g = 0.764)."
+    }
+  }
+}

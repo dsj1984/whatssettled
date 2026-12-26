@@ -2,6 +2,7 @@ export * from './actors.ts';
 export * from './animals.ts';
 export * from './answers.ts';
 export * from './assessments.ts';
+export * from './best-solutions.ts';
 export * from './carcinogens.ts';
 export * from './csv.ts';
 export * from './define.ts';

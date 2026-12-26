@@ -96,6 +96,7 @@ export interface ListedQuestion {
   readonly tier: Tier;
   readonly value:
     | 'solved_unspecified'
+    | 'open'
     | 'stated_open'
     | 'discarded'
     | 'awarded'

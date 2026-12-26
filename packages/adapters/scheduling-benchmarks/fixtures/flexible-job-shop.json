@@ -1,0 +1,586 @@
+[
+  {
+    "instance": "mk01",
+    "size": "10 x 6",
+    "family": "mk",
+    "family_long": "Brandimarte 1993",
+    "type": "flexible jobshop",
+    "status": "closed",
+    "lower_bound": 40,
+    "upper_bound": 40,
+    "history": {
+      "lb": [
+        {
+          "value": 40,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 40,
+          "date": "2013-01-01",
+          "solver": "Schutt2013",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 40,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 40,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "car5_sdata",
+    "size": "10 x 6",
+    "family": "car",
+    "family_long": "Hurink, Jurisch and Thole 1994",
+    "type": "machine-independent flexible jobshop",
+    "status": "closed",
+    "lower_bound": 7702,
+    "upper_bound": 7702,
+    "history": {
+      "lb": [
+        {
+          "value": 7702,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 7702,
+          "date": "2013-11-22",
+          "solver": "CPO2013",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 7702,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 7702,
+          "date": "2013-01-01",
+          "solver": "Quintiq",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "la08_edata",
+    "size": "15 x 5",
+    "family": "la",
+    "family_long": "Hurink, Jurisch and Thole 1994",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 845,
+    "upper_bound": 845,
+    "history": {
+      "lb": [
+        {
+          "value": 845,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 845,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 845,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 845,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "la19_rdata",
+    "size": "10 x 10",
+    "family": "la",
+    "family_long": "Hurink, Jurisch and Thole 1994",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 700,
+    "upper_bound": 700,
+    "history": {
+      "lb": [
+        {
+          "value": 700,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 700,
+          "date": "2013-01-01",
+          "solver": "Schutt2013",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 700,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 700,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "la32_sdata",
+    "size": "30 x 10",
+    "family": "la",
+    "family_long": "Hurink, Jurisch and Thole 1994",
+    "type": "machine-independent flexible jobshop",
+    "status": "closed",
+    "lower_bound": 1850,
+    "upper_bound": 1850,
+    "history": {
+      "lb": [
+        {
+          "value": 1850,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 1850,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 1850,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 1850,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "ft20_edata",
+    "size": "20 x 5",
+    "family": "ft",
+    "family_long": "Hurink, Jurisch and Thole 1994",
+    "type": "machine-independent flexible jobshop",
+    "status": "closed",
+    "lower_bound": 1088,
+    "upper_bound": 1088,
+    "history": {
+      "lb": [
+        {
+          "value": 1088,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 1088,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 1088,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 1088,
+          "date": "2000-01-01",
+          "solver": "MG2000",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dpp03a",
+    "size": "10 x 5",
+    "family": "dpp",
+    "family_long": "Dauzere-Peres and Paulli 1994",
+    "type": "flexible jobshop",
+    "status": "closed",
+    "lower_bound": 2228,
+    "upper_bound": 2228,
+    "history": {
+      "lb": [
+        {
+          "value": 2228,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 2228,
+          "date": "2010-01-01",
+          "solver": "BHHL2010",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 2228,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 2228,
+          "date": "2013-01-01",
+          "solver": "Quintiq",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "fattahi15",
+    "size": "7 x 7",
+    "family": "fattahi",
+    "family_long": "Fattahi, Mehrabad and Jolai 2007",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 514,
+    "upper_bound": 514,
+    "history": {
+      "lb": [
+        {
+          "value": 514,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 514,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "mk10",
+    "size": "20 x 15",
+    "family": "mk",
+    "family_long": "Brandimarte 1993",
+    "type": "flexible jobshop",
+    "status": "open",
+    "lower_bound": 189,
+    "upper_bound": 192,
+    "history": {
+      "lb": [
+        {
+          "value": 189,
+          "date": "2014-01-01",
+          "solver": "Quintiq",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 192,
+          "date": "2026-12-21",
+          "solver": "tightbound2026",
+          "hardware": "Apple M4 Max",
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 193,
+          "date": "2026-01-01",
+          "solver": "Quintiq",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dpp13a",
+    "size": "20 x 10",
+    "family": "dpp",
+    "family_long": "Dauzere-Peres and Paulli 1994",
+    "type": "flexible jobshop",
+    "status": "open",
+    "lower_bound": 2206,
+    "upper_bound": 2223,
+    "history": {
+      "lb": [
+        {
+          "value": 2206,
+          "date": "2025-01-01",
+          "solver": "CdGKGC2025",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 2197,
+          "date": "2013-11-22",
+          "solver": "CPO2013",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 2223,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 2227,
+          "date": "2026-12-10",
+          "solver": "Haotian2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 2230,
+          "date": "2026-11-12",
+          "solver": "Schwemin2026b",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 2236,
+          "date": "2016-01-01",
+          "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 2245,
+          "date": "2014-05-01",
+          "solver": "Quintiq",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "behnke54",
+    "size": "50 x 60",
+    "family": "behnke",
+    "family_long": "Behnke and Geiger 2012",
+    "type": "flexible jobshop",
+    "status": "open",
+    "lower_bound": 221,
+    "upper_bound": 222,
+    "history": {
+      "lb": [
+        {
+          "value": 221,
+          "date": "2026-01-12",
+          "solver": "CP-SAT",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 10,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 222,
+          "date": "2026-11-10",
+          "solver": "Peng2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 223,
+          "date": "2025-08-29",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "yfjs17",
+    "size": "17 x 26",
+    "family": "yfjs",
+    "family_long": "Birgin et al. 2014",
+    "type": "flexible assembly jobshop",
+    "status": "open",
+    "lower_bound": 1290,
+    "upper_bound": 1734,
+    "history": {
+      "lb": [
+        {
+          "value": 1290,
+          "date": "2014-01-01",
+          "solver": "Cplex",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 1734,
+          "date": "2015-01-01",
+          "solver": "BFR2015",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dafjs14",
+    "size": "10 x 5",
+    "family": "dafjs",
+    "family_long": "Birgin et al. 2014",
+    "type": "flexible assembly jobshop",
+    "status": "open",
+    "lower_bound": 775,
+    "upper_bound": 888,
+    "history": {
+      "lb": [
+        {
+          "value": 775,
+          "date": "2014-01-01",
+          "solver": "Cplex",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 888,
+          "date": "2015-01-01",
+          "solver": "BFR2015",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  }
+]

@@ -216,6 +216,13 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `physical-reviews` | The conclusions of 62 papers, in this repository | Copied once | Pages for water, carbon removal, building materials, forensic science and how well laboratories agree, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
+| `computing-reviews` | The findings of 22 papers on AI, robots, forecasting and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |
+| `miplib` | The table of the MIPLIB collection, one page | Once a week | Pages for planning problems, solved or not, positions | Root |
+| `minlplib` | Two files of MINLPLib | Once a week | Pages for planning problems with curved formulas, positions | Root |
+| `scheduling-benchmarks` | Two files of a repository on GitHub | Once a week | Pages for workshop schedules, positions | Root |
+| `salesman-tours` | Four pages of the University of Waterloo | Once a week | Pages for shortest round trips, positions | Root |
+| `knotinfo` | One table of KnotInfo, in this repository | Copied once | Pages for the unknotting numbers of knots, positions | Root |
+| `exact-numbers` | Four Wikipedia articles | Once a week | Pages for Ramsey numbers, sorting networks, Golomb rulers and kissing numbers, positions | Root |
 | `rediscovered-species` | One table of Scheffers et al. (2011), in this repository | Copied once | Pages for amphibians, birds and mammals that were lost and found again, positions | Root |
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |
 | `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |

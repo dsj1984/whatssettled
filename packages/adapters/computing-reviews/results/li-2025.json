@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fpsyg.2025.1635465",
+  "published": "2025-07-24",
+  "title": "The facts about the effects of pedagogical agents on learners' cognitive load: a meta-analysis based on 24 studies",
+  "authors": "Li et al. (2025)",
+  "results": {
+    "load": {
+      "title": "Does a teaching character on the screen make a lesson less demanding to follow?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "mixed",
+      "word": "only slightly reduced",
+      "finding": "The results showed that the teaching agent only slightly reduced the cognitive load.",
+      "studies": 24
+    }
+  }
+}

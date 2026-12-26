@@ -1,0 +1,47 @@
+=best=     4stufen                                     116329.6706000000
+=bestdual= 4stufen                                     112657.2579000000
+=best=     bayes2_30                                        0.0001075155
+=bestdual= bayes2_30                                        0.0000000001
+=best=     dtoc5                                            5.3896721190
+=bestdual= dtoc5                                            0.0006271855
+=best=     faclay30h                                    44965.0000000000
+=bestdual= faclay30h                                    36260.8776600000
+=best=     kall_circles_c8a                                 2.5409191380
+=bestdual= kall_circles_c8a                                 2.5409129340
+=best=     methanol200                                      0.0090222898
+=bestdual= methanol200                                      0.0000000000
+=best=     parabol_p                                        2.3163386090
+=best=     portfol_shortfall200_05                         -1.1272843760
+=bestdual= portfol_shortfall200_05                         -1.1398998490
+=best=     space25a                                       484.3286442000
+=bestdual= space25a                                       142.3199964000
+=best=     truck                                            5.8994340050
+=bestdual= truck                                            2.6123943960
+=opt=      alan                                             2.9250000000
+=opt=      crudeoil_lee4_08                               132.5476009000
+=opt=      ex14_2_3                                         0.0000000000
+=opt=      fo8_ar5_1                                       22.3818965200
+=opt=      kall_circlesrectangles_c1r11                     0.1996018362
+=opt=      o7_ar2_1                                       140.4119583000
+=opt=      prob06                                           1.1771243440
+=opt=      smallinvDAXr2b050-055                            9.7971434540
+=opt=      st_e03                                       -1161.3366020000
+=opt=      st_testph4                                     -80.5000000000
+=inf=      ball_mk3_10
+=inf=      ball_mk3_20
+=inf=      ball_mk3_30
+=inf=      ball_mk4_05
+=inf=      ball_mk4_10
+=inf=      ex7_3_6
+=inf=      gastrans582_freezing27
+=inf=      gastrans582_freezing27_95
+=bestdual= ball_mk4_15                                     58.8288590000
+=bestdual= gabriel05                                       50.1302440900
+=bestdual= gabriel07                                      227.1696335000
+=bestdual= gams05                                         540.0000000000
+=bestdual= nuclear10a                                     -12.3336137600
+=bestdual= powerflow0057r                               41871.9016900000
+=bestdual= powerflow0300r                               15688.9910200000
+=bestdual= powerflow2383wpr                            558251.6500000000
+=bestdual= transswitch0057r                                 0.0000000000
+=bestdual= transswitch0300r                                 0.0000000000

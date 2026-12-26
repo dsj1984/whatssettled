@@ -66,6 +66,12 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'clingen-variants': 'variants',
   'bird-lists': 'birds',
   'marine-species': 'marine-species',
+  miplib: 'plans',
+  minlplib: 'plans',
+  'scheduling-benchmarks': 'schedules',
+  'salesman-tours': 'tours',
+  knotinfo: 'knots',
+  'exact-numbers': 'exact-numbers',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

@@ -1,0 +1,172 @@
+<table border="0" width="500px">
+<tbody>
+<tr>
+<td><b>Original Art</b></td>
+<td><b>Data Set</b><td>
+<td><b>Cities</b><td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>da Vinci's <i>Mona Lisa</i></td>
+<td><a href="../ml/mona-lisa100K.tsp">mona-lisa100K.tsp</a><td>
+<td>100,000</td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>van Gogh's <i>Self Portrait 1889</i></td>
+<td><a href="./vangogh120K.tsp">vangogh120K.tsp</a><td>
+<td>120,000</td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>Botticelli's <i>The Birth of Venus</i></td>
+<td><a href="./venus140K.tsp">venus140K.tsp</a><td>
+<td>140,000</td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>Velazquez's <i>Juan de Pareja</i></td>
+<td><a href="./pareja160K.tsp">pareja160K.tsp</a><td>
+<td>160,000</td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>Courbet's <i>The Desperate Man</i></td>
+<td><a href="./courbet180K.tsp">courbet180K.tsp</a><td>
+<td>180,000</td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>Vermeer's <i>Girl with a Pearl Earring</i></td>
+<td><a href="./earring200K.tsp">earring200K.tsp</a><td>
+<td>200,000</td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+</tbody>
+</table>
+<table border="0" width="500px">
+<tbody>
+<tr>
+<td align=center>
+<a href="../ml/mona-lisa100K.gif"><img src="./mona-lisa100K_150.gif" border="2" width="150" height="150"></a>
+</td>
+<td align=center>
+<a href="vangogh120K.gif"><img src="./vangogh120K_150.gif" border="2" width="150" height="150"></a>
+</td>
+</tr>
+<tr>
+<td align=center>
+<a href="../ml/mona-lisa100K.tsp">mona-lisa100K.tsp</a><br>
+</td>
+<td align=center>
+<a href="./vangogh120K.tsp">vangogh120.tsp</a><br>
+</td>
+</tr>
+<tr>
+<td align=center>
+<a href="venus140K.gif"><img src="./venus140K_150.gif" border="2" width="150" height="150"></a>
+</td>
+<td align=center>
+<a href="pareja160K.png"><img src="./pareja160K_150.gif" border="2" width="150" height="150"></a>
+</td>
+</tr>
+<tr>
+<td align=center>
+<a href="./venus140K.tsp">venus140K.tsp</a><br>
+</td>
+<td align=center>
+<a href="./pareja160K.tsp">pareja160K.tsp</a><br>
+</td>
+</tr>
+<tr>
+<td align=center>
+<a href="courbet180K.png"><img src="./courbet180K_150.gif" border="2" width="150" height="150"></a>
+</td>
+<td align=center>
+<a href="earring200K.gif"><img src="./earring200K_150.gif" border="2" width="150" height="150"></a>
+</td>
+</tr>
+<tr>
+<td align=center>
+<a href="./courbet180K.tsp">courbet180K.tsp</a><br>
+</td>
+<td align=center>
+<a href="./earring200K.tsp">earring200K.tsp</a><br>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" width="500px">
+<tbody>
+<tr>
+<td><b>Problem</b></td>
+<td><b>Best Tour</b><td>
+<td><b>Source of Tour</b><td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>mona-lisa100K</i></td>
+<td><a href="./tours/monalisa_5757191.tour">5,757,191</a><td>
+<td>Yuichi Nagata (2009)</a></td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>vangogh120K</i></td>
+<td><a href="./tours/vangogh120K_6543609.tour">6,543,609</a><td>
+<td>Kazuma Honda, Yuichi Nagata, Isao Ono (2013)</a></td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>venus140K</i></td>
+<td><a href="./tours/venus140K_6810665.tour">6,810,665</a><td>
+<td>Yuichi Nagata (2011) </a></td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>pareja160K</i></td>
+<td><a href="./tours/pareja160K_7619953.tour">7,619,953</a><td>
+<td>Yuichi Nagata (2011) </a></td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>courbet180K</i></td>
+<td><a href="./tours/courbet180K_7888731.tour">7,888,731</a><td>
+<td>Kazuma Honda, Yuichi Nagata, Isao Ono (2013)</a></td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+<tr>
+<td>earring200K</i></td>
+<td><a href="./tours/earring200K_8171677.tour">8,171,677</a><td>
+<td>Yuichi Nagata (2011) </a></td>
+</tr>
+<tr><td align=center valign=center colspan=4>
+<img src="../img/qspagecolor.jpg" ALT="" width=100% height = 1>
+</td></tr>
+</tbody>
+</table>

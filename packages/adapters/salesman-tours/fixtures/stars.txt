@@ -1,0 +1,75 @@
+<table class="table table-sm table-hover">
+  <thead class="thead-light">
+    <tr>
+      <th scope="col"># of Stars</th>
+      <th scope="col">Source</th>
+      <th scope="col">Quality</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row"><a href="./star100.html">100</a></th>
+      <td>HYG</td>
+      <td>Optimal</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./star1k.html">1,000</a></th>
+      <td>DR1 + HYG</td>
+      <td>Optimal</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./star10k.html">10,000</a></th>
+      <td>DR1 + HYG</td>
+      <td>Optimal</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./kj37859.html">37,859</a></th>
+      <td>K. Jardine</td>
+      <td>Optimal</td>
+    <tr>
+      <th scope="row"><a href="./hyg.html">109,399</a></th>
+      <td>HYG</td>
+      <td>Optimal</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./hyg119614.html">119,614</a></th>
+      <td>HYG</td>
+      <td>Optimal</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./star250k.html">250,000</a></th>
+      <td>DR1 + HYG</td>
+      <td>0.0000043</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./gaia1.html">2,079,471</a></th>
+      <td>DR1 + HYG</td>
+      <td>0.0000074</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./star10m.html">10,000,000</a></th>
+      <td>Gaia DR2</td>
+      <td>0.000032</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./star100m.html">100,000,000</a></th>
+      <td>Gaia DR2</td>
+      <td>0.00076</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./sh1.html">136,606,128</a></th>
+      <td>StarHorse</td>
+      <td>0.000163</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./sh2.html">265,637,087</a></th>
+      <td>StarHorse</td>
+      <td>0.000231</td>
+    </tr>
+    <tr>
+      <th scope="row"><a href="./gaia2.html">1,331,906,450</a></th>
+      <td>Gaia DR2</td>
+      <td>0.0038</td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,18 @@
+{
+  "doi": "10.3389/fpsyg.2025.1691414",
+  "published": "2025-10-31",
+  "title": "Unlocking the potential of artificial intelligence in improving learning achievement in blended learning: a meta-analysis",
+  "authors": "Wu et al. (2025)",
+  "results": {
+    "blended": {
+      "title": "Does AI help students learn when lessons are partly online?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "medium effect",
+      "finding": "The obtained results revealed that AI has a medium effect (g = 0.5) on students' learning achievement in blended learning.",
+      "studies": 21,
+      "participants": 2873
+    }
+  }
+}

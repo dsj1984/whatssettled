@@ -1,0 +1,24 @@
+{
+  "doi": "10.1371/journal.pbio.1002106",
+  "published": "2015-03-13",
+  "title": "The extent and consequences of p-hacking in science",
+  "authors": "Head et al. (2015)",
+  "results": {
+    "common": {
+      "title": "Do many scientists keep analyzing until a result looks significant?",
+      "topic": "Statistics",
+      "subfield": "1804",
+      "result": "confirmed",
+      "word": "p-hacking is widespread throughout science",
+      "finding": "we use text-mining to demonstrate that p-hacking is widespread throughout science"
+    },
+    "consensus": {
+      "title": "Does p-hacking change what science as a whole concludes?",
+      "topic": "Statistics",
+      "subfield": "1804",
+      "result": "not_replicated",
+      "word": "probably does not drastically alter",
+      "finding": "This result suggests that p-hacking probably does not drastically alter scientific consensuses drawn from meta-analyses."
+    }
+  }
+}

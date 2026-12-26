@@ -1,0 +1,26 @@
+{
+  "doi": "10.3389/fpsyg.2026.1707196",
+  "published": "2026-02-24",
+  "title": "Impact of educational agents on student's learning outcomes: a meta-analysis",
+  "authors": "Xu et al. (2026)",
+  "results": {
+    "outcomes": {
+      "title": "Do students learn more with a chatbot or another digital teaching assistant?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "significant positive influence",
+      "finding": "educational agents exert a significant positive influence on student learning outcomes",
+      "studies": 52
+    },
+    "problems": {
+      "title": "Do digital teaching assistants make students better at solving problems?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "falls below statistical significance",
+      "finding": "their impact on spatial ability and problem-solving skills falls below statistical significance",
+      "studies": 52
+    }
+  }
+}
