@@ -13,11 +13,18 @@ import type { CurrentVersions } from './versions.ts';
 /**
  * How many problems may have an explanation. In mathematics, the first 26 and the 100
  * well-known ones that the owner approved on 2026-12-24. In other fields, the 150 well-known
- * ones approved on 2026-12-25. Raise a number in a pull request, once the latest texts
+ * ones approved on 2026-12-25. Of the long list that covers every field, 1,000, approved on
+ * 2026-12-26. Raise a number in a pull request, once the latest texts
  * have been read and the cost of more is approved.
  */
-const MAX_BY_WORDING: Readonly<Record<Wording, number>> = { formal: 126, words: 150 };
-export const MAX_EXPLAINED = MAX_BY_WORDING.formal + MAX_BY_WORDING.words;
+const MAX_BY_GROUP: Readonly<Record<Group, number>> = { formal: 126, words: 150, more: 1_000 };
+export const MAX_EXPLAINED = Object.values(MAX_BY_GROUP).reduce((sum, each) => sum + each);
+
+/**
+ * What a text counts toward, and which money pays for it. `more` is the long list of
+ * curation/well-known-more.yaml, whatever the wording. The others go by the wording.
+ */
+export type Group = Wording | 'more';
 
 export interface Candidate {
   readonly problem_id: string;
@@ -45,6 +52,8 @@ export function selectProblems(
   limit = MAX_EXPLAINED,
   /** Problem ids, best known first. */
   wellKnown: readonly string[] = [],
+  /** Those of `wellKnown` that belong to the long list. */
+  more: ReadonlySet<string> = new Set(),
 ): Candidate[] {
   const newest = new Map<string, Dataset['explanations'][number]>();
   for (const row of data.explanations) {
@@ -129,14 +138,16 @@ export function selectProblems(
 
   const taken = [...new Set([...newest.keys(), ...busy])];
   let room = limit - taken.length;
-  const roomFor = { ...MAX_BY_WORDING };
-  for (const id of taken) roomFor[wordingOf(partsFor(id))] -= 1;
+  const roomFor = { ...MAX_BY_GROUP };
+  const groupOf = (id: string, wording: Wording): Group => (more.has(id) ? 'more' : wording);
+  for (const id of taken) roomFor[groupOf(id, wordingOf(partsFor(id)))] -= 1;
   return found
-    .filter(({ reason, wording }) => {
+    .filter(({ problem_id, reason, wording }) => {
+      const group = groupOf(problem_id, wording);
       if (reason === 'out of date') return true;
-      if (room <= 0 || roomFor[wording] <= 0) return false;
+      if (room <= 0 || roomFor[group] <= 0) return false;
       room -= 1;
-      roomFor[wording] -= 1;
+      roomFor[group] -= 1;
       return true;
     })
     .map(({ rank: _rank, number: _number, ...candidate }) => candidate);

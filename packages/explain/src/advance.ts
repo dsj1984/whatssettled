@@ -9,7 +9,7 @@ import { buildPack, type Pack, type Wording } from './pack.ts';
 import { checkRequest, draftRequest, PROMPTS, redraftRequest } from './prompts.ts';
 import { type ReferenceReader, ReferenceUnavailable } from './references.ts';
 import { checkSchema, draftSchema, isBlocking } from './schema.ts';
-import { MAX_EXPLAINED, selectProblems } from './select.ts';
+import { type Group, MAX_EXPLAINED, selectProblems } from './select.ts';
 import type { ExplainState, Item } from './state.ts';
 import { CurrentVersions } from './versions.ts';
 
@@ -29,8 +29,10 @@ export interface Work {
   readonly limit?: number;
   /** Problems to explain right after the featured ones, best known first. */
   readonly wellKnown?: readonly string[];
+  /** Those of `wellKnown` that belong to the long list, which has money of its own. */
+  readonly more?: ReadonlySet<string>;
   /** Approved money to use up before the monthly cap is touched. */
-  readonly rounds?: Partial<Readonly<Record<Wording, Round>>>;
+  readonly rounds?: Partial<Readonly<Record<Group, Round>>>;
   readonly capUsd?: number;
   /** What other work has spent or promised under the same cap. */
   readonly otherCharges?: () => readonly Charge[];
@@ -200,7 +202,7 @@ export class Explainer {
   }
 
   #addNewItems(): void {
-    const { data, state, extra, limit = MAX_EXPLAINED, wellKnown } = this.#work;
+    const { data, state, extra, limit = MAX_EXPLAINED, wellKnown, more } = this.#work;
     const chosen = selectProblems(
       data,
       state,
@@ -209,6 +211,7 @@ export class Explainer {
       { formal: PROMPTS.formal.version, words: PROMPTS.words.version },
       limit,
       wellKnown,
+      more,
     );
     for (const { problem_id, based_on, wording, reason } of chosen) {
       state.items.push({
@@ -266,23 +269,33 @@ export class Explainer {
   async #submit(): Promise<void> {
     await this.#submitFor('formal');
     await this.#submitFor('words');
+    await this.#submitFor('more');
   }
 
-  /** The approval for other fields was one sum, so only a text it already paid for may cost more. */
-  #mayUseMonthlyMoney({ problem_id }: Item, wording: Wording): boolean {
-    const { explanations } = this.#work.data;
-    return wording === 'formal' || explanations.some((row) => row.problem_id === problem_id);
+  #hasText(problemId: string): boolean {
+    return this.#work.data.explanations.some((row) => row.problem_id === problemId);
   }
 
-  async #submitFor(wording: Wording): Promise<void> {
+  /** A new version of a text that was paid for once goes by its wording, like any other. */
+  #groupOf(item: Item): Group {
+    const isFirst = this.#work.more?.has(item.problem_id) && !this.#hasText(item.problem_id);
+    return isFirst ? 'more' : this.#wordingOf(item);
+  }
+
+  /** Other approvals were one sum each, so only a text they already paid for may cost more. */
+  #mayUseMonthlyMoney({ problem_id }: Item, group: Group): boolean {
+    return group === 'formal' || this.#hasText(problem_id);
+  }
+
+  async #submitFor(group: Group): Promise<void> {
     // Finish what is started before starting more.
     const waiting = this.#work.state.items
-      .filter((item) => item.batch_id === null && this.#wordingOf(item) === wording)
+      .filter((item) => item.batch_id === null && this.#groupOf(item) === group)
       .sort((a, b) => progressOf(b) - progressOf(a));
     const requests: ModelRequest[] = [];
     const sent: Item[] = [];
     let reserved = 0;
-    let round = this.#work.rounds?.[wording];
+    let round = this.#work.rounds?.[group];
     for (const item of waiting) {
       const pack = await this.#packFor(item);
       if (!pack) continue;
@@ -292,7 +305,7 @@ export class Explainer {
       if (round && requests.length === 0 && !this.#batches.running) {
         if (!this.#batches.hasRoomFor(cost, round)) round = undefined;
       }
-      if (!round && !this.#mayUseMonthlyMoney(item, wording)) continue;
+      if (!round && !this.#mayUseMonthlyMoney(item, group)) continue;
       if (!this.#batches.hasRoomFor(reserved + cost, round)) break;
       if (item.stage === 'draft') {
         item.pack_sha256 = pack.sha256;

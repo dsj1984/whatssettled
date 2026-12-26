@@ -1,0 +1,4700 @@
+# About 1,000 more well-known problems of every field but medicine, best known first, each
+# with what to read about it. The order is by how many languages of Wikipedia had an article
+# on the subject on 2026-12-26, with named theorems halved, or they would fill the top. They were chosen for the round that the owner approved that
+# day, and the last ones are there in case others are given up on. Near-identical entries,
+# genes and health are left out on purpose. The format is that of references.yaml, and nothing
+# here goes out of date.
+
+- problem: "What is the exact energy functional of density functional theory?"
+  read:
+    - "https://en.wikipedia.org/wiki/Water"
+
+- problem: "Why is Saturn so warm, and why does Jupiter have such a large magnetic field?"
+  read:
+    - "https://en.wikipedia.org/wiki/Saturn"
+
+- problem: "Is the sea rising around Tuvalu?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tuvalu"
+    - "https://en.wikipedia.org/wiki/Sea_level_rise"
+
+- problem: "Why does Neptune give off so much more heat than it gets from the Sun?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neptune"
+
+- problem: "Is asterium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Helium"
+
+- problem: "Did bats fly before they found their way by echo?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bat"
+
+- problem: "Do fewer bats die when wind turbines stop in light wind?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bat"
+    - "https://en.wikipedia.org/wiki/Environmental_impact_of_wind_power"
+
+- problem: "Can cars be protected from rust without lead in the primer?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lead"
+    - "https://en.wikipedia.org/wiki/Electrophoretic_deposition"
+
+- problem: "What governs tsunami generation characteristics for a given great earthquake?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tsunami"
+
+- problem: "Is uranium an actinide?"
+  read:
+    - "https://en.wikipedia.org/wiki/Uranium"
+    - "https://en.wikipedia.org/wiki/Actinide"
+
+- problem: "Who wrote the Gospel of Matthew?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gospel_of_Matthew"
+
+- problem: "Isolation of fluorine"
+  read:
+    - "https://en.wikipedia.org/wiki/Fluorine"
+    - "https://en.wikipedia.org/wiki/Henri_Moissan"
+
+- problem: "Argon in the air"
+  read:
+    - "https://en.wikipedia.org/wiki/Argon"
+    - "https://en.wikipedia.org/wiki/John_William_Strutt,_3rd_Baron_Rayleigh"
+
+- problem: "Did climate change cause the drought that lowered the Panama Canal in 2023?"
+  read:
+    - "https://en.wikipedia.org/wiki/Panama_Canal"
+    - "https://en.wikipedia.org/wiki/Gatun_Lake"
+
+- problem: "Who wrote the Gospel of John?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gospel_of_John"
+
+- problem: "Radium and polonium"
+  read:
+    - "https://en.wikipedia.org/wiki/Radium"
+    - "https://en.wikipedia.org/wiki/Polonium"
+    - "https://en.wikipedia.org/wiki/Marie_Curie"
+
+- problem: "Who wrote the Gospel of Mark?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gospel_of_Mark"
+
+- problem: "Who wrote the Gospel of Luke?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gospel_of_Luke"
+
+- problem: "Has Fujisan (Japan) erupted in the past 11,700 years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mount_Fuji"
+
+- problem: "Do we have free will?"
+  read:
+    - "https://en.wikipedia.org/wiki/Free_will"
+    - "https://en.wikipedia.org/wiki/Neuroscience_of_free_will"
+
+- problem: "Transistor effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Transistor"
+    - "https://en.wikipedia.org/wiki/History_of_the_transistor"
+
+- problem: "Has Vesuvius (Italy) erupted in the past 11,700 years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+
+- problem: "Noble gases"
+  read:
+    - "https://en.wikipedia.org/wiki/Noble_gas"
+    - "https://en.wikipedia.org/wiki/William_Ramsay"
+
+- problem: "X-rays"
+  read:
+    - "https://en.wikipedia.org/wiki/X-ray"
+    - "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+
+- problem: "Nature of the nuclear force"
+  read:
+    - "https://en.wikipedia.org/wiki/Atomic_nucleus"
+
+- problem: "Structure of the atomic nucleus"
+  read:
+    - "https://en.wikipedia.org/wiki/Atomic_nucleus"
+    - "https://en.wikipedia.org/wiki/Rutherford_scattering_experiments"
+
+- problem: "What is the size distribution of Earth’s tectonic plates, and how many are the plates?"
+  read:
+    - "https://en.wikipedia.org/wiki/Plate_tectonics"
+
+- problem: "Origin and nature of isotopes"
+  read:
+    - "https://en.wikipedia.org/wiki/Isotope"
+    - "https://en.wikipedia.org/wiki/Frederick_Soddy"
+
+- problem: "What is the solid surface of Titan made of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Titan_(moon)"
+
+- problem: "How gases conduct electricity"
+  read:
+    - "https://en.wikipedia.org/wiki/J._J._Thomson"
+    - "https://en.wikipedia.org/wiki/Electron"
+
+- problem: "Perception: do humans and dogs have a preference for more rhythmically regular tail movements?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tail"
+    - "https://en.wikipedia.org/wiki/Dog_communication"
+
+- problem: "Granitization"
+  read:
+    - "https://en.wikipedia.org/wiki/Granite"
+
+- problem: "Were the moons of Mars captured, or did an impact make them?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phobos_(moon)"
+    - "https://en.wikipedia.org/wiki/Moons_of_Mars"
+
+- problem: "How can water erupt through the thick ice of Europa?"
+  read:
+    - "https://en.wikipedia.org/wiki/Europa_(moon)"
+
+- problem: "Nature of the chemical bond"
+  read:
+    - "https://en.wikipedia.org/wiki/Chemical_bond"
+    - "https://en.wikipedia.org/wiki/Linus_Pauling"
+
+- problem: "Why were children sacrificed at Chichén Itzá?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chichen_Itza"
+    - "https://en.wikipedia.org/wiki/Sacred_Cenote"
+
+- problem: "Transeurasian language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Altaic_languages"
+
+- problem: "Evidence for quarks"
+  read:
+    - "https://en.wikipedia.org/wiki/Quark"
+    - "https://en.wikipedia.org/wiki/Deep_inelastic_scattering"
+
+- problem: "Did carbon dioxide make the warming after past ice ages stronger?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ice_age"
+    - "https://en.wikipedia.org/wiki/Milankovitch_cycles"
+
+- problem: "Electrolytic dissociation"
+  read:
+    - "https://en.wikipedia.org/wiki/Svante_Arrhenius"
+    - "https://en.wikipedia.org/wiki/Dissociation_(chemistry)"
+
+- problem: "Is the greenhouse effect real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Greenhouse_effect"
+
+- problem: "When did Adi Shankara live?"
+  read:
+    - "https://en.wikipedia.org/wiki/Adi_Shankara"
+
+- problem: "Do people emigrate because they are poor, or because others are richer?"
+  read:
+    - "https://en.wikipedia.org/wiki/Human_migration"
+
+- problem: "What are the absolute masses of neutrinos, and how have they shaped the evolution of the universe?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neutrino"
+
+- problem: "Higgs boson and electroweak symmetry breaking"
+  read:
+    - "https://en.wikipedia.org/wiki/Higgs_boson"
+
+- problem: "Decipherment of Phoenician alphabet"
+  read:
+    - "https://en.wikipedia.org/wiki/Phoenician_alphabet"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Positron"
+  read:
+    - "https://en.wikipedia.org/wiki/Positron"
+    - "https://en.wikipedia.org/wiki/Carl_David_Anderson"
+
+- problem: "Decipherment of Egyptian hieroglyphs"
+  read:
+    - "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Cosmic rays"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_ray"
+    - "https://en.wikipedia.org/wiki/Victor_Hess"
+
+- problem: "Do cosmic rays explain recent warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_ray"
+    - "https://en.wikipedia.org/wiki/CLOUD_experiment"
+
+- problem: "Law of the photoelectric effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Photoelectric_effect"
+
+- problem: "Has Santorini (Greece) erupted in the past 11,700 years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Santorini"
+    - "https://en.wikipedia.org/wiki/Minoan_eruption"
+
+- problem: "Pulsars"
+  read:
+    - "https://en.wikipedia.org/wiki/Pulsar"
+    - "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell"
+
+- problem: "Can paint be made from recycled soda bottles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paint"
+    - "https://en.wikipedia.org/wiki/PET_bottle_recycling"
+
+- problem: "Energy quanta"
+  read:
+    - "https://en.wikipedia.org/wiki/Planck_constant"
+    - "https://en.wikipedia.org/wiki/Ultraviolet_catastrophe"
+
+- problem: "Catalysis and chemical equilibrium"
+  read:
+    - "https://en.wikipedia.org/wiki/Catalysis"
+    - "https://en.wikipedia.org/wiki/Wilhelm_Ostwald"
+
+- problem: "Fermat's Last Theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+
+- problem: "Heavy hydrogen"
+  read:
+    - "https://en.wikipedia.org/wiki/Deuterium"
+    - "https://en.wikipedia.org/wiki/Harold_Urey"
+
+- problem: "Do insects that rescue each other feel empathy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Empathy"
+    - "https://en.wikipedia.org/wiki/Emotion_in_animals"
+
+- problem: "Where was Golgotha, named in Matt 27:33?"
+  read:
+    - "https://en.wikipedia.org/wiki/Calvary"
+
+- problem: "How do larval eels migrate from spawning areas to the continental growth habitat?"
+  read:
+    - "https://en.wikipedia.org/wiki/European_eel"
+
+- problem: "Who wrote Journey to the West?"
+  read:
+    - "https://en.wikipedia.org/wiki/Journey_to_the_West"
+
+- problem: "Is the world made of fields?"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_field_theory"
+
+- problem: "How large must a language model be to do well at writing software?"
+  read:
+    - "https://en.wikipedia.org/wiki/Large_language_model"
+
+- problem: "Is there glycine between the stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Glycine"
+    - "https://en.wikipedia.org/wiki/Astrochemistry"
+
+- problem: "Appleton layer"
+  read:
+    - "https://en.wikipedia.org/wiki/Ionosphere"
+    - "https://en.wikipedia.org/wiki/Edward_Victor_Appleton"
+
+- problem: "Bohr model"
+  read:
+    - "https://en.wikipedia.org/wiki/Bohr_model"
+
+- problem: "Structure of the atom"
+  read:
+    - "https://en.wikipedia.org/wiki/Bohr_model"
+    - "https://en.wikipedia.org/wiki/Atom"
+
+- problem: "Has it been settled which living fish is the closest relative of land animals?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lungfish"
+    - "https://en.wikipedia.org/wiki/Coelacanth"
+
+- problem: "Do precise measurements of the strength of gravity agree with each other?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gravitational_constant"
+
+- problem: "Where was Sodom, named in Gen 10:19?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sodom_and_Gomorrah"
+
+- problem: "Matter is made of atoms"
+  read:
+    - "https://en.wikipedia.org/wiki/Brownian_motion"
+    - "https://en.wikipedia.org/wiki/Jean_Perrin"
+
+- problem: "Surface chemistry"
+  read:
+    - "https://en.wikipedia.org/wiki/Irving_Langmuir"
+    - "https://en.wikipedia.org/wiki/Langmuir%E2%80%93Blodgett_film"
+
+- problem: "Has Campi Flegrei (Italy) erupted in the past 11,700 years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phlegraean_Fields"
+
+- problem: "Who composed the melody of the Austrian national anthem?"
+  read:
+    - "https://en.wikipedia.org/wiki/National_anthem_of_Austria"
+
+- problem: "Exclusion principle"
+  read:
+    - "https://en.wikipedia.org/wiki/Pauli_exclusion_principle"
+
+- problem: "Macromolecular chemistry"
+  read:
+    - "https://en.wikipedia.org/wiki/Hermann_Staudinger"
+    - "https://en.wikipedia.org/wiki/Macromolecule"
+
+- problem: "Khoisan language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Khoisan_languages"
+
+- problem: "Moons of Jupiter: How, when, and in what form were solids delivered to the disk?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galilean_moons"
+
+- problem: "Are the Protocols of the Elders of Zion the record of a real meeting?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion"
+
+- problem: "Is there graphene between the stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Graphene"
+    - "https://en.wikipedia.org/wiki/Astrochemistry"
+
+- problem: "Isotopes of elements that are not radioactive"
+  read:
+    - "https://en.wikipedia.org/wiki/Mass_spectrometry"
+    - "https://en.wikipedia.org/wiki/Francis_William_Aston"
+
+- problem: "Do fingerprint examiners reach the same decision again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fingerprint"
+
+- problem: "Has Rainier (United States) erupted in the past 11,700 years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mount_Rainier"
+
+- problem: "Classical elements"
+  read:
+    - "https://en.wikipedia.org/wiki/Classical_element"
+
+- problem: "Simple zeros of the Riemann zeta function on the critical line"
+  read:
+    - "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+
+- problem: "Formation and decomposition of ozone"
+  read:
+    - "https://en.wikipedia.org/wiki/Ozone_depletion"
+    - "https://en.wikipedia.org/wiki/Montreal_Protocol"
+
+- problem: "Is the world only recovering from the Little Ice Age?"
+  read:
+    - "https://en.wikipedia.org/wiki/Little_Ice_Age"
+
+- problem: "Pythagorean theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+
+- problem: "Bose–Einstein condensation in dilute gases"
+  read:
+    - "https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate"
+
+- problem: "What is the meaning of life?"
+  read:
+    - "https://en.wikipedia.org/wiki/Meaning_of_life"
+
+- problem: "Is there tryptophan between the stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tryptophan"
+    - "https://en.wikipedia.org/wiki/Astrochemistry"
+
+- problem: "Is there a naphthalene cation between the stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Naphthalene"
+    - "https://en.wikipedia.org/wiki/Astrochemistry"
+
+- problem: "Superfluidity in helium-3"
+  read:
+    - "https://en.wikipedia.org/wiki/Superfluidity"
+
+- problem: "Theory of liquid helium"
+  read:
+    - "https://en.wikipedia.org/wiki/Superfluidity"
+    - "https://en.wikipedia.org/wiki/Superfluid_helium-4"
+
+- problem: "Chemical processes on solid surfaces"
+  read:
+    - "https://en.wikipedia.org/wiki/Gerhard_Ertl"
+    - "https://en.wikipedia.org/wiki/Surface_science"
+
+- problem: "Where was Armageddon, named in Rev 16:16?"
+  read:
+    - "https://en.wikipedia.org/wiki/Armageddon"
+    - "https://en.wikipedia.org/wiki/Tel_Megiddo"
+
+- problem: "Why do some Centaurs, icy bodies far from the Sun, become active like comets?"
+  read:
+    - "https://en.wikipedia.org/wiki/Centaur_(small_Solar_System_body)"
+
+- problem: "Quantum electrodynamics"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_electrodynamics"
+
+- problem: "Natural radioactivity"
+  read:
+    - "https://en.wikipedia.org/wiki/Radioactive_decay"
+    - "https://en.wikipedia.org/wiki/Henri_Becquerel"
+
+- problem: "Tau lepton"
+  read:
+    - "https://en.wikipedia.org/wiki/Tau_(particle)"
+
+- problem: "Did people first draw pictures of things in Africa, or after they had left it?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cave_painting"
+
+- problem: "Does the language we speak shape how we think?"
+  read:
+    - "https://en.wikipedia.org/wiki/Linguistic_relativity"
+
+- problem: "Structure and evolution of the stars"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellar_evolution"
+    - "https://en.wikipedia.org/wiki/Chandrasekhar_limit"
+
+- problem: "Tunneling in semiconductors and superconductors"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_tunnelling"
+    - "https://en.wikipedia.org/wiki/Tunnel_diode"
+
+- problem: "Fullerenes"
+  read:
+    - "https://en.wikipedia.org/wiki/Fullerene"
+    - "https://en.wikipedia.org/wiki/Buckminsterfullerene"
+
+- problem: "How did cosmic inflation end and fill the universe with hot matter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_inflation"
+
+- problem: "Object at the center of our galaxy"
+  read:
+    - "https://en.wikipedia.org/wiki/Sagittarius_A*"
+
+- problem: "Order in liquid crystals and polymers"
+  read:
+    - "https://en.wikipedia.org/wiki/Liquid_crystal"
+    - "https://en.wikipedia.org/wiki/Pierre-Gilles_de_Gennes"
+
+- problem: "Synthesis of ammonia"
+  read:
+    - "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process"
+
+- problem: "Which energy sources are available to drive volcanic eruptions?"
+  read:
+    - "https://en.wikipedia.org/wiki/Volcanic_eruption"
+
+- problem: "Infinitely many composite Mersenne numbers with prime exponent"
+  read:
+    - "https://en.wikipedia.org/wiki/Mersenne_prime"
+
+- problem: "Terra Australis"
+  read:
+    - "https://en.wikipedia.org/wiki/Terra_Australis"
+
+- problem: "Four color theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Four_color_theorem"
+
+- problem: "Prediction of mesons"
+  read:
+    - "https://en.wikipedia.org/wiki/Pion"
+    - "https://en.wikipedia.org/wiki/Hideki_Yukawa"
+
+- problem: "Cherenkov effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Cherenkov_radiation"
+
+- problem: "What makes the first flash of a gamma-ray burst?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gamma-ray_burst"
+
+- problem: "How did some early black holes grow too big for their galaxies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+    - "https://en.wikipedia.org/wiki/Direct_collapse_black_hole"
+
+- problem: "Phases of quark matter"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_chromodynamics"
+
+- problem: "Laws of chemical dynamics and osmotic pressure"
+  read:
+    - "https://en.wikipedia.org/wiki/Osmotic_pressure"
+    - "https://en.wikipedia.org/wiki/Jacobus_Henricus_van_'t_Hoff"
+
+- problem: "Is Chicxulub (Mexico) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chicxulub_crater"
+
+- problem: "Does the dust of the zodiacal light come from comets or asteroids?"
+  read:
+    - "https://en.wikipedia.org/wiki/Zodiacal_light"
+
+- problem: "Fast particles in fusion plasma: will the alpha population in ITER cause significant plasma instabilities?"
+  read:
+    - "https://en.wikipedia.org/wiki/ITER"
+
+- problem: "Decipherment of Linear B"
+  read:
+    - "https://en.wikipedia.org/wiki/Linear_B"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Antiproton"
+  read:
+    - "https://en.wikipedia.org/wiki/Antiproton"
+
+- problem: "RSA, 2048-bit"
+  read:
+    - "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+    - "https://en.wikipedia.org/wiki/Integer_factorization"
+
+- problem: "What heats the Sun’s chromosphere?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chromosphere"
+
+- problem: "Tic-tac-toe: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Tic-tac-toe"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Flat Earth"
+  read:
+    - "https://en.wikipedia.org/wiki/Flat_Earth"
+
+- problem: "Decipherment of Demotic Egyptian script"
+  read:
+    - "https://en.wikipedia.org/wiki/Demotic_Egyptian_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Do solar panels work well where winters are cold and skies are cloudy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Photovoltaics"
+
+- problem: "Did Mars life have an independent genesis or do we share a common ancestor?"
+  read:
+    - "https://en.wikipedia.org/wiki/Panspermia"
+    - "https://en.wikipedia.org/wiki/Life_on_Mars"
+
+- problem: "Luminiferous aether"
+  read:
+    - "https://en.wikipedia.org/wiki/Luminiferous_aether"
+
+- problem: "Matter at very low temperatures"
+  read:
+    - "https://en.wikipedia.org/wiki/Cryogenics"
+    - "https://en.wikipedia.org/wiki/Liquid_helium"
+
+- problem: "Thermochemistry"
+  read:
+    - "https://en.wikipedia.org/wiki/Third_law_of_thermodynamics"
+    - "https://en.wikipedia.org/wiki/Walther_Nernst"
+
+- problem: "AES-128"
+  read:
+    - "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard"
+
+- problem: "Why did confirmation bias evolve, if it leads us astray?"
+  read:
+    - "https://en.wikipedia.org/wiki/Confirmation_bias"
+
+- problem: "Can one protein foam dye any type of fiber?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dye"
+
+- problem: "What was Theia, the body that struck Earth to make the Moon, made of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Theia_(hypothetical_planet)"
+
+- problem: "Cathode spots of an electric arc: why do spots move in the opposite direction to the E × B drift?"
+  read:
+    - "https://en.wikipedia.org/wiki/Electric_arc"
+
+- problem: "Plum pudding model"
+  read:
+    - "https://en.wikipedia.org/wiki/Plum_pudding_model"
+
+- problem: "Do laboratories count all small microplastics in seawater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Microplastics"
+
+- problem: "Can a climbing robot be powered by a beam from the ground?"
+  read:
+    - "https://en.wikipedia.org/wiki/Space_elevator"
+    - "https://en.wikipedia.org/wiki/Elevator:2010"
+
+- problem: "Age and metals of stars in the Milky Way"
+  read:
+    - "https://en.wikipedia.org/wiki/Metallicity"
+
+- problem: "Vitalism"
+  read:
+    - "https://en.wikipedia.org/wiki/Vitalism"
+
+- problem: "Splitting of spectral lines by magnetism"
+  read:
+    - "https://en.wikipedia.org/wiki/Zeeman_effect"
+
+- problem: "W and Z particles"
+  read:
+    - "https://en.wikipedia.org/wiki/W_and_Z_bosons"
+
+- problem: "Is Vredefort (South Africa) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vredefort_impact_structure"
+
+- problem: "Magnetohydrodynamics"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetohydrodynamics"
+    - "https://en.wikipedia.org/wiki/Alfv%C3%A9n_wave"
+
+- problem: "How can there be evil if there is a good and almighty God?"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_evil"
+
+- problem: "Who wrote the Yoga Sutras, and when?"
+  read:
+    - "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali"
+
+- problem: "Decipherment of Maya script"
+  read:
+    - "https://en.wikipedia.org/wiki/Maya_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Cathode rays"
+  read:
+    - "https://en.wikipedia.org/wiki/Cathode_ray"
+
+- problem: "Transuranium elements"
+  read:
+    - "https://en.wikipedia.org/wiki/Transuranium_element"
+    - "https://en.wikipedia.org/wiki/Glenn_T._Seaborg"
+
+- problem: "Can solid fats for food be made without trans fats?"
+  read:
+    - "https://en.wikipedia.org/wiki/Trans_fat"
+    - "https://en.wikipedia.org/wiki/Interesterified_fat"
+
+- problem: "Laws of heat radiation"
+  read:
+    - "https://en.wikipedia.org/wiki/Wien's_displacement_law"
+    - "https://en.wikipedia.org/wiki/Black-body_radiation"
+
+- problem: "Planet around a Sun-like star"
+  read:
+    - "https://en.wikipedia.org/wiki/51_Pegasi_b"
+
+- problem: "Is any method of lie detection reliable enough for a court?"
+  read:
+    - "https://en.wikipedia.org/wiki/Polygraph"
+
+- problem: "Where was Bethsaida, named in Mark 6:45?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bethsaida"
+
+- problem: "Why do some giant black holes switch on or off within years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Active_galactic_nucleus"
+
+- problem: "Who wrote the Dies irae?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dies_irae"
+
+- problem: "Rutherford model"
+  read:
+    - "https://en.wikipedia.org/wiki/Rutherford_model"
+
+- problem: "Quantum dots"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_dot"
+
+- problem: "Who wrote the Historia Augusta, the late Roman lives of the emperors?"
+  read:
+    - "https://en.wikipedia.org/wiki/Historia_Augusta"
+
+- problem: "Did climate change make the rain behind the floods of July 2021 in Germany and Belgium more likely?"
+  read:
+    - "https://en.wikipedia.org/wiki/2021_European_floods"
+
+- problem: "Did climate change make the fire weather of the Australian summer of 2019 to 2020 more likely?"
+  read:
+    - "https://en.wikipedia.org/wiki/2019%E2%80%9320_Australian_bushfire_season"
+
+- problem: "Can planets thrown out of their system keep their moons?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rogue_planet"
+
+- problem: "How far can we go in teleporting entangled states?"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_teleportation"
+
+- problem: "Decipherment of Old Turkic"
+  read:
+    - "https://en.wikipedia.org/wiki/Old_Turkic"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Compton effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Compton_scattering"
+
+- problem: "Raman effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Raman_scattering"
+
+- problem: "Origin of the chemical elements"
+  read:
+    - "https://en.wikipedia.org/wiki/Nucleosynthesis"
+    - "https://en.wikipedia.org/wiki/B%C2%B2FH_paper"
+
+- problem: "Is the measured warming a fault of thermometers in cities?"
+  read:
+    - "https://en.wikipedia.org/wiki/Urban_heat_island"
+
+- problem: "Do cities make more rain fall?"
+  read:
+    - "https://en.wikipedia.org/wiki/Urban_heat_island"
+    - "https://en.wikipedia.org/wiki/Precipitation"
+
+- problem: "Is Meteor/Barringer (United States) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Meteor_Crater"
+
+- problem: "Has Porcula salvania, a lost mammal, been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pygmy_hog"
+
+- problem: "Where do the chemical elements come from, and how did they evolve?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nucleosynthesis"
+
+- problem: "Linkage of atoms in molecules"
+  read:
+    - "https://en.wikipedia.org/wiki/Coordination_complex"
+    - "https://en.wikipedia.org/wiki/Alfred_Werner"
+
+- problem: "Do flowers in Britain open earlier than they used to?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phenology"
+
+- problem: "Is Piltdown Man an early human?"
+  read:
+    - "https://en.wikipedia.org/wiki/Piltdown_Man"
+
+- problem: "Did the emperor Constantine give Rome and the West to the pope?"
+  read:
+    - "https://en.wikipedia.org/wiki/Donation_of_Constantine"
+
+- problem: "Equation of state for gases and liquids"
+  read:
+    - "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+
+- problem: "Electrons from hot metals"
+  read:
+    - "https://en.wikipedia.org/wiki/Thermionic_emission"
+
+- problem: "Why did births and deaths fall along different paths in different countries?"
+  read:
+    - "https://en.wikipedia.org/wiki/Demographic_transition"
+
+- problem: "Did climate change make the rain of Storm Daniel in Greece and Libya in September 2023 more likely?"
+  read:
+    - "https://en.wikipedia.org/wiki/Storm_Daniel"
+
+- problem: "What are the new states of matter that emerge at exceedingly high density and temperature?"
+  read:
+    - "https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma"
+
+- problem: "Wave nature of electrons"
+  read:
+    - "https://en.wikipedia.org/wiki/Matter_wave"
+    - "https://en.wikipedia.org/wiki/Louis_de_Broglie"
+
+- problem: "Has the Pink-headed Duck been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pink-headed_duck"
+
+- problem: "How plants move toward light: how conserved are regulatory mechanisms between different developmental stages?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phototropism"
+
+- problem: "Did a monk of the 15th century write the Rowley poems?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thomas_Chatterton"
+
+- problem: "How old is the Capitoline Wolf?"
+  read:
+    - "https://en.wikipedia.org/wiki/Capitoline_Wolf"
+
+- problem: "Hipparcos anomaly"
+  read:
+    - "https://en.wikipedia.org/wiki/Hipparcos"
+
+- problem: "Decipherment of Oracle bone script"
+  read:
+    - "https://en.wikipedia.org/wiki/Oracle_bone_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Was the world warmer in the Middle Ages than now?"
+  read:
+    - "https://en.wikipedia.org/wiki/Medieval_Warm_Period"
+
+- problem: "Does El Niño explain the long-term warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+
+- problem: "Decipherment of Kharosthi"
+  read:
+    - "https://en.wikipedia.org/wiki/Kharosthi"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Electroweak theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Electroweak_interaction"
+
+- problem: "Who wrote Lazarillo de Tormes, the Spanish novel of 1554?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lazarillo_de_Tormes"
+
+- problem: "Do green roofs hold back most of the rain that falls on them?"
+  read:
+    - "https://en.wikipedia.org/wiki/Green_roof"
+
+- problem: "Do speed bumps and other traffic calming measures protect pedestrians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Speed_bump"
+    - "https://en.wikipedia.org/wiki/Traffic_calming"
+
+- problem: "Snowball Earth and early animals"
+  read:
+    - "https://en.wikipedia.org/wiki/Snowball_Earth"
+
+- problem: "Spontaneous generation"
+  read:
+    - "https://en.wikipedia.org/wiki/Spontaneous_generation"
+
+- problem: "Cosmic X-ray sources"
+  read:
+    - "https://en.wikipedia.org/wiki/X-ray_astronomy"
+    - "https://en.wikipedia.org/wiki/Scorpius_X-1"
+
+- problem: "Disintegration of the elements"
+  read:
+    - "https://en.wikipedia.org/wiki/Nuclear_transmutation"
+    - "https://en.wikipedia.org/wiki/Ernest_Rutherford"
+
+- problem: "Did the Moon form when a body the size of Mars hit the young Earth?"
+  read:
+    - "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+
+- problem: "Does the fast warming of the Arctic affect winter weather farther south?"
+  read:
+    - "https://en.wikipedia.org/wiki/Polar_vortex"
+    - "https://en.wikipedia.org/wiki/Polar_amplification"
+
+- problem: "Did particles in the air cool the world in the middle of the 20th century?"
+  read:
+    - "https://en.wikipedia.org/wiki/Global_dimming"
+
+- problem: "Do atoms of elements beyond oganesson live long enough to reach a detector?"
+  read:
+    - "https://en.wikipedia.org/wiki/Extended_periodic_table"
+
+- problem: "Which oxidation states would elements 121 to 138 have?"
+  read:
+    - "https://en.wikipedia.org/wiki/Extended_periodic_table"
+
+- problem: "Who wrote the Battle of the Frogs and Mice?"
+  read:
+    - "https://en.wikipedia.org/wiki/Batrachomyomachia"
+
+- problem: "Nine men's morris: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Nine_men's_morris"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Scientific racism"
+  read:
+    - "https://en.wikipedia.org/wiki/Scientific_racism"
+
+- problem: "Recapitulation theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Recapitulation_theory"
+
+- problem: "Inland sea of Australia"
+  read:
+    - "https://en.wikipedia.org/wiki/Inland_sea"
+
+- problem: "Charge of the electron"
+  read:
+    - "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+
+- problem: "Where stars get their energy"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis"
+    - "https://en.wikipedia.org/wiki/CNO_cycle"
+
+- problem: "Muon neutrino"
+  read:
+    - "https://en.wikipedia.org/wiki/Muon_neutrino"
+
+- problem: "Does a good explanation deserve more belief than the odds alone give it?"
+  read:
+    - "https://en.wikipedia.org/wiki/Abductive_reasoning"
+
+- problem: "Has Chinchilla lanigera, a lost mammal, been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Long-tailed_chinchilla"
+
+- problem: "How are the large carbon molecules seen in space formed and destroyed?"
+  read:
+    - "https://en.wikipedia.org/wiki/Polycyclic_aromatic_hydrocarbon"
+
+- problem: "Phlogiston theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Phlogiston_theory"
+
+- problem: "Geosyncline theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Geosyncline"
+
+- problem: "Did the apostle Barnabas write the Gospel of Barnabas?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gospel_of_Barnabas"
+
+- problem: "Sandwich compounds"
+  read:
+    - "https://en.wikipedia.org/wiki/Ferrocene"
+    - "https://en.wikipedia.org/wiki/Sandwich_compound"
+
+- problem: "Is Greenland gaining ice?"
+  read:
+    - "https://en.wikipedia.org/wiki/Greenland_ice_sheet"
+
+- problem: "Where was Emmaus, named in Luke 24:13?"
+  read:
+    - "https://en.wikipedia.org/wiki/Emmaus"
+
+- problem: "May you cause one death to save five people?"
+  read:
+    - "https://en.wikipedia.org/wiki/Trolley_problem"
+
+- problem: "Catastrophism"
+  read:
+    - "https://en.wikipedia.org/wiki/Catastrophism"
+
+- problem: "Decipherment of Proto-Sinaitic script"
+  read:
+    - "https://en.wikipedia.org/wiki/Proto-Sinaitic_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Decipherment of Ugaritic alphabet"
+  read:
+    - "https://en.wikipedia.org/wiki/Ugaritic_alphabet"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Neutrinos from space"
+  read:
+    - "https://en.wikipedia.org/wiki/SN_1987A"
+    - "https://en.wikipedia.org/wiki/Solar_neutrino_problem"
+
+- problem: "Diene synthesis"
+  read:
+    - "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+
+- problem: "Is it reasonable to risk a brain injury for a sport you love?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chronic_traumatic_encephalopathy"
+
+- problem: "Has the Himalayan Quail been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Himalayan_quail"
+
+- problem: "How massive were the first stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellar_population"
+
+- problem: "What niches for life are possible in ocean worlds?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ocean_world"
+
+- problem: "How does ice start to form at the surface of supercooled water?"
+  read:
+    - "https://en.wikipedia.org/wiki/Supercooling"
+    - "https://en.wikipedia.org/wiki/Ice_nucleus"
+
+- problem: "Can an almighty being make a stone too heavy for it to lift?"
+  read:
+    - "https://en.wikipedia.org/wiki/Omnipotence_paradox"
+
+- problem: "Sonoluminescence"
+  read:
+    - "https://en.wikipedia.org/wiki/Sonoluminescence"
+
+- problem: "Can a centimeter of lab-grown organ tissue be kept alive for 30 days?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tissue_engineering"
+
+- problem: "Place of Xenacoelomorpha among animals"
+  read:
+    - "https://en.wikipedia.org/wiki/Xenacoelomorpha"
+
+- problem: "Happy bases"
+  read:
+    - "https://en.wikipedia.org/wiki/Happy_number"
+
+- problem: "Impact of an electron on an atom"
+  read:
+    - "https://en.wikipedia.org/wiki/Franck%E2%80%93Hertz_experiment"
+
+- problem: "Mössbauer effect"
+  read:
+    - "https://en.wikipedia.org/wiki/M%C3%B6ssbauer_effect"
+
+- problem: "Carbocation chemistry"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbocation"
+    - "https://en.wikipedia.org/wiki/2-Norbornyl_cation"
+
+- problem: "Quasicrystals"
+  read:
+    - "https://en.wikipedia.org/wiki/Quasicrystal"
+    - "https://en.wikipedia.org/wiki/Dan_Shechtman"
+
+- problem: "Where did the two peoples who became Polynesians meet and mix?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lapita_culture"
+    - "https://en.wikipedia.org/wiki/Polynesians"
+
+- problem: "How do people with absolute pitch link a note to its name?"
+  read:
+    - "https://en.wikipedia.org/wiki/Absolute_pitch"
+
+- problem: "Which kind of microcredit helps poor families most?"
+  read:
+    - "https://en.wikipedia.org/wiki/Microcredit"
+
+- problem: "Are unary QCs [quasicrystals of one element] possible under extreme pressure?"
+  read:
+    - "https://en.wikipedia.org/wiki/Quasicrystal"
+
+- problem: "Did an ancient poet named Ossian write the poems published by James Macpherson?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ossian"
+
+- problem: "Form and ripples of the microwave background"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer"
+
+- problem: "Ural–Altaic language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Ural-Altaic_languages"
+
+- problem: "Is Antarctica gaining land ice?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antarctic_ice_sheet"
+
+- problem: "Is there a copy of the film “Frankenstein” (1910)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Frankenstein_(1910_film)"
+
+- problem: "Has Sterna bernsteini, a lost bird, been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chinese_crested_tern"
+
+- problem: "Are there undiscovered light, weakly interacting particles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Axion"
+
+- problem: "Binomial theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Binomial_theorem"
+
+- problem: "Neptunism"
+  read:
+    - "https://en.wikipedia.org/wiki/Neptunism"
+
+- problem: "Josephson effects"
+  read:
+    - "https://en.wikipedia.org/wiki/Josephson_effect"
+
+- problem: "Theory of superconductivity"
+  read:
+    - "https://en.wikipedia.org/wiki/BCS_theory"
+
+- problem: "Splitting of spectral lines by electric fields"
+  read:
+    - "https://en.wikipedia.org/wiki/Stark_effect"
+
+- problem: "Where are the written records of the Franklin expedition of 1845?"
+  read:
+    - "https://en.wikipedia.org/wiki/Franklin's_lost_expedition"
+
+- problem: "Did most climate papers of the 1970s predict an ice age?"
+  read:
+    - "https://en.wikipedia.org/wiki/Global_cooling"
+
+- problem: "Where was Cana, named in John 2:1?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cana"
+
+- problem: "How did the young, half-molten Earth push the Moon away?"
+  read:
+    - "https://en.wikipedia.org/wiki/Orbit_of_the_Moon"
+    - "https://en.wikipedia.org/wiki/Tidal_acceleration"
+
+- problem: "What did the Sibylline Books of ancient Rome say?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sibylline_Books"
+
+- problem: "Hollow Earth"
+  read:
+    - "https://en.wikipedia.org/wiki/Hollow_Earth"
+
+- problem: "Did Saint Malachy foresee every pope from 1143 on?"
+  read:
+    - "https://en.wikipedia.org/wiki/Prophecy_of_the_Popes"
+
+- problem: "Superconductivity in ceramics"
+  read:
+    - "https://en.wikipedia.org/wiki/High-temperature_superconductivity"
+
+- problem: "Spontaneous broken symmetry"
+  read:
+    - "https://en.wikipedia.org/wiki/Spontaneous_symmetry_breaking"
+
+- problem: "Dissipative structures"
+  read:
+    - "https://en.wikipedia.org/wiki/Dissipative_system"
+    - "https://en.wikipedia.org/wiki/Ilya_Prigogine"
+
+- problem: "Has Wallace's Giant Bee been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Megachile_pluto"
+
+- problem: "Are the Hitler Diaries real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hitler_Diaries"
+
+- problem: "Holographic principle"
+  read:
+    - "https://en.wikipedia.org/wiki/Holographic_principle"
+
+- problem: "Decipherment of Meroitic script"
+  read:
+    - "https://en.wikipedia.org/wiki/Meroitic_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Decipherment of Carian language"
+  read:
+    - "https://en.wikipedia.org/wiki/Carian_language"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Is Sandy Island in the Coral Sea, reported in 1774, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia"
+
+- problem: "Quantum Hall effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_Hall_effect"
+
+- problem: "Crystal structure from X-rays"
+  read:
+    - "https://en.wikipedia.org/wiki/Bragg's_law"
+
+- problem: "Grignard reagent"
+  read:
+    - "https://en.wikipedia.org/wiki/Grignard_reagent"
+
+- problem: "Structure of boranes"
+  read:
+    - "https://en.wikipedia.org/wiki/Diborane"
+    - "https://en.wikipedia.org/wiki/William_Lipscomb"
+
+- problem: "Do stations around the world agree that carbon dioxide is rising?"
+  read:
+    - "https://en.wikipedia.org/wiki/Keeling_Curve"
+
+- problem: "What turned Mars from a wet planet into a dry one?"
+  read:
+    - "https://en.wikipedia.org/wiki/Water_on_Mars"
+
+- problem: "What kinds of stars become type Ia supernovae?"
+  read:
+    - "https://en.wikipedia.org/wiki/Type_Ia_supernova"
+
+- problem: "Fundamental theorem of arithmetic"
+  read:
+    - "https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic"
+
+- problem: "Where is IJN Shinano, lost in 1944?"
+  read:
+    - "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Shinano"
+
+- problem: "Where is U-47, lost in 1941?"
+  read:
+    - "https://en.wikipedia.org/wiki/German_submarine_U-47_(1938)"
+
+- problem: "Are the crystal skulls ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Crystal_skull"
+
+- problem: "Three generations of matter"
+  read:
+    - "https://en.wikipedia.org/wiki/Generation_(particle_physics)"
+
+- problem: "Physical model of the climate"
+  read:
+    - "https://en.wikipedia.org/wiki/Climate_model"
+    - "https://en.wikipedia.org/wiki/Syukuro_Manabe"
+
+- problem: "J/ψ particle"
+  read:
+    - "https://en.wikipedia.org/wiki/J/psi_meson"
+
+- problem: "Neutrino oscillations"
+  read:
+    - "https://en.wikipedia.org/wiki/Neutrino_oscillation"
+
+- problem: "SHA-1"
+  read:
+    - "https://en.wikipedia.org/wiki/SHA-1"
+
+- problem: "Did climate change make Hurricane Milton of 2024 stronger?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hurricane_Milton"
+
+- problem: "Bayes' theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Bayes'_theorem"
+
+- problem: "Nim: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Nim"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Decipherment of Nabataean script"
+  read:
+    - "https://en.wikipedia.org/wiki/Nabataean_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Decipherment of Cypriot syllabary"
+  read:
+    - "https://en.wikipedia.org/wiki/Cypriot_syllabary"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Bell primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Bell_number"
+
+- problem: "Giant magnetoresistance"
+  read:
+    - "https://en.wikipedia.org/wiki/Giant_magnetoresistance"
+
+- problem: "Origin of the mass of particles"
+  read:
+    - "https://en.wikipedia.org/wiki/Higgs_mechanism"
+    - "https://en.wikipedia.org/wiki/Higgs_boson"
+
+- problem: "Does the inside of the Moon contain water?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lunar_water"
+
+- problem: "Is Mars warming as a whole?"
+  read:
+    - "https://en.wikipedia.org/wiki/Climate_of_Mars"
+
+- problem: "Would a long quiet spell of the Sun bring an ice age?"
+  read:
+    - "https://en.wikipedia.org/wiki/Maunder_Minimum"
+
+- problem: "Where was Mount Sinai, named in Ex 16:1?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mount_Sinai_(Bible)"
+
+- problem: "What was the climate of Mars like through its history?"
+  read:
+    - "https://en.wikipedia.org/wiki/Climate_of_Mars"
+
+- problem: "Where did the Moon’s water come from, and where is it?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lunar_water"
+
+- problem: "What is the relationship between schooling and migration behaviors [of fish]?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shoaling_and_schooling"
+
+- problem: "Stellarators: what is the optimum amount and type of 3-D shaping to effect improvements?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellarator"
+
+- problem: "Fundamental theorem of calculus"
+  read:
+    - "https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus"
+
+- problem: "Can facts alone tell us what we ought to do?"
+  read:
+    - "https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem"
+
+- problem: "Pentominoes: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Pentomino"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Emirps"
+  read:
+    - "https://en.wikipedia.org/wiki/Emirp"
+
+- problem: "Quantum mechanics"
+  read:
+    - "https://en.wikipedia.org/wiki/Matrix_mechanics"
+    - "https://en.wikipedia.org/wiki/Quantum_mechanics"
+
+- problem: "What does an animal experience while it plays dead?"
+  read:
+    - "https://en.wikipedia.org/wiki/Apparent_death"
+
+- problem: "Are the carvings on the Ica stones ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ica_stones"
+
+- problem: "Shape of the universe"
+  read:
+    - "https://en.wikipedia.org/wiki/Shape_of_the_universe"
+
+- problem: "Color confinement"
+  read:
+    - "https://en.wikipedia.org/wiki/Color_confinement"
+
+- problem: "Aristotelian physics"
+  read:
+    - "https://en.wikipedia.org/wiki/Aristotelian_physics"
+
+- problem: "Island of California"
+  read:
+    - "https://en.wikipedia.org/wiki/Island_of_California"
+
+- problem: "Catalan's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Catalan's_conjecture"
+
+- problem: "SHA-256"
+  read:
+    - "https://en.wikipedia.org/wiki/SHA-2"
+
+- problem: "Who was the “Beloved Disciple” in the Gospel of John?"
+  read:
+    - "https://en.wikipedia.org/wiki/Disciple_whom_Jesus_loved"
+
+- problem: "Can microalgae be engineered to make oils to order?"
+  read:
+    - "https://en.wikipedia.org/wiki/Algae_fuel"
+
+- problem: "Is there a copy of the film “Alam Ara” (1931)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Alam_Ara"
+
+- problem: "Is Sudbury (Canada) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sudbury_Basin"
+
+- problem: "Has the South Island Kōkako been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/South_Island_k%C5%8Dkako"
+
+- problem: "Where was Tarshish, named in 2 Chr 9:21?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tarshish"
+
+- problem: "Does a black hole or a magnetic star power short gamma-ray bursts?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kilonova"
+    - "https://en.wikipedia.org/wiki/Magnetar"
+
+- problem: "Fundamental theorem of algebra"
+  read:
+    - "https://en.wikipedia.org/wiki/Fundamental_theorem_of_algebra"
+
+- problem: "Fermat's little theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Fermat's_little_theorem"
+
+- problem: "Mean value theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mean_value_theorem"
+
+- problem: "Vinogradov's least quadratic nonresidue conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Quadratic_residue"
+
+- problem: "Primes and perfect squares"
+  read:
+    - "https://en.wikipedia.org/wiki/Landau's_problems"
+
+- problem: "Fine structure of the hydrogen spectrum"
+  read:
+    - "https://en.wikipedia.org/wiki/Lamb_shift"
+    - "https://en.wikipedia.org/wiki/Fine_structure"
+
+- problem: "Accelerating expansion of the universe"
+  read:
+    - "https://en.wikipedia.org/wiki/Accelerating_expansion_of_the_universe"
+
+- problem: "Observation of gravitational waves"
+  read:
+    - "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+
+- problem: "Who wrote the Hypnerotomachia Poliphili, printed in Venice in 1499?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hypnerotomachia_Poliphili"
+
+- problem: "Are most glaciers growing?"
+  read:
+    - "https://en.wikipedia.org/wiki/Retreat_of_glaciers_since_1850"
+
+- problem: "Do reminders of religion make people honest because they feel watched by a god?"
+  read:
+    - "https://en.wikipedia.org/wiki/Priming_(psychology)"
+
+- problem: "Is Nördlinger Ries (Germany) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/N%C3%B6rdlinger_Ries"
+
+- problem: "Where was Ophir, named in 1 Kgs 9:28?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ophir"
+
+- problem: "Is any of Leonardo’s Battle of Anghiari left?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Battle_of_Anghiari_(Leonardo)"
+
+- problem: "Carmichael numbers with a fixed number of prime factors"
+  read:
+    - "https://en.wikipedia.org/wiki/Carmichael_number"
+
+- problem: "Preformationism"
+  read:
+    - "https://en.wikipedia.org/wiki/Preformationism"
+
+- problem: "CP violation"
+  read:
+    - "https://en.wikipedia.org/wiki/CP_violation"
+
+- problem: "Diffraction of electrons by crystals"
+  read:
+    - "https://en.wikipedia.org/wiki/Davisson%E2%80%93Germer_experiment"
+
+- problem: "High-energy neutrinos from space"
+  read:
+    - "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory"
+    - "https://en.wikipedia.org/wiki/TXS_0506%2B056"
+
+- problem: "Hokan language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Hokan_languages"
+
+- problem: "Has De Winton's Golden Mole been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/De_Winton's_golden_mole"
+
+- problem: "How and why do individuals change position in the dominance hierarchy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dominance_hierarchy"
+
+- problem: "How does hard carbon store sodium?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sodium-ion_battery"
+
+- problem: "Pioneer anomaly"
+  read:
+    - "https://en.wikipedia.org/wiki/Pioneer_anomaly"
+
+- problem: "Quasiperfect Numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Quasiperfect_number"
+
+- problem: "The Petersen colouring conjecture (Jaeger 1988)"
+  read:
+    - "https://en.wikipedia.org/wiki/Petersen_graph"
+
+- problem: "Eurasiatic language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Eurasiatic_languages"
+    - "https://en.wikipedia.org/wiki/Nostratic_languages"
+
+- problem: "Dené–Caucasian language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Den%C3%A9%E2%80%93Caucasian_languages"
+
+- problem: "Penutian language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Penutian_languages"
+
+- problem: "Why do we hear the whistle of a Tuvan throat singer as a separate note?"
+  read:
+    - "https://en.wikipedia.org/wiki/Overtone_singing"
+    - "https://en.wikipedia.org/wiki/Tuvan_throat_singing"
+
+- problem: "Do music lessons make people smarter, or do smarter people take music lessons?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mozart_effect"
+
+- problem: "Is there a copy of the film “London After Midnight” (1927)?"
+  read:
+    - "https://en.wikipedia.org/wiki/London_After_Midnight_(film)"
+
+- problem: "Did climate change make the rain of Typhoon Hagibis in Japan in 2019 more likely?"
+  read:
+    - "https://en.wikipedia.org/wiki/Typhoon_Hagibis"
+
+- problem: "When did the merged neutron stars of GW170817 collapse into a black hole?"
+  read:
+    - "https://en.wikipedia.org/wiki/GW170817"
+
+- problem: "Do electrons or the crystal lattice drive the change of vanadium dioxide from insulator to metal?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vanadium(IV)_oxide"
+
+- problem: "Who wrote the Pervigilium Veneris?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pervigilium_Veneris"
+
+- problem: "Is the Divje Babe flute a flute?"
+  read:
+    - "https://en.wikipedia.org/wiki/Divje_Babe_flute"
+
+- problem: "Corpuscular theory of light"
+  read:
+    - "https://en.wikipedia.org/wiki/Corpuscular_theory_of_light"
+
+- problem: "Caloric theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Caloric_theory"
+
+- problem: "Decimal Repunit Primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Repunit"
+
+- problem: "Binary pulsar"
+  read:
+    - "https://en.wikipedia.org/wiki/Hulse%E2%80%93Taylor_pulsar"
+
+- problem: "Transition states of chemical reactions"
+  read:
+    - "https://en.wikipedia.org/wiki/Femtochemistry"
+    - "https://en.wikipedia.org/wiki/Ahmed_Zewail"
+
+- problem: "DSA"
+  read:
+    - "https://en.wikipedia.org/wiki/Digital_Signature_Algorithm"
+
+- problem: "Do volcanoes emit more carbon dioxide than people?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbon_dioxide_in_the_atmosphere_of_Earth"
+    - "https://en.wikipedia.org/wiki/Volcanic_gas"
+
+- problem: "Did Neanderthals make music?"
+  read:
+    - "https://en.wikipedia.org/wiki/Divje_Babe_flute"
+    - "https://en.wikipedia.org/wiki/Neanderthal"
+
+- problem: "Is there a copy of the film “The Mountain Eagle” (1927)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Mountain_Eagle"
+
+- problem: "Has the Pondicherry Shark been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pondicherry_shark"
+
+- problem: "Where was Ai, named in Gen 12:8?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ai_(Canaan)"
+
+- problem: "Are the subtypes of type II supernovae different kinds or one range?"
+  read:
+    - "https://en.wikipedia.org/wiki/Type_II_supernova"
+
+- problem: "How do shear bands start in metallic glasses?"
+  read:
+    - "https://en.wikipedia.org/wiki/Amorphous_metal"
+
+- problem: "Prime number theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Prime_number_theorem"
+
+- problem: "Who wrote A Visit from St. Nicholas?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+
+- problem: "Where is SS Californian, lost in 1915?"
+  read:
+    - "https://en.wikipedia.org/wiki/SS_Californian"
+
+- problem: "Wringing of gauge blocks"
+  read:
+    - "https://en.wikipedia.org/wiki/Gauge_block"
+
+- problem: "Glueballs"
+  read:
+    - "https://en.wikipedia.org/wiki/Glueball"
+
+- problem: "Solar neutrino problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_neutrino_problem"
+
+- problem: "McDaniel's Theorem on Smith Numbers and the Smith Brothers Problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Smith_number"
+
+- problem: "Palindromic primes in base 10"
+  read:
+    - "https://en.wikipedia.org/wiki/Palindromic_prime"
+
+- problem: "Lemoine's conjectures and variants"
+  read:
+    - "https://en.wikipedia.org/wiki/%C3%89mile_Lemoine"
+
+- problem: "Normality of Irrational Algebraic Numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Normal_number"
+
+- problem: "Is Frisland, reported in 1558, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Frisland"
+
+- problem: "Asymptotic freedom"
+  read:
+    - "https://en.wikipedia.org/wiki/Asymptotic_freedom"
+
+- problem: "Can a disease alone wipe out a species?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chytridiomycosis"
+    - "https://en.wikipedia.org/wiki/Extinction"
+
+- problem: "Do windows that tint themselves cut the cooling a building needs?"
+  read:
+    - "https://en.wikipedia.org/wiki/Smart_glass"
+
+- problem: "Is there an electrically conductive layer at the bottom of the [Earth’s] mantle?"
+  read:
+    - "https://en.wikipedia.org/wiki/Core%E2%80%93mantle_boundary"
+
+- problem: "Rolle's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rolle's_theorem"
+
+- problem: "De Moivre's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/De_Moivre's_formula"
+
+- problem: "Solutions of a general cubic equation"
+  read:
+    - "https://en.wikipedia.org/wiki/Cubic_equation"
+
+- problem: "Did Albinoni write the Adagio in G minor?"
+  read:
+    - "https://en.wikipedia.org/wiki/Adagio_in_G_minor"
+
+- problem: "Awari: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Oware"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Diffraction of X-rays by crystals"
+  read:
+    - "https://en.wikipedia.org/wiki/X-ray_diffraction"
+    - "https://en.wikipedia.org/wiki/Max_von_Laue"
+
+- problem: "Shell structure of nuclei"
+  read:
+    - "https://en.wikipedia.org/wiki/Nuclear_shell_model"
+
+- problem: "Conductive polymers"
+  read:
+    - "https://en.wikipedia.org/wiki/Conductive_polymer"
+    - "https://en.wikipedia.org/wiki/Polyacetylene"
+
+- problem: "If the walls of Jericho fell, what brought them down?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fall_of_Jericho"
+    - "https://en.wikipedia.org/wiki/Jericho"
+
+- problem: "Did climate change make the 40°C day of July 2022 in the United Kingdom more likely?"
+  read:
+    - "https://en.wikipedia.org/wiki/2022_European_heatwaves"
+
+- problem: "How do intermediate-mass black holes form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Intermediate-mass_black_hole"
+
+- problem: "Is life based on fluorine chemistry possible?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hypothetical_types_of_biochemistry"
+
+- problem: "How does the thick haze of Titan form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Atmosphere_of_Titan"
+
+- problem: "Chinese remainder theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Chinese_remainder_theorem"
+
+- problem: "Thales's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Thales's_theorem"
+
+- problem: "Infinite monkey theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Infinite_monkey_theorem"
+
+- problem: "Does the music of “Dafne”, the first opera, survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dafne"
+
+- problem: "Should you take one box or two in Newcomb’s problem?"
+  read:
+    - "https://en.wikipedia.org/wiki/Newcomb's_problem"
+
+- problem: "Cold spot in the microwave background"
+  read:
+    - "https://en.wikipedia.org/wiki/CMB_cold_spot"
+
+- problem: "Is the Book of Veles an ancient Slavic text?"
+  read:
+    - "https://en.wikipedia.org/wiki/Book_of_Veles"
+
+- problem: "Who wrote the Little Iliad?"
+  read:
+    - "https://en.wikipedia.org/wiki/Little_Iliad"
+
+- problem: "Superfluid transition of helium"
+  read:
+    - "https://en.wikipedia.org/wiki/Lambda_point"
+
+- problem: "Wilson primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Wilson_prime"
+
+- problem: "Kepler conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Kepler_conjecture"
+
+- problem: "Is Antillia really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antillia"
+
+- problem: "Statistical meaning of the wavefunction"
+  read:
+    - "https://en.wikipedia.org/wiki/Born_rule"
+
+- problem: "Do two mechanisms work together when hydrogen makes steel brittle?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hydrogen_embrittlement"
+
+- problem: "How will climate variability and water limitations hinder carbon sequestration efforts?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbon_sequestration"
+
+- problem: "How can ultra-intense beams be used to ignite fusion reactions in hydrogen fuel?"
+  read:
+    - "https://en.wikipedia.org/wiki/Inertial_confinement_fusion"
+
+- problem: "Green's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Green's_theorem"
+
+- problem: "Can we be free if God already knows what we will do?"
+  read:
+    - "https://en.wikipedia.org/wiki/Argument_from_free_will"
+
+- problem: "What was the Book of Jasher that the Bible names?"
+  read:
+    - "https://en.wikipedia.org/wiki/Book_of_Jasher_(biblical_book)"
+
+- problem: "Did Mozart write the Symphony No. 3?"
+  read:
+    - "https://en.wikipedia.org/wiki/Symphony_No._3_(Mozart)"
+
+- problem: "Who composed the Symphony No. 2 that has Mozart’s name?"
+  read:
+    - "https://en.wikipedia.org/wiki/Symphony_No._2_(Mozart)"
+
+- problem: "Who wrote the Easter hymn Victimae paschali laudes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Victimae_paschali_laudes"
+
+- problem: "Where is the Heirloom Seal of the Realm?"
+  read:
+    - "https://en.wikipedia.org/wiki/Heirloom_Seal_of_the_Realm"
+
+- problem: "Strange matter"
+  read:
+    - "https://en.wikipedia.org/wiki/Strange_matter"
+
+- problem: "Decipherment of Tangut script"
+  read:
+    - "https://en.wikipedia.org/wiki/Tangut_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "How many guests make sure that 3 all know each other or 3 are all strangers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ramsey's_theorem"
+
+- problem: "How many guests make sure that 6 all know each other or 6 are all strangers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ramsey's_theorem"
+
+- problem: "How many guests make sure that 4 all know each other or 4 are all strangers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ramsey's_theorem"
+
+- problem: "How many guests make sure that 5 all know each other or 5 are all strangers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ramsey's_theorem"
+
+- problem: "Parity violation"
+  read:
+    - "https://en.wikipedia.org/wiki/Wu_experiment"
+    - "https://en.wikipedia.org/wiki/Parity_(physics)"
+
+- problem: "Is there a copy of the film “Saved from the Titanic” (1912)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Saved_from_the_Titanic"
+
+- problem: "Is there a copy of the film “Sherlock Holmes” (1916)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sherlock_Holmes_(1916_film)"
+
+- problem: "Did climate change make the fire weather in Québec, Canada, in 2023 more likely?"
+  read:
+    - "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+
+- problem: "Ceva's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Ceva's_theorem"
+
+- problem: "Central limit theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Central_limit_theorem"
+
+- problem: "Ptolemy's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Ptolemy's_theorem"
+
+- problem: "Menelaus's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Menelaus's_theorem"
+
+- problem: "What became of Leonardo’s Leda and the Swan?"
+  read:
+    - "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)"
+
+- problem: "Is didymium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Didymium"
+
+- problem: "Przybylski’s Star"
+  read:
+    - "https://en.wikipedia.org/wiki/Przybylski's_Star"
+
+- problem: "Who wrote the Lancelot-Grail Cycle?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lancelot-Grail_Cycle"
+
+- problem: "Where is the Surcouf, lost in 1942?"
+  read:
+    - "https://en.wikipedia.org/wiki/French_submarine_Surcouf"
+
+- problem: "L versus NL"
+  read:
+    - "https://en.wikipedia.org/wiki/NL_(complexity)"
+
+- problem: "Woodall Primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Woodall_number"
+
+- problem: "Untouchable Numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Untouchable_number"
+
+- problem: "Sierpiński's 5/n Egyptian Fraction Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Straus_conjecture"
+
+- problem: "Infinite Regular Primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Regular_prime"
+
+- problem: "Lander, Parkin, and Selfridge Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Lander"
+
+- problem: "Is Bermeja, reported in 1539, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bermeja"
+
+- problem: "Is Maria Theresa Reef, reported in 1843, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Maria_Theresa_Reef"
+
+- problem: "Theory of phase transitions"
+  read:
+    - "https://en.wikipedia.org/wiki/Critical_phenomena"
+    - "https://en.wikipedia.org/wiki/Renormalization_group"
+
+- problem: "Black holes follow from general relativity"
+  read:
+    - "https://en.wikipedia.org/wiki/Penrose%E2%80%93Hawking_singularity_theorems"
+    - "https://en.wikipedia.org/wiki/Black_hole"
+
+- problem: "Splitting nuclei with accelerated particles"
+  read:
+    - "https://en.wikipedia.org/wiki/Cockcroft%E2%80%93Walton_generator"
+    - "https://en.wikipedia.org/wiki/John_Cockcroft"
+
+- problem: "Has anyone found a piece of the Moon’s mantle?"
+  read:
+    - "https://en.wikipedia.org/wiki/Internal_structure_of_the_Moon"
+
+- problem: "Are carbon-based hosts the best way to hold sulfur in lithium-sulfur batteries that are made at scale?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lithium%E2%80%93sulfur_battery"
+
+- problem: "Thévenin's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Th%C3%A9venin's_theorem"
+
+- problem: "Vieta's formulas"
+  read:
+    - "https://en.wikipedia.org/wiki/Vieta's_formulas"
+
+- problem: "Cantor's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cantor's_theorem"
+
+- problem: "Intermediate value theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Intermediate_value_theorem"
+
+- problem: "Wilson's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Wilson's_theorem"
+
+- problem: "Can a scientific theory be tested on its own?"
+  read:
+    - "https://en.wikipedia.org/wiki/Duhem%E2%80%93Quine_thesis"
+
+- problem: "Did Euripides write the play Rhesus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rhesus_(play)"
+
+- problem: "Is the papyrus called the Gospel of Jesus’ Wife ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gospel_of_Jesus'_Wife"
+
+- problem: "Is the Cardiff Giant a man turned to stone?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cardiff_Giant"
+
+- problem: "Did Virgil write the poems of the Appendix Vergiliana?"
+  read:
+    - "https://en.wikipedia.org/wiki/Appendix_Vergiliana"
+
+- problem: "Axis of evil in the cosmic microwave background"
+  read:
+    - "https://en.wikipedia.org/wiki/Axis_of_evil_(cosmology)"
+
+- problem: "Byblos syllabary"
+  read:
+    - "https://en.wikipedia.org/wiki/Byblos_syllabary"
+
+- problem: "Singapore Stone"
+  read:
+    - "https://en.wikipedia.org/wiki/Singapore_Stone"
+
+- problem: "Non-Power-of-2 Almost Perfect Numbers Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Almost_perfect_number"
+
+- problem: "Is New South Greenland, reported in 1823, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/New_South_Greenland"
+
+- problem: "Disorder and fluctuations"
+  read:
+    - "https://en.wikipedia.org/wiki/Spin_glass"
+    - "https://en.wikipedia.org/wiki/Replica_trick"
+
+- problem: "Origin of broken symmetry and three quark families"
+  read:
+    - "https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix"
+
+- problem: "Reciprocal relations"
+  read:
+    - "https://en.wikipedia.org/wiki/Onsager_reciprocal_relations"
+
+- problem: "Can experts tell who wrote a text by the handwriting?"
+  read:
+    - "https://en.wikipedia.org/wiki/Questioned_document_examination"
+
+- problem: "Can ship hulls be kept clean without toxic tin?"
+  read:
+    - "https://en.wikipedia.org/wiki/Biofouling"
+    - "https://en.wikipedia.org/wiki/Tributyltin"
+
+- problem: "Is Silverpit (Atlantic Ocean) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Silverpit_crater"
+
+- problem: "Was there gene flow from modern humans into Neanderthals?"
+  read:
+    - "https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans"
+
+- problem: "Are there cases where strange metal behavior is not associated with a [quantum critical point]?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fermi_liquid_theory"
+
+- problem: "Noether's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Noether's_theorem"
+
+- problem: "Bolzano–Weierstrass theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Bolzano%E2%80%93Weierstrass_theorem"
+
+- problem: "Divergence theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Divergence_theorem"
+
+- problem: "Intercept theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Intercept_theorem"
+
+- problem: "Does the music of Monteverdi’s opera “L’Arianna” survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/L'Arianna"
+
+- problem: "Is nebulium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nebulium"
+
+- problem: "Where is ORP Orzeł, lost in 1940?"
+  read:
+    - "https://en.wikipedia.org/wiki/ORP_Orze%C5%82_(1938)"
+
+- problem: "Who wrote The Book of Abramelin?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Book_of_Abramelin"
+
+- problem: "Fanorona: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Fanorona"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Tychonic system"
+  read:
+    - "https://en.wikipedia.org/wiki/Tychonic_system"
+
+- problem: "Classification of elementary particles"
+  read:
+    - "https://en.wikipedia.org/wiki/Eightfold_way_(physics)"
+
+- problem: "Are two carbon atoms on their own held together mainly by pi bonds?"
+  read:
+    - "https://en.wikipedia.org/wiki/Diatomic_carbon"
+
+- problem: "Does positive feedback mean that warming will run away?"
+  read:
+    - "https://en.wikipedia.org/wiki/Climate_change_feedbacks"
+
+- problem: "When do parts add up to a whole?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mereology"
+
+- problem: "Is there a copy of the film “4 Devils” (1928)?"
+  read:
+    - "https://en.wikipedia.org/wiki/4_Devils"
+
+- problem: "Is there a copy of the film “Sherlock Holmes” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sherlock_Holmes_(1922_film)"
+
+- problem: "Just how does a star like the Sun build its magnetic field?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_dynamo"
+
+- problem: "Bell's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Bell's_theorem"
+
+- problem: "Norton's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Norton's_theorem"
+
+- problem: "Bertrand's postulate"
+  read:
+    - "https://en.wikipedia.org/wiki/Bertrand's_postulate"
+
+- problem: "Euclid's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Euclid's_theorem"
+
+- problem: "Lagrange's theorem (group theory)"
+  read:
+    - "https://en.wikipedia.org/wiki/Lagrange's_theorem_(group_theory)"
+
+- problem: "Did Saint Paul and the philosopher Seneca write to each other?"
+  read:
+    - "https://en.wikipedia.org/wiki/Correspondence_of_Paul_and_Seneca"
+
+- problem: "Is the Oera Linda Book an ancient Frisian chronicle?"
+  read:
+    - "https://en.wikipedia.org/wiki/Oera_Linda_Book"
+
+- problem: "How can you know that you are not dreaming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dream_argument"
+
+- problem: "Where is Raphael’s Portrait of a Young Man?"
+  read:
+    - "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+
+- problem: "Where is SS Baychimo, lost in 1969?"
+  read:
+    - "https://en.wikipedia.org/wiki/SS_Baychimo"
+
+- problem: "Who wrote the Hellenica Oxyrhynchia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hellenica_Oxyrhynchia"
+
+- problem: "Are the Acámbaro figures ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ac%C3%A1mbaro_figures"
+
+- problem: "Isthmian script"
+  read:
+    - "https://en.wikipedia.org/wiki/Isthmian_script"
+
+- problem: "Ultraluminous X-ray sources"
+  read:
+    - "https://en.wikipedia.org/wiki/Ultraluminous_X-ray_source"
+
+- problem: "Metal whiskers"
+  read:
+    - "https://en.wikipedia.org/wiki/Whisker_(metallurgy)"
+
+- problem: "L game: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/L_game"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Losing chess: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Losing_chess"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Mountains of Kong"
+  read:
+    - "https://en.wikipedia.org/wiki/Mountains_of_Kong"
+
+- problem: "Polywater"
+  read:
+    - "https://en.wikipedia.org/wiki/Polywater"
+
+- problem: "Decipherment of Lycian alphabet"
+  read:
+    - "https://en.wikipedia.org/wiki/Lycian_alphabet"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Wieferich primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Wieferich_prime"
+
+- problem: "Keith numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Keith_number"
+
+- problem: "Did a Roman official describe what Jesus looked like?"
+  read:
+    - "https://en.wikipedia.org/wiki/Letter_of_Lentulus"
+
+- problem: "Magnetic moment of the electron"
+  read:
+    - "https://en.wikipedia.org/wiki/Anomalous_magnetic_dipole_moment"
+
+- problem: "Are the oceans cooling?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ocean_heat_content"
+
+- problem: "Why does the music of different societies have so much in common?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cultural_universal"
+
+- problem: "Does film that reflects the sun save energy in hot climates?"
+  read:
+    - "https://en.wikipedia.org/wiki/Window_film"
+
+- problem: "Is there a copy of the film “The Great Gatsby” (1926)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Great_Gatsby_(1926_film)"
+
+- problem: "Has Miss Waldron’s Red Colobus been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Miss_Waldron's_red_colobus"
+
+- problem: "Nyquist–Shannon sampling theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem"
+
+- problem: "Basel problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Basel_problem"
+
+- problem: "Squeeze theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Squeeze_theorem"
+
+- problem: "Solutions to Pell's equation"
+  read:
+    - "https://en.wikipedia.org/wiki/Pell's_equation"
+
+- problem: "Parallel axis theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Parallel_axis_theorem"
+
+- problem: "Stewart's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Stewart's_theorem"
+
+- problem: "Solutions of a general quartic equation"
+  read:
+    - "https://en.wikipedia.org/wiki/Quartic_equation"
+
+- problem: "Taylor's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Taylor's_theorem"
+
+- problem: "How can we know that other people have minds?"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_other_minds"
+
+- problem: "Does any copy of the Pinakes, the catalog of the Library of Alexandria, survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pinakes"
+
+- problem: "Where is SS Naronic, lost in 1893?"
+  read:
+    - "https://en.wikipedia.org/wiki/SS_Naronic"
+
+- problem: "PH versus PSPACE"
+  read:
+    - "https://en.wikipedia.org/wiki/Polynomial_hierarchy"
+
+- problem: "Koide formula"
+  read:
+    - "https://en.wikipedia.org/wiki/Koide_formula"
+
+- problem: "English draughts (checkers): who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/English_draughts"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Kalah: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Kalah"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Pentago: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Pentago"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Geometrization conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Geometrization_conjecture"
+
+- problem: "Is Saint Brendan's Island, reported in 512, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Saint_Brendan's_Island"
+
+- problem: "Has Arctic sea ice been this small before in the past few thousand years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Arctic_sea_ice_decline"
+
+- problem: "Does heat from inside the Earth warm the climate?"
+  read:
+    - "https://en.wikipedia.org/wiki/Earth's_internal_heat_budget"
+
+- problem: "Which animals have feelings that they are aware of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Emotion_in_animals"
+    - "https://en.wikipedia.org/wiki/Animal_consciousness"
+
+- problem: "Do experts read bloodstain patterns correctly?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bloodstain_pattern_analysis"
+
+- problem: "Why do some stars torn apart by black holes flare in radio years later?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tidal_disruption_event"
+
+- problem: "Apollonius's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Apollonius's_theorem"
+
+- problem: "Viviani's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Viviani's_theorem"
+
+- problem: "Extreme value theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Extreme_value_theorem"
+
+- problem: "Who composed the Toy Symphony?"
+  read:
+    - "https://en.wikipedia.org/wiki/Toy_Symphony"
+
+- problem: "Did Mozart write the Symphony No. 37?"
+  read:
+    - "https://en.wikipedia.org/wiki/Symphony_No._37_(Mozart)"
+
+- problem: "Is coronium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Coronium"
+
+- problem: "Where is Nelson’s Chelengk?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chelengk"
+
+- problem: "Who wrote Pangur Bán, the Irish poem about a cat?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pangur_B%C3%A1n"
+
+- problem: "Did Abraham Lincoln write the Bixby letter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bixby_letter"
+
+- problem: "Who composed Sumer is icumen in?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sumer_is_icumen_in"
+
+- problem: "Where is the Hans Hedtoft, lost in 1959?"
+  read:
+    - "https://en.wikipedia.org/wiki/MS_Hans_Hedtoft"
+
+- problem: "Hilbert’s tenth problem over the rational numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_tenth_problem"
+
+- problem: "Francevillian fossils"
+  read:
+    - "https://en.wikipedia.org/wiki/Francevillian_biota"
+
+- problem: "Abiogenic petroleum origin"
+  read:
+    - "https://en.wikipedia.org/wiki/Abiogenic_petroleum_origin"
+
+- problem: "Weil conjectures"
+  read:
+    - "https://en.wikipedia.org/wiki/Weil_conjectures"
+
+- problem: "Erdős Problem 233"
+  read:
+    - "https://en.wikipedia.org/wiki/Cram%C3%A9r's_conjecture"
+
+- problem: "Is Buss Island, reported in 1578, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Buss_Island"
+
+- problem: "Are the Aurora Islands, reported in 1762, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Aurora_Islands"
+
+- problem: "Fractional quantum Hall effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Fractional_quantum_Hall_effect"
+
+- problem: "Detection of the neutrino"
+  read:
+    - "https://en.wikipedia.org/wiki/Cowan%E2%80%93Reines_neutrino_experiment"
+
+- problem: "Fission of heavy nuclei"
+  read:
+    - "https://en.wikipedia.org/wiki/Discovery_of_nuclear_fission"
+    - "https://en.wikipedia.org/wiki/Nuclear_fission"
+
+- problem: "Uralo-Siberian language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Uralo-Siberian_languages"
+
+- problem: "Borean language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Borean_languages"
+
+- problem: "Japhetic language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Japhetites"
+    - "https://en.wikipedia.org/wiki/Japhetic_theory"
+
+- problem: "Did global warming stop in 1998?"
+  read:
+    - "https://en.wikipedia.org/wiki/Global_warming_hiatus"
+
+- problem: "Napoleon's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Napoleon's_theorem"
+
+- problem: "Pascal's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pascal's_theorem"
+
+- problem: "Cayley–Hamilton theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cayley%E2%80%93Hamilton_theorem"
+
+- problem: "Virial theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Virial_theorem"
+
+- problem: "Classification of finite simple groups"
+  read:
+    - "https://en.wikipedia.org/wiki/Classification_of_finite_simple_groups"
+
+- problem: "Pick's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pick's_theorem"
+
+- problem: "Did an ancient Greek woman write the Songs of Bilitis?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Songs_of_Bilitis"
+
+- problem: "What became of Michelangelo’s Leda and the Swan?"
+  read:
+    - "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Michelangelo)"
+
+- problem: "Did Handel and J. C. Bach write the viola concertos published by Henri Casadesus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Henri_Casadesus"
+
+- problem: "Did Rembrandt paint The Polish Rider?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Polish_Rider"
+
+- problem: "Where is SS Waratah, lost in 1909?"
+  read:
+    - "https://en.wikipedia.org/wiki/SS_Waratah"
+
+- problem: "Where is SY Aurora, lost in 1918?"
+  read:
+    - "https://en.wikipedia.org/wiki/SY_Aurora"
+
+- problem: "Who wrote the Letters of a Portuguese Nun?"
+  read:
+    - "https://en.wikipedia.org/wiki/Letters_of_a_Portuguese_Nun"
+
+- problem: "Death of Alexander the Great"
+  read:
+    - "https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great"
+
+- problem: "Smale's fourteenth problem: the Lorenz attractor"
+  read:
+    - "https://en.wikipedia.org/wiki/Smale's_problems"
+
+- problem: "Smale's seventeenth problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Smale's_problems"
+
+- problem: "Smale's eleventh problem: real one-dimensional dynamics"
+  read:
+    - "https://en.wikipedia.org/wiki/Smale's_problems"
+
+- problem: "Pólya conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/P%C3%B3lya_conjecture"
+
+- problem: "The Shub–Smale τ-conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Smale's_problems"
+
+- problem: "Prime Triplet Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Prime_triplet"
+
+- problem: "Mills' Theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mills'_constant"
+
+- problem: "Euclid Numbers conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Euclid_number"
+
+- problem: "Betrothed numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Betrothed_numbers"
+
+- problem: "Is Dougherty Island, reported in 1841, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dougherty_Island"
+
+- problem: "Is Pepys Island, reported in 1683, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pepys_Island"
+
+- problem: "Theory of electron transfer"
+  read:
+    - "https://en.wikipedia.org/wiki/Marcus_theory"
+
+- problem: "Indo-Pacific language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Indo-Pacific_languages"
+
+- problem: "Elamo-Dravidian language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Elamo-Dravidian_languages"
+
+- problem: "Austro-Tai language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Austro-Tai_languages"
+
+- problem: "Can people spot a lie from how a person behaves?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lie_detection"
+
+- problem: "Can marks on DNA show how old an unknown person is?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epigenetic_clock"
+
+- problem: "Can a foam put out burning fuel without fluorinated chemicals?"
+  read:
+    - "https://en.wikipedia.org/wiki/Firefighting_foam"
+
+- problem: "Arrow's impossibility theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem"
+
+- problem: "Equipartition theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Equipartition_theorem"
+
+- problem: "Abel's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Abel's_theorem"
+
+- problem: "Lagrange's four-square theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lagrange's_four-square_theorem"
+
+- problem: "Desargues's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Desargues's_theorem"
+
+- problem: "Banach fixed-point theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Banach_fixed-point_theorem"
+
+- problem: "Morley's trisector theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Morley's_trisector_theorem"
+
+- problem: "Where is Franz Marc’s Tower of Blue Horses?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Tower_of_Blue_Horses"
+
+- problem: "Does the lost music of “Thespis”, the first work of Gilbert and Sullivan, survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thespis_(opera)"
+
+- problem: "Did Bach write the famous Minuet in G major?"
+  read:
+    - "https://en.wikipedia.org/wiki/Minuets_in_G_major_and_G_minor"
+
+- problem: "Do we find less pleasure when we look for it?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paradox_of_hedonism"
+
+- problem: "iPTF14hls"
+  read:
+    - "https://en.wikipedia.org/wiki/IPTF14hls"
+
+- problem: "Who wrote the Greek epic Epigoni?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epigoni_(epic)"
+
+- problem: "Where is Mussolini’s Sword of Islam?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sword_of_Islam_(Mussolini)"
+
+- problem: "Is the mummy called the Persian Princess ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Persian_Princess"
+
+- problem: "Where is The Just Judges, the stolen panel of the Ghent Altarpiece?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Just_Judges"
+
+- problem: "Is the Tiara of Saitaferne ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tiara_of_Saitaferne"
+
+- problem: "Problem of time"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_time"
+
+- problem: "Star jelly"
+  read:
+    - "https://en.wikipedia.org/wiki/Star_jelly"
+
+- problem: "Decipherment of Palmyrene alphabet"
+  read:
+    - "https://en.wikipedia.org/wiki/Palmyrene_alphabet"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Decipherment of Hittite cuneiform"
+  read:
+    - "https://en.wikipedia.org/wiki/Hittite_cuneiform"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Fortune's Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Fortunate_number"
+
+- problem: "Is Jesus buried in a village in Japan?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kirisuto_no_Haka"
+
+- problem: "Is Rupes Nigra really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rupes_Nigra"
+
+- problem: "Is Ernest Legouve Reef, reported in 1902, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ernest_Legouve_Reef"
+
+- problem: "Violation of Bell inequalities"
+  read:
+    - "https://en.wikipedia.org/wiki/Bell_test"
+
+- problem: "Where was the Red Sea, named in Ex 13:18?"
+  read:
+    - "https://en.wikipedia.org/wiki/Yam_Suph"
+
+- problem: "Hahn–Banach theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hahn%E2%80%93Banach_theorem"
+
+- problem: "Angle bisector theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Angle_bisector_theorem"
+
+- problem: "Rouché–Capelli theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rouch%C3%A9%E2%80%93Capelli_theorem"
+
+- problem: "Jordan curve theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Jordan_curve_theorem"
+
+- problem: "Rational root theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rational_root_theorem"
+
+- problem: "Residue theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Residue_theorem"
+
+- problem: "Butterfly theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Butterfly_theorem"
+
+- problem: "Heine–Borel theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Heine%E2%80%93Borel_theorem"
+
+- problem: "CAP theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/CAP_theorem"
+
+- problem: "Sylow theorems"
+  read:
+    - "https://en.wikipedia.org/wiki/Sylow_theorems"
+
+- problem: "Abel–Ruffini theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Abel%E2%80%93Ruffini_theorem"
+
+- problem: "Can words made for our world describe God?"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_religious_language"
+
+- problem: "Is “Go Ask Alice” the diary of a real girl?"
+  read:
+    - "https://en.wikipedia.org/wiki/Go_Ask_Alice"
+
+- problem: "Did a Samoan chief give the speeches in “The Papalagi”?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Papalagi"
+
+- problem: "Did Bach leave an aria that nobody knew of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Alles_mit_Gott_und_nichts_ohn'_ihn,_BWV_1127"
+
+- problem: "Odd radio circles"
+  read:
+    - "https://en.wikipedia.org/wiki/Odd_radio_circle"
+
+- problem: "Where is the København, lost in 1928?"
+  read:
+    - "https://en.wikipedia.org/wiki/K%C3%B8benhavn_(ship)"
+
+- problem: "Where is the Spray, lost in 1909?"
+  read:
+    - "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)"
+
+- problem: "Maharajah and the Sepoys: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Maharajah_and_the_Sepoys"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Flood geology"
+  read:
+    - "https://en.wikipedia.org/wiki/Flood_geology"
+
+- problem: "Corpuscularianism"
+  read:
+    - "https://en.wikipedia.org/wiki/Corpuscularianism"
+
+- problem: "Decipherment of Safaitic"
+  read:
+    - "https://en.wikipedia.org/wiki/Safaitic"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Mertens conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Mertens_conjecture"
+
+- problem: "Rowland's GCD prime-generating recurrence"
+  read:
+    - "https://en.wikipedia.org/wiki/Formula_for_primes"
+
+- problem: "Idoneal numbers completeness conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Idoneal_number"
+
+- problem: "Elliott–Halberstam conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Elliott%E2%80%93Halberstam_conjecture"
+
+- problem: "Did the Freemasons have a secret order that took commands from demons?"
+  read:
+    - "https://en.wikipedia.org/wiki/Taxil_hoax"
+
+- problem: "Is Thompson Island, reported in 1825, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thompson_Island_(South_Atlantic)"
+
+- problem: "Are the Nimrod Islands, reported in 1828, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nimrod_Islands"
+
+- problem: "Who was Junius, the writer who attacked the British government from 1769?"
+  read:
+    - "https://en.wikipedia.org/wiki/Junius_(writer)"
+    - "https://en.wikipedia.org/wiki/Identity_of_Junius"
+
+- problem: "Alarodian language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Alarodian_languages"
+
+- problem: "Quechumaran language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Quechumaran_languages"
+
+- problem: "Why do the molecules of life on Earth come in only one mirror image?"
+  read:
+    - "https://en.wikipedia.org/wiki/Homochirality"
+
+- problem: "How exactly is responsibility handled differently with robots than humans?"
+  read:
+    - "https://en.wikipedia.org/wiki/Machine_ethics"
+
+- problem: "Euler's theorem in geometry"
+  read:
+    - "https://en.wikipedia.org/wiki/Euler's_theorem_in_geometry"
+
+- problem: "Liouville's theorem (complex analysis)"
+  read:
+    - "https://en.wikipedia.org/wiki/Liouville's_theorem_(complex_analysis)"
+
+- problem: "Descartes's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Descartes's_theorem"
+
+- problem: "Multinomial theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Multinomial_theorem"
+
+- problem: "Pappus's hexagon theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pappus's_hexagon_theorem"
+
+- problem: "Baire category theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Baire_category_theorem"
+
+- problem: "Brouwer fixed-point theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Brouwer_fixed-point_theorem"
+
+- problem: "Brahmagupta theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Brahmagupta_theorem"
+
+- problem: "Dirichlet's theorem on arithmetic progressions"
+  read:
+    - "https://en.wikipedia.org/wiki/Dirichlet's_theorem_on_arithmetic_progressions"
+
+- problem: "Hairy ball theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hairy_ball_theorem"
+
+- problem: "Pappus's centroid theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pappus's_centroid_theorem"
+
+- problem: "Atiyah–Singer index theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem"
+
+- problem: "Fermat's theorem on sums of two squares"
+  read:
+    - "https://en.wikipedia.org/wiki/Fermat's_theorem_on_sums_of_two_squares"
+
+- problem: "How does a mind know what an action leaves unchanged?"
+  read:
+    - "https://en.wikipedia.org/wiki/Frame_problem"
+
+- problem: "What was the Book of the Wars of the Lord, which the Bible quotes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Book_of_the_Wars_of_the_Lord"
+
+- problem: "What became of Leonardo’s Medusa?"
+  read:
+    - "https://en.wikipedia.org/wiki/Medusa_(Leonardo)"
+
+- problem: "Who composed the St Luke Passion that was once given to Bach?"
+  read:
+    - "https://en.wikipedia.org/wiki/St_Luke_Passion,_BWV_246"
+
+- problem: "Who composed the Spanish Romance for guitar?"
+  read:
+    - "https://en.wikipedia.org/wiki/Romance_(guitar_piece)"
+
+- problem: "Which patterns of the past may we expect to go on?"
+  read:
+    - "https://en.wikipedia.org/wiki/New_riddle_of_induction"
+
+- problem: "HD 139139"
+  read:
+    - "https://en.wikipedia.org/wiki/HD_139139"
+
+- problem: "Are Beringer’s stones real fossils?"
+  read:
+    - "https://en.wikipedia.org/wiki/Beringer's_Lying_Stones"
+
+- problem: "Is the tomb found near Anyang that of Cao Cao?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cao_Cao_Mausoleum"
+
+- problem: "Where is the Great Bell of Dhammazedi?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_Bell_of_Dhammazedi"
+
+- problem: "Where is the Revenge, lost in 1591?"
+  read:
+    - "https://en.wikipedia.org/wiki/English_ship_Revenge_(1577)"
+
+- problem: "Black hole firewalls"
+  read:
+    - "https://en.wikipedia.org/wiki/Firewall_(physics)"
+
+- problem: "Emitter theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Emission_theory_(relativity)"
+
+- problem: "Decipherment of Northeastern Iberian script"
+  read:
+    - "https://en.wikipedia.org/wiki/Northeastern_Iberian_script"
+    - "https://en.wikipedia.org/wiki/Decipherment"
+
+- problem: "Wolstenholme Prime"
+  read:
+    - "https://en.wikipedia.org/wiki/Wolstenholme_prime"
+
+- problem: "Infinitude of Wall–Sun–Sun primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Wall%E2%80%93Sun%E2%80%93Sun_prime"
+
+- problem: "Solitary Numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Solitary_number"
+
+- problem: "Ruth–Aaron pairs"
+  read:
+    - "https://en.wikipedia.org/wiki/Ruth%E2%80%93Aaron_pair"
+
+- problem: "Hyperperfect numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Hyperperfect_number"
+
+- problem: "Erdős Problem 141"
+  read:
+    - "https://en.wikipedia.org/wiki/Primes_in_arithmetic_progression"
+
+- problem: "Is the Isle of Demons, reported in 1508, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Isle_of_Demons"
+
+- problem: "Does iodine sit inside the starch helix when it turns blue?"
+  read:
+    - "https://en.wikipedia.org/wiki/Iodine%E2%80%93starch_test"
+
+- problem: "Did cells with a nucleus arise when one microbe came to live in another?"
+  read:
+    - "https://en.wikipedia.org/wiki/Eukaryogenesis"
+    - "https://en.wikipedia.org/wiki/Symbiogenesis"
+
+- problem: "ML-KEM-768"
+  read:
+    - "https://en.wikipedia.org/wiki/ML-KEM"
+    - "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+
+- problem: "Who wrote the Rhetoric to Alexander?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rhetoric_to_Alexander"
+
+- problem: "Is there a copy of the film “Humor Risk” (1921)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Humor_Risk"
+
+- problem: "Is there a copy of the film “Arirang” (1926)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Arirang_(1926_film)"
+
+- problem: "Is there a copy of the film “The Burning of the Red Lotus Temple” (1928)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Burning_of_the_Red_Lotus_Temple"
+
+- problem: "Is there a copy of the film “The King Kong That Appeared in Edo” (1938)?"
+  read:
+    - "https://en.wikipedia.org/wiki/King_Kong_Appears_in_Edo"
+
+- problem: "Has the Fernandina Galápagos Tortoise been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fernandina_Island_Gal%C3%A1pagos_tortoise"
+
+- problem: "What physical conditions favor aseismic slip or creep (“slow earthquakes”) on active faults?"
+  read:
+    - "https://en.wikipedia.org/wiki/Slow_earthquake"
+
+- problem: "Liouville's theorem (Hamiltonian)"
+  read:
+    - "https://en.wikipedia.org/wiki/Liouville's_theorem_(Hamiltonian)"
+
+- problem: "Carnot's theorem (thermodynamics)"
+  read:
+    - "https://en.wikipedia.org/wiki/Carnot's_theorem_(thermodynamics)"
+
+- problem: "Well-ordering theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Well-ordering_theorem"
+
+- problem: "Borsuk–Ulam theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Borsuk%E2%80%93Ulam_theorem"
+
+- problem: "Varignon's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Varignon's_theorem"
+
+- problem: "Brianchon's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Brianchon's_theorem"
+
+- problem: "Cayley's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cayley's_theorem"
+
+- problem: "Inverse function theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Inverse_function_theorem"
+
+- problem: "Poynting's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Poynting's_theorem"
+
+- problem: "Clausius theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Clausius_theorem"
+
+- problem: "Spin–statistics theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Spin%E2%80%93statistics_theorem"
+
+- problem: "Pitot theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pitot_theorem"
+
+- problem: "Stolz–Cesàro theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Stolz%E2%80%93Ces%C3%A0ro_theorem"
+
+- problem: "Lindemann–Weierstrass theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lindemann%E2%80%93Weierstrass_theorem"
+
+- problem: "Cauchy–Hadamard theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Hadamard_theorem"
+
+- problem: "Implicit function theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Implicit_function_theorem"
+
+- problem: "Casey's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Casey's_theorem"
+
+- problem: "Gauss–Markov theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Gauss%E2%80%93Markov_theorem"
+
+- problem: "Sylvester's law of inertia"
+  read:
+    - "https://en.wikipedia.org/wiki/Sylvester's_law_of_inertia"
+
+- problem: "Open mapping theorem (functional analysis)"
+  read:
+    - "https://en.wikipedia.org/wiki/Open_mapping_theorem_(functional_analysis)"
+
+- problem: "Ramsey's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Ramsey's_theorem"
+
+- problem: "Bézout's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/B%C3%A9zout's_theorem"
+
+- problem: "Riesz representation theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Riesz_representation_theorem"
+
+- problem: "Geometric mean theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Geometric_mean_theorem"
+
+- problem: "Heine–Cantor theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Heine%E2%80%93Cantor_theorem"
+
+- problem: "Is a huge population with lives barely worth living better than a small happy one?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mere_addition_paradox"
+
+- problem: "Did Allen Dulles write a plan to corrupt the Soviet people?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dulles'_Plan"
+
+- problem: "Does Haydn’s Cello Concerto No. 1 survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cello_Concerto_No._1_(Haydn)"
+
+- problem: "Where is the Pacific, lost in 1856?"
+  read:
+    - "https://en.wikipedia.org/wiki/SS_Pacific_(1849)"
+
+- problem: "Did the Calaveras Skull belong to a very early American?"
+  read:
+    - "https://en.wikipedia.org/wiki/Calaveras_Skull"
+
+- problem: "Where are the Irish Crown Jewels?"
+  read:
+    - "https://en.wikipedia.org/wiki/Irish_Crown_Jewels"
+
+- problem: "Who wrote The Nabataean Agriculture?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Nabataean_Agriculture"
+
+- problem: "Diffuse interstellar bands"
+  read:
+    - "https://en.wikipedia.org/wiki/Diffuse_interstellar_bands"
+
+- problem: "Issyk inscription"
+  read:
+    - "https://en.wikipedia.org/wiki/Issyk_inscription"
+
+- problem: "Sitovo inscription"
+  read:
+    - "https://en.wikipedia.org/wiki/Sitovo_inscription"
+
+- problem: "Southwest Paleohispanic script"
+  read:
+    - "https://en.wikipedia.org/wiki/Southwest_Paleohispanic_script"
+
+- problem: "Zapotec writing"
+  read:
+    - "https://en.wikipedia.org/wiki/Zapotec_script"
+
+- problem: "Buenaventura River"
+  read:
+    - "https://en.wikipedia.org/wiki/Buenaventura_River"
+
+- problem: "Wilf's Conjecture on Numerical Semigroups"
+  read:
+    - "https://en.wikipedia.org/wiki/Coin_problem"
+
+- problem: "Stern Primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Stern_prime"
+
+- problem: "Steiner Systems"
+  read:
+    - "https://en.wikipedia.org/wiki/Steiner_system"
+
+- problem: "Descartes Numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Descartes_number"
+
+- problem: "Did Moses write a sixth and a seventh book?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sixth_and_Seventh_Books_of_Moses"
+
+- problem: "Is Mayda, reported in 1367, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mayda"
+
+- problem: "Is Podesta, reported in 1879, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Podesta_(island)"
+
+- problem: "Are Los Jardines, reported in 1528, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Los_Jardines"
+
+- problem: "Is Wachusett Reef, reported in 1899, really there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wachusett_Reef"
+
+- problem: "Electrons in magnetic and disordered solids"
+  read:
+    - "https://en.wikipedia.org/wiki/Anderson_localization"
+
+- problem: "Quantum tunneling in an electric circuit"
+  read:
+    - "https://en.wikipedia.org/wiki/Macroscopic_quantum_phenomena"
+    - "https://en.wikipedia.org/wiki/Josephson_effect"
+
+- problem: "Is Hiawatha (Denmark) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hiawatha_Glacier"
+
+- problem: "Rybczynski theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rybczynski_theorem"
+
+- problem: "Heckscher–Ohlin theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Heckscher%E2%80%93Ohlin_theorem"
+
+- problem: "Earnshaw's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Earnshaw's_theorem"
+
+- problem: "No-cloning theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/No-cloning_theorem"
+
+- problem: "Penrose–Hawking singularity theorems"
+  read:
+    - "https://en.wikipedia.org/wiki/Penrose%E2%80%93Hawking_singularity_theorems"
+
+- problem: "Rank–nullity theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
+
+- problem: "Stone–Weierstrass theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Stone%E2%80%93Weierstrass_theorem"
+
+- problem: "Poincaré recurrence theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Poincar%C3%A9_recurrence_theorem"
+
+- problem: "De Gua's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/De_Gua's_theorem"
+
+- problem: "Fermat polygonal number theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Fermat_polygonal_number_theorem"
+
+- problem: "Morera's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Morera's_theorem"
+
+- problem: "Gelfond–Schneider theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Gelfond%E2%80%93Schneider_theorem"
+
+- problem: "Gauss–Bonnet theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Gauss%E2%80%93Bonnet_theorem"
+
+- problem: "Master theorem (analysis of algorithms)"
+  read:
+    - "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+
+- problem: "Fubini's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Fubini's_theorem"
+
+- problem: "Bohr–Mollerup theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Bohr%E2%80%93Mollerup_theorem"
+
+- problem: "Gödel's completeness theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/G%C3%B6del's_completeness_theorem"
+
+- problem: "Van Aubel's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Van_Aubel's_theorem"
+
+- problem: "Hilbert's basis theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_basis_theorem"
+
+- problem: "Steiner–Lehmus theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Steiner%E2%80%93Lehmus_theorem"
+
+- problem: "Löwenheim–Skolem theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/L%C3%B6wenheim%E2%80%93Skolem_theorem"
+
+- problem: "Kutta–Joukowski theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem"
+
+- problem: "Tychonoff's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Tychonoff's_theorem"
+
+- problem: "Dominated convergence theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Dominated_convergence_theorem"
+
+- problem: "Shannon's source coding theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Shannon's_source_coding_theorem"
+
+- problem: "Radon–Nikodym theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Radon%E2%80%93Nikodym_theorem"
+
+- problem: "Riemann mapping theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Riemann_mapping_theorem"
+
+- problem: "Hall's marriage theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hall's_marriage_theorem"
+
+- problem: "Picard theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Picard_theorem"
+
+- problem: "Shannon–Hartley theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem"
+
+- problem: "Wallace–Bolyai–Gerwien theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Wallace%E2%80%93Bolyai%E2%80%93Gerwien_theorem"
+
+- problem: "Closed graph theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Closed_graph_theorem"
+
+- problem: "Miquel's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Miquel's_theorem"
+
+- problem: "Did Clotilde de Surville, of the 15th century, write the poems that have her name?"
+  read:
+    - "https://en.wikipedia.org/wiki/Clotilde_de_Surville"
+
+- problem: "Was there an ancient sailing guide from Marseille, the Massaliote Periplus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Massaliote_Periplus"
+
+- problem: "How can a thought move a body?"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_mental_causation"
+
+- problem: "What became of van Eyck’s Woman Bathing?"
+  read:
+    - "https://en.wikipedia.org/wiki/Woman_Bathing_(van_Eyck)"
+
+- problem: "Did a Tibetan monk write “The Third Eye”?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Third_Eye_(Rampa_book)"
+
+- problem: "Are the memoirs of the British spy Hempher real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Memoirs_of_Mr._Hempher,_The_British_Spy_to_the_Middle_East"
+
+- problem: "Did Caccini write the “Ave Maria” that has his name?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ave_Maria_(Vavilov)"
+
+- problem: "Does the mass that Berlioz said he had burned survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Messe_solennelle_(Berlioz)"
+
+- problem: "The 1-factorization and perfect 1-factorization conjectures"
+  read:
+    - "https://en.wikipedia.org/wiki/Graph_factorization"
+
+- problem: "The missing Moore graph"
+  read:
+    - "https://en.wikipedia.org/wiki/Moore_graph"
+
+- problem: "Fast blue optical transients"
+  read:
+    - "https://en.wikipedia.org/wiki/Fast_blue_optical_transient"
+
+- problem: "Are the Lead Books of Sacromonte from the first Christians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lead_Books_of_Sacromonte"
+
+- problem: "How old are the Gwion Gwion rock paintings?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gwion_Gwion_rock_paintings"
+
+- problem: "Scharnhorst effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Scharnhorst_effect"
+
+- problem: "Khitan scripts"
+  read:
+    - "https://en.wikipedia.org/wiki/Khitan_large_script"
+
+- problem: "Cosmological lithium problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmological_lithium_problem"
+
+- problem: "Snake in the box"
+  read:
+    - "https://en.wikipedia.org/wiki/Hypercube_graph"
+
+- problem: "Grimm's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Grimm's_conjecture"
+
+- problem: "The Goormaghtigh conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Goormaghtigh_conjecture"
+
+- problem: "Feit-Thompson conjecture on primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Feit%E2%80%93Thompson_conjecture"
+
+- problem: "Dickson's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Dickson's_conjecture"
+
+- problem: "Topological phases of matter"
+  read:
+    - "https://en.wikipedia.org/wiki/Topological_order"
+    - "https://en.wikipedia.org/wiki/Berezinskii%E2%80%93Kosterlitz%E2%80%93Thouless_transition"
+
+- problem: "New radioactive elements"
+  read:
+    - "https://en.wikipedia.org/wiki/Induced_radioactivity"
+    - "https://en.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
+
+- problem: "Does the exotic particle Z(4430) exist?"
+  read:
+    - "https://en.wikipedia.org/wiki/Z(4430)"
+
+- problem: "Uralic–Yukaghir language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Uralic%E2%80%93Yukaghir_languages"
+
+- problem: "Do we owe less to people who are far away?"
+  read:
+    - "https://en.wikipedia.org/wiki/Famine,_Affluence,_and_Morality"
+
+- problem: "Can examiners tell whether two bullets came from the same gun?"
+  read:
+    - "https://en.wikipedia.org/wiki/Forensic_firearm_examination"
+
+- problem: "Is there a copy of the film “Der Januskopf” (1920)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Head_of_Janus"
+
+- problem: "Has Changbaishan (China-North Korea) erupted in the past 11,700 years?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paektu_Mountain"
+
+- problem: "Has Attenborough's Long-beaked Echidna been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sir_David's_long-beaked_echidna"
+
+- problem: "Has the Big Puma Fungus been found again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bridgeoporus"
+
+- problem: "Where was Ararat, named in Gen 8:4?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mountains_of_Ararat"
+    - "https://en.wikipedia.org/wiki/Searches_for_Noah's_Ark"
+
+- problem: "Where was Pi-hahiroth, named in Ex 14:2?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pi-HaHiroth"
+
+- problem: "Why do carbon films with fullerene-like structures have almost no friction?"
+  read:
+    - "https://en.wikipedia.org/wiki/Superlubricity"
+    - "https://en.wikipedia.org/wiki/Diamond-like_carbon"
+
+- problem: "Sylvester–Gallai theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Sylvester%E2%80%93Gallai_theorem"
+
+- problem: "Zeckendorf's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Zeckendorf's_theorem"
+
+- problem: "Dini's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Dini's_theorem"
+
+- problem: "Parseval's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Parseval's_theorem"
+
+- problem: "Spectral theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Spectral_theorem"
+
+- problem: "Wedderburn's little theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Wedderburn's_little_theorem"
+
+- problem: "Exterior angle theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Exterior_angle_theorem"
+
+- problem: "Compactness theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Compactness_theorem"
+
+- problem: "Banach–Alaoglu theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Banach%E2%80%93Alaoglu_theorem"
+
+- problem: "Weierstrass factorization theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Weierstrass_factorization_theorem"
+
+- problem: "Modigliani–Miller theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem"
+
+- problem: "Fundamental theorems of welfare economics"
+  read:
+    - "https://en.wikipedia.org/wiki/Fundamental_theorems_of_welfare_economics"
+
+- problem: "Routh's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Routh's_theorem"
+
+- problem: "Gershgorin circle theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Gershgorin_circle_theorem"
+
+- problem: "Gauss–Lucas theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Gauss%E2%80%93Lucas_theorem"
+
+- problem: "Five color theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Five_color_theorem"
+
+- problem: "Monotone convergence theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Monotone_convergence_theorem"
+
+- problem: "Cauchy's theorem (group theory)"
+  read:
+    - "https://en.wikipedia.org/wiki/Cauchy's_theorem_(group_theory)"
+
+- problem: "Pompeiu's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pompeiu's_theorem"
+
+- problem: "Arzelà–Ascoli theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Arzel%C3%A0%E2%80%93Ascoli_theorem"
+
+- problem: "Chen's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Chen's_theorem"
+
+- problem: "Myhill–Nerode theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Myhill%E2%80%93Nerode_theorem"
+
+- problem: "Does the Funeral Song that Stravinsky wrote for Rimsky-Korsakov survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Funeral_Song"
+
+- problem: "How can the analysis of an idea be both right and informative?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paradox_of_analysis"
+
+- problem: "Is “La Guzla” a book of real Balkan folk poems?"
+  read:
+    - "https://en.wikipedia.org/wiki/La_Guzla"
+
+- problem: "Did Bach write the melody of “Bist du bei mir”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bist_du_bei_mir"
+
+- problem: "Did Purcell write the Trumpet Voluntary?"
+  read:
+    - "https://en.wikipedia.org/wiki/Prince_of_Denmark's_March"
+
+- problem: "Are the Czech manuscripts of Dvůr Králové and Zelená Hora medieval?"
+  read:
+    - "https://en.wikipedia.org/wiki/Manuscripts_of_Dv%C5%AFr_Kr%C3%A1lov%C3%A9_and_Zelen%C3%A1_Hora"
+
+- problem: "Does the cantata that Mozart and Salieri wrote together survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Per_la_ricuperata_salute_di_Ofelia"
+
+- problem: "Where is Frida Kahlo’s The Wounded Table?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Wounded_Table"
+
+- problem: "Who composed the Christmas cantata “Uns ist ein Kind geboren”, once given to Bach?"
+  read:
+    - "https://en.wikipedia.org/wiki/Uns_ist_ein_Kind_geboren,_BWV_142"
+
+- problem: "The Hartsfield–Ringel antimagic graph conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Graph_labeling"
+
+- problem: "Is ilmenium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ilmenium"
+
+- problem: "Where is the jewel called the Three Brothers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Three_Brothers_(jewel)"
+
+- problem: "Is the Venus de Brizet ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Venus_de_Brizet"
+
+- problem: "Are the Prillwitz idols ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Prillwitz_idols"
+
+- problem: "Wadi el-Hol inscriptions"
+  read:
+    - "https://en.wikipedia.org/wiki/Wadi_el-Hol_inscriptions"
+
+- problem: "Origin of p-nuclei"
+  read:
+    - "https://en.wikipedia.org/wiki/P-nuclei"
+
+- problem: "Wythoff's game: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Wythoff's_game"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Radical theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Radical_theory"
+
+- problem: "Enumeration of Self-Avoiding Walks on Lattices"
+  read:
+    - "https://en.wikipedia.org/wiki/Self-avoiding_walk"
+
+- problem: "Ohba's conjecture (2002)"
+  read:
+    - "https://en.wikipedia.org/wiki/List_coloring"
+
+- problem: "Hall's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Hall's_conjecture"
+
+- problem: "The Odd Greedy Expansion Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Greedy_algorithm_for_Egyptian_fractions"
+
+- problem: "Ben Green's Open Problem 72"
+  read:
+    - "https://en.wikipedia.org/wiki/No-three-in-line_problem"
+
+- problem: "Who wrote the Book of Soyga, which puzzled John Dee?"
+  read:
+    - "https://en.wikipedia.org/wiki/Book_of_Soyga"
+
+- problem: "Is the Sun causing the warming of recent decades?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_activity_and_climate"
+    - "https://en.wikipedia.org/wiki/Causes_of_climate_change"
+
+- problem: "Are the emotions in music a few basic kinds, or points on a scale?"
+  read:
+    - "https://en.wikipedia.org/wiki/Music_and_emotion"
+
+- problem: "Can a shelter for Mars be 3D printed from materials found there?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mars_habitat"
+
+- problem: "Is there a copy of the film “Convention City” (1933)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Convention_City"
+
+- problem: "How do plants sense and communicate water deficit?"
+  read:
+    - "https://en.wikipedia.org/wiki/Drought_tolerance"
+
+- problem: "Why do carbon dots glow?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbon_quantum_dot"
+
+- problem: "Birkhoff's theorem (relativity)"
+  read:
+    - "https://en.wikipedia.org/wiki/Birkhoff's_theorem_(relativity)"
+
+- problem: "Reynolds transport theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Reynolds_transport_theorem"
+
+- problem: "Monge's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Monge's_theorem"
+
+- problem: "Schur's lemma"
+  read:
+    - "https://en.wikipedia.org/wiki/Schur's_lemma"
+
+- problem: "Savitch's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Savitch's_theorem"
+
+- problem: "Euclid–Euler theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Euclid%E2%80%93Euler_theorem"
+
+- problem: "Newton's theorem (quadrilateral)"
+  read:
+    - "https://en.wikipedia.org/wiki/Newton's_theorem_(quadrilateral)"
+
+- problem: "Rice's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rice's_theorem"
+
+- problem: "Riemann series theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Riemann_series_theorem"
+
+- problem: "Rouché's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rouch%C3%A9's_theorem"
+
+- problem: "Intersecting chords theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Intersecting_chords_theorem"
+
+- problem: "Mohr–Mascheroni theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mohr%E2%80%93Mascheroni_theorem"
+
+- problem: "Pizza theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pizza_theorem"
+
+- problem: "Barbier's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Barbier's_theorem"
+
+- problem: "Goodstein's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Goodstein's_theorem"
+
+- problem: "Darboux's theorem (analysis)"
+  read:
+    - "https://en.wikipedia.org/wiki/Darboux's_theorem_(analysis)"
+
+- problem: "Gradient theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Gradient_theorem"
+
+- problem: "Stolper–Samuelson theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Stolper%E2%80%93Samuelson_theorem"
+
+- problem: "Lami's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lami's_theorem"
+
+- problem: "Shell theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Shell_theorem"
+
+- problem: "Hellmann–Feynman theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hellmann%E2%80%93Feynman_theorem"
+
+- problem: "Deduction theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Deduction_theorem"
+
+- problem: "Kirchhoff's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kirchhoff's_theorem"
+
+- problem: "Perron–Frobenius theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Perron%E2%80%93Frobenius_theorem"
+
+- problem: "Brun's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Brun's_theorem"
+
+- problem: "Peano existence theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Peano_existence_theorem"
+
+- problem: "Niven's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Niven's_theorem"
+
+- problem: "Kronecker–Weber theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kronecker%E2%80%93Weber_theorem"
+
+- problem: "Riemann–Roch theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem"
+
+- problem: "Ham sandwich theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Ham_sandwich_theorem"
+
+- problem: "Tietze extension theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Tietze_extension_theorem"
+
+- problem: "Vinogradov's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Vinogradov's_theorem"
+
+- problem: "Did Benjamin Franklin give the speech against Jews known as the Franklin Prophecy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Franklin_Prophecy"
+
+- problem: "Does Vivaldi’s flute concerto “Il gran mogol” survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Il_gran_mogol"
+
+- problem: "Is the Walam Olum an old record of the Lenape people?"
+  read:
+    - "https://en.wikipedia.org/wiki/Walam_Olum"
+
+- problem: "Did Shakespeare write “Vortigern and Rowena”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vortigern_and_Rowena"
+
+- problem: "Does the Vestiarium Scoticum show real old Scottish tartans?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vestiarium_Scoticum"
+
+- problem: "Is austrium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Austrium"
+
+- problem: "Is ausenium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ausenium"
+
+- problem: "GPM J1839−10"
+  read:
+    - "https://en.wikipedia.org/wiki/GPM_J1839%E2%88%9210"
+
+- problem: "Where is SS Marine Sulphur Queen, lost in 1963?"
+  read:
+    - "https://en.wikipedia.org/wiki/SS_Marine_Sulphur_Queen"
+
+- problem: "Unique games conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Unique_games_conjecture"
+
+- problem: "Injection problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Fermi_acceleration"
+
+- problem: "Strong CP problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Strong_CP_problem"
+
+- problem: "Glycogen body of birds"
+  read:
+    - "https://en.wikipedia.org/wiki/Glycogen_body"
+
+- problem: "Missing baryon problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Missing_baryon_problem"
+
+- problem: "Hexapawn: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Hexapawn"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Teeko: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Teeko"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Emission theory of vision"
+  read:
+    - "https://en.wikipedia.org/wiki/Emission_theory_(vision)"
+
+- problem: "Energeticism"
+  read:
+    - "https://en.wikipedia.org/wiki/Energeticism"
+
+- problem: "Imponderable fluid"
+  read:
+    - "https://en.wikipedia.org/wiki/Imponderable_fluid"
+
+- problem: "Von Neumann conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Von_Neumann_conjecture"
+
+- problem: "Hirsch conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Hirsch_conjecture"
+
+- problem: "Heawood conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Heawood_conjecture"
+
+- problem: "Chebyshev's bias"
+  read:
+    - "https://en.wikipedia.org/wiki/Chebyshev's_bias"
+
+- problem: "Bateman-Horn Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Bateman%E2%80%93Horn_conjecture"
+
+- problem: "Was Maria Monk’s book about crimes in a Montreal convent true?"
+  read:
+    - "https://en.wikipedia.org/wiki/Maria_Monk"
+
+- problem: "Is the tiny manuscript called Archaic Mark a medieval copy of the Gospel of Mark?"
+  read:
+    - "https://en.wikipedia.org/wiki/Minuscule_2427"
+
+- problem: "Cosmic microwave background"
+  read:
+    - "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
+    - "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+
+- problem: "Pontic language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Pontic_languages"
+
+- problem: "Dravido-Korean language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Dravido-Korean_languages"
+
+- problem: "Is the experience of beauty an emotion of its own?"
+  read:
+    - "https://en.wikipedia.org/wiki/Aesthetic_emotions"
+
+- problem: "Does money for poor families work better with conditions, and when it is paid to the mother?"
+  read:
+    - "https://en.wikipedia.org/wiki/Conditional_cash_transfer"
+
+- problem: "Can a small company build a rocket that takes off, hovers and lands as a moon lander must?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lunar_Lander_Challenge"
+
+- problem: "Castigliano's first and second theorems"
+  read:
+    - "https://en.wikipedia.org/wiki/Castigliano's_method"
+
+- problem: "Ore's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Ore's_theorem"
+
+- problem: "Mittag-Leffler's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mittag-Leffler's_theorem"
+
+- problem: "Jung's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Jung's_theorem"
+
+- problem: "Cantor's intersection theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cantor's_intersection_theorem"
+
+- problem: "Primitive element theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Primitive_element_theorem"
+
+- problem: "Euler's rotation theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Euler's_rotation_theorem"
+
+- problem: "Egorov's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Egorov's_theorem"
+
+- problem: "Fundamental theorem on homomorphisms"
+  read:
+    - "https://en.wikipedia.org/wiki/Fundamental_theorem_on_homomorphisms"
+
+- problem: "Ostrowski's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Ostrowski's_theorem"
+
+- problem: "Structured program theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Structured_program_theorem"
+
+- problem: "Sturm's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Sturm's_theorem"
+
+- problem: "British flag theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/British_flag_theorem"
+
+- problem: "Wolstenholme's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Wolstenholme's_theorem"
+
+- problem: "Lucas's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lucas's_theorem"
+
+- problem: "Lester's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lester's_theorem"
+
+- problem: "Euler's quadrilateral theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Euler's_quadrilateral_theorem"
+
+- problem: "Dirichlet's unit theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Dirichlet's_unit_theorem"
+
+- problem: "Universal approximation theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Universal_approximation_theorem"
+
+- problem: "Rao–Blackwell theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rao%E2%80%93Blackwell_theorem"
+
+- problem: "Plancherel theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Plancherel_theorem"
+
+- problem: "Kőnig's theorem (graph theory)"
+  read:
+    - "https://en.wikipedia.org/wiki/K%C5%91nig's_theorem_(graph_theory)"
+
+- problem: "Erdős–Kac theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Kac_theorem"
+
+- problem: "Poincaré–Bendixson theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Poincar%C3%A9%E2%80%93Bendixson_theorem"
+
+- problem: "Menger's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Menger's_theorem"
+
+- problem: "Pappus's area theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pappus's_area_theorem"
+
+- problem: "Stone's representation theorem for Boolean algebras"
+  read:
+    - "https://en.wikipedia.org/wiki/Stone's_representation_theorem_for_Boolean_algebras"
+
+- problem: "Hopf–Rinow theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hopf%E2%80%93Rinow_theorem"
+
+- problem: "Identity theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Identity_theorem"
+
+- problem: "Dilworth's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Dilworth's_theorem"
+
+- problem: "Erdős–Szekeres theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Szekeres_theorem"
+
+- problem: "Minkowski's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Minkowski's_theorem"
+
+- problem: "Maschke's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Maschke's_theorem"
+
+- problem: "Sard's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Sard's_theorem"
+
+- problem: "Slutsky's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Slutsky's_theorem"
+
+- problem: "Poincaré–Hopf theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Poincar%C3%A9%E2%80%93Hopf_theorem"
+
+- problem: "Dirichlet's approximation theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Dirichlet's_approximation_theorem"
+
+- problem: "Pentagonal number theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Pentagonal_number_theorem"
+
+- problem: "Linnik's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Linnik's_theorem"
+
+- problem: "Does the music of Handel’s opera “Daphne” survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Daphne_(Handel)"
+
+- problem: "Should we stop wild animals from killing each other?"
+  read:
+    - "https://en.wikipedia.org/wiki/Predation_problem"
+
+- problem: "Does the music of “Dafne” by Schütz survive?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dafne_(Opitz-Sch%C3%BCtz)"
+
+- problem: "Are the engraved gems of Prince Poniatowski ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Poniatowski_gems"
+
+- problem: "Which things, if any, are the numbers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Benacerraf's_identification_problem"
+
+- problem: "What became of La Dormeuse de Naples by Ingres?"
+  read:
+    - "https://en.wikipedia.org/wiki/La_Dormeuse_de_Naples_(painting)"
+
+- problem: "Is “zzxjoanw” a Māori word for a drum?"
+  read:
+    - "https://en.wikipedia.org/wiki/Zzxjoanw"
+
+- problem: "Who composed the Eight Short Preludes and Fugues for organ?"
+  read:
+    - "https://en.wikipedia.org/wiki/Eight_Short_Preludes_and_Fugues"
+
+- problem: "Is pelopium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pelopium"
+
+- problem: "EPIC 204376071"
+  read:
+    - "https://en.wikipedia.org/wiki/EPIC_204376071"
+
+- problem: "Did the Earl of Rochester write the play Sodom?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sodom,_or_the_Quintessence_of_Debauchery"
+
+- problem: "Are Shinichi Fujimura’s Stone Age finds in Japan real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Japanese_Paleolithic_hoax"
+
+- problem: "Did Francis Drake leave the Plate of Brass in California?"
+  read:
+    - "https://en.wikipedia.org/wiki/Drake's_Plate_of_Brass"
+
+- problem: "Where is the Leusden, lost in 1738?"
+  read:
+    - "https://en.wikipedia.org/wiki/Leusden_(ship)"
+
+- problem: "Erdős Problem 274"
+  read:
+    - "https://en.wikipedia.org/wiki/Herzog%E2%80%93Sch%C3%B6nheim_conjecture"
+
+- problem: "Gallium anomaly"
+  read:
+    - "https://en.wikipedia.org/wiki/Soviet%E2%80%93American_Gallium_Experiment"
+
+- problem: "Insects that make plants grow galls"
+  read:
+    - "https://en.wikipedia.org/wiki/Gall-inducing_insect"
+
+- problem: "Proton radius puzzle"
+  read:
+    - "https://en.wikipedia.org/wiki/Proton_radius_puzzle"
+
+- problem: "Three musketeers: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Three_musketeers_(game)"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Chopsticks: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Chopsticks_(hand_game)"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Serre's modularity conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Serre's_modularity_conjecture"
+
+- problem: "Tait's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Tait's_conjecture"
+
+- problem: "Milnor conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Milnor_conjecture_(K-theory)"
+
+- problem: "The Nakai conjecture on rings of differential operators"
+  read:
+    - "https://en.wikipedia.org/wiki/Nakai_conjecture"
+
+- problem: "The Lovász–Plummer conjecture and Sheehan's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Petersen's_theorem"
+
+- problem: "Köthe conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/K%C3%B6the_conjecture"
+
+- problem: "Juggler conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Juggler_sequence"
+
+- problem: "Gap conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Gromov's_theorem_on_groups_of_polynomial_growth"
+
+- problem: "The Erdős–Moser equation"
+  read:
+    - "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Moser_equation"
+
+- problem: "Dirichlet divisor problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Divisor_summatory_function"
+
+- problem: "Diophantine m-tuples"
+  read:
+    - "https://en.wikipedia.org/wiki/Diophantine_quintuple"
+
+- problem: "The Berge–Fulkerson conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Petersen's_theorem"
+
+- problem: "Does the Bible’s book of Acts have a lost last chapter, with Paul in Britain?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lost_Chapter_of_the_Acts_of_the_Apostles"
+
+- problem: "Was the dybbuk box, a wine cabinet, haunted by a spirit?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dybbuk_box"
+
+- problem: "Aanderaa–Karp–Rosenberg conjecture (Evasiveness conjecture)"
+  read:
+    - "https://en.wikipedia.org/wiki/Aanderaa%E2%80%93Karp%E2%80%93Rosenberg_conjecture"
+
+- problem: "Hilbert's Fifth Problem and the Hilbert–Smith Conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert%E2%80%93Smith_conjecture"
+
+- problem: "The map folding enumeration problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Map_folding"
+
+- problem: "What does the D’Agapeyeff cipher say? (1939)"
+  read:
+    - "https://en.wikipedia.org/wiki/D'Agapeyeff_cipher"
+
+- problem: "Sino-Austronesian language family"
+  read:
+    - "https://en.wikipedia.org/wiki/Sino-Austronesian_languages"
+
+- problem: "Is the fear we feel at a film real fear?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paradox_of_fiction"
+
+- problem: "Which came first, Gregorian chant or Old Roman chant?"
+  read:
+    - "https://en.wikipedia.org/wiki/Old_Roman_chant"
+    - "https://en.wikipedia.org/wiki/Gregorian_chant"
+
+- problem: "Can the production of specific vocal rhythms be learned by animals?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vocal_learning"
+
+- problem: "Gibbard–Satterthwaite theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Gibbard%E2%80%93Satterthwaite_theorem"
+
+- problem: "Adiabatic theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Adiabatic_theorem"
+
+- problem: "Perpendicular axis theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Perpendicular_axis_theorem"
+
+- problem: "Tarski's undefinability theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Tarski's_undefinability_theorem"
+
+- problem: "Hurewicz theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hurewicz_theorem"
+
+- problem: "Lefschetz fixed-point theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lefschetz_fixed-point_theorem"
+
+- problem: "Turán's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Tur%C3%A1n's_theorem"
+
+- problem: "Montel's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Montel's_theorem"
+
+- problem: "Radon's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Radon's_theorem"
+
+- problem: "Sprague–Grundy theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Sprague%E2%80%93Grundy_theorem"
+
+- problem: "Cauchy's theorem (geometry)"
+  read:
+    - "https://en.wikipedia.org/wiki/Cauchy's_theorem_(geometry)"
+
+- problem: "Lagrange's theorem (number theory)"
+  read:
+    - "https://en.wikipedia.org/wiki/Lagrange's_theorem_(number_theory)"
+
+- problem: "Bertrand's ballot theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Bertrand's_ballot_theorem"
+
+- problem: "Five circles theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Five_circles_theorem"
+
+- problem: "Open mapping theorem (complex analysis)"
+  read:
+    - "https://en.wikipedia.org/wiki/Open_mapping_theorem_(complex_analysis)"
+
+- problem: "Lagrange inversion theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lagrange_inversion_theorem"
+
+- problem: "Cut-elimination theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cut-elimination_theorem"
+
+- problem: "Helly's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Helly's_theorem"
+
+- problem: "Rademacher's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Rademacher's_theorem"
+
+- problem: "Poisson limit theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Poisson_limit_theorem"
+
+- problem: "Poncelet's closure theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Poncelet's_closure_theorem"
+
+- problem: "Pólya enumeration theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/P%C3%B3lya_enumeration_theorem"
+
+- problem: "Knaster–Tarski theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Knaster%E2%80%93Tarski_theorem"
+
+- problem: "Is carolinium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carolinium"
+
+- problem: "Is bohemium a chemical element?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bohemium"
+
+- problem: "VVV-WIT-07"
+  read:
+    - "https://en.wikipedia.org/wiki/VVV-WIT-07"
+
+- problem: "O’Connell effect"
+  read:
+    - "https://en.wikipedia.org/wiki/O'Connell_effect"
+
+- problem: "Where is the Cinco Chagas, lost in 1594?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cinco_Chagas"
+
+- problem: "Are the Kinderhook plates ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kinderhook_plates"
+
+- problem: "Did Molière write his own plays?"
+  read:
+    - "https://en.wikipedia.org/wiki/Moli%C3%A8re_authorship_question"
+
+- problem: "Who wrote The History of Little Goody Two-Shoes?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_History_of_Little_Goody_Two-Shoes"
+
+- problem: "Did Vikings leave the Beardmore Relics in Canada?"
+  read:
+    - "https://en.wikipedia.org/wiki/Beardmore_Relics"
+
+- problem: "Where is the Hanneke Vrome, lost in 1468?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hanneke_Vrome"
+
+- problem: "Who wrote the Chronicon ex chronicis?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chronicon_ex_chronicis"
+
+- problem: "Did Abelard and Heloise write their famous letters?"
+  read:
+    - "https://en.wikipedia.org/wiki/Letters_of_Abelard_and_Heloise"
+
+- problem: "Where are the lost contents of the Polish Royal Casket?"
+  read:
+    - "https://en.wikipedia.org/wiki/Royal_Casket"
+
+- problem: "Are the Davenport Tablets ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Davenport_Tablets"
+
+- problem: "Who wrote the Old English poem Christ and Satan?"
+  read:
+    - "https://en.wikipedia.org/wiki/Christ_and_Satan"
+
+- problem: "Where is the Active, lost in 1810?"
+  read:
+    - "https://en.wikipedia.org/wiki/Active_(1804_ship)"
+
+- problem: "Where is the Aagtekerk, lost in 1726?"
+  read:
+    - "https://en.wikipedia.org/wiki/Aagtekerke_(1724)"
+
+- problem: "Separating words problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Separating_words_problem"
+
+- problem: "Skolem problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Skolem_problem"
+
+- problem: "k-server conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/K-server_problem"
+
+- problem: "Nature of space and time at the smallest scale"
+  read:
+    - "https://en.wikipedia.org/wiki/Quantum_spacetime"
+
+- problem: "Lambs and tigers: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Lambs_and_tigers"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "The frac 1 3–frac 2 3 conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/1/3%E2%80%932/3_conjecture"
+
+- problem: "Sumner's universal tournament conjecture (1971)"
+  read:
+    - "https://en.wikipedia.org/wiki/Sumner's_conjecture"
+
+- problem: "Ganea conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Ganea_conjecture"
+
+- problem: "Scheinerman's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Scheinerman's_conjecture"
+
+- problem: "Bunkbed conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Bunkbed_conjecture"
+
+- problem: "Kadison–Singer problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kadison%E2%80%93Singer_problem"
+
+- problem: "Willmore conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Willmore_conjecture"
+
+- problem: "Seymour's second neighbourhood conjecture (1990)"
+  read:
+    - "https://en.wikipedia.org/wiki/Second_neighborhood_problem"
+
+- problem: "Scholz conjecture on addition chains"
+  read:
+    - "https://en.wikipedia.org/wiki/Scholz_conjecture"
+
+- problem: "The Reinhardt conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Smoothed_octagon"
+
+- problem: "Pollock's (tetrahedral numbers) conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Pollock's_conjectures"
+
+- problem: "Mahler's 3/2 Problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mahler's_3/2_problem"
+
+- problem: "The linear arboricity conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Linear_arboricity"
+
+- problem: "Do isotopes show that people cause the rise of carbon dioxide?"
+  read:
+    - "https://en.wikipedia.org/wiki/Suess_effect"
+
+- problem: "How does [artificial light at night] alter biodiversity by redistributing species?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ecological_light_pollution"
+
+- problem: "G-dwarf problem"
+  read:
+    - "https://en.wikipedia.org/wiki/G-dwarf_problem"
+
+- problem: "Berman–Hartmanis conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Berman%E2%80%93Hartmanis_conjecture"
+
+- problem: "Hartmanis–Stearns conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Hartmanis%E2%80%93Stearns_conjecture"
+
+- problem: "Generalized star-height problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Generalized_star-height_problem"
+
+- problem: "3SUM in strongly subquadratic time"
+  read:
+    - "https://en.wikipedia.org/wiki/3SUM"
+
+- problem: "Forest rings"
+  read:
+    - "https://en.wikipedia.org/wiki/Forest_ring"
+
+- problem: "Ba–Shu scripts"
+  read:
+    - "https://en.wikipedia.org/wiki/Ba%E2%80%93Shu_scripts"
+
+- problem: "Mu problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mu_problem"
+
+- problem: "Cosmic age problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_age_problem"
+
+- problem: "Order and Chaos: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Order_and_Chaos"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Haarman's Oscillation theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Erich_Haarmann"
+
+- problem: "Electrochemical dualism"
+  read:
+    - "https://en.wikipedia.org/wiki/Electrochemical_dualism"
+
+- problem: "Cryptoexplosion"
+  read:
+    - "https://en.wikipedia.org/wiki/Cryptoexplosion"
+
+- problem: "Maternal impression"
+  read:
+    - "https://en.wikipedia.org/wiki/Maternal_impression"
+
+- problem: "Hauptvermutung"
+  read:
+    - "https://en.wikipedia.org/wiki/Hauptvermutung"
+
+- problem: "Circular law"
+  read:
+    - "https://en.wikipedia.org/wiki/Circular_law"
+
+- problem: "Hanna Neumann conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Hanna_Neumann_conjecture"
+
+- problem: "Oppenheim conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Oppenheim_conjecture"
+
+- problem: "When in human evolution did people gain a sense of rhythm?"
+  read:
+    - "https://en.wikipedia.org/wiki/Evolutionary_musicology"
+    - "https://en.wikipedia.org/wiki/Beat_(music)"
+
+- problem: "What was Paul’s “thorn in the flesh”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thorn_in_the_flesh"
+
+- problem: "Can microbes on a body show how long ago the person died?"
+  read:
+    - "https://en.wikipedia.org/wiki/Necrobiome"
+    - "https://en.wikipedia.org/wiki/Post-mortem_interval"
+
+- problem: "Gilbert–Pollak conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Gilbert%E2%80%93Pollak_conjecture"
+
+- problem: "Arthropod head problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Arthropod_head_problem"
+
+- problem: "Three men's morris: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Three_men's_morris"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Elevation crater theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Elevation_crater"
+
+- problem: "Rain follows the plow"
+  read:
+    - "https://en.wikipedia.org/wiki/Rain_follows_the_plow"
+
+- problem: "Blattner's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Blattner's_conjecture"
+
+- problem: "Sensitivity conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Sensitivity_theorem"
+
+- problem: "Hsiang–Lawson's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Hsiang%E2%80%93Lawson's_conjecture"
+
+- problem: "n! conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/N!_conjecture"
+
+- problem: "Segal's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Segal's_conjecture"
+
+- problem: "Do larger cities everywhere earn more per person?"
+  read:
+    - "https://en.wikipedia.org/wiki/Urban_scaling"
+
+- problem: "Can an aircraft fly 200 miles in two hours on less than a gallon of fuel per passenger?"
+  read:
+    - "https://en.wikipedia.org/wiki/CAFE_Foundation"
+
+- problem: "How many of the more than 30 predicted ices can be made?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phases_of_ice"
+
+- problem: "Unidentified infrared emission"
+  read:
+    - "https://en.wikipedia.org/wiki/Unidentified_infrared_emission"
+
+- problem: "Baldwin effect"
+  read:
+    - "https://en.wikipedia.org/wiki/Baldwin_effect_(astronomy)"
+
+- problem: "Online matrix-vector multiplication conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Online_matrix-vector_multiplication_problem"
+
+- problem: "Cosmic coincidence problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_coincidence_problem"
+
+- problem: "Ghost: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Ghost_(game)"
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Conformation of molecules"
+  read:
+    - "https://en.wikipedia.org/wiki/Conformer"
+    - "https://en.wikipedia.org/wiki/Cyclohexane_conformation"
+
+- problem: "Does gold, an inert metal, speed up reactions as very small particles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Heterogeneous_gold_catalysis"
+
+- problem: "Does surface charge keep nanobubbles in water stable?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nanobubble"

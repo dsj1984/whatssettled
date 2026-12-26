@@ -336,6 +336,38 @@ describe('the spending cap', () => {
     expect(state.items.map((item) => item.problem_id)).toEqual(['P2']);
   });
 
+  it('pays for the long list only from its own money, on the extra key', async () => {
+    const data = sampleData(2);
+    const model = new FakeModel({});
+    const options = {
+      rounds: { formal: 'texts' as const, more: 'more-texts' as const },
+      wellKnown: ['P1', 'P2'],
+      more: new Set(['P2']),
+    };
+    const state = emptyState();
+    await finish(setup({ data, state, model, options }).explainer);
+    expect(data.explanations.map((row) => row.problem_id).sort()).toEqual(['P1', 'P2']);
+    const roundsOf = (id: string) =>
+      state.batches
+        .filter((_, index) => model.batches[index]?.some((request) => request.id.startsWith(id)))
+        .map((batch) => batch.round);
+    expect(new Set(roundsOf('P1'))).toEqual(new Set(['texts']));
+    expect(new Set(roundsOf('P2'))).toEqual(new Set(['more-texts']));
+
+    // With its money gone, the next one waits, although the month has money left.
+    const poor = emptyState();
+    poor.batches.push({
+      id: 'batch_old',
+      submitted_at: '2026-12-24T00:00:00Z',
+      reserved_usd: 133,
+      settled: { input_tokens: 1, output_tokens: 1, at: '2026-12-24T00:00:00Z', usd: 133 },
+      round: 'more-texts',
+    });
+    const other = setup({ data: sampleData(2), state: poor, model, options });
+    await finish(other.explainer);
+    expect(poor.items.map((item) => item.problem_id)).toEqual(['P2']);
+  });
+
   it('does not touch the monthly cap while a batch of the round is running', async () => {
     const { state, explainer } = setup({
       data: sampleData(200),
