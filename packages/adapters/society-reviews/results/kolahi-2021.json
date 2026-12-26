@@ -1,0 +1,16 @@
+{
+  "doi": "10.1155/2021/6680764",
+  "published": "2021-01-01",
+  "title": "Meta‐Analysis of Correlations between Altmetric Attention Score and Citations in Health Sciences",
+  "authors": "Kolahi et al. (2021)",
+  "results": {
+    "altmetrics": {
+      "title": "Do health papers that get more attention online get cited more?",
+      "topic": "Online attention",
+      "subfield": "3309",
+      "result": "confirmed",
+      "word": "positive but weak correlation",
+      "finding": "In health sciences, currently altmetric score has a positive but weak correlation with number of citations (pooled correlation = 0.19, 95% C.I 0.12 to 0.25)"
+    }
+  }
+}

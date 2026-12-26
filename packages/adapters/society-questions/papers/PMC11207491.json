@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s24123723",
+  "title": "Detecting and Predicting Pilot Mental Workload Using Heart Rate Variability: A Systematic Review",
+  "authors": "Wang et al.",
+  "year": "2024",
+  "published": "2024-06-07",
+  "license": "CC-BY-4.0",
+  "topic": "Workload of pilots",
+  "subfield": "3307",
+  "questions": {
+    "1": "Can deep learning tell from the heartbeat when a pilot has too much to do?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether these advanced techniques outperform traditional machine-learning models in the context of pilot MWL detection remains an open research question.",
+      "word": "an open research question"
+    }
+  }
+}

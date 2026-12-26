@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s41235-016-0036-1",
+  "title": "Gesture enhances learning of a complex statistical concept",
+  "authors": "Rueckert et al.",
+  "year": "2017",
+  "published": "2017-01-30",
+  "license": "CC-BY-4.0",
+  "topic": "Gestures in teaching",
+  "subfield": "own:teaching-methods",
+  "questions": {
+    "1": "Does a moving pointer help students as much as the gestures of a teacher?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether or not alternative methods of indicating important information, such as movement of a pointer or cursor, can have benefits similar to gesture is an open question.",
+      "word": "an open question"
+    }
+  }
+}

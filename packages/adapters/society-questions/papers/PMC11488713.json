@@ -1,0 +1,19 @@
+{
+  "doi": "10.1371/journal.pone.0312266",
+  "title": "We need to aim at the top: Factors associated with cybersecurity awareness of cyber and information security decision-makers",
+  "authors": "Vrhovec and Markelj",
+  "year": "2024",
+  "published": "2024-10-18",
+  "license": "CC-BY-4.0",
+  "topic": "Defending against hackers",
+  "subfield": "1404",
+  "questions": {
+    "1": "Do managers who know more about cyberattacks buy better defenses, or learn from buying them?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Therefore, it remains unclear whether higher awareness of decision-makers in organizations adopting advanced antimalware solutions with EDR/XDR capabilities or organizations adopting either an internal or external SOC is the consequence of this adoption or vice versa.",
+      "word": "remains unclear"
+    }
+  }
+}

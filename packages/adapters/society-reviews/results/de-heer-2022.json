@@ -1,0 +1,16 @@
+{
+  "doi": "10.1177/10775595221103420",
+  "published": "2022-06-02",
+  "title": "The Association Between Child Maltreatment and Loneliness Across the Lifespan: A Systematic Review and Multilevel Meta-Analysis",
+  "authors": "de Heer et al. (2022)",
+  "results": {
+    "loneliness": {
+      "title": "Are people who were mistreated as children lonelier later in life?",
+      "topic": "Childhood and later life",
+      "subfield": "3319",
+      "result": "confirmed",
+      "word": "feel lonelier than individuals without maltreatment histories",
+      "finding": "Results showed a medium overall effect (g = 0.45, p < .001, 95% CI [0.36, 0.53]), indicating that individuals with maltreatment histories, on average, feel lonelier than individuals without maltreatment histories"
+    }
+  }
+}

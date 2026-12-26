@@ -1,0 +1,16 @@
+{
+  "doi": "10.1162/qss.a.464",
+  "published": "2026-05-08",
+  "title": "Who are tweeting about academic publications? A systematic review and meta-analysis of altmetric studies",
+  "authors": "Maleki and Holmberg (2026)",
+  "results": {
+    "users": {
+      "title": "Is it mostly researchers who tweet about research?",
+      "topic": "Online attention",
+      "subfield": "3309",
+      "result": "not_replicated",
+      "word": "academic and nonacademic individuals statistically equally dominate",
+      "finding": "Despite methodological heterogeneity, results consistently show that academic and nonacademic individuals statistically equally dominate Twitter engagement with scholarly content"
+    }
+  }
+}

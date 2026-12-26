@@ -1,0 +1,19 @@
+{
+  "doi": "10.3758/s13423-022-02117-w",
+  "title": "Peripheral vision in real-world tasks: A systematic review",
+  "authors": "Vater et al.",
+  "year": "2022",
+  "published": "2022-05-17",
+  "license": "CC-BY-4.0",
+  "topic": "Side vision",
+  "subfield": "3205",
+  "questions": {
+    "1": "Can we recognize what is happening from the corner of the eye, or only that something is there?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Peripheral vision may rely upon simple low-level saliency to detect hazards or obstacles (Crundall et al.,), but it remains an open question whether this wide field of view monitoring additionally relies on more complex recognition processes like gist or event identification.",
+      "word": "an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.5964/ejop.12811",
+  "title": "Use it or lose it: Facilitating the use of interactive data apps in psychological research data sharing",
+  "authors": "Usée et al.",
+  "year": "2024",
+  "published": "2024-08-30",
+  "license": "CC-BY-4.0",
+  "topic": "Reusing data",
+  "subfield": "3309",
+  "questions": {
+    "1": "Do interactive apps lead researchers to reuse the data of others?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "That said, it remains an open question whether IDAs actually promote research data reuse behaviors because the vast majority of meta-scientific ORD research thus far has focused on research data sharing and ORD reuse remains difficult to assess.",
+      "word": "an open question"
+    }
+  }
+}

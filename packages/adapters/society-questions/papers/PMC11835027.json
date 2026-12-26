@@ -1,0 +1,39 @@
+{
+  "doi": "10.5195/jmla.2025.1955",
+  "title": "Making an impact: the new 2024 Medical Library Association research agenda",
+  "authors": "Ascher et al.",
+  "year": "2025",
+  "published": "2025-01-14",
+  "license": "CC-BY-4.0",
+  "topic": "Medical libraries",
+  "subfield": "3309",
+  "questions": {
+    "1": "How can the effect of librarians on research, teaching and patient care be shown?",
+    "2": "Do librarians who join doctors on their rounds improve the care of patients?",
+    "3": "What do new librarians not learn that medical libraries need?",
+    "4": "Do students of health search better when librarians help to teach them?",
+    "5": "How will generative AI change the work of medical librarians?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "What is the most effective way to demonstrate the impact of librarians on health sciences research, education, and patient care?",
+      "word": "What is the most"
+    },
+    "2": {
+      "quote": "Do clinical medical librarians, by serving on rounds, provide a measurable impact on patient care (length of stay reduction, readmission reduction, etc.)?",
+      "word": "Do clinical medical librarians,"
+    },
+    "3": {
+      "quote": "What is the knowledge gap between new graduates from accredited library schools and the skills needed to work in medical libraries?",
+      "word": "What is the knowledge"
+    },
+    "4": {
+      "quote": "Does librarian integration into health sciences instruction positively impact information seeking behaviors of health sciences trainees and professionals?",
+      "word": "Does librarian integration into"
+    },
+    "5": {
+      "quote": "How will generative AI impact the health sciences librarianship profession?",
+      "word": "How will generative AI"
+    }
+  }
+}

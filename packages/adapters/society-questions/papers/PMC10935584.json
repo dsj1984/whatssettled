@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/TNSRE.2024.3354517",
+  "title": "Gait Adaptation to Asymmetric Hip Stiffness Applied by a Robotic Exoskeleton",
+  "authors": "Abdikadirova et al.",
+  "year": "2024",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "topic": "Suits that help to walk",
+  "subfield": "3307",
+  "questions": {
+    "1": "What does the body try to save when it adapts its walk to a powered suit?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "What objective(s) drive adaptation to applied asymmetric hip stiffnesses similarly remains an open question.",
+      "word": "an open question"
+    }
+  }
+}

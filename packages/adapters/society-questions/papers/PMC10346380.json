@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/cl2.1345",
+  "title": "The effects of small class sizes on students' academic achievement, socioemotional development and well-being in special education: A systematic review",
+  "authors": "Bondebjerg et al.",
+  "year": "2023",
+  "published": "2023-07-14",
+  "license": "CC-BY-4.0",
+  "topic": "Small classes",
+  "subfield": "own:special-needs",
+  "questions": {
+    "1": "Does it matter in special education how much smaller a class gets, and how large it was?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Thus, the question of whether the size of a change in class size and the initial class size from which the change is made matters for the magnitude of intervention effects is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}

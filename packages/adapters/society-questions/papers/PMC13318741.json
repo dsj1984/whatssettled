@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/fpsyg.2026.1815314",
+  "title": "Understanding psychological flourishing across the lifespan: an integrative review of theory and evidence",
+  "authors": "Meiping et al.",
+  "year": "2026",
+  "published": "2026-06-17",
+  "license": "CC-BY-4.0",
+  "topic": "Doing well in life",
+  "subfield": "3319",
+  "questions": {
+    "1": "Do children who learn to do well at school still do well as adults?",
+    "2": "Which parts of happiness training work, for whom and at what age?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether school-based flourishing gains transfer into sustained adult flourishing, or whether they reflect short-term state improvements that fade without continued support, is largely unresolved due to the absence of long-term follow-up in school intervention research.",
+      "word": "largely unresolved"
+    },
+    "2": {
+      "quote": "What remains unknown or debated: which specific PPI components drive effects, for whom, and at which developmental stage remains poorly understood; most intervention trials were conducted with non-clinical adult samples, leaving the evidence base for clinical populations, children, and older adults underdeveloped.",
+      "word": "remains unknown"
+    }
+  }
+}

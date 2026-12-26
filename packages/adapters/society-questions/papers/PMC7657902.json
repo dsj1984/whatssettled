@@ -1,0 +1,19 @@
+{
+  "doi": "10.1098/rsos.201188",
+  "title": "Learning agents in Black–Scholes financial markets",
+  "authors": "Vaidya et al.",
+  "year": "2020",
+  "published": "2020-10-21",
+  "license": "CC-BY-4.0",
+  "topic": "Prices of options",
+  "subfield": "2000",
+  "questions": {
+    "1": "How do traders come to agree on how much a price will swing?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A key open question in this setting is how the market comes to a consensus about market volatility, which is reflected in derivative pricing through the BS formula.",
+      "word": "key open question"
+    }
+  }
+}

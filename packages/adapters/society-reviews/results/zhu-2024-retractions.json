@@ -1,0 +1,16 @@
+{
+  "doi": "10.1001/jamanetworkopen.2024.3173",
+  "published": "2024-03-21",
+  "title": "Citations of microRNA Biomarker Articles That Were Retracted: A Systematic Review",
+  "authors": "Zhu et al. (2024)",
+  "results": {
+    "citations": {
+      "title": "Do papers get cited less once they are retracted?",
+      "topic": "Retracted papers",
+      "subfield": "3309",
+      "result": "not_replicated",
+      "word": "not associated with a reduction in citations",
+      "finding": "[R]etraction was not associated with a reduction in citations of retracted articles, but articles that cited retracted publications had higher odds of later retraction"
+    }
+  }
+}

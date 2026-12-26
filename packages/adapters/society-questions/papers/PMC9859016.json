@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ijerph20021239",
+  "title": "Workers’ Health under Algorithmic Management: Emerging Findings and Urgent Research Questions",
+  "authors": "Vignola et al.",
+  "year": "2023",
+  "published": "2023-01-10",
+  "license": "CC-BY-4.0",
+  "topic": "Managed by an algorithm",
+  "subfield": "own:jobs",
+  "questions": {
+    "1": "How much does unfair treatment by an algorithm harm the health of platform workers?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Perceived fairness and organizational trust have implications for workers’ job satisfaction, emotional well-being, and physical health, yet we do not know the extent to which feelings of unfairness and untrustworthiness contribute to these health issues among platform workers [70].",
+      "word": "yet we do not know"
+    }
+  }
+}
