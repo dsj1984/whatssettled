@@ -5,7 +5,7 @@ export const ARTICLES = 'https://en.wikipedia.org/wiki/';
 
 export const manifest = defineManifest({
   id: 'culture-lists',
-  name: 'Wikipedia’s lists on philosophy, music, books and art',
+  name: 'Wikipedia’s lists on philosophy, religion, music, books and art',
   homeUrl: `${ARTICLES}Category:Philosophical_problems`,
   role: 'reference',
   kind: 'file',
@@ -28,6 +28,6 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-25',
   },
   attribution:
-    'Wikipedia contributors, its categories of philosophical problems and of doubtful, forged and lost works',
+    'Wikipedia contributors, its categories of philosophical problems, of religious hoaxes and of doubtful, forged and lost works',
   stores: ['title', 'list'],
 });

@@ -13,10 +13,10 @@ const fieldsSchema = z.object({ list: z.string() });
 
 const listOf = (item: RawItem) => decodeURIComponent(item.url.slice(ARTICLES.length));
 
-/** Problems of philosophy, and works of music, books and art that are doubtful, forged or lost. */
+/** Problems of philosophy, religious hoaxes and forgeries, and works of music, books and art that are doubtful, forged or lost. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const list = listOf(item);
@@ -53,5 +53,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => adapter.parse(item).map((record) => record.fields),
-  guards: { minRecords: 140, maxChangePct: 20, maxGonePct: 20 },
+  guards: { minRecords: 160, maxChangePct: 20, maxGonePct: 20 },
 });

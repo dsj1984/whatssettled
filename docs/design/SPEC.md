@@ -155,7 +155,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `historical-ciphers` | The search page of DECODE, three requests | Once a month | Pages for historical documents in secret writing, read and unread, positions | Root |
 | `historical-problems` | One page of a repository on GitHub | Once a week | Pages for unnamed diaries, logbooks, letters and unread ciphers, positions | Root |
 | `history-lists` | Wikipedia's lists of missing ships and treasures, and four of its categories | Once a week | Pages for lost things, disputed authorship and doubtful finds, positions | Root |
-| `culture-lists` | 17 of Wikipedia's categories, on philosophy, music, books and art | Once a week | Pages for problems of philosophy, and for doubtful, forged and lost works, positions | Root |
+| `culture-lists` | 20 of Wikipedia's categories, on philosophy, religion, music, books and art | Once a week | Pages for problems of philosophy, religious hoaxes, and doubtful, forged and lost works, positions | Root |
 | `lost-films` | Wikipedia's lists of lost films, four of them on silent ones, and its list of rediscovered films | Once a week | Pages for films that were lost, found again or not, positions | Root |
 | `anonymous-masters` | Wikipedia's list of anonymous masters, one page | Once a week | Pages for artists whose names are not known, positions | Root |
 | `phantom-islands` | Wikipedia's list of phantom islands, one page | Once a week | Pages for reported islands that are not there, positions | Root |
