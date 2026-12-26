@@ -4,6 +4,7 @@ import {
   type Place,
   placeOfCode,
   placeOfOwnField,
+  titleCase,
 } from '@whatssettled/core';
 
 /** Whether a field, by its number, may have pages. */
@@ -129,7 +130,7 @@ export function subjectOf(mscClass: string): Subject | null {
   if (name === undefined) return null;
   return {
     id: `mathematics/${(OLD_NAMES[code] ?? name).toLowerCase().replaceAll(' ', '-')}`,
-    name,
+    name: titleCase(name),
     code,
   };
 }

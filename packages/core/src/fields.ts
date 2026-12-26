@@ -1,5 +1,5 @@
 import type { Field } from './records.ts';
-import { slugify } from './text.ts';
+import { slugify, titleCase } from './text.ts';
 import type { Tier } from './vocab/index.ts';
 
 /**
@@ -734,7 +734,7 @@ export function fieldByNumber(number: string): Field | null {
   return {
     id,
     parent_id: null,
-    name,
+    name: titleCase(name),
     scheme_code: null,
     openalex_id: `fields/${number}`,
     tier,
@@ -743,7 +743,16 @@ export function fieldByNumber(number: string): Field | null {
 
 function ownField(id: string): Field | null {
   const own = OWN_FIELDS[id];
-  return own ? { id, parent_id: null, scheme_code: null, openalex_id: null, ...own } : null;
+  return own
+    ? {
+        id,
+        parent_id: null,
+        scheme_code: null,
+        openalex_id: null,
+        ...own,
+        name: titleCase(own.name),
+      }
+    : null;
 }
 
 /** Where a subfield such as `3106` belongs, or null when OpenAlex has no such number. */
@@ -760,7 +769,7 @@ export function placeOfSubfield(subfield: string): Place | null {
       ...parent,
       id: `${parent.id}/${slugify(name)}`,
       parent_id: parent.id,
-      name,
+      name: titleCase(name),
       openalex_id: `subfields/${subfield}`,
     };
     return { field: number, tier: parent.tier, rows: [parent, part] };
@@ -778,7 +787,7 @@ export function placeOfOwnField(id: string): Place | null {
       ...parent,
       id: `${parent.id}/${id}`,
       parent_id: parent.id,
-      name: part.name,
+      name: titleCase(part.name),
       openalex_id: part.openalex_id ?? null,
       tier,
     };

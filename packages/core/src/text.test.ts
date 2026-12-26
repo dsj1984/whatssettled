@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { normalizeAlias, problemPath, slugify, statementPath } from './text.ts';
+import { normalizeAlias, problemPath, slugify, statementPath, titleCase } from './text.ts';
 
 describe('normalizeAlias', () => {
   it.each([
@@ -20,6 +20,19 @@ describe('slugify', () => {
     [`${'a'.repeat(79)} b`, 'a'.repeat(79)],
   ])('turns %j into %j', (input, expected) => {
     expect(slugify(input)).toBe(expected);
+  });
+});
+
+describe('titleCase', () => {
+  it.each([
+    ['Plasma and fusion', 'Plasma and Fusion'],
+    ['AI in society', 'AI in Society'],
+    ['The Sun and other stars', 'The Sun and Other Stars'],
+    ['Archeology (arts and humanities)', 'Archeology (Arts and Humanities)'],
+    ['K-theory', 'K-Theory'],
+    ['Condensed Matter Physics', 'Condensed Matter Physics'],
+  ])('writes %j as %j', (input, expected) => {
+    expect(titleCase(input)).toBe(expected);
   });
 });
 
