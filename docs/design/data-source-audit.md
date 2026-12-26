@@ -574,7 +574,7 @@ The owner asked for education on the same day, once it had a field of its own.
 
 A fourth outside review found that lists of species make up most of ecology, and links between genes and diseases most of medicine. So nothing of that kind was added here. These sources were chosen because they weigh evidence and say where an answer stands.
 
-**Added, each copied once:**
+**Added. The last one is read monthly, the others were copied once:**
 
 | Source | Adapter | What it gives | Trap |
 | --- | --- | --- | --- |
@@ -583,12 +583,15 @@ A fourth outside review found that lists of species make up most of ecology, and
 | [Guidelines of the Departments of Veterans Affairs and Defense](https://www.healthquality.va.gov/) (public domain) | `va-dod-guidelines` | 727 recommendations from 28 guidelines. "Strong" ones settle a question, "weak" ones do not, and "neither for nor against" means too little evidence | The tables are in PDF files. Recommendations whose text did not come out whole were left out, and one that the file rates in two ways |
 | [LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK547852/) (free of copyright) | `livertox` | How likely a drug or herb is to harm the liver, for 1,070 of them | Copied are the ones that the FDA rates too and those with a known or likely harm. The rest would be hundreds of near-identical pages with one source |
 | [DILIrank 2.0](https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) of the FDA (public domain) | `fda-dilirank` | The same question for 958 drugs, on the pages of LiverTox | "Less concern" is about how bad the harm is, and not about whether it is real. Six drugs that one list calls harmless and the other a possible cause have no page, because no headline of ours would be fair to both |
+| [US Fish and Wildlife Service, ECOS](https://ecos.fws.gov/ecp/report/species-delisted) (public domain, no `robots.txt`) | `esa-delistings` | 116 animals and plants that left the list of endangered species: 84 recovered and 32 died out | Some recovered in one region only, so the question names it. The roughly 2,400 species still on the list get no page, because that would be one more list of species |
 
 **Not used:**
 
 - **[DIISE](https://diise.islandconservation.org/)**, the database of animals removed from islands. No commercial use and no passing on.
 - **CPIC**, on genes and drugs. Its site reserves its content, and more links to genes would not help.
 - **CDC.** Its site refuses programs.
+- **FDA potential signals of serious risks.** Public domain, but nearly every entry only says that the FDA is evaluating it, and the outcome is free text that a program cannot sort safely.
+- **NOAA stock status.** The recovered fish stocks come in PDF files that change every quarter, so a copy would soon be wrong.
 - **Moderate certainty that something does not work.** The headline would say "medium confidence" and not in which direction, so such results are left out.
 - **396 medical practices that were reversed** (Herrera-Perez and others, 2019) are a source of their own, `medical-reversals`.
 

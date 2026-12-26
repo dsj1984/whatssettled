@@ -1,0 +1,1463 @@
+{
+  "meta": {
+    "filters": [
+      {
+        "readable": "[Species Entity], [ESA Listing Status] in ('Recovery','Extinction')",
+        "source": "/species@status in ('Recovery','Extinction')"
+      }
+    ],
+    "sorts": [
+      {
+        "tablePath": "/species",
+        "columnId": "id",
+        "source": "/species@id",
+        "direction": "asc"
+      }
+    ],
+    "columns": [
+      {
+        "tablePath": "/species",
+        "displayName": "Common Name",
+        "id": "cn"
+      },
+      {
+        "tablePath": "/species",
+        "displayName": "Scientific Name",
+        "id": "sn"
+      },
+      {
+        "tablePath": "/species",
+        "displayName": "ESA Listing Status",
+        "id": "status"
+      },
+      {
+        "tablePath": "/species",
+        "displayName": "Entity Description",
+        "id": "desc"
+      },
+      {
+        "tablePath": "/species",
+        "displayName": "ESA Listing Date",
+        "id": "listing_date"
+      },
+      {
+        "tablePath": "/species",
+        "displayName": "Species Group",
+        "id": "gn"
+      },
+      {
+        "tablePath": "/species",
+        "displayName": "ECOS Listed Species ID",
+        "id": "id"
+      }
+    ],
+    "totalCount": 117,
+    "isLimitRestrictedByLicense": false
+  },
+  "data": [
+    [
+      "Delmarva Peninsula fox squirrel",
+      {
+        "value": "Sciurus niger cinereus",
+        "url": "https://ecos.fws.gov/ecp/species/6364"
+      },
+      "Recovery",
+      "Wherever found, except where listed as an experimental population",
+      "03-11-1967",
+      "Mammals",
+      10
+    ],
+    [
+      "Eastern puma (=cougar)",
+      {
+        "value": "Puma (=Felis) concolor couguar",
+        "url": "https://ecos.fws.gov/ecp/species/441"
+      },
+      "Extinction",
+      "Wherever found",
+      "06-04-1973",
+      "Mammals",
+      19
+    ],
+    [
+      "Little Mariana fruit Bat",
+      {
+        "value": "Pteropus tokudae",
+        "url": "https://ecos.fws.gov/ecp/species/5125"
+      },
+      "Extinction",
+      "Wherever found",
+      "08-27-1984",
+      "Mammals",
+      26
+    ],
+    [
+      "Louisiana black bear",
+      {
+        "value": "Ursus americanus luteolus",
+        "url": "https://ecos.fws.gov/ecp/species/8552"
+      },
+      "Recovery",
+      "Wherever found",
+      "01-07-1992",
+      "Mammals",
+      36
+    ],
+    [
+      "Virginia northern flying Squirrel",
+      {
+        "value": "Glaucomys sabrinus fuscus",
+        "url": "https://ecos.fws.gov/ecp/species/2197"
+      },
+      "Recovery",
+      "Wherever found",
+      "07-31-1985",
+      "Mammals",
+      44
+    ],
+    [
+      "Lesser long-nosed bat",
+      {
+        "value": "Leptonycteris curasoae yerbabuenae",
+        "url": "https://ecos.fws.gov/ecp/species/3245"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-30-1988",
+      "Mammals",
+      47
+    ],
+    [
+      "Kauai akialoa (honeycreeper)",
+      {
+        "value": "Akialoa stejnegeri",
+        "url": "https://ecos.fws.gov/ecp/species/1119"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      64
+    ],
+    [
+      "Kauai `o`o (honeyeater)",
+      {
+        "value": "Moho braccatus",
+        "url": "https://ecos.fws.gov/ecp/species/5526"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      77
+    ],
+    [
+      "Brown Pelican",
+      {
+        "value": "Pelecanus occidentalis",
+        "url": "https://ecos.fws.gov/ecp/species/6034"
+      },
+      "Recovery",
+      "Wherever found, except U.S. Atlantic coast, FL, AL",
+      "06-02-1970",
+      "Birds",
+      92
+    ],
+    [
+      "Bachman's warbler (=wood)",
+      {
+        "value": "Vermivora bachmanii",
+        "url": "https://ecos.fws.gov/ecp/species/3232"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      93
+    ],
+    [
+      "Kirtland's Warbler",
+      {
+        "value": "Setophaga kirtlandii",
+        "url": "https://ecos.fws.gov/ecp/species/8078"
+      },
+      "Recovery",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      94
+    ],
+    [
+      "Maui akepa",
+      {
+        "value": "Loxops ochraceus",
+        "url": "https://ecos.fws.gov/ecp/species/1922"
+      },
+      "Extinction",
+      "Wherever found",
+      "10-13-1970",
+      "Birds",
+      98
+    ],
+    [
+      "Kauai nukupuu",
+      {
+        "value": "Hemignathus hanapepe",
+        "url": "https://ecos.fws.gov/ecp/species/7637"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      100
+    ],
+    [
+      "Large Kauai (=kamao) Thrush",
+      {
+        "value": "Myadestes myadestinus",
+        "url": "https://ecos.fws.gov/ecp/species/4104"
+      },
+      "Extinction",
+      "Wherever found",
+      "10-13-1970",
+      "Birds",
+      105
+    ],
+    [
+      "Molokai creeper",
+      {
+        "value": "Paroreomyza flammea",
+        "url": "https://ecos.fws.gov/ecp/species/2190"
+      },
+      "Extinction",
+      "Wherever found",
+      "10-13-1970",
+      "Birds",
+      109
+    ],
+    [
+      "Po`ouli (honeycreeper)",
+      {
+        "value": "Melamprosops phaeosoma",
+        "url": "https://ecos.fws.gov/ecp/species/1505"
+      },
+      "Extinction",
+      "Wherever found",
+      "10-28-1975",
+      "Birds",
+      113
+    ],
+    [
+      "San Clemente sage sparrow",
+      {
+        "value": "Amphispiza belli clementeae",
+        "url": "https://ecos.fws.gov/ecp/species/6588"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-12-1977",
+      "Birds",
+      116
+    ],
+    [
+      "Bridled white-eye",
+      {
+        "value": "Zosterops conspicillatus conspicillatus",
+        "url": "https://ecos.fws.gov/ecp/species/1472"
+      },
+      "Extinction",
+      "Wherever found",
+      "08-27-1984",
+      "Birds",
+      122
+    ],
+    [
+      "Wood stork",
+      {
+        "value": "Mycteria americana",
+        "url": "https://ecos.fws.gov/ecp/species/8477"
+      },
+      "Recovery",
+      "U.S.A. (AL, FL, GA, MS, NC, SC)",
+      "02-28-1984",
+      "Birds",
+      124
+    ],
+    [
+      "Least tern",
+      {
+        "value": "Sternula antillarum",
+        "url": "https://ecos.fws.gov/ecp/species/8505"
+      },
+      "Recovery",
+      "U.S.A. (AR, CO, IA, IL, IN, KS, KY, LA_Miss. R. and tribs. N of Baton Rouge, MS_Miss. R., MO, MT, ND, NE, NM, OK, SD, TN, TX_except within 50 miles of coast)",
+      "05-28-1985",
+      "Birds",
+      134
+    ],
+    [
+      "Black-capped Vireo",
+      {
+        "value": "Vireo atricapilla",
+        "url": "https://ecos.fws.gov/ecp/species/5716"
+      },
+      "Recovery",
+      "Wherever found",
+      "10-06-1987",
+      "Birds",
+      138
+    ],
+    [
+      "Island night lizard",
+      {
+        "value": "Xantusia riversiana",
+        "url": "https://ecos.fws.gov/ecp/species/2068"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-12-1977",
+      "Reptiles",
+      161
+    ],
+    [
+      "Monito gecko",
+      {
+        "value": "Sphaerodactylus micropithecus",
+        "url": "https://ecos.fws.gov/ecp/species/2200"
+      },
+      "Recovery",
+      "Wherever found",
+      "10-15-1982",
+      "Reptiles",
+      177
+    ],
+    [
+      "Concho water snake",
+      {
+        "value": "Nerodia paucimaculata",
+        "url": "https://ecos.fws.gov/ecp/species/1239"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-03-1986",
+      "Reptiles",
+      184
+    ],
+    [
+      "Lake Erie water snake",
+      {
+        "value": "Nerodia sipedon insularum",
+        "url": "https://ecos.fws.gov/ecp/species/8515"
+      },
+      "Recovery",
+      "Lake Erie offshore islands and their adjacent waters (located more than 1 mile from mainland)_U.S.A. (OH), Canada (Ont.)",
+      "08-30-1999",
+      "Reptiles",
+      186
+    ],
+    [
+      "Apache trout",
+      {
+        "value": "Oncorhynchus apache",
+        "url": "https://ecos.fws.gov/ecp/species/3532"
+      },
+      "Recovery",
+      "Wherever found",
+      "03-11-1967",
+      "Fishes",
+      220
+    ],
+    [
+      "Okaloosa darter",
+      {
+        "value": "Etheostoma okaloosae",
+        "url": "https://ecos.fws.gov/ecp/species/914"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-04-1973",
+      "Fishes",
+      224
+    ],
+    [
+      "Snail darter",
+      {
+        "value": "Percina tanasi",
+        "url": "https://ecos.fws.gov/ecp/species/5603"
+      },
+      "Recovery",
+      "Wherever found",
+      "11-10-1975",
+      "Fishes",
+      235
+    ],
+    [
+      "Roanoke logperch",
+      {
+        "value": "Percina rex",
+        "url": "https://ecos.fws.gov/ecp/species/1134"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-18-1989",
+      "Fishes",
+      240
+    ],
+    [
+      "Scioto madtom",
+      {
+        "value": "Noturus trautmani",
+        "url": "https://ecos.fws.gov/ecp/species/5395"
+      },
+      "Extinction",
+      "Wherever found",
+      "10-28-1975",
+      "Fishes",
+      245
+    ],
+    [
+      "San Marcos gambusia",
+      {
+        "value": "Gambusia georgei",
+        "url": "https://ecos.fws.gov/ecp/species/7519"
+      },
+      "Extinction",
+      "Wherever found",
+      "07-14-1980",
+      "Fishes",
+      250
+    ],
+    [
+      "Borax Lake chub",
+      {
+        "value": "Gila boraxobius",
+        "url": "https://ecos.fws.gov/ecp/species/6209"
+      },
+      "Recovery",
+      "Wherever found",
+      "05-28-1980",
+      "Fishes",
+      253
+    ],
+    [
+      "Foskett speckled dace",
+      {
+        "value": "Rhinichthys osculus ssp.",
+        "url": "https://ecos.fws.gov/ecp/species/6519"
+      },
+      "Recovery",
+      "Wherever found",
+      "03-28-1985",
+      "Fishes",
+      267
+    ],
+    [
+      "Modoc Sucker",
+      {
+        "value": "Catostomus microps",
+        "url": "https://ecos.fws.gov/ecp/species/6114"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-11-1985",
+      "Fishes",
+      289
+    ],
+    [
+      "Oregon chub",
+      {
+        "value": "Oregonichthys crameri",
+        "url": "https://ecos.fws.gov/ecp/species/5635"
+      },
+      "Recovery",
+      "Wherever found",
+      "10-18-1993",
+      "Fishes",
+      304
+    ],
+    [
+      "Green blossom (pearlymussel)",
+      {
+        "value": "Epioblasma torulosa gubernaculum",
+        "url": "https://ecos.fws.gov/ecp/species/2098"
+      },
+      "Extinction",
+      "Wherever found",
+      "06-14-1976",
+      "Clams",
+      319
+    ],
+    [
+      "Tubercled blossom (pearlymussel)",
+      {
+        "value": "Epioblasma torulosa torulosa",
+        "url": "https://ecos.fws.gov/ecp/species/4126"
+      },
+      "Extinction",
+      "Wherever found; Except where listed as Experimental Populations",
+      "06-14-1976",
+      "Clams",
+      320
+    ],
+    [
+      "Turgid blossom (pearlymussel)",
+      {
+        "value": "Epioblasma turgidula",
+        "url": "https://ecos.fws.gov/ecp/species/7659"
+      },
+      "Extinction",
+      "Wherever found; Except where listed as Experimental Populations",
+      "06-14-1976",
+      "Clams",
+      321
+    ],
+    [
+      "Yellow blossom (pearlymussel)",
+      {
+        "value": "Epioblasma florentina florentina",
+        "url": "https://ecos.fws.gov/ecp/species/6919"
+      },
+      "Extinction",
+      "Wherever found; Except where listed as Experimental Populations",
+      "06-14-1976",
+      "Clams",
+      322
+    ],
+    [
+      "Flat pigtoe",
+      {
+        "value": "Pleurobema marshalli",
+        "url": "https://ecos.fws.gov/ecp/species/5630"
+      },
+      "Extinction",
+      "Wherever found",
+      "04-07-1987",
+      "Clams",
+      349
+    ],
+    [
+      "Stirrupshell",
+      {
+        "value": "Quadrula stapes",
+        "url": "https://ecos.fws.gov/ecp/species/5863"
+      },
+      "Extinction",
+      "Wherever found",
+      "04-07-1987",
+      "Clams",
+      362
+    ],
+    [
+      "Southern acornshell",
+      {
+        "value": "Epioblasma othcaloogensis",
+        "url": "https://ecos.fws.gov/ecp/species/8469"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-17-1993",
+      "Clams",
+      365
+    ],
+    [
+      "Upland combshell",
+      {
+        "value": "Epioblasma metastriata",
+        "url": "https://ecos.fws.gov/ecp/species/317"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-17-1993",
+      "Clams",
+      367
+    ],
+    [
+      "Magazine Mountain shagreen",
+      {
+        "value": "Inflectarius magazinensis",
+        "url": "https://ecos.fws.gov/ecp/species/4402"
+      },
+      "Recovery",
+      "Wherever found",
+      "04-17-1989",
+      "Snails",
+      388
+    ],
+    [
+      "Deseret milkvetch",
+      {
+        "value": "Astragalus desereticus",
+        "url": "https://ecos.fws.gov/ecp/species/4862"
+      },
+      "Recovery",
+      "Wherever found",
+      "10-20-1999",
+      "Flowering Plants",
+      509
+    ],
+    [
+      "Santa Cruz Island dudleya",
+      {
+        "value": "Dudleya nesiotica",
+        "url": "https://ecos.fws.gov/ecp/species/6828"
+      },
+      "Recovery",
+      "Wherever found",
+      "07-31-1997",
+      "Flowering Plants",
+      543
+    ],
+    [
+      "Island bedstraw",
+      {
+        "value": "Galium buxifolium",
+        "url": "https://ecos.fws.gov/ecp/species/6337"
+      },
+      "Recovery",
+      "Wherever found",
+      "07-31-1997",
+      "Flowering Plants",
+      552
+    ],
+    [
+      "Colorado Butterfly plant",
+      {
+        "value": "Gaura neomexicana var. coloradensis",
+        "url": "https://ecos.fws.gov/ecp/species/6110"
+      },
+      "Recovery",
+      "Wherever found",
+      "10-18-2000",
+      "Flowering Plants",
+      554
+    ],
+    [
+      "San Clemente Island Paintbrush",
+      {
+        "value": "Castilleja grisea",
+        "url": "https://ecos.fws.gov/ecp/species/3335"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-12-1977",
+      "Flowering Plants",
+      657
+    ],
+    [
+      "San Clemente Island larkspur",
+      {
+        "value": "Delphinium variegatum ssp. kinkiense",
+        "url": "https://ecos.fws.gov/ecp/species/4274"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-12-1977",
+      "Flowering Plants",
+      694
+    ],
+    [
+      "Tennessee purple coneflower",
+      {
+        "value": "Echinacea tennesseensis",
+        "url": "https://ecos.fws.gov/ecp/species/6850"
+      },
+      "Recovery",
+      "Wherever found",
+      "07-05-1979",
+      "Flowering Plants",
+      699
+    ],
+    [
+      "Maguire daisy",
+      {
+        "value": "Erigeron maguirei",
+        "url": "https://ecos.fws.gov/ecp/species/6851"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-05-1985",
+      "Flowering Plants",
+      706
+    ],
+    [
+      "Dwarf-flowered heartleaf",
+      {
+        "value": "Hexastylis naniflora",
+        "url": "https://ecos.fws.gov/ecp/species/2458"
+      },
+      "Recovery",
+      "",
+      "04-14-1989",
+      "Flowering Plants",
+      734
+    ],
+    [
+      "San Clemente Island lotus (=broom)",
+      {
+        "value": "Acmispon dendroideus var. traskiae",
+        "url": "https://ecos.fws.gov/ecp/species/1891"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-12-1977",
+      "Flowering Plants",
+      760
+    ],
+    [
+      "San Clemente Island bush-mallow",
+      {
+        "value": "Malacothamnus clementinus",
+        "url": "https://ecos.fws.gov/ecp/species/6714"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-12-1977",
+      "Flowering Plants",
+      762
+    ],
+    [
+      "Eureka Valley evening-primrose",
+      {
+        "value": "Oenothera avita ssp. eurekensis",
+        "url": "https://ecos.fws.gov/ecp/species/122"
+      },
+      "Recovery",
+      "",
+      "05-27-1978",
+      "Flowering Plants",
+      783
+    ],
+    [
+      "Northeastern bulrush",
+      {
+        "value": "Scirpus ancistrochaetus",
+        "url": "https://ecos.fws.gov/ecp/species/6715"
+      },
+      "Recovery",
+      "",
+      "05-07-1991",
+      "Flowering Plants",
+      823
+    ],
+    [
+      "Colorado hookless Cactus",
+      {
+        "value": "Sclerocactus glaucus",
+        "url": "https://ecos.fws.gov/ecp/species/2280"
+      },
+      "Recovery",
+      "",
+      "10-11-1979",
+      "Flowering Plants",
+      824
+    ],
+    [
+      "Nelson's checker-mallow",
+      {
+        "value": "Sidalcea nelsoniana",
+        "url": "https://ecos.fws.gov/ecp/species/7340"
+      },
+      "Recovery",
+      "Wherever found",
+      "02-12-1993",
+      "Flowering Plants",
+      828
+    ],
+    [
+      "White-haired goldenrod",
+      {
+        "value": "Solidago albopilosa",
+        "url": "https://ecos.fws.gov/ecp/species/5300"
+      },
+      "Recovery",
+      "Wherever found",
+      "04-07-1988",
+      "Flowering Plants",
+      834
+    ],
+    [
+      "Hidden Lake bluecurls",
+      {
+        "value": "Trichostema austromontanum ssp. compactum",
+        "url": "https://ecos.fws.gov/ecp/species/1285"
+      },
+      "Recovery",
+      "Wherever found",
+      "10-14-1998",
+      "Flowering Plants",
+      854
+    ],
+    [
+      "Cumberland sandwort",
+      {
+        "value": "Arenaria cumberlandensis",
+        "url": "https://ecos.fws.gov/ecp/species/2514"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-23-1988",
+      "Flowering Plants",
+      880
+    ],
+    [
+      "San Benito evening-primrose",
+      {
+        "value": "Camissonia benitensis",
+        "url": "https://ecos.fws.gov/ecp/species/806"
+      },
+      "Recovery",
+      "Wherever found",
+      "02-12-1985",
+      "Flowering Plants",
+      897
+    ],
+    [
+      "golden paintbrush",
+      {
+        "value": "Castilleja levisecta",
+        "url": "https://ecos.fws.gov/ecp/species/7706"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-11-1997",
+      "Flowering Plants",
+      899
+    ],
+    [
+      "Florida golden aster",
+      {
+        "value": "Chrysopsis floridana",
+        "url": "https://ecos.fws.gov/ecp/species/5352"
+      },
+      "Recovery",
+      "",
+      "05-16-1986",
+      "Flowering Plants",
+      904
+    ],
+    [
+      "Eggert's sunflower",
+      {
+        "value": "Helianthus eggertii",
+        "url": "https://ecos.fws.gov/ecp/species/2866"
+      },
+      "Recovery",
+      "Wherever found",
+      "05-22-1997",
+      "Flowering Plants",
+      944
+    ],
+    [
+      "No common name",
+      {
+        "value": "Lepanthes eltoroensis",
+        "url": "https://ecos.fws.gov/ecp/species/994"
+      },
+      "Recovery",
+      "Wherever found",
+      "11-29-1991",
+      "Flowering Plants",
+      956
+    ],
+    [
+      "Running buffalo clover",
+      {
+        "value": "Trifolium stoloniferum",
+        "url": "https://ecos.fws.gov/ecp/species/2529"
+      },
+      "Recovery",
+      "",
+      "06-05-1987",
+      "Flowering Plants",
+      1041
+    ],
+    [
+      "Water howellia",
+      {
+        "value": "Howellia aquatilis",
+        "url": "https://ecos.fws.gov/ecp/species/7090"
+      },
+      "Recovery",
+      "",
+      "07-14-1994",
+      "Flowering Plants",
+      1047
+    ],
+    [
+      "Bradshaw''s lomatium",
+      {
+        "value": "Lomatium bradshawii",
+        "url": "https://ecos.fws.gov/ecp/species/5743"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-30-1988",
+      "Flowering Plants",
+      1225
+    ],
+    [
+      "San Miguel Island Fox",
+      {
+        "value": "Urocyon littoralis littoralis",
+        "url": "https://ecos.fws.gov/ecp/species/7395"
+      },
+      "Recovery",
+      "wherever found",
+      "03-05-2004",
+      "Mammals",
+      1236
+    ],
+    [
+      "Santa Cruz Island Fox",
+      {
+        "value": "Urocyon littoralis santacruzae",
+        "url": "https://ecos.fws.gov/ecp/species/2656"
+      },
+      "Recovery",
+      "wherever found",
+      "03-05-2004",
+      "Mammals",
+      1238
+    ],
+    [
+      "Santa Rosa Island Fox",
+      {
+        "value": "Urocyon littoralis santarosae",
+        "url": "https://ecos.fws.gov/ecp/species/6370"
+      },
+      "Recovery",
+      "wherever found",
+      "03-05-2004",
+      "Mammals",
+      1239
+    ],
+    [
+      "Columbian white-tailed deer",
+      {
+        "value": "Odocoileus virginianus leucurus",
+        "url": "https://ecos.fws.gov/ecp/species/154"
+      },
+      "Recovery",
+      "Douglas County, Oregon",
+      "03-11-1967",
+      "Mammals",
+      1307
+    ],
+    [
+      "Aleutian Canada goose",
+      {
+        "value": "Branta canadensis leucopareia",
+        "url": "https://ecos.fws.gov/ecp/species/3937"
+      },
+      "Recovery",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      1640
+    ],
+    [
+      "Brown Pelican",
+      {
+        "value": "Pelecanus occidentalis",
+        "url": "https://ecos.fws.gov/ecp/species/6034"
+      },
+      "Recovery",
+      "U.S. Atlantic coast, FL, AL",
+      "06-02-1970",
+      "Birds",
+      2166
+    ],
+    [
+      "Scarlet-chested parakeet",
+      {
+        "value": "Neophema splendida",
+        "url": "https://ecos.fws.gov/ecp/species/5711"
+      },
+      "Recovery",
+      "Wherever found",
+      "12-02-1970",
+      "Birds",
+      2446
+    ],
+    [
+      "Arctic peregrine Falcon",
+      {
+        "value": "Falco peregrinus tundrius",
+        "url": "https://ecos.fws.gov/ecp/species/7954"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      2581
+    ],
+    [
+      "Steller sea lion",
+      {
+        "value": "Eumetopias jubatus",
+        "url": "https://ecos.fws.gov/ecp/species/5147"
+      },
+      "Recovery",
+      "Eastern DPS - Entire, except the population segment west of 1440 W. Long",
+      "04-05-1990",
+      "Mammals",
+      2922
+    ],
+    [
+      "Longjaw cisco",
+      {
+        "value": "Coregonus alpenae",
+        "url": "https://ecos.fws.gov/ecp/species/2306"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-11-1967",
+      "Fishes",
+      4004
+    ],
+    [
+      "Eastern gray kangaroo",
+      {
+        "value": "Macropus giganteus",
+        "url": "https://ecos.fws.gov/ecp/species/3512"
+      },
+      "Recovery",
+      "Wherever found",
+      "12-30-1974",
+      "Mammals",
+      4272
+    ],
+    [
+      "Palau ground dove",
+      {
+        "value": "Gallicolumba canifrons",
+        "url": "https://ecos.fws.gov/ecp/species/4242"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      4650
+    ],
+    [
+      "Dusky seaside sparrow",
+      {
+        "value": "Ammodramus maritimus nigrescens",
+        "url": "https://ecos.fws.gov/ecp/species/1"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      4671
+    ],
+    [
+      "Gray whale",
+      {
+        "value": "Eschrichtius robustus",
+        "url": "https://ecos.fws.gov/ecp/species/1477"
+      },
+      "Recovery",
+      "Eastern North Pacific Ocean--coastal and Bering, Beaufort, and Chukchi Seas",
+      "06-16-1994",
+      "Mammals",
+      4731
+    ],
+    [
+      "Tecopa pupfish",
+      {
+        "value": "Cyprinodon nevadensis calidae",
+        "url": "https://ecos.fws.gov/ecp/species/1378"
+      },
+      "Extinction",
+      "Wherever found",
+      "10-13-1970",
+      "Fishes",
+      4934
+    ],
+    [
+      "Turquoise parakeet",
+      {
+        "value": "Neophema pulchella",
+        "url": "https://ecos.fws.gov/ecp/species/2046"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      5307
+    ],
+    [
+      "Amistad gambusia",
+      {
+        "value": "Gambusia amistadensis",
+        "url": "https://ecos.fws.gov/ecp/species/8495"
+      },
+      "Extinction",
+      "Wherever found",
+      "04-30-1980",
+      "Fishes",
+      5451
+    ],
+    [
+      "Palau Owl",
+      {
+        "value": "Pyrroglaux podargina",
+        "url": "https://ecos.fws.gov/ecp/species/3508"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      5457
+    ],
+    [
+      "American peregrine falcon",
+      {
+        "value": "Falco peregrinus anatum",
+        "url": "https://ecos.fws.gov/ecp/species/8483"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      5501
+    ],
+    [
+      "Robbins' cinquefoil",
+      {
+        "value": "Potentilla robbinsiana",
+        "url": "https://ecos.fws.gov/ecp/species/1844"
+      },
+      "Recovery",
+      "Wherever found",
+      "09-17-1980",
+      "Flowering Plants",
+      5764
+    ],
+    [
+      "Sampson's pearlymussel",
+      {
+        "value": "Epioblasma sampsoni",
+        "url": "https://ecos.fws.gov/ecp/species/2799"
+      },
+      "Extinction",
+      "Wherever found",
+      "06-14-1976",
+      "Clams",
+      6669
+    ],
+    [
+      "Red kangaroo",
+      {
+        "value": "Macropus rufus",
+        "url": "https://ecos.fws.gov/ecp/species/160"
+      },
+      "Recovery",
+      "Wherever found",
+      "12-30-1974",
+      "Mammals",
+      6735
+    ],
+    [
+      "Caribbean monk seal",
+      {
+        "value": "Monachus tropicalis",
+        "url": "https://ecos.fws.gov/ecp/species/8360"
+      },
+      "Extinction",
+      "Wherever found",
+      "04-10-1979",
+      "Mammals",
+      6789
+    ],
+    [
+      "Western gray kangaroo",
+      {
+        "value": "Macropus fuliginosus",
+        "url": "https://ecos.fws.gov/ecp/species/6981"
+      },
+      "Recovery",
+      "Wherever found",
+      "12-30-1974",
+      "Mammals",
+      7249
+    ],
+    [
+      "Morelet's crocodile",
+      {
+        "value": "Crocodylus moreletii",
+        "url": "https://ecos.fws.gov/ecp/species/1107"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Reptiles",
+      7498
+    ],
+    [
+      "Palau fantail flycatcher",
+      {
+        "value": "Rhipidura lepida",
+        "url": "https://ecos.fws.gov/ecp/species/3073"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      7602
+    ],
+    [
+      "Blue pike",
+      {
+        "value": "Stizostedion vitreum glaucum",
+        "url": "https://ecos.fws.gov/ecp/species/1010"
+      },
+      "Extinction",
+      "Wherever found",
+      "03-11-1967",
+      "Fishes",
+      7711
+    ],
+    [
+      "Santa Barbara Song Sparrow",
+      {
+        "value": "Melospiza melodia graminea",
+        "url": "https://ecos.fws.gov/ecp/species/5513"
+      },
+      "Extinction",
+      "Wherever found",
+      "06-04-1973",
+      "Birds",
+      7746
+    ],
+    [
+      "Bald Eagle",
+      {
+        "value": "Haliaeetus leucocephalus",
+        "url": "https://ecos.fws.gov/ecp/species/1626"
+      },
+      "Recovery",
+      "U.S.A., conterminous (lower 48) States.",
+      "03-11-1967",
+      "Birds",
+      8384
+    ],
+    [
+      "Hawaiian (='lo) Hawk",
+      {
+        "value": "Buteo solitarius",
+        "url": "https://ecos.fws.gov/ecp/species/5509"
+      },
+      "Recovery",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      8386
+    ],
+    [
+      "Tinian Monarch (old world flycatcher)",
+      {
+        "value": "Monarcha takatsukasae",
+        "url": "https://ecos.fws.gov/ecp/species/6613"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      8387
+    ],
+    [
+      "Mariana mallard",
+      {
+        "value": "Anas oustaleti",
+        "url": "https://ecos.fws.gov/ecp/species/7616"
+      },
+      "Extinction",
+      "Wherever found",
+      "12-08-1977",
+      "Birds",
+      8388
+    ],
+    [
+      "Johnston's frankenia",
+      {
+        "value": "Frankenia johnstonii",
+        "url": "https://ecos.fws.gov/ecp/species/8482"
+      },
+      "Recovery",
+      "Wherever found",
+      "08-07-1984",
+      "Flowering Plants",
+      8391
+    ],
+    [
+      "Hoover's woolly-star",
+      {
+        "value": "Eriastrum hooveri",
+        "url": "https://ecos.fws.gov/ecp/species/108"
+      },
+      "Recovery",
+      "",
+      "07-19-1990",
+      "Flowering Plants",
+      8393
+    ],
+    [
+      "Guam broadbill",
+      {
+        "value": "Myiagra freycineti",
+        "url": "https://ecos.fws.gov/ecp/species/3636"
+      },
+      "Extinction",
+      "Wherever found",
+      "08-27-1984",
+      "Birds",
+      8394
+    ],
+    [
+      "Gray wolf",
+      {
+        "value": "Canis lupus",
+        "url": "https://ecos.fws.gov/ecp/species/4488"
+      },
+      "Recovery",
+      "Northern Rocky Mountain Distinct Population Segment: Montana, Idaho, Wyoming, eastern Washington, eastern Oregon, and north central Utah",
+      "03-09-1978",
+      "Mammals",
+      9123
+    ],
+    [
+      "Maui nukupuu",
+      {
+        "value": "Hemignathus affinis",
+        "url": "https://ecos.fws.gov/ecp/species/10491"
+      },
+      "Extinction",
+      "Wherever found",
+      "10-13-1970",
+      "Birds",
+      11333
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "West Indies DPS",
+      "06-02-1970",
+      "Mammals",
+      11351
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "Hawaii DPS",
+      "06-02-1970",
+      "Mammals",
+      11354
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "Brazil DPS",
+      "06-02-1970",
+      "Mammals",
+      11357
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "Gabon/Southwest Africa DPS",
+      "06-02-1970",
+      "Mammals",
+      11358
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "Southeast Africa/Madagascar DPS",
+      "06-02-1970",
+      "Mammals",
+      11359
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "West Australia DPS",
+      "06-02-1970",
+      "Mammals",
+      11360
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "East Australia DPS",
+      "06-02-1970",
+      "Mammals",
+      11361
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "Oceania DPS",
+      "06-02-1970",
+      "Mammals",
+      11362
+    ],
+    [
+      "Humpback whale",
+      {
+        "value": "Megaptera novaeangliae",
+        "url": "https://ecos.fws.gov/ecp/species/7720"
+      },
+      "Recovery",
+      "Southeastern Pacific DPS",
+      "06-02-1970",
+      "Mammals",
+      11363
+    ],
+    [
+      "Southern Bald Eagle",
+      {
+        "value": "Haliaeetus leucocephalus leucocephalus",
+        "url": "https://ecos.fws.gov/ecp/species/13175"
+      },
+      "Recovery",
+      null,
+      null,
+      "Birds",
+      13729
+    ]
+  ]
+}

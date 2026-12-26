@@ -202,6 +202,9 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     `${text('machines').charAt(0)}, ${text('goal')}`,
     `goal ${text('goal')}`,
   ],
+  // What the drug is for, then its part of medicine.
+  'liver-harm': ({ text }) => [`${text('group')}, ${text('use')}`, text('group')],
+  recoveries: ({ text }) => [text('group')],
 };
 
 /** Each source record as it is now. A position keeps the version it was read from. */

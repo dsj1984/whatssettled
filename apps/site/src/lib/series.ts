@@ -87,6 +87,9 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'music-manuscripts': 'music-manuscripts',
   'looted-art': 'looted-art',
   'spoliation-panel': 'looted-art',
+  'fda-dilirank': 'liver-harm',
+  livertox: 'liver-harm',
+  'esa-delistings': 'recoveries',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */
