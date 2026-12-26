@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/en17174226",
+  "published": "2024-08-24",
+  "title": "The Effects of Biodiesel on the Performance and Gas Emissions of Farm Tractors’ Engines: A Systematic Review, Meta-Analysis, and Meta-Regression",
+  "authors": "Akbari et al. (2024)",
+  "results": {
+    "fuels": {
+      "title": "Does biodiesel make tractor engines weaker?",
+      "topic": "Fuels",
+      "subfield": "2203",
+      "result": "confirmed",
+      "word": "decreasing torque",
+      "finding": "Finally, meta-regression found a significant positive association between increasing ratios of biodiesels and decreasing torque, engine power, CO and CO2 emissions, and increasing fuel consumption and NO emissions in terms of linear equations."
+    }
+  }
+}

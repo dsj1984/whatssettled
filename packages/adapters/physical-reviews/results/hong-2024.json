@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/foods13233906",
+  "published": "2024-12-03",
+  "title": "A Meta-Analysis on the Antimicrobial Effectiveness of Ozonated Water Treatments for Fresh Produce Washing-Effect of Ozonation Methods",
+  "authors": "Hong et al. (2024)",
+  "results": {
+    "food-washing": {
+      "title": "Does bubbling ozone through the wash water kill the most microbes on fresh produce?",
+      "topic": "Food washing",
+      "subfield": "1508",
+      "result": "confirmed",
+      "word": "results in the highest microbial log reduction",
+      "finding": "The meta-analysis showed that the sparging method results in the highest microbial log reduction compared to other methods."
+    }
+  }
+}

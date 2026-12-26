@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11120-022-00991-y",
+  "published": "2023-02-24",
+  "title": "Solar energy conversion by photosystem II: principles and structures",
+  "authors": "Shevela et al. (2023)",
+  "results": {
+    "water-splitting-manganese": {
+      "title": "Do we know the charges of the four manganese atoms that split water in plants, in their resting state?",
+      "topic": "Photosynthesis",
+      "subfield": "1604",
+      "result": "confirmed",
+      "word": "it is now well established that in the S1 state",
+      "finding": "After a long debate, it is now well established that in the S1 state the Mn oxidation states are Mn4III,III,IV,IV, and it is largely agreed that all S state transitions up to the S3 state involve MnIII → MnIV oxidation state changes (outer circle in Fig. 8b)."
+    }
+  }
+}

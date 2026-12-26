@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/polym16050681",
+  "published": "2024-03-02",
+  "title": "Mechanistic Insights of Ethylene Polymerization on Phillips Chromium Catalysts",
+  "authors": "Nifant'ev et al. (2024)",
+  "results": {
+    "chromium-polymerization": {
+      "title": "Do chains of polyethylene grow on trivalent chromium in the Phillips catalyst?",
+      "topic": "Plastics",
+      "subfield": "1503",
+      "result": "confirmed",
+      "word": "is confirmed in many works",
+      "finding": "Overall, the Cosse–Arlman mechanism of polymerization on Cr(III)–alkyl centers is confirmed in many works, but its theoretical support required the development of nontrivial and contentious mechanistic concepts of Cr(VI)/SiO2 or Cr(II)/SiO2 activation."
+    }
+  }
+}

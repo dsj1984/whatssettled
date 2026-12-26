@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ecs2.3184",
+  "published": "2020-07-01",
+  "title": "Does functional redundancy affect ecological stability and resilience? A review and meta‐analysis",
+  "authors": "Biggs et al. (2020)",
+  "results": {
+    "stability-of-nature": {
+      "title": "Do ecosystems stay more stable when several species do the same job?",
+      "topic": "Stability of nature",
+      "subfield": "own:ecosystems",
+      "result": "confirmed",
+      "word": "was positive",
+      "finding": "Overall, the mean correlation between functional redundancy and ecological stability/resilience was positive."
+    }
+  }
+}

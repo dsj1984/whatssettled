@@ -24,7 +24,7 @@ export const manifest = defineManifest({
     robotsAllowed: true,
     checkedAt: '2026-12-26',
   },
-  attribution: 'The authors of 62 papers, each named on its page',
+  attribution: 'The authors of 98 papers, each named on its page',
   stores: [
     'title',
     'authors',

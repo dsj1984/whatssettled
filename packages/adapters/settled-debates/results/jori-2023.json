@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/pathogens12030469",
+  "published": "2023-03-16",
+  "title": "An Updated Review of Ornithodoros Ticks as Reservoirs of African Swine Fever in Sub-Saharan Africa and Madagascar",
+  "authors": "Jori et al. (2023)",
+  "results": {
+    "swine-fever-ticks": {
+      "title": "Can soft ticks carry African swine fever to pigs?",
+      "topic": "African swine fever",
+      "subfield": "2405",
+      "result": "confirmed",
+      "word": "was a competent vector for the virus",
+      "finding": "This was finally resolved after the discovery in Spain that a species of Ornithodoros that inhabited pig shelters was a competent vector for the virus."
+    },
+    "swine-fever-warthogs": {
+      "title": "Does African swine fever circulate between warthogs and ticks in Mozambique?",
+      "topic": "African swine fever",
+      "subfield": "2405",
+      "result": "confirmed",
+      "word": "The natural warthog-tick cycle was finally confirmed in 2007",
+      "finding": "The natural warthog-tick cycle was finally confirmed in 2007 at the interface area of the Gorongosa National Park, by different methods, including the analysis of historical data, serological sampling of pigs and warthogs, tick sampling in warthog burrows and pigsties, followed by viral analysis."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pbio.2005987",
+  "published": "2018-04-23",
+  "title": "Dissecting the null model for biological invasions: A meta-analysis of the propagule pressure effect",
+  "authors": "Cassey et al. (2018)",
+  "results": {
+    "invasive-species": {
+      "title": "Do more arrivals help an invasive species settle?",
+      "topic": "Invasive species",
+      "subfield": "own:ecosystems",
+      "result": "confirmed",
+      "word": "a positive mean effect of propagule pressure",
+      "finding": "We found a positive mean effect of propagule pressure on establishment success to be a feature of every hypothesis we tested."
+    }
+  }
+}

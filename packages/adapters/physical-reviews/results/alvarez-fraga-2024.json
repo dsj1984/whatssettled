@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.rser.2024.114982",
+  "published": "2024-10-13",
+  "title": "A meta-analysis of pathogen reduction data in anaerobic digestion",
+  "authors": "Álvarez-Fraga et al. (2024)",
+  "results": {
+    "biogas": {
+      "title": "Does the time waste stays in a continuous digester change how many germs are killed?",
+      "topic": "Biogas",
+      "subfield": "1502",
+      "result": "not_replicated",
+      "word": "did not affect the overall pathogen reduction",
+      "finding": "While an optimal batch duration was identified, the hydraulic retention time in (semi)continuous systems did not affect the overall pathogen reduction."
+    }
+  }
+}

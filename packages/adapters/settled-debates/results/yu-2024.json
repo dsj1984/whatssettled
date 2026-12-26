@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.chemrev.3c00624",
+  "published": "2024-05-09",
+  "title": "Hydrogen Embrittlement as a Conspicuous Material Challenge─Comprehensive Review and Future Directions",
+  "authors": "Yu et al. (2024)",
+  "results": {
+    "hydrogen-embrittlement": {
+      "title": "Do two mechanisms work together when hydrogen makes steel brittle?",
+      "topic": "Metals",
+      "subfield": "2506",
+      "result": "candidate",
+      "word": "both the HEDE and HELP mechanisms operated during the process",
+      "finding": "The evidence strongly suggested that both the HEDE and HELP mechanisms operated during the process, and a so-called H-enhanced and plasticity-mediated decohesion mechanism was proposed."
+    }
+  }
+}

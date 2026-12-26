@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/pathogens15020213",
+  "published": "2026-02-13",
+  "title": "The Taxonomy of the Genus &lt;i&gt;Entamoeba&lt;/i&gt; (Archamoebea: Endamoebidae): A Historical and Nomenclatural Review",
+  "authors": "Esteban-Sánchez et al. (2026)",
+  "results": {
+    "amoeba-species": {
+      "title": "Are the amoeba that causes dysentery and its harmless twin separate species?",
+      "topic": "Amoebas",
+      "subfield": "2405",
+      "result": "confirmed",
+      "word": "forms now recognized as distinct species",
+      "finding": "Under this framework, variability in pathogenicity and host association was interpreted as intraspecific variation, leading to the long-standing inclusion of forms now recognized as distinct species within E. histolytica."
+    }
+  }
+}

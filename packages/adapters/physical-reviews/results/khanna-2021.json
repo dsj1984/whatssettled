@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41560-021-00866-x",
+  "published": "2021-07-26",
+  "title": "A multi-country meta-analysis on the role of behavioural change in reducing energy consumption and CO2 emissions in residential buildings",
+  "authors": "Khanna et al. (2021)",
+  "results": {
+    "saving-energy": {
+      "title": "Does money get households to save more energy than advice does?",
+      "topic": "Saving energy",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "more effective than behavioral interventions",
+      "finding": "Our meta-regression evidences that monetary incentives are on an average more effective than behavioral interventions, but deploying the right combinations of interventions together can increase overall effectiveness."
+    }
+  }
+}

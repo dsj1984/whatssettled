@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-019-09258-y",
+  "published": "2019-03-22",
+  "title": "Meta-analysis shows positive effects of plant diversity on microbial biomass and respiration",
+  "authors": "Chen et al. (2019)",
+  "results": {
+    "soil-life": {
+      "title": "Do mixed plantings support more life in the soil than single crops?",
+      "topic": "Soil life",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "increase, while Gram-positive",
+      "finding": "By conducting a global meta-analysis with paired observations of plant mixtures and monocultures from 106 studies, we show that microbial biomass, bacterial biomass, fungal biomass, fungi:bacteria ratio, and microbial respiration increase, while Gram-positive to Gram-negative bacteria ratio decrease in response to plant mixtures."
+    }
+  }
+}

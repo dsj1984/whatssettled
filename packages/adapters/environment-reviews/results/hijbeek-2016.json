@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11104-016-3031-x",
+  "published": "2016-08-25",
+  "title": "Do organic inputs matter – a meta-analysis of additional yield effects for arable crops in Europe",
+  "authors": "Hijbeek et al. (2016)",
+  "results": {
+    "manure-and-compost": {
+      "title": "Do manure and compost raise yields in Europe beyond what their nutrients explain?",
+      "topic": "Manure and compost",
+      "subfield": "1102",
+      "result": "not_replicated",
+      "word": "was not significant",
+      "finding": "We were surprised to find that, across all experiments, the mean additional yield effect of organic inputs was not significant (+ 1.4 % ± 1.6 (95 % confidence interval))."
+    }
+  }
+}

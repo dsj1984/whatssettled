@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41557-025-01880-2",
+  "published": "2025-07-31",
+  "title": "Isolation of halogen-substituted silylium ions",
+  "authors": "Randt et al. (2025)",
+  "results": {
+    "silylium-ions": {
+      "title": "Can a free silylium ion, silicon with three bonds and a charge, exist?",
+      "topic": "Silicon chemistry",
+      "subfield": "1604",
+      "result": "confirmed",
+      "word": "was finally resolved with the isolation and characterization",
+      "finding": "The debate on the existence of silylium ions (R3Si+) in the condensed phase, the so-called silylium ion problem, was finally resolved with the isolation and characterization of the tricoordinate (free) trimesitylsilylium ion (Mes3Si+) (ref. )."
+    }
+  }
+}

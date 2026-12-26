@@ -56,6 +56,22 @@ const PERIODS = [2.6, 23.1, 66.1, 145.5, 201.5, 252, 299, 359.5, 420, 444, 487.5
 /** The kinds of mathematics that encryption rests on, which the lists spell in several ways. */
 const HARD_PROBLEMS = ['lattice', 'code', 'multivariate', 'symmetric', 'isogen', 'mpc', 'hash'];
 
+const NOT_METALS = ['H', 'B', 'C', 'N', 'O', 'F', 'P', 'S', 'Cl', 'Se', 'Br', 'Te', 'I'];
+
+/** What makes a compound an oxide, a phosphate or an alloy: its elements that are not metals. */
+function chemistryOf(formula: string): string {
+  const elements = new Set(formula.match(/[A-Z][a-z]?/g));
+  return NOT_METALS.filter((each) => elements.has(each)).join('') || 'only metals';
+}
+
+/** The chemistry that one lab tried, and how likely a computer had called it to form. */
+export function materialKeys({ source, text }: Facts & { source: string }): string[] {
+  const chemistry = text('kind') || text('structure') || chemistryOf(text('formula'));
+  const kind = `${source}, ${chemistry}`;
+  const score = text('efa') || text('deed');
+  return [score && `${kind}, ${step(score, [50, 100, 150], 'points')}`, kind, source];
+}
+
 /** What sorts the entries of each collection, the narrowest first. */
 const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   proteins: ({ text }) => [
@@ -129,6 +145,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'crime-programs': ({ text }) => [text('subject')],
   'job-programs': ({ text }) => [`${text('subject')}, ${text('outcome')}`, text('subject')],
   'family-programs': ({ text }) => [text('subject')],
+  // By the year of the accident, which ends its ID, and then by the decade.
+  accidents: ({ id }) => [firstMatch(id, /(\d{4})$/), firstMatch(id, /(\d{3})\d$/)],
   paintings: ({ text }) => [`${text('museum')}, ${text('culture')}`, text('museum')],
   // The two libraries name the family, or else who sent it in and the kind of mathematics.
   plans({ text }) {
@@ -230,8 +248,7 @@ export function groupsOf(
   const slug = SERIES[series - 1]?.slug;
   if (!slug) return null;
   const facts = entries.map((problem) => factsOf(index, problem));
-  // These come from several labs, and each tried one family of materials.
-  const keysOf = slug === 'materials' ? ({ source }: { source: string }) => [source] : KEYS[slug];
+  const keysOf = slug === 'materials' ? materialKeys : KEYS[slug];
   if (!keysOf) return null;
   const groups = sortIntoGroups(facts.map((each) => keysOf(each).filter((key) => key !== '')));
   return groups.map((group) => `${slug}: ${group}`);

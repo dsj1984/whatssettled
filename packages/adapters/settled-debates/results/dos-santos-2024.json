@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.chemrev.3c00755",
+  "published": "2024-12-12",
+  "title": "The Golden Age of Thermally Activated Delayed Fluorescence Materials: Design and Exploitation",
+  "authors": "Dos Santos et al. (2024)",
+  "results": {
+    "delayed-fluorescence": {
+      "title": "Can heat lift trapped energy so that a copper compound glows again?",
+      "topic": "Light-emitting molecules",
+      "subfield": "1606",
+      "result": "confirmed",
+      "word": "confirmed the original TADF mechanism",
+      "finding": "Subsequent temperature-dependent measurements by McMillin and co-worker confirmed the original TADF mechanism."
+    }
+  }
+}

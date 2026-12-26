@@ -215,6 +215,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/chemical-accidents:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/chemistry-lists:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -256,6 +262,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/climate-answers:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/clingen-variants:
     dependencies:
@@ -1192,6 +1204,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/settled-debates:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/smithsonian-volcanoes:
     dependencies:

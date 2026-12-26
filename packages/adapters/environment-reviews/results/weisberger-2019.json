@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0219847",
+  "published": "2019-07-18",
+  "title": "Does diversifying crop rotations suppress weeds? A meta-analysis",
+  "authors": "Weisberger et al. (2019)",
+  "results": {
+    "crop-rotation": {
+      "title": "Do more varied crop rotations reduce the number of weeds?",
+      "topic": "Crop rotation",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "reduced weed density (49%)",
+      "finding": "We found diversifying from simple rotations reduced weed density (49%), but did not have a significant effect on weed biomass."
+    }
+  }
+}

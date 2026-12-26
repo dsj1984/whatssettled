@@ -1,0 +1,16 @@
+{
+  "doi": "10.1039/c5tc04217h",
+  "published": "2016-02-02",
+  "title": "The impact of charge transfer and structural disorder on the thermoelectric properties of cobalt intercalated TiS2",
+  "authors": "Guélou et al. (2016)",
+  "results": {
+    "titanium-disulfide": {
+      "title": "Do samples of titanium disulfide differ because sulfur boils off when they are made?",
+      "topic": "Two-dimensional materials",
+      "subfield": "2504",
+      "result": "confirmed",
+      "word": "lies in sulphur volatilisation at high temperatures",
+      "finding": "However, it is now understood that the origin of the variations in physical properties lies in sulphur volatilisation at high temperatures."
+    }
+  }
+}

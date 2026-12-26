@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.jpcc.1c02082",
+  "published": "2021-06-03",
+  "title": "Tuning the Direct and Indirect Excitonic Transitions of h-BN by Hydrostatic Pressure",
+  "authors": "Segura et al. (2021)",
+  "results": {
+    "boron-nitride-light": {
+      "title": "Does hexagonal boron nitride emit light only with the help of vibrations?",
+      "topic": "Two-dimensional materials",
+      "subfield": "2504",
+      "result": "confirmed",
+      "word": "could be explained by phonon-assisted transitions",
+      "finding": "A long-standing controversy has existed over the nature of exciton transitions in h-BN, which was finally resolved by precise measurements on high-purity samples revealing that the fine structure in the emission spectra could be explained by phonon-assisted transitions from the conduction band minimum at the M point to the valence band maximum around the K point."
+    }
+  }
+}

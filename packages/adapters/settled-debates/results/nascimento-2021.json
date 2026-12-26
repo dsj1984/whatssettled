@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/jacs.1c04424",
+  "published": "2021-07-16",
+  "title": "Bimolecular Coupling in Olefin Metathesis: Correlating Structure and Decomposition for Leading and Emerging Ruthenium-Carbene Catalysts",
+  "authors": "Nascimento et al. (2021)",
+  "results": {
+    "olefin-metathesis": {
+      "title": "Can the leading ruthenium catalysts for joining double bonds destroy each other in pairs?",
+      "topic": "Catalysts",
+      "subfield": "1503",
+      "result": "confirmed",
+      "word": "bimolecular decomposition is now known to compete",
+      "finding": "This is not the case: bimolecular decomposition is now known to compete with the general, well-established β-hydride elimination pathway, shown in Scheme 1b."
+    }
+  }
+}

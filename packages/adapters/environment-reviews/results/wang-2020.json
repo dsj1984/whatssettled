@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpls.2019.01727",
+  "published": "2020-01-24",
+  "title": "Magnesium Fertilization Improves Crop Yield in Most Production Systems: A Meta-Analysis",
+  "authors": "Wang et al. (2020)",
+  "results": {
+    "fertilizer": {
+      "title": "Does magnesium fertilizer raise yields on soils that lack it?",
+      "topic": "Fertilizer",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "yield increased up to 9.4%",
+      "finding": "Under severe Mg deficiency (ex-Mg < 60 mg kg-1), yield increased up to 9.4%, nearly two folds of yield gain (4.9%) in the soil containing more than 120 mg kg-1 ex-Mg."
+    }
+  }
+}

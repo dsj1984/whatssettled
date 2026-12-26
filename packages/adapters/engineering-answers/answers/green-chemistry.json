@@ -1,0 +1,1105 @@
+{
+  "by": {
+    "id": "us-epa",
+    "name": "US Environmental Protection Agency"
+  },
+  "list": "Green Chemistry Challenge, winners",
+  "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-winners",
+  "topic": "Green chemistry",
+  "decided": null,
+  "subfield": "1508",
+  "answers": {
+    "ethyl-acetate": {
+      "title": "Can ethyl acetate, a common solvent, be made without fossil fuels?",
+      "verdict": "found",
+      "word": "developing a process for making renewable ethyl acetate",
+      "entry": "Dehydrogenation of Bio-ethanol to Ethyl Acetate and Green Hydrogen Technology",
+      "quote": "Viridis Chemical Company is being recognized for developing a process for making renewable ethyl acetate, a common chemical that has traditionally relied on fossil fuel feedstocks.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2024-small-business-award",
+      "decided": "2024",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Viridis Chemical Company"
+      }
+    },
+    "lubricant-oils": {
+      "title": "Can the base oils of lubricants be made from plant material?",
+      "verdict": "found",
+      "word": "developing new synthetic methods to produce lubricant base oils from renewable feedstocks",
+      "entry": "Renewable Lubricant Base Oils",
+      "quote": "Vlachos is being recognized for developing new synthetic methods to produce lubricant base oils from renewable feedstocks.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2024-academic-award",
+      "decided": "2024",
+      "subfield": "1503",
+      "details": {
+        "Winner": "University of Delaware, Professor Dionisios G. Vlachos"
+      }
+    },
+    "terpenes-from-wood": {
+      "title": "Can the vapors that escape when wood is dried be turned into useful chemicals?",
+      "verdict": "found",
+      "word": "converts terpenes, a waste product",
+      "entry": "Chemical Adsorption Innovation Reduces Emissions (CAIRE™) Technology",
+      "quote": "Captis Aire is being recognized for the patent pending CAIRE™ Technology that converts terpenes, a waste product produced during the wood manufacturing process, into valuable chemicals.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2023-greener-reaction-conditions-award",
+      "decided": "2023",
+      "subfield": "1508",
+      "details": {
+        "Winner": "Captis Aire LLC"
+      }
+    },
+    "textile-dyeing-foam": {
+      "title": "Can one protein foam dye any type of fiber?",
+      "verdict": "found",
+      "word": "can dye any type of fiber",
+      "entry": "Modern Meadow Bio-FREED™ Powered by Bio-Alloy™",
+      "quote": "Using the Bio-FREED™ platform, a bio-based protein foam can dye any type of fiber.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2023-small-business-award",
+      "decided": "2023",
+      "subfield": "1508",
+      "details": {
+        "Winner": "Modern Meadow"
+      }
+    },
+    "silica-from-farm-waste": {
+      "title": "Can silica for batteries and electronics be refined from farm waste?",
+      "verdict": "found",
+      "word": "developing multiple ways to refine agricultural waste into silica-based intermediates",
+      "entry": "Upcycling/Valorizing a Plentiful Agricultural Waste",
+      "quote": "Professor Richard Laine from the University of Michigan is being recognized for developing multiple ways to refine agricultural waste into silica-based intermediates, which may be used in materials like lithium-ion batteries and lithium supercapacitors.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2023-academic-award",
+      "decided": "2023",
+      "subfield": "2505",
+      "details": {
+        "Winner": "Professor Richard Laine (University of Michigan)"
+      }
+    },
+    "fuels-from-carbon-dioxide": {
+      "title": "Can carbon dioxide be turned into larger molecules that serve as fuel?",
+      "verdict": "found",
+      "word": "transforms the greenhouse gas carbon dioxide into larger molecules",
+      "entry": "AIRMADE™ Carbon Technology: Photosynthesis-inspired Conversion of CO2 to Sustainable Aviation Fuels and Alcohols",
+      "quote": "Air Company is being recognized for the development of a carbon dioxide removal technology that transforms the greenhouse gas carbon dioxide into larger molecules, which can then be used to produce other products such as fuels and fragrances.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2023-specific-environmental-benefit-climate-change",
+      "decided": "2023",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Air Company"
+      }
+    },
+    "fall-armyworm-pheromone": {
+      "title": "Can a scent keep the fall armyworm from mating, instead of a pesticide?",
+      "verdict": "found",
+      "word": "reducing the insect’s ability to mate",
+      "entry": "Creating Provivi FAW™, a biological pheromone-based product that controls the fall armyworm, a destructive pest of corn",
+      "quote": "Provivi FAWTM is a pheromone produced from renewable plant oils that targets the fall armyworm, reducing the insect’s ability to mate and thereby reducing the need for traditional pesticides to eliminate this pest.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2022-small-business-award",
+      "decided": "2022",
+      "subfield": "1102",
+      "details": {
+        "Winner": "Provivi"
+      }
+    },
+    "chloromethylfurfural": {
+      "title": "Can raw plant material be turned directly into a chemical that replaces oil-based ones?",
+      "verdict": "found",
+      "word": "in high yield directly from raw biomass",
+      "entry": "A technology that reduces greenhouse gas emissions by producing chemicals for making plastic from biomass rather than petroleum",
+      "quote": "To overcome the limitations of HMF, Professor Mascal's team developed a process that involves acidic digestion of carbohydrates in a two-phase reactor, which produces 5-(chloromethyl)furfural (CMF) in high yield directly from raw biomass.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2022-specific-environmental-benefit-climate-change",
+      "decided": "2022",
+      "subfield": "1508",
+      "details": {
+        "Winner": "University of California Davis"
+      }
+    },
+    "lignin-foam": {
+      "title": "Can polyurethane foam be made from lignin, without isocyanates?",
+      "verdict": "found",
+      "word": "creating the first lignin-based nonisocyanate polyurethane (NIPU) foam",
+      "entry": "Nonisocyanate polyurethane (NIPU) foam",
+      "quote": "A team led by Professor Srikanth Pilla of Clemson University is being recognized for creating the first lignin-based nonisocyanate polyurethane (NIPU) foam.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2021-academic-award",
+      "decided": "2021",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Professor Srikanth Pilla, Clemson University"
+      }
+    },
+    "butylene-glycol": {
+      "title": "Can microbes make butylene glycol from sugar in one step?",
+      "verdict": "found",
+      "word": "using engineered E. coli in a one-step production process",
+      "entry": "Biobased Butylene Glycol",
+      "quote": "However, Brontide™ is produced by fermentation of renewable sugars using engineered E. coli in a one-step production process.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2020-greener-synthetic-pathways-award",
+      "decided": "2020",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Genomatica"
+      }
+    },
+    "fiberglass-binder": {
+      "title": "Can fiberglass be bound without formaldehyde?",
+      "verdict": "found",
+      "word": "developing a biobased, formaldehyde-free thermoset binder",
+      "entry": "Biobased Formaldehyde-Free Thermoset Binder Formulation",
+      "quote": "Johns Manville is being recognized for developing a biobased, formaldehyde-free thermoset binder for fiberglass reinforcement applications.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2020-designing-greener-chemicals-award",
+      "decided": "2020",
+      "subfield": "2503",
+      "details": {
+        "Winner": "Johns Manville, a Berkshire Hathaway Company"
+      }
+    },
+    "metalworking-carbon-dioxide": {
+      "title": "Can carbon dioxide replace the oily fluids that cool metal while it is cut?",
+      "verdict": "found",
+      "word": "an alternative to traditional metalworking fluids",
+      "entry": "Pure-Cut™",
+      "quote": "Professor Steven Skerlos, of the University of Michigan and Fusion Coolant Systems, is being recognized for creating Pure-Cut™, an alternative to traditional metalworking fluids that uses high pressure carbon dioxide (CO2) instead of oil-based lubricants.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2020-academic-award",
+      "decided": "2020",
+      "subfield": "2210",
+      "details": {
+        "Winner": "Professor Steven Skerlos, University of Michigan and Fusion Coolant Systems"
+      }
+    },
+    "glucaric-acid": {
+      "title": "Can glucaric acid be made by microbes on a commercial scale?",
+      "verdict": "found",
+      "word": "commercializing the first microbial fermentation process to produce glucaric acid",
+      "entry": "Microbially Produced High-Purity Glucaric Acid for Diverse Uses",
+      "quote": "Kalion, Inc., in partnership with the Massachusetts Institute of Technology, is being recognized for commercializing the first microbial fermentation process to produce glucaric acid, which offers the possibility of replacing environmentally polluting chemicals with a bio-degradable, non-toxic, sugar-derived product.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2019-small-business-award",
+      "decided": "2019",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Kalion, Inc."
+      }
+    },
+    "rare-earth-recycling": {
+      "title": "Can mixtures of rare earth metals be separated simply and cheaply for recycling?",
+      "verdict": "found",
+      "word": "simple, fast, and low-cost technology to help recycle mixtures of rare earth elements",
+      "entry": "Simple and Efficient Recycling of Rare Earth Elements from Consumer Materials Using Tailored Metal Complexes",
+      "quote": "Professor Eric Schelter, University of Pennsylvania, is being recognized for developing a simple, fast, and low-cost technology to help recycle mixtures of rare earth elements.",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2017-academic-award",
+      "decided": "2017",
+      "subfield": "1506",
+      "details": {
+        "Winner": "Professor Eric J. Schelter, University of Pennsylvania"
+      }
+    },
+    "thermal-paper": {
+      "title": "Can thermal printing paper make an image without developer chemicals?",
+      "verdict": "found",
+      "word": "eliminates the need for chemicals used to create an image",
+      "entry": "Breakthrough Sustainable Imaging Technology for Thermal Paper",
+      "quote": "Dow Chemical Company, Collegeville, Pennsylvania, in partnership with Papierfabrik August Koehler SE, Germany, is being recognized for developing a thermal printing paper which eliminates the need for chemicals used to create an image, such as bisphenol A (BPA) or bisphenol S (BPS).",
+      "url": "https://www.epa.gov/greenchemistry/green-chemistry-challenge-2017-designing-greener-chemicals-award",
+      "decided": "2017",
+      "subfield": "2507",
+      "details": {
+        "Winner": "The Dow Chemical Company / Papierfabrik August Koehler SE"
+      }
+    },
+    "plastic-from-methane": {
+      "title": "Can a useful plastic be made from methane that would otherwise reach the air?",
+      "verdict": "found",
+      "word": "combines methane with air to produce AirCarbon",
+      "entry": "AirCarbon: Greenhouse Gas Transformed into High-Performance Thermoplastic",
+      "quote": "Newlight Technologies developed and commercialized a carbon capture technology that combines methane with air to produce AirCarbon™, a high-performance thermoplastic material that matches the performance of a wide range of petroleum-based plastics while out-competing on price.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2016-designing-greener-chemicals-and-specific",
+      "decided": "2016",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Newlight Technologies"
+      }
+    },
+    "fuel-from-algae": {
+      "title": "Can blue-green algae make ethanol from carbon dioxide, sunlight and saltwater?",
+      "verdict": "found",
+      "word": "uses CO2 from air or industrial emitters with sunlight and saltwater to create fuel",
+      "entry": "The Algenol Biofuel Process: Sustainable Production of Ethanol and Green Crude",
+      "quote": "The algae uses CO2 from air or industrial emitters with sunlight and saltwater to create fuel while dramatically reducing the carbon footprint, costs and water usage, with no reliance on food crops as feedstocks.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2015-specific-environmental-benefit-climate",
+      "decided": "2015",
+      "subfield": "2102",
+      "details": {
+        "Winner": "Algenol"
+      }
+    },
+    "polyurethane-without-isocyanates": {
+      "title": "Can polyurethane for floors and insulation be made without isocyanates?",
+      "verdict": "found",
+      "word": "eliminates the use of isocyanates",
+      "entry": "Hybrid Non-Isocyanate Polyurethane/Green Polyurethane™",
+      "quote": "The technology eliminates the use of isocyanates, which cause skin and breathing problems and workplace asthma.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2015-designing-greener-chemicals-award",
+      "decided": "2015",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Hybrid Coating Technologies/Nanotech Industries"
+      }
+    },
+    "fuel-from-waste-gas": {
+      "title": "Can the waste gas of factories be fermented into fuel?",
+      "verdict": "found",
+      "word": "uses waste gas to produce fuels and chemicals",
+      "entry": "LanzaTech Gas Fermentation Process",
+      "quote": "LanzaTech in Skokie, Illinois, is being recognized for the development of a process that uses waste gas to produce fuels and chemicals, reducing companies’ carbon footprint.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2015-greener-synthetic-pathways-award",
+      "decided": "2015",
+      "subfield": "1502",
+      "details": {
+        "Winner": "LanzaTech Inc."
+      }
+    },
+    "sugar-by-supercritical-water": {
+      "title": "Can very hot water under pressure break wood down into sugars?",
+      "verdict": "found",
+      "word": "using supercritical water to more cost effectively break down plant material into sugars",
+      "entry": "The Plantrose® Process: Supercritical Water as the Economic Enabler of Biobased Industry",
+      "quote": "Renmatix in King of Prussia, Pennsylvania, is being recognized for developing a process using supercritical water to more cost effectively break down plant material into sugars used as building blocks for renewable chemicals and fuels.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2015-small-business-award",
+      "decided": "2015",
+      "subfield": "1508",
+      "details": {
+        "Winner": "Renmatix"
+      }
+    },
+    "polyisobutylene-without-water": {
+      "title": "Can additives for gasoline and lubricants be made without using water?",
+      "verdict": "found",
+      "word": "eliminates the use of water",
+      "entry": "A Novel High Efficiency Process for the Manufacture of Highly Reactive Polyisobutylene Using a Fixed Bed Solid State Catalyst Reactor System",
+      "quote": "SOLTEX (Synthetic Oils and Lubricants of Texas) in Houston, Texas, is being recognized for developing a new chemical reaction process that eliminates the use of water and reduces hazardous chemicals in the production of additives for lubricants and gasoline.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2015-greener-reaction-conditions-award",
+      "decided": "2015",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Soltex (Synthetic Oils and Lubricants of Texas, Inc.)"
+      }
+    },
+    "oxygen-oxidation": {
+      "title": "Can alcohols be oxidized with the oxygen of the air instead of hazardous chemicals?",
+      "verdict": "found",
+      "word": "several practical and synthetically useful aerobic alcohol oxidation methods",
+      "entry": "Aerobic Oxidation Methods for Pharmaceutical Synthesis",
+      "quote": "Professor Stahl and his group specialize in the development and investigation of catalytic aerobic oxidation reactions, and they recently developed several practical and synthetically useful aerobic alcohol oxidation methods.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2014-academic-award",
+      "decided": "2014",
+      "subfield": "1605",
+      "details": {
+        "Winner": "Professor Shannon S. Stahl, University of Wisconsin-Madison"
+      }
+    },
+    "quantum-dots-without-phosphines": {
+      "title": "Can quantum dots for lamps and screens be made without phosphine solvents?",
+      "verdict": "found",
+      "word": "replacing alkyl phosphine- and alkyl phosphine oxide solvents with long-chain hydrocarbons",
+      "entry": "Greener Quantum Dot Synthesis for Energy Efficient Display and Lighting Products",
+      "quote": "QD Vision achieved these improvements by replacing alkyl phosphine- and alkyl phosphine oxide solvents with long-chain hydrocarbons, reducing both the hazard and amount of solvent used.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2014-greener-reaction-conditions-award",
+      "decided": "2014",
+      "subfield": "2505",
+      "details": {
+        "Winner": "QD Vision, Inc. (technology acquired by Samsung)"
+      }
+    },
+    "oil-from-microalgae": {
+      "title": "Can microalgae be engineered to make oils to order?",
+      "verdict": "found",
+      "word": "developed a process to make oils via fermentation",
+      "entry": "Tailored Oils Produced from Microalgal Fermentation",
+      "quote": "Solazyme took advantage of the inherent oil-producing ability of microalgae and developed a process to make oils via fermentation.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2014-greener-synthetic-pathways-award",
+      "decided": "2014",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Solazyme, Inc. (now Corbion)"
+      }
+    },
+    "foam-without-halogens": {
+      "title": "Can a foam put out burning fuel without fluorinated chemicals?",
+      "verdict": "found",
+      "word": "developed a line of halogen-free foam concentrates",
+      "entry": "RE-HEALING™ Foam Concentrates–Effective Halogen-Free Firefighting",
+      "quote": "Rather than simply switching to the short-chain fluorosurfactant, the Solberg Company developed a line of halogen-free foam concentrates.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2014-designing-greener-chemicals-award",
+      "decided": "2014",
+      "subfield": "1504",
+      "details": {
+        "Winner": "The Solberg Company (Acquired by Perimeter Solutions)"
+      }
+    },
+    "vegetable-oil-transformers": {
+      "title": "Can vegetable oil replace mineral oil in electrical transformers?",
+      "verdict": "found",
+      "word": "vegetable-oil-based transformer fluid that is much less flammable",
+      "entry": "Vegetable Oil Dielectric Insulating Fluid for High-Voltage Transformers",
+      "quote": "Cargill has developed a vegetable-oil-based transformer fluid that is much less flammable, provides superior performance, is less toxic, and has a substantially lower carbon footprint.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2013-designing-greener-chemicals-award",
+      "decided": "2013",
+      "subfield": "2208",
+      "details": {
+        "Winner": "Cargill, Inc."
+      }
+    },
+    "chrome-plating": {
+      "title": "Can hard chrome plating be done without toxic hexavalent chromium?",
+      "verdict": "found",
+      "word": "allows high-performance chrome coatings to be made from the less toxic trivalent chromium",
+      "entry": "Functional Chrome Coatings Electrodeposited from a Trivalent Chromium Plating Electrolyte",
+      "quote": "Faraday has developed a plating process that allows high-performance chrome coatings to be made from the less toxic trivalent chromium.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2013-small-business-award",
+      "decided": "2013",
+      "subfield": "2508",
+      "details": {
+        "Winner": "Faraday Technology, Inc."
+      }
+    },
+    "paint-pigment": {
+      "title": "Can paint cover as well with less titanium dioxide?",
+      "verdict": "found",
+      "word": "allowing better hiding at lower pigment loading",
+      "entry": "EVOQUE™ Pre-Composite Polymer Technology",
+      "quote": "Dow Chemical has developed a pre-composite polymer called EVOQUETM that coats the TiO2 particles and improves their dispersion in the paint, allowing better hiding at lower pigment loading.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2013-greener-reaction-conditions-award",
+      "decided": "2013",
+      "subfield": "2508",
+      "details": {
+        "Winner": "The Dow Chemical Company"
+      }
+    },
+    "papermaking-enzymes": {
+      "title": "Can enzymes make paper stronger, in place of chemicals and energy?",
+      "verdict": "found",
+      "word": "new cellulase enzymes",
+      "entry": "Enzymes Reduce the Energy and Wood Fiber Required to Manufacture High-Quality Paper and Paperboard",
+      "quote": "Buckman’s Maximyze® technology consists of new cellulase enzymes and combinations of enzymes derived from natural sources and produced by fermentation.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2012-designing-greener-chemicals-award",
+      "decided": "2012",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Buckman International, Inc."
+      }
+    },
+    "bauxite-scale": {
+      "title": "Can the hard scale be prevented that forms when alumina is made from bauxite?",
+      "verdict": "found",
+      "word": "increases the on-stream time for a heater",
+      "entry": "MAX HT® Bayer Sodalite Scale Inhibitor",
+      "quote": "Typically, MAX HT® inhibitor increases the on-stream time for a heater from 8–10 days to 45–60 days for digestion and from 20–30 days to over 150 days for evaporators.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2012-greener-reaction-conditions-award",
+      "decided": "2012",
+      "subfield": "1508",
+      "details": {
+        "Winner": "Cytec Industries Inc. (acquired by Solvay)"
+      }
+    },
+    "plastic-from-carbon-dioxide": {
+      "title": "Can carbon dioxide be built into plastics at a useful speed?",
+      "verdict": "found",
+      "word": "developed a family of catalysts that convert carbon dioxide and carbon monoxide into polymers",
+      "entry": "Synthesizing Biodegradable Polymers from Carbon Dioxide and Carbon Monoxide",
+      "quote": "Professor Coates developed a family of catalysts that convert carbon dioxide and carbon monoxide into polymers.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2012-academic-award-coates",
+      "decided": "2012",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Professor Geoffrey W. Coates, Cornell University"
+      }
+    },
+    "plastics-without-metal-catalysts": {
+      "title": "Can plastics be made with catalysts that contain no metal?",
+      "verdict": "found",
+      "word": "highly active and able to make a wide variety of plastics",
+      "entry": "Organic Catalysis: A Broadly Useful Strategy for Green Polymer Chemistry",
+      "quote": "Hedrick discovered an array of alternatives—metal-free catalysts—that are highly active and able to make a wide variety of plastics.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2012-academic-award-waymouth-and-hedrick",
+      "decided": "2012",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Professor Robert M. Waymouth, Stanford University, and Dr. James L. Hedrick, IBM Almaden Research Center"
+      }
+    },
+    "succinic-acid": {
+      "title": "Can succinic acid from microbes cost less than succinic acid from fossil fuels?",
+      "verdict": "found",
+      "word": "both renewable and lower cost",
+      "entry": "Integrated Production and Downstream Applications of Biobased Succinic Acid",
+      "quote": "Now, however, BioAmber is producing succinic acid that is both renewable and lower cost by combining an E. coli biocatalyst licensed from the Department of Energy with a novel purification process.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2011-small-business-award",
+      "decided": "2011",
+      "subfield": "1502",
+      "details": {
+        "Winner": "BioAmber, Inc."
+      }
+    },
+    "butanediol": {
+      "title": "Can a microbe make butanediol, a building block of plastics, from sugar?",
+      "verdict": "found",
+      "word": "developed a microbe that makes BDO by fermenting sugars",
+      "entry": "Production of Basic Chemicals from Renewable Feedstocks at Lower Cost",
+      "quote": "Using sophisticated genetic engineering, Genomatica has developed a microbe that makes BDO by fermenting sugars.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2011-greener-synthetic-pathways-award",
+      "decided": "2011",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Genomatica"
+      }
+    },
+    "desalination-membranes": {
+      "title": "Can membranes that purify water let more through without using halogens?",
+      "verdict": "found",
+      "word": "developed a family of halogen-free, high-flow, polymer membranes made using less solvent",
+      "entry": "NEXAR™ Polymer Membrane Technology",
+      "quote": "Kraton has developed a family of halogen-free, high-flow, polymer membranes made using less solvent.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2011-greener-reaction-conditions-award",
+      "decided": "2011",
+      "subfield": "1506",
+      "details": {
+        "Winner": "Kraton Performance Polymers, Inc."
+      }
+    },
+    "reactions-in-water": {
+      "title": "Can reactions that need organic solvents run in water instead?",
+      "verdict": "found",
+      "word": "allowing water to replace organic solvents",
+      "entry": "Towards Ending Our Dependence on Organic Solvents",
+      "quote": "Organic chemicals dissolve in these droplets and react efficiently, allowing water to replace organic solvents.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2011-academic-award",
+      "decided": "2011",
+      "subfield": "1605",
+      "details": {
+        "Winner": "Professor Bruce H. Lipshutz, University of California, Santa Barbara"
+      }
+    },
+    "paint-from-bottles": {
+      "title": "Can paint be made from recycled soda bottles?",
+      "verdict": "found",
+      "word": "can be made from recycled soda bottle plastic (PET), acrylics, and soybean oil",
+      "entry": "Water-based Acrylic Alkyd Technology",
+      "quote": "Sherwin-Williams developed water-based acrylic alkyd paints with low VOCs that can be made from recycled soda bottle plastic (PET), acrylics, and soybean oil.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2011-designing-greener-chemicals-award",
+      "decided": "2011",
+      "subfield": "2507",
+      "details": {
+        "Winner": "The Sherwin-Williams Company"
+      }
+    },
+    "mosquito-larvae": {
+      "title": "Can a natural pesticide be made to last in water long enough to stop mosquito larvae?",
+      "verdict": "found",
+      "word": "provide effective control of mosquito larvae",
+      "entry": "Natular™ Larvicide: Adapting Spinosad for Next-Generation Mosquito Control",
+      "quote": "Clarke has developed a way to encapsulate spinosad in a plaster matrix, allowing it to be released slowly in water and provide effective control of mosquito larvae.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2010-designing-greener-chemicals-award",
+      "decided": "2010",
+      "subfield": "2405",
+      "details": {
+        "Winner": "Clarke"
+      }
+    },
+    "long-alcohols": {
+      "title": "Can microbes make alcohols with more than two carbon atoms from carbon dioxide?",
+      "verdict": "found",
+      "word": "microbial technology to produce alcohols with 3–8 carbon atoms from CO2",
+      "entry": "Recycling Carbon Dioxide to Biosynthesize Higher Alcohols",
+      "quote": "Liao, an Easel Biotechnologies board member and professor at the University of California, Los Angeles (UCLA), has developed a microbial technology to produce alcohols with 3–8 carbon atoms from CO2.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2010-academic-award-james-c-liao-and-easel",
+      "decided": "2010",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Professor James C. Liao, University of California, Los Angeles, and Easel Biotechnologies, LLC"
+      }
+    },
+    "propylene-oxide": {
+      "title": "Can propylene oxide be made without unwanted chemicals alongside it?",
+      "verdict": "found",
+      "word": "a new, innovative route to PO based on the reaction of hydrogen peroxide and propylene",
+      "entry": "Innovative, Environmentally Benign Production of Propylene Oxide via Hydrogen Peroxide",
+      "quote": "Dow and BASF have developed the Hydrogen Peroxide to Propylene Oxide (HPPO) process, a new, innovative route to PO based on the reaction of hydrogen peroxide and propylene.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2010-greener-synthetic-pathways-award",
+      "decided": "2010",
+      "subfield": "1503",
+      "details": {
+        "Winner": "The Dow Chemical Company and BASF Corporation"
+      }
+    },
+    "protein-test": {
+      "title": "Can the protein in food be measured without large amounts of hazardous waste?",
+      "verdict": "found",
+      "word": "eliminates all of the hazardous waste created by Kjeldahl testing",
+      "entry": "Innovative Analyzer Tags Proteins for Fast, Accurate Results without Hazardous Chemicals or High Temperatures",
+      "quote": "It eliminates all of the hazardous waste created by Kjeldahl testing.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2009-greener-reaction-conditions-award",
+      "decided": "2009",
+      "subfield": "1602",
+      "details": {
+        "Winner": "CEM Corporation"
+      }
+    },
+    "cosmetic-esters": {
+      "title": "Can enzymes make the esters in cosmetics without strong acids or solvents?",
+      "verdict": "found",
+      "word": "uses immobilized enzymes to make esters",
+      "entry": "A Solvent-Free Biocatalytic Process for Cosmetic and Personal Care Ingredients (read more and podcast)",
+      "quote": "Eastman's new method uses immobilized enzymes to make esters, saving energy and avoiding both strong acids and organic solvents.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2009-greener-synthetic-pathways-award",
+      "decided": "2009",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Eastman Chemical Company"
+      }
+    },
+    "controlled-polymers": {
+      "title": "Can polymers be built in a controlled way with very little copper?",
+      "verdict": "found",
+      "word": "requires less catalyst",
+      "entry": "Atom Transfer Radical Polymerization: Low-impact Polymerization Using a Copper Catalyst and Environmentally Friendly Reducing Agents",
+      "quote": "The process uses chemicals that are environmentally friendly, such as ascorbic acid (vitamin C) as a reducing agent, and requires less catalyst.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2009-academic-award",
+      "decided": "2009",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Professor Krzysztof Matyjaszewski, Carnegie Mellon University"
+      }
+    },
+    "gasoline-from-sugar": {
+      "title": "Can plant sugars be turned into gasoline and diesel without fermentation?",
+      "verdict": "found",
+      "word": "convert plant sugars into conventional hydrocarbon fuels and chemicals",
+      "entry": "BioForming® Process: Catalytic Conversion of Plant Sugars into Liquid Hydrocarbon Fuels",
+      "quote": "Virent has discovered and is developing an innovative green synthetic pathway to convert plant sugars into conventional hydrocarbon fuels and chemicals.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2009-small-business-award",
+      "decided": "2009",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Virent Energy Systems, Inc."
+      }
+    },
+    "soy-toner": {
+      "title": "Can toner made from soybeans print well and still come off for recycling?",
+      "verdict": "found",
+      "word": "performs as well as traditional ones, but is much easier to remove",
+      "entry": "Development and Commercialization of Biobased Toners",
+      "quote": "Battelle and its partners, Advanced Image Resources and the Ohio Soybean Council, have developed a soy-based toner that performs as well as traditional ones, but is much easier to remove.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2008-greener-synthetic-pathways-award",
+      "decided": "2008",
+      "subfield": "2508",
+      "details": {
+        "Winner": "Battelle"
+      }
+    },
+    "boron-building-blocks": {
+      "title": "Can boron building blocks for drugs be made under mild conditions with little waste?",
+      "verdict": "found",
+      "word": "make these compounds under mild conditions and with minimal waste and hazard",
+      "entry": "Green Chemistry for Preparing Boronic Esters",
+      "quote": "Professors Maleczka and Smith developed a new catalytic method to make these compounds under mild conditions and with minimal waste and hazard.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2008-academic-award",
+      "decided": "2008",
+      "subfield": "1605",
+      "details": {
+        "Winner": "Professors Robert E. Maleczka, Jr. and Milton R. Smith, III, Michigan State University"
+      }
+    },
+    "sodium-in-sand": {
+      "title": "Can sodium and lithium be made safe to handle and stay reactive?",
+      "verdict": "found",
+      "word": "while maintaining their usefulness in synthetic reactions",
+      "entry": "New Stabilized Alkali Metals for Safer, Sustainable Syntheses",
+      "quote": "SiGNa Chemistry developed a way to stabilize these metals by encapsulating them within porous, sand-like powders, while maintaining their usefulness in synthetic reactions.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2008-small-business-award",
+      "decided": "2008",
+      "subfield": "1604",
+      "details": {
+        "Winner": "SiGNa Chemistry, Inc."
+      }
+    },
+    "vegetable-polyols": {
+      "title": "Can foam for furniture be made from vegetable oil without the odor and color problems?",
+      "verdict": "found",
+      "word": "manufactured from renewable, biological sources such as vegetable oils",
+      "entry": "BiOH™ Polyols",
+      "quote": "Cargill's BiOHTM polyols are manufactured from renewable, biological sources such as vegetable oils.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2007-designing-greener-chemicals-award",
+      "decided": "2007",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Cargill, Incorporated"
+      }
+    },
+    "hydrogen-peroxide": {
+      "title": "Can hydrogen peroxide be made directly from hydrogen and oxygen?",
+      "verdict": "found",
+      "word": "makes hydrogen peroxide directly from hydrogen and oxygen",
+      "entry": "Direct Synthesis of Hydrogen Peroxide by Selective Nanocatalyst Technology",
+      "quote": "Headwaters Technology Innovation (HTI) developed an advanced metal catalyst that makes hydrogen peroxide directly from hydrogen and oxygen, eliminates the use of hazardous chemicals, and produces water as the only byproduct.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2007-greener-reaction-conditions-award",
+      "decided": "2007",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Headwaters Technology Innovation (Acquired by Eco Material Technologies)"
+      }
+    },
+    "soy-glue": {
+      "title": "Can plywood be glued with soy flour instead of formaldehyde?",
+      "verdict": "found",
+      "word": "developed an alternate adhesive made from soy flour",
+      "entry": "Development and Commercial Application of Environmentally Friendly Adhesives for Wood Composites",
+      "quote": "Professor Kaichang Li of Oregon State University, Columbia Forest Products, and Hercules Incorporated developed an alternate adhesive made from soy flour.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2007-greener-synthetic-pathways-award",
+      "decided": "2007",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Professor Kaichang Li, Oregon State University; Columbia Forest Products; Hercules Incorporated (now Ashland Inc.)"
+      }
+    },
+    "carbon-bonds-with-hydrogen": {
+      "title": "Can bonds between carbon atoms be made with hydrogen and a catalyst, with little waste?",
+      "verdict": "found",
+      "word": "make bonds between carbon atoms using hydrogen and metal catalysts",
+      "entry": "Hydrogen-Mediated Carbon–Carbon Bond Formation",
+      "quote": "Professor Krische developed a broad new class of chemical reactions that make bonds between carbon atoms using hydrogen and metal catalysts.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2007-academic-award",
+      "decided": "2007",
+      "subfield": "1605",
+      "details": {
+        "Winner": "Professor Michael J. Krische, University of Texas at Austin"
+      }
+    },
+    "antifreeze-from-glycerin": {
+      "title": "Can the waste glycerin of biodiesel be turned into antifreeze?",
+      "verdict": "found",
+      "word": "efficiently converts crude glycerin to propylene glycol",
+      "entry": "Biobased Propylene Glycol and Monomers from Natural Glycerin",
+      "quote": "Suppes has developed a catalytic process that efficiently converts crude glycerin to propylene glycol.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2006-academic-award",
+      "decided": "2006",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Professor Galen J. Suppes, University of Missouri-Columbia"
+      }
+    },
+    "fats-without-trans-fat": {
+      "title": "Can solid fats for food be made without trans fats?",
+      "verdict": "found",
+      "word": "contain no trans fatty acids",
+      "entry": "NovaLipid™: Low Trans Fats and Oils Produced by Enzymatic Interesterification of Vegetable Oils Using Lipozyme®",
+      "quote": "Archer Daniels Midland Company and Novozymes developed a way to make edible fats and oils that contain no trans fatty acids.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2005-greener-synthetic-pathways-award-archer",
+      "decided": "2005",
+      "subfield": "1106",
+      "details": {
+        "Winner": "Archer Daniels Midland Company and Novozymes"
+      }
+    },
+    "car-primer": {
+      "title": "Can car primer be made with less than half the usual solvents?",
+      "verdict": "found",
+      "word": "contains less than half the amount of volatile organic compounds",
+      "entry": "A UV-Curable, One-Component, Low-VOC Refinish Primer: Driving Eco-Efficiency Improvements",
+      "quote": "BASF developed a new automobile paint primer that contains less than half the amount of volatile organic compounds (VOCs) used in conventional primers.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2005-greener-reaction-conditions-award",
+      "decided": "2005",
+      "subfield": "2508",
+      "details": {
+        "Winner": "BASF Corporation"
+      }
+    },
+    "bacterial-plastic": {
+      "title": "Can microbes make plastic directly?",
+      "verdict": "found",
+      "word": "develop microorganisms that produce polyhydroxyalkanoates (PHAs) directly",
+      "entry": "Producing Nature's Plastics Using Biotechnology",
+      "quote": "Metabolix used new biotechnology methods to develop microorganisms that produce polyhydroxyalkanoates (PHAs) directly.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2005-small-business-award",
+      "decided": "2005",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Metabolix, Inc. (now Yield10 Bioscience)"
+      }
+    },
+    "dissolving-cellulose": {
+      "title": "Can cellulose be dissolved and reshaped into new materials without harsh chemicals?",
+      "verdict": "found",
+      "word": "can be dissolved readily and rapidly",
+      "entry": "A Platform Strategy Using Ionic Liquids to Dissolve and Process Cellulose for Advanced New Materials",
+      "quote": "Professor Rogers has found that cellulose from virtually any source (fibrous, amorphous, pulp, cotton, bacterial, filter paper, etc.) can be dissolved readily and rapidly, without derivatization, in a low-melting ionic liquid (IL), 1-butyl-3-methylimidazolium chloride ([C4mim]Cl), by gentle heating (especially with microwaves).",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2005-academic-award",
+      "decided": "2005",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Professor Robin D. Rogers, The University of Alabama"
+      }
+    },
+    "paper-stickies": {
+      "title": "Can an enzyme remove the glue that keeps paper from being recycled?",
+      "verdict": "found",
+      "word": "uses a novel enzyme to remove stickies from paper",
+      "entry": "Optimyze®: A New Enzyme Technology to Improve Paper Recycling",
+      "quote": "Optimyze® technology uses a novel enzyme to remove stickies from paper products prior to recycling, increasing the percentage of paper that can be recycled.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2004-greener-reaction-conditions-award",
+      "decided": "2004",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Buckman Laboratories International, Inc."
+      }
+    },
+    "pigments-without-lead": {
+      "title": "Can bright red and yellow pigments be made without lead, chromium or cadmium?",
+      "verdict": "found",
+      "word": "they replace conventional heavy-metal-based pigments",
+      "entry": "Engelhard Rightfit™ Organic Pigments: Environmental Impact, Performance, and Value",
+      "quote": "RightfitTM azo pigments contain calcium, strontium, or barium; they replace conventional heavy-metal-based pigments containing lead, hexavalent chromium, or cadmium.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2004-designing-greener-chemicals-award",
+      "decided": "2004",
+      "subfield": "2508",
+      "details": {
+        "Winner": "Engelhard Corporation (now BASF Corporation)"
+      }
+    },
+    "polyester-from-corn": {
+      "title": "Can the key ingredient of a polyester be made from corn instead of oil?",
+      "verdict": "found",
+      "word": "uses renewable cornstarch instead of petroleum",
+      "entry": "Microbial Production of 1,3-Propanediol",
+      "quote": "The process uses renewable cornstarch instead of petroleum to make environmentally friendly, cost-competitive textiles.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2003-greener-reaction-conditions-award",
+      "decided": "2003",
+      "subfield": "1502",
+      "details": {
+        "Winner": "DuPont"
+      }
+    },
+    "polyester-by-enzymes": {
+      "title": "Can enzymes make polyesters?",
+      "verdict": "found",
+      "word": "more efficient way to make polyesters using enzymes",
+      "entry": "New Options for Mild and Selective Polymerizations Using Lipases",
+      "quote": "Professor Gross developed a highly selective, more efficient way to make polyesters using enzymes.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2003-academic-award",
+      "decided": "2003",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Professor Richard A. Gross, Rensselaer Polytechnic University"
+      }
+    },
+    "recyclable-carpet": {
+      "title": "Can carpet tiles be recycled into new carpet tiles?",
+      "verdict": "found",
+      "word": "each component can be easily recycled",
+      "entry": "EcoWorx™ Carpet Tile: A Cradle-to-Cradle Product",
+      "quote": "Because EcoWorxTM carpet tiles can be readily separated into carpet fiber and backing, each component can be easily recycled.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2003-designing-greener-chemicals-award",
+      "decided": "2003",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Shaw Industries, Inc."
+      }
+    },
+    "catalysts-without-wastewater": {
+      "title": "Can solid catalysts be made with almost no wastewater?",
+      "verdict": "found",
+      "word": "virtually zero wastewater discharge",
+      "entry": "A Wastewater-Free Process for Synthesis of Solid Oxide Catalysts",
+      "quote": "Süd-Chemie's new process to synthesize solid oxide catalysts used in producing hydrogen and clean fuel has virtually zero wastewater discharge, zero nitrate discharge, and no or little NOX emissions.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2003-greener-synthetic-pathways-award",
+      "decided": "2003",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Süd-Chemie Inc. (now a Clariant Group Company)"
+      }
+    },
+    "polylactic-acid": {
+      "title": "Can a plastic made entirely from plants compete with ordinary plastics?",
+      "verdict": "found",
+      "word": "compete head-to-head with traditional fibers",
+      "entry": "NatureWorks™ PLA Process",
+      "quote": "NatureWorksTM polylactic acid (PLA) is the first family of polymers derived entirely from annually renewable resources that can compete head-to-head with traditional fibers and plastic packaging materials on a cost and performance basis.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2002-greener-reaction-conditions-award",
+      "decided": "2002",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Cargill Dow LLC (now NatureWorks LLC)"
+      }
+    },
+    "wood-without-arsenic": {
+      "title": "Can wood be protected from rot without arsenic and chromium?",
+      "verdict": "found",
+      "word": "designed to replace chromated copper arsenate (CCA) wood preservatives",
+      "entry": "ACQ Preserve®: The Environmentally Advanced Wood Preservative",
+      "quote": "ACQ Preserve® is an environmentally advanced wood preservative designed to replace chromated copper arsenate (CCA) wood preservatives, which have been phased out because of their toxicity.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2002-designing-greener-chemicals-award",
+      "decided": "2002",
+      "subfield": "2505",
+      "details": {
+        "Winner": "Chemical Specialities, Inc. (now Viance)"
+      }
+    },
+    "soaps-for-carbon-dioxide": {
+      "title": "Can detergents make ordinary substances dissolve in liquid carbon dioxide?",
+      "verdict": "found",
+      "word": "allow a broad range of substances to dissolve in CO2",
+      "entry": "Design of Non-Fluorous, Highly CO2-Soluble Materials",
+      "quote": "Professor Beckman developed new detergents that allow a broad range of substances to dissolve in CO2.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2002-academic-award",
+      "decided": "2002",
+      "subfield": "1508",
+      "details": {
+        "Winner": "Professor Eric J. Beckman, University of Pittsburgh"
+      }
+    },
+    "chip-cleaning": {
+      "title": "Can the light-sensitive film on computer chips be removed with carbon dioxide?",
+      "verdict": "found",
+      "word": "minimizes hazardous solvents and waste",
+      "entry": "SCORR – Supercritical CO2 Resist Remover",
+      "quote": "SCORR improves on conventional techniques: it minimizes hazardous solvents and waste, is safer for workers, costs less, and uses less water and energy.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2002-small-business-award",
+      "decided": "2002",
+      "subfield": "2504",
+      "details": {
+        "Winner": "SC Fluids, Inc."
+      }
+    },
+    "biodegradable-chelator": {
+      "title": "Can a chemical that binds metals be made without cyanide and still break down in nature?",
+      "verdict": "found",
+      "word": "eliminates the use of formaldehyde and hydrogen cyanide",
+      "entry": "Baypure™ CX (Sodium Iminodisuccinate): An Environmentally Friendly and Readily Biodegradable Chelating Agent",
+      "quote": "This new process eliminates the use of formaldehyde and hydrogen cyanide.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2001-greener-synthetic-pathways-award",
+      "decided": "2001",
+      "subfield": "1508",
+      "details": {
+        "Winner": "Bayer Corporation; Bayer AG (technology acquired by LANXESS)"
+      }
+    },
+    "cotton-by-enzymes": {
+      "title": "Can enzymes clean raw cotton instead of corrosive chemicals?",
+      "verdict": "found",
+      "word": "uses enzymes instead of corrosive chemicals",
+      "entry": "BioPreparation™ of Cotton Textiles: A Cost-Effective, Environmentally Compatible Preparation Process",
+      "quote": "This technology uses enzymes instead of corrosive chemicals and could save 7–12 billion gallons of water each year.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2001-greener-reaction-conditions-award",
+      "decided": "2001",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Novozymes North America, Inc."
+      }
+    },
+    "primer-without-lead": {
+      "title": "Can cars be protected from rust without lead in the primer?",
+      "verdict": "found",
+      "word": "uses yttrium instead of lead to resist corrosion",
+      "entry": "Yttrium as a Lead Substitute in Cationic Electrodeposition Coatings",
+      "quote": "PPG Industries developed a novel metal primer that uses yttrium instead of lead to resist corrosion in automobiles.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2001-designing-greener-chemicals-award",
+      "decided": "2001",
+      "subfield": "2508",
+      "details": {
+        "Winner": "PPG Industries"
+      }
+    },
+    "water-based-polyurethane": {
+      "title": "Can tough polyurethane coatings be based on water?",
+      "verdict": "found",
+      "word": "eliminate most or all of the organic solvents",
+      "entry": "Two-Component Waterborne Polyurethane Coatings",
+      "quote": "Bayer developed a series of high-performance, water-based, two-component polyurethane coatings that eliminate most or all of the organic solvents used in conventional polyurethane coatings.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2000-greener-reaction-conditions-award",
+      "decided": "2000",
+      "subfield": "2508",
+      "details": {
+        "Winner": "Bayer Corporation (now Covestro) and Bayer AG"
+      }
+    },
+    "termite-bait": {
+      "title": "Can bait remove a whole termite colony without treating the soil?",
+      "verdict": "found",
+      "word": "eliminates termite colonies with highly specific bait",
+      "entry": "Sentricon™ Termite Colony Elimination System, A New Paradigm for Termite Control",
+      "quote": "Corteva'sTM SentriconTM System eliminates termite colonies with highly specific bait applied only where termites are active; it replaces widespread applications of pesticide in the soil around houses and other structures.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2000-designing-greener-chemicals-award",
+      "decided": "2000",
+      "subfield": "1109",
+      "details": {
+        "Winner": "Dow AgroSciences LLC"
+      }
+    },
+    "printing-on-glass": {
+      "title": "Can labels be printed on glass without baking them in an oven?",
+      "verdict": "found",
+      "word": "replacing high-temperature ovens with ultraviolet light",
+      "entry": "Envirogluv™: A Technology for Decorating Glass and Ceramicware with Radiation-Curable, Environmentally Compliant Inks",
+      "quote": "This technology saves energy by replacing high-temperature ovens with ultraviolet light, saves raw materials, wastes no ink, and produces decorated glass that is completely recyclable.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2000-small-business-award",
+      "decided": "2000",
+      "subfield": "2508",
+      "details": {
+        "Winner": "RevTech, Inc."
+      }
+    },
+    "levulinic-acid": {
+      "title": "Can the cellulose in waste paper be turned into a useful basic chemical?",
+      "verdict": "found",
+      "word": "convert the waste cellulose in paper mill sludge",
+      "entry": "Conversion of Low-Cost Biomass Wastes to Levulinic Acid and Derivatives",
+      "quote": "Biofine developed a process to convert the waste cellulose in paper mill sludge, municipal solid waste, unrecyclable waste paper, waste wood, and agricultural residues into levulinic acid (LA).",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1999-small-business-award",
+      "decided": "1999",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Biofine, Inc. (now DPS BioMetics, Inc.)"
+      }
+    },
+    "water-treatment-polymers": {
+      "title": "Can the polymers that treat water be made in water, without oil and solvents?",
+      "verdict": "found",
+      "word": "now manufactures these polymers in water",
+      "entry": "The Development and Commercialization of ULTIMER®: The First of a New Family of Water-Soluble Polymer Dispersions",
+      "quote": "Nalco now manufactures these polymers in water, replacing the traditional water-in-oil mixtures and preventing the release of organic solvents and other chemicals into the environment.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1999-greener-reaction-conditions-award",
+      "decided": "1999",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Nalco Company"
+      }
+    },
+    "bleach-without-chlorine": {
+      "title": "Can hydrogen peroxide be made strong enough to replace chlorine bleach?",
+      "verdict": "found",
+      "word": "work with hydrogen peroxide to replace chlorine bleaches",
+      "entry": "TAML™ Oxidant Activators: General Activation of Hydrogen Peroxide for Green Oxidation Technologies",
+      "quote": "Professor Collins developed a series of activator chemicals that work with hydrogen peroxide to replace chlorine bleaches.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1999-academic-award",
+      "decided": "1999",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Professor Terry Collins, Carnegie Mellon University"
+      }
+    },
+    "solvents-from-sugar": {
+      "title": "Can solvents made from sugar replace hazardous ones?",
+      "verdict": "found",
+      "word": "These solvents can replace a wide variety of more hazardous solvents",
+      "entry": "Novel Membrane-Based Process for Producing Lactate Esters – Nontoxic Replacements for Halogenated and Toxic Solvents",
+      "quote": "These solvents can replace a wide variety of more hazardous solvents, such as methylene chloride.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1998-greener-reaction-conditions-award",
+      "decided": "1998",
+      "subfield": "1506",
+      "details": {
+        "Winner": "Argonne National Laboratory"
+      }
+    },
+    "firefighting-foam": {
+      "title": "Can a biodegradable foam replace the gases that harm the ozone layer in putting out fires?",
+      "verdict": "found",
+      "word": "replaces ozone-depleting gases and aqueous foams",
+      "entry": "Technology for the Third Millennium: The Development and Commercial Introduction of an Environmentally Responsible Fire Extinguishment and Cooling Agent",
+      "quote": "PYROCOOL F.E.F. replaces ozone-depleting gases and aqueous foams that release toxic and persistent chemicals to the environment during use.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1998-small-business-award",
+      "decided": "1998",
+      "subfield": "1504",
+      "details": {
+        "Winner": "PYROCOOL Technologies, Inc."
+      }
+    },
+    "chips-with-ozone-water": {
+      "title": "Can silicon chips be cleaned with only water and oxygen?",
+      "verdict": "found",
+      "word": "uses only water and oxygen to clean silicon semiconductors",
+      "entry": "Coldstrip™, A Revolutionary Organic Removal and Wet Cleaning Technology",
+      "quote": "Legacy Systems developed the ColdstripTM process, which uses only water and oxygen to clean silicon semiconductors.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1997-small-business-award",
+      "decided": "1997",
+      "subfield": "2504",
+      "details": {
+        "Winner": "Legacy Systems, Inc. (now Modutek Corporation)"
+      }
+    },
+    "polymers-in-carbon-dioxide": {
+      "title": "Can carbon dioxide replace the solvents that industry uses?",
+      "verdict": "found",
+      "word": "allow carbon dioxide (CO2), a nontoxic gas, to be used as a solvent in many industrial applications",
+      "entry": "Design and Application of Surfactants for Carbon Dioxide",
+      "quote": "Professor DeSimone developed new detergents that allow carbon dioxide (CO2), a nontoxic gas, to be used as a solvent in many industrial applications.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1997-academic-award",
+      "decided": "1997",
+      "subfield": "1508",
+      "details": {
+        "Winner": "Professor Joseph M. DeSimone, University of North Carolina at Chapel Hill (UNC) and North Carolina State University (NCSU)"
+      }
+    },
+    "polyaspartate": {
+      "title": "Can a biodegradable polymer be made efficiently without organic solvents?",
+      "verdict": "found",
+      "word": "eliminates use of organic solvents",
+      "entry": "Production and Use of Thermal Polyaspartic Acid",
+      "quote": "Donlar manufactures TPA using a highly efficient process that eliminates use of organic solvents, cuts waste, and uses less energy.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1996-small-business-award",
+      "decided": "1996",
+      "subfield": "2507",
+      "details": {
+        "Winner": "Donlar Corporation (NanoChem Solutions, Inc., part of Flexible Solutions)"
+      }
+    },
+    "herbicide-without-cyanide": {
+      "title": "Can the starting material of glyphosate be made without ammonia, cyanide or formaldehyde?",
+      "verdict": "found",
+      "word": "it uses no ammonia, cyanide, or formaldehyde",
+      "entry": "Catalytic Dehydrogenation of Diethanolamine",
+      "quote": "Monsanto's novel synthesis of DSIDA eliminates most of the manufacturing hazards associated with the previous synthesis; it uses no ammonia, cyanide, or formaldehyde.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1996-greener-synthetic-pathways-award",
+      "decided": "1996",
+      "subfield": "1503",
+      "details": {
+        "Winner": "Monsanto Company"
+      }
+    },
+    "waste-biomass": {
+      "title": "Can sewage sludge and farm waste be turned into feed, chemicals and fuel?",
+      "verdict": "found",
+      "word": "convert waste biomass, such as sewage sludge and agricultural wastes",
+      "entry": "Conversion of Waste Biomass to Animal Feed, Chemicals, and Fuels",
+      "quote": "Professor Holtzapple developed a family of technologies that convert waste biomass, such as sewage sludge and agricultural wastes, into animal feed products, industrial chemicals, or fuels, depending on the technology used.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1996-academic-award",
+      "decided": "1996",
+      "subfield": "1502",
+      "details": {
+        "Winner": "Professor Mark Holtzapple, Texas A&M University"
+      }
+    },
+    "ship-hulls": {
+      "title": "Can ship hulls be kept clean without toxic tin?",
+      "verdict": "found",
+      "word": "replaces environmentally persistent and toxic tin-containing antifoulants",
+      "entry": "Designing an Environmentally Safe Marine Antifoulant",
+      "quote": "Sea-NineTM replaces environmentally persistent and toxic tin-containing antifoulants.",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1996-designing-greener-chemicals-award",
+      "decided": "1996",
+      "subfield": "2508",
+      "details": {
+        "Winner": "Rohm and Haas Company (now a subsidiary of The Dow Chemical Company)"
+      }
+    },
+    "polystyrene-foam": {
+      "title": "Can polystyrene foam be blown with carbon dioxide alone?",
+      "verdict": "found",
+      "word": "the use of 100 percent carbon dioxide",
+      "entry": "100 Percent Carbon Dioxide as a Blowing Agent for the Polystyrene Foam Sheet Packaging Market",
+      "quote": "Due to these environmental concerns, The Dow Chemical Company has developed a novel process for the use of 100 percent carbon dioxide (CO2).",
+      "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1996-greener-reaction-conditions-award",
+      "decided": "1996",
+      "subfield": "2507",
+      "details": {
+        "Winner": "The Dow Chemical Company"
+      }
+    }
+  }
+}

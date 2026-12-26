@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/mame.70234",
+  "published": "2026-05-01",
+  "title": "Mechanical Recycling of Biochar‐Filled Poly(lactic acid): A Study of Mechanical and Thermal Properties Supported by Meta‐Analysis",
+  "authors": "Virág et al. (2026)",
+  "results": {
+    "recycling": {
+      "title": "Does one round of recycling weaken a plant-based plastic filled with biochar?",
+      "topic": "Recycling",
+      "subfield": "2507",
+      "result": "not_replicated",
+      "word": "a single recycling step had no adverse effect",
+      "finding": "Rheological results indicate that each processing step decreased the weight‐average molecular weight of PLA by approximately 9%. 5 reprocessing cycles caused a significant decrease in tensile strength and strain at break, while a single recycling step had no adverse effect."
+    }
+  }
+}

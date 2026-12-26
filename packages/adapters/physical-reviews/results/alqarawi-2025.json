@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/jfb16080278",
+  "published": "2025-07-31",
+  "title": "The Influence of Printing Orientation on the Properties of 3D-Printed Polymeric Provisional Dental Restorations: A Systematic Review and Meta-Analysis",
+  "authors": "Alqarawi (2025)",
+  "results": {
+    "d-printing": {
+      "title": "Does the direction of printing change how strong 3D-printed plastic is?",
+      "topic": "3D printing",
+      "subfield": "2507",
+      "result": "confirmed",
+      "word": "the printing orientation affects some of the tested properties",
+      "finding": "It can be concluded that the printing orientation affects some of the tested properties, which include fracture strength (significantly higher for specimens printed at 0° when compared to 90°), wear resistance (significantly higher for specimens printed at 90° when compared to 0°), microhardness (significantly higher for specimens printed at 90°and 45° when compared to 0°), color stability (high at 0°), and surface roughness (significantly higher for specimens printed at 45° and 90° when compared to 0°)."
+    }
+  }
+}

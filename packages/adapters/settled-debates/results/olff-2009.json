@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rstb.2008.0222",
+  "published": "2009-06-01",
+  "title": "Parallel ecological networks in ecosystems",
+  "authors": "Olff et al. (2009)",
+  "results": {
+    "vegetation-climate": {
+      "title": "Does plant cover change the climate, and not only the other way around?",
+      "topic": "Climate",
+      "subfield": "own:climate-change",
+      "result": "confirmed",
+      "word": "vegetation–climate regulatory feedback is now generally accepted",
+      "finding": "Although highly controversial upon its presentation, the operation of vegetation–climate regulatory feedback is now generally accepted (e.g. through differences in the albedo of snow, different vegetation types and bare ground, the temperature changes resulting from that, and the response of snow and vegetation to such temperature change), an increasingly important component in current global change models."
+    }
+  }
+}

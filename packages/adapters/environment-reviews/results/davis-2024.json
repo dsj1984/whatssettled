@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.foreco.2024.121885",
+  "published": "2024-04-05",
+  "title": "Tamm review: A meta-analysis of thinning, prescribed fire, and wildfire effects on subsequent wildfire severity in conifer dominated forests of the Western US",
+  "authors": "Davis et al. (2024)",
+  "results": {
+    "wildfire": {
+      "title": "Do thinning and planned burning make later wildfires less severe?",
+      "topic": "Wildfire",
+      "subfield": "1107",
+      "result": "confirmed",
+      "word": "overwhelming evidence",
+      "finding": "We found overwhelming evidence that mechanical thinning with prescribed burning, mechanical thinning with pile burning, and prescribed burning only are effective at reducing subsequent wildfire severity, resulting in reductions in severity between 62% and 72% relative to untreated areas."
+    }
+  }
+}

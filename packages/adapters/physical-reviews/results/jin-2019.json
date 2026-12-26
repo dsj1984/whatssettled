@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.rser.2019.109391",
+  "published": "2019-09-18",
+  "title": "Water use of electricity technologies: A global meta-analysis",
+  "authors": "Jin et al. (2019)",
+  "results": {
+    "water-use": {
+      "title": "Do solar and wind power need little water?",
+      "topic": "Water use",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "consume relatively little water",
+      "finding": "The results show that photovoltaics, wind power, and run-of-the-river hydropower consume relatively little water, whereas reservoir hydropower and woody and herbaceous biomass can have an extremely large water footprint."
+    }
+  }
+}
