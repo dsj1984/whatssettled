@@ -79,19 +79,21 @@ function outcomeOf(entry: Case, newest: string): string | null | undefined {
 
 const listed = new Intl.ListFormat('en', { type: 'conjunction' });
 
+const withoutGaps = (text: string) => text.trim().split(/\s+/).join(' ');
+
 /** "eBay / Depop merger inquiry" is about eBay and Depop. Null when the case does not name them. */
 export function companiesIn(title: string): string | null {
-  const names = title
-    .replace(/\s*\((?:CC|OFT)\)\s*$/, '')
-    .replace(/\s*merger inquir(?:y|ies)\s*$/i, '')
+  const names = withoutGaps(title)
+    .replace(/ ?\((?:CC|OFT)\)$/, '')
+    .replace(/ ?merger inquir(?:y|ies)$/i, '')
     // "A/S" and "S/A" are part of a name.
-    .split(/\s+\/\s*|(?<!\b[ASKI])\/(?=[A-Z]\w)/)
+    .split(/ \/ ?|(?<!\b[ASKI])\/(?=[A-Z]\w)/)
     .map((name) => name.trim())
     .filter(Boolean);
   return names.length > 1 ? listed.format(names) : null;
 }
 
-const COMPANY = /^(.+?)\s*: consumer protection (?:enforcement )?case\s*$/i;
+const ABOUT_A_COMPANY = / ?: consumer protection (?:enforcement )?case$/i;
 
 function titleOf(kind: 'merger' | 'consumer', { title, opened_date }: Case, isOpen: boolean) {
   if (kind === 'merger') {
@@ -99,8 +101,10 @@ function titleOf(kind: 'merger' | 'consumer', { title, opened_date }: Case, isOp
     const year = opened_date ? ` in ${opened_date.slice(0, 4)}` : '';
     return companies && `Would a merger of ${companies} harm competition in the UK${year}?`;
   }
-  const name = COMPANY.exec(title)?.[1];
-  const about = name ? `about ${name}` : `“${title.trim()}”`;
+  const name = withoutGaps(title);
+  const about = ABOUT_A_COMPANY.test(name)
+    ? `about ${name.replace(ABOUT_A_COMPANY, '')}`
+    : `“${name}”`;
   return isOpen
     ? `How will the UK consumer case ${about} end?`
     : `How did the UK consumer case ${about} end?`;
