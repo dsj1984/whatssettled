@@ -45,7 +45,9 @@ const stamp = {
 
 export const headline = z
   .strictObject({ rule: z.string().regex(/^[CEHIK]\d+$/), text })
-  .describe('What the evidence adds up to. The rules are at https://whatssettled.com/how-it-works');
+  .describe(
+    'What the evidence adds up to. The rules are at https://whatssettled.com/api#headlines',
+  );
 
 export const positionOut = z
   .strictObject({

@@ -1,6 +1,6 @@
 # ADR 0006: Plain-language content pipeline
 
-**Status:** accepted, 2026-12-23. Changed 2026-12-24: the owner had the labels about AI and review removed from the pages. How it works still says that a model writes these texts, and only "out of date" is shown.
+**Status:** accepted, 2026-12-23. Changed 2026-12-24: the owner had the labels about AI and review removed from the pages. The About page (How it works until 2026-12-26) still says that a model writes these texts, and only "out of date" is shown.
 
 ## Context
 
