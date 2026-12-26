@@ -491,7 +491,9 @@ const leanEnding = (name: string) => name.split('.').at(-1) ?? name;
  * counts, unless other problems share it: many end in a word such as "prime".
  */
 function searchTerms(index: SiteIndex, problem: Problem, shared: ReadonlySet<string>): string[] {
-  const aliases = index.aliasesByProblem.get(problem.id) ?? [];
+  // A page that joined this one is still found by its number and its names.
+  const merged = index.mergedInto.get(problem.id) ?? [];
+  const aliases = [problem, ...merged].flatMap(({ id }) => index.aliasesByProblem.get(id) ?? []);
   const endings = aliases
     .filter((a) => a.kind === 'lean_name')
     .map((a) => leanEnding(a.alias))
@@ -500,6 +502,7 @@ function searchTerms(index: SiteIndex, problem: Problem, shared: ReadonlySet<str
     ...new Set([
       problem.id,
       problem.title,
+      ...merged.flatMap(({ id, title }) => [id, title]),
       ...aliases.map((a) => a.alias),
       ...endings,
       ...namesInTopic(index, problem),
