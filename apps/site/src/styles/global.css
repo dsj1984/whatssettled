@@ -888,6 +888,10 @@ body[data-area="all"] {
   .band + .sect {
     border-top: 0;
   }
+  /* Text above the sections that ends where theirs does: their first column, gap and line. */
+  .preface p {
+    max-width: calc(17.5rem + 66ch);
+  }
   .sect-head {
     position: sticky;
     top: 6rem;
@@ -2509,6 +2513,9 @@ body[data-area="all"] {
       grid-template-columns: minmax(0, 1fr);
       row-gap: 1.125rem;
       padding-block: 2rem;
+    }
+    .preface p {
+      max-width: 66ch;
     }
     .sect-head {
       position: static;
