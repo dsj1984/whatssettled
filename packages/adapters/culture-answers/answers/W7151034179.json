@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7151034179",
+    "name": "Lowe"
+  },
+  "list": "The Transmission of Pre-Conquest Charters at Canterbury and the F-text Scribe of the Anglo-Saxon Chronicle",
+  "url": "https://doi.org/10.1017/ean.2025.10009",
+  "topic": "Manuscripts",
+  "decided": "2026",
+  "subfield": "own:manuscripts",
+  "answers": {
+    "f-scribe": {
+      "title": "Was the scribe of the F text of the Anglo-Saxon Chronicle the cantor of Canterbury?",
+      "verdict": "argued",
+      "word": "adds weight to Peter Baker’s suggestion",
+      "quote": "adds weight to Peter Baker’s suggestion that the F-scribe acted in that capacity",
+      "details": {
+        "What the paper says": "Probably. His choice of documents fits the office.",
+        "Authors": "Lowe"
+      }
+    }
+  }
+}

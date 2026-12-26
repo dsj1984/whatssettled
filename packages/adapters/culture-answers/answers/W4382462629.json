@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4382462629",
+    "name": "Delfa-Lobato and others"
+  },
+  "list": "Benefits of Cultural Activities on People with Cognitive Impairment: A Meta-Analysis",
+  "url": "https://doi.org/10.3390/healthcare11131854",
+  "topic": "Museums",
+  "decided": "2023",
+  "subfield": "own:museums",
+  "answers": {
+    "cognitive-impairment": {
+      "title": "Do museum visits and other cultural activities help people with cognitive impairment overall?",
+      "verdict": "not_found",
+      "word": "statistically non-significant effect size",
+      "quote": "The results showed a statistically non-significant effect size when analyzing these cultural interventions for cognitively impaired people overall.",
+      "details": {
+        "What the paper says": "No clear effect overall, across 26 studies. For some diseases and activities there was one.",
+        "Authors": "Delfa-Lobato and others"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3157105951",
+    "name": "Scorrer and others"
+  },
+  "list": "Diversity aboard a Tudor warship: investigating the origins of the Mary Rose crew using multi-isotope analysis",
+  "url": "https://doi.org/10.1098/rsos.202106",
+  "topic": "Historical events",
+  "decided": "2021",
+  "subfield": "own:historical-events",
+  "answers": {
+    "mary-rose-crew": {
+      "title": "Did some of the crew of the Mary Rose grow up outside Britain?",
+      "verdict": "argued",
+      "word": "as many as three of the crew may have originated from warmer",
+      "quote": "Provenancing isotope data tentatively suggests as many as three of the crew may have originated from warmer, more southerly climates than Britain.",
+      "details": {
+        "What the paper says": "Possibly three of the eight men tested.",
+        "Authors": "Scorrer and others"
+      }
+    }
+  }
+}

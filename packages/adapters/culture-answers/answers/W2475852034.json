@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2475852034",
+    "name": "Nosal and others"
+  },
+  "list": "The Effect of Background Music in Shark Documentaries on Viewers' Perceptions of Sharks",
+  "url": "https://doi.org/10.1371/journal.pone.0159279",
+  "topic": "Film",
+  "decided": "2016",
+  "subfield": "own:film",
+  "answers": {
+    "shark-music": {
+      "title": "Does ominous music in a documentary make viewers think worse of sharks?",
+      "verdict": "argued",
+      "word": "rated sharks more negatively and less positively",
+      "quote": "participants rated sharks more negatively and less positively after viewing a 60-second video clip of swimming sharks set to ominous background music",
+      "details": {
+        "What the paper says": "Yes. The same clip with cheerful music or with silence did not have this effect.",
+        "Authors": "Nosal and others"
+      }
+    }
+  }
+}

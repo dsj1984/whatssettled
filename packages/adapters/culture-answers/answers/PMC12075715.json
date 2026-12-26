@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "pmc12075715",
+    "name": "Vasta and others"
+  },
+  "list": "The impact of wearing a heart rate monitoring wristband on museum visitors’ memory and emotions: a randomized controlled trial",
+  "url": "https://doi.org/10.1186/s41235-025-00630-9",
+  "topic": "Museums",
+  "decided": "2025",
+  "subfield": "own:museums",
+  "answers": {
+    "heart-rate-wristband": {
+      "title": "Does wearing a heart rate monitor change what visitors remember of an exhibition?",
+      "verdict": "found",
+      "word": "improved their memory of the exhibit",
+      "quote": "Our findings show that using such a device heightened pleasant emotions experienced by visitors and improved their memory of the exhibit.",
+      "details": {
+        "What the paper says": "Yes. Visitors who wore one remembered more, and felt better.",
+        "Authors": "Vasta and others"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2592273598",
+    "name": "Worthing and others"
+  },
+  "list": "Geochemical Methods for Sourcing Lava Paving Stones from the Roman Roads of Central Italy",
+  "url": "https://doi.org/10.1111/arcm.12321",
+  "topic": "Roman roads",
+  "decided": "2017",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "paving-lava": {
+      "title": "Which lava flows paved the roads of the city of Rome?",
+      "verdict": "argued",
+      "word": "utilizing the Alban Hills lava flows",
+      "quote": "The results point to quite distinctive patterns of exploitation for the city of Rome and Ostia, utilizing the Alban Hills lava flows",
+      "details": {
+        "What the paper says": "Those of the Alban Hills, south-east of the city.",
+        "Authors": "Worthing and others"
+      }
+    }
+  }
+}

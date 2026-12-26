@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4382201875",
+    "name": "Hart and others"
+  },
+  "list": "Modeling Earthen Treatments for Climate Change Effects",
+  "url": "https://doi.org/10.3390/heritage6050222",
+  "topic": "Conservation",
+  "decided": "2023",
+  "subfield": "own:heritage",
+  "answers": {
+    "earthen-patching": {
+      "title": "Is patching enough to save old earthen walls from heavy rain?",
+      "verdict": "not_found",
+      "word": "will not prevent substantial damage",
+      "quote": "the patching of earthen architecture alone will not prevent substantial damage",
+      "details": {
+        "What the paper says": "No. A full coat of earth protects much better.",
+        "Authors": "Hart and others"
+      }
+    }
+  }
+}

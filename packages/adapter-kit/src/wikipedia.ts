@@ -106,6 +106,7 @@ export interface ListedQuestion {
     | 'open'
     | 'stated_open'
     | 'discarded'
+    | 'argued'
     | 'awarded'
     | 'confirmed'
     | 'mixed'

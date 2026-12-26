@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4285826722",
+    "name": "Pernicka"
+  },
+  "list": "Science versus Archaeology? The Case of the Bernstorf Fakes.",
+  "url": "https://doi.org/10.46586/metalla.v24.2018.i2.73-80",
+  "topic": "Doubtful finds",
+  "decided": "2019",
+  "subfield": "own:doubtful-finds",
+  "answers": {
+    "bernstorf-gold": {
+      "title": "Is the gold of Bernstorf in Bavaria from the Bronze Age?",
+      "verdict": "argued",
+      "word": "made from modern gold foil",
+      "quote": "It was therefore concluded that the finds from Bernstorf were made from modern gold foil",
+      "details": {
+        "What the paper says": "No. It is purer than any known prehistoric gold, so it is modern foil. Some archaeologists disagree.",
+        "Authors": "Pernicka"
+      }
+    }
+  }
+}

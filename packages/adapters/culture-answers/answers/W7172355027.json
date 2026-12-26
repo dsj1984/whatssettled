@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7172355027",
+    "name": "Chumakov"
+  },
+  "list": "Is a Metamodern Horror Film Possible?",
+  "url": "https://doi.org/10.46539/gmd.v8i3.752",
+  "topic": "Film",
+  "decided": "2026",
+  "subfield": "own:film",
+  "answers": {
+    "metamodern-horror": {
+      "title": "Is there such a thing as a metamodern horror film?",
+      "verdict": "argued",
+      "word": "largely dependent on the researcher's subjective interpretation",
+      "quote": "Its application to specific films appears fragmented and largely dependent on the researcher's subjective interpretation",
+      "details": {
+        "What the paper says": "Not yet. The idea is too loose to sort films by.",
+        "Authors": "Chumakov"
+      }
+    }
+  }
+}

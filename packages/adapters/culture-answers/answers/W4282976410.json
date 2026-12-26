@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4282976410",
+    "name": "Spyrou and others"
+  },
+  "list": "The source of the Black Death in fourteenth-century central Eurasia",
+  "url": "https://doi.org/10.1038/s41586-022-04800-3",
+  "topic": "Historical events",
+  "decided": "2022",
+  "subfield": "own:historical-events",
+  "answers": {
+    "black-death-source": {
+      "title": "Did the Black Death start in central Eurasia?",
+      "verdict": "argued",
+      "word": "an early fourteenth-century source of the second plague pandemic in central Eurasia",
+      "quote": "our data support an early fourteenth-century source of the second plague pandemic in central Eurasia",
+      "details": {
+        "What the paper says": "Yes. The strain found in graves of 1338 and 1339 in today’s Kyrgyzstan is the ancestor of the later ones.",
+        "Authors": "Spyrou and others"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4381996241",
+    "name": "Hunter and others"
+  },
+  "list": "Unearthing South Australia’s Oldest Known Shipwreck: The Bark South Australian (1837)",
+  "url": "https://doi.org/10.1007/s41636-023-00403-5",
+  "topic": "Lost ships",
+  "decided": "2023",
+  "subfield": "own:lost-things",
+  "answers": {
+    "south-australian": {
+      "title": "Has the wreck of the bark South Australian been found?",
+      "verdict": "settled",
+      "word": "located the shipwreck site",
+      "quote": "surveyed for and located the shipwreck site of the bark South Australian",
+      "details": {
+        "What the paper says": "Yes, at Rosetta Harbor, where the ship was lost in 1837.",
+        "Authors": "Hunter and others"
+      }
+    }
+  }
+}

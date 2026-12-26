@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2769396924",
+    "name": "Roman and others"
+  },
+  "list": "The Dynamics of Human–Environment Interactions in the Collapse of the Classic Maya",
+  "url": "https://doi.org/10.1016/j.ecolecon.2017.11.007",
+  "topic": "Historical events",
+  "decided": "2018",
+  "subfield": "own:historical-events",
+  "answers": {
+    "maya-drought": {
+      "title": "Did drought bring down the Classic Maya?",
+      "verdict": "argued",
+      "word": "may have been overestimated",
+      "quote": "the role of droughts may have been overestimated",
+      "details": {
+        "What the paper says": "Less than many think. In a computer model, overuse of the land can explain the collapse.",
+        "Authors": "Roman and others"
+      }
+    }
+  }
+}

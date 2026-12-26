@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4415965036",
+    "name": "de Soto and others"
+  },
+  "list": "Itiner-e: A high-resolution dataset of roads of the Roman Empire",
+  "url": "https://doi.org/10.1038/s41597-025-06140-z",
+  "topic": "Roman roads",
+  "decided": "2025",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "certain-routes": {
+      "title": "Do we know exactly where most Roman roads ran?",
+      "verdict": "settled",
+      "word": "only 2.737% are known with certainty",
+      "quote": "reveals that the location of only 2.737% are known with certainty",
+      "details": {
+        "What the paper says": "No. A map of all known roads finds that the exact place is certain for fewer than 3 in 100 kilometers.",
+        "Authors": "de Soto and others"
+      }
+    }
+  }
+}

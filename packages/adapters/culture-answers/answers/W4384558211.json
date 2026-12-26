@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4384558211",
+    "name": "Biolcati and others"
+  },
+  "list": "The Book of Uí Mhaine: An Interdisciplinary Analysis of the Materiality of the Gaelic Manuscript Tradition",
+  "url": "https://doi.org/10.3390/heritage6070284",
+  "topic": "Manuscripts",
+  "decided": "2023",
+  "subfield": "own:manuscripts",
+  "answers": {
+    "ui-mhaine-skin": {
+      "title": "Which animal’s skin is the Book of Uí Mhaine written on?",
+      "verdict": "settled",
+      "word": "calfskin",
+      "quote": "The analysis revealed that the parchment was made of calfskin",
+      "details": {
+        "What the paper says": "Calfskin.",
+        "Authors": "Biolcati and others"
+      }
+    }
+  }
+}

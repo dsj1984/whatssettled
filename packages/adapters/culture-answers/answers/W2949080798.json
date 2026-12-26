@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2949080798",
+    "name": "Topaz and others"
+  },
+  "list": "Diversity of artists in major U.S. museums",
+  "url": "https://doi.org/10.1371/journal.pone.0212852",
+  "topic": "Museums",
+  "decided": "2019",
+  "subfield": "own:museums",
+  "answers": {
+    "artist-diversity": {
+      "title": "Are most artists in major American museums white men?",
+      "verdict": "found",
+      "word": "85% of artists are white and 87% are men",
+      "quote": "we find that 85% of artists are white and 87% are men",
+      "details": {
+        "What the paper says": "Yes. In 18 large museums, 85% of the artists are white and 87% are men.",
+        "Authors": "Topaz and others"
+      }
+    }
+  }
+}

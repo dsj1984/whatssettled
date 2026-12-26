@@ -174,6 +174,17 @@ const ALSO_BY_TITLE: readonly {
     from: ['chemistry'],
   },
   {
+    part: 'own:authorship',
+    words: /^(?:Did .+ write (?!of )|Who wrote )/,
+    from: ['arts-and-humanities/classics', 'history/manuscripts'],
+  },
+  {
+    part: 'own:doubtful-finds',
+    words:
+      /\b(?:brooch|codex|disc|inscription|ossuary|papyrus|scroll|stone|tablets)\b.*\b(?:ancient|century|early|forgery|old|real)\b/i,
+    from: ['arts-and-humanities/classics', 'history/manuscripts'],
+  },
+  {
     part: 'own:fisheries',
     words: /\b(?:fisher(?:y|ies)|fishing|overfish\w*|bycatch|fish stocks?)\b/i,
     from: [

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2167965426",
+    "name": "Espeland and others"
+  },
+  "list": "Dichlorvos exposure impedes extraction and amplification of DNA from insects in museum collections",
+  "url": "https://doi.org/10.1186/1742-9994-7-2",
+  "topic": "Conservation",
+  "decided": "2010",
+  "subfield": "own:heritage",
+  "answers": {
+    "dichlorvos-dna": {
+      "title": "Does the pesticide dichlorvos spoil the DNA of insects in museums?",
+      "verdict": "found",
+      "word": "impedes both extraction and amplification",
+      "quote": "The results clearly show that dichlorvos impedes both extraction and amplification of mitochondrial and nuclear DNA after relatively short time",
+      "details": {
+        "What the paper says": "Yes. Two other common pesticides do not.",
+        "Authors": "Espeland and others"
+      }
+    }
+  }
+}
