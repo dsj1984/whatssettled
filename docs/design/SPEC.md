@@ -233,7 +233,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
-| `computing-reviews` | The findings of 96 papers on AI, robots, software, search, forecasting, decisions and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |
+| `computing-reviews` | The findings of 92 papers on AI, robots, software, search, forecasting, decisions and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |
 | `miplib` | The table of the MIPLIB collection, one page | Once a week | Pages for planning problems, solved or not, positions | Root |
 | `minlplib` | Two files of MINLPLib | Once a week | Pages for planning problems with curved formulas, positions | Root |
 | `scheduling-benchmarks` | Two files of a repository on GitHub | Once a week | Pages for workshop schedules, positions | Root |

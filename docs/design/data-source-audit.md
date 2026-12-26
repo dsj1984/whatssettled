@@ -663,7 +663,7 @@ Checked 2026-12-26. The review asked for decision science, software verification
 | [seL4](https://docs.sel4.systems/projects/sel4/verified-configurations.html) | Facts only | What is proved of an operating system kernel, and what is not yet |
 | [Long Bets](https://longbets.org/bets/) | No terms stated. Facts only: who bet, the years and who won. The questions are ours | 48 bets, read once a month, so an answer comes by itself |
 | [ReScience C](https://rescience.github.io/) | CC BY 4.0 | 58 papers that built or ran a computer model again |
-| 74 papers under CC BY, found through [OpenAlex](https://openalex.org) | CC BY | 79 findings, added to `computing-reviews` |
+| 70 papers under CC BY, found through [OpenAlex](https://openalex.org) | CC BY | 74 findings, added to `computing-reviews` |
 
 **Traps:**
 
