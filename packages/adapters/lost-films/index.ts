@@ -77,7 +77,7 @@ export const adapter = defineAdapter({
       names: [name],
       label: 'The film',
       question: null,
-      subfield: '1213',
+      subfield: 'own:film',
       tier: 'interpretive',
       value,
       word: status,

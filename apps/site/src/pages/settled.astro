@@ -4,11 +4,14 @@ import DateLine from '../components/DateLine.astro';
 import RingNote from '../components/RingNote.astro';
 import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
+import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
+import { coverage, LEAST_OF_EACH } from '../lib/coverage.ts';
 import { allShares, LEAST_PROBLEMS, whatARingIs } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 const { period, areas, tooFew } = allShares(siteIndex());
+const covered = coverage(siteIndex());
 ---
 <Page
   section="settled"
@@ -44,4 +47,34 @@ const { period, areas, tooFew } = allShares(siteIndex());
       </p>
     )
   }
+  <Section
+    title="How much do we cover?"
+    id="coverage"
+    note={`We cover a subject well when it has at least ${LEAST_OF_EACH} open problems, ${LEAST_OF_EACH} settled ones and two independent sources. ${count(covered.whole.all)} of our ${count(covered.whole.subjects)} subjects do.`}
+  >
+    <table class="stack" role="table">
+      <caption class="vh">Subjects in each domain, and how many of them have enough of each</caption>
+      <thead role="rowgroup">
+        <tr role="row">
+          {['Domain', 'Subjects', 'With open problems', 'With settled ones', 'With two sources', 'With all three'].map((text) => (
+            <th role="columnheader" scope="col">{text}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody role="rowgroup">
+        {
+          covered.areas.map(({ slug, name, subjects, open, settled, sources, all }) => (
+            <tr role="row">
+              <th role="rowheader" scope="row"><a href={`#${slug}`}>{name}</a></th>
+              <td role="cell" data-l="Subjects">{count(subjects)}</td>
+              <td role="cell" data-l="With open problems">{count(open)}</td>
+              <td role="cell" data-l="With settled ones">{count(settled)}</td>
+              <td role="cell" data-l="With two sources">{count(sources)}</td>
+              <td role="cell" data-l="With all three"><strong>{count(all)}</strong></td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </Section>
 </Page>

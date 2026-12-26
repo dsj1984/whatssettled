@@ -1,5 +1,6 @@
 import type { Dataset, Run, Source } from '@whatssettled/core';
 import type { SiteIndex } from './dataset.ts';
+import { perIndex } from './per-index.ts';
 
 const HOUR_MS = 3_600_000;
 /** A partial read left out a few items and saved the rest. */
@@ -116,8 +117,8 @@ function usedRecords(data: Dataset): Set<string> {
   );
 }
 
-/** The whole fields that each source tells us something about, the one with most problems first. */
-export function fieldsBySource(index: SiteIndex): Map<string, string[]> {
+/** The IDs of the problems that each source tells us something about. */
+export const problemsBySource = perIndex((index): Map<string, Set<string>> => {
   const { data } = index;
   const problems = new Map<string, Set<string>>();
   const add = (version: string | null, statement: string | null) => {
@@ -133,8 +134,13 @@ export function fieldsBySource(index: SiteIndex): Map<string, string[]> {
     for (const { statement_id } of index.statementsByClaim.get(row.claim_id ?? '') ?? [])
       add(row.source_record_version_id, statement_id);
   }
+  return problems;
+});
+
+/** The whole fields that each source tells us something about, the one with most problems first. */
+export function fieldsBySource(index: SiteIndex): Map<string, string[]> {
   return new Map(
-    [...problems].map(([source, ids]) => {
+    [...problemsBySource(index)].map(([source, ids]) => {
       const counts = new Map<string, number>();
       for (const id of ids) {
         const rows = index.fieldsByProblem.get(id) ?? [];
