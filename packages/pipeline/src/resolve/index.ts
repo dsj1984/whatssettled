@@ -7,7 +7,7 @@ import { type Entry, isPublished, readEntries } from './entries.ts';
 import { type FindingsReport, pagesOfFindings } from './findings.ts';
 import { FORMAL_ANCHOR, NUMBER_ANCHOR } from './groups.ts';
 import { type ListedReport, pagesOfLists } from './listed.ts';
-import { writePages } from './pages.ts';
+import { usedFields, writePages } from './pages.ts';
 import { resolveProblems } from './problems.ts';
 import { propose, updateQueue } from './queue.ts';
 import type { IsOpen } from './subjects.ts';
@@ -133,7 +133,7 @@ export async function resolve(options: ResolveOptions): Promise<ResolveReport> {
   const write = async <T extends TableName>(table: T, rows: Iterable<Row<T>>) => {
     await store.write(table, rows);
   };
-  await write('fields', listed.fields);
+  await write('fields', usedFields(listed));
   await write('problems', listed.problems);
   await write('problem_fields', listed.problem_fields);
   await write('aliases', listed.aliases);

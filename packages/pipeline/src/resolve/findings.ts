@@ -1,6 +1,5 @@
 import {
   compareText,
-  fieldByNumber,
   isDimensionValue,
   isMedicalSubject,
   narrowedByTitle,
@@ -12,7 +11,13 @@ import { z } from 'zod';
 import { type Entry, sameRef } from './entries.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
 import type { Page } from './pages.ts';
-import { type IsOpen, isOpenField } from './subjects.ts';
+import {
+  COGNITIVE_NEUROSCIENCE,
+  type IsOpen,
+  inPsychology,
+  isOpenField,
+  PSYCHOLOGY,
+} from './subjects.ts';
 
 /** Says in plain words what some of the papers found. */
 const DESCRIPTIONS = 'fred';
@@ -33,9 +38,6 @@ export interface FindingsReport {
   readonly heldBack: Readonly<Record<string, number>>;
 }
 
-/** OpenAlex files the study of the mind through the brain under neuroscience. */
-const COGNITIVE_NEUROSCIENCE = '2805';
-const PSYCHOLOGY = '32';
 /** Fields where a second subject that is medical makes the paper medical too. */
 const NEAR_HEALTH: readonly string[] = ['11', '15', '16', '22', '23', '25'];
 
@@ -70,19 +72,11 @@ export function placeOf(
   for (const { field, subfield: broad } of subjects) {
     const subfield =
       subjects.find((each) => NARROWER[broad]?.includes(each.subfield))?.subfield ?? broad;
-    const place = placeOfSubfield(subfield);
-    const mind = subfield === COGNITIVE_NEUROSCIENCE ? fieldByNumber(PSYCHOLOGY) : null;
-    const [parent, part] = mind ? [mind, place?.rows[1]] : (place?.rows ?? []);
-    if (!place || !parent || !tiers.includes(mind ? parent.tier : place.tier)) continue;
-    if (!isOpen(mind ? PSYCHOLOGY : place.field)) continue;
-    if (!mind && isMedical && NEAR_HEALTH.includes(field)) continue;
-    if (!mind || !part) return place;
-    const id = `${parent.id}/${part.id.split('/').at(-1)}`;
-    return {
-      field: PSYCHOLOGY,
-      tier: parent.tier,
-      rows: [parent, { ...part, id, parent_id: parent.id }],
-    };
+    const found = placeOfSubfield(subfield);
+    const place = found && subfield === COGNITIVE_NEUROSCIENCE ? inPsychology(found) : found;
+    if (!place || !tiers.includes(place.tier) || !isOpen(place.field)) continue;
+    if (place.field !== PSYCHOLOGY && isMedical && NEAR_HEALTH.includes(field)) continue;
+    return place;
   }
   return { heldBack: 'another field' };
 }

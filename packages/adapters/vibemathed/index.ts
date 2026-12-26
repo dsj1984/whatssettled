@@ -91,11 +91,18 @@ const entrySchema = z.object({
   humanCollaborators: z.array(z.string()).nullable(),
   verification: z.string(),
   sourceUrl: z.url({ protocol: /^https?$/ }).nullable(),
+  /** The large release that it came with, such as "openai-math-2026-10". */
+  collection: z.string().nullable().default(null),
 });
 type Entry = z.infer<typeof entrySchema>;
 
-/** What is kept of a claim that nobody else has checked: enough to count it by month. */
-const claimSchema = z.object({ claimed_on: z.string().nullable(), group: z.string() });
+/** What is kept of a claim that settles nothing here: enough to count it by month and check. */
+const claimSchema = z.object({
+  checked: z.string(),
+  claimed_on: z.string().nullable(),
+  group: z.string(),
+  release: z.string().nullable(),
+});
 
 const fieldsSchema = z.object({
   asked_by: z.string().nullable(),
@@ -119,17 +126,20 @@ const isSettled = ({ slug, resolution, verification }: Entry) =>
   readStatus(CHECKS, verification) !== null &&
   !LEFT_OUT.has(slug);
 
-/** Somebody says that the whole question is answered, and nobody else has checked it. */
-const isUnchecked = ({ slug, resolution, verification }: Entry) =>
-  (readStatus(RESOLUTIONS, resolution) || resolution === 'candidate') &&
-  (verification === 'unreviewed' || verification === 'lean-checked') &&
-  !LEFT_OUT.has(slug);
+/** Somebody says that AI helped answer the whole question, and nobody disputes it. */
+const isClaimed = (entry: Entry) =>
+  (readStatus(RESOLUTIONS, entry.resolution) || entry.resolution === 'candidate') &&
+  entry.verification !== 'contested' &&
+  !LEFT_OUT.has(entry.slug) &&
+  !isSettled(entry);
 
 /**
- * A claim has a record of its own. When it is checked, or a check is taken back, one record goes
- * and the other comes, so no position outlives its check.
+ * A claim has a record of its own. When it is checked or settled, or stops being so, one record
+ * goes and another comes, so no position outlives its check.
  */
-const UNCHECKED = ':unchecked';
+const claimId = ({ slug, verification }: Entry) =>
+  `${slug}:${readStatus(CHECKS, verification) === null ? 'unchecked' : 'claim'}`;
+const isClaimId = (id: string) => /:(?:unchecked|claim)$/.test(id);
 
 const erdosNumber = ({ slug, problemNumber }: Entry) =>
   problemNumber?.toString() ?? /^erdos-(\d+)-/.exec(slug)?.[1] ?? null;
@@ -143,16 +153,21 @@ function pageOf(slug: string): string {
 /** Problems that people and AI models settled together, with who checked the answer. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse: (item) => [
     ...entriesIn(item.body)
-      .filter(isUnchecked)
-      .map(({ slug, name, solveDate, fieldGroup }) => ({
-        native_id: `${slug}${UNCHECKED}`,
-        url: `https://vibemathed.com/problem/${slug}`,
-        title: name,
-        fields: { claimed_on: solveDate, group: fieldGroup },
+      .filter(isClaimed)
+      .map((entry) => ({
+        native_id: claimId(entry),
+        url: `https://vibemathed.com/problem/${entry.slug}`,
+        title: entry.name,
+        fields: {
+          checked: entry.verification,
+          claimed_on: entry.solveDate,
+          group: entry.fieldGroup,
+          release: entry.collection,
+        },
       })),
     ...entriesIn(item.body)
       .filter(isSettled)
@@ -171,6 +186,7 @@ export const adapter = defineAdapter({
           group: entry.fieldGroup,
           model: entry.model,
           people: entry.humanCollaborators ?? [],
+          release: entry.collection,
           result: entry.solveType,
           settled_on: entry.solveDate,
           source: entry.sourceUrl,
@@ -179,8 +195,10 @@ export const adapter = defineAdapter({
   ],
 
   emit(record): FactsInput {
-    if (record.native_id.endsWith(UNCHECKED)) {
-      readStatus(SUBJECTS, claimSchema.parse(record.fields).group);
+    if (isClaimId(record.native_id)) {
+      const { checked, group } = claimSchema.parse(record.fields);
+      readStatus(CHECKS, checked);
+      readStatus(SUBJECTS, group);
       return {};
     }
     const fields = fieldsSchema.parse(record.fields);
