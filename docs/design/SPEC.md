@@ -185,6 +185,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `clingen-variants` | ClinGen's Evidence Repository, one file | Once a month | Pages for changes in a gene that may cause a disease, positions | Root |
 | `bird-lists` | The comparison of four world lists of birds by the IOC (version 15.2), in this repository | Copied once | Pages for birds, with one position for each list | Root |
 | `marine-species` | Four groups of the World Register of Marine Species, in this repository | Copied once | Pages for sharks, rays, squids and octopuses, positions | Root |
+| `marine-names` | Names of the World Register of Marine Species, from GBIF, compared with ITIS, in this repository | Copied once | Pages for marine species that a list doubts or that the two do not agree on, with one position for each list | Root |
+| `civic` | CIViC's nightly file of assertions | Once a week | Pages for changes in a gene and what they mean for a cancer, positions | Root |
 | `rtaloop` | One page of the RTA List of Open Problems | Once a week | Pages for problems in rewriting, positions | Root |
 | `tlca` | One page of the TLCA List of Open Problems | Once a week | Pages for problems in lambda calculus, positions | Root |
 | `computing-questions` | Wikipedia's list of unsolved problems in computer science, and its category of the same name | Once a week | Pages for open problems of computer science, positions | Root |

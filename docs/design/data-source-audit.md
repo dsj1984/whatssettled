@@ -637,6 +637,13 @@ A third outside review asked for sources that record answers in medicine, health
 - **American Ornithological Society.** States no terms. Its choices show in the lists above.
 - **Reproducibility Project: Cancer Biology.** Its data sits on OSF, which refuses programs. Its results reach us through FLoRA.
 
+**A second list, checked the same day:**
+
+- **[CIViC](https://civicdb.org) (CC0), adapter `civic`.** About 200 questions on what a change in a gene means for a cancer: whether it helps to cause it, helps to diagnose it, or makes a drug work. The scale of the American cancer and pathology societies gives the verdict: Tier I is supported, Tier II has some evidence. Entries that the editors flagged are left out. Many entries hold only under conditions, so the page quotes their sentence.
+- **[WoRMS through GBIF](https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527) (CC BY 4.0), adapter `marine-names`.** GBIF holds 409,434 accepted marine species, 4,094 doubtful ones and 305,092 other names. Only two parts get a page: names that WoRMS doubts, and animals that WoRMS and ITIS do not agree on. Copied once. Two names are taken for one animal only when both lists have the same name with the same author and year. A replaced or misspelled name is no dispute. Birds and mammals have lists of their own.
+- **How to read GBIF:** its search hangs when a page starts beyond about 10,000 results, so ask group by group. The register's own archive is marked as restricted to GBIF.
+- **ClinGen's gene validity file:** not used. `robots.txt` of its site closes it to programs. GenCC already gives us the same verdicts: of 2,406 definitive or refuted links, 9 were missing on 2026-12-26, and most of those were new that month.
+
 ### Mathematics and computing, from the third review of 2026-12-26
 
 The part of the same review on mathematics and computing was checked the same day. Lists that record answers came first, because more open questions alone would lower the share that is settled.

@@ -65,6 +65,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'ema-decisions': 'eu-drugs',
   'clingen-variants': 'variants',
   'bird-lists': 'birds',
+  'marine-names': 'marine-species',
   'marine-species': 'marine-species',
   miplib: 'plans',
   minlplib: 'plans',
