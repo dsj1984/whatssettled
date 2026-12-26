@@ -1,0 +1,24 @@
+{
+  "doi": "10.1371/journal.pone.0249053",
+  "published": "2021-07-12",
+  "title": "A meta-analysis of effects of dietary seaweed on beef and dairy cattle performance and methane yield",
+  "authors": "Lean et al. (2021)",
+  "results": {
+    "growth": {
+      "title": "Does seaweed in the feed make cattle gain weight faster?",
+      "topic": "Methane from livestock",
+      "subfield": "1103",
+      "result": "not_replicated",
+      "word": "no effects of treatment",
+      "finding": "There were no effects of treatment on [daily weight gain] or dry matter intake (DMI)."
+    },
+    "methane": {
+      "title": "Does seaweed in the feed reliably cut the methane of cattle?",
+      "topic": "Methane from livestock",
+      "subfield": "1103",
+      "result": "stated_open",
+      "word": "more in vivo experiments are required",
+      "finding": "We conclude that while there was evidence of potential for benefit from seaweed use to improve production and reduce methane yield more in vivo experiments are required to strengthen the evidence of effect and identify sources of heterogeneity in methane response, while practical applications and potential risks are evaluated for seaweed use."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.3390/gels7030128",
+  "title": "Dissolved Organic Matter in the Global Ocean: A Primer",
+  "authors": "Hansell and Orellana",
+  "published": "2021-08-28",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Dissolved organic matter in the sea",
+  "subfield": "1910",
+  "questions": {
+    "0": "What are the microgel distributions in the water column in the different oceans?",
+    "1": "Polymer gels in the ocean: what is their variability in the coastal ocean versus the open ocean?",
+    "2": "What are the ages of the polymer gels [in the ocean]?"
+  }
+}

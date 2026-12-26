@@ -1,0 +1,21 @@
+{
+  "year": "2017",
+  "doi": "10.3389/fenvs.2017.00089",
+  "title": "Research Priorities to Improve Future Environmental Water Outcomes",
+  "authors": "Horne et al.",
+  "published": "2017-12-14",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Water for rivers",
+  "subfield": "2312",
+  "questions": {
+    "0": "What is the current condition and biodiversity of our rivers worldwide?",
+    "1": "Regulated rivers: are organisms adapting to altered hydrological and geomorphological regimes?",
+    "2": "What is the time to, and duration of, ecosystem responses to prescribed environmental flows and what factors affect recovery rate from flow alteration?",
+    "3": "How should multiple stressors be considered in environmental flow assessment and management?",
+    "4": "When is it appropriate to transfer eco-hydrological knowledge between river systems?",
+    "5": "How will water resource availability in both surface water and groundwater systems change into the future (climate change, landuse change, interception), and how will changes in water availability impact environmental water management?",
+    "6": "What is the best approach to determining how much water can be sustainably extracted from a river (e.g., by setting a resource cap)?",
+    "7": "What is the marginal improvement in biological conditions from incremental change in stream flow or water level (or from one flow component over another) at different stream locations?"
+  }
+}

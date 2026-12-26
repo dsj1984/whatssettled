@@ -181,6 +181,11 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `biology-millennium` | One page, The Millennium Problems for Biology | Once a week | Pages for open challenges in biological design, positions | Root |
 | `astronomy-questions` | The open questions of 336 papers in astronomy, in this repository | Copied once | Pages for open questions of the universe, galaxies, stars, planets and life beyond Earth, positions | Root |
 | `biology-questions` | The open questions of 299 review articles in biology, in this repository | Copied once | Pages for open questions of cells, plants, animals, microbes and the brain, positions | Root |
+| `earth-questions` | The open questions of 76 papers on the Earth, farming and the environment, in this repository | Copied once | Pages for open questions of soil, seas, weather, rivers, forests, crops and livestock, positions | Root |
+| `environment-reviews` | The conclusions of 51 reviews of studies, in this repository | Copied once | Pages for what works in farming, soil, forests, rivers and seas, positions | Root |
+| `us-faults` | The named faults of the US Geological Survey's database, in this repository | Copied once | Pages for faults that moved in the past 1.6 million years, or may have, positions | Root |
+| `tsunamis` | NOAA's Global Historical Tsunami Database, in this repository | Copied once | Pages for tsunamis, real, doubtful or mistaken, positions | Root |
+| `impact-craters` | Wikipedia's lists of confirmed and possible impact structures, two pages | Once a week | Pages for craters that may have been made by an impact, positions | Root |
 | `engineering-questions` | The open questions of 180 papers on energy and engineering, in this repository | Copied once | Pages for open questions of power grids, batteries, solar and wind power, machines, buildings, roads and devices for the body, positions | Root |
 | `engineering-answers` | Building tests, nuclear safety issues and prizes of three US agencies, in this repository | Copied once | Pages for engineering questions that were settled or tested, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |

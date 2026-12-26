@@ -134,6 +134,9 @@ describe('many pages of one kind', () => {
     expect(all.folds).toEqual([{ after: 3, slug: 'detections', total: 60 }]);
     const only = await (await large).explore({ ...EVERYTHING, q: 'waves', kind: 'detections' });
     expect(only).toMatchObject({ total: 60, pages: 2, folds: [] });
+    expect(only.kind).toBe('Gravitational wave detections');
+    const unknown = await (await large).explore({ ...EVERYTHING, kind: 'unheard-of' });
+    expect(unknown).toMatchObject({ kind: undefined });
   });
 
   it('stay as they are when a search is about them', async () => {

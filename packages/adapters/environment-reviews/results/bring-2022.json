@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s13750-022-00289-5",
+  "published": "2022-12-08",
+  "title": "Effects on groundwater storage of restoring, constructing or draining wetlands in temperate and boreal climates: a systematic review",
+  "authors": "Bring et al. (2022)",
+  "results": {
+    "groundwater": {
+      "title": "Does restoring drained peatland raise the groundwater?",
+      "topic": "Restoring nature",
+      "subfield": "2312",
+      "result": "confirmed",
+      "word": "restoration increased groundwater levels",
+      "finding": "On average, restoration increased groundwater levels by 22 [16, 28] cm near the intervention, whereas drainage caused a drawdown of 19 [10, 27] cm.",
+      "effect": "+22 cm"
+    }
+  }
+}

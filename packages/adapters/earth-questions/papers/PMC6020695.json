@@ -1,0 +1,24 @@
+{
+  "year": "2018",
+  "doi": "10.5194/acp-18-2615-2018",
+  "title": "Southeast Atmosphere Studies: learning from model-observation syntheses",
+  "authors": "Mao et al.",
+  "published": "2018-02-22",
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Air and climate of the southeastern United States",
+  "subfield": "1902",
+  "elsewhere": {
+    "7": "2310"
+  },
+  "questions": {
+    "0": "What is the role of particle-phase organic nitrates in removing or recycling NOx from the system?",
+    "1": "What are the formation mechanisms of highly oxygenated organics?",
+    "2": "What anthropogenic sources of [secondary organic aerosol] are models missing?",
+    "3": "What is the role of clouds in forming and processing organic aerosols?",
+    "4": "What is the impact of aerosols on the regional climate of the southeast [United States]?",
+    "5": "Did land use changes play a role in the southeast warming hole?",
+    "6": "What caused the US warming hole?",
+    "7": "How will air quality in the southeast [United States] change in the future?"
+  }
+}

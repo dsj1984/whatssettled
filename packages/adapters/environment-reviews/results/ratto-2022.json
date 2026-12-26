@@ -1,0 +1,27 @@
+{
+  "doi": "10.1098/rspb.2022.1695",
+  "published": "2022-12-07",
+  "title": "Biological control interventions reduce pest abundance and crop damage while maintaining natural enemies in sub-Saharan Africa: a meta-analysis",
+  "authors": "Ratto et al. (2022)",
+  "results": {
+    "yield": {
+      "title": "Does biological pest control raise crop yields in sub-Saharan Africa?",
+      "topic": "Natural pest control",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "by over 60%",
+      "finding": "Overall, from 99 studies on 31 crops, we found that compared to no biocontrol, biocontrol interventions reduced [pests] by 63%, [crop damage] by over 50% and increased [yield] by over 60%.",
+      "effect": "More than +60%",
+      "studies": 99
+    },
+    "pesticides": {
+      "title": "Does biological pest control work as well as pesticides in sub-Saharan Africa?",
+      "topic": "Natural pest control",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "comparable",
+      "finding": "Compared to synthetic pesticides, biocontrol resulted in comparable [pests and yield], while [natural enemies] was 43% greater.",
+      "studies": 99
+    }
+  }
+}

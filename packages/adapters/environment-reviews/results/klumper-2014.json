@@ -1,0 +1,38 @@
+{
+  "doi": "10.1371/journal.pone.0111629",
+  "published": "2014-11-03",
+  "title": "A Meta-Analysis of the Impacts of Genetically Modified Crops",
+  "authors": "Klümper and Qaim (2014)",
+  "results": {
+    "pesticide": {
+      "title": "Have genetically modified crops cut pesticide use?",
+      "topic": "Genetically modified crops",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "reduced chemical pesticide use by 37%",
+      "finding": "On average, GM technology adoption has reduced chemical pesticide use by 37%, increased crop yields by 22%, and increased farmer profits by 68%.",
+      "effect": "−37%",
+      "studies": 147
+    },
+    "yield": {
+      "title": "Have genetically modified crops raised yields?",
+      "topic": "Genetically modified crops",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "increased crop yields by 22%",
+      "finding": "On average, GM technology adoption has reduced chemical pesticide use by 37%, increased crop yields by 22%, and increased farmer profits by 68%.",
+      "effect": "+22%",
+      "studies": 147
+    },
+    "profit": {
+      "title": "Have genetically modified crops raised farmers’ profits?",
+      "topic": "Genetically modified crops",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "increased farmer profits by 68%",
+      "finding": "On average, GM technology adoption has reduced chemical pesticide use by 37%, increased crop yields by 22%, and increased farmer profits by 68%.",
+      "effect": "+68%",
+      "studies": 147
+    }
+  }
+}

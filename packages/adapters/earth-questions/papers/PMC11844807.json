@@ -1,0 +1,18 @@
+{
+  "year": "2025",
+  "doi": "10.1111/tpj.70057",
+  "title": "Modern and historical uses of plant grafting to engineer development, stress tolerance, chimeras, and hybrids",
+  "authors": "Augstein and Melnyk",
+  "published": "2025-02-21",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Grafting plants",
+  "subfield": "1108",
+  "questions": {
+    "0": "Can we deploy grafting in forestry and more widely in horticulture by enhancing graft automation, improving rootstock breeding programs, and lowering the costs of grafted plants?",
+    "1": "What are the genes and loci causing developmental and stress-related grafting phenotypes, and can these loci be incorporated into rootstock breeding programs?",
+    "2": "Can we identify loci responsible for graft failure or graft success, and modify their expression to greatly expand the range of grafted plants?",
+    "3": "Can we develop robust techniques for graft chimera formation and use these chimeras more widely in scientific research and horticulture?",
+    "4": "How does DNA transfer at the graft junction and can we use non-transgenic means to improve hybridization efficiency and hybrid recovery?"
+  }
+}

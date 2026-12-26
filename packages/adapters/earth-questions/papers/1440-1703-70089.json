@@ -1,0 +1,26 @@
+{
+  "year": "2026",
+  "doi": "10.1111/1440-1703.70089",
+  "title": "Addressing Uncertainties in Climate–Ecosystem Feedbacks in the Arctic: Ten Priority Research Questions for Integrated Observation and Modeling",
+  "authors": "Mori et al.",
+  "published": "2026-06-17",
+  "license": "CC-BY-4.0",
+  "word": "priority research questions",
+  "topic": "A warming Arctic",
+  "subfield": "2306",
+  "elsewhere": {
+    "3": "2312",
+    "5": "1111",
+    "7": "1111"
+  },
+  "questions": {
+    "0": "What mechanisms drive thermophilization in Arctic tundra vegetation?",
+    "1": "How resilient are Arctic plants to warming?",
+    "2": "How do shifts in species composition affect ecosystem functioning in the Arctic?",
+    "3": "How does a longer snow-free season reshape hydrological regimes in the Arctic?",
+    "4": "How do vegetation and snow interactions influence Arctic albedo and energy balance feedbacks?",
+    "5": "Arctic tundra: how do plant–soil feedbacks shape biogeochemical cycling?",
+    "6": "To what extent are microbial processes limiting Arctic ecosystem responses to climate warming?",
+    "7": "How do latent microbial constraints in thawed permafrost alter ecosystem feedbacks?"
+  }
+}

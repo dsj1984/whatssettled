@@ -1,0 +1,34 @@
+{
+  "year": "2018",
+  "doi": "10.5194/sd-24-93-2018",
+  "title": "IODP workshop: Core-Log Seismic Investigation at Sea – Integrating legacy data to address outstanding research questions in the Nankai Trough Seismogenic Zone Experiment",
+  "authors": "Cerchiari et al.",
+  "published": "2018-10-22",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Earthquakes of the Nankai Trough, Japan",
+  "subfield": "1908",
+  "elsewhere": {
+    "0": "1907",
+    "1": "own:earthquakes",
+    "2": "own:earthquakes",
+    "3": "own:earthquakes",
+    "4": "own:tsunamis",
+    "5": "own:earthquakes",
+    "6": "own:earthquakes",
+    "7": "own:earthquakes",
+    "8": "own:earthquakes"
+  },
+  "questions": {
+    "0": "Is it possible to link the origin of the Nankai prism sediments with the migration of the Philippine Sea–Pacific plate boundary over the Miocene to the present?",
+    "1": "Nankai Trough: do any thrusts breach the seafloor?",
+    "2": "What governs subduction zone seismogenic fault locking vs. stable-slip and/or transitional fault behavior?",
+    "3": "Is there an “updip limit” to the seismogenic zone, and what controls its spatio-temporal evolution?",
+    "4": "What governs tsunami generation characteristics for a given great earthquake?",
+    "5": "What are the geologic, physical, and chemical signatures of slow slip, tremor, and seismogenesis?",
+    "6": "Does fault state evolve during interseismic and pre-seismic periods?",
+    "7": "What do fault zone structure and compositions reveal about slip mechanisms in tsunamigenic frontal ramp thrusts?",
+    "8": "How do the timing and rate of slip on prism faults relate to seismogenesis?",
+    "9": "How does prism evolution respond to changing subduction parameters?"
+  }
+}

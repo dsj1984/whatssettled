@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.488",
+  "published": "2013-02-14",
+  "title": "Meta-analysis reveals evolution in invasive plant species but little support for Evolution of Increased Competitive Ability (EICA)",
+  "authors": "Felker-Quinn et al. (2013)",
+  "results": {
+    "eica": {
+      "title": "Do invasive plants win by trading defense for growth?",
+      "topic": "Invasive species",
+      "subfield": "2303",
+      "result": "not_replicated",
+      "word": "no support across invasive species",
+      "finding": "In contrast to previous reviews, there was no support across invasive species for [the hypothesis]’s predictions regarding defense or competitive ability, although invasive populations were more productive than conspecific native populations under noncompetitive conditions."
+    }
+  }
+}

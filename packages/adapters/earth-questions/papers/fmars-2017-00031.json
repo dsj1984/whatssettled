@@ -1,0 +1,18 @@
+{
+  "year": "2017",
+  "doi": "10.3389/fmars.2017.00031",
+  "title": "The Grand Challenges in Researching Marine Noise Pollution from Vessels: A Horizon Scan for 2017",
+  "authors": "McWhinnie et al.",
+  "published": "2017-02-14",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Noise from ships",
+  "subfield": "1910",
+  "questions": {
+    "0": "What is the relevant contribution of different vessel types to noise in the marine environment?",
+    "1": "What are the tradeoffs in noise exposure between reducing vessel speed (longer temporal exposure) or increasing vessel speed (shorter temporal exposure) through regions with vulnerable species/habitat?",
+    "2": "What is the greatest level of noise that can be sustained without critical harm to marine mammal species?",
+    "3": "Is it possible to identify global spatial and temporal trends in ambient marine noise?",
+    "4": "What are the relationships between marine mammal behavior and acute and chronic noise exposure?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/ece3.10307",
+  "published": "2023-08-08",
+  "title": "Impacts of ocean warming on echinoderms: A meta-analysis",
+  "authors": "Lang et al. (2023)",
+  "results": {
+    "survival": {
+      "title": "Will warmer seas kill more starfish and sea urchins?",
+      "topic": "Oceans in a changing climate",
+      "subfield": "1910",
+      "result": "confirmed",
+      "word": "reduce survival",
+      "finding": "This meta-analysis provides evidence that ocean warming will generally accelerate metabolic rate (+32%) and reduce survival (-35%) in echinoderms, and echinoderms from subtropical (-9%) and tropical (-8%) regions will be the most vulnerable.",
+      "effect": "−35%"
+    }
+  }
+}

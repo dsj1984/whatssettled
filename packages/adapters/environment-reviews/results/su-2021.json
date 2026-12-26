@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s41467-021-25349-1",
+  "published": "2021-08-19",
+  "title": "A meta-analysis of the ecological and economic outcomes of mangrove restoration",
+  "authors": "Su et al. (2021)",
+  "results": {
+    "mudflats": {
+      "title": "Do restored mangroves do more for nature than bare tidal flats?",
+      "topic": "Restoring nature",
+      "subfield": "2309",
+      "result": "confirmed",
+      "word": "higher ecosystem functions",
+      "finding": "On aggregate, restored mangroves provide higher ecosystem functions than unvegetated tidal flats but lower than natural mangrove stands (respectively RR' = 0.43, 95%CIs = 0.23 to 0.63; RR' = -0.21, 95%CIs = -0.34 to -0.08), while they perform on par with naturally-regenerated mangroves and degraded mangroves.",
+      "effect": "RR′ = 0.43"
+    },
+    "natural": {
+      "title": "Do restored mangroves work as well as natural ones?",
+      "topic": "Restoring nature",
+      "subfield": "2309",
+      "result": "not_replicated",
+      "word": "lower than natural mangrove stands",
+      "finding": "On aggregate, restored mangroves provide higher ecosystem functions than unvegetated tidal flats but lower than natural mangrove stands (respectively RR' = 0.43, 95%CIs = 0.23 to 0.63; RR' = -0.21, 95%CIs = -0.34 to -0.08), while they perform on par with naturally-regenerated mangroves and degraded mangroves.",
+      "effect": "RR′ = −0.21"
+    }
+  }
+}

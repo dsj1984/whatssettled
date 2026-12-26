@@ -1,0 +1,30 @@
+{
+  "year": "2019",
+  "doi": "10.3389/ffgc.2019.00013",
+  "title": "Co-producing a Research Agenda for Sustainable Palm Oil",
+  "authors": "Padfield et al.",
+  "published": "2019-05-07",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Palm oil",
+  "subfield": "1107",
+  "elsewhere": {
+    "0": "1102",
+    "1": "2308",
+    "2": "1102",
+    "4": "2308",
+    "6": "1111",
+    "7": "2308"
+  },
+  "questions": {
+    "0": "Oil palm: how can we improve replanting practices to enhance biodiversity and ecosystem functioning while maintaining yield?",
+    "1": "What conditions and policies are required to encourage palm oil companies to switch to 100% sustainable palm oil irrespective of the market demand?",
+    "2": "Oil palm: how can management practices be improved to cope with impacts of extreme weather conditions, such as drought, flood events, and high temperatures?",
+    "3": "How can we minimize the environmental impact of the conversion of peatlands to oil palm plantations?",
+    "4": "What are the socio-economic and demographic impacts of oil palm production on local communities once certification for sustainable palm oil has been achieved?",
+    "5": "What are the environmental emissions and impacts of certified vs. non-certified palm oil production?",
+    "6": "What is the quantity of peat carbon emissions from smallholder plantations on tropical peatland and how does this compare to that of industrial plantations?",
+    "7": "What benefits do sustainability certification schemes (i.e., MSPO, ISPO and RSPO) bring to smallholders?",
+    "8": "How can the design of certified oil palm estates be optimized to maximize biodiversity, carbon sequestration, and ecosystem functioning?"
+  }
+}

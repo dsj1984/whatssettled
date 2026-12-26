@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.1099/mic.0.001415",
+  "title": "Microbe Profile: Ehrlichia ruminantium – stealthy as it goes",
+  "authors": "Meyer et al.",
+  "published": "2023-11-23",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Heartwater, a disease of cattle and sheep",
+  "subfield": "own:veterinary-medicine",
+  "questions": {
+    "0": "Is quorum sensing involved in E. ruminantium infection?",
+    "1": "How do E. ruminantium strains interact with the tick immune system and other microbial species, particularly other Anaplasmataceae, inside tick cells?",
+    "2": "What are the major drivers of E. ruminantium’s virulence and field genotypic heterogeneity, and how E. ruminantium diversity is affected by geography, vector availability and host communities?"
+  }
+}

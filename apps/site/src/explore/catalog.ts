@@ -39,6 +39,8 @@ export interface ExploreResult {
   words: { word: string; total: number }[];
   /** The name of the chosen part of a ring. */
   ring: string | undefined;
+  /** The name of the chosen collection. */
+  kind: string | undefined;
 }
 
 /** The title of a list and the line below it. */
@@ -239,6 +241,7 @@ export class Catalog {
     const near = search && matches.length === 0 ? await this.closest(state.q) : null;
     const candidates = near ? near.rows : matches;
     const kind = SERIES.findIndex(({ slug }) => slug === state.kind) + 1;
+    const kindName = SERIES[kind - 1]?.name;
     const { statuses, having, series, changed, byName, fieldStart } = columns;
     const chosen = state.status
       ? [state.status]
@@ -292,6 +295,7 @@ export class Catalog {
       heading:
         ring && !state.q ? { name: ring.name, text: ring.text } : headingOf(state, this.meta),
       ring: ring?.chip,
+      kind: kindName && `${kindName.charAt(0).toUpperCase()}${kindName.slice(1)}`,
       fields: fields.map((f, i) => ({ ...f, count: perField[i] ?? 0 })),
       emptyStatuses: new Set(
         STATUS_GROUPS.filter((_, i) => (seenStatuses & (1 << i)) === 0).map((g) => g.slug),

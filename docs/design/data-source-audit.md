@@ -795,6 +795,26 @@ Checked 2026-12-25. Searches of [Europe PMC](https://europepmc.org) for reviews 
 - **Lists of 50 or 100 questions** on [palaeoecology](https://doi.org/10.1111/1365-2745.12195) and [microbial ecology](https://doi.org/10.1093/femsec/fix044) (CC BY-NC and CC BY-NC-ND), and on [plant science](https://doi.org/10.1111/nph.18771), whose record names no open license.
 - **A second opinion on which birds, fish, reptiles or plants are species.** A page needs two lists that can disagree, as mammals have. ITIS covers the others too, but every second list that was found turns readers away.
 
+### Earth science, farming and the environment
+
+Checked 2026-12-25.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| 76 papers that list open questions | `earth-questions` | CC BY 2.0, 3.0 or 4.0, named in each file | 474 questions in the words of the papers: soil, oceans, crops, weather, livestock, water, animal health, coasts, earthquakes, forests, food and more | Copied once. Page keys use the place in the list, so never renumber |
+| 51 reviews that pool the studies of others | `environment-reviews` | CC BY 3.0 or 4.0 | 66 findings, most of them settled, on farming, soil, forests, rivers, seas and wildlife | The sentence shown is the review's own, and square brackets replace its abbreviations |
+| [Quaternary fault and fold database](https://doi.org/10.5066/F7S75FJM) of the US Geological Survey, 2020 | `us-faults` | Work of the US government | 1,700 named faults: 1,593 with good evidence that they moved in the past 1.6 million years (class A), 107 without (class B) | Faults called "unnamed" are left out. A fault has several sections, and the best class counts |
+| [Global Historical Tsunami Database](https://doi.org/10.7289/V5PN93H7) of NOAA | `tsunamis` | Work of the US government | 3,146 events since 2000 BC, each rated from "definite tsunami" to "erroneous entry" | The site asks robots to wait a minute between pages, so the list was copied once. Its places are in capitals and shortened, and were spelled out by a script |
+| Wikipedia's lists of [confirmed](https://en.wikipedia.org/wiki/List_of_impact_structures_on_Earth) and [possible](https://en.wikipedia.org/wiki/List_of_possible_impact_structures_on_Earth) impact structures | `impact-craters` | CC BY-SA 4.0, names and facts only | 324 structures, 203 of them confirmed | One that moves from the second list to the first is settled by that |
+
+**Looked at and not used:**
+
+- **[Conservation Evidence](https://www.conservationevidence.com).** Non-commercial license, and it turns AI readers away.
+- **[23 unsolved problems in hydrology](https://doi.org/10.1080/02626667.2019.1620507)** and Carbon Brief's questions: CC BY-NC-ND. The 50 priority questions of palaeoecology: CC BY-NC.
+- **NASA's CORE report of 2016 on the solid Earth, and lists on life underground and on seabirds.** Their licenses are not clear.
+- **The minerals of the International Mineralogical Association.** No terms that allow reuse.
+- **The European farming practices library.** Closed until 3 January 2027, see [above](#farming-practices-waiting).
+
 ### Computing, AI, robotics and applied mathematics
 
 Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.

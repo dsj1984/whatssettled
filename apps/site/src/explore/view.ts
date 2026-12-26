@@ -6,7 +6,6 @@ import {
   WITH_GROUPS,
   type WithSlug,
 } from '../lib/status-groups.ts';
-import { SERIES } from './series.ts';
 import { type ExploreState, hrefOf } from './state.ts';
 
 // The build and the browser draw the same lists, so both call these functions.
@@ -206,6 +205,7 @@ export function chipsHtml(
   state: ExploreState,
   fields: readonly FieldCount[],
   ring?: string,
+  kind?: string,
 ): string {
   const chips: [string, ExploreState][] = [];
   const field = fields.find((f) => f.id === state.field);
@@ -217,14 +217,10 @@ export function chipsHtml(
   for (const { slug, name } of WITH_GROUPS.filter((g) => state.with.includes(g.slug))) {
     chips.push([name, { ...state, with: state.with.filter((s) => s !== slug), page: 1 }]);
   }
-  const series = SERIES.find((s) => s.slug === state.kind);
-  if (series) {
-    const name = `${series.name.charAt(0).toUpperCase()}${series.name.slice(1)}`;
-    chips.push([name, { ...state, kind: null, page: 1 }]);
-  }
+  if (kind) chips.push([kind, { ...state, kind: null, page: 1 }]);
   if (ring) chips.push([ring, { ...state, ring: null, page: 1 }]);
   // The title already names a single one, and the filters above it can take it off.
-  if (chips.length === 1 && !state.q && !ring && !series) return '';
+  if (chips.length === 1 && !state.q && !ring && !kind) return '';
   const html = chips.map(
     ([name, without]) =>
       `<li><a class="chip" href="${escapeHtml(hrefOf(without))}"><span class="vh">Remove filter: </span>${escapeHtml(name)}<span aria-hidden="true">×</span></a></li>`,

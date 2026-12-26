@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-024-81676-5",
+  "published": "2024-12-04",
+  "title": "The impact of multiple agricultural land uses in sustaining earthworm communities in agroecosystems - A global meta-analysis",
+  "authors": "Betancur-Corredor et al. (2024)",
+  "results": {
+    "cropland": {
+      "title": "Does plowed cropland hold fewer earthworms than undisturbed land?",
+      "topic": "Life in the soil",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "significantly lower earthworm density",
+      "finding": "Arable cropland had significantly lower earthworm density (-18%), biomass (-15%), and species richness (-27%) compared to undisturbed sites.",
+      "effect": "−18%"
+    }
+  }
+}

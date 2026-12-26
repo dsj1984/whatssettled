@@ -1,0 +1,18 @@
+{
+  "doi": "10.1016/j.ecoenv.2020.111644",
+  "published": "2020-11-18",
+  "title": "Assessing the effects of elevated ozone on physiology, growth, yield and quality of soybean in the past 40 years: A meta-analysis",
+  "authors": "Li et al. (2020)",
+  "results": {
+    "yield": {
+      "title": "Does ozone pollution cut soybean yields?",
+      "topic": "Air pollution and crops",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "pronounced decrease in seed yield",
+      "finding": "Chronic ozone exposure of about 75.5 ppb posed pronounced decrease in seed yield of soybean (-28.3%).",
+      "effect": "−28.3%",
+      "studies": 48
+    }
+  }
+}

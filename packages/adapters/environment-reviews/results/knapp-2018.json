@@ -1,0 +1,28 @@
+{
+  "doi": "10.1038/s41467-018-05956-1",
+  "published": "2018-09-07",
+  "title": "A global meta-analysis of yield stability in organic and conservation agriculture",
+  "authors": "Knapp and van der Heijden (2018)",
+  "results": {
+    "organic": {
+      "title": "Are organic harvests as steady from year to year as conventional ones?",
+      "topic": "Organic farming",
+      "subfield": "1102",
+      "result": "not_replicated",
+      "word": "significantly lower temporal stability",
+      "finding": "Organic agriculture has, per unit yield, a significantly lower temporal stability (-15%) compared to conventional agriculture.",
+      "effect": "−15%",
+      "studies": 193
+    },
+    "no-till": {
+      "title": "Does farming without plowing make harvests less steady from year to year?",
+      "topic": "Farming without plowing",
+      "subfield": "1102",
+      "result": "not_replicated",
+      "word": "does not differ significantly",
+      "finding": "The temporal stability (-3%) of no-tillage does not differ significantly from those of conventional tillage indicating that a transition to no-tillage does not affect yield stability.",
+      "effect": "−3%",
+      "studies": 193
+    }
+  }
+}

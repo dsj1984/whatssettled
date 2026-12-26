@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-022-25276-1",
+  "published": "2022-11-30",
+  "title": "The debate on the earthquake magnitude correlations: a meta-analysis",
+  "authors": "Petrillo and Zhuang (2022)",
+  "results": {
+    "magnitude": {
+      "title": "Does the size of one earthquake tell anything about the size of the next?",
+      "topic": "Earthquakes",
+      "subfield": "1908",
+      "result": "stated_open",
+      "word": "important improvements are necessary",
+      "finding": "After a meta-analysis of 29 papers, we speculate that given the lack of studies carried out with realistic physical models and given the possible bias due to the lack of events recorded in the experimental seismic catalogs, important improvements are necessary on both fronts to be sure to provide a statistically relevant answer.",
+      "studies": 29
+    }
+  }
+}

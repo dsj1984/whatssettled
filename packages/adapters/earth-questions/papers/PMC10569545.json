@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.1371/journal.ppat.1011671",
+  "title": "Grapevine red blotch disease: A comprehensive Q&A guide",
+  "authors": "Krenz et al.",
+  "published": "2023-10-12",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Red blotch disease of grapevines",
+  "subfield": "1108",
+  "questions": {
+    "0": "Red blotch disease of grapevines: how does [the red blotch virus] damage grapevines?",
+    "1": "Red blotch disease of grapevines: is [the red blotch virus] the only causal agent of the disease?",
+    "2": "Red blotch disease of grapevines: are there other vectors of the disease?",
+    "3": "Red blotch virus of grapevines: how long does the virus persist inside a vector?"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41598-017-08850-w",
+  "published": "2017-08-21",
+  "title": "Ecological effects of full and partial protection in the crowded Mediterranean Sea: a regional meta-analysis",
+  "authors": "Giakoumi et al. (2017)",
+  "results": {
+    "fish": {
+      "title": "Do protected areas in the Mediterranean bring back fish that people catch?",
+      "topic": "Protected seas",
+      "subfield": "1104",
+      "result": "confirmed",
+      "word": "significant positive effects",
+      "finding": "Results revealed significant positive effects of protection for fisheries target species and negative effects for urchins as their predators benefited from protection."
+    },
+    "full": {
+      "title": "Do fully protected seas work better than partly protected ones in the Mediterranean?",
+      "topic": "Protected seas",
+      "subfield": "1104",
+      "result": "confirmed",
+      "word": "stronger effects",
+      "finding": "Full protection provided stronger effects than partial protection."
+    }
+  }
+}

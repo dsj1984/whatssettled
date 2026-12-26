@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ijerph15050839",
+  "published": "2018-04-24",
+  "title": "Effect of Drought on Agronomic Traits of Rice and Wheat: A Meta-Analysis",
+  "authors": "Zhang et al. (2018)",
+  "results": {
+    "yield": {
+      "title": "Does drought cut wheat and rice yields by about the same amount?",
+      "topic": "Crops in a changing climate",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "decreased by 27.5% and 25.4%",
+      "finding": "Wheat and rice yields decreased by 27.5% and 25.4%, respectively.",
+      "effect": "−27.5% for wheat, −25.4% for rice"
+    }
+  }
+}

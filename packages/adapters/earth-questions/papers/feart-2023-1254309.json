@@ -1,0 +1,21 @@
+{
+  "year": "2023",
+  "doi": "10.3389/feart.2023.1254309",
+  "title": "Permafrost and groundwater interaction: current state and future perspective",
+  "authors": "Diak et al.",
+  "published": "2023-11-14",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Groundwater in frozen ground",
+  "subfield": "2312",
+  "elsewhere": {
+    "2": "1906",
+    "3": "1906"
+  },
+  "questions": {
+    "0": "How can groundwater recharge rate and water balance be impacted by ongoing and future permafrost degradation?",
+    "1": "What are the ecological and toxicological threats of alterations in groundwater recharge and discharge in permafrost areas to the environment and human health?",
+    "2": "How will progressive degradation of perennially frozen ground influence the water balance and chemical composition of groundwater in relation to the climate warming effect?",
+    "3": "How can [groundwater seeping into the sea] contribute to the amplification of the global warming effect by the potential long-term release of methane into the environment?"
+  }
+}

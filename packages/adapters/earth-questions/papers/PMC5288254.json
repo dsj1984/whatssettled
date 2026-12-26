@@ -1,0 +1,19 @@
+{
+  "year": "2017",
+  "doi": "10.1002/ece3.2679",
+  "title": "IRBAS: An online database to collate, analyze, and synthesize data on the biodiversity and ecology of intermittent rivers worldwide",
+  "authors": "Leigh et al.",
+  "published": "2017-01-03",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Rivers that run dry",
+  "subfield": "2312",
+  "questions": {
+    "0": "Are there predicable, cyclic trajectories of change in community composition that can be matched to cycles of hydrological phases in intermittent rivers?",
+    "1": "How do food webs assemble and disassemble in intermittent rivers as they cycle through the different hydrological phases?",
+    "2": "Are intermittent rivers equivalent to the sum of uncoupled aquatic and terrestrial ecosystems in terms of biodiversity or are they more than that?",
+    "3": "Are biological responses to changes in the environment and to stresses such as floods in intermittent rivers the same as observed in perennial rivers?",
+    "4": "Are there predictable differences in community diversity and composition between natural and human-induced intermittent rivers?",
+    "5": "How are intermittent rivers and their biota responding to global change, and what do we predict for the future?"
+  }
+}

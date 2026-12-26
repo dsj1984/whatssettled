@@ -1,0 +1,18 @@
+{
+  "doi": "10.3390/plants15192911",
+  "published": "2026-09-23",
+  "title": "Effects of Microplastics on Growth, Photosynthesis, and Oxidative Stress-Related Traits in Terrestrial Plants: A Global Meta-Analysis",
+  "authors": "Xu et al. (2026)",
+  "results": {
+    "growth": {
+      "title": "Do microplastics slow the growth of land plants?",
+      "topic": "Plastic pollution",
+      "subfield": "2310",
+      "result": "confirmed",
+      "word": "reduced photosynthetic and growth traits",
+      "finding": "Overall, [microplastics] increased oxidative stress-related traits by 19.92% and reduced photosynthetic and growth traits by 12.87% and 12.31%, respectively.",
+      "effect": "−12.31%",
+      "studies": 100
+    }
+  }
+}

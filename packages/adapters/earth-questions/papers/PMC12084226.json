@@ -1,0 +1,17 @@
+{
+  "year": "2025",
+  "doi": "10.1007/s00267-025-02143-z",
+  "title": "Impacts of Fire-fighting Chemicals on Native Fauna and Ecosystems in Australia: Identification of Key Knowledge Gaps and Research Priorities",
+  "authors": "Morrison et al.",
+  "published": "2025-03-24",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Fire-fighting chemicals",
+  "subfield": "2310",
+  "questions": {
+    "0": "Fire-fighting chemicals: how far downstream from sites of application does toxicity last?",
+    "1": "Do the different types (brands) and forms (e.g., gels vs. foams vs. retardants vs. drip torch) of [fire-fighting chemicals] have different impacts on species and ecosystems?",
+    "2": "What are the potential risks of [fire-fighting chemical] bioaccumulation?",
+    "3": "What are the relative impacts of [fire-fighting chemicals] on water quality in drinking water catchments and do these impacts only occur at certain doses or with certain [chemical] types?"
+  }
+}

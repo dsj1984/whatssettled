@@ -1,0 +1,24 @@
+{
+  "doi": "10.1093/jas/skaf362",
+  "published": "2025-10-22",
+  "title": "The effect of fumaric acid on ruminant enteric methane emission and ruminal volatile fatty acids concentration: a meta-analysis",
+  "authors": "Malik et al. (2025)",
+  "results": {
+    "sheep": {
+      "title": "Does fumaric acid in feed cut the methane of sheep and goats?",
+      "topic": "Methane from livestock",
+      "subfield": "1103",
+      "result": "confirmed",
+      "word": "significant in small ruminants",
+      "finding": "Methane production was significant in small ruminants (P = 0.002; RMD = -24.67) but not in cattle (P = 0.52; RMD = -7.03)."
+    },
+    "cattle": {
+      "title": "Does fumaric acid in feed cut the methane of cattle?",
+      "topic": "Methane from livestock",
+      "subfield": "1103",
+      "result": "not_replicated",
+      "word": "not in cattle",
+      "finding": "Methane production was significant in small ruminants (P = 0.002; RMD = -24.67) but not in cattle (P = 0.52; RMD = -7.03)."
+    }
+  }
+}
