@@ -63,6 +63,9 @@ page: {
   stays off a page when the same value differs by more than 1.5 times.
 - Return one statement with it. Put details such as a size or a year in its
   `context_json.facts`, as `{ name, value, url? }`. The page prints them.
+- A source with hundreds of thousands of small entries gets a page per topic. The entries go
+  in `topic`, as in `packages/core/src/statement-topic.ts`, and the page lists them. Its
+  position is `partly_settled` while the source doubts one of them.
 - Set `our_words: true` beside `facts` when the source has no such sentence and
   the adapter words it. `original_word` must always be the source's own.
 - Give a position a `said_by` when the source passes on the verdict of somebody

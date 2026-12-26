@@ -1,0 +1,26 @@
+---
+import type { StatementTopic } from '@whatssettled/core';
+import Section from './Section.astro';
+
+interface Props {
+  topic: StatementTopic;
+}
+const { topic } = Astro.props;
+---
+<Section title={topic.title} note={topic.note} id="topic">
+  <div class="topic">
+    {topic.lists.map(({ name, entries }) => (
+      <details open={topic.lists.length === 1}>
+        <summary><span class="grow">{name}</span></summary>
+        <ul>
+          {entries.map(({ name: entry, text, at }) => (
+            <li>
+              {topic.base && at ? <a href={topic.base + at}>{entry}</a> : <b>{entry}</b>}
+              {text && <span>{text}</span>}
+            </li>
+          ))}
+        </ul>
+      </details>
+    ))}
+  </div>
+</Section>

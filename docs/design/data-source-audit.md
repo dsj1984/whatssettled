@@ -589,7 +589,7 @@ A third outside review asked for more on society and the humanities, above all f
 
 The page on [The Polish Rider](https://whatssettled.com/p/P65290-did-rembrandt-paint-the-polish-rider) now says what the Frick Collection writes, and links the Rembrandt Database.
 
-**Left for a plan of its own:** the 441,663 single facts of [Grambank](https://github.com/grambank/grambank) (CC BY 4.0), each about one language.
+**Added on 2026-12-26 with a page per question:** the 441,663 single facts of [Grambank](https://github.com/grambank/grambank) (CC BY 4.0), each about one language. The 195 questions have pages, and the languages are listed on them.
 
 **Already covered:** Grambank's test of rules of grammar comes through `grammar-universals`, and Pleiades, PeriodO and Itiner-e have adapters.
 

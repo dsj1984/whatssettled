@@ -227,6 +227,11 @@ export const LISTED_HEADLINE_TABLE = [
     when: 'A reference work lists it as a puzzle that was solved',
   },
   {
+    rule: 'E33',
+    say: 'Settled in part, according to (source).',
+    when: 'The page is about a whole topic, and a part of what the source lists there is in doubt',
+  },
+  {
     rule: 'E24',
     say: 'Recognized with the (prize).',
     when: 'The discovery earned a prize. That honors the work, and does not say that the answer is final',

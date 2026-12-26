@@ -135,6 +135,9 @@ export function listedHeadline({
       return headline(rule, `${settled}, according to ${listNames(by(value))}.`);
     }
   }
+  if (by('partly_settled').length > 0) {
+    return headline('E33', `Settled in part, according to ${listNames(by('partly_settled'))}.`);
+  }
   if (by('awarded').length > 0) {
     return headline('E24', `Recognized with the ${listNames(by('awarded'))}.`);
   }

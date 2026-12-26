@@ -29,6 +29,7 @@ describe('a page that rests on lists', () => {
     [['not_replicated'], 'E15', 'Tested and not found, according to Registry A.'],
     [['disputed'], 'E14', 'Listed as disputed by Registry A.'],
     [['mixed'], 'E14', 'Listed with mixed results by Registry A.'],
+    [['partly_settled'], 'E33', 'Settled in part, according to Registry A.'],
     [
       ['approved_early'],
       'E19',

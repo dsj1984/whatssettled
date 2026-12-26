@@ -12,6 +12,8 @@ export const empirical = {
     'retracted',
     // A reference work says that a puzzle was solved, or that science gave up a theory.
     'solved_unspecified',
+    // The page is about a topic, and part of what the source lists there is settled.
+    'partly_settled',
     // It lists the question as open. We have not looked for an answer since.
     'stated_open',
     'discarded',

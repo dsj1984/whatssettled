@@ -1,0 +1,1828 @@
+ID,Name,Description,ColumnSpec,Patrons,Grambank_ID_desc,Boundness,Flexivity,Gender_or_Noun_Class,Locus_of_Marking,Word_Order,Informativity
+GB020,Are there definite or specific articles?,"## Are there definite or specific articles?
+
+## Summary
+An article is a marker that accompanies the noun and expresses notions such as (non-)specificity and (in)definiteness. Sometimes these notions of specificity and definiteness are summed up in the term 'identifiability'. The formal expression is irrelevant; articles can be free, bound, or marked by suprasegmental markers such as tone.
+Articles are different from demonstratives in that demonstratives occur in a paradigm of markers that have a clear spatial deictic function. As demonstratives can grammaticalize into definite or specific articles, they form a natural continuum, making it hard to define discrete categories, but to qualify as an article a marker should be used in some cases to express definiteness without also expressing a spatial deictic meaning.
+
+
+## Procedure
+1. Code 1 if there is a morpheme that can mark definiteness or specificity without also conveying a spatial deictic meaning.
+2. Code 0 if the source does not mention a definite article and you cannot find one in examples or texts in an otherwise comprehensive grammar.
+3. Code ? if the grammar does not contain enough analysis to determine whether there is a definite article or not.
+4. If you have coded 1 for GB020 and 0 for GB021 and GB022, please write a comment explaining the position of the definite or specific article. 
+5. 
+
+
+
+
+## Examples
+ 
+**Aiton** (ISO 639-3: aio, Glottolog: aito1238)
+
+Coded 1. The definite article is postnominal (Morey 2005:244-245).
+```
+mə    nan    a māt     nɛ   wā
+time  that   minister  DEF  say 
+‘Then the minister said.’
+```
+
+**Buwal**  (ISO 639-3: bhs, Glottolog: buwa1243)
+
+Coded 1 (Viljoen 2013: 234–242).
+```
+Ma     ŋga     tekeɗ     anta    vayay ?
+mā     ŋgā     tēkēɗ     āntā    vájáj
+REL    break   calabash  DEF     who
+‘Who broke the calabash?’  
+```
+
+**Ganda** (ISO 639-3:lug, Glottolog: gand1255) 
+
+Coded 1. In Ganda, the definite article only occurs with adnominal numerals lower than 5. If a noun is not modified by a numeral lower than five, definiteness is not marked (Crabtree 1902: 149).
+
+```
+a. entebe	e-biri
+   chair	DEF-two
+   ‘the two chairs’
+
+b. entebe	biri
+   chair	two
+   ‘two chairs’
+```
+
+## Further reading
+
+Dryer, Matthew S. 2013. [Definite articles](http://wals.info/chapter/37). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Crabtree, William A. 1902. *Elements of Luganda grammar*. London: Society for the Promotion of Christian Knowledge.
+
+Morey, Stephen. 2005. *The Tai languages of Assam*. (Pacific Linguistics, 565.) Canberra: Research School of Pacific and Asian Studies, Australian National University.
+
+Viljoen, Melanie Helen. 2013. *A grammatical description of the Buwal language*. Melbourne: LaTrobe University. (Doctoral dissertation.)
+
+## Related Features
+* [GB021 Do indefinite nominals commonly have indefinite articles?](https://github.com/grambank/Grambank/wiki/GB021)
+* [GB022 Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
+* [GB023 Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
+
+## Patron
+Jay Latarche and Jeremy Collins
+",,JLA JC,GB020 ARTDef,,,,,,definitearticles
+GB021,Do indefinite nominals commonly have indefinite articles?,"## Do indefinite/non-specific nominals commonly have indefinite/non-specific articles?
+
+## Summary
+For this feature, we need explicit support that indefinite/non-specific NPs commonly occur with an indefinite/non-specific article. Three or more examples of indefinite/non-specific nominals occurring with an indefinite/non-specific article is sufficient to code 1. 
+
+An indefinite article is a marker that accompanies the indefinite noun and expresses notions such as non-specificity and indefiniteness. Sometimes these notions of non-specificity and indefiniteness are summed up in the term ‘identifiability’. A language does not necessarily have both a non-specific/indefinite and a specific/definite marker. These markers often stem from very different sources (numerals and demonstratives) and need not be similar in formal expression or position. 
+
+The formal expression is irrelevant; articles can be free, bound, or marked by suprasegmental markers such as tone. Articles are different from demonstratives in that demonstratives occur in a paradigm of markers that have a clear spatial deictic function. As demonstratives can grammaticalize into definite or specific articles, they form a natural continuum, making it hard to define discrete categories. Articles are more grammaticalized, i.e. are often [obligatory](https://github.com/grambank/grambank/wiki/Obligatoriness) in certain contexts that require definite or specific reference. Definite or specific articles can also grammaticalize from pronouns meaning ‘a certain’. As articles necessarily accompany nouns, it is in these cases that it is necessary to investigate whether the marker can occur independently or not; if it can it is most likely a pronoun and not an article. Articles can be homophonous with pronouns and demonstratives, and also with classifiers.
+
+## Procedure
+1. Code 1 if indefinite NPs commonly occur with an indefinite/non-specific article. Three or more examples are sufficient.
+2. Code 1 if there is evidence (three or more examples) of a demonstrative or numeral for 1 that has grammaticalized into an indefinite article. Look for explicit analysis from the author that they are indefinite articles or look at the environments in which they occur, for example, whether they occur in different positions depending on whether they are functioning as an indefinite article or not.  
+3. Code 0 if there are no indefinite articles. 
+4. Code 0 if there are less than three examples of indefinite/non-specific articles occurring with indefinite NPs and note this in the comments.
+5. Code ? if it is unclear whether there are indefinite articles due to limited analysis from the author or because there are not enough examples.
+
+## Examples
+
+**Oksapmin** (ISO 639-3: opm, Glottolog:  oksa1245) 
+
+Coded 1. The demonstrative _tit_ is used for indefinite referents. The indefinite demonstrative is in complementary distribution with the other demonstratives described within the grammar and the author lists examples of these distributions. Interestingly, _tit_ likely originated from the (now extinct) numeral one. The author states that this is not surprising ""as the numeral one is a common source for indefinite articles cross-linguistically"" (Loughnane 2009: 120–123, 178–179).
+```
+xan  tit   ox     niŋ           tup   ml         mde-xi-p=li=a
+man  INDF  3SG.M  small.mammal  trap  MAKE(.SEQ) come.across-PFV-EVID.REMPST.SG=HSY=a
+‘They say that a man came across (from the other side of Tekin river) to make a trap
+and hunt small mammals.’ (Loughnane 2009: 121)
+```
+
+**Njanga** (Glottolog:  njan1240)
+
+Coded 1. Njanga marks indefiniteness with the numeral one _má:n_. The language has also adopted from Sundani an indefinite article suffix _-kè_
+Example 1 below shows that if there is only one house and the speaker wants to express this, then the numeral one is omitted. To indicate that an unidentified house has been built, the indefinite numeral one is used (Robson 2011: 108).
+
+```
+a. wū   bàr-kɨ̄       jòː
+   3SG  build-COMPL  house
+   ‘He built (one) house.’ (Robson 2011: 111)
+
+b. wū   bàr-kɨ̄       jòː     máːn
+   3SG  build-COMPL  house   INDF
+   ‘He built a house.’ (not identified) (Robson 2011: 111)
+```
+
+**Limbu** (ISO 639-3: lif, Glottolog:  limb1266) 
+
+Coded 1. The numeral one _thik_ precedes the noun when functioning as a numeral, as in (b). In (a), it is suffixed when it functions as an indefinite article.
+
+```
+a.   yaŋ-dhik     pi·r-aŋ-ɛʔ
+     money-INDF   give-lSG.P-IMP
+     ‘Give me a rupee.’ (van Driem 1987: 32)
+
+b.  thik  yaŋ    la·bdzo·k
+    one   money  costs 
+    ‘It costs one rupee.’ (van Driem 1987: 32)
+```
+
+**Assiniboine**  (ISO 639-3: asb, Glottolog:  assi1247)
+
+Coded 0. Assiniboine does not have definite or indefinite articles, and the following examples are very common. Example 2 may also have an indefinite or mixed definite and indefinite reading. For example, 'a boy hit a ball,' 'the boy hit a ball,' and 'a boy hit the ball.' (Cumberland 2005: 345–347)
+```
+a. tʰaspą  awótapi aką́n   ø-yąká
+   apple   table   on     3SG.A-sit
+   ‘the apple is on the table’ (Cumberland 2005: 345)
+
+b. hokšína  tʰápa   a-ø-ø-pʰá
+   boy      ball    hit-3SG.P-3SG.A-hit
+   ‘the boy hit the ball’ (Cumberland 2005: 345)
+```
+
+## Further reading
+
+Dryer, Matthew S. 2013. [Indefinite articles](https://wals.info/chapter/38). In Matthew S. Dryer & Martin Haspelmath (eds), *The World atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Cumberland, Linda A. 2005. *A grammar of Assiniboine: A Siouan Language of the Northern Plains (Montana, Saskatchewan)*. Bloomington: Indiana University. (Doctoral dissertation.)
+
+Loughnane, Robyn. 2009. *A grammar of Oksapmin*. Melbourne: University of Melbourne. (Doctoral dissertation.)
+
+Robson, Laura. 2011. *The documentation of the language ecology of Njanga, a moribund language of Cameroon*. Kent: University of Kent. (Doctoral dissertation.)
+
+van Driem, George. 1987. *A grammar of Limbu*. (Mouton Grammar Library, 4.) Berlin: Mouton de Gruyter.
+
+## Related Features
+* [GB020 Are there definite or specific articles?](https://github.com/grambank/Grambank/wiki/GB020)
+* [GB022 Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
+* [GB023 Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
+
+## Patron
+Jay Latarche and Jeremy Collins",,JLA JC,GB021 ARTIndef,,,,,,indef
+GB022,Are there prenominal articles?,"## Are there prenominal articles?
+
+## Summary
+All questions concerning the order of elements aim to capture a pragmatically unmarked order. If both GB022 and GB023 are coded 1, please write a comment. Articles cover both definite or indefinite articles as defined in [GB020](https://github.com/grambank/grambank/wiki/GB020) and [GB021](https://github.com/grambank/grambank/wiki/GB021) respectively. In order to answer 1 for this feature, the markers' functions need to meet one of those definitions, so 1 should also have been answered for [GB020](https://github.com/grambank/grambank/wiki/GB020) or [GB021](https://github.com/grambank/grambank/wiki/GB021).
+
+## Procedure
+1. If there are articles, code 1 if in a pragmatically unmarked order they can precede the noun.
+2. If there is an item which occurs before the noun which may be an article but which receives ? for GB020 or GB021, then code ?.
+3. If demonstratives and articles are not well described, then code ?.
+4. If both GB022 and [GB023](https://github.com/grambank/Grambank/wiki/GB023) are coded as 1, please write a comment explaining this as we are interested in the reasons that a language may have both prenominal and postnominal articles.
+
+## Examples
+
+
+**Standard Arabic** (ISO 639-3: arb, Glottolog: stan1318) 
+
+Coded 1. The definite article is prenominal and prefixes to the noun. The indefinite article is postnominal and marked by a suffixed /-n/ sound.
+
+Definite article:
+
+```
+a. al-xubz  
+   DEF-bread  
+   ‘the bread’ (Ryding 2005: 156)
+```
+
+Indefinite article:
+
+```
+b. bayt-un
+   house-INDF
+   ‘a house’ (Ryding 2005: 156)
+```
+
+## Further reading
+
+Dryer, Matthew S. 2013. [Definite articles](https://wals.info/chapter/37). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Dryer, Matthew S. 2013. [Indefinite articles](https://wals.info/chapter/38). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Ryding, Karin C. 2005. *A reference grammar of Modern Standard Arabic*. Cambridge: Cambridge University Press.
+
+## Related Features
+* [GB020 Are there definite or specific articles?](https://github.com/grambank/Grambank/wiki/GB020)
+* [GB021 Do indefinite nominals commonly have indefinite articles?](https://github.com/grambank/Grambank/wiki/GB021)
+* [GB023 Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
+
+## Patron
+Jay Latarche and Jeremy Collins
+",,JLA JC,GB022 ARTPre,,,,,0,
+GB023,Are there postnominal articles?,"## Are there postnominal articles?
+
+## Summary
+All questions concerning the order of elements aim to capture a pragmatically unmarked order.If both GB022 and GB023 are coded 1, please write a comment. Articles cover both definite or indefinite articles as defined in [GB020](https://github.com/grambank/grambank/wiki/GB020) and [GB021](https://github.com/grambank/grambank/wiki/GB021) respectively. In order to answer 1 for this feature, the markers' functions need to meet one of those definitions, so 1 should also have been answered for [GB020](https://github.com/grambank/grambank/wiki/GB020) or [GB021](https://github.com/grambank/grambank/wiki/GB021).
+
+## Procedure
+1. If there are articles, code 1 if in a pragmatically unmarked order they follow the noun.
+2. If there is an item which occurs after the noun which may be an article but which receives ? for GB020 or GB021, then code ?.
+3. If demonstratives and articles are not well described in the language, then code ?.
+4. If both GB023 and [GB022](https://github.com/grambank/Grambank/wiki/GB022) are coded as 1, please leave a comment explaining this as we are interested in the reasons that a language may have both prenominal and postnominal articles.
+		
+## Examples
+
+**Standard Arabic** (ISO 639-3: arb, Glottolog: stan1318)
+
+Coded 1. The definite article is prenominal and prefixes to the noun. The indefinite article is postnominal and marked by a suffixed /-n/ sound.
+
+Definite article:
+
+```
+a. al-xubz  
+   DEF-bread  
+   ‘the bread’ (Ryding 2005: 156)
+```
+
+Indefinite article:
+
+```
+b. bayt-un
+   house-INDF
+   ‘a house’ (Ryding 2005: 156)
+```
+
+**Lozi** (ISO 639-3: loz, Glottolog: lozi1239) 
+
+Coded 0. The absence of articles is not explicitly mentioned, but the example sentences never show articles. Demonstratives are well-described (Fortune 2001: 6–105). 
+
+**Lunda** (ISO 639-3: lun, Glottolog: lund1266) 
+
+Coded ?. Indefiniteness can be expressed with a postnominal quantifier, but it is not clear how far this marker has grammaticalized into a dedicated or sufficiently obligatory indefinite marker (Kawasha 2003: 132). Lunda is also coded ? for [GB021 Do indefinite nominals commonly have indefinite articles?](https://github.com/grambank/Grambank/wiki/GB021).
+
+## Further reading
+Dryer, Matthew S. 2013. [Definite articles](https://wals.info/chapter/37). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Dryer, Matthew S. 2013. [Indefinite articles](https://wals.info/chapter/38). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Fortune, George. 2001. *An outline of Silozi grammar*. Lusaka, Zambia: Bookworld Publishers.
+
+Kawasha, Boniface Kaumba. 2003. *Lunda grammar: A morphosyntactic and semantic analysis*. Eugene: University of Oregon. (Doctoral dissertation.)
+
+Ryding, Karin C. 2005. *A reference grammar of Modern Standard Arabic*. Cambridge: Cambridge University Press.
+
+## Related Features
+* [GB020 Are there definite or specific articles?](https://github.com/grambank/Grambank/wiki/GB020)
+* [GB021 Do indefinite nominals commonly have indefinite articles?](https://github.com/grambank/Grambank/wiki/GB021)
+* [GB022 Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
+
+## Patron
+Jay Latarche and Jeremy Collins
+",,JLA JC,GB023 ARTPost,,,,,1,
+GB024,What is the order of numeral and noun in the NP?,"## What is the order of numeral and noun in the NP?
+
+## Summary
+This feature focuses on the order of cardinal numerals (not ordinal numerals) and nouns in quantified noun phrases. In some languages only one order (Numeral-Noun or Noun-Numeral) is possible. In other languages both orders may be possible. This can take the form of free variation (where Numeral-Noun and Noun-Numeral order can occur interchangeably). The order may also depend on some other grammatical category which is neutral with respect to pragmaticality (e.g. definiteness). If the order depends on the noun, consider only the orders that apply to an open class of nouns and disregard orders that are restricted to a specific closed class of nouns.
+
+## Procedure
+1. Consider only phrases with the meaning 'X (numeral) units of Y (noun)' in their pragmatically neutral form. It does not matter what kind of construction is required (e.g. attributive *two books* or relative *books that are two*) or what word class the root or modifying form of the cardinal numerals belongs to, e.g. *two-ing books* (verb) or *two-some books* (noun) apply to this question.
+2. If the numeral always precedes the noun, code 1. 
+3. If the numeral always follows the noun, code 2.
+4. If a closed class of nouns requires a different order than an open class, disregard the closed class and code the order that applies to the open class.
+5. If both orders occur for an open class of nouns, that is if some numerals precede and some follow, or there is a free choice or there is a choice depending on some other factor (e.g. definiteness), code 3.
+
+## Examples
+
+**Skolt Saami** (ISO 639-3: sms, Glottolog: skol1241)
+
+In Skolt Saami, the unmarked order of elements in the noun phrase always places the numeral before the noun (Feist 2010: 208). Skolt Saami is coded 1.
+
+```
+tõid        kueʹhtt  sueʹjj
+DEM.PL.NOM  two      birch.SG.GEN
+‘those two birch trees’ (Feist 2010: 209)
+```
+
+**Assiniboine** (ISO 639-3: asb, Glottolog: assi1247)
+
+Assiniboine cardinal numbers consistently follow the noun (Cumberland 2005: 363). Assiniboine is coded 2.
+
+```
+šų́katʰą́ka  iyúšna  žé   miní  žén    0-iyáyaa-ka  
+horse      seven   DET  lake  there  3SG.A.go-DUR
+‘the seven horses kept going into the lake’ (Cumberland 2005: 365)
+```
+
+**Phake** (ISO 639-3: phk, Glottolog: phak1238) and **Aiton** (ISO 639-3: aio, Glottolog: aito1238)
+
+In the Tai languages Phake and Aiton, the numeral precedes the noun when there is no classifier, and the numeral follows the noun when there is a classifier (Morey 2005: 240–241). Both languages are coded 3.
+
+## Further reading
+This feature is akin to Dryer (2013). Matthew Dryer has written a paper remarking on the distribution of noun-numeral order in Africa (among other nominal modifiers). 
+
+Dryer, Matthew S. 2011. Noun-modifier order in Africa. In Osamu Hieda, Christa König & Hirosi Nakagawa (eds), *Geographical typology and linguistic areas: With special reference to Africa*, 287–311. Amsterdam: John Benjamins.
+
+Dryer, Matthew S. 2013. [Order of numeral and noun](http://wals.info/chapter/89). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Cumberland, Linda A. 2005. *A grammar of Assiniboine: A Siouan language of the Northern Plains (Montana, Saskatchewan)*. Indiana University. (Doctoral dissertation.)
+
+Feist, Timothy. 2010. *A grammar of Skolt Saami*. Manchester: University of Manchester. (Doctoral dissertation.)
+
+Morey, Stephen. 2005. *The Tai languages of Assam*. (Pacific Linguistics, 565.) Canberra: Research School of Pacific and Asian Studies, Australian National University.
+
+## Related Features
+
+* [GB193 What is the order of adnominal property word and noun?](https://github.com/grambank/Grambank/wiki/GB193)
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB024 NUMOrder,,,,,,
+GB028,Is there a distinction between inclusive and exclusive?,"## Is there a distinction between inclusive and exclusive?
+
+## Summary
+Is there a pronoun or other marker that explicitly marks the inclusion of an interlocutor? This feature is not restricted to the pronominal system but includes person [indexing](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns) as well. If inclusive is marked overtly in either the pronominal system or through verbal marking this is sufficient to trigger a 1 for this feature, even if exclusive has no overt morphological marking.
+
+## Procedure
+1. Code 1 if there is a pronoun or other marker, such as a person index, that explicitly marks the inclusion of an interlocutor in the first person plural.  
+2. Code 0 if the sections of the grammar discussing pronoun systems and person indexing on verbs describe no distinctions between inclusive and exclusive persons, and no pronominal forms or indices are found in examples glossed with grammatical information including INCL/EXCL or meanings such as ‘you and I’ or ‘we all (not you)’. Pay close attention to the non-singular forms of first person pronouns and indices. 
+3. If you are uncertain whether some pronominal or index form(s) mark(s) a clusivity distinction (e.g. a form in a single example glossed ‘you and I’ that is known to encode dual number but is not clearly described regarding inclusivity, or multiple first person pronouns whose differences are not adequately described), code ? and provide a brief comment describing the forms or descriptions that were unclear.
+
+## Examples
+
+**Southern Sierra Miwok** (ISO 639-3: skd, Glottolog: sout2985)
+
+Personal Pronominal Suffixes:
+
+|   | Series 1 | Series 2 | Series 3 | Series 4 |
+| --- | --- | --- | --- | --- |
+| 1DU.INCL |   |   | _-ti:_ | _-ti:_ |
+| 1PL | _-tti-/-mahhi:_ | _-me-_ |   |   |
+| 1PL.INCL |   |   | _-ticci:_ | _-ticci:_ |
+| 1PL.EXCL |   |   | _-mahhi:_ | _-mahhi:_ |
+
+(Broadbent 1964: 43) 
+
+Southern Sierra Miwok would be coded as 1. The lack of a first person dual exclusive form does not affect this designation, nor does the fact that the language has first person plural markers in Series 1 and 2 that do not mark clusivity.
+
+**Chalcatongo Mixtec** (ISO 639-3: mig, Glottolog: sanm1295)
+
+Pronouns
+
+| PERS | GENDER | FREE | CLITIC |
+| --- | --- | --- | --- |
+| 1 | Familiar | _r&ugrave;&#577;&ugrave;_ | _=r&iacute;_ |
+|  | Polite | _na&#577;a_ | _=na_ |
+|  | Inclusive (pl)  | _&#382;&oacute;&#577;&oacute;_ | _=&#382;&oacute;_ |
+
+(Macaulay 1996: 81)
+
+Chalcatongo Mixtec would be coded as 1. A plural pronoun that is unmarked for clusivity can be derived from the polite or familiar first person pronouns with a prefix, but the inclusive first person is inherently plural. There is no first person plural pro-form that is marked for exclusivity. The existence of an inclusive form is sufficient to trigger a 1 and the lack of an exclusive form has no impact on this.
+
+**Yongbei Zhuang** (ISO 639-3: zyb, Glottolog: yong1276)
+
+First person
+
+| Singular | Plural (excl.) | Plural (incl.) |
+| --- | --- | --- |
+| _ku_ | _tuo_, _po tu_ | _lau’_ |
+
+(Luo 2008: 327)
+
+Yongbei Zhuang is coded as 1.
+
+
+## Further reading
+Cysouw, Michael. 2003. *The paradigmatic structure of person marking*. Oxford: Oxford University Press.
+
+Filimonova, Elena. 2005. *Clusivity: Typology and case studies of the inclusive exclusive distinction*. Amsterdam: John Benjamins.
+
+## References
+
+Broadbent, Sylvia M. 1964. *The Southern Sierra Miwok language.* (University of California Publications in Linguistics, 38.) Berkeley: University of California Press.
+
+Luo, Yongxian. 2008. Zhuang. In Anthony V. N. Diller, Jerold A. Edmondson & Yongxian Luo (eds), *The Tai-Kadai languages*, 317–377. London: Routledge.
+
+Macaulay, Monica A. 1996. *A grammar of Chalcatongo Mixtec.* (University of California Publications in Linguistics, 127.) Berkeley: University of California Press.
+
+## Related Features
+* [GB301 Is there an inclusory construction?](https://github.com/grambank/Grambank/wiki/GB301)
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB028 Clusivity,,,,,,clusivity
+GB030,Is there a gender distinction in independent 3rd person pronouns?,"## Is there a gender distinction in phonologically independent third person pronouns?
+
+## Summary
+This question targets the existence of any [gender distinction](https://github.com/grambank/grambank/wiki/Noun-Classes-and-Classifiers) in [phonologically independent third person pronouns](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns). For the purposes of this feature we define third person pronouns as including demonstratives. A masculine/feminine distinction is commonly encoded in third person pronouns, but distinctions in any other noun class/gender categories such as animacy also satisfy the criterion for coding a 1 for this feature. For languages with no third person independent pronouns or no noun class/gender distinctions in third person pronouns, a gender distinction in demonstratives would be sufficient to trigger a 1 here. If pronouns with just inanimate referents (or alternatively, just animate referents) agree with the noun class/gender of the corresponding noun that also suffices for 1. If a language has any gender distinction for third person pronouns but not for demonstratives, this is also sufficient for a 1. For more information on the difference between grammatical gender and social, cultural, and biological constructs or traits, see the [gender wiki page](https://github.com/grambank/grambank/wiki/Grammatical-gender-and-other-notions-of-gender).
+
+## Procedure
+1. If there are grammaticalized independent third person pronouns which encode a distinction in gender, including categories such as masculine and feminine or animacy, code 1.
+2. If there are independent third person pronouns that are marked for the gender/noun class of the referent, code 1.
+3. If there are no third person pronouns _that specify gender/noun class_ but there are demonstratives that encode gender distinctions, code 1. Note that this includes cases where the language's third person pronouns do not encode any noun class/gender distinctions as well as cases where there are no independent third person pronouns.
+4. If pronouns are used only for animate third person referents and demonstratives are used for inanimate third person referents, but no noun class/gender contrasts are encoded within the third person pronouns nor within the set of demonstratives, this can be interpreted as an animacy contrast in third person pro-forms and is sufficient for 1 coding.
+5. If neither independent third person pronouns nor demonstratives are marked for noun class/gender, code 0.
+6. If you are uncertain whether the categories distinguished in third person pronoun forms or demonstratives are relevant to this feature, code ? and provide a comment describing the potentially relevant categories in the language's third person pronouns and/or demonstratives.
+
+## Examples
+
+**Kuot** (ISO 639-3: kto, Glottolog: kuot1243)
+
+Kuot has no third  person pronouns (Lindstr&#246;m 2002: 132). It does have demonstratives that can function as third person pronouns, and these forms index masculine vs. feminine gender (Lindstr&#246;m 2002: 134). Kuot would be coded 1.
+
+**Biak** (ISO 639-3: bhw, Glottolog: biak1248)
+
+Biak has independent third person pronouns in several number categories: singular *i*, dual *su*, paucal *sko*. For only the third person plural pronouns there is a distinction between animate (*si*) and inanimate (*na*) (van den Heuvel 2006: 66). Biak is coded 1.
+
+**Ingush** (ISO 639-3: inh, Glottolog: ingu1240)
+
+Ingush third person pronouns are historically related to demonstratives (Nichols 2011: 172). Neither singular nor plural third person pronouns distinguish any categories of noun class/gender (including animacy, noun class, etc.) (Nichols 2011: 174). Ingush is coded 0.
+
+
+## Further reading
+
+Bhat, Darbhe Narayana Shankara. 2007. *Pronouns*. Oxford: Oxford University Press.
+
+Corbett, Greville G. 1991. *Gender*. Cambridge: Cambridge University Press.
+
+Siewierska, Anna. 2013. [Gender distinctions in independent personal pronouns](http://wals.info/chapter/44). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Lindström, Eva. 2002. *Topics in the grammar of Kuot.* Stockholm: Stockholm University. (Doctoral dissertation.)
+
+Nichols, Johanna. 2011. *Ingush grammar.* (University of California Publications in Linguistics.) Berkeley: University of California Press.
+
+van den Heuvel, Wilco. 2006. *Biak: Description of an Austronesian language of Papua.* Amsterdam: Vrije Universiteit. (Doctoral dissertation.)
+
+## Related Features
+
+* [GB051 Is there a noun class/gender system where masculine and feminine categories are a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB051)
+* [GB052 Is there a noun class/gender system where shape is a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB052)
+* [GB053 Is there a noun class/gender system where animacy is a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB053)
+* [GB054 Is there a noun class/gender system where plant status is a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB054)
+* [GB192 Is there a noun class/gender system where a noun's phonological properties are a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB192)
+* [GB196 Is there a masculine/feminine distinction in phonologically independent second person pronouns?](https://github.com/grambank/Grambank/wiki/GB196)
+* [GB197 Is there a masculine/feminine distinction in phonologically independent first person pronouns?](https://github.com/grambank/Grambank/wiki/GB197)
+* [GB321 Is there a large class of nouns whose noun class/gender is not phonologically or semantically predictable?](https://github.com/grambank/Grambank/wiki/GB321)
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB030 PRO3PGender,,1,1,,,pronoungender3
+GB036,Do demonstratives show an elevation distinction?,"## Do adnominal demonstratives show an elevation distinction?
+
+## Summary
+Elevation is concerned with how high or how low an object is (in altitude).
+
+## Procedure
+1. Find adnominal demonstratives, which are modifiers that can modify nouns (of any type and not just a restricted set such as location nouns) to mark position. 
+2. Code 1 if there are adnominal demonstratives that specifically communicate an elevation distinction to the speaker or interlocutor, rather than just near or far distance such as in [GB035](https://github.com/grambank/grambank/wiki/GB035).
+
+## Examples
+**Godoberi** (ISO 639-3: gdo, Glottolog: ghod1238) 
+
+Coded 1. 
+Godoberi has six demonstratives, which can function both adnominally and, when carrying a case marker, as demonstrative pronouns. There is one demonstrative, *he-*, with the meaning 'down there', as opposed to the demonstratives with differences in horizontal distance. Kibrik calls *he-* the ""inferior demonstrative"" (Kibrik 1996: 42):
+
+```
+ha-     proximate demonstrative (this, close to the speaker),
+hu-     proximate demonstrative (this, close to the listener),
+hada-   remote demonstrative (at some distance from the speaker),
+hudo-   remote demonstrative (at some distance from the listener),
+he-     inferior demonstrative (that down there, that aside),
+ho-     anaphoric demonstrative (aforementioned)
+(Kibrik 1996: 42)
+```
+
+**Hatam** (ISO 639-3: had, Glottolog: hata1243) 
+
+Reesink (1999:60). Coded 1.
+
+Hatam has a complex demonstrative system, including elevation distinctions. The demonstratives can be used as demonstrative pronouns when prefixes with *gi-* and as adnominal modifiers when prefixed with *di-*.
+
+```
+ni      near speaker
+ma      near addressee
+mo      away from speaker and addressee
+nu      far away
+nyo     sloping up
+hu      vertically up
+mu      down
+```
+
+## Further reading
+Diessel, Holger. 2013. [Distance contrasts in demonstratives](https://wals.info/chapter/41). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Kibrik, Aleksandr E. 1996. *Godoberi*. (LINCOM Studies in Caucasian Linguistics, 02.) Munich: Lincom Europa.
+
+Reesink, Ger P. 1999. *A grammar of Hatam: Bird's Head Peninsula, Irian Jaya*. (Pacific Linguistics: Series C-146.) Canberra: Research School of Pacific and Asian Studies, Australian National University.
+
+## Related Features
+
+* [GB035 Are there three or more distance contrasts in demonstratives?](https://github.com/grambank/Grambank/wiki/GB035)
+* [GB037 Do demonstratives show a visible-nonvisible distinction?](https://github.com/grambank/Grambank/wiki/GB037)
+
+## Patron
+Jay Latarche and Jeremy Collins
+",,JLA JC,GB036 DEMElevation,,,,,,demonstrativeelevation
+GB037,Do demonstratives show a visible-nonvisible distinction?,"## Do adnominal demonstratives show a visible-nonvisible distinction?
+
+## Summary
+Is there a distinction visible vs. non-visible when referencing to items that are the same relative distance? It is not relevant that adnominal demonstratives denoting far away reference often also imply non-visibility.
+
+## Procedure
+1. Find 'demonstratives', which are modifiers that can modify nouns (of any type and not just a restricted set such as location nouns) to mark position.
+2. Code 1 if there are adnominal demonstratives that specifically communicate that something is invisible/visible to the speaker or interlocutor, rather than just near or far distance.
+
+## Examples
+
+**Southern Dong** (ISO 639-3: kmc, Glottolog: sout2741) 
+
+Yang and Edmondson (2008: 521). Coded 1.
+
+```
+nai      this  (able to touch)
+tca      that  (visible but far away)
+ja       that  (invisible)
+```
+
+**Wunambal** (ISO 639-3: wub, Glottolog: wuna1249) 
+
+McGregor (2004: 126). Coded 0:
+
+The demonstratives are: 'this', 'that' and 'that way over there, usually out of sight'. 
+
+## Further reading
+Diessel, Holger. 2013. [Distance contrasts in demonstratives](https://wals.info/chapter/41). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+McGregor, William B. 2004. *The languages of the Kimberley, Western Australia*. London: Routledge.
+
+Yang, Tongyin & Jerold A. Edmondson. 2008. Kam. In Anthony V. N. Diller, Jerold A. Edmondson & Yongxian Luo (eds.), *The Tai-Kadai languages*, 509–584. London: Routledge.
+
+## Related Features
+
+* [GB036 Do demonstratives show an elevation distinction?](https://github.com/grambank/Grambank/wiki/GB036)
+* [GB037 Do demonstratives show a visible-nonvisible distinction?](https://github.com/grambank/Grambank/wiki/GB037)
+
+## Patron
+Jay Latarche and Jeremy Collins
+",,JLA JC,GB037 DEMVisNonvis,,,,,,demonstrativevisibility
+GB044,Is there productive morphological plural marking on nouns?,"## Is there a productive morphological plural marker on nouns?
+
+## Summary
+This question concerns a bound grammatical marker of plural number on nouns. This feature contrasts with [GB318	Is plural number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB318) which focuses on non-bound marking of plural number. For more on bound marking, please see [this page](https://github.com/grambank/Grambank/wiki/%27on-the-verb-noun%27-or-%27by-morphology%27). Bound marking of number on nouns derived from other word classes (such as adjectives or verbs) does not suffice for a 1. Reduplication (full or partial) does not count for this feature.
+
+The marker should occur with an [open set of nouns](https://github.com/grambank/grambank/wiki/Productivity), not with a restricted set. Classes of animate nouns or human nouns are large and open enough. Kinship terms however are a restricted set since it is very hard to add new members.
+
+Number marking is often fused with marking of other categories, such as definiteness/specificity or gender/noun class. It is possible for the number marker to also signal other functions and be coded as 1, as long as these other functions do not interfere with the number distinctions and as long as number marking is productive and regular.
+
+## Procedure
+1. Consider the section in the grammar that deals with number or nominal morphology.
+2. If the author describes a bound marker of plural number on the noun that occurs regularly, code 1.
+3. If the only marking of plural number occurs on nouns derived from other word classes (adjectives, verbs etc.) or on a small subset of all nouns, code 0.
+4. If the only marking of plural number is accomplished by reduplication, code 0.
+5. If the grammar mentions that plural number is not marked productively, or that it is marked somewhere else than on the noun, code as 0.
+6. If the grammar does not describe number marking at all and you have a reason to believe that the author may have missed it, code ?.
+7. If the grammar does not describe number, you encounter no examples of number marking, and the grammar is otherwise comprehensive, code 0.
+
+## Examples
+
+**Swedish** (ISO 639-3: swe, Glottolog: swed1254)
+
+Nouns in Swedish are regularly marked for plural number by a suffix *-ar*. This would be an example of a 1 code for this feature.
+
+An illustration with the noun _båt_ ‘boat’ (Teleman et al. 1999: 62):
+
+| | singular | plural | 
+|-------- | ---- | ----------- | 
+| indefinite | _båt_ | _båt-ar_ | 
+| definite | _båt-en_ | _båt-ar-na_ | 
+
+**Samoan** (ISO 639-3: smo, Glottolog: samo1305)
+
+Nouns in Samoan do not take bound number marking. Number is instead expressed by articles. Articles differ for specificity and number. Plural number combined with specificity is in fact zero-marked, i.e. the absence of an article indicates plural number for specific nouns. Non-specific plural is overtly marked. Samoan is an example of 0 code for this feature.
+
+An illustration with the noun _fale_ ‘house’ (Mosel & Hovdhaugen 1992: 90):
+
+| | singular | plural | 
+|-------- | ---- | ----------- | 
+|specific| _le fale_ | _fale_ | 
+|non-specific| _se fale_ | _ni fale_ | 
+
+## Further reading
+
+Corbett, Greville G. 2000. *Number*. Cambridge: Cambridge University Press.
+
+## References
+
+Mosel, Ulrike & Even Hovdhaugen. 1992. *Samoan reference grammar.* (Instituttet for sammenlignende kulturforskning 85.) Oslo: Scandinavian University Press.
+
+Teleman, Ulf, Staffan Hellberg & Erik Andersson. 1999. *Svenska Akademiens grammatik.* Stockholm: Svenska Akademien.
+
+
+## Related Features
+**Morphological number marking**
+
+* [GB042 Is there a productive overt morphological singular marker on nouns?](https://github.com/grambank/Grambank/wiki/GB042)
+* [GB043 Is there a productive morphological dual marker on nouns?](https://github.com/grambank/Grambank/wiki/GB043)
+* [GB165 Is there a productive morphological trial marker on nouns?](https://github.com/grambank/Grambank/wiki/GB165)
+* [GB166 Is there a productive morphological paucal marker on nouns?](https://github.com/grambank/Grambank/wiki/GB166)
+
+**Phonologically free number marking**
+
+* [GB316 Is singular number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB316)
+* [GB317 Is dual number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB317)
+* [GB318 Is plural number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB318)
+* [GB319 Is trial number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB319)
+* [GB320 Is paucal number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB320)
+
+**Number agreement within the noun phrase**
+
+* [GB184 Can an adnominal property word agree with the noun in number?](https://github.com/grambank/Grambank/wiki/GB184)
+* [GB185 Can an adnominal demonstrative agree with the noun in number?](https://github.com/grambank/Grambank/wiki/GB185)
+
+**Other**
+
+* [GB039 Is there nonphonological allomorphy of noun number markers?](https://github.com/grambank/Grambank/wiki/GB039)
+* [GB041 Are there several nouns (more than three) which are suppletive for number?](https://github.com/grambank/Grambank/wiki/GB041)
+* [GB046 Is there an associative plural marker for nouns?](https://github.com/grambank/Grambank/wiki/GB046)
+
+## Patron
+Hedvig Skirgård
+",,HS,GB044 PluralBound,1,,,1,,plural
+GB057,Are there numeral classifiers?,"## Are there numeral classifiers?
+
+## Summary
+This question concerns whether some cardinal numerals [obligatorily](https://github.com/grambank/Grambank/wiki/Obligatoriness) occur with a marker that varies depending on the modified noun. This marker should not be the same as a marker of a [noun class/gender system](https://github.com/grambank/grambank/wiki/Noun-classes-and-classifiers) used also on noun modifiers other than cardinal numerals (e.g. demonstratives) or on predicates. The nouns in question should be of high countability, such as people, animals and objects, rather than of low countability, such as water, sand and smoke.
+
+## Procedure
+1. Code 1 if cardinal numerals are [obligatorily](https://github.com/grambank/Grambank/wiki/Obligatoriness) accompanied by an element which varies according to the semantic class of the noun,
+2. And if the nouns in question are of high countability, such as people, animals and objects, rather than low countability such as water, sand and smoke.
+3. Code 0 if there is no mention of numeral classifiers and if their absence is clear from the data provided in the grammar.
+
+## Examples
+
+**Central Okinawan** (ISO 639-3: ryu, Glottolog: cent2126)
+
+Coded 1. ""The numeral morphs combine with various enumerator morphs, indicating either things being counted (units of measure -- as people, trees, days, handfuls) or the class of things being counted (flat things, rod-shaped things, winged creatures). Most of the basic enumerators may be considered as bound forms of free alternants.""  (Loveless 1963: 109)
+
+_-fáni_ = classifier for 'fowls'
+
+```
+túyi    mi-fáni   koóta    ŋ   
+bought  three-CL  chicken  2SG
+‘He bought three chickens.’ (Loveless 1963: 110)
+```
+
+_-kúu_ = classifier for 'round objects'
+
+```
+tamagu tu-kúu kwiree  
+give   ten-CL eggs
+‘Give me ten eggs.’ (Loveless 1963: 110)
+```
+**Jehai** (ISO 639-3: jhi, Glottolog: jeha1242)
+
+Coded 0. Classifiers are not obligatory. When they are used, they are usually pragmatically motivated rather than syntactically obligatory. They ""seldom form a phrasal unit with the noun they refer to"" (Burenhult 2005: 80–82, 87–88).
+
+```
+jɛʔ  bʔbɔʔ             tomɛn,       duwaʔ  k<nʔ>mɔʔ
+1SG  to.carry.on.back  snakehead    two    CL<UNIT>
+‘I carried snakeheads. Two of them.’ (Burenhult 2005: 81)
+```
+
+## Further reading
+Aikhenvald, Alexandra Y. 2003. *Classifiers: A typology of noun categorization devices.* Oxford: Oxford University Press. 
+
+Aikhenvald, Alexandra Y. & Elena I. Mihas (eds). 2019. *Genders and classifiers: A cross-linguistic typology*. Oxford: Oxford University Press.
+
+## References
+
+Burenhult, Niclas. 2005. *A grammar of Jahai.* (Pacific Linguistics, 566.) Canberra: Research School of Pacific and Asian Studies, Australian National University.
+
+Loveless, Robert. 1963. *The Okinawan language.* Ann Arbor: University of Michigan. (Doctoral dissertation.)
+
+## Related Features
+* [GB038 Are there demonstrative classifiers?](https://github.com/grambank/Grambank/wiki/GB038)
+* [GB058 Are there possessive classifiers?](https://github.com/grambank/Grambank/wiki/GB058)
+
+## Patron
+Jay Latarche and Jeremy Collins
+",,JLA JC,GB057 NUMClassif,,1,0,,,numera classifers
+GB059,Is the adnominal possessive construction different for alienable and inalienable nouns?,"## Is the adnominal possessive construction different for alienable and inalienable nouns?
+
+## Summary
+Is there a morpho-syntactic difference in attributive possession that can be ascribed to alienability? 
+
+This feature applies to constructions with both pronominal and nominal possessors. 
+
+Typically, inalienable possession applies to the semantic domains of body parts and kinship, but it is sometimes found in other categories that do not align perfectly with the canonical notion of 'alienability', such as part-whole relationships other than body parts, social relationships other than kinship, or things inherently linked to a person (e.g. a person's voice, mental states, or other attributes).
+
+This feature targets splits in possessive marking where different classes of possessum are associated with different constructions, and where one of those possessum classes includes body parts and/or kinship terms, and possibly other categories that have strong semantic associations with their owners, social relationships, or part-whole relationships.
+
+## Procedure
+1. If there are two or more possessive constructions which vary according to the semantic class of the noun being possessed or the nature of the relationship between possessor and possessed,
+2. And the difference in the construction does not consist solely of a difference in noun class/gender markers, or other classifier systems such as numeral classifiers that also apply to these categories of nouns in the same way in non-possessive constructions,
+3. And the 'inalienable' semantic class associated with one of these strategies contains at least body part terms or at least kinship terms, then code 1.
+4. If there are not multiple possessive constructions, or if there are multiple possessive constructions that do not vary based on semantic class of the possessum, code 0.
+5. If you code a 1 for this feature, please use the comment field to provide a very brief description of the morphosyntactic distinction between alienable and inalienable possession.
+
+## Examples
+
+**Luise&#241;o** (ISO 639-3: lui, Glottolog: luis1253)
+
+Luise&#241;o possessive constructions are formed by attaching a possessive pronominal prefix (e.g. meaning ‘my’, ‘your’, etc.) to the possessed noun. A suffix *-ki* is also attached to the possessed noun when the relationship between possessor and possessed is alienable: ‘my sinew (in my body)’ = *no-ta&#817;*; ‘my sinew (for the bow I am making)’ = *no-ta&#817;-ki* (Grune 1997: 4). Luise&#241;o would be coded 1.
+
+**Nakanai** (ISO 639-3: nak, Glottolog: naka1262)
+
+In Nakanai the inalienable possession construction requires suffixes that indicate the person and number of the possessor, while possessors are indicated only with phonologically independent forms in the alienable possession construction. Nakanai is coded 1.
+
+```
+la  luma   taku
+ART house  my
+‘my house’
+
+la   lima-gu
+ART  hand-my
+‘my hand’ (Johnston 1980: 168)
+```
+
+**Spanish** (ISO 639-3: spa, Glottolog: stan1288)
+
+Like many languages, Spanish has multiple possessive constructions, but each is compatible with the semantic classes of nouns typically associated with inalienable possession (body parts and kinship terms) as well as other nouns generally. There is no distinction that splits according to alienability. Spanish would be 0.
+
+```
+mi dedo               el  dedo   de Ana
+my finger             DET finger of Ana
+‘my finger’           ‘Ana's finger’
+
+mi hermano            el  hermano de Ana
+my brother            DET brother of Ana
+‘my brother’          ‘Ana's brother’
+
+mi libro              el  libro de Ana
+my book               DET book  of Ana
+‘my book’             ‘Ana's book’
+
+(personal knowledge)
+```
+
+## Further reading
+
+Chappell, Hilary & William McGregor. 1996. *The grammar of inalienability: A typological perspective on body part terms and the part-whole relation.* Berlin: Mouton de Gruyter.
+
+Haspelmath, Martin. 2017. Explaining alienability contrasts in adpossessive constructions: Predictability vs. iconicity. *Zeitschrift Für Sprachwissenschaft* 36. 193–231.
+
+Nichols, Johanna. 1988. On alienable and inalienable possession. In William Shipley (ed.), *In honor of Mary Haas: From the Haas festival conference on native American linguistics*, 557–609. Berlin: Walter de Gruyter.
+
+## References
+
+Grune, Dick. 1997. *[A survey of the Uto-Aztecan language Luiseño](http://www.few.vu.nl/~dick/Summaries/Languages/Luiseno.pdf)*. (Unpublished manuscript.)
+
+Johnston, Raymond L. 1980. [Nakani of New Britain: The grammar of an Oceanic language](https://openresearch-repository.anu.edu.au/bitstream/1885/148444/1/PL-B70.pdf). (*Pacific Linguistics B*, 70.) Canberra: Australian National University.
+
+## Related Features
+
+* [GB058 Are there possessive classifiers?](https://github.com/grambank/Grambank/wiki/GB058)
+* [GB313 Are there special adnominal possessive pronouns that are not formed by an otherwise regular process?](https://github.com/grambank/Grambank/wiki/GB313)
+* [GB430 Can adnominal possession be marked by a prefix on the possessor?](https://github.com/grambank/Grambank/wiki/GB430)
+* [GB431 Can adnominal possession be marked by a prefix on the possessed noun?](https://github.com/grambank/Grambank/wiki/GB431)
+* [GB432 Can adnominal possession be marked by a suffix on the possessor?](https://github.com/grambank/Grambank/wiki/GB432)
+* [GB433 Can adnominal possession be marked by a suffix on the possessed noun?](https://github.com/grambank/Grambank/wiki/GB433)
+
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB059 POSSAlienability,,,,,,alienability
+GB065,What is the pragmatically unmarked order of adnominal possessor noun and possessed noun?,"## What is the pragmatically unmarked order of adnominal possessor and possessed noun?
+
+## Summary
+This feature focuses on the relative order of possessor and possessum (i.e. that which is possessed) in an adnominal possession construction. Coding should take into consideration only those possession constructions that are pragmatically unmarked (e.g. not focus). This feature applies to both nominal possessors and [independent pronominal](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns) possessors. [Affixal](https://github.com/grambank/grambank/wiki/Affixes-and-clitics) marking of possession, by contrast, is coded in features [GB430](https://github.com/grambank/Grambank/wiki/GB430)-[GB433](https://github.com/grambank/Grambank/wiki/GB433).
+
+
+## Procedure
+1. In the pragmatically unmarked order, if the possessor nominal or independent possessor pronoun precedes the possessum, code 1.
+2. In the pragmatically unmarked order, if the possessor nominal or independent possessor pronoun follows the possessum, code 2.
+3. If both occur, for example if some possessed nouns precede and some follow, or there is a free choice, then code 3.
+
+
+## Examples
+**Nanti** (ISO 639-3: cox, Glottolog: nant1250)
+
+```
+i-banko      Ihonira  
+2SG.M-house  Ihonira
+‘Ihonira's house’
+
+irashi      i-banko  
+2SG.M.POSS  3SG.M-house  
+‘his house’
+```
+
+Inalienable possession in Nanti is expressed by a prefix on the possessed noun, which indicates the person, number, gender of the possessor. A nominal possessor or possessive pronoun may also be included in the phrase. Nominal possessors follow the possessed noun in unmarked constructions, but may appear to the left of the possessum when they are in contrastive focus. Pronominal possessors occur to the left of possessed nouns. Alienable possession uses the same prefixes as inalienable possession, but also includes an alienable possession suffix on the possessed noun. Nanti would be coded 3. In pragmatically unmarked possessive constructions with nominal possessors, the possessor noun follows the possessed noun. The focus construction in which a possessor nominal occurs before the possessed noun does not trigger a 3 here. However, the fact that pronominal possessors precede possessed nouns in the relevant pragmatically unmarked construction (and, in fact, always when there is an independent possessive pronoun) means that both orders are present in unmarked constructions. This triggers a 3 code (Michael 2012: 151–152).  
+
+**Southeastern Pomo** (ISO 639-3: pom, Glottolog: sout2982)
+
+Both alienable and inalienable possession in Southeastern Pomo involve a construction where the possessor precedes the possessed noun. Southeastern Pomo would be coded 1, since only this one order occurs.
+
+``` 
+hayut     xin
+hayu-it   xin
+dog-POSS  name
+‘the dog's name’
+
+bṭedit      xal
+bṭed-it     xal
+woman-POSS  arm
+‘the woman's arm’
+
+hayutbaq        ca
+hayu-it-baq     ca
+dog-POSS-ALIEN  house
+‘the dog's house’
+
+Ɂuyitbaq       ca
+Ɂuyi-it-baq    ca
+3s-POSS-ALIEN  house
+‘his house’ (Moshinsky 1974: 95)
+```
+
+**Nzadi** (ISO 639-3: nzd, Glottolog: nzad1234)
+
+The possessor noun or possessive pronoun follows the possessed noun in Nzadi. For some classes of possessed nouns, a genitive linker *&#233;* also occurs before the possessor. Nzadi is coded 2, since the possessor always follows the possessed noun in pragmatically unmarked constructions.
+
+```
+mwàán  mǐ`
+child  my
+‘my child’
+
+ǐgɔm  mwàán
+drum  child
+‘the child's drum’
+
+okyá é   ǐ́kêm
+tail GEN monkey
+‘the monkey's tail’ (Crane et al. 2011: 77–83)
+```
+
+## Further reading
+
+Aikhenvald, Alexandra Y. & R. M. W. Dixon (eds). 2013. *Possession and ownership: A cross-linguistic typology*. Oxford: Oxford University Press.
+
+Baron, Irène, Michael Herslund & Finn Sørensen, eds. 2001. *Dimensions of possession*. Amsterdam: John Benjamins.
+
+## References
+
+Crane, Thera M. and Hyman, Larry M. and Tukumu, Simon Nsielanga. 2011. *A grammar of Nzadi [B865]: A Bantu language of Democratic Republic of Congo.* (University of California Publications in Linguistics, 147.) Berkeley: University of California Press.
+
+Michael, Lev. 2012. [Possession in Nanti](http://linguistics.berkeley.edu/~levmichael/pubs/nanti_possession_2012.pdf). In Aikhenvald, Alexandra Y. & Dixon, R. M. W. (eds.), *Possession and Ownership*, 149–166. Oxford University Press.
+
+Moshinsky, Julius. 1974. *A Grammar of Southeastern Pomo.* (University of California Publications in Linguistics, 72.) Berkeley and Los Angeles: University of California Press.
+
+## Related Features
+* [GB430 Can adnominal possession be marked by a prefix on the possessor?](https://github.com/grambank/Grambank/wiki/GB430)
+* [GB431 Can adnominal possession be marked by a prefix on the possessed noun?](https://github.com/grambank/Grambank/wiki/GB431)
+* [GB432 Can adnominal possession be marked by a suffix on the possessor?](https://github.com/grambank/Grambank/wiki/GB432)
+* [GB433 Can adnominal possession be marked by a suffix on the possessed noun?](https://github.com/grambank/Grambank/wiki/GB433)
+
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB065 POSSPosdPosrOrder,,,,,,
+GB074,Are there prepositions?,"## Are there prepositions?
+
+## Summary
+
+A preposition indicates the relationship of a noun phrase to the verb in a clause. This relationship could be circumstantial (e.g. locative, temporal, etc.) or a [core argument function (S, A or P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P)). A preposition precedes the noun phrase it occurs with. Proclitics with this function count as prepositions in Grambank. This means that [phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) is not relevant to this question. Circumpositions count both as prepositions and as postpositions. Inpositions (which occur somewhere in between words in a noun phrase) do not count as prepositions. Nouns that express the function of an adposition in a possessive construction (e.g. ***inside** of the car* to mean 'in the car') only count if they are visibly grammaticalized and no longer fully behave like nouns. If there is only one preposition, this is enough for a 1 here.
+
+## Procedure
+
+1. Code 1 if the grammar mentions prepositions or prepositional proclitics in the language and there is no evidence (in examples) that the author's definition of preposition conflicts with the definition used in Grambank. If the prepositions are phonologically bound, mention this in the comment column.
+2. Code 1 if you find examples of prepositions or prepositional proclitics in the language. If the prepositions are phonologically bound, mention this in the comment column.
+3. Code 0 if a grammar mentions postpositions or postpositional enclitics, but no prepositions or postpositional proclitics.
+4. Code 0 if a grammar mentions that there are no prepositions in the language.
+5. Code 0 if a comprehensive grammar does not mention any prepositions in its sections on noun phrases, argument marking, adverbials, or adpositions.
+6. Code ? if you suspect that the grammar may have missed that there are preposition in the language (e.g. because it is very short or does not have a comprehensive description of the noun phrase).
+
+## Examples
+
+**Yongbei Zhuang** (ISO 639-3: zyb, Glottolog: yong1276)
+
+Yongbei Zhuang, coded as 1 (Luo 2008: 335–336): the term 'preposition' is used and examples are given. There is no indication that Luo's definition deviates from ours.
+
+Examples of prepositions are *ʔdi⁶* ‘with’ (comitative), *ʔju⁵* ‘in’ (locative), *haɯ³* ‘to’ (dative):
+
+```
+ʔdi⁶ ʔaːu¹ ‘(talk) with uncle’
+ʔju⁵ ʔbon⁵ ‘(sleep) in bed’
+haɯ³ te¹   ‘(tell) to him’ (Luo 2008: 336)
+```
+
+**Shabo** (ISO 639-3: sbf, Glottolog: shab1252)
+
+Shabo, coded as 0 (Kibebe 2015: 324). Kikebe mentions that there are only postpositions.
+
+```
+k̛on-e-m     ponti  heleti-ŋga
+tree-DEF-M  on     bird-exist
+‘There is a bird on the tree.’ (Kibebe 2015: 325)
+
+ufe-nda      kon-e-m     ʃunʃeti   hopu-d-mo
+person-F.PL  tree-DEF-M  under     rest-2/3PL-PROG
+‘Women/people are resting under the tree.’ (Kibebe 2015: 325)
+```
+
+**Bats** (ISO 639-3: bbl, Glottolog: bats1242)
+
+Bats, coded as 0 (Holisky & Gagua 1994: 168-170): the authors give a number of examples of postpositions, but prepositions are not mentioned or found in the grammar.
+
+```
+t'iv-en     mak  Va
+bridge-DAT  on   is
+‘He is on the bridge.’ (Holisky & Gagua 1994: 168)
+
+t'iv-en    k'ik'el  Jaix-n-as
+bridge-DAT under    go-AOR-1SG/ERG
+‘I walked under the bridge’ (Holisky & Gagua 1994: 169)
+```
+
+**Ndam** (ISO 639-3: ndm, Glottolog: ndam1251)
+
+Ndam is coded as ? (Broß 1988: 1–60). The language possibly has no adpositions. The locative is said to be formed with tone, but the description is not comprehensive enough and does not contain enough data to be certain that there are no adpositions. 
+
+> Der Lokativ wird rein tonal gebildet. Die vorliegenden Belege haben in der Grundform 
+entweder die Tonstruktur Mittel-Mittel, die sich im Lokativ zu Tief-Tief verändert. ...
+oder Tief-Tief, die sich in Tief-Hoch wandelt. (The locative is formed purely by means of tone. The following examples have Mid-Mid tones as underlying melodies, which is changed into Low-Low in the locative. ... or Low-Low, which is changed into Low-High.) (Broß 1988: 58)
+
+```
+būgō  ‘house’        → bùgò  ‘in the house’
+gūjʌ̄n ‘my stomach’   → gùjʌ̀n ‘in my stomach’
+gə̀lè  ‘concession’   → gə̀lé  ‘in the concession’ (Broß 1988: 58)
+```
+
+**Panamint** (ISO 639-3: par, Glottolog: pana1305)
+
+Panamint is a good example of a language with inpositions (cf. Dryer 2013), which is coded 0 here. Inpositions in Panamint come right after the noun, before other nominal modifiers, as is illustrated below for *tukkwantü* 'under', which comes in between a pronoun and an attributive numeral, and for *ma* 'from', which comes in between a noun and an adjective (Dayley 1989: 257).
+
+```
+Mümmi      tukkwantü  pahittünna.
+you.all-O  under      three
+‘It's under you three’ (Dayley 1989: 257)
+
+Ohipim  ma   nati’iwantünna  tiyaitaiha  satü.
+cold    from mean-O          died        that
+‘He died from a mean cold’ (Dayley 1989: 257)
+```
+
+## Further reading
+
+Dryer, Matthew S. 2013. [Order of adposition and noun phrase](http://wals.info/chapter/85). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Broß, Michael. 1988. *Materialen zur Sprache der Ndam von Dik (Republik Tschad): Untersuchungen zur Phonologie und Morphologie.* Marburg: Philipps-Universität. (MA thesis.)
+
+Dayley, Jon P. 1989. *Tümpisa (Panamint) Shoshone grammar.* (University of California Publications in Linguistics, 115.) Berkeley: University of California Press.
+
+Dryer, Matthew S. 2013. [Order of adposition and noun phrase](http://wals.info/chapter/85). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Holisky, Dee Ann & Gagua, Rusudan. 1994. Tsova-Tush (Batsbi). In Rieks Smeets (ed.), *North East Caucasian languages. Part 2*, 147–212. Delmar: Caravan Books.
+
+Kibebe, Tsehay Taye. 2015. *Documentation and grammatical description of Chabu.* Addis Ababa: Addis Ababa University. (Doctoral dissertation.)
+
+Luo, Yongxian. 2008. Zhuang. In Anthony V. N. Diller, Jerold A. Edmondson & Yongxian Luo (eds), *The Tai-Kadai Languages*, 317–377. London: Routledge.
+
+## Related Features
+
+* [GB027 Are nominal conjunction and comitative expressed by different elements?](https://github.com/grambank/Grambank/wiki/GB027)
+* [GB075 Are there postpositions?](https://github.com/grambank/Grambank/wiki/GB075)
+
+## Patron
+
+Jakob Lesage
+",,JLE,GB074 Prepositions,0,,,,1,
+GB075,Are there postpositions?,"## Are there postpositions?
+
+
+## Summary
+
+A postposition indicates the relationship of a noun phrase to the verb in a clause. This relationship could be circumstantial (e.g. locative, temporal, etc.) or a [core argument function (S, A or P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P)). A postposition follows the noun phrase it occurs with. Enclitics with this function count as postpositions in Grambank. This means that [phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) is not relevant to this question. Circumpositions count as both postpositions and prepositions. Inpositions (which occur somewhere in between words in a noun phrase) do not count as postpositions. Nouns that express the function of an adposition in a possessive construction (e.g. ***inside** of the car* to mean 'in the car') only count if they are visibly grammaticalized and no longer fully behave like nouns. If there is only one postposition, this is enough for a 1 here.
+
+## Procedure
+
+1. Code 1 if the grammar mentions free postpositions or postpositional enclitics in the language and there is no evidence (in examples) that the author's definition of 'postposition' conflicts with the one used in Grambank. If the postpositions are phonologically bound, mention this in the comment column.
+2. Code 1 if you find examples of free postpositions or postpositional enclitics in the language. If the postpositions are phonologically bound, mention this in the comment column.
+3. Code 0 if a grammar mentions free prepositions or prepositional proclitics, but no free postpositions or postpositional enclitics.
+4. Code 0 if a grammar mentions that there are no postpositions in the language.
+5. Code 0 if a comprehensive grammar does not mention any postpositions in its sections on noun phrases, argument marking, adverbials, or adpositions.
+6. Code ? if you suspect that the grammar may have missed that there are postpositions in the language (e.g. because it is very short or does not have a comprehensive description of the noun phrase).
+
+## Examples
+
+**Lagwan** (ISO 639-3: kot, Glottolog: lagw1237)
+
+Lagwan is coded 1 in Grambank. Lukas (1936: 56) attests two postpositions: temporal *ká* and *fa* 'except'. He gives only the following examples, from which it is impossible to check whether they are postpositions or suffixes, but as there is no evidence that Lukas' definition of postposition conflicts with ours elsewhere, this is not considered a problem.
+
+```
+fázàr         ká
+early.morning TEMP
+‘in the early morning’ Lukas (1936: 56)
+
+méa    ɣo-ne      zumi-a-tan    šēn      kii   fa
+people city-PROX  food-GEN-3PL  have.not fish  except
+‘The people of this city have no food but fish.’ Lukas (1936: 56)
+
+(my glosses; *ɣo-ne* is erroneously represented as *ro-ne* in the original example)
+```
+
+**Kwini** (ISO 639-3: gww, Glottolog: kwin1241)
+
+In Kwini, case relations are marked with bound morphemes (in a morphosyntactic sense, but not in a phonological sense) that are at times attached to the end of the noun phrase, where they qualify as enclitics and thus postpositions, and at other times attached to the initial word of the noun phrase, where they qualify as inpositions (McGregor 1993: 36-41). Because they behave as postpositions at least in some cases, Kwini is coded 1 for the purpose of Grambank. The following is a list of postpositions found in Kwini, adopted from McGregor (1993: 36):
+
+```
+ngindalu   LOC(ative)
+gu         DAT(ive)
+yanga      ABL(ative)
+we         PURP(osive)
+nyine      INST(rumental)
+gude       COM(itative)
+nangga     GEN(itive)
+```
+
+**Siwi** (ISO 639-3: siz, Glottolog: siwi1239)
+
+Souag (2010: 306) states that ""Siwi (...) is exclusively prepositional"", which is sufficient to code it 0.
+
+**Baharna Arabic** (ISO 639-3: abv, Glottolog: baha1259)
+
+In a sketch of Baharna Arabic, Holes (2006: 241–255) lists many prepositions but no postpositions. This is sufficient to assume an absence of postpositions in this language. Baharna Arabic is coded 0.
+
+**Panamint** (ISO 639-3: par, Glottolog: pana1305)
+
+Panamint is a good example of a language with inpositions (cf. Dryer 2013), which is coded 0 here. Inpositions in Panamint come right after the noun, before other nominal modifiers, as is illustrated below for *tukkwantü* 'under', which comes in between a pronoun and an attributive numeral, and for *ma* 'from', which comes in between a noun and an adjective (Dayley 1989: 257). These examples do not count as prepositions or postpositions in this survey.
+
+```
+Mümmi      tukkwantü  pahittünna.
+you.all-O  under      three
+‘It's under you three’ (Dayley 1989: 257)
+
+Ohipim  ma   nati’iwantünna  tiyaitaiha  satü.
+cold    from mean-O          died        that
+‘He died from a mean cold’ (Dayley 1989: 257)
+```
+
+Elsewhere, Panamint has postpositions which do trigger a 1 for this feature (Dayley 1989: 14).
+
+## Further reading
+
+Dryer, Matthew S. 2013. [Order of adposition and noun phrase](http://wals.info/chapter/85). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+
+Dayley, Jon P. 1989. *Tümpisa (Panamint) Shoshone grammar.* (University of California Publications in Linguistics, 115.) Berkeley: University of California Press.
+
+Dryer, Matthew S. 2013. [Order of adposition and noun phrase](http://wals.info/chapter/85). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Holes, Clive. 2006. Bahraini Arabic. In Versteegh, Kees (ed.), *Encyclopedia of Arabic language and linguistics*, 241–255. Leiden: Brill.
+
+Lukas, Johannes. 1936. *Die Logone-Sprache im Zentralen Sudan: mit beiträgen aus dem Nachlass von Gustav Nachtigal.* (Abhandlungen für die Kunde des Morgenlandes, XXI:6.) Leipzig: Deutsche Morgenländische Gesellschaft.
+
+McGregor, William. 1993. *Gunin/Kwini.* (Languages of the World/Materials, 11.) Munich: Lincom Europa.
+
+Souag, Mostafa Lameen. 2010. *Grammatical contact in the Sahara: Arabic, Berber, and Songhay in Tabelbala and Siwa.* London: University of London. (Doctoral dissertation.)
+
+## Related Features
+
+* [GB027 Are nominal conjunction and comitative expressed by different elements?](https://github.com/grambank/Grambank/wiki/GB027)
+* [GB074 Are there prepositions?](https://github.com/grambank/Grambank/wiki/GB074)
+
+## Patron
+Jakob Lesage
+",,JLE,GB075 Postpositions,0,,,,0,
+GB083,Is there overt morphological marking on the verb dedicated to past tense?,"## Is there overt morphological marking on the verb dedicated to past tense?
+
+## Summary
+This question aims to capture [productive](https://github.com/grambank/grambank/wiki/Productivity) paradigms of overt tense marking. ‘Morphological marking on the verb’ means that the marker has to form a [phonological unit](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) with the verb. The marking of tense can involve affixes, clitics, suppletion, tonal marking and/or reduplication. This feature aims to capture overt marking of past tense on the verb. Lack of other marking is not enough. There are instances where TAM can be expressed by a combination of an affix and auxiliary or particle. For example some grammarians state that past tense is expressed by a certain aspect on the verbal root and an auxiliary. If this is a [productive](https://github.com/grambank/grambank/wiki/Productivity) and [obligatory](https://github.com/grambank/grambank/wiki/Obligatoriness) way of expression past tense then this construction triggers 1 for both this feature (GB083) and the feature on tense auxiliaries ([GB121](https://github.com/grambank/Grambank/wiki/GB121)). If the marking of past tense is accomplished by more than one marker and at least one is bound, code 1. If not all parts of the discontinuous marking are necessary for expressing past tense, then only consider the marking that is obligatory.
+
+The past tense marker should be dedicated to past tense and not also mark perfective aspect, present, or future. A non-future marker is not enough for a 1 here.
+
+## Procedure
+1. Find the section discussing tense in the grammatical description.
+2. If past tense is not explicitly defined, check the descriptions of the other tenses and moods (if there are any).
+3. Code 1 if past tense can be marked on the verb by an affix or clitic, suppletion, tonal marking or reduplication.
+4. Code 1 if past tense can be marked by a combination of morphology and an auxiliary or particle. In these cases, also code 1 for [GB121](https://github.com/grambank/grambank/wiki/GB121) on tense auxiliaries and/or [GB521](https://github.com/grambank/grambank/wiki/GB521) on tense particles.
+5. If past tense is only marked by the absence of other markers, code 0.
+
+## Examples
+**Swedish** (ISO 639-3: swe, Glottolog: swed1254)
+
+Swedish has a past tense marker _-de/e_ (c.f. Teleman et al. 1999), illustrated with the table below. For some stems not illustrated here, there is also vowel alternation for tense, as is common in other Germanic languages. Swedish is coded as a 1 for this feature.
+
+| | present | past | infinitive |
+|-------- | ---- | ----------- |-- |
+| ‘wash dishes’ | _diska-r_ | _diska-de_ |_diska_| 
+| ‘swim’ | _simma-r_ | _simma-de_ | _simma_ |
+| ‘dance’ | _dansa-r_ | _dansa-de_ | _dansa_ |
+| ‘fly’ | _flyge-r_ | _fl**ö**g_ | _fl**y**ga_ |
+
+## Further reading
+Comrie, Bernard. 1985. *Tense.* Cambridge: Cambridge University Press.
+
+Dahl, Östen. 1985. *[Tense and aspect systems.](https://www2.ling.su.se/staff/oesten/recycled/Tense&aspectsystems.pdf)* Oxford: Blackwell.
+
+Dahl, Östen & Viveka Velupillai. 2013. [The past tense](http://wals.info/chapter/66). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+## References
+Teleman, Ulf, Staffan Hellberg & Erik Andersson. 1999. *Svenska akademiens grammatik, vol. 4*. Stockholm: Svenska akademien.
+
+## Related Features
+
+* [GB082 Is there overt morphological marking of present tense on verbs?](https://github.com/grambank/Grambank/wiki/GB082)
+* [GB084 Is there overt morphological marking on the verb dedicated to future tense?](https://github.com/grambank/Grambank/wiki/GB084)
+* [GB086 Is a morphological distinction between perfective and imperfective aspect available on verbs?](https://github.com/grambank/Grambank/wiki/GB086)
+* [GB110 Is there verb suppletion for tense or aspect?](https://github.com/grambank/Grambank/wiki/GB110)
+* [GB120	Can aspect be marked by an inflecting word (‘auxiliary verb’)?](https://github.com/grambank/Grambank/wiki/GB120)
+* [GB121	Can tense be marked by an inflecting word (‘auxiliary verb’)?](https://github.com/grambank/Grambank/wiki/GB121)
+* [GB309 Are there multiple past or multiple future tenses, distinguishing distance from Time of Reference?](https://github.com/grambank/Grambank/wiki/GB309)
+* [GB520	Can aspect be marked by a non-inflecting word (‘auxiliary particle’)?](https://github.com/grambank/Grambank/wiki/GB520)
+* [GB521	Can tense be marked by a non-inflecting word (‘auxiliary particle’)?](https://github.com/grambank/Grambank/wiki/GB521)
+
+## Patron
+Hedvig Skirgård
+",,HS,GB083 PastBoundV,1,,,,,tense
+GB107,"Can standard negation be marked by an affix, clitic or modification of the verb?","## Can standard negation be marked by an affix, clitic or modification of the verb?
+
+## Summary
+This feature refers to Standard Negation, i.e. the constructions that mark negation of (at least) dynamic (not-stative) verbal predicates in declarative mood. The marker has to form a [phonological unit](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) with the verbal root, be it by affixation, cliticization, suppletion, reduplication, tone, etc. For markers bound to auxiliaries, see [GB298](https://github.com/grambank/Grambank/wiki/GB298). If there is negative marking on the verb and elsewhere (for example by a particle) in the same construction, this is included in this feature. If there is a clitic that attaches to anything in its vicinity, this doesn't count.
+
+## Procedure
+1. Find the section in the available descriptive literature that deals with negation.
+2. If suppletion is used, or a marker is described as an affix, a phonologically bound clitic, tone or reduplication and you see no reason to doubt that it is indeed bound, code 1.
+3. If the marker is described as a particle and it is unclear whether it is bound to the verb or not, look into more sources.
+4. If the marker can be bound and can be free (and you are sufficiently convinced that when it is described as bound it is indeed bound), code 1 for this feature and code 1 for [GB298](https://github.com/grambank/Grambank/wiki/GB298) and/or [GB299](https://github.com/grambank/Grambank/wiki/GB298).
+5. If there is more than one construction for marking standard negation, code for all of them.
+
+## Examples
+**Turkish** (ISO 639-3: tur, Glottolog: nucl1301) 
+
+Standard negation in Turkish is marked using the suffix _-mA_ on the verb (Kornfilt 1997: 123). Turkish is coded as 1 for this feature.
+
+```
+Hasan kitab-ı  oku-ma-dı
+Hasan book-ACC read-NEG-PST
+‘Hasan didn't read the book.’ (Kornfilt 1997: 123)
+```
+
+**Swedish** (ISO 639-3: swe, Glottolog: swed1254)
+
+Swedish accomplishes negation with a particle (_icke_ or _inte_). It is possible for this particle to be phonologically bound to the verb, but it does not qualify for a 1 for this feature because it cliticizes to anything that precedes it - not just verbs. Below are examples from the Swedish dialect Jarssemål (spoken in Järvsö in Hälsingland). All examples are taken from Håkan Franck (1999) via Skigård (2010), with glosses and translation added by patron (also Skirgård). Swedish is coded as 0.
+
+```
+(1) free-standing
+Fräsen begrep int dä där, han e.
+Hisser understand NEG that there, 3SG.MASK NEG
+'The kitty didn't understand that, did he?""
+```
+
+```
+(2) cliticised to verb
+Jasså, du Fräsen! Du tyttje=n't ôm främmande du, e.
+well.then 2SG Hisser 2SG like=NEG about strangers 2SG NEG
+'Well then Kitty, you don't care for strangers do you?""
+```
+
+```
+(3) cliticised to pragmatic particle
+Dä ä ju=n't sa långt hem tä ôss, e.
+It is PRAG.PART=NEG so far home to us, NEG
+'It's not that far home to us, is it?'
+```
+
+## Further reading
+
+Croft, William. 1991. The evolution of negation. *Journal of Linguistics* 27(1). 1–27.
+
+Dahl, Östen. 1979. Typology of sentence negation. *Linguistics* 17. 79–106.
+
+Dahl, Östen. 2010. Typology of negation. In Laurence R. Horn (ed.), *The expression of negation*, 9–38. Berlin: De Gruyter Mouton.
+
+Dryer, Matthew S. 2013. [Negative Morphemes](http://wals.info/chapter/112). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Dryer, Matthew S. 2013. [Position of negative morpheme with respect to subject, object, and verb](http://wals.info/chapter/144). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Dryer, Matthew S. 2013. [Order of negative morpheme and verb](http://wals.info/chapter/143). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Miestamo, Matti. 2013. [Symmetric and asymmetric standard negation](http://wals.info/chapter/113). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+ 
+Payne, John R. 1985. Negation. In Timothy Shopen (ed.), *Language typology and syntactic description, vol. 1*. Cambridge: Cambridge University Press.
+
+Skirgård, Hedvig 2010. Finns det dubbelnegation i svenska dialekter? Inte.. e i två Hälsingemål (ENG: double negation in Swedish dialects). Ba thesis at Stockholm Univeristy
+
+## References
+
+Kornfilt, Jaklin. 1997. *Turkish*. (Descriptive Grammars Series, Descriptive Grammars.) London: Routledge.
+
+## Related Features
+
+* [GB137	Can standard negation be marked clause-finally?](https://github.com/grambank/Grambank/wiki/GB137)
+* [GB138	Can standard negation be marked clause-initially?](https://github.com/grambank/Grambank/wiki/GB138)
+* [GB139	Is there a difference between imperative (prohibitive) and declarative negation constructions?](https://github.com/grambank/Grambank/wiki/GB139)
+* [GB140	Is verbal predication marked by the same negator as all of the following types of predication: locational, existential and nominal?](https://github.com/grambank/Grambank/wiki/GB140)
+* [GB298	Can standard negation be marked by an inflecting word (‘auxiliary verb’)?](https://github.com/grambank/Grambank/wiki/GB298)
+* [GB299	Can standard negation be marked by a non-inflecting word (‘auxiliary particle’)?](https://github.com/grambank/Grambank/wiki/GB299)
+* [GB400	Are all person categories neutralized in some voice, tense, aspect, mood and/or negation?](https://github.com/grambank/Grambank/wiki/GB400)
+
+
+## Patron
+Hedvig Skirgård
+",,HS,GB107 NEGBoundV,1,,,,,
+GB130,What is the pragmatically unmarked order of S and V in intransitive clauses?,"## What is the pragmatically unmarked order of S and V in intransitive clauses?
+
+## Summary
+This feature focuses on the relative order of subject and verb in intransitive clauses. All questions concerning order of constituents aim to capture the pragmatically unmarked order between full NP constituents (not pronouns). Do not consider ‘left or right-dislocation’, accompanied by intonational signals, or pragmatically marked constructions such as focus. If the verb phrase consists of several elements it is the lexical verb that counts. The position of auxiliaries/TAME marking elements can be ignored.
+
+## Procedure
+1. Find the order of core arguments in the language, either in the text of the grammar or in examples involving full NP subjects.
+2. Code 1 if the order in intransitive clauses with a full nominal subject is consistently SV.
+3. Code 2 if the order in intransitive clauses with a full nominal subject is consistently VS.
+4. Code 3 if both SV and VS order occur in pragmatically unmarked intransitive clauses with full nominal subjects. Do not count focus constructions or left- or right-dislocation.
+5. Code ? only if it is unclear whether the examples in which one of the two possible orders occurs meet the pragmatically unmarked criterion. Include a comment describing the relevant construction(s).
+
+## Examples
+
+**Makhuwa** (ISO 639-3: vmw, Glottolog: makh1264)
+
+Available examples of intransitive clauses with full NP subjects in Makhuwa show SV order, as in the example below.
+```
+mwanámwáné    o-ná-mwéétta
+CL1.child     CL1-PRS.DJ-walk
+‘the child walks’ (van der Wal 2009: 70)
+```
+Makhuwa is coded 1.
+
+**Longgu** (ISO 639-3: lgu, Glottolog: long1395)
+
+The basic word order of Longgu is described as V(O)S, though the grammatical description also describes pragmatically marked constructions where a nominal subject is fronted to indicate a new topic or for contrastive focus (Hill 2002: 554). Pragmatically unmarked transitive clauses therefore have VS order, as in the example below, which is analyzed by the grammar writer as syntactically intransitive (Hill 1992: 19).
+```
+ara  vai-hu-vi        ngaia  vanoa-na    komu-i-na
+3PL  RECP-shout-TR    3SG    people-3SG  village-SG-DEI
+‘the people of the village shouted to each other’ (Hill 2002: 554)
+
+(Abbreviations: DEI = ‘deictic’, TR = ‘transitive suffix’)
+```
+Longgu is coded 2.
+
+**Seneca** (ISO 639-3: see, Glottolog: sene1264)
+
+Chafe (2015: 147) describes Seneca as having relatively free word order. Full NP subjects can precede or follow the verb, as in the examples below.
+```
+hö:gak  shadíäta’
+hö:gak  s-hati-hrat-ha’
+geese   REP-M.PL.A-go.by-HAB
+‘geese go by again’ (Chafe 2015: 183)
+
+de’ónesdo:h                   neh     lake  ahsöh
+te’-yo-nehtso-:h              neh     laje  ahsöh
+NEG-NEUT.SG.P-be.frozen-STAT  namely  lake  still
+‘the lake isn't still frozen’ (Chafe 2015: 174)
+```
+Seneca is coded 3.
+
+## Further reading
+
+Dryer, Matthew S. 2007. Word order. In Timothy Shopen (ed.), *Clause structure, language typology and syntactic description, Vol. 1* (Second edition), 61–131. Cambridge: Cambridge University Press.
+
+Dryer, Matthew S. 2013. [Order of subject and verb](http://wals.info/chapter/82). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Song, Jae Jung. 2011. Word order typology. *The Oxford handbook of linguistic typology*, 253–279. Oxford: Oxford University Press.
+
+## References
+
+Chafe, Wallace. 2015. *A grammar of the Seneca Language*. (University of California Publications in Linguistics, 150.) Berkeley and Los Angeles: University of California Press.
+
+Hill, Deborah. 1992. *Longgu grammar*. Canberra: Australian National University. (Doctoral dissertation.)
+
+Hill, Deborah. 2002. Longgu. In Lynch, John and Ross, Malcolm and Crowley, Terry (eds), *The Oceanic Languages*, 538–561. Richmond: Curzon.
+
+van der Wal, Johanna. 2009. *Word order and information structure in Makhuwa-Enahara*. Leiden: Leiden University. (Doctoral dissertation.)
+
+## Related Features
+* [GB131 Is a pragmatically unmarked constituent order verb-initial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB131)
+* [GB132 Is a pragmatically unmarked constituent order verb-medial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB132)
+* [GB133 Is a pragmatically unmarked constituent order verb-final for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB133)
+* [GB134 Is the order of constituents the same in main and subordinate clauses?](https://github.com/grambank/Grambank/wiki/GB134)
+* [GB135 Do clausal objects usually occur in the same position as nominal objects?](https://github.com/grambank/Grambank/wiki/GB135)
+* [GB136 Is the order of core argument (i.e. S, A and P) constituents fixed?](https://github.com/grambank/Grambank/wiki/GB136)
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB130 OrderSVIntrans,,,,,,
+GB131,Is a pragmatically unmarked constituent order verb-initial for transitive clauses?,"## Is a pragmatically unmarked constituent order verb-initial for transitive clauses?
+
+## Summary
+This feature focuses on the relative order of the verb and its [core arguments](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P)) in a transitive clause. Any constituents other than the core arguments (A, P) and the verb of a transitive clause should be ignored. All questions concerning order of constituents aim to capture the pragmatically unmarked order between full NP constituents (not pronouns). Do not consider ‘left or right-dislocation’, accompanied by intonational signals or pragmatically marked constructions such as focus. If the verb phrase consists of several elements it is the lexical verb that counts. The position of auxiliaries/TAME marking elements can be ignored. 
+
+## Procedure
+1. Find the order of core arguments in the language, either in the text of the grammar or in examples involving full NP core arguments.
+2. Code 1 if the pragmatically unmarked constituent order is consistently VSO.
+3. Code 1 if the pragmatically unmarked constituent order is consistently VOS.
+4. Code 1 if the unmarked constituent order is free and the author states that there is a pragmatically unmarked constituent order which is verb-initial for transitive clauses.
+5. Code 1 if the unmarked constituent order is free and there are examples of a pragmatically unmarked constituent order which is verb-initial for transitive clauses.
+6. Code 0 if the grammar states that the language has a fixed word order for transitive clauses that is not VSO or VOS.
+7. Code 0 if the grammar states the language has free or flexible word order but verb-initial constituent order is pragmatically marked.
+8. Code 0 if the constituent order is verb-initial only in examples involving pragmatic marking (contrastive markers, inferential markers, topic change, foregrounding, etc.).
+9. Code ? if the pragmatically unmarked constituent order(s) is not mentioned and cannot be determined by examining examples.
+
+## Examples
+
+**Nez Perce** (ISO 639-3: nez, Glottolog: nezp1238)
+
+Word order in Nez Perce is very free. According to Crook (1999: 231–232) any of the logically possible orders of a transitive verb and its A and P arguments is permissible, as shown in the following example:
+```
+ˀáayàtom   páaqnˀìsaqa          qèiqíine
+ˀáayat-um  pee-qnˀíi-see-qa     eqi.it-ne
+woman-ERG  3ON3-dig-INCMPL-PST  qeqiit-OBJ
+‘The woman was digging the qeqiit (an edible root).’ (Crook 1999: 231)
+
+Other available word orders:
+ˀáayàtom  qèiqíine  páaqnˀìsaqa
+  S          O          V
+
+páaqnˀìsaqa  ˀáayàtom  qèiqíine
+  V             S        O 
+
+páaqnˀìsaqa  qèiqíine  ˀáayàtom
+  V            O         S
+
+qèiqíine  páaqnˀìsaqa  ˀáayàtom
+  O         V            S
+
+qèiqíine  ˀáayàtom  páaqnˀìsaqa
+  O         S         V
+```
+Because the available word orders in pragmatically unmarked transitive clauses with full NP arguments include V-initial orders, Nez Perce is coded 1.
+
+**Lao** (ISO 639-3: lao, Glottolog: laoo1294)
+
+According to Enfield (2007: 272), the closest word order pattern to a pragmatically unmarked constituent order for transitive clauses is A/S-V-O. In other words, the verb is not initial in pragmatically unmarked clauses (as in the example below). Lao is coded 0.
+```
+phuø   pên3  mia2  khòòng3  thaaw4     nan4       hên3  qavaj2ñavaq1  khòòng3  faaj1  coon3
+MC.HUM COP   wife  of       young.man  DEM.NPROX  see   organ         of       side   bandit
+‘That young man’s wife saw the bandit’s genitals.’ (Enfield 2007: 273)
+```
+
+## Further reading
+
+Dryer, Matthew S. 1989. [Discourse-governed word order and word order typology](http://www.acsu.buffalo.edu/~dryer/DryerDiscGovernedWO.pdf). *Belgian Journal of Linguistics* 4. 69–90.
+
+Dryer, Matthew S. 2007. Word order. In Timothy Shopen (ed.), *Clause structure, language typology and syntactic description, Vol. 1* (Second edition), 61–131. Cambridge: Cambridge University Press.
+
+Dryer, Matthew S. 2013. [Order of subject and verb](http://wals.info/chapter/82). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Song, Jae Jung. 2011. Word order typology. *The Oxford handbook of linguistic typology*, 253–279. Oxford: Oxford University Press.
+
+## References
+
+Crook, Harold David. 1999. *The phonology and morphology of Nez Perce stress*. Los Angeles: University of California. (Doctoral dissertation.)
+
+Enfield, Nick J. 2007. *A grammar of Lao*. (Mouton grammar library, 38.) Berlin: Mouton de Gruyter.
+
+## Related Features
+* [GB130 What is the pragmatically unmarked order of S and V in intransitive clauses?](https://github.com/grambank/Grambank/wiki/GB130)
+* [GB132 Is a pragmatically unmarked constituent order verb-medial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB132)
+* [GB133 Is a pragmatically unmarked constituent order verb-final for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB133)
+* [GB134 Is the order of constituents the same in main and subordinate clauses?](https://github.com/grambank/Grambank/wiki/GB134)
+* [GB135 Do clausal objects usually occur in the same position as nominal objects?](https://github.com/grambank/Grambank/wiki/GB135)
+* [GB136 Is the order of core argument (i.e. S, A and P) constituents fixed?](https://github.com/grambank/Grambank/wiki/GB136)
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB131 TransVInitOrder,,,,,1,
+GB133,Is a pragmatically unmarked constituent order verb-final for transitive clauses?,"## Is a pragmatically unmarked constituent order verb-final for transitive clauses?
+
+## Summary
+This feature focuses on the relative order of the verb and its [core arguments](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P)) in a transitive clause. Any constituents other than the core arguments (A, P) and the verb of a transitive clause should be ignored. All questions concerning order of constituents aim to capture the pragmatically unmarked order between full NP constituents (not pronouns). Do not consider ‘left or right-dislocation', accompanied by intonational signals or pragmatically marked constructions such as focus. If the verb phrase consists of several elements it is the lexical verb that counts. The position of auxiliaries/TAME marking elements can be ignored.
+
+## Procedure
+1. Find the order of core arguments in the language, either in the text of the grammar or in examples involving full NP core arguments.
+2. Code 1 if the pragmatically unmarked constituent order is consistently SOV.
+3. Code 1 if the pragmatically unmarked constituent order is consistently OSV.
+4. Code 1 if the unmarked constituent order is free and the author states that there is a V-final constituent order for transitive clauses that is pragmatically unmarked.
+5. Code 1 if the constituent order is described as free and there are examples of a pragmatically unmarked constituent order which is SOV or OSV.
+6. Code 0 if the grammar states that the language has a fixed word order for transitive clauses that is not SOV or OSV.
+7. Code 0 if the grammar states the language has free or flexible word order but any V-final constituent order is pragmatically marked.
+8. Code 0 if the constituent order is V-final only in examples involving pragmatic marking (contrastive markers, inferential markers, topic change, foregrounding, etc.).
+9. Code ? if the pragmatically unmarked constituent order(s) is not mentioned and cannot be determined by examining examples.
+
+## Examples
+
+**Mangarrayi** (ISO 639-3: mpc, Glottolog: mang1381)
+
+Though Merlan (1989: 26) describes OVS word order as more common, OSV order can also be found in pragmatically marked clauses. This is shown in the example below.
+```
+0-ḍaway    ̣na-waŋgij 0-ḍad+ma-ñ
+N.ABS-tail M.NOM-boy 3SG/3SG-finish-PST.PUNCT
+‘The boy finished the tail.’ (Merlan 1989: 26)
+```
+Mangarrayi is coded 1.
+
+
+**Nez Perce** (ISO 639-3: nez, Glottolog: nezp1238)
+
+Word order in Nez Perce is very free. According to Crook (1999: 231–232) any of the logically possible orders of a transitive verb and its A and P arguments is permissible, as shown in the following example:
+```
+ˀáayàtom   páaqnˀìsaqa          qèiqíine
+ˀáayat-um  pee-qnˀíi-see-qa     eqi.it-ne
+Woman-ERG  3ON3-dig-INCMPL-PST  qeqiit-OBJ
+‘The woman was digging the qeqiit (an edible root).’ (Crook 1999: 231)
+
+Other available word orders:
+ˀáayàtom  qèiqíine  páaqnˀìsaqa
+  S          O          V
+
+páaqnˀìsaqa  ˀáayàtom  qèiqíine
+  V             S        O 
+
+páaqnˀìsaqa  qèiqíine  ˀáayàtom
+  V            O         S
+
+qèiqíine  páaqnˀìsaqa  ˀáayàtom
+  O         V            S
+
+qèiqíine  ˀáayàtom  páaqnˀìsaqa
+  O         S         V
+```
+Because the available word orders in pragmatically unmarked transitive clauses with full NP arguments include V-final orders, Nez Perce is coded 1.
+
+**Central Khmer** (ISO 639-3: khm, Glottolog: cent1989)
+
+Haiman (2011: 203) describes the ""standard"" word order of Central Khmer as SV(O). In unmarked transitive clauses with full nominal arguments verbs are therefore followed by objects, as in the example below.
+```
+krabej         kravi:  kba:l
+water.buffalo  shake   head
+‘The water buffalo shakes its head.’ (Haiman 2011: 203)
+```
+Central Khmer is coded 0.
+
+## Further reading
+
+Dryer, Matthew S. 1989. [Discourse-governed word order and word order typology](http://www.acsu.buffalo.edu/~dryer/DryerDiscGovernedWO.pdf). *Belgian Journal of Linguistics* 4. 69–90.
+
+Dryer, Matthew S. 2007. Word order. In Timothy Shopen (ed.), *Clause structure, language typology and syntactic description, Vol. 1* (Second edition), 61–131. Cambridge: Cambridge University Press.
+
+Dryer, Matthew S. 2013. [Order of subject and verb](http://wals.info/chapter/82). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Song, Jae Jung. 2011. Word order typology. *The Oxford handbook of linguistic typology*, 253–279. Oxford: Oxford University Press.
+
+
+## References
+
+Crook, Harold David. 1999. *The phonology and morphology of Nez Perce stress*. Los Angeles: University of California. (Doctoral dissertation.)
+
+Haiman, John. 2011. *Cambodian (Khmer)*. (London Oriental and African Language Library, 16.) Amsterdam: John Benjamins.
+
+Merlan, Francesca. 1989. *Mangarayi*. (Lingua Descriptive Studies, 4.) London: Routledge. 
+
+## Related Features
+* [GB130 What is the pragmatically unmarked order of S and V in intransitive clauses?](https://github.com/grambank/Grambank/wiki/GB130)
+* [GB131 Is a pragmatically unmarked constituent order verb-initial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB131)
+* [GB132 Is a pragmatically unmarked constituent order verb-medial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB132)
+* [GB134 Is the order of constituents the same in main and subordinate clauses?](https://github.com/grambank/Grambank/wiki/GB134)
+* [GB135 Do clausal objects usually occur in the same position as nominal objects?](https://github.com/grambank/Grambank/wiki/GB135)
+* [GB136 Is the order of core argument (i.e. S, A and P) constituents fixed?](https://github.com/grambank/Grambank/wiki/GB136)
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB133 TransVFinalOrder,,,,,0,
+GB147,Is there a morphological passive marked on the lexical verb?,"## Is there a morphological passive marked on the lexical verb?
+
+## Summary
+
+Passivization is a detransitivizing operation that takes a transitive clause (*The dog bites the man.*) and turns it into an intransitive clause by promoting the [P](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P)) argument (*the man*) to morphosyntactic [S](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P)) function. In the resulting intransitive clause, the former [A](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P)) argument (*the dog*) either vanishes or adopts an oblique function: *The man is bitten (by the dog).* ‘Mediopassives’, ‘anticausatives’ and the sort (e.g. ‘x breaks the vase’ > ‘the vase breaks’) also count as passives. This question targets [phonologically bound](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) passive markers on lexical verbs. Anything that happens with auxiliaries is irrelevant here.
+
+Sometimes a language uses a combination of an auxiliary and a special form of the verb to express passive clauses. This verb form may be called a 'participle' or 'infinitive'. If such participial or infinitival forms are morphologically marked (that is, they are not unmarked/zero-marked), they also trigger a 1 for this feature.
+
+## Procedure
+
+1. Code 1 if a source mentions a phonologically bound morpheme that marks passive clauses. 
+2. Code 1 if there is no information on phonological (in)dependence but the relevant passivizing marker (auxiliary or particle) is orthographically bound to the verb. Add a comment that your analysis is based on orthography here.
+3. Code 1 if you identify a phonologically bound passive marker in the examples/texts provided in a source. Investigate sections on verb morphology, valency change and argument structure.
+4. Code 0 if a source mentions that there is no passive.  
+5. Code 0 if a source mentions a phonologically free passive marker or other means of passivization, but none that are phonologically bound to the verb
+6. Code 0 if a grammar treats other valency changing operations in considerable depth but does not mention passive constructions.
+7. Code ? if there are examples that contain a potential passivizing construction but their analysis remains inconclusive.
+8. Code ? if there are no sources treating valency changing operations in the language or if treatment of them is very limited.
+
+## Examples
+
+**Udihe** (ISO 639-3: ude, Glottolog: udih1248) 
+
+Udihe has a morphological passive, which is formed with the suffix *-u*. Udihe is coded 1 for this feature.
+
+```
+si      min-du   gida-si-u-zeŋe-i
+you     me-DAT   spear-V-PASS-FUT-2SG
+‘You will be killed by me.’ (Nikolaeva & Tolskaya 2001: 572–582)
+```
+
+**Jamaican Creole English** (ISO 639-3: jam, Glottolog: jama1262) 
+
+Passives in Jamaican Creole English are formed with the particle *get*. Jamaican Creole English is coded 0 for this feature.
+
+```
+Op   tu   nou   dem   no     nuo    ou   di    fuud    get     kuk.
+up   to   now   3PL   NEG    know   how  DET   food    PASS    cook
+‘Even now they still don't know how the food was cooked.’ (Farquharson 2013: 86)
+```
+
+**Bongili** (ISO 639-3: bui, Glottolog: bong1284) 
+
+According to Mangulu (2008), Bongili only forms passives by means of a word order change. 
+>""Le passif est rendu ... par l'antéposition du patient avec ou sans pronominalisation redondante..."" (Mangulu 2008: 30). 
+
+Bongili is coded 0 for this feature.
+
+```
+a. Active:
+   ɓa-bom-ák-á            moto   yáná
+   3PL-kill-PST-DIST.PST  man    yesterday
+   ‘They killed a man yesterday.’ (Mangulu 2008: 30)
+
+b. Passive:
+   moto    ɓa-bom-ák-á            yáná
+   man     3PL-kill-PST-DIST.PST  yesterday
+   ‘A man was killed yesterday.’ (Mangulu 2008: 30)
+```
+
+**Kuku-Uwanh** (ISO 639-3: uwa, Glottolog: kuku1280) 
+
+For Kuku-Uwanh, authors Smith & Johnson (2000) explicitly mention that there is no passive or antipassive construction: 
+
+> ""Nganhcara lacks passive or antipassive constructions. Free word order and the optional omission of constituents allows Nganhcara to achieve the discourse functions of these formations without morphological apparatus"" (Smith & Johnson 2000: 425). 
+
+It is coded 0.
+
+## Further reading
+
+Haspelmath, Martin. 1990. The grammaticization of passive morphology. *Studies in Language*, 14(1). 25–72.
+
+Keenan, Edward L. & Matthew S. Dryer. 2007. [Passive in the world’s languages](http://linguistics.ucla.edu/people/keenan/Papers/KeenanDryerPassiveProofs.pdf). In Timothy Shopen (ed.), *Language typology and syntactic description, volume I: Clause structure* (Second Edition), 325–361. Cambridge: Cambridge University Press.
+
+Siewierska, Anna. 2013. [Passive constructions](http://wals.info/chapter/107). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Zúñiga, Fernando & Seppo Kittilä. 2019. *Grammatical voice.* (Cambridge Textbooks in Linguistics). Cambridge: Cambridge University Press.
+
+## References
+Farquharson, Joseph T. 2013. Jamaican. In Susanne Maria Michaelis, Philippe Maurer, Martin Haspelmath & Magnus Huber (eds), *The survey of pidgin and creole languages. Volume 1: English-based and Dutch-based Languages*, 81–91. Oxford: Oxford University Press.
+
+Mangulu, André Motingea. 2008. *Aspects du bongili de la Sangha-Likouala, suivis de l'esquisse du parler énga de Mampoko, Lulonga.* (Language monograph series, 4.) Tokyo: Institute for the Study of Languages and Cultures of Asia and Africa (ILCAA), Tokyo University of Foreign Studies.
+
+Nikolaeva, Irina & Maria Tolskaya. 2001. *A grammar of Udihe.* (Mouton Grammar Library, 22.) Berlin: Mouton de Gruyter.
+
+Smith, Ian & Steve Johnson. 2000. Kugu Nganhcara. In R. M. W. Dixon & Barry Blake (eds), *Handbook of Australian languages*, 357–507. Oxford: Oxford University Press.
+
+## Related Features
+
+* [GB148 Is there a morphological antipassive marked on the lexical verb?](https://github.com/grambank/Grambank/wiki/GB148)
+* [GB302 Is there a phonologically free passive marker (‘particle’ or ‘auxiliary’)?](https://github.com/grambank/Grambank/wiki/GB302)
+* [GB303 Is there a phonologically free antipassive marker (‘particle’ or ‘auxiliary’)?](https://github.com/grambank/Grambank/wiki/GB303)
+* [GB304 Can the agent be expressed overtly in a passive clause?](https://github.com/grambank/Grambank/wiki/GB304)
+* [GB400 Are all person categories neutralized in some voice, tense, aspect, mood and/or negation?](https://github.com/grambank/Grambank/wiki/GB400)
+
+## Patron
+Jakob Lesage",,JLE,GB147 PassiveBoundV,1,,,,,passive
+GB333,Is there a decimal numeral system?,"## Is there a decimal numeral system?
+
+## Summary
+
+Are any multiples of 10 starting from 30 formed with a decimal base? e.g. 30 = 3x10, 40 = 4x10, etc. Or are expressions between these decimals (30-40, 40-50 etc.) formed as 30+1, 30+2, .., 30+9 etc.? The coding should reflect the earliest attested (i.e. not merely inferred) stage so if a pre-borrowing stage is attested, this should be coded.
+
+## Procedure
+
+1. If both an earlier stage and a borrowed numeral system are attested, only code the earlier stage.
+2. If only a clearly borrowed numeral system is attested, and nothing is known about an earlier stage, code ?
+3. If in doubt whether the numeral system is borrowed or not, code it as if it were not borrowed.
+4. Code 1 if a source mentions that there is a decimal numeral system and you can verify this in the presented numerals.
+5. Code 1 if you find a decimal numeral system in the numerals presented in a grammar or a dictionary.
+6. Code 0 if a source mentions that there is no decimal numeral system and you can verify this in the presented data.
+7. Code 0 if a language has a minimal numeral system that does not contain numerals beyond 20.
+8. Code ? if the source does not contain enough data (e.g. not enough numerals) to verify whether or not there is a decimal numeral system. 
+
+## Examples
+
+**English** (ISO 639-3: eng, Glottolog: stan1293)
+
+Many Germanic languages have a suffix for multiples of 10 derived from *-tig ‘group of 10’. *-tig has a reflex *-ty* in English. English is coded 1 for this feature.
+
+```
+thirty = three-ty
+forty = four-ty
+fifty = five-ty
+...
+```
+
+English numerals in between multiples of 10 are also formed according to a decimal system.
+
+```
+thirty-one
+thirty-two
+...
+thirty-six
+...
+thirty-nine
+```
+
+**French** (ISO 639-3: fra, Glottolog: stan1290)
+
+French has a vigesimal numeral system for 80 and 90 and a decimal system for most other multiples of 10. French is coded 1 for this feature.
+
+```
+20    vingt              twenty
+30    trente             tre-ante (cf. ‘three-ty’)
+40    quarante           quatre-ante (cf. ‘four-ty’)
+50    cinquante          cinque-ante (cf. ‘five-ty’)
+60    soixante           six-ante (cf. ‘six-ty’)
+70    soixante-dix       sixty-ten
+80    quatre-vingt       four-twenties
+90    quatre-vingt-dix   four-twenties-ten
+```
+
+
+**Papapana** (ISO 639-3: ppn, Glottolog: papa1265)
+
+Papapana has a quinary system for numerals between 5 and 10 and a decimal system for forming multiples of 10 (Smith 2015: 94). Papapana is coded 1 for this feature.
+
+```
+5       pepeitaunima                    five
+6       pepeitaunima na’aria            five one
+7       pepeitaunima nuata              five two
+8       pepeitaunima tautono            five three
+9       pepeitaunima tauvasi            five four
+10      numanoa                         ten
+...
+19      numanoa pepeitaunima tauvasi    ten five four
+...
+30      tautoi manoa                    four tens
+70      pepeitaunima nuau manoa         five two tens
+```
+
+**Amkoe** (ISO 639-3: huc, Glottolog: hoaa1235)
+
+Some languages have a minimal numeral system that does not include numerals higher than a certain number. Amkoe, for example, only has numerals up to three or four, depending on the variety (Collins & Gruber 2014: 133-137). Amkoe is coded 0 for this feature.
+
+## Further reading
+
+Chan, Eugene. 2020. *[Numeral systems of the world](https://lingweb.eva.mpg.de/channumerals/)*. https://lingweb.eva.mpg.de/channumerals/.
+
+Comrie, Bernard. 2013. [Numeral bases](http://wals.info/chapter/131). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Comrie, Bernard. n.d. [*Typology of numeral systems*](https://lingweb.eva.mpg.de/channumerals/TypNumCuhk_11ho.pdf).
+
+Hammarström, Harald. 2010. Rarities in numeral systems. In Jan Wohlgemuth & Michael Cysouw (eds), *Rethinking universals: How rarities affect linguistic theory* (Empirical Approaches to Language Typology 45), 11–60. Berlin: Mouton de Gruyter.
+
+## References
+
+Collins, Chris & Jeff Gruber. 2014. *A grammar of ǂHȍã with vocabulary, recorded utterances and oral texts*. Cologne: Rüdiger Köppe.
+
+Smith, Ellen Louise. 2015. *A grammar of Papapana, with an investigation into language contact and endangerment*. Newcastle, Australia: University of Newcastle. (Doctoral dissertation.)
+
+## Related Features
+
+* [GB334 Is there synchronic evidence for any element of a quinary numeral system?](https://github.com/grambank/Grambank/wiki/GB334)
+* [GB335 Is there synchronic evidence for any element of a vigesimal numeral system?](https://github.com/grambank/Grambank/wiki/GB335)
+* [GB336 Is there a body-part tallying system?](https://github.com/grambank/Grambank/wiki/GB336)
+
+## Patron
+Jakob Lesage
+",,JLE,GB333 NUMDecimal,,,,,,
+GB335,Is there synchronic evidence for any element of a vigesimal numeral system?,"## Is there synchronic evidence for any element of a vigesimal numeral system?
+
+## Summary
+
+Are any numerals for multiples of 20 expressed using a base-20 system (e.g. 40 = 2x20; 60 = 3x20; 80 = 4x20; 120 = 6x20, etc.)? Or are numerals in between these multiples of 20 formed as 20+1, 20+2, .., 20+11, .., 20+19; 40+1, 40+2, .., 40+11, .., 40+19, etc.? Note that a source should mention numerals higher than 29 to be able to trigger a 1 for this feature.
+
+## Procedure
+
+1. If both an earlier stage and a borrowed numeral system are attested, only code the earlier stage.
+2. If only a clearly borrowed numeral system is attested, and nothing is known about an earlier stage, code ?.
+3. If in doubt whether the numeral system is borrowed or not, code it as if it were not borrowed.
+4. Code 1 if a source mentions that there is a vigesimal numeral system and you can verify this in the presented numerals.
+5. Code 1 if you find a vigesimal numeral system in the numerals presented in a grammar or a dictionary.
+6. Code 0 if a source mentions that there is no vigesimal numeral system or you can verify this in the presented data.
+7. Code 0 if a language has a minimal numeral system that does not contain numerals beyond 20.
+8. Code ? if the source does not contain enough data (e.g. not many numerals beyond 29) to verify whether or not there is a vigesimal numeral system. 
+
+## Examples
+
+**French** (ISO 639-3: fra, Glottolog: stan1290)
+
+French has a vigesimal numeral system for 80 and 90 and a decimal system for most other multiples of 10. French is coded 1 in our data.
+
+```
+20      vingt                  twenty
+30      trente                 tre-ante (cf. ‘three-ty’)
+40      quarante               quatre-ante (cf. ‘four-ty’)
+50      cinquante              cinque-ante (cf. ‘five-ty’)
+60      soixante               six-ante (cf. ‘six-ty’)
+70      soixante-dix           sixty-ten
+80      quatre-vingt           four-twenties
+90      quatre-vingt-dix       four-twenties-ten
+```
+
+**Awar** (ISO 639-3: aya, Glottolog: awar1249)
+
+Awar has a quinary counting system for numerals from 6 to 9 and a vigesimal system for multiples of twenty (Levy 2002: 159-161). The numeral for 5 is derived from the noun for 'hand’ and the numeral for 10 is the plural of 'hand’. The author does not mention how other multiples of ten are formed. Awar is coded 1 in Grambank.
+
+```
+5      parʌmbã                  hand:mark
+6      parʌmbut mbɨnʌ           hand:side one
+7      parʌmbut mbuni           hand:side two
+8      parʌmbut mbrɨbɨn         hand:side three
+9      parʌmbut pʌur            hand:side four
+10     pari                     hand:PL
+...
+20     mot yã mbɨnʌ             man good one
+40     mot yã mbuni             man good two
+60     mot yã mbrɨbɨn           man good three
+```
+
+**Amkoe** (ISO 639-3: huc, Glottolog: hoaa1235)
+
+Some languages have a minimal numeral system that does not include numerals higher than a certain number. Amkoe, for example, only has numerals up to three or four, depending on the variety (Collins & Gruber 2014: 133-137). Amkoe is coded 0 for this feature.
+
+## Further reading
+
+Chan, Eugene. 2020. *[Numeral systems of the world](https://lingweb.eva.mpg.de/channumerals/)*. https://lingweb.eva.mpg.de/channumerals/.
+
+Comrie, Bernard. 2013. [Numeral bases](http://wals.info/chapter/131). In Matthew S. Dryer & Martin Haspelmath (eds), *The world atlas of language structures online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+
+Comrie, Bernard. n.d. [*Typology of numeral systems*](https://lingweb.eva.mpg.de/channumerals/TypNumCuhk_11ho.pdf).
+
+Hammarström, Harald. 2010. Rarities in numeral systems. In Jan Wohlgemuth & Michael Cysouw (eds), *Rethinking universals: How rarities affect linguistic theory* (Empirical Approaches to Language Typology 45), 11–60. Berlin: Mouton de Gruyter.
+
+## References
+
+Collins, Chris & Jeff Gruber. 2014. *A grammar of ǂHȍã with vocabulary, recorded utterances and oral texts*. Cologne: Rüdiger Köppe.
+
+Levy, Catherine. 2002. *A tentative description of Awar phonology and morphology (Lower Ramu family, Papua-New Guinea).* Brussels: Free University of Brussels. (Doctoral dissertation.)
+
+
+## Related Features
+The numeral system features:
+
+* [GB333 Is there a decimal numeral system?](https://github.com/grambank/Grambank/wiki/GB333)
+* [GB334 Is there synchronic evidence for any element of a quinary numeral system?](https://github.com/grambank/Grambank/wiki/GB334)
+* [GB336 Is there a body-part tallying system?](https://github.com/grambank/Grambank/wiki/GB336)
+
+## Patron
+Jakob Lesage
+",,JLE,GB335 NUMVigesimal,,,,,,
+GB415,Is there a politeness distinction in 2nd person forms?,"## Is there a politeness distinction in second person forms?
+
+## Summary
+This feature asks whether there are different second person pronoun forms that are used based on the level of respect accorded by the speaker to the addressee. In some cases polite pronouns are used to indicate a level of formality or unfamiliarity between speaker and addressee. In other cases politeness distinctions are used according to very specific social relationships between speaker and addressee, such as relative age, social status, or kinship. If multiple second person pronoun forms exist in a single number category, and their use is patterned according to the level of intimacy or hierarchy of social relationship between speaker and addressee, this will suffice for a 1 code. The contrastive forms may or may not have other uses (e.g. in French the form *tu* is used only for second person singular informal, while *vous* is used for both second person singular polite and second person plural); a politeness distinction triggers a 1 for this feature regardless of whether the relevant forms have other functions/meanings.
+
+## Procedure
+1. If there exist, for any number category, multiple second person pronoun forms,
+2. And if the contrast between those pronoun forms is used to indicate respect or intimacy, or if the pronouns differ according to social relationships between the speaker and the addressee, code 1.
+3. If multiple second person pronoun forms exist for any number category but their usage does not reflect social relationships, intimacy or respect, then code 0.
+4. If there are not multiple second person pronoun forms for any number category, code 0.
+5. If there are multiple pronominal forms that are used for second person meanings that express a distinction in politeness, and these forms are also used to express other distinctions in the pronoun paradigm, this is sufficient to code 1.
+
+## Examples
+**Czech** (ISO 639-3: ces, Glottolog: czec1258)
+
+There are two series of second person pronouns in Czech. One (*ty* in nominative case) is used for informal address in only the singular, as when addressing someone you are on familiar terms with or a child. The other (*vy* in nominative case) is used for a more formal register in the singular, for example when addressing a stranger or someone more senior. *vy* is also used to express the second person plural, regardless of the level of formality (Naughton 2005: 74).
+
+```
+a. (Spoken by teacher to child)  
+   Ty       jsi         student  
+   2SG.NOM  be.2SG.PRS  student  
+   ‘You are a student.’ (Naughton 2005: 74)
+
+b. (Spoken by child to teacher)  
+   Vy       jste        učitel
+   2SG.NOM  be.2SG.PRS  teacher  
+   ‘You are a teacher.’ (Naughton 2005: 74)
+```
+
+Although the pronominal forms used for formal second person singular are identical to the second person plural forms, and no formality contrast exists in the plural, the formality contrast in the second person singular pronouns is sufficient to trigger a 1.
+
+## Further reading
+
+Brown, Penelope & Stephen C. Levinson. 1987. *Politeness*. Cambridge: Cambridge University Press.
+
+Brown, Roger & Albert Gilman. 1960. [The pronouns of power and solidarity](https://www.ehu.eus/seg/_media/gizt/5/5/brown-gilman-pronouns.pdf). In Thomas A. Sebeok (ed.), *Style in language*. 253–276. Cambridge, MA: MIT Press.
+
+## References
+
+Naughton, James. 2005. *Czech: An essential grammar*. London: London: Routledge.
+
+## Related Features
+* [GB196 Is there a masculine/feminine distinction in second person phonologically independent pronouns?](https://github.com/grambank/Grambank/wiki/GB196)
+
+## Patron
+Hannah J. Haynie
+",,HJH,GB415 PRO2PPoliteness,,,,,,politeness

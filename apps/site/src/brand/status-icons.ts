@@ -29,6 +29,7 @@ const GLYPHS = {
   flag: '<path d="M8.3 18.3V6.2M8.3 6.8h7.9c.6 0 .9.6.6 1.1l-1.5 2.4 1.5 2.4c.3.5 0 1.1-.6 1.1H8.3"/>',
   gauge: '<path d="M6 16.3a6.7 6.7 0 1 1 12 0M12 14.8l2.9-4.5"/>',
   hall: '<path d="M6.3 10.1l5-3.3a1.3 1.3 0 0 1 1.4 0l5 3.3zM8 12.5v3M12 12.5v3M16 12.5v3M6.3 17.8h11.4"/>',
+  half: '<circle cx="12" cy="12" r="5.6"/><path d="M12 6.4a5.6 5.6 0 0 1 0 11.2z" fill="currentColor"/>',
   hourglass:
     '<path d="M7.8 6.2h8.4M7.8 17.8h8.4M8.9 6.2c0 3.6 6.2 4.7 6.2 11.6M15.1 6.2c0 3.6-6.2 4.7-6.2 11.6"/>',
   lens: '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M8.9 10.9h4"/>',
@@ -160,6 +161,7 @@ const ABOUT: Record<string, Glyph> = {
   'approval-withdrawn': 'pillOff',
   'approved-and-confirmed': 'pillCheck',
   'approved-early': 'pill',
+  'partly-settled': 'half',
   'a-disagreement': 'differ',
   'a-prize': 'prize',
   'an-explanation': 'book',

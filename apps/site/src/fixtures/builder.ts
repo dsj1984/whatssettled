@@ -19,11 +19,13 @@ import {
   type Source,
   type Statement,
   type StatementFact,
+  type StatementTopicInput,
   sha256Hex,
   shortHash,
   slugify,
   sourceRecordId,
   sourceRecordVersionId,
+  statementTopic,
   type Tier,
 } from '@whatssettled/core';
 
@@ -97,6 +99,8 @@ interface StatementInput {
   /** A finding has words and nothing formal. Null when we may not copy them. */
   finding?: string | null;
   facts?: StatementFact[];
+  /** For a page about a whole topic. */
+  topic?: StatementTopicInput;
 }
 
 /** Writes valid rows for every table from short descriptions. */
@@ -217,7 +221,12 @@ export class DatasetBuilder {
       body: s.finding ?? s.lean?.body ?? null,
       norm_hash: sha256Hex(s.finding ?? s.lean?.body ?? s.id),
       lean_name: s.lean?.name ?? null,
-      context_json: s.lean ? { url: s.lean.file } : s.facts ? { facts: s.facts } : {},
+      context_json: s.lean
+        ? { url: s.lean.file }
+        : {
+            ...(s.facts ? { facts: s.facts } : {}),
+            ...(s.topic ? { topic: statementTopic.parse(s.topic) } : {}),
+          },
       translates_id: null,
       source_record_version_id: null,
       license_spdx: s.lean ? 'Apache-2.0' : null,

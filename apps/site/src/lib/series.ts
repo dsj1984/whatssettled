@@ -75,6 +75,9 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'exact-numbers': 'exact-numbers',
   'chemical-accidents': 'accidents',
   'solid-reactions': 'solid-reactions',
+  grambank: 'grammar-questions',
+  'mathlib-topics': 'proof-topics',
+  'marine-families': 'marine-families',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */
