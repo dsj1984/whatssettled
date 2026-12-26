@@ -1136,7 +1136,7 @@ body[data-area="all"] {
   .band .evidence {
     margin-top: 0.75rem;
   }
-  .band.full .ask {
+  .band.full :is(.ask, .evidence) {
     max-width: none;
   }
   /* One quiet line under the words, with the date of the last check at its end. */
@@ -1615,7 +1615,7 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 68rem) * 0.18, 3rem);
+      --air: clamp(0rem, (100vh - 66rem) * 0.18, 3.5rem);
     }
   }
   .hero {
@@ -1808,9 +1808,6 @@ body[data-area="all"] {
     text-align: center;
     text-wrap: balance;
     color: var(--ink-2);
-  }
-  .areas-note + .areas-note {
-    margin-top: 0.375rem;
   }
   /* home: the latest changes, one line each where there is room */
   .news-title {
