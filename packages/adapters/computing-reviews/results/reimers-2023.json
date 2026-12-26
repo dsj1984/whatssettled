@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.ijforecast.2022.11.003",
+  "published": "2023-01-10",
+  "title": "Bars, lines and points: The effect of graph format on judgmental forecasting",
+  "authors": "Reimers and Harvey (2023)",
+  "results": {
+    "bars": {
+      "title": "Does the type of chart change how people continue a trend?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "confirmed",
+      "word": "format significantly influences",
+      "finding": "These findings suggest that format significantly influences judgmental time series forecasts."
+    }
+  }
+}

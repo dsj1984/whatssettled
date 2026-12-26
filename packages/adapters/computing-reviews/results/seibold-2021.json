@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0251194",
+  "published": "2021-06-21",
+  "title": "A computational reproducibility study of PLOS ONE articles featuring longitudinal data analyses",
+  "authors": "Seibold et al. (2021)",
+  "results": {
+    "longitudinal": {
+      "title": "Is it easy to recompute the results of papers that share only their data?",
+      "topic": "Computing in science",
+      "subfield": "own:computational-science",
+      "result": "not_replicated",
+      "word": "Replication was difficult in most cases",
+      "finding": "Replication was difficult in most cases and required reverse engineering of results or contacting the authors."
+    }
+  }
+}

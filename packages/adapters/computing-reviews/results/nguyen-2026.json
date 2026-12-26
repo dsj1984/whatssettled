@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2603.07668",
+  "published": "2026-03-08",
+  "title": "The Effect of Code Obfuscation on Human Program Comprehension",
+  "authors": "Nguyen et al. (2026)",
+  "results": {
+    "obfuscation": {
+      "title": "Does scrambled code take people longer to understand?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "confirmed",
+      "word": "generally increases the time required",
+      "finding": "Our results show that obfuscation generally increases the time required to reason about code and tends to reduce prediction accuracy."
+    }
+  }
+}

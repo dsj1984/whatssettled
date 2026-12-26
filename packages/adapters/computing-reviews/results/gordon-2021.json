@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0248780",
+  "published": "2021-04-14",
+  "title": "Predicting replicability—Analysis of survey and prediction market data from large-scale forecasting projects",
+  "authors": "Gordon et al. (2021)",
+  "results": {
+    "replication-markets": {
+      "title": "Can scientists’ bets tell which findings will hold up?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "confirmed",
+      "word": "73% accuracy",
+      "finding": "Our results show prediction markets can determine the outcomes of direct replications with 73% accuracy (n = 103).",
+      "studies": 103
+    }
+  }
+}

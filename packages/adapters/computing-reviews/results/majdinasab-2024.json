@@ -1,0 +1,16 @@
+{
+  "doi": "10.1109/saner60148.2024.00051",
+  "published": "2024-03-12",
+  "title": "Assessing the Security of GitHub Copilot's Generated Code - A Targeted Replication Study",
+  "authors": "Majdinasab et al. (2024)",
+  "results": {
+    "copilot": {
+      "title": "Does an AI assistant still suggest code with security holes?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "confirmed",
+      "word": "still suggests insecure code",
+      "finding": "Nonetheless, it remains evident that the model still suggests insecure code."
+    }
+  }
+}

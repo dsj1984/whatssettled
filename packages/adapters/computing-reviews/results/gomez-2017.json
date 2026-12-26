@@ -1,0 +1,16 @@
+{
+  "doi": "10.5277/e-inf170104",
+  "published": "2017-01-01",
+  "title": "Efficiency of Software Testing Techniques: A~Controlled Experiment Replication and Network Meta-analysis",
+  "authors": "Gómez et al. (2017)",
+  "results": {
+    "techniques": {
+      "title": "Is one way of testing software more efficient than the others?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "not_replicated",
+      "word": "No significant differences",
+      "finding": "No significant differences in the efficiency of the techniques were observed."
+    }
+  }
+}

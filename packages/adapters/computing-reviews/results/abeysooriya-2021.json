@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pcbi.1008984",
+  "published": "2021-07-30",
+  "title": "Gene name errors: Lessons not learned",
+  "authors": "Abeysooriya et al. (2021)",
+  "results": {
+    "genes-later": {
+      "title": "Did errors in published gene lists go away after the first warnings?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "not_replicated",
+      "word": "significantly higher than previously estimated",
+      "finding": "An improved scanning software we developed identified gene name errors in 30.9% (3,436/11,117) of articles with supplementary Excel gene lists; a figure significantly higher than previously estimated."
+    }
+  }
+}

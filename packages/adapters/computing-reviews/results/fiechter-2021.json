@@ -1,0 +1,24 @@
+{
+  "doi": "10.1186/s41235-021-00273-6",
+  "published": "2021-02-05",
+  "title": "How the wisdom of crowds, and of the crowd within, are affected by expertise",
+  "authors": "Fiechter and Kornell (2021)",
+  "results": {
+    "crowd": {
+      "title": "Is the average guess of many people better than a single guess?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "confirmed",
+      "word": "even more accurate",
+      "finding": "Single responses alone were less accurate than responses aggregated across a single participant (showing inner-crowd wisdom) and responses aggregated across different participants were even more accurate (showing outer-crowd wisdom)."
+    },
+    "expert": {
+      "title": "Do experts gain from averaging several guesses of their own?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "not_replicated",
+      "word": "no inner-crowd wisdom effect",
+      "finding": "There was no inner-crowd wisdom effect, however; with high accuracy came highly restricted variance, and aggregating insufficiently varying responses is not beneficial."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/978-3-030-49392-9_15",
+  "published": "2020-05-28",
+  "title": "Results from a Replicated Experiment on the Affective Reactions of Novice Developers When Applying Test-Driven Development",
+  "authors": "Romano et al. (2020)",
+  "results": {
+    "tdd-feelings": {
+      "title": "Do new programmers dislike writing the tests before the code?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "not_replicated",
+      "word": "do not show any difference",
+      "finding": "The results of the replicated experiment do not show any difference in the affective reactions of novice developers."
+    }
+  }
+}

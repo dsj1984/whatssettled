@@ -842,6 +842,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/long-bets:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/lost-films:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1307,6 +1316,15 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/rust-verification:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/salesman-tours:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1486,6 +1504,15 @@ importers:
       '@whatssettled/core':
         specifier: workspace:*
         version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/verified-programs:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
       zod:
         specifier: 4.6.7
         version: 4.6.7

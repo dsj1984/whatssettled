@@ -1,0 +1,16 @@
+{
+  "doi": "10.1109/tse.2021.3061527",
+  "published": "2021-02-23",
+  "title": "Engineering Impacts of Anonymous Author Code Review: A Field Experiment",
+  "authors": "Murphy-Hill et al. (2021)",
+  "results": {
+    "anonymous": {
+      "title": "Can reviewers guess who wrote a piece of code when the name is hidden?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "confirmed",
+      "word": "can frequently guess",
+      "finding": "Our results suggest that during anonymous author code review, reviewers can frequently guess authors’ identities; that focus is reduced on reviewer-author power dynamics; and that the practice poses a barrier to offline, high-bandwidth conversations."
+    }
+  }
+}

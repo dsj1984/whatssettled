@@ -1,0 +1,16 @@
+{
+  "doi": "10.1017/s1930297500007105",
+  "published": "2018-03-01",
+  "title": "Comparative evaluation of the forecast accuracy of analysis reports and a prediction market",
+  "authors": "Stastny and Lehner (2018)",
+  "results": {
+    "analysts": {
+      "title": "Does a prediction market forecast events better than written analysis reports?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "confirmed",
+      "word": "more accurate than the analysis reports",
+      "finding": "First, the primary result is that the prediction market forecasts were more accurate than the analysis reports."
+    }
+  }
+}

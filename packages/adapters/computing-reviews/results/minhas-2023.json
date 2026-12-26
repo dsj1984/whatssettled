@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11219-023-09650-4",
+  "published": "2023-10-16",
+  "title": "Lessons learned from replicating a study on information-retrieval-based test case prioritization",
+  "authors": "Minhas et al. (2023)",
+  "results": {
+    "prioritization": {
+      "title": "Can a search engine’s method choose which software tests to run first?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "mixed",
+      "word": "partially replicable",
+      "finding": "We conclude that the study by Kwon et al. is partially replicable for small software programs and could be automated to facilitate software practitioners, given the availability of required information."
+    }
+  }
+}

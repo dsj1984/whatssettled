@@ -1,0 +1,26 @@
+{
+  "doi": "10.1590/1806-9649-2022v29e9021",
+  "published": "2022-01-01",
+  "title": "Relationship between Just in Time, Lean Manufacturing, and Performance Practices: a meta-analysis",
+  "authors": "Lara et al. (2022)",
+  "results": {
+    "jit": {
+      "title": "Does making goods just in time improve a company’s operations?",
+      "topic": "Managing supply chains",
+      "subfield": "1803",
+      "result": "confirmed",
+      "word": "positive, significant, medium effect",
+      "finding": "Among the main findings, JIT practices and the company's operational performance present a positive, significant, medium effect.",
+      "studies": 28
+    },
+    "jit-overall": {
+      "title": "Does making goods just in time improve the results of the whole company?",
+      "topic": "Managing supply chains",
+      "subfield": "1803",
+      "result": "not_replicated",
+      "word": "No direct relationship",
+      "finding": "No direct relationship was found between the JIT variables and organisational performance (financial, operational, and environmental), based on the TBL.",
+      "studies": 28
+    }
+  }
+}

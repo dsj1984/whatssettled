@@ -1,0 +1,16 @@
+{
+  "doi": "10.1145/3544902.3546241",
+  "published": "2022-09-19",
+  "title": "To What Extent Cognitive-Driven Development Improves Code Readability?",
+  "authors": "Barbosa et al. (2022)",
+  "results": {
+    "cognitive": {
+      "title": "Does limiting the mental load of each piece of code make it more readable?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "mixed",
+      "word": "conflicting results",
+      "finding": "We observed some conflicting results."
+    }
+  }
+}

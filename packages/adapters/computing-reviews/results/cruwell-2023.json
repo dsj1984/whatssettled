@@ -1,0 +1,17 @@
+{
+  "doi": "10.1177/09567976221140828",
+  "published": "2023-02-02",
+  "title": "What’s in a Badge? A Computational Reproducibility Investigation of the Open Data Badge Policy in One Issue of Psychological Science",
+  "authors": "Crüwell et al. (2023)",
+  "results": {
+    "badge": {
+      "title": "Does a badge for open data mean that others can recompute the results?",
+      "topic": "Computing in science",
+      "subfield": "own:computational-science",
+      "result": "not_replicated",
+      "word": "only one article was rated to be exactly reproducible",
+      "finding": "We found that all 14 articles provided at least some data and six provided analysis code, but only one article was rated to be exactly reproducible, and three were rated as essentially reproducible with minor deviations.",
+      "studies": 14
+    }
+  }
+}

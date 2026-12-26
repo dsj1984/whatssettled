@@ -1,0 +1,17 @@
+{
+  "doi": "10.1145/3705328.3748157",
+  "published": "2025-09-07",
+  "title": "“We Share Our Code Online”: Why This Is Not Enough to Ensure Reproducibility and Progress in Recommender Systems Research",
+  "authors": "Shehzad et al. (2025)",
+  "results": {
+    "code": {
+      "title": "Can others repeat the experiments of papers on recommendation systems?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "not_replicated",
+      "word": "not reached the required level of reproducibility",
+      "finding": "Overall, we conclude that the research community has not reached the required level of reproducibility yet.",
+      "studies": 65
+    }
+  }
+}

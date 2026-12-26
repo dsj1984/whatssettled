@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s13643-016-0215-7",
+  "published": "2016-03-01",
+  "title": "Comparing the coverage, recall, and precision of searches for 120 systematic reviews in Embase, MEDLINE, and Google Scholar: a prospective study",
+  "authors": "Bramer et al. (2016)",
+  "results": {
+    "scholar-alone": {
+      "title": "Is Google Scholar enough to find all studies for a systematic review?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "not_replicated",
+      "word": "not sufficiently to be used alone",
+      "finding": "If GS would enable the browsing of records beyond the first 1000, its recall would increase but not sufficiently to be used alone in SR searching.",
+      "studies": 120
+    }
+  }
+}
