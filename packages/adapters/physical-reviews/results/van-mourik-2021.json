@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.scitotenv.2021.145071",
+  "published": "2021-02-04",
+  "title": "Results of WEPAL-QUASIMEME/NORMANs first global interlaboratory study on microplastics reveal urgent need for harmonization",
+  "authors": "van Mourik et al. (2021)",
+  "results": {
+    "kind": {
+      "title": "Can laboratories tell which plastic a microplastic is made of?",
+      "topic": "Microplastics",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "correctly identified the type of polymer",
+      "finding": "The majority of the labs (53-100%) correctly identified the type of polymer in all samples but one."
+    },
+    "number": {
+      "title": "Do laboratories agree on how many microplastics a sample holds?",
+      "topic": "Microplastics",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "varied considerably between laboratories",
+      "finding": "The analysis of the number of the particles in the soda tablets varied considerably between laboratories (29-91%)."
+    }
+  }
+}

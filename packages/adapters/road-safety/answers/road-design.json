@@ -1,0 +1,1261 @@
+{
+  "by": {
+    "id": "us-fhwa",
+    "name": "US Federal Highway Administration"
+  },
+  "list": "Crash Modification Factors Clearinghouse",
+  "url": "https://cmfclearinghouse.fhwa.dot.gov/",
+  "topic": "Road design",
+  "decided": null,
+  "subfield": "own:road-safety",
+  "answers": {
+    "raised-median": {
+      "title": "Does a raised strip in the middle of a road reduce crashes?",
+      "verdict": "found",
+      "word": "0.714",
+      "entry": "Install raised median",
+      "decided": "2017",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=487",
+      "details": {
+        "Good estimates": "3 estimates from 2 studies: 3 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.29 to 0.742 times as many as expected without it"
+      }
+    },
+    "u-turn-distance": {
+      "title": "Does it help to put U-turns farther from driveways?",
+      "verdict": "likely",
+      "word": "0.955",
+      "entry": "Increase separation distance",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=132",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 2 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.955 to 0.967 times as many as expected without it"
+      }
+    },
+    "driveway-corner": {
+      "title": "Do driveways just after an intersection lead to more crashes?",
+      "verdict": "likely",
+      "word": "1.68",
+      "entry": "Presence of driveway on an intersection receiving corner",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=543",
+      "details": {
+        "Good estimates": "5 estimates from 1 study: 0 with clearly fewer crashes, 4 with clearly more, 1 unclear",
+        "Crashes after the change": "1.29 to 1.76 times as many as expected without it"
+      }
+    },
+    "no-toll-stops": {
+      "title": "Does it reduce crashes to collect tolls without making cars stop?",
+      "verdict": "found",
+      "word": "0.53",
+      "entry": "Convert toll plazas to open road or all-electric tolling",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=433",
+      "details": {
+        "Good estimates": "5 estimates from 2 studies: 5 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.24 to 0.76 times as many as expected without it"
+      }
+    },
+    "hard-shoulder-running": {
+      "title": "Does opening the shoulder to traffic at busy times, with managed lanes, reduce crashes?",
+      "verdict": "likely",
+      "word": "0.753",
+      "entry": "Implement active traffic management strategies with hard shoulder running",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=571",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.753 times as many as expected without it"
+      }
+    },
+    "section-control": {
+      "title": "Do cameras that measure the average speed over a stretch of road reduce crashes?",
+      "verdict": "found",
+      "word": "0.715",
+      "entry": "Install automated section speed enforcement system",
+      "decided": "2012",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=431",
+      "details": {
+        "Good estimates": "22 estimates from 2 studies: 19 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.44 to 0.913 times as many as expected without it"
+      }
+    },
+    "ramp-meters": {
+      "title": "Do traffic lights on the ramps of a freeway reduce crashes?",
+      "verdict": "likely",
+      "word": "0.86",
+      "entry": "Install ramp meter",
+      "decided": "2021",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=640",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.86 times as many as expected without it"
+      }
+    },
+    "red-light-cameras": {
+      "title": "Do red light cameras reduce crashes?",
+      "verdict": "found",
+      "word": "0.789",
+      "entry": "Install red-light cameras",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=449",
+      "details": {
+        "Good estimates": "9 estimates from 3 studies: 8 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "0.518 to 1.014 times as many as expected without it"
+      }
+    },
+    "red-light-indicators": {
+      "title": "Do small lights that show police who runs a red light reduce crashes?",
+      "verdict": "likely",
+      "word": "0.888",
+      "entry": "Install red-light indicator lights",
+      "decided": "2017",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=483",
+      "details": {
+        "Good estimates": "22 estimates from 1 study: 16 with clearly fewer crashes, 0 with clearly more, 6 unclear",
+        "Crashes after the change": "0.676 to 1.024 times as many as expected without it"
+      }
+    },
+    "variable-limits": {
+      "title": "Do speed limits that change with traffic and weather reduce crashes?",
+      "verdict": "found",
+      "word": "0.904",
+      "entry": "Install variable speed limit",
+      "decided": "2024",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=705",
+      "details": {
+        "Good estimates": "7 estimates from 2 studies: 6 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "0.684 to 0.935 times as many as expected without it"
+      }
+    },
+    "flatter-curves": {
+      "title": "Does making a sharp curve gentler reduce crashes?",
+      "verdict": "likely",
+      "word": "0.259",
+      "entry": "Flatten horizontal curve",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=534",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 2 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.259 to 0.315 times as many as expected without it"
+      }
+    },
+    "sharper-curves": {
+      "title": "Do sharper curves on freeways lead to more crashes?",
+      "verdict": "likely",
+      "word": "2.99",
+      "entry": "Increase degree of curve on freeways",
+      "decided": "2010",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=161",
+      "details": {
+        "Good estimates": "3 estimates from 1 study: 0 with clearly fewer crashes, 2 with clearly more, 1 unclear",
+        "Crashes after the change": "1.73 to 5.18 times as many as expected without it"
+      }
+    },
+    "bike-lanes": {
+      "title": "Do bicycle lanes reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.571",
+      "entry": "Install bicycle lanes",
+      "decided": "2023",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=686",
+      "details": {
+        "Good estimates": "6 estimates from 2 studies: 5 with clearly fewer crashes, 1 with clearly more, 0 unclear",
+        "Crashes after the change": "0.435 to 0.734 times as many as expected without it"
+      }
+    },
+    "separated-bike-lanes": {
+      "title": "Do bicycle lanes that are separated from cars reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.456",
+      "entry": "Install separated bicycle lane",
+      "decided": "2023",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=686",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 2 with clearly fewer crashes, 2 with clearly more, -2 unclear",
+        "Crashes after the change": "0.456 to 0.552 times as many as expected without it"
+      }
+    },
+    "edge-lines": {
+      "title": "Do painted lines at the edge of a road reduce crashes?",
+      "verdict": "likely",
+      "word": "0.848",
+      "entry": "Install edgelines",
+      "decided": "2013",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=583",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.848 times as many as expected without it"
+      }
+    },
+    "curve-markings": {
+      "title": "Do curve warnings painted on the road reduce crashes?",
+      "verdict": "found",
+      "word": "0.693",
+      "entry": "Install in-lane curve warning pavement markings",
+      "decided": "2020",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=564",
+      "details": {
+        "Good estimates": "8 estimates from 3 studies: 5 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.616 to 0.771 times as many as expected without it"
+      }
+    },
+    "reflective-markers": {
+      "title": "Do reflective markers set into the road reduce crashes?",
+      "verdict": "likely",
+      "word": "0.72",
+      "entry": "Install inlaid pavement marker (IPM)",
+      "decided": "2023",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=683",
+      "details": {
+        "Good estimates": "5 estimates from 1 study: 5 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.72 to 0.82 times as many as expected without it"
+      }
+    },
+    "wider-lines": {
+      "title": "Do wider painted lines reduce crashes?",
+      "verdict": "found",
+      "word": "0.825",
+      "entry": "Install wider longitudinal pavement markings",
+      "decided": "2020",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=308",
+      "details": {
+        "Good estimates": "7 estimates from 3 studies: 7 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.635 to 0.889 times as many as expected without it"
+      }
+    },
+    "stop-ahead": {
+      "title": "Does “Stop Ahead” painted on the road reduce crashes?",
+      "verdict": "found",
+      "word": "0.44",
+      "entry": "Provide \"Stop Ahead\" pavement markings",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=20",
+      "details": {
+        "Good estimates": "11 estimates from 2 studies: 7 with clearly fewer crashes, 0 with clearly more, 4 unclear",
+        "Crashes after the change": "0.23 to 0.78 times as many as expected without it"
+      }
+    },
+    "wet-markings": {
+      "title": "Do road markings that reflect in the rain reduce crashes?",
+      "verdict": "likely",
+      "word": "0.887",
+      "entry": "Upgrade existing markings to wet-reflective pavement markings",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=450",
+      "details": {
+        "Good estimates": "10 estimates from 1 study: 6 with clearly fewer crashes, 0 with clearly more, 4 unclear",
+        "Crashes after the change": "0.595 to 1.053 times as many as expected without it"
+      }
+    },
+    "textured-markings": {
+      "title": "Do raised, textured road markings reduce crashes?",
+      "verdict": "open",
+      "word": "0.968",
+      "entry": "Install profiled thermoplastic pavement markings",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=542",
+      "details": {
+        "Good estimates": "6 estimates from 1 study: 0 with clearly fewer crashes, 0 with clearly more, 6 unclear",
+        "Crashes after the change": "0.898 to 1.012 times as many as expected without it"
+      }
+    },
+    "delineator-posts": {
+      "title": "Do reflective posts beside a road reduce crashes?",
+      "verdict": "open",
+      "word": "1.19",
+      "entry": "Install post-mounted delineators",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=423",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 0 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "1.19 times as many as expected without it"
+      }
+    },
+    "brighter-lights": {
+      "title": "Does better street lighting reduce crashes?",
+      "verdict": "found",
+      "word": "0.679",
+      "entry": "Improve street lighting illuminance and uniformity",
+      "decided": "2024",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=639",
+      "details": {
+        "Good estimates": "4 estimates from 2 studies: 3 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "0.581 to 0.82 times as many as expected without it"
+      }
+    },
+    "road-lights": {
+      "title": "Does it reduce crashes to light a dark road?",
+      "verdict": "found",
+      "word": "0.74",
+      "entry": "Install lighting",
+      "decided": "2021",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=433",
+      "details": {
+        "Good estimates": "7 estimates from 2 studies: 7 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.63 to 0.792 times as many as expected without it"
+      }
+    },
+    "diamond-interchange": {
+      "title": "Does replacing a crossing with a diamond interchange reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.777",
+      "entry": "Convert at-grade intersections to diamond interchanges",
+      "decided": "2024",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=701",
+      "details": {
+        "Good estimates": "22 estimates from 1 study: 9 with clearly fewer crashes, 8 with clearly more, 5 unclear",
+        "Crashes after the change": "0.313 to 5.055 times as many as expected without it"
+      }
+    },
+    "diverging-diamond": {
+      "title": "Do interchanges where traffic crosses to the other side reduce crashes?",
+      "verdict": "open",
+      "word": "0.858",
+      "entry": "Convert diamond interchange to diverging diamond interchange (DDI)",
+      "decided": "2021",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=623",
+      "details": {
+        "Good estimates": "3 estimates from 1 study: 0 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.558 to 0.92 times as many as expected without it"
+      }
+    },
+    "right-turn-view": {
+      "title": "Does it reduce crashes to give drivers who turn right a better view?",
+      "verdict": "found",
+      "word": "0.558",
+      "entry": "Change right-turn lane geometry to increase line of sight",
+      "decided": "2016",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=466",
+      "details": {
+        "Good estimates": "4 estimates from 2 studies: 4 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.41 to 0.564 times as many as expected without it"
+      }
+    },
+    "roundabout-stop": {
+      "title": "Does replacing stop signs with a roundabout reduce crashes?",
+      "verdict": "found",
+      "word": "0.42",
+      "entry": "Conversion of stop-controlled intersection to roundabout",
+      "decided": "2011",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=46",
+      "details": {
+        "Good estimates": "10 estimates from 2 studies: 7 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.12 to 1.117 times as many as expected without it"
+      }
+    },
+    "roundabout-signal": {
+      "title": "Does replacing traffic lights with a roundabout reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.58",
+      "entry": "Convert signalized intersection to modern roundabout",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=286",
+      "details": {
+        "Good estimates": "24 estimates from 6 studies: 21 with clearly fewer crashes, 3 with clearly more, 0 unclear",
+        "Crashes after the change": "0.259 to 3.333 times as many as expected without it"
+      }
+    },
+    "roundabout-fast": {
+      "title": "Do roundabouts on fast roads reduce crashes?",
+      "verdict": "likely",
+      "word": "0.21",
+      "entry": "Conversion of intersection into high-speed roundabout",
+      "decided": "2020",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=605",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 2 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.21 to 0.59 times as many as expected without it"
+      }
+    },
+    "mini-roundabout": {
+      "title": "Does replacing stop signs with a mini roundabout reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.8",
+      "entry": "Conversion of stop-controlled intersection to mini roundabout",
+      "decided": "2023",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=664",
+      "details": {
+        "Good estimates": "5 estimates from 2 studies: 3 with clearly fewer crashes, 2 with clearly more, 0 unclear",
+        "Crashes after the change": "0.5977 to 3.83 times as many as expected without it"
+      }
+    },
+    "continuous-flow": {
+      "title": "Do intersections that move left turns ahead of the crossing reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.716",
+      "entry": "Convert a conventional signalized intersection to a continuous flow intersection (CFI)",
+      "decided": "2022",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=689",
+      "details": {
+        "Good estimates": "29 estimates from 1 study: 22 with clearly fewer crashes, 5 with clearly more, 2 unclear",
+        "Crashes after the change": "0.572 to 1.436 times as many as expected without it"
+      }
+    },
+    "median-u-turn": {
+      "title": "Does replacing left turns with U-turns farther on reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.7029",
+      "entry": "Convert intersection to median U-turn (MUT) intersection",
+      "decided": "2020",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=629",
+      "details": {
+        "Good estimates": "12 estimates from 3 studies: 3 with clearly fewer crashes, 1 with clearly more, 8 unclear",
+        "Crashes after the change": "0.42 to 1.132 times as many as expected without it"
+      }
+    },
+    "texas-u-turn": {
+      "title": "Do U-turn lanes under a freeway bridge reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.913",
+      "entry": "Install Texas U-turn (Texas Turnaround)",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=638",
+      "details": {
+        "Good estimates": "8 estimates from 1 study: 6 with clearly fewer crashes, 2 with clearly more, 0 unclear",
+        "Crashes after the change": "0.736 to 2.014 times as many as expected without it"
+      }
+    },
+    "double-left-turns": {
+      "title": "Do two left turn lanes side by side reduce crashes?",
+      "verdict": "likely",
+      "word": "0.844",
+      "entry": "Install dual left turn lanes (DLTLs)",
+      "decided": "2024",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=708",
+      "details": {
+        "Good estimates": "7 estimates from 1 study: 5 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.646 to 0.959 times as many as expected without it"
+      }
+    },
+    "left-turn-lanes": {
+      "title": "Does a lane for left turns reduce crashes at intersections?",
+      "verdict": "found",
+      "word": "0.71",
+      "entry": "Provide a left-turn lane",
+      "decided": "2014",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=24",
+      "details": {
+        "Good estimates": "23 estimates from 2 studies: 21 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.42 to 0.91 times as many as expected without it"
+      }
+    },
+    "right-turn-lanes": {
+      "title": "Does a lane for right turns reduce crashes at intersections?",
+      "verdict": "likely",
+      "word": "0.86",
+      "entry": "Provide a right-turn lane",
+      "decided": "2002",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=24",
+      "details": {
+        "Good estimates": "6 estimates from 1 study: 6 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.74 to 0.96 times as many as expected without it"
+      }
+    },
+    "painted-left-turn": {
+      "title": "Does paint that guides left turns reduce crashes?",
+      "verdict": "open",
+      "word": "0.67",
+      "entry": "Introduce painted left-turn channelization",
+      "decided": "2007",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=33",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 0 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "0.67 times as many as expected without it"
+      }
+    },
+    "signal-borders": {
+      "title": "Do yellow reflective borders on traffic lights reduce crashes?",
+      "verdict": "likely",
+      "word": "0.85",
+      "entry": "Add 3-inch yellow retroreflective sheeting to signal backplates",
+      "decided": "2005",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=85",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.85 times as many as expected without it"
+      }
+    },
+    "yellow-arrow": {
+      "title": "Does a flashing yellow arrow for left turns reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.73",
+      "entry": "Change left turn phasing to flashing yellow arrow (FYA)",
+      "decided": "2023",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=679",
+      "details": {
+        "Good estimates": "12 estimates from 4 studies: 2 with clearly fewer crashes, 2 with clearly more, 8 unclear",
+        "Crashes after the change": "0.58 to 1.509 times as many as expected without it"
+      }
+    },
+    "protected-left": {
+      "title": "Does it reduce crashes to give left turns their own green arrow as well?",
+      "verdict": "mixed",
+      "word": "0.995",
+      "entry": "Change left turn phasing from permissive to protected-permissive",
+      "decided": "2012",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=290",
+      "details": {
+        "Good estimates": "13 estimates from 3 studies: 1 with clearly fewer crashes, 2 with clearly more, 10 unclear",
+        "Crashes after the change": "0.878 to 1.085 times as many as expected without it"
+      }
+    },
+    "only-green-arrow": {
+      "title": "Does it reduce crashes to allow left turns on a green arrow only?",
+      "verdict": "open",
+      "word": "0.975",
+      "entry": "Change left turn phasing to protected only",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=140",
+      "details": {
+        "Good estimates": "3 estimates from 2 studies: 0 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.58 to 1.02 times as many as expected without it"
+      }
+    },
+    "all-way-stop": {
+      "title": "Does it reduce crashes when all roads have a stop sign, and not only the smaller one?",
+      "verdict": "likely",
+      "word": "0.3",
+      "entry": "Convert minor-road stop control to all-way stop control",
+      "decided": "1986",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=38",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.3 times as many as expected without it"
+      }
+    },
+    "two-way-stop": {
+      "title": "Do stop signs reduce crashes where there were no signs?",
+      "verdict": "likely",
+      "word": "0.489",
+      "entry": "Install two-way stop controlled intersections at uncontrolled intersections",
+      "decided": "2010",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=173",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.489 times as many as expected without it"
+      }
+    },
+    "stop-sign-upgrades": {
+      "title": "Do low cost signs and markings reduce crashes at stop signs?",
+      "verdict": "mixed",
+      "word": "0.854",
+      "entry": "Implement systemic signing and marking improvements at stop-controlled intersections",
+      "decided": "2017",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=492",
+      "details": {
+        "Good estimates": "17 estimates from 1 study: 13 with clearly fewer crashes, 2 with clearly more, 2 unclear",
+        "Crashes after the change": "0.734 to 1.095 times as many as expected without it"
+      }
+    },
+    "signal-upgrades": {
+      "title": "Do low cost signs and better visibility reduce crashes at traffic lights?",
+      "verdict": "likely",
+      "word": "0.86",
+      "entry": "Implement systemic signing and visibility improvements at signalized intersections",
+      "decided": "2017",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=492",
+      "details": {
+        "Good estimates": "11 estimates from 1 study: 8 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.732 to 0.955 times as many as expected without it"
+      }
+    },
+    "longer-red": {
+      "title": "Does it reduce crashes when all lights stay red for a moment longer?",
+      "verdict": "likely",
+      "word": "0.798",
+      "entry": "Increase all red clearance interval",
+      "decided": "2011",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=290",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.798 times as many as expected without it"
+      }
+    },
+    "longer-yellow": {
+      "title": "Does a longer change from green to red reduce crashes?",
+      "verdict": "likely",
+      "word": "0.662",
+      "entry": "Increase total change interval",
+      "decided": "2011",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=290",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 2 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.662 to 0.728 times as many as expected without it"
+      }
+    },
+    "shiny-stop-signs": {
+      "title": "Do more reflective stop signs reduce crashes?",
+      "verdict": "likely",
+      "word": "0.946",
+      "entry": "Increase retroreflectivity of stop signs",
+      "decided": "2007",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=388",
+      "details": {
+        "Good estimates": "25 estimates from 1 study: 6 with clearly fewer crashes, 0 with clearly more, 19 unclear",
+        "Crashes after the change": "0.737 to 1.116 times as many as expected without it"
+      }
+    },
+    "traffic-lights": {
+      "title": "Do new traffic lights reduce crashes?",
+      "verdict": "found",
+      "word": "0.61",
+      "entry": "Install a traffic signal",
+      "decided": "2016",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=433",
+      "details": {
+        "Good estimates": "17 estimates from 5 studies: 15 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.465 to 0.86 times as many as expected without it"
+      }
+    },
+    "adaptive-signals": {
+      "title": "Do traffic lights that adapt to traffic reduce crashes?",
+      "verdict": "mixed",
+      "word": "1.069",
+      "entry": "Install adaptive traffic signal control",
+      "decided": "2024",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=711",
+      "details": {
+        "Good estimates": "21 estimates from 4 studies: 9 with clearly fewer crashes, 10 with clearly more, 2 unclear",
+        "Crashes after the change": "0.817 to 1.155 times as many as expected without it"
+      }
+    },
+    "signal-warnings": {
+      "title": "Do flashing signs that warn of a red light ahead reduce crashes?",
+      "verdict": "likely",
+      "word": "0.814",
+      "entry": "Install dynamic signal warning flashers",
+      "decided": "2011",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=290",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 2 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.814 to 0.82 times as many as expected without it"
+      }
+    },
+    "bigger-signals": {
+      "title": "Do larger or more visible traffic lights reduce crashes?",
+      "verdict": "open",
+      "word": "0.94",
+      "entry": "Improve visibility of signal heads",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=83",
+      "details": {
+        "Good estimates": "5 estimates from 2 studies: 0 with clearly fewer crashes, 0 with clearly more, 5 unclear",
+        "Crashes after the change": "0.91 to 0.97 times as many as expected without it"
+      }
+    },
+    "double-red": {
+      "title": "Do two red lamps in a traffic light reduce crashes?",
+      "verdict": "open",
+      "word": "1.18",
+      "entry": "Install dual red signal lenses",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=140",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 0 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "1.18 times as many as expected without it"
+      }
+    },
+    "countdown": {
+      "title": "Do countdowns for pedestrians at traffic lights reduce crashes?",
+      "verdict": "found",
+      "word": "0.929",
+      "entry": "Install pedestrian countdown timer",
+      "decided": "2019",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=488",
+      "details": {
+        "Good estimates": "5 estimates from 2 studies: 3 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.912 to 0.988 times as many as expected without it"
+      }
+    },
+    "walk-first": {
+      "title": "Does it reduce crashes to give pedestrians a head start at traffic lights?",
+      "verdict": "likely",
+      "word": "0.86",
+      "entry": "Modify signal phasing (implement a leading pedestrian interval)",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=559",
+      "details": {
+        "Good estimates": "12 estimates from 1 study: 10 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.72 to 1.09 times as many as expected without it"
+      }
+    },
+    "stop-beacons": {
+      "title": "Do flashing beacons at stop signs reduce crashes?",
+      "verdict": "open",
+      "word": "0.9",
+      "entry": "Provide flashing beacons at stop controlled intersections",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=55",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 0 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.9 to 0.95 times as many as expected without it"
+      }
+    },
+    "remove-signals": {
+      "title": "Is it safe to remove traffic lights that small one-way streets do not need?",
+      "verdict": "likely",
+      "word": "0.76",
+      "entry": "Remove unwarranted signal",
+      "decided": "1997",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=48",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.76 times as many as expected without it"
+      }
+    },
+    "night-flash": {
+      "title": "Does it reduce crashes to keep traffic lights working at night instead of flashing?",
+      "verdict": "found",
+      "word": "0.52",
+      "entry": "Replace night-time flash with steady operation",
+      "decided": "2013",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=314",
+      "details": {
+        "Good estimates": "3 estimates from 2 studies: 3 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.47 to 0.73 times as many as expected without it"
+      }
+    },
+    "hawk-beacon": {
+      "title": "Do lights that stop traffic when a pedestrian pushes a button reduce crashes?",
+      "verdict": "found",
+      "word": "0.818",
+      "entry": "Install a pedestrian hybrid beacon (PHB or HAWK)",
+      "decided": "2019",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=611",
+      "details": {
+        "Good estimates": "7 estimates from 2 studies: 7 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.685 to 0.883 times as many as expected without it"
+      }
+    },
+    "rapid-beacon": {
+      "title": "Do rapidly flashing lights at crosswalks reduce crashes?",
+      "verdict": "open",
+      "word": "1.14",
+      "entry": "Install rectangular rapid flashing beacon (RRFB)",
+      "decided": "2022",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=652",
+      "details": {
+        "Good estimates": "1 estimate from 1 study: 0 with clearly fewer crashes, 1 with clearly more, 0 unclear",
+        "Crashes after the change": "1.14 times as many as expected without it"
+      }
+    },
+    "rail-gates": {
+      "title": "Do gates at railroad crossings reduce crashes?",
+      "verdict": "likely",
+      "word": "0.07",
+      "entry": "Installing gates at crossings with signs",
+      "decided": "2005",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=43",
+      "details": {
+        "Good estimates": "3 estimates from 1 study: 3 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.06 to 0.09 times as many as expected without it"
+      }
+    },
+    "rail-lights": {
+      "title": "Do flashing lights at railroad crossings reduce crashes?",
+      "verdict": "likely",
+      "word": "0.22",
+      "entry": "Upgrade signs to flashing lights",
+      "decided": "2005",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=43",
+      "details": {
+        "Good estimates": "3 estimates from 1 study: 3 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.21 to 0.23 times as many as expected without it"
+      }
+    },
+    "clear-roadside": {
+      "title": "Does a wider strip without obstacles beside a road reduce crashes?",
+      "verdict": "likely",
+      "word": "0.57",
+      "entry": "Change clear zone from 0-5m to 5-10m",
+      "decided": "2025",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=710",
+      "details": {
+        "Good estimates": "3 estimates from 1 study: 3 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.53 to 0.58 times as many as expected without it"
+      }
+    },
+    "cable-barrier": {
+      "title": "Do cable barriers in the middle of a road reduce the number of crashes?",
+      "verdict": "mixed",
+      "word": "1.063",
+      "entry": "Install cable median barrier (high tension)",
+      "decided": "2023",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=681",
+      "details": {
+        "Good estimates": "20 estimates from 1 study: 5 with clearly fewer crashes, 10 with clearly more, 5 unclear",
+        "Crashes after the change": "0.61 to 1.273 times as many as expected without it"
+      }
+    },
+    "guardrails": {
+      "title": "Do guardrails reduce the number of crashes?",
+      "verdict": "mixed",
+      "word": "0.84",
+      "entry": "Install w-beam guardrail",
+      "decided": "2025",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=465",
+      "details": {
+        "Good estimates": "9 estimates from 2 studies: 5 with clearly fewer crashes, 1 with clearly more, 3 unclear",
+        "Crashes after the change": "0.75 to 1.06 times as many as expected without it"
+      }
+    },
+    "four-lanes-divided": {
+      "title": "Does it reduce crashes to turn a two lane road into a divided road with four lanes?",
+      "verdict": "found",
+      "word": "0.367",
+      "entry": "Convert 2 lane roadway to 4 lane divided roadway",
+      "decided": "2017",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=426",
+      "details": {
+        "Good estimates": "10 estimates from 2 studies: 10 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.236 to 0.714 times as many as expected without it"
+      }
+    },
+    "hot-lanes": {
+      "title": "Does opening carpool lanes to paying drivers reduce crashes?",
+      "verdict": "mixed",
+      "word": "1.02",
+      "entry": "Convert high-occupancy-vehicle (HOV) lanes to high-occupancy-toll (HOT) lanes",
+      "decided": "2024",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=709",
+      "details": {
+        "Good estimates": "9 estimates from 2 studies: 3 with clearly fewer crashes, 2 with clearly more, 4 unclear",
+        "Crashes after the change": "0.65 to 1.26 times as many as expected without it"
+      }
+    },
+    "road-diet": {
+      "title": "Does it reduce crashes to turn four lanes into two with a turning lane between them?",
+      "verdict": "found",
+      "word": "0.748",
+      "entry": "Road diet (Convert 4-lane undivided road to 2-lanes plus turning lane)",
+      "decided": "2010",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=359",
+      "details": {
+        "Good estimates": "3 estimates from 2 studies: 3 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.53 to 0.812 times as many as expected without it"
+      }
+    },
+    "four-to-five": {
+      "title": "Does adding a fifth lane to a freeway lead to more crashes?",
+      "verdict": "likely",
+      "word": "1.11",
+      "entry": "Four to five lane conversion",
+      "decided": "2004",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=4",
+      "details": {
+        "Good estimates": "3 estimates from 1 study: 0 with clearly fewer crashes, 3 with clearly more, 0 unclear",
+        "Crashes after the change": "1.1 to 1.11 times as many as expected without it"
+      }
+    },
+    "five-to-six": {
+      "title": "Does adding a sixth lane to a freeway lead to more crashes?",
+      "verdict": "open",
+      "word": "1.04",
+      "entry": "Five to six lane conversion",
+      "decided": "2004",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=4",
+      "details": {
+        "Good estimates": "3 estimates from 1 study: 0 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "1.03 to 1.07 times as many as expected without it"
+      }
+    },
+    "six-lanes": {
+      "title": "Does widening a road from four lanes to six reduce crashes?",
+      "verdict": "likely",
+      "word": "0.761",
+      "entry": "Increase from 4 lanes to 6 lanes",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=438",
+      "details": {
+        "Good estimates": "16 estimates from 1 study: 12 with clearly fewer crashes, 0 with clearly more, 4 unclear",
+        "Crashes after the change": "0.657 to 0.901 times as many as expected without it"
+      }
+    },
+    "truck-lanes": {
+      "title": "Does keeping trucks out of some freeway lanes reduce crashes?",
+      "verdict": "mixed",
+      "word": "1.1",
+      "entry": "Implement truck lane restrictions on multilane freeways",
+      "decided": "2009",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=103",
+      "details": {
+        "Good estimates": "4 estimates from 1 study: 1 with clearly fewer crashes, 3 with clearly more, 0 unclear",
+        "Crashes after the change": "0.87 to 1.28 times as many as expected without it"
+      }
+    },
+    "porous-asphalt": {
+      "title": "Does porous asphalt reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.959",
+      "entry": "Improve pavement friction (OGFC-open graded friction course)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "14 estimates from 1 study: 6 with clearly fewer crashes, 6 with clearly more, 2 unclear",
+        "Crashes after the change": "0.743 to 1.128 times as many as expected without it"
+      }
+    },
+    "thin-overlay": {
+      "title": "Does a very thin new layer of asphalt with better grip reduce crashes?",
+      "verdict": "likely",
+      "word": "0.875",
+      "entry": "Improve pavement friction (UTBWC-ultra thin bonded wearing course)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "11 estimates from 1 study: 7 with clearly fewer crashes, 0 with clearly more, 4 unclear",
+        "Crashes after the change": "0.632 to 0.994 times as many as expected without it"
+      }
+    },
+    "chip-seal": {
+      "title": "Does a new surface of stone chips reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.997",
+      "entry": "Improve pavement friction (chip seal)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "23 estimates from 1 study: 7 with clearly fewer crashes, 5 with clearly more, 11 unclear",
+        "Crashes after the change": "0.57 to 1.656 times as many as expected without it"
+      }
+    },
+    "diamond-grinding": {
+      "title": "Does grinding a concrete road smooth reduce crashes?",
+      "verdict": "likely",
+      "word": "0.943",
+      "entry": "Improve pavement friction (diamond grinding)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "10 estimates from 1 study: 7 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.525 to 0.975 times as many as expected without it"
+      }
+    },
+    "grooved-road": {
+      "title": "Do grooves cut into a road reduce crashes?",
+      "verdict": "likely",
+      "word": "0.746",
+      "entry": "Improve pavement friction (grooving)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "2 estimates from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "0.746 to 0.776 times as many as expected without it"
+      }
+    },
+    "microsurfacing": {
+      "title": "Does a thin sealed surface, called microsurfacing, reduce crashes?",
+      "verdict": "mixed",
+      "word": "1.078",
+      "entry": "Improve pavement friction (microsurfacing)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "16 estimates from 1 study: 2 with clearly fewer crashes, 5 with clearly more, 9 unclear",
+        "Crashes after the change": "0.718 to 1.419 times as many as expected without it"
+      }
+    },
+    "slurry-seal": {
+      "title": "Does a slurry seal on a road reduce crashes?",
+      "verdict": "likely",
+      "word": "0.931",
+      "entry": "Improve pavement friction (slurry seal)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "4 estimates from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.888 to 0.972 times as many as expected without it"
+      }
+    },
+    "hot-mix": {
+      "title": "Does a thin new layer of hot asphalt reduce crashes?",
+      "verdict": "mixed",
+      "word": "1.043",
+      "entry": "Improve pavement friction (thin HMA-hot mix asphalt)",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=410",
+      "details": {
+        "Good estimates": "24 estimates from 1 study: 2 with clearly fewer crashes, 13 with clearly more, 9 unclear",
+        "Crashes after the change": "0.881 to 1.258 times as many as expected without it"
+      }
+    },
+    "better-grip": {
+      "title": "Does a road surface with more grip reduce crashes?",
+      "verdict": "found",
+      "word": "0.76",
+      "entry": "Improve pavement friction (increase skid resistance)",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=23",
+      "details": {
+        "Good estimates": "12 estimates from 2 studies: 9 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.589 to 1.271 times as many as expected without it"
+      }
+    },
+    "high-friction": {
+      "title": "Do rough, high friction surfaces reduce crashes at curves and intersections?",
+      "verdict": "found",
+      "word": "0.425",
+      "entry": "Install high friction surface treatment (HFST)",
+      "decided": "2025",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=680",
+      "details": {
+        "Good estimates": "49 estimates from 3 studies: 49 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.212 to 0.584 times as many as expected without it"
+      }
+    },
+    "new-surface": {
+      "title": "Does a new road surface reduce crashes?",
+      "verdict": "found",
+      "word": "0.847",
+      "entry": "Resurface pavement",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=595",
+      "details": {
+        "Good estimates": "6 estimates from 3 studies: 4 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.787 to 1.01 times as many as expected without it"
+      }
+    },
+    "road-condition": {
+      "title": "Does repairing a street in poor condition reduce crashes?",
+      "verdict": "likely",
+      "word": "0.78",
+      "entry": "Change street surface condition from poor to good",
+      "decided": "2014",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=366",
+      "details": {
+        "Good estimates": "10 estimates from 1 study: 1 with clearly fewer crashes, 0 with clearly more, 9 unclear",
+        "Crashes after the change": "0.74 to 1.26 times as many as expected without it"
+      }
+    },
+    "center-turn-lane": {
+      "title": "Does a shared turning lane in the middle of a two lane road reduce crashes?",
+      "verdict": "found",
+      "word": "0.686",
+      "entry": "Install TWLTL (two-way left turn lane) on two lane road",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=141",
+      "details": {
+        "Good estimates": "14 estimates from 2 studies: 13 with clearly fewer crashes, 0 with clearly more, 1 unclear",
+        "Crashes after the change": "0.469 to 0.874 times as many as expected without it"
+      }
+    },
+    "center-rumble": {
+      "title": "Do rumble strips on the center line reduce crashes?",
+      "verdict": "found",
+      "word": "0.9",
+      "entry": "Install centerline rumble strips",
+      "decided": "2019",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=206",
+      "details": {
+        "Good estimates": "32 estimates from 4 studies: 13 with clearly fewer crashes, 0 with clearly more, 19 unclear",
+        "Crashes after the change": "0.398 to 1.16 times as many as expected without it"
+      }
+    },
+    "both-rumble": {
+      "title": "Do rumble strips on the center line and the shoulder together reduce crashes?",
+      "verdict": "found",
+      "word": "0.8",
+      "entry": "Install centerline and shoulder rumble strips",
+      "decided": "2020",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=411",
+      "details": {
+        "Good estimates": "10 estimates from 3 studies: 7 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.558 to 1.019 times as many as expected without it"
+      }
+    },
+    "shoulder-rumble": {
+      "title": "Do rumble strips on the shoulder reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.86",
+      "entry": "Install shoulder rumble strips",
+      "decided": "2020",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=206",
+      "details": {
+        "Good estimates": "28 estimates from 5 studies: 10 with clearly fewer crashes, 5 with clearly more, 13 unclear",
+        "Crashes after the change": "0.64 to 1.4 times as many as expected without it"
+      }
+    },
+    "curve-rumble": {
+      "title": "Do rumble strips in curves reduce crashes?",
+      "verdict": "found",
+      "word": "0.79",
+      "entry": "Install edgeline rumble strips at horizontal curve",
+      "decided": "2024",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=550",
+      "details": {
+        "Good estimates": "12 estimates from 2 studies: 10 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.63 to 1.01 times as many as expected without it"
+      }
+    },
+    "cross-rumble": {
+      "title": "Do rumble strips across the road before a stop sign reduce crashes?",
+      "verdict": "open",
+      "word": "1.066",
+      "entry": "Install transverse rumble strips on stop controlled approaches in rural areas",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=151",
+      "details": {
+        "Good estimates": "7 estimates from 2 studies: 3 with clearly fewer crashes, 0 with clearly more, 4 unclear",
+        "Crashes after the change": "0.71 to 1.223 times as many as expected without it"
+      }
+    },
+    "passing-lanes": {
+      "title": "Do extra lanes for passing on country roads reduce crashes?",
+      "verdict": "found",
+      "word": "0.79",
+      "entry": "Install periodic passing lanes on rural two-lane highways",
+      "decided": "2025",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=704",
+      "details": {
+        "Good estimates": "15 estimates from 4 studies: 13 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.53 to 0.86 times as many as expected without it"
+      }
+    },
+    "narrow-lanes": {
+      "title": "Do narrower lanes reduce crashes?",
+      "verdict": "likely",
+      "word": "0.53",
+      "entry": "Reduce lane width",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=439",
+      "details": {
+        "Good estimates": "5 estimates from 1 study: 5 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.41 to 0.57 times as many as expected without it"
+      }
+    },
+    "wide-centerline": {
+      "title": "Does a wide painted center line reduce crashes?",
+      "verdict": "likely",
+      "word": "0.53",
+      "entry": "Wide centerline treatment (WCLT)",
+      "decided": "2025",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=707",
+      "details": {
+        "Good estimates": "12 estimates from 1 study: 10 with clearly fewer crashes, 1 with clearly more, 1 unclear",
+        "Crashes after the change": "0.26 to 1.39 times as many as expected without it"
+      }
+    },
+    "wider-pavement": {
+      "title": "Does it reduce crashes to widen a narrow road?",
+      "verdict": "likely",
+      "word": "0.685",
+      "entry": "Widen narrow pavement",
+      "decided": "2015",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=415",
+      "details": {
+        "Good estimates": "4 estimates from 1 study: 4 with clearly fewer crashes, 0 with clearly more, 0 unclear",
+        "Crashes after the change": "0.683 to 0.705 times as many as expected without it"
+      }
+    },
+    "wider-shoulder": {
+      "title": "Does a wider shoulder reduce crashes?",
+      "verdict": "found",
+      "word": "0.688",
+      "entry": "Widen shoulder",
+      "decided": "2014",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=407",
+      "details": {
+        "Good estimates": "9 estimates from 3 studies: 7 with clearly fewer crashes, 0 with clearly more, 2 unclear",
+        "Crashes after the change": "0.51 to 0.98 times as many as expected without it"
+      }
+    },
+    "safety-edge": {
+      "title": "Does a sloped edge of the pavement reduce crashes?",
+      "verdict": "likely",
+      "word": "0.932",
+      "entry": "Install safety edge treatment",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=293",
+      "details": {
+        "Good estimates": "41 estimates from 3 studies: 9 with clearly fewer crashes, 0 with clearly more, 32 unclear",
+        "Crashes after the change": "0.343 to 1.509 times as many as expected without it"
+      }
+    },
+    "entering-signs": {
+      "title": "Do signs that flash when a car enters from a side road reduce crashes?",
+      "verdict": "found",
+      "word": "0.73",
+      "entry": "Install an intersection conflict warning system (ICWS)",
+      "decided": "2016",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=315",
+      "details": {
+        "Good estimates": "24 estimates from 2 studies: 20 with clearly fewer crashes, 0 with clearly more, 4 unclear",
+        "Crashes after the change": "0.45 to 0.95 times as many as expected without it"
+      }
+    },
+    "curve-signs": {
+      "title": "Do arrow and warning signs at curves reduce crashes?",
+      "verdict": "found",
+      "word": "0.577",
+      "entry": "Install chevron signs and curve warning signs",
+      "decided": "2017",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=102",
+      "details": {
+        "Good estimates": "30 estimates from 2 studies: 27 with clearly fewer crashes, 0 with clearly more, 3 unclear",
+        "Crashes after the change": "0.381 to 0.946 times as many as expected without it"
+      }
+    },
+    "raise-limits": {
+      "title": "Does raising a speed limit lead to more crashes?",
+      "verdict": "mixed",
+      "word": "0.941",
+      "entry": "Raise posted speed",
+      "decided": "2023",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=607",
+      "details": {
+        "Good estimates": "98 estimates from 5 studies: 25 with clearly fewer crashes, 7 with clearly more, 66 unclear",
+        "Crashes after the change": "0.479 to 1.247 times as many as expected without it"
+      }
+    },
+    "low-limits-engineers": {
+      "title": "Does it reduce crashes to set a speed limit below what engineers recommend?",
+      "verdict": "mixed",
+      "word": "1.12",
+      "entry": "Set posted speed limit below engineering recommendations",
+      "decided": "2018",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=589",
+      "details": {
+        "Good estimates": "11 estimates from 1 study: 5 with clearly fewer crashes, 2 with clearly more, 4 unclear",
+        "Crashes after the change": "0.43 to 1.72 times as many as expected without it"
+      }
+    },
+    "bus-priority": {
+      "title": "Does giving buses priority at traffic lights reduce crashes?",
+      "verdict": "mixed",
+      "word": "0.92",
+      "entry": "Implement transit signal priority",
+      "decided": "2022",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=609",
+      "details": {
+        "Good estimates": "15 estimates from 6 studies: 7 with clearly fewer crashes, 3 with clearly more, 5 unclear",
+        "Crashes after the change": "0.836 to 1.52 times as many as expected without it"
+      }
+    },
+    "bus-tram": {
+      "title": "Do streets with buses have more crashes than streets with trams?",
+      "verdict": "likely",
+      "word": "1.24",
+      "entry": "Use of bus as public transit type rather than streetcar",
+      "decided": "2009",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=112",
+      "details": {
+        "Good estimates": "4 estimates from 1 study: 0 with clearly fewer crashes, 4 with clearly more, 0 unclear",
+        "Crashes after the change": "1.23 to 1.73 times as many as expected without it"
+      }
+    },
+    "work-zones": {
+      "title": "Do road works lead to more crashes?",
+      "verdict": "likely",
+      "word": "1.27",
+      "entry": "Active work with no lane closure (compared to no work zone)",
+      "decided": "2008",
+      "url": "https://cmfclearinghouse.fhwa.dot.gov/study_detail.php?stid=57",
+      "details": {
+        "Good estimates": "36 estimates from 1 study: 0 with clearly fewer crashes, 27 with clearly more, 9 unclear",
+        "Crashes after the change": "0.94 to 1.9 times as many as expected without it"
+      }
+    }
+  }
+}

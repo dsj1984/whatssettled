@@ -1,0 +1,16 @@
+{
+  "doi": "10.1080/2330443x.2023.2216748",
+  "published": "2023-06-29",
+  "title": "Shining a Light on Forensic Black-Box Studies",
+  "authors": "Khan and Carriquiry (2023)",
+  "results": {
+    "errors": {
+      "title": "Do studies of forensic examiners measure how often they are wrong?",
+      "topic": "Error rates",
+      "subfield": "own:forensic-science",
+      "result": "not_replicated",
+      "word": "systematic underestimates of error rates",
+      "finding": "Using data from a recent latent print study, we show that ignoring this missingness likely results in systematic underestimates of error rates."
+    }
+  }
+}

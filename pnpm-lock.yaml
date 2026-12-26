@@ -376,9 +376,6 @@ importers:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
-      zod:
-        specifier: 4.6.7
-        version: 4.6.7
 
   packages/adapters/engineering-questions:
     dependencies:
@@ -463,6 +460,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/forensic-methods:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/formal-conjectures:
     dependencies:
@@ -728,6 +731,15 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/adapters/minerals:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/minimal-cell:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -887,6 +899,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/physical-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/pleiades:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -989,6 +1007,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/road-safety:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/roman-roads:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1012,6 +1036,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/solar-cells:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/solved-conjectures:
     dependencies:
@@ -1141,6 +1171,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/weather-attribution:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/weatherbench:
     dependencies:

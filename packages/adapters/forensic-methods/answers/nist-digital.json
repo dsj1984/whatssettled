@@ -1,0 +1,34 @@
+{
+  "by": {
+    "id": "us-nist",
+    "name": "US National Institute of Standards and Technology"
+  },
+  "list": "Digital Investigation Techniques: A NIST Scientific Foundation Review (NIST IR 8354)",
+  "url": "https://doi.org/10.6028/NIST.IR.8354",
+  "topic": "Forensic science",
+  "decided": "2022",
+  "subfield": "own:forensic-science",
+  "answers": {
+    "tools": {
+      "title": "Do the tools that police use to read phones and computers work as they should?",
+      "verdict": "found",
+      "word": "most tools perform their intended functions with only minor anomalies",
+      "quote": "Extensive testing of over 250 widely used digital forensic tools showed that most tools perform their intended functions with only minor anomalies.",
+      "topic": "Phones and computers"
+    },
+    "search": {
+      "title": "Do search tools find most of the evidence on a phone or computer?",
+      "verdict": "found",
+      "word": "very effective at finding information",
+      "quote": "In general, digital search tools are very effective at finding information, but there is a possibility that data will be missed because a tool does not have the capability to find it.",
+      "topic": "Phones and computers"
+    },
+    "tampering": {
+      "title": "Can an examiner always tell when somebody changed data on a computer to mislead?",
+      "verdict": "open",
+      "word": "may be difficult to detect the changes",
+      "quote": "If someone has taken steps to change information in digital evidence to mislead an examiner, it may be difficult to detect the changes.",
+      "topic": "Phones and computers"
+    }
+  }
+}

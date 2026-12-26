@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/universe9040182",
+  "published": "2023-04-12",
+  "title": "Proton Electric Charge Radius from Lepton Scattering",
+  "authors": "Xiong and Peng (2023)",
+  "results": {
+    "proton": {
+      "title": "Do all ways to measure the size of a proton agree?",
+      "topic": "Constants of nature",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "the large discrepancy",
+      "finding": "However, physicists have been puzzled by the large discrepancy between rEp measurements from muonic hydrogen spectroscopy and those from ep elastic scattering and ordinary hydrogen spectroscopy for over a decade."
+    }
+  }
+}

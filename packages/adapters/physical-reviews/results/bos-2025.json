@@ -1,0 +1,16 @@
+{
+  "doi": "10.1617/s11527-025-02686-x",
+  "published": "2025-06-24",
+  "title": "Mechanical properties of 3D printed concrete: a RILEM TC 304-ADC interlaboratory study — approach and main results",
+  "authors": "Bos et al. (2025)",
+  "results": {
+    "printed": {
+      "title": "Do laboratories agree on the strength of 3D printed concrete?",
+      "topic": "Building materials",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "significant and sometimes non-consistent",
+      "finding": "Importantly, even though the applied experimental methods were found to be reasonably appropriate to obtain the required data, the differences found between individual contributions are significant and sometimes non-consistent, suggesting that testing on specific material-facility combinations is necessary to reliably determine the mechanical properties of objects produced from them."
+    }
+  }
+}

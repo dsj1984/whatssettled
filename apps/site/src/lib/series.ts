@@ -57,6 +57,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'family-programs': 'family-programs',
   'museum-paintings': 'paintings',
   'bible-places': 'places',
+  minerals: 'minerals',
+  'solar-cells': 'solar-cells',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

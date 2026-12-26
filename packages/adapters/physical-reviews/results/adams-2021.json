@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0256382",
+  "published": "2021-11-17",
+  "title": "A review of the effectiveness of operational curtailment for reducing bat fatalities at terrestrial wind farms in North America",
+  "authors": "Adams et al. (2021)",
+  "results": {
+    "bats": {
+      "title": "Do fewer bats die when wind turbines stop in light wind?",
+      "topic": "Wind power",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "a 63% decrease in fatalities",
+      "finding": "We found strong evidence that implementing turbine curtailment reduces fatality rates of bats at wind farms; the estimated fatality ratio across all studies was 0.37 (p < 0.001), or a 63% decrease in fatalities."
+    }
+  }
+}

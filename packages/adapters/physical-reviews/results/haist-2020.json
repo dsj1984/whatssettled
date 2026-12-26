@@ -1,0 +1,16 @@
+{
+  "doi": "10.1617/s11527-020-01477-w",
+  "published": "2020-07-14",
+  "title": "Interlaboratory study on rheological properties of cement pastes and reference substances: comparability of measurements performed with different rheometers and measurement geometries",
+  "authors": "Haist et al. (2020)",
+  "results": {
+    "cement": {
+      "title": "Do laboratories agree on how fresh cement flows?",
+      "topic": "Building materials",
+      "subfield": "own:measurement",
+      "result": "mixed",
+      "word": "a reasonable comparability of the results",
+      "finding": "The procedure proposed in this paper ensured a reasonable comparability of the results with a coefficient of variation for the yield stress of 27% and for the plastic viscosity of 24%, despite the individual measurement series’ having been performed in different labs with different rheometers and measurement geometries."
+    }
+  }
+}

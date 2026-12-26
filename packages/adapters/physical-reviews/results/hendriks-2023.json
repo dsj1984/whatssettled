@@ -1,0 +1,16 @@
+{
+  "doi": "10.1039/d3nr00435j",
+  "published": "2023-07-06",
+  "title": "Results of an interlaboratory comparison for characterization of Pt nanoparticles using single-particle ICP-TOFMS",
+  "authors": "Hendriks et al. (2023)",
+  "results": {
+    "platinum": {
+      "title": "Do laboratories agree on the mass of platinum nanoparticles?",
+      "topic": "Nanoparticles",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "A good agreement was achieved",
+      "finding": "A good agreement was achieved between the different participating laboratories regarding particle mass, but the particle number concentration results were more scattered, with <53% RSD among all laboratories, which is consistent with results from previous ILC studies conducted using ICP-MS instrumentation equipped with a sequential mass spectrometer."
+    }
+  }
+}

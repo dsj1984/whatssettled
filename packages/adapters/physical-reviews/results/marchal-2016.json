@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0146963",
+  "published": "2016-02-10",
+  "title": "Rigorous Training of Dogs Leads to High Accuracy in Human Scent Matching-To-Sample Performance",
+  "authors": "Marchal et al. (2016)",
+  "results": {
+    "scent": {
+      "title": "Can trained dogs match the scent of a person to an object?",
+      "topic": "Dogs",
+      "subfield": "own:forensic-science",
+      "result": "confirmed",
+      "word": "with no false alarms",
+      "finding": "The present study describes the various steps of training that lead to high sensitivity scores, with dogs matching samples with 90% efficiency when the complexity of the scents presented during the task in the sample is similar to that presented in the in lineups, and specificity reaching a ceiling, with no false alarms in human scent matching-to-sample tasks."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10967-015-3955-2",
+  "published": "2015-02-19",
+  "title": "Results of a European interlaboratory comparison on gross alpha/beta activity determination in drinking water",
+  "authors": "Jobbágy et al. (2015)",
+  "results": {
+    "radioactivity": {
+      "title": "Do laboratories agree on the radioactivity of drinking water?",
+      "topic": "Water and air",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "deviate by more than two orders of magnitude",
+      "finding": "Many of the participants' results deviate by more than two orders of magnitude from the reference values regardless of the techniques used."
+    }
+  }
+}

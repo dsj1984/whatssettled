@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/amt-11-1207-2018",
+  "published": "2018-03-02",
+  "title": "Interlaboratory comparison of δ 13 C and δ D measurements of atmospheric CH 4 for combined use of data sets from different laboratories",
+  "authors": "Umezawa et al. (2018)",
+  "results": {
+    "methane": {
+      "title": "Do laboratories agree on the isotopes that show where methane in the air comes from?",
+      "topic": "Water and air",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "larger than the measurement reproducibility of individual laboratories",
+      "finding": "The offsets among the laboratories are larger than the measurement reproducibility of individual laboratories."
+    }
+  }
+}

@@ -702,7 +702,7 @@ The other lists do not say when a question is settled. Only `engineering-answers
 - **Ten questions concerning …**, a series in the journal Building and Environment. Its papers answer their questions.
 - **Papers named "grand challenges".** Most describe areas of work and ask no question that could be settled.
 - **Nuclear safety issues that came back.** The cooling pumps' sumps, hydrogen, earthquakes, floods, loss of all power, spent fuel pools and steam generator tubes were resolved by 1996 and taken up again later. The same report ranks others as low priority or dropped, which does not settle them.
-- **The commission's own website** and the highway research of the US Department of Transportation refuse automated readers. The clearinghouse for crash safety measures could not be reached over a trusted connection.
+- **The commission's own website** and the highway research of the US Department of Transportation refuse automated readers. The clearinghouse for crash safety measures sends an incomplete certificate, so `road-safety` holds a copy that was read once with the missing part added and checked.
 - **NASA's five prizes that nobody won**, such as the one for oxygen from moon soil. They ended years ago, and some of the goals have been reached since.
 - **UK public bodies.** Of their live questions, one about energy stands on its own.
 - **Chemical engineering.** The workshops on catalysts, plastics and carbon removal have 14 questions, filed under chemistry, materials and environment. A later search found enough elsewhere, see [Chemistry, by branch](#chemistry-by-branch).
@@ -845,8 +845,33 @@ Checked 2026-12-25.
 - **[Conservation Evidence](https://www.conservationevidence.com).** Non-commercial license, and it turns AI readers away.
 - **[23 unsolved problems in hydrology](https://doi.org/10.1080/02626667.2019.1620507)** and Carbon Brief's questions: CC BY-NC-ND. The 50 priority questions of palaeoecology: CC BY-NC.
 - **NASA's CORE report of 2016 on the solid Earth, and lists on life underground and on seabirds.** Their licenses are not clear.
-- **The minerals of the International Mineralogical Association.** No terms that allow reuse.
+- **The minerals of the International Mineralogical Association.** No terms that allow reuse. Wikipedia's list of them is used, see [below](#water-weather-minerals-roads-forensics-and-measurement).
 - **The European farming practices library.** Closed until 3 January 2027, see [above](#farming-practices-waiting).
+
+### Water, weather, minerals, roads, forensics and measurement
+
+Checked 2026-12-26, after an outside review of the site asked for these subjects. All sources but `minerals` were copied once.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [World Weather Attribution](https://www.worldweatherattribution.org) | `weather-attribution` | None stated. Our question, a few words of the study and a link | 128 studies: 91 found that climate change made the event worse or more likely, 17 that it did not, 7 found it in part, 13 could not tell | Each verdict was read from the summary of the study, by Claude |
+| [Countermeasures That Work](https://rosap.ntl.bts.gov/view/dot/72947), 11th edition, US National Highway Traffic Safety Administration, 2023 | `road-safety` | Work of the US government | 122 laws and programs | Five or four stars are found, three are a candidate, two or one are open. Where the report gives no stars, its text decides: 18 were tested and do not work, and 17 are open |
+| [Crash Modification Factors Clearinghouse](https://cmfclearinghouse.fhwa.dot.gov), US Federal Highway Administration | `road-safety` | Work of the US government | 104 changes to roads | Our own count, of the estimates for all kinds of crashes with four or five stars. Found: two studies or more, and nearly all clear estimates on one side. One study makes a candidate. Where none is clear, or the middle one points the other way, it is open |
+| [Forensic Science in Criminal Courts](https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_forensic_science_report_final.pdf), 2016, and reviews by NIST of [bite marks](https://doi.org/10.6028/NIST.IR.8352), [mixed DNA](https://doi.org/10.6028/NIST.IR.8351) and [digital evidence](https://doi.org/10.6028/NIST.IR.8354) | `forensic-methods` | Works of the US government | 21 findings | The verdict is in the sentence that the page shows |
+| Solar cell efficiency tables, [version 66](https://doi.org/10.1002/pip.3919), and those for [new inorganic materials](https://doi.org/10.1088/2515-7655/ae862a), version 3 | `solar-cells` | CC BY 4.0 | 85 records | What a test center measured is confirmed. What only its makers measured is a candidate |
+| 62 papers: reviews, and tests in which many laboratories measured the same thing | `physical-reviews` | CC BY, checked in OpenAlex | 73 findings on water, carbon removal, concrete, wind and biogas, forensic science, and measurement | Each finding is a sentence of the abstract |
+| Wikipedia's [list of recognized minerals](https://en.wikipedia.org/wiki/List_of_minerals_recognized_by_the_International_Mineralogical_Association) | `minerals` | CC BY-SA 4.0, names and facts only | About 5,800 minerals: 5,700 recognized, 101 doubtful, 18 never approved, 2 struck out | Lags the official list of 6,226. Steps between two minerals and hypothetical ones are left out. Wikipedia refuses fast readers, so the 22 pages are read 30 seconds apart |
+
+**Looked at and not used:**
+
+- **[Key comparisons](https://www.bipm.org/kcdb/) of the International Bureau of Weights and Measures.** Its terms ask users to indemnify it, and its interface does not give the results. Published tests among laboratories take its place.
+- **[NIST's adsorption database](https://adsorption.nist.gov).** Its robots.txt closes the lists. Three published tests among laboratories cover the same question.
+- **[Meteoritical Bulletin](https://www.lpi.usra.edu/meteor/).** Its robots.txt closes the search. NASA's copy is from 2013 and does not say which meteorites are doubtful.
+- **RRUFF and Mindat**, the databases of minerals. They turn automated readers away.
+- **Carbon Brief's map of attribution studies.** Non-commercial license.
+- **iRAP's toolkit of road safety.** Its terms forbid reuse.
+- **NIST's review of firearm examination.** Not yet published.
+- **Solar cell efficiency tables, version 68.** CC BY-NC. Version 69 is CC BY and can replace 66 once its text is in an open archive.
 
 ### Computing, AI, robotics and applied mathematics
 
@@ -1147,7 +1172,7 @@ These papers are finished, so their tables are files in this repository and nobo
 
 **Looked at and not used:**
 
-- **[Best research-cell efficiencies](https://www.nlr.gov/pv/cell-efficiency)**, National Laboratory of the Rockies (formerly NREL). An Excel file, open to robots, with 567 measurements of 28 types of solar cell since 1976. [Its terms](https://www.nlr.gov/disclaimer) allow copies that carry the whole notice, and ask users to indemnify the laboratory. The owner has yet to decide on that. Energy would also need a second source and 50 pages.
+- **[Best research-cell efficiencies](https://www.nlr.gov/pv/cell-efficiency)**, National Laboratory of the Rockies (formerly NREL). An Excel file, open to robots, with 567 measurements of 28 types of solar cell since 1976. [Its terms](https://www.nlr.gov/disclaimer) allow copies that carry the whole notice, and ask users to indemnify the laboratory. The owner has yet to decide on that. Until then `solar-cells` uses two published tables under CC BY.
 - **[Materials Project](https://next-gen.materialsproject.org/)** has a flag, `theoretical`, for structures that match no known experiment. Its API needs a key from a personal account, and the same data is [free to download without one](https://registry.opendata.aws/materials-project/). Read on 2026-12-25 (release of 2026-09-28): of 163,211 entries that we may use, 6,614 stable ones have the flag and no sign of an experiment under any entry with their formula. Many were made long ago all the same, such as yttrium bromide (YBr3), which is sold as a chemical. So the flag means "we know of no experiment", and a page that calls the compound unmade would often be wrong. A further 3,288 stable entries have the flag beside a number from a database of experiments. GNoME's predictions in it are CC BY-NC.
 - **[GNoME](https://doi.org/10.1038/s41586-023-06735-9)**, Google DeepMind's predicted crystals: CC BY-NC.
 - **[C2DB](https://c2db.fysik.dtu.dk) and [OQMD](https://oqmd.org)**, two databases of predicted materials: their robots.txt refuses readers it does not name.

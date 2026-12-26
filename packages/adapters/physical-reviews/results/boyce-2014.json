@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10704-013-9904-6",
+  "published": "2014-01-21",
+  "title": "The Sandia Fracture Challenge: blind round robin predictions of ductile tearing",
+  "authors": "Boyce et al. (2014)",
+  "results": {
+    "fracture": {
+      "title": "Can computer models predict how a metal part will tear?",
+      "topic": "Materials",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "a striking lack of consistency across research groups",
+      "finding": "The wide variation in modeling results showed a striking lack of consistency across research groups in addressing problems of ductile fracture."
+    }
+  }
+}

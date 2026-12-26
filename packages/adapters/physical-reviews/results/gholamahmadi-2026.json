@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.ecz.2026.100110",
+  "published": "2026-12-01",
+  "title": "Effects of enhanced rock weathering on soil physical and hydrological properties: a global meta-analysis",
+  "authors": "Gholamahmadi et al. (2026)",
+  "results": {
+    "density": {
+      "title": "Does rock dust spread to capture carbon change how dense the soil is?",
+      "topic": "Carbon removal",
+      "subfield": "2306",
+      "result": "not_replicated",
+      "word": "no significant change in bulk density",
+      "finding": "The primary model showed no significant change in bulk density (−0.63%; 95% CR2 confidence interval: −6.36% to +5.45%; eight studies, 76 comparisons)."
+    },
+    "water": {
+      "title": "Does rock dust spread to capture carbon help soil to hold water?",
+      "topic": "Carbon removal",
+      "subfield": "2306",
+      "result": "stated_open",
+      "word": "positive but statistically uncertain",
+      "finding": "Pooled responses for soil water content (+10.88%), field capacity (+7.83%), permanent wilting point (+17.00%), and plant-available water (+5.53%) were positive but statistically uncertain."
+    }
+  }
+}

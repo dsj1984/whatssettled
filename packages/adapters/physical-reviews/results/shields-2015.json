@@ -1,0 +1,24 @@
+{
+  "doi": "10.1289/ehp.1409002",
+  "published": "2015-05-08",
+  "title": "Association of Supply Type with Fecal Contamination of Source Water and Household Stored Drinking Water in Developing Countries: A Bivariate Meta-analysis",
+  "authors": "Shields et al. (2015)",
+  "results": {
+    "piped": {
+      "title": "Is piped water in developing countries cleaner than water from other sources?",
+      "topic": "Drinking water",
+      "subfield": "2312",
+      "result": "confirmed",
+      "word": "Piped water is less likely to be contaminated",
+      "finding": "Piped water is less likely to be contaminated compared with other water supply types at both the source and in HSW."
+    },
+    "stored": {
+      "title": "Does clean water get dirty again when it is stored at home?",
+      "topic": "Drinking water",
+      "subfield": "2312",
+      "result": "confirmed",
+      "word": "Water quality deteriorated substantially between source and stored water",
+      "finding": "Water quality deteriorated substantially between source and stored water."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ggr.12364",
+  "published": "2020-11-11",
+  "title": "Sub-Permil Interlaboratory Consistency for Solution-Based Boron Isotope Analyses on Marine Carbonates",
+  "authors": "Gutjahr et al. (2020)",
+  "results": {
+    "boron": {
+      "title": "Do laboratories agree on the isotopes that show how acidic the sea once was?",
+      "topic": "Water and air",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "robust mean",
+      "finding": "The resultant robust mean and associated robust standard deviation (s*) for un‐oxidised JCp‐1 is 24.36 ± 0.45‰ (2s*), compared with 24.25 ± 0.22‰ (2s*) for the same oxidised material."
+    }
+  }
+}
