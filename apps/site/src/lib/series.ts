@@ -80,6 +80,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'solid-reactions': 'solid-reactions',
   grambank: 'grammar-questions',
   'mathlib-topics': 'proof-topics',
+  'physlib-topics': 'proof-topics',
+  'england-waters': 'english-waters',
   'marine-families': 'marine-families',
   orphanet: 'rare-diseases',
   psplib: 'projects',

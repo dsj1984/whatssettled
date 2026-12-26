@@ -198,6 +198,10 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `bird-lists` | The comparison of four world lists of birds by the IOC (version 15.2), in this repository | Copied once | Pages for birds, with one position for each list | Root |
 | `grambank` | Git, `cldf/*.csv`, by its default branch | Once a week | Pages for questions of grammar, with the answers of 2,400 languages listed on them, positions | Root |
 | `mathlib-topics` | Git, the files of Mathlib, at one commit | Copied once | Pages for topics of mathematics, with the checked results of each file listed on them, positions | Root |
+| `physlib-topics` | Git, the files of Physlib on ten parts of physics, at one commit | Copied once | Pages for topics of physics, with the checked results of each file listed on them, positions | Root |
+| `recall-investigations` | 1,416 closed investigations of the US road safety agency, in this repository | Copied once | Pages for parts of a vehicle, with the investigations that led to a recall listed on them, positions | Root |
+| `england-waters` | The 2025 grades of 4,919 waters in England, in this repository | Copied once | Pages for river catchments, with the grade of each water listed on them, positions | Root |
+| `band-gaps` | The measured band gaps of 1,467 compounds, in this repository | Copied once | Pages for kinds of compounds, with each measurement listed on them, positions | Root |
 | `marine-families` | The World Register of Marine Species, from GBIF's interface, about 300 requests | Once a month | Pages for families of marine species, with a count of the species and the names in doubt, positions | Root |
 | `marine-species` | Four groups of the World Register of Marine Species, in this repository | Copied once | Pages for sharks, rays, squids and octopuses, positions | Root |
 | `marine-names` | Names of the World Register of Marine Species, from GBIF, compared with ITIS, in this repository | Copied once | Pages for marine species that a list doubts or that the two do not agree on, with one position for each list | Root |

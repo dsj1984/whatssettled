@@ -1144,6 +1144,25 @@ Checked 2026-12-26. A subject counts as well covered with five open problems, fi
 
 **Subjects without a good open source:** chemical health and safety, filtration, process chemistry, bioengineering, computational mechanics, radiation, media technology and general energy. Their papers either promise results or repeat advice, and few say that a question is open.
 
+### Nine physical and engineering sources from an outside list
+
+Checked 2026-12-26. An outside reviewer sent 23 sources, matched to subjects without checking the records. Nine were for the physical world and engineering. Four were added, all copied once. Each has thousands of small entries or close to it, so a page is about a topic and lists its entries.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [Physlib](https://github.com/leanprover-community/physlib) | `physlib-topics` | Apache 2.0 | The files on ten parts of physics with at least five results | As Mathlib. A file that says "sorry", "admit" or "axiom" outside its comments is left out. The results follow from definitions, so they are mathematical physics and no test of nature |
+| [Defect investigations](https://www.nhtsa.gov/nhtsa-datasets-and-apis), US National Highway Traffic Safety Administration | `recall-investigations` | Work of the US government | 1,416 closed investigations with a recall, on 20 pages by the part that failed | A decision of an office, and not a proven cause. Only the public fields are used, without the summaries, which quote manufacturers |
+| [Catchment Data Explorer](https://environment.data.gov.uk/catchment-planning/), Environment Agency | `england-waters` | Open Government Licence 3.0 | The 2025 grade of 4,919 rivers, lakes, coasts and bodies of groundwater, on 117 pages by catchment | The overall grade. All surface waters fail the test for chemicals, so none is good overall. Those with good ecology have a list of their own |
+| [XBandgap](https://zenodo.org/records/20777921) | `band-gaps` | CC BY 4.0 | The measured band gaps of 1,467 compounds, on 14 pages by chemistry | 359 were measured more than once and show the average. The rest wait for a second measurement, so each page is settled in part. A gap of zero can mean missing data and is left out |
+
+**Not used:**
+
+- **[Battery Failure Databank](https://www.nlr.gov/transportation/battery-failure).** Its own terms ask every user to carry a long notice and to pay for claims against the laboratory. That does not fit downloads under CC BY.
+- **[echemdb](https://zenodo.org/records/21412548), 358 electrochemical curves.** CC BY. Each is one recording of one experiment, copied from a figure. None asks or answers a question.
+- **[Extremely variable quasars](https://zenodo.org/records/10421060), 14,012.** CC BY. The paper picked them by a limit that it set itself, so a page could only say that a quasar is in the paper.
+- **[Beyond GWTC-3](https://zenodo.org/records/14537407), 57 files on gravitational waves.** It works out the masses again for events that `gwosc` lists or that other groups claim. It does not say which are real.
+- **[Quarry blasts](https://earthquake.usgs.gov/earthquakes/search/) of the US Geological Survey, about 134.** Public domain. Nine in ten are at one place in Utah, and the list does not say that the origin of any was ever in question.
+
 ### Computing, AI, robotics and applied mathematics
 
 Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.

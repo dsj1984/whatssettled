@@ -192,6 +192,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'music-manuscripts': ({ text }) => [text('topic')],
   wrecks: ({ text }) => [text('topic')],
   'dated-manuscripts': ({ text }) => [text('topic')],
+  // By river basin.
+  'english-waters': ({ text }) => [text('group')],
   'marine-families': ({ text }) => [text('order'), text('class'), text('phylum')],
   // "j60-9": the settings go round in fours, from scarce workers to plenty. In "j120" in fives.
   projects({ id }) {

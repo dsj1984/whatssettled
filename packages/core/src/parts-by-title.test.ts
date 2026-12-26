@@ -77,6 +77,16 @@ it.each([
   ],
   ['2406', 'Why does the liver recover from some viruses?', ['medicine/hepatology']],
   ['3107', 'Raman effect', ['chemistry/spectroscopy']],
+  [
+    'own:measurement',
+    'Do laboratories agree on the radioactivity of drinking water?',
+    ['chemistry/analytical-chemistry'],
+  ],
+  [
+    '1602',
+    'Why do different instruments disagree on the size of a few steroid ions?',
+    ['physics/measurement'],
+  ],
   ['1606', 'Dissipative structures', ['physics/statistical-and-nonlinear-physics']],
   ['3103', 'Origin of merging black holes', ['astronomy/gravitational-waves']],
   [

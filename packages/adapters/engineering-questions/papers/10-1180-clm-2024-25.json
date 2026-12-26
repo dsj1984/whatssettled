@@ -1,0 +1,19 @@
+{
+  "doi": "10.1180/clm.2024.25",
+  "title": "HotBENT experiment on quality control of bentonites used for granular bentonite material backfilling and block production",
+  "authors": "Kaufhold and others",
+  "year": "2024",
+  "published": "2024-12-19",
+  "license": "CC-BY-4.0",
+  "topic": "Nuclear waste safety",
+  "subfield": "2213",
+  "questions": {
+    "1": "How hot can the clay around buried nuclear waste get before it fails?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The maximum temperature that a geotechnical bentonite barrier in a deep geological repository for radioactive waste can withstand while maintaining its integrity and meeting safety requirements is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}
