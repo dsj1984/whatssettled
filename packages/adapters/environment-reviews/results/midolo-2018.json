@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/geb.12856",
+  "published": "2018-12-13",
+  "title": "Impacts of nitrogen addition on plant species richness and abundance: A global meta‐analysis",
+  "authors": "Midolo et al. (2018)",
+  "results": {
+    "nitrogen": {
+      "title": "Does added nitrogen reduce the number of plant species?",
+      "topic": "Nitrogen",
+      "subfield": "own:ecosystems",
+      "result": "confirmed",
+      "word": "N enrichment decreases both SR and abundance of plants",
+      "finding": "Main conclusions N enrichment decreases both SR and abundance of plants in N‐addition experiments, but the magnitude of the response differs among biodiversity metrics and with the environmental and experimental context."
+    }
+  }
+}

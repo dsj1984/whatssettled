@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-019-45693-z",
+  "published": "2019-06-27",
+  "title": "Biochar effects on phosphorus availability in agricultural soils: A meta-analysis",
+  "authors": "Glaser et al. (2019)",
+  "results": {
+    "biochar": {
+      "title": "Does biochar make more phosphorus available in farm soils?",
+      "topic": "Biochar",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "significantly increased the P availability in agricultural soil",
+      "finding": "Overall, the addition of biochar significantly increased the P availability in agricultural soil by a factor of 4.6 (95% confidence interval 3.4-5.9), independent of the used feedstock for biochar production."
+    }
+  }
+}

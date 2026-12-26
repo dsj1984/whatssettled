@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/advs.202201718",
+  "published": "2023-01-25",
+  "title": "Ionic Conduction in Polymer-Based Solid Electrolytes",
+  "authors": "Li et al. (2023)",
+  "results": {
+    "polymer-electrolytes": {
+      "title": "Do ions in solid polymer batteries move mainly through the disordered parts?",
+      "topic": "Solid batteries",
+      "subfield": "2507",
+      "result": "confirmed",
+      "word": "the ionic transport occurs predominantly in amorphous polymers",
+      "finding": "Nevertheless, following debate, experimental and theoretical studies contradict that the conductivity is higher in the crystalline domains, and there is now a consensus that the ionic transport occurs predominantly in amorphous polymers rather than the crystalline phase."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1039/d0ra01835j",
+  "published": "2020-03-31",
+  "title": "Insight into anomalous hydrogen adsorption on rare earth metal decorated on 2-dimensional hexagonal boron nitride: a density functional theory study",
+  "authors": "Das et al. (2020)",
+  "results": {
+    "carbon-hydrogen-storage": {
+      "title": "Can plain graphene store enough hydrogen for practical use?",
+      "topic": "Hydrogen storage",
+      "subfield": "2103",
+      "result": "not_replicated",
+      "word": "cannot serve as practical hydrogen storage materials",
+      "finding": "However, later few studies unequivocally agreed that pristine 2D materials and their nanostructures alone cannot serve as practical hydrogen storage materials due to the weak van der Waals forces resulting in very low gravimetric density after adsorption."
+    }
+  }
+}

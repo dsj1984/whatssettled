@@ -931,6 +931,29 @@ Checked 2026-12-26, after an outside review of the site asked for these subjects
 - **NIST's review of firearm examination.** Not yet published.
 - **Solar cell efficiency tables, version 68.** CC BY-NC. Version 69 is CC BY and can replace 66 once its text is in an open archive.
 
+### Settled questions for fields that had almost none
+
+Checked 2026-12-26. Materials, chemical engineering, the environment, climate and farming showed 0 to 7% settled, because their sources were lists of open questions. These sources record answers. All were copied once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [US Chemical Safety Board](https://www.csb.gov/investigations/completed-investigations/) | `chemical-accidents` | Work of the US government | The causes of 58 fires, explosions and toxic leaks | One page for each closed investigation that states a cause. A probable or likely cause is a candidate |
+| [Green Chemistry Challenge](https://www.epa.gov/greenchemistry/green-chemistry-challenge-winners), US Environmental Protection Agency | `engineering-answers` | Work of the US government | 84 cleaner ways to make or do something that work | The agency describes each winner. Medicines and winners described only in the words of marketing are left out |
+| [Skeptical Science](https://skepticalscience.com/argument.php) | `climate-answers` | None stated. Our question, a few of its words and a link | 58 claims about the climate that measurements answered | Claims about policy, people or money are left out, and so are answers that it hedges |
+| 56 papers | `settled-debates` | CC BY | Debates in chemistry, materials, biology, planets and climate that a later paper calls settled | The page shows the sentence. A paper that says it has settled the question itself is left out |
+| 36 more reviews of materials, chemical engineering and energy, and 53 of soil, farming, ecosystems and climate | `physical-reviews`, `environment-reviews` | CC BY | 89 findings | Each finding is a sentence of the abstract |
+
+**Predicted materials count in smaller groups.** Each group was a whole source, so one open entry hid every answer. They are now sorted by chemistry and by the score that a computer gave them before anyone tried them, never by the result. The rule stays: a group is settled when all its entries are.
+
+**Looked at and not used:**
+
+- **Causes of accidents that the Chemical Safety Board does not state plainly**, such as Delaware City in 2005.
+- **[NTSB accident reports](https://www.ntsb.gov).** Usable, and a possible next source for engineering.
+- **Lists of tested superconductors** by Hosono and others. The tables are pictures.
+- **The JRC library of farming studies.** Closed until January 2027.
+- **[Conservation Evidence](https://www.conservationevidence.com).** Non-commercial license.
+- **Data sets of quasicrystals and high-entropy alloys.** They list what was made, without a question that was open before.
+
 ### Computing, AI, robotics and applied mathematics
 
 Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.

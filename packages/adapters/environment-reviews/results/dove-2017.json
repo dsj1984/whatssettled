@@ -1,0 +1,16 @@
+{
+  "doi": "10.4996/fireecology.130237746",
+  "published": "2017-08-01",
+  "title": "Fire Reduces Fungal Species Richness and In Situ Mycorrhizal Colonization: A Meta-Analysis",
+  "authors": "Dove et al. (2017)",
+  "results": {
+    "wildfire": {
+      "title": "Does fire reduce the number of fungus species in soil?",
+      "topic": "Wildfire",
+      "subfield": "own:ecosystems",
+      "result": "confirmed",
+      "word": "fire reduces fungal species richness",
+      "finding": "We concluded that fire reduces fungal species richness and in situ mycorrhizal colonization, but if conditions allow communities to recover (e.g., without subsequent disturbance, favorable growing conditions), soil fungi are resilient on decadal time scales; the resiliency of soil fungi likely contributes to the overall rapid ecosystem recovery following fire."
+    }
+  }
+}

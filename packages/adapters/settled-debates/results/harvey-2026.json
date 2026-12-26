@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s42522-026-00225-4",
+  "published": "2026-06-29",
+  "title": "Empowering One Health with metagenomics",
+  "authors": "Harvey et al. (2026)",
+  "results": {
+    "lung-microbes": {
+      "title": "Are healthy lungs free of microbes?",
+      "topic": "Microbes",
+      "subfield": "2404",
+      "result": "not_replicated",
+      "word": "the lung is in reality populated with microbial species",
+      "finding": "However, culture-independent studies have now established that the lung is in reality populated with microbial species notoriously difficult to culture using traditional methods."
+    }
+  }
+}

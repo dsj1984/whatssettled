@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/catal13111454",
+  "published": "2023-11-20",
+  "title": "Co3O4 Catalysts for Complete Toluene Oxidation: Review including Meta-Analysis of Catalyst Activity Data",
+  "authors": "Georgiou et al. (2023)",
+  "results": {
+    "catalysts": {
+      "title": "Do cobalt oxide catalysts burn toluene faster when they have a larger surface?",
+      "topic": "Catalysts",
+      "subfield": "1503",
+      "result": "not_replicated",
+      "word": "does not exert a significant impact on the specific activity",
+      "finding": "Based on this analysis, the specific surface area does not exert a significant impact on the specific activity of Co3O4 catalysts for the total oxidation of toluene."
+    }
+  }
+}

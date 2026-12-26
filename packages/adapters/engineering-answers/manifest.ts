@@ -26,12 +26,13 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-25',
   },
   attribution:
-    'US General Services Administration, US Nuclear Regulatory Commission and NASA, as each page says',
+    'US General Services Administration, US Nuclear Regulatory Commission, NASA and US Environmental Protection Agency, as each page says',
   stores: [
     'title',
     'agency',
     'agency_id',
     'decided',
+    'details',
     'entry',
     'list',
     'quote',

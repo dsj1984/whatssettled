@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0180442",
+  "published": "2017-07-12",
+  "title": "Organic farming enhances soil microbial abundance and activity—A meta-analysis and meta-regression",
+  "authors": "Lori et al. (2017)",
+  "results": {
+    "organic-farming": {
+      "title": "Do organically farmed soils hold more microbes?",
+      "topic": "Organic farming",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "32% to 84% greater microbial biomass carbon",
+      "finding": "Overall, we found that organic systems had 32% to 84% greater microbial biomass carbon, microbial biomass nitrogen, total phospholipid fatty-acids, and dehydrogenase, urease and protease activities than conventional systems."
+    }
+  }
+}

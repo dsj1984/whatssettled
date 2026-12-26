@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.909",
+  "published": "2013-12-12",
+  "title": "A meta‐analysis of declines in local species richness from human disturbances",
+  "authors": "Murphy et al. (2013)",
+  "results": {
+    "species-loss": {
+      "title": "Do human disturbances reduce the number of local species?",
+      "topic": "Species loss",
+      "subfield": "own:ecosystems",
+      "result": "confirmed",
+      "word": "an 18.3% decline in species richness",
+      "finding": "On average, human-mediated disturbances lead to an 18.3% decline in species richness."
+    }
+  }
+}

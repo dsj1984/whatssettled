@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-023-38380-1",
+  "published": "2023-05-08",
+  "title": "4D nanoimaging of early age cement hydration",
+  "authors": "Shirani et al. (2023)",
+  "results": {
+    "cement-induction": {
+      "title": "Does the slow start of cement hardening come from how it dissolves, not from a film around the grains?",
+      "topic": "Cement",
+      "subfield": "2503",
+      "result": "confirmed",
+      "word": "it is the dissolution controlled by undersaturation",
+      "finding": "However, it is now accepted that it is the dissolution controlled by undersaturation and not the protective membrane theory."
+    }
+  }
+}

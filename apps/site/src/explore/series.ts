@@ -53,6 +53,7 @@ export const SERIES = [
   { slug: 'tours', name: 'shortest round trips' },
   { slug: 'knots', name: 'knots' },
   { slug: 'exact-numbers', name: 'exact numbers' },
+  { slug: 'accidents', name: 'chemical accidents' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 

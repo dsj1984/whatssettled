@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/srep22075",
+  "published": "2016-02-23",
+  "title": "Efficiency of two nitrification inhibitors (dicyandiamide and 3, 4-dimethypyrazole phosphate) on soil nitrogen transformations and plant productivity: a meta-analysis",
+  "authors": "Yang et al. (2016)",
+  "results": {
+    "fertilizer": {
+      "title": "Is one of the two common nitrification inhibitors better than the other?",
+      "topic": "Fertilizer",
+      "subfield": "1111",
+      "result": "not_replicated",
+      "word": "were equally effective",
+      "finding": "Our results showed that DCD and DMPP were equally effective in altering soil inorganic N content, dissolve inorganic N (DIN) leaching and nitrous oxide (N2O) emissions."
+    }
+  }
+}

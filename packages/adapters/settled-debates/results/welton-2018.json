@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s12551-018-0419-2",
+  "published": "2018-04-26",
+  "title": "Ionic liquids: a brief history",
+  "authors": "Welton (2018)",
+  "results": {
+    "ionic-liquids-hydrogen-bonds": {
+      "title": "Can the ring of common ionic liquids form hydrogen bonds?",
+      "topic": "Ionic liquids",
+      "subfield": "1606",
+      "result": "confirmed",
+      "word": "can indeed act as hydrogen bond donors",
+      "finding": "This debate was resolved by recognising that the imidazolium ring protons can indeed act as hydrogen bond donors, but only in the presence of sufficiently strong hydrogen bond acceptors, and that stacked structures were also present, particularly for ionic liquids with large anions that are poor hydrogen bond acceptors."
+    }
+  }
+}

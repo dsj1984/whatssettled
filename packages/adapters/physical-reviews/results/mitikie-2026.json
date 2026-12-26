@@ -1,0 +1,16 @@
+{
+  "doi": "10.1155/tswj/2771399",
+  "published": "2026-01-01",
+  "title": "Systematic Review and Meta-Analysis of Recycled Brick Powder as a Partial Replacement for Portland Cement (2014-2025)",
+  "authors": "Mitikie et al. (2026)",
+  "results": {
+    "cement": {
+      "title": "Can ground brick replace cement without any loss of strength?",
+      "topic": "Cement",
+      "subfield": "2503",
+      "result": "not_replicated",
+      "word": "a slight reduction in compressive strength",
+      "finding": "Even if the findings reveal a slight reduction in compressive strength as the proportion of clay brick powder increases, the extant review shows that the influence of RCBP is governed by a set of interdependent parameters, including the replacement ratio, curing duration and conditions, particle fineness, as well as the chemical and mineralogical characteristics of the brick powder."
+    }
+  }
+}

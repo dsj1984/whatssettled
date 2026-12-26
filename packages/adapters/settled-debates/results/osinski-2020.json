@@ -1,0 +1,16 @@
+{
+  "doi": "10.1089/ast.2019.2203",
+  "published": "2020-09-01",
+  "title": "The Role of Meteorite Impacts in the Origin of Life",
+  "authors": "Osinski et al. (2020)",
+  "results": {
+    "moon-impact": {
+      "title": "Did the Moon form when a body the size of Mars hit the young Earth?",
+      "topic": "The Moon",
+      "subfield": "own:solar-system",
+      "result": "confirmed",
+      "word": "led to the formation of the Moon",
+      "finding": "While the details are debated, it is now widely accepted that a cataclysmic impact event at ∼4.5 Ga between the proto-Earth and a Mars-sized object (“Theia”) led to the formation of the Moon."
+    }
+  }
+}

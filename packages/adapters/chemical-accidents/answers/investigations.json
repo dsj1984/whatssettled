@@ -1,0 +1,535 @@
+{
+  "by": {
+    "id": "us-csb",
+    "name": "US Chemical Safety Board"
+  },
+  "list": "Completed investigations",
+  "url": "https://www.csb.gov/investigations/completed-investigations/",
+  "topic": "Chemical accidents",
+  "decided": null,
+  "subfield": "1504",
+  "answers": {
+    "fremont-2025": {
+      "title": "What caused the 2025 explosion at a wood pellet plant in Fremont, Nebraska?",
+      "verdict": "likely",
+      "word": "the probable cause of the incident was a combustible wood dust explosion",
+      "quote": "The CSB determined that the probable cause of the incident was a combustible wood dust explosion.",
+      "url": "https://www.csb.gov/horizon-biofuels-explosions/",
+      "decided": "2026",
+      "subfield": "1504"
+    },
+    "monaca-furnace-2025": {
+      "title": "What caused the 2025 furnace explosion at the plastics plant in Monaca, Pennsylvania?",
+      "verdict": "settled",
+      "word": "the inadvertent simultaneous opening of two motor-operated valves",
+      "quote": "The CSB determined that the cause of the incident was the inadvertent simultaneous opening of two motor-operated valves (MOVs) that had been used to isolate Furnace 5.",
+      "url": "https://www.csb.gov/shell-polymers-furnace-explosion-and-fire/",
+      "decided": "2026",
+      "subfield": "1504"
+    },
+    "conyers-2024": {
+      "title": "What caused the 2024 fire and toxic smoke at the pool chemical plant in Conyers, Georgia?",
+      "verdict": "settled",
+      "word": "water leaked from a corroded sprinkler",
+      "quote": "The incident occurred when water leaked from a corroded sprinkler and came in contact with highly reactive pool-treatment chemicals stored in the warehouse, causing a chemical reaction that resulted in off-gassing, significant heat, fires, and a massive plume of toxic smoke that contained chlorine, hydrogen chloride, bromine, and other substances.",
+      "url": "https://www.csb.gov/bio-lab-inc-conyers-fire-and-chemical-release-/",
+      "decided": "2026",
+      "subfield": "1504"
+    },
+    "louisville-2024": {
+      "title": "What caused the 2024 explosion at a food coloring plant in Louisville, Kentucky?",
+      "verdict": "settled",
+      "word": "a runaway decomposition reaction involving the sugar ingredient",
+      "quote": "The CSB determined that the explosion occurred when a 2,500-gallon reactor (Reactor 6) that was producing caramel coloring for a food product experienced a runaway decomposition reaction involving the sugar ingredient being used in the caramel coloring manufacturing process.",
+      "url": "https://www.csb.gov/givaudan-sense-colour-explosion-/",
+      "decided": "2026",
+      "subfield": "1504"
+    },
+    "plaquemine-2023": {
+      "title": "What caused the 2023 explosions at a chemical plant in Plaquemine, Louisiana?",
+      "verdict": "settled",
+      "word": "metal debris punctured a rupture disc",
+      "quote": "The CSB’s investigation found that metal debris punctured a rupture disc, allowing EtO to enter the pressure relief piping.",
+      "url": "https://www.csb.gov/dow-louisiana-operations-explosions/",
+      "decided": "2026",
+      "subfield": "1504"
+    },
+    "deer-park-2024": {
+      "title": "What caused the 2024 release of hydrogen sulfide at the refinery in Deer Park, Texas?",
+      "verdict": "settled",
+      "word": "mistakenly opening the piping that contained hydrogen sulfide",
+      "quote": "The CSB’s final report concludes that the incident resulted from the failure to positively identify the correct equipment before mistakenly opening the piping that contained hydrogen sulfide instead of the piping that had been clear of the toxic gas.",
+      "url": "https://www.csb.gov/pemex-deer-park-chemical-release-/",
+      "decided": "2026",
+      "subfield": "1504"
+    },
+    "martinez-2023": {
+      "title": "What caused the 2023 fire at the renewable fuels plant in Martinez, California?",
+      "verdict": "settled",
+      "word": "a misaligned valve left open",
+      "quote": "The CSB’s investigation found that the rupture occurred due to a combination of factors, including a misaligned valve left open, which caused the process flow to bypass the heater, and combustion issues resulting from blocked air supply to burners.",
+      "url": "https://www.csb.gov/marathon-martinez-renewable-fuels-fire-/",
+      "decided": "2025",
+      "subfield": "2102"
+    },
+    "crosby-2019": {
+      "title": "What caused the 2019 explosion at a chemical plant in Crosby, Texas?",
+      "verdict": "settled",
+      "word": "a y-strainer ruptured due to brittle overload fracture",
+      "quote": "The CSB’s final report determined that the isobutylene release occurred when a piece of equipment called a y-strainer ruptured due to brittle overload fracture.",
+      "url": "https://www.csb.gov/kmco-llc-fatal-fire-and-explosion-/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "gainesville-2021": {
+      "title": "What caused the 2021 release of liquid nitrogen at a poultry plant in Gainesville, Georgia?",
+      "verdict": "settled",
+      "word": "due to a bent “bubbler tube.”",
+      "quote": "The CSB’s final report found that the liquid nitrogen release was caused by the failure of the liquid nitrogen control system in a freezer room due to a bent “bubbler tube.” The bent tube allowed the room to fill with an unsafe level of liquid nitrogen that quickly vaporized into a four- to five-foot-high deadly cloud, resulting in the death of six employees by asphyxiation.",
+      "url": "https://www.csb.gov/foundation-food-group-fatal-chemical-release-/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "columbus-2021": {
+      "title": "What caused the 2021 explosion at a paint resin plant in Columbus, Ohio?",
+      "verdict": "settled",
+      "word": "the rapid vaporization of solvent in the kettle",
+      "quote": "The CSB determined that the release occurred through the closed manway after the kettle became pressurized by the rapid vaporization of solvent in the kettle when the kettle’s agitator was switched on after it was discovered that the agitator had not been operating while the solvent was being added to the kettle, as it should have been.",
+      "url": "https://www.csb.gov/yenkin-majestic-resin-plant-vapor-cloud-explosion-and-fire/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "deer-park-2019": {
+      "title": "What caused the 2019 tank farm fire in Deer Park, Texas?",
+      "verdict": "settled",
+      "word": "the failed Tank 80-8 circulation pump",
+      "quote": "The CSB determined that the cause of the incident was the release of flammable butane-enriched naphtha vapor from the failed Tank 80-8 circulation pump, which accumulated in the area and ignited, resulting in a fire.",
+      "url": "https://www.csb.gov/intercontinental-terminals-company-itc-tank-fire/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "belle-2020": {
+      "title": "What caused the 2020 explosion at a chemical plant in Belle, West Virginia?",
+      "verdict": "settled",
+      "word": "a runaway chemical reaction",
+      "quote": "The CSB’s final report identifies the cause of the incident as being the over-pressurization of the facility’s dryer due to what is referred to as a runaway chemical reaction.",
+      "url": "https://www.csb.gov/optima-belle-explosion-and-fire/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "houston-2020": {
+      "title": "What caused the 2020 explosion at a machine shop in Houston, Texas?",
+      "verdict": "settled",
+      "word": "a degraded and poorly crimped rubber welding hose",
+      "quote": "The CSB determined that the cause of the accidental release of propylene was a degraded and poorly crimped rubber welding hose that disconnected from its fitting inside a coating booth, combined with two other circumstances: (1) not closing the manual shutoff valve at the propylene storage tank at the conclusion of production operations the previous workday; and (2) the inoperative automated gas detection alarm, exhaust fan startup, and gas shutoff system.",
+      "url": "https://www.csb.gov/watson-grinding-fatal-explosion-and-fire-/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "charleston-2020": {
+      "title": "What caused the 2020 release of hydrogen chloride at a silicon plant in Charleston, Tennessee?",
+      "verdict": "settled",
+      "word": "the accidental over-torquing of bolts",
+      "quote": "The CSB determined that the cause of the incident was the accidental over-torquing of bolts on equipment containing hazardous HCl.",
+      "url": "https://www.csb.gov/wacker-polysilicon-chemical-release/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "la-porte-2021": {
+      "title": "What caused the 2021 release of acetic acid in La Porte, Texas?",
+      "verdict": "settled",
+      "word": "the inadvertent removal of pressure retaining components of a valve",
+      "quote": "The CSB’s report found that the inadvertent removal of pressure retaining components of a valve caused the release of 164,000 pounds of an acetic acid mixture, killing two contract workers.",
+      "url": "https://www.csb.gov/lyondellbasell-la-porte-fatal-chemical-release-/",
+      "decided": "2023",
+      "subfield": "1504"
+    },
+    "pasadena-2018": {
+      "title": "What caused the 2018 ethylene fire at a plastics plant in Pasadena, Texas?",
+      "verdict": "settled",
+      "word": "emergency pressure relief system design that discharged flammable ethylene vapor",
+      "quote": "The CSB determined that the cause of the incident was Kuraray’s emergency pressure relief system design that discharged flammable ethylene vapor from the reactor through horizontally aimed piping into the air in an area near workers.",
+      "url": "https://www.csb.gov/kuraray-pasadena-release-and-fire/",
+      "decided": "2022",
+      "subfield": "1504"
+    },
+    "port-neches-2019": {
+      "title": "What caused the 2019 explosions at the butadiene plant in Port Neches, Texas?",
+      "verdict": "settled",
+      "word": "a dangerous substance known as popcorn polymer",
+      "quote": "The CSB found that a dangerous substance known as popcorn polymer, which is prone to forming in processes with high-purity butadiene, had accumulated in a temporary “dead leg” in piping that was created when a process pump was taken out of service for several months.",
+      "url": "https://www.csb.gov/tpc-port-neches-explosions-and-fire/",
+      "decided": "2022",
+      "subfield": "1504"
+    },
+    "philadelphia-2019": {
+      "title": "What caused the 2019 explosions at the refinery in Philadelphia?",
+      "verdict": "settled",
+      "word": "a corroded pipe elbow ruptured",
+      "quote": "The incident occurred when a corroded pipe elbow ruptured, releasing process fluid into the refinery’s hydrofluoric acid (HF) alkylation unit.",
+      "url": "https://www.csb.gov/philadelphia-energy-solutions-pes-refinery-fire-and-explosions-/",
+      "decided": "2022",
+      "subfield": "2102"
+    },
+    "nederland-2016": {
+      "title": "What caused the 2016 flash fire at an oil terminal in Nederland, Texas?",
+      "verdict": "settled",
+      "word": "residual flammable crude oil",
+      "quote": "Specifically, the investigation found that the pipe involved in the incident contained residual flammable crude oil which was not adequately cleaned or inerted prior to commencing hot work.",
+      "url": "https://www.csb.gov/sunoco-logistics-partners-flash-fire/",
+      "decided": "2022",
+      "subfield": "1504"
+    },
+    "st-louis-2017": {
+      "title": "What made a steam vessel fly out of a box factory in St. Louis in 2017?",
+      "verdict": "settled",
+      "word": "failed to prevent or mitigate chronic corrosion",
+      "quote": "The CSB determined that the cause of the explosion was deficiencies in Loy-Lange’s operations, policies, and process safety practices that failed to prevent or mitigate chronic corrosion.",
+      "url": "https://www.csb.gov/loy-lange-box-company-pressure-vessel-explosion-/",
+      "decided": "2022",
+      "subfield": "2210"
+    },
+    "odessa-2019": {
+      "title": "What released the hydrogen sulfide that killed two people at an oilfield pump station in Odessa, Texas, in 2019?",
+      "verdict": "settled",
+      "word": "a plunger on the pump had shattered",
+      "quote": "After the incident, the CSB found that a plunger on the pump had shattered, which had allowed the release to occur.",
+      "url": "https://www.csb.gov/aghorn-operating-inc-waterflood-station-hydrogen-sulfide-release-/",
+      "decided": "2021",
+      "subfield": "1504"
+    },
+    "philippi-2017": {
+      "title": "Why did tanks of old gas odorizer explode in Philippi, West Virginia, in 2017?",
+      "verdict": "settled",
+      "word": "dangerous chemical reactions occurred within the two pieces of equipment",
+      "quote": "But the CSB concluded that dangerous chemical reactions occurred within the two pieces of equipment that led to violent explosions when they were unsealed.",
+      "url": "https://www.csb.gov/midland-resource-recovery-explosion-/",
+      "decided": "2019",
+      "subfield": "1504"
+    },
+    "moss-point-2016": {
+      "title": "What caused the 2016 explosions at the gas plant in Moss Point, Mississippi?",
+      "verdict": "likely",
+      "word": "a failure of the BAHX due to thermal fatigue",
+      "quote": "The CSB investigation determined that the probable cause of the incident was a failure of the BAHX due to thermal fatigue.",
+      "url": "https://www.csb.gov/enterprise-pascagoula-gas-plant-explosion-and-fire-/",
+      "decided": "2019",
+      "subfield": "2102"
+    },
+    "crosby-2017": {
+      "title": "What set off the fires at a chemical plant in Crosby, Texas, after Hurricane Harvey in 2017?",
+      "verdict": "settled",
+      "word": "caused the plant to lose power and backup power",
+      "quote": "Extensive flooding caused by heavy rainfall from Hurricane Harvey caused the plant to lose power and backup power to all of the low temperature warehouses.",
+      "url": "https://www.csb.gov/arkema-inc-chemical-plant-fire-/",
+      "decided": "2018",
+      "subfield": "1504"
+    },
+    "deridder-2017": {
+      "title": "What caused the 2017 explosion at the paper mill in DeRidder, Louisiana?",
+      "verdict": "likely",
+      "word": "hot work activities likely ignited the contents of the foul condensate tank",
+      "quote": "The CSB determined that hot work activities likely ignited the contents of the foul condensate tank, which exploded and separated from its base, launching up and over a six-story structure before landing on process equipment approximately 375 feet away.",
+      "url": "https://www.csb.gov/packaging-corporation-of-america-hot-work-explosion-/",
+      "decided": "2018",
+      "subfield": "1504"
+    },
+    "atchison-2016": {
+      "title": "What made the toxic cloud over Atchison, Kansas, in 2016?",
+      "verdict": "settled",
+      "word": "sulfuric acid was inadvertently unloaded from a tanker truck into a fixed sodium hypochlorite tank",
+      "quote": "The chemical release occurred when sulfuric acid was inadvertently unloaded from a tanker truck into a fixed sodium hypochlorite tank at the plant.",
+      "url": "https://www.csb.gov/mgpi-processing-inc-toxic-chemical-release-/",
+      "decided": "2018",
+      "subfield": "1504"
+    },
+    "charleston-water-2014": {
+      "title": "What caused the chemical leak that spoiled the drinking water of Charleston, West Virginia, in 2014?",
+      "verdict": "likely",
+      "word": "were caused by corrosion, likely resulting from water leaking through holes in the roof",
+      "quote": "The investigation found that two small holes ranging in size from about 0.4-inch to 0.75-inch in the bottom of the 48,000-gallon tank 396 were caused by corrosion, likely resulting from water leaking through holes in the roof and settling on the tank floor.",
+      "url": "https://www.csb.gov/freedom-industries-chemical-release-/",
+      "decided": "2017",
+      "subfield": "2312"
+    },
+    "torrance-2015": {
+      "title": "What caused the 2015 explosion at the refinery in Torrance, California?",
+      "verdict": "settled",
+      "word": "a slide valve that acted as a barrier failed",
+      "quote": "The CSB determined that on the day of the incident a slide valve that acted as a barrier failed.",
+      "url": "https://www.csb.gov/exxonmobil-torrance-refinery-explosion-/",
+      "decided": "2017",
+      "subfield": "2102"
+    },
+    "cantonment-2016": {
+      "title": "What caused the 2016 explosion at a nitrous oxide plant in Cantonment, Florida?",
+      "verdict": "likely",
+      "word": "a pump heated nitrous oxide above its safe operating limits",
+      "quote": "The CSB determined that the most probable cause of the incident was that, during the initial loading of a trailer truck, a pump heated nitrous oxide above its safe operating limits.",
+      "url": "https://www.csb.gov/airgas-facility-fatal-explosion-/",
+      "decided": "2017",
+      "subfield": "1504"
+    },
+    "geismar-2013": {
+      "title": "What caused the 2013 explosion at the olefins plant in Geismar, Louisiana?",
+      "verdict": "settled",
+      "word": "a dramatic pressure rise within the vessel",
+      "quote": "The heat increased the temperature of a liquid propane mixture confined within the reboiler, resulting in a dramatic pressure rise within the vessel.",
+      "url": "https://www.csb.gov/williams-olefins-plant-explosion-and-fire-/",
+      "decided": "2016",
+      "subfield": "1504"
+    },
+    "martinez-acid-2014": {
+      "title": "What caused the 2014 spill of sulfuric acid at the refinery in Martinez, California?",
+      "verdict": "settled",
+      "word": "insufficient tightening between a tube and a compression joint",
+      "quote": "[The] Chemical Safety Board (CSB) today released a technical evaluation report on tubing samples taken from the Tesoro Refinery in Martinez, California, concluding that a sulfuric acid spill on February 12, 2014, resulted from insufficient tightening between a tube and a compression joint at a sulfuric acid sampling station.",
+      "url": "https://www.csb.gov/tesoro-martinez-sulfuric-acid-spill/",
+      "decided": "2016",
+      "subfield": "1504"
+    },
+    "deepwater-horizon-preventer": {
+      "title": "Why did the blowout preventer of the Deepwater Horizon fail to seal the well in 2010?",
+      "verdict": "likely",
+      "word": "the pipe buckling that likely occurred on the night of April 20",
+      "quote": "However, the pipe buckling that likely occurred on the night of April 20 prevented the blind shear ram from functioning properly.",
+      "url": "https://www.csb.gov/macondo-blowout-and-explosion/",
+      "decided": "2016",
+      "subfield": "1908"
+    },
+    "west-texas-2013": {
+      "title": "What exploded at the fertilizer store in West, Texas, in 2013?",
+      "verdict": "settled",
+      "word": "exploded after being heated by a fire",
+      "quote": "The deadly fire and explosion occurred when about thirty tons of fertilizer grade ammonium nitrate (FGAN) exploded after being heated by a fire at the storage and distribution facility.",
+      "url": "https://www.csb.gov/west-fertilizer-explosion-and-fire-/",
+      "decided": "2016",
+      "subfield": "1504"
+    },
+    "bayamon-2009": {
+      "title": "What caused the 2009 explosion of a fuel depot in Bayamón, Puerto Rico?",
+      "verdict": "settled",
+      "word": "gasoline overflowed and sprayed out from a large aboveground storage tank",
+      "quote": "The incident occurred when gasoline overflowed and sprayed out from a large aboveground storage tank, forming a 107-acre vapor cloud that ignited.",
+      "url": "https://www.csb.gov/caribbean-petroleum-corporation-capeco-refinery-tank-explosion-and-fire/",
+      "decided": "2015",
+      "subfield": "2102"
+    },
+    "monaca-zinc-2010": {
+      "title": "What caused the 2010 explosion at the zinc refinery in Monaca, Pennsylvania?",
+      "verdict": "likely",
+      "word": "a partial obstruction of the column sump",
+      "quote": "After examining all the data, the report determined that the explosion likely occurred because of a partial obstruction of the column sump, a drain-like masonry structure at the base of the column that had not been replaced when the column was rebuilt in June 2010.",
+      "url": "https://www.csb.gov/horsehead-holding-company-fatal-explosion-and-fire/",
+      "decided": "2015",
+      "subfield": "2506"
+    },
+    "richmond-2012": {
+      "title": "What caused the 2012 fire at the refinery in Richmond, California?",
+      "verdict": "settled",
+      "word": "which was extremely corroded and ultimately ruptured",
+      "quote": "The CSB’s investigation of the incident found that Chevron repeatedly failed over a ten-year period to apply inherently safer design principles and upgrade piping in its crude oil processing unit, which was extremely corroded and ultimately ruptured on August 6, 2012.",
+      "url": "https://www.csb.gov/chevron-richmond-refinery-fire/",
+      "decided": "2015",
+      "subfield": "2102"
+    },
+    "east-rutherford-2012": {
+      "title": "What caused the 2012 flash fire at an ink plant in East Rutherford, New Jersey?",
+      "verdict": "settled",
+      "word": "the accumulation of combustible dust inside a poorly designed dust collection system",
+      "quote": "[The flash fire at the] Ink plant in New Jersey in 2012 resulted from the accumulation of combustible dust inside a poorly designed dust collection system that had been put into operation only four days before the accident, an investigation by the U.S. Chemical Safety Board (CSB) has found.",
+      "url": "https://www.csb.gov/us-ink-fire/",
+      "decided": "2015",
+      "subfield": "1504"
+    },
+    "anacortes-2010": {
+      "title": "What caused the 2010 explosion at the refinery in Anacortes, Washington?",
+      "verdict": "settled",
+      "word": "“high temperature hydrogen attack”",
+      "quote": "The April 2010 fatal explosion and fire at the Tesoro refinery in Anacortes, Washington was caused by damage to the heat exchanger, a mechanism known as “high temperature hydrogen attack” or HTHA, which severely cracked and weakened carbon steel tubing leading to a rupture, according to a CSB draft report released today.",
+      "url": "https://www.csb.gov/tesoro-anacortes-refinery-fatal-explosion-and-fire-/",
+      "decided": "2014",
+      "subfield": "2506"
+    },
+    "woods-cross-2009": {
+      "title": "What caused the November 2009 explosion at the refinery in Woods Cross, Utah?",
+      "verdict": "settled",
+      "word": "a rupture in a pipe that had become dangerously thin from corrosion",
+      "quote": "A massive explosion and fire at the Silver Eagle Refinery on November 4, 2009, in Woods Cross, Utah, which damaged homes in a nearby neighborhood, was caused by a rupture in a pipe that had become dangerously thin from corrosion, the U.S. Chemical Safety Board (CSB) reported today.",
+      "url": "https://www.csb.gov/silver-eagle-refinery-flash-fire-and-explosion-and-catastrophic-pipe-explosion/",
+      "decided": "2014",
+      "subfield": "2102"
+    },
+    "belvidere-2009": {
+      "title": "What caused the 2009 explosion at a crystal factory in Belvidere, Illinois?",
+      "verdict": "settled",
+      "word": "resulted from corrosion in the walls of a pressure vessel",
+      "quote": "An explosion which occurred December 7, 2009, at the NDK Crystal manufacturing company in Belvidere, Illinois, fatally injuring a truck driver at a nearby gas station on the Illinois Tollway, resulted from corrosion in the walls of a pressure vessel, which went uninspected for years.",
+      "url": "https://www.csb.gov/ndk-crystal-inc-explosion-with-offsite-fatality-/",
+      "decided": "2013",
+      "subfield": "2506"
+    },
+    "waikele-2011": {
+      "title": "What caused the 2011 explosion of confiscated fireworks in Waikele, Hawaii?",
+      "verdict": "settled",
+      "word": "the accumulation of a large quantity of explosive components just inside the magazine entrance",
+      "quote": "The CSB determined that changes in DEI’s fireworks disposal process resulted in the accumulation of a large quantity of explosive components just inside the magazine entrance, creating the essential elements for a mass explosion.",
+      "url": "https://www.csb.gov/donaldson-enterprises-inc-fatal-fireworks-disassembly-explosion-and-fire/",
+      "decided": "2013",
+      "subfield": "1504"
+    },
+    "buffalo-2010": {
+      "title": "What caused the 2010 explosion at a plastics plant in Buffalo, New York?",
+      "verdict": "settled",
+      "word": "hot sparks ignited flammable vapors inside the tank",
+      "quote": "Two contractors were performing welding atop a 10,000 gallon slurry tank when hot sparks ignited flammable vapors inside the tank, causing an explosion that killed one contractor and seriously injured another.",
+      "url": "https://www.csb.gov/e-i-dupont-de-nemours-co-fatal-hotwork-explosion/",
+      "decided": "2012",
+      "subfield": "1504"
+    },
+    "gallatin-2011": {
+      "title": "What caused the flash fires at the iron powder plant in Gallatin, Tennessee, in 2011?",
+      "verdict": "settled",
+      "word": "significant amounts of fine iron powder had accumulated over time",
+      "quote": "The CSB investigation found that significant amounts of fine iron powder had accumulated over time at the Hoeganaes facility, and that while the company knew from its own testing and experience with flash fires in the plant that the dust was combustible, it did not take the necessary action to reduce the hazards through engineering controls and basic housekeeping.",
+      "url": "https://www.csb.gov/hoeganaes-corporation-fatal-flash-fires/",
+      "decided": "2012",
+      "subfield": "2506"
+    },
+    "institute-2008": {
+      "title": "What caused the 2008 explosion at the pesticide plant in Institute, West Virginia?",
+      "verdict": "settled",
+      "word": "caused by a thermal runaway reaction",
+      "quote": "A large explosion and fire that took the lives of two workers at the Bayer CropScience (Bayer) plant last August was caused by a thermal runaway reaction during the production of an insecticide.",
+      "url": "https://www.csb.gov/bayer-cropscience-pesticide-waste-tank-explosion/",
+      "decided": "2011",
+      "subfield": "1504"
+    },
+    "houston-rubber-2008": {
+      "title": "What caused the 2008 rupture at a rubber plant in Houston, Texas?",
+      "verdict": "settled",
+      "word": "closed a valve that isolated the exchanger from a relief valve",
+      "quote": "CSB investigators found that workers closed a valve that isolated the exchanger from a relief valve, to replace a burst rupture disk located below the relief valve.",
+      "url": "https://www.csb.gov/goodyear-heat-exchanger-rupture/",
+      "decided": "2011",
+      "subfield": "1504"
+    },
+    "corpus-christi-2009": {
+      "title": "What set off the 2009 fire at the refinery in Corpus Christi, Texas?",
+      "verdict": "settled",
+      "word": "a blockage of liquid caused by the sudden failure of a control valve",
+      "quote": "CSB investigators determined that a blockage of liquid caused by the sudden failure of a control valve led to violent shaking within the process recycle piping.",
+      "url": "https://www.csb.gov/citgo-refinery-hydrofluoric-acid-release-and-fire/",
+      "decided": "2009",
+      "subfield": "2102"
+    },
+    "garner-2009": {
+      "title": "What caused the 2009 explosion at a meat plant in Garner, North Carolina?",
+      "verdict": "settled",
+      "word": "natural gas was purged into the interior of the building",
+      "quote": "The explosion occurred during the commissioning of a new, gas-fired industrial water heater at the plant, when natural gas was purged into the interior of the building.",
+      "url": "https://www.csb.gov/conagra-natural-gas-explosion-and-ammonia-release/",
+      "decided": "2010",
+      "subfield": "1504"
+    },
+    "petrolia-2008": {
+      "title": "How did a chemical plant in Petrolia, Pennsylvania, overflow a tank of oleum in 2008?",
+      "verdict": "settled",
+      "word": "an auxiliary pump power supply that lacked safety interlocks",
+      "quote": "In this accident, the CSB found that for many years, operators had been using an auxiliary pump power supply that lacked safety interlocks to prevent tank overfilling.",
+      "url": "https://www.csb.gov/indspec-chemical-corporation-oleum-release/",
+      "decided": "2009",
+      "subfield": "1504"
+    },
+    "port-wentworth-2008": {
+      "title": "What caused the 2008 explosion at the sugar refinery in Port Wentworth, Georgia?",
+      "verdict": "settled",
+      "word": "resulted from ongoing releases of sugar",
+      "quote": "In a final draft report released today, CSB investigators said the February 7, 2008, explosion at the Imperial Sugar refinery in Port Wentworth, Georgia, resulted from ongoing releases of sugar from inadequately designed and maintained dust collection equipment, conveyors, and sugar handling equipment.",
+      "url": "https://www.csb.gov/imperial-sugar-company-dust-explosion-and-fire/",
+      "decided": "2009",
+      "subfield": "1504"
+    },
+    "jacksonville-2007": {
+      "title": "What caused the 2007 explosion at a chemical plant in Jacksonville, Florida?",
+      "verdict": "settled",
+      "word": "caused by a runaway chemical reaction",
+      "quote": "The massive December 2007 explosion and fire at T2 Laboratories in Jacksonville was caused by a runaway chemical reaction that likely resulted from an inadequate reactor cooling system, investigators from the U.S. Chemical Safety Board (CSB) said in a final draft report released today.",
+      "url": "https://www.csb.gov/t2-laboratories-inc-reactive-chemical-explosion/",
+      "decided": "2009",
+      "subfield": "1504"
+    },
+    "ghent-2007": {
+      "title": "Why did propane escape before the 2007 explosion at a store in Ghent, West Virginia?",
+      "verdict": "settled",
+      "word": "the valve was stuck in an open position",
+      "quote": "The CSB has examined and tested the valve and found that on the day of the accident the valve was stuck in an open position.",
+      "url": "https://www.csb.gov/little-general-store-propane-explosion/",
+      "decided": "2008",
+      "subfield": "1504"
+    },
+    "des-moines-2007": {
+      "title": "What caused the 2007 fire at a chemical warehouse in Des Moines, Iowa?",
+      "verdict": "settled",
+      "word": "caused by a static electrical spark",
+      "quote": "A fire and series of explosions at the Barton Solvents Des Moines, Iowa, chemical distribution facility on October 29, 2007, was caused by a static electrical spark resulting from inadequate electrical bonding and grounding during the filling of a portable steel tank, the U.S. Chemical Safety Board (CSB) determined in a final report today.",
+      "url": "https://www.csb.gov/barton-solvents-flammable-liquid-explosion-and-fire/",
+      "decided": "2008",
+      "subfield": "1504"
+    },
+    "danvers-2006": {
+      "title": "What caused the 2006 explosion at an ink factory in Danvers, Massachusetts?",
+      "verdict": "likely",
+      "word": "the inadvertent overheating of solvents left stirring overnight",
+      "quote": "[The] Chemical Safety Board (CSB) investigators said that the November 2006 explosion which destroyed a local ink and paint manufacturing plant and damaged scores of nearby buildings was most likely caused by the inadvertent overheating of solvents left stirring overnight in an unsealed mixing tank, releasing flammable vapor which accumulated and ignited.",
+      "url": "https://www.csb.gov/cai-/-arnel-chemical-plant-explosion/",
+      "decided": "2008",
+      "subfield": "1504"
+    },
+    "raleigh-2006": {
+      "title": "What caused the 2006 oilfield explosion in Raleigh, Mississippi?",
+      "verdict": "settled",
+      "word": "welding sparks ignited flammable vapor venting from one of the tanks",
+      "quote": "The contractors, all employees of Stringer's Oilfield Services, were completing piping connections between tanks when welding sparks ignited flammable vapor venting from one of the tanks.",
+      "url": "https://www.csb.gov/partridge-raleigh-oilfield-explosion-and-fire/",
+      "decided": "2007",
+      "subfield": "1504"
+    },
+    "texas-city-2005": {
+      "title": "What caused the 2005 explosion at the refinery in Texas City, Texas?",
+      "verdict": "settled",
+      "word": "a distillation tower flooded with hydrocarbons",
+      "quote": "The explosions occurred when a distillation tower flooded with hydrocarbons and was overpressurized, causing a geyser-like release from the vent stack.",
+      "url": "https://www.csb.gov/bp-america-texas-city-refinery-explosion/",
+      "decided": "2007",
+      "subfield": "2102"
+    },
+    "bellwood-2006": {
+      "title": "What caused the 2006 explosion at a factory in Bellwood, Illinois?",
+      "verdict": "settled",
+      "word": "there was a sudden evolution of flammable vapors that ignited",
+      "quote": "During the heating process, there was a sudden evolution of flammable vapors that ignited, resulting in the explosion and fire.",
+      "url": "https://www.csb.gov/universal-form-clamp-co-explosion-and-fire/",
+      "decided": "2007",
+      "subfield": "1504"
+    },
+    "middletown-2010": {
+      "title": "What caused the 2010 explosion at a new power plant in Middletown, Connecticut?",
+      "verdict": "settled",
+      "word": "workers used natural gas at a high pressure",
+      "quote": "To remove the debris, workers used natural gas at a high pressure of approximately 650 pounds per square inch. [...] During this process, the natural gas found an ignition source and exploded.",
+      "url": "https://www.csb.gov/kleen-energy-natural-gas-explosion/",
+      "decided": "2010",
+      "subfield": "2102"
+    },
+    "louisville-2003": {
+      "title": "What caused the 2003 explosion at a caramel plant in Louisville, Kentucky?",
+      "verdict": "settled",
+      "word": "over-pressurization of an eight-foot-tall food additive processing tank",
+      "quote": "[The explosion] and resulting ammonia release at the D.D. Williamson & Co. plant in Louisville were caused by over-pressurization of an eight-foot-tall food additive processing tank.",
+      "url": "https://www.csb.gov/board-approves-final-report-on-last-year-s-explosion-at-d-d-williamson-and-co-citing-improper-installation-lack-of-emergency-relief-valves-damage-history-of-caramel-processing-vessel/",
+      "decided": "2004",
+      "subfield": "1504"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1039/d4sc01979b",
+  "published": "2024-07-31",
+  "title": "Unusual quadruple bonds featuring collective interaction-type σ bonds between first octal-row atoms in the alkaline-earth compounds AeOLi&lt;sub&gt;2&lt;/sub&gt; (Ae = Be-Ba)",
+  "authors": "Cui et al. (2024)",
+  "results": {
+    "dicarbon": {
+      "title": "Are two carbon atoms on their own held together mainly by pi bonds?",
+      "topic": "Chemical bonds",
+      "subfield": "1606",
+      "result": "confirmed",
+      "word": "dicarbon has a strong degenerate π bond but negligible σ bonding",
+      "finding": "The controversy was finally solved by an experimental study using high-resolution photoelectron imaging spectrometry, which showed that dicarbon has a strong degenerate π bond but negligible σ bonding due to near cancellation of bonding and antibonding σ-orbital interactions like in Be2."
+    }
+  }
+}

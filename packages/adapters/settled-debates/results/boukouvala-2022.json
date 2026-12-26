@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/insects13090854",
+  "published": "2022-09-19",
+  "title": "&lt;i&gt;Lymantria dispar&lt;/i&gt; (L.) (Lepidoptera: Erebidae): Current Status of Biology, Ecology, and Management in Europe with Notes from North America",
+  "authors": "Boukouvala et al. (2022)",
+  "results": {
+    "spongy-moth": {
+      "title": "Is the European spongy moth a different subspecies from the Asian one?",
+      "topic": "Insects",
+      "subfield": "own:animals",
+      "result": "confirmed",
+      "word": "differs from the Asian spongy moth",
+      "finding": "The classification of L. dispar has been controversial in the past, but it is now generally accepted that the European spongy moth, Lymantria dispar dispar L. differs from the Asian spongy moth."
+    }
+  }
+}

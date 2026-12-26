@@ -1,0 +1,16 @@
+{
+  "doi": "10.1126/sciadv.adw4798",
+  "published": "2025-06-06",
+  "title": "Nuclear quantum effects slow down the energy transfer in biological light-harvesting complexes",
+  "authors": "Runeson et al. (2025)",
+  "results": {
+    "photosynthesis-waves": {
+      "title": "Do the oscillations seen in photosynthesis come from waves shared between pigment molecules?",
+      "topic": "Photosynthesis",
+      "subfield": "1304",
+      "result": "not_replicated",
+      "word": "a consensus has now emerged that they have a more straightforward vibrational or vibronic origin",
+      "finding": "These signals were originally attributed to inter-exciton coherences, but a consensus has now emerged that they have a more straightforward vibrational or vibronic origin."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.cej.2024.150496",
+  "published": "2024-03-17",
+  "title": "Can wood waste be a feedstock for anaerobic digestion? A machine learning assisted meta-analysis",
+  "authors": "Gao et al. (2024)",
+  "results": {
+    "biogas": {
+      "title": "Does treating wood waste first let microbes make more methane from it?",
+      "topic": "Biogas",
+      "subfield": "1502",
+      "result": "confirmed",
+      "word": "significantly increased the methane production of wood waste by 113 %",
+      "finding": "A further analysis of different pretreatment techniques showed that pretreatment significantly increased the methane production of wood waste by 113 % and that a combination of pretreatment techniques was more effective than a single method."
+    }
+  }
+}

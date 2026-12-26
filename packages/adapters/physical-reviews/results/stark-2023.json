@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.chas.3c00054",
+  "published": "2023-08-16",
+  "title": "Effect of Pre-lab Information on Chemical Spillage on Volume Subsequently Spilled: A Randomized Controlled Trial, Meta-analysis, and Comparison with Improvement through Repetition",
+  "authors": "Stark et al. (2023)",
+  "results": {
+    "laboratory-safety": {
+      "title": "Do students spill less when they are told about spills before a lab class?",
+      "topic": "Laboratory safety",
+      "subfield": "1504",
+      "result": "confirmed",
+      "word": "a median reduction in spillage of 50%",
+      "finding": "The effects of this pre-experiment, nonindividualized safety information was combined, using meta-analysis methodology, with results from a previous study which provided safety information postexperiment based on spillage by individual students; the effect of contextual safety information on chemical spillage gave a median reduction in spillage of 50% (95% confidence interval of 0% to 71% reduction, and p = 0.034)."
+    }
+  }
+}

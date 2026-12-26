@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ma14216694",
+  "published": "2021-11-06",
+  "title": "Bond Strength of Self-Adhesive Flowable Composites and Glass Ionomer Cements to Primary Teeth: A Systematic Review and Meta-Analysis of In Vitro Studies",
+  "authors": "Iaculli et al. (2021)",
+  "results": {
+    "adhesives": {
+      "title": "Do self-adhesive fillings stick better than glass-ionomer cement?",
+      "topic": "Adhesives",
+      "subfield": "2502",
+      "result": "not_replicated",
+      "word": "No statistically significant difference was found",
+      "finding": "No statistically significant difference was found between SFC versus GIC; however, both groups significantly differed with conventional flowable composites (CFs)."
+    }
+  }
+}

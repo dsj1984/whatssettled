@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fevo.2023.1151182",
+  "published": "2023-03-22",
+  "title": "Effects of photovoltaic power station construction on terrestrial ecosystems: A meta-analysis",
+  "authors": "Zhang et al. (2023)",
+  "results": {
+    "solar-parks": {
+      "title": "Is the air under solar parks cooler?",
+      "topic": "Solar parks",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "decreased the local air temperature",
+      "finding": "We found that SPP construction decreased the local air temperature and photosynthetically active radiation, while increasing air humidity, especially in grasslands."
+    }
+  }
+}
