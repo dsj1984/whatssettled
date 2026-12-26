@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/cl2.1406",
+  "published": "2024-06-13",
+  "title": "Impact of summer programmes on the outcomes of disadvantaged or 'at risk' young people",
+  "authors": "Muir et al. (2024)",
+  "results": {
+    "reading": {
+      "title": "Do summer schools for disadvantaged pupils raise reading scores?",
+      "topic": "Summer programs",
+      "subfield": "own:reading",
+      "result": "not_replicated",
+      "word": "no impact",
+      "finding": "Summer education programmes: +0.01 (-0.04, +0.05); no impact",
+      "effect": "+0.01 standard deviations",
+      "certainty": "high"
+    },
+    "violence": {
+      "title": "Do summer jobs for young people prevent violent crime?",
+      "topic": "Summer programs",
+      "subfield": "own:crime",
+      "result": "not_replicated",
+      "word": "no impact",
+      "finding": "Summer employment programmes: +0.03 (-0.02, +0.08); no impact"
+    }
+  }
+}

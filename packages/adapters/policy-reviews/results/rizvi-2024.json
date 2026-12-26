@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1414",
+  "published": "2024-06-16",
+  "title": "Effects of guaranteed basic income interventions on poverty-related outcomes in high-income countries: A systematic review and meta-analysis",
+  "authors": "Rizvi et al. (2024)",
+  "results": {
+    "income": {
+      "title": "Does a guaranteed basic income ease poverty in rich countries?",
+      "topic": "Poverty",
+      "subfield": "own:poverty",
+      "result": "mixed",
+      "word": "may be effective",
+      "finding": "a supplemental type of GBI (provided along with existing programs) may be effective in alleviating poverty-related outcomes",
+      "studies": 27
+    }
+  }
+}

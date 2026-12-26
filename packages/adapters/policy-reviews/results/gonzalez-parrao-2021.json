@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1195",
+  "published": "2021-09-30",
+  "title": "Aquaculture for improving productivity, income, nutrition and women's empowerment in low- and middle-income countries: A systematic review and meta-analysis",
+  "authors": "Gonzalez Parrao et al. (2021)",
+  "results": {
+    "income": {
+      "title": "Do fish farming projects raise incomes in poorer countries?",
+      "topic": "Development",
+      "subfield": "own:poverty",
+      "result": "confirmed",
+      "word": "small increase",
+      "finding": "Aquaculture interventions lead to a small increase in the production value, income, total expenditures and food consumption of participants",
+      "studies": 21
+    }
+  }
+}

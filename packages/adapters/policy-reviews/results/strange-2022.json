@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/cl2.1215",
+  "published": "2022-01-07",
+  "title": "Opioid-specific medication-assisted therapy and its impact on criminal justice and overdose outcomes",
+  "authors": "Strange et al. (2022)",
+  "results": {
+    "prison": {
+      "title": "Does treating opioid addiction with medication keep people out of prison?",
+      "topic": "Prison and probation",
+      "subfield": "own:crime",
+      "result": "not_replicated",
+      "word": "nonsignificant",
+      "finding": "Mean effects were nonsignificant for reincarceration",
+      "effect": "odds ratio 0.93"
+    },
+    "arrest": {
+      "title": "Does treating opioid addiction with medication prevent new arrests?",
+      "topic": "Prison and probation",
+      "subfield": "own:crime",
+      "result": "not_replicated",
+      "word": "rearrest",
+      "finding": "Mean effects were nonsignificant for reincarceration (odds ratio [OR] = 0.93 [0.68, 1.26], SE = .16), rearrest",
+      "effect": "odds ratio 1.47"
+    }
+  }
+}

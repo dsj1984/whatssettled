@@ -10,7 +10,7 @@
   "questions": {
     "1": "What makes the shock wave on a wing swing back and forth near the speed of sound?",
     "2": "Is the shaking of a full wing near the speed of sound the same thing as that of a flat wing section?",
-    "3": "Are detailed flow simulations ready to predict this shaking on real aircraft?",
+    "3": "Are detailed flow simulations ready to predict the shaking of real aircraft near the speed of sound?",
     "4": "Which kind of detailed simulation best predicts the flow over a whole aircraft near the speed of sound?",
     "5": "What causes the slow, long waves seen on wings near the speed of sound?"
   },

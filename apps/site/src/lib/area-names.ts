@@ -3,7 +3,9 @@
 export const AREA_NAMES = {
   math: 'Mathematics and computing',
   physical: 'Physical world',
+  engineering: 'Engineering and technology',
   life: 'Life and health',
   society: 'Mind and society',
+  humanities: 'Humanities and history',
 } as const;
 export type AreaSlug = keyof typeof AREA_NAMES;

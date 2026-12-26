@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1165",
+  "published": "2021-05-18",
+  "title": "Accommodation-based interventions for individuals experiencing, or at risk of experiencing, homelessness",
+  "authors": "Keenan et al. (2021)",
+  "results": {
+    "support": {
+      "title": "Does housing with much support and no conditions keep people housed?",
+      "topic": "Homelessness",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "more effective in improving housing stability",
+      "finding": "interventions offering the highest levels of support alongside unconditional accommodation (High/Unconditional) were more effective in improving housing stability",
+      "effect": "0.62 standard deviations"
+    }
+  }
+}

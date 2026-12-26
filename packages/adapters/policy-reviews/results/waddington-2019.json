@@ -1,0 +1,24 @@
+{
+  "doi": "10.1002/cl2.1025",
+  "published": "2019-06-01",
+  "title": "Citizen engagement in public services in low- and middle-income countries: A mixed-methods systematic review of participation, inclusion, transparency and accountability (PITA) initiatives",
+  "authors": "Waddington et al. (2019)",
+  "results": {
+    "access": {
+      "title": "Do public services get better when citizens can hold the staff to account?",
+      "topic": "Government",
+      "subfield": "3320",
+      "result": "confirmed",
+      "word": "often effective",
+      "finding": "interventions promoting citizen engagement by improving direct engagement between service users and service providers, are often effective in stimulating active citizen engagement in service delivery and realising improvements in access to services and quality of service provision"
+    },
+    "politicians": {
+      "title": "Do public services get better when citizens put pressure on politicians?",
+      "topic": "Government",
+      "subfield": "3320",
+      "result": "not_replicated",
+      "word": "not usually able to influence",
+      "finding": "interventions promoting citizen engagement by increasing citizen pressures on politicians to hold providers to account, are not usually able to influence service delivery"
+    }
+  }
+}

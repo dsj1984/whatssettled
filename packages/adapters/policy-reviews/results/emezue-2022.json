@@ -1,0 +1,27 @@
+{
+  "doi": "10.1002/cl2.1271",
+  "published": "2022-08-27",
+  "title": "Technology-based and digital interventions for intimate partner violence: A systematic review and meta-analysis",
+  "authors": "Emezue et al. (2022)",
+  "results": {
+    "physical": {
+      "title": "Do apps and online help protect women from violence by a partner?",
+      "topic": "Partner violence",
+      "subfield": "own:crime",
+      "result": "mixed",
+      "word": "significant reductions in psychological violence victimization",
+      "finding": "We found significant reductions in psychological violence victimization at 0-6 months",
+      "participants": 4590,
+      "trials": 17
+    },
+    "sexual": {
+      "title": "Do apps and online help protect women from sexual violence by a partner?",
+      "topic": "Partner violence",
+      "subfield": "own:crime",
+      "result": "not_replicated",
+      "word": "At no time point",
+      "finding": "At no time point did digital interventions significantly reduce PTSD (SMD = -0.04, 95% CI = -0.14 to 0.06, p = .46, I 2 = 0%), or sexual violence victimization",
+      "effect": "−0.02 standard deviations"
+    }
+  }
+}

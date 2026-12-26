@@ -45,6 +45,8 @@ it('shows the sentence that calls a question open, and names its paper', () => {
 it('asks nothing twice, and leaves no mark of a reference in a quote', () => {
   const titles = records.map(({ title }) => title);
   expect(new Set(titles).size).toBe(titles.length);
+  // A title stands alone, so it cannot point at its paper.
+  expect(titles.filter((title) => /\b(this|these)\b/i.test(title ?? ''))).toEqual([]);
   for (const { fields, native_id } of records) {
     expect(String(fields.quote), native_id).toMatch(/^[A-Z\d“(]|^translating /);
     expect(String(fields.quote), native_id).not.toMatch(/\[|\(\s*[,;)]|,\s*[,.;]/);
