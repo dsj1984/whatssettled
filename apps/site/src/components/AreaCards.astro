@@ -2,7 +2,13 @@
 import { count } from '../explore/view.ts';
 import { SHORT_NAMES } from '../lib/areas.ts';
 import { activeProblems } from '../lib/lists.ts';
-import { allShares, areaShares, overallShare, percentSettled } from '../lib/settled-share.ts';
+import {
+  allShares,
+  areaShares,
+  overallShare,
+  percentSettled,
+  settledText,
+} from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import { sourcesRead } from '../lib/source-health.ts';
@@ -15,7 +21,10 @@ interface Props {
 const shares = areaShares(siteIndex());
 const settledIn = new Map(
   allShares(siteIndex()).areas.flatMap(({ shares }) =>
-    shares.map((share) => [share.field, percentSettled(share)]),
+    shares.map((share) => [
+      share.field,
+      { percent: percentSettled(share), text: settledText(share) },
+    ]),
   ),
 );
 const overall = overallShare(siteIndex());
@@ -23,7 +32,7 @@ const figures = [
   { href: '/browse', figure: count(activeProblems(siteIndex()).length), words: 'problems' },
   {
     href: '/progress',
-    figure: `${percentSettled(overall)}%`,
+    figure: settledText(overall),
     words: 'settled',
   },
   {
@@ -43,7 +52,7 @@ const cards = Astro.props.areas.map((area) => ({
     name,
     short: SHORT_NAMES[id] ?? name,
     // Missing for a field with too few problems for a percentage.
-    percent: settledIn.get(id),
+    settled: settledIn.get(id),
   })),
 }));
 ---
@@ -65,20 +74,20 @@ const cards = Astro.props.areas.map((area) => ({
             <>
               <Ring share={share} id={slug} />
               <div class="says">
-                <p><a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% settled, </span>{share.problems}</a></p>
+                <p><a class="ring-all" href={share.href}><span class="vh">{settledText(share)} settled, </span>{share.problems}</a></p>
                 <RingParts share={share} />
               </div>
             </>
           )}
           <ul class="fields">
-            {fields.map(({ id, name, short, percent }) => (
+            {fields.map(({ id, name, short, settled }) => (
               <li>
                 <a href={`/browse/field/${id}`} title={short === name ? undefined : name}>
-                  {short}<span class="vh">{short !== name && ` (${name})`}{percent !== undefined && `, ${percent}% settled`}</span>
+                  {short}<span class="vh">{short !== name && ` (${name})`}{settled && `, ${settled.text} settled`}</span>
                   <svg viewBox="0 0 100 3" preserveAspectRatio="none" aria-hidden="true">
-                    {percent === undefined
+                    {!settled
                       ? <rect class="track" y="2" width="100" height="1" />
-                      : <><rect class="track" width="100" height="3" /><rect class="settled-part" width={percent} height="3" /></>}
+                      : <><rect class="track" width="100" height="3" /><rect class="settled-part" width={settled.percent} height="3" /></>}
                   </svg>
                 </a>
               </li>

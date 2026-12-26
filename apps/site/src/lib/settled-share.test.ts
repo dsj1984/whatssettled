@@ -10,6 +10,7 @@ import {
   percentSettled,
   plainShare,
   ringFile,
+  settledText,
 } from './settled-share.ts';
 import { states } from './testing.ts';
 
@@ -56,10 +57,10 @@ it('counts a clear yes or no as settled, and nothing else', () => {
 it('adds up to 100%, with the same three lines and one period for every ring', () => {
   for (const share of areaShares(states)) {
     const [done = 0, fresh = 0, rest = 0] = share.parts.map(({ text }) =>
-      text.startsWith('under') ? 0 : Number.parseInt(text, 10),
+      text.startsWith('<') ? 0 : Number.parseInt(text, 10),
     );
     expect([done + fresh, done + fresh + rest]).toEqual([percentSettled(share), 100]);
-    expect(share.parts.map(({ text }) => text.replace(/^(under )?\d+% /, ''))).toEqual([
+    expect(share.parts.map(({ text }) => text.replace(/^<?\d+% /, ''))).toEqual([
       'previously settled',
       'recently settled',
       'not settled',
@@ -202,6 +203,22 @@ it('never rounds up to everything or down to nothing', () => {
   expect(percentSettled({ settled: 1, total: 1000 })).toBe(1);
   expect(percentSettled({ settled: 0, total: 9 })).toBe(0);
   expect(percentSettled({ settled: 9, total: 9 })).toBe(100);
+});
+
+it('says less than 1% below half a percent, and 0% only for nothing', () => {
+  const shown = [0, 1, 4, 5, 14, 15, 1000].map((settled) => settledText({ settled, total: 1000 }));
+  expect(shown).toEqual(['0%', '<1%', '<1%', '1%', '1%', '2%', '100%']);
+});
+
+it('says less than 1% beside a ring only for a part that has problems', () => {
+  const shares = [
+    ...areaShares(states),
+    ...allShares(states).areas.flatMap(({ shares }) => shares),
+    ...areaShares(withPlanets(1000)),
+  ];
+  for (const { text, count } of shares.flatMap(({ parts }) => parts)) {
+    expect(text.startsWith('0%')).toBe(count === 0);
+  }
 });
 
 it('counts every problem at most once in the overall share', () => {

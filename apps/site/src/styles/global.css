@@ -1986,7 +1986,7 @@ body[data-area="all"] {
   .ring-row {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
-    gap: 1.75rem 0.875rem;
+    gap: 1.75rem 0.75rem;
     margin: 0;
     padding: 0;
   }

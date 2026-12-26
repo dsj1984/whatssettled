@@ -10,14 +10,14 @@ import {
   allShares,
   LEAST_PROBLEMS,
   overallShare,
-  percentSettled,
   plainShare,
+  settledText,
 } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 const { period, areas, tooFew } = allShares(siteIndex());
-const grouped = percentSettled(overallShare(siteIndex()));
-const plain = percentSettled(plainShare(siteIndex()));
+const grouped = settledText(overallShare(siteIndex()));
+const plain = settledText(plainShare(siteIndex()));
 const covered = coverage(siteIndex());
 ---
 <Page
@@ -28,7 +28,7 @@ const covered = coverage(siteIndex());
   <div class="band full">
     <h1>How much is settled?</h1>
     <p class="ask">
-      {grouped}% of the problems on this site are settled, or {plain}% when long lists of similar entries, such as
+      {grouped} of the problems on this site are settled, or {plain} when long lists of similar entries, such as
       planets, count one by one.
     </p>
     <div class="band-links">
