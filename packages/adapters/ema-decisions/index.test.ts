@@ -94,3 +94,10 @@ it('says when a medicine that was turned down got its approval later', async () 
   });
   expect((await readWith('Withdrawn')).positions).toMatchObject([{ value: 'approval_withdrawn' }]);
 });
+
+it('still reads a record from before later approvals were noted', () => {
+  const record = records.find(({ fields }) => fields.name === 'Kinselby');
+  if (!record) throw new Error('Kinselby is missing');
+  const { approved_later: _, ...fields } = record.fields;
+  expect(emitFacts(adapter, { ...record, fields }).positions).toMatchObject([{ value: 'refuted' }]);
+});
