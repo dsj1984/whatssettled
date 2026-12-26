@@ -1,7 +1,6 @@
 ---
 import { type FieldShare, percentSettled } from '../lib/settled-share.ts';
 import Ring from './Ring.astro';
-import RingNote from './RingNote.astro';
 import RingParts from './RingParts.astro';
 
 interface Props {
@@ -19,7 +18,6 @@ const slugOf = (href: string) => href.replaceAll(/[^a-z]+/g, '-');
         <a class="title" href={share.href}>{share.name}</a>
         <a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% settled, </span>{share.problems}</a>
         <RingParts share={share} />
-        <RingNote share={share} />
       </li>
     ))
   }

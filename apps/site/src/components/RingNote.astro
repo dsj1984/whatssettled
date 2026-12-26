@@ -1,9 +1,4 @@
 ---
-import type { SettledShare } from '../lib/settled-share.ts';
-
-// What the asterisk in a ring stands for. A percentage that is plain division has neither.
-interface Props {
-  share: Pick<SettledShare, 'isAdjusted'>;
-}
+// Once on every page with a percentage. The owner chose the words.
 ---
-{Astro.props.share.isAdjusted && <p class="ring-note">* See <a href="/how-it-works#percentages">how we calculate completion</a>.</p>}
+See how we calculate <a href="/how-it-works#percentages">completion percentage</a>.

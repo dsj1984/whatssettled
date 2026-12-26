@@ -7,6 +7,7 @@ import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import { sourcesRead } from '../lib/source-health.ts';
 import Ring from './Ring.astro';
+import RingNote from './RingNote.astro';
 import RingParts from './RingParts.astro';
 
 interface Props {
@@ -19,13 +20,11 @@ const settledIn = new Map(
   ),
 );
 const overall = overallShare(siteIndex());
-const isAdjusted = [overall, ...shares].some((share) => share.isAdjusted);
 const figures = [
   { href: '/browse', figure: count(activeProblems(siteIndex()).length), words: 'problems' },
   {
     href: '/settled',
     figure: `${percentSettled(overall)}%`,
-    starred: overall.isAdjusted,
     words: 'settled',
   },
   {
@@ -53,8 +52,8 @@ const cards = Astro.props.areas.map((area) => ({
   <h2 class="vh">Fields, and how much is settled</h2>
   <ul class="figures">
     {
-      figures.map(({ href, figure, starred, words }) => (
-        <li><a href={href}><strong>{figure}{starred && <sup>*</sup>}</strong> <span>{words}</span></a></li>
+      figures.map(({ href, figure, words }) => (
+        <li><a href={href}><strong>{figure}</strong> <span>{words}</span></a></li>
       ))
     }
   </ul>
@@ -90,7 +89,5 @@ const cards = Astro.props.areas.map((area) => ({
       ))
     }
   </ul>
-  {isAdjusted && <p class="areas-note">
-    * See <a href="/how-it-works#percentages">how we calculate completion</a>.
-  </p>}
+  <p class="areas-note"><RingNote /></p>
 </section>

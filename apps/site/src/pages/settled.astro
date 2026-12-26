@@ -1,6 +1,7 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
 import DateLine from '../components/DateLine.astro';
+import RingNote from '../components/RingNote.astro';
 import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
@@ -24,7 +25,7 @@ const { period, areas, tooFew } = allShares(siteIndex());
       The share is of the problems we have, and not of everything a field studies. It also
       depends on which lists we read, so do not rank fields by it. Entries of large
       collections, such as planets, count in small groups.
-      <a href="/how-it-works#how-much-is-settled">How we count</a>.
+      <RingNote />
     </p>
     <p><a href="/waits">See how long answers took</a></p>
   </section>
