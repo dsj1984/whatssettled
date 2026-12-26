@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s43065-022-00069-y",
+  "published": "2023-01-04",
+  "title": "Meta-analysis on PET plastic as concrete aggregate using response surface methodology and regression analysis",
+  "authors": "Chong and Shi (2023)",
+  "results": {
+    "sand": {
+      "title": "Can plastic from bottles replace some of the sand in concrete?",
+      "topic": "Concrete",
+      "subfield": "2205",
+      "result": "confirmed",
+      "word": "can have satisfactory compressive strength",
+      "finding": "At up to 30% replacement, concrete containing PET plastic as a fine aggregate can have satisfactory compressive strength."
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "by": {
+    "id": "emerging-inorganic-solar-cell-tables",
+    "name": "Emerging Inorganic Solar Cell Efficiency Tables"
+  },
+  "list": "Emerging Inorganic Solar Cell Efficiency Tables (Version 3)",
+  "url": "https://doi.org/10.1088/2515-7655/ae862a",
+  "topic": "Solar cells",
+  "decided": "2026",
+  "subfield": "2105",
+  "answers": {
+    "cu2o": {
+      "title": "How much of the light that hits a solar cell of copper oxide can it turn into electricity?",
+      "verdict": "found",
+      "word": "3.97",
+      "entry": "Cu2O",
+      "topic": "New materials",
+      "decided": "2014",
+      "details": {
+        "Efficiency": "3.97%",
+        "Measured by": "US National Renewable Energy Laboratory",
+        "Claimed without an outside test": "8.4%, Toshiba Corporation, 2021"
+      }
+    },
+    "sb2sse3": {
+      "title": "How much of the light that hits a solar cell of antimony sulfide selenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "10.70",
+      "entry": "Sb2(S,Se)3",
+      "topic": "New materials",
+      "decided": "2025",
+      "details": {
+        "Efficiency": "10.70%",
+        "Measured by": "CSIRO"
+      }
+    },
+    "sb2se3": {
+      "title": "How much of the light that hits a solar cell of antimony selenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "10.18",
+      "entry": "Sb2Se3",
+      "topic": "New materials",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "10.18%",
+        "Measured by": "NIM, China"
+      }
+    },
+    "silver-kesterite": {
+      "title": "How much of the light that hits a solar cell of kesterite with some silver can it turn into electricity?",
+      "verdict": "found",
+      "word": "12.96",
+      "entry": "(Ag0.1Cu0.9)2ZnSn(S,Se)4",
+      "topic": "New materials",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "12.96%",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "germanium-kesterite": {
+      "title": "How much of the light that hits a solar cell of kesterite with some germanium can it turn into electricity?",
+      "verdict": "found",
+      "word": "12.80",
+      "entry": "Cu2Zn(Sn0.94Ge0.06)(S,Se)4",
+      "topic": "New materials",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "12.80%",
+        "Measured by": "NIM, China"
+      }
+    },
+    "bimno3": {
+      "title": "How much of the light that hits a solar cell of bismuth manganese oxide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "4.2",
+      "entry": "BiMnO3:BiMn2O5",
+      "topic": "New materials",
+      "decided": "2018",
+      "details": {
+        "Efficiency": "4.2%",
+        "Made by": "Institut national de la recherche scientifique"
+      }
+    },
+    "znsnp2": {
+      "title": "How much of the light that hits a solar cell of zinc tin phosphide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "3.87",
+      "entry": "ZnSnP2",
+      "topic": "New materials",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "3.87%",
+        "Made by": "Kyoto University"
+      }
+    },
+    "zn3p2": {
+      "title": "How much of the light that hits a solar cell of zinc phosphide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "4.4",
+      "entry": "Zn3P2",
+      "topic": "New materials",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "4.4%"
+      }
+    },
+    "cu2cdsns4": {
+      "title": "How much of the light that hits a solar cell of copper cadmium tin sulfide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "10.14",
+      "entry": "Cu2CdSnS4",
+      "topic": "New materials",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "10.14%",
+        "Made by": "Shenzhen University"
+      }
+    },
+    "cbtsse": {
+      "title": "How much of the light that hits a solar cell of copper barium tin sulfide selenide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "6.17",
+      "entry": "Cu2BaSnSSe3",
+      "topic": "New materials",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "6.17%",
+        "Made by": "Duke University, UNSW"
+      }
+    },
+    "cbgse": {
+      "title": "How much of the light that hits a solar cell of copper barium germanium selenide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "1.5",
+      "entry": "Cu2BaGeSe4",
+      "topic": "New materials",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "1.5%",
+        "Made by": "Duke University, HZB, Dalhousie University, IBM"
+      }
+    },
+    "sbsi": {
+      "title": "How much of the light that hits a solar cell of antimony sulfide iodide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "3.05",
+      "entry": "SbSI",
+      "topic": "New materials",
+      "decided": "2018",
+      "details": {
+        "Efficiency": "3.05%",
+        "Made by": "Ulsan National Institute of Science and Technology, DGIST, KRICT"
+      }
+    },
+    "sbsei": {
+      "title": "How much of the light that hits a solar cell of antimony selenide iodide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "4.10",
+      "entry": "SbSeI",
+      "topic": "New materials",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "4.10%",
+        "Made by": "Ulsan National Institute of Science and Technology"
+      }
+    },
+    "bisi": {
+      "title": "How much of the light that hits a solar cell of bismuth sulfide iodide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "1.32",
+      "entry": "BiSI",
+      "topic": "New materials",
+      "decided": "2019",
+      "details": {
+        "Efficiency": "1.32%",
+        "Made by": "University of Bristol"
+      }
+    },
+    "cupbsbs3": {
+      "title": "How much of the light that hits a solar cell of the mineral bournonite can it turn into electricity?",
+      "verdict": "likely",
+      "word": "2.65",
+      "entry": "CuPbSbS3",
+      "topic": "New materials",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "2.65%",
+        "Made by": "Huazhong University of Science and Technology"
+      }
+    },
+    "cu2znges4": {
+      "title": "How much of the light that hits a solar cell of copper zinc germanium sulfide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "1.32",
+      "entry": "Cu2ZnGeS4",
+      "topic": "New materials",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "1.32%",
+        "Made by": "Uppsala University"
+      }
+    },
+    "cu2cdges4": {
+      "title": "How much of the light that hits a solar cell of copper cadmium germanium sulfide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "1.5",
+      "entry": "Cu2CdGeS4",
+      "topic": "New materials",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "1.5%",
+        "Made by": "Tallinn University of Technology"
+      }
+    },
+    "cu2cdgese4": {
+      "title": "How much of the light that hits a solar cell of copper cadmium germanium selenide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "5.2",
+      "entry": "Cu2CdGeSe4",
+      "topic": "New materials",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "5.2%",
+        "Made by": "Tallinn University of Technology"
+      }
+    },
+    "sb2s3": {
+      "title": "How much of the light that hits a solar cell of antimony sulfide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "8.06",
+      "entry": "Sb2S3",
+      "topic": "New materials",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "8.06%",
+        "Made by": "Wuhan University"
+      }
+    },
+    "gese": {
+      "title": "How much of the light that hits a solar cell of germanium selenide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "6.1",
+      "entry": "GeSe",
+      "topic": "New materials",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "6.1%",
+        "Made by": "Chinese Academy of Sciences"
+      }
+    },
+    "ges": {
+      "title": "How much of the light that hits a solar cell of germanium sulfide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "1.36",
+      "entry": "GeS",
+      "topic": "New materials",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "1.36%",
+        "Made by": "Chinese Academy of Sciences"
+      }
+    },
+    "se": {
+      "title": "How much of the light that hits a solar cell of selenium can it turn into electricity?",
+      "verdict": "likely",
+      "word": "7.23",
+      "entry": "Se",
+      "topic": "New materials",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "7.23%",
+        "Made by": "Chinese Academy of Sciences"
+      }
+    },
+    "agbis2": {
+      "title": "How much of the light that hits a solar cell of silver bismuth sulfide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "10.2",
+      "entry": "AgBiS2",
+      "topic": "New materials",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "10.2%",
+        "Made by": "ICFO"
+      }
+    },
+    "cspbi3": {
+      "title": "How much of the light that hits a perovskite solar cell of cesium, lead and iodine can it turn into electricity?",
+      "verdict": "likely",
+      "word": "21.14",
+      "entry": "CsPbI3",
+      "topic": "New materials",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "21.14%",
+        "Made by": "Chinese Academy of Sciences"
+      }
+    },
+    "cspbi2br": {
+      "title": "How much of the light that hits a perovskite solar cell of cesium, lead, iodine and some bromine can it turn into electricity?",
+      "verdict": "likely",
+      "word": "16.79",
+      "entry": "CsPbI2Br",
+      "topic": "New materials",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "16.79%",
+        "Made by": "Shaanxi Normal University"
+      }
+    },
+    "cspbibr2": {
+      "title": "How much of the light that hits a perovskite solar cell of cesium, lead, bromine and some iodine can it turn into electricity?",
+      "verdict": "likely",
+      "word": "11.1",
+      "entry": "CsPbIBr2",
+      "topic": "New materials",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "11.1%",
+        "Made by": "Soochow University"
+      }
+    },
+    "cssni3": {
+      "title": "How much of the light that hits a perovskite solar cell of cesium and tin, without lead can it turn into electricity?",
+      "verdict": "likely",
+      "word": "11.2",
+      "entry": "CsSnI3",
+      "topic": "New materials",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "11.2%",
+        "Made by": "Southern University of Science and Technology, Jinan University"
+      }
+    },
+    "czts-silicon": {
+      "title": "How much of the light that hits a solar cell of kesterite on silicon can it turn into electricity?",
+      "verdict": "likely",
+      "word": "3.90",
+      "entry": "Cu2ZnSnS4/Si",
+      "topic": "New materials",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "3.90%",
+        "Made by": "Technical University of Denmark, University of Oslo"
+      }
+    },
+    "sb2s3-sb2se3": {
+      "title": "How much of the light that hits a solar cell of antimony sulfide on antimony selenide can it turn into electricity?",
+      "verdict": "likely",
+      "word": "7.93",
+      "entry": "Sb2S3/Sb2Se3",
+      "topic": "New materials",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "7.93%",
+        "Made by": "University of Science and Technology of China, UNSW"
+      }
+    },
+    "sb2s3-pbs": {
+      "title": "How much of the light that hits a solar cell of antimony sulfide on lead sulfide dots can it turn into electricity?",
+      "verdict": "likely",
+      "word": "10.92",
+      "entry": "Sb2S3/PbS-QD",
+      "topic": "New materials",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "10.92%",
+        "Made by": "Huazhong University of Science and Technology"
+      }
+    }
+  }
+}

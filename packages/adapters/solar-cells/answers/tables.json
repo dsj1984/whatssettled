@@ -1,0 +1,783 @@
+{
+  "by": {
+    "id": "solar-cell-efficiency-tables",
+    "name": "Solar Cell Efficiency Tables"
+  },
+  "list": "Solar Cell Efficiency Tables (Version 66)",
+  "url": "https://doi.org/10.1002/pip.3919",
+  "topic": "Solar cells",
+  "decided": "2025",
+  "subfield": "2105",
+  "answers": {
+    "silicon": {
+      "title": "How much of the light that hits a silicon solar cell can it turn into electricity?",
+      "verdict": "found",
+      "word": "27.8",
+      "entry": "Si (crystalline cell)",
+      "topic": "Silicon",
+      "decided": "2025",
+      "details": {
+        "Efficiency": "27.8% ± 0.4",
+        "Area": "133.63 cm²",
+        "Made by": "LONGI",
+        "Measured by": "ISFH, Institute for Solar Energy Research, Hamelin"
+      }
+    },
+    "silicon-perc": {
+      "title": "How much of the light that hits a silicon solar cell of the PERC type can it turn into electricity?",
+      "verdict": "found",
+      "word": "25.0",
+      "entry": "Si (PERC)",
+      "topic": "Silicon",
+      "decided": "1999",
+      "details": {
+        "Efficiency": "25.0% ± 0.5",
+        "Area": "4.00 cm²",
+        "Made by": "UNSW",
+        "Measured by": "Sandia National Laboratories"
+      }
+    },
+    "silicon-topcon": {
+      "title": "How much of the light that hits a full-size silicon solar cell of the TOPCon type can it turn into electricity?",
+      "verdict": "found",
+      "word": "26.1",
+      "entry": "Si (large TOPCon)",
+      "topic": "Silicon",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "26.1% ± 0.4",
+        "Area": "335.2 cm²",
+        "Made by": "Jietai",
+        "Measured by": "ISFH, Institute for Solar Energy Research, Hamelin"
+      }
+    },
+    "silicon-hjt": {
+      "title": "How much of the light that hits a full-size silicon solar cell of the heterojunction type can it turn into electricity?",
+      "verdict": "found",
+      "word": "26.8",
+      "entry": "Si (large HJT)",
+      "topic": "Silicon",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "26.8% ± 0.4",
+        "Area": "274.4 cm²",
+        "Made by": "LONGI",
+        "Measured by": "ISFH, Institute for Solar Energy Research, Hamelin"
+      }
+    },
+    "silicon-tbc": {
+      "title": "How much of the light that hits a full-size silicon solar cell with all contacts on its back can it turn into electricity?",
+      "verdict": "found",
+      "word": "27.0",
+      "entry": "Si (large TBC)",
+      "topic": "Silicon",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "27.0% ± 0.5",
+        "Area": "350.0 cm²",
+        "Made by": "LONGI",
+        "Measured by": "ISFH, Institute for Solar Energy Research, Hamelin"
+      }
+    },
+    "silicon-thin-film": {
+      "title": "How much of the light that hits a thin film of silicon on glass can it turn into electricity?",
+      "verdict": "found",
+      "word": "10.5",
+      "entry": "Si (thin-film minimodule)",
+      "topic": "Silicon",
+      "decided": "2007",
+      "details": {
+        "Efficiency": "10.5% ± 0.3",
+        "Area": "94.0 cm²",
+        "Made by": "CSG Solar",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "silicon-amorphous": {
+      "title": "How much of the light that hits a solar cell of amorphous silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "10.2",
+      "entry": "Si (amorphous cell)",
+      "topic": "Silicon",
+      "decided": "2014",
+      "details": {
+        "Efficiency": "10.2% ± 0.3",
+        "Area": "1.001 cm²",
+        "Made by": "AIST",
+        "Measured by": "Japanese National Institute of Advanced Industrial Science and Technology"
+      }
+    },
+    "silicon-microcrystalline": {
+      "title": "How much of the light that hits a solar cell of microcrystalline silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "11.9",
+      "entry": "Si (microcrystalline cell)",
+      "topic": "Silicon",
+      "decided": "2017",
+      "details": {
+        "Efficiency": "11.9% ± 0.3",
+        "Area": "1.044 cm²",
+        "Made by": "AIST",
+        "Measured by": "Japanese National Institute of Advanced Industrial Science and Technology"
+      }
+    },
+    "gaas": {
+      "title": "How much of the light that hits a solar cell of gallium arsenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "29.1",
+      "entry": "GaAs (thin-film cell)",
+      "topic": "Thin films and crystals",
+      "decided": "2018",
+      "details": {
+        "Efficiency": "29.1% ± 0.6",
+        "Area": "0.998 cm²",
+        "Made by": "Alta Devices",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "inp": {
+      "title": "How much of the light that hits a solar cell of indium phosphide can it turn into electricity?",
+      "verdict": "found",
+      "word": "24.2",
+      "entry": "InP (crystalline cell)",
+      "topic": "Thin films and crystals",
+      "decided": "2013",
+      "details": {
+        "Efficiency": "24.2% ± 0.5",
+        "Area": "1.008 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "gainp": {
+      "title": "How much of the light that hits a solar cell of gallium indium phosphide can it turn into electricity?",
+      "verdict": "found",
+      "word": "22.0",
+      "entry": "GaInP",
+      "topic": "Thin films and crystals",
+      "decided": "2019",
+      "details": {
+        "Efficiency": "22.0% ± 0.3",
+        "Area": "0.2502 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "cigs": {
+      "title": "How much of the light that hits a solar cell of copper indium gallium selenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "23.6",
+      "entry": "CIGS",
+      "topic": "Thin films and crystals",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "23.6% ± 0.4",
+        "Area": "0.899 cm²",
+        "Made by": "Evolar/UppsalaU",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "cigs-cadmium-free": {
+      "title": "How much of the light that hits a solar cell of copper indium gallium selenide without cadmium can it turn into electricity?",
+      "verdict": "found",
+      "word": "23.35",
+      "entry": "CIGS (cell) (Cd-free)",
+      "topic": "Thin films and crystals",
+      "decided": "2018",
+      "details": {
+        "Efficiency": "23.35% ± 0.5",
+        "Area": "1.043 cm²",
+        "Made by": "Solar Frontier",
+        "Measured by": "Japanese National Institute of Advanced Industrial Science and Technology"
+      }
+    },
+    "cdte": {
+      "title": "How much of the light that hits a solar cell of cadmium telluride can it turn into electricity?",
+      "verdict": "found",
+      "word": "23.1",
+      "entry": "CdTe",
+      "topic": "Thin films and crystals",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "23.1% ± 0.3",
+        "Area": "0.4507 cm²",
+        "Made by": "First Solar",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "cugase2": {
+      "title": "How much of the light that hits a solar cell of copper gallium selenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "12.25",
+      "entry": "CuGaSe2:Al",
+      "topic": "Thin films and crystals",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "12.25% ± 0.3",
+        "Area": "0.4990 cm²",
+        "Made by": "AIST",
+        "Measured by": "Japanese National Institute of Advanced Industrial Science and Technology"
+      }
+    },
+    "cugas2": {
+      "title": "How much of the light that hits a solar cell of copper indium gallium sulfide can it turn into electricity?",
+      "verdict": "found",
+      "word": "15.5",
+      "entry": "Cu(Ga,In)S2",
+      "topic": "Thin films and crystals",
+      "decided": "2015",
+      "details": {
+        "Efficiency": "15.5% ± 0.3",
+        "Area": "0.4334 cm²",
+        "Made by": "Showa Shell",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "cztsse": {
+      "title": "How much of the light that hits a solar cell of the mineral kesterite with sulfur and selenium can it turn into electricity?",
+      "verdict": "found",
+      "word": "15.8",
+      "entry": "CZTSSe",
+      "topic": "Thin films and crystals",
+      "decided": "2025",
+      "details": {
+        "Efficiency": "15.8% ± 0.3",
+        "Area": "0.2250 cm²",
+        "Made by": "IoP/CAS",
+        "Measured by": "Chinese National Photovoltaic Industry Measurement and Testing Center"
+      }
+    },
+    "czts": {
+      "title": "How much of the light that hits a solar cell of the mineral kesterite with sulfur only can it turn into electricity?",
+      "verdict": "found",
+      "word": "13.2",
+      "entry": "CZTS",
+      "topic": "Thin films and crystals",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "13.2% ± 0.3",
+        "Area": "0.2023 cm²",
+        "Made by": "UNSW",
+        "Measured by": "Chinese National Photovoltaic Industry Measurement and Testing Center"
+      }
+    },
+    "perovskite-small": {
+      "title": "How much of the light that hits a tiny perovskite solar cell can it turn into electricity?",
+      "verdict": "found",
+      "word": "26.95",
+      "entry": "Perovskite",
+      "topic": "Perovskite, dye and organic",
+      "decided": "2025",
+      "details": {
+        "Efficiency": "26.95% ± 0.6",
+        "Area": "0.0583 cm²",
+        "Made by": "Soochow/UNSW",
+        "Measured by": "Chinese National Photovoltaic Industry Measurement and Testing Center"
+      }
+    },
+    "perovskite": {
+      "title": "How much of the light that hits a perovskite solar cell of one square centimeter can it turn into electricity?",
+      "verdict": "found",
+      "word": "26.9",
+      "entry": "Perovskite (cell)",
+      "topic": "Perovskite, dye and organic",
+      "decided": "2025",
+      "details": {
+        "Efficiency": "26.9% ± 0.8",
+        "Area": "1.017 cm²",
+        "Made by": "Soochow/UNSW/BaimaLake",
+        "Measured by": "Chinese National Photovoltaic Industry Measurement and Testing Center"
+      }
+    },
+    "dye": {
+      "title": "How much of the light that hits a dye solar cell can it turn into electricity?",
+      "verdict": "found",
+      "word": "13.0",
+      "entry": "Dye sensitised",
+      "topic": "Perovskite, dye and organic",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "13.0% ± 0.4",
+        "Area": "0.1155 cm²",
+        "Made by": "EPFL",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "organic": {
+      "title": "How much of the light that hits an organic solar cell of one square centimeter can it turn into electricity?",
+      "verdict": "found",
+      "word": "15.8",
+      "entry": "Organic (cell)",
+      "topic": "Perovskite, dye and organic",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "15.8% ± 0.3",
+        "Area": "1.064 cm²",
+        "Made by": "Fraunhofer ISE/FMF",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "five-junction": {
+      "title": "How much of the light that hits a solar cell with five layers bonded together can it turn into electricity?",
+      "verdict": "found",
+      "word": "38.8",
+      "entry": "5 junction cell (bonded)",
+      "topic": "Stacked cells",
+      "decided": "2013",
+      "details": {
+        "Efficiency": "38.8% ± 1.2",
+        "Area": "1.021 cm²",
+        "Made by": "Spectrolab",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "six-junction": {
+      "title": "How much of the light that hits a solar cell with six layers in one crystal can it turn into electricity?",
+      "verdict": "found",
+      "word": "39.2",
+      "entry": "6 junction (monolithic)",
+      "topic": "Stacked cells",
+      "decided": "2018",
+      "details": {
+        "Efficiency": "39.2% ± 3.2",
+        "Area": "0.247 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "gainp-gaas-gainas": {
+      "title": "How much of the light that hits a solar cell with three layers of gallium and indium compounds can it turn into electricity?",
+      "verdict": "found",
+      "word": "39.5",
+      "entry": "GaInP/GaAs(mqw)/GaInAs",
+      "topic": "Stacked cells",
+      "decided": "2021",
+      "details": {
+        "Efficiency": "39.5% ± 0.5",
+        "Area": "0.242 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "gainp-gaas": {
+      "title": "How much of the light that hits a solar cell with two layers of gallium and indium compounds can it turn into electricity?",
+      "verdict": "found",
+      "word": "32.9",
+      "entry": "GaInP/GaAs(mqw)",
+      "topic": "Stacked cells",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "32.9% ± 0.5",
+        "Area": "0.250 cm²",
+        "Made by": "NREL/UNSW",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "three-on-silicon": {
+      "title": "How much of the light that hits a solar cell with two thin layers bonded onto silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "36.1",
+      "entry": "GaInP/GaInAsP//Si (bonded)",
+      "topic": "Stacked cells",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "36.1% ± 1.3",
+        "Area": "3.987 cm²",
+        "Made by": "FhG-ISE/AMOLF",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "grown-on-silicon": {
+      "title": "How much of the light that hits a solar cell with two thin layers grown on silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "25.9",
+      "entry": "GaInP/GaAs/Si (monolithic)",
+      "topic": "Stacked cells",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "25.9% ± 0.9",
+        "Area": "3.987 cm²",
+        "Made by": "Fraunhofer ISE",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "gaas-on-silicon": {
+      "title": "How much of the light that hits a solar cell of gallium arsenide on top of silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "32.8",
+      "entry": "GaAs/Si (mech. stack)",
+      "topic": "Stacked cells",
+      "decided": "2016",
+      "details": {
+        "Efficiency": "32.8% ± 0.5",
+        "Area": "1.003 cm²",
+        "Made by": "NREL/CSEM/EPFL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "gaasp-on-silicon": {
+      "title": "How much of the light that hits a solar cell of gallium arsenide phosphide grown on silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "23.4",
+      "entry": "GaAsP/Si (monolithic)",
+      "topic": "Stacked cells",
+      "decided": "2020",
+      "details": {
+        "Efficiency": "23.4% ± 0.3",
+        "Area": "1.026 cm²",
+        "Made by": "OSU/UNSW/SolAero",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "perovskite-silicon": {
+      "title": "How much of the light that hits a solar cell of perovskite on silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "34.85",
+      "entry": "Perovskite/Si",
+      "topic": "Stacked cells",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "34.85% ± 0.3",
+        "Area": "1.0049 cm²",
+        "Made by": "LONGI",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "perovskite-silicon-large": {
+      "title": "How much of the light that hits a full-size solar cell of perovskite on silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "28.6",
+      "entry": "Perovskite/Si (large)",
+      "topic": "Stacked cells",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "28.6% ± 1.5",
+        "Area": "330.56 cm²",
+        "Made by": "HanwhaQCells",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "perovskite-cigs": {
+      "title": "How much of the light that hits a solar cell of perovskite on copper indium gallium selenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "24.6",
+      "entry": "Perovskite/CIGS",
+      "topic": "Stacked cells",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "24.6% ± 1.1",
+        "Area": "1.110 cm²",
+        "Made by": "HZB",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "perovskite-perovskite": {
+      "title": "How much of the light that hits a solar cell of perovskite on perovskite can it turn into electricity?",
+      "verdict": "found",
+      "word": "30.1",
+      "entry": "Perovskite/perovskite",
+      "topic": "Stacked cells",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "30.1% ± 0.8",
+        "Area": "0.0493 cm²",
+        "Made by": "NanjingU/Renshine",
+        "Measured by": "Japan Electrical Safety and Environment Technology Laboratories"
+      }
+    },
+    "silicon-films": {
+      "title": "How much of the light that hits a solar cell of three thin silicon films can it turn into electricity?",
+      "verdict": "found",
+      "word": "14.0",
+      "entry": "a-Si/nc-Si/nc-Si (thin-film)",
+      "topic": "Stacked cells",
+      "decided": "2016",
+      "details": {
+        "Efficiency": "14.0% ± 0.4",
+        "Area": "1.045 cm²",
+        "Made by": "AIST",
+        "Measured by": "Japanese National Institute of Advanced Industrial Science and Technology"
+      }
+    },
+    "module-silicon": {
+      "title": "How much of the light that hits a silicon solar panel can it turn into electricity?",
+      "verdict": "found",
+      "word": "26.0",
+      "entry": "Si (crystalline)",
+      "topic": "Panels",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "26.0% ± 0.3",
+        "Area": "18156 cm²",
+        "Made by": "LONGI",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "module-gaas": {
+      "title": "How much of the light that hits a solar panel of gallium arsenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "25.1",
+      "entry": "GaAs (thin-film)",
+      "topic": "Panels",
+      "decided": "2017",
+      "details": {
+        "Efficiency": "25.1% ± 0.8",
+        "Area": "866.45 cm²",
+        "Made by": "Alta Devices",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "module-cigs": {
+      "title": "How much of the light that hits a solar panel of copper indium gallium selenide can it turn into electricity?",
+      "verdict": "found",
+      "word": "18.6",
+      "entry": "CIGS (large)",
+      "topic": "Panels",
+      "decided": "2019",
+      "details": {
+        "Efficiency": "18.6% ± 0.6",
+        "Area": "10858 cm²",
+        "Made by": "Miasole",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "module-cdte": {
+      "title": "How much of the light that hits a solar panel of cadmium telluride can it turn into electricity?",
+      "verdict": "found",
+      "word": "19.9",
+      "entry": "CdTe (thin-film)",
+      "topic": "Panels",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "19.9% ± 0.3",
+        "Area": "23932 cm²",
+        "Made by": "First Solar",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "module-perovskite": {
+      "title": "How much of the light that hits a small perovskite solar panel can it turn into electricity?",
+      "verdict": "found",
+      "word": "19.2",
+      "entry": "Perovskite",
+      "topic": "Panels",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "19.2% ± 0.4",
+        "Area": "1027 cm²",
+        "Made by": "SolaEon",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "module-perovskite-large": {
+      "title": "How much of the light that hits a large perovskite solar panel can it turn into electricity?",
+      "verdict": "found",
+      "word": "18.1",
+      "entry": "Perovskite (large)",
+      "topic": "Panels",
+      "decided": "2025",
+      "details": {
+        "Efficiency": "18.1% ± 0.6",
+        "Area": "7218 cm²",
+        "Made by": "UtmoLight",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "module-organic": {
+      "title": "How much of the light that hits an organic solar panel can it turn into electricity?",
+      "verdict": "found",
+      "word": "13.1",
+      "entry": "Organic",
+      "topic": "Panels",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "13.1% ± 0.3",
+        "Area": "1475 cm²",
+        "Made by": "Waystech/Nanobit",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "module-perovskite-silicon": {
+      "title": "How much of the light that hits a large solar panel of perovskite on silicon can it turn into electricity?",
+      "verdict": "found",
+      "word": "26.9",
+      "entry": "Perovskite/Si (large)",
+      "topic": "Panels",
+      "decided": "2024",
+      "details": {
+        "Efficiency": "26.9% ± 1.0",
+        "Area": "16023 cm²",
+        "Made by": "Oxford PV",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "module-three-junction": {
+      "title": "How much of the light that hits a solar panel of cells with three layers can it turn into electricity?",
+      "verdict": "found",
+      "word": "32.65",
+      "entry": "InGaP/GaAs/InGaAs",
+      "topic": "Panels",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "32.65% ± 0.7",
+        "Area": "965 cm²",
+        "Made by": "Sharp",
+        "Measured by": "Japanese National Institute of Advanced Industrial Science and Technology"
+      }
+    },
+    "module-on-silicon": {
+      "title": "How much of the light that hits a solar panel with gallium arsenide cells above silicon cells can it turn into electricity?",
+      "verdict": "found",
+      "word": "33.7",
+      "entry": "InGaP/GaAs//Si",
+      "topic": "Panels",
+      "decided": "2023",
+      "details": {
+        "Efficiency": "33.7% ± 0.7",
+        "Area": "775 cm²",
+        "Made by": "Sharp/Toyota TI",
+        "Measured by": "Japanese National Institute of Advanced Industrial Science and Technology"
+      }
+    },
+    "module-silicon-films": {
+      "title": "How much of the light that hits a solar panel of two thin silicon films can it turn into electricity?",
+      "verdict": "found",
+      "word": "12.3",
+      "entry": "a-Si/nc-Si (tandem)",
+      "topic": "Panels",
+      "decided": "2014",
+      "details": {
+        "Efficiency": "12.3% ± 0.3",
+        "Area": "14322 cm²",
+        "Made by": "TEL Solar, Trubbach Labs",
+        "Measured by": "European Solar Test Installation"
+      }
+    },
+    "focus-gaas": {
+      "title": "How much of the light that hits a gallium arsenide solar cell under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "30.8",
+      "entry": "GaAs",
+      "topic": "Focused sunlight",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "30.8% ± 1.9",
+        "Area": "0.0990 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "focus-silicon": {
+      "title": "How much of the light that hits a silicon solar cell under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "27.6",
+      "entry": "Si",
+      "topic": "Focused sunlight",
+      "decided": "2004",
+      "details": {
+        "Efficiency": "27.6% ± 1.2",
+        "Area": "1.00 cm²",
+        "Made by": "Amonix",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "focus-cigs": {
+      "title": "How much of the light that hits a solar cell of copper indium gallium selenide under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "23.3",
+      "entry": "CIGS (thin-film)",
+      "topic": "Focused sunlight",
+      "decided": "2014",
+      "details": {
+        "Efficiency": "23.3% ± 1.2",
+        "Area": "0.09902 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "focus-four": {
+      "title": "How much of the light that hits a solar cell with four layers under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "47.6",
+      "entry": "GaInP/GaInAs; GaInAsP/GaInAs",
+      "topic": "Focused sunlight",
+      "decided": "2022",
+      "details": {
+        "Efficiency": "47.6% ± 2.6",
+        "Area": "0.0452 cm²",
+        "Made by": "FhG-ISE",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "focus-six": {
+      "title": "How much of the light that hits a solar cell with six layers under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "47.1",
+      "entry": "AlGaInP/AlGaAs/GaAs/GaInAs(3)",
+      "topic": "Focused sunlight",
+      "decided": "2019",
+      "details": {
+        "Efficiency": "47.1% ± 2.6",
+        "Area": "0.099 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "focus-three": {
+      "title": "How much of the light that hits a solar cell with three layers under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "44.4",
+      "entry": "InGaP/GaAs/InGaAs",
+      "topic": "Focused sunlight",
+      "decided": "2013",
+      "details": {
+        "Efficiency": "44.4% ± 2.6",
+        "Area": "0.1652 cm²",
+        "Made by": "Sharp",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "focus-two": {
+      "title": "How much of the light that hits a solar cell with two layers under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "35.5",
+      "entry": "GaInAsP/GaInAs",
+      "topic": "Focused sunlight",
+      "decided": "2017",
+      "details": {
+        "Efficiency": "35.5% ± 1.2",
+        "Area": "0.10031 cm²",
+        "Made by": "NREL",
+        "Measured by": "US National Renewable Energy Laboratory"
+      }
+    },
+    "focus-module-four": {
+      "title": "How much of the light that hits a panel of four-layer cells under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "38.9",
+      "entry": "Four Junction (4J)",
+      "topic": "Focused sunlight",
+      "decided": "2015",
+      "details": {
+        "Efficiency": "38.9% ± 2.5",
+        "Area": "812.3 cm²",
+        "Made by": "Soitec",
+        "Measured by": "Fraunhofer Institute for Solar Energy Systems"
+      }
+    },
+    "focus-module-silicon": {
+      "title": "How much of the light that hits a panel of silicon cells under focused sunlight can it turn into electricity?",
+      "verdict": "found",
+      "word": "20.5",
+      "entry": "Si",
+      "topic": "Focused sunlight",
+      "decided": "1989",
+      "details": {
+        "Efficiency": "20.5% ± 0.8",
+        "Area": "1875 cm²",
+        "Made by": "Sandia/UNSW/ENTECH",
+        "Measured by": "Sandia National Laboratories"
+      }
+    }
+  }
+}

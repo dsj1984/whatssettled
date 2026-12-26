@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/atoms6040070",
+  "published": "2018-12-10",
+  "title": "Measurements of the Neutron Lifetime",
+  "authors": "Wietfeldt (2018)",
+  "results": {
+    "neutron": {
+      "title": "Do the two ways to measure how long a neutron lives agree?",
+      "topic": "Constants of nature",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "a serious discrepancy",
+      "finding": "The two main experimental methods, the beam method and the ultracold neutron storage method, give average values of the neutron lifetime that currently differ by 8.7 s (4 standard deviations), a serious discrepancy."
+    }
+  }
+}

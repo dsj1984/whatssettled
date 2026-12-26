@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s41935-020-00214-2",
+  "published": "2020-12-01",
+  "title": "Age estimation using DNA methylation technique in forensics: a systematic review",
+  "authors": "Maulani and Auerkari (2020)",
+  "results": {
+    "methylation": {
+      "title": "Can marks on DNA show how old an unknown person is?",
+      "topic": "DNA",
+      "subfield": "own:forensic-science",
+      "result": "confirmed",
+      "word": "about 3 to 5 years",
+      "finding": "The MAD in the estimates from DNA methylation was about 3 to 5 years, which was better than other methods such as those based on telomere length or signal-joint T-cell receptor excision circles."
+    }
+  }
+}

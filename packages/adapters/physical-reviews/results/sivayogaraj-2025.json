@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41598-025-23774-6",
+  "published": "2025-11-14",
+  "title": "Municipal solid waste incineration bottom ash in concrete : A systematic review and meta-analysis",
+  "authors": "Sivayogaraj and Elavenil (2025)",
+  "results": {
+    "strength": {
+      "title": "Does ash from burned trash make concrete weaker?",
+      "topic": "Concrete",
+      "subfield": "2205",
+      "result": "confirmed",
+      "word": "a modest reduction in compressive strength",
+      "finding": "Random-effects meta-analysis showed that MSWIBA replacement up to 20% results in a modest reduction in compressive strength (Standardized Mean Difference [SMD] = - 0.42, 95% Confidence Interval [CI] - 0.58 to - 0.26, p < 0.001), with substantial heterogeneity (I2 = 78%)."
+    },
+    "durability": {
+      "title": "Does concrete with ash from burned trash last as long?",
+      "topic": "Concrete",
+      "subfield": "2205",
+      "result": "mixed",
+      "word": "show mixed results",
+      "finding": "Durability outcomes, including chloride penetration (SMD = 0.33, 95% CI 0.12 to 0.54) and freeze-thaw resistance (SMD = - 0.41, 95% CI - 0.72 to - 0.10), show mixed results due to limited data."
+    }
+  }
+}

@@ -1,0 +1,1165 @@
+{
+  "by": {
+    "id": "world-weather-attribution",
+    "name": "World Weather Attribution"
+  },
+  "list": "World Weather Attribution",
+  "url": "https://www.worldweatherattribution.org/",
+  "topic": "Extreme weather",
+  "decided": null,
+  "subfield": "own:extreme-weather",
+  "answers": {
+    "12484": {
+      "title": "Did climate change make the heavy rain in coastal Southern California in December 2026 more likely?",
+      "verdict": "not_found",
+      "word": "no clear increase or decrease in extreme 2-day rainfall due to climate change",
+      "entry": "No clear climate change signal in El Niño-driven extreme rainfall in coastal Southern California, despite strong ocean warming",
+      "url": "https://www.worldweatherattribution.org/no-clear-climate-change-signal-in-el-nino-driven-extreme-rainfall-in-coastal-southern-california-despite-strong-ocean-warming/",
+      "decided": "2026-12-17",
+      "topic": "Heavy rain"
+    },
+    "12434": {
+      "title": "Did climate change drive the drought in Fiji in late 2026?",
+      "verdict": "not_found",
+      "word": "driven by El Niño, not global warming",
+      "entry": "El Niño, not climate change, driving Melanesia drought",
+      "url": "https://www.worldweatherattribution.org/el-nino-not-climate-change-driving-melanesia-drought/",
+      "decided": "2026-12-10",
+      "topic": "Drought"
+    },
+    "12367": {
+      "title": "Did climate change make the fire weather in Indonesia in 2026 more likely?",
+      "verdict": "found",
+      "word": "approximately 3 times more likely due to human-induced warming",
+      "entry": "Climate change is increasing the severity of El Niño-driven fire weather across rapidly degrading peatlands and forests in Indonesia",
+      "url": "https://www.worldweatherattribution.org/climate-change-is-increasing-the-severity-of-el-nino-driven-fire-weather-across-rapidly-degrading-peatlands-and-forests-in-indonesia/",
+      "decided": "2026-11-12",
+      "topic": "Wildfire weather"
+    },
+    "12292": {
+      "title": "Did climate change make Typhoon Dujuan of 2026 stronger and wetter?",
+      "verdict": "mixed",
+      "word": "relatively limited influence on the frequency and intensity of the typhoon itself",
+      "entry": "Typhoon Dujuan: in a warming climate even well-prepared nations remain vulnerable to worsening climate extremes",
+      "url": "https://www.worldweatherattribution.org/typhoon-dujuan-in-a-warming-climate-even-well-prepared-nations-remain-vulnerable-to-worsening-climate-extremes/",
+      "decided": "2026-10-28",
+      "topic": "Storms"
+    },
+    "12241": {
+      "title": "Did climate change make Hurricane Polo of 2026 stronger?",
+      "verdict": "found",
+      "word": "the actual peak wind speed of the storm was approximately 2.7 m/s higher than it would have been without human induced climate change",
+      "entry": "Effect of climate change at least as large as El Niño in strengthening Hurricane Polo",
+      "url": "https://www.worldweatherattribution.org/effect-of-climate-change-at-least-as-large-as-el-nino-in-strengthening-hurricane-polo/",
+      "decided": "2026-10-15",
+      "topic": "Storms"
+    },
+    "12116": {
+      "title": "Did climate change reduce the rain in Jamaica early in the wet season of 2026?",
+      "verdict": "found",
+      "word": "a decrease in rainfall of about 6% due to human induced climate change",
+      "entry": "Climate change is reducing early wet season rainfall in Puerto Rico and Jamaica",
+      "url": "https://www.worldweatherattribution.org/climate-change-is-reducing-early-wet-season-rainfall-in-puerto-rico-and-jamaica/",
+      "decided": "2026-08-28",
+      "topic": "Drought"
+    },
+    "12084": {
+      "title": "Did climate change make the heat in Europe’s seas in the summer of 2026 more likely?",
+      "verdict": "found",
+      "word": "virtually impossible in a pre-industrial climate",
+      "entry": "Climate change is driving unprecedented European ocean temperatures, with severe impacts for marine life",
+      "url": "https://www.worldweatherattribution.org/climate-change-is-driving-unprecedented-european-ocean-temperatures-with-severe-impacts-for-marine-life/",
+      "decided": "2026-08-19",
+      "topic": "Heat"
+    },
+    "12056": {
+      "title": "Did climate change make the heavy rain in Assam, India, in 2026 more likely?",
+      "verdict": "not_found",
+      "word": "has not materially altered the likelihood and intensity of this year’s heavy rainfall",
+      "entry": "Flood impacts in Assam driven by high exposure and structural vulnerability, amid uncertain rainfall trends",
+      "url": "https://www.worldweatherattribution.org/flood-impacts-in-assam-driven-by-high-exposure-and-structural-vulnerability-amid-uncertain-rainfall-trends/",
+      "decided": "2026-08-14",
+      "topic": "Heavy rain"
+    },
+    "11987": {
+      "title": "Did climate change make the fire weather in Ontario, Canada, in 2026 more likely?",
+      "verdict": "found",
+      "word": "made a factor of about 3.5 more likely",
+      "entry": "Climate change means extreme fire seasons in Canada are here to stay",
+      "url": "https://www.worldweatherattribution.org/climate-change-canada-wildfires-2026/",
+      "decided": "2026-08-06",
+      "topic": "Wildfire weather"
+    },
+    "11859": {
+      "title": "Did climate change make the fire weather in France and Spain in July 2026 more likely?",
+      "verdict": "found",
+      "word": "at least 20 times more likely than in a pre-industrial climate",
+      "entry": "Climate change increases likelihood of compounding drivers of severe wildfire conditions in France and Spain",
+      "url": "https://www.worldweatherattribution.org/climate-change-increases-likelihood-of-compounding-drivers-of-severe-wildfire-conditions-in-france-and-spain/",
+      "decided": "2026-07-30",
+      "topic": "Wildfire weather"
+    },
+    "11774": {
+      "title": "Did climate change make the drought in Europe in the first half of 2026 worse?",
+      "verdict": "found",
+      "word": "climate change has increased the severity of the observed drought",
+      "entry": "Increasingly hot Europe faces more severe droughts and growing challenges for water and land management",
+      "url": "https://www.worldweatherattribution.org/increasingly-hot-europe-faces-more-severe-droughts-and-growing-challenges-for-water-and-land-management/",
+      "decided": "2026-07-23",
+      "topic": "Drought"
+    },
+    "11737": {
+      "title": "Did climate change make the heavy rain on the Gulf of Guinea coast in 2026 more likely?",
+      "verdict": "mixed",
+      "word": "not meaningful",
+      "entry": "Climate change and urban pressures intensify flood risk on the Gulf of Guinea coast",
+      "url": "https://www.worldweatherattribution.org/climate-change-and-urban-pressures-intensify-flood-risk-on-the-gulf-of-guinea-coast/",
+      "decided": "2026-07-16",
+      "topic": "Heavy rain"
+    },
+    "11586": {
+      "title": "Did climate change make the heat in Mecca in May 2026 more likely?",
+      "verdict": "found",
+      "word": "many times more likely than they would have been in a preindustrial climate",
+      "entry": "Climate change exposes millions of Hajj pilgrims to deadly heat for increasingly longer parts of the year",
+      "url": "https://www.worldweatherattribution.org/climate-change-exposes-millions-of-hajj-pilgrims-to-deadly-heat-for-increasingly-longer-parts-of-the-year/",
+      "decided": "2026-05-29",
+      "topic": "Heat"
+    },
+    "11531": {
+      "title": "Did climate change make the heatwave in South Asia in April 2026 more likely?",
+      "verdict": "found",
+      "word": "approximately tripled the probability of an event like the 2026 heatwave",
+      "entry": "Climate change exposes hundreds of millions to longer and deadlier pre-monsoon heat in South Asia",
+      "url": "https://www.worldweatherattribution.org/climate-change-exposes-hundreds-of-millions-to-longer-and-deadlier-pre-monsoon-heat-in-south-asia/",
+      "decided": "2026-05-14",
+      "topic": "Heat"
+    },
+    "11365": {
+      "title": "Did climate change raise the risk of dangerous heat at the football World Cup of 2026?",
+      "verdict": "found",
+      "word": "can thus be confidently attributed to anthropogenic climate change",
+      "entry": "Climate Change Big Player at FIFA World Cup 2026",
+      "url": "https://www.worldweatherattribution.org/climate-change-big-player-at-fifa-world-cup-2026/",
+      "decided": "2026-05-14",
+      "topic": "Heat"
+    },
+    "10641": {
+      "title": "Did climate change make the March heat of 2026 in western North America more likely?",
+      "verdict": "found",
+      "word": "virtually impossible without human-induced climate change",
+      "entry": "Record-shattering March temperatures in Western North America virtually impossible without climate change",
+      "url": "https://www.worldweatherattribution.org/record-shattering-march-temperatures-in-western-north-america-virtually-impossible-without-climate-change/",
+      "decided": "2026-03-20",
+      "topic": "Heat"
+    },
+    "10421": {
+      "title": "Did climate change make the rain behind the landslides in Brazil in February 2026 more likely?",
+      "verdict": "open",
+      "word": "might have contributed to the localised events",
+      "entry": "Unplanned urbanisation fuels landslide disasters amid emerging rainfall trends",
+      "url": "https://www.worldweatherattribution.org/unplanned-urbanisation-fuels-landslide-disasters-amid-emerging-rainfall-trends/",
+      "decided": "2026-03-12",
+      "topic": "Heavy rain"
+    },
+    "10304": {
+      "title": "Did climate change make the rainstorms in Portugal, Spain and Morocco in early 2026 heavier?",
+      "verdict": "mixed",
+      "word": "the models in the southern region do not reproduce this trend",
+      "entry": "Increasingly severe rainstorms put people and structures built on floodplains at risk",
+      "url": "https://www.worldweatherattribution.org/increasingly-severe-rainstorms-pose-growing-risk-for-people-and-structures-build-in-the-floodplains/",
+      "decided": "2026-02-26",
+      "topic": "Storms"
+    },
+    "10125": {
+      "title": "Did climate change make the fire weather in Chile and Patagonia in early 2026 more likely?",
+      "verdict": "found",
+      "word": "a factor of about 2.5 in Patagonia due to human-induced climate change",
+      "entry": "Climate change fuels the destruction of world’s oldest trees",
+      "url": "https://www.worldweatherattribution.org/climate-change-fuels-the-destruction-of-worlds-oldest-trees/",
+      "decided": "2026-02-11",
+      "topic": "Wildfire weather"
+    },
+    "9610": {
+      "title": "Did climate change make the heavy rain in southern Africa in January 2026 more likely?",
+      "verdict": "found",
+      "word": "climate change has increased both the likelihood and the intensity of the 10-day rainfall",
+      "entry": "La Niña, Climate change, high exposure and vulnerability combined led to devastating floods in parts of Southern Africa",
+      "url": "https://www.worldweatherattribution.org/la-nina-climate-change-high-exposure-and-vulnerability-combined-led-to-devastating-floods-in-parts-of-southern-africa/",
+      "decided": "2026-01-29",
+      "topic": "Heavy rain"
+    },
+    "8571": {
+      "title": "Did climate change make the heatwave in Australia in January 2026 more likely?",
+      "verdict": "found",
+      "word": "about 5 times more likely to occur now",
+      "entry": "Climate change eclipses La Niña cooling in Australia to drive extreme heatwave and heightened fire risk",
+      "url": "https://www.worldweatherattribution.org/climate-change-eclipses-la-nina-cooling-in-australia-to-drive-extreme-heatwave-and-heightened-fire-risk/",
+      "decided": "2026-01-22",
+      "topic": "Heat"
+    },
+    "7622": {
+      "title": "Did climate change make the rain in Sri Lanka and around the Malacca Strait in November 2025 heavier?",
+      "verdict": "mixed",
+      "word": "they all agree on the direction of change",
+      "entry": "Increasing heavy rainfall and extreme flood heights in a warming climate threaten densely populated regions across Sri Lanka and the Malacca Strait",
+      "url": "https://www.worldweatherattribution.org/increasing-heavy-rainfall-and-extreme-flood-heights-in-a-warming-climate-threaten-densely-populated-regions-across-sri-lanka-and-the-malacca-strait/",
+      "decided": "2025-12-10",
+      "topic": "Heavy rain"
+    },
+    "6684": {
+      "title": "Did climate change make the drought in Iran and the Euphrates and Tigris basin from 2020 to 2025 more likely?",
+      "verdict": "found",
+      "word": "~50 times more likely",
+      "entry": "Human-induced climate change compounded by socio-economic water stressors increased severity of 5-year drought in Iran and Euphrates and Tigris basin",
+      "url": "https://www.worldweatherattribution.org/human-induced-climate-change-compounded-by-socio-economic-water-stressors-increased-severity-of-5-year-drought-in-iran-and-euphrates-and-tigris-basin/",
+      "decided": "2025-11-21",
+      "topic": "Drought"
+    },
+    "6617": {
+      "title": "Did climate change make the heavy rain in eastern Mexico in October 2025 more likely?",
+      "verdict": "open",
+      "word": "do not suggest that climate change plays no role",
+      "entry": "Heavy rainfall leading to widespread flooding in eastern Mexico disproportionately impacts highly exposed Indigenous and socially vulnerable communities",
+      "url": "https://www.worldweatherattribution.org/heavy-rainfall-leading-to-widespread-flooding-in-eastern-mexico-disproportionately-impacts-highly-exposed-indigenous-and-socially-vulnerable-communities/",
+      "decided": "2025-11-12",
+      "topic": "Heavy rain"
+    },
+    "6531": {
+      "title": "Did climate change make Hurricane Melissa of 2025 stronger?",
+      "verdict": "found",
+      "word": "climate change was responsible for an increase in frequency by a factor of about 5",
+      "entry": "Climate change enhanced intensity of Hurricane Melissa, testing limits of adaptation in Jamaica and eastern Cuba",
+      "url": "https://www.worldweatherattribution.org/climate-change-enhanced-intensity-of-hurricane-melissa-testing-limits-of-adaptation-in-jamaica-and-eastern-cuba/",
+      "decided": "2025-11-06",
+      "topic": "Storms"
+    },
+    "5127": {
+      "title": "Did climate change make the fire weather in Spain and Portugal in August 2025 more likely?",
+      "verdict": "found",
+      "word": "less than once per 500 years without climate change",
+      "entry": "Extreme fire weather conditions in Spain and Portugal now common due to climate change",
+      "url": "https://www.worldweatherattribution.org/extreme-fire-weather-conditions-in-spain-and-portugal-now-common-due-to-climate-change/",
+      "decided": "2025-09-04",
+      "topic": "Wildfire weather"
+    },
+    "5064": {
+      "title": "Did climate change make the fire weather in Türkiye, Cyprus and Greece in the summer of 2025 more likely?",
+      "verdict": "found",
+      "word": "the overarching increase in likelihood due to climate change is a factor 10",
+      "entry": "Weather conditions leading to deadly wildfires in Türkiye, Cyprus and Greece made 10 times more likely due to climate change",
+      "url": "https://www.worldweatherattribution.org/weather-conditions-leading-to-deadly-wildfires-in-turkiye-cyprus-and-greece-made-10-times-more-likely-due-to-climate-change/",
+      "decided": "2025-08-28",
+      "topic": "Wildfire weather"
+    },
+    "4976": {
+      "title": "Did climate change make the heatwave in Norway, Sweden and Finland in July 2025 more likely?",
+      "verdict": "found",
+      "word": "at least ten times more likely to occur now",
+      "entry": "Intense two-week heatwave in Fennoscandia hotter and more likely due to climate change",
+      "url": "https://www.worldweatherattribution.org/intense-two-week-heatwave-in-fennoscandia-hotter-andmore-likely-due-to-climate-change/",
+      "decided": "2025-08-14",
+      "topic": "Heat"
+    },
+    "4926": {
+      "title": "Did climate change make the monsoon rain in Pakistan in the summer of 2025 heavier?",
+      "verdict": "found",
+      "word": "present day climate change has increased the rainfall intensity by around 15%",
+      "entry": "Climate change intensified heavy monsoon rain in Pakistan, exacerbating urban floods that impacted highly exposed communities",
+      "url": "https://www.worldweatherattribution.org/climate-change-likely-intensified-heavy-monsoon-rain-in-pakistan-exacerbating-urban-floods-that-impacted-highly-exposed-communities/",
+      "decided": "2025-08-06",
+      "topic": "Heavy rain"
+    },
+    "4800": {
+      "title": "Did climate change play a part in the heavy rain in Colombia and Venezuela in 2025?",
+      "verdict": "open",
+      "word": "high uncertainties",
+      "entry": "Growing exposure and uncertain rainfall trends highlight the critical need for climate resilience in Colombia and Venezuela",
+      "url": "https://www.worldweatherattribution.org/growing-exposure-and-uncertain-rainfall-trends-highlight-the-critical-need-for-climate-resilience-in-colombia-and-venezuela/",
+      "decided": "2025-07-17",
+      "topic": "Heavy rain"
+    },
+    "4656": {
+      "title": "Did climate change make the June heat of 2025 in England hotter?",
+      "verdict": "found",
+      "word": "approximately 2-4oC more intense as a result of climate change",
+      "entry": "Climate change turns warm summer days in England into health threat",
+      "url": "https://www.worldweatherattribution.org/climate-change-turns-warm-summer-days-in-england-into-health-threat/",
+      "decided": "2025-06-20",
+      "topic": "Heat"
+    },
+    "4572": {
+      "title": "Did climate change make the May heat of 2025 in Iceland and Greenland more likely?",
+      "verdict": "found",
+      "word": "about 3°C hotter and about 40 times more likely",
+      "entry": "Climate change drives record-breaking heat in Iceland and Greenland challenging cold adapted ecosystems and societies",
+      "url": "https://www.worldweatherattribution.org/climate-change-drives-record-breaking-heat-in-iceland-and-greenland-challenging-cold-adapted-ecosystems-and-societies/",
+      "decided": "2025-06-11",
+      "topic": "Heat"
+    },
+    "4542": {
+      "title": "Did climate change make the heavy rain in coastal New South Wales, Australia, in May 2025 more likely?",
+      "verdict": "open",
+      "word": "our analysis finds no clear trend",
+      "entry": "Mixed rainfall trends highlight the importance of climate adaptation in coastal New South Wales",
+      "url": "https://www.worldweatherattribution.org/mixed-rainfall-trends-highlight-the-importance-of-climate-adaptation-in-coastal-new-south-wales/",
+      "decided": "2025-06-04",
+      "topic": "Heavy rain"
+    },
+    "4352": {
+      "title": "Did climate change make the heavy rain in the central Mississippi valley in April 2025 more likely?",
+      "verdict": "found",
+      "word": "between a factor 2 to 5",
+      "entry": "Effective emergency management prevented larger catastrophe after climate change fueled heavy rains in Central Mississippi river valley",
+      "url": "https://www.worldweatherattribution.org/effective-emergency-management-prevented-larger-catastrophe-after-climate-change-fueled-heavy-rains-in-central-mississippi-river-valley/",
+      "decided": "2025-05-08",
+      "topic": "Heavy rain"
+    },
+    "4279": {
+      "title": "Did climate change make the fire weather in South Korea in March 2025 more likely?",
+      "verdict": "found",
+      "word": "about twice as likely",
+      "entry": "Climate change made weather conditions leading to deadly South Korean wildfires about twice as likely",
+      "url": "https://www.worldweatherattribution.org/climate-change-made-weather-conditions-leading-to-deadly-south-korean-wildfires-about-twice-as-likely/",
+      "decided": "2025-04-30",
+      "topic": "Wildfire weather"
+    },
+    "4209": {
+      "title": "Did climate change make the rain behind the Kinshasa floods of April 2025 more likely?",
+      "verdict": "open",
+      "word": "we cannot provide an attribution statement",
+      "entry": "High vulnerability and exposure main driver behind Kinshasa’s deadly floods following heavy, but not unusual rainfall",
+      "url": "https://www.worldweatherattribution.org/high-vulnerability-and-exposure-main-driver-behind-kinshasas-deadly-floods-following-heavy-but-not-unusual-rainfall/",
+      "decided": "2025-04-17",
+      "topic": "Heavy rain"
+    },
+    "4115": {
+      "title": "Did climate change make the March heatwave of 2025 in Central Asia more likely?",
+      "verdict": "found",
+      "word": "about 4 °C hotter and about 3 times more likely",
+      "entry": "Extraordinary March heatwave in Central Asia up to 10 °C hotter in a warming climate",
+      "url": "https://www.worldweatherattribution.org/extraordinary-march-heatwave-in-central-asia-up-to-10-c-hotter-in-a-warming-climate/",
+      "decided": "2025-04-04",
+      "topic": "Heat"
+    },
+    "4063": {
+      "title": "Did climate change make the heat and heavy rain in Argentina in early 2025 more likely?",
+      "verdict": "found",
+      "word": "likely that climate change increased the likelihood and intensity of the heavy rainfall",
+      "entry": "Consecutive extreme heat and flooding events in Argentina highlight the risk of managing increasingly frequent and intense hazards in a warming climate",
+      "url": "https://www.worldweatherattribution.org/consecutive-extreme-heat-and-flooding-events-in-argentina-highlight-the-risk-of-managing-increasingly-frequent-and-intense-hazards-in-a-warming-climate/",
+      "decided": "2025-03-27",
+      "topic": "Heavy rain"
+    },
+    "3998": {
+      "title": "Did climate change make the rain behind the Botswana floods of February 2025 heavier?",
+      "verdict": "found",
+      "word": "human-induced climate change amplified the rainfall",
+      "entry": "Increasing extreme rainfall and rapid urbanisation, major drivers behind Gaborone’s deadly floods",
+      "url": "https://www.worldweatherattribution.org/increasing-extreme-rainfall-and-rapid-urbanisation-major-drivers-behind-gaborones-deadly-floods/",
+      "decided": "2025-03-13",
+      "topic": "Heavy rain"
+    },
+    "3964": {
+      "title": "Did climate change make the February heatwave of 2025 in South Sudan more likely?",
+      "verdict": "found",
+      "word": "at least 2C hotter and at least 10 times more likely",
+      "entry": "Women and girls continue to bear disproportionate impacts of heatwaves in South Sudan that have become a constant threat",
+      "url": "https://www.worldweatherattribution.org/women-and-girls-continue-to-bear-disproportionate-impacts-of-heatwaves-in-south-sudan-that-have-become-a-constant-threat/",
+      "decided": "2025-03-07",
+      "topic": "Heat"
+    },
+    "3820": {
+      "title": "Did climate change make the fire weather in Los Angeles in January 2025 more likely?",
+      "verdict": "found",
+      "word": "35% more probable",
+      "entry": "Climate change increased the likelihood of wildfire disaster in highly exposed Los Angeles area",
+      "url": "https://www.worldweatherattribution.org/climate-change-increased-the-likelihood-of-wildfire-disaster-in-highly-exposed-los-angeles-area/",
+      "decided": "2025-01-28",
+      "topic": "Wildfire weather"
+    },
+    "3681": {
+      "title": "Did climate change help the string of typhoons that hit the Philippines in late 2024?",
+      "verdict": "found",
+      "word": "more likely by a factor of about 1.7",
+      "entry": "Climate change supercharged late typhoon season in the Philippines, highlighting the need for resilience to consecutive events",
+      "url": "https://www.worldweatherattribution.org/climate-change-supercharged-late-typhoon-season-in-the-philippines-highlighting-the-need-for-resilience-to-consecutive-events/",
+      "decided": "2024-12-12",
+      "topic": "Storms"
+    },
+    "3575": {
+      "title": "Did climate change make the heavy rain around Valencia, Spain, in October 2024 more likely?",
+      "verdict": "found",
+      "word": "about 12% more intense and about twice as likely",
+      "entry": "Extreme downpours increasing in southeastern Spain as fossil fuel emissions heat the climate",
+      "url": "https://www.worldweatherattribution.org/extreme-downpours-increasing-in-southern-spain-as-fossil-fuel-emissions-heat-the-climate/",
+      "decided": "2024-11-04",
+      "topic": "Heavy rain"
+    },
+    "3442": {
+      "title": "Did climate change make the heavy rain in Sudan in 2024 more likely?",
+      "verdict": "found",
+      "word": "about a doubling in the likelihood",
+      "entry": "Conflict, poverty and water management issues exposing vulnerable communities in Africa to extreme floods that are now common events because of climate change",
+      "url": "https://www.worldweatherattribution.org/conflict-poverty-and-water-management-issues-exposing-vulnerable-communities-in-africa-to-extreme-floods-that-are-now-common-events-because-of-climate-change/",
+      "decided": "2024-10-23",
+      "topic": "Heavy rain"
+    },
+    "3410": {
+      "title": "Did climate change make the heavy rain in Nepal in September 2024 more likely?",
+      "verdict": "found",
+      "word": "a 10% increase in intensity",
+      "entry": "Rapid urbanisation and climate change key drivers of dramatic flood impacts in Nepal",
+      "url": "https://www.worldweatherattribution.org/rapid-urbanisation-and-climate-change-key-drivers-of-dramatic-flood-impacts-in-nepal/",
+      "decided": "2024-10-16",
+      "topic": "Heavy rain"
+    },
+    "3364": {
+      "title": "Did climate change make Hurricane Milton of 2024 stronger?",
+      "verdict": "found",
+      "word": "an increase of about 40% in the number of storms of this intensity",
+      "entry": "Yet another hurricane wetter, windier and more destructive because of climate change",
+      "url": "https://www.worldweatherattribution.org/yet-another-hurricane-wetter-windier-and-more-destructive-because-of-climate-change/",
+      "decided": "2024-10-11",
+      "topic": "Storms"
+    },
+    "3328": {
+      "title": "Did climate change make Hurricane Helene of 2024 wetter and stronger?",
+      "verdict": "found",
+      "word": "the rainfall was about 10% heavier due to climate change",
+      "entry": "Climate change key driver of catastrophic impacts of Hurricane Helene that devastated both coastal and inland communities",
+      "url": "https://www.worldweatherattribution.org/climate-change-key-driver-of-catastrophic-impacts-of-hurricane-helene-that-devastated-both-coastal-and-inland-communities/",
+      "decided": "2024-10-09",
+      "topic": "Storms"
+    },
+    "3288": {
+      "title": "Did climate change make the rain of Storm Boris in Central Europe in September 2024 more likely?",
+      "verdict": "found",
+      "word": "a doubling in likelihood and a 7% increase in intensity",
+      "entry": "Climate change and high exposure increased costs and disruption to lives and livelihoods from flooding associated with exceptionally heavy rainfall in Central Europe",
+      "url": "https://www.worldweatherattribution.org/climate-change-and-high-exposure-increased-costs-and-disruption-to-lives-and-livelihoods-from-flooding-associated-with-exceptionally-heavy-rainfall-in-central-europe/",
+      "decided": "2024-09-25",
+      "topic": "Storms"
+    },
+    "3234": {
+      "title": "Did climate change make the drought in Sicily and Sardinia of 2023 and 2024 more likely?",
+      "verdict": "found",
+      "word": "increased by about 50% due to human-induced climate change",
+      "entry": "Climate change key driver of extreme drought in water scarce Sicily and Sardinia",
+      "url": "https://www.worldweatherattribution.org/climate-change-key-driver-of-extreme-drought-in-water-scarce-sicily-and-sardinia/",
+      "decided": "2024-09-04",
+      "topic": "Drought"
+    },
+    "3204": {
+      "title": "Did climate change make Typhoon Gaemi of 2024 wetter and stronger?",
+      "verdict": "found",
+      "word": "the rainfall was about 14% and 9% heavier respectively due to climate change",
+      "entry": "Climate change increased Typhoon Gaemi’s wind speeds and rainfall, with devastating impacts across the western Pacific region",
+      "url": "https://www.worldweatherattribution.org/climate-change-increased-typhoon-gaemis-wind-speeds-and-rainfall/",
+      "decided": "2024-08-29",
+      "topic": "Storms"
+    },
+    "3105": {
+      "title": "Did climate change make the rain behind the Kerala landslides of July 2024 heavier?",
+      "verdict": "found",
+      "word": "a 10% increase in intensity",
+      "entry": "Landslide triggering rainfall made more intense by human-induced climate change, devastating highly vulnerable communities in northern Kerala",
+      "url": "https://www.worldweatherattribution.org/landslide-triggering-rainfall-made-more-intense-by-human-induced-climate-change-devastating-highly-vulnerable-communities-in-northern-kerala/",
+      "decided": "2024-08-14",
+      "topic": "Heavy rain"
+    },
+    "3079": {
+      "title": "Did climate change make the fire weather in the Pantanal, Brazil, in June 2024 more likely?",
+      "verdict": "found",
+      "word": "about 40% more impactful and 4-5 times more likely",
+      "entry": "Hot, dry and windy conditions that drove devastating Pantanal wildfires 40% more intense due to climate change",
+      "url": "https://www.worldweatherattribution.org/hot-dry-and-windy-conditions-that-drove-devastating-pantanal-wildfires-40-more-intense-due-to-climate-change/",
+      "decided": "2024-08-08",
+      "topic": "Wildfire weather"
+    },
+    "3063": {
+      "title": "Did climate change make the July heatwave of 2024 around the Mediterranean possible?",
+      "verdict": "found",
+      "word": "would not have occurred without human induced climate change",
+      "entry": "Deadly Mediterranean heatwave would not have occurred without human induced climate change",
+      "url": "https://www.worldweatherattribution.org/deadly-mediterranean-heatwave-would-not-have-occurred-without-human-induced-climate-change/",
+      "decided": "2024-07-31",
+      "topic": "Heat"
+    },
+    "2913": {
+      "title": "Did climate change make the heat in Mexico and the southwestern United States in May and June 2024 more likely?",
+      "verdict": "found",
+      "word": "about 1.4 degrees hotter and about 35 times more likely",
+      "entry": "Extreme heat killing more than 100 people in Mexico hotter and much more likely due to climate change",
+      "url": "https://www.worldweatherattribution.org/extreme-heat-killing-more-than-100-people-in-mexico-hotter-and-much-more-likely-due-to-climate-change/",
+      "decided": "2024-06-20",
+      "topic": "Heat"
+    },
+    "2900": {
+      "title": "Did climate change make the heavy rain in Afghanistan, Pakistan and Iran in spring 2024 more likely?",
+      "verdict": "open",
+      "word": "prevents us from concluding with certainty",
+      "entry": "Increasing April-May rainfall, El Niño and high vulnerability behind deadly flooding in Afghanistan, Pakistan and Iran",
+      "url": "https://www.worldweatherattribution.org/increasing-april-may-rainfall-el-nino-and-high-vulnerability-behind-deadly-flooding-in-afghanistan-pakistan-and-iran/",
+      "decided": "2024-06-13",
+      "topic": "Heavy rain"
+    },
+    "2852": {
+      "title": "Did climate change make the heavy rain in southern Brazil in spring 2024 more likely?",
+      "verdict": "found",
+      "word": "more than a factor of 2",
+      "entry": "Climate change, El Niño and infrastructure failures behind massive floods in southern Brazil",
+      "url": "https://www.worldweatherattribution.org/climate-change-made-the-floods-in-southern-brazil-twice-as-likely/",
+      "decided": "2024-06-03",
+      "topic": "Heavy rain"
+    },
+    "2820": {
+      "title": "Did climate change make the heavy rain in East Africa in spring 2024 more likely?",
+      "verdict": "mixed",
+      "word": "not statistically significant",
+      "entry": "Urban planning at the heart of increasingly severe East African flood impacts in a warming world",
+      "url": "https://www.worldweatherattribution.org/urban-planning-at-the-heart-of-increasingly-severe-east-african-flood-impacts-in-a-warming-world/",
+      "decided": "2024-05-23",
+      "topic": "Heavy rain"
+    },
+    "2795": {
+      "title": "Did climate change make the storms in the United Kingdom and Ireland in the winter of 2023 to 2024 wetter and windier?",
+      "verdict": "mixed",
+      "word": "increased by about 20% due to human induced climate change",
+      "entry": "Autumn and winter storm rainfall in the UK and Ireland was made about 20% heavier by human-caused climate change",
+      "url": "https://www.worldweatherattribution.org/autumn-and-winter-storms-over-uk-and-ireland-are-becoming-wetter-due-to-climate-change/",
+      "decided": "2024-05-22",
+      "topic": "Storms"
+    },
+    "2769": {
+      "title": "Did climate change make the April heatwaves of 2024 across Asia more likely?",
+      "verdict": "found",
+      "word": "impossible without human-caused climate change",
+      "entry": "Climate change made the deadly heatwaves that hit millions of highly vulnerable people across Asia more frequent and extreme",
+      "url": "https://www.worldweatherattribution.org/climate-change-made-the-deadly-heatwaves-that-hit-millions-of-highly-vulnerable-people-across-asia-more-frequent-and-extreme/",
+      "decided": "2024-05-14",
+      "topic": "Heat"
+    },
+    "2735": {
+      "title": "Did climate change cause the drought that lowered the Panama Canal in 2023?",
+      "verdict": "not_found",
+      "word": "cannot conclude that the observed drying is attributable to human-caused climate change",
+      "entry": "Low water levels in Panama Canal due to increasing demand exacerbated by El Niño event",
+      "url": "https://www.worldweatherattribution.org/low-water-levels-in-panama-canal-due-to-increasing-demand-exacerbated-by-el-nino-event/",
+      "decided": "2024-05-01",
+      "topic": "Drought"
+    },
+    "2719": {
+      "title": "Did climate change make the heavy rain in Dubai and Oman in April 2024 more likely?",
+      "verdict": "open",
+      "word": "prevents us from concluding with certainty",
+      "entry": "Heavy precipitation hitting vulnerable communities in the UAE and Oman becoming an increasing threat as the climate warms",
+      "url": "https://www.worldweatherattribution.org/heavy-precipitation-hitting-vulnerable-communities-in-the-uae-and-oman-becoming-an-increasing-threat-as-the-climate-warms/",
+      "decided": "2024-04-25",
+      "topic": "Heavy rain"
+    },
+    "2671": {
+      "title": "Did climate change make the heatwave in the Sahel in spring 2024 possible?",
+      "verdict": "found",
+      "word": "would not have occurred without climate change",
+      "entry": "Extreme Sahel heatwave that hit highly vulnerable population at the end of Ramadan would not have occurred without climate change",
+      "url": "https://www.worldweatherattribution.org/extreme-sahel-heatwave-that-hit-highly-vulnerable-population-at-the-end-of-ramadan-would-not-have-occurred-without-climate-change/",
+      "decided": "2024-04-18",
+      "topic": "Heat"
+    },
+    "2673": {
+      "title": "Did climate change make the drought in southern Africa in early 2024 more likely?",
+      "verdict": "not_found",
+      "word": "climate change did not emerge as the significant driver",
+      "entry": "El Niño key driver of drought in highly vulnerable Southern African countries",
+      "url": "https://www.worldweatherattribution.org/el-nino-key-driver-of-drought-in-highly-vulnerable-southern-african-countries/",
+      "decided": "2024-04-18",
+      "topic": "Drought"
+    },
+    "2634": {
+      "title": "Did climate change make the humid heat in West Africa in February 2024 worse?",
+      "verdict": "found",
+      "word": "about 4°C higher",
+      "entry": "Dangerous humid heat in southern West Africa about 4°C hotter due to climate change",
+      "url": "https://www.worldweatherattribution.org/dangerous-humid-heat-in-southern-west-africa-about-4c-hotter-due-to-climate-change/",
+      "decided": "2024-03-21",
+      "topic": "Heat"
+    },
+    "2590": {
+      "title": "Did climate change make the heavy rain in Mindanao, Philippines, in early 2024 more likely?",
+      "verdict": "open",
+      "word": "prevents us, without further detailed assessment",
+      "entry": "Reducing vulnerability and improved land management needed with increasing heavy rainfall in Mindanao Island, southern Philippines",
+      "url": "https://www.worldweatherattribution.org/reducing-vulnerability-and-improved-land-management-needed-with-increasing-heavy-rainfall-in-mindanao-island-southern-philippines-2/",
+      "decided": "2024-03-01",
+      "topic": "Heavy rain"
+    },
+    "2579": {
+      "title": "Did climate change make the rain behind the Midleton flood in Ireland in October 2023 more likely?",
+      "verdict": "found",
+      "word": "more than doubled in likelihood",
+      "entry": "Climate change made the extreme rainfall associated with flooding in Midleton, Ireland more likely and more intense",
+      "url": "https://www.worldweatherattribution.org/climate-change-made-the-extreme-rainfall-associated-with-flooding-in-midleton-ireland-more-likely-and-more-intense/",
+      "decided": "2024-02-29",
+      "topic": "Heavy rain"
+    },
+    "2553": {
+      "title": "Did climate change make the fire weather in central Chile in February 2024 more likely?",
+      "verdict": "open",
+      "word": "the trend in HDWI not yet being significant",
+      "entry": "Despite known coastal cooling trend, risk of deadly wildfires in central Chile increasing with changing land management in a warming climate",
+      "url": "https://www.worldweatherattribution.org/despite-known-coastal-cooling-trend-risk-of-deadly-wildfires-in-central-chile-increasing-with-changing-land-management-in-a-warming-climate/",
+      "decided": "2024-02-22",
+      "topic": "Wildfire weather"
+    },
+    "2498": {
+      "title": "Did climate change make the deep cold in Northern Europe in January 2024 colder?",
+      "verdict": "not_found",
+      "word": "would have been about 4 degrees colder in a 1.2°C cooler climate",
+      "entry": "Extreme cold will still occur in Northern Europe, although less often – risking decreasing preparedness and higher vulnerability",
+      "url": "https://www.worldweatherattribution.org/extreme-cold-will-still-occur-in-northern-europe-although-less-often-risking-decreasing-preparedness-and-higher-vulnerability/",
+      "decided": "2024-01-31",
+      "topic": "Cold"
+    },
+    "2459": {
+      "title": "Did climate change make Storm Bettina over the Black Sea in November 2023 wetter and windier?",
+      "verdict": "mixed",
+      "word": "increased by about 5 percent due to human-induced climate change",
+      "entry": "Climate change increased heavy precipitation associated with impactful Storm Bettina over Black Sea",
+      "url": "https://www.worldweatherattribution.org/climate-change-increased-heavy-precipitation-associated-with-impactful-storm-bettina-over-black-sea/",
+      "decided": "2024-01-30",
+      "topic": "Storms"
+    },
+    "2470": {
+      "title": "Did climate change drive the drought in the Amazon in 2023?",
+      "verdict": "found",
+      "word": "largely driven by climate change",
+      "entry": "Climate change, not El Niño, main driver of exceptional drought in highly vulnerable Amazon River Basin",
+      "url": "https://www.worldweatherattribution.org/climate-change-not-el-nino-main-driver-of-exceptional-drought-in-highly-vulnerable-amazon-river-basin/",
+      "decided": "2024-01-24",
+      "topic": "Drought"
+    },
+    "2368": {
+      "title": "Did climate change make the heavy rain in the Horn of Africa in late 2023 heavier?",
+      "verdict": "found",
+      "word": "increased the intensity of OND rainfall by up to a factor of two",
+      "entry": "Compounding natural hazards and high vulnerability led to severe impacts from Horn of Africa flooding exacerbated by climate change and Indian Ocean Dipole",
+      "url": "https://www.worldweatherattribution.org/climate-change-indian-ocean-dipole-compounding-natural-hazards-and-high-vulnerability-increased-severity-of-flooding-in-the-horn-of-africa/",
+      "decided": "2023-12-07",
+      "topic": "Heavy rain"
+    },
+    "2314": {
+      "title": "Did climate change make the October heat of 2023 in Madagascar more likely?",
+      "verdict": "found",
+      "word": "increased by at least 100 times",
+      "entry": "Extreme poverty renders Madagascar highly vulnerable to underreported extreme heat that would not have occurred without human-induced climate change",
+      "url": "https://www.worldweatherattribution.org/extreme-poverty-rendering-madagascar-highly-vulnerable-to-underreported-extreme-heat-that-would-not-have-occurred-without-human-induced-climate-change/",
+      "decided": "2023-11-23",
+      "topic": "Heat"
+    },
+    "2124": {
+      "title": "Did climate change make the drought in Syria, Iraq and Iran of 2020 to 2023 worse?",
+      "verdict": "found",
+      "word": "would not have been classified as a drought in a 1.2°C cooler world",
+      "entry": "Human-induced climate change compounded by socio-economic water stressors increased severity of drought in Syria, Iraq and Iran",
+      "url": "https://www.worldweatherattribution.org/human-induced-climate-change-compounded-by-socio-economic-water-stressors-increased-severity-of-drought-in-syria-iraq-and-iran/",
+      "decided": "2023-11-08",
+      "topic": "Drought"
+    },
+    "2114": {
+      "title": "Did climate change make the spring heat of 2023 in South America more likely?",
+      "verdict": "found",
+      "word": "increased by at least 100 times",
+      "entry": "Strong influence of climate change in uncharacteristic early spring heat in South America",
+      "url": "https://www.worldweatherattribution.org/strong-influence-of-climate-change-in-uncharacteristic-early-spring-heat-in-south-america/",
+      "decided": "2023-10-10",
+      "topic": "Heat"
+    },
+    "2104": {
+      "title": "Did climate change make the rain of Storm Daniel in Greece and Libya in September 2023 more likely?",
+      "verdict": "found",
+      "word": "up to 10 times more likely",
+      "entry": "Interplay of climate change-exacerbated rainfall, exposure and vulnerability led to widespread impacts in the Mediterranean region",
+      "url": "https://www.worldweatherattribution.org/interplay-of-climate-change-exacerbated-rainfall-exposure-and-vulnerability-led-to-widespread-impacts-in-the-mediterranean-region/",
+      "decided": "2023-09-19",
+      "topic": "Storms"
+    },
+    "2070": {
+      "title": "Did climate change make the fire weather in Québec, Canada, in 2023 more likely?",
+      "verdict": "found",
+      "word": "at least twice as likely",
+      "entry": "Climate change more than doubled the likelihood of extreme fire weather conditions in Eastern Canada",
+      "url": "https://www.worldweatherattribution.org/climate-change-more-than-doubled-the-likelihood-of-extreme-fire-weather-conditions-in-eastern-canada/",
+      "decided": "2023-08-22",
+      "topic": "Wildfire weather"
+    },
+    "2032": {
+      "title": "Did climate change make the heatwaves of July 2023 in North America, Europe and China more likely?",
+      "verdict": "found",
+      "word": "would however have been extremely rare",
+      "entry": "Extreme heat in North America, Europe and China in July 2023 made much more likely by climate change",
+      "url": "https://www.worldweatherattribution.org/extreme-heat-in-north-america-europe-and-china-in-july-2023-made-much-more-likely-by-climate-change/",
+      "decided": "2023-07-25",
+      "topic": "Heat"
+    },
+    "2000": {
+      "title": "Did climate change make the rain behind the Lake Kivu floods of May 2023 more likely?",
+      "verdict": "open",
+      "word": "does not allow us to draw any conclusions",
+      "entry": "Limited data prevent assessment of role of climate change in deadly floods affecting highly vulnerable communities around Lake Kivu",
+      "url": "https://www.worldweatherattribution.org/limited-data-prevent-assessment-of-role-of-climate-change-in-deadly-floods-affecting-highly-vulnerable-communities-around-lake-kivu/",
+      "decided": "2023-06-29",
+      "topic": "Heavy rain"
+    },
+    "1990": {
+      "title": "Did climate change make the rain behind the Emilia-Romagna floods of May 2023 in Italy more likely?",
+      "verdict": "not_found",
+      "word": "there is no significant trend in the 21-day spring rainfall",
+      "entry": "Limited net role for climate change in heavy spring rainfall in Emilia-Romagna",
+      "url": "https://www.worldweatherattribution.org/limited-net-role-for-climate-change-in-heavy-spring-rainfall-in-emilia-romagna/",
+      "decided": "2023-05-31",
+      "topic": "Heavy rain"
+    },
+    "1870": {
+      "title": "Did climate change make the humid heat in South Asia in April 2023 more likely?",
+      "verdict": "found",
+      "word": "at least a factor of 30 over India and Bangladesh",
+      "entry": "Extreme humid heat in South Asia in April 2023, largely driven by climate change, detrimental to vulnerable and disadvantaged communities",
+      "url": "https://www.worldweatherattribution.org/extreme-humid-heat-in-south-asia-in-april-2023-largely-driven-by-climate-change-detrimental-to-vulnerable-and-disadvantaged-communities/",
+      "decided": "2023-05-17",
+      "topic": "Heat"
+    },
+    "1849": {
+      "title": "Did climate change make the April heat of 2023 in Spain, Portugal, Morocco and Algeria more likely?",
+      "verdict": "found",
+      "word": "at least a factor of 100",
+      "entry": "Extreme April heat in Spain, Portugal, Morocco & Algeria almost impossible without climate change",
+      "url": "https://www.worldweatherattribution.org/extreme-april-heat-in-spain-portugal-morocco-algeria-almost-impossible-without-climate-change/",
+      "decided": "2023-05-05",
+      "topic": "Heat"
+    },
+    "1833": {
+      "title": "Did climate change make the drought in the Horn of Africa of 2020 to 2023 worse?",
+      "verdict": "found",
+      "word": "about twice as likely due to human-induced climate change",
+      "entry": "Human-induced climate change increased drought severity in Horn of Africa",
+      "url": "https://www.worldweatherattribution.org/human-induced-climate-change-increased-drought-severity-in-southern-horn-of-africa/",
+      "decided": "2023-04-27",
+      "topic": "Drought"
+    },
+    "1774": {
+      "title": "Did climate change make the rain of Cyclone Gabrielle in New Zealand in February 2023 more likely?",
+      "verdict": "open",
+      "word": "prevents us from concluding with certainty",
+      "entry": "The role of climate change in extreme rainfall associated with Cyclone Gabrielle over Aotearoa New Zealand’s East Coast",
+      "url": "https://www.worldweatherattribution.org/the-role-of-climate-change-in-extreme-rainfall-associated-with-cyclone-gabrielle-over-aotearoa-new-zealands-east-coast/",
+      "decided": "2023-03-14",
+      "topic": "Storms"
+    },
+    "1757": {
+      "title": "Did climate change reduce the rain in Argentina and Uruguay in late 2022?",
+      "verdict": "not_found",
+      "word": "does not lead to a significant climate change signal",
+      "entry": "Vulnerability and high temperatures exacerbate impacts of ongoing drought in Central South America",
+      "url": "https://www.worldweatherattribution.org/vulnerability-and-high-temperatures-exacerbate-impacts-of-ongoing-drought-in-central-south-america/",
+      "decided": "2023-02-16",
+      "topic": "Drought"
+    },
+    "1737": {
+      "title": "Did climate change make the December heat of 2022 in Argentina and Paraguay more likely?",
+      "verdict": "found",
+      "word": "about 60 times more",
+      "entry": "Climate change made record breaking early season heat in Argentina and Paraguay about 60 times more likely",
+      "url": "https://www.worldweatherattribution.org/climate-change-made-record-breaking-early-season-heat-in-argentina-and-paraguay-about-60-times-more-likely/",
+      "decided": "2022-12-21",
+      "topic": "Heat"
+    },
+    "1716": {
+      "title": "Did climate change make the rain behind the Nigeria and Lake Chad floods of 2022 more likely?",
+      "verdict": "found",
+      "word": "about 80 times more likely",
+      "entry": "Climate change exacerbated heavy rainfall leading to large scale flooding in highly vulnerable communities in West Africa",
+      "url": "https://www.worldweatherattribution.org/climate-change-exacerbated-heavy-rainfall-leading-to-large-scale-flooding-in-highly-vulnerable-communities-in-west-africa/",
+      "decided": "2022-11-16",
+      "topic": "Heavy rain"
+    },
+    "1720": {
+      "title": "Did climate change play a part in the poor rains in the central Sahel in 2021?",
+      "verdict": "open",
+      "word": "not possible to assess whether there is no climate change signal or whether we cannot detect it",
+      "entry": "Food crisis in Central Sahel in 2022 driven by chronic vulnerability with uncertain role of climate change",
+      "url": "https://www.worldweatherattribution.org/food-crisis-in-central-sahel-in-2022-driven-by-chronic-vulnerability-with-uncertain-role-of-climate-change/",
+      "decided": "2022-11-16",
+      "topic": "Drought"
+    },
+    "1684": {
+      "title": "Did climate change make the drought in Europe in the summer of 2022 more likely?",
+      "verdict": "found",
+      "word": "about 3-4 times more likely",
+      "entry": "High temperatures exacerbated by climate change made 2022 Northern Hemisphere droughts more likely",
+      "url": "https://www.worldweatherattribution.org/high-temperatures-exacerbated-by-climate-change-made-2022-northern-hemisphere-droughts-more-likely/",
+      "decided": "2022-10-05",
+      "topic": "Drought"
+    },
+    "1652": {
+      "title": "Did climate change make the rain behind the Pakistan floods of 2022 heavier?",
+      "verdict": "found",
+      "word": "could have increased the rainfall intensity up to 50%",
+      "entry": "Climate change likely increased extreme monsoon rainfall, flooding highly vulnerable communities in Pakistan",
+      "url": "https://www.worldweatherattribution.org/climate-change-likely-increased-extreme-monsoon-rainfall-flooding-highly-vulnerable-communities-in-pakistan/",
+      "decided": "2022-09-14",
+      "topic": "Heavy rain"
+    },
+    "1669": {
+      "title": "Did climate change make the 40°C day of July 2022 in the United Kingdom more likely?",
+      "verdict": "found",
+      "word": "at least 10 times more likely",
+      "entry": "Without human-caused climate change temperatures of 40°C in the UK would have been extremely unlikely",
+      "url": "https://www.worldweatherattribution.org/without-human-caused-climate-change-temperatures-of-40c-in-the-uk-would-have-been-extremely-unlikely/",
+      "decided": "2022-07-28",
+      "topic": "Heat"
+    },
+    "1661": {
+      "title": "Did climate change make the heavy rain in northeastern Brazil in May 2022 more likely?",
+      "verdict": "found",
+      "word": "human-caused climate change is, at least in part, responsible",
+      "entry": "Climate change increased heavy rainfall, hitting vulnerable communities in Eastern Northeast Brazil",
+      "url": "https://www.worldweatherattribution.org/climate-change-increased-heavy-rainfall-hitting-vulnerable-communities-in-eastern-northeast-brazil/",
+      "decided": "2022-07-04",
+      "topic": "Heavy rain"
+    },
+    "1637": {
+      "title": "Did climate change make the early heat of 2022 in India and Pakistan more likely?",
+      "verdict": "found",
+      "word": "increased by a factor of about 30",
+      "entry": "Climate Change made devastating early heat in India and Pakistan 30 times more likely",
+      "url": "https://www.worldweatherattribution.org/climate-change-made-devastating-early-heat-in-india-and-pakistan-30-times-more-likely/",
+      "decided": "2022-05-23",
+      "topic": "Heat"
+    },
+    "1619": {
+      "title": "Did climate change make the rain of Typhoon Hagibis in Japan in 2019 more likely?",
+      "verdict": "found",
+      "word": "about 67% more likely by human-caused climate change",
+      "entry": "Climate change added $4bn to damage of Japan’s Typhoon Hagibis",
+      "url": "https://www.worldweatherattribution.org/climate-change-added-4bn-to-damage-of-japans-typhoon-hagibis/",
+      "decided": "2022-05-18",
+      "topic": "Storms"
+    },
+    "1602": {
+      "title": "Did climate change make the rain behind the Durban floods of April 2022 more likely?",
+      "verdict": "found",
+      "word": "approximately doubled due to human-induced climate change",
+      "entry": "Climate change-exacerbated rainfall causing devastating flooding in Eastern South Africa",
+      "url": "https://www.worldweatherattribution.org/climate-change-exacerbated-rainfall-causing-devastating-flooding-in-eastern-south-africa/",
+      "decided": "2022-05-13",
+      "topic": "Heavy rain"
+    },
+    "1568": {
+      "title": "Did climate change make the rain of storms Ana and Batsirai in southeastern Africa in early 2022 heavier?",
+      "verdict": "found",
+      "word": "increased the likelihood and intensity of the rainfall",
+      "entry": "Climate change increased rainfall associated with tropical cyclones hitting highly vulnerable communities in Madagascar, Mozambique & Malawi",
+      "url": "https://www.worldweatherattribution.org/climate-change-increased-rainfall-associated-with-tropical-cyclones-hitting-highly-vulnerable-communities-in-madagascar-mozambique-malawi/",
+      "decided": "2022-04-11",
+      "topic": "Storms"
+    },
+    "1558": {
+      "title": "Did climate change make the rain behind the Vietnam floods of October 2020 more likely?",
+      "verdict": "not_found",
+      "word": "no significant evidence that human-caused climate change has changed the probability or intensity",
+      "entry": "Limited role of climate change in October 2020 Vietnam flooding",
+      "url": "https://www.worldweatherattribution.org/limited-role-of-climate-change-in-october-2020-vietnam-flooding/",
+      "decided": "2021-12-16",
+      "topic": "Heavy rain"
+    },
+    "1540": {
+      "title": "Did climate change make the drought in southern Madagascar of 2019 to 2021 more likely?",
+      "verdict": "not_found",
+      "word": "has not significantly increased due to human-caused climate change",
+      "entry": "Factors other than climate change are the main drivers of recent food insecurity in Southern Madagascar",
+      "url": "https://www.worldweatherattribution.org/factors-other-than-climate-change-are-the-main-drivers-of-recent-food-insecurity-in-southern-madagascar/",
+      "decided": "2021-12-01",
+      "topic": "Drought"
+    },
+    "1497": {
+      "title": "Did climate change make the rain behind the floods of July 2021 in Germany and Belgium more likely?",
+      "verdict": "found",
+      "word": "high confidence that human-induced climate change has increased the likelihood and intensity",
+      "entry": "Heavy rainfall which led to severe flooding in Western Europe made more likely by climate change",
+      "url": "https://www.worldweatherattribution.org/heavy-rainfall-which-led-to-severe-flooding-in-western-europe-made-more-likely-by-climate-change/",
+      "decided": "2021-08-23",
+      "topic": "Heavy rain"
+    },
+    "1469": {
+      "title": "Did climate change make the heat dome of June 2021 over western North America more likely?",
+      "verdict": "found",
+      "word": "at least 150 times rarer without human-induced climate change",
+      "entry": "Western North American extreme heat virtually impossible without human-caused climate change",
+      "url": "https://www.worldweatherattribution.org/western-north-american-extreme-heat-virtually-impossible-without-human-caused-climate-change/",
+      "decided": "2021-07-07",
+      "topic": "Heat"
+    },
+    "1450": {
+      "title": "Did climate change make the damaging frost in France in April 2021 more likely?",
+      "verdict": "found",
+      "word": "20% to 120% more likely",
+      "entry": "Human-caused climate change increased the likelihood of early growing period frost in France",
+      "url": "https://www.worldweatherattribution.org/human-caused-climate-change-increased-the-likelihood-of-early-growing-period-frost-in-france/",
+      "decided": "2021-06-15",
+      "topic": "Cold"
+    },
+    "1345": {
+      "title": "Did climate change make the heat in Siberia in 2020 more likely?",
+      "verdict": "found",
+      "word": "at least 600 times more likely",
+      "entry": "Siberian heatwave of 2020 almost impossible without climate change",
+      "url": "https://www.worldweatherattribution.org/siberian-heatwave-of-2020-almost-impossible-without-climate-change/",
+      "decided": "2020-07-15",
+      "topic": "Heat"
+    },
+    "1311": {
+      "title": "Did climate change make the fire weather of the Australian summer of 2019 to 2020 more likely?",
+      "verdict": "found",
+      "word": "increased by at least 30%",
+      "entry": "Attribution of the Australian bushfire risk to anthropogenic climate change",
+      "url": "https://www.worldweatherattribution.org/bushfires-in-australia-2019-2020/",
+      "decided": "2020-01-10",
+      "topic": "Wildfire weather"
+    },
+    "1299": {
+      "title": "Did climate change make the rain of Tropical Storm Imelda in Texas in 2019 more likely?",
+      "verdict": "found",
+      "word": "1.6 to 2.6 times more likely",
+      "entry": "Rapid attribution of the extreme rainfall in Texas from Tropical Storm Imelda",
+      "url": "https://www.worldweatherattribution.org/rapid-attribution-of-the-extreme-rainfall-in-texas-from-tropical-storm-imelda/",
+      "decided": "2019-09-27",
+      "topic": "Storms"
+    },
+    "1259": {
+      "title": "Did climate change make the July heatwave of 2019 in Western Europe more likely?",
+      "verdict": "found",
+      "word": "the likelihood is about 10 times higher",
+      "entry": "Human contribution to the record-breaking July 2019 heatwave in Western Europe",
+      "url": "https://www.worldweatherattribution.org/human-contribution-to-the-record-breaking-july-2019-heat-wave-in-western-europe/",
+      "decided": "2019-08-02",
+      "topic": "Heat"
+    },
+    "1240": {
+      "title": "Did climate change make the June heatwave of 2019 in France more likely?",
+      "verdict": "found",
+      "word": "made more likely and more intense by human-induced climate change",
+      "entry": "Human contribution to record-breaking June 2019 heatwave in France",
+      "url": "https://www.worldweatherattribution.org/human-contribution-to-record-breaking-june-2019-heatwave-in-france/",
+      "decided": "2019-07-02",
+      "topic": "Heat"
+    },
+    "885": {
+      "title": "Did climate change make the summer heat of 2018 in northern Europe more likely?",
+      "verdict": "found",
+      "word": "more than two times higher today",
+      "entry": "Heatwave in northern Europe, summer 2018",
+      "url": "https://www.worldweatherattribution.org/attribution-of-the-2018-heat-in-northern-europe/",
+      "decided": "2018-07-28",
+      "topic": "Heat"
+    },
+    "716": {
+      "title": "Did climate change make the heavy rain in Japan in July 2018 more likely?",
+      "verdict": "found",
+      "word": "climate change has made extremes like the ones observed in 2018 more likely",
+      "entry": "Extreme rainfall in Japan, 2018 – a quick look",
+      "url": "https://www.worldweatherattribution.org/a-quick-look-at-the-extreme-rainfall-in-japan/",
+      "decided": "2018-07-17",
+      "topic": "Heavy rain"
+    },
+    "714": {
+      "title": "Did climate change make the Cape Town drought of 2015 to 2017 more likely?",
+      "verdict": "found",
+      "word": "by about a factor of three",
+      "entry": "Likelihood of Cape Town water crisis tripled by climate change",
+      "url": "https://www.worldweatherattribution.org/the-role-of-climate-change-in-the-2015-2017-drought-in-the-western-cape-of-south-africa/",
+      "decided": "2018-07-13",
+      "topic": "Drought"
+    },
+    "857": {
+      "title": "Did climate change make the storms Friederike and Eleanor of January 2018 more likely?",
+      "verdict": "not_found",
+      "word": "no significant influence on storms like the two studied",
+      "entry": "Stormy January over western Europe, 2018",
+      "url": "https://www.worldweatherattribution.org/the-stormy-month-of-january-2018-over-western-europe/",
+      "decided": "2018-03-16",
+      "topic": "Storms"
+    },
+    "872": {
+      "title": "Did climate change make the cold around New Year 2018 in North America more likely?",
+      "verdict": "not_found",
+      "word": "a factor fifteen less frequent due to global warming",
+      "entry": "A cold winter in North America, December 2017 to January 2018",
+      "url": "https://www.worldweatherattribution.org/winter-in-north-america-is-cold-dec-2017-jan-2018/",
+      "decided": "2018-01-29",
+      "topic": "Cold"
+    },
+    "866": {
+      "title": "Did climate change make the rain of Storm Desmond in the United Kingdom in 2015 more likely?",
+      "verdict": "found",
+      "word": "roughly 60% more likely due to human-caused climate change",
+      "entry": "UK Storm Desmond revisited, December 2017",
+      "url": "https://www.worldweatherattribution.org/uk-storm-desmond-revisited-december-2017/",
+      "decided": "2017-12-15",
+      "topic": "Storms"
+    },
+    "567": {
+      "title": "Did climate change make the summer heat of 2017 around the Mediterranean more likely?",
+      "verdict": "found",
+      "word": "at least a factor of 10",
+      "entry": "Euro-Mediterranean heat, summer 2017",
+      "url": "https://www.worldweatherattribution.org/euro-mediterranean-heat-summer-2017/",
+      "decided": "2017-09-27",
+      "topic": "Heat"
+    },
+    "829": {
+      "title": "Did climate change make the rain of Hurricane Harvey in Texas in 2017 heavier?",
+      "verdict": "found",
+      "word": "increased the intensity of the three-day rainfall extremes on the Gulf Coast",
+      "entry": "Climate change fingerprints confirmed in Hurricane Harvey’s rainfall, August 2017",
+      "url": "https://www.worldweatherattribution.org/hurricane-harvey-august-2017/",
+      "decided": "2017-08-31",
+      "topic": "Storms"
+    },
+    "818": {
+      "title": "Did climate change make the June heat of 2017 in Western Europe more likely?",
+      "verdict": "found",
+      "word": "at least 10 times as likely in Portugal and Spain",
+      "entry": "Record June temperatures in western Europe",
+      "url": "https://www.worldweatherattribution.org/european-heat-june-2017/",
+      "decided": "2017-06-29",
+      "topic": "Heat"
+    },
+    "851": {
+      "title": "Did climate change make the drought in Somalia in late 2016 more likely?",
+      "verdict": "not_found",
+      "word": "the effect of climate change on dry extremes in Somalia and Somaliland in the autumn (Deyr) rains is small",
+      "entry": "Rapid analysis of drought in Somalia, 2016",
+      "url": "https://www.worldweatherattribution.org/somalia-drought-2016-2017/",
+      "decided": "2017-03-30",
+      "topic": "Drought"
+    },
+    "836": {
+      "title": "Did climate change reduce the rain in Kenya in the drought of 2016 to 2017?",
+      "verdict": "not_found",
+      "word": "no detectable trend in rainfall",
+      "entry": "Severe drought in Kenya, 2016–17",
+      "url": "https://www.worldweatherattribution.org/kenya-drought-2016/",
+      "decided": "2017-03-23",
+      "topic": "Drought"
+    },
+    "863": {
+      "title": "Did climate change make the warm February of 2017 in the United States more likely?",
+      "verdict": "found",
+      "word": "increased more than threefold because of human-caused climate change",
+      "entry": "Warm Februaries becoming much more common in the US",
+      "url": "https://www.worldweatherattribution.org/u-s-heat-february-2017/",
+      "decided": "2017-03-08",
+      "topic": "Heat"
+    },
+    "824": {
+      "title": "Did climate change make the hot summer of 2016 to 2017 in southeastern Australia more likely?",
+      "verdict": "found",
+      "word": "at least a 50-fold increase in the likelihood",
+      "entry": "Extreme heat in southeast Australia, February 2017",
+      "url": "https://www.worldweatherattribution.org/extreme-heat-australia-february-2017/",
+      "decided": "2017-02-21",
+      "topic": "Heat"
+    },
+    "842": {
+      "title": "Did climate change make the warmth at the North Pole in late 2016 more likely?",
+      "verdict": "found",
+      "word": "extremely unlikely this event would occur in the absence of human-induced climate change",
+      "entry": "Unusually high temperatures at the North Pole, winter 2016",
+      "url": "https://www.worldweatherattribution.org/north-pole-nov-dec-2016/",
+      "decided": "2016-12-21",
+      "topic": "Heat"
+    },
+    "839": {
+      "title": "Did climate change make the heavy rain in Louisiana in August 2016 more likely?",
+      "verdict": "found",
+      "word": "increased the frequency and intensity of the heavy rains",
+      "entry": "Downpours in Louisiana, August 2016",
+      "url": "https://www.worldweatherattribution.org/louisiana-downpours-august-2016/",
+      "decided": "2016-08-14",
+      "topic": "Heavy rain"
+    },
+    "820": {
+      "title": "Did climate change make the rain behind the Paris floods of 2016 more likely?",
+      "verdict": "found",
+      "word": "roughly 80 percent more often due to climate change",
+      "entry": "Rainstorms in France and Germany, May 2016",
+      "url": "https://www.worldweatherattribution.org/european-rainstorms-may-2016/",
+      "decided": "2016-06-09",
+      "topic": "Heavy rain"
+    },
+    "833": {
+      "title": "Did climate change make the record heat in India in May 2016 more likely?",
+      "verdict": "open",
+      "word": "lack of a detectable trend",
+      "entry": "Record high temperatures in India, 2016",
+      "url": "https://www.worldweatherattribution.org/india-heat-wave-2016/",
+      "decided": "2016-06-01",
+      "topic": "Heat"
+    },
+    "827": {
+      "title": "Did climate change make the hot sea behind the coral bleaching of 2016 on the Great Barrier Reef more likely?",
+      "verdict": "found",
+      "word": "dramatically increased the likelihood of very hot March months",
+      "entry": "Great Barrier reef bleaching, 2016",
+      "url": "https://www.worldweatherattribution.org/great-barrier-reef-bleaching-march-2016/",
+      "decided": "2016-03-18",
+      "topic": "Heat"
+    },
+    "766": {
+      "title": "Did climate change make the rain behind the Chennai floods of December 2015 more likely?",
+      "verdict": "not_found",
+      "word": "No effect of human-induced climate change was detected",
+      "entry": "Chennai floods, December 2015",
+      "url": "https://www.worldweatherattribution.org/chennai-floods-december-2015/",
+      "decided": "2015-12-01",
+      "topic": "Heavy rain"
+    },
+    "854": {
+      "title": "Did climate change make the drought in southeastern Brazil of 2014 to 2015 more likely?",
+      "verdict": "not_found",
+      "word": "likely not increased due to human-induced greenhouse gas emissions",
+      "entry": "Main drivers of drought in south east Brazil, 2014–15",
+      "url": "https://www.worldweatherattribution.org/southeast-brazil-drought-2014-2015/",
+      "decided": "2015-09-10",
+      "topic": "Drought"
+    },
+    "691": {
+      "title": "Did climate change make the drought in Ethiopia in 2015 more likely?",
+      "verdict": "not_found",
+      "word": "No influence of climate change could be found",
+      "entry": "Ethiopia drought, 2015 – a livelihood crisis",
+      "url": "https://www.worldweatherattribution.org/ethiopia-drought-2015/",
+      "decided": "2015-07-24",
+      "topic": "Drought"
+    },
+    "787": {
+      "title": "Did climate change make the July heatwave of 2015 in Europe more likely?",
+      "verdict": "found",
+      "word": "5 times more likely to occur",
+      "entry": "European heatwave, July 2015",
+      "url": "https://www.worldweatherattribution.org/european-heat-wave-july-2015/",
+      "decided": "2015-07-10",
+      "topic": "Heat"
+    },
+    "815": {
+      "title": "Did climate change make the record warmth of 2014 in Europe more likely?",
+      "verdict": "found",
+      "word": "at least 80 times more likely",
+      "entry": "2014 likely to be the warmest year ever recorded",
+      "url": "https://www.worldweatherattribution.org/european-heat-2014/",
+      "decided": "2014-12-11",
+      "topic": "Heat"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11051-013-2101-8",
+  "published": "2013-11-19",
+  "title": "Interlaboratory comparison of size measurements on nanoparticles using nanoparticle tracking analysis (NTA)",
+  "authors": "Hole et al. (2013)",
+  "results": {
+    "tracking": {
+      "title": "Do laboratories agree on the size of nanoparticles they track one by one?",
+      "topic": "Nanoparticles",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "highly reproducible results amongst participants",
+      "finding": "This study looks at both the development of the protocol and how this leads to highly reproducible results amongst participants."
+    }
+  }
+}

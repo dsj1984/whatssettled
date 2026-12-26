@@ -193,6 +193,12 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `impact-craters` | Wikipedia's lists of confirmed and possible impact structures, two pages | Once a week | Pages for craters that may have been made by an impact, positions | Root |
 | `engineering-questions` | The open questions of 180 papers on energy and engineering, in this repository | Copied once | Pages for open questions of power grids, batteries, solar and wind power, machines, buildings, roads and devices for the body, positions | Root |
 | `engineering-answers` | Building tests, nuclear safety issues and prizes of three US agencies, in this repository | Copied once | Pages for engineering questions that were settled or tested, positions | Root |
+| `weather-attribution` | 128 studies of World Weather Attribution, in this repository | Copied once | Pages for heatwaves, floods, droughts, fires and storms that climate change made worse, or did not, positions | Root |
+| `road-safety` | Two US reviews of what prevents crashes, in this repository | Copied once | Pages for traffic laws, programs and road designs, positions | Root |
+| `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
+| `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
+| `physical-reviews` | The conclusions of 62 papers, in this repository | Copied once | Pages for water, carbon removal, building materials, forensic science and how well laboratories agree, positions | Root |
+| `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
 | `rediscovered-species` | One table of Scheffers et al. (2011), in this repository | Copied once | Pages for amphibians, birds and mammals that were lost and found again, positions | Root |
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |

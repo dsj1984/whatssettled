@@ -1,0 +1,41 @@
+{
+  "by": {
+    "id": "us-nist",
+    "name": "US National Institute of Standards and Technology"
+  },
+  "list": "Bitemark Analysis: A NIST Scientific Foundation Review (NIST IR 8352)",
+  "url": "https://doi.org/10.6028/NIST.IR.8352",
+  "topic": "Forensic science",
+  "decided": "2023",
+  "subfield": "own:forensic-science",
+  "answers": {
+    "unique-teeth": {
+      "title": "Has it been shown that nobody else has front teeth like yours?",
+      "verdict": "not_found",
+      "word": "have not been shown to be unique",
+      "quote": "First, human anterior dental patterns have not been shown to be unique at the individual level.",
+      "topic": "Bite marks"
+    },
+    "skin-transfer": {
+      "title": "Does skin keep a true print of the teeth that bit it?",
+      "verdict": "not_found",
+      "word": "not accurately transferred to human skin consistently",
+      "quote": "Second, those patterns are not accurately transferred to human skin consistently.",
+      "topic": "Bite marks"
+    },
+    "agree": {
+      "title": "Do examiners agree on whether a wound is a bite mark?",
+      "verdict": "not_found",
+      "word": "may not agree",
+      "quote": "As reflected in research studies to date, bitemark examiners may not agree on the interpretation of a specific bitemark, including whether the injury is a bitemark, the features present, and the exclusion or non-exclusion of potential biters.",
+      "topic": "Bite marks"
+    },
+    "same-biter": {
+      "title": "Do bites by the same person on the same victim look alike?",
+      "verdict": "not_found",
+      "word": "may not appear consistent",
+      "quote": "Comparisons between bitemark patterns made on skin, for example multiple bitemarks from the same individual on the same victim, have shown that there exists intra-individual variation in bitemark morphology on the human body such that bitemarks from the same biter may not appear consistent.",
+      "topic": "Bite marks"
+    }
+  }
+}

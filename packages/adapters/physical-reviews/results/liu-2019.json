@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-019-42494-2",
+  "published": "2019-05-13",
+  "title": "Meta-analysis of urbanization impact on rainfall modification",
+  "authors": "Liu and Niyogi (2019)",
+  "results": {
+    "rain": {
+      "title": "Do cities make more rain fall?",
+      "topic": "Rain in cities",
+      "subfield": "1902",
+      "result": "confirmed",
+      "word": "urbanization modifies rainfall",
+      "finding": "Results highlight that urbanization modifies rainfall, such that mean precipitation is enhanced by 18% downwind of the city, 16% over the city, 2% on the left and 4% on the right with respect to the storm direction."
+    }
+  }
+}

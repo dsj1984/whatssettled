@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.cej.2024.149703",
+  "published": "2024-02-16",
+  "title": "Comprehensive meta-analysis reveals the impact of non-biodegradable plastic pollution on methane production in anaerobic digestion",
+  "authors": "Gao et al. (2024)",
+  "results": {
+    "plastic": {
+      "title": "Does plastic in organic waste lower the biogas it gives?",
+      "topic": "Biogas",
+      "subfield": "2105",
+      "result": "confirmed",
+      "word": "the mean effect size of plastic pollution on methane production was 0.93",
+      "finding": "The meta -analysis showed that the mean effect size of plastic pollution on methane production was 0.93 [0.89, 0.98] ( p < 0.05)."
+    }
+  }
+}

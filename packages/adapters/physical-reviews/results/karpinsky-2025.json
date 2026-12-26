@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fvets.2025.1668317",
+  "published": "2025-10-16",
+  "title": "Explosive detection canines in the field: a multi-site black box validation study",
+  "authors": "Karpinsky et al. (2025)",
+  "results": {
+    "dogs": {
+      "title": "Do dogs that search for explosives meet the standard for their work?",
+      "topic": "Dogs",
+      "subfield": "own:forensic-science",
+      "result": "not_replicated",
+      "word": "no team would have passed the OSAC certification",
+      "finding": "Overall, the results from the individual canine/handler team responses revealed that no team would have passed the OSAC certification; however, the results indicated comparable performance on both assessment types (standard assessments and operational scenarios)."
+    }
+  }
+}

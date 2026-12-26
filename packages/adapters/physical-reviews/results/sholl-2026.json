@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.jpcc.5c08003",
+  "published": "2026-01-13",
+  "title": "Examination of Replicate Syntheses of Metal Organic Frameworks as a Window into Reproducibility in Materials Chemistry",
+  "authors": "Sholl (2026)",
+  "results": {
+    "repeated": {
+      "title": "Have most porous crystals made for storing gas been made again by another team?",
+      "topic": "Carbon capture",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "83% of the materials still have no reported replicate syntheses",
+      "finding": "Although this extended time period identifies more repeat syntheses, 83% of the materials still have no reported replicate syntheses."
+    }
+  }
+}

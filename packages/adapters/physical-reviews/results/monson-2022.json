@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/1556-4029.15152",
+  "published": "2022-10-01",
+  "title": "Accuracy of comparison decisions by forensic firearms examiners",
+  "authors": "Monson et al. (2022)",
+  "results": {
+    "firearms": {
+      "title": "Can examiners tell whether two bullets came from the same gun?",
+      "topic": "Firearms",
+      "subfield": "own:forensic-science",
+      "result": "confirmed",
+      "word": "estimated as 0.656% and 0.933%",
+      "finding": "The overall false-positive error rate was estimated as 0.656% and 0.933% for bullets and cartridge cases, respectively, while the rate of false negatives was estimated as 2.87% and 1.87% for bullets and cartridge cases, respectively."
+    }
+  }
+}

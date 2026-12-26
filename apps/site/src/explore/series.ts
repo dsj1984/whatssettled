@@ -36,6 +36,8 @@ export const SERIES = [
   { slug: 'films', name: 'films once lost' },
   { slug: 'masters', name: 'artists without a name' },
   { slug: 'islands', name: 'islands that were never there' },
+  { slug: 'minerals', name: 'minerals' },
+  { slug: 'solar-cells', name: 'solar cell records' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 

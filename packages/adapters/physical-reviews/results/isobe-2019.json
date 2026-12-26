@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.marpolbul.2019.07.033",
+  "published": "2019-07-24",
+  "title": "An interlaboratory comparison exercise for the determination of microplastics in standard sample bottles",
+  "authors": "Isobe et al. (2019)",
+  "results": {
+    "small": {
+      "title": "Do laboratories count all small microplastics in seawater?",
+      "topic": "Microplastics",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "underestimated by 20%",
+      "finding": "The number of microplastics <1 mm was underestimated by 20% even when using the best practice for measuring microplastics in laboratories."
+    }
+  }
+}

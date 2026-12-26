@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.jece.2025.116812",
+  "published": "2025-04-27",
+  "title": "Removal of microplastics in wastewater treatment plants: insights from a literature meta-analysis",
+  "authors": "Zoccali et al. (2025)",
+  "results": {
+    "removal": {
+      "title": "Do sewage plants remove most microplastics from water?",
+      "topic": "Water pollution",
+      "subfield": "2312",
+      "result": "confirmed",
+      "word": "95.0% at tertiary outlet",
+      "finding": "MPs removal rates vary by treatment level, achieving medians of 45.9% at primary outlet and 95.0% at tertiary outlet."
+    }
+  }
+}

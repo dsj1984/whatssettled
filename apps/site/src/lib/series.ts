@@ -52,6 +52,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'lost-films': 'films',
   'anonymous-masters': 'masters',
   'phantom-islands': 'islands',
+  minerals: 'minerals',
+  'solar-cells': 'solar-cells',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

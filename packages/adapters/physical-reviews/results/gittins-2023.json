@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.jpowsour.2023.233637",
+  "published": "2023-09-26",
+  "title": "Interlaboratory study assessing the analysis of supercapacitor electrochemistry data",
+  "authors": "Gittins et al. (2023)",
+  "results": {
+    "supercapacitor": {
+      "title": "Do researchers get the same results from the same supercapacitor data?",
+      "topic": "Energy",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "major causes of variability in data reporting",
+      "finding": "We find that the use of incorrect formulae and researchers having different interpretations of key terminologies are major causes of variability in data reporting."
+    }
+  }
+}

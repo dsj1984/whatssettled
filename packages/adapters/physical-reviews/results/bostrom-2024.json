@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/adma.202304832",
+  "published": "2024-01-21",
+  "title": "How Reproducible is the Synthesis of Zr–Porphyrin Metal–Organic Frameworks? An Interlaboratory Study",
+  "authors": "Boström et al. (2024)",
+  "results": {
+    "crystals": {
+      "title": "Do laboratories get the same porous crystal from the same recipe?",
+      "topic": "Carbon capture",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "only one sample out of ten was phase pure and of the correct symmetry",
+      "finding": "For PCN-222, only one sample out of ten was phase pure and of the correct symmetry, while for PCN-224, three are phase pure, although none of these show the spatial linker order characteristic of PCN-224."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/su172310725",
+  "published": "2025-11-30",
+  "title": "Effect of Metakaolin and Biochar Addition on the Performance of 3D Concrete Printing: A Meta-Analysis Approach",
+  "authors": "Iqbal et al. (2025)",
+  "results": {
+    "additives": {
+      "title": "Do heated clay and charcoal make 3D printed concrete stronger?",
+      "topic": "Concrete",
+      "subfield": "2205",
+      "result": "confirmed",
+      "word": "statistically significant improvements in mechanical properties",
+      "finding": "The results indicate statistically significant improvements in mechanical properties, with an overall pooled ratio of means (ROM) of 1.12 (95% CI: 1.06–1.20; I2 = 48.9%), representing the overall mechanical performance effect across all datasets, while ROM for compressive and flexural strength was calculated separately in the main analysis."
+    }
+  }
+}

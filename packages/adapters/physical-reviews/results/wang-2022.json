@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.resconrec.2022.106564",
+  "published": "2022-07-27",
+  "title": "Rheological properties of asphalt binder modified with waste polyethylene: An interlaboratory research from the RILEM TC WMR",
+  "authors": "Wang et al. (2022)",
+  "results": {
+    "asphalt": {
+      "title": "Do laboratories agree on how asphalt with waste plastic behaves?",
+      "topic": "Building materials",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "poor reproducibility among laboratories",
+      "finding": "The PE modified binders exhibited poor reproducibility among laboratories and a low level of repeatability."
+    }
+  }
+}

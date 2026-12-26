@@ -1,0 +1,24 @@
+{
+  "doi": "10.1007/s42773-024-00381-8",
+  "published": "2024-10-17",
+  "title": "Biochar’s effect on the soil carbon cycle: a rapid review and meta-analysis",
+  "authors": "Bekchanova et al. (2024)",
+  "results": {
+    "storage": {
+      "title": "Does charcoal mixed into soil store more carbon there?",
+      "topic": "Carbon removal",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "soil C sequestration benefits from biochar",
+      "finding": "In contrast, soil C sequestration benefits from biochar by 61% (CI [36%, 90%])."
+    },
+    "flux": {
+      "title": "Does charcoal in soil make the soil give off more carbon dioxide?",
+      "topic": "Carbon removal",
+      "subfield": "2306",
+      "result": "stated_open",
+      "word": "remains inconclusive",
+      "finding": "In conclusion, while biochar holds promise for C sequestration, its impact on total microbial respiration and total CO2 flux remains inconclusive."
+    }
+  }
+}

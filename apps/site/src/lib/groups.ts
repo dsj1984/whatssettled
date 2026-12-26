@@ -111,6 +111,13 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   films: ({ text }) => [text('year').slice(0, 3)],
   // By the century of the report.
   islands: ({ text }) => [text('year').slice(0, -2)],
+  // By their chemistry and structure: "7.BC", and then "7.B" and "7".
+  minerals: ({ text }) => [
+    text('code').slice(0, 4),
+    text('code').slice(0, 3),
+    before(text('code'), '.'),
+  ],
+  'solar-cells': ({ text }) => [text('topic')],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
 };
 
