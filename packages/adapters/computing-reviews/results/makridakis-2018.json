@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0194889",
+  "published": "2018-03-27",
+  "title": "Statistical and Machine Learning forecasting methods: Concerns and ways forward",
+  "authors": "Makridakis et al. (2018)",
+  "results": {
+    "forecasts": {
+      "title": "Does machine learning forecast monthly figures better than classical statistics?",
+      "topic": "Forecasting",
+      "subfield": "1804",
+      "result": "not_replicated",
+      "word": "are dominated",
+      "finding": "After comparing the post-sample accuracy of popular ML methods with that of eight traditional statistical ones, we found that the former [machine learning] are dominated across both accuracy measures used and for all forecasting horizons examined."
+    }
+  }
+}

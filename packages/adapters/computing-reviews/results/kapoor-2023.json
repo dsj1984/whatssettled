@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.patter.2023.100804",
+  "published": "2023-08-04",
+  "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "authors": "Kapoor and Narayanan (2023)",
+  "results": {
+    "leakage": {
+      "title": "Do studies that use machine learning overstate results because test data leaked into training?",
+      "topic": "Errors in machine learning",
+      "subfield": "1804",
+      "result": "confirmed",
+      "word": "leading to wildly overoptimistic conclusions",
+      "finding": "we find 17 fields where leakage has been found, collectively affecting 294 papers and, in some cases, leading to wildly overoptimistic conclusions"
+    },
+    "war": {
+      "title": "Does machine learning predict civil wars better than older statistics?",
+      "topic": "Errors in machine learning",
+      "subfield": "1804",
+      "result": "not_replicated",
+      "word": "do not perform substantively better",
+      "finding": "When the errors are corrected, complex ML models do not perform substantively better than decades-old LR models."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "doi": "10.3390/jintelligence13120160",
+  "published": "2025-12-05",
+  "title": "Does Generative Artificial Intelligence Improve Students' Higher-Order Thinking? A Meta-Analysis Based on 29 Experiments and Quasi-Experiments",
+  "authors": "Zhao et al. (2025)",
+  "results": {
+    "thinking": {
+      "title": "Does generative AI improve how well students solve problems and think critically?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "moderate positive effect",
+      "finding": "Gen-AI exerts a moderate positive effect on HOT [higher-order thinking], with the most significant improvement observed in problem-solving abilities, followed by critical thinking",
+      "studies": 29
+    },
+    "creativity": {
+      "title": "Does generative AI make students more creative?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "mixed",
+      "word": "relatively limited",
+      "finding": "its effect on creativity is relatively limited",
+      "studies": 29
+    }
+  }
+}

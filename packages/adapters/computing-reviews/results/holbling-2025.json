@@ -1,0 +1,18 @@
+{
+  "doi": "10.1038/s41598-025-30783-y",
+  "published": "2025-12-12",
+  "title": "A meta-analysis of the persuasive power of large language models",
+  "authors": "Hölbling et al. (2025)",
+  "results": {
+    "persuasion": {
+      "title": "Are AI language models better at persuading people than humans are?",
+      "topic": "Persuasion by AI",
+      "subfield": "3207",
+      "result": "not_replicated",
+      "word": "no significant overall difference",
+      "finding": "The results show no significant overall difference in persuasive performance between LLMs and humans",
+      "studies": 7,
+      "participants": 17422
+    }
+  }
+}

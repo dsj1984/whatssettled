@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12859-018-2264-5",
+  "published": "2018-07-17",
+  "title": "Random forest versus logistic regression: a large-scale benchmark experiment",
+  "authors": "Couronné et al. (2018)",
+  "results": {
+    "forest": {
+      "title": "Do random forests predict better than logistic regression?",
+      "topic": "Prediction methods",
+      "subfield": "1804",
+      "result": "confirmed",
+      "word": "significantly better performance of RF",
+      "finding": "all measures thus suggesting a significantly better performance of RF [random forests]",
+      "effect": "mean difference in accuracy 0.029 (95% CI 0.022 to 0.038)"
+    }
+  }
+}

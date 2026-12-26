@@ -570,6 +570,30 @@ The owner asked for education on the same day, once it had a field of its own.
 
 **Not usable:** the [Teaching and Learning Toolkit](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit) of the Education Endowment Foundation turns away programs.
 
+## Sources from the third review: mathematics and computing
+
+A third outside review came on 2026-12-26. Its part on mathematics and computing was checked the same day. Lists that record answers came first, because more open questions alone would lower the share that is settled.
+
+**Added:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [MIPLIB](https://miplib.zib.de) (no license stated, no `robots.txt`; facts only) | `miplib` | 1,065 planning problems with whole numbers. "Easy" and "hard" are both solved, "open" is not | "Easy" and "hard" are about the time a computer needs, and not about whether the answer is known. A star on a value marks one that is not proved |
+| [MINLPLib](https://www.minlplib.org) (CC BY 4.0) | `minlplib` | 1,615 planning problems with curved formulas | A problem counts as solved when at least three programs claim the same result. The page of each says so. The table separates with semicolons |
+| [JSPLib and FJSPLib](https://scheduleopt.github.io/benchmarks/) (CC BY-SA 4.0; facts only) | `scheduling-benchmarks` | 828 workshop schedules, with the day on which each was settled | January 1 stands for a year when nothing more is known |
+| [Traveling Salesman Problem at Waterloo](https://www.math.uwaterloo.ca/tsp/) (no license stated; facts only) | `salesman-tours` | 156 round trips, such as every pub in the United Kingdom | Eight have a page of their own and are copied in `tours.ts` |
+| [KnotInfo](https://knotinfo.org) (no license stated; facts only) | `knotinfo` | How many passes undo each of the 2,977 knots of up to 12 crossings. Known for 2,355 | `robots.txt` closes the pages of single knots and points to the download. That is 27 MB, so the columns we need were copied once, from the version of 2026-12-13. The knots of 13 crossings are left out |
+| Wikipedia on [Ramsey numbers](https://en.wikipedia.org/wiki/Ramsey's_theorem), [sorting networks](https://en.wikipedia.org/wiki/Sorting_network), [Golomb rulers](https://en.wikipedia.org/wiki/Golomb_ruler) and [kissing numbers](https://en.wikipedia.org/wiki/Kissing_number) (facts only) | `exact-numbers` | 114 numbers, 49 of them known exactly | Each table is laid out in its own way |
+| 22 papers under CC BY, found through Europe PMC | `computing-reviews` | 29 findings on AI, robots, forecasting and statistics. Copied once | Most pool the studies of others. A few compare methods on many sets of data. Medicine is left out. They stand under statistics, education and psychology, because the statuses of AI are made for test scores and not for what people do with it |
+
+**Not used:**
+
+- **[HELM](https://crfm.stanford.edu/helm/)** of Stanford. It can be read, but it asks its questions in its own way, with its own limits on the length of an answer. Of 28 models that could be matched on MMLU, about 24 score lower than their makers report, so our pages would say that a check failed where only the test differs.
+- **[SV-COMP](https://sv-comp.sosy-lab.org).** The authors of its tasks know in advance whether each program is correct. It measures tools and settles no question. Its `robots.txt` closes the logs.
+- **[TPTP](https://tptp.org).** The first 803 MB of the library, about 26,700 files, hold 35 problems marked "Open". Most are of interest only to makers of provers, and two of the rest, Goldbach and Collatz, have pages. The solved ones are exercises for provers. "Unknown" there means that no program has solved it, and people may have.
+- **[CVRPLIB](http://vrp.galgos.inf.puc-rio.br).** Best known delivery routes. Its terms allow research use only.
+- **The Institute for Replication** was checked with the sources on society.
+
 ## Settled questions outside mathematics
 
 Checked 2026-12-24. Wikipedia, CC BY-SA 4.0, so only names, people, years and links are stored.

@@ -266,6 +266,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/computing-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/crescent:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -394,6 +403,15 @@ importers:
       yaml:
         specifier: 2.9.1
         version: 2.9.1
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/exact-numbers:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -635,6 +653,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/knotinfo:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/kourovka:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -702,6 +729,24 @@ importers:
         version: link:../../core
 
   packages/adapters/minimal-cell:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/minlplib:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/miplib:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -967,6 +1012,24 @@ importers:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
+
+  packages/adapters/salesman-tours:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/scheduling-benchmarks:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
 
   packages/adapters/smithsonian-volcanoes:
     dependencies:

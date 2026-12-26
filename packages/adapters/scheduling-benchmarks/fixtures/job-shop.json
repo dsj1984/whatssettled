@@ -1,0 +1,754 @@
+[
+  {
+    "instance": "ft06",
+    "size": "6 x 6",
+    "family": "ft",
+    "family_long": "Fisher and Thompson 1963",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 55,
+    "upper_bound": 55,
+    "history": {
+      "lb": [
+        {
+          "value": 55,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 55,
+          "date": "1971-01-01",
+          "solver": "FTM1971",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 55,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 55,
+          "date": "1971-01-01",
+          "solver": "FTM1971",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "la34",
+    "size": "30 x 10",
+    "family": "la",
+    "family_long": "Lawrence 1984",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 1721,
+    "upper_bound": 1721,
+    "history": {
+      "lb": [
+        {
+          "value": 1721,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "machine load"
+        },
+        {
+          "value": 1721,
+          "date": "1988-01-01",
+          "solver": "ABZ1988",
+          "hardware": null,
+          "time": null,
+          "certificate": "machine load"
+        }
+      ],
+      "ub": [
+        {
+          "value": 1721,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 1721,
+          "date": "1988-01-01",
+          "solver": "ABZ1988",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "swv18",
+    "size": "50 x 10",
+    "family": "swv",
+    "family_long": "Storer, Wu and Vaccari 1992",
+    "type": "random",
+    "status": "closed",
+    "lower_bound": 2852,
+    "upper_bound": 2852,
+    "history": {
+      "lb": [
+        {
+          "value": 2852,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "machine load"
+        },
+        {
+          "value": 2852,
+          "date": "1992-01-01",
+          "solver": "SWV1992",
+          "hardware": null,
+          "time": null,
+          "certificate": "machine load"
+        }
+      ],
+      "ub": [
+        {
+          "value": 2852,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 2852,
+          "date": "1992-01-01",
+          "solver": "SWV1992",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "ta31js",
+    "size": "30 x 15",
+    "family": "ta",
+    "family_long": "Taillard 1993",
+    "type": "random",
+    "status": "closed",
+    "lower_bound": 1764,
+    "upper_bound": 1764,
+    "history": {
+      "lb": [
+        {
+          "value": 1764,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 10,
+          "certificate": "machine load"
+        },
+        {
+          "value": 1764,
+          "date": "1993-01-01",
+          "solver": "Taillard1993",
+          "hardware": null,
+          "time": null,
+          "certificate": "machine load"
+        }
+      ],
+      "ub": [
+        {
+          "value": 1764,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 10,
+          "certificate": "yes"
+        },
+        {
+          "value": 1764,
+          "date": "1996-01-01",
+          "solver": "Aarts1996",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "ta78js",
+    "size": "100 x 20",
+    "family": "ta",
+    "family_long": "Taillard 1993",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 5394,
+    "upper_bound": 5394,
+    "history": {
+      "lb": [
+        {
+          "value": 5394,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "carlier"
+        },
+        {
+          "value": 5394,
+          "date": "1993-01-01",
+          "solver": "Taillard1993",
+          "hardware": null,
+          "time": null,
+          "certificate": "carlier"
+        }
+      ],
+      "ub": [
+        {
+          "value": 5394,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "yes"
+        },
+        {
+          "value": 5394,
+          "date": "1993-01-01",
+          "solver": "Taillard1993",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dmu40",
+    "size": "50 x 20",
+    "family": "dmu",
+    "family_long": "Demirkol, Mehta and Uzsoy 1998",
+    "type": "random",
+    "status": "closed",
+    "lower_bound": 5577,
+    "upper_bound": 5577,
+    "history": {
+      "lb": [
+        {
+          "value": 5577,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "machine load"
+        },
+        {
+          "value": 5577,
+          "date": "1996-01-01",
+          "solver": "DMU1996",
+          "hardware": null,
+          "time": null,
+          "certificate": "machine load"
+        }
+      ],
+      "ub": [
+        {
+          "value": 5577,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "yes"
+        },
+        {
+          "value": 5577,
+          "date": "1998-01-01",
+          "solver": "JM1998",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "tai_100_10_5",
+    "size": "100 x 10",
+    "family": "tai",
+    "family_long": "Da Col and Teppan 2022",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 56142,
+    "upper_bound": 56142,
+    "history": {
+      "lb": [
+        {
+          "value": 56142,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "carlier"
+        },
+        {
+          "value": 56142,
+          "date": "2022-08-12",
+          "solver": "DCT2022 (CPO)",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 56142,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 56142,
+          "date": "2022-08-12",
+          "solver": "DCT2022 (CPO)",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dct-long-100-100000-3",
+    "size": "109 x 100",
+    "family": "dct",
+    "family_long": "Da Col and Teppan 2022",
+    "type": "industrial",
+    "status": "closed",
+    "lower_bound": 600000,
+    "upper_bound": 600000,
+    "history": {
+      "lb": [
+        {
+          "value": 600000,
+          "date": "2026-06-01",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 600000,
+          "date": "2022-08-12",
+          "solver": "DCT2022 (CPO)",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 600000,
+          "date": "2026-06-01",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 600000,
+          "date": "2022-08-12",
+          "solver": "DCT2022 (CPO)",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "swv07",
+    "size": "20 x 15",
+    "family": "swv",
+    "family_long": "Storer, Wu and Vaccari 1992",
+    "type": "random",
+    "status": "open",
+    "lower_bound": 1541,
+    "upper_bound": 1594,
+    "history": {
+      "lb": [
+        {
+          "value": 1541,
+          "date": "2026-06-01",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1523,
+          "date": "2024-01-01",
+          "solver": "HHV2024",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1513,
+          "date": "2017-10-28",
+          "solver": "CPO2015",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 1594,
+          "date": "2011-02-01",
+          "solver": "GR2011",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1594,
+          "date": "2009-01-01",
+          "solver": "NT2009",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dmu16",
+    "size": "30 x 20",
+    "family": "dmu",
+    "family_long": "Demirkol, Mehta and Uzsoy 1998",
+    "type": "random",
+    "status": "open",
+    "lower_bound": 3734,
+    "upper_bound": 3744,
+    "history": {
+      "lb": [
+        {
+          "value": 3734,
+          "date": "2015-01-01",
+          "solver": "CPO2015",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 3734,
+          "date": "2011-01-01",
+          "solver": "GL2011",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 3744,
+          "date": "2026-10-12",
+          "solver": "Diaz2026",
+          "hardware": "Intel Xeon E5-2680 v4 (1 core)",
+          "time": 10,
+          "certificate": "yes"
+        },
+        {
+          "value": 3750,
+          "date": "2024-01-01",
+          "solver": "LHW2024",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 3751,
+          "date": "2011-02-01",
+          "solver": "GR2011",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dmu55",
+    "size": "30 x 15",
+    "family": "dmu",
+    "family_long": "Demirkol, Mehta and Uzsoy 1998",
+    "type": "random",
+    "status": "open",
+    "lower_bound": 4191,
+    "upper_bound": 4258,
+    "history": {
+      "lb": [
+        {
+          "value": 4191,
+          "date": "2026-06-01",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 4180,
+          "date": "2024-01-01",
+          "solver": "HHV2024",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 4146,
+          "date": "2016-01-01",
+          "solver": "vanHoorn2016",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 4258,
+          "date": "2024-01-01",
+          "solver": "LHW2024",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 4271,
+          "date": "2014-02-23",
+          "solver": "PLC2014",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "dmu72",
+    "size": "50 x 15",
+    "family": "dmu",
+    "family_long": "Demirkol, Mehta and Uzsoy 1998",
+    "type": "random",
+    "status": "open",
+    "lower_bound": 6434,
+    "upper_bound": 6446,
+    "history": {
+      "lb": [
+        {
+          "value": 6434,
+          "date": "2025-01-01",
+          "solver": "CdGKGC2025",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 6430,
+          "date": "2024-01-01",
+          "solver": "HHV2024",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 6395,
+          "date": "2011-01-01",
+          "solver": "GL2011",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 6446,
+          "date": "2026-12-15",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 6448,
+          "date": "2026-06-22",
+          "solver": "LLG2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 6463,
+          "date": "2018-01-01",
+          "solver": "SS2018",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 6483,
+          "date": "2014-02-23",
+          "solver": "PLC2014",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "tai_100_100_9",
+    "size": "100 x 100",
+    "family": "tai",
+    "family_long": "Da Col and Teppan 2022",
+    "type": "stress-test",
+    "status": "open",
+    "lower_bound": 62631,
+    "upper_bound": 76755,
+    "history": {
+      "lb": [
+        {
+          "value": 62631,
+          "date": "2026-03-15",
+          "solver": "OptalCP",
+          "hardware": "AMD Ryzen 9 5950X",
+          "time": 30,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 76755,
+          "date": "2026-12-24",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 76832,
+          "date": "2026-12-04",
+          "solver": "Schwemin2026b",
+          "hardware": "Ryzen 7 5700X + RX 6700 X",
+          "time": 58,
+          "certificate": "no"
+        },
+        {
+          "value": 77337,
+          "date": "2026-11-13",
+          "solver": "OptalCP_warmstart",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 78219,
+          "date": "2026-10-08",
+          "solver": "OptalCP_warmstart",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 79113,
+          "date": "2026-09-29",
+          "solver": "jsp_wts (tabu search, N7, time windows)",
+          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 79419,
+          "date": "2026-03-15",
+          "solver": "OptalCP",
+          "hardware": "AMD Ryzen 9 5950X",
+          "time": 30,
+          "certificate": "no"
+        },
+        {
+          "value": 80892,
+          "date": "2022-08-12",
+          "solver": "DCT2022 (CPO)",
+          "hardware": "AMD EPYC 7551P 32 Cores 256GB RAM",
+          "time": 360,
+          "certificate": "no"
+        }
+      ]
+    }
+  },
+  {
+    "instance": "ft10",
+    "size": "10 x 10",
+    "family": "ft",
+    "family_long": "Fisher and Thompson 1963",
+    "type": "legacy",
+    "status": "closed",
+    "lower_bound": 930,
+    "upper_bound": 930,
+    "history": {
+      "lb": [
+        {
+          "value": 930,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 930,
+          "date": "1989-01-01",
+          "solver": "CP1989",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ],
+      "ub": [
+        {
+          "value": 930,
+          "date": "2023-08-25",
+          "solver": "OptalCP",
+          "hardware": "Intel 11th Gen Core i7-1185G7",
+          "time": 1,
+          "certificate": "no"
+        },
+        {
+          "value": 930,
+          "date": "1984-01-01",
+          "solver": "Lageweg1984",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        }
+      ]
+    }
+  }
+]

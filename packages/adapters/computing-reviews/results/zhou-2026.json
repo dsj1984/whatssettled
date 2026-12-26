@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/s44271-026-00466-z",
+  "published": "2026-05-05",
+  "title": "A systematic review and meta-analysis of psychological and behavioural responses in human-agent vs. human-human interactions",
+  "authors": "Zhou et al. (2026)",
+  "results": {
+    "kindness": {
+      "title": "Are people less kind and fair to an AI or a robot than to another person?",
+      "topic": "People and machines",
+      "subfield": "3207",
+      "result": "confirmed",
+      "word": "less prosocial behaviour and moral engagement",
+      "finding": "individuals exhibited less prosocial behaviour and moral engagement when interacting with agents vs. humans",
+      "studies": 146
+    },
+    "trust": {
+      "title": "Do people trust a human partner more than an AI or a robot?",
+      "topic": "People and machines",
+      "subfield": "3207",
+      "result": "not_replicated",
+      "word": "generally comparable",
+      "finding": "individuals' social alignment (i.e., alignment or adaptation of internal states and behaviours with partners), trust in partners, personal agency, task performance, and interaction experiences were generally comparable when interacting with agents vs. humans",
+      "studies": 146
+    }
+  }
+}

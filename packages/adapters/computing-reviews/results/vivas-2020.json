@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/e22121412",
+  "published": "2020-12-15",
+  "title": "A Systematic Review of Statistical and Machine Learning Methods for Electrical Power Forecasting with Reported MAPE Score",
+  "authors": "Vivas et al. (2020)",
+  "results": {
+    "power": {
+      "title": "Does machine learning forecast electricity demand better when it also uses outside data such as weather?",
+      "topic": "Forecasting",
+      "subfield": "1804",
+      "result": "confirmed",
+      "word": "tend to have better forecast accuracy",
+      "finding": "ML models that consider various sources of exogenous variability tend to have better forecast accuracy"
+    }
+  }
+}

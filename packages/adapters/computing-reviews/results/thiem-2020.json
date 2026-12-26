@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0233625",
+  "published": "2020-06-08",
+  "title": "Algorithmic bias in social research: A meta-analysis",
+  "authors": "Thiem et al. (2020)",
+  "results": {
+    "bias": {
+      "title": "Did an algorithm borrowed from engineering bias studies in the social sciences?",
+      "topic": "Statistics",
+      "subfield": "1804",
+      "result": "confirmed",
+      "word": "one in three studies is affected",
+      "finding": "Our results suggest that one in three studies is affected, one in ten severely so.",
+      "studies": 215
+    }
+  }
+}

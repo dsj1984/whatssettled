@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/bs16010158",
+  "published": "2026-01-22",
+  "title": "The Impact of AI on Learners' Self-Efficacy: A Meta-Analysis",
+  "authors": "Ren et al. (2026)",
+  "results": {
+    "confidence": {
+      "title": "Does learning with AI make students more confident in what they can do?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "significant positive impact",
+      "finding": "The results indicated that AI had a significant positive impact on self-efficacy in learning contexts (effect size of 0.758).",
+      "studies": 23
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pbio.2000797",
+  "published": "2017-03-02",
+  "title": "Empirical assessment of published effect sizes and power in the recent cognitive neuroscience and psychology literature",
+  "authors": "Szucs and Ioannidis (2017)",
+  "results": {
+    "power": {
+      "title": "Have studies in psychology and brain science grown large enough to detect small effects?",
+      "topic": "Statistics",
+      "subfield": "1804",
+      "result": "not_replicated",
+      "word": "no improvement through the past half-century",
+      "finding": "Median power to detect small, medium, and large effects was 0.12, 0.44, and 0.73, reflecting no improvement through the past half-century."
+    }
+  }
+}

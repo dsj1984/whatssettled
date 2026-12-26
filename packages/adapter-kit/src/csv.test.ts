@@ -13,6 +13,10 @@ describe('parseCsv', () => {
     expect(parseCsv('a,b\n1,')).toEqual([{ a: '1', b: '' }]);
   });
 
+  it('reads a file that separates with semicolons', () => {
+    expect(parseCsv('a;b\n1,5;"x;y"', ';')).toEqual([{ a: '1,5', b: 'x;y' }]);
+  });
+
   it('refuses a row that does not fit the header', () => {
     expect(() => parseCsv('a,b\n1\n')).toThrow('Row 2');
     expect(() => parseCsv('a\n"1')).toThrow('never ends');

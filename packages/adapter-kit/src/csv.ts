@@ -1,6 +1,6 @@
 /** Reads a CSV file with a header row. Quoted fields can hold commas, quotes and line breaks. */
-export function parseCsv(text: string): Record<string, string>[] {
-  const [header, ...rows] = readRows(text.replace(/^\uFEFF/, ''));
+export function parseCsv(text: string, separator: ',' | ';' = ','): Record<string, string>[] {
+  const [header, ...rows] = readRows(text.replace(/^\uFEFF/, ''), separator);
   if (!header) return [];
   return rows.map((row, i) => {
     if (row.length !== header.length) {
@@ -10,7 +10,8 @@ export function parseCsv(text: string): Record<string, string>[] {
   });
 }
 
-function readRows(text: string): string[][] {
+function readRows(text: string, separator: string): string[][] {
+  const ends = `${separator}\r\n`;
   const rows: string[][] = [];
   let row: string[] = [];
   let at = 0;
@@ -20,13 +21,13 @@ function readRows(text: string): string[][] {
       [field, at] = quoted(text, at + 1);
     } else {
       const start = at;
-      while (at < text.length && !',\r\n'.includes(text[at] as string)) at += 1;
+      while (at < text.length && !ends.includes(text[at] as string)) at += 1;
       field = text.slice(start, at);
     }
     row.push(field);
-    if (text[at] === ',') {
+    if (text[at] === separator) {
       at += 1;
-      // A comma at the very end leaves one more field, which is empty.
+      // A separator at the very end leaves one more field, which is empty.
       if (at === text.length) row.push('');
       else if (!'\r\n'.includes(text[at] as string)) continue;
       else row.push('');

@@ -1,0 +1,27 @@
+{
+  "doi": "10.1038/s41562-024-02024-1",
+  "published": "2024-10-28",
+  "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+  "authors": "Vaccaro et al. (2024)",
+  "results": {
+    "overall": {
+      "title": "Do people and AI together do better than the better of the two alone?",
+      "topic": "People working with AI",
+      "subfield": "1802",
+      "result": "not_replicated",
+      "word": "performed significantly worse",
+      "finding": "on average, human-AI combinations performed significantly worse than the best of humans or AI alone",
+      "effect": "g = -0.23; 95% CI, -0.39 to -0.07",
+      "studies": 106
+    },
+    "tasks": {
+      "title": "Does teaming up with AI help more with creating things than with making decisions?",
+      "topic": "People working with AI",
+      "subfield": "1802",
+      "result": "confirmed",
+      "word": "significantly greater gains",
+      "finding": "we found performance losses in tasks that involved making decisions and significantly greater gains in tasks that involved creating content",
+      "studies": 106
+    }
+  }
+}

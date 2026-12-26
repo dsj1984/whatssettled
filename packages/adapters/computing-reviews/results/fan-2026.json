@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fpsyg.2026.1758670",
+  "published": "2026-05-15",
+  "title": "Exploring the effect of GenAI on learning outcomes in higher education: a three-level meta-analysis",
+  "authors": "Fan et al. (2026)",
+  "results": {
+    "outcomes": {
+      "title": "Do college students learn more with generative AI?",
+      "topic": "AI in education",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "significant medium overall effect",
+      "finding": "The results indicate a significant medium overall effect of GenAI on learning outcomes (g = 0.499).",
+      "participants": 7229
+    }
+  }
+}

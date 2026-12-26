@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/frobt.2025.1735198",
+  "published": "2026-03-23",
+  "title": "Social robots: a meta-analysis of learning outcomes",
+  "authors": "de Winter et al. (2026)",
+  "results": {
+    "helper": {
+      "title": "Do students learn more when a robot helps the teacher?",
+      "topic": "Robots as teachers",
+      "subfield": "3304",
+      "result": "confirmed",
+      "word": "strong positive effect",
+      "finding": "robots in a co-teaching capacity showed a strong positive effect (d = 0.88)"
+    },
+    "replacement": {
+      "title": "Do students learn more when a robot replaces the teacher?",
+      "topic": "Robots as teachers",
+      "subfield": "3304",
+      "result": "not_replicated",
+      "word": "showed no benefit",
+      "finding": "robots replacing the teacher showed no benefit (d = -0.06)"
+    }
+  }
+}

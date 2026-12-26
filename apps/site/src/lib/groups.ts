@@ -112,6 +112,34 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   // By the century of the report.
   islands: ({ text }) => [text('year').slice(0, -2)],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
+  // The two libraries name the family, or else who sent it in and the kind of mathematics.
+  plans({ text }) {
+    const family = text('group') || text('application');
+    const kind = text('submitter') || text('kind');
+    const size = step(text('variables'), [100, 1000, 10_000], 'choices');
+    return [family && `${family}, ${size}`, family, `${kind}, ${size}`, kind];
+  },
+  // Schedules for as many jobs are about as hard.
+  schedules: ({ text }) => [`${text('family')}, ${text('jobs')} jobs`, text('family')],
+  tours: ({ text }) => [
+    `${text('kind')}, ${step(text('stops'), [1000, 10_000, 100_000], 'stops')}`,
+    text('kind'),
+  ],
+  // The signature and both kinds of genus limit how few passes can undo a knot.
+  knots({ text }) {
+    const [crossings, signature] = [`${text('crossings')} crossings`, text('signature')];
+    const genus = `${crossings}, signature ${signature}, genus ${text('genus')}`;
+    return [
+      `${genus}, in four dimensions ${text('slice_genus')}`,
+      genus,
+      `${crossings}, signature ${signature}`,
+      crossings,
+    ];
+  },
+  'exact-numbers': ({ text }) => [
+    `${text('kind')}, ${step(text('size'), [5, 10, 20], 'in size')}`,
+    text('kind'),
+  ],
 };
 
 /** Each source record as it is now. A position keeps the version it was read from. */
