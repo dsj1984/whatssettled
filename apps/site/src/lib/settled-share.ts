@@ -410,6 +410,12 @@ export const overallShare = perIndex((index): Pick<SettledShare, 'settled' | 'to
   return { settled: weigh(units.filter(({ isSettled }) => isSettled)), total: weigh(units) };
 });
 
+/** The same without groups, where a collection of thousands counts thousands of times. */
+export const plainShare = perIndex((index): Pick<SettledShare, 'settled' | 'total'> => {
+  const entries = allEntries(index);
+  return { settled: entries.filter(({ isSettled }) => isSettled).length, total: entries.length };
+});
+
 /** A percentage of fewer problems than this would say nothing. */
 export const LEAST_PROBLEMS = 5;
 /** More rings than this in one field would hide its list. */
