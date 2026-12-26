@@ -11,6 +11,8 @@ export interface GitSource {
   readonly url: string;
   readonly include: readonly string[];
   readonly context: readonly string[];
+  /** Read instead of the head of the default branch. */
+  readonly commit?: string | undefined;
 }
 
 /**
@@ -37,8 +39,9 @@ function protocolOf(url: string): string {
   return new URL(url).protocol.replace(':', '');
 }
 
-/** The commit at the head of the default branch. */
+/** The commit to read: the one asked for, or the head of the default branch. */
 export async function probeGit(source: GitSource): Promise<string> {
+  if (source.commit) return source.commit;
   const out = await git(['ls-remote', '--', source.url, 'HEAD'], protocolOf(source.url));
   const commit = /^([0-9a-f]{40,64})\s/.exec(out)?.[1];
   if (!commit) throw new Error(`${source.url} did not report a commit for HEAD`);
@@ -51,18 +54,21 @@ function fits(pattern: string, name: string): boolean {
   return new RegExp(`^${parts.join('[^/]*')}$`).test(name);
 }
 
-/** Clones only the files asked for, at the head of the default branch. */
+/** Downloads only the files asked for, at the commit asked for or the newest one. */
 export async function* fetchGit(source: GitSource): AsyncIterable<RawItem> {
   const protocol = protocolOf(source.url);
   const dir = await mkdtemp(path.join(tmpdir(), 'whatssettled-git-'));
   try {
+    await git(['init', '-q', '--', dir], protocol);
+    await git(['remote', 'add', '--', 'origin', source.url], protocol, dir);
     await git(
-      ['clone', '-q', '--depth=1', '--filter=blob:none', '--no-checkout', '--', source.url, dir],
+      ['fetch', '-q', '--depth=1', '--filter=blob:none', 'origin', source.commit ?? 'HEAD'],
       protocol,
+      dir,
     );
     const patterns = [...source.include, ...source.context.map((file) => `/${file}`)];
     await git(['sparse-checkout', 'set', '--no-cone', ...patterns], protocol, dir);
-    await git(['checkout', '-q'], protocol, dir);
+    await git(['checkout', '-q', 'FETCH_HEAD'], protocol, dir);
     const commit = (await git(['rev-parse', 'HEAD'], protocol, dir)).trim();
 
     const entries = await readdir(dir, { recursive: true, withFileTypes: true });
