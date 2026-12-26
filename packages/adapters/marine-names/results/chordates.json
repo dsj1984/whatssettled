@@ -1,0 +1,7697 @@
+{
+  "103779": {
+    "name": "Molgula echinosiphonica",
+    "kind": "sea squirt",
+    "authority": "Lacaze-Duthiers, 1877",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "103779",
+      "says": "Molgula citrina"
+    },
+    "itis": {
+      "id": "206915",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "105828": {
+    "name": "Harriotta haeckeli",
+    "kind": "ghost shark",
+    "authority": "Karrer, 1972",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "worms": {
+      "id": "105828",
+      "says": "Harriotta raleighana"
+    },
+    "itis": {
+      "id": "564484",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "105917": {
+    "name": "Scymnodon obscurus",
+    "kind": "shark",
+    "authority": "(Vaillant, 1888)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "worms": {
+      "id": "105917",
+      "says": "Zameus squamulosus"
+    },
+    "itis": {
+      "id": "160756",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "126411": {
+    "name": "Parataeniophorus gulosus",
+    "kind": "fish",
+    "authority": "Bertelsen & Marshall, 1956",
+    "family": "Cetomimidae",
+    "order": "Beryciformes",
+    "worms": {
+      "id": "126411",
+      "says": "Cetostoma regani"
+    },
+    "itis": {
+      "id": "162818",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "126416": {
+    "name": "Alosa pontica",
+    "kind": "fish",
+    "authority": "(Eichwald, 1838)",
+    "family": "Alosidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "126416",
+      "says": "Alosa immaculata"
+    },
+    "itis": {
+      "id": "161719",
+      "says": "species",
+      "updated": "2005-06-20"
+    }
+  },
+  "126493": {
+    "name": "Lepidion eques",
+    "kind": "fish",
+    "authority": "(Günther, 1887)",
+    "family": "Moridae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "126493",
+      "says": "Lepidion lepidion"
+    },
+    "itis": {
+      "id": "164690",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "126576": {
+    "name": "Pentherichthys venustus",
+    "kind": "fish",
+    "authority": "(Regan & Trewavas, 1932)",
+    "family": "Oneirodidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "126576",
+      "says": "Pentherichthys atratus"
+    },
+    "itis": {
+      "id": "622902",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "126839": {
+    "name": "Chiasmodon bolangeri",
+    "kind": "fish",
+    "authority": "Osório, 1909",
+    "family": "Chiasmodontidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "126839",
+      "says": "Chiasmodon niger"
+    },
+    "itis": {
+      "id": "630464",
+      "says": "species",
+      "updated": "2004-05-20"
+    }
+  },
+  "126949": {
+    "name": "Istiophorus albicans",
+    "kind": "fish",
+    "authority": "(Latreille, 1804)",
+    "family": "Istiophoridae",
+    "order": "Carangiformes",
+    "worms": {
+      "id": "126949",
+      "says": "species"
+    },
+    "itis": {
+      "id": "550888",
+      "says": "Istiophorus platypterus",
+      "updated": "2008-09-30"
+    }
+  },
+  "127067": {
+    "name": "Sphyraena chrysotaenia",
+    "kind": "fish",
+    "authority": "Klunzinger, 1884",
+    "family": "Sphyraenidae",
+    "order": "Sphyraeniformes",
+    "worms": {
+      "id": "127067",
+      "says": "Sphyraena pinguis"
+    },
+    "itis": {
+      "id": "170436",
+      "says": "species",
+      "updated": "2008-09-30"
+    }
+  },
+  "127216": {
+    "name": "Eumicrotremus eggvinii",
+    "kind": "fish",
+    "authority": "Koefoed, 1956",
+    "family": "Cyclopteridae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "127216",
+      "says": "Eumicrotremus spinosus"
+    },
+    "itis": {
+      "id": "643977",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "127250": {
+    "name": "Sebastapistes nuchalis",
+    "kind": "fish",
+    "authority": "(Günther, 1874)",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "127250",
+      "says": "species"
+    },
+    "itis": {
+      "id": "166911",
+      "says": "Sebastapistes strongia",
+      "updated": "2005-12-01"
+    }
+  },
+  "127321": {
+    "name": "Astronesthes cyclophotus",
+    "kind": "fish",
+    "authority": "Regan & Trewavas, 1929",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "127321",
+      "says": "Astronesthes neopogon"
+    },
+    "itis": {
+      "id": "622420",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "154815": {
+    "name": "Hippocampus europaeus",
+    "kind": "fish",
+    "authority": "Ginsburg, 1933",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "154815",
+      "says": "Hippocampus hippocampus"
+    },
+    "itis": {
+      "id": "913932",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "154827": {
+    "name": "Liparis major",
+    "kind": "fish",
+    "authority": "Gill, 1864",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "154827",
+      "says": "doubtful"
+    }
+  },
+  "158546": {
+    "name": "Breviraja marklei",
+    "kind": "ray",
+    "authority": "McEachran & Miyake, 1987",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "worms": {
+      "id": "158546",
+      "says": "Rajella fyllae"
+    },
+    "itis": {
+      "id": "564223",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "158735": {
+    "name": "Photostomias mirabilis",
+    "kind": "fish",
+    "authority": "(Beebe, 1933)",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "158735",
+      "says": "Photostomias guernei"
+    },
+    "itis": {
+      "id": "622353",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "158847": {
+    "name": "Bathophilus metallicus",
+    "kind": "fish",
+    "authority": "(Welsh, 1923)",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "158847",
+      "says": "Bathophilus vaillanti"
+    },
+    "itis": {
+      "id": "622427",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "158926": {
+    "name": "Gadus ogac",
+    "kind": "fish",
+    "authority": "Richardson, 1836",
+    "family": "Gadidae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "158926",
+      "says": "Gadus macrocephalus"
+    },
+    "itis": {
+      "id": "164717",
+      "says": "species",
+      "updated": "2014-02-28"
+    }
+  },
+  "159658": {
+    "name": "Uraspis secunda",
+    "kind": "fish",
+    "authority": "(Poey, 1860)",
+    "family": "Carangidae",
+    "order": "Carangiformes",
+    "worms": {
+      "id": "159658",
+      "says": "species"
+    },
+    "itis": {
+      "id": "168746",
+      "says": "Uraspis helvola",
+      "updated": "2024-06-25"
+    }
+  },
+  "209213": {
+    "name": "Bathygobius crassiceps",
+    "kind": "fish",
+    "authority": "(Jordan & Seale, 1906)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "209213",
+      "says": "Bathygobius cyclopterus"
+    },
+    "itis": {
+      "id": "637007",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "209265": {
+    "name": "Periophthalmus sobrinus",
+    "kind": "fish",
+    "authority": "Eggert, 1935",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "209265",
+      "says": "Periophthalmus argentilineatus"
+    },
+    "itis": {
+      "id": "637852",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "209276": {
+    "name": "Dinematichthys indicus",
+    "kind": "fish",
+    "authority": "Machida, 1994",
+    "family": "Dinematichthyidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "209276",
+      "says": "Dinematichthys iluocoeteoides"
+    },
+    "itis": {
+      "id": "690438",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "209333": {
+    "name": "Apogon nitidus",
+    "kind": "fish",
+    "authority": "(Smith, 1961)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "209333",
+      "says": "species"
+    },
+    "itis": {
+      "id": "168276",
+      "says": "Apogon holotaenia",
+      "updated": "2004-09-16"
+    }
+  },
+  "209345": {
+    "name": "Apogon guamensis",
+    "kind": "fish",
+    "authority": "Valenciennes, 1832",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "209345",
+      "says": "Nectamia fusca"
+    },
+    "itis": {
+      "id": "168272",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "211776": {
+    "name": "Centropyge flavicauda",
+    "kind": "fish",
+    "authority": "Fraser-Brunner, 1933",
+    "family": "Pomacanthidae",
+    "order": "Chaetodontiformes",
+    "worms": {
+      "id": "211776",
+      "says": "Centropyge fisheri"
+    },
+    "itis": {
+      "id": "610464",
+      "says": "species",
+      "updated": "2002-04-02"
+    }
+  },
+  "212035": {
+    "name": "Uropterygius alboguttatus",
+    "kind": "fish",
+    "authority": "Smith, 1962",
+    "family": "Muraenidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "212035",
+      "says": "Uropterygius xanthopterus"
+    },
+    "itis": {
+      "id": "636173",
+      "says": "species",
+      "updated": "2005-05-03"
+    }
+  },
+  "212238": {
+    "name": "Hippocampus borboniensis",
+    "kind": "fish",
+    "authority": "Duméril, 1870",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "212238",
+      "says": "Hippocampus kuda"
+    },
+    "itis": {
+      "id": "645009",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "212247": {
+    "name": "Dasyatis thetidis",
+    "kind": "ray",
+    "authority": "Ogilby, 1899",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "212247",
+      "says": "Bathytoshia lata"
+    },
+    "itis": {
+      "id": "564335",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "212992": {
+    "name": "Pomacentrus trichourus",
+    "kind": "fish",
+    "authority": "Günther, 1867",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "212992",
+      "says": "Pomacentrus trichrourus"
+    },
+    "itis": {
+      "id": "647827",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "215599": {
+    "name": "Centrophorus niaukang",
+    "kind": "shark",
+    "authority": "Teng, 1959",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "worms": {
+      "id": "215599",
+      "says": "Centrophorus granulosus"
+    },
+    "itis": {
+      "id": "160648",
+      "says": "species",
+      "updated": "2000-03-01"
+    }
+  },
+  "217354": {
+    "name": "Carcharhinus wheeleri",
+    "kind": "shark",
+    "authority": "Garrick, 1982",
+    "family": "Carcharhinidae",
+    "order": "Carcharhiniformes",
+    "worms": {
+      "id": "217354",
+      "says": "Carcharhinus amblyrhynchos"
+    },
+    "itis": {
+      "id": "160390",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "217376": {
+    "name": "Pristis microdon",
+    "kind": "ray",
+    "authority": "Latham, 1794",
+    "family": "Pristidae",
+    "order": "Rhinopristiformes",
+    "worms": {
+      "id": "217376",
+      "says": "Pristis pristis"
+    },
+    "itis": {
+      "id": "160812",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "217382": {
+    "name": "Amblyraja robertsi",
+    "kind": "ray",
+    "authority": "(Hulley, 1970)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "worms": {
+      "id": "217382",
+      "says": "Amblyraja hyperborea"
+    },
+    "itis": {
+      "id": "564209",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "217423": {
+    "name": "Urogymnus africanus",
+    "kind": "ray",
+    "authority": "(Bloch & Schneider, 1801)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "217423",
+      "says": "Urogymnus asperrimus"
+    },
+    "itis": {
+      "id": "564378",
+      "says": "species",
+      "updated": "2000-03-01"
+    }
+  },
+  "217432": {
+    "name": "Mobula japanica",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "217432",
+      "says": "Mobula mobular"
+    },
+    "itis": {
+      "id": "160998",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "217435": {
+    "name": "Mobula diabolus",
+    "kind": "ray",
+    "authority": "(Shaw, 1804)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "217435",
+      "says": "Mobula mobular"
+    },
+    "itis": {
+      "id": "564403",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "217678": {
+    "name": "Chlorophthalmus bicornis",
+    "kind": "fish",
+    "authority": "Norman, 1939",
+    "family": "Chlorophthalmidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "217678",
+      "says": "Chlorophthalmus corniger"
+    },
+    "itis": {
+      "id": "644768",
+      "says": "species",
+      "updated": "2005-05-03"
+    }
+  },
+  "217860": {
+    "name": "Cheilopogon abei",
+    "kind": "fish",
+    "authority": "Parin, 1996",
+    "family": "Exocoetidae",
+    "order": "Beloniformes",
+    "worms": {
+      "id": "217860",
+      "says": "species"
+    },
+    "itis": {
+      "id": "645233",
+      "says": "Parexocoetus brachypterus",
+      "updated": "2026-02-24"
+    }
+  },
+  "217956": {
+    "name": "Zenion longipinnis",
+    "kind": "fish",
+    "authority": "Kotthaus, 1970",
+    "family": "Zeniontidae",
+    "order": "Zeiformes",
+    "worms": {
+      "id": "217956",
+      "says": "Zenion hololepis"
+    },
+    "itis": {
+      "id": "625299",
+      "says": "species",
+      "updated": "2004-04-29"
+    }
+  },
+  "218095": {
+    "name": "Scorpaenodes littoralis",
+    "kind": "fish",
+    "authority": "(Tanaka, 1917)",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "218095",
+      "says": "Scorpaenodes evides"
+    },
+    "itis": {
+      "id": "166868",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "218179": {
+    "name": "Cephalopholis pachycentron",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1828)",
+    "family": "Epinephelidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "218179",
+      "says": "Cephalopholis boenak"
+    },
+    "itis": {
+      "id": "167962",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "218508": {
+    "name": "Pristipomoides amoenus",
+    "kind": "fish",
+    "authority": "(Snyder, 1911)",
+    "family": "Lutjanidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "218508",
+      "says": "Pristipomoides argyrogrammicus"
+    },
+    "itis": {
+      "id": "168921",
+      "says": "species",
+      "updated": "2023-10-27"
+    }
+  },
+  "218528": {
+    "name": "Gerres argyreus",
+    "kind": "fish",
+    "authority": "(Forster, 1801)",
+    "family": "Gerreidae",
+    "order": "Gerreiformes",
+    "worms": {
+      "id": "218528",
+      "says": "Gerres oyena"
+    },
+    "itis": {
+      "id": "169035",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "218529": {
+    "name": "Gerres kapas",
+    "kind": "fish",
+    "authority": "Bleeker, 1851",
+    "family": "Gerreidae",
+    "order": "Gerreiformes",
+    "worms": {
+      "id": "218529",
+      "says": "Gerres oyena"
+    },
+    "itis": {
+      "id": "169042",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "218531": {
+    "name": "Gerres abbreviatus",
+    "kind": "fish",
+    "authority": "Bleeker, 1850",
+    "family": "Gerreidae",
+    "order": "Gerreiformes",
+    "worms": {
+      "id": "218531",
+      "says": "Gerres erythrourus"
+    },
+    "itis": {
+      "id": "169037",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "218538": {
+    "name": "Plectorhinchus harrawayi",
+    "kind": "fish",
+    "authority": "(Smith, 1952)",
+    "family": "Haemulidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "218538",
+      "says": "Plectorhinchus albovittatus"
+    },
+    "itis": {
+      "id": "630209",
+      "says": "species",
+      "updated": "2004-05-20"
+    }
+  },
+  "218561": {
+    "name": "Pomadasys hasta",
+    "kind": "fish",
+    "authority": "(Bloch, 1790)",
+    "family": "Haemulidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "218561",
+      "says": "Pomadasys argenteus"
+    },
+    "itis": {
+      "id": "169100",
+      "says": "species",
+      "updated": "2004-05-27"
+    }
+  },
+  "218693": {
+    "name": "Upeneus arge",
+    "kind": "fish",
+    "authority": "Jordan & Evermann, 1903",
+    "family": "Mullidae",
+    "order": "Mulliformes",
+    "worms": {
+      "id": "218693",
+      "says": "Upeneus taeniopterus"
+    },
+    "itis": {
+      "id": "169442",
+      "says": "species",
+      "updated": "2004-09-10"
+    }
+  },
+  "218785": {
+    "name": "Chrysiptera leucopoma",
+    "kind": "fish",
+    "authority": "(Cuvier, 1830)",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "218785",
+      "says": "Chrysiptera brownriggii"
+    },
+    "itis": {
+      "id": "613214",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "218886": {
+    "name": "Liza luciae",
+    "kind": "fish",
+    "authority": "(Penrith & Penrith, 1967)",
+    "family": "Mugilidae",
+    "order": "Mugiliformes",
+    "worms": {
+      "id": "218886",
+      "says": "Planiliza melinoptera"
+    },
+    "itis": {
+      "id": "170390",
+      "says": "species",
+      "updated": "2004-05-27"
+    }
+  },
+  "218922": {
+    "name": "Anampses viridis",
+    "kind": "fish",
+    "authority": "Valenciennes, 1840",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "218922",
+      "says": "Anampses caeruleopunctatus"
+    },
+    "itis": {
+      "id": "647774",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "219232": {
+    "name": "Alticus anjouanae",
+    "kind": "fish",
+    "authority": "(Fourmanoir, 1955)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "219232",
+      "says": "species"
+    },
+    "itis": {
+      "id": "636317",
+      "says": "Alticus monochrus",
+      "updated": "2004-08-27"
+    }
+  },
+  "219358": {
+    "name": "Hypseleotris dayi",
+    "kind": "fish",
+    "authority": "Smith, 1950",
+    "family": "Eleotridae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "219358",
+      "says": "Hypseleotris cyprinoides"
+    },
+    "itis": {
+      "id": "637515",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "219524": {
+    "name": "Opua atherinoides",
+    "kind": "fish",
+    "authority": "(Peters, 1855)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "219524",
+      "says": "Arcygobius baliurus"
+    },
+    "itis": {
+      "id": "637753",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "219560": {
+    "name": "Redigobius balteatops",
+    "kind": "fish",
+    "authority": "(Smith, 1959)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "219560",
+      "says": "species"
+    },
+    "itis": {
+      "id": "636747",
+      "says": "Redigobius balteatus",
+      "updated": "2004-08-31"
+    }
+  },
+  "219563": {
+    "name": "Sicyopterus caeruleus",
+    "kind": "fish",
+    "authority": "(Lacepède, 1800)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "219563",
+      "says": "Sicyopterus lagocephalus"
+    },
+    "itis": {
+      "id": "638014",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "219601": {
+    "name": "Vanderhorstia fasciaventris",
+    "kind": "fish",
+    "authority": "(Smith, 1959)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "219601",
+      "says": "Vanderhorstia ambanoro"
+    },
+    "itis": {
+      "id": "638216",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "219747": {
+    "name": "Parapsenes rotundus",
+    "kind": "fish",
+    "authority": "(Smith, 1949)",
+    "family": "Nomeidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "219747",
+      "says": "Psenes cyanophrys"
+    },
+    "itis": {
+      "id": "642614",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "219983": {
+    "name": "Engraulis capensis",
+    "kind": "fish",
+    "authority": "Gilchrist, 1913",
+    "family": "Engraulidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "219983",
+      "says": "species"
+    },
+    "itis": {
+      "id": "551339",
+      "says": "Engraulis encrasicolus",
+      "updated": "2005-06-20"
+    }
+  },
+  "221389": {
+    "name": "Ateleopus natalensis",
+    "kind": "fish",
+    "authority": "Regan, 1921",
+    "family": "Ateleopodidae",
+    "order": "Ateleopodiformes",
+    "worms": {
+      "id": "221389",
+      "says": "Ateleopus japonicus"
+    },
+    "itis": {
+      "id": "622681",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "221408": {
+    "name": "Linophryne digitopogon",
+    "kind": "fish",
+    "authority": "Balushkin & Trunov, 1988",
+    "family": "Linophrynidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "221408",
+      "says": "Linophryne lucifer"
+    },
+    "itis": {
+      "id": "690520",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "234677": {
+    "name": "Channichthys normani",
+    "kind": "fish",
+    "authority": "Balushkin, 1996",
+    "family": "Channichthyidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "234677",
+      "says": "Channichthys panticapaei"
+    },
+    "itis": {
+      "id": "642765",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "251387": {
+    "name": "Styela barnharti",
+    "kind": "sea squirt",
+    "authority": "Ritter & Forsyth, 1917",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "251387",
+      "says": "Styela clava"
+    },
+    "itis": {
+      "id": "159369",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "252008": {
+    "name": "Ascidia calcata",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "252008",
+      "says": "doubtful"
+    }
+  },
+  "252016": {
+    "name": "Ascidia claviformis",
+    "kind": "sea squirt",
+    "authority": "Lesueur, 1823",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "252016",
+      "says": "doubtful"
+    }
+  },
+  "252025": {
+    "name": "Ascidia cylindracea",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1880",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "252025",
+      "says": "doubtful"
+    }
+  },
+  "252030": {
+    "name": "Ascidia dispar",
+    "kind": "sea squirt",
+    "authority": "Ärnbäck, 1938",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "252030",
+      "says": "Ascidia challengeri"
+    },
+    "itis": {
+      "id": "159207",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "252070": {
+    "name": "Ascidia minuta",
+    "kind": "sea squirt",
+    "authority": "Tokioka, 1950",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "252070",
+      "says": "doubtful"
+    }
+  },
+  "252210": {
+    "name": "Ascopera gigantea",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1881",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252210",
+      "says": "Molgula pedunculata"
+    },
+    "itis": {
+      "id": "159623",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "252223": {
+    "name": "Atopogaster aurantiaca",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1886",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "252223",
+      "says": "doubtful"
+    }
+  },
+  "252326": {
+    "name": "Botryllus racemosus",
+    "kind": "sea squirt",
+    "authority": "Quoy & Gaimard, 1834",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252326",
+      "says": "doubtful"
+    }
+  },
+  "252353": {
+    "name": "Cynthia ocellifera",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252353",
+      "says": "doubtful"
+    }
+  },
+  "252376": {
+    "name": "Cynthia sabulosa",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252376",
+      "says": "doubtful"
+    }
+  },
+  "252379": {
+    "name": "Cynthia satsumensis",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252379",
+      "says": "doubtful"
+    }
+  },
+  "252384": {
+    "name": "Cynthia solanoides",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252384",
+      "says": "doubtful"
+    }
+  },
+  "252391": {
+    "name": "Cynthia subcaerulea",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1852",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252391",
+      "says": "doubtful"
+    }
+  },
+  "252472": {
+    "name": "Distoma parvum",
+    "kind": "sea squirt",
+    "authority": "Oka, 1927",
+    "family": "Polycitoridae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "252472",
+      "says": "doubtful"
+    }
+  },
+  "252699": {
+    "name": "Cynthia delicatula",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252699",
+      "says": "doubtful"
+    }
+  },
+  "252709": {
+    "name": "Cynthia gemmata",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252709",
+      "says": "doubtful"
+    }
+  },
+  "252968": {
+    "name": "Eugyrioides japonicum",
+    "kind": "sea squirt",
+    "authority": "Oka, 1929",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252968",
+      "says": "doubtful"
+    }
+  },
+  "252973": {
+    "name": "Eugyriopsis intermedia",
+    "kind": "sea squirt",
+    "authority": "Roule, 1885",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252973",
+      "says": "doubtful"
+    }
+  },
+  "252974": {
+    "name": "Eugyriopsis lacazei",
+    "kind": "sea squirt",
+    "authority": "Roule, 1885",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "252974",
+      "says": "doubtful"
+    }
+  },
+  "253043": {
+    "name": "Halocynthia flynni",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1923",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253043",
+      "says": "doubtful"
+    }
+  },
+  "253061": {
+    "name": "Halocynthia rubrilabia",
+    "kind": "sea squirt",
+    "authority": "Rennie & Wiseman, 1906",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253061",
+      "says": "doubtful"
+    }
+  },
+  "253162": {
+    "name": "Leptoclinum glaciale",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1910",
+    "family": "Didemnidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "253162",
+      "says": "doubtful"
+    }
+  },
+  "253305": {
+    "name": "Microcosmus solanoides",
+    "kind": "sea squirt",
+    "authority": "(Herdman, 1899)",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253305",
+      "says": "doubtful"
+    }
+  },
+  "253351": {
+    "name": "Molgula inconspicua",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253351",
+      "says": "doubtful"
+    }
+  },
+  "253357": {
+    "name": "Molgula labeculifera",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253357",
+      "says": "doubtful"
+    }
+  },
+  "253383": {
+    "name": "Molgula recumbens",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253383",
+      "says": "doubtful"
+    }
+  },
+  "253486": {
+    "name": "Pareugyrioides japonica",
+    "kind": "sea squirt",
+    "authority": "(Oka, 1929)",
+    "family": "Molgulidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253486",
+      "says": "doubtful"
+    }
+  },
+  "253523": {
+    "name": "Polycarpa jacksoniana",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253523",
+      "says": "doubtful"
+    }
+  },
+  "253537": {
+    "name": "Polycarpa obtecta",
+    "kind": "sea squirt",
+    "authority": "Traustedt, 1883",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253537",
+      "says": "Polycarpa spongiabilis"
+    },
+    "itis": {
+      "id": "159394",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "253544": {
+    "name": "Polycarpa sacciformis",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253544",
+      "says": "doubtful"
+    }
+  },
+  "253551": {
+    "name": "Polycarpa stephenensis",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253551",
+      "says": "doubtful"
+    }
+  },
+  "253561": {
+    "name": "Polycitor aurantiacus",
+    "kind": "sea squirt",
+    "authority": "(Herdman, 1886)",
+    "family": "Polycitoridae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "253561",
+      "says": "doubtful"
+    }
+  },
+  "253600": {
+    "name": "Polycitor psammophorus",
+    "kind": "sea squirt",
+    "authority": "Hartmeyer, 1912",
+    "family": "Polycitoridae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "253600",
+      "says": "doubtful"
+    }
+  },
+  "253624": {
+    "name": "Polyclinum clava",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "253624",
+      "says": "doubtful"
+    }
+  },
+  "253812": {
+    "name": "Sarcobotrylloides racemosum",
+    "kind": "sea squirt",
+    "authority": "(Quoy & Gaimard, 1834)",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253812",
+      "says": "doubtful"
+    }
+  },
+  "253897": {
+    "name": "Styela exigua",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1881",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253897",
+      "says": "doubtful"
+    }
+  },
+  "253967": {
+    "name": "Styela quidni",
+    "kind": "sea squirt",
+    "authority": "(Sluiter, 1912)",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "253967",
+      "says": "Styela wandeli"
+    },
+    "itis": {
+      "id": "159365",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "254024": {
+    "name": "Synclavella lessoni",
+    "kind": "sea squirt",
+    "authority": "Caullery, 1900",
+    "family": "Clavelinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254024",
+      "says": "doubtful"
+    }
+  },
+  "254055": {
+    "name": "Tethyum australiense",
+    "kind": "sea squirt",
+    "authority": "Michaelsen, 1912",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "254055",
+      "says": "doubtful"
+    }
+  },
+  "254191": {
+    "name": "Amaroucium rotundatum",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254191",
+      "says": "doubtful"
+    }
+  },
+  "254193": {
+    "name": "Polyclinum fuscum",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1899",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254193",
+      "says": "doubtful"
+    }
+  },
+  "254194": {
+    "name": "Ascidia aurora",
+    "kind": "sea squirt",
+    "authority": "Quoy & Gaimard, 1834",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "254194",
+      "says": "doubtful"
+    }
+  },
+  "254195": {
+    "name": "Ascidia reticulata",
+    "kind": "sea squirt",
+    "authority": "Quoy & Gaimard, 1834",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "254195",
+      "says": "doubtful"
+    }
+  },
+  "254196": {
+    "name": "Ascidia succida",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "254196",
+      "says": "doubtful"
+    }
+  },
+  "254197": {
+    "name": "Ascidia tumulus",
+    "kind": "sea squirt",
+    "authority": "Quoy & Gaimard, 1834",
+    "family": "Ascidiidae",
+    "order": "Phlebobranchia",
+    "worms": {
+      "id": "254197",
+      "says": "doubtful"
+    }
+  },
+  "254198": {
+    "name": "Cynthia arcuata",
+    "kind": "sea squirt",
+    "authority": "Heller, 1878",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "254198",
+      "says": "doubtful"
+    }
+  },
+  "254199": {
+    "name": "Cynthia laevissima",
+    "kind": "sea squirt",
+    "authority": "Stimpson, 1855",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "254199",
+      "says": "doubtful"
+    }
+  },
+  "254200": {
+    "name": "Polycarpa nebulosa",
+    "kind": "sea squirt",
+    "authority": "Heller, 1878",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "254200",
+      "says": "doubtful"
+    }
+  },
+  "254201": {
+    "name": "Polycarpa stimpsoni",
+    "kind": "sea squirt",
+    "authority": "Heller, 1878",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "254201",
+      "says": "doubtful"
+    }
+  },
+  "254248": {
+    "name": "Cystodytes inflatus",
+    "kind": "sea squirt",
+    "authority": "Heiden, 1893",
+    "family": "Polycitoridae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254248",
+      "says": "doubtful"
+    }
+  },
+  "254252": {
+    "name": "Distoma fusca",
+    "kind": "sea squirt",
+    "authority": "Sluiter, 1900",
+    "family": "Polycitoridae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254252",
+      "says": "doubtful"
+    }
+  },
+  "254254": {
+    "name": "Leptoclinum ceylonicum",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1906",
+    "family": "Didemnidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254254",
+      "says": "doubtful"
+    }
+  },
+  "254255": {
+    "name": "Leptoclinum octogesimum",
+    "kind": "sea squirt",
+    "authority": "Hartmeyer, 1905",
+    "family": "Didemnidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254255",
+      "says": "doubtful"
+    }
+  },
+  "254256": {
+    "name": "Leptoclinum papyraceum",
+    "kind": "sea squirt",
+    "authority": "Sluiter, 1909",
+    "family": "Didemnidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254256",
+      "says": "doubtful"
+    }
+  },
+  "254257": {
+    "name": "Leptoclinum pustulosum",
+    "kind": "sea squirt",
+    "authority": "Sluiter, 1895",
+    "family": "Didemnidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254257",
+      "says": "doubtful"
+    }
+  },
+  "254259": {
+    "name": "Leptoclinum verrucosum",
+    "kind": "sea squirt",
+    "authority": "Heiden, 1893",
+    "family": "Didemnidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254259",
+      "says": "doubtful"
+    }
+  },
+  "254260": {
+    "name": "Macroclinum diligens",
+    "kind": "sea squirt",
+    "authority": "Sluiter, 1915",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254260",
+      "says": "doubtful"
+    }
+  },
+  "254262": {
+    "name": "Macroclinum recedens",
+    "kind": "sea squirt",
+    "authority": "Sluiter, 1915",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254262",
+      "says": "doubtful"
+    }
+  },
+  "254270": {
+    "name": "Psammaplidium aurantiacum",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1906",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254270",
+      "says": "doubtful"
+    }
+  },
+  "254271": {
+    "name": "Psammaplidium ceylonicum",
+    "kind": "sea squirt",
+    "authority": "Herdman, 1906",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "254271",
+      "says": "doubtful"
+    }
+  },
+  "254272": {
+    "name": "Rhabdocynthia latisinuosa",
+    "kind": "sea squirt",
+    "authority": "Sluiter, 1904",
+    "family": "Pyuridae",
+    "order": "Stolidobranchia",
+    "worms": {
+      "id": "254272",
+      "says": "doubtful"
+    }
+  },
+  "254502": {
+    "name": "Aspidophoroides bartoni",
+    "kind": "fish",
+    "authority": "Gilbert, 1896",
+    "family": "Agonidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "254502",
+      "says": "Aspidophoroides monopterygius"
+    },
+    "itis": {
+      "id": "167436",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "254586": {
+    "name": "Gymnelus barsukovi",
+    "kind": "fish",
+    "authority": "Chernova, 1999",
+    "family": "Zoarcidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "254586",
+      "says": "Gymnelus viridis"
+    },
+    "itis": {
+      "id": "631049",
+      "says": "species",
+      "updated": "2004-06-02"
+    }
+  },
+  "254590": {
+    "name": "Gymnelus platycephalus",
+    "kind": "fish",
+    "authority": "Chernova, 1999",
+    "family": "Zoarcidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "254590",
+      "says": "Gymnelus hemifasciatus"
+    },
+    "itis": {
+      "id": "631055",
+      "says": "species",
+      "updated": "2004-06-02"
+    }
+  },
+  "266098": {
+    "name": "Aplidium longicaudatum",
+    "kind": "sea squirt",
+    "authority": "(Sluiter, 1912)",
+    "family": "Polyclinidae",
+    "order": "Aplousobranchia",
+    "worms": {
+      "id": "266098",
+      "says": "doubtful"
+    }
+  },
+  "266214": {
+    "name": "Branchiostoma mortonense",
+    "kind": "lancelet",
+    "authority": "Kelly, 1966",
+    "family": "Branchiostomatidae",
+    "order": "Leptocardii",
+    "worms": {
+      "id": "266214",
+      "says": "doubtful"
+    }
+  },
+  "266222": {
+    "name": "Epigonichthys cingalensis",
+    "kind": "lancelet",
+    "authority": "(Kirkaldy, 1894)",
+    "family": "Branchiostomatidae",
+    "order": "Leptocardii",
+    "worms": {
+      "id": "266222",
+      "says": "doubtful"
+    }
+  },
+  "266759": {
+    "name": "Chunopleura microgaster",
+    "kind": "tunicate",
+    "authority": "Lohmann, 1914",
+    "family": "Oikopleuridae",
+    "order": "Copelata",
+    "worms": {
+      "id": "266759",
+      "says": "doubtful"
+    }
+  },
+  "271409": {
+    "name": "Hydrolagus lemures",
+    "kind": "ghost shark",
+    "authority": "(Whitley, 1939)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "worms": {
+      "id": "271409",
+      "says": "Chimaera ogilbyi"
+    },
+    "itis": {
+      "id": "564495",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "271419": {
+    "name": "Hydrolagus waitei",
+    "kind": "ghost shark",
+    "authority": "Fowler, 1907",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "worms": {
+      "id": "271419",
+      "says": "Chimaera ogilbyi"
+    },
+    "itis": {
+      "id": "564500",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "271423": {
+    "name": "Pristis perotteti",
+    "kind": "ray",
+    "authority": "Müller & Henle, 1841",
+    "family": "Pristidae",
+    "order": "Rhinopristiformes",
+    "worms": {
+      "id": "271423",
+      "says": "Pristis pristis"
+    },
+    "itis": {
+      "id": "160811",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "271446": {
+    "name": "Dasyatis matsubarai",
+    "kind": "ray",
+    "authority": "Miyosi, 1939",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "271446",
+      "says": "Bathytoshia brevicaudata"
+    },
+    "itis": {
+      "id": "564369",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "271453": {
+    "name": "Dasyatis ushiei",
+    "kind": "ray",
+    "authority": "(Jordan & Hubbs, 1925)",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "271453",
+      "says": "Bathytoshia lata"
+    },
+    "itis": {
+      "id": "564384",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "271480": {
+    "name": "Manta ehrenbergii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "271480",
+      "says": "Mobula birostris"
+    },
+    "itis": {
+      "id": "564405",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "271483": {
+    "name": "Mobula rochebrunei",
+    "kind": "ray",
+    "authority": "(Vaillant, 1879)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "271483",
+      "says": "Mobula hypostoma"
+    },
+    "itis": {
+      "id": "564417",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "271499": {
+    "name": "Amblyraja badia",
+    "kind": "ray",
+    "authority": "(Garman, 1899)",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "worms": {
+      "id": "271499",
+      "says": "Amblyraja hyperborea"
+    },
+    "itis": {
+      "id": "564124",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "271595": {
+    "name": "Rhinobatos formosensis",
+    "kind": "ray",
+    "authority": "Norman, 1926",
+    "family": "Rhinobatidae",
+    "order": "Rhinopristiformes",
+    "worms": {
+      "id": "271595",
+      "says": "Rhinobatos schlegelii"
+    },
+    "itis": {
+      "id": "564451",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "271615": {
+    "name": "Centrophorus acus",
+    "kind": "shark",
+    "authority": "Garman, 1906",
+    "family": "Centrophoridae",
+    "order": "Squaliformes",
+    "worms": {
+      "id": "271615",
+      "says": "Centrophorus granulosus"
+    },
+    "itis": {
+      "id": "160642",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "271627": {
+    "name": "Etmopterus baxteri",
+    "kind": "shark",
+    "authority": "Garrick, 1957",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "worms": {
+      "id": "271627",
+      "says": "Etmopterus granulosus"
+    },
+    "itis": {
+      "id": "160674",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "271644": {
+    "name": "Etmopterus tasmaniensis",
+    "kind": "shark",
+    "authority": "Myagkov & Pavlov, 1986",
+    "family": "Etmopteridae",
+    "order": "Squaliformes",
+    "worms": {
+      "id": "271644",
+      "says": "Etmopterus granulosus"
+    },
+    "itis": {
+      "id": "621089",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "271657": {
+    "name": "Squalus acutirostris",
+    "kind": "shark",
+    "authority": "Chu, Meng & Li, 1984",
+    "family": "Squalidae",
+    "order": "Squaliformes",
+    "worms": {
+      "id": "271657",
+      "says": "Squalus mitsukurii"
+    },
+    "itis": {
+      "id": "846102",
+      "says": "species",
+      "updated": "2012-02-27"
+    }
+  },
+  "271697": {
+    "name": "Acipenser multiscutatus",
+    "kind": "chordate",
+    "authority": "Tanaka, 1908",
+    "family": "Acipenseridae",
+    "order": "Acipenseriformes",
+    "worms": {
+      "id": "271697",
+      "says": "Acipenser schrenckii"
+    },
+    "itis": {
+      "id": "624001",
+      "says": "species",
+      "updated": "2004-02-23"
+    }
+  },
+  "271730": {
+    "name": "Ariosoma nancyae",
+    "kind": "fish",
+    "authority": "Shen, 1998",
+    "family": "Congridae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "271730",
+      "says": "Ariosoma fasciatum"
+    },
+    "itis": {
+      "id": "635900",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "271803": {
+    "name": "Anarchias maldiviensis",
+    "kind": "fish",
+    "authority": "Klausewitz, 1964",
+    "family": "Muraenidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "271803",
+      "says": "Anarchias allardicei"
+    },
+    "itis": {
+      "id": "635500",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "271926": {
+    "name": "Apterichtus gymnocelus",
+    "kind": "fish",
+    "authority": "(Böhlke, 1953)",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "271926",
+      "says": "Apterichtus equatorialis"
+    },
+    "itis": {
+      "id": "636029",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "271958": {
+    "name": "Ophichthus karreri",
+    "kind": "fish",
+    "authority": "Blache, 1975",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "271958",
+      "says": "Ophichthus serpentinus"
+    },
+    "itis": {
+      "id": "636110",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "272033": {
+    "name": "Atherinomorus capricornensis",
+    "kind": "fish",
+    "authority": "(Woodland, 1961)",
+    "family": "Atherinomoridae",
+    "order": "Atheriniformes",
+    "worms": {
+      "id": "272033",
+      "says": "Atherinomorus lacunosus"
+    },
+    "itis": {
+      "id": "630676",
+      "says": "species",
+      "updated": "2004-05-27"
+    }
+  },
+  "272048": {
+    "name": "Aulopus milesii",
+    "kind": "fish",
+    "authority": "Valenciennes, 1850",
+    "family": "Aulopidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "272048",
+      "says": "Latropiscis purpurissatus"
+    },
+    "itis": {
+      "id": "644747",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "272055": {
+    "name": "Chlorophthalmus chalybeius",
+    "kind": "fish",
+    "authority": "(Goode, 1881)",
+    "family": "Chlorophthalmidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "272055",
+      "says": "Chlorophthalmus agassizi"
+    },
+    "itis": {
+      "id": "644770",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "272112": {
+    "name": "Saurida grandisquamis",
+    "kind": "fish",
+    "authority": "Günther, 1864",
+    "family": "Harpadontidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "272112",
+      "says": "Saurida undosquamis"
+    },
+    "itis": {
+      "id": "644812",
+      "says": "species",
+      "updated": "2005-05-03"
+    }
+  },
+  "272122": {
+    "name": "Synodus amaranthus",
+    "kind": "fish",
+    "authority": "Waples & Randall, 1989",
+    "family": "Synodontidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "272122",
+      "says": "Synodus dermatogenys"
+    },
+    "itis": {
+      "id": "644831",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "272128": {
+    "name": "Synodus janus",
+    "kind": "fish",
+    "authority": "Waples & Randall, 1989",
+    "family": "Synodontidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "272128",
+      "says": "Synodus falcatus"
+    },
+    "itis": {
+      "id": "644832",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "272134": {
+    "name": "Synodus marchenae",
+    "kind": "fish",
+    "authority": "Hildebrand, 1946",
+    "family": "Synodontidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "272134",
+      "says": "Synodus lacertinus"
+    },
+    "itis": {
+      "id": "644834",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "272230": {
+    "name": "Hoplostethus intermedius",
+    "kind": "fish",
+    "authority": "(Hector, 1875)",
+    "family": "Trachichthyidae",
+    "order": "Trachichthyiformes",
+    "worms": {
+      "id": "272230",
+      "says": "Hoplostethus mediterraneus"
+    },
+    "itis": {
+      "id": "622155",
+      "says": "species",
+      "updated": "2003-12-02"
+    }
+  },
+  "272246": {
+    "name": "Parataeniophorus bertelseni",
+    "kind": "fish",
+    "authority": "Shiganova, 1989",
+    "family": "Cetomimidae",
+    "order": "Beryciformes",
+    "worms": {
+      "id": "272246",
+      "says": "Ditropichthys storeri"
+    },
+    "itis": {
+      "id": "649631",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "272272": {
+    "name": "Sardinella jussieu",
+    "kind": "fish",
+    "authority": "(Lacepède, 1803)",
+    "family": "Dorosomatidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "272272",
+      "says": "doubtful"
+    }
+  },
+  "272297": {
+    "name": "Arctogadus borisovi",
+    "kind": "fish",
+    "authority": "Dryagin, 1932",
+    "family": "Gadidae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "272297",
+      "says": "Arctogadus glacialis"
+    },
+    "itis": {
+      "id": "164703",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272300": {
+    "name": "Gaidropsarus pacificus",
+    "kind": "fish",
+    "authority": "(Temminck & Schlegel, 1846)",
+    "family": "Lotidae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "272300",
+      "says": "Enchelyopus cimbrius"
+    },
+    "itis": {
+      "id": "550699",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272471": {
+    "name": "Laemonema filodorsale",
+    "kind": "fish",
+    "authority": "Okamura, 1982",
+    "family": "Moridae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "272471",
+      "says": "species"
+    },
+    "itis": {
+      "id": "550817",
+      "says": "Laemonema robustum",
+      "updated": "2005-10-04"
+    }
+  },
+  "272477": {
+    "name": "Laemonema palauense",
+    "kind": "fish",
+    "authority": "Okamura, 1982",
+    "family": "Moridae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "272477",
+      "says": "Laemonema rhodochir"
+    },
+    "itis": {
+      "id": "690514",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272547": {
+    "name": "Caulophryne pietschi",
+    "kind": "fish",
+    "authority": "Balushkin & Fedorov, 1985",
+    "family": "Caulophrynidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "272547",
+      "says": "Caulophryne pelagica"
+    },
+    "itis": {
+      "id": "690375",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272554": {
+    "name": "Chaunax tosaensis",
+    "kind": "fish",
+    "authority": "Okamura & Oryuu, 1984",
+    "family": "Chaunacidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "272554",
+      "says": "Chaunax penicillatus"
+    },
+    "itis": {
+      "id": "690386",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272587": {
+    "name": "Haplophryne triregium",
+    "kind": "fish",
+    "authority": "Whitley & Phillipps, 1939",
+    "family": "Linophrynidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "272587",
+      "says": "Haplophryne mollis"
+    },
+    "itis": {
+      "id": "690481",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272622": {
+    "name": "Oneirodes appendixus",
+    "kind": "fish",
+    "authority": "Ni & Xu, 1988",
+    "family": "Oneirodidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "272622",
+      "says": "Oneirodes sabex"
+    },
+    "itis": {
+      "id": "690616",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272644": {
+    "name": "Oneirodes whitleyi",
+    "kind": "fish",
+    "authority": "Bertelsen & Pietsch, 1983",
+    "family": "Oneirodidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "272644",
+      "says": "Oneirodes kreffti"
+    },
+    "itis": {
+      "id": "690642",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "272679": {
+    "name": "Diaphus longleyi",
+    "kind": "fish",
+    "authority": "Fowler, 1934",
+    "family": "Myctophidae",
+    "order": "Myctophiformes",
+    "worms": {
+      "id": "272679",
+      "says": "Diaphus parri"
+    },
+    "itis": {
+      "id": "623782",
+      "says": "species",
+      "updated": "2004-01-27"
+    }
+  },
+  "272858": {
+    "name": "Bajacalifornia erimoensis",
+    "kind": "fish",
+    "authority": "Amaoka & Abe, 1977",
+    "family": "Alepocephalidae",
+    "order": "Alepocephaliformes",
+    "worms": {
+      "id": "272858",
+      "says": "Bajacalifornia megalops"
+    },
+    "itis": {
+      "id": "623571",
+      "says": "species",
+      "updated": "2004-01-22"
+    }
+  },
+  "272932": {
+    "name": "Nansenia sanrikuensis",
+    "kind": "fish",
+    "authority": "Kanayama & Amaoka, 1983",
+    "family": "Microstomatidae",
+    "order": "Argentiniformes",
+    "worms": {
+      "id": "272932",
+      "says": "Nansenia candida"
+    },
+    "itis": {
+      "id": "623637",
+      "says": "species",
+      "updated": "2004-01-22"
+    }
+  },
+  "272965": {
+    "name": "Acanthurus randalli",
+    "kind": "fish",
+    "authority": "Briggs & Caldwell, 1957",
+    "family": "Acanthuridae",
+    "order": "Acanthuriformes",
+    "worms": {
+      "id": "272965",
+      "says": "species"
+    },
+    "itis": {
+      "id": "172256",
+      "says": "Acanthurus tractus",
+      "updated": "2021-02-20"
+    }
+  },
+  "273011": {
+    "name": "Apogon fuscomaculatus",
+    "kind": "fish",
+    "authority": "Allen & Morrison, 1996",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "273011",
+      "says": "Jaydia argyrogaster"
+    },
+    "itis": {
+      "id": "642095",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "273120": {
+    "name": "Blennius maoricus",
+    "kind": "fish",
+    "authority": "Kner, 1864",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "273120",
+      "says": "Parablennius tasmanianus"
+    },
+    "itis": {
+      "id": "636291",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "273168": {
+    "name": "Callionymus caeruleonotatus",
+    "kind": "fish",
+    "authority": "Gilbert, 1905",
+    "family": "Callionymidae",
+    "order": "Callionymiformes",
+    "worms": {
+      "id": "273168",
+      "says": "species"
+    },
+    "itis": {
+      "id": "171693",
+      "says": "Synchiropus marmoratus",
+      "updated": "2004-09-20"
+    }
+  },
+  "273306": {
+    "name": "Caristius japonicus",
+    "kind": "fish",
+    "authority": "Gill & Smith, 1905",
+    "family": "Caristiidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "273306",
+      "says": "Caristius macropus"
+    },
+    "itis": {
+      "id": "168823",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "273313": {
+    "name": "Schedophilus griseolineatus",
+    "kind": "fish",
+    "authority": "(Norman, 1937)",
+    "family": "Centrolophidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "273313",
+      "says": "Seriolella caerulea"
+    },
+    "itis": {
+      "id": "642971",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "273316": {
+    "name": "Schedophilus marmoratus",
+    "kind": "fish",
+    "authority": "Kner & Steindachner, 1867",
+    "family": "Centrolophidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "273316",
+      "says": "Schedophilus maculatus"
+    },
+    "itis": {
+      "id": "642975",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "273382": {
+    "name": "Pseudoscopelus microps",
+    "kind": "fish",
+    "authority": "Fowler, 1934",
+    "family": "Chiasmodontidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "273382",
+      "says": "Pseudoscopelus altipinnis"
+    },
+    "itis": {
+      "id": "630468",
+      "says": "species",
+      "updated": "2004-05-20"
+    }
+  },
+  "273385": {
+    "name": "Pseudoscopelus stellatus",
+    "kind": "fish",
+    "authority": "Beebe, 1932",
+    "family": "Chiasmodontidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "273385",
+      "says": "Pseudoscopelus scriptus"
+    },
+    "itis": {
+      "id": "630470",
+      "says": "species",
+      "updated": "2004-05-20"
+    }
+  },
+  "273413": {
+    "name": "Epigonus merleni",
+    "kind": "fish",
+    "authority": "McCosker & Long, 1997",
+    "family": "Epigonidae",
+    "order": "Pempheriformes",
+    "worms": {
+      "id": "273413",
+      "says": "Epigonus macrops"
+    },
+    "itis": {
+      "id": "642272",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "273453": {
+    "name": "Oxyurichthys amabalis",
+    "kind": "fish",
+    "authority": "Seale, 1914",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "273453",
+      "says": "Oxyurichthys auchenolepis"
+    },
+    "itis": {
+      "id": "637777",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "273464": {
+    "name": "Oxyurichthys saru",
+    "kind": "fish",
+    "authority": "Tomiyama, 1936",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "273464",
+      "says": "Oxyurichthys auchenolepis"
+    },
+    "itis": {
+      "id": "637787",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "273481": {
+    "name": "Plectorhinchus celebicus",
+    "kind": "fish",
+    "authority": "Bleeker, 1873",
+    "family": "Haemulidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "273481",
+      "says": "Plectorhinchus chrysotaenia"
+    },
+    "itis": {
+      "id": "630206",
+      "says": "species",
+      "updated": "2004-05-20"
+    }
+  },
+  "273605": {
+    "name": "Xyrichtys niger",
+    "kind": "fish",
+    "authority": "(Steindachner, 1900)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "273605",
+      "says": "Iniistius pavo"
+    },
+    "itis": {
+      "id": "614511",
+      "says": "species",
+      "updated": "2002-12-02"
+    }
+  },
+  "273630": {
+    "name": "Leiognathus spilotus",
+    "kind": "fish",
+    "authority": "Fowler, 1904",
+    "family": "Leiognathidae",
+    "order": "Gerreiformes",
+    "worms": {
+      "id": "273630",
+      "says": "Eubleekeria splendens"
+    },
+    "itis": {
+      "id": "645793",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "273652": {
+    "name": "Mugil gyrans",
+    "kind": "fish",
+    "authority": "(Jordan & Gilbert, 1884)",
+    "family": "Mugilidae",
+    "order": "Mugiliformes",
+    "worms": {
+      "id": "273652",
+      "says": "Mugil trichodon"
+    },
+    "itis": {
+      "id": "170351",
+      "says": "species",
+      "updated": "2004-05-27"
+    }
+  },
+  "273674": {
+    "name": "Upeneus xanthogrammus",
+    "kind": "fish",
+    "authority": "Gilbert, 1892",
+    "family": "Mullidae",
+    "order": "Mulliformes",
+    "worms": {
+      "id": "273674",
+      "says": "Mulloidichthys dentatus"
+    },
+    "itis": {
+      "id": "620973",
+      "says": "species",
+      "updated": "2004-09-10"
+    }
+  },
+  "273695": {
+    "name": "Polyprion yanezi",
+    "kind": "fish",
+    "authority": "de Buen, 1959",
+    "family": "Polyprionidae",
+    "order": "Pempheriformes",
+    "worms": {
+      "id": "273695",
+      "says": "Polyprion oxygeneios"
+    },
+    "itis": {
+      "id": "641918",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "273995": {
+    "name": "Pampus echinogaster",
+    "kind": "fish",
+    "authority": "(Basilewsky, 1855)",
+    "family": "Stromateidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "273995",
+      "says": "Pampus argenteus"
+    },
+    "itis": {
+      "id": "642906",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "274048": {
+    "name": "Gymnelus esipovi",
+    "kind": "fish",
+    "authority": "Chernova, 1999",
+    "family": "Zoarcidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274048",
+      "says": "Gymnelus retrodorsalis"
+    },
+    "itis": {
+      "id": "631051",
+      "says": "species",
+      "updated": "2004-06-02"
+    }
+  },
+  "274119": {
+    "name": "Lycodes sadoensis",
+    "kind": "fish",
+    "authority": "Toyoshima & Honma, 1980",
+    "family": "Zoarcidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274119",
+      "says": "Petroschmidtia teraoi"
+    },
+    "itis": {
+      "id": "631162",
+      "says": "species",
+      "updated": "2004-06-02"
+    }
+  },
+  "274262": {
+    "name": "Symphurus novemfasciatus",
+    "kind": "fish",
+    "authority": "Shen & Lin, 1984",
+    "family": "Cynoglossidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "274262",
+      "says": "species"
+    },
+    "itis": {
+      "id": "616510",
+      "says": "Symphurus orientalis",
+      "updated": "2016-07-28"
+    }
+  },
+  "274314": {
+    "name": "Synaptura cadenati",
+    "kind": "fish",
+    "authority": "Chabanaud, 1948",
+    "family": "Soleidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "274314",
+      "says": "species"
+    },
+    "itis": {
+      "id": "616527",
+      "says": "Dagetichthys lusitanica",
+      "updated": "2016-07-28"
+    }
+  },
+  "274349": {
+    "name": "Oncorhynchus rhodurus",
+    "kind": "fish",
+    "authority": "Jordan & McGregor, 1925",
+    "family": "Salmonidae",
+    "order": "Salmoniformes",
+    "worms": {
+      "id": "274349",
+      "says": "species"
+    },
+    "itis": {
+      "id": "623486",
+      "says": "Oncorhynchus masou",
+      "updated": "2013-08-14"
+    }
+  },
+  "274395": {
+    "name": "Myoxocephalus verrucosus",
+    "kind": "fish",
+    "authority": "(Bean, 1881)",
+    "family": "Cottidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274395",
+      "says": "Myoxocephalus scorpius"
+    },
+    "itis": {
+      "id": "167322",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "274396": {
+    "name": "Myoxocephalus yesoensis",
+    "kind": "fish",
+    "authority": "Snyder, 1911",
+    "family": "Cottidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274396",
+      "says": "species"
+    },
+    "itis": {
+      "id": "644166",
+      "says": "Myoxocephalus brandtii",
+      "updated": "2005-12-01"
+    }
+  },
+  "274667": {
+    "name": "Cottunculus konstantinovi",
+    "kind": "fish",
+    "authority": "Myagkov, 1991",
+    "family": "Psychrolutidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274667",
+      "says": "species"
+    },
+    "itis": {
+      "id": "643926",
+      "says": "Cottunculus microps",
+      "updated": "2005-12-01"
+    }
+  },
+  "274687": {
+    "name": "Pontinus hexanema",
+    "kind": "fish",
+    "authority": "(Günther, 1880)",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274687",
+      "says": "Pontinus rhodochrous"
+    },
+    "itis": {
+      "id": "644366",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "274705": {
+    "name": "Scorpaena cookii",
+    "kind": "fish",
+    "authority": "Günther, 1874",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274705",
+      "says": "Scorpaena cardinalis"
+    },
+    "itis": {
+      "id": "644506",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "274710": {
+    "name": "Scorpaena gibbifrons",
+    "kind": "fish",
+    "authority": "Fowler, 1938",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274710",
+      "says": "Neomerinthe erostris"
+    },
+    "itis": {
+      "id": "644508",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "274712": {
+    "name": "Scorpaena grandisquamis",
+    "kind": "fish",
+    "authority": "Ogilby, 1910",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274712",
+      "says": "Parascorpaena mossambica"
+    },
+    "itis": {
+      "id": "644509",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "274762": {
+    "name": "Helicolenus alporti",
+    "kind": "fish",
+    "authority": "(Castelnau, 1873)",
+    "family": "Sebastidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274762",
+      "says": "Helicolenus percoides"
+    },
+    "itis": {
+      "id": "644000",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "274794": {
+    "name": "Sebastes flammeus",
+    "kind": "fish",
+    "authority": "(Jordan & Starks, 1904)",
+    "family": "Sebastidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "274794",
+      "says": "species"
+    },
+    "itis": {
+      "id": "644577",
+      "says": "Sebastes iracundus",
+      "updated": "2005-12-01"
+    }
+  },
+  "275161": {
+    "name": "Malacosteus indicus",
+    "kind": "fish",
+    "authority": "Günther, 1878",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "275161",
+      "says": "Malacosteus niger"
+    },
+    "itis": {
+      "id": "622537",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "275183": {
+    "name": "Hippocampus alatus",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275183",
+      "says": "Hippocampus spinosissimus"
+    },
+    "itis": {
+      "id": "645002",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275188": {
+    "name": "Hippocampus biocellatus",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275188",
+      "says": "Hippocampus planifrons"
+    },
+    "itis": {
+      "id": "645007",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275195": {
+    "name": "Hippocampus grandiceps",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275195",
+      "says": "Hippocampus angustus"
+    },
+    "itis": {
+      "id": "645017",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275196": {
+    "name": "Hippocampus hendriki",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275196",
+      "says": "Hippocampus angustus"
+    },
+    "itis": {
+      "id": "645019",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275203": {
+    "name": "Hippocampus montebelloensis",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275203",
+      "says": "Hippocampus zebra"
+    },
+    "itis": {
+      "id": "645026",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275204": {
+    "name": "Hippocampus multispinus",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275204",
+      "says": "Hippocampus angustus"
+    },
+    "itis": {
+      "id": "645027",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275206": {
+    "name": "Hippocampus procerus",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275206",
+      "says": "Hippocampus whitei"
+    },
+    "itis": {
+      "id": "645028",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275207": {
+    "name": "Hippocampus queenslandicus",
+    "kind": "fish",
+    "authority": "Horne, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275207",
+      "says": "Hippocampus spinosissimus"
+    },
+    "itis": {
+      "id": "645029",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275208": {
+    "name": "Hippocampus semispinosus",
+    "kind": "fish",
+    "authority": "Kuiter, 2001",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275208",
+      "says": "Hippocampus spinosissimus"
+    },
+    "itis": {
+      "id": "645030",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "275226": {
+    "name": "Syngnathus leptorhynchus",
+    "kind": "fish",
+    "authority": "Girard, 1854",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "275226",
+      "says": "Syngnathus californiensis"
+    },
+    "itis": {
+      "id": "166462",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "275269": {
+    "name": "Lagocephalus wheeleri",
+    "kind": "fish",
+    "authority": "Abe, Tabeta & Kitahama, 1984",
+    "family": "Tetraodontidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "275269",
+      "says": "species"
+    },
+    "itis": {
+      "id": "646301",
+      "says": "Lagocephalus spadiceus",
+      "updated": "2017-08-28"
+    }
+  },
+  "275298": {
+    "name": "Zenion japonicum",
+    "kind": "fish",
+    "authority": "Kamohara, 1934",
+    "family": "Zeniontidae",
+    "order": "Zeiformes",
+    "worms": {
+      "id": "275298",
+      "says": "Zenion hololepis"
+    },
+    "itis": {
+      "id": "625297",
+      "says": "species",
+      "updated": "2004-04-29"
+    }
+  },
+  "275395": {
+    "name": "Narcine maculata",
+    "kind": "ray",
+    "authority": "Duméril, 1852",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "worms": {
+      "id": "275395",
+      "says": "Narcine timlei"
+    },
+    "itis": {
+      "id": "564321",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "275452": {
+    "name": "Bascanichthys congoensis",
+    "kind": "fish",
+    "authority": "Blache & Cadenat, 1971",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "275452",
+      "says": "Bascanichthys paulensis"
+    },
+    "itis": {
+      "id": "636037",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "275575": {
+    "name": "Arius jella",
+    "kind": "fish",
+    "authority": "Day, 1877",
+    "family": "Ariidae",
+    "order": "Siluriformes",
+    "worms": {
+      "id": "275575",
+      "says": "species"
+    },
+    "itis": {
+      "id": "682349",
+      "says": "Arius gagora",
+      "updated": "2005-07-11"
+    }
+  },
+  "275643": {
+    "name": "Porogadus subarmatus",
+    "kind": "fish",
+    "authority": "Vaillant, 1888",
+    "family": "Ophidiidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "275643",
+      "says": "Porogadus catena"
+    },
+    "itis": {
+      "id": "164869",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "275761": {
+    "name": "Halichoeres dimidiatus",
+    "kind": "fish",
+    "authority": "(Agassiz, 1831)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "275761",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613698",
+      "says": "Halichoeres cyanocephalus",
+      "updated": "2002-12-02"
+    }
+  },
+  "275787": {
+    "name": "Halichoeres penrosei",
+    "kind": "fish",
+    "authority": "Starks, 1913",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "275787",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613732",
+      "says": "Halichoeres maculipinna",
+      "updated": "2002-12-02"
+    }
+  },
+  "275794": {
+    "name": "Halichoeres raisneri",
+    "kind": "fish",
+    "authority": "Baldwin & McCosker, 2001",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "275794",
+      "says": "Halichoeres inornatus"
+    },
+    "itis": {
+      "id": "647795",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "276254": {
+    "name": "Cantherhines tiki",
+    "kind": "fish",
+    "authority": "Randall, 1964",
+    "family": "Monacanthidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "276254",
+      "says": "species"
+    },
+    "itis": {
+      "id": "646196",
+      "says": "Cantherhines rapanui",
+      "updated": "2017-08-28"
+    }
+  },
+  "276259": {
+    "name": "Neomerinthe bathyperimensis",
+    "kind": "fish",
+    "authority": "Zajonz & Klausewitz, 2002",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "276259",
+      "says": "Neomerinthe erostris"
+    },
+    "itis": {
+      "id": "644177",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "276266": {
+    "name": "Neomerinthe rotunda",
+    "kind": "fish",
+    "authority": "Chen, 1981",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "276266",
+      "says": "Neomerinthe erostris"
+    },
+    "itis": {
+      "id": "644183",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "276268": {
+    "name": "Pterois kodipungi",
+    "kind": "fish",
+    "authority": "Bleeker, 1852",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "276268",
+      "says": "Pterois russelii"
+    },
+    "itis": {
+      "id": "644442",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "276300": {
+    "name": "Ariomma dollfusi",
+    "kind": "fish",
+    "authority": "(Chabanaud, 1930)",
+    "family": "Ariommatidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "276300",
+      "says": "Ariomma indica"
+    },
+    "itis": {
+      "id": "642629",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "276301": {
+    "name": "Ariomma evermanni",
+    "kind": "fish",
+    "authority": "Jordan & Snyder, 1907",
+    "family": "Ariommatidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "276301",
+      "says": "Ariomma brevimanus"
+    },
+    "itis": {
+      "id": "172541",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "276467": {
+    "name": "Opistognathus mexicanus",
+    "kind": "fish",
+    "authority": "Allen & Robertson, 1991",
+    "family": "Opistognathidae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "276467",
+      "says": "species"
+    },
+    "itis": {
+      "id": "645842",
+      "says": "Opistognathus punctatus",
+      "updated": "2026-02-24"
+    }
+  },
+  "276494": {
+    "name": "Gobionellus atripinnis",
+    "kind": "fish",
+    "authority": "Gilbert & Randall, 1979",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "276494",
+      "says": "Ctenogobius claytonii"
+    },
+    "itis": {
+      "id": "171779",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "276495": {
+    "name": "Gobionellus comma",
+    "kind": "fish",
+    "authority": "Gilbert & Randall, 1979",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "276495",
+      "says": "Ctenogobius saepepallens"
+    },
+    "itis": {
+      "id": "171783",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "276517": {
+    "name": "Tautogolabrus brandaonis",
+    "kind": "fish",
+    "authority": "(Steindachner, 1867)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "276517",
+      "says": "Tautogolabrus adspersus"
+    },
+    "itis": {
+      "id": "614362",
+      "says": "species",
+      "updated": "2002-12-02"
+    }
+  },
+  "276522": {
+    "name": "Lutjanus ambiguus",
+    "kind": "fish",
+    "authority": "(Poey, 1860)",
+    "family": "Lutjanidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "276522",
+      "says": "species"
+    },
+    "itis": {
+      "id": "550921",
+      "says": "Lutjanus synagris",
+      "updated": "2023-10-27"
+    }
+  },
+  "276682": {
+    "name": "Stegastes robertsoni",
+    "kind": "fish",
+    "authority": "Randall, 2001",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "276682",
+      "says": "Stegastes lividus"
+    },
+    "itis": {
+      "id": "615558",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "276685": {
+    "name": "Stegastes sanctipauli",
+    "kind": "fish",
+    "authority": "Lubbock & Edwards, 1981",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "276685",
+      "says": "Stegastes rocasensis"
+    },
+    "itis": {
+      "id": "615559",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "276686": {
+    "name": "Stegastes trindadensis",
+    "kind": "fish",
+    "authority": "Gasparini, Moura & Sazima, 1999",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "276686",
+      "says": "Stegastes fuscus"
+    },
+    "itis": {
+      "id": "615561",
+      "says": "species",
+      "updated": "2002-12-02"
+    }
+  },
+  "276691": {
+    "name": "Ateleopus purpureus",
+    "kind": "fish",
+    "authority": "Tanaka, 1915",
+    "family": "Ateleopodidae",
+    "order": "Ateleopodiformes",
+    "worms": {
+      "id": "276691",
+      "says": "Ateleopus japonicus"
+    },
+    "itis": {
+      "id": "622682",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "276692": {
+    "name": "Ateleopus tanabensis",
+    "kind": "fish",
+    "authority": "Tanaka, 1918",
+    "family": "Ateleopodidae",
+    "order": "Ateleopodiformes",
+    "worms": {
+      "id": "276692",
+      "says": "Ateleopus japonicus"
+    },
+    "itis": {
+      "id": "622683",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "276942": {
+    "name": "Satyrichthys lingi",
+    "kind": "fish",
+    "authority": "(Whitley, 1933)",
+    "family": "Triglidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "276942",
+      "says": "Satyrichthys welchi"
+    },
+    "itis": {
+      "id": "644493",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "277010": {
+    "name": "Parapercis quadrispinosa",
+    "kind": "fish",
+    "authority": "(Weber, 1913)",
+    "family": "Pinguipedidae",
+    "order": "Uranoscopiformes",
+    "worms": {
+      "id": "277010",
+      "says": "Parapercis clathrata"
+    },
+    "itis": {
+      "id": "170985",
+      "says": "species",
+      "updated": "2004-05-27"
+    }
+  },
+  "277091": {
+    "name": "Pseudorhombus russellii",
+    "kind": "fish",
+    "authority": "(Gray, 1834)",
+    "family": "Paralichthyidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "277091",
+      "says": "species"
+    },
+    "itis": {
+      "id": "616465",
+      "says": "Pseudorhombus arsius",
+      "updated": "2016-07-28"
+    }
+  },
+  "277134": {
+    "name": "Pomacentrus armillatus",
+    "kind": "fish",
+    "authority": "Allen, 1993",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "277134",
+      "says": "Pomacentrus opisthostigma"
+    },
+    "itis": {
+      "id": "615354",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "277212": {
+    "name": "Thamnaconus striatus",
+    "kind": "fish",
+    "authority": "(Kotthaus, 1979)",
+    "family": "Monacanthidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "277212",
+      "says": "species"
+    },
+    "itis": {
+      "id": "646256",
+      "says": "Thamnaconus melanoproctes",
+      "updated": "2017-08-28"
+    }
+  },
+  "277274": {
+    "name": "Choerodon melanostigma",
+    "kind": "fish",
+    "authority": "Fowler & Bean, 1928",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "277274",
+      "says": "Choerodon zamboangae"
+    },
+    "itis": {
+      "id": "613466",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "277324": {
+    "name": "Enneapterygius nasimae",
+    "kind": "fish",
+    "authority": "Hoda, 1983",
+    "family": "Tripterygiidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "277324",
+      "says": "Enneapterygius ventermaculus"
+    },
+    "itis": {
+      "id": "638464",
+      "says": "species",
+      "updated": "2004-09-08"
+    }
+  },
+  "277339": {
+    "name": "Enneapterygius similis",
+    "kind": "fish",
+    "authority": "Fricke, 1997",
+    "family": "Tripterygiidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "277339",
+      "says": "Enneapterygius hemimelas"
+    },
+    "itis": {
+      "id": "638479",
+      "says": "species",
+      "updated": "2004-09-08"
+    }
+  },
+  "277365": {
+    "name": "Mugilogobius tagala",
+    "kind": "fish",
+    "authority": "(Herre, 1927)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "277365",
+      "says": "species"
+    },
+    "itis": {
+      "id": "553337",
+      "says": "Mugilogobius cavifrons",
+      "updated": "2004-08-31"
+    }
+  },
+  "277433": {
+    "name": "Sicyopterus lacrymosus",
+    "kind": "fish",
+    "authority": "Herre, 1927",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "277433",
+      "says": "Sicyopterus longifilis"
+    },
+    "itis": {
+      "id": "638024",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "277444": {
+    "name": "Pseudanthias carlsoni",
+    "kind": "fish",
+    "authority": "Randall & Pyle, 2001",
+    "family": "Anthiadidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "277444",
+      "says": "Pseudanthias engelhardi"
+    },
+    "itis": {
+      "id": "643345",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "277515": {
+    "name": "Fowleria polystigma",
+    "kind": "fish",
+    "authority": "(Bleeker, 1854)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "277515",
+      "says": "Fowleria variegata"
+    },
+    "itis": {
+      "id": "642205",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "277582": {
+    "name": "Zebrias fasciatus",
+    "kind": "fish",
+    "authority": "(Basilewsky, 1855)",
+    "family": "Soleidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "277582",
+      "says": "species"
+    },
+    "itis": {
+      "id": "616581",
+      "says": "Zebrias zebrinus",
+      "updated": "2016-07-28"
+    }
+  },
+  "277633": {
+    "name": "Bathygobius padangensis",
+    "kind": "fish",
+    "authority": "(Bleeker, 1851)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "277633",
+      "says": "Bathygobius coalitus"
+    },
+    "itis": {
+      "id": "637018",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "277693": {
+    "name": "Siphamia argentea",
+    "kind": "fish",
+    "authority": "Lachner, 1953",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "277693",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642232",
+      "says": "Siphamia guttulatus",
+      "updated": "2004-09-16"
+    }
+  },
+  "277708": {
+    "name": "Siphamia tubifer",
+    "kind": "fish",
+    "authority": "Weber, 1909",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "277708",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642247",
+      "says": "Siphamia guttulatus",
+      "updated": "2004-09-16"
+    }
+  },
+  "277712": {
+    "name": "Siphamia zaribae",
+    "kind": "fish",
+    "authority": "Whitley, 1959",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "277712",
+      "says": "Siphamia majimai"
+    },
+    "itis": {
+      "id": "642250",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "277782": {
+    "name": "Gobiopsis aporia",
+    "kind": "fish",
+    "authority": "Lachner & McKinney, 1978",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "277782",
+      "says": "Gobiopsis liolepis"
+    },
+    "itis": {
+      "id": "637425",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "277946": {
+    "name": "Eurypleuron cinereum",
+    "kind": "fish",
+    "authority": "(Smith, 1955)",
+    "family": "Carapidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "277946",
+      "says": "species"
+    },
+    "itis": {
+      "id": "165112",
+      "says": "Eurypleuron owasianum",
+      "updated": "2005-10-04"
+    }
+  },
+  "278001": {
+    "name": "Oxycheilinus rhodochrous",
+    "kind": "fish",
+    "authority": "(Günther, 1867)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "278001",
+      "says": "Oxycheilinus orientalis"
+    },
+    "itis": {
+      "id": "614079",
+      "says": "species",
+      "updated": "2002-12-02"
+    }
+  },
+  "278011": {
+    "name": "Omobranchus angelus",
+    "kind": "fish",
+    "authority": "(Whitley, 1959)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "278011",
+      "says": "Omobranchus rotundiceps"
+    },
+    "itis": {
+      "id": "636440",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "278019": {
+    "name": "Omobranchus meniscus",
+    "kind": "fish",
+    "authority": "Springer & Gomon, 1975",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "278019",
+      "says": "Omobranchus smithi"
+    },
+    "itis": {
+      "id": "636451",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "278038": {
+    "name": "Istigobius perspicillatus",
+    "kind": "fish",
+    "authority": "(Herre, 1945)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "278038",
+      "says": "Istigobius diadema"
+    },
+    "itis": {
+      "id": "637531",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "278041": {
+    "name": "Dinematichthys megasoma",
+    "kind": "fish",
+    "authority": "Machida, 1994",
+    "family": "Dinematichthyidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "278041",
+      "says": "Alionematichthys riukiuensis"
+    },
+    "itis": {
+      "id": "690439",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "278043": {
+    "name": "Dinematichthys randalli",
+    "kind": "fish",
+    "authority": "Machida, 1994",
+    "family": "Dinematichthyidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "278043",
+      "says": "Dinematichthys iluocoeteoides"
+    },
+    "itis": {
+      "id": "690440",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "278189": {
+    "name": "Pseudochromis melanotus",
+    "kind": "fish",
+    "authority": "Lubbock, 1975",
+    "family": "Pseudochromidae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "278189",
+      "says": "Pseudochromis punctatus"
+    },
+    "itis": {
+      "id": "645990",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "278249": {
+    "name": "Kuhlia rubens",
+    "kind": "fish",
+    "authority": "(Spinola, 1807)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "278249",
+      "says": "Apogon imberbis"
+    },
+    "itis": {
+      "id": "645763",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "278346": {
+    "name": "Cryptocentrus singapurensis",
+    "kind": "fish",
+    "authority": "(Herre, 1936)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "278346",
+      "says": "Cryptocentrus leptocephalus"
+    },
+    "itis": {
+      "id": "637198",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "278388": {
+    "name": "Glyptophidium effulgens",
+    "kind": "fish",
+    "authority": "Nielsen & Machida, 1988",
+    "family": "Ophidiidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "278388",
+      "says": "Glyptophidium argenteum"
+    },
+    "itis": {
+      "id": "690473",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "278584": {
+    "name": "Eviota corneliae",
+    "kind": "fish",
+    "authority": "Fricke, 1998",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "278584",
+      "says": "Trimmatom eviotops"
+    },
+    "itis": {
+      "id": "637298",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "278693": {
+    "name": "Plotosus brevibarbus",
+    "kind": "fish",
+    "authority": "Bessednov, 1967",
+    "family": "Plotosidae",
+    "order": "Siluriformes",
+    "worms": {
+      "id": "278693",
+      "says": "Plotosus lineatus"
+    },
+    "itis": {
+      "id": "681821",
+      "says": "species",
+      "updated": "2005-07-11"
+    }
+  },
+  "278894": {
+    "name": "Cheilodipterus octovittatus",
+    "kind": "fish",
+    "authority": "Cuvier, 1828",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "278894",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642191",
+      "says": "Cheilodipterus macrodon",
+      "updated": "2004-09-16"
+    }
+  },
+  "278904": {
+    "name": "Redigobius leptochilus",
+    "kind": "fish",
+    "authority": "(Bleeker, 1875)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "278904",
+      "says": "Redigobius tambujon"
+    },
+    "itis": {
+      "id": "637945",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "278906": {
+    "name": "Redigobius roemeri",
+    "kind": "fish",
+    "authority": "(Weber, 1911)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "278906",
+      "says": "Redigobius tambujon"
+    },
+    "itis": {
+      "id": "553411",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "278907": {
+    "name": "Redigobius sapangus",
+    "kind": "fish",
+    "authority": "(Herre, 1927)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "278907",
+      "says": "Redigobius tambujon"
+    },
+    "itis": {
+      "id": "637949",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "278919": {
+    "name": "Paramonacanthus cryptodon",
+    "kind": "fish",
+    "authority": "(Bleeker, 1855)",
+    "family": "Monacanthidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "278919",
+      "says": "species"
+    },
+    "itis": {
+      "id": "646220",
+      "says": "Paramonacanthus oblongus",
+      "updated": "2017-08-28"
+    }
+  },
+  "278920": {
+    "name": "Paramonacanthus curtorhynchos",
+    "kind": "fish",
+    "authority": "(Bleeker, 1855)",
+    "family": "Monacanthidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "278920",
+      "says": "species"
+    },
+    "itis": {
+      "id": "1054599",
+      "says": "Paramonacanthus oblongus",
+      "updated": "2017-08-28"
+    }
+  },
+  "278925": {
+    "name": "Paramonacanthus nipponensis",
+    "kind": "fish",
+    "authority": "(Kamohara, 1939)",
+    "family": "Monacanthidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "278925",
+      "says": "species"
+    },
+    "itis": {
+      "id": "646227",
+      "says": "Paramonacanthus pusillus",
+      "updated": "2017-08-28"
+    }
+  },
+  "278971": {
+    "name": "Amblyeleotris katherine",
+    "kind": "fish",
+    "authority": "Randall, 2004",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "278971",
+      "says": "Amblyeleotris fasciata"
+    },
+    "itis": {
+      "id": "636927",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "279019": {
+    "name": "Plectranthias pallidus",
+    "kind": "fish",
+    "authority": "Randall & Hoese, 1995",
+    "family": "Anthiadidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "279019",
+      "says": "Plectranthias retrofasciatus"
+    },
+    "itis": {
+      "id": "643332",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "279130": {
+    "name": "Trypauchen raha",
+    "kind": "fish",
+    "authority": "Popta, 1922",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "279130",
+      "says": "Paratrypauchen microcephalus"
+    },
+    "itis": {
+      "id": "638190",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "279213": {
+    "name": "Kelloggella centralis",
+    "kind": "fish",
+    "authority": "Hoese, 1975",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "279213",
+      "says": "Kelloggella quindecimfasciata"
+    },
+    "itis": {
+      "id": "637535",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "279404": {
+    "name": "Artedidraco glareobarbatus",
+    "kind": "fish",
+    "authority": "Eastman & Eakin, 1999",
+    "family": "Harpagiferidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "279404",
+      "says": "Artedidraco shackletoni"
+    },
+    "itis": {
+      "id": "642632",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "279658": {
+    "name": "Aplodactylus guttatus",
+    "kind": "fish",
+    "authority": "Guichenot, 1848",
+    "family": "Aplodactylidae",
+    "order": "Centrarchiformes",
+    "worms": {
+      "id": "279658",
+      "says": "Aplodactylus punctatus"
+    },
+    "itis": {
+      "id": "645559",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "279672": {
+    "name": "Aptychotrema bougainvillii",
+    "kind": "ray",
+    "authority": "(Müller & Henle, 1841)",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "worms": {
+      "id": "279672",
+      "says": "Aptychotrema rostrata"
+    },
+    "itis": {
+      "id": "564446",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "279683": {
+    "name": "Arcos macrophthalmus",
+    "kind": "fish",
+    "authority": "(Günther, 1861)",
+    "family": "Gobiesocidae",
+    "order": "Gobiesociformes",
+    "worms": {
+      "id": "279683",
+      "says": "Arcos nudus"
+    },
+    "itis": {
+      "id": "164470",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "279933": {
+    "name": "Bollmannia longipinnis",
+    "kind": "fish",
+    "authority": "Ginsburg, 1939",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "279933",
+      "says": "Bollmannia ocellata"
+    },
+    "itis": {
+      "id": "637046",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "279937": {
+    "name": "Bollmannia pawneea",
+    "kind": "fish",
+    "authority": "Ginsburg, 1939",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "279937",
+      "says": "Bollmannia ocellata"
+    },
+    "itis": {
+      "id": "637050",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "279961": {
+    "name": "Brachirus dicholepis",
+    "kind": "fish",
+    "authority": "(Peters, 1877)",
+    "family": "Soleidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "279961",
+      "says": "Brachirus aspilos"
+    },
+    "itis": {
+      "id": "616609",
+      "says": "species",
+      "updated": "2016-07-28"
+    }
+  },
+  "279964": {
+    "name": "Brachirus heterolepis",
+    "kind": "fish",
+    "authority": "(Bleeker, 1856)",
+    "family": "Soleidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "279964",
+      "says": "Brachirus aspilos"
+    },
+    "itis": {
+      "id": "616610",
+      "says": "species",
+      "updated": "2016-07-28"
+    }
+  },
+  "279971": {
+    "name": "Brachirus sorsogonensis",
+    "kind": "fish",
+    "authority": "(Evermann & Seale, 1907)",
+    "family": "Soleidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "279971",
+      "says": "Brachirus aspilos"
+    },
+    "itis": {
+      "id": "616569",
+      "says": "species",
+      "updated": "2016-07-28"
+    }
+  },
+  "280009": {
+    "name": "Bunaka pinguis",
+    "kind": "fish",
+    "authority": "Herre, 1927",
+    "family": "Eleotridae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "280009",
+      "says": "Bunaka gyrinoides"
+    },
+    "itis": {
+      "id": "637074",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "280093": {
+    "name": "Cetomimoides parri",
+    "kind": "fish",
+    "authority": "Koefoed, 1955",
+    "family": "Cetomimidae",
+    "order": "Beryciformes",
+    "worms": {
+      "id": "280093",
+      "says": "Cetostoma regani"
+    },
+    "itis": {
+      "id": "649626",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "280363": {
+    "name": "Collybus drachme",
+    "kind": "fish",
+    "authority": "Snyder, 1904",
+    "family": "Bramidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "280363",
+      "says": "Brama orcini"
+    },
+    "itis": {
+      "id": "170295",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "280573": {
+    "name": "Doederleinia gracilispinis",
+    "kind": "fish",
+    "authority": "(Fowler, 1943)",
+    "family": "Acropomatidae",
+    "order": "Pempheriformes",
+    "worms": {
+      "id": "280573",
+      "says": "Doederleinia berycoides"
+    },
+    "itis": {
+      "id": "641863",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "280627": {
+    "name": "Elapsopis cyclorhinus",
+    "kind": "fish",
+    "authority": "(Fraser-Brunner, 1934)",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "280627",
+      "says": "Leiuranus versicolor"
+    },
+    "itis": {
+      "id": "636067",
+      "says": "species",
+      "updated": "2005-05-03"
+    }
+  },
+  "280722": {
+    "name": "Ethadophis epinepheli",
+    "kind": "fish",
+    "authority": "(Blache & Bauchot, 1972)",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "280722",
+      "says": "Phaenomonas longissima"
+    },
+    "itis": {
+      "id": "635660",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "280723": {
+    "name": "Ethadophis foresti",
+    "kind": "fish",
+    "authority": "(Cadenat & Roux, 1964)",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "280723",
+      "says": "Phaenomonas longissima"
+    },
+    "itis": {
+      "id": "635661",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "280742": {
+    "name": "Eugerres periche",
+    "kind": "fish",
+    "authority": "(Evermann & Radcliffe, 1917)",
+    "family": "Gerreidae",
+    "order": "Gerreiformes",
+    "worms": {
+      "id": "280742",
+      "says": "Eugerres brevimanus"
+    },
+    "itis": {
+      "id": "645685",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "280767": {
+    "name": "Evynnis japonica",
+    "kind": "fish",
+    "authority": "Tanaka, 1931",
+    "family": "Sparidae",
+    "order": "Spariformes",
+    "worms": {
+      "id": "280767",
+      "says": "Evynnis tumifrons"
+    },
+    "itis": {
+      "id": "647945",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "280992": {
+    "name": "Hapalogenys mucronatus",
+    "kind": "fish",
+    "authority": "(Eydoux & Souleyet, 1850)",
+    "family": "Lobotidae",
+    "order": "Lobotiformes",
+    "worms": {
+      "id": "280992",
+      "says": "Hapalogenys analis"
+    },
+    "itis": {
+      "id": "630251",
+      "says": "species",
+      "updated": "2004-05-20"
+    }
+  },
+  "281029": {
+    "name": "Heminodus japonicus",
+    "kind": "fish",
+    "authority": "Kamohara, 1952",
+    "family": "Triglidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "281029",
+      "says": "Heminodus philippinus"
+    },
+    "itis": {
+      "id": "644007",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "281401": {
+    "name": "Lotella fuliginosa",
+    "kind": "fish",
+    "authority": "Günther, 1862",
+    "family": "Moridae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "281401",
+      "says": "Lotella rhacina"
+    },
+    "itis": {
+      "id": "623132",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "281404": {
+    "name": "Lotella schuettei",
+    "kind": "fish",
+    "authority": "Steindachner, 1866",
+    "family": "Moridae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "281404",
+      "says": "Lotella phycis"
+    },
+    "itis": {
+      "id": "623133",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "281430": {
+    "name": "Luciogobius martellii",
+    "kind": "fish",
+    "authority": "Di Caporiacco, 1948",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "281430",
+      "says": "Luciogobius guttatus"
+    },
+    "itis": {
+      "id": "637599",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "281440": {
+    "name": "Lupinoblennius dispar",
+    "kind": "fish",
+    "authority": "Herre, 1942",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "281440",
+      "says": "Lupinoblennius vinctus"
+    },
+    "itis": {
+      "id": "171255",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "281646": {
+    "name": "Neenchelys retropinna",
+    "kind": "fish",
+    "authority": "Smith & Böhlke, 1983",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "281646",
+      "says": "Neenchelys cheni"
+    },
+    "itis": {
+      "id": "635648",
+      "says": "species",
+      "updated": "2005-05-03"
+    }
+  },
+  "281784": {
+    "name": "Notograptus kauffmani",
+    "kind": "fish",
+    "authority": "Tyler & Smith, 1970",
+    "family": "Plesiopidae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "281784",
+      "says": "Notograptus guttatus"
+    },
+    "itis": {
+      "id": "645821",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "281785": {
+    "name": "Notograptus livingstonei",
+    "kind": "fish",
+    "authority": "Whitley, 1931",
+    "family": "Plesiopidae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "281785",
+      "says": "Notograptus guttatus"
+    },
+    "itis": {
+      "id": "645822",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "281897": {
+    "name": "Ophieleotris aporos",
+    "kind": "fish",
+    "authority": "(Bleeker, 1854)",
+    "family": "Eleotridae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "281897",
+      "says": "Giuris margaritaceus"
+    },
+    "itis": {
+      "id": "553318",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "281901": {
+    "name": "Ophioscion costaricensis",
+    "kind": "fish",
+    "authority": "Caldwell, 1958",
+    "family": "Sciaenidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "281901",
+      "says": "species"
+    },
+    "itis": {
+      "id": "169340",
+      "says": "Stellifer microps",
+      "updated": "2004-09-24"
+    }
+  },
+  "282009": {
+    "name": "Paracanthostracion lindsayi",
+    "kind": "fish",
+    "authority": "(Phillipps, 1932)",
+    "family": "Ostraciidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "282009",
+      "says": "species"
+    },
+    "itis": {
+      "id": "646336",
+      "says": "Lactoria diaphana",
+      "updated": "2017-08-28"
+    }
+  },
+  "282269": {
+    "name": "Planctanthias longifilis",
+    "kind": "fish",
+    "authority": "Trunov, 1976",
+    "family": "Symphysanodontidae",
+    "order": "Pempheriformes",
+    "worms": {
+      "id": "282269",
+      "says": "Symphysanodon berryi"
+    },
+    "itis": {
+      "id": "643324",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "282349": {
+    "name": "Prionurus punctatus",
+    "kind": "fish",
+    "authority": "Gill, 1862",
+    "family": "Acanthuridae",
+    "order": "Acanthuriformes",
+    "worms": {
+      "id": "282349",
+      "says": "species"
+    },
+    "itis": {
+      "id": "172327",
+      "says": "Prionurus laticlavius",
+      "updated": "2021-02-20"
+    }
+  },
+  "282357": {
+    "name": "Procetichthys kreffti",
+    "kind": "fish",
+    "authority": "Paxton, 1989",
+    "family": "Cetomimidae",
+    "order": "Beryciformes",
+    "worms": {
+      "id": "282357",
+      "says": "Mirapinna esau"
+    },
+    "itis": {
+      "id": "649651",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "282459": {
+    "name": "Pseudonus platycephalus",
+    "kind": "fish",
+    "authority": "(Smith & Radcliffe, 1913)",
+    "family": "Bythitidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "282459",
+      "says": "Pseudonus squamiceps"
+    },
+    "itis": {
+      "id": "165163",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "282572": {
+    "name": "Rhabdoblennius ellipes",
+    "kind": "fish",
+    "authority": "(Jordan & Starks, 1906)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "282572",
+      "says": "Rhabdoblennius nitidus"
+    },
+    "itis": {
+      "id": "636523",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "282695": {
+    "name": "Sciades emphysetus",
+    "kind": "fish",
+    "authority": "(Müller & Troschel, 1849)",
+    "family": "Ariidae",
+    "order": "Siluriformes",
+    "worms": {
+      "id": "282695",
+      "says": "Sciades parkeri"
+    },
+    "itis": {
+      "id": "680780",
+      "says": "species",
+      "updated": "2005-07-11"
+    }
+  },
+  "282698": {
+    "name": "Sciades hymenorrhinos",
+    "kind": "fish",
+    "authority": "(Bleeker, 1862)",
+    "family": "Ariidae",
+    "order": "Siluriformes",
+    "worms": {
+      "id": "282698",
+      "says": "Sciades herzbergii"
+    },
+    "itis": {
+      "id": "680782",
+      "says": "species",
+      "updated": "2005-07-11"
+    }
+  },
+  "282713": {
+    "name": "Scolecenchelys erythraeensis",
+    "kind": "fish",
+    "authority": "(Bauchot & Maugé, 1980)",
+    "family": "Ophichthidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "282713",
+      "says": "Scolecenchelys iredalei"
+    },
+    "itis": {
+      "id": "636016",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "282743": {
+    "name": "Sectator azureus",
+    "kind": "fish",
+    "authority": "Jordan & Evermann, 1903",
+    "family": "Kyphosidae",
+    "order": "Centrarchiformes",
+    "worms": {
+      "id": "282743",
+      "says": "Kyphosus ocyurus"
+    },
+    "itis": {
+      "id": "169526",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "282784": {
+    "name": "Sicyopus jonklaasi",
+    "kind": "fish",
+    "authority": "(Axelrod, 1972)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "282784",
+      "says": "Sicyopterus lagocephalus"
+    },
+    "itis": {
+      "id": "638039",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "282794": {
+    "name": "Similiparma hermani",
+    "kind": "fish",
+    "authority": "(Steindachner, 1887)",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "282794",
+      "says": "species"
+    },
+    "itis": {
+      "id": "647831",
+      "says": "Chrysiptera unimaculata",
+      "updated": "2004-09-27"
+    }
+  },
+  "282902": {
+    "name": "Stlegicottus xenogrammus",
+    "kind": "fish",
+    "authority": "Bolin, 1936",
+    "family": "Cottidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "282902",
+      "says": "Rastrinus scutiger"
+    },
+    "itis": {
+      "id": "167363",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "282952": {
+    "name": "Thalassenchelys coheni",
+    "kind": "fish",
+    "authority": "Castle & Raju, 1975",
+    "family": "Congridae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "282952",
+      "says": "Congriscus megastoma"
+    },
+    "itis": {
+      "id": "636187",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "283065": {
+    "name": "Trygonorrhina melaleuca",
+    "kind": "ray",
+    "authority": "Scott, 1954",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "worms": {
+      "id": "283065",
+      "says": "Trygonorrhina dumerilii"
+    },
+    "itis": {
+      "id": "564460",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "287146": {
+    "name": "Atolla chuni",
+    "kind": "jellyfish",
+    "authority": "Vanhöffen, 1902",
+    "family": "Atollidae",
+    "order": "Coronatae",
+    "worms": {
+      "id": "287146",
+      "says": "species"
+    },
+    "itis": {
+      "id": "51559",
+      "says": "Atolla wyvillei",
+      "updated": "2007-03-13"
+    }
+  },
+  "287147": {
+    "name": "Atolla gigantea",
+    "kind": "jellyfish",
+    "authority": "Maas, 1897",
+    "family": "Atollidae",
+    "order": "Coronatae",
+    "worms": {
+      "id": "287147",
+      "says": "species"
+    },
+    "itis": {
+      "id": "51558",
+      "says": "Atolla wyvillei",
+      "updated": "2007-03-13"
+    }
+  },
+  "287171": {
+    "name": "Cassiopea picta",
+    "kind": "jellyfish",
+    "authority": "Vanhöffen, 1888",
+    "family": "Cassiopeidae",
+    "order": "Rhizostomeae",
+    "worms": {
+      "id": "287171",
+      "says": "Cassiopea andromeda"
+    },
+    "itis": {
+      "id": "51770",
+      "says": "species",
+      "updated": "2007-03-13"
+    }
+  },
+  "287182": {
+    "name": "Cotylorhiza pacifica",
+    "kind": "jellyfish",
+    "authority": "Mayer, 1915",
+    "family": "Cepheidae",
+    "order": "Rhizostomeae",
+    "worms": {
+      "id": "287182",
+      "says": "doubtful"
+    }
+  },
+  "287434": {
+    "name": "Chiropsalmus zygonema",
+    "kind": "box jellyfish",
+    "authority": "Haeckel, 1880",
+    "family": "Chiropsalmidae",
+    "order": "Chirodropida",
+    "worms": {
+      "id": "287434",
+      "says": "doubtful"
+    }
+  },
+  "289383": {
+    "name": "Alatina obeliscus",
+    "kind": "box jellyfish",
+    "authority": "(Haeckel, 1880)",
+    "family": "Alatinidae",
+    "order": "Carybdeida",
+    "worms": {
+      "id": "289383",
+      "says": "doubtful"
+    }
+  },
+  "289384": {
+    "name": "Alatina philippina",
+    "kind": "box jellyfish",
+    "authority": "(Haeckel, 1880)",
+    "family": "Alatinidae",
+    "order": "Carybdeida",
+    "worms": {
+      "id": "289384",
+      "says": "doubtful"
+    }
+  },
+  "289385": {
+    "name": "Alatina pyramis",
+    "kind": "box jellyfish",
+    "authority": "(Haeckel, 1880)",
+    "family": "Alatinidae",
+    "order": "Carybdeida",
+    "worms": {
+      "id": "289385",
+      "says": "species"
+    },
+    "itis": {
+      "id": "51454",
+      "says": "Carybdea alata",
+      "updated": "1996-06-24"
+    }
+  },
+  "289388": {
+    "name": "Alatina turricula",
+    "kind": "box jellyfish",
+    "authority": "(Haeckel, 1880)",
+    "family": "Alatinidae",
+    "order": "Carybdeida",
+    "worms": {
+      "id": "289388",
+      "says": "doubtful"
+    }
+  },
+  "289597": {
+    "name": "Chiropsoides quadrigatus",
+    "kind": "box jellyfish",
+    "authority": "(Haeckel, 1880)",
+    "family": "Chiropsalmidae",
+    "order": "Chirodropida",
+    "worms": {
+      "id": "289597",
+      "says": "doubtful"
+    }
+  },
+  "290314": {
+    "name": "Lobonemoides robustus",
+    "kind": "jellyfish",
+    "authority": "Stiasny, 1920",
+    "family": "Lobonemidae",
+    "order": "Rhizostomeae",
+    "worms": {
+      "id": "290314",
+      "says": "Lobonemoides gracilis"
+    },
+    "itis": {
+      "id": "51909",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "290315": {
+    "name": "Lobonemoides sewelli",
+    "kind": "jellyfish",
+    "authority": "Rao, 1931",
+    "family": "Lobonemidae",
+    "order": "Rhizostomeae",
+    "worms": {
+      "id": "290315",
+      "says": "Lobonemoides gracilis"
+    },
+    "itis": {
+      "id": "51910",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "292501": {
+    "name": "Lobonema mayeri",
+    "kind": "jellyfish",
+    "authority": "Light, 1914",
+    "family": "Lobonemidae",
+    "order": "Rhizostomeae",
+    "worms": {
+      "id": "292501",
+      "says": "Lobonema smithii"
+    },
+    "itis": {
+      "id": "51905",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "292507": {
+    "name": "Stygiomedusa fabulosa",
+    "kind": "jellyfish",
+    "authority": "Russell, 1959",
+    "family": "Ulmaridae",
+    "order": "Semaeostomeae",
+    "worms": {
+      "id": "292507",
+      "says": "Stygiomedusa gigantea"
+    },
+    "itis": {
+      "id": "51745",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "293423": {
+    "name": "Trachyrincus trachyrincus",
+    "kind": "fish",
+    "authority": "(Risso, 1810)",
+    "family": "Trachyrincidae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "293423",
+      "says": "Trachyrincus scabrus"
+    },
+    "itis": {
+      "id": "623148",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "293696": {
+    "name": "Acanthurus elongatus",
+    "kind": "fish",
+    "authority": "(Lacepède, 1802)",
+    "family": "Acanthuridae",
+    "order": "Acanthuriformes",
+    "worms": {
+      "id": "293696",
+      "says": "doubtful"
+    }
+  },
+  "298256": {
+    "name": "Achirus maculipinnis",
+    "kind": "fish",
+    "authority": "(Agassiz, 1831)",
+    "family": "Achiridae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "298256",
+      "says": "doubtful"
+    }
+  },
+  "298465": {
+    "name": "Apristurus atlanticus",
+    "kind": "shark",
+    "authority": "(Koefoed, 1927)",
+    "family": "Pentanchidae",
+    "order": "Carcharhiniformes",
+    "worms": {
+      "id": "298465",
+      "says": "Apristurus laurussonii"
+    },
+    "itis": {
+      "id": "160004",
+      "says": "species",
+      "updated": "2000-03-01"
+    }
+  },
+  "298554": {
+    "name": "Chimaera pseudomonstrosa",
+    "kind": "ghost shark",
+    "authority": "Fang & Wang, 1932",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "worms": {
+      "id": "298554",
+      "says": "Chimaera phantasma"
+    },
+    "itis": {
+      "id": "564489",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "298559": {
+    "name": "Hydrolagus media",
+    "kind": "ghost shark",
+    "authority": "(Garman, 1911)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "worms": {
+      "id": "298559",
+      "says": "Hydrolagus colliei"
+    },
+    "itis": {
+      "id": "564497",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "298761": {
+    "name": "Dasyatis guileri",
+    "kind": "ray",
+    "authority": "Last, 1979",
+    "family": "Dasyatidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "298761",
+      "says": "Pteroplatytrygon violacea"
+    },
+    "itis": {
+      "id": "564356",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "298796": {
+    "name": "Manta hamiltoni",
+    "kind": "ray",
+    "authority": "(Hamilton & Newman, 1849)",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "298796",
+      "says": "Mobula birostris"
+    },
+    "itis": {
+      "id": "160993",
+      "says": "species",
+      "updated": "2004-09-28"
+    }
+  },
+  "298804": {
+    "name": "Mobula rancureli",
+    "kind": "ray",
+    "authority": "Cadenat, 1959",
+    "family": "Mobulidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "298804",
+      "says": "Mobula mobular"
+    },
+    "itis": {
+      "id": "621083",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "299053": {
+    "name": "Rhinobatos batillum",
+    "kind": "ray",
+    "authority": "Whitley, 1939",
+    "family": "Glaucostegidae",
+    "order": "Rhinopristiformes",
+    "worms": {
+      "id": "299053",
+      "says": "Glaucostegus typus"
+    },
+    "itis": {
+      "id": "564444",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "299090": {
+    "name": "Centroscymnus plunketi",
+    "kind": "shark",
+    "authority": "(Waite, 1910)",
+    "family": "Somniosidae",
+    "order": "Squaliformes",
+    "worms": {
+      "id": "299090",
+      "says": "Scymnodon macracanthus"
+    },
+    "itis": {
+      "id": "160734",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "299299": {
+    "name": "Acipenser kikuchii",
+    "kind": "chordate",
+    "authority": "Jordan & Snyder, 1901",
+    "family": "Acipenseridae",
+    "order": "Acipenseriformes",
+    "worms": {
+      "id": "299299",
+      "says": "Acipenser sinensis"
+    },
+    "itis": {
+      "id": "624003",
+      "says": "species",
+      "updated": "2004-02-23"
+    }
+  },
+  "299922": {
+    "name": "Aulopus nanae",
+    "kind": "fish",
+    "authority": "Mead, 1958",
+    "family": "Aulopidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "299922",
+      "says": "Aulopus filamentosus"
+    },
+    "itis": {
+      "id": "162372",
+      "says": "species",
+      "updated": "2005-05-03"
+    }
+  },
+  "299942": {
+    "name": "Bathypterois mediterraneus",
+    "kind": "fish",
+    "authority": "Bauchot, 1962",
+    "family": "Ipnopidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "299942",
+      "says": "species"
+    },
+    "itis": {
+      "id": "162445",
+      "says": "Bathypterois dubius",
+      "updated": "2005-05-03"
+    }
+  },
+  "300002": {
+    "name": "Saurida argyrophanes",
+    "kind": "fish",
+    "authority": "(Richardson, 1846)",
+    "family": "Harpadontidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "300002",
+      "says": "doubtful"
+    }
+  },
+  "300006": {
+    "name": "Saurida parri",
+    "kind": "fish",
+    "authority": "Norman, 1935",
+    "family": "Harpadontidae",
+    "order": "Aulopiformes",
+    "worms": {
+      "id": "300006",
+      "says": "species"
+    },
+    "itis": {
+      "id": "162409",
+      "says": "Saurida brasiliensis",
+      "updated": "2005-05-03"
+    }
+  },
+  "300319": {
+    "name": "Hoplostethus islandicus",
+    "kind": "fish",
+    "authority": "Kotthaus, 1952",
+    "family": "Trachichthyidae",
+    "order": "Trachichthyiformes",
+    "worms": {
+      "id": "300319",
+      "says": "Hoplostethus atlanticus"
+    },
+    "itis": {
+      "id": "622156",
+      "says": "species",
+      "updated": "2003-12-02"
+    }
+  },
+  "300544": {
+    "name": "Dussumieria productissima",
+    "kind": "fish",
+    "authority": "Chabanaud, 1933",
+    "family": "Dussumieriidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "300544",
+      "says": "species"
+    },
+    "itis": {
+      "id": "678223",
+      "says": "Dussumieria elopsoides",
+      "updated": "2005-06-20"
+    }
+  },
+  "301228": {
+    "name": "Lampris lauta",
+    "kind": "fish",
+    "authority": "Lowe, 1838",
+    "family": "Lampridae",
+    "order": "Lampriformes",
+    "worms": {
+      "id": "301228",
+      "says": "Lampris guttatus"
+    },
+    "itis": {
+      "id": "1160311",
+      "says": "species",
+      "updated": "2021-11-30"
+    }
+  },
+  "301237": {
+    "name": "Regalecus pacificus",
+    "kind": "fish",
+    "authority": "Haast, 1878",
+    "family": "Regalecidae",
+    "order": "Lampriformes",
+    "worms": {
+      "id": "301237",
+      "says": "Regalecus glesne"
+    },
+    "itis": {
+      "id": "615912",
+      "says": "species",
+      "updated": "2004-09-10"
+    }
+  },
+  "301302": {
+    "name": "Antennarius scaber",
+    "kind": "fish",
+    "authority": "(Cuvier, 1817)",
+    "family": "Antennariidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "301302",
+      "says": "species"
+    },
+    "itis": {
+      "id": "164557",
+      "says": "Antennarius striatus",
+      "updated": "2005-10-04"
+    }
+  },
+  "301558": {
+    "name": "Loweina laurae",
+    "kind": "fish",
+    "authority": "Wisner, 1971",
+    "family": "Myctophidae",
+    "order": "Myctophiformes",
+    "worms": {
+      "id": "301558",
+      "says": "Loweina rara"
+    },
+    "itis": {
+      "id": "623838",
+      "says": "species",
+      "updated": "2004-01-27"
+    }
+  },
+  "301957": {
+    "name": "Apogon enigmaticus",
+    "kind": "fish",
+    "authority": "(Smith, 1961)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "301957",
+      "says": "Ostorhinchus apogonoides"
+    },
+    "itis": {
+      "id": "168269",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "301970": {
+    "name": "Apogon kominatoensis",
+    "kind": "fish",
+    "authority": "Ebina, 1935",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "301970",
+      "says": "Apogon coccineus"
+    },
+    "itis": {
+      "id": "642109",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "301980": {
+    "name": "Apogon menesemus",
+    "kind": "fish",
+    "authority": "Jenkins, 1903",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "301980",
+      "says": "Pristiapogon taeniopterus"
+    },
+    "itis": {
+      "id": "168215",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "302374": {
+    "name": "Caranx ire",
+    "kind": "fish",
+    "authority": "Cuvier, 1833",
+    "family": "Carangidae",
+    "order": "Carangiformes",
+    "worms": {
+      "id": "302374",
+      "says": "Carangoides praeustus"
+    },
+    "itis": {
+      "id": "1228381",
+      "says": "species",
+      "updated": "2024-06-25"
+    }
+  },
+  "302501": {
+    "name": "Seriola aureovittata",
+    "kind": "fish",
+    "authority": "Temminck & Schlegel, 1845",
+    "family": "Carangidae",
+    "order": "Carangiformes",
+    "worms": {
+      "id": "302501",
+      "says": "Seriola lalandi"
+    },
+    "itis": {
+      "id": "168697",
+      "says": "species",
+      "updated": "2024-06-25"
+    }
+  },
+  "302736": {
+    "name": "Chaetodon oligacanthus",
+    "kind": "fish",
+    "authority": "Bleeker, 1850",
+    "family": "Chaetodontidae",
+    "order": "Chaetodontiformes",
+    "worms": {
+      "id": "302736",
+      "says": "Parachaetodon ocellatus"
+    },
+    "itis": {
+      "id": "610356",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "303761": {
+    "name": "Leiognathus edwardsi",
+    "kind": "fish",
+    "authority": "Evermann & Seale, 1907",
+    "family": "Leiognathidae",
+    "order": "Gerreiformes",
+    "worms": {
+      "id": "303761",
+      "says": "Equulites leuciscus"
+    },
+    "itis": {
+      "id": "645783",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "303773": {
+    "name": "Leiognathus smithursti",
+    "kind": "fish",
+    "authority": "(Ramsay & Ogilby, 1886)",
+    "family": "Leiognathidae",
+    "order": "Gerreiformes",
+    "worms": {
+      "id": "303773",
+      "says": "Aurigequula longispinis"
+    },
+    "itis": {
+      "id": "168813",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "303817": {
+    "name": "Liza lauvergnii",
+    "kind": "fish",
+    "authority": "(Eydoux & Souleyet, 1850)",
+    "family": "Mugilidae",
+    "order": "Mugiliformes",
+    "worms": {
+      "id": "303817",
+      "says": "Moolgarda crenilabis"
+    },
+    "itis": {
+      "id": "630325",
+      "says": "species",
+      "updated": "2004-05-20"
+    }
+  },
+  "304042": {
+    "name": "Cubiceps carinatus",
+    "kind": "fish",
+    "authority": "Nichols & Murphy, 1944",
+    "family": "Nomeidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "304042",
+      "says": "Cubiceps pauciradiatus"
+    },
+    "itis": {
+      "id": "642790",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "304168": {
+    "name": "Chromis kennensis",
+    "kind": "fish",
+    "authority": "Whitley, 1964",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "304168",
+      "says": "species"
+    },
+    "itis": {
+      "id": "615281",
+      "says": "Chromis flavomaculata",
+      "updated": "2004-09-27"
+    }
+  },
+  "304217": {
+    "name": "Priacanthus bleekeri",
+    "kind": "fish",
+    "authority": "Castelnau, 1873",
+    "family": "Priacanthidae",
+    "order": "Priacanthiformes",
+    "worms": {
+      "id": "304217",
+      "says": "Heteropriacanthus cruentatus"
+    },
+    "itis": {
+      "id": "645944",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "304267": {
+    "name": "Pseudotolithus brachygnathus",
+    "kind": "fish",
+    "authority": "Bleeker, 1863",
+    "family": "Sciaenidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "304267",
+      "says": "Pseudotolithus senegallus"
+    },
+    "itis": {
+      "id": "646549",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "304670": {
+    "name": "Anthias rubromaculatus",
+    "kind": "fish",
+    "authority": "Borets, 1982",
+    "family": "Anthiadidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "304670",
+      "says": "Zalanthias kelloggi"
+    },
+    "itis": {
+      "id": "643213",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "305078": {
+    "name": "Siganus laqueus",
+    "kind": "fish",
+    "authority": "von Bonde, 1934",
+    "family": "Siganidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "305078",
+      "says": "Siganus stellatus"
+    },
+    "itis": {
+      "id": "1146153",
+      "says": "species",
+      "updated": "2021-02-20"
+    }
+  },
+  "305419": {
+    "name": "Trichiurus nitens",
+    "kind": "fish",
+    "authority": "Garman, 1899",
+    "family": "Trichiuridae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "305419",
+      "says": "Trichiurus lepturus"
+    },
+    "itis": {
+      "id": "172386",
+      "says": "species",
+      "updated": "2008-09-30"
+    }
+  },
+  "305525": {
+    "name": "Lycodes colletti",
+    "kind": "fish",
+    "authority": "Popov, 1931",
+    "family": "Zoarcidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "305525",
+      "says": "Lycodes uschakovi"
+    },
+    "itis": {
+      "id": "631141",
+      "says": "species",
+      "updated": "2004-06-02"
+    }
+  },
+  "305531": {
+    "name": "Lycodes knipowitschi",
+    "kind": "fish",
+    "authority": "Popov, 1931",
+    "family": "Zoarcidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "305531",
+      "says": "Lycodes mucosus"
+    },
+    "itis": {
+      "id": "165263",
+      "says": "species",
+      "updated": "2004-06-02"
+    }
+  },
+  "305586": {
+    "name": "Bothus bleekeri",
+    "kind": "fish",
+    "authority": "Steindachner, 1861",
+    "family": "Bothidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "305586",
+      "says": "Bothus myriaster"
+    },
+    "itis": {
+      "id": "172766",
+      "says": "species",
+      "updated": "2016-07-28"
+    }
+  },
+  "306052": {
+    "name": "Salmo penshinensis",
+    "kind": "fish",
+    "authority": "Pallas, 1814",
+    "family": "Salmonidae",
+    "order": "Salmoniformes",
+    "worms": {
+      "id": "306052",
+      "says": "Oncorhynchus mykiss"
+    },
+    "itis": {
+      "id": "914076",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "306211": {
+    "name": "Careproctus cryptacanthoides",
+    "kind": "fish",
+    "authority": "Krasyukova, 1984",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306211",
+      "says": "Careproctus colletti"
+    },
+    "itis": {
+      "id": "643831",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306213": {
+    "name": "Careproctus entargyreus",
+    "kind": "fish",
+    "authority": "Gilbert & Burke, 1912",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306213",
+      "says": "Careproctus colletti"
+    },
+    "itis": {
+      "id": "643836",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306214": {
+    "name": "Careproctus entomelas",
+    "kind": "fish",
+    "authority": "Gilbert & Burke, 1912",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306214",
+      "says": "Careproctus colletti"
+    },
+    "itis": {
+      "id": "643837",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306261": {
+    "name": "Liparis lindbergi",
+    "kind": "fish",
+    "authority": "Krasyukova, 1984",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306261",
+      "says": "Liparis latifrons"
+    },
+    "itis": {
+      "id": "644121",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306265": {
+    "name": "Liparis niger",
+    "kind": "fish",
+    "authority": "Soldatov & Lindberg, 1930",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306265",
+      "says": "Liparis ochotensis"
+    },
+    "itis": {
+      "id": "644126",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306268": {
+    "name": "Liparis quasimodo",
+    "kind": "fish",
+    "authority": "Krasyukova, 1984",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306268",
+      "says": "Liparis latifrons"
+    },
+    "itis": {
+      "id": "644131",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306285": {
+    "name": "Paraliparis wildi",
+    "kind": "fish",
+    "authority": "Waite, 1916",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306285",
+      "says": "Paraliparis antarcticus"
+    },
+    "itis": {
+      "id": "692107",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306307": {
+    "name": "Peristedion picturatum",
+    "kind": "fish",
+    "authority": "McCulloch, 1926",
+    "family": "Triglidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306307",
+      "says": "Peristedion liorhynchus"
+    },
+    "itis": {
+      "id": "644343",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306395": {
+    "name": "Pontinus dubius",
+    "kind": "fish",
+    "authority": "Steindachner, 1902",
+    "family": "Scorpaenidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "306395",
+      "says": "Pontinus furcirhinus"
+    },
+    "itis": {
+      "id": "692109",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "306627": {
+    "name": "Cyclothone pseudoacclinidens",
+    "kind": "fish",
+    "authority": "Quéro, 1974",
+    "family": "Gonostomatidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "306627",
+      "says": "Cyclothone acclinidens"
+    },
+    "itis": {
+      "id": "622687",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "306634": {
+    "name": "Diplophos proximus",
+    "kind": "fish",
+    "authority": "Parr, 1931",
+    "family": "Diplophidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "306634",
+      "says": "Diplophos taenia"
+    },
+    "itis": {
+      "id": "622691",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "306749": {
+    "name": "Melanostomias spilorhynchus",
+    "kind": "fish",
+    "authority": "Regan & Trewavas, 1930",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "306749",
+      "says": "Melanostomias bartonbeani"
+    },
+    "itis": {
+      "id": "660867",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "306779": {
+    "name": "Hippocampus bleekeri",
+    "kind": "fish",
+    "authority": "Fowler, 1907",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306779",
+      "says": "Hippocampus abdominalis"
+    },
+    "itis": {
+      "id": "645008",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "306797": {
+    "name": "Hippocampus japonicus",
+    "kind": "fish",
+    "authority": "Kaup, 1856",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306797",
+      "says": "Hippocampus mohnikei"
+    },
+    "itis": {
+      "id": "166504",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "306798": {
+    "name": "Hippocampus kampylotrachelos",
+    "kind": "fish",
+    "authority": "Bleeker, 1854",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306798",
+      "says": "Hippocampus trimaculatus"
+    },
+    "itis": {
+      "id": "645022",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "306806": {
+    "name": "Hippocampus moluccensis",
+    "kind": "fish",
+    "authority": "Bleeker, 1852",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306806",
+      "says": "Hippocampus kuda"
+    },
+    "itis": {
+      "id": "913935",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "306822": {
+    "name": "Hippocampus suezensis",
+    "kind": "fish",
+    "authority": "Duncker, 1940",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306822",
+      "says": "Hippocampus kelloggi"
+    },
+    "itis": {
+      "id": "913942",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "306824": {
+    "name": "Hippocampus taeniopterus",
+    "kind": "fish",
+    "authority": "Bleeker, 1852",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306824",
+      "says": "Hippocampus kuda"
+    },
+    "itis": {
+      "id": "645033",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "306827": {
+    "name": "Hippocampus tristis",
+    "kind": "fish",
+    "authority": "Castelnau, 1872",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306827",
+      "says": "Hippocampus kuda"
+    },
+    "itis": {
+      "id": "913943",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "306828": {
+    "name": "Hippocampus tuberculatus",
+    "kind": "fish",
+    "authority": "Castelnau, 1875",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306828",
+      "says": "Hippocampus breviceps"
+    },
+    "itis": {
+      "id": "913944",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "306829": {
+    "name": "Hippocampus villosus",
+    "kind": "fish",
+    "authority": "Günther, 1880",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306829",
+      "says": "Hippocampus erectus"
+    },
+    "itis": {
+      "id": "913946",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "306832": {
+    "name": "Syngnathus acicularis",
+    "kind": "fish",
+    "authority": "Jenyns, 1842",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "306832",
+      "says": "Leptonotus blainvilleanus"
+    },
+    "itis": {
+      "id": "645087",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "308151": {
+    "name": "Narcine schmitti",
+    "kind": "ray",
+    "authority": "Hildebrand, 1948",
+    "family": "Narcinidae",
+    "order": "Torpediniformes",
+    "worms": {
+      "id": "308151",
+      "says": "Narcine vermiculata"
+    },
+    "itis": {
+      "id": "564325",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "308608": {
+    "name": "Halichoeres chrysotaenia",
+    "kind": "fish",
+    "authority": "(Bleeker, 1853)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "308608",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613755",
+      "says": "Halichoeres melanurus",
+      "updated": "2002-12-02"
+    }
+  },
+  "308721": {
+    "name": "Halieutichthys caribbaeus",
+    "kind": "fish",
+    "authority": "Garman, 1896",
+    "family": "Ogcocephalidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "308721",
+      "says": "species"
+    },
+    "itis": {
+      "id": "164595",
+      "says": "Halieutichthys aculeatus",
+      "updated": "2005-10-04"
+    }
+  },
+  "308742": {
+    "name": "Archosargus aries",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1830)",
+    "family": "Sparidae",
+    "order": "Spariformes",
+    "worms": {
+      "id": "308742",
+      "says": "Archosargus probatocephalus"
+    },
+    "itis": {
+      "id": "647913",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "309059": {
+    "name": "Johnius sina",
+    "kind": "fish",
+    "authority": "(Cuvier, 1830)",
+    "family": "Sciaenidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "309059",
+      "says": "Johnius dussumieri"
+    },
+    "itis": {
+      "id": "169384",
+      "says": "species",
+      "updated": "2023-05-24"
+    }
+  },
+  "309067": {
+    "name": "Larimus gulosus",
+    "kind": "fish",
+    "authority": "Hildebrand, 1946",
+    "family": "Sciaenidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "309067",
+      "says": "Larimus pacificus"
+    },
+    "itis": {
+      "id": "646628",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "309239": {
+    "name": "Fistularia depressa",
+    "kind": "fish",
+    "authority": "Günther, 1880",
+    "family": "Fistulariidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "309239",
+      "says": "Fistularia commersonii"
+    },
+    "itis": {
+      "id": "166420",
+      "says": "species",
+      "updated": "2004-09-21"
+    }
+  },
+  "309494": {
+    "name": "Coryphopterus tortugae",
+    "kind": "fish",
+    "authority": "(Jordan, 1904)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "309494",
+      "says": "species"
+    },
+    "itis": {
+      "id": "171760",
+      "says": "Coryphopterus glaucofraenum",
+      "updated": "2004-08-31"
+    }
+  },
+  "309549": {
+    "name": "Gobionellus hastatus",
+    "kind": "fish",
+    "authority": "Girard, 1858",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "309549",
+      "says": "Gobionellus oceanicus"
+    },
+    "itis": {
+      "id": "171770",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "309801": {
+    "name": "Priolepis naraharae",
+    "kind": "fish",
+    "authority": "(Snyder, 1908)",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "309801",
+      "says": "Priolepis cincta"
+    },
+    "itis": {
+      "id": "637896",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "309913": {
+    "name": "Sardinops melanostictus",
+    "kind": "fish",
+    "authority": "(Temminck & Schlegel, 1846)",
+    "family": "Alosidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "309913",
+      "says": "Sardinops sagax"
+    },
+    "itis": {
+      "id": "551222",
+      "says": "species",
+      "updated": "2005-06-20"
+    }
+  },
+  "309914": {
+    "name": "Sardinops neopilchardus",
+    "kind": "fish",
+    "authority": "(Steindachner, 1879)",
+    "family": "Alosidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "309914",
+      "says": "Sardinops sagax"
+    },
+    "itis": {
+      "id": "551223",
+      "says": "species",
+      "updated": "2005-06-20"
+    }
+  },
+  "309916": {
+    "name": "Sardinops ocellatus",
+    "kind": "fish",
+    "authority": "(Pappe, 1853)",
+    "family": "Alosidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "309916",
+      "says": "Sardinops sagax"
+    },
+    "itis": {
+      "id": "551224",
+      "says": "species",
+      "updated": "2005-06-20"
+    }
+  },
+  "310260": {
+    "name": "Novaculichthys perlas",
+    "kind": "fish",
+    "authority": "(Wellington, Allen & Robertson, 1994)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "310260",
+      "says": "Xyrichtys mundiceps"
+    },
+    "itis": {
+      "id": "614039",
+      "says": "species",
+      "updated": "2002-12-02"
+    }
+  },
+  "310667": {
+    "name": "Channomuraena bennettii",
+    "kind": "fish",
+    "authority": "(Günther, 1870)",
+    "family": "Muraenidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "310667",
+      "says": "Channomuraena vittata"
+    },
+    "itis": {
+      "id": "636171",
+      "says": "species",
+      "updated": "2004-08-25"
+    }
+  },
+  "310884": {
+    "name": "Apogonichthys waikiki",
+    "kind": "fish",
+    "authority": "Jordan & Evermann, 1903",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "310884",
+      "says": "Apogonichthys perdix"
+    },
+    "itis": {
+      "id": "168322",
+      "says": "species",
+      "updated": "2004-09-16"
+    }
+  },
+  "311128": {
+    "name": "Porogadus promelas",
+    "kind": "fish",
+    "authority": "Gilbert, 1892",
+    "family": "Ophidiidae",
+    "order": "Ophidiiformes",
+    "worms": {
+      "id": "311128",
+      "says": "species"
+    },
+    "itis": {
+      "id": "164880",
+      "says": "Porogadus catena",
+      "updated": "2005-10-04"
+    }
+  },
+  "311147": {
+    "name": "Chiloscyllium confusum",
+    "kind": "shark",
+    "authority": "Dingerkus & DeFino, 1983",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "worms": {
+      "id": "311147",
+      "says": "Chiloscyllium arabicum"
+    },
+    "itis": {
+      "id": "621053",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "311148": {
+    "name": "Chiloscyllium dolganovi",
+    "kind": "shark",
+    "authority": "Kharin, 1987",
+    "family": "Hemiscylliidae",
+    "order": "Orectolobiformes",
+    "worms": {
+      "id": "311148",
+      "says": "Chiloscyllium hasseltii"
+    },
+    "itis": {
+      "id": "621054",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "311364": {
+    "name": "Periophthalmus pearsei",
+    "kind": "fish",
+    "authority": "Eggert, 1935",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "311364",
+      "says": "Periophthalmus novemradiatus"
+    },
+    "itis": {
+      "id": "637851",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "311391": {
+    "name": "Omobranchus lineolatus",
+    "kind": "fish",
+    "authority": "(Kner, 1868)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "311391",
+      "says": "Omobranchus punctatus"
+    },
+    "itis": {
+      "id": "636449",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "311917": {
+    "name": "Istiblennius enosimae",
+    "kind": "fish",
+    "authority": "(Jordan & Snyder, 1902)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "311917",
+      "says": "Istiblennius edentulus"
+    },
+    "itis": {
+      "id": "636390",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "311948": {
+    "name": "Amphiprion tunicatus",
+    "kind": "fish",
+    "authority": "Cuvier, 1830",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "311948",
+      "says": "Amphiprion percula"
+    },
+    "itis": {
+      "id": "615215",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "311966": {
+    "name": "Corythoichthys waitei",
+    "kind": "fish",
+    "authority": "Jordan & Seale, 1906",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "311966",
+      "says": "Corythoichthys intestinalis"
+    },
+    "itis": {
+      "id": "913927",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "312236": {
+    "name": "Lethrinus geniguttatus",
+    "kind": "fish",
+    "authority": "Valenciennes, 1830",
+    "family": "Lethrinidae",
+    "order": "Spariformes",
+    "worms": {
+      "id": "312236",
+      "says": "Lethrinus lentjan"
+    },
+    "itis": {
+      "id": "647948",
+      "says": "species",
+      "updated": "2004-09-27"
+    }
+  },
+  "312459": {
+    "name": "Cypselurus formosus",
+    "kind": "fish",
+    "authority": "Kotthaus, 1969",
+    "family": "Exocoetidae",
+    "order": "Beloniformes",
+    "worms": {
+      "id": "312459",
+      "says": "Cypselurus hexazona"
+    },
+    "itis": {
+      "id": "1279628",
+      "says": "species",
+      "updated": "2026-02-24"
+    }
+  },
+  "312467": {
+    "name": "Cypselurus longibarbus",
+    "kind": "fish",
+    "authority": "(Parin, 1961)",
+    "family": "Exocoetidae",
+    "order": "Beloniformes",
+    "worms": {
+      "id": "312467",
+      "says": "species"
+    },
+    "itis": {
+      "id": "645249",
+      "says": "Cheilopogon unicolor",
+      "updated": "2026-02-24"
+    }
+  },
+  "312653": {
+    "name": "Centropyge woodheadi",
+    "kind": "fish",
+    "authority": "Kuiter, 1998",
+    "family": "Pomacanthidae",
+    "order": "Chaetodontiformes",
+    "worms": {
+      "id": "312653",
+      "says": "species"
+    },
+    "itis": {
+      "id": "610501",
+      "says": "Centropyge heraldi",
+      "updated": "2004-09-27"
+    }
+  },
+  "313075": {
+    "name": "Cephalopholis nigripinnis",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1828)",
+    "family": "Epinephelidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "313075",
+      "says": "species"
+    },
+    "itis": {
+      "id": "167961",
+      "says": "Cephalopholis urodeta",
+      "updated": "2013-08-14"
+    }
+  },
+  "313254": {
+    "name": "Eptatretus decatrema",
+    "kind": "hagfish",
+    "authority": "(Regan, 1912)",
+    "family": "Myxinidae",
+    "order": "Myxiniformes",
+    "worms": {
+      "id": "313254",
+      "says": "Eptatretus bischoffii"
+    },
+    "itis": {
+      "id": "159761",
+      "says": "species",
+      "updated": "2004-01-13"
+    }
+  },
+  "313409": {
+    "name": "Trematomus centronotus",
+    "kind": "fish",
+    "authority": "Regan, 1914",
+    "family": "Nototheniidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "313409",
+      "says": "Trematomus pennellii"
+    },
+    "itis": {
+      "id": "643035",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "313428": {
+    "name": "Chionodraco kathleenae",
+    "kind": "fish",
+    "authority": "Regan, 1914",
+    "family": "Channichthyidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "313428",
+      "says": "Chionodraco hamatus"
+    },
+    "itis": {
+      "id": "642772",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "313920": {
+    "name": "Boleophthalmus sculptus",
+    "kind": "fish",
+    "authority": "Günther, 1861",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "313920",
+      "says": "Boleophthalmus boddarti"
+    },
+    "itis": {
+      "id": "637043",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "314328": {
+    "name": "Elates thompsoni",
+    "kind": "fish",
+    "authority": "Jordan & Seale, 1907",
+    "family": "Platycephalidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "314328",
+      "says": "Elates ransonnettii"
+    },
+    "itis": {
+      "id": "167144",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "314340": {
+    "name": "Emblemaria tortugae",
+    "kind": "fish",
+    "authority": "Hildebrand, 1946",
+    "family": "Chaenopsidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "314340",
+      "says": "Emblemaria hudsoni"
+    },
+    "itis": {
+      "id": "638434",
+      "says": "species",
+      "updated": "2004-09-08"
+    }
+  },
+  "314959": {
+    "name": "Monopterus javanensis",
+    "kind": "fish",
+    "authority": "Lacepède, 1800",
+    "family": "Synbranchidae",
+    "order": "Synbranchiformes",
+    "worms": {
+      "id": "314959",
+      "says": "Monopterus albus"
+    },
+    "itis": {
+      "id": "1280926",
+      "says": "species",
+      "updated": "2026-03-18"
+    }
+  },
+  "315104": {
+    "name": "Ophioscion obscurus",
+    "kind": "fish",
+    "authority": "Hildebrand, 1946",
+    "family": "Sciaenidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "315104",
+      "says": "Stellifer scierus"
+    },
+    "itis": {
+      "id": "646652",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "315178": {
+    "name": "Paranthias pinguis",
+    "kind": "fish",
+    "authority": "Walford, 1936",
+    "family": "Epinephelidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "315178",
+      "says": "Cephalopholis colonus"
+    },
+    "itis": {
+      "id": "643323",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "315180": {
+    "name": "Parapocryptes batoides",
+    "kind": "fish",
+    "authority": "(Day, 1876)",
+    "family": "Oxudercidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "315180",
+      "says": "Apocryptes bato"
+    },
+    "itis": {
+      "id": "637817",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "315313": {
+    "name": "Potamalosa antiqua",
+    "kind": "fish",
+    "authority": "Ogilby, 1897",
+    "family": "Hyperlophidae",
+    "order": "Clupeiformes",
+    "worms": {
+      "id": "315313",
+      "says": "Potamalosa richmondia"
+    },
+    "itis": {
+      "id": "572662",
+      "says": "species",
+      "updated": "2005-06-20"
+    }
+  },
+  "315573": {
+    "name": "Scartichthys fernandezensis",
+    "kind": "fish",
+    "authority": "(Clark, 1938)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "315573",
+      "says": "Scartichthys variolatus"
+    },
+    "itis": {
+      "id": "636547",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "315574": {
+    "name": "Scartichthys rubropunctatus",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1836)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "315574",
+      "says": "Scartichthys variolatus"
+    },
+    "itis": {
+      "id": "636549",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "315576": {
+    "name": "Scartichthys xiphiodon",
+    "kind": "fish",
+    "authority": "(Clark, 1938)",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "315576",
+      "says": "Scartichthys gigas"
+    },
+    "itis": {
+      "id": "636552",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "315594": {
+    "name": "Seriolella labyrinthica",
+    "kind": "fish",
+    "authority": "(McAllister & Randall, 1975)",
+    "family": "Centrolophidae",
+    "order": "Scombriformes",
+    "worms": {
+      "id": "315594",
+      "says": "Schedophilus velaini"
+    },
+    "itis": {
+      "id": "642978",
+      "says": "species",
+      "updated": "2004-09-20"
+    }
+  },
+  "315885": {
+    "name": "Trygonorrhina guanerius",
+    "kind": "ray",
+    "authority": "Whitley, 1932",
+    "family": "Trygonorrhinidae",
+    "order": "Rhinopristiformes",
+    "worms": {
+      "id": "315885",
+      "says": "Trygonorrhina dumerilii"
+    },
+    "itis": {
+      "id": "564454",
+      "says": "species",
+      "updated": "1999-12-27"
+    }
+  },
+  "315951": {
+    "name": "Zanobatus atlantica",
+    "kind": "ray",
+    "authority": "(Chabanaud, 1928)",
+    "family": "Zanobatidae",
+    "order": "Myliobatiformes",
+    "worms": {
+      "id": "315951",
+      "says": "Zanobatus schoenleinii"
+    },
+    "itis": {
+      "id": "621075",
+      "says": "species",
+      "updated": "2003-05-09"
+    }
+  },
+  "317621": {
+    "name": "Cyttula macropus",
+    "kind": "fish",
+    "authority": "Weber, 1913",
+    "family": "Zeniontidae",
+    "order": "Zeiformes",
+    "worms": {
+      "id": "317621",
+      "says": "species"
+    },
+    "itis": {
+      "id": "625277",
+      "says": "Zenion hololepis",
+      "updated": "2004-04-29"
+    }
+  },
+  "318021": {
+    "name": "Exonautes gilberti",
+    "kind": "fish",
+    "authority": "Snyder, 1904",
+    "family": "Exocoetidae",
+    "order": "Beloniformes",
+    "worms": {
+      "id": "318021",
+      "says": "Hirundichthys rondeletii"
+    },
+    "itis": {
+      "id": "645270",
+      "says": "species",
+      "updated": "2026-02-24"
+    }
+  },
+  "319027": {
+    "name": "Macrostomias pacificus",
+    "kind": "fish",
+    "authority": "Fedorov & Mel'chikova, 1971",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "319027",
+      "says": "Stomias longibarbatus"
+    },
+    "itis": {
+      "id": "622469",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "319999": {
+    "name": "Parabathophilus gloriae",
+    "kind": "fish",
+    "authority": "Matallanas, 1984",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "319999",
+      "says": "Bathophilus nigerrimus"
+    },
+    "itis": {
+      "id": "622476",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "320033": {
+    "name": "Paragobiopsis orbicularis",
+    "kind": "fish",
+    "authority": "Visweswara Rao, 1971",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "320033",
+      "says": "Bathygobius ostreicola"
+    },
+    "itis": {
+      "id": "637813",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "367205": {
+    "name": "Selene spixii",
+    "kind": "fish",
+    "authority": "(Castelnau, 1855)",
+    "family": "Carangidae",
+    "order": "Carangiformes",
+    "worms": {
+      "id": "367205",
+      "says": "species"
+    },
+    "itis": {
+      "id": "641995",
+      "says": "Selene vomer",
+      "updated": "2024-06-25"
+    }
+  },
+  "388711": {
+    "name": "Hippocampus curvicuspis",
+    "kind": "fish",
+    "authority": "Fricke, 2004",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "388711",
+      "says": "Hippocampus histrix"
+    },
+    "itis": {
+      "id": "913931",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "394690": {
+    "name": "Folia gigas",
+    "kind": "tunicate",
+    "authority": "Garstang & Georgeson, 1935",
+    "family": "Oikopleuridae",
+    "order": "Copelata",
+    "worms": {
+      "id": "394690",
+      "says": "doubtful"
+    }
+  },
+  "398638": {
+    "name": "Gobiosoma parri",
+    "kind": "fish",
+    "authority": "Ginsburg, 1933",
+    "family": "Gobiidae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "398638",
+      "says": "Gobiosoma hemigymnum"
+    },
+    "itis": {
+      "id": "636844",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "400954": {
+    "name": "Hippocampus arnei",
+    "kind": "fish",
+    "authority": "Roule, 1916",
+    "family": "Syngnathidae",
+    "order": "Syngnathiformes",
+    "worms": {
+      "id": "400954",
+      "says": "Hippocampus spinosissimus"
+    },
+    "itis": {
+      "id": "913928",
+      "says": "species",
+      "updated": "2013-08-14"
+    }
+  },
+  "472842": {
+    "name": "Chrysaora kynthia",
+    "kind": "jellyfish",
+    "authority": "Gershwin & Zeidler, 2008",
+    "family": "Pelagiidae",
+    "order": "Semaeostomeae",
+    "worms": {
+      "id": "472842",
+      "says": "doubtful"
+    }
+  },
+  "472844": {
+    "name": "Chrysaora wurlerra",
+    "kind": "jellyfish",
+    "authority": "Gershwin & Zeidler, 2008",
+    "family": "Pelagiidae",
+    "order": "Semaeostomeae",
+    "worms": {
+      "id": "472844",
+      "says": "doubtful"
+    }
+  },
+  "475091": {
+    "name": "Apogonichthyoides pseudotaeniatus",
+    "kind": "fish",
+    "authority": "(Gon, 1986)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "475091",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642139",
+      "says": "Apogon sialis",
+      "updated": "2004-09-16"
+    }
+  },
+  "527665": {
+    "name": "Tamoya bursaria",
+    "kind": "box jellyfish",
+    "authority": "Haeckel, 1880",
+    "family": "Tamoyidae",
+    "order": "Carybdeida",
+    "worms": {
+      "id": "527665",
+      "says": "doubtful"
+    }
+  },
+  "712529": {
+    "name": "Poromitra macrophthalma",
+    "kind": "fish",
+    "authority": "(Gilchrist, 1903)",
+    "family": "Melamphaidae",
+    "order": "Beryciformes",
+    "worms": {
+      "id": "712529",
+      "says": "species"
+    },
+    "itis": {
+      "id": "649635",
+      "says": "Poromitra megalops",
+      "updated": "2004-09-28"
+    }
+  },
+  "712634": {
+    "name": "Apogonichthyoides maculipinnis",
+    "kind": "fish",
+    "authority": "(Regan, 1908)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "712634",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642309",
+      "says": "Apogon cookii",
+      "updated": "2004-09-16"
+    }
+  },
+  "712640": {
+    "name": "Jaydia photogaster",
+    "kind": "fish",
+    "authority": "(Gon & Allen, 1998)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "712640",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642288",
+      "says": "Apogon argyrogaster",
+      "updated": "2004-09-16"
+    }
+  },
+  "712659": {
+    "name": "Ostorhinchus griffini",
+    "kind": "fish",
+    "authority": "(Seale, 1910)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "712659",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642316",
+      "says": "Apogon urostigma",
+      "updated": "2004-09-16"
+    }
+  },
+  "712757": {
+    "name": "Stegastes punctatus",
+    "kind": "fish",
+    "authority": "(Quoy & Gaimard, 1825)",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "712757",
+      "says": "species"
+    },
+    "itis": {
+      "id": "615499",
+      "says": "Stegastes lividus",
+      "updated": "2002-12-02"
+    }
+  },
+  "712758": {
+    "name": "Bodianus albotaeniatus",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "712758",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613291",
+      "says": "Bodianus bilunulatus",
+      "updated": "2002-12-02"
+    }
+  },
+  "712761": {
+    "name": "Iniistius evides",
+    "kind": "fish",
+    "authority": "(Jordan & Richardson, 1909)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "712761",
+      "says": "species"
+    },
+    "itis": {
+      "id": "614483",
+      "says": "Xyrichtys baldwini",
+      "updated": "2002-12-02"
+    }
+  },
+  "712764": {
+    "name": "Iniistius spilonotus",
+    "kind": "fish",
+    "authority": "(Bleeker, 1857)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "712764",
+      "says": "species"
+    },
+    "itis": {
+      "id": "614970",
+      "says": "Xyrichtys melanopus",
+      "updated": "2002-12-02"
+    }
+  },
+  "712771": {
+    "name": "Cetoscarus ocellatus",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1840)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "712771",
+      "says": "species"
+    },
+    "itis": {
+      "id": "614582",
+      "says": "Cetoscarus bicolor",
+      "updated": "2002-12-02"
+    }
+  },
+  "712824": {
+    "name": "Stathmonotus tekla",
+    "kind": "fish",
+    "authority": "Nichols, 1910",
+    "family": "Chaenopsidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "712824",
+      "says": "species"
+    },
+    "itis": {
+      "id": "638358",
+      "says": "Stathmonotus stahli",
+      "updated": "2004-09-08"
+    }
+  },
+  "712910": {
+    "name": "Pleuronichthys japonicus",
+    "kind": "fish",
+    "authority": "Suzuki, Kawashima & Nakabo, 2009",
+    "family": "Pleuronectidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "712910",
+      "says": "Pleuronichthys cornutus"
+    },
+    "itis": {
+      "id": "1007833",
+      "says": "species",
+      "updated": "2016-07-28"
+    }
+  },
+  "713122": {
+    "name": "Coryphaenoides aequatoris",
+    "kind": "fish",
+    "authority": "(Smith & Radcliffe, 1912)",
+    "family": "Macrouridae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "713122",
+      "says": "Coryphaenoides asprellus"
+    },
+    "itis": {
+      "id": "690387",
+      "says": "species",
+      "updated": "2005-10-04"
+    }
+  },
+  "713391": {
+    "name": "Plagioscion microps",
+    "kind": "fish",
+    "authority": "Steindachner, 1917",
+    "family": "Sciaenidae",
+    "order": "Eupercaria incertae",
+    "worms": {
+      "id": "713391",
+      "says": "Nebris microps"
+    },
+    "itis": {
+      "id": "646690",
+      "says": "species",
+      "updated": "2004-09-24"
+    }
+  },
+  "713525": {
+    "name": "Cheilinus quinquecinctus",
+    "kind": "fish",
+    "authority": "Rüppell, 1835",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "713525",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613398",
+      "says": "Cheilinus fasciatus",
+      "updated": "2002-12-02"
+    }
+  },
+  "713591": {
+    "name": "Hemigymnus sexfasciatus",
+    "kind": "fish",
+    "authority": "(Rüppell, 1835)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "713591",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613857",
+      "says": "Hemigymnus fasciatus",
+      "updated": "2002-12-02"
+    }
+  },
+  "990089": {
+    "name": "Gadus finnmarchicus",
+    "kind": "fish",
+    "authority": "(Koefoed, 1956)",
+    "family": "Gadidae",
+    "order": "Gadiformes",
+    "worms": {
+      "id": "990089",
+      "says": "species"
+    },
+    "itis": {
+      "id": "550593",
+      "says": "Gadus chalcogrammus",
+      "updated": "2014-02-28"
+    }
+  },
+  "1012887": {
+    "name": "Eleotris feai",
+    "kind": "fish",
+    "authority": "Thys van den Audenaerde & Tortonese, 1974",
+    "family": "Eleotridae",
+    "order": "Gobiiformes",
+    "worms": {
+      "id": "1012887",
+      "says": "Eleotris vittata"
+    },
+    "itis": {
+      "id": "637261",
+      "says": "species",
+      "updated": "2004-08-31"
+    }
+  },
+  "1012919": {
+    "name": "Ostorhinchus ishigakiensis",
+    "kind": "fish",
+    "authority": "(Ida & Moyer, 1974)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "1012919",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642105",
+      "says": "Apogon timorensis",
+      "updated": "2004-09-16"
+    }
+  },
+  "1017073": {
+    "name": "Apogonichthyoides cathetogramma",
+    "kind": "fish",
+    "authority": "(Tanaka, 1917)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "1017073",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642074",
+      "says": "Apogon sialis",
+      "updated": "2004-09-16"
+    }
+  },
+  "1017252": {
+    "name": "Novaculops sciistius",
+    "kind": "fish",
+    "authority": "(Jordan & Thompson, 1914)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "1017252",
+      "says": "species"
+    },
+    "itis": {
+      "id": "614050",
+      "says": "Novaculichthys woodi",
+      "updated": "2002-12-02"
+    }
+  },
+  "1021260": {
+    "name": "Stegastes xanthurus",
+    "kind": "fish",
+    "authority": "(Poey, 1860)",
+    "family": "Pomacentridae",
+    "order": "Ovalentaria incertae sedis",
+    "worms": {
+      "id": "1021260",
+      "says": "species"
+    },
+    "itis": {
+      "id": "615541",
+      "says": "Stegastes variabilis",
+      "updated": "2002-12-02"
+    }
+  },
+  "1042815": {
+    "name": "Bodianus atrolumbus",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1839)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "1042815",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613351",
+      "says": "Bodianus perditio",
+      "updated": "2002-12-02"
+    }
+  },
+  "1329867": {
+    "name": "Mola alexandrini",
+    "kind": "fish",
+    "authority": "(Ranzani, 1839)",
+    "family": "Molidae",
+    "order": "Tetraodontiformes",
+    "worms": {
+      "id": "1329867",
+      "says": "species"
+    },
+    "itis": {
+      "id": "1055023",
+      "says": "Mola mola",
+      "updated": "2017-08-28"
+    }
+  },
+  "1393026": {
+    "name": "Cyanea versicolor",
+    "kind": "jellyfish",
+    "authority": "Agassiz, 1862",
+    "family": "Cyaneidae",
+    "order": "Semaeostomeae",
+    "worms": {
+      "id": "1393026",
+      "says": "species"
+    },
+    "itis": {
+      "id": "51672",
+      "says": "Cyanea capillata",
+      "updated": "1996-06-24"
+    }
+  },
+  "1493439": {
+    "name": "Diplostomias indicus",
+    "kind": "fish",
+    "authority": "Kotthaus, 1967",
+    "family": "Stomiidae",
+    "order": "Stomiiformes",
+    "worms": {
+      "id": "1493439",
+      "says": "Eustomias bifilis"
+    },
+    "itis": {
+      "id": "622415",
+      "says": "species",
+      "updated": "2005-02-22"
+    }
+  },
+  "1495513": {
+    "name": "Apogonichthyoides tickelli",
+    "kind": "fish",
+    "authority": "(Day, 1888)",
+    "family": "Apogonidae",
+    "order": "Apogoniformes",
+    "worms": {
+      "id": "1495513",
+      "says": "species"
+    },
+    "itis": {
+      "id": "642329",
+      "says": "Apogon hyalosoma",
+      "updated": "2004-09-16"
+    }
+  },
+  "1526553": {
+    "name": "Lipophrys heuvelmansi",
+    "kind": "fish",
+    "authority": "Charousset, 1986",
+    "family": "Blenniidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "1526553",
+      "says": "Microlipophrys canevae"
+    },
+    "itis": {
+      "id": "636402",
+      "says": "species",
+      "updated": "2004-08-27"
+    }
+  },
+  "1534355": {
+    "name": "Platichthys luscus",
+    "kind": "fish",
+    "authority": "(Pallas, 1814)",
+    "family": "Pleuronectidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "1534355",
+      "says": "Platichthys flesus"
+    },
+    "itis": {
+      "id": "1007830",
+      "says": "species",
+      "updated": "2016-07-28"
+    }
+  },
+  "1563164": {
+    "name": "Undosa undulata",
+    "kind": "jellyfish",
+    "authority": "Haeckel, 1880",
+    "family": "Ulmaridae",
+    "order": "Semaeostomeae",
+    "worms": {
+      "id": "1563164",
+      "says": "Discomedusa lobata"
+    },
+    "itis": {
+      "id": "51743",
+      "says": "species",
+      "updated": "1996-06-24"
+    }
+  },
+  "1577333": {
+    "name": "Cheilopogon melanocercus",
+    "kind": "fish",
+    "authority": "(Ogilby, 1885)",
+    "family": "Exocoetidae",
+    "order": "Beloniformes",
+    "worms": {
+      "id": "1577333",
+      "says": "species"
+    },
+    "itis": {
+      "id": "645265",
+      "says": "Cheilopogon pinnatibarbatus",
+      "updated": "2026-02-24"
+    }
+  },
+  "1605261": {
+    "name": "Abantennarius drombus",
+    "kind": "fish",
+    "authority": "(Jordan & Evermann, 1903)",
+    "family": "Antennariidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "1605261",
+      "says": "species"
+    },
+    "itis": {
+      "id": "164533",
+      "says": "Antennarius coccineus",
+      "updated": "2005-10-04"
+    }
+  },
+  "1619778": {
+    "name": "Liparis laptevi",
+    "kind": "fish",
+    "authority": "Popov, 1933",
+    "family": "Liparidae",
+    "order": "Perciformes",
+    "worms": {
+      "id": "1619778",
+      "says": "Liparis fabricii"
+    },
+    "itis": {
+      "id": "644120",
+      "says": "species",
+      "updated": "2005-12-01"
+    }
+  },
+  "1772133": {
+    "name": "Monochir maculipennis",
+    "kind": "fish",
+    "authority": "Agassiz in Spix & Agassiz, 1831",
+    "family": "Soleidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "1772133",
+      "says": "doubtful"
+    }
+  },
+  "1776868": {
+    "name": "Raja brevis",
+    "kind": "ray",
+    "family": "Rajidae",
+    "order": "Rajiformes",
+    "worms": {
+      "id": "1776868",
+      "says": "doubtful"
+    }
+  },
+  "1780383": {
+    "name": "Coris melanura",
+    "kind": "fish",
+    "authority": "(Lowe, 1839)",
+    "family": "Labridae",
+    "order": "Labriformes",
+    "worms": {
+      "id": "1780383",
+      "says": "species"
+    },
+    "itis": {
+      "id": "613588",
+      "says": "Coris julis",
+      "updated": "2002-12-02"
+    }
+  },
+  "1907033": {
+    "name": "Labrisomus canariensis",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1838)",
+    "family": "Labrisomidae",
+    "order": "Blenniiformes",
+    "worms": {
+      "id": "1907033",
+      "says": "doubtful"
+    }
+  },
+  "1908928": {
+    "name": "Saurenchelys elongata",
+    "kind": "fish",
+    "authority": "(Kotthaus, 1968)",
+    "family": "Nettastomatidae",
+    "order": "Anguilliformes",
+    "worms": {
+      "id": "1908928",
+      "says": "species"
+    },
+    "itis": {
+      "id": "635758",
+      "says": "Saurenchelys cancrivora",
+      "updated": "2004-08-25"
+    }
+  },
+  "1909156": {
+    "name": "Lophiomus laticeps",
+    "kind": "fish",
+    "authority": "(Ogilby, 1910)",
+    "family": "Lophiidae",
+    "order": "Lophiiformes",
+    "worms": {
+      "id": "1909156",
+      "says": "species"
+    },
+    "itis": {
+      "id": "164510",
+      "says": "Lophiomus setigerus",
+      "updated": "2024-06-25"
+    }
+  },
+  "1909216": {
+    "name": "Kyataphisa caelata",
+    "kind": "fish",
+    "authority": "(Valenciennes, 1840)",
+    "family": "Ariidae",
+    "order": "Siluriformes",
+    "worms": {
+      "id": "1909216",
+      "says": "species"
+    },
+    "itis": {
+      "id": "682368",
+      "says": "Nemapteryx nenga",
+      "updated": "2005-07-11"
+    }
+  },
+  "1912679": {
+    "name": "Bleekeriella leptaspis",
+    "kind": "fish",
+    "authority": "(Bleeker, 1862)",
+    "family": "Ariidae",
+    "order": "Siluriformes",
+    "worms": {
+      "id": "1912679",
+      "says": "species"
+    },
+    "itis": {
+      "id": "682310",
+      "says": "Hexanematichthys sagor",
+      "updated": "2005-07-11"
+    }
+  },
+  "1915407": {
+    "name": "Pleuronichthys macrocephalus",
+    "kind": "fish",
+    "authority": "(Breder, 1936)",
+    "family": "Pleuronectidae",
+    "order": "Pleuronectiformes",
+    "worms": {
+      "id": "1915407",
+      "says": "doubtful"
+    }
+  }
+}

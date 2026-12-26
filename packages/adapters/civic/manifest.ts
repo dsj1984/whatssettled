@@ -1,0 +1,35 @@
+import { defineManifest } from '@whatssettled/adapter-kit';
+
+export const manifest = defineManifest({
+  id: 'civic',
+  name: 'CIViC',
+  homeUrl: 'https://civicdb.org/',
+  role: 'registry',
+  kind: 'file',
+  state: 'live',
+  cadence: 'weekly',
+  minIntervalMs: 5_000,
+  staleAfterHours: 240,
+  upstream: null,
+  tiers: ['empirical'],
+  file: { url: 'https://civicdb.org/downloads/nightly/nightly-AssertionSummaries.tsv' },
+  license: { spdx: 'CC0-1.0', note: null, checkedAt: '2026-12-26' },
+  access: {
+    termsUrl: 'https://docs.civicdb.org/en/latest/about/faq.html',
+    robotsAllowed: true,
+    checkedAt: '2026-12-26',
+  },
+  attribution: 'CIViC, Clinical Interpretation of Variants in Cancer, civicdb.org',
+  stores: [
+    'title',
+    'date',
+    'disease',
+    'kind',
+    'level',
+    'profile',
+    'significance',
+    'summary',
+    'supports',
+    'therapies',
+  ],
+});
