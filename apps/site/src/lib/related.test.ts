@@ -20,6 +20,8 @@ function relatedOf(pages: readonly Page[], id = 'P1') {
   b.field('mathematics', 'Mathematics', null, null);
   b.field('mathematics/number-theory', 'Number theory', '11', 'mathematics');
   b.field('mathematics/geometry', 'Geometry', '51', 'mathematics');
+  b.field('medicine', 'Medicine', null, null);
+  b.field('medicine/infections', 'Infections', null, 'medicine');
   for (const source of new Set(pages.map(([, name]) => name))) {
     b.source({ id: source, name: source, home_url: 'https://example.org', kind: 'registry' });
   }
@@ -47,6 +49,32 @@ function relatedOf(pages: readonly Page[], id = 'P1') {
     notes: links.map(({ note }) => note),
   }));
 }
+
+describe('the page of a common disease', () => {
+  const DISEASE: Page = ['Can malaria be cured?', 'medlineplus', {}, 'medicine/infections'];
+  const DRUG = 'Example (examplin), approved early in 2001: “For malaria”';
+  const drug: Page = [DRUG, 'fda-early-approvals', {}, 'medicine/infections'];
+
+  it('comes first on a page that names the disease, and lists that page', () => {
+    const pages = [DISEASE, drug, ...OTHERS];
+    expect(relatedOf(pages, 'P2')[0]).toMatchObject({
+      why: 'About malaria',
+      titles: ['Can malaria be cured?'],
+    });
+    expect(relatedOf(pages)[0]).toMatchObject({ why: 'About malaria', titles: [DRUG] });
+  });
+
+  it('has nothing to do with proteins, other sciences or parts of words', () => {
+    const others: Page[] = [
+      ['Does the human protein Malaria receptor 1 exist?', 'uniprot', {}, 'medicine/infections'],
+      ['Malaria numbers', 'some-list', {}],
+      ['Is antimalarial cloth safe?', 'some-list', {}, 'medicine/infections'],
+      ['Is malaria-like fever common?', 'some-list', {}, 'medicine/infections'],
+    ];
+    const groups = relatedOf([DISEASE, ...others, ...OTHERS]);
+    expect(groups.map(({ why }) => why)).not.toContain('About malaria');
+  });
+});
 
 describe('related problems', () => {
   it('put what a source records before words that both use', () => {
