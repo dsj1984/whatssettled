@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s44168-024-00153-x",
+  "published": "2024-09-07",
+  "title": "Public support for carbon pricing policies and revenue recycling options: a systematic review and meta-analysis of the survey literature",
+  "authors": "Mohammadzadeh Valencia et al. (2024)",
+  "results": {
+    "carbon": {
+      "title": "Are people more willing to accept a carbon price when its revenue is spent well?",
+      "topic": "Climate policy",
+      "subfield": "3321",
+      "result": "confirmed",
+      "word": "increases public support for carbon pricing",
+      "finding": "We find that the introduction of any type of revenue recycling option increases public support for carbon pricing"
+    },
+    "green": {
+      "title": "Does spending the revenue on climate projects win support for a carbon price?",
+      "topic": "Climate policy",
+      "subfield": "3321",
+      "result": "confirmed",
+      "word": "green spending",
+      "finding": "Results from our meta-regression indicate that green spending (i.e. using revenues for climate-friendly projects) is the only revenue recycling option associated with a statistically significant increase in public support"
+    }
+  }
+}

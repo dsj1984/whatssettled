@@ -5,6 +5,7 @@ import type { Dataset } from './tables.ts';
  * that it only mentions, stands last in lists, and is not looked for in new papers.
  */
 export const MINOR_SOURCES: ReadonlySet<string> = new Set([
+  'accident-investigations',
   'activity-guidelines',
   'anonymous-masters',
   'arxiv-problems',
@@ -29,6 +30,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'ema-decisions',
   'engineering-answers',
   'engineering-questions',
+  'engineering-reviews',
   'environment-reviews',
   'epa-iris',
   'epa-lead',
@@ -74,6 +76,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'orphanet',
   'pleiades',
   'policy-reviews',
+  'power-failures',
   'priority-lists',
   'psplib',
   'qaplib',
@@ -90,6 +93,8 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'scheduling-theory',
   'settled-debates',
   'smithsonian-volcanoes',
+  'society-questions',
+  'society-reviews',
   'solar-cells',
   'solid-reactions',
   'steinlib',

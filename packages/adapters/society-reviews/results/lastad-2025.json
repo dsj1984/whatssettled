@@ -1,0 +1,16 @@
+{
+  "doi": "10.16993/sjwop.275",
+  "published": "2025-02-19",
+  "title": "Moving on Up Now? A Meta-Analysis of the Associations Between Job Insecurity and Career-Related Outcomes",
+  "authors": "Låstad et al. (2025)",
+  "results": {
+    "insecure": {
+      "title": "Do people look for another job when theirs feels unsafe?",
+      "topic": "Working life",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "positively related to occupational and organizational turnover",
+      "finding": "Based on a sample of 237 primary studies, our main results show that job insecurity was positively related to occupational and organizational turnover intention, job search behaviors, and knowledge hiding, and negatively related with career satisfaction, career opportunities, employability, and proactive skill development"
+    }
+  }
+}

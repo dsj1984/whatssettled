@@ -1,0 +1,19 @@
+{
+  "doi": "10.1126/sciadv.abo6254",
+  "title": "Psychological inoculation improves resilience against misinformation on social media",
+  "authors": "Roozenbeek et al.",
+  "year": "2022",
+  "published": "2022-08-24",
+  "license": "CC-BY-4.0",
+  "topic": "Misinformation",
+  "subfield": "own:misinformation",
+  "questions": {
+    "1": "How can people be made less open to false claims on the platforms where they meet them?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, how to reduce misinformation susceptibility in real-world environments where misinformation is regularly consumed (such as social media and video sharing platforms) remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

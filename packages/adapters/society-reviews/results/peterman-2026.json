@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41562-025-02394-0",
+  "published": "2026-02-05",
+  "title": "Social safety nets, women’s economic achievements and agency in 45 countries: a systematic review and meta-analysis",
+  "authors": "Peterman et al. (2026)",
+  "results": {
+    "cash": {
+      "title": "Do cash payments without conditions improve women's income and say in decisions?",
+      "topic": "Cash transfers",
+      "subfield": "own:poverty",
+      "result": "confirmed",
+      "word": "significant treatment effects for unconditional cash",
+      "finding": "We find significant treatment effects for unconditional cash transfers (Hedges' g = 0.128, P < 0.001, 95% CI 0.097 to 0.159), social care services (Hedges' g = 0.122, P < 0.001, 95% CI 0.071 to 0.174), asset transfers (Hedges' g = 0.115, P < 0.001, 95% CI 0.071 to 0.160) and public work programmes (Hedges' g = 0.127, P = 0.031, 95% CI 0.015 to 0.239)"
+    },
+    "in-kind": {
+      "title": "Does aid in kind, such as food, improve women's income and say in decisions?",
+      "topic": "Cash transfers",
+      "subfield": "own:poverty",
+      "result": "not_replicated",
+      "word": "no evidence of effects for in-kind",
+      "finding": "We find comparatively smaller effects for conditional cash transfers (Hedges' g = 0.059, P = 0.019, 95% CI 0.011 to 0.108) and found no evidence of effects for in-kind transfers"
+    }
+  }
+}

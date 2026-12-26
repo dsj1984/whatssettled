@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/en18246572",
+  "published": "2025-12-16",
+  "title": "Energy Input–Output Meta-Analysis Reveals Algal Diesel Struggles to Break Even",
+  "authors": "Arnold et al. (2025)",
+  "results": {
+    "algal-diesel": {
+      "title": "Does diesel from algae give more energy than it takes to make?",
+      "topic": "Biofuels",
+      "subfield": "2105",
+      "result": "not_replicated",
+      "word": "both showed net energy losses",
+      "finding": "Life-cycle analysis results showed that hydrothermal liquefaction in algal diesel production yielded a slightly higher mean EROEI (0.67) than transesterification (0.51), yet both showed net energy losses."
+    }
+  }
+}

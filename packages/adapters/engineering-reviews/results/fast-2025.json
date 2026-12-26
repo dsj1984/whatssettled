@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12966-025-01729-4",
+  "published": "2025-03-27",
+  "title": "The effectiveness of new urban trail infrastructure on physical activity and active transportation: a systematic review and meta-analysis of natural experiments",
+  "authors": "Fast et al. (2025)",
+  "results": {
+    "new-trails": {
+      "title": "Do people who live near a new urban trail move more?",
+      "topic": "Walking and cycling",
+      "subfield": "3313",
+      "result": "confirmed",
+      "word": "new trails increased PA levels",
+      "finding": "Meta-analysis revealed that new trails increased PA levels among individuals in proximity to one, compared to those living in control areas (SMD = 0.12; 95% CI: 0.04, 0.20; I2 = 73%; n = 11,464)."
+    }
+  }
+}

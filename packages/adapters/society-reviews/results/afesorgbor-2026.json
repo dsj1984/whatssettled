@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.reseneeco.2026.101573",
+  "published": "2026-05-01",
+  "title": "The effect of urbanization on environmental emissions: Evidence from a meta-analysis",
+  "authors": "Afesorgbor and Demena (2026)",
+  "results": {
+    "emissions": {
+      "title": "Does urbanization raise emissions?",
+      "topic": "Cities and climate",
+      "subfield": "3322",
+      "result": "not_replicated",
+      "word": "do not find an overall significant effect of urbanization",
+      "finding": "Our funnel asymmetric test and precision effect test (FAT-PET) analysis suggests publication bias in previous research, but we do not find an overall significant effect of urbanization on emissions"
+    }
+  }
+}

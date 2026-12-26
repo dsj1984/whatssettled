@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12966-019-0850-1",
+  "published": "2019-10-26",
+  "title": "A systematic review of the effect of infrastructural interventions to promote cycling: strengthening causal inference from observational data",
+  "authors": "Mölenberg et al. (2019)",
+  "results": {
+    "lanes": {
+      "title": "Do more people cycle when bike lanes are built?",
+      "topic": "Cycling",
+      "subfield": "3322",
+      "result": "confirmed",
+      "word": "number of cyclists using the facilities increased",
+      "finding": "Most of the evaluations found changes in favor of the intervention, showing that the number of cyclists using the facilities increased (median relative change compared to baseline: 62%; range: 4 to 438%), and to a lesser extent that cycling behavior increased (median relative change compared to baseline: 22%; range: - 21 to 262%)"
+    }
+  }
+}

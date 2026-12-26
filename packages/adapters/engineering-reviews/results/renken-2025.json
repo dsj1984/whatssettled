@@ -1,0 +1,24 @@
+{
+  "doi": "10.1007/s40194-025-02033-2",
+  "published": "2025-04-15",
+  "title": "Round-robin study on the determination of weld geometry parameters—part B: analysis of welded specimen",
+  "authors": "Renken et al. (2025)",
+  "results": {
+    "weld-shape": {
+      "title": "Do laboratories agree when they measure the shape of the same weld?",
+      "topic": "Welds",
+      "subfield": "2210",
+      "result": "not_replicated",
+      "word": "significant variations are determined for the evaluated weld geometry parameters",
+      "finding": "In general, significant variations are determined for the evaluated weld geometry parameters, especially for the weld toe radius."
+    },
+    "weld-automatic": {
+      "title": "Is measuring the shape of a weld automatically as accurate as doing it by hand?",
+      "topic": "Welds",
+      "subfield": "2210",
+      "result": "not_replicated",
+      "word": "the fully automatic and semi-automatic methods show larger deviations",
+      "finding": "The most accurate results are expected from manual measurements, while the fully automatic and semi-automatic methods show larger deviations."
+    }
+  }
+}

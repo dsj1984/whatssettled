@@ -1,0 +1,16 @@
+{
+  "doi": "10.1080/10584609.2019.1619638",
+  "published": "2019-07-19",
+  "title": "A Meta-Analysis of the Effects of Cross-Cutting Exposure on Political Participation",
+  "authors": "Matthes et al. (2019)",
+  "results": {
+    "disagree": {
+      "title": "Do people take part less in politics when they meet other opinions?",
+      "topic": "Political talk",
+      "subfield": "3320",
+      "result": "not_replicated",
+      "word": "no significant relationship",
+      "finding": "First, it shows that, over all studies, there is no significant relationship, r = .002, Zr = .002 (95% CI = −.04 to .05)"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12966-014-0133-9",
+  "published": "2014-11-28",
+  "title": "Efficacy of behavioural interventions for transport behaviour change: systematic review, meta-analysis and intervention coding",
+  "authors": "Arnott et al. (2014)",
+  "results": {
+    "persuasion": {
+      "title": "Does persuading people to change their habits get them to drive less?",
+      "topic": "Travel habits",
+      "subfield": "3313",
+      "result": "not_replicated",
+      "word": "no significant effect on reduction of frequency of car use",
+      "finding": "Meta-analyses reveal no significant effect on reduction of frequency of car use or on increasing the proportion of journeys by alternative, more active modes of transport."
+    }
+  }
+}

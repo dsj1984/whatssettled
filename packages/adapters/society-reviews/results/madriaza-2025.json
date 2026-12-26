@@ -1,0 +1,16 @@
+{
+  "doi": "10.21428/cb6ab371.4455642a",
+  "published": "2025-01-30",
+  "title": "Exposure to hate in online and traditional media: A systematic review and meta-analysis of the impact of this exposure on individuals and communities",
+  "authors": "Madriaza and colleagues (2025)",
+  "results": {
+    "hate": {
+      "title": "Is seeing hate online linked to becoming its target?",
+      "topic": "Hate speech",
+      "subfield": "3315",
+      "result": "candidate",
+      "word": "strong association between exposure to hate and victimization",
+      "finding": "In the context of Interpersonal behaviors, the meta-analyses confirm a strong association between exposure to hate and victimization (d corr = 0.721; 95% CI = 0.472, 0.97; p < 0.01; n = 3) and moderate effects on online hate speech perpetration (d corr = 0.36; 95% CI = -0.028, 0.754; p < 0.10; n = 2) and offline violent behavior (d corr = 0.47; 95%CI = 0.328, 0.612; p < 0.01; n = 2)"
+    }
+  }
+}

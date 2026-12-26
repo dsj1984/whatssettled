@@ -1,0 +1,16 @@
+{
+  "doi": "10.3846/ijspm.2026.26795",
+  "published": "2026-05-19",
+  "title": "Impacts of urban renewal on housing prices: A systematic review and meta-analysis",
+  "authors": "Liu et al. (2026)",
+  "results": {
+    "renewal": {
+      "title": "Do house prices rise more when a renewal project is bigger?",
+      "topic": "House prices",
+      "subfield": "own:housing",
+      "result": "not_replicated",
+      "word": "project type and scale do not yield statistically significant",
+      "finding": "By contrast, project type and scale do not yield statistically significant associations, underscoring the primacy of location and local conditions"
+    }
+  }
+}

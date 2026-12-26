@@ -1,0 +1,16 @@
+{
+  "doi": "10.1177/17543371241242914",
+  "published": "2024-04-08",
+  "title": "Meta-analysis of the effects of VAR on goals scored and home advantage in football",
+  "authors": "Rogerson et al. (2024)",
+  "results": {
+    "goals": {
+      "title": "Did video referees change the number of goals in football?",
+      "topic": "Sport",
+      "subfield": "1409",
+      "result": "not_replicated",
+      "word": "no overall statistically significant nor meaningful differences",
+      "finding": "Findings demonstrated that there were no overall statistically significant nor meaningful differences between pre and post-VAR seasons/competitions for total number of goals scored per match"
+    }
+  }
+}

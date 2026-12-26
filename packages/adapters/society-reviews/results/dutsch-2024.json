@@ -1,0 +1,24 @@
+{
+  "doi": "10.1515/jbnst-2023-0038",
+  "published": "2024-05-09",
+  "title": "The Minimum Wage in Germany: Institutional Setting and a Systematic Review of Key Findings",
+  "authors": "Dütsch et al. (2024)",
+  "results": {
+    "wages": {
+      "title": "Did the minimum wage in Germany raise hourly pay?",
+      "topic": "Minimum wage",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "Hourly wages increased",
+      "finding": "Hourly wages increased, while working hours decreased, resulting in mixed effects on monthly wages"
+    },
+    "jobs": {
+      "title": "Did the minimum wage in Germany cost jobs?",
+      "topic": "Minimum wage",
+      "subfield": "own:jobs",
+      "result": "candidate",
+      "word": "Overall employment fell slightly",
+      "finding": "Overall employment fell slightly, with a decline in marginal employment in particular"
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "by": {
+    "id": "us-ntsb",
+    "name": "US National Transportation Safety Board"
+  },
+  "list": "Investigation reports",
+  "url": "https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx",
+  "topic": "Aviation",
+  "decided": null,
+  "subfield": "2202",
+  "answers": {
+    "twa-800": {
+      "title": "What destroyed TWA flight 800 off New York in 1996?",
+      "verdict": "settled",
+      "word": "an explosion of the center wing fuel tank",
+      "quote": "[The NTSB] determines that the probable cause of the TWA flight 800 accident was an explosion of the center wing fuel tank (CWT), resulting from ignition of the flammable fuel/air mixture in the tank.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0003.pdf",
+      "decided": "2000"
+    },
+    "twa-800-spark": {
+      "title": "What set off the fuel tank of TWA flight 800 in 1996?",
+      "verdict": "likely",
+      "word": "could not be determined with certainty",
+      "quote": "The source of ignition energy for the explosion could not be determined with certainty, but, of the sources evaluated by the investigation, the most likely was a short circuit outside of the CWT that allowed excessive voltage to enter it through electrical wiring associated with the fuel quantity indication system.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0003.pdf",
+      "decided": "2000"
+    },
+    "united-585": {
+      "title": "Why did United Airlines flight 585 crash near Colorado Springs in 1991?",
+      "verdict": "settled",
+      "word": "movement of the rudder surface to its blowdown limit",
+      "quote": "[The NTSB] determines that the probable cause of the United Airlines flight 585 accident was a loss of control of the airplane resulting from the movement of the rudder surface to its blowdown limit.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0101.pdf",
+      "decided": "2001"
+    },
+    "alaska-261": {
+      "title": "Why did Alaska Airlines flight 261 crash off California in 2000?",
+      "verdict": "settled",
+      "word": "in-flight failure of the horizontal stabilizer trim system jackscrew assembly’s acme nut threads",
+      "quote": "[The NTSB] determines that the probable cause of this accident was a loss of airplane pitch control resulting from the in-flight failure of the horizontal stabilizer trim system jackscrew assembly’s acme nut threads.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0201.pdf",
+      "decided": "2002"
+    },
+    "emery-17": {
+      "title": "Why did Emery Worldwide flight 17 crash near Sacramento in 2000?",
+      "verdict": "settled",
+      "word": "disconnection of the right elevator control tab",
+      "quote": "[The NTSB] determines that the probable cause of the accident was a loss of pitch control resulting from the disconnection of the right elevator control tab.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0302.pdf",
+      "decided": "2003"
+    },
+    "air-midwest-5481": {
+      "title": "Why did Air Midwest flight 5481 crash in Charlotte in 2003?",
+      "verdict": "settled",
+      "word": "incorrect rigging of the elevator control system",
+      "quote": "The loss of pitch control resulted from the incorrect rigging of the elevator control system compounded by the airplane’s aft center of gravity, which was substantially aft of the certified aft limit.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0401.pdf",
+      "decided": "2004"
+    },
+    "air-sunshine-527": {
+      "title": "Why did an Air Sunshine plane ditch near the Bahamas in 2003?",
+      "verdict": "settled",
+      "word": "in-flight failure of the right engine",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the in-flight failure of the right engine and the pilot’s failure to adequately manage the airplane’s performance after the engine failed.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0403.pdf",
+      "decided": "2004"
+    },
+    "american-587": {
+      "title": "Why did American Airlines flight 587 crash in New York in 2001?",
+      "verdict": "settled",
+      "word": "in-flight separation of the vertical stabilizer",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the in-flight separation of the vertical stabilizer as a result of the loads beyond ultimate design that were created by the first officer’s unnecessary and excessive rudder pedal inputs.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0404.pdf",
+      "decided": "2004"
+    },
+    "chalks-101": {
+      "title": "Why did a Chalk’s Ocean Airways seaplane crash off Miami in 2005?",
+      "verdict": "settled",
+      "word": "in-flight failure and separation of the right wing",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the in-flight failure and separation of the right wing during normal flight, which resulted from (1) the failure of the Chalk’s Ocean Airways maintenance program to identify and properly repair fatigue cracks in the right wing and (2) the failure of the Federal Aviation Administration (FAA) to detect and correct deficiencies in the company’s maintenance program.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0704.pdf",
+      "decided": "2007"
+    },
+    "ups-1307": {
+      "title": "What started the cargo fire on UPS flight 1307 in 2006?",
+      "verdict": "open",
+      "word": "initiated from an unknown source",
+      "quote": "[The NTSB] determines that the probable cause of this accident was an in-flight cargo fire that initiated from an unknown source, which was most likely located within cargo container 12, 13, or 14.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0707.pdf",
+      "decided": "2007"
+    },
+    "quantum-leap": {
+      "title": "Why did the engine blades of a skydiving plane break over Sullivan, Missouri, in 2006?",
+      "verdict": "open",
+      "word": "for undetermined reasons",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the pilot’s failure to maintain airspeed following a loss of power in the right engine due to the fracturing of compressor turbine blades for undetermined reasons.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0803.pdf",
+      "decided": "2008"
+    },
+    "american-1400": {
+      "title": "What caused the engine fire on American Airlines flight 1400 in 2007?",
+      "verdict": "settled",
+      "word": "inappropriate manual engine-start procedure",
+      "quote": "[The NTSB] determines that the probable cause of this accident was American Airlines’ maintenance personnel’s use of an inappropriate manual engine-start procedure, which led to the uncommanded opening of the left engine air turbine starter valve, and a subsequent left engine fire, which was prolonged by the flight crew’s interruption of an emergency checklist to perform nonessential tasks.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0903.pdf",
+      "decided": "2009"
+    },
+    "abx-1611": {
+      "title": "What caused the fire in a parked ABX Air cargo plane in San Francisco in 2008?",
+      "verdict": "settled",
+      "word": "failure to ensure positive separation between electrical wiring and oxygen system components",
+      "quote": "[The NTSB] determines that the probable cause of this accident was a failure to ensure positive separation between electrical wiring and oxygen system components, allowing a fire to initiate in the supernumerary compartment and rapidly spread to other areas.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0904.pdf",
+      "decided": "2009"
+    },
+    "pelicans-oklahoma": {
+      "title": "What brought down a Cessna jet near Oklahoma City in 2008?",
+      "verdict": "settled",
+      "word": "impact with one or more large birds",
+      "quote": "[The NTSB] determines that the probable cause of this accident was airplane wing-structure damage sustained during impact with one or more large birds (American white pelicans), which resulted in a loss of control of the airplane.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0905.pdf",
+      "decided": "2009"
+    },
+    "colgan-3407": {
+      "title": "Why did Colgan Air flight 3407 crash near Buffalo in 2009?",
+      "verdict": "settled",
+      "word": "led to an aerodynamic stall from which the airplane did not recover",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the captain’s inappropriate response to the activation of the stick shaker, which led to an aerodynamic stall from which the airplane did not recover.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1001.pdf",
+      "decided": "2010"
+    },
+    "learjet-columbia": {
+      "title": "Why did a Learjet crash during takeoff in Columbia, South Carolina, in 2008?",
+      "verdict": "settled",
+      "word": "multiple tire failures during takeoff roll due to severe underinflation",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the operator’s inadequate maintenance of the airplane’s tires, which resulted in multiple tire failures during takeoff roll due to severe underinflation, and the captain’s execution of a rejected takeoff (RTO) after V1, which was inconsistent with her training and standard operating procedures.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1002.pdf",
+      "decided": "2010"
+    },
+    "us-airways-1549": {
+      "title": "What stopped both engines of US Airways flight 1549 before it landed on the Hudson River in 2009?",
+      "verdict": "settled",
+      "word": "ingestion of large birds into each engine",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the ingestion of large birds into each engine, which resulted in an almost total loss of thrust in both engines and the subsequent ditching on the Hudson River.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1003.pdf",
+      "decided": "2010"
+    },
+    "hudson-midair": {
+      "title": "Why did a plane and a helicopter collide over the Hudson River in 2009?",
+      "verdict": "settled",
+      "word": "inherent limitations of the see-and-avoid concept",
+      "quote": "[The NTSB] determines that the probable cause of this accident was (1) the inherent limitations of the see-and-avoid concept, which made it difficult for the airplane pilot to see the helicopter until the final seconds before the collision […].",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1005.pdf",
+      "decided": "2010"
+    },
+    "american-2253": {
+      "title": "Why did American Airlines flight 2253 run off the runway in Jackson Hole in 2010?",
+      "verdict": "settled",
+      "word": "manufacturing defect in a clutch mechanism",
+      "quote": "[The NTSB] determines that the probable cause of this incident was a manufacturing defect in a clutch mechanism that prevented the speedbrakes from automatically deploying after touchdown and the captain’s failure to monitor and extend the speedbrakes manually.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1201.pdf",
+      "decided": "2012"
+    },
+    "g650-test": {
+      "title": "Why did a Gulfstream G650 crash on a test flight in Roswell in 2011?",
+      "verdict": "settled",
+      "word": "failure to properly develop and validate takeoff speeds",
+      "quote": "[The NTSB] determines that the probable cause of this accident was an aerodynamic stall and subsequent uncommanded roll during an OEI takeoff flight test, which were the result of (1) Gulfstream’s failure to properly develop and validate takeoff speeds for the flight tests and recognize and correct the V2 error during previous G650 flight tests […].",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1202.pdf",
+      "decided": "2012"
+    },
+    "sundance-helicopter": {
+      "title": "Why did a tour helicopter crash near Las Vegas in 2011?",
+      "verdict": "settled",
+      "word": "improper reuse of a degraded self-locking nut",
+      "quote": "[The NTSB] determines that the probable cause of this accident was Sundance Helicopters’ inadequate maintenance of the helicopter, including (1) the improper reuse of a degraded self-locking nut, (2) the improper or lack of installation of a split pin, and (3) inadequate postmaintenance inspections, which resulted in the in-flight separation of the servo control input rod from the fore/aft servo and rendered the helicopter uncontrollable.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1301.pdf",
+      "decided": "2013"
+    },
+    "asiana-214": {
+      "title": "Why did Asiana flight 214 hit the seawall in San Francisco in 2013?",
+      "verdict": "settled",
+      "word": "mismanagement of the airplane’s descent during the visual approach",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the flight crew’s mismanagement of the airplane’s descent during the visual approach, the PF’s unintended deactivation of automatic airspeed control, the flight crew’s inadequate monitoring of airspeed, and the flight crew’s delayed execution of a go-around after they became aware that the airplane was below acceptable glidepath and airspeed tolerances.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1401.pdf",
+      "decided": "2014"
+    },
+    "national-102": {
+      "title": "Why did a National Airlines Boeing 747 crash at Bagram in 2013?",
+      "verdict": "settled",
+      "word": "improper restraint of the cargo",
+      "quote": "[The NTSB] determines that the probable cause of this accident was National Airlines’ inadequate procedures for restraining special cargo loads, which resulted in the loadmaster’s improper restraint of the cargo, which moved aft and damaged hydraulic systems Nos. 1 and 2 and horizontal stabilizer drive mechanism components, rendering the airplane uncontrollable.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1501.pdf",
+      "decided": "2015"
+    },
+    "spaceshiptwo": {
+      "title": "Why did SpaceShipTwo break up on a test flight in 2014?",
+      "verdict": "settled",
+      "word": "premature unlocking of the feather system",
+      "quote": "This failure set the stage for the copilot’s premature unlocking of the feather system as a result of time pressure and vibration and loads that he had not recently experienced, which led to uncommanded feather extension and the subsequent aerodynamic overload and in-flight breakup of the vehicle.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf",
+      "decided": "2015"
+    },
+    "frisco-helicopter": {
+      "title": "Why did an air ambulance helicopter crash in Frisco, Colorado, in 2015?",
+      "verdict": "settled",
+      "word": "depleted hydraulic pressure in the tail rotor hydraulic circuit",
+      "quote": "[The NTSB] determines that the probable cause of this accident was Airbus Helicopters’ dual-hydraulic AS350 B3e helicopter’s (1) preflight hydraulic check, which depleted hydraulic pressure in the tail rotor hydraulic circuit, and (2) lack of salient alerting to the pilot that hydraulic pressure was not restored before takeoff.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1701.pdf",
+      "decided": "2017"
+    },
+    "american-383": {
+      "title": "What caused the engine fire on American Airlines flight 383 in Chicago in 2016?",
+      "verdict": "settled",
+      "word": "failure of the high-pressure turbine (HPT) stage 2 disk",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the failure of the high-pressure turbine (HPT) stage 2 disk, which severed the main engine fuel feed line and breached the right main wing fuel tank, releasing fuel that resulted in a fire on the right side of the airplane during the takeoff roll.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1801.pdf",
+      "decided": "2018"
+    },
+    "ameristar-9363": {
+      "title": "Why could Ameristar flight 9363 not take off near Detroit in 2017?",
+      "verdict": "settled",
+      "word": "jammed condition of the airplane’s right elevator",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the jammed condition of the airplane’s right elevator, which resulted from exposure to localized, dynamic wind while the airplane was parked and rendered the airplane unable to rotate during takeoff.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1901.pdf",
+      "decided": "2019"
+    },
+    "southwest-1380": {
+      "title": "Why did an engine of Southwest flight 1380 break apart in 2018?",
+      "verdict": "settled",
+      "word": "low-cycle fatigue crack in the dovetail of fan blade No. 13",
+      "quote": "[The NTSB] determines that the probable cause of this accident was a low-cycle fatigue crack in the dovetail of fan blade No. 13, which resulted in the fan blade separating in flight and impacting the engine fan case at a location that was critical to the structural integrity and performance of the fan cowl structure.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf",
+      "decided": "2019"
+    },
+    "east-river-helicopter": {
+      "title": "Why did the engine of a tour helicopter stop over New York’s East River in 2018?",
+      "verdict": "settled",
+      "word": "caught on and activated the floor-mounted engine fuel shutoff lever",
+      "quote": "[The NTSB] determines that the probable cause of this accident was Liberty Helicopters’ use of a NYONair-provided passenger harness/tether system, which caught on and activated the floor-mounted engine fuel shutoff lever and resulted in the in-flight loss of engine power and the subsequent ditching.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR2103.pdf",
+      "decided": "2021"
+    },
+    "ketchikan-midair": {
+      "title": "Why did two sightseeing planes collide near Ketchikan, Alaska, in 2019?",
+      "verdict": "settled",
+      "word": "inherent limitations of the see-and-avoid concept",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the inherent limitations of the see-and-avoid concept, which prevented the two pilots from seeing the other airplane before the collision, and the absence of visual and aural alerts from both airplanes’ traffic display systems, while operating in a geographic area with a high concentration of air tour activity.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR2104.pdf",
+      "decided": "2021"
+    },
+    "penair-3296": {
+      "title": "Why did PenAir flight 3296 run off the runway in Unalaska in 2019?",
+      "verdict": "settled",
+      "word": "incorrect wiring of the wheel speed transducer harnesses",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the landing gear manufacturer’s incorrect wiring of the wheel speed transducer harnesses on the left main landing gear during overhaul.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR2105.pdf",
+      "decided": "2021"
+    },
+    "friday-harbor": {
+      "title": "Why did a seaplane crash off Whidbey Island, Washington, in 2022?",
+      "verdict": "settled",
+      "word": "in-flight unthreading of the clamp nut from the horizontal stabilizer trim actuator barrel",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the in-flight unthreading of the clamp nut from the horizontal stabilizer trim actuator barrel due to a missing lock ring, which resulted in the horizontal stabilizer moving to an extreme trailing-edge-down position rendering the airplane’s pitch uncontrollable.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2301.pdf",
+      "decided": "2023"
+    },
+    "alaska-1282": {
+      "title": "Why did a door plug blow out of Alaska Airlines flight 1282 in 2024?",
+      "verdict": "settled",
+      "word": "failure to provide adequate training, guidance, and oversight",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the in-flight separation of the left mid exit door (MED) plug due to Boeing Commercial Airplanes’ failure to provide adequate training, guidance, and oversight necessary to ensure that manufacturing personnel could consistently and correctly comply with its parts removal process, which was intended to document and ensure that the securing bolts and hardware that were removed from the left MED plug to facilitate rework during the manufacturing process were reinstalled.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2504.pdf",
+      "decided": "2025"
+    },
+    "potomac-2025": {
+      "title": "Why did an airliner and an Army helicopter collide over the Potomac River in 2025?",
+      "verdict": "settled",
+      "word": "placement of a helicopter route in close proximity to a runway approach path",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the Federal Aviation Administration’s (FAA) placement of a helicopter route in close proximity to a runway approach path; their failure to regularly review and evaluate helicopter routes and available data, and their failure to act on recommendations to mitigate the risk of a midair collision near Ronald Reagan Washington National Airport (DCA); as well as the air traffic system’s overreliance on visual separation in order to promote efficient traffic flow without consideration for the limitations of the see-and-avoid concept.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2602.pdf",
+      "decided": "2026"
+    },
+    "bell-goose": {
+      "title": "Why did a Bell 206L-4 helicopter, N216MH, break up in flight in 2025?",
+      "verdict": "settled",
+      "word": "failure of a main rotor blade after impact with a bird",
+      "quote": "[The NTSB] determines that the probable cause of this accident was failure of a main rotor blade after impact with a bird (brant goose), which resulted in a severe main rotor imbalance and subsequent catastrophic failure and separation of the cabin roof structure/main rotor and tail boom from the fuselage.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2607.pdf",
+      "decided": "2026"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pmed.1003795",
+  "published": "2021-09-17",
+  "title": "Differences in outcomes of mandatory motorcycle helmet legislation by country income level: A systematic review and meta-analysis",
+  "authors": "Lepard et al. (2021)",
+  "results": {
+    "helmet-laws": {
+      "title": "Do more motorcyclists wear a helmet once a law requires it?",
+      "topic": "Motorcycles",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "higher odds of helmet usage after implementation of helmet law",
+      "finding": "All studies demonstrated higher odds of helmet usage after implementation of helmet law; however, the results were statistically significantly greater in HICs (OR: 53.5; 95% CI: 28.4; 100.7) than in LMICs (OR: 4.82; 95% CI: 3.58; 6.49), p-value comparing both strata < 0.0001."
+    }
+  }
+}

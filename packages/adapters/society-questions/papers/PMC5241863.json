@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/ncomms13800",
+  "title": "Resilient cooperators stabilize long-run cooperation in the finitely repeated Prisoner's Dilemma",
+  "authors": "Mao et al.",
+  "year": "2017",
+  "published": "2017-01-13",
+  "license": "CC-BY-4.0",
+  "topic": "Cooperation",
+  "subfield": "own:behavioral-economics",
+  "questions": {
+    "1": "Do people keep cooperating with strangers whom they will never meet again?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Second and relatedly, while interactions were anonymous and our population was large relative to traditional lab experiments, players could have reasonably inferred that they would play against the same players repeatedly; thus the long run sustainability of cooperation when players have no such expectation remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

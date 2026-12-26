@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ijerph19137968",
+  "published": "2022-06-29",
+  "title": "A Meta-Analysis of the Relationship between Environmental Regulations and Competitiveness and Conditions for Its Realization",
+  "authors": "Li et al. (2022)",
+  "results": {
+    "competitive": {
+      "title": "Do environmental rules make companies less competitive?",
+      "topic": "Environmental rules",
+      "subfield": "2308",
+      "result": "not_replicated",
+      "word": "positively correlated with competitiveness",
+      "finding": "We found that overall, ERs are positively correlated with competitiveness; the industry characteristics have a significant moderating effect on the ER-competitiveness relationship, and ERs more significantly improve the competitiveness of pollution-intensive industries; and the relationship between ERs and competitiveness is universal across research levels, economic development, and types of measurement"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "doi": "10.1186/s12889-021-12253-y",
+  "published": "2022-03-16",
+  "title": "Effects of interventions for preventing road traffic crashes: an overview of systematic reviews",
+  "authors": "Fisa et al. (2022)",
+  "results": {
+    "breath-tests": {
+      "title": "Do random breath tests and sobriety checkpoints prevent crashes?",
+      "topic": "Drunk driving",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "effective in reducing alcohol-related crashes",
+      "finding": "There was strong evidence that random breath testing, selective breath testing, and sobriety checkpoints were effective in reducing alcohol-related crashes and associated fatal and nonfatal injuries."
+    },
+    "roundabouts": {
+      "title": "Do roundabouts prevent crashes at intersections?",
+      "topic": "Roads",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "a reduction of 30 to 50% in the number of RTCs",
+      "finding": "Converting intersections to roundabouts was associated with a reduction of 30 to 50% in the number of RTCs resulting in injury and property damage."
+    },
+    "stability-control": {
+      "title": "Does electronic stability control prevent crashes of single cars?",
+      "topic": "Cars",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "reduce single-vehicle crashes by - 49%",
+      "finding": "Electronic stability control measure was found to reduce single-vehicle crashes by - 49% [95% CI: (- 55, - 42%)]."
+    }
+  }
+}

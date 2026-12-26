@@ -1014,11 +1014,33 @@ Checked 2026-12-26. Materials, chemical engineering, the environment, climate an
 **Looked at and not used:**
 
 - **Causes of accidents that the Chemical Safety Board does not state plainly**, such as Delaware City in 2005.
-- **[NTSB accident reports](https://www.ntsb.gov).** Usable, and a possible next source for engineering.
 - **Lists of tested superconductors** by Hosono and others. The tables are pictures.
 - **The JRC library of farming studies.** Closed until January 2027.
 - **[Conservation Evidence](https://www.conservationevidence.com).** Non-commercial license.
 - **Data sets of quasicrystals and high-entropy alloys.** They list what was made, without a question that was open before.
+
+### Engineering, by branch
+
+Checked 2026-12-26. Electrical, mechanical, biomedical and control engineering had 5 to 30 problems each, nearly all open, and transport had few settled ones. These sources record answers. All were copied once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [Investigation reports](https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx), US National Transportation Safety Board | `accident-investigations` | Work of the US government | The causes of 131 crashes, fires, collapses and leaks since 1991 | One page for each accident. Mostly those where a machine, a structure or a design failed |
+| [Wikipedia](https://en.wikipedia.org/wiki/List_of_major_power_outages) | `power-failures` | CC BY-SA. Our question, a few of its words and a link | The causes of 35 large blackouts | A cause that the article only believes or attributes to a minister is a candidate. Articles that give no cause are left out |
+| 99 papers: reviews, and tests in which many laboratories measured the same thing | `engineering-reviews` | CC BY, checked in OpenAlex | 119 findings on the power grid, factories, machines, vehicles, buildings, offices, transport, road safety, devices for the body, and waste | Each finding is a sentence of the abstract |
+
+**"Probable cause" is no sign of doubt in these reports.** It is what the law calls every finding of the board. Where the board itself says "likely", the cause is a candidate, and where it says "undetermined", the question is open.
+
+**Traps:**
+
+- **A report quotes the causes of other accidents too.** Each quote was checked against the accident that the report is about.
+- **Many reviews of AI and "Industry 4.0" only repeat what their papers promise.** Findings such as "can significantly improve" were left out, and so were gains of "up to" some percent.
+
+**Looked at and not used:**
+
+- **[PGLib-OPF](https://github.com/power-grid-lib/pglib-opf), 66 test cases of the cheapest way to run a power grid.** CC BY. Its table shows how far one method is from a proof, and other papers have closed that gap for many cases, so "open" would often be wrong.
+- **[ITS knowledge site](https://www.itskrs.its.dot.gov) of the US Department of Transportation, and the reports of the US pipeline and energy regulators.** They turn robots away.
+- **The search service behind the reports of the safety board.** Only the public report files were read.
 
 ### Computing, AI, robotics and applied mathematics
 
@@ -1221,6 +1243,39 @@ Checked 2026-12-25. Few works in these fields list their open questions, and man
 - **Settled questions of philosophy.** Searched 2026-12-26. No list records them, and only a handful of papers under CC BY speak of a consensus. Molyneux's problem was tested, and the result is still disputed. The PhilPapers Survey counts opinions and is non-commercial.
 - **Religious texts that some scholars defend or only suspect,** such as the letters of Leo III and Umar II, the Monita Secreta and who wrote the letter to the Hebrews.
 - **Etruscan warriors, the Ludovisi Throne and other forgeries** that have a page already, or that some scholars defend.
+
+### Policy and society, from the fourth review of 2026-12-26
+
+Checked 2026-12-26. The review found crime and policing to be 81% of law and politics, and little on development, housing, cities, migration, media and work. A review of studies says what is known and what is not, so it gives answers as well as open questions.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| 305 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 336 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
+| 55 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 55 open questions | Many papers call a question open and then answer it. Those were left out |
+
+**How `society-reviews` was made.** Claude read the summaries of about 500 reviews and chose the questions a stranger might ask. The question is in our words, and the page shows the sentence that answers it.
+
+- **Confirmed:** a clear average effect or link over many studies, with no serious doubt stated.
+- **Likely:** few studies, weak evidence, or a small effect that the review itself calls tentative.
+- **Mixed:** the answer depends on something, or the studies disagree.
+- **Not found:** the review looked for an effect and found none, or found the opposite.
+- **Open:** the review says that the evidence does not allow an answer.
+
+A link between two things is asked as a link where the wording allows it, because most of these studies do not test causes. Medical results are left out. Never rename a file or a result, because both are part of the key of a page.
+
+**How `society-questions` was made.** A search for phrases such as "remains an open question" gave about 860 papers in journals on society. Claude read those sentences and chose. All questions are in our words, with the sentence of the paper beside them.
+
+**Looked at and not used:**
+
+- **[What Works for Health](https://www.countyhealthrankings.org/strategies-and-solutions/what-works-for-health)** of County Health Rankings. It turns away automated readers, and its content is not for commercial use.
+- **The expert polls of the [Kent Clark Center](https://kentclarkcenter.org).** No reproduction without consent.
+- **The case list of the [International Court of Justice](https://www.icj-cij.org).** Not for commercial use.
+- **The [guidebook of the Early Intervention Foundation](https://guidebook.eif.org.uk).** Text mining is forbidden.
+- **The High-Risk List of the [US Government Accountability Office](https://www.gao.gov/high-risk-list).** It turns away automated readers.
+- **Wikipedia's list of territorial disputes.** Marked there as doubtful, and it names no answers.
+- **AidGrade.** Behind a check for robots.
+
+**Still thin:** open questions on housing and international relations. Few papers on them name any.
 
 ## Key solved problems of any age
 

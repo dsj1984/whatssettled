@@ -160,11 +160,13 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `anonymous-masters` | Wikipedia's list of anonymous masters, one page | Once a week | Pages for artists whose names are not known, positions | Root |
 | `phantom-islands` | Wikipedia's list of phantom islands, one page | Once a week | Pages for reported islands that are not there, positions | Root |
 | `humanities-questions` | The open questions of 115 papers, in this repository | Copied once | Pages for open questions of philosophy, religion, literature, music, art, accounting, development and geography, positions | Root |
+| `society-questions` | The open questions of 55 papers, in this repository | Copied once | Pages for open questions on cooperation, politics, families, migration, media and cities, positions | Root |
 | `chemistry-questions` | Open questions from 229 papers on chemistry and materials, in this repository | Copied once | Pages for open questions of chemistry, chemical engineering and materials, positions | Root |
 | `chemistry-lists` | Wikipedia's lists of misidentified elements and of molecules in space, two pages | Once a week | Pages for elements that were none and for molecules that may be in space, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
 | `policy-reviews` | The conclusions of 105 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety, crime, homelessness and poverty, positions | Root |
+| `society-reviews` | The conclusions of 305 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
 | `community-guide` | The findings of the US Community Preventive Services Task Force, in this repository | Copied once | Pages for what improves the health of a community, positions | Root |
 | `wwc-guides` | The practice guides of the US What Works Clearinghouse, about 30 requests | Once a month | Pages for advice to teachers and schools, positions | Root |
 | `wwc-programs` | The program ratings of the US What Works Clearinghouse, in this repository | Copied once | Pages for what a school program improves, positions | Root |
@@ -222,6 +224,9 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
 | `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
 | `physical-reviews` | The conclusions of 98 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
+| `accident-investigations` | The causes in 131 reports of the US National Transportation Safety Board, in this repository | Copied once | Pages for what caused crashes, fires, collapses and leaks of planes, ships, trains, roads, bridges and pipelines, positions | Root |
+| `power-failures` | The causes of 35 large blackouts, from Wikipedia, in this repository | Copied once | Pages for why the power failed, positions | Root |
+| `engineering-reviews` | The conclusions of 99 papers, in this repository | Copied once | Pages for the power grid, factories, machines, buildings, transport, road safety, devices for the body and waste, positions | Root |
 | `chemical-accidents` | 58 closed investigations of the US Chemical Safety Board, in this repository | Copied once | Pages for what caused fires, explosions and toxic leaks, positions | Root |
 | `climate-answers` | 58 answers of Skeptical Science, in this repository | Copied once | Pages for old claims about the climate, positions | Root |
 | `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |

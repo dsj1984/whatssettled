@@ -1,0 +1,32 @@
+{
+  "doi": "10.3390/en19235973",
+  "published": "2026-12-07",
+  "title": "Electric Vehicle Charging and Discharging Infrastructures and Management Systems in Smart Cities: Bibliometric Analysis and Meta-Analysis",
+  "authors": "Alghamdi (2026)",
+  "results": {
+    "coordinated": {
+      "title": "Does coordinating when electric cars charge lower the peak load on the grid?",
+      "topic": "Electric cars and the grid",
+      "subfield": "2208",
+      "result": "candidate",
+      "word": "reduced the peak load by 21.0%",
+      "finding": "Coordinated charging reduced the peak load by 21.0% (95% CI 14.1–27.9; PI −3.5 to 45.4; k = 8) and the charging cost by 23.1% (95% CI 14.5–31.6; PI −6.0 to 52.1; k = 6); both remained positive under alternative estimators and variance assumptions and in analyses that use no within-study variances."
+    },
+    "battery-wear": {
+      "title": "Does feeding power back to the grid wear out the battery of an electric car faster?",
+      "topic": "Electric cars and the grid",
+      "subfield": "2208",
+      "result": "stated_open",
+      "word": "this estimate was not robust",
+      "finding": "The additional battery capacity fade attributable to V2G pooled to +7.8 PP over ten years (95% CI 0.8–14.8; k = 6), but this estimate was not robust."
+    },
+    "chargers": {
+      "title": "Do public car chargers work as often as their operators say?",
+      "topic": "Electric cars and the grid",
+      "subfield": "2208",
+      "result": "not_replicated",
+      "word": "both lie below the approximately 96.5% availability reported by operators",
+      "finding": "Independent measurement pools to 69.9% and driver surveys to 83.8% (Qbetween = 16.06, p < 0.001), and both lie below the approximately 96.5% availability reported by operators; this gap of 26.6 percentage points (PP) is descriptive, because the measures differ in definition and denominator."
+    }
+  }
+}

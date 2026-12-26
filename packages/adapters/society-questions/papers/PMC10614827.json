@@ -1,0 +1,19 @@
+{
+  "doi": "10.1073/pnas.2221343120",
+  "title": "Oligopoly competition between satellite constellations will reduce economic welfare from orbit use",
+  "authors": "Guyot et al.",
+  "year": "2023",
+  "published": "2023-10-16",
+  "license": "CC-BY-4.0",
+  "topic": "Competition",
+  "subfield": "2002",
+  "questions": {
+    "1": "Is there room in the market for several satellite internet networks?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Indeed, it is an open question whether the market can support multiple satellite constellations even if they target different market segments.",
+      "word": "it is an open question"
+    }
+  }
+}

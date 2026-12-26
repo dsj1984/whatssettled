@@ -1,0 +1,141 @@
+{
+  "by": {
+    "id": "us-ntsb",
+    "name": "US National Transportation Safety Board"
+  },
+  "list": "Investigation reports",
+  "url": "https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx",
+  "topic": "Pipelines and gas",
+  "decided": null,
+  "subfield": "2213",
+  "answers": {
+    "south-riding-gas": {
+      "title": "What caused the gas explosion at a house in South Riding, Virginia, in 1998?",
+      "verdict": "settled",
+      "word": "corrosion and subsequent overheating and arcing at a splice",
+      "quote": "[The NTSB] determines that the probable cause of the accident in South Riding, Virginia, was the corrosion and subsequent overheating and arcing at a splice in one of the conductors of the triplex electrical service line, which, because of inadequate separation between the electrical conductors and the gas service line, led to the failure of the gas service line and the subsequent uncontrolled release of natural gas that accumulated in the basement and was subsequently ignited.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR0101.pdf",
+      "decided": "2001"
+    },
+    "piney-point": {
+      "title": "What caused the oil pipeline leak at Chalk Point, Maryland, in 2000?",
+      "verdict": "settled",
+      "word": "a fracture in a buckle in the pipe",
+      "quote": "[The NTSB] determines that the probable cause of the April 7, 2000, Piney Point Oil Pipeline accident at the Potomac Electric Power Company’s Chalk Point, Maryland, generating station was a fracture in a buckle in the pipe that was undiscovered because the data from an in-line inspection tool were interpreted inaccurately as representing a T-piece.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR0201.pdf",
+      "decided": "2002"
+    },
+    "bellingham": {
+      "title": "What caused the pipeline rupture and fire in Bellingham, Washington, in 1999?",
+      "verdict": "settled",
+      "word": "damage done to the pipe",
+      "quote": "[The NTSB] determines that the probable cause of the June 10, 1999, rupture of the Olympic pipeline in Bellingham, Washington, was (1) damage done to the pipe by IMCO General Construction, Inc., during the 1994 Dakin-Yew water treatment plant modification project and Olympic Pipe Line Company’s inadequate inspection of IMCO’s work during the project […].",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR0202.pdf",
+      "decided": "2002"
+    },
+    "carlsbad": {
+      "title": "What caused the gas pipeline rupture near Carlsbad, New Mexico, in 2000?",
+      "verdict": "settled",
+      "word": "severe internal corrosion",
+      "quote": "[The NTSB] determines that the probable cause of the August 19, 2000, natural gas pipeline rupture and subsequent fire near Carlsbad, New Mexico, was a significant reduction in pipe wall thickness due to severe internal corrosion.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR0301.pdf",
+      "decided": "2003"
+    },
+    "cohasset": {
+      "title": "What caused the oil pipeline rupture near Cohasset, Minnesota, in 2002?",
+      "verdict": "settled",
+      "word": "allowed a fatigue crack to initiate along the seam",
+      "quote": "[The NTSB] determines that the probable cause of the July 4, 2002, pipeline rupture near Cohasset, Minnesota, was inadequate loading of the pipe for transportation that allowed a fatigue crack to initiate along the seam of the longitudinal weld during transit.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR0401.pdf",
+      "decided": "2004"
+    },
+    "glenpool": {
+      "title": "What set off the storage tank explosion in Glenpool, Oklahoma, in 2003?",
+      "verdict": "settled",
+      "word": "a static electricity discharge",
+      "quote": "[The NTSB] determines that the probable cause of the April 7, 2003, storage tank explosion and fire in Glenpool, Oklahoma, was ignition of a flammable fuel-air mixture within the tank by a static electricity discharge due to the improper manner in which ConocoPhillips Company conducted tank operations.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR0402.pdf",
+      "decided": "2004"
+    },
+    "carmichael": {
+      "title": "What caused the propane pipeline rupture in Carmichael, Mississippi, in 2007?",
+      "verdict": "settled",
+      "word": "failure of a weld",
+      "quote": "[The NTSB] determines that the probable cause of the November 1, 2007, rupture of the liquid propane pipeline operated by Dixie Pipeline Company near Carmichael, Mississippi, was the failure of a weld that caused the pipe to fracture along the longitudinal seam weld, a portion of the upstream girth weld, and portions of the adjacent pipe joints.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR0901.pdf",
+      "decided": "2009"
+    },
+    "san-bruno": {
+      "title": "What caused the gas pipeline explosion in San Bruno, California, in 2010?",
+      "verdict": "settled",
+      "word": "installation of a substandard and poorly welded pipe section",
+      "quote": "[The NTSB] determines that the probable cause of the accident was the Pacific Gas and Electric Company’s (PG&E) (1) inadequate quality assurance and quality control in 1956 during its Line 132 relocation project, which allowed the installation of a substandard and poorly welded pipe section with a visible seam weld flaw that, over time grew to a critical size, causing the pipeline to rupture during a pressure increase stemming from poorly planned electrical work at the Milpitas Terminal […].",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1101.pdf",
+      "decided": "2011"
+    },
+    "marshall-michigan": {
+      "title": "What caused the oil pipeline rupture near Marshall, Michigan, in 2010?",
+      "verdict": "settled",
+      "word": "corrosion fatigue cracks",
+      "quote": "[The NTSB] determines that the probable cause of the pipeline rupture was corrosion fatigue cracks that grew and coalesced from crack and corrosion defects under disbonded polyethylene tape coating, producing a substantial crude oil release that went undetected by the control center for over 17 hours.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1201.pdf",
+      "decided": "2012"
+    },
+    "sissonville": {
+      "title": "What caused the gas pipeline rupture in Sissonville, West Virginia, in 2012?",
+      "verdict": "settled",
+      "word": "external corrosion of the pipe wall",
+      "quote": "[The NTSB] determines that the probable cause of the pipeline rupture was (1) external corrosion of the pipe wall due to deteriorated coating and ineffective cathodic protection and (2) the failure to detect the corrosion because the pipeline was not inspected or tested after 1988.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1401.pdf",
+      "decided": "2014"
+    },
+    "east-harlem": {
+      "title": "What caused the gas explosion in East Harlem, New York, in 2014?",
+      "verdict": "settled",
+      "word": "failure of the defective fusion joint",
+      "quote": "[The NTSB] determines that the probable cause of the accident was (1) the failure of the defective fusion joint at the service tee, installed by Consolidated Edison Company of New York, Inc., in 2011, that allowed natural gas to leak from the gas main and migrate into the building where it ignited and (2) a breach in the sewer line that went unrepaired by the New York City Department of Environmental Protection since at least 2006 that allowed groundwater and soil to flow into the sewer, resulting in a loss of support for the gas main, which caused the line to sag and overstressed the defective fusion joint.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1501.pdf",
+      "decided": "2015"
+    },
+    "silver-spring": {
+      "title": "What caused the gas explosion in an apartment building in Silver Spring, Maryland, in 2016?",
+      "verdict": "settled",
+      "word": "failure of an indoor mercury service regulator",
+      "quote": "[The NTSB] determines that the probable cause of the explosion in building 8701 of the Flower Branch apartment complex was the failure of an indoor mercury service regulator with an unconnected vent line that allowed natural gas into the meter room where it accumulated and ignited from an unknown ignition source.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1901.pdf",
+      "decided": "2019"
+    },
+    "merrimack-valley": {
+      "title": "What caused the gas fires in the Merrimack Valley, Massachusetts, in 2018?",
+      "verdict": "settled",
+      "word": "weak engineering management",
+      "quote": "[The NTSB] determines that the probable cause of the overpressurization of the natural gas distribution system and the resulting fires and explosions was Columbia Gas of Massachusetts’ weak engineering management that did not adequately plan, review, sequence, and oversee the construction project that led to the abandonment of a cast iron main without first relocating regulator sensing lines to the new polyethylene main.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1902.pdf",
+      "decided": "2019"
+    },
+    "dallas-gas": {
+      "title": "What caused the gas explosion at a house in Dallas in 2018?",
+      "verdict": "settled",
+      "word": "damaged during a sewer replacement project 23 years earlier",
+      "quote": "[The NTSB] determines that the probable cause of the explosion at 3534 Espanola Drive was the ignition of an accumulation of natural gas that leaked from the gas main that was damaged during a sewer replacement project 23 years earlier and was undetected by Atmos Energy Corporation’s investigation of two related natural gas incidents on the 2 days prior to the explosion.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR2101.pdf",
+      "decided": "2021"
+    },
+    "atmos-launcher": {
+      "title": "What ignited the gas at a pipeline in Texas during routine maintenance in 2021?",
+      "verdict": "open",
+      "word": "ignited by an undetermined source",
+      "quote": "[The NTSB] determines that the probable cause of the June 28, 2021, explosion was a leaking mainline valve that allowed natural gas to enter the launcher where it mixed with air, creating a flammable gas–air mixture that was ignited by an undetermined source.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PIR2203.pdf",
+      "decided": "2022"
+    },
+    "coolidge": {
+      "title": "What caused the gas pipeline rupture in Coolidge, Arizona, in 2021?",
+      "verdict": "settled",
+      "word": "tented tape wrap leading to stress corrosion cracking",
+      "quote": "[The NTSB] determines that the probable cause of the August 15, 2021, pipeline rupture in Coolidge, Arizona, was tented tape wrap leading to stress corrosion cracking, a fracture at a longitudinal seam weld, and subsequent rupture of the pipe.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/PIR2301.pdf",
+      "decided": "2023"
+    }
+  }
+}

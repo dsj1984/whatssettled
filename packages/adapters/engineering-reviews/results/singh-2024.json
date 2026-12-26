@@ -1,0 +1,24 @@
+{
+  "doi": "10.2196/62769",
+  "published": "2024-10-10",
+  "title": "Impact of Skin Pigmentation on Pulse Oximetry Blood Oxygenation and Wearable Pulse Rate Accuracy: Systematic Review and Meta-Analysis",
+  "authors": "Singh et al. (2024)",
+  "results": {
+    "oximeter-accuracy": {
+      "title": "Do finger clips measure oxygen in the blood as accurately as US guidance asks?",
+      "topic": "Oxygen sensors",
+      "subfield": "2204",
+      "result": "not_replicated",
+      "word": "may be inaccurate across all skin pigmentation groups",
+      "finding": "SpO2 and PR measurements may be inaccurate across all skin pigmentation groups, breaching U.S. Food and Drug Administration guidance and industry standard thresholds."
+    },
+    "wearable-skin": {
+      "title": "Do watches measure the pulse less accurately on dark skin?",
+      "topic": "Phones and watches",
+      "subfield": "2204",
+      "result": "not_replicated",
+      "word": "no statistically or clinically significant bias based on skin pigmentation",
+      "finding": "PRs obtained from wearables exhibit no statistically or clinically significant bias based on skin pigmentation."
+    }
+  }
+}

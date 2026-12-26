@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/jogss/ogac042",
+  "published": "2022-12-19",
+  "title": "Cyberattacks, Psychological Distress, and Military Escalation: An Internal Meta-Analysis",
+  "authors": "Shandler et al. (2022)",
+  "results": {
+    "cyber": {
+      "title": "Do cyberattacks upset people as much as physical attacks?",
+      "topic": "Terrorism",
+      "subfield": "own:conflict",
+      "result": "candidate",
+      "word": "equal even to that caused by conventional",
+      "finding": "We conclude that cyberattacks can cause high levels of psychological harm—equal even to that caused by conventional political violence and terrorism"
+    }
+  }
+}

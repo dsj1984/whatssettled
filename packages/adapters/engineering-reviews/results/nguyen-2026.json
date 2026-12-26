@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/pr14091401",
+  "published": "2026-04-27",
+  "title": "AI in Robot Manipulator Control: A Systematic Review",
+  "authors": "Nguyen et al. (2026)",
+  "results": {
+    "ai-robot-arms": {
+      "title": "Does AI control of robot arms hold up in real use?",
+      "topic": "Robot arms",
+      "subfield": "2207",
+      "result": "stated_open",
+      "word": "limited evidence of integrated real-world deployment",
+      "finding": "The data also reveals an uneven distribution across application areas and robot platforms in the literature, with a strong reliance on simulation and limited evidence of integrated real-world deployment."
+    }
+  }
+}

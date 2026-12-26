@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12889-015-2082-x",
+  "published": "2015-08-11",
+  "title": "Associations between neighbourhood walkability and daily steps in adults: a systematic review and meta-analysis",
+  "authors": "Hajna et al. (2015)",
+  "results": {
+    "walkable": {
+      "title": "Do people walk more in neighborhoods that are easy to walk in?",
+      "topic": "Walking and cycling",
+      "subfield": "3313",
+      "result": "confirmed",
+      "word": "accumulate 766 more steps per day",
+      "finding": "A meta-analysis of four of these six studies indicates that participants living in high compared to low walkable neighbourhoods accumulate 766 more steps per day (95 % credible interval 250, 1271)."
+    }
+  }
+}

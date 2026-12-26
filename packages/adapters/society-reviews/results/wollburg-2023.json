@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0281283",
+  "published": "2023-02-22",
+  "title": "Do cash transfers alleviate common mental disorders in low- and middle-income countries? A systematic review and meta-analysis",
+  "authors": "Wollburg et al. (2023)",
+  "results": {
+    "unconditional": {
+      "title": "Do cash payments ease distress more when they come without conditions?",
+      "topic": "Cash transfers",
+      "subfield": "own:poverty",
+      "result": "candidate",
+      "word": "larger for unconditional transfers",
+      "finding": "Meta-regression indicates that impacts were larger for unconditional transfers (dpooled = -0.14; 95%-CI: -0.17, -0.10; p<0.01) than for conditional programs (dpooled = 0.10; 95%-CI: 0.07, 0.13; p<0.01)"
+    }
+  }
+}

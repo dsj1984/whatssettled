@@ -1,0 +1,16 @@
+{
+  "doi": "10.1017/bpp.2018.43",
+  "published": "2019-01-24",
+  "title": "When and why defaults influence decisions: A meta-analysis of default effects",
+  "authors": "Jachimowicz et al. (2019)",
+  "results": {
+    "defaults": {
+      "title": "Do people mostly stick with the option that is already ticked?",
+      "topic": "Nudges",
+      "subfield": "own:behavioral-economics",
+      "result": "confirmed",
+      "word": "considerable influence of defaults",
+      "finding": "While our analysis reveals a considerable influence of defaults (d = 0.68, 95% confidence interval = 0.53–0.83), we also discover substantial variation: the majority of default studies find positive effects, but several do not find a significant effect, and two even demonstrate negative effects"
+    }
+  }
+}

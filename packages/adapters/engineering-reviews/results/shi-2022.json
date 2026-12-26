@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12916-022-02452-8",
+  "published": "2022-08-16",
+  "title": "The accuracy of pulse oximetry in measuring oxygen saturation by levels of skin pigmentation: a systematic review and meta-analysis",
+  "authors": "Shi et al. (2022)",
+  "results": {
+    "oximeter-skin": {
+      "title": "Do finger clips overestimate the oxygen in the blood of people with dark skin?",
+      "topic": "Oxygen sensors",
+      "subfield": "2204",
+      "result": "candidate",
+      "word": "probably overestimates oxygen saturation",
+      "finding": "Compared with standard SaO2 measurement, pulse oximetry probably overestimates oxygen saturation in people with the high level of skin pigmentation (pooled mean bias 1.11%; 95% confidence interval 0.29 to 1.93%) and people described as Black/African American (1.52%; 0.95 to 2.09%) (moderate- and low-certainty evidence)."
+    }
+  }
+}

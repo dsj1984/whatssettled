@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/su16177712",
+  "published": "2024-09-05",
+  "title": "The Impact of Speed Limit Change on Emissions: A Systematic Review of Literature",
+  "authors": "Fondzenyuy et al. (2024)",
+  "results": {
+    "slow-streets": {
+      "title": "Do lower speed limits in towns cut the emissions of cars?",
+      "topic": "Speed limits",
+      "subfield": "2203",
+      "result": "mixed",
+      "word": "mixed evidence for reducing emissions",
+      "finding": "The results reveal mixed evidence for reducing emissions through speed limit reductions in low-speed areas."
+    },
+    "slow-motorways": {
+      "title": "Do lower speed limits on fast roads cut the emissions of cars?",
+      "topic": "Speed limits",
+      "subfield": "2203",
+      "result": "confirmed",
+      "word": "reduced speed limits correlate with significant reductions in NOx, CO2, and particulate matter emissions",
+      "finding": "In high-speed contexts, the evidence is much clearer, showing that reduced speed limits correlate with significant reductions in NOx, CO2, and particulate matter emissions."
+    }
+  }
+}

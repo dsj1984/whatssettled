@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/safety11030071",
+  "published": "2025-07-28",
+  "title": "Relationship Between Visual Acuity, Colour Vision, Contrast Sensitivity and Stereopsis, and Road Traffic Accidents: A Systematic Review and Meta-Analysis",
+  "authors": "Lozada et al. (2025)",
+  "results": {
+    "eyesight-commercial": {
+      "title": "Do commercial drivers with weaker eyesight crash more often?",
+      "topic": "Eyesight",
+      "subfield": "own:road-safety",
+      "result": "candidate",
+      "word": "in patients with reduced visual acuity was observed in commercial drivers",
+      "finding": "The risk of RTA in patients with reduced visual acuity was observed in commercial drivers in cross-sectional studies (PR 1.54, 95% CI 1.26–1.88), but not in private drivers in cohort (RR 1.04, 95% CI 0.74–1.46) or case–control studies (OR 1.04, 95% CI 0.78–1.40)."
+    }
+  }
+}

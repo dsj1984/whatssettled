@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.copsyc.2025.102194",
+  "published": "2026-02-01",
+  "title": "A signal detection theory meta-analysis of psychological inoculation against misinformation",
+  "authors": "Simchon et al. (2026)",
+  "results": {
+    "cynical": {
+      "title": "Do games and videos against misinformation make people doubt everything?",
+      "topic": "Misinformation",
+      "subfield": "own:misinformation",
+      "result": "not_replicated",
+      "word": "without increasing response bias",
+      "finding": "Results show that both gamified and video-based interventions consistently improve discrimination between reliable and unreliable news, without increasing response bias-that is, participants did not become more uniformly skeptical or credulous"
+    }
+  }
+}

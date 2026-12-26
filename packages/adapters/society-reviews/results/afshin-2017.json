@@ -1,0 +1,24 @@
+{
+  "doi": "10.1371/journal.pone.0172277",
+  "published": "2017-03-01",
+  "title": "The prospective impact of food pricing on improving dietary consumption: A systematic review and meta-analysis",
+  "authors": "Afshin et al. (2017)",
+  "results": {
+    "subsidies": {
+      "title": "Do people eat more healthy food when it gets cheaper?",
+      "topic": "Food prices",
+      "subfield": "2002",
+      "result": "confirmed",
+      "word": "increased consumption of healthful foods by 12%",
+      "finding": "In pooled analyses, a 10% decrease in price (i.e., subsidy) increased consumption of healthful foods by 12% (95%CI = 10-15%; N = 22 studies/intervention arms) whereas a 10% increase price (i.e. tax) decreased consumption of unhealthful foods by 6% (95%CI = 4-8%; N = 15)"
+    },
+    "taxes": {
+      "title": "Do people eat less unhealthy food when it gets more expensive?",
+      "topic": "Food prices",
+      "subfield": "2002",
+      "result": "confirmed",
+      "word": "decreased consumption of unhealthful foods by 6%",
+      "finding": "In pooled analyses, a 10% decrease in price (i.e., subsidy) increased consumption of healthful foods by 12% (95%CI = 10-15%; N = 22 studies/intervention arms) whereas a 10% increase price (i.e. tax) decreased consumption of unhealthful foods by 6% (95%CI = 4-8%; N = 15)"
+    }
+  }
+}

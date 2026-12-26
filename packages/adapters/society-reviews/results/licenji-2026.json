@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/frai.2026.1815243",
+  "published": "2026-05-05",
+  "title": "When news is “written by artificial intelligence”: a systematic review of provenance and disclosure cues in journalism and their effects on credibility and trust",
+  "authors": "Licenji and Hoxha (2026)",
+  "results": {
+    "label": {
+      "title": "Do people trust news less when it is labeled as written by AI?",
+      "topic": "News",
+      "subfield": "3315",
+      "result": "not_replicated",
+      "word": "not associated with a consistent \"AI penalty\"",
+      "finding": "Across heterogeneous designs, AI provenance cues were not associated with a consistent \"AI penalty\": most extractable results indicated no difference between AI-attributed and human-attributed news, and observed effects were typically conditional on topic, baseline trust, outlet/source cues, and whether human oversight was signalled"
+    }
+  }
+}

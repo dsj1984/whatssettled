@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.ijedudev.2026.103569",
+  "published": "2026-09-01",
+  "title": "What works and at what cost to improve foundational learning for school-aged children in conflict and protracted crisis? A meta-analysis and cost-effectiveness analysis of education interventions for school-aged children",
+  "authors": "Diazgranados and Thuo (2026)",
+  "results": {
+    "learning": {
+      "title": "Can programs teach children to read and count in the middle of a conflict?",
+      "topic": "Education in crises",
+      "subfield": "3303",
+      "result": "confirmed",
+      "word": "average effect size for foundational literacy is 0.27",
+      "finding": "Across studies, the average effect size for foundational literacy is 0.27 standard deviations and 0.21 SD for numeracy, both exceeding the median effect size of 0.10 SD reported across low- and middle-income countries more broadly"
+    },
+    "phones": {
+      "title": "Is tutoring by phone good value for money for children in conflict areas?",
+      "topic": "Education in crises",
+      "subfield": "3303",
+      "result": "confirmed",
+      "word": "phone-based tutoring yielding strong evidence",
+      "finding": "Analysis of cost-effectiveness reveals substantial heterogeneity, with phone-based tutoring yielding strong evidence of higher cost-effectiveness, while evidence for several other intervention categories remains limited or uneven"
+    }
+  }
+}

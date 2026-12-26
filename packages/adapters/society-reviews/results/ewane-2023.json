@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.heliyon.2023.e20408",
+  "published": "2023-10-01",
+  "title": "Influence of urban forests on residential property values: A systematic review of remote sensing-based studies",
+  "authors": "Ewane et al. (2023)",
+  "results": {
+    "trees": {
+      "title": "Do trees raise the price of homes nearby?",
+      "topic": "House prices",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "proximity to urban forests increased housing prices",
+      "finding": "Although more studies were conducted in developed (n = 55, 61.7%) than developing countries (n = 34, 38.3%), the results indicated for the most part that increasing tree canopy cover on property and neighborhood level, forest size, type, greenness, and proximity to urban forests increased housing prices"
+    }
+  }
+}

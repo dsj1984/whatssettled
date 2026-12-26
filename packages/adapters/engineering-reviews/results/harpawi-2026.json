@@ -1,0 +1,16 @@
+{
+  "doi": "10.1109/access.2026.3685187",
+  "published": "2026-01-01",
+  "title": "Metamaterial-Based Structures for Mutual Coupling Reduction Technique and Performance Enhancement in 5G Smartphone MIMO Antennas: A Systematic Review",
+  "authors": "Harpawi et al. (2026)",
+  "results": {
+    "metamaterial-antennas": {
+      "title": "Do metamaterials keep antennas that sit close together from disturbing each other?",
+      "topic": "Antennas",
+      "subfield": "2208",
+      "result": "confirmed",
+      "word": "consistently achieved isolation levels ranging from 12 to 65 dB",
+      "finding": "Results demonstrated that metamaterial-enhanced MIMO systems consistently achieved isolation levels ranging from 12 to 65 dB, envelope correlation coefficient values below 0.1, and radiation efficiency improvements exceeding 60%."
+    }
+  }
+}

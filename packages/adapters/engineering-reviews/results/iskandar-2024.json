@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1755-1315/1381/1/012033",
+  "published": "2024-08-01",
+  "title": "Impact of biodiesel blends on specific fuel consumption: A meta-analysis",
+  "authors": "Iskandar et al. (2024)",
+  "results": {
+    "biodiesel": {
+      "title": "Do engines use more fuel when it contains biodiesel?",
+      "topic": "Biofuels",
+      "subfield": "2103",
+      "result": "confirmed",
+      "word": "significant influence of biodiesel blends on specific fuel consumption",
+      "finding": "There was a significant influence of biodiesel blends on specific fuel consumption because the confidence interval range did not cross zero."
+    }
+  }
+}

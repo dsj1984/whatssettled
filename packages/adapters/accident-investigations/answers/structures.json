@@ -1,0 +1,77 @@
+{
+  "by": {
+    "id": "us-ntsb",
+    "name": "US National Transportation Safety Board"
+  },
+  "list": "Investigation reports",
+  "url": "https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx",
+  "topic": "Bridges and structures",
+  "decided": null,
+  "subfield": "2205",
+  "answers": {
+    "minneapolis-bridge": {
+      "title": "Why did the I-35W bridge in Minneapolis collapse in 2007?",
+      "verdict": "settled",
+      "word": "inadequate load capacity, due to a design error",
+      "quote": "[The NTSB] determines that the probable cause of the collapse of the I-35W bridge in Minneapolis, Minnesota, was the inadequate load capacity, due to a design error by Sverdrup & Parcel and Associates, Inc., of the gusset plates at the U10 nodes, which failed under a combination of (1) substantial increases in the weight of the bridge, which resulted from previous bridge modifications, and (2) the traffic and concentrated construction loads on the bridge on the day of the collapse.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0803.pdf",
+      "decided": "2008"
+    },
+    "boston-tunnel": {
+      "title": "Why did the ceiling of a Boston highway tunnel collapse in 2006?",
+      "verdict": "settled",
+      "word": "epoxy anchor adhesive with poor creep resistance",
+      "quote": "[The NTSB] determines that the probable cause of the July 10, 2006, ceiling collapse in the D Street portal of the Interstate 90 connector tunnel in Boston, Massachusetts, was the use of an epoxy anchor adhesive with poor creep resistance, that is, an epoxy formulation that was not capable of sustaining long-term loads.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0702.pdf",
+      "decided": "2007"
+    },
+    "skagit-bridge": {
+      "title": "Why did part of the Skagit River bridge in Washington State collapse in 2013?",
+      "verdict": "settled",
+      "word": "a strike to the bridge structure by an oversize combination vehicle",
+      "quote": "[The NTSB] determines that the probable cause of the Interstate 5 Skagit River Bridge span collapse was a strike to the bridge structure by an oversize combination vehicle that failed to travel in a lane with adequate overhead clearance due to deficiencies in the interdependent system of safeguards for oversize load movements.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1401.pdf",
+      "decided": "2014"
+    },
+    "miami-footbridge": {
+      "title": "Why did a new footbridge in Miami collapse in 2018?",
+      "verdict": "settled",
+      "word": "load and capacity calculation errors",
+      "quote": "[The NTSB] determines that the probable cause of the Florida International University (FIU) pedestrian bridge collapse was the load and capacity calculation errors made by FIGG Bridge Engineers, Inc., (FIGG) in its design of the main span truss member 11/12 nodal region and connection to the bridge deck.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1902.pdf",
+      "decided": "2019"
+    },
+    "fern-hollow-bridge": {
+      "title": "Why did the Fern Hollow Bridge in Pittsburgh collapse in 2022?",
+      "verdict": "settled",
+      "word": "failure of the transverse tie plate on the southwest leg of the bridge",
+      "quote": "[The NTSB] determines that the probable cause of the collapse of the Fern Hollow Bridge in Pittsburgh, Pennsylvania, was the failure of the transverse tie plate on the southwest leg of the bridge, a fracture-critical member (nonredundant steel tension member), due to corrosion and section loss resulting from the City of Pittsburgh’s failure to act on repeated maintenance and repair recommendations from inspection reports.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2402.pdf",
+      "decided": "2024"
+    },
+    "tempe-bridge": {
+      "title": "What caused the train derailment that brought down part of a bridge in Tempe, Arizona, in 2020?",
+      "verdict": "settled",
+      "word": "a broken rail",
+      "quote": "[The NTSB] determines that the probable cause of the Union Pacific Railroad freight train derailment and subsequent bridge collapse on July 29, 2020, was a broken rail located on the ballast deck portion of the wooden trestle approach about 30 feet from the steel bridge.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2209.pdf",
+      "decided": "2022"
+    },
+    "cherry-valley": {
+      "title": "What caused the derailment of an ethanol train in Cherry Valley, Illinois, in 2009?",
+      "verdict": "settled",
+      "word": "washout of the track structure",
+      "quote": "[The NTSB] determines that the probable cause of the accident was the washout of the track structure that was discovered about 1 hour before the train’s arrival, and the Canadian National Railway Company’s (CN) failure to notify the train crew of the known washout in time to stop the train because of the inadequacy of the CN’s emergency communication procedures.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR1201.pdf",
+      "decided": "2012"
+    },
+    "chalmette-dock": {
+      "title": "Why did part of a refinery dock in Chalmette, Louisiana, collapse in 2023?",
+      "verdict": "settled",
+      "word": "degraded condition of the no. 3 dolphin transfer platform structure",
+      "quote": "[The NTSB] determines that the probable cause of the collapse of a section of the Chalmette Refinery crude oil dock during the docking of the Ovide J tow was the degraded condition of the no. 3 dolphin transfer platform structure.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2508.pdf",
+      "decided": "2025"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.orp.2025.100357",
+  "published": "2025-10-29",
+  "title": "A meta-analysis of set partitioning/set covering based matheuristics for vehicle routing problems",
+  "authors": "Arenas-Vasco et al. (2025)",
+  "results": {
+    "set-partitioning": {
+      "title": "Does adding an exact method to a heuristic find better delivery routes?",
+      "topic": "Delivery routes",
+      "subfield": "2209",
+      "result": "confirmed",
+      "word": "SP/SC improved solutions by 0.51%",
+      "finding": "On average, SP/SC improved solutions by 0.51% (95% CI: 0.41%–0.61%)."
+    }
+  }
+}

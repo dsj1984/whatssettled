@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/ijerph19095227",
+  "published": "2022-04-25",
+  "title": "Shaping Pathways to Child Health: A Systematic Review of Street-Scale Interventions in City Streets",
+  "authors": "Ortegón-Sánchez et al. (2022)",
+  "results": {
+    "closed-streets": {
+      "title": "Do children play more when streets are closed to traffic?",
+      "topic": "City traffic",
+      "subfield": "3313",
+      "result": "candidate",
+      "word": "limited evidence that closing streets to traffic was associated with increases in activity or play",
+      "finding": "There was limited evidence that closing streets to traffic was associated with increases in activity or play and inconclusive evidence with changes to street design and using technology to gamify active travel."
+    },
+    "street-design": {
+      "title": "Do children move more after a street is redesigned?",
+      "topic": "City traffic",
+      "subfield": "3313",
+      "result": "stated_open",
+      "word": "inconclusive evidence with changes to street design",
+      "finding": "There was limited evidence that closing streets to traffic was associated with increases in activity or play and inconclusive evidence with changes to street design and using technology to gamify active travel."
+    }
+  }
+}

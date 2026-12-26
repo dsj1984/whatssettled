@@ -1,0 +1,226 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Major power outages",
+  "url": "https://en.wikipedia.org/wiki/List_of_major_power_outages",
+  "topic": "Blackouts",
+  "decided": null,
+  "subfield": "2102",
+  "answers": {
+    "north-america-2003": {
+      "title": "Why did the power fail in the northeast of the US and in Ontario in 2003?",
+      "verdict": "settled",
+      "word": "a software bug in the alarm system",
+      "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
+    },
+    "north-america-1965": {
+      "title": "Why did the power fail in the northeast of the US and in Ontario in 1965?",
+      "verdict": "settled",
+      "word": "the setting of a protective relay on one of the transmission lines",
+      "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_1965"
+    },
+    "new-york-1977": {
+      "title": "Why did the power fail in New York City in 1977?",
+      "verdict": "settled",
+      "word": "a series of technical failures and damage caused by lightning",
+      "url": "https://en.wikipedia.org/wiki/New_York_City_blackout_of_1977"
+    },
+    "western-north-america-1996": {
+      "title": "Why did the power fail in the west of North America in August 1996?",
+      "verdict": "settled",
+      "word": "arced and grounded to a tree",
+      "url": "https://en.wikipedia.org/wiki/1996_Western_North_America_blackouts"
+    },
+    "us-southwest-2011": {
+      "title": "Why did the power fail in southern California and Arizona in 2011?",
+      "verdict": "settled",
+      "word": "accidentally skipped a critical step",
+      "url": "https://en.wikipedia.org/wiki/2011_Southwest_blackout"
+    },
+    "texas-2021": {
+      "title": "Why did the power fail in Texas in the winter of 2021?",
+      "verdict": "settled",
+      "word": "failure to winterize traditional power sources",
+      "url": "https://en.wikipedia.org/wiki/2021_Texas_power_crisis"
+    },
+    "brazil-1999": {
+      "title": "Why did the power fail in southern Brazil in 1999?",
+      "verdict": "settled",
+      "word": "a lightning strike occurred at 22h 16m at an electricity substation in Bauru",
+      "url": "https://en.wikipedia.org/wiki/1999_Southern_Brazil_blackout"
+    },
+    "brazil-2009": {
+      "title": "Why did the power fail in Brazil and Paraguay in 2009?",
+      "verdict": "settled",
+      "word": "heavy rains and strong winds caused all three phases on a key 750 kV transmission line",
+      "url": "https://en.wikipedia.org/wiki/2009_Brazil_and_Paraguay_blackout"
+    },
+    "argentina-2019": {
+      "title": "Why did the power fail in Argentina, Uruguay and Paraguay in 2019?",
+      "verdict": "likely",
+      "word": "believed to have been caused by an operational misbehavior",
+      "url": "https://en.wikipedia.org/wiki/2019_Argentina,_Paraguay_and_Uruguay_blackout"
+    },
+    "chile-2010": {
+      "title": "Why did the power fail in Chile in March 2010?",
+      "verdict": "settled",
+      "word": "a failure of a 500 kV transformer",
+      "url": "https://en.wikipedia.org/wiki/March_2010_Chile_blackout"
+    },
+    "chile-2011": {
+      "title": "Why did the power fail in Chile in 2011?",
+      "verdict": "settled",
+      "word": "an electrical short circuit in a 220 Kilovolt capacitor bank",
+      "url": "https://en.wikipedia.org/wiki/2011_Chile_blackout",
+      "decided": "2011"
+    },
+    "chile-2025": {
+      "title": "Why did the power fail in Chile in 2025?",
+      "verdict": "settled",
+      "word": "A malfunction in electronic and software protection systems",
+      "url": "https://en.wikipedia.org/wiki/2025_Chile_blackout"
+    },
+    "venezuela-2019": {
+      "title": "Why did the power fail in Venezuela in 2019?",
+      "verdict": "mixed",
+      "word": "attribute the electricity shortages to lack of maintenance",
+      "url": "https://en.wikipedia.org/wiki/2019_Venezuelan_blackouts"
+    },
+    "venezuela-2024": {
+      "title": "Why did the power fail in Venezuela in August 2024?",
+      "verdict": "open",
+      "word": "without specifying the culprits and without giving more information",
+      "url": "https://en.wikipedia.org/wiki/2024_Venezuelan_blackouts"
+    },
+    "cuba-2024": {
+      "title": "Why did the power fail in all of Cuba in October 2024?",
+      "verdict": "settled",
+      "word": "the failure of the Antonio Guiteras Power Plant",
+      "url": "https://en.wikipedia.org/wiki/2024_Cuba_blackouts"
+    },
+    "italy-2003": {
+      "title": "Why did the power fail in Italy in 2003?",
+      "verdict": "settled",
+      "word": "arced to a nearby tree and automatically disabled itself",
+      "url": "https://en.wikipedia.org/wiki/2003_Italy_blackout",
+      "decided": "2004"
+    },
+    "london-2003": {
+      "title": "Why did the power fail in London in 2003?",
+      "verdict": "settled",
+      "word": "an incorrectly installed protection relay",
+      "url": "https://en.wikipedia.org/wiki/2003_London_blackout"
+    },
+    "europe-2006": {
+      "title": "Why did the power fail in many countries of Europe in 2006?",
+      "verdict": "settled",
+      "word": "a planned routine disconnection of the Ems powerline crossing",
+      "url": "https://en.wikipedia.org/wiki/2006_European_blackout"
+    },
+    "turkey-2015": {
+      "title": "Why did the power fail in Turkey in 2015?",
+      "verdict": "settled",
+      "word": "the system was no longer in an (n-1)-secure state",
+      "url": "https://en.wikipedia.org/wiki/2015_Turkey_blackout"
+    },
+    "iberia-2025": {
+      "title": "Why did the power fail in Spain and Portugal in 2025?",
+      "verdict": "settled",
+      "word": "a combination of many interacting factors",
+      "url": "https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout",
+      "decided": "2026-03-20"
+    },
+    "moscow-2005": {
+      "title": "Why did the power fail in Moscow in 2005?",
+      "verdict": "likely",
+      "word": "a mixture of several factors",
+      "url": "https://en.wikipedia.org/wiki/2005_Moscow_power_blackouts"
+    },
+    "ukraine-2015": {
+      "title": "What cut the power in western Ukraine in December 2015?",
+      "verdict": "settled",
+      "word": "successful cyberattack on a power grid",
+      "url": "https://en.wikipedia.org/wiki/December_2015_Ukraine_power_grid_cyberattack"
+    },
+    "heathrow-2025": {
+      "title": "What started the substation fire that closed Heathrow Airport in 2025?",
+      "verdict": "likely",
+      "word": "Excess moisture levels were found in substation components",
+      "url": "https://en.wikipedia.org/wiki/Hayes_substation_fire"
+    },
+    "india-2012": {
+      "title": "Why did the power fail in northern and eastern India in July 2012?",
+      "verdict": "settled",
+      "word": "the high load on the Bina-Gwalior line tripped the line's circuit breakers",
+      "url": "https://en.wikipedia.org/wiki/2012_India_blackouts"
+    },
+    "pakistan-2015": {
+      "title": "Why did the power fail in Pakistan in 2015?",
+      "verdict": "likely",
+      "word": "caused due to a militant attack on a transmission tower",
+      "url": "https://en.wikipedia.org/wiki/2015_Pakistan_blackout"
+    },
+    "pakistan-2021": {
+      "title": "Why did the power fail in Pakistan in 2021?",
+      "verdict": "likely",
+      "word": "an engineering fault",
+      "url": "https://en.wikipedia.org/wiki/2021_Pakistan_blackout"
+    },
+    "pakistan-2023": {
+      "title": "Why did the power fail in Pakistan in 2023?",
+      "verdict": "settled",
+      "word": "the grid began to exhibit voltage-current oscillations",
+      "url": "https://en.wikipedia.org/wiki/2023_Pakistan_blackout"
+    },
+    "bangladesh-2014": {
+      "title": "Why did the power fail in Bangladesh in 2014?",
+      "verdict": "settled",
+      "word": "a technical issue in the transmission line distributing power from India",
+      "url": "https://en.wikipedia.org/wiki/2014_Bangladesh_blackout"
+    },
+    "java-2005": {
+      "title": "Why did the power fail on Java and Bali in 2005?",
+      "verdict": "settled",
+      "word": "The devices protecting the system misoperated",
+      "url": "https://en.wikipedia.org/wiki/2005_Java%E2%80%93Bali_blackout"
+    },
+    "java-2019": {
+      "title": "Why did the power fail on Java in 2019?",
+      "verdict": "settled",
+      "word": "the limited number of east–west transmission lines",
+      "url": "https://en.wikipedia.org/wiki/2019_Java_blackout"
+    },
+    "sri-lanka-2020": {
+      "title": "Why did the power fail in Sri Lanka in 2020?",
+      "verdict": "settled",
+      "word": "a transmission technical failure at the Kerawalapitiya Grid-Sub station",
+      "url": "https://en.wikipedia.org/wiki/2020_Sri_Lankan_blackouts"
+    },
+    "vietnam-2013": {
+      "title": "Why did the power fail in southern Vietnam and Cambodia in 2013?",
+      "verdict": "settled",
+      "word": "careless move of a truck deployed to plant trees",
+      "url": "https://en.wikipedia.org/wiki/2013_Southern_Vietnam_and_Cambodia_blackout"
+    },
+    "taiwan-2017": {
+      "title": "Why did the power fail in Taiwan in 2017?",
+      "verdict": "settled",
+      "word": "the worker did not switch the system from auto mode to manual mode",
+      "url": "https://en.wikipedia.org/wiki/2017_Taiwan_blackout"
+    },
+    "auckland-1998": {
+      "title": "Why did the power fail in central Auckland in 1998?",
+      "verdict": "settled",
+      "word": "Due to the increased load from the failure of the first cables",
+      "url": "https://en.wikipedia.org/wiki/1998_Auckland_power_crisis"
+    },
+    "south-australia-2016": {
+      "title": "Why did the power fail in South Australia in 2016?",
+      "verdict": "settled",
+      "word": "The wind damaged a total of 23 pylons",
+      "url": "https://en.wikipedia.org/wiki/2016_South_Australian_blackout"
+    }
+  }
+}

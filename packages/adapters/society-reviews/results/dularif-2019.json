@@ -1,0 +1,24 @@
+{
+  "doi": "10.21511/ppm.17(2).2019.07",
+  "published": "2019-04-25",
+  "title": "Is deterrence approach effective in combating tax evasion? A meta-analysis",
+  "authors": "Dularif et al. (2019)",
+  "results": {
+    "rates": {
+      "title": "Do lower tax rates reduce tax evasion?",
+      "topic": "Taxes",
+      "subfield": "3321",
+      "result": "confirmed",
+      "word": "decreasing tax rate is an effective tool",
+      "finding": "Synthesizing totally 478 outcomes from articles published between 1978 and 2018, there is a robust conclusion that decreasing tax rate is an effective tool in combating tax evasion"
+    },
+    "audits": {
+      "title": "Do audits and penalties reduce tax evasion?",
+      "topic": "Taxes",
+      "subfield": "3321",
+      "result": "not_replicated",
+      "word": "audit and penalty are not significant",
+      "finding": "On the other hand, audit and penalty are not significant in influencing tax evasion"
+    }
+  }
+}

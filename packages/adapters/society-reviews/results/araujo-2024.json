@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10258-024-00263-8",
+  "published": "2024-10-16",
+  "title": "International spillovers of unconventional monetary policy: A meta-analysis",
+  "authors": "Araújo et al. (2024)",
+  "results": {
+    "spillovers": {
+      "title": "Do bond-buying programs of central banks change flows of money to other countries?",
+      "topic": "Central banks",
+      "subfield": "2002",
+      "result": "mixed",
+      "word": "not statistically different from zero",
+      "finding": "We find that, while the global average effect is not statistically different from zero, there are specific effects that vary significantly according to the development level of the destination country, the nature of the capital flow, the Central Bank that adopts the UMP, and the type and year of implementation of the UMP measure"
+    }
+  }
+}
