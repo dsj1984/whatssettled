@@ -700,7 +700,30 @@ On that day 47 of 91 subjects in mathematics and computing were well covered. Mo
 **Not covered, and why:**
 
 - **Mathematics of biology** (class 92) has open questions and almost no settled ones. Its named theorems stand under other classes, and what is settled about living things is in the life sciences.
-- **Cryptography** has no open questions. Its sources list broken and unbroken schemes, and "no attack is known" is not an open question.
+- **Cryptography** had no open questions, because its sources list broken and unbroken schemes, and "no attack is known" is not an open question. Six came later that day from the [Olympiad in Cryptography](https://arxiv.org/abs/2310.05641), whose papers of 2021 to 2023 are under CC BY and say which of its problems stay unsolved. Those that were solved in part are left out. Its older papers do not allow copies.
+
+### Computing sources from the list of 2026-12-26
+
+A second reviewer sent 23 sources that day. Six are on computing and proofs. The others are with their own fields.
+
+| Source | Terms | What we take |
+| --- | --- | --- |
+| [Termination Competition 2025](https://doi.org/10.5281/zenodo.17076326) | CC BY 4.0 | 88 collections of rewriting systems, each on one page. A system counts as settled when a second program checked the proof |
+| [VNN-COMP 2026](https://github.com/VNN-COMP/vnncomp2026_results) | MIT. The [report](https://arxiv.org/abs/2611.24114) is read for facts only | 19 sets of checks on neural networks: how many were proved safe, shown to fail or left without an answer |
+| [HOL Light](https://github.com/jrh13/hol-light) | BSD | Six named theorems on Fourier series that `thousand-theorems` does not list for it |
+
+**Traps:**
+
+- **"No answer" in a competition is not "open".** Each program had limited time, one minute in the Termination Competition. Its pages say so, and that an answer may exist elsewhere.
+- **Collections without a single answer have no page,** and neither do those with fewer than five systems.
+- **Some sets of VNN-COMP only test the programs.** SAT ReLU has answers that were known in advance, SoundnessBench hides failures on purpose, Relusplitter rewrites older cases, and TLL Verify Bench compares two kinds of programs. The report does not describe seven more. None of them has a page.
+- **Three sets left out the easy cases first,** and their pages say so.
+
+**Looked at and not used:**
+
+- **SV-COMP** stays out, as in three reviews before. The authors of a task state the right answer before the contest, so its results measure the programs.
+- **ARC-AGI-2** is a set of puzzles with known answers. Nothing about them is unknown. How well AI solves them belongs to the scores of AI models, and each score is one maker's or one outside run.
+- **MLPerf** lists how fast the products of vendors train and run models. The vendors send in the numbers, and each round replaces the last.
 
 ### Planning, software and forecasts, from the fourth review of 2026-12-26
 

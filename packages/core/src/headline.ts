@@ -161,6 +161,12 @@ export function formalHeadline(input: HeadlineInput): Headline {
     };
   }
 
+  const partly = input.listed.filter(({ value }) => value === 'partly_settled');
+  if (partly.length > 0) {
+    const text = `Settled in part, according to ${listNames(partly.map(({ name }) => name))}.`;
+    return { rule: 'H18', text, best_claim: null };
+  }
+
   // From here nearly every headline says "Open" itself, so sources that say so add nothing.
   const past = input.claims
     .filter((claim) => claim.state === 'withdrawn' || claim.state === 'refuted')

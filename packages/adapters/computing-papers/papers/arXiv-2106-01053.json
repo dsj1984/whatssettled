@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2106.01053",
+  "title": "The Seventh International Olympiad in Cryptography: problems and solutions",
+  "authors": "Gorodilova et al.",
+  "published": "2021-06-02",
+  "license": "CC-BY-4.0",
+  "topic": "Problems of the Olympiad in Cryptography",
+  "subfield": "own:cryptography",
+  "questions": {
+    "a": "Strings of bits: which bases of the space of all strings consist of the products of a few of them?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The problem “determine what are the bases” was not solved. This problem remains open.",
+      "word": "remains open"
+    }
+  }
+}

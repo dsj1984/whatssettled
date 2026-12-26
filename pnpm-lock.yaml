@@ -824,6 +824,12 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/hol-light:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/hugging-face:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1158,6 +1164,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/nca5:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/network-verification:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -1617,6 +1632,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/synthesizability:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/termination-competition:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*

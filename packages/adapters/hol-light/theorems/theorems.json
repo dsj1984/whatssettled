@@ -1,0 +1,49 @@
+[
+  {
+    "page": "named-theorem:bessels-inequality",
+    "name": "Bessel's inequality",
+    "subject": "42",
+    "statement": "The squares of the coefficients of a function in an orthonormal system never add up to more than the square of its norm.",
+    "item": "BESSEL_INEQUALITY",
+    "file": "100/fourier.ml"
+  },
+  {
+    "page": "named-theorem:dinis-test",
+    "name": "Dini's test",
+    "subject": "42",
+    "statement": "The Fourier series of a periodic function reaches a given value at a point if the function comes close to that value fast enough on both sides.",
+    "item": "FOURIER_DINI_TEST",
+    "file": "100/fourier.ml"
+  },
+  {
+    "page": "named-theorem:dirichletjordan-test",
+    "name": "Dirichlet–Jordan test",
+    "subject": "42",
+    "statement": "The Fourier series of a periodic function of bounded variation reaches, at each point, the middle between its limits from the left and from the right.",
+    "item": "FOURIER_JORDAN_BOUNDED_VARIATION_SIMPLE",
+    "file": "100/fourier.ml"
+  },
+  {
+    "page": "named-theorem:fejers-theorem",
+    "name": "Fejér's theorem",
+    "subject": "42",
+    "statement": "The averages of the partial sums of the Fourier series of a continuous periodic function tend to the function at each point.",
+    "item": "FOURIER_FEJER_CESARO_SUMMABLE_SIMPLE",
+    "file": "100/fourier.ml"
+  },
+  {
+    "page": "named-theorem:riemanns-localization-principle",
+    "name": "Riemann's localization principle",
+    "subject": "42",
+    "statement": "Whether a Fourier series converges at a point depends only on the values of the function close to that point.",
+    "item": "RIEMANN_LOCALIZATION",
+    "file": "100/fourier.ml"
+  },
+  {
+    "page": "theorem:Q2096184",
+    "name": "Plancherel theorem",
+    "subject": "43",
+    "item": "FOURIER_L2_REP",
+    "file": "Autoformalization/fourier_transform.ml"
+  }
+]

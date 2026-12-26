@@ -1,5 +1,6 @@
 import type { Headline, HeadlineInput } from './headline.ts';
 import { compareText } from './json.ts';
+import { openByLists } from './listed-headline.ts';
 import { listNames } from './names.ts';
 
 /** A longer list of names is cut to a number, so that the headline stays one line. */
@@ -70,5 +71,7 @@ export function securityHeadline(input: HeadlineInput): Headline {
       `Smaller or unconfirmed flaws are reported by ${nameAgencies(flawed)}.`,
     );
   }
+  const open = openByLists(input.listed, 'K9');
+  if (open) return open;
   return headline('K8', 'No attack is listed. That does not show that it is safe.');
 }

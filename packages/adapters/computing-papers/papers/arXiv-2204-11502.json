@@ -1,0 +1,24 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2204.11502",
+  "title": "An overview of the Eight International Olympiad in Cryptography “Non-Stop University CRYPTO”",
+  "authors": "Gorodilova et al.",
+  "published": "2022-04-25",
+  "license": "CC-BY-4.0",
+  "topic": "Problems of the Olympiad in Cryptography",
+  "subfield": "own:cryptography",
+  "questions": {
+    "a": "How far can a function on blocks of bits be from every affine function, which would make it easy to break?",
+    "b": "Ciphers with nine or more bits per block: which power functions that best resist differential attacks can be turned into a permutation by linear functions?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "We discuss several open problems on quantum error correction, finding special permutations and s-Boolean sharing of a function, obtaining new bounds on the distance to affine vectorial functions.",
+      "word": "open problems"
+    },
+    "b": {
+      "quote": "We discuss several open problems on quantum error correction, finding special permutations and s-Boolean sharing of a function, obtaining new bounds on the distance to affine vectorial functions.",
+      "word": "open problems"
+    }
+  }
+}

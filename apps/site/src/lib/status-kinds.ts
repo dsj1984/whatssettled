@@ -63,7 +63,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   open: {
     mark: 'none',
     note: 'We know of no live claim of a full answer. Some lists only say that it was open when they were written',
-    rules: ['H11', 'H15', 'H12', 'H14', 'H17', 'H13', 'E25', 'E32', 'C10', 'I6'],
+    rules: ['H11', 'H15', 'H12', 'H14', 'H17', 'H13', 'E25', 'E32', 'C10', 'I6', 'K9'],
   },
   retracted: {
     mark: 'problem',
@@ -236,7 +236,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   'partly-settled': {
     mark: 'none',
     note: 'A page about a whole topic. A part of what the source lists there is still in doubt',
-    rules: ['E33'],
+    rules: ['E33', 'H18'],
     finding: true,
   },
   'can-be-cured': {
