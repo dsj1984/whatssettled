@@ -92,6 +92,7 @@ const ERDOS_TAGS: Readonly<Record<string, string>> = {
   'chromatic number': '05',
   combinatorics: '05',
   convex: '52',
+  discrepancy: '11',
   distances: '52',
   geometry: '52',
   'graph theory': '05',

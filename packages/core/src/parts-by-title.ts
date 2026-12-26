@@ -1,4 +1,6 @@
-import { type Place, placeOfOwnField } from './fields.ts';
+import { type Place, placeOfCode, placeOfOwnField } from './fields.ts';
+
+const ANY = /(?:)/;
 
 /**
  * Fields and parts that sources name only as a whole, with the parts that a title leads to. The
@@ -50,6 +52,27 @@ const BY_TITLE: Readonly<Record<string, readonly (readonly [part: string, words:
       'teaching-methods',
       /\b(?:teach\w*|studying|memory|homework|instruction\w*|learn(?:ing|ers?)?|lessons?|classrooms?|curricul\w+|feedback|interleav\w+)\b/i,
     ],
+    ['achievement', ANY],
+  ],
+  // The lists of physics hold some old questions about the sky.
+  astronomy: [
+    ['cosmology', /\b(?:universe|cosmic age|baryon|photon underproduction|steady state)\b/i],
+    ['solar-system', /\b(?:pioneer anomaly|geocentric|ptolemaic|tychonic)\b/i],
+    ['stars', /\b(?:solar neutrino|hipparcos)\b/i],
+    ['gravitational-waves', /\bbinary black hole\b/i],
+    ['space-signals', /\b(?:gamma-ray bursts?|cosmic rays?)\b/i],
+  ],
+  'hydrology/water-use': [
+    ['oceanography', /\b(?:marine|offshore|oceans?|seas?)\b/i],
+    ['droughts', /\bdroughts?\b/i],
+    ['groundwater', /\b(?:groundwater|aquifers?)\b/i],
+    [
+      'rivers',
+      /\b(?:rivers?|riverine|riverbed|streams?|lakes?|\w*hydropeak\w*|environmental flows|macroinvertebrates)\b/i,
+    ],
+  ],
+  'transportation/travel': [
+    ['road-safety', /\b(?:red light cameras|road accidents|road user safety)\b/i],
   ],
   'law-and-politics/law': [
     [
@@ -62,6 +85,333 @@ const BY_TITLE: Readonly<Record<string, readonly (readonly [part: string, words:
     ],
   ],
 };
+
+/**
+ * Parts that also hold the problems of other subjects whose title names them, so that a list
+ * has what the site knows. Each rule looks only in `from`, because the same word means
+ * something else elsewhere: "fuel" in a reactor, or "bank" beside a river. A problem keeps
+ * the place it has. Without this, a question on batteries filed under chemistry is missing
+ * from energy storage.
+ */
+const ALSO_BY_TITLE: readonly {
+  readonly part: string;
+  readonly words: RegExp;
+  /** IDs of fields or parts. A field stands for its parts too. */
+  readonly from: readonly string[];
+}[] = [
+  {
+    part: 'own:fisheries',
+    words: /\b(?:fisher(?:y|ies)|fishing|overfish\w*|bycatch|fish stocks?)\b/i,
+    from: [
+      'agriculture-and-biology',
+      'climate',
+      'conservation',
+      'ecology',
+      'hydrology',
+      'oceanography',
+      'zoology/animals',
+    ],
+  },
+  {
+    part: 'own:semiconductors',
+    words:
+      /\b(?:semiconductor\w*|transistors?|photonic\w*|lasers?|LEDs?|light-emitting|optical fib\w+)\b/i,
+    from: [
+      'chemistry',
+      'electrical-engineering',
+      'materials/electronic-optical-and-magnetic-materials',
+      'physics/atomic-and-molecular-physics-and-optics',
+      'physics/condensed-matter-physics',
+    ],
+  },
+  {
+    part: 'own:nanotechnology',
+    words: /\bnano\w+/i,
+    from: [
+      'chemistry',
+      'civil-engineering',
+      'electrical-engineering',
+      'engineering',
+      'environment',
+      'materials',
+      'pharmacology/chemical-hazards',
+      'physics/condensed-matter-physics',
+    ],
+  },
+  {
+    part: 'own:energy-storage',
+    words: /\b(?:batter(?:y|ies)|supercapacitors?|energy storage|hydrogen storage)\b/i,
+    from: [
+      'chemistry',
+      'electrical-engineering/power',
+      'energy/renewable-energy-sustainability-and-the-environment',
+      'materials',
+      'physics/measurement',
+      'transportation/vehicles',
+    ],
+  },
+  {
+    part: '1603',
+    words:
+      /\b(?:electroly\w+|electrochem\w+|corrosion|fuel cells?|electrodes?|anodes?|cathodes?|lithium-ion|sodium-ion|solid-state batteries)\b/i,
+    from: [
+      'chemical-engineering',
+      'electrical-engineering/energy-storage',
+      'electrical-engineering/power',
+      'energy',
+      'materials',
+    ],
+  },
+  {
+    part: '2103',
+    words: /\b(?:biofuels?|biodiesel|gasoline|diesel(?! generators)|jet fuel|bioethanol)\b/i,
+    from: ['chemical-engineering', 'energy', 'engineering', 'transportation/vehicles'],
+  },
+  {
+    part: '2506',
+    words: /\b(?:alloys?|steels?|alumin(?:i)?um (?:alloys?|plates?|sheets?)|weld(?:s|ed|ing)?)\b/i,
+    from: ['civil-engineering', 'energy', 'engineering'],
+  },
+  {
+    part: '2504',
+    words: /\b(?:superconduct\w+|ferro(?:electric|magnet)\w*|semiconductor\w*|dielectric\w*)\b/i,
+    from: ['chemistry', 'electrical-engineering', 'physics/condensed-matter-physics'],
+  },
+  {
+    part: 'own:fluids',
+    words: /\b(?:turbulen\w+|hydrodynamic\w*|aerodynamic\w*|vort(?:ex|ices))\b/i,
+    from: [
+      'aerospace',
+      'energy/renewable-energy-sustainability-and-the-environment',
+      'engineering',
+      'physics/soft-matter',
+    ],
+  },
+  {
+    part: '2311',
+    words: /\b(?:recycl\w+|landfills?|waste(?! (?:heat|gas))|wasting food)\b/i,
+    from: [
+      'agriculture-and-biology',
+      'chemical-engineering',
+      'civil-engineering',
+      'environment',
+      'materials',
+    ],
+  },
+  {
+    part: '1108',
+    words: /\b(?:fruits?|vegetables?|orchards?|greenhouses?(?! gas))\b/i,
+    from: ['agriculture-and-biology', 'conservation', 'plant-science'],
+  },
+  {
+    part: 'own:floods',
+    words: /\bflood(?:s|ed|ing)?\b/i,
+    from: ['climate', 'earth-science', 'hydrology', 'oceanography', 'weather'],
+  },
+  {
+    part: 'own:landslides',
+    words: /\b(?:landslides?|avalanches?)\b/i,
+    from: ['climate', 'earth-science', 'weather'],
+  },
+  {
+    part: 'own:droughts',
+    words: /\b(?:droughts?|aridity|water scarcity)\b/i,
+    from: ['agriculture-and-biology', 'climate', 'ecology', 'hydrology', 'weather'],
+  },
+  {
+    part: 'own:groundwater',
+    words: /\b(?:groundwater|aquifers?)\b/i,
+    from: ['climate', 'earth-science', 'environment', 'hydrology'],
+  },
+  {
+    part: 'own:rivers',
+    words: /\b(?:rivers?|riverine|streams?|lakes?|\w*hydropeak\w*)\b/i,
+    from: [
+      'agriculture-and-biology/aquatic-science',
+      'climate',
+      'earth-science/earth-surface-processes',
+      'environment',
+      'hydrology',
+    ],
+  },
+  {
+    part: '1409',
+    words: /\b(?:tourism|tourists?)\b/i,
+    from: ['climate', 'ecology', 'economics', 'environment'],
+  },
+  {
+    part: '1209',
+    words: /\bmuseums?\b/i,
+    from: ['business', 'law-and-politics', 'social-sciences'],
+  },
+  {
+    part: '1206',
+    words: /\bheritage\b/i,
+    from: ['archaeology/anthropology', 'climate', 'social-sciences'],
+  },
+  {
+    part: 'own:ethics',
+    words: /\b(?:moral(?:s|ity)?|ethic\w*)\b/i,
+    from: ['arts-and-humanities'],
+  },
+  {
+    part: 'own:misinformation',
+    words: /\b(?:misinformation|disinformation|fake[- ]news|fact-check\w*|conspirac\w+)\b/i,
+    from: ['law-and-politics', 'psychology', 'social-sciences', 'sociology'],
+  },
+  {
+    part: 'own:migration',
+    words: /\b(?:migrants?|refugees?|immigra\w+|asylum seekers?)\b/i,
+    from: ['economics', 'labor', 'law-and-politics', 'psychology', 'social-sciences', 'sociology'],
+  },
+  {
+    part: 'own:housing',
+    words: /\b(?:housing|homeless\w*|evictions?)\b/i,
+    from: [
+      'economics',
+      'labor',
+      'law-and-politics',
+      'public-health',
+      'social-sciences',
+      'sociology',
+    ],
+  },
+  {
+    part: 'own:poverty',
+    words: /\b(?:poverty|cash transfers?|microcredit|microfinance|poor families)\b/i,
+    from: [
+      'business',
+      'decision-sciences/decisions',
+      'law-and-politics',
+      'psychology',
+      'social-sciences',
+      'sociology',
+    ],
+  },
+  {
+    part: 'own:conflict',
+    words:
+      /\b(?:(?:civil|cold|world) wars?|position on war|war and politics|peacekeep\w+|terroris\w+|armed conflicts?|political violence|sanctions make)\b/i,
+    from: ['economics', 'law-and-politics', 'psychology', 'sociology'],
+  },
+  {
+    part: '3318',
+    words: /\b(?:gender\w*|sexis\w+|feminis\w+|mansplaining)\b/i,
+    from: [
+      'business',
+      'economics',
+      'labor',
+      'law-and-politics',
+      'psychology',
+      'social-sciences',
+      'sociology',
+    ],
+  },
+  {
+    part: 'own:families',
+    words:
+      /\b(?:parenting|foster care|child (?:maltreatment|abuse|welfare|marriage)|maltreated children|family (?:help|law)|divorce)\b/i,
+    from: ['economics', 'law-and-politics', 'psychology', 'public-health/social-care', 'sociology'],
+  },
+  {
+    part: '1406',
+    words: /\b(?:advertis\w+|marketing|brands?|consumers?)\b/i,
+    from: ['business', 'decision-sciences/decisions', 'psychology', 'social-sciences', 'sociology'],
+  },
+  {
+    part: 'own:sleep',
+    words: /\b(?:sleep(?!ing sickness)\w*|insomnia|circadian|jet lag)\b/i,
+    from: ['biology', 'medicine', 'mental-health', 'neuroscience', 'psychology', 'public-health'],
+  },
+  {
+    part: '1302',
+    words: /\b(?:ag(?:e)?ing|longevity|lifespans?)\b/i,
+    from: ['biology', 'cell-biology', 'medicine/geriatrics-and-gerontology', 'neuroscience'],
+  },
+  {
+    part: '2707',
+    words: /\b(?:acupuncture|herbal|homeopath\w+|chiropract\w+|yoga|massage|tai chi)\b/i,
+    from: ['medicine', 'mental-health'],
+  },
+  {
+    part: '2708',
+    words: /\b(?:(?<!through the )skin|eczema|psoriasis|acne|melanoma|dermat\w+)\b/i,
+    from: ['medicine', 'public-health/population-health'],
+  },
+  {
+    part: '2718',
+    words:
+      /\b(?:telehealth|telemedicine|electronic (?:health|medical) records?|apps?|text messag\w+)\b/i,
+    from: ['medicine', 'mental-health', 'public-health/population-health'],
+  },
+  {
+    part: '2720',
+    words:
+      /\b(?:ana?emia|leuk(?:a)?emia|lymphoma|myeloma|h(?:a)?emophilia|sickle cell|blood clots?|thrombocyt\w+)\b/i,
+    from: ['medicine'],
+  },
+  {
+    part: '2741',
+    words: /\b(?:MRI|CT scans?|PET scans?|imaging|ultrasound|mammogra\w+)\b/i,
+    from: ['medicine'],
+  },
+  {
+    part: '2747',
+    words: /\btransplant\w*\b/i,
+    from: ['immunology-and-microbiology', 'medicine'],
+  },
+  {
+    part: '2404',
+    words: /\b(?:bacteri\w+|microbio\w+|biofilms?|probiotics?)\b/i,
+    from: [
+      'agriculture-and-biology/veterinary-medicine',
+      'biology',
+      'medicine/dentistry',
+      'medicine/infectious-diseases',
+    ],
+  },
+  {
+    part: '2405',
+    words:
+      /\b(?:malaria|(?<!brood )parasit\w+|schistosom\w+|leishman\w+|hookworms?|Chagas|sleeping sickness)\b/i,
+    from: [
+      'agriculture-and-biology/veterinary-medicine',
+      'medicine/infectious-diseases',
+      'zoology/animals',
+    ],
+  },
+  {
+    part: '2406',
+    words: /\b(?:virus\w*|viral|HIV|influenza|COVID-19|SARS-CoV-2|measles|hepatitis [BC])\b/i,
+    from: ['biology', 'medicine/infectious-diseases'],
+  },
+];
+
+const isIn = (id: string, from: readonly string[]) =>
+  from.some((each) => id === each || id.startsWith(`${each}/`));
+
+/** Lists of thousands of names, where a word is part of the name of a gene or an animal. */
+const NAMES = [
+  'biology/cancer-research',
+  'biology/genetics',
+  'biology/molecular-biology',
+  'conservation/lost-species',
+  'medicine/genetics-clinical',
+];
+
+/**
+ * The places that a title adds to those a page has. A page keeps one tier, so a place in
+ * another is left out.
+ */
+export function alsoByTitle(places: readonly Place[], title: string): Place[] {
+  const ids = new Set(places.map((place) => place.rows.at(-1)?.id ?? ''));
+  if ([...ids].some((id) => isIn(id, NAMES))) return [];
+  return ALSO_BY_TITLE.filter(
+    ({ words, from }) => [...ids].some((id) => isIn(id, from)) && words.test(title),
+  )
+    .flatMap(({ part }) => placeOfCode(part) ?? [])
+    .filter(({ tier, rows }) => tier === places[0]?.tier && !ids.has(rows.at(-1)?.id ?? ''));
+}
 
 /** The narrower place that a title leads to, or the same place. */
 export function narrowedByTitle(place: Place, title: string): Place {

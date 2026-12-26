@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { placeOfCode } from './fields.ts';
-import { narrowedByTitle } from './parts-by-title.ts';
+import { alsoByTitle, narrowedByTitle } from './parts-by-title.ts';
 
 function partOf(code: string, title: string): string | undefined {
   const place = placeOfCode(code);
@@ -22,12 +22,53 @@ it.each([
   expect(partOf('3304', title)).toBe(`education/${part}`);
 });
 
-it('leaves a title that says no more than the field', () => {
-  expect(partOf('3304', 'Big-Fish-Little-Pond Effect')).toBe('education');
+it('has a part for a title that says no more than the field', () => {
+  expect(partOf('3304', 'Big-Fish-Little-Pond Effect')).toBe('education/achievement');
   expect(partOf('3106', 'Do police officers in schools reduce crime?')).toMatch(/^physics\//);
 });
 
 it('tells crime from the courts', () => {
   expect(partOf('3308', 'Do body cameras make police use less force?')).toBe('criminology/crime');
   expect(partOf('3308', 'How can family courts listen to children?')).toBe('law-and-politics/law');
+});
+
+it.each([
+  ['2312', 'How does hydropeaking affect riverbed stability?', 'hydrology/rivers'],
+  ['2312', 'How can marine plans adapt to change?', 'oceanography'],
+  [
+    '2312',
+    'What are the most effective indicators for environmental status?',
+    'hydrology/water-use',
+  ],
+  ['3313', 'Do red light cameras reduce crashes?', 'transportation/road-safety'],
+  ['3313', 'What makes people take the train?', 'transportation/travel'],
+  ['3103', 'Solar neutrino problem', 'astronomy/stars'],
+])('finds a part for a title of %s: "%s"', (code, title, id) => {
+  expect(partOf(code, title)).toBe(id);
+});
+
+function addedTo(code: string, title: string): (string | undefined)[] {
+  const place = placeOfCode(code);
+  return place ? alsoByTitle([place], title).map(({ rows }) => rows.at(-1)?.id) : [];
+}
+
+it.each([
+  ['1104', 'Is a third of marine fish stocks overfished?', ['zoology/fisheries']],
+  ['1409', 'Do museum exhibitions bring visitors back?', ['art-history/museums']],
+  ['1211', 'Moral luck', ['arts-and-humanities/ethics']],
+  [
+    '1603',
+    'Which salt makes a sodium-ion battery last?',
+    ['electrical-engineering/energy-storage'],
+  ],
+])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
+  expect(addedTo(code, title)).toEqual(ids);
+});
+
+it('adds nothing where the word means something else, or the page has another tier', () => {
+  expect(addedTo('2104', 'Do plants need rules about emergency diesel generators?')).toEqual([]);
+  expect(addedTo('2716', 'Does the gene KRT14 cause a skin disease?')).toEqual([]);
+  // Ethics argues, and this was an experiment.
+  expect(addedTo('3205', 'Emotion and moral judgment')).toEqual([]);
+  expect(addedTo('1603', 'What makes a fuel cell age?')).toEqual([]);
 });
