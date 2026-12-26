@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.pmedr.2020.101118",
+  "published": "2020-05-12",
+  "title": "Are full-face helmets the most effective in preventing head and neck injury in motorcycle accidents? A meta-analysis",
+  "authors": "Chaichan et al. (2020)",
+  "results": {
+    "full-face": {
+      "title": "Do full-face motorcycle helmets protect better than open ones?",
+      "topic": "Motorcycles",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "the odds ratio of full-face helmets was 0.356",
+      "finding": "When compared with partial and open helmets, the odds ratio of full-face helmets was 0.356 (95% CI of 0.280, 0.453) and 0.636 (95% CI of 0.453, 0.894), respectively, for reduction of head and neck injuries."
+    }
+  }
+}

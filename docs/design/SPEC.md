@@ -222,6 +222,9 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
 | `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
 | `physical-reviews` | The conclusions of 98 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
+| `accident-investigations` | The causes in 131 reports of the US National Transportation Safety Board, in this repository | Copied once | Pages for what caused crashes, fires, collapses and leaks of planes, ships, trains, roads, bridges and pipelines, positions | Root |
+| `power-failures` | The causes of 35 large blackouts, from Wikipedia, in this repository | Copied once | Pages for why the power failed, positions | Root |
+| `engineering-reviews` | The conclusions of 99 papers, in this repository | Copied once | Pages for the power grid, factories, machines, buildings, transport, road safety, devices for the body and waste, positions | Root |
 | `chemical-accidents` | 58 closed investigations of the US Chemical Safety Board, in this repository | Copied once | Pages for what caused fires, explosions and toxic leaks, positions | Root |
 | `climate-answers` | 58 answers of Skeptical Science, in this repository | Copied once | Pages for old claims about the climate, positions | Root |
 | `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |

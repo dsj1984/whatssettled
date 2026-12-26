@@ -74,6 +74,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   knotinfo: 'knots',
   'exact-numbers': 'exact-numbers',
   'chemical-accidents': 'accidents',
+  'accident-investigations': 'investigations',
+  'power-failures': 'investigations',
   'solid-reactions': 'solid-reactions',
   grambank: 'grammar-questions',
   'mathlib-topics': 'proof-topics',

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.rser.2025.115602",
+  "published": "2025-03-17",
+  "title": "Decarbonization of district heating: A systematic review of carbon footprint and key mitigation strategies",
+  "authors": "Malcher et al. (2025)",
+  "results": {
+    "heat-pumps": {
+      "title": "Do heat pumps lower the emissions of district heating compared with gas boilers?",
+      "topic": "District heating",
+      "subfield": "2102",
+      "result": "confirmed",
+      "word": "average emissions reduction of 64 %",
+      "finding": "Heat pumps, especially when integrated with renewable energy sources , achieve an average emissions reduction of 64 % compared to gas boilers."
+    },
+    "low-temperature": {
+      "title": "Does district heating at a lower temperature cause fewer emissions?",
+      "topic": "District heating",
+      "subfield": "2102",
+      "result": "confirmed",
+      "word": "improves efficiency and lowers emissions by 70 %",
+      "finding": "Low temperature district heating (4GDH and 5GDH) improves efficiency and lowers emissions by 70 % relative to existing networks (3GDH)."
+    }
+  }
+}

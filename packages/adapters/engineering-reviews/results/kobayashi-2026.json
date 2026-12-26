@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fspor.2025.1710224",
+  "published": "2026-01-09",
+  "title": "Metabolic effects of carbon-plated running shoes: a systematic review and meta-analysis",
+  "authors": "Kobayashi et al. (2026)",
+  "results": {
+    "carbon-energy": {
+      "title": "Do runners need less energy in shoes with a carbon plate?",
+      "topic": "Running shoes",
+      "subfield": "2204",
+      "result": "confirmed",
+      "word": "statistically significant reductions favoring plated shoes",
+      "finding": "Pooled analyses showed statistically significant reductions favoring plated shoes for RE (MD -5.34 mL·kg-1·km-1; 95% CI: -8.48 to -2.20), metabolic cost (MD -0.38 W·kg-1; 95% CI: -0.59 to -0.16), oxygen consumption (MD -1.23 mL·kg-1·min-1; 95% CI: -1.82 to -0.63), and ECOT (standardized mean differences -0.37 J·kg-1·m-1; 95% CI: -0.71 to -0.03)."
+    }
+  }
+}

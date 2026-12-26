@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/pnasnexus/pgag129",
+  "published": "2026-04-30",
+  "title": "Meta-analysis on comparative impact of behavioral, information, and monetary interventions on energy-efficient appliance adoption",
+  "authors": "Khanna et al. (2026)",
+  "results": {
+    "rebound": {
+      "title": "Do people use more energy again after they save some?",
+      "topic": "Saving energy",
+      "subfield": "2105",
+      "result": "candidate",
+      "word": "the limited evidence suggests the presence of rebound effects",
+      "finding": "Importantly, market-level effects and realized energy savings remain understudied, but the limited evidence suggests the presence of rebound effects in energy savings depending on the context."
+    }
+  }
+}

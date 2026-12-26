@@ -1,0 +1,165 @@
+{
+  "by": {
+    "id": "us-ntsb",
+    "name": "US National Transportation Safety Board"
+  },
+  "list": "Investigation reports",
+  "url": "https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx",
+  "topic": "Railroads",
+  "decided": null,
+  "subfield": "3313",
+  "answers": {
+    "arlington-amtrak": {
+      "title": "What caused the derailment of an Amtrak train in Arlington, Texas, in 1998?",
+      "verdict": "settled",
+      "word": "track conditions that were inadequate for the speed of the train",
+      "quote": "[The NTSB] determines that the probable cause of the December 20, 1998, derailment of Amtrak train No. 21 in Arlington, Texas, was (1) track conditions that were inadequate for the speed of the train […].",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0102.pdf",
+      "decided": "2001"
+    },
+    "eunice-derailment": {
+      "title": "What caused the derailment of a chemical train in Eunice, Louisiana, in 2000?",
+      "verdict": "settled",
+      "word": "failure of a set of joint bars",
+      "quote": "[The NTSB] determines that the probable cause of the May 27, 2000, derailment of Union Pacific train QFPLI-26 was the failure of a set of joint bars that had remained in service with undetected and uncorrected defects because of the Union Pacific Railroad’s ineffective track inspection procedures and inadequate management oversight.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0203.pdf",
+      "decided": "2002"
+    },
+    "crescent-city": {
+      "title": "What derailed Amtrak’s Auto Train near Crescent City, Florida, in 2002?",
+      "verdict": "settled",
+      "word": "a heat-induced track buckle",
+      "quote": "[The NTSB] determines that the probable cause of the April 18, 2002, derailment of Amtrak Auto Train P052-18 near Crescent City, Florida, was a heat-induced track buckle that developed because of inadequate CSX Transportation track-surfacing operations, including misalignment of the curve, insufficient track restraint, and failure to reestablish an appropriate neutral rail temperature.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0302.pdf",
+      "decided": "2003"
+    },
+    "angels-flight": {
+      "title": "Why did a car of the Angels Flight railway in Los Angeles run away in 2001?",
+      "verdict": "settled",
+      "word": "improper design and construction of the Angels Flight funicular drive",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the Yantrak Company’s (Lift Engineering’s) improper design and construction of the Angels Flight funicular drive and the failure of the City of Los Angeles Community Redevelopment Agency, its contractors (Pueblo Contracting Services, Yantrak, and Harris and Associates), and the California Public Utilities Commission to ensure that the railway system conformed to initial safety design specifications and known funicular safety standards.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0303.pdf",
+      "decided": "2003"
+    },
+    "minot-derailment": {
+      "title": "What caused the derailment that released ammonia near Minot, North Dakota, in 2002?",
+      "verdict": "settled",
+      "word": "did not identify and replace cracked joint bars",
+      "quote": "[The NTSB] determines that the probable cause of the derailment of Canadian Pacific Railway train 292-16 was an ineffective Canadian Pacific Railway inspection and maintenance program that did not identify and replace cracked joint bars before they completely fractured and led to the breaking of the rail at the joint.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0401.pdf",
+      "decided": "2004"
+    },
+    "tamaroa-derailment": {
+      "title": "What caused the derailment of a chemical train in Tamaroa, Illinois, in 2003?",
+      "verdict": "settled",
+      "word": "placement of bond wire welds on the head of the rail",
+      "quote": "[The NTSB] determines that the probable cause of the February 9, 2003, derailment of Canadian National train M33371 in Tamaroa, Illinois, was Canadian National’s placement of bond wire welds on the head of the rail just outside the joint bars, where untempered martensite associated with the welds led to fatigue and subsequent cracking that, because of increased stresses associated with known soft ballast conditions, rapidly progressed to rail failure.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0501.pdf",
+      "decided": "2005"
+    },
+    "flora-derailment": {
+      "title": "What derailed Amtrak’s City of New Orleans near Flora, Mississippi, in 2004?",
+      "verdict": "settled",
+      "word": "failure of the Canadian National Railway Company to properly maintain and inspect its track",
+      "quote": "[The NTSB] determines that the probable cause of Amtrak’s City of New Orleans accident on April 6, 2004, near Flora, Mississippi, was the failure of the Canadian National Railway Company to properly maintain and inspect its track, resulting in a rail shift and the subsequent derailment of the train, and the Federal Railroad Administration’s ineffective oversight to ensure the proper maintenance of the track by the railroad.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0502.pdf",
+      "decided": "2005"
+    },
+    "chicago-subway": {
+      "title": "What caused the derailment in the Chicago subway in 2006?",
+      "verdict": "settled",
+      "word": "ineffective management and oversight of its track inspection and maintenance program",
+      "quote": "[The NTSB] determines that the probable cause of the July 11, 2006, derailment of Chicago Transit Authority train number 220 in the subway in Chicago, Illinois, was the Chicago Transit Authority’s ineffective management and oversight of its track inspection and maintenance program and its system safety program, which resulted in unsafe track conditions.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0702.pdf",
+      "decided": "2007"
+    },
+    "mount-vernon-square": {
+      "title": "What caused the derailment at the Mt. Vernon Square metro station in Washington in 2007?",
+      "verdict": "settled",
+      "word": "a wheel climb on car 5152",
+      "quote": "[The NTSB] determines that the probable cause of the January 7, 2007, derailment of Washington Metropolitan Area Transit Authority train 504 as it traversed a standard turnout track near the Mt. Vernon Square station in Washington, D.C., was a wheel climb on car 5152 that was initiated by a rough wheel surface created when the wheel was trued with a milling machine, the lack of quality control measures to ensure that wheel surfaces were smoothed after truing, the lack of a guard rail on the No. 8 turnout, and Washington Metropolitan Area Transit Authority’s failure to have an effective process to implement safety improvements identified following similar accidents and related research projects.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0703.pdf",
+      "decided": "2007"
+    },
+    "new-brighton": {
+      "title": "What caused the derailment of an ethanol train in New Brighton, Pennsylvania, in 2006?",
+      "verdict": "settled",
+      "word": "rail fracture from an undetected internal defect",
+      "quote": "[The NTSB] determines that the probable cause of the derailment of Norfolk Southern Railway Company train 68QB119 was the Norfolk Southern Railway Company’s inadequate rail inspection and maintenance program that resulted in a rail fracture from an undetected internal defect.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR0802.pdf",
+      "decided": "2008"
+    },
+    "fort-totten": {
+      "title": "Why did two metro trains collide near Fort Totten in Washington in 2009?",
+      "verdict": "settled",
+      "word": "failure of the track circuit modules",
+      "quote": "[The NTSB] determines that the probable cause of the June 22, 2009, collision of Washington Metropolitan Area Transit Authority (WMATA) Metrorail train 112 with the rear of standing train 214 near the Fort Totten station was (1) a failure of the track circuit modules, built by GRS/Alstom Signaling Inc., that caused the automatic train control system to lose detection of train 214 (the struck train) and thus transmit speed commands to train 112 (the striking train) up to the point of impact […].",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR1002.pdf",
+      "decided": "2010"
+    },
+    "miami-people-mover": {
+      "title": "Why did an airport train in Miami hit a wall in 2008?",
+      "verdict": "settled",
+      "word": "a jumper wire that prevented the overspeed/overshoot system from activating",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the installation by Johnson Controls, Inc., maintenance technicians of a jumper wire that prevented the overspeed/overshoot system from activating to stop the train when the crystal within the primary program stop module failed.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR1101.pdf",
+      "decided": "2011"
+    },
+    "paulsboro-bridge": {
+      "title": "What caused the derailment on a movable bridge in Paulsboro, New Jersey, in 2012?",
+      "verdict": "settled",
+      "word": "with the rail slide locks not fully engaged",
+      "quote": "[The NTSB] determines that the probable cause of the derailment and subsequent hazardous material release at the Paulsboro moveable bridge was Consolidated Rail Corporation (1) allowing the train to proceed past the red signal aspect with the rail slide locks not fully engaged, which allowed the bridge to rotate and misalign the running rails as the train moved across it, and […].",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR1401.pdf",
+      "decided": "2014"
+    },
+    "lenfant-plaza": {
+      "title": "What filled a metro tunnel at L’Enfant Plaza in Washington with smoke in 2015?",
+      "verdict": "settled",
+      "word": "a prolonged short circuit that consumed power system components",
+      "quote": "[The NTSB] determines that the probable cause of the Washington Metropolitan Area Transit Authority L’Enfant Plaza station electrical arcing and smoke accident was a prolonged short circuit that consumed power system components resulting from the Washington Metropolitan Area Transit Authority’s (WMATA) ineffective inspection and maintenance practices.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR1601.pdf",
+      "decided": "2016"
+    },
+    "graettinger": {
+      "title": "What caused the derailment of an ethanol train near Graettinger, Iowa, in 2017?",
+      "verdict": "settled",
+      "word": "a broken rail",
+      "quote": "[The NTSB] determines that the probable cause of the derailment was a broken rail that occurred as the train was traveling over the west approach of the Jack Creek Bridge resulting from Union Pacific Railroad’s inadequate track maintenance and inspection program and the Federal Railroad Administration’s inadequate oversight of the application of federal track safety standards.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR1802.pdf",
+      "decided": "2018"
+    },
+    "dupont-amtrak": {
+      "title": "Why did Amtrak train 501 derail in DuPont, Washington, in 2017?",
+      "verdict": "settled",
+      "word": "failure to provide an effective mitigation for the hazardous curve without positive train control in place",
+      "quote": "[The NTSB] determines that the probable cause of the Amtrak 501 derailment was Central Puget Sound Regional Transit Authority’s failure to provide an effective mitigation for the hazardous curve without positive train control in place, which allowed the Amtrak engineer to enter the 30-mph curve at too high of a speed due to his inadequate training on the territory and inadequate training on the newer equipment.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR1901.pdf",
+      "decided": "2019"
+    },
+    "granite-canyon": {
+      "title": "Why did a freight train run away near Granite Canyon, Wyoming, in 2018?",
+      "verdict": "settled",
+      "word": "an air flow restriction in the brake pipe",
+      "quote": "[The NTSB] determines that the probable cause of the collision was the failure of the Union Pacific train MGRCY04 air brake system due to an air flow restriction in the brake pipe and the failure of the end-of-train device to respond to an emergency brake command.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RAR2005.pdf",
+      "decided": "2020"
+    },
+    "bart-door": {
+      "title": "Why did a train move off with a passenger caught in its door in San Francisco in 2022?",
+      "verdict": "settled",
+      "word": "a short circuit in the passenger door interlock circuit",
+      "quote": "[The NTSB] determines that the probable cause of the April 10, 2022, passenger fatality was a short circuit in the passenger door interlock circuit on the accident railcar that enabled propulsion on train 1034 with the door obstructed by a passenger, causing the passenger to be dragged along the platform.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2307.pdf",
+      "decided": "2023"
+    },
+    "joplin-montana": {
+      "title": "What derailed Amtrak’s Empire Builder near Joplin, Montana, in 2021?",
+      "verdict": "settled",
+      "word": "combination of worn rail, vertical track deflection at a four-bolt rail joint, subgrade instability, and track misalignment",
+      "quote": "[The NTSB] determines that the probable cause of the derailment of Amtrak Passenger Train 7 on BNSF Railway track was the combination of worn rail, vertical track deflection at a four-bolt rail joint, subgrade instability, and track misalignment.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2308.pdf",
+      "decided": "2023"
+    }
+  }
+}

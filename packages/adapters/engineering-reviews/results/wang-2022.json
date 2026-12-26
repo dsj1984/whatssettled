@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s12273-022-0901-4",
+  "published": "2022-04-13",
+  "title": "Development of acoustic computer simulation for performance spaces: A systematic review and meta-analysis",
+  "authors": "Wang & Kang (2022)",
+  "results": {
+    "echo-frequency": {
+      "title": "Is a computer model of a concert hall less accurate for some pitches when it predicts how fast sound first fades?",
+      "topic": "Concert halls",
+      "subfield": "2216",
+      "result": "not_replicated",
+      "word": "did not exhibit significant frequency sensitivity",
+      "finding": "However, EDT accuracy did not exhibit significant frequency sensitivity."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.2196/cardio.8802",
+  "published": "2018-02-27",
+  "title": "Smartphone Apps Using Photoplethysmography for Heart Rate Monitoring: Meta-Analysis",
+  "authors": "Ridder et al. (2018)",
+  "results": {
+    "phone-pulse": {
+      "title": "Can the camera of a phone measure the heart rate as well as a medical device?",
+      "topic": "Phones and watches",
+      "subfield": "2204",
+      "result": "confirmed",
+      "word": "no significant difference between heart rate measurements with a smartphone and a validated method",
+      "finding": "The pooled result showed no significant difference between heart rate measurements with a smartphone and a validated method (mean difference -0.32; 99% CI -1.24 to 0.60; P=.37)."
+    }
+  }
+}

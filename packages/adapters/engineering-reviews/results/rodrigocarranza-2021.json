@@ -1,0 +1,16 @@
+{
+  "doi": "10.1080/17461391.2021.1955014",
+  "published": "2021-08-08",
+  "title": "The effects of footwear midsole longitudinal bending stiffness on running economy and ground contact biomechanics: A systematic review and meta-analysis",
+  "authors": "Rodrigo‐Carranza et al. (2021)",
+  "results": {
+    "flat-plate": {
+      "title": "Does a flat plate in a running shoe help as much as a curved one?",
+      "topic": "Running shoes",
+      "subfield": "2204",
+      "result": "not_replicated",
+      "word": "without improvements with flat plate shoes",
+      "finding": "RE improved 3.45% with curve plate compared to no-plate condition without improvements with flat plate shoes."
+    }
+  }
+}

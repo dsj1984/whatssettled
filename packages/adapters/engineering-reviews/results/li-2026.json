@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0353064",
+  "published": "2026-07-07",
+  "title": "Pollution removal efficiency enhancement by agricultural biomass additions in constructed wetlands: A framework integrating meta-analysis with explainable machine learning",
+  "authors": "Li et al. (2026)",
+  "results": {
+    "bamboo-wetland": {
+      "title": "Does bamboo charcoal help built wetlands clean water?",
+      "topic": "Wastewater",
+      "subfield": "2311",
+      "result": "confirmed",
+      "word": "significantly enhances COD removal efficiency",
+      "finding": "Results showed that bamboo biochar significantly enhances COD removal efficiency in CWs by an average of 54.8% (SMD = 2.50), while lotus leaf biochar improves TN removal efficiency by 32.5% (SMD = 1.20) compared with controls."
+    }
+  }
+}

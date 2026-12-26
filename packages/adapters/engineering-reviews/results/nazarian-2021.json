@@ -1,0 +1,16 @@
+{
+  "doi": "10.2196/28974",
+  "published": "2021-08-27",
+  "title": "Diagnostic Accuracy of Smartwatches for the Detection of Cardiac Arrhythmia: Systematic Review and Meta-analysis",
+  "authors": "Nazarian et al. (2021)",
+  "results": {
+    "watch-rhythm": {
+      "title": "Can a smartwatch rule out an irregular heartbeat?",
+      "topic": "Phones and watches",
+      "subfield": "2204",
+      "result": "confirmed",
+      "word": "100% (95% CI 1.0-1.0)",
+      "finding": "The pooled positive predictive value and negative predictive value for detecting cardiac arrhythmias were 85% (95% CI 0.79-0.90) and 100% (95% CI 1.0-1.0), respectively."
+    }
+  }
+}

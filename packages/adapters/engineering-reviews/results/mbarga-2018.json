@@ -1,0 +1,24 @@
+{
+  "doi": "10.1186/s12889-018-6280-1",
+  "published": "2018-12-29",
+  "title": "Seatbelt use and risk of major injuries sustained by vehicle occupants during motor-vehicle crashes: a systematic review and meta-analysis of cohort studies",
+  "authors": "Mbarga et al. (2018)",
+  "results": {
+    "seat-belts": {
+      "title": "Do seat belts prevent serious injuries?",
+      "topic": "Seat belts",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "the risk of any major injury was significantly lower in belted passengers",
+      "finding": "Overall, the risk of any major injury was significantly lower in belted passengers compared to unbelted passengers (RR 0.47; 95%CI, 0.29 to 0.80; I2 = 99.7; P = 0.000)."
+    },
+    "seat-belts-head": {
+      "title": "Do seat belts prevent injuries to the head, neck and chest?",
+      "topic": "Seat belts",
+      "subfield": "own:road-safety",
+      "result": "stated_open",
+      "word": "Findings were inconclusive regarding seatbelt use",
+      "finding": "Findings were inconclusive regarding seatbelt use and susceptibility to thoracic, head and neck injuries during road traffic accidents."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/jmse9090946",
+  "published": "2021-08-30",
+  "title": "Round Robin Testing: Exploring Experimental Uncertainties through a Multifacility Comparison of a Hinged Raft Wave Energy Converter",
+  "authors": "Davey et al. (2021)",
+  "results": {
+    "wave-basins": {
+      "title": "Do test basins agree on how much power a model wave energy converter makes?",
+      "topic": "Wave power",
+      "subfield": "2212",
+      "result": "confirmed",
+      "word": "the facilities performed consistently",
+      "finding": "The key outcome to be concluded from the results is that the facilities performed consistently, with the majority of variation linked to differences in sea state calibration."
+    }
+  }
+}

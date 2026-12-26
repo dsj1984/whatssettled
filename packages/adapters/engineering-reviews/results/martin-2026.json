@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fspor.2026.1764338",
+  "published": "2026-05-29",
+  "title": "Carbon plates in running shoes biomechanics: a systematic review and meta-analysis",
+  "authors": "Martin et al. (2026)",
+  "results": {
+    "carbon-stiffness": {
+      "title": "Do shoes with a carbon plate change how stiff the legs of a runner are?",
+      "topic": "Running shoes",
+      "subfield": "2204",
+      "result": "not_replicated",
+      "word": "No significant differences were observed between CPS and NCPS for leg stiffness",
+      "finding": "No significant differences were observed between CPS and NCPS for leg stiffness (SMD = -0.12; 95% CI: -0.46 to 0.23; p = 0.44), knee power (SMD = 0.21; 95% CI: -0.10 to 0.52; p = 0.12), hip power (SMD = -0.23; 95% CI: -1.36 to 0.90; p = 0.56), or MTP power (SMD = 0.13; 95% CI: -1.87 to 2.12; p = 0.85)."
+    }
+  }
+}

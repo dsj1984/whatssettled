@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12909-020-1994-z",
+  "published": "2020-04-25",
+  "title": "The effectiveness of virtual reality-based technology on anatomy teaching: a meta-analysis of randomized controlled studies",
+  "authors": "Zhao et al. (2020)",
+  "results": {
+    "vr-anatomy": {
+      "title": "Do students learn anatomy better in virtual reality?",
+      "topic": "Teaching tools",
+      "subfield": "2204",
+      "result": "confirmed",
+      "word": "VR improves test scores moderately",
+      "finding": "The pooled analysis of primary outcomes showed that VR improves test scores moderately compared with other approaches (standardized mean difference [SMD] = 0.53; 95% Confidence Interval [CI] 0.09-0.97, p < 0.05; I2 = 87.8%)."
+    }
+  }
+}

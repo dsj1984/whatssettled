@@ -1,0 +1,24 @@
+{
+  "doi": "10.1155/ina/6840369",
+  "published": "2025-01-01",
+  "title": "Meta-Analysis and Regression Modeling of the Impacts of Four Indoor Environmental Quality Metrics on Office Performance",
+  "authors": "Keene et al. (2025)",
+  "results": {
+    "office-air": {
+      "title": "Do office workers perform better with the right temperature, fresh air and light?",
+      "topic": "Offices",
+      "subfield": "2216",
+      "result": "confirmed",
+      "word": "showed clear improvement potential",
+      "finding": "The temperature, ventilation rate, and horizontal illuminance regression models showed clear improvement potential when modifying indoor conditions toward the defined high‐performance range, while the regression model for noise level was inconclusive."
+    },
+    "office-noise": {
+      "title": "How much does noise in an office lower the performance of its workers?",
+      "topic": "Offices",
+      "subfield": "2216",
+      "result": "stated_open",
+      "word": "the regression model for noise level was inconclusive",
+      "finding": "The temperature, ventilation rate, and horizontal illuminance regression models showed clear improvement potential when modifying indoor conditions toward the defined high‐performance range, while the regression model for noise level was inconclusive."
+    }
+  }
+}
