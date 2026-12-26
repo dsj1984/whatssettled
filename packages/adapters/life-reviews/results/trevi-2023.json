@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-023-29183-x",
+  "published": "2023-02-07",
+  "title": "Benefits of the microalgae Spirulina and Schizochytrium in fish nutrition: a meta-analysis",
+  "authors": "Trevi et al. (2023)",
+  "results": {
+    "spirulina": {
+      "title": "Do farmed fish grow faster with spirulina in their feed?",
+      "topic": "Fish farming",
+      "subfield": "own:fisheries",
+      "result": "confirmed",
+      "word": "significantly improved growth",
+      "finding": "Inclusion of Spirulina in the fish diet significantly improved growth compared to controls (SMD = 1.21; 95% CI 0.71-1.70)",
+      "studies": 50
+    }
+  }
+}

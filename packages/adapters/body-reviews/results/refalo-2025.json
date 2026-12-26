@@ -1,0 +1,16 @@
+{
+  "doi": "10.7717/peerj.19042",
+  "published": "2025-02-25",
+  "title": "Sex differences in absolute and relative changes in muscle size following resistance training in healthy adults: a systematic review with Bayesian meta-analysis",
+  "authors": "Refalo et al. (2025)",
+  "results": {
+    "sex": {
+      "title": "Do the muscles of women grow as much as those of men, for their size?",
+      "topic": "Muscles",
+      "subfield": "2737",
+      "result": "confirmed",
+      "word": "relative increases in muscle size were similar between sexes",
+      "finding": "Absolute increases in muscle size slightly favoured males compared to females (SMD = 0.19 (95% HDI: 0.11 to 0.28); pd = 100%), however, relative increases in muscle size were similar between sexes (Exp. % Change of lnRR = 0.69% (95% HDI: -1.50% to 2.88%))."
+    }
+  }
+}

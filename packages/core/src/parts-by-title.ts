@@ -285,7 +285,7 @@ const ALSO_BY_TITLE: readonly {
   },
   {
     part: '1108',
-    words: /\b(?:fruits?|vegetables?|orchards?|greenhouses?(?! gas))\b/i,
+    words: /\b(?:fruits?(?! (?:bat|dove))|vegetables?|orchards?|greenhouses?(?! gas))\b/i,
     from: ['agriculture-and-biology', 'conservation', 'plant-science'],
   },
   {
@@ -415,7 +415,8 @@ const ALSO_BY_TITLE: readonly {
   },
   {
     part: '2707',
-    words: /\b(?:acupuncture|herbal|homeopath\w+|chiropract\w+|yoga|massage|tai chi)\b/i,
+    words:
+      /\b(?:acupuncture|herbal|homeopath\w+|chiropract\w+|yoga|massage|tai chi|music therapy|milk thistle)\b/i,
     from: ['medicine', 'mental-health'],
   },
   {
@@ -625,6 +626,87 @@ const ALSO_BY_TITLE: readonly {
       'social-sciences',
       'transportation',
     ],
+  },
+  {
+    part: 'own:birds',
+    words: /\b(?:birds?|avian|seabirds?|songbirds?|waterfowl|raptors)\b/i,
+    from: [
+      'agriculture-and-biology/aquatic-science',
+      'cell-biology/development-of-life',
+      'conservation',
+      'ecology',
+      'hydrology/rivers',
+      'zoology/animals',
+    ],
+  },
+  {
+    part: 'own:species',
+    words:
+      /\b(?:mammals?|bats?|whales?|dolphins?|primates?|rodents?|elephants?|deer|wolves|seals)\b/i,
+    from: ['conservation', 'ecology', 'zoology/animals'],
+  },
+  {
+    part: '1304',
+    words:
+      /\b(?:ion channels?|protein folding|molecular motors?|membrane (?:potential|voltage))\b/i,
+    from: ['biology', 'cell-biology', 'neuroscience'],
+  },
+  {
+    part: '2402',
+    words:
+      /\b(?:(?<!without )ferment\w*|bioreactors?|bioremediat\w*|composting|biogas|anaerobic digest\w*)\b/i,
+    from: [
+      'agriculture-and-biology',
+      'biology',
+      'chemical-engineering',
+      'energy',
+      'environment',
+      'immunology-and-microbiology/microbiology',
+    ],
+  },
+  {
+    part: '2713',
+    words: /\b(?:epidemiolog\w*|(?<!reduce the )incidence|prevalence)\b/i,
+    from: [
+      'agriculture-and-biology/veterinary-medicine',
+      'immunology-and-microbiology',
+      'medicine',
+    ],
+  },
+  {
+    part: '2721',
+    words: /\b(?:liver(?! flukes?)|hepat\w+|cirrhosis|bile ducts?|biliary)\b/i,
+    from: ['immunology-and-microbiology/virology', 'medicine', 'pharmacology/drugs'],
+  },
+  {
+    // What the injuries and remains of a person show.
+    part: '2734',
+    words:
+      /\b(?:bite marks?|front teeth|bit|bites|bloodstains?|old bones|person died|autops\w+)\b/i,
+    from: ['criminology/forensic-science'],
+  },
+  {
+    part: '2803',
+    words:
+      /\b(?:antidepressants?|antipsychotics?|lithium|ketamine|psilocybin|clozapine|lamotrigine|electroconvulsive|brain stimulation|gene tests?|brain scan)\b/i,
+    from: ['mental-health/psychiatry'],
+  },
+  {
+    part: '2805',
+    words:
+      /\b(?:brain|neural|neuro(?:cognitive|imaging)|cort(?:ex|ical)|cortico-limbic|hippocamp\w+|fMRI|EEG|transcranial|error-related)\b/i,
+    from: ['psychology/cognitive-neuroscience'],
+  },
+  {
+    part: '2806',
+    words: /\b(?:early in life|as pups)\b/i,
+    from: ['neuroscience/behavioral-neuroscience'],
+  },
+  {
+    part: '3203',
+    words:
+      /\b(?:psychotherap\w+|cognitive[- ]behaviou?ral|talking therap\w+|psychological (?:interventions?|treatments?|therap\w+)|exposure therapy)\b/i,
+    from: ['medicine', 'mental-health/psychiatry'],
   },
 ];
 

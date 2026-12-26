@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41398-021-01352-4",
+  "published": "2021-04-20",
+  "title": "Deficits in hippocampal-dependent memory across different rodent models of early life stress: systematic review and meta-analysis",
+  "authors": "Rocha et al. (2021)",
+  "results": {
+    "memory": {
+      "title": "Does stress early in life harm the memory of rats and mice?",
+      "topic": "Stress early in life",
+      "subfield": "2802",
+      "result": "confirmed",
+      "word": "caused similar cognitive deficits",
+      "finding": "LBN [limited bedding and nesting] and MS [maternal separation] caused similar cognitive deficits in tasks that rely heavily on the dorsal hippocampus, such as MWM and NOR, and were significantly different compared to the improved performance seen in rodents exposed to handling.",
+      "studies": 45
+    }
+  }
+}

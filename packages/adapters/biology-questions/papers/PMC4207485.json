@@ -1,0 +1,18 @@
+{
+  "doi": "10.1038/cdd.2014.47",
+  "title": "Programmed cell death during neuronal development: the sympathetic neuron model",
+  "authors": "Kristiansen & Ham",
+  "year": "2014",
+  "published": "2014-04-25",
+  "license": "CC-BY-3.0",
+  "word": "Open Questions",
+  "topic": "Nerves of the autonomic system",
+  "subfield": "2807",
+  "questions": {
+    "1": "How is the PI3K-Akt pathway inactivated after NGF [nerve growth factor] withdrawal and how is the JNK pathway activated?",
+    "2": "How exactly do TrkA and p75NTR (p75 neurotrophin receptor) regulate NGF [nerve growth factor] withdrawal-induced death?",
+    "3": "How do the new NGF-regulated genes identified by gene microarray analysis contribute to the control of sympathetic neuron death and survival?",
+    "4": "How do the core cell death proteins in sympathetic neurons function in axon degeneration induced by local NGF [nerve growth factor] deprivation?",
+    "5": "How similar are the mechanisms of cell death in sympathetic neurons and developing central nervous system neurons, such as CGNs [cerebellar granule neurons] or cortical neurons?"
+  }
+}

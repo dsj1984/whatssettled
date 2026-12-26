@@ -1,0 +1,17 @@
+{
+  "doi": "10.1155/2022/2130993",
+  "published": "2022-01-01",
+  "title": "Effects of Short‐ and Long‐Term Detraining on Maximal Oxygen Uptake in Athletes: A Systematic Review and Meta‐Analysis",
+  "authors": "Zheng et al. (2022)",
+  "results": {
+    "detraining": {
+      "title": "Does the body take up less oxygen once athletes stop training?",
+      "topic": "Exercise and the body",
+      "subfield": "2737",
+      "result": "confirmed",
+      "word": "have a detrimental effect on V̇O2max",
+      "finding": "In conclusion, both short- and long-term training cessation have a detrimental effect on V̇O2max, and a greater impact on V̇O2max was found in long-term training cessation compared to short-term training cessation",
+      "studies": 21
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0136477",
+  "published": "2015-08-25",
+  "title": "The Prevalence of Anatomical Variations of the Median Nerve in the Carpal Tunnel: A Systematic Review and Meta-Analysis",
+  "authors": "Henry et al. (2015)",
+  "results": {
+    "median": {
+      "title": "Does the nerve to the thumb muscles usually run around the wrist ligament, and not through it?",
+      "topic": "Nerves",
+      "subfield": "2702",
+      "result": "confirmed",
+      "word": "were 75.2%",
+      "finding": "The pooled prevalence rates of the extraligamentous, subligamentous, and transligamentous courses were 75.2% (95%CI:55.4%-84.7%), 13.5% (95%CI:3.6%-25.7%), and 11.3% (95%CI:2.4%-23.0%), respectively.",
+      "studies": 31
+    }
+  }
+}

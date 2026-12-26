@@ -1,0 +1,17 @@
+{
+  "doi": "10.1029/2022ef002748",
+  "published": "2022-08-26",
+  "title": "How Much Food Can We Grow in Urban Areas? Food Production and Crop Yields of Urban Agriculture: A Meta‐Analysis",
+  "authors": "Payen et al. (2022)",
+  "results": {
+    "hydroponics": {
+      "title": "Do city gardens grow more tomatoes in water than in soil?",
+      "topic": "Growing vegetables",
+      "subfield": "1108",
+      "result": "confirmed",
+      "word": "tomato yields in hydroponic systems were significantly greater",
+      "finding": "Some urban spaces and growing systems also had a significant effect on specific crop yields (e.g., tomato yields in hydroponic systems were significantly greater than tomato yields in soil-based systems).",
+      "studies": 200
+    }
+  }
+}

@@ -70,6 +70,9 @@ export const SERIES = [
   { slug: 'liver-harm', name: 'drugs that may harm the liver' },
   { slug: 'recoveries', name: 'species that left the endangered list' },
   { slug: 'measurements', name: 'particle measurements that do not agree' },
+  { slug: 'wars', name: 'wars and how they ended' },
+  { slug: 'bank-projects', name: 'World Bank projects' },
+  { slug: 'competition-cases', name: 'UK competition cases' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 

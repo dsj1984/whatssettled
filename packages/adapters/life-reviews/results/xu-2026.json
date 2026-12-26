@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/soilsystems10100126",
+  "published": "2026-10-15",
+  "title": "Soil Functional Roles of Trichoderma in Sustainable Wheat Production: Insights from a Global Meta-Analysis and Soil Metagenomics",
+  "authors": "Xu et al. (2026)",
+  "results": {
+    "wheat": {
+      "title": "Does wheat yield more when Trichoderma fungi are added?",
+      "topic": "Useful microbes",
+      "subfield": "2402",
+      "result": "confirmed",
+      "word": "significantly improved wheat plant height, root length, shoot and root biomass, and grain yield",
+      "finding": "Analysis of 293 independent experiments demonstrated that Trichoderma inoculation significantly improved wheat plant height, root length, shoot and root biomass, and grain yield, with the strongest responses observed in root-related traits.",
+      "trials": 293
+    }
+  }
+}

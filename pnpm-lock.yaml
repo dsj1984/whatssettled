@@ -158,6 +158,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/armed-conflicts:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/arxiv-problems:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -211,6 +217,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/body-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/busy-beaver:
     dependencies:
@@ -1628,6 +1640,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/uk-competition-cases:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/uk-research-questions:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1723,6 +1744,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/world-bank-projects:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/wwc-guides:
     dependencies:

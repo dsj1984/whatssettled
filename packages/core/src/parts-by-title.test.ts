@@ -64,6 +64,31 @@ it.each([
     'Which salt makes a sodium-ion battery last?',
     ['electrical-engineering/energy-storage'],
   ],
+  ['1103', 'Do seabirds follow fishing boats?', ['zoology/fisheries', 'zoology/birds']],
+  [
+    '2802',
+    'Does stress early in life harm the memory of rats and mice?',
+    ['neuroscience/developmental-neuroscience'],
+  ],
+  [
+    '2738',
+    'Does music therapy help people with depression?',
+    ['medicine/complementary-and-alternative-medicine'],
+  ],
+  ['2406', 'Why does the liver recover from some viruses?', ['medicine/hepatology']],
+  ['3107', 'Raman effect', ['chemistry/spectroscopy']],
+  ['1606', 'Dissipative structures', ['physics/statistical-and-nonlinear-physics']],
+  ['3103', 'Origin of merging black holes', ['astronomy/gravitational-waves']],
+  [
+    '1910',
+    'Is there more ambient marine noise than there was?',
+    ['physics/acoustics-and-ultrasonics'],
+  ],
+])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
+  expect(addedTo(code, title)).toEqual(ids);
+});
+
+it.each([
   ['2705', 'Do robots make surgery on the heart safer?', ['computer-science/robotics']],
   ['3304', 'Does ChatGPT help students learn?', ['artificial-intelligence/ai-in-society']],
   [
@@ -77,16 +102,13 @@ it.each([
     ['decision-sciences/management-science-and-operations-research'],
   ],
   ['1710', 'The role of comments in software readability', ['software/software-engineering']],
-  ['3107', 'Raman effect', ['chemistry/spectroscopy']],
-  ['1606', 'Dissipative structures', ['physics/statistical-and-nonlinear-physics']],
-  ['3103', 'Origin of merging black holes', ['astronomy/gravitational-waves']],
-  [
-    '1910',
-    'Is there more ambient marine noise than there was?',
-    ['physics/acoustics-and-ultrasonics'],
-  ],
-])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
+])('adds a subject of computing or of decisions, to %s: "%s"', (code, title, ids) => {
   expect(addedTo(code, title)).toEqual(ids);
+});
+
+it('leaves other meanings of AI alone, and pages on what a program computed', () => {
+  expect(addedTo('1204', 'Where was the city of Ai?')).toEqual([]);
+  expect(addedTo('own:games', 'Does ChatGPT play chess well?')).toEqual([]);
 });
 
 it('adds nothing where the word means something else, or the page has another tier', () => {
@@ -95,9 +117,9 @@ it('adds nothing where the word means something else, or the page has another ti
   // Ethics argues, and this was an experiment.
   expect(addedTo('3205', 'Emotion and moral judgment')).toEqual([]);
   expect(addedTo('1603', 'What makes a fuel cell age?')).toEqual([]);
-  expect(addedTo('1204', 'Where was the city of Ai?')).toEqual([]);
-  // Its pages say what a program computed, and not what a study found.
-  expect(addedTo('own:games', 'Does ChatGPT play chess well?')).toEqual([]);
+  // A fruit bat is no fruit, and a liver fluke is a worm.
+  expect(addedTo('2303', 'Where do fruit bats sleep?')).toEqual(['zoology/species']);
+  expect(addedTo('2725', 'How do liver flukes spread?')).toEqual([]);
   expect(addedTo('own:manuscripts', 'Did the Essenes grant privileges to Austria?')).toEqual([]);
   expect(addedTo('own:manuscripts', 'Did Clement write of a secret Gospel of Mark?')).toEqual([]);
 });

@@ -1,0 +1,17 @@
+{
+  "doi": "10.18805/lrf-873",
+  "published": "2025-12-12",
+  "title": "Revisiting Legume Response to Inoculation with Arbuscular Mycorrhizal Fungi and/or Rhizobia: What a Meta-analysis Tells Us?: A Review",
+  "authors": "Soumaré et al. (2025)",
+  "results": {
+    "legumes": {
+      "title": "Do beans and their relatives grow more when given both root fungi and nitrogen-fixing bacteria?",
+      "topic": "Useful microbes",
+      "subfield": "2402",
+      "result": "confirmed",
+      "word": "significantly enhanced plant nutrient uptake, root infection and plant biomass yield",
+      "finding": "Our results show that inoculation and particularly co-inoculation significantly enhanced plant nutrient uptake, root infection and plant biomass yield (N and K uptake, p less than 0.001; shoot and root biomass, p less than 0.0001).",
+      "studies": 59
+    }
+  }
+}

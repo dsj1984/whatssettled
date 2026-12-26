@@ -1,0 +1,18 @@
+{
+  "doi": "10.1007/s00423-019-01751-8",
+  "published": "2019-02-14",
+  "title": "The prevalence and anatomy of parathyroid glands: a meta-analysis with implications for parathyroid surgery",
+  "authors": "Taterra et al. (2019)",
+  "results": {
+    "parathyroid": {
+      "title": "Do most people have four parathyroid glands?",
+      "topic": "Glands",
+      "subfield": "2702",
+      "result": "confirmed",
+      "word": "of patients have four",
+      "finding": "The overall analysis of 26 studies (n = 7005 patients; n = 23,519 PTG [parathyroid glands]) on the number of PTG showed that 81.4% (95% CI 65.4-85.8) of patients have four PTG.",
+      "studies": 26,
+      "participants": 7005
+    }
+  }
+}

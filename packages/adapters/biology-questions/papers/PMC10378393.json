@@ -1,0 +1,21 @@
+{
+  "doi": "10.3390/cells12141822",
+  "title": "Neural Progenitor Cells and the Hypothalamus",
+  "authors": "Makrygianni & Chrousos",
+  "year": "2023",
+  "published": "2023-07-11",
+  "license": "CC-BY-4.0",
+  "word": "Outstanding Questions",
+  "topic": "New nerve cells in the hypothalamus",
+  "subfield": "2807",
+  "questions": {
+    "2": "What is the role of the PACAP/PAC1 system in hypothalamic neurogenesis?",
+    "6": "Does neurogenesis occur in the adult human PVN [paraventricular nucleus of the hypothalamus]?",
+    "7": "What is the role of the OVLT [vascular organ of the lamina terminalis] in the hypothalamic neurogenic niche?",
+    "8": "What is the role of glial cells (astrocytes, oligodendrocytes and microglia) in the hypothalamic neurogenic niche?",
+    "10": "What is the molecular mechanism through which activation of the NFκΒ pathway in the mouse hypothalamus induces systemic aging?",
+    "11": "Is the secretome of MBH NPCs [neural progenitor cells of the mediobasal hypothalamus] responsible for systemic aging in humans as in mice?",
+    "12": "What is the role of biological rhythms and their disruption in adult hypothalamic neurogenesis?",
+    "13": "Could brain/hypothalamic organoids/assembloids be utilized to study the human hypothalamic neurogenic niche?"
+  }
+}
