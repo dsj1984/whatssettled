@@ -66,6 +66,18 @@ function arxivPlaces(
   return places;
 }
 
+/** The problems that ask what a question on MathOverflow asks. */
+function mathOverflowProblems(
+  data: Pick<Dataset, 'statements' | 'statement_versions'>,
+): ReadonlySet<string> {
+  const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
+  return new Set(
+    data.statement_versions
+      .filter((row) => row.source_record_version_id?.startsWith('mathoverflow:'))
+      .flatMap((row) => problemOf.get(row.statement_id) ?? []),
+  );
+}
+
 /**
  * Problems that are here because a list asked for a page (rule A9). The value is the round
  * that pays for their questions, or null while nobody has approved the cost.
@@ -83,6 +95,10 @@ export function listedProblems(
   }
   for (const [problem, place] of arxivPlaces(data)) {
     listed.set(problem, place < FIRST_ARXIV_ROUND ? 'arxiv' : 'arxiv-rest');
+  }
+  for (const problem of mathOverflowProblems(data)) {
+    // One that a better list brought as well has its money from there.
+    if (!listed.get(problem)) listed.set(problem, 'mathoverflow');
   }
   return listed;
 }
@@ -137,8 +153,9 @@ export function selectQuestions(
       if (lifecycle !== 'active' || explained.has(id) || busy.has(id)) return false;
       // Nobody with medical training reads them yet, and without that none may show.
       if (medical.has(id) || listed.get(id) === null) return false;
-      // The round for settled problems was approved for its lists, whatever their field.
-      if (!paid.has(id) && listed.get(id) !== 'settled') return false;
+      // These rounds were approved for whole lists, whatever the field of an entry.
+      const round = listed.get(id);
+      if (!paid.has(id) && round !== 'settled' && round !== 'mathoverflow') return false;
       if (!basis.has(id) || givenUp.get(id)?.every((each) => versions.isCurrent(each))) {
         return false;
       }

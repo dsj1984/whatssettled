@@ -2,6 +2,8 @@ import Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 import {
   costOf,
+  KEYS,
+  type Key,
   MAX_OUTPUT_TOKENS,
   MODEL,
   type ModelName,
@@ -47,9 +49,11 @@ export interface ModelReply {
 }
 
 export interface BatchModel<R = ModelRequest> {
-  submit(requests: readonly R[]): Promise<string>;
-  /** Null while the batch is still running. */
-  collect(batchId: string): Promise<ReadonlyMap<string, ModelReply> | null>;
+  submit(requests: readonly R[], key: Key): Promise<string>;
+  /** Null while the batch is still running. Only the key that sent a batch can read it. */
+  collect(batchId: string, key: Key): Promise<ReadonlyMap<string, ModelReply> | null>;
+  /** Whether we hold this key. Left out, we hold all of them. */
+  has?(key: Key): boolean;
 }
 
 /** The request was turned down, so nothing ran and nothing is owed. */
@@ -105,20 +109,33 @@ export function readMessage(message: Anthropic.Message): ModelReply {
   }
 }
 
-/** Reads the key from ANTHROPIC_API_KEY, as every client here does. */
+/** Reads the keys from the variables that `KEYS` names, as every client here does. */
 export function createAnthropicModel(client?: Anthropic): BatchModel {
   return createBatchModel(toBatchRequest, client);
+}
+
+/** One client for each key. A client given by hand stands in for all of them. */
+function clients(given?: Anthropic): (key: Key) => Anthropic {
+  const made = new Map<Key, Anthropic>();
+  return (key) => {
+    const client = given ?? made.get(key) ?? new Anthropic({ apiKey: process.env[KEYS[key]] });
+    made.set(key, client);
+    return client;
+  };
 }
 
 /** For another kind of request. `toRequest` sets the `custom_id` that its answer comes back under. */
 export function createBatchModel<R>(
   toRequest: (request: R) => Anthropic.Messages.BatchCreateParams.Request,
-  client = new Anthropic(),
+  given?: Anthropic,
 ): BatchModel<R> {
+  const clientFor = clients(given);
   return {
-    async submit(requests) {
+    has: (key) => given !== undefined || Boolean(process.env[KEYS[key]]),
+
+    async submit(requests, key) {
       try {
-        const batch = await client.messages.batches.create({
+        const batch = await clientFor(key).messages.batches.create({
           requests: requests.map(toRequest),
         });
         return batch.id;
@@ -130,7 +147,8 @@ export function createBatchModel<R>(
       }
     },
 
-    async collect(batchId) {
+    async collect(batchId, key) {
+      const client = clientFor(key);
       const batch = await client.messages.batches.retrieve(batchId);
       if (batch.processing_status !== 'ended') return null;
       const replies = new Map<string, ModelReply>();

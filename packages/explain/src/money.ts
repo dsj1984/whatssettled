@@ -30,6 +30,10 @@ export const MONTHLY_CAP_USD = 10;
  * `arxiv-rest` is $37, once, for all others from there: $32 approved the same day, and $5
  * more later that day for the last 185. `field-texts` is $23, once, approved the same day
  * for full explanations of about 150 well-known problems outside mathematics.
+ *
+ * `mathoverflow` and the rounds after it belong to the $200 that the owner approved on
+ * 2026-12-26 on a key of its own. Each has room above its estimate, and `EXTRA_KEY_USD`
+ * holds them all together.
  */
 const ROUNDS_USD = {
   lists: 12,
@@ -38,8 +42,35 @@ const ROUNDS_USD = {
   arxiv: 42,
   'arxiv-rest': 37,
   'field-texts': 23,
+  mathoverflow: 35,
 } as const;
 export type Round = keyof typeof ROUNDS_USD;
+
+export const ROUNDS = Object.keys(ROUNDS_USD) as [Round, ...Round[]];
+
+/** The environment variables that hold the keys. Every key is billed to its own account. */
+export const KEYS = { usual: 'ANTHROPIC_API_KEY', extra: 'ANTHROPIC_API_KEY_DAN_ORG' } as const;
+export type Key = keyof typeof KEYS;
+
+const EXTRA_KEY_ROUNDS: ReadonlySet<Round | undefined> = new Set(['mathoverflow'] as const);
+
+/** The key that pays for a round. Without a round it is the monthly money, on the usual key. */
+export function keyOf(round: Round | undefined): Key {
+  return EXTRA_KEY_ROUNDS.has(round) ? 'extra' : 'usual';
+}
+
+/** All that the extra key may ever cost. Nothing on it renews. */
+const EXTRA_KEY_USD = 200;
+
+/** What is left on the extra key. `charges` must hold those of every kind of work. */
+export function leftOnExtraKey(charges: readonly Charge[]): number {
+  return charges
+    .filter((charge) => keyOf(charge.round) === 'extra')
+    .reduce(
+      (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
+      EXTRA_KEY_USD as number,
+    );
+}
 
 /** What is left of a round's money, counting what running batches can still cost. */
 export function leftInRound(charges: readonly Charge[], round: Round): number {
@@ -52,8 +83,8 @@ export function leftInRound(charges: readonly Charge[], round: Round): number {
 }
 
 /**
- * On 2026-12-25 the owner set a ceiling of $120 for everything until January 17: every
- * round, every monthly cap, and the reader of new papers. That reader keeps its own books
+ * On 2026-12-25 the owner set a ceiling of $120 for everything on the usual key until
+ * January 17: every round, every monthly cap, and the reader of new papers. That reader keeps its own books
  * and can use up to $10 of it in the two months, so this is what is left for this package.
  */
 const CEILING = {
@@ -67,7 +98,7 @@ export function leftUnderCeiling(charges: readonly Charge[], now: Date): number 
   const from = Date.parse(CEILING.from);
   if (now.getTime() >= Date.parse(CEILING.until)) return Number.POSITIVE_INFINITY;
   return charges
-    .filter((charge) => Date.parse(charge.submitted_at) >= from)
+    .filter((charge) => keyOf(charge.round) === 'usual' && Date.parse(charge.submitted_at) >= from)
     .reduce(
       (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
       CEILING.usd as number,
