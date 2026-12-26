@@ -49,6 +49,9 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'us-faults': 'faults',
   tsunamis: 'tsunamis',
   'impact-craters': 'craters',
+  'lost-films': 'films',
+  'anonymous-masters': 'masters',
+  'phantom-islands': 'islands',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

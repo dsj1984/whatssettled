@@ -1,0 +1,19 @@
+{
+  "doi": "10.1111/nous.12539",
+  "title": "The bayesian and the abductivist",
+  "authors": "Skipper and Vassend",
+  "year": "2024",
+  "published": "2024-11-20",
+  "license": "CC-BY-4.0",
+  "topic": "Philosophy",
+  "subfield": "1211",
+  "questions": {
+    "1": "Does a good explanation deserve more belief than the odds alone give it?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "A major open question in the borderlands between epistemology and philosophy of science concerns whether Bayesian updating and abductive inference are compatible.",
+      "word": "major open question"
+    }
+  }
+}

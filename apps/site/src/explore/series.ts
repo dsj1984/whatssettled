@@ -33,6 +33,9 @@ export const SERIES = [
   { slug: 'faults', name: 'faults in the United States' },
   { slug: 'tsunamis', name: 'reported tsunamis' },
   { slug: 'craters', name: 'impact craters' },
+  { slug: 'films', name: 'films once lost' },
+  { slug: 'masters', name: 'artists without a name' },
+  { slug: 'islands', name: 'islands that were never there' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41598-022-05298-5",
+  "title": "Joint rushing alters internal timekeeping in non-musicians and musicians",
+  "authors": "Wolf and Knoblich",
+  "year": "2022",
+  "published": "2022-01-24",
+  "license": "CC-BY-4.0",
+  "topic": "Music",
+  "subfield": "1210",
+  "questions": {
+    "1": "Why does a group that speeds up while playing together stop speeding up?",
+    "2": "Does speeding up while playing together serve a purpose?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Hence, it remains an open question why tempo increases flatten out, as joint rhythmic performance progresses.",
+      "word": "remains an open question"
+    },
+    "2": {
+      "quote": "It also remains an open question whether joint rushing is functional in some sense.",
+      "word": "remains an open question"
+    }
+  }
+}

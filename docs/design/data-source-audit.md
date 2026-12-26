@@ -977,6 +977,29 @@ A ship or treasure that is found leaves its list and loses its position. It does
 - **[A list of Egyptology problems](https://www.historyandheadlines.com/list-of-unsolved-problems-in-egyptology/) and others like it.** Magazine articles, with no license.
 - **Wikidata**, which has "disputed" authors and dates. Its robots.txt closes the query service.
 
+### Humanities, accounting, development and geography
+
+Checked 2026-12-25. Few works in these fields list their open questions, and many questions in them have no answer that evidence could give. The sources below ask who made a work, whether it still exists, or what a paper itself calls open.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| 115 papers under CC BY, found through [Europe PMC](https://europepmc.org) and [OpenAlex](https://openalex.org) | `humanities-questions` | CC BY 3.0 or 4.0, named in each file and checked in the paper or at [Crossref](https://www.crossref.org) | 119 questions: philosophy 28, music 25, religion 15, art 11, development 11, accounting 9, geography 7, literature 7, history of science 4, culture 2 | Nearly all questions are in our words, with the sentence of the paper beside them |
+| Wikipedia's lists of [lost films](https://en.wikipedia.org/wiki/List_of_lost_films), its four lists of lost silent films from 1910 to 1929, and its list of [rediscovered films](https://en.wikipedia.org/wiki/List_of_rediscovered_films) (facts only) | `lost-films` | CC BY-SA 4.0, so only names, years, directors and links are stored | 972 films with an article of their own: 684 lost, 288 found | Without the lists of silent films, most films of the 1920s would seem found. A year stands beside several rows. "Found" can mean a few minutes of film, and the page says so |
+| Wikipedia's [list of anonymous masters](https://en.wikipedia.org/wiki/List_of_anonymous_masters) (facts only) | `anonymous-masters` | The same | 178 artists known only by their work | Its last part is on artists whose names are known by now, and is not read |
+| Wikipedia's [list of phantom islands](https://en.wikipedia.org/wiki/List_of_phantom_islands) (facts only) | `phantom-islands` | The same | 74 reported islands that are not there | It mixes in myths, real land under a wrong name and land that may have sunk since. Those are left out by name in `index.ts` |
+| 17 of Wikipedia's categories: [problems](https://en.wikipedia.org/wiki/Category:Philosophical_problems) and [paradoxes](https://en.wikipedia.org/wiki/Category:Philosophical_paradoxes) of philosophy, doubtful works of music, [literary](https://en.wikipedia.org/wiki/Category:Literary_forgeries) and art forgeries, and lost operas, books and paintings (facts only) | `culture-lists` | The same | 92 open questions and 67 settled ones: philosophy 29, music 62, books 49, art 19 | The categories mix in people, novels and thefts of our time, so only names in `names.ts` count |
+
+**How `humanities-questions` was made.** Two searches gave about 8,000 papers with words such as "open question" and "remains unclear" in their summary or text. Claude read those sentences and chose. A question that the paper goes on to answer was left out, and so was one that only announces the paper's own study. The file was copied once, so nothing needs upkeep. Never renumber the questions of a paper, because the number is in the key of the page.
+
+**Still thin:** accounting, development and geography. Another 580 papers on them gave hardly any question that a stranger would ask.
+
+**Looked at and not used:**
+
+- **[100 key research questions for the post-2015 development agenda](https://doi.org/10.1111/dpr.12147).** The best list in its field, under CC BY-NC.
+- **The database of American silent feature films of the Library of Congress.** About 11,000 films, most of them lost. A page for each would bury the rest of the arts.
+- **Papers whose license Crossref does not confirm,** such as studies on Paul's letter to the Ephesians and on the boy actors of Shakespeare's time.
+- **Etruscan warriors, the Ludovisi Throne and other forgeries** that have a page already, or that some scholars defend.
+
 ## Key solved problems of any age
 
 Checked 2026-12-24. Whoever solved them, and whenever.
