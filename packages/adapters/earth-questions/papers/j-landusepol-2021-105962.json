@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.1016/j.landusepol.2021.105962",
+  "title": "What are the priority research questions for digital agriculture?",
+  "authors": "Ingram et al.",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "priority research questions",
+  "topic": "Digital farming",
+  "subfield": "1102",
+  "questions": {
+    "0": "Farm data: how can data sharing be underpinned by a governance system which takes account of ethical concerns?",
+    "1": "Farm data: what is the value that farmers get out of using these data compared with more traditional datasets and intuitive forms of decision making?",
+    "2": "Farming: what are the benefits of new digital technologies and for whom (including farmers and other food chain actors) and how are those benefits evidenced?",
+    "3": "What are the day-to-day experiences of implementing new digital technologies on farms and do the practices and outcomes match expectations?",
+    "4": "What factors influence the uptake of new digital technologies on farms?",
+    "5": "What are the likely effects of digital technologies in agriculture for the nature and experience of agricultural work?"
+  }
+}

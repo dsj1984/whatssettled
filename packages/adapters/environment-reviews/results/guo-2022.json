@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0262120",
+  "published": "2022-01-21",
+  "title": "Effect of soil mulching on agricultural greenhouse gas emissions in China: A meta-analysis",
+  "authors": "Guo and Liu (2022)",
+  "results": {
+    "gases": {
+      "title": "Does covering farm soil raise its greenhouse gas emissions in China?",
+      "topic": "Farming and climate",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "increased global warming potential (GWP)",
+      "finding": "Compared with no soil mulching (NSM), [soil mulching] improved crop yield by 21.84%, while increased global warming potential (GWP) by 11.38%.",
+      "effect": "+11.38%"
+    }
+  }
+}

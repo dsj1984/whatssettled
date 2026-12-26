@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.1016/j.eehl.2026.100245",
+  "title": "A particle-resolved framework for quantifying microbial colonization and vector risk on environmental microplastics",
+  "authors": "Kutralam-Muniasamy and Shruti",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Microbes on microplastics",
+  "subfield": "2310",
+  "questions": {
+    "0": "What proportion of environmental microplastics within a given habitat are uncolonized, lightly colonized, or densely colonized?",
+    "1": "Microplastics carrying microbes: is vector capacity broadly shared among particles or concentrated within a small subset of high-impact “supercarriers”?"
+  }
+}

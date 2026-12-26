@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0241481",
+  "published": "2020-10-29",
+  "title": "Application of controlled release urea improved grain yield and nitrogen use efficiency: A meta-analysis",
+  "authors": "Zhu et al. (2020)",
+  "results": {
+    "yield": {
+      "title": "Does slow-release urea raise grain yields in China?",
+      "topic": "Feeding crops",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "significantly increased grain yield by 7.23%",
+      "finding": "Compared to the application of [common urea], applying [slow-release urea] significantly increased grain yield by 7.23%, which was mainly owing to the higher [total nitrogen] uptake (9.13%) across all the studies.",
+      "effect": "+7.23%"
+    }
+  }
+}

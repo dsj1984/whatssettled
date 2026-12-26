@@ -1,0 +1,16 @@
+{
+  "doi": "10.7717/peerj.2776",
+  "published": "2016-12-07",
+  "title": "Meta-analysis reveals that seed-applied neonicotinoids and pyrethroids have similar negative effects on abundance of arthropod natural enemies",
+  "authors": "Douglas and Tooker (2016)",
+  "results": {
+    "enemies": {
+      "title": "Do seeds coated with neonicotinoids harm the insects that eat pests?",
+      "topic": "Pesticides and wildlife",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "reduced the abundance of arthropod natural enemies",
+      "finding": "Our meta-analysis of nearly 1,000 observations from North American and European field studies revealed that seed-applied neonicotinoids reduced the abundance of arthropod natural enemies similarly to broadcast applications of pyrethroid insecticides."
+    }
+  }
+}

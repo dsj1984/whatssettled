@@ -1,0 +1,30 @@
+{
+  "year": "2013",
+  "doi": "10.3389/feart.2013.00002",
+  "title": "Great challenges in structural geology and tectonics",
+  "authors": "Gudmundsson",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Plates, faults and earthquakes",
+  "subfield": "1908",
+  "elsewhere": {
+    "3": "own:earthquakes",
+    "4": "own:earthquakes",
+    "5": "own:earthquakes",
+    "6": "1907",
+    "7": "own:earthquakes",
+    "8": "1907"
+  },
+  "questions": {
+    "0": "What is the size distribution of Earth’s tectonic plates, and how many are the plates?",
+    "1": "What are the main forces/processes that form, drive, and destroy the plates?",
+    "2": "How do subduction zones initiate?",
+    "3": "What physical conditions favor aseismic slip or creep (“slow earthquakes”) on active faults?",
+    "4": "What conditions favor large seismic slips?",
+    "5": "Why is the fault-length/slip ratio so much larger than the fault-length/displacement ratio on the same faults?",
+    "6": "What is the likely path of an injected dyke during an unrest period in a volcano?",
+    "7": "Which energy sources are available to drive seismic and aseismic fault slip?",
+    "8": "Which energy sources are available to drive volcanic eruptions?"
+  }
+}

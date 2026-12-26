@@ -1,0 +1,37 @@
+{
+  "year": "2011",
+  "doi": "10.26786/1920-7603(2011)1",
+  "title": "Pollination ecology in the 21st Century: Key questions for future research",
+  "authors": "Mayer et al.",
+  "published": "2011-03-19",
+  "license": "CC-BY-4.0",
+  "word": "key questions",
+  "topic": "Pollination",
+  "subfield": "1110",
+  "elsewhere": {
+    "18": "1102",
+    "19": "1102"
+  },
+  "questions": {
+    "0": "Is there sexual selection in plants?",
+    "1": "What is the role of hybridization in plant speciation?",
+    "2": "How often is “stigma clogging” (incompatible pollen physically blocking the stigma) an important effect in nature?",
+    "3": "How many animal-pollinated plant species have cryptic or partial wind pollination?",
+    "4": "How frequent is pollen limitation in wind pollinated plants?",
+    "5": "What roles do pollinators play in the processes that lead to plant speciation?",
+    "6": "What role does coevolution play in plant diversification?",
+    "7": "Why does floral deception evolve?",
+    "8": "How frequently do floral traits converge on traditional pollination syndromes?",
+    "9": "How is floral diversity generated, or why are there so many kinds of flowers?",
+    "10": "Are pollinator preferences mainly driven by learned or innate behaviour?",
+    "11": "How many species of pollinators have been described and how many undiscovered species remain to be described?",
+    "12": "What is the relationship between pollinator diversity and plant diversity?",
+    "13": "How commonly do pollinators compete for floral resources?",
+    "14": "Which pollinator taxa and functional groups are in decline?",
+    "15": "What is the relative importance of the various drivers of pollinator decline?",
+    "16": "Do drivers of pollinator decline also drive loss of pollination services and, if so, what is the rate and shape of change?",
+    "17": "What are the most important pollinators of crops and wild plants?",
+    "18": "How widespread are pollination deficits in crops and wild plants?",
+    "19": "What is the economic value of pollination services?"
+  }
+}

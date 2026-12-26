@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.6205",
+  "published": "2020-04-16",
+  "title": "Effects of ocean acidification on Antarctic marine organisms: A meta-analysis",
+  "authors": "Hancock et al. (2020)",
+  "results": {
+    "phytoplankton": {
+      "title": "Does ocean acidification harm phytoplankton around Antarctica?",
+      "topic": "Oceans in a changing climate",
+      "subfield": "1910",
+      "result": "confirmed",
+      "word": "negatively affects autotrophic organisms",
+      "finding": "This meta-analysis showed that ocean acidification negatively affects autotrophic organisms, mainly phytoplankton, at CO2 levels above 1,000 μatm and invertebrates above 1,500 μatm, but positively affects bacterial abundance."
+    }
+  }
+}

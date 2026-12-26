@@ -1,0 +1,22 @@
+{
+  "year": "2025",
+  "doi": "10.1007/s13280-025-02220-x",
+  "title": "Rewetting drained forested peatlands: A cornerstone of Sweden’s climate change mitigation strategy",
+  "authors": "Laudon et al.",
+  "published": "2025-07-16",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Rewetting drained peatlands",
+  "subfield": "1111",
+  "elsewhere": {
+    "4": "1107"
+  },
+  "questions": {
+    "0": "How do site-specific peatland properties affect post-rewetting CO2 trajectories?",
+    "1": "How do site-specific properties affect CH4 emissions after rewetting [a peatland]?",
+    "2": "Is the knowledge gathered from pristine peatlands concerning CH4 emissions and plant dynamics also valid for rewetted conditions?",
+    "3": "How effectively can peatland rewetting mitigate N2O emissions?",
+    "4": "Rewetting peatland: is it better to leave or remove existing trees on a short- and long-term GHG balance perspective?",
+    "5": "How do new climatic conditions affect the potential GHG benefits of rewetting [peatlands]?"
+  }
+}

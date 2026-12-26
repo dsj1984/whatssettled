@@ -1,0 +1,38 @@
+{
+  "doi": "10.1371/journal.pone.0215702",
+  "published": "2019-09-19",
+  "title": "Comparing infiltration rates in soils managed with conventional and alternative farming methods: A meta-analysis",
+  "authors": "Basche and DeLonge (2019)",
+  "results": {
+    "no-till": {
+      "title": "Does farming without plowing help soil take in rain faster?",
+      "topic": "Healthy soil",
+      "subfield": "1111",
+      "result": "not_replicated",
+      "word": "non-significant",
+      "finding": "Also, although the overall effect of no-till was non-significant (5.7 ± 9.7%), the practice led to increases in wetter climates and when combined with residue retention.",
+      "effect": "+5.7%",
+      "studies": 89
+    },
+    "cover-crops": {
+      "title": "Do cover crops help soil take in rain faster?",
+      "topic": "Healthy soil",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "largest increases in infiltration rates",
+      "finding": "We found that introducing perennials (grasses, agroforestry, managed forestry) or cover crops led to the largest increases in infiltration rates (mean responses of 59.2 ± 20.9% and 34.8 ± 7.7%, respectively).",
+      "effect": "+34.8%",
+      "studies": 89
+    },
+    "rotation": {
+      "title": "Does rotating crops help soil take in rain faster?",
+      "topic": "Healthy soil",
+      "subfield": "1111",
+      "result": "not_replicated",
+      "word": "non-significant",
+      "finding": "The effect of crop rotation on infiltration rate was non-significant (18.5 ± 13.2%), and studies evaluating impacts of grazing on croplands indicated that this practice reduced infiltration rates (-21.3 ± 14.9%).",
+      "effect": "+18.5%",
+      "studies": 89
+    }
+  }
+}

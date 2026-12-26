@@ -1,0 +1,25 @@
+{
+  "year": "2025",
+  "doi": "10.3389/ffgc.2025.1595886",
+  "title": "A horizon scan to inform research priorities on post-wildfire forest restoration and recovery in the western United States",
+  "authors": "Jones et al.",
+  "published": "2025-07-18",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Forests after wildfire",
+  "subfield": "1107",
+  "elsewhere": {
+    "4": "1111",
+    "5": "1904",
+    "6": "2312"
+  },
+  "questions": {
+    "0": "After a wildfire: what strategies can be applied that lead to greater seedling survival, establishment, and growth in the field?",
+    "1": "How do we optimize site selection and spatial patterns of outplantings to maintain/enhance ecosystem services in post-fire landscapes?",
+    "2": "After a wildfire: when, where, and how should we accept forest conversion, support natural regeneration, and/or intentionally perform reforestation?",
+    "3": "How can the understanding of how tree species and population sources influence forest resilience inform planting strategies in a changing climate?",
+    "4": "What pre- and post-fire management actions are most effective to mitigate soil loss and water turbidity post-fire?",
+    "5": "What pre- and post-fire management techniques are most effective to mitigate flooding and debris flow impacts through prevention and prediction?",
+    "6": "What factors explain the post-fire trajectories of snowpack dynamics, water quantity, and water quality through time?"
+  }
+}

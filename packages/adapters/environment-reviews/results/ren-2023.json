@@ -1,0 +1,18 @@
+{
+  "doi": "10.3389/fpls.2023.1153235",
+  "published": "2023-05-12",
+  "title": "Effect of replacing synthetic nitrogen fertilizer with animal manure on grain yield and nitrogen use efficiency in China: a meta-analysis",
+  "authors": "Ren et al. (2023)",
+  "results": {
+    "manure": {
+      "title": "Can manure replace some chemical fertilizer without lower grain yields in China?",
+      "topic": "Feeding crops",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "increased yield by 3.3%-3.9%",
+      "finding": "Overall, the results indicated that substituting synthetic N fertilizer with manure increased yield by 3.3%-3.9% for the three grain crops and increased [nitrogen use efficiency] by 6.3%-10.0%.",
+      "effect": "+3.3% to +3.9%",
+      "studies": 118
+    }
+  }
+}

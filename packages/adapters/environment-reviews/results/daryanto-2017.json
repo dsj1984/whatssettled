@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-017-12383-7",
+  "published": "2017-09-21",
+  "title": "Impacts of no-tillage management on nitrate loss from corn, soybean and wheat cultivation: A meta-analysis",
+  "authors": "Daryanto et al. (2017)",
+  "results": {
+    "nitrate": {
+      "title": "Does farming without plowing cut the nitrate that leaches from fields?",
+      "topic": "Clean water",
+      "subfield": "2312",
+      "result": "not_replicated",
+      "word": "load was greater",
+      "finding": "In contrast, leachate [nitrate] load was greater under [no-till] than under [plowing], although leachate NO3- concentration was similar under both tillage practices, indicating that the effect of [no-till] on NO3- load was largely determined by changes in water flux."
+    }
+  }
+}

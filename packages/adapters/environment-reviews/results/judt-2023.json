@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.scitotenv.2023.166139",
+  "published": "2023-08-10",
+  "title": "Floral resources and ground covers promote natural enemies but not pest insects in apple orchards: A global meta-analysis",
+  "authors": "Judt et al. (2023)",
+  "results": {
+    "enemies": {
+      "title": "Do flowers and ground cover bring pest-eating insects to apple orchards?",
+      "topic": "Natural pest control",
+      "subfield": "1108",
+      "result": "confirmed",
+      "word": "significant, positive effect",
+      "finding": "Across the 54 studies, we found an overall significant, positive effect of local interventions on natural enemy abundance.",
+      "studies": 54
+    }
+  }
+}

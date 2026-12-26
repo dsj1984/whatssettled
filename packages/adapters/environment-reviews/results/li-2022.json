@@ -1,0 +1,18 @@
+{
+  "doi": "10.3389/fpls.2022.836702",
+  "published": "2022-04-14",
+  "title": "A Meta-Analysis of Biostimulant Yield Effectiveness in Field Trials",
+  "authors": "Li et al. (2022)",
+  "results": {
+    "yield": {
+      "title": "Do biostimulants raise crop yields in open fields?",
+      "topic": "Feeding crops",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "add-on yield benefit",
+      "finding": "The overall results showed that (1) the add-on yield benefit among all biostimulant categories is on average 17.9% and reached the highest potential via soil treatment; (2) biostimulant applied in arid climates and vegetable cultivation had the highest impact on crop yield; and (3) biostimulants were more efficient in low soil organic matter content, non-neutral, saline, nutrient-insufficient, and sandy soils.",
+      "effect": "+17.9%",
+      "studies": 180
+    }
+  }
+}

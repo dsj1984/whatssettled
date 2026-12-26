@@ -1,0 +1,31 @@
+{
+  "year": "2022",
+  "doi": "10.1016/j.oneear.2022.06.008",
+  "title": "Research priorities for global food security under extreme events",
+  "authors": "Mehrabi et al.",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Food supply in extreme weather",
+  "subfield": "1102",
+  "questions": {
+    "0": "What are the likely impacts of specific critical infrastructure failures on food security?",
+    "1": "Which import-dependent countries are most vulnerable to climate shocks in major grain exporting countries?",
+    "2": "How will flooding affect food production and food systems in developing countries in the future?",
+    "3": "Where are the geographic hotspots of food production vulnerability to different kinds of extreme events?",
+    "4": "Which regions of intensive rainfed agriculture will be reliant on irrigation due to extreme reductions in precipitation in the near future?",
+    "5": "Are there tipping points in the intensity of extreme events that will cause global food insufficiency?",
+    "6": "Is the international food trade system dynamic enough to accommodate compound and cascading events?",
+    "7": "What are the likely future impacts of extreme ocean conditions on coastal communities?",
+    "8": "To what extent does early warning for high-risk pest outbreaks for Africa improve food security on the ground?",
+    "9": "How will geographies of [crop] pests change in the face of climate change?",
+    "10": "How accurate are food security forecasts across different time scales, and do these forecasts become more accurate by incorporating climate and weather forecasts?",
+    "11": "Which on-farm practices increase resilience to drought, are cost-effective and easily adopted?",
+    "12": "What are the effects of crop diversification on pest, drought, and disease resistance?",
+    "13": "How much can increasing crop diversity improve smallholders’ adaptive capacity?",
+    "14": "How does the loss of biodiversity make cropping systems more susceptible to extreme events?",
+    "15": "What is the effect of agroecological management of food systems on farmer vulnerability to extreme events?",
+    "16": "In what ways does insurance enhance or undermine food security in the face of extreme events?",
+    "17": "What are the key societal adaptations required to deal with synchronous crop failures?"
+  }
+}

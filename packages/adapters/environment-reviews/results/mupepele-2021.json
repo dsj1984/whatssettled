@@ -1,0 +1,25 @@
+{
+  "doi": "10.1186/s12862-021-01911-9",
+  "published": "2021-10-23",
+  "title": "European agroforestry has no unequivocal effect on biodiversity: a time-cumulative meta-analysis",
+  "authors": "Mupepele et al. (2021)",
+  "results": {
+    "all": {
+      "title": "Does combining trees with crops or livestock raise biodiversity in Europe?",
+      "topic": "Trees on farms",
+      "subfield": "2303",
+      "result": "not_replicated",
+      "word": "no benefit of agroforestry",
+      "finding": "Overall, there was no benefit of agroforestry to biodiversity."
+    },
+    "crops": {
+      "title": "Do rows of trees in European cropland raise biodiversity?",
+      "topic": "Trees on farms",
+      "subfield": "2303",
+      "result": "confirmed",
+      "word": "increased biodiversity",
+      "finding": "However, silvoarable systems increased biodiversity compared to cropland by 60%.",
+      "effect": "+60%"
+    }
+  }
+}

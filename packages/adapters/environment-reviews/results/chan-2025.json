@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/brv.70032",
+  "published": "2025-05-07",
+  "title": "Global consequences of dam-induced river fragmentation on diadromous migrants: a systematic review and meta-analysis",
+  "authors": "Chan et al. (2025)",
+  "results": {
+    "passes": {
+      "title": "Do fish passes make up for the harm dams do to migrating fish?",
+      "topic": "Rivers and dams",
+      "subfield": "1104",
+      "result": "not_replicated",
+      "word": "did not lead to positive outcomes",
+      "finding": "Installation of fish passes did not lead to positive outcomes, whereas dam removal was effective in restoring connectivity for fishes, suggesting that it is a more effective, albeit potentially contentious, approach (e.g. the dam may serve an important societal need), for restoring habitat connectivity."
+    },
+    "removal": {
+      "title": "Does removing a dam reconnect rivers for migrating fish?",
+      "topic": "Rivers and dams",
+      "subfield": "1104",
+      "result": "confirmed",
+      "word": "effective in restoring connectivity",
+      "finding": "Installation of fish passes did not lead to positive outcomes, whereas dam removal was effective in restoring connectivity for fishes, suggesting that it is a more effective, albeit potentially contentious, approach (e.g. the dam may serve an important societal need), for restoring habitat connectivity."
+    }
+  }
+}

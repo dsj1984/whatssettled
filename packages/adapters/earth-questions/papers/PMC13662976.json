@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.1186/s13071-026-07715-4",
+  "title": "Current strategies for controlling gastrointestinal nematodes of pigs in Europe",
+  "authors": "Hohensee et al.",
+  "published": "2026-10-14",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Worms in pigs",
+  "subfield": "own:veterinary-medicine",
+  "questions": {
+    "0": "How widespread is reduced anthelmintic efficacy in European pig production, and how can emerging resistance be detected at an early stage?",
+    "1": "To what extent do porcine [intestinal worm] infections affect vaccine performance, coinfection outcomes, morbidity, antimicrobial use, and production losses under current European conditions?",
+    "2": "Pig farms: how do changing housing, management, and climatic conditions alter [intestinal worm] transmission, and how can resulting infection risks be mitigated?",
+    "3": "Pig farms: which environmental interventions sustainably reduce contamination with persistent [intestinal worm] stages under field conditions?"
+  }
+}
