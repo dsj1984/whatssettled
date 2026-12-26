@@ -446,6 +446,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/doubtful-texts:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/earth-answers:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -740,6 +746,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/historical-mysteries:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/historical-problems:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -757,6 +769,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/history-myths:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/hugging-face:
     dependencies:
@@ -880,6 +898,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/looted-art:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/lost-films:
     dependencies:
@@ -1027,6 +1051,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/music-manuscripts:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/nasa-exoplanets:
     dependencies:
@@ -1394,6 +1424,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/science-history:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/settled-debates:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1462,6 +1498,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/spoliation-panel:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/steinlib:
     dependencies:

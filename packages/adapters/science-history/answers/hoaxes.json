@@ -1,0 +1,301 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Frauds and hoaxes in science",
+  "url": "https://en.wikipedia.org/wiki/Category:Hoaxes_in_science",
+  "topic": "Hoaxes in science",
+  "decided": null,
+  "subfield": "1207",
+  "answers": {
+    "piltdown-who": {
+      "title": "Who forged Piltdown Man?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Piltdown_Man",
+      "details": {
+        "The answer": "Charles Dawson, almost surely. A study of 2016 found one hand in all the finds."
+      }
+    },
+    "moon-hoax": {
+      "title": "Did John Herschel see creatures on the Moon in 1835?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
+      "details": {
+        "The answer": "No. A New York newspaper made it up."
+      }
+    },
+    "mechanical-turk": {
+      "title": "Could the Mechanical Turk play chess by itself?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_Turk",
+      "details": {
+        "The answer": "No. A person sat inside."
+      }
+    },
+    "de-loys-ape": {
+      "title": "Did François de Loys find an ape in South America?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/De_Loys's_ape",
+      "details": {
+        "The answer": "No. The photograph shows a spider monkey."
+      }
+    },
+    "orgueil-meteorite": {
+      "title": "Did the Orgueil meteorite carry a seed from space?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Orgueil_(meteorite)",
+      "details": {
+        "The answer": "No. Somebody had glued a rush seed into it, which was found out in 1965."
+      }
+    },
+    "himalayan-fossils": {
+      "title": "Did V. J. Gupta find his fossils in the Himalayas?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Himalayan_fossil_hoax",
+      "details": {
+        "The answer": "No. Many came from other parts of the world, John Talent showed in 1989."
+      }
+    },
+    "heslop-harrison": {
+      "title": "Did John Heslop-Harrison find rare plants growing wild on the island of Rum?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/John_William_Heslop-Harrison",
+      "details": {
+        "The answer": "No. He had most likely planted them, a report of 1948 found."
+      }
+    },
+    "huemul": {
+      "title": "Did Argentina have nuclear fusion in 1951?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Huemul_Project",
+      "details": {
+        "The answer": "No. The claim of Ronald Richter was false."
+      }
+    },
+    "schoen": {
+      "title": "Did Jan Hendrik Schön build transistors from single molecules?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Schön_scandal",
+      "details": {
+        "The answer": "No. He had made up data, a panel found in 2002."
+      }
+    },
+    "redheffer": {
+      "title": "Did Charles Redheffer build a machine that runs forever?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Charles_Redheffer",
+      "details": {
+        "The answer": "No. A man in the attic turned a crank."
+      }
+    },
+    "polywater": {
+      "title": "Is there a thicker kind of water, polywater?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Polywater",
+      "details": {
+        "The answer": "No. The samples were dirty."
+      }
+    },
+    "n-rays": {
+      "title": "Do N-rays exist?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/N-ray",
+      "details": {
+        "The answer": "No. Robert Wood took away a part of the apparatus in 1904, and they were still “seen”."
+      }
+    },
+    "cold-fusion": {
+      "title": "Did Fleischmann and Pons get nuclear fusion in a jar in 1989?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Cold_fusion",
+      "details": {
+        "The answer": "No. Others could not repeat it."
+      }
+    },
+    "water-memory": {
+      "title": "Can water remember what was dissolved in it?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Water_memory",
+      "details": {
+        "The answer": "No. The tests of Jacques Benveniste failed when they were done blind."
+      }
+    },
+    "cello-scrotum": {
+      "title": "Do cellists get “cello scrotum”?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Cello_scrotum",
+      "details": {
+        "The answer": "No. A doctor said in 2009 that she had made it up in 1974."
+      }
+    },
+    "kammerer-toad": {
+      "title": "Did Paul Kammerer’s midwife toads inherit what their parents had learned?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Paul_Kammerer",
+      "details": {
+        "What is known": "One toad had been painted with ink. Who did it, and what the others showed, is disputed."
+      }
+    },
+    "mendel-data": {
+      "title": "Are Mendel’s results too good to be true?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+      "details": {
+        "What is known": "Ronald Fisher said so in 1936. Many explanations have been given."
+      }
+    },
+    "burt-twins": {
+      "title": "Did Cyril Burt make up his data on twins?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Cyril_Burt",
+      "details": {
+        "What is known": "Most psychologists think so. Two books defended him."
+      }
+    },
+    "millikan-oil-drop": {
+      "title": "Did Robert Millikan leave out data that did not fit?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment",
+      "details": {
+        "What is known": "He said that he used every drop, and he had not. Whether that was wrong is disputed."
+      }
+    },
+    "ptolemy-stars": {
+      "title": "Did Ptolemy take his star catalog from Hipparchus?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Almagest",
+      "details": {
+        "What is known": "Pages of Hipparchus found in 2022 speak against a plain copy."
+      }
+    },
+    "galileo-pisa": {
+      "title": "Did Galileo drop balls from the Leaning Tower of Pisa?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Galileo's_Leaning_Tower_of_Pisa_experiment",
+      "details": {
+        "What is known": "A pupil told the story. Most historians doubt it."
+      }
+    },
+    "newton-apple": {
+      "title": "Did a falling apple lead Newton to gravity?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Newton's_apple_tree",
+      "details": {
+        "The answer": "Yes, he told the story himself. That it hit his head is made up."
+      }
+    },
+    "eppur-si-muove": {
+      "title": "Did Galileo say “And yet it moves” at his trial?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/And_yet_it_moves",
+      "details": {
+        "The answer": "Most likely not. No record of the trial has it."
+      }
+    },
+    "archimedes-mirrors": {
+      "title": "Did Archimedes burn ships with mirrors?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Archimedes",
+      "details": {
+        "The answer": "Most likely not. Early accounts of the siege do not say so."
+      }
+    },
+    "antikythera-origin": {
+      "title": "Who made the Antikythera mechanism?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "details": {
+        "What is known": "Rhodes, Corinth and Syracuse have been proposed."
+      }
+    },
+    "baghdad-battery": {
+      "title": "Was the Baghdad Battery used to make electricity?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Baghdad_Battery",
+      "details": {
+        "The answer": "No, archaeologists say. It most likely held scrolls."
+      }
+    },
+    "einstein-mileva": {
+      "title": "Did Mileva Marić help to write Einstein’s papers of 1905?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Mileva_Marić",
+      "details": {
+        "What is known": "Historians find no proof of it. Some lines in letters keep the question alive."
+      }
+    },
+    "eddington-1919": {
+      "title": "Did Eddington bend his eclipse data of 1919 to fit Einstein?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Eddington_experiment",
+      "details": {
+        "The answer": "No. The plates were measured again in 1979, and agree with him."
+      }
+    },
+    "semmelweis-death": {
+      "title": "Was Ignaz Semmelweis beaten to death in the asylum?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+      "details": {
+        "What is known": "He died of an infected wound two weeks after he came there."
+      }
+    },
+    "lysenko": {
+      "title": "Can wheat be taught to stand the cold, and pass it on, as Lysenko said?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Lysenkoism",
+      "details": {
+        "The answer": "No. His ideas were forced on Soviet farming and failed."
+      }
+    },
+    "franklin-kite": {
+      "title": "Did Benjamin Franklin fly a kite in a storm?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Kite_experiment",
+      "details": {
+        "What is known": "He described how to do it. Some historians doubt that he did."
+      }
+    },
+    "war-of-currents": {
+      "title": "Did alternating or direct current win the war of the currents?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/War_of_the_currents",
+      "details": {
+        "The answer": "Alternating current did, by the 1890s, because it travels farther at high voltage."
+      }
+    }
+  }
+}

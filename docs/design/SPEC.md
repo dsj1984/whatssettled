@@ -234,6 +234,9 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `climate-science-report` | 28 rated findings of the Fourth US National Climate Assessment, Volume I (2017), in this repository | Copied once | Pages for droughts, floods, storms, sea level and wind patterns, positions | Root |
 | `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
+| `looted-art`, `spoliation-panel` | Claims for looted and disputed objects from Wikipedia, and 21 reports of a UK panel, in this repository | Copied once | Pages for works that went back, or did not, positions | Root |
+| `music-manuscripts` | 641 records of the RISM catalog, in this repository | Copied once | Pages for music under a doubtful or wrong composer, positions | Root |
+| `history-myths`, `historical-mysteries`, `doubtful-texts`, `science-history` | Facts from Wikipedia's lists and articles, in this repository | Written once | Pages for old beliefs, unexplained events, disputed texts and disputes over who was first, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
 | `computing-reviews` | The findings of 92 papers on AI, robots, software, search, forecasting, decisions and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |

@@ -188,6 +188,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   },
   // The kind of disease, the narrowest first. Without one, by how it runs in families.
   'rare-diseases': ({ text }) => [...text('kinds').split('\n'), text('inheritance')],
+  // The composer that the manuscripts name, with voices, keyboard or other instruments.
+  'music-manuscripts': ({ text }) => [text('topic')],
   'marine-families': ({ text }) => [text('order'), text('class'), text('phylum')],
   // "j60-9": the settings go round in fours, from scarce workers to plenty. In "j120" in fives.
   projects({ id }) {

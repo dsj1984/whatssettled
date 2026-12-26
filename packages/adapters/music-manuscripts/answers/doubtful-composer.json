@@ -1,0 +1,1907 @@
+{
+  "by": {
+    "id": "rism",
+    "name": "RISM"
+  },
+  "list": "RISM Catalog of Musical Sources",
+  "url": "https://rism.online/",
+  "topic": "Music manuscripts",
+  "decided": null,
+  "subfield": "1210",
+  "answers": {
+    "bach-fughetta": {
+      "title": "Did Johann Sebastian Bach compose “Fughetta”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/1001145719",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Niedersächsische Staats- und Universitätsbibliothek, Zentralbibliothek"
+      }
+    },
+    "bach-gedenke-herr-wie-es-uns-gehet": {
+      "title": "Did Johann Sebastian Bach compose “Gedenke Herr wie es uns gehet”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/1001027624",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteka Uniwersytecka"
+      }
+    },
+    "bach-jamais-sans-l-exaucer": {
+      "title": "Did Johann Sebastian Bach compose “Jamais sans l’exaucer”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/403009609",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "bach-jauchzet-ihr-erlosten-dem-herrn": {
+      "title": "Did Johann Sebastian Bach compose “Jauchzet ihr Erlösten dem Herrn”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/400112835",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerinnen-Abtei St. Andreas [Sarnen]"
+      }
+    },
+    "bach-lobe-den-herrn-meine-seele": {
+      "title": "Did Johann Sebastian Bach compose “Lobe den Herrn meine Seele”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/1001029366",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteka Uniwersytecka"
+      }
+    },
+    "bach-minuet-b-flat-major": {
+      "title": "Did Johann Sebastian Bach compose the minuet in B flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/989002471",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "bach-passio-secundum-lucam": {
+      "title": "Did Johann Sebastian Bach compose “Passio secundum Lucam”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/400006336",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek, Musiksammlung"
+      }
+    },
+    "bach-prelude-and-fugue-c-major": {
+      "title": "Did Johann Sebastian Bach compose the prelude and fugue in C major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/1001228270",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB)"
+      }
+    },
+    "bach-sonata-e-flat-major": {
+      "title": "Did Johann Sebastian Bach compose the sonata in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/1001221686",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB)"
+      }
+    },
+    "bach-vraiment-dieu-dans-les-saints": {
+      "title": "Did Johann Sebastian Bach compose “Vraiment Dieu dans les Saints”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Johann Sebastian Bach",
+      "url": "https://rism.online/sources/403009624",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "beethoven-duet-e-flat-major": {
+      "title": "Did Ludwig van Beethoven compose the duet in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Ludwig van Beethoven",
+      "url": "https://rism.online/sources/1001054774",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universität der Künste Berlin, Universitätsbibliothek"
+      }
+    },
+    "beethoven-geisterwalzer": {
+      "title": "Did Ludwig van Beethoven compose “Geisterwalzer”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Ludwig van Beethoven",
+      "url": "https://rism.online/sources/400104528",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "beethoven-minuet-a-flat-major": {
+      "title": "Did Ludwig van Beethoven compose the minuet in A flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Ludwig van Beethoven",
+      "url": "https://rism.online/sources/1001054762",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universität der Künste Berlin, Universitätsbibliothek"
+      }
+    },
+    "beethoven-sonata-b-flat-major": {
+      "title": "Did Ludwig van Beethoven compose the sonata in B flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Ludwig van Beethoven",
+      "url": "https://rism.online/sources/1001033228",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "beethoven-ta-ta-ta-lieber-malzel": {
+      "title": "Did Ludwig van Beethoven compose “Ta ta ta lieber Mälzel”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Ludwig van Beethoven",
+      "url": "https://rism.online/sources/1001037347",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Harvard University, Houghton Library"
+      }
+    },
+    "corelli-sonata-d-major": {
+      "title": "Did Arcangelo Corelli compose the sonata in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Arcangelo Corelli",
+      "url": "https://rism.online/sources/1001114116",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bayerische Staatsbibliothek"
+      }
+    },
+    "corelli-sonata-d-minor": {
+      "title": "Did Arcangelo Corelli compose the sonata in D minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Arcangelo Corelli",
+      "url": "https://rism.online/sources/1001114115",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bayerische Staatsbibliothek"
+      }
+    },
+    "gluck-che-legge-spietata": {
+      "title": "Did Christoph Willibald Gluck compose “Che legge spietata”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/400110600",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "gluck-les-charmes-de-la-solitude": {
+      "title": "Did Christoph Willibald Gluck compose “Les Charmes de la solitude”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/840015862",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque nationale de France, Département de la Musique"
+      }
+    },
+    "gluck-oh-dei-che-dolce-incanto": {
+      "title": "Did Christoph Willibald Gluck compose “Oh dei che dolce incanto”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/400110598",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "gluck-padre-rammenta-oh-dio-bella-m-ascolta-che-pene": {
+      "title": "Did Christoph Willibald Gluck compose “Padre rammenta oh Dio bella m’ascolta che pene”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/400110601",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "gluck-per-tutto-il-timore-perigli-m-addita": {
+      "title": "Did Christoph Willibald Gluck compose “Per tutto il timore perigli m’addita”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/400110537",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "gluck-questo-dunque-l-eliseo": {
+      "title": "Did Christoph Willibald Gluck compose “Questo dunque l’Eliseo”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/400110576",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "gluck-segne-du-o-vater": {
+      "title": "Did Christoph Willibald Gluck compose “Segne du o Vater”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/1001206822",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB)"
+      }
+    },
+    "gluck-sonata-e-major": {
+      "title": "Did Christoph Willibald Gluck compose the sonata in E major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/400110562",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "gluck-symphony-c-minor": {
+      "title": "Did Christoph Willibald Gluck compose the symphony in C minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/210042644",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB)"
+      }
+    },
+    "gluck-symphony-f-major": {
+      "title": "Did Christoph Willibald Gluck compose the symphony in F major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Christoph Willibald Gluck",
+      "url": "https://rism.online/sources/400110737",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "haydn-bringe-seele-preis-dem-hochsten-dar": {
+      "title": "Did Joseph Haydn compose “Bringe Seele Preis dem Höchsten dar”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/408001823",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque cantonale et universitaire"
+      }
+    },
+    "haydn-cassation-f-major": {
+      "title": "Did Joseph Haydn compose the cassation in F major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/241958",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Moravian Music Foundation"
+      }
+    },
+    "haydn-concerto-d-major": {
+      "title": "Did Joseph Haydn compose the concerto in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/854003688",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteca di Archeologia e Storia dell’Arte"
+      }
+    },
+    "haydn-concerto-g-major": {
+      "title": "Did Joseph Haydn compose the concerto in G major, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/452005523",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "haydn-da-ward-er-aufgehoben-zusehends-und-eine-wolke-nahm-ihn-auf": {
+      "title": "Did Joseph Haydn compose “Da ward er aufgehoben zusehends und eine Wolke nahm ihn auf”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/1001210053",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Dreieinigkeitskirche Sennfeld"
+      }
+    },
+    "haydn-deutschlands-klage-auf-den-tod-des-grossen-friedrichs-borussens-konig": {
+      "title": "Did Joseph Haydn compose “Deutschlands Klage auf den Tod des großen Friedrichs Borussens König”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/452005730",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "haydn-die-feuersbrunst": {
+      "title": "Did Joseph Haydn compose “Die Feuersbrunst”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/551005060",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "haydn-die-schonheit": {
+      "title": "Did Joseph Haydn compose “Die Schönheit”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/400011082",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Napoleonmuseum Thurgau"
+      }
+    },
+    "haydn-die-teilung-der-erde": {
+      "title": "Did Joseph Haydn compose “Die Teilung der Erde”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/402009970",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "haydn-exaudi-me-tu-domine": {
+      "title": "Did Joseph Haydn compose “Exaudi me tu Domine”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/600077385",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Stift Wilhering, Musikarchiv"
+      }
+    },
+    "haydn-grosser-gott-wir-loben-dich": {
+      "title": "Did Joseph Haydn compose “Großer Gott wir loben dich”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/403005512",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "haydn-jubilate-deo": {
+      "title": "Did Joseph Haydn compose “Jubilate Deo”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/450033483",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Pfarrkirchenstiftung St. Maria"
+      }
+    },
+    "haydn-la-chasse": {
+      "title": "Did Joseph Haydn compose “La Chasse”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/111180",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "University of Chicago, Joseph Regenstein Library, Special Collections"
+      }
+    },
+    "haydn-magna-caeli-domina": {
+      "title": "Did Joseph Haydn compose “Magna caeli domina”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/600038062",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Domarchiv"
+      }
+    },
+    "haydn-march-e-flat-major": {
+      "title": "Did Joseph Haydn compose the march in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Joseph Haydn",
+      "url": "https://rism.online/sources/408004044",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerinnen-Abtei St. Andreas [Sarnen]"
+      }
+    },
+    "haydn-maria-jungfrau-rein": {
+      "title": "Did Joseph Haydn compose “Maria Jungfrau rein”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/550270420",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Národní muzeum - České muzeum hudby, Sbírka hudebněhistorického oddělení"
+      }
+    },
+    "haydn-minuet-b-flat-major": {
+      "title": "Did Joseph Haydn compose the minuet in B flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/600501159",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Erzabtei St. Peter, Musikalienarchiv"
+      }
+    },
+    "haydn-minuet-e-flat-major": {
+      "title": "Did Joseph Haydn compose the minuet in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/600501166",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Erzabtei St. Peter, Musikalienarchiv"
+      }
+    },
+    "haydn-minuet-e-major": {
+      "title": "Did Joseph Haydn compose the minuet in E major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/600501168",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Erzabtei St. Peter, Musikalienarchiv"
+      }
+    },
+    "haydn-mass-e-flat-major": {
+      "title": "Did Joseph Haydn compose the mass in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/1001196910",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Stift Schlierbach, Musiksammlung"
+      }
+    },
+    "haydn-o-gott-wie-weit": {
+      "title": "Did Joseph Haydn compose “O Gott wie weit”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/603002686",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerstift Lambach, Musikarchiv"
+      }
+    },
+    "haydn-partita-f-major": {
+      "title": "Did Joseph Haydn compose the partita in F major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Joseph Haydn",
+      "url": "https://rism.online/sources/452005578",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "haydn-quartet-b-flat-major": {
+      "title": "Did Joseph Haydn compose the quartet in B flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/1001048687",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteka Bobolanum przy Kolegium Księży Jezuitów"
+      }
+    },
+    "haydn-quartet-d-major": {
+      "title": "Did Joseph Haydn compose the quartet in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/400012196",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "haydn-requiem-c-minor": {
+      "title": "Did Joseph Haydn compose the requiem in C minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/400034655",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentralbibliothek, Historische Musiksammlung"
+      }
+    },
+    "haydn-soliman-ii": {
+      "title": "Did Joseph Haydn compose “Soliman II”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/840017637",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque nationale de France, Département de la Musique"
+      }
+    },
+    "haydn-sonata-c-major": {
+      "title": "Did Joseph Haydn compose the sonata in C major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Joseph Haydn",
+      "url": "https://rism.online/sources/452005576",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "haydn-sonata-e-flat-major": {
+      "title": "Did Joseph Haydn compose the sonata in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Joseph Haydn",
+      "url": "https://rism.online/sources/450024473",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Öttingen-Wallersteinsche Bibliothek"
+      }
+    },
+    "haydn-sonata-f-minor": {
+      "title": "Did Joseph Haydn compose the sonata in F minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Joseph Haydn",
+      "url": "https://rism.online/sources/408002999",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerinnen-Abtei St. Andreas [Sarnen]"
+      }
+    },
+    "haydn-trio-a-major": {
+      "title": "Did Joseph Haydn compose the trio in A major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/400196125",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Burgerbibliothek"
+      }
+    },
+    "haydn-trio-f-major": {
+      "title": "Did Joseph Haydn compose the trio in F major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Joseph Haydn",
+      "url": "https://rism.online/sources/1001029213",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Niedersächsisches Landesarchiv - Standort Osnabrück"
+      }
+    },
+    "haydn-werfet-euer-vertrauen-nicht-weg": {
+      "title": "Did Joseph Haydn compose “Werfet euer Vertrauen nicht weg”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Joseph Haydn",
+      "url": "https://rism.online/sources/1001209582",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Dreieinigkeitskirche Sennfeld"
+      }
+    },
+    "handel-ciebie-bede-boze-wielki": {
+      "title": "Did George Frideric Handel compose “Ciebie będę Boże wielki”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to George Frideric Handel",
+      "url": "https://rism.online/sources/1001164062",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Archiwum i Biblioteka Krakowskiej Kapituły Katedralnej"
+      }
+    },
+    "handel-der-ist-reich-der-sich-in-gott-vergnugt": {
+      "title": "Did George Frideric Handel compose “Der ist reich der sich in Gott vergnügt”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to George Frideric Handel",
+      "url": "https://rism.online/sources/1001180064",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "handel-fugue-d-major": {
+      "title": "Did George Frideric Handel compose the fugue in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to George Frideric Handel",
+      "url": "https://rism.online/sources/1001253119",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Rheinische Landesbibliothek"
+      }
+    },
+    "handel-il-tuo-core-nel-tuo-petto": {
+      "title": "Did George Frideric Handel compose “Il tuo core nel tuo petto”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to George Frideric Handel",
+      "url": "https://rism.online/sources/400193997",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque CMG-HEM"
+      }
+    },
+    "handel-minuet-a-major": {
+      "title": "Did George Frideric Handel compose the minuet in A major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to George Frideric Handel",
+      "url": "https://rism.online/sources/400008316",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentralbibliothek"
+      }
+    },
+    "handel-minuet-a-minor": {
+      "title": "Did George Frideric Handel compose the minuet in A minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to George Frideric Handel",
+      "url": "https://rism.online/sources/400008292",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentralbibliothek"
+      }
+    },
+    "handel-o-beato-fia-colui": {
+      "title": "Did George Frideric Handel compose “O beato fia colui”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to George Frideric Handel",
+      "url": "https://rism.online/sources/400066016",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque CMG-HEM"
+      }
+    },
+    "handel-quand-on-suit-l-amoureuse-loix": {
+      "title": "Did George Frideric Handel compose “Quand on suit l’amoureuse loix”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to George Frideric Handel",
+      "url": "https://rism.online/sources/400090279",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Fondation Martin Bodmer, Bibliotheca Bodmeriana"
+      }
+    },
+    "handel-s-io-dicessi-che-non-amo": {
+      "title": "Did George Frideric Handel compose “S’io dicessi che non amo”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to George Frideric Handel",
+      "url": "https://rism.online/sources/400066165",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque CMG-HEM"
+      }
+    },
+    "handel-sonata-d-major": {
+      "title": "Did George Frideric Handel compose the sonata in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to George Frideric Handel",
+      "url": "https://rism.online/sources/706000346",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Conservatoire royal de Bruxelles, Bibliothèque - Koninklijk Conservatorium Brussel, Bibliotheek"
+      }
+    },
+    "handel-trio-sonata-c-major": {
+      "title": "Did George Frideric Handel compose the trio sonata in C major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to George Frideric Handel",
+      "url": "https://rism.online/sources/452014320",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "handel-trio-b-flat-major": {
+      "title": "Did George Frideric Handel compose the trio in B flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to George Frideric Handel",
+      "url": "https://rism.online/sources/452014256",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "handel-zum-gebet": {
+      "title": "Did George Frideric Handel compose “Zum Gebet”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to George Frideric Handel",
+      "url": "https://rism.online/sources/403005351",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "prez-ad-dominum-cum-tribularer": {
+      "title": "Did Josquin des Prez compose “Ad Dominum cum tribularer”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Josquin des Prez",
+      "url": "https://rism.online/sources/1001171587",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bischöfliche Zentralbibliothek, Proskesche Musikabteilung"
+      }
+    },
+    "prez-congratulamini-mihi-omnes": {
+      "title": "Did Josquin des Prez compose “Congratulamini mihi omnes”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Josquin des Prez",
+      "url": "https://rism.online/sources/1001175574",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bischöfliche Zentralbibliothek, Proskesche Musikabteilung"
+      }
+    },
+    "prez-de-profundis-clamavi": {
+      "title": "Did Josquin des Prez compose “De profundis clamavi”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Josquin des Prez",
+      "url": "https://rism.online/sources/1001178356",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bischöfliche Zentralbibliothek, Proskesche Musikabteilung"
+      }
+    },
+    "prez-ecce-dominus-veniet": {
+      "title": "Did Josquin des Prez compose “Ecce Dominus veniet”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Josquin des Prez",
+      "url": "https://rism.online/sources/1001175915",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bischöfliche Zentralbibliothek, Proskesche Musikabteilung"
+      }
+    },
+    "lully-lode-dieu-per-ch-el-ais-benin": {
+      "title": "Did Jean-Baptiste Lully compose “Lodè Dieu per ch’el ais benin”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/400253709",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteca de la Fundaziun Planta"
+      }
+    },
+    "lully-lude-dieu-per-ch-el-ais": {
+      "title": "Did Jean-Baptiste Lully compose “Lude Dieu per ch’el ais”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/400215676",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteca de la Fundaziun Planta"
+      }
+    },
+    "lully-nachts-bei-mondenscheine": {
+      "title": "Did Jean-Baptiste Lully compose “Nachts bei Mondenscheine”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/403007635",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "lully-sarabande-a-minor": {
+      "title": "Did Jean-Baptiste Lully compose the sarabande in A minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/1001154048",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek Rostock, Sondersammlungen"
+      }
+    },
+    "lully-sarabande-d-minor": {
+      "title": "Did Jean-Baptiste Lully compose the sarabande in D minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/1001154057",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek Rostock, Sondersammlungen"
+      }
+    },
+    "lully-sarabande-g-major": {
+      "title": "Did Jean-Baptiste Lully compose the sarabande in G major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/1001154210",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek Rostock, Sondersammlungen"
+      }
+    },
+    "lully-trio-b-flat-major": {
+      "title": "Did Jean-Baptiste Lully compose the trio in B flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/1001154108",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek Rostock, Sondersammlungen"
+      }
+    },
+    "lully-trio-c-major": {
+      "title": "Did Jean-Baptiste Lully compose the trio in C major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/1001153983",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek Rostock, Sondersammlungen"
+      }
+    },
+    "lully-trio-d-minor": {
+      "title": "Did Jean-Baptiste Lully compose the trio in D minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/1001154082",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek Rostock, Sondersammlungen"
+      }
+    },
+    "lully-tuots-laidamaing-da-cour-cantain": {
+      "title": "Did Jean-Baptiste Lully compose “Tuots laidamaing da cour cantain”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/400253707",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteca de la Fundaziun Planta"
+      }
+    },
+    "lully-tuots-lei-damaing-da-cour-chantain": {
+      "title": "Did Jean-Baptiste Lully compose “Tuots lei damaing da cour chantain”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/400173575",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek, Musiksammlung"
+      }
+    },
+    "lully-tuots-leidamaing": {
+      "title": "Did Jean-Baptiste Lully compose “Tuots leidamaing”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/400164737",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsarchiv des Kantons Graubünden"
+      }
+    },
+    "lully-tuots-leidamaing-da-cour-chiantain": {
+      "title": "Did Jean-Baptiste Lully compose “Tuots leidamaing da cour chiantain”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/400215675",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteca de la Fundaziun Planta"
+      }
+    },
+    "lully-tuotts-leidamaing-da-cour-cantain": {
+      "title": "Did Jean-Baptiste Lully compose “Tuotts leidamaing da cour cantain”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Jean-Baptiste Lully",
+      "url": "https://rism.online/sources/400249374",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteca de la Fundaziun Planta"
+      }
+    },
+    "mendelssohn-abendlied": {
+      "title": "Did Felix Mendelssohn compose “Abendlied”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Felix Mendelssohn",
+      "url": "https://rism.online/sources/403005441",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mendelssohn-der-herr-kennt-die-seinen": {
+      "title": "Did Felix Mendelssohn compose “Der Herr kennt die Seinen”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Felix Mendelssohn",
+      "url": "https://rism.online/sources/402000194",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Winterthurer Bibliotheken, Studienbibliothek"
+      }
+    },
+    "mendelssohn-es-kennt-der-herr-die-seinen": {
+      "title": "Did Felix Mendelssohn compose “Es kennt der Herr die Seinen”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Felix Mendelssohn",
+      "url": "https://rism.online/sources/403005348",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mendelssohn-heil-dir-so-schallt": {
+      "title": "Did Felix Mendelssohn compose “Heil dir so schallt”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Felix Mendelssohn",
+      "url": "https://rism.online/sources/403001689",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mendelssohn-kraft-im-gebet": {
+      "title": "Did Felix Mendelssohn compose “Kraft im Gebet”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Felix Mendelssohn",
+      "url": "https://rism.online/sources/1001267909",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schloss"
+      }
+    },
+    "mozart-abc": {
+      "title": "Did Wolfgang Amadeus Mozart compose “ABC”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/402011092",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "mozart-abendruhe": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Abendruhe”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/402000196",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "mozart-ad-te-domine-levavi": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Ad te Domine levavi”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400108236",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Musikbibliothek des Kollegiatstiftes St. Michael"
+      }
+    },
+    "mozart-adjuva-nos-deus": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Adjuva nos Deus”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001015048",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Muzeum Dr. Bohuslava Horáka v Rokycanech"
+      }
+    },
+    "mozart-ah-sponse-mi-dilecte-veni": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Ah sponse mi dilecte veni”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400013592",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "mozart-als-herox-de-tgalavaina": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Als Herox de Tgalavaina”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/403010518",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mozart-benedicite-angeli": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Benedicite angeli”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001319125",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "mozart-concerto-d-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the concerto in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001023838",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "mozart-der-sangerkreis": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Der Sängerkreis”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400101542",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mozart-divertimento-d-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the divertimento in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/401000919",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Stift Disentis, Musikbibliothek"
+      }
+    },
+    "mozart-divertimento-f-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the divertimento in F major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001041486",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Internationale Stiftung Mozarteum, Bibliotheca Mozartiana"
+      }
+    },
+    "mozart-domine-exaudi-vocem-meam": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Domine exaudi vocem meam”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400108235",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Musikbibliothek des Kollegiatstiftes St. Michael"
+      }
+    },
+    "mozart-freundin-ich-komm-mit-der-zither": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Freundin ich komm’ mit der Zither”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/408004966",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerinnen-Abtei St. Andreas [Sarnen]"
+      }
+    },
+    "mozart-herrscher-uber-land": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Herrscher über Land”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400056317",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Pfarrarchiv St. Michael"
+      }
+    },
+    "mozart-keyboard-piece-a-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the keyboard piece in A major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/410003740",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentral- und Hochschulbibliothek"
+      }
+    },
+    "mozart-keyboard-piece-c-minor": {
+      "title": "Did Wolfgang Amadeus Mozart compose the keyboard piece in C minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400109525",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Musikbibliothek des Kollegiatstiftes St. Michael"
+      }
+    },
+    "mozart-keyboard-piece-e-flat-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the keyboard piece in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/408004351",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerinnen-Abtei St. Andreas [Sarnen]"
+      }
+    },
+    "mozart-keyboard-piece-e-minor": {
+      "title": "Did Wolfgang Amadeus Mozart compose the keyboard piece in E minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/408005010",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerinnen-Abtei St. Andreas [Sarnen]"
+      }
+    },
+    "mozart-liebes-madchen-hor-mir-zu": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Liebes Mädchen hör mir zu”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001217033",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staats- und Universitätsbibliothek Carl von Ossietzky, Musiksammlung"
+      }
+    },
+    "mozart-lobet-den-herren": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Lobet den Herren”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/403002613",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mozart-lord-is-in-his-holy-temple": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Lord is in his holy temple”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/242781",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Moravian Music Foundation"
+      }
+    },
+    "mozart-mass-e-flat-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the mass in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400014712",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "mozart-maurergesang": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Maurergesang”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400101585",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "mozart-menschenwurde": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Menschenwürde”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/405000056",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothek der Hochschule Luzern - Musik"
+      }
+    },
+    "mozart-minna": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Minna”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001096689",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universität der Künste Berlin, Universitätsbibliothek"
+      }
+    },
+    "mozart-mass-c-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the mass in C major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001280825",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Stift Schlierbach, Musiksammlung"
+      }
+    },
+    "mozart-molto-allegro": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Molto allegro”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400012631",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mozart-overture-b-flat-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the overture in B flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/402009897",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "mozart-passio-secundum-matthaeum": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Passio secundum Matthaeum”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001048048",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Archivo Histórico Convento San Jorge (AHCSJ)"
+      }
+    },
+    "mozart-rondo-c-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the rondo in C major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400219188",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Frauenkloster St. Johann"
+      }
+    },
+    "mozart-siegesfestlied": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Siegesfestlied”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/402000351",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Winterthurer Bibliotheken, Studienbibliothek"
+      }
+    },
+    "mozart-sonata-e-flat-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the sonata in E flat major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400185546",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerinnenabtei St. Gallenberg"
+      }
+    },
+    "mozart-sub-tuum-praesidium": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Sub tuum praesidium”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400035346",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Christkatholisches Pfarramt"
+      }
+    },
+    "mozart-trio-f-major": {
+      "title": "Did Wolfgang Amadeus Mozart compose the trio in F major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400196000",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universitätsbibliothek, Musiksammlung"
+      }
+    },
+    "mozart-une-journee-chez-bancelin": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Une journée chez Bancelin”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/402002176",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Universität Bern, Institut für Musikwissenschaft"
+      }
+    },
+    "mozart-walzer-auf-dem-sterbebette": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Walzer auf dem Sterbebette”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/403006974",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "mozart-wie-kraftig-sind-die-lehren-die-jesus-kund-gemacht": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Wie kräftig sind die Lehren die Jesus kund gemacht”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/408001768",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque cantonale et universitaire"
+      }
+    },
+    "mozart-wie-was-wollt-ihr": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Wie was wollt ihr”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001127675",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Katholische Pfarrkirche"
+      }
+    },
+    "mozart-wind-music": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Wind music”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/1001001422",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Národní knihovna České republiky"
+      }
+    },
+    "mozart-woher-dieses-bangen": {
+      "title": "Did Wolfgang Amadeus Mozart compose “Woher dieses Bangen”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Wolfgang Amadeus Mozart",
+      "url": "https://rism.online/sources/400015114",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Winterthurer Bibliotheken, Studienbibliothek"
+      }
+    },
+    "palestrina-christus-factus-est": {
+      "title": "Did Palestrina compose “Christus factus est”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Palestrina",
+      "url": "https://rism.online/sources/1001283733",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "palestrina-ecce-sacerdos-magnus": {
+      "title": "Did Palestrina compose “Ecce sacerdos magnus”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Palestrina",
+      "url": "https://rism.online/sources/1001187554",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Archivio diocesano"
+      }
+    },
+    "palestrina-missa-canonica": {
+      "title": "Did Palestrina compose “Missa canonica”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Palestrina",
+      "url": "https://rism.online/sources/1001283736",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bayerische Staatsbibliothek"
+      }
+    },
+    "palestrina-o-gloriosa-domina-excelsa-super-sidera": {
+      "title": "Did Palestrina compose “O gloriosa domina excelsa super sidera”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Palestrina",
+      "url": "https://rism.online/sources/1001123250",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteka Bobolanum przy Kolegium Księży Jezuitów"
+      }
+    },
+    "palestrina-o-quam-amabilis": {
+      "title": "Did Palestrina compose “O quam amabilis”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Palestrina",
+      "url": "https://rism.online/sources/400107294",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Domchorarchiv"
+      }
+    },
+    "palestrina-tantum-ergo": {
+      "title": "Did Palestrina compose “Tantum ergo”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Palestrina",
+      "url": "https://rism.online/sources/400108999",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Benediktinerstift"
+      }
+    },
+    "palestrina-vexilla-regis-prodeunt": {
+      "title": "Did Palestrina compose “Vexilla regis prodeunt”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Palestrina",
+      "url": "https://rism.online/sources/403008441",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "pergolesi-ah-che-sento-in-mezzo-al-core": {
+      "title": "Did Giovanni Battista Pergolesi compose “Ah che sento in mezzo al core”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/400004309",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "pergolesi-kyrie-eleison": {
+      "title": "Did Giovanni Battista Pergolesi compose “Kyrie eleison”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/1001179296",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB)"
+      }
+    },
+    "pergolesi-la-fenice-sul-rogo": {
+      "title": "Did Giovanni Battista Pergolesi compose “La fenice sul rogo”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/400012777",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "pergolesi-la-serva-per-amore": {
+      "title": "Did Giovanni Battista Pergolesi compose “La serva per amore”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/1001165555",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "pergolesi-mass-a-major": {
+      "title": "Did Giovanni Battista Pergolesi compose the mass in A major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/410001085",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentral- und Hochschulbibliothek"
+      }
+    },
+    "pergolesi-mass-e-minor": {
+      "title": "Did Giovanni Battista Pergolesi compose the mass in E minor, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/1001091321",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Österreichische Nationalbibliothek, Musiksammlung"
+      }
+    },
+    "pergolesi-salve-regina": {
+      "title": "Did Giovanni Battista Pergolesi compose “Salve regina”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/1001091327",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Österreichische Nationalbibliothek, Musiksammlung"
+      }
+    },
+    "pergolesi-se-il-mio-duol-se-i-mali-miei": {
+      "title": "Did Giovanni Battista Pergolesi compose “Se il mio duol se i mali miei”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/400170842",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Bibliothèque CMG-HEM"
+      }
+    },
+    "pergolesi-septem-verba-a-christo-in-cruce-moriente-prolatae": {
+      "title": "Did Giovanni Battista Pergolesi compose “Septem verba a Christo in cruce moriente prolatae”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Giovanni Battista Pergolesi",
+      "url": "https://rism.online/sources/400008211",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentralbibliothek"
+      }
+    },
+    "purcell-o-that-mine-eyes": {
+      "title": "Did Henry Purcell compose “O that mine eyes”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Henry Purcell",
+      "url": "https://rism.online/sources/1001279229",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Hampshire Record Office"
+      }
+    },
+    "purcell-single-chant": {
+      "title": "Did Henry Purcell compose “Single chant”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Henry Purcell",
+      "url": "https://rism.online/sources/403008233",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "rossini-miserere": {
+      "title": "Did Gioachino Rossini compose “Miserere”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Gioachino Rossini",
+      "url": "https://rism.online/sources/400104987",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "rossini-o-deus-ego-amo-te": {
+      "title": "Did Gioachino Rossini compose “O Deus ego amo te”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Gioachino Rossini",
+      "url": "https://rism.online/sources/401000724",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Stift Disentis, Musikbibliothek"
+      }
+    },
+    "rossini-overture-d-major": {
+      "title": "Did Gioachino Rossini compose the overture in D major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Gioachino Rossini",
+      "url": "https://rism.online/sources/401000931",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Stift Disentis, Musikbibliothek"
+      }
+    },
+    "scarlatti-afflitto-e-lagrimoso-a-pie-d-un-verde-alloro": {
+      "title": "Did Alessandro Scarlatti compose “Afflitto e lagrimoso a pie d’un verde alloro”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Alessandro Scarlatti",
+      "url": "https://rism.online/sources/850680909",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Biblioteca del Conservatorio di Musica S. Pietro a Majella"
+      }
+    },
+    "scarlatti-al-fin-m-ucciderete": {
+      "title": "Did Alessandro Scarlatti compose “Al fin m’ucciderete”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Alessandro Scarlatti",
+      "url": "https://rism.online/sources/400193842",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "scarlatti-farfalletta-intorno-al-lume": {
+      "title": "Did Alessandro Scarlatti compose “Farfalletta intorno al lume”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Alessandro Scarlatti",
+      "url": "https://rism.online/sources/400173302",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentralbibliothek"
+      }
+    },
+    "scarlatti-helitropio-d-amor": {
+      "title": "Did Alessandro Scarlatti compose “Helitropio d’amor”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Alessandro Scarlatti",
+      "url": "https://rism.online/sources/1001007828",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Christ Church Library & Archives"
+      }
+    },
+    "scarlatti-santo-strano": {
+      "title": "Did Alessandro Scarlatti compose “Santo strano”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Alessandro Scarlatti",
+      "url": "https://rism.online/sources/1001007832",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Christ Church Library & Archives"
+      }
+    },
+    "schubert-der-herr-doktor": {
+      "title": "Did Franz Schubert compose “Der Herr Doktor”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music given to Franz Schubert",
+      "url": "https://rism.online/sources/402011093",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Schweizerische Nationalbibliothek (NB)"
+      }
+    },
+    "schubert-deutsche-tanze": {
+      "title": "Did Franz Schubert compose “Deutsche Tänze”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Franz Schubert",
+      "url": "https://rism.online/sources/400039293",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Pfarrarchiv St. Michael"
+      }
+    },
+    "telemann-ein-stand-der-ohn-gefahr-ist": {
+      "title": "Did Georg Philipp Telemann compose “Ein Stand der ohn’ Gefahr ist”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Georg Philipp Telemann",
+      "url": "https://rism.online/sources/1001179197",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung"
+      }
+    },
+    "weber-das-treue-herz": {
+      "title": "Did Carl Maria von Weber compose “Das treue Herz”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Music for instruments given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/403000887",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "weber-freiheitslied": {
+      "title": "Did Carl Maria von Weber compose “Freiheitslied”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/403003077",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "weber-les-adieux": {
+      "title": "Did Carl Maria von Weber compose “Les Adieux”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/1001216977",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Deutsches Literaturarchiv Marbach"
+      }
+    },
+    "weber-lied-in-der-fremde": {
+      "title": "Did Carl Maria von Weber compose “Lied in der Fremde”, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/1001264392",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful."
+      }
+    },
+    "weber-polonaise-c-major": {
+      "title": "Did Carl Maria von Weber compose the polonaise in C major, as old manuscripts say?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/650004050",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zisterzienserstift Stams, Bibliothek und Musikarchiv"
+      }
+    },
+    "weber-standchen-an-luise": {
+      "title": "Did Carl Maria von Weber compose “Ständchen an Luise”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/410004494",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Zentral- und Hochschulbibliothek"
+      }
+    },
+    "weber-waltz-c-major": {
+      "title": "Did Carl Maria von Weber compose the waltz in C major, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Keyboard music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/1001214927",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Deutsches Literaturarchiv Marbach"
+      }
+    },
+    "weber-wanderers-nachtgebet": {
+      "title": "Did Carl Maria von Weber compose “Wanderers Nachtgebet”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/403000915",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Kloster Einsiedeln, Musikbibliothek"
+      }
+    },
+    "weber-wiedersehn-o-wiedersehn-in-des-paradieses-auen": {
+      "title": "Did Carl Maria von Weber compose “Wiedersehn o Wiedersehn in des Paradieses Auen”, as an old manuscript says?",
+      "verdict": "open",
+      "word": "doubtful",
+      "topic": "Vocal music given to Carl Maria von Weber",
+      "url": "https://rism.online/sources/1001021320",
+      "details": {
+        "What is known": "A manuscript names this composer, and RISM marks the name as doubtful.",
+        "Manuscript in": "Hochschule für Musik Franz Liszt, Hochschularchiv - Thüringisches Landesmusikarchiv (HSA - ThLMA)"
+      }
+    }
+  }
+}

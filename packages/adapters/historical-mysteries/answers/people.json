@@ -1,0 +1,291 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Unidentified people and impostors",
+  "url": "https://en.wikipedia.org/wiki/Category:Unidentified_people",
+  "topic": "Identities",
+  "decided": null,
+  "subfield": "own:historical-events",
+  "answers": {
+    "count-saint-germain": {
+      "title": "Where did the Count of St. Germain come from?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+      "details": {
+        "What is known": "He told several stories of his birth, and none is proved."
+      }
+    },
+    "agent-355": {
+      "title": "Who was Agent 355, the woman in George Washington’s spy ring?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Agent_355",
+      "details": {
+        "What is known": "Only the number is known, from one letter."
+      }
+    },
+    "inconnue-seine": {
+      "title": "Who was the Unknown Woman of the Seine?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/L'Inconnue_de_la_Seine",
+      "details": {
+        "What is known": "A famous death mask is said to be of a young woman who drowned in Paris. Nobody knows her name."
+      }
+    },
+    "immortal-beloved": {
+      "title": "Who was Beethoven’s “Immortal Beloved”?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Immortal_Beloved",
+      "subfield": "1210",
+      "details": {
+        "What is known": "Josephine Brunsvik and Antonie Brentano are named most often."
+      }
+    },
+    "rival-poet": {
+      "title": "Who was the rival poet of Shakespeare’s sonnets?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Rival_Poet",
+      "subfield": "1208",
+      "details": {
+        "What is known": "Marlowe and Chapman are named most often."
+      }
+    },
+    "fulcanelli": {
+      "title": "Who was the alchemist Fulcanelli?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Fulcanelli",
+      "subfield": "1207",
+      "details": {
+        "What is known": "The name hides an author of the 1920s who has never been identified."
+      }
+    },
+    "teacher-righteousness": {
+      "title": "Who was the Teacher of Righteousness of the Dead Sea Scrolls?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Teacher_of_Righteousness",
+      "subfield": "own:manuscripts",
+      "details": {
+        "What is known": "Several high priests have been proposed."
+      }
+    },
+    "gallus-anonymus": {
+      "title": "Who was Gallus Anonymus, the first chronicler of Poland?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Gallus_Anonymus",
+      "subfield": "own:manuscripts",
+      "details": {
+        "What is known": "He came from abroad, and France and Venice are proposed."
+      }
+    },
+    "anonymus-hungary": {
+      "title": "Who was Anonymus, who wrote the Deeds of the Hungarians?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Anonymus_(notary_of_Béla_III)",
+      "subfield": "own:manuscripts",
+      "details": {
+        "What is known": "He was a notary of a King Béla, and that is all he says."
+      }
+    },
+    "ambrosiaster": {
+      "title": "Who was Ambrosiaster, who wrote on the letters of Paul?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Ambrosiaster",
+      "subfield": "own:manuscripts",
+      "details": {
+        "What is known": "His book was long given to Saint Ambrose, who did not write it."
+      }
+    },
+    "pseudo-dionysius": {
+      "title": "Who was Pseudo-Dionysius the Areopagite?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Pseudo-Dionysius_the_Areopagite",
+      "subfield": "own:manuscripts",
+      "details": {
+        "What is known": "He wrote around the year 500 under the name of a man of the first century."
+      }
+    },
+    "erdnase": {
+      "title": "Who was S. W. Erdnase, who wrote on cheating at cards?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/S._W._Erdnase",
+      "details": {
+        "What is known": "The name on the famous book of 1902 is made up."
+      }
+    },
+    "false-dmitry": {
+      "title": "Who was the False Dmitry who became tsar in 1605?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/False_Dmitry_I",
+      "details": {
+        "What is known": "Most historians think that he was a monk named Grigory Otrepyev."
+      }
+    },
+    "false-dmitry-second": {
+      "title": "Who was the second False Dmitry?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/False_Dmitry_II",
+      "details": {
+        "What is known": "Nobody knows where the pretender of 1607 came from."
+      }
+    },
+    "tarakanova": {
+      "title": "Who was Princess Tarakanova?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Princess_Tarakanova",
+      "details": {
+        "What is known": "She claimed to be a daughter of Empress Elizabeth of Russia, and died in prison in 1775."
+      }
+    },
+    "scepan-mali": {
+      "title": "Who was Šćepan Mali, who ruled Montenegro as a dead tsar?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Šćepan_Mali",
+      "details": {
+        "What is known": "He never said where he came from."
+      }
+    },
+    "bruneri-canella": {
+      "title": "Was the man without a memory of Collegno Professor Canella?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Bruneri-Canella_case",
+      "details": {
+        "The answer": "Courts decided in 1931 that he was Mario Bruneri. DNA of 2014 agreed."
+      }
+    },
+    "anna-anderson": {
+      "title": "Was Anna Anderson the Grand Duchess Anastasia?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Anna_Anderson",
+      "details": {
+        "The answer": "No. DNA showed in 1994 that she was Franziska Schanzkowska, a Polish factory worker."
+      }
+    },
+    "romanov-children": {
+      "title": "Did any child of the last tsar escape the shooting of 1918?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Execution_of_the_Romanov_family",
+      "details": {
+        "The answer": "No. The two missing children were found in 2007, and DNA proved who they were."
+      }
+    },
+    "louis-xvii": {
+      "title": "Did the son of Marie Antoinette escape from prison?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Louis_XVII",
+      "details": {
+        "The answer": "No. DNA from his heart showed in 2000 that the boy who died there in 1795 was he."
+      }
+    },
+    "naundorff": {
+      "title": "Was Karl Wilhelm Naundorff the lost king Louis XVII?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Karl_Wilhelm_Naundorff",
+      "details": {
+        "The answer": "No. The heart of the boy who died in prison proved to be that of the king."
+      }
+    },
+    "tichborne": {
+      "title": "Was the Tichborne claimant the lost heir Roger Tichborne?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Tichborne_case",
+      "details": {
+        "The answer": "No. A court decided in 1874 that he was Arthur Orton, a butcher."
+      }
+    },
+    "perkin-warbeck": {
+      "title": "Was Perkin Warbeck a son of King Edward IV?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Perkin_Warbeck",
+      "details": {
+        "The answer": "Almost surely not. He confessed in 1497 to being a boatman’s son from Tournai."
+      }
+    },
+    "lambert-simnel": {
+      "title": "Was Lambert Simnel an earl with a claim to the English throne?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Lambert_Simnel",
+      "details": {
+        "The answer": "No. The real earl was in the Tower, and Simnel ended as a servant of the king."
+      }
+    },
+    "martin-guerre": {
+      "title": "Was the man who came back to Artigat in 1556 Martin Guerre?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Martin_Guerre",
+      "details": {
+        "The answer": "No. He was Arnaud du Tilh, and the real husband came back during the trial."
+      }
+    },
+    "mary-toft": {
+      "title": "Did Mary Toft give birth to rabbits in 1726?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Mary_Toft",
+      "details": {
+        "The answer": "No. She confessed that it was a trick."
+      }
+    },
+    "princess-caraboo": {
+      "title": "Was Princess Caraboo from a far island?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Princess_Caraboo",
+      "details": {
+        "The answer": "No. She was Mary Willcocks, a cobbler’s daughter from Devon."
+      }
+    },
+    "george-psalmanazar": {
+      "title": "Did George Psalmanazar come from Formosa?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/George_Psalmanazar",
+      "details": {
+        "The answer": "No. He was a Frenchman, and had made up his book about the island."
+      }
+    },
+    "wild-boy-aveyron": {
+      "title": "Where did the wild boy of Aveyron come from?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Victor_of_Aveyron",
+      "details": {
+        "What is known": "He was found in a French forest around 1800, and nobody ever learned who his parents were."
+      }
+    },
+    "green-children": {
+      "title": "What is behind the story of the green children of Woolpit?",
+      "verdict": "open",
+      "word": "unidentified",
+      "url": "https://en.wikipedia.org/wiki/Green_children_of_Woolpit",
+      "details": {
+        "What is known": "It may be a folk tale, or a garbled account of two real children."
+      }
+    }
+  }
+}

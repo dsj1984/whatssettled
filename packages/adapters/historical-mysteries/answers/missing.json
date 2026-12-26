@@ -1,0 +1,343 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "People, ships and planes that vanished",
+  "url": "https://en.wikipedia.org/wiki/List_of_people_who_disappeared_mysteriously_(pre-1910)",
+  "topic": "Disappearances",
+  "decided": null,
+  "subfield": "own:historical-events",
+  "answers": {
+    "cambyses-army": {
+      "title": "What happened to the lost army of Cambyses?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Lost_Army_of_Cambyses",
+      "details": {
+        "What is known": "Herodotus says that a sandstorm buried it. No trace is confirmed."
+      }
+    },
+    "nungesser-coli": {
+      "title": "Did Nungesser and Coli reach America before they vanished in 1927?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/L'Oiseau_Blanc",
+      "details": {
+        "What is known": "Their plane left Paris, and no sure trace of it was found."
+      }
+    },
+    "percy-fawcett": {
+      "title": "What happened to the explorer Percy Fawcett?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+      "details": {
+        "What is known": "He went looking for a lost city in Brazil in 1925."
+      }
+    },
+    "ambrose-bierce": {
+      "title": "What happened to the writer Ambrose Bierce?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Ambrose_Bierce",
+      "subfield": "1208",
+      "details": {
+        "What is known": "He went to Mexico during its revolution, and his last letter is of 1913."
+      }
+    },
+    "louis-le-prince": {
+      "title": "What happened to the film pioneer Louis Le Prince?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+      "details": {
+        "What is known": "He took a train in France in 1890 and was never seen again."
+      }
+    },
+    "rudolf-diesel": {
+      "title": "How did Rudolf Diesel die?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+      "details": {
+        "What is known": "He vanished from a ship in 1913, and his body was found at sea."
+      }
+    },
+    "benjamin-bathurst": {
+      "title": "What happened to the diplomat Benjamin Bathurst?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)",
+      "details": {
+        "What is known": "He vanished in a Prussian town in 1809."
+      }
+    },
+    "la-perouse": {
+      "title": "Where did the ships of La Pérouse go down?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Jean-François_de_Galaup,_comte_de_Lapérouse",
+      "details": {
+        "The answer": "At Vanikoro in the Solomon Islands. The wreck was proved to be his in 2005."
+      }
+    },
+    "leichhardt": {
+      "title": "What happened to the explorer Ludwig Leichhardt?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Ludwig_Leichhardt",
+      "details": {
+        "What is known": "His party vanished in Australia in 1848. A brass plate shows that they came far."
+      }
+    },
+    "mallory-body": {
+      "title": "What happened to George Mallory on Everest?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/George_Mallory",
+      "details": {
+        "The answer": "He fell. His body was found at 8,155 meters in 1999."
+      }
+    },
+    "mallory-summit": {
+      "title": "Did Mallory and Irvine reach the top of Everest in 1924?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/George_Mallory",
+      "details": {
+        "What is known": "Nobody knows. Part of Irvine’s remains was found in 2024, but not the camera."
+      }
+    },
+    "andree-balloon": {
+      "title": "What happened to Andrée’s balloon expedition to the North Pole?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Andrée's_Arctic_balloon_expedition",
+      "details": {
+        "The answer": "They came down on the ice and died on White Island. Their camp was found in 1930."
+      }
+    },
+    "amundsen": {
+      "title": "What happened to Roald Amundsen?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+      "details": {
+        "What is known": "His plane vanished in 1928 on a flight to rescue others."
+      }
+    },
+    "saint-exupery": {
+      "title": "Where did the plane of Antoine de Saint-Exupéry go down?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exupéry",
+      "subfield": "1208",
+      "details": {
+        "The answer": "In the sea off Marseille. The wreck was identified in 2004."
+      }
+    },
+    "saint-exupery-cause": {
+      "title": "Why did the plane of Antoine de Saint-Exupéry crash?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exupéry",
+      "subfield": "1208",
+      "details": {
+        "What is known": "A German pilot said that he shot it down. Nothing proves it."
+      }
+    },
+    "southern-cloud": {
+      "title": "What happened to the airliner Southern Cloud?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Southern_Cloud",
+      "details": {
+        "The answer": "It flew into the Snowy Mountains in 1931. The wreck was found in 1958."
+      }
+    },
+    "star-dust": {
+      "title": "What happened to the airliner Star Dust?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident",
+      "details": {
+        "The answer": "It hit a mountain in the Andes in 1947. The wreck came out of a glacier in 1998."
+      }
+    },
+    "star-tiger": {
+      "title": "What happened to the airliner Star Tiger?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance",
+      "details": {
+        "What is known": "It vanished near Bermuda in 1948."
+      }
+    },
+    "flight-19": {
+      "title": "What happened to Flight 19?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Flight_19",
+      "details": {
+        "What is known": "Five US Navy bombers got lost off Florida in 1945. They most likely ran out of fuel over the sea."
+      }
+    },
+    "hmas-sydney": {
+      "title": "What happened to the cruiser HMAS Sydney?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Sydney_(D48)",
+      "details": {
+        "The answer": "A German raider sank her in 1941. Both wrecks were found in 2008."
+      }
+    },
+    "uss-indianapolis": {
+      "title": "Where did USS Indianapolis sink?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+      "details": {
+        "The answer": "In the Philippine Sea, 5,500 meters deep. The wreck was found in 2017."
+      }
+    },
+    "endurance": {
+      "title": "Where did Shackleton’s ship Endurance sink?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+      "details": {
+        "The answer": "In the Weddell Sea, 3,008 meters deep. The wreck was found in 2022."
+      }
+    },
+    "titanic-wreck": {
+      "title": "Where did the Titanic sink?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+      "details": {
+        "The answer": "About 600 kilometers off Newfoundland. The wreck was found in 1985."
+      }
+    },
+    "aeneas-mackintosh": {
+      "title": "What happened to Aeneas Mackintosh of the Ross Sea party?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Aeneas_Mackintosh",
+      "details": {
+        "What is known": "He walked onto the sea ice in 1916 and was not seen again."
+      }
+    },
+    "santa-maria": {
+      "title": "Where is the wreck of Columbus’s ship Santa María?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Santa_María_(ship)",
+      "details": {
+        "What is known": "She ran aground off Haiti in 1492. A wreck announced in 2014 was a later one."
+      }
+    },
+    "bonhomme-richard": {
+      "title": "Where is the wreck of the Bonhomme Richard?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/USS_Bonhomme_Richard_(1765)",
+      "details": {
+        "What is known": "She sank off Yorkshire in 1779."
+      }
+    },
+    "flor-de-la-mar": {
+      "title": "Where is the wreck of the treasure ship Flor de la Mar?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Flor_de_la_Mar",
+      "details": {
+        "What is known": "She sank off Sumatra in 1511."
+      }
+    },
+    "san-jose": {
+      "title": "Where did the treasure galleon San José sink?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/San_José_(galleon)",
+      "details": {
+        "The answer": "Off Cartagena in Colombia. The wreck was found in 2015."
+      }
+    },
+    "mary-rose-sinking": {
+      "title": "Why did the Mary Rose sink in 1545?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Mary_Rose",
+      "details": {
+        "What is known": "A gust of wind, too much weight and French guns have been named."
+      }
+    },
+    "vasa": {
+      "title": "Why did the warship Vasa sink on her first voyage?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+      "details": {
+        "The answer": "She was top-heavy, and water came in through the open gun ports."
+      }
+    },
+    "tomb-nefertiti": {
+      "title": "Where was Nefertiti buried?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Nefertiti",
+      "details": {
+        "What is known": "Neither her tomb nor her mummy is known for sure."
+      }
+    },
+    "richard-iii-grave": {
+      "title": "Where was King Richard III buried?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III",
+      "details": {
+        "The answer": "Under a car park in Leicester. DNA proved it in 2013."
+      }
+    },
+    "copernicus-grave": {
+      "title": "Where was Copernicus buried?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+      "subfield": "1207",
+      "details": {
+        "The answer": "In Frombork Cathedral. DNA of 2008 matched hairs from one of his books."
+      }
+    },
+    "columbus-grave": {
+      "title": "Is Columbus buried in Seville?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+      "details": {
+        "The answer": "Yes, at least in part. DNA tests announced in 2024 agree with it."
+      }
+    },
+    "cervantes-grave": {
+      "title": "Where was Cervantes buried?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+      "subfield": "1208",
+      "details": {
+        "The answer": "In a convent in Madrid. His bones were found in 2015, mixed with others."
+      }
+    },
+    "mozart-skull": {
+      "title": "Is the skull in Salzburg Mozart’s?",
+      "verdict": "open",
+      "word": "missing",
+      "url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+      "subfield": "1210",
+      "details": {
+        "What is known": "DNA tests of 2006 could not decide it."
+      }
+    }
+  }
+}

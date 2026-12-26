@@ -1,0 +1,500 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "List of common misconceptions about arts and culture",
+  "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture",
+  "topic": "Arts and culture",
+  "decided": null,
+  "subfield": "own:historical-events",
+  "answers": {
+    "santa-coca-cola": {
+      "title": "Did Coca-Cola invent the look of Santa Claus?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. He was already shown as a large man in red before its advertisements."
+      }
+    },
+    "white-statues": {
+      "title": "Were Greek and Roman statues white?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1213",
+      "details": {
+        "The answer": "No. They were painted, and the colors have worn off."
+      }
+    },
+    "sistine-lying": {
+      "title": "Did Michelangelo paint the Sistine Chapel lying on his back?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1213",
+      "details": {
+        "The answer": "No. He stood."
+      }
+    },
+    "steak-tartare": {
+      "title": "Did Mongol warriors invent steak tartare under their saddles?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It is probably named after the French tartar sauce."
+      }
+    },
+    "marco-polo-pasta": {
+      "title": "Did Marco Polo bring pasta to Italy from China?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The story comes from an American magazine of pasta makers."
+      }
+    },
+    "medieval-spices": {
+      "title": "Did medieval cooks use spices to hide the taste of bad meat?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Those who could pay for spices could pay for good meat."
+      }
+    },
+    "medici-cooks": {
+      "title": "Did the cooks of Catherine de’ Medici bring fine cooking to France?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No."
+      }
+    },
+    "whipped-cream": {
+      "title": "Did François Vatel invent whipped cream?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. There are recipes from Italy and France a century older."
+      }
+    },
+    "dom-perignon": {
+      "title": "Did Dom Pérignon invent champagne?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Wine bubbles by itself, and he tried to stop it."
+      }
+    },
+    "potato-chips": {
+      "title": "Did an angry cook invent potato chips?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Recipes for them are older than the story."
+      }
+    },
+    "carver-peanut-butter": {
+      "title": "Did George Washington Carver invent peanut butter?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The Incas made it centuries earlier, and others had patents before him."
+      }
+    },
+    "fortune-cookies": {
+      "title": "Do fortune cookies come from China?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They come from Japan."
+      }
+    },
+    "caesar-salad": {
+      "title": "Is Caesar salad named after Julius Caesar?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It is named after Caesar Cardini, who made it in Tijuana, Mexico, in 1924."
+      }
+    },
+    "prison-lobster": {
+      "title": "Did colonial laws forbid serving lobster to servants too often?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No such law or contract ever existed."
+      }
+    },
+    "poison-tomatoes": {
+      "title": "Did Americans of the early 19th century think that tomatoes were poisonous?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Not many did, and nobody had to eat one in public to prove them wrong."
+      }
+    },
+    "reagan-casablanca": {
+      "title": "Was Ronald Reagan nearly cast in Casablanca?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "own:film",
+      "details": {
+        "The answer": "No. He was named only in an early press release."
+      }
+    },
+    "first-animated-film": {
+      "title": "Was Snow White the first full-length animated film?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "own:film",
+      "details": {
+        "The answer": "No. An Argentine film of 1917, El Apóstol, came before it."
+      }
+    },
+    "first-color-film": {
+      "title": "Was The Wizard of Oz the first film in color?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "own:film",
+      "details": {
+        "The answer": "No. There were color films from 1902 on."
+      }
+    },
+    "shazaam-film": {
+      "title": "Was there a film of the 1990s with Sinbad as a genie?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "own:film",
+      "details": {
+        "The answer": "No. Many people remember one, but it never existed."
+      }
+    },
+    "crisis-opportunity": {
+      "title": "Does the Chinese word for crisis mean danger and opportunity?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. The second part means a turning point."
+      }
+    },
+    "spanish-lisp": {
+      "title": "Does the Spanish “th” sound come from a king with a lisp?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. It developed over centuries, long after the one king who is said to have lisped."
+      }
+    },
+    "sign-languages": {
+      "title": "Is sign language the same all over the world?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. Most countries have one of their own, and some have several."
+      }
+    },
+    "kangaroo-word": {
+      "title": "Does the word kangaroo mean “I don’t know”?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. It comes from an Australian word for one kind of kangaroo."
+      }
+    },
+    "interesting-times": {
+      "title": "Is “May you live in interesting times” a Chinese curse?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No such saying is known in Chinese."
+      }
+    },
+    "ye-olde": {
+      "title": "Did people ever say “ye” for “the” in English?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. An old letter for the sound “th” looked like a y."
+      }
+    },
+    "blue-laws": {
+      "title": "Were blue laws written on blue paper?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. The name does not come from that."
+      }
+    },
+    "frankenstein-name": {
+      "title": "Is Frankenstein the name of the monster in Mary Shelley’s novel?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1208",
+      "details": {
+        "The answer": "No. It is the name of the scientist. The creature has no name."
+      }
+    },
+    "hemingway-baby-shoes": {
+      "title": "Did Hemingway write “For sale: baby shoes, never worn”?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1208",
+      "details": {
+        "The answer": "No. Nobody said so until decades after his death."
+      }
+    },
+    "beethoven-deaf": {
+      "title": "Was Beethoven completely deaf?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. He could hear a little until the end of his life."
+      }
+    },
+    "tritone-ban": {
+      "title": "Did the medieval Church ban the tritone as the devil’s interval?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. Early church music used it."
+      }
+    },
+    "salieri-mozart": {
+      "title": "Did Salieri poison Mozart?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. Nobody poisoned him. The rumor grew through a play by Pushkin."
+      }
+    },
+    "mozart-effect": {
+      "title": "Does listening to Mozart make people smarter?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. A study of 1993 found a short effect, and later ones did not support more."
+      }
+    },
+    "minute-waltz": {
+      "title": "Was Chopin’s Minute Waltz meant to last a minute?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. The name means small. It takes about two minutes."
+      }
+    },
+    "edelweiss-anthem": {
+      "title": "Is “Edelweiss” the national anthem of Austria?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. It was written for The Sound of Music in 1959."
+      }
+    },
+    "first-concept-album": {
+      "title": "Did rock bands of the 1960s invent the concept album?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. Singers such as Frank Sinatra had made them earlier."
+      }
+    },
+    "stadium-rock": {
+      "title": "Was the Beatles’ concert at Shea Stadium the first rock concert in a stadium?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. Elvis Presley and others had played in stadiums before."
+      }
+    },
+    "altamont-song": {
+      "title": "Was “Sympathy for the Devil” playing when a man was killed at Altamont?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. The Rolling Stones were playing another song."
+      }
+    },
+    "cass-elliot": {
+      "title": "Did Cass Elliot choke on a ham sandwich?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. Her manager spread the story."
+      }
+    },
+    "in-the-air-tonight": {
+      "title": "Did Phil Collins write “In the Air Tonight” about a drowning?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. He says that it is about his divorce."
+      }
+    },
+    "twenty-seven-club": {
+      "title": "Are musicians more likely to die at the age of 27?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. Several famous deaths within a few months started the idea."
+      }
+    },
+    "puff-dragon": {
+      "title": "Is “Puff, the Magic Dragon” about drugs?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1210",
+      "details": {
+        "The answer": "No. Both of its writers always said that it is about growing up."
+      }
+    },
+    "fat-buddha": {
+      "title": "Is the fat laughing Buddha a picture of the Buddha?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. It shows Budai, a figure of Chinese folk stories."
+      }
+    },
+    "christmas-date": {
+      "title": "Was Jesus born on December 25?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "Most likely not. The Bible gives no date."
+      }
+    },
+    "three-kings": {
+      "title": "Does the Bible say that three kings visited the baby Jesus?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. It speaks of wise men, and gives no number and no names."
+      }
+    },
+    "mary-magdalene": {
+      "title": "Does the Bible say that Mary Magdalene was a prostitute?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. Nor does any other early Christian text."
+      }
+    },
+    "saul-paul": {
+      "title": "Did the apostle Paul change his name from Saul?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. He had both names from birth, one Hebrew and one Roman."
+      }
+    },
+    "nicaea-canon": {
+      "title": "Did the Council of Nicaea choose the books of the Bible?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. The list grew slowly, and the council did not decide it."
+      }
+    },
+    "constantine-religion": {
+      "title": "Did Constantine make Christianity the religion of the Roman Empire?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. He allowed it. It became the state religion in 380, under a later emperor."
+      }
+    },
+    "seven-deadly-sins": {
+      "title": "Are the seven deadly sins listed in the Bible?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. The idea is from later Christian writers, and the list from Gregory I."
+      }
+    },
+    "eden-apple": {
+      "title": "Does the Bible say that the forbidden fruit was an apple?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No. It speaks only of a fruit."
+      }
+    },
+    "jewish-tattoos": {
+      "title": "Does Judaism forbid burying people with tattoos in a Jewish cemetery?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1212",
+      "details": {
+        "The answer": "No."
+      }
+    },
+    "golf-acronym": {
+      "title": "Does golf stand for “Gentlemen Only, Ladies Forbidden”?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. The word probably comes from Dutch or Scots."
+      }
+    },
+    "doubleday-baseball": {
+      "title": "Did Abner Doubleday invent baseball?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It grew out of older bat and ball games."
+      }
+    },
+    "india-barefoot": {
+      "title": "Did India leave the 1950 World Cup because its team wanted to play barefoot?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The football federation of India decided not to go."
+      }
+    },
+    "nuclear-gandhi": {
+      "title": "Did a bug turn Gandhi into a warmonger in the first Civilization game?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The bug never existed."
+      }
+    },
+    "space-invaders-coins": {
+      "title": "Did Space Invaders cause a shortage of coins in Japan?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The story comes from advertising and a wrong article."
+      }
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Letters and books under a famous name",
+  "url": "https://en.wikipedia.org/wiki/Category:Pseudepigrapha",
+  "topic": "Doubtful authors",
+  "decided": null,
+  "subfield": "own:manuscripts",
+  "answers": {
+    "hebrews": {
+      "title": "Who wrote the Epistle to the Hebrews?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Epistle_to_the_Hebrews",
+      "details": {
+        "What is known": "Scholars agree that it was not Paul. Apollos, Barnabas and Priscilla are proposed."
+      }
+    },
+    "hebrews-paul": {
+      "title": "Did Paul write the Epistle to the Hebrews?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Epistle_to_the_Hebrews",
+      "details": {
+        "The answer": "No. Scholars of today agree, as its style and its thought are not his."
+      }
+    },
+    "ephesians": {
+      "title": "Did Paul write the Epistle to the Ephesians?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians",
+      "details": {
+        "What is known": "Most critical scholars say no, and many others say yes."
+      }
+    },
+    "colossians": {
+      "title": "Did Paul write the Epistle to the Colossians?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Colossians",
+      "details": {
+        "What is known": "Scholars are about evenly split."
+      }
+    },
+    "2-thessalonians": {
+      "title": "Did Paul write the Second Epistle to the Thessalonians?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Second_Epistle_to_the_Thessalonians",
+      "details": {
+        "What is known": "Scholars are split."
+      }
+    },
+    "pastoral-epistles": {
+      "title": "Did Paul write the letters to Timothy and Titus?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Pastoral_epistles",
+      "details": {
+        "What is known": "Most critical scholars say no. Some defend them."
+      }
+    },
+    "2-peter": {
+      "title": "Did the apostle Peter write the Second Epistle of Peter?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
+      "details": {
+        "The answer": "No, most scholars say. It uses the letter of Jude, and is dated later."
+      }
+    },
+    "revelation-john": {
+      "title": "Did the apostle John write the Book of Revelation?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/John_of_Patmos",
+      "details": {
+        "What is known": "Its author is called John. Most scholars think that he was another man."
+      }
+    },
+    "moses-torah": {
+      "title": "Did Moses write the first five books of the Bible?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Mosaic_authorship",
+      "details": {
+        "The answer": "No, most scholars say. They were put together over centuries."
+      }
+    },
+    "torah-sources": {
+      "title": "How were the first five books of the Bible put together?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Documentary_hypothesis",
+      "details": {
+        "What is known": "The old theory of four sources has lost its agreement, and no other has replaced it."
+      }
+    },
+    "isaiah-authors": {
+      "title": "Did one prophet write the whole Book of Isaiah?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Deutero-Isaiah",
+      "details": {
+        "The answer": "No, most scholars say. Chapters 40 to 66 were written in and after the exile."
+      }
+    },
+    "daniel-date": {
+      "title": "Was the Book of Daniel written in Babylon in the sixth century BC?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Daniel",
+      "details": {
+        "The answer": "No, most scholars say. It was finished about 165 BC."
+      }
+    },
+    "plato-seventh-letter": {
+      "title": "Did Plato write the Seventh Letter?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Seventh_Letter",
+      "subfield": "1205",
+      "details": {
+        "What is known": "Scholars disagree."
+      }
+    },
+    "plato-alcibiades": {
+      "title": "Did Plato write the First Alcibiades?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/First_Alcibiades",
+      "subfield": "1205",
+      "details": {
+        "What is known": "It was doubted from the 19th century on."
+      }
+    },
+    "plato-epinomis": {
+      "title": "Did Plato write the Epinomis?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Epinomis",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No, most scholars say. Ancient writers named his pupil Philip of Opus."
+      }
+    },
+    "aristotle-magna-moralia": {
+      "title": "Did Aristotle write the Magna Moralia?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Magna_Moralia",
+      "subfield": "1205",
+      "details": {
+        "What is known": "Scholars disagree."
+      }
+    },
+    "aristotle-problems": {
+      "title": "Did Aristotle write the Problems?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Problems_(Aristotle)",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. His school put them together over centuries."
+      }
+    },
+    "aristotle-physiognomonics": {
+      "title": "Did Aristotle write the Physiognomonics?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Physiognomonics",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It comes from his school, about 300 BC."
+      }
+    },
+    "aristotle-secretum": {
+      "title": "Did Aristotle write the Secret of Secrets to Alexander?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Secretum_Secretorum",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It is an Arabic work of the tenth century."
+      }
+    },
+    "aristotle-on-the-universe": {
+      "title": "Did Aristotle write On the Universe?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/On_the_Universe",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No, most scholars say. It was written after his death."
+      }
+    },
+    "constitution-athenians": {
+      "title": "Did Xenophon write the Constitution of the Athenians?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Pseudo-Xenophon)",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It is by an unknown writer, called the Old Oligarch."
+      }
+    },
+    "bibliotheca-apollodorus": {
+      "title": "Did Apollodorus of Athens write the Library of Greek myths?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Bibliotheca_(Apollodorus)",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It cites an author who lived after him."
+      }
+    },
+    "phalaris": {
+      "title": "Did the tyrant Phalaris write the letters that have his name?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Epistles_of_Phalaris",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. Richard Bentley proved in 1697 that they are centuries younger."
+      }
+    },
+    "anacreontea": {
+      "title": "Did Anacreon write the Anacreontea?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Anacreontea",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. Many later poets wrote them in his manner."
+      }
+    },
+    "hermes-corpus": {
+      "title": "Are the books of Hermes Trismegistus older than Moses?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Corpus_Hermeticum",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. Isaac Casaubon showed in 1614 that they are of Roman times."
+      }
+    },
+    "golden-verses": {
+      "title": "Did Pythagoras write the Golden Verses?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Golden_Verses",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. They were put together long after him."
+      }
+    },
+    "aristeas": {
+      "title": "Did an official of Ptolemy II write the Letter of Aristeas?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Letter_of_Aristeas",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. A Jew of Alexandria wrote it, more than a century later."
+      }
+    },
+    "against-neaera": {
+      "title": "Did Demosthenes write the speech Against Neaera?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Against_Neaera",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It is thought to be by Apollodorus, who gave it."
+      }
+    },
+    "plutarch-education": {
+      "title": "Did Plutarch write On the Education of Children?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Pseudo-Plutarch",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It is one of several works by an unknown Pseudo-Plutarch."
+      }
+    },
+    "prometheus-bound": {
+      "title": "Did Aeschylus write Prometheus Bound?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Prometheus_Bound",
+      "subfield": "1205",
+      "details": {
+        "What is known": "Many scholars doubt it, because of its style and meter."
+      }
+    },
+    "octavia-seneca": {
+      "title": "Did Seneca write the play Octavia?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Octavia_(play)",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It knows how Nero died, which was after Seneca’s death."
+      }
+    },
+    "hercules-oetaeus": {
+      "title": "Did Seneca write Hercules on Oeta?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Hercules_Oetaeus",
+      "subfield": "1205",
+      "details": {
+        "What is known": "Most scholars doubt it."
+      }
+    },
+    "historia-augusta": {
+      "title": "Did six authors write the Historia Augusta?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Historia_Augusta",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No, most scholars say. One man wrote it around 400, and made up much of it."
+      }
+    },
+    "dictys-cretensis": {
+      "title": "Did a soldier of the Trojan War write the diary of Dictys?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Dictys_Cretensis",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. It is a story of Roman times."
+      }
+    },
+    "satyricon-author": {
+      "title": "Was the author of the Satyricon the Petronius of Nero’s court?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Petronius",
+      "subfield": "1205",
+      "details": {
+        "The answer": "Yes, nearly all scholars say."
+      }
+    },
+    "rhetorica-herennium": {
+      "title": "Did Cicero write the Rhetorica ad Herennium?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Rhetorica_ad_Herennium",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No."
+      }
+    },
+    "rhetorica-herennium-who": {
+      "title": "Who wrote the Rhetorica ad Herennium?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Rhetorica_ad_Herennium",
+      "subfield": "1205",
+      "details": {
+        "What is known": "A Cornificius is named most often."
+      }
+    },
+    "consolatio-cicero": {
+      "title": "Did Cicero write the Consolatio printed in 1583?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Consolatio",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. A study of its style confirmed in 1999 that it is a forgery."
+      }
+    },
+    "alexander-letter-aristotle": {
+      "title": "Did Alexander the Great write to Aristotle about the wonders of India?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Epistola_Alexandri_ad_Aristotelem",
+      "subfield": "1205",
+      "details": {
+        "The answer": "No. The letter is a later story."
+      }
+    }
+  }
+}

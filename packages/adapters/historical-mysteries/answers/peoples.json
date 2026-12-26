@@ -1,0 +1,275 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Where peoples came from",
+  "url": "https://en.wikipedia.org/wiki/Category:Origin_hypotheses_of_ethnic_groups",
+  "topic": "Origins of peoples",
+  "decided": null,
+  "subfield": "own:anthropology",
+  "answers": {
+    "etruscans": {
+      "title": "Did the Etruscans come from Asia Minor?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Etruscan_origins",
+      "details": {
+        "The answer": "No. DNA studies of 2019 and 2021 show that they descend from people who lived in Italy."
+      }
+    },
+    "huns": {
+      "title": "Were the Huns the Xiongnu of Mongolia?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Huns",
+      "details": {
+        "What is known": "DNA of 2025 ties some of them to Xiongnu nobles. How much of the people came from there is disputed."
+      }
+    },
+    "albanians": {
+      "title": "Do the Albanians descend from the Illyrians?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Albanians",
+      "details": {
+        "What is known": "Most scholars think of an old people of the Balkans, and disagree about which."
+      }
+    },
+    "romanians": {
+      "title": "Did the Romanians always live north of the Danube?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Romanians",
+      "details": {
+        "What is known": "Some say that they stayed there from Roman times, others that they came later from the south."
+      }
+    },
+    "basques": {
+      "title": "Where do the Basques come from?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Basques",
+      "details": {
+        "The answer": "DNA of 2015 shows early farmers of Iberia, who mixed with local hunters and then stayed apart."
+      }
+    },
+    "croats": {
+      "title": "Where does the name of the Croats come from?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_hypotheses_of_the_Croats",
+      "details": {
+        "What is known": "An Iranian origin is named most often."
+      }
+    },
+    "serbs": {
+      "title": "Where did the Serbs live before they came to the Balkans?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_hypotheses_of_the_Serbs",
+      "details": {
+        "What is known": "Their White Serbia is placed in Germany, Poland or Bohemia."
+      }
+    },
+    "ainu": {
+      "title": "Do the Ainu descend from the Jomon people of Japan?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Origins_of_the_Ainu",
+      "details": {
+        "The answer": "Yes, for the most part. DNA shows it, with some later mixing."
+      }
+    },
+    "yamato": {
+      "title": "Where did the first kings of Yamato come from?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origins_of_the_Yamato_Kingship",
+      "details": {
+        "What is known": "Scholars disagree about whether power moved from Kyushu."
+      }
+    },
+    "kurds": {
+      "title": "Do the Kurds descend from the Medes?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Kurds",
+      "details": {
+        "What is known": "Many Kurds think so. Scholars see several roots."
+      }
+    },
+    "armenians": {
+      "title": "Did the Armenians come from the Balkans?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Armenians",
+      "details": {
+        "What is known": "Herodotus calls them settlers from Phrygia. DNA of 2020 speaks against it."
+      }
+    },
+    "azerbaijanis": {
+      "title": "How did the Azerbaijanis come to speak a Turkic language?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Azerbaijanis",
+      "details": {
+        "What is known": "Turkic settlers and older local peoples both had a part, in amounts that are disputed."
+      }
+    },
+    "hutu-tutsi": {
+      "title": "Do Hutu and Tutsi have different origins?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origins_of_Hutu,_Tutsi_and_Twa",
+      "details": {
+        "What is known": "Some see two peoples, others two classes that colonial rule set apart."
+      }
+    },
+    "mapuche": {
+      "title": "Where do the Mapuche come from?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Mapuche",
+      "details": {
+        "What is known": "They may have come from the Pampas, from the Amazon or from the Chilean coast."
+      }
+    },
+    "szekelys": {
+      "title": "Where do the Székelys of Transylvania come from?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Székelys",
+      "details": {
+        "What is known": "They may be Magyars, or a people who joined them."
+      }
+    },
+    "dorians": {
+      "title": "Was there a Dorian invasion of Greece?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Dorian_invasion",
+      "details": {
+        "What is known": "Greek legend tells of one. Archaeology has found no clear trace."
+      }
+    },
+    "goths": {
+      "title": "Did the Goths come from Scandinavia?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origin_stories_of_the_Goths",
+      "details": {
+        "What is known": "Jordanes says so. Archaeology and DNA are read in more than one way."
+      }
+    },
+    "khazars": {
+      "title": "Do Ashkenazi Jews descend from the Khazars?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Khazar_hypothesis_of_Ashkenazi_ancestry",
+      "details": {
+        "The answer": "No. Studies of DNA find roots in the Middle East and Europe."
+      }
+    },
+    "solutrean": {
+      "title": "Did Ice Age Europeans settle America first?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Solutrean_hypothesis",
+      "details": {
+        "The answer": "No. DNA of the first Americans leads to Asia, and most archaeologists reject the idea."
+      }
+    },
+    "olmec-africa": {
+      "title": "Did the Olmecs come from Africa?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Olmec_alternative_origin_speculations",
+      "details": {
+        "The answer": "No. Specialists of Mesoamerica find no evidence, and DNA shows Native Americans."
+      }
+    },
+    "lost-tribes-america": {
+      "title": "Do Native Americans descend from the lost tribes of Israel?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Jewish_Indian_theory",
+      "details": {
+        "The answer": "No. DNA shows that their ancestors came from Asia."
+      }
+    },
+    "dynastic-race": {
+      "title": "Did invaders from Mesopotamia found ancient Egypt?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Dynastic_race_theory",
+      "details": {
+        "The answer": "No. Egypt grew out of the cultures of the Nile Valley."
+      }
+    },
+    "swiss-swedes": {
+      "title": "Did the Swiss come from Sweden?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Swiss_Swedish_origin_legend",
+      "details": {
+        "The answer": "No. It is a legend of the 15th century."
+      }
+    },
+    "rus": {
+      "title": "Were the first Rus Vikings?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Anti-Normanism",
+      "details": {
+        "The answer": "Most scholars say yes. The Rus came from Sweden, and soon mixed with the Slavs."
+      }
+    },
+    "polynesians-america": {
+      "title": "Did Polynesians and South Americans meet before Columbus?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Pre-Columbian_transoceanic_contact_theories",
+      "details": {
+        "The answer": "Yes. DNA of 2020 shows that they had children together around the year 1200."
+      }
+    },
+    "aryans": {
+      "title": "Did the Indo-Aryan languages begin in India?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Indigenous_Aryanism",
+      "subfield": "1203",
+      "details": {
+        "The answer": "No. Linguists and DNA point to people who came from the steppe."
+      }
+    },
+    "aztlan": {
+      "title": "Where was Aztlán, the first home of the Aztecs?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Aztlán",
+      "details": {
+        "What is known": "It may be a real place in the northwest of Mexico, or a legend."
+      }
+    },
+    "pashtuns": {
+      "title": "Where do the Pashtuns come from?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Theories_of_Pashtun_origin",
+      "details": {
+        "What is known": "Bactrians, Scythians and Hephthalites are proposed."
+      }
+    },
+    "shirazi": {
+      "title": "Did the Shirazi of East Africa come from Persia?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Origins_of_the_Shirazi",
+      "details": {
+        "What is known": "DNA of 2023 shows Persian men among the ancestors of the Swahili coast. How it fits the legend is disputed."
+      }
+    }
+  }
+}
