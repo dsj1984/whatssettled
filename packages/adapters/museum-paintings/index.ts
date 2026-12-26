@@ -15,6 +15,8 @@ const paintingSchema = z.strictObject({
   word: z.string().min(1),
   date: z.string().min(1).optional(),
   culture: z.string().min(1).optional(),
+  /** Who the museum names today, when it has replaced the name of the painter. */
+  now: z.string().min(1).optional(),
 });
 const listSchema = z.array(paintingSchema);
 const fieldsSchema = paintingSchema.omit({ id: true, url: true, title: true });
@@ -27,12 +29,13 @@ const WORDS = {
   Probably: 'stated_open',
   // The museum has taken the name away again, so its answer is no.
   'Formerly attributed to': 'solved_unspecified',
+  'Now given to': 'solved_unspecified',
 } as const;
 
-/** Paintings whose painter a museum is not sure of, or no longer believes in. */
+/** Works of art whose maker a museum is not sure of, or no longer believes in. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     listSchema
@@ -41,25 +44,32 @@ export const adapter = defineAdapter({
 
   emit(record) {
     const fields = fieldsSchema.parse(record.fields);
-    const { museum, number, painting, painter, word, date, culture } = fields;
+    const { museum, number, painting, painter, word, date, culture, now } = fields;
+    const work = now ? 'work' : 'painting';
     const value = readStatus(WORDS, word);
+    const written = `${word} ${now ?? painter}`;
     return listedFacts({
       key: `painting:${record.native_id}`,
       title: record.title ?? painting,
       names: [painting],
-      label: 'The painting',
+      label: `The ${work}`,
       question:
         value === 'stated_open'
           ? `The museum gives this painting to ${painter}, but not with certainty.`
-          : `The museum once gave this painting to ${painter}. It no longer does.`,
+          : `The museum once gave this ${work} to ${painter}. ${now ? `It now gives it to ${now}.` : 'It no longer does.'}`,
       subfield: '1213',
       tier: 'interpretive',
       value,
-      word: `${word} ${painter}`,
+      word: written,
       url: record.url,
       article: record.url,
       facts: [
-        { name: 'What the museum writes', value: `${word} ${painter}` },
+        ...(now
+          ? [
+              { name: 'Named by the museum today', value: now },
+              { name: 'Named before', value: painter },
+            ]
+          : [{ name: 'What the museum writes', value: written }]),
         { name: 'Museum', value: museum },
         ...(date ? [{ name: 'Date', value: date }] : []),
         ...(culture ? [{ name: 'Culture', value: culture }] : []),
@@ -69,5 +79,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => listSchema.parse(JSON.parse(item.body)),
-  guards: { minRecords: 320, maxChangePct: 10, maxGonePct: 5 },
+  guards: { minRecords: 540, maxChangePct: 10, maxGonePct: 5 },
 });

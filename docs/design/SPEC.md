@@ -173,7 +173,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `family-programs` | The ratings of the US Title IV-E Prevention Services Clearinghouse, in this repository | Copied once | Pages for what helps families keep their children safe at home, positions | Root |
 | `youth-violence` | One page of the Youth Endowment Fund | Once a month | Pages for what keeps young people from violence, positions | Root |
 | `bible-places` | One file of OpenBible.info on GitHub | Once a month | Pages for places in the Bible that are not plain to find, positions | Root |
-| `museum-paintings` | The open data of the Met and the National Gallery of Art, in this repository | Copied once | Pages for paintings whose painter is in doubt, positions | Root |
+| `museum-paintings` | The open data of the Met and the National Gallery of Art, in this repository | Copied once | Pages for works of art whose maker is in doubt or has changed, positions | Root |
+| `replication-reports` | The reports of the Institute for Replication, in this repository | Copied once | Findings, repeats as evidence and assertions | Root |
 | `uspstf` | The pages of the US Preventive Services Task Force, about 115 requests | Once a month | Pages for preventive care, by group of people, positions | Root |
 | `health-reviews` | The conclusions of 94 reviews of studies, in this repository | Copied once | Pages for what works in health, positions | Root |
 | `activity-guidelines`, `dietary-guidelines` | The conclusions of the expert panels behind the US guidelines on exercise (2018) and diet (2025), in this repository | Copied once | Pages for what exercise and food do, positions | Root |

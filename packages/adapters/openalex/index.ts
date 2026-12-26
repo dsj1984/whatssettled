@@ -32,7 +32,8 @@ async function* fetchWorks(http: HttpClient, ids: readonly string[]): AsyncItera
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  // Raised to ask about new papers without waiting a week.
+  parserVersion: '3',
 
   // Which papers to ask about changes on our side, so there is nothing to compare.
   probe: async () => null,
