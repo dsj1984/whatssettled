@@ -19,6 +19,7 @@ export const AREAS: readonly Area[] = [
       'statistics',
       'computer-science',
       'artificial-intelligence',
+      'software',
       'cryptography',
       'decision-sciences',
     ],
@@ -35,13 +36,24 @@ export const AREAS: readonly Area[] = [
       'weather',
       'climate',
       'hydrology',
+      'oceanography',
+      'ancient-life',
       'environment',
     ],
   },
   {
     slug: 'engineering',
     name: AREA_NAMES.engineering,
-    fields: ['engineering', 'energy', 'materials', 'chemical-engineering', 'transportation'],
+    fields: [
+      'engineering',
+      'electrical-engineering',
+      'energy',
+      'civil-engineering',
+      'aerospace',
+      'transportation',
+      'materials',
+      'chemical-engineering',
+    ],
   },
   {
     slug: 'life',
@@ -58,6 +70,7 @@ export const AREAS: readonly Area[] = [
       'mental-health',
       'cell-biology',
       'zoology',
+      'plant-science',
       'conservation',
     ],
   },
@@ -79,7 +92,15 @@ export const AREAS: readonly Area[] = [
   {
     slug: 'humanities',
     name: AREA_NAMES.humanities,
-    fields: ['history', 'archaeology', 'arts', 'art-history', 'arts-and-humanities', 'linguistics'],
+    fields: [
+      'history',
+      'historical-events',
+      'archaeology',
+      'arts',
+      'art-history',
+      'arts-and-humanities',
+      'linguistics',
+    ],
   },
 ];
 
@@ -119,6 +140,14 @@ export const SHORT_NAMES: Readonly<Record<string, string>> = {
   labor: 'Jobs',
   sociology: 'Sociology',
   'art-history': 'Art History',
+  software: 'Software',
+  'ancient-life': 'Fossils',
+  oceanography: 'Oceans',
+  'electrical-engineering': 'Electrical',
+  'civil-engineering': 'Civil, Buildings',
+  aerospace: 'Aerospace',
+  'plant-science': 'Plants',
+  'historical-events': 'Mysteries',
 };
 
 /** The area of a field or a part of one, such as `mathematics/number-theory`. */

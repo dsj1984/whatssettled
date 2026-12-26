@@ -73,7 +73,7 @@ it('has fluids and soft matter as parts of physics', () => {
 });
 
 it('has parts for the branches of computing and AI that OpenAlex lacks or files elsewhere', () => {
-  for (const id of ['robotics', 'databases', 'software-engineering'])
+  for (const id of ['robotics', 'databases'])
     expect(placeOfCode(`own:${id}`)).toMatchObject({
       field: '17',
       rows: [{ id: 'computer-science' }, { id: `computer-science/${id}` }],
@@ -160,6 +160,28 @@ it('has an open field for every one of our own that a subfield leads to', () => 
   }
   // Scholars argue about dates, and test a claim about people.
   expect(placeOfSubfield('3314')).toMatchObject({ field: 'archaeology', tier: 'empirical' });
+});
+
+it('lifts a subject to a field of its own, with its parts and its old numbers', () => {
+  const lists = {
+    '1110': 'plant-science',
+    '1712': 'software/software-engineering',
+    '1910': 'oceanography',
+    '1911': 'ancient-life',
+    '2102': 'electrical-engineering/power',
+    '2202': 'aerospace',
+    '2205': 'civil-engineering/structures',
+    '2208': 'electrical-engineering/electronics',
+    '2215': 'civil-engineering/buildings',
+    '2216': 'civil-engineering/architecture',
+    'own:historical-events': 'historical-events',
+    'own:software-verification': 'software/software-verification',
+  };
+  for (const [code, id] of Object.entries(lists)) {
+    const place = placeOfCode(code);
+    expect(place?.rows.at(-1)?.id).toBe(id);
+    expect(OPEN_FIELDS.has(place?.field ?? ''), id).toBe(true);
+  }
 });
 
 it('has a place for the subjects of the third outside review', () => {
