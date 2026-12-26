@@ -1370,6 +1370,8 @@ Checked 2026-12-26. Fifteen subjects of the humanities and history fell short of
 | --- | --- | --- | --- | --- |
 | 72 papers under CC BY, found through [OpenAlex](https://openalex.org) and [Europe PMC](https://europepmc.org) | `culture-answers` | CC BY, checked at [Crossref](https://www.crossref.org), Europe PMC or the journal | 72 answers: museums 9, conservation 9, Roman roads 8, writing systems 7, lost ships 7, historical events 7, film 7, classics 6, doubtful finds 6, manuscripts 6 | The questions and answers are in our words, with a sentence of the paper beside them |
 | 18 more papers under CC BY | `humanities-questions` | The same | 18 open questions on museums, dates and seven other subjects | As in the section on the humanities above |
+| Wrecks of the [UK Hydrographic Office](https://emodnet.ec.europa.eu/en/extensive-wreck-data-set-now-available-emodnet), through EMODnet | `uk-wrecks` | Open Government Licence v3.0 | 542 named ships that divers or a camera saw, of about 67,000 records | The answer is that the records say so. Names marked as possible or probable, parts of ships and records without a year are left out |
+| [Early manuscripts of Isidore's Etymologiae](https://zenodo.org/records/19500206), version 2.3.7, by Evina Steinova | `isidore-manuscripts` | CC BY 4.0 | 507 dates | The whole span of the catalog, with the scholar or book it comes from. The page says "argued", because it is one catalog's date. Dates with a question mark or two choices are left out |
 
 **What counts as an answer.** A wreck or a grave that was identified, a language that was read, or something that was measured counts as settled. Where a paper reads the evidence one way and others may not, the page says "argued", which is neither open nor settled. Tests of materials and studies of visitors are confirmed or not found, and only for what was tested: "Can nanoparticles strengthen decaying Novelda stone?" and not "Do nanoparticles strengthen stone?"
 
@@ -1380,6 +1382,7 @@ Checked 2026-12-26. Fifteen subjects of the humanities and history fell short of
 - **Settled questions of philosophy and ethics.** No open source records any. Philosophers do not close questions by a paper, and experiments on moral judgment show what people think, not what is right. Both subjects stay short of the rule.
 - **The "Most Wanted" list of lost films of the British Film Institute.** Its page is gone.
 - **The ship histories of the US Navy.** They could not be reached.
+- **The year each script entered Unicode.** When a standard added a script is a fact about the standard. Nobody ever had to settle it, and it says nothing about how old the script is or whether it can be read.
 
 ## Key solved problems of any age
 

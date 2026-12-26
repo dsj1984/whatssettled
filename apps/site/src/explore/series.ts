@@ -65,6 +65,8 @@ export const SERIES = [
   { slug: 'schedule-rules', name: 'fast ways to make a schedule' },
   { slug: 'music-manuscripts', name: 'music with a doubtful composer' },
   { slug: 'looted-art', name: 'works of art to give back' },
+  { slug: 'wrecks', name: 'ships whose wreck was found' },
+  { slug: 'dated-manuscripts', name: 'dates of old manuscripts' },
   { slug: 'liver-harm', name: 'drugs that may harm the liver' },
   { slug: 'recoveries', name: 'species that left the endangered list' },
   { slug: 'measurements', name: 'particle measurements that do not agree' },
