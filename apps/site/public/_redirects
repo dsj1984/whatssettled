@@ -21,7 +21,7 @@
 /browse/field/agriculture-and-biology/animal-science-and-zoology /browse/field/zoology/animals 301
 /browse/field/agriculture-and-biology/insect-science /browse/field/zoology/animals 301
 /browse/field/environment/ecology /browse/field/ecology/ecosystems 301
-/browse/field/earth-science/paleontology /browse/field/ecology/ancient-life 301
+/browse/field/earth-science/paleontology /browse/field/ancient-life 301
 /browse/field/environment/global-and-planetary-change /browse/field/climate/climate-change 301
 /browse/field/earth-science/atmospheric-science /browse/field/weather/atmosphere 301
 /browse/field/social-sciences/education /browse/field/education 301
@@ -66,6 +66,21 @@
 /browse/field/social-sciences/gender-studies /browse/field/sociology/gender-studies 301
 /browse/field/arts/visual-arts /browse/field/art-history 301
 /browse/field/arts/museums /browse/field/art-history/museums 301
+/browse/field/ecology/ancient-life /browse/field/ancient-life 301
+/browse/field/earth-science/oceanography /browse/field/oceanography 301
+/browse/field/agriculture-and-biology/plant-science /browse/field/plant-science 301
+/browse/field/computer-science/software-engineering /browse/field/software/software-engineering 301
+/browse/field/computer-science/software-verification /browse/field/software/software-verification 301
+/browse/field/computer-science/software-studies /browse/field/software/software-studies 301
+/browse/field/engineering/aerospace-engineering /browse/field/aerospace 301
+/browse/field/engineering/civil-and-structural-engineering /browse/field/civil-engineering/structures 301
+/browse/field/engineering/building-and-construction /browse/field/civil-engineering/buildings 301
+/browse/field/engineering/architecture /browse/field/civil-engineering/architecture 301
+/browse/field/engineering/electrical-and-electronic-engineering /browse/field/electrical-engineering/electronics 301
+/browse/field/engineering/semiconductors /browse/field/electrical-engineering/semiconductors 301
+/browse/field/energy/energy-engineering-and-power-technology /browse/field/electrical-engineering/power 301
+/browse/field/energy/energy-storage /browse/field/electrical-engineering/energy-storage 301
+/browse/field/history/historical-events /browse/field/historical-events 301
 # How long answers took became a part of the page about AI on 2026-12-26.
 /waits /ai 301
 # The page of disagreements became a filter on 2026-12-26.
@@ -92,7 +107,7 @@
 /browse/field/agriculture-and-biology/animal-science-and-zoology/* /browse/field/zoology/animals 301
 /browse/field/agriculture-and-biology/insect-science/* /browse/field/zoology/animals 301
 /browse/field/environment/ecology/* /browse/field/ecology/ecosystems 301
-/browse/field/earth-science/paleontology/* /browse/field/ecology/ancient-life 301
+/browse/field/earth-science/paleontology/* /browse/field/ancient-life 301
 /browse/field/environment/global-and-planetary-change/* /browse/field/climate/climate-change 301
 /browse/field/earth-science/atmospheric-science/* /browse/field/weather/atmosphere 301
 /browse/field/social-sciences/education/* /browse/field/education 301
@@ -137,5 +152,20 @@
 /browse/field/social-sciences/gender-studies/* /browse/field/sociology/gender-studies 301
 /browse/field/arts/visual-arts/* /browse/field/art-history 301
 /browse/field/arts/museums/* /browse/field/art-history/museums 301
+/browse/field/ecology/ancient-life/* /browse/field/ancient-life 301
+/browse/field/earth-science/oceanography/* /browse/field/oceanography 301
+/browse/field/agriculture-and-biology/plant-science/* /browse/field/plant-science 301
+/browse/field/computer-science/software-engineering/* /browse/field/software/software-engineering 301
+/browse/field/computer-science/software-verification/* /browse/field/software/software-verification 301
+/browse/field/computer-science/software-studies/* /browse/field/software/software-studies 301
+/browse/field/engineering/aerospace-engineering/* /browse/field/aerospace 301
+/browse/field/engineering/civil-and-structural-engineering/* /browse/field/civil-engineering/structures 301
+/browse/field/engineering/building-and-construction/* /browse/field/civil-engineering/buildings 301
+/browse/field/engineering/architecture/* /browse/field/civil-engineering/architecture 301
+/browse/field/engineering/electrical-and-electronic-engineering/* /browse/field/electrical-engineering/electronics 301
+/browse/field/engineering/semiconductors/* /browse/field/electrical-engineering/semiconductors 301
+/browse/field/energy/energy-engineering-and-power-technology/* /browse/field/electrical-engineering/power 301
+/browse/field/energy/energy-storage/* /browse/field/electrical-engineering/energy-storage 301
+/browse/field/history/historical-events/* /browse/field/historical-events 301
 # The page of disagreements became a filter on 2026-12-26.
 /disagreements/* /browse/with/a-disagreement 301
