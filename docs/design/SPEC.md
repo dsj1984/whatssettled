@@ -184,6 +184,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `eu-health-claims` | The EU register of health claims, one file | Once a month | Pages for what a food is said to do, positions | Root |
 | `ema-decisions` | The European Medicines Agency's list of medicines, one file | Once a week | Pages for drugs approved early or turned down in Europe, positions | Root |
 | `clingen-variants` | ClinGen's Evidence Repository, one file | Once a month | Pages for changes in a gene that may cause a disease, positions | Root |
+| `medlineplus` | MedlinePlus, CDC and NIH pages, one JSON file in our own repository | Copied once | Pages that ask whether a common disease can be cured, with the answers to four or five questions, positions | Root |
+| `orphanet` | Five files of Orphadata and Mondo, the medicines of the EMA, and openFDA | Once a month | Pages that ask whether a rare genetic disease has an approved medicine, positions | Root |
 | `bird-lists` | The comparison of four world lists of birds by the IOC (version 15.2), in this repository | Copied once | Pages for birds, with one position for each list | Root |
 | `grambank` | Git, `cldf/*.csv`, by its default branch | Once a week | Pages for questions of grammar, with the answers of 2,400 languages listed on them, positions | Root |
 | `mathlib-topics` | Git, the files of Mathlib, at one commit | Copied once | Pages for topics of mathematics, with the checked results of each file listed on them, positions | Root |
