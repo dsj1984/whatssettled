@@ -24,6 +24,11 @@ const GROUPS = [
     note: 'A computer or a theory said what should work, and a laboratory tried it',
   },
   {
+    slug: 'forecasts',
+    name: 'Bets on the future',
+    note: 'Two people bet in public on what would happen, and a list says who won',
+  },
+  {
     slug: 'disproved',
     name: 'Conjectures that turned out false',
     note: 'A source lists the statement as disproved',
@@ -133,8 +138,11 @@ const PUZZLES = ['open-questions:neutron-lifetime-puzzle', 'open-questions:hubbl
 
 /** Which problems belong to each group. A new source joins by its name here. */
 const RULES: Readonly<Record<EvidenceSlug, (facts: Facts) => boolean>> = {
-  repeated: ({ rule }) => rule('E3', 'E4', 'E5', 'E6', 'E7', 'E10', 'C2', 'C3', 'C4', 'C5', 'C6'),
+  repeated: ({ rule, from }) =>
+    rule('E3', 'E4', 'E5', 'E6', 'E7', 'E10', 'C2', 'C3', 'C4', 'C5', 'C6') ||
+    from('rebuilt-models'),
   predictions: ({ rule, from }) => from(...PREDICTED) && !rule('E12'),
+  forecasts: ({ from }) => from('long-bets'),
   disproved: ({ rule, says }) => rule('H3', 'H4', 'H5', 'H6', 'H16') && says('disproved'),
   retracted: ({ rule }) => rule('E1', 'E16', 'C1'),
   'abandoned-theories': ({ rule, from }) =>
@@ -158,7 +166,16 @@ const RULES: Readonly<Record<EvidenceSlug, (facts: Facts) => boolean>> = {
     !isPhilosophy &&
     from('historical-problems', 'history-lists', 'culture-lists', 'open-questions'),
   benchmarks: ({ rule, from }) =>
-    rule('H13') && from('miplib', 'minlplib', 'scheduling-benchmarks', 'salesman-tours'),
+    rule('H13', 'H17') &&
+    from(
+      'miplib',
+      'minlplib',
+      'scheduling-benchmarks',
+      'salesman-tours',
+      'psplib',
+      'qaplib',
+      'steinlib',
+    ),
   priorities: ({ rule, from }) =>
     rule('E25', 'C10', 'H13', 'H17') &&
     from(
@@ -219,7 +236,7 @@ const PARTS: readonly { title: string; note: string; groups: readonly EvidenceSl
   {
     title: 'Put to the test',
     note: 'Somebody checked. Some held up, and some did not.',
-    groups: ['repeated', 'predictions', 'disproved'],
+    groups: ['repeated', 'predictions', 'disproved', 'forecasts'],
   },
   {
     title: 'What we got wrong',
