@@ -229,15 +229,100 @@ export function statementToHtml(text: string): string {
     .join('');
 }
 
-const NORMAL = '0123456789nkxyz';
-const RAISED = '⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵏˣʸᶻ';
+const RAISED = characterMap('0123456789+-nkxyz', '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵏˣʸᶻ');
+const LOWERED = characterMap('0123456789+-', '₀₁₂₃₄₅₆₇₈₉₊₋');
+
+function characterMap(from: string, to: string): ReadonlyMap<string, string> {
+  const drawn = [...to];
+  return new Map([...from].map((c, place) => [c, drawn[place] ?? c]));
+}
+
+/** TeX commands that one character can stand for. Any other command stays as it was typed. */
+const SYMBOLS: Readonly<Record<string, string>> = {
+  alpha: 'α',
+  approx: '≈',
+  beta: 'β',
+  cdot: '·',
+  cdots: '…',
+  circ: '°',
+  delta: 'δ',
+  div: '÷',
+  dots: '…',
+  ell: 'ℓ',
+  epsilon: 'ε',
+  gamma: 'γ',
+  Gamma: 'Γ',
+  ge: '≥',
+  geq: '≥',
+  infty: '∞',
+  lambda: 'λ',
+  ldots: '…',
+  le: '≤',
+  leq: '≤',
+  mu: 'μ',
+  ne: '≠',
+  neq: '≠',
+  omega: 'ω',
+  phi: 'φ',
+  pi: 'π',
+  pm: '±',
+  sigma: 'σ',
+  theta: 'θ',
+  times: '×',
+  to: '→',
+  varepsilon: 'ε',
+  zeta: 'ζ',
+};
+/** Commands whose name is what a reader should see, and the character before them. */
+const NAMES = /(?<=([\w)]?))\\(log|ln|sin|cos|tan|exp|max|min|gcd)(?![A-Za-z])/g;
+
+/** `12` as `¹²` or `₁₂`. Null if one of the characters has no such form. */
+function shift(text: string, forms: ReadonlyMap<string, string>): string | null {
+  const drawn = [...text].map((c) => forms.get(c));
+  return drawn.includes(undefined) ? null : drawn.join('');
+}
+
+/** Brackets around a part that would read wrongly beside `/`, `√` or `^` without them. */
+function grouped(part: string): string {
+  const text = part.trim();
+  return /^[\p{L}\p{N}.]*$/u.test(text) ? text : `(${text})`;
+}
 
 function mathToText(source: string): string {
-  return source
-    .replace(/\^(?:([0-9nkxyz])|\{([0-9nkxyz]+)\})/g, (_, one = '', more = '') =>
-      [...`${one}${more}`].map((c) => RAISED[NORMAL.indexOf(c)]).join(''),
-    )
-    .replace(/-/g, '−');
+  let text = source
+    .replace(/\\(?:left|right)(?![A-Za-z])/g, '')
+    .replace(/\\[,;! ]/g, ' ')
+    .replace(NAMES, (_, before: string, name: string) => (before ? ` ${name}` : name))
+    .replace(/\^(?:\\circ(?![A-Za-z])|\{\\circ\})/g, '°')
+    .replace(/\\([A-Za-z]+)/g, (whole, name: string) => SYMBOLS[name] ?? whole)
+    .replace(/\{\}/g, '')
+    .replace(/(?<=\d)\\frac/g, ' \\frac')
+    .replace(/\\frac\s*(\d)/g, '\\frac{$1}')
+    .replace(/(\\frac\{[^{}]*\})\s*(\w)/g, '$1{$2}')
+    .replace(/\\sqrt\s*(\w)/g, '\\sqrt{$1}');
+  // From the inside out, so that a root in a fraction is done before the fraction.
+  for (let before = ''; before !== text; ) {
+    before = text;
+    text = text
+      .replace(/\\text\{([^{}]*)\}/g, '$1')
+      .replace(
+        /\\sqrt(?:\[(\d)\])?\{([^{}]*)\}/g,
+        (_, degree: string | undefined, inside: string) =>
+          `${shift(degree ?? '', RAISED)}√${grouped(inside)}`,
+      )
+      .replace(
+        /\\frac\{([^{}]*)\}\{([^{}]*)\}/g,
+        (_, top: string, bottom: string) => `${grouped(top)}/${grouped(bottom)}`,
+      )
+      .replace(
+        /([\^_])(?:([A-Za-z0-9])|\{([^{}]*)\})/g,
+        (_, mark: string, one: string | undefined, more: string | undefined) => {
+          const part = one ?? more ?? '';
+          return shift(part, mark === '^' ? RAISED : LOWERED) ?? `${mark}${grouped(part)}`;
+        },
+      );
+  }
+  return text.replace(/-/g, '−').replace(/ {2,}/g, ' ').trim();
 }
 
 /** The same text without markup, for search results and page descriptions. */
