@@ -33,6 +33,8 @@ export const PAGES = {
   settled: '/settled',
   rings: '/browse/field/physics',
   ai: '/ai',
+  evidence: '/evidence',
+  evidenceGroup: '/browse?evidence=disputed',
   changes: '/changes',
   changesIn: '/changes/life',
   ours: '/changes/ours',

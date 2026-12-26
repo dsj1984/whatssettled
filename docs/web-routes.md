@@ -21,6 +21,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize`, `an-explanation` or `good-for-ai` |
 | `/settled` | How much is settled: a ring for each whole field |
 | `/ai` | Whether AI speeds up answers: what it helped answer, by month, and who checked it |
+| `/evidence` | Research, evidence and discovery: groups of problems across all fields, such as retracted findings or measurements that do not agree |
 | `/changes` | Statuses that moved because of news, newest first |
 | `/changes/{area}` | The same for one of the six areas: `math`, `physical`, `engineering`, `life`, `society` or `humanities` |
 | `/changes/feed/{what}.xml` | The same as an Atom feed: `all`, an area, or a whole field such as `medicine` |

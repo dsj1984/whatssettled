@@ -33,6 +33,7 @@ const KINDS: Readonly<Record<string, VerdictKind>> = {
   'forensic-methods': 'evidence',
   'health-reviews': 'evidence',
   'job-programs': 'evidence',
+  'medical-reversals': 'evidence',
   medlineplus: 'cure',
   'ntp-carcinogens': 'evidence',
   orphanet: 'medicine',

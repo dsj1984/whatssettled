@@ -1,0 +1,51 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import DateLine from '../components/DateLine.astro';
+import Section from '../components/Section.astro';
+import { count } from '../explore/view.ts';
+import Page from '../layouts/Page.astro';
+import { evidenceParts } from '../lib/evidence.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import { plural } from '../lib/text.ts';
+
+const index = siteIndex();
+const parts = evidenceParts(index);
+const hasMedical = parts.some(({ groups }) =>
+  groups.some(({ slug }) => slug === 'medical-reversals'),
+);
+---
+<Page
+  section="settled"
+  title="Research, evidence and discovery | What’s Settled"
+  description="What held up, what was overturned, what is disputed and what is still to be found, across all fields."
+>
+  <div class="band full">
+    <h1>Research, evidence and discovery</h1>
+    <p class="ask">What held up, what was overturned, what is in dispute and what is still to be found, across all fields.</p>
+    <div class="band-links">
+      <p>One problem can be in several groups. Each opens as a list that you can filter by field.</p>
+      <DateLine asOf={index.asOf} />
+    </div>
+  </div>
+  {
+    parts.map(({ title, note, groups }) => (
+      <Section title={title} note={note}>
+        <ul class="evidence-groups">
+          {groups.map((group) => (
+            <li id={group.slug}>
+              <h3><a href={group.href}>{group.name}</a></h3>
+              <p class="dim">{group.note}.</p>
+              <ul>
+                {group.examples.map((each) => (
+                  <li><a href={each.path}>{each.title}</a> <span class="dim">{each.field}</span></li>
+                ))}
+              </ul>
+              <p><a href={group.href}>See {group.total > 1 && 'all '}{count(group.total)} {plural(group.total, 'problem')}<span class="vh">: {group.name}</span></a></p>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    ))
+  }
+  {hasMedical && <p class="fine dim after-rings">{NOT_MEDICAL_ADVICE}</p>}
+</Page>

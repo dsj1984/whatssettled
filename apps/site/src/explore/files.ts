@@ -45,6 +45,9 @@ export interface RingFile {
   periods: { text: string; before: string }[];
 }
 
+/** The groups of /evidence by their slugs. `rows` are places in the catalog, as gaps. */
+export type EvidenceFile = Record<string, { name: string; text: string; rows: number[] }>;
+
 /** The numbers of a part. A name that ends in 90 means the shorter period. */
 export const RING_PARTS: Readonly<Record<string, string>> = {
   all: '0123',

@@ -987,6 +987,17 @@ Checked 2026-12-26. Materials, chemical engineering, the environment, climate an
 - **[Conservation Evidence](https://www.conservationevidence.com).** Non-commercial license.
 - **Data sets of quasicrystals and high-entropy alloys.** They list what was made, without a question that was open before.
 
+### Overturned medical practices and measurements that do not agree
+
+Checked 2026-12-26, for the page [Research, evidence and discovery](SPEC.md#65-pages). Both were copied once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [Herrera-Perez et al. (2019)](https://doi.org/10.7554/eLife.45183), a review of the trials in three medical journals | `medical-reversals` | CC BY 4.0 | 300 of its 396 medical practices that a trial overturned | The question is ours, and the page shows a sentence of the review and names the trial. Left out: practices that later trials support again, such as closing a hole in the heart after a stroke, trials that ask the same as another, and what is too unclear for a question |
+| [Review of Particle Physics](https://pdg.lbl.gov/2026/api/index.html), database of the 2026 edition | `particle-measurements` | CC BY 4.0, stated in the file | 54 masses, widths and other properties | Those in its summary tables where the authors made the error of the average 1.95 times as large or more, because the measurements lie too far apart. The lowest and highest results are those in the average |
+
+**Looked for and not found:** a list that we may read of forecasts by experts that failed, and one of rival explanations for the same finding. Those two ideas have no group.
+
 ### Computing, AI, robotics and applied mathematics
 
 Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.

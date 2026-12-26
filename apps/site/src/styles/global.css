@@ -2134,6 +2134,36 @@ body[data-area="all"] {
   .answers .dim {
     display: block;
   }
+  /* The groups of /evidence, two in a row where there is room. */
+  .evidence-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: 2rem 2.5rem;
+  }
+  .evidence-groups > li > p {
+    margin: 0.25rem 0 0;
+    font-size: 0.9375rem;
+  }
+  .evidence-groups :is(h3, ul) a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .evidence-groups :is(h3, ul) a:hover {
+    text-decoration: underline;
+  }
+  .evidence-groups ul {
+    margin-top: 0.75rem;
+  }
+  .evidence-groups ul > li {
+    padding-block: 0.5rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.9375rem;
+    line-height: 1.45;
+  }
+  .evidence-groups ul .dim {
+    display: block;
+    font-size: 0.875rem;
+  }
   td.num,
   th.num {
     font-variant-numeric: tabular-nums;

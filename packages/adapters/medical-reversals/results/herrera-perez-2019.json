@@ -1,0 +1,2708 @@
+{
+  "doi": "10.7554/eLife.45183",
+  "published": "2019-06-11",
+  "title": "A comprehensive review of randomized clinical trials in three medical journals reveals 396 medical reversals",
+  "authors": "Herrera-Perez et al. (2019)",
+  "results": {
+    "1": {
+      "title": "Do locked boxes for pesticides prevent poisoning in farming villages?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of lockable storage containers to reduce self-poisoning.",
+      "trial": "Effectiveness of household lockable pesticide storage to reduce pesticide self-poisoning in rural Asia: a community-based, cluster-randomised controlled trial Pearson et al. The Lancet, 2017"
+    },
+    "2": {
+      "title": "Does rehabilitation led by the family help people recover from a stroke?",
+      "topic": "Brain and nerves",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "The proportion of death or dependence was 47% (p=0.87) in both groups, suggesting that extra time and resources to implement a family-led rehabilitation program after stroke is not beneficial, and thus this practice is a reversal.",
+      "trial": "Family-led rehabilitation after stroke in India (ATTEND): a randomised controlled trial ATTEND Collaborative Group; Lindley et al. The Lancet, 2017"
+    },
+    "3": {
+      "title": "Does ketamine during an operation prevent confusion and pain afterwards?",
+      "topic": "Anesthesiology",
+      "subfield": "2703",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of intraoperative ketamine for postoperative delirium or pain.",
+      "trial": "Intraoperative ketamine for prevention of postoperative delirium or pain after major surgery in older adults: an international, multicentre, double-blind, randomised clinical trial Avidan et al. The Lancet, 2017"
+    },
+    "4": {
+      "title": "Do platelet transfusions prevent bleeding in dengue?",
+      "topic": "Infections",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of prophylactic platelet transfusion in patients with dengue and thrombocytopenia.",
+      "trial": "Prophylactic platelet transfusion plus supportive care versus supportive care alone in adults with dengue and thrombocytopenia: a multicentre, open-label, randomised, superiority trial Lye et al. The Lancet, 2017"
+    },
+    "5": {
+      "title": "Does screening soldiers for mental disorders after deployment improve their health?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of post-deployment screening for mental disorders.",
+      "trial": "Post-deployment screening for mental disorders and tailored advice about help-seeking in the UK military: a cluster randomised controlled trial Rona et al. The Lancet, 2017"
+    },
+    "6": {
+      "title": "Do fluids by drip protect the kidneys from the contrast used in scans?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of prophylactic hydration to protect renal function in high-risk patients undergoing iodinated contrast.",
+      "trial": "Prophylactic hydration to protect renal function from intravascular iodinated contrast material in patients at high risk of contrast-induced nephropathy (AMACING): a prospective, randomised, phase 3, controlled, open-label, non-inferiority trial Nijssen et al. The Lancet"
+    },
+    "7": {
+      "title": "Does warm, humid oxygen at high flow shorten the need for oxygen in babies with bronchiolitis?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of HFWHO in children with moderate bronchiolitis.",
+      "trial": "High-flow warm humidified oxygen versus standard low-flow nasal cannula oxygen for moderate bronchiolitis (HFWHO RCT): an open, phase 4, randomised controlled trial Kepreotes et al. The Lancet, 2017"
+    },
+    "8": {
+      "title": "Are stents that dissolve better than metal stents for narrowed heart arteries?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of bioresorbable scaffolds for the treatment of coronary artery stenosis.",
+      "trial": "Comparison of an everolimus-eluting bioresorbable scaffold with an everolimus-eluting metallic stent for the treatment of coronary artery stenosis (ABSORB II): a 3 year, randomised, controlled, single-blind, multicentre clinical trial Serruys et al. The Lancet, 2016"
+    },
+    "9": {
+      "title": "Is stapling better than cutting away hemorrhoids?",
+      "topic": "Surgery",
+      "subfield": "2746",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of stapled hemorrhoidopexy for hemorrhoid disease.",
+      "trial": "Comparison of stapled haemorrhoidopexy with traditional excisional surgery for haemorrhoidal disease (eTHoS): a pragmatic, multicentre, randomised controlled trial Watson et al. The Lancet, 2016"
+    },
+    "10": {
+      "title": "Do baby dolls that cry prevent teenage pregnancy?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of infant simulator programs to prevent teenage pregnancy.",
+      "trial": "Efficacy of infant simulator programmes to prevent teenage pregnancy: a school-based cluster randomised controlled trial in Western Australia Brinkman et al. The Lancet, 2016"
+    },
+    "11": {
+      "title": "Does testing the platelets of older people with a stent improve their treatment?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of platelet function monitoring to adjust antiplatelet therapy in elderly patients stented for acute coronary syndrome.",
+      "trial": "Platelet function monitoring to adjust antiplatelet therapy in elderly patients stented for an acute coronary syndrome (ANTARCTIC): an open-label, blinded-endpoint, randomised controlled superiority trial Cayla et al. The Lancet, 2016"
+    },
+    "12": {
+      "title": "Does radiation of the whole brain help people whose lung cancer has spread there?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal for WBRT in patients with NSCLC and brain metastases.",
+      "trial": "Dexamethasone and supportive care with or without whole brain radiotherapy in treating patients with non-small cell lung cancer with brain metastases unsuitable for resection or stereotactic radiotherapy (QUARTZ): results from a phase 3, non-inferiority, randomised trial Mulvenna et al. The Lancet, 2016"
+    },
+    "13": {
+      "title": "Does a robot make removal of the prostate better for patients than open surgery?",
+      "topic": "Cancer",
+      "subfield": "2748",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of robot-assisted laparoscopic prostatectomy for localized prostate cancer.",
+      "trial": "Robot-assisted laparoscopic prostatectomy versus open radical retropubic prostatectomy: early outcomes from a randomised controlled phase 3 study Yaxley et al. The Lancet, 2016"
+    },
+    "14": {
+      "title": "Does a scan of the whole body save more injured people than a standard check?",
+      "topic": "Intensive care",
+      "subfield": "2711",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of total body scanning in patients with trauma, as standard radiological work-up was just as good.",
+      "trial": "Immediate total-body CT scanning versus conventional imaging and selective CT scanning in patients with severe trauma (REACT-2): a randomised controlled trial Sierink et al. The Lancet, 2016"
+    },
+    "15": {
+      "title": "Do platelet transfusions help people with a bleeding stroke who take aspirin?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of platelet transfusion to patients with hemorrhagic stroke, especially since it leads to worse outcomes.",
+      "trial": "Platelet transfusion versus standard care after acute stroke due to spontaneous cerebral haemorrhage associated with antiplatelet therapy (PATCH): a randomised, open-label, phase 3 trial Baharoglu et al. The Lancet, 2016"
+    },
+    "16": {
+      "title": "Does a look inside the womb before in-vitro fertilization lead to more births?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2743",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of hysteroscopy in women with in-vitro fertilization, as it does not lead to better patient outcomes.",
+      "trial": "Hysteroscopy in recurrent in-vitro fertilisation failure (TROPHY): a multicentre, randomised controlled trial El-Toukhy et al. The Lancet, 2016"
+    },
+    "18": {
+      "title": "Does delivery at once prevent infection when the waters break too early?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of immediate delivery in women with preterm, pre-labor rupture of the membranes, as it does not lead to less neonatal sepsis.",
+      "trial": "Immediate delivery compared with expectant management after preterm pre-labour rupture of the membranes close to term (PPROMT trial): a randomised controlled trial Morris et al. The Lancet, 2016"
+    },
+    "19": {
+      "title": "Do home visits by family nurses give teenage mothers and their babies better health?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "should be reversed",
+      "finding": "The practice of FNP in addition to usual care provided no key benefits and should be reversed.",
+      "trial": "Effectiveness of a nurse-led intensive home-visitation programme for first-time teenage mothers (Building Blocks): a pragmatic randomised controlled trial Robling et al. The Lancet, 2016"
+    },
+    "20": {
+      "title": "Does suction of the clot from a heart artery improve recovery from a heart attack?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of thrombus aspiration for ST elevation myocardial infarction.",
+      "trial": "Outcomes after thrombus aspiration for ST elevation myocardial infarction: 1-year follow-up of the prospective randomised TOTAL trial Jolly et al. The Lancet, 2016"
+    },
+    "21": {
+      "title": "Do preventive antibiotics prevent pneumonia after a stroke?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of prophylactic antibiotics for pneumonia after acute stroke.",
+      "trial": "Prophylactic antibiotics after acute stroke for reducing pneumonia in patients with dysphagia (STROKE-INF): a prospective, cluster-randomised, open-label, masked endpoint, controlled clinical trial Kalra et al. The Lancet, 2015"
+    },
+    "22": {
+      "title": "Does early use of combined drugs bring more people with Crohn’s disease into remission?",
+      "topic": "Digestion and liver",
+      "subfield": "2715",
+      "result": "not_replicated",
+      "word": "not more effective than conventional management",
+      "finding": "In this study, ECI (n=1084) was not more effective than conventional management (n=806) for inducing corticosteroid-free remission in patients with Crohn’s disease.",
+      "trial": "Early combined immunosuppression for the management of Crohn's disease (REACT): a cluster randomised controlled trial Khanna et al. The Lancet, 2015"
+    },
+    "24": {
+      "title": "Does methylprednisolone make heart surgery with a heart-lung machine safer?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of methylprednisolone in patients undergoing cardiopulmonary bypass surgery.",
+      "trial": "Methylprednisolone in patients undergoing cardiopulmonary bypass (SIRS): a randomised, double-blind, placebo-controlled trial Whitlock et al. The Lancet, 2015"
+    },
+    "26": {
+      "title": "Does getting out of bed very early after a stroke improve recovery?",
+      "topic": "Brain and nerves",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of very early mobilization after a stroke.",
+      "trial": "Efficacy and safety of very early mobilisation within 24 h of stroke onset (AVERT): a randomised controlled trial AVERT Trail Collaboration Group; Bernhardt et al. The Lancet, 2015"
+    },
+    "27": {
+      "title": "Do automatic alerts about failing kidneys improve the outcome of hospital patients?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of automated, electronic alerts for acute kidney injury in hospitalized patients.",
+      "trial": "Automated, electronic alerts for acute kidney injury: a single-blind, parallel-group, randomised controlled trial Wilson et al. The Lancet, 2015"
+    },
+    "29": {
+      "title": "Does vitamin A right after birth save babies in Africa?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of vitamin A supplementation during the early neonatal period in Africa, as it does not improve mortality.",
+      "trial": "Effect of early neonatal vitamin A supplementation on mortality during infancy in Ghana (Neovita): a randomised, double-blind, placebo-controlled trial Edmond et al. The Lancet, 2015"
+    },
+    "32": {
+      "title": "Does heparin prevent pregnancy problems in women whose blood clots easily?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of antepartum prophylactic heparin administration in pregnant women with thrombophilia.",
+      "trial": "Antepartum dalteparin versus no antepartum dalteparin for the prevention of pregnancy complications in pregnant women with thrombophilia (TIPPS): a multinational open-label randomised trial Rodger et al. The Lancet, 2014"
+    },
+    "33": {
+      "title": "Does paracetamol speed up recovery from acute low back pain?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of using paracetamol for acute low-back pain.",
+      "trial": "Efficacy of paracetamol for acute low-back pain: a double-blind, randomised controlled trial Williams et al. The Lancet, 2014"
+    },
+    "34": {
+      "title": "Does surgery on the lining of the lung lengthen life with pleural mesothelioma?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of VATS in patients with malignant pleural mesothelioma.",
+      "trial": "Efficacy and cost of video-assisted thoracoscopic partial pleurectomy versus talc pleurodesis in patients with malignant pleural mesothelioma (MesoVATS): an open-label, randomised, controlled trial Rintoul et al. The Lancet, 2014"
+    },
+    "35": {
+      "title": "Does high pressure from the ventilator prevent lung problems after open abdominal surgery?",
+      "topic": "Anesthesiology",
+      "subfield": "2703",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of high PEEP for patients receiving open abdominal surgery.",
+      "trial": "High versus low positive end-expiratory pressure during general anaesthesia for open abdominal surgery (PROVHILO trial): a multicentre randomised controlled trial PROVE Network Investigators, Hemmes et al. The Lancet, 2014"
+    },
+    "36": {
+      "title": "Does holding a newborn low before the cord is clamped give it more blood?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of keeping the baby at or below the level of the mother’s vagina immediately after birth.",
+      "trial": "Effect of gravity on volume of placental transfusion: a multicentre, randomised, non-inferiority trial Vain et al. The Lancet, 2014"
+    },
+    "39": {
+      "title": "Is it better to treat a brain vessel malformation that never bled than to leave it alone?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of interventional therapy in patients with unruptured brain arteriovenous malformations and who receive medical management.",
+      "trial": "Medical management with or without interventional therapy for unruptured brain arteriovenous malformations (ARUBA): a multicentre, non-blinded, randomised trial Mohr et al. The Lancet, 2014"
+    },
+    "40": {
+      "title": "Does the Liverpool Care Pathway improve the care of people dying of cancer in hospital?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of using the LCP in hospitalized cancer patients.",
+      "trial": "Liverpool Care Pathway for patients with cancer in hospital: a cluster randomised trial Constantini et al. The Lancet, 2014"
+    },
+    "41": {
+      "title": "Does training family caregivers soon after a stroke improve recovery?",
+      "topic": "Brain and nerves",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of training programs for caregivers immediately after stroke.",
+      "trial": "A structured training programme for caregivers of inpatients after stroke (TRACS): a cluster randomised controlled trial and cost-effectiveness analysis Forster et al. The Lancet, 2013"
+    },
+    "42": {
+      "title": "Does a balloon pump in the aorta save people in shock after a heart attack?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of IABP in acute myocardial infarction complicated by cardiogenic shock.",
+      "trial": "Intra-aortic balloon counterpulsation in acute myocardial infarction complicated by cardiogenic shock (IABP-SHOCK II): final 12 month results of a randomised, open-label trial Thiele et al. The Lancet, 2013"
+    },
+    "44": {
+      "title": "Does brief counseling by family doctors improve the lives of women abused by a partner?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of counselling with the use of the Healthy Relationships Training Program in the primary care setting for women who have experience intimate partner violence.",
+      "trial": "Screening and counselling in the primary care setting for women who have experienced intimate partner violence (WEAVE): a cluster randomised controlled trial Hegarty et al. The Lancet, 2013"
+    },
+    "45": {
+      "title": "Does group exercise ease depression in people who live in care homes?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "While exercise may be beneficial for other reasons, this is a reversal of the practice of exercise for alleviating depression in older adults residing in resident care homes.",
+      "trial": "Exercise for depression in elderly residents of care homes: a cluster-randomised controlled trial Underwood et al. The Lancet, 2013"
+    },
+    "46": {
+      "title": "Do compulsory treatment orders keep people with psychosis out of hospital?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of community treatment orders for patients with psychosis.",
+      "trial": "Community treatment orders for patients with psychosis (OCTET): a randomised controlled trial Burns et al. The Lancet, 2013"
+    },
+    "47": {
+      "title": "Does regular deworming save the lives of preschool children in India?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of population deworming every 6 months with albendazole for pre-school children in India.",
+      "trial": "Population deworming every 6 months with albendazole in 1 million pre-school children in north India: DEVTA, a cluster-randomised trial Awasthi et al. The Lancet, 2013"
+    },
+    "48": {
+      "title": "Do stents that release biolimus work better than older drug-releasing stents?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of biolimus-eluting stents in patients receiving percutaneous coronary intervention.",
+      "trial": "Biolimus-eluting biodegradable polymer-coated stent versus durable polymer-coated sirolimus-eluting stent in unselected patients receiving percutaneous coronary intervention (SORT OUT V): a randomised non-inferiority trial Christiansen et al. The Lancet, 2013"
+    },
+    "50": {
+      "title": "Do catheters coated with silver prevent urinary infections?",
+      "topic": "Urinary tract",
+      "subfield": "2748",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of silver alloy-coated catheters for preventing urinary tract infection in patients requiring short-term catheterization.",
+      "trial": "Antimicrobial catheters for reduction of symptomatic urinary tract infection in adults requiring short-term catheterisation in hospital: a multicentre randomised controlled trial Pickard et al. The Lancet, 2012"
+    },
+    "51": {
+      "title": "Does screening everybody at risk for diabetes save lives?",
+      "topic": "Public health and prevention",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of screening all individuals 40-74 years of age for diabetes.",
+      "trial": "Screening for type 2 diabetes and population mortality over 10 years (ADDITION-Cambridge): a cluster-randomised controlled trial Simmons et al. The Lancet, 2012"
+    },
+    "52": {
+      "title": "Is mass treatment twice a year better against trachoma than once a year?",
+      "topic": "Infections",
+      "subfield": "2731",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of the additional mass azithromycin treatment for trachoma, as a once-yearly treatment is adequate.",
+      "trial": "Comparison of annual versus twice-yearly mass azithromycin treatment for hyperendemic trachoma in Ethiopia: a cluster-randomised trial Gebre et al. The Lancet, 2012"
+    },
+    "53": {
+      "title": "Do sertraline or mirtazapine ease depression in people with Alzheimer’s disease?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of using traditional treatments for depression, such as sertraline or mirtazapine, in patients with Alzheimer’s, as depression in this population may have different mechanisms than that of the general population.",
+      "trial": "Sertraline or mirtazapine for depression in dementia (HTA-SADD): a randomised, multicentre, double-blind, placebo-controlled trial Banerjee et al. The Lancet, 2011"
+    },
+    "54": {
+      "title": "Is tamoxifen as good as steroids at keeping retroperitoneal fibrosis away?",
+      "topic": "Kidneys",
+      "subfield": "2745",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of tamoxifen treatment for idiopathic retroperitoneal fibrosis.",
+      "trial": "Prednisone versus tamoxifen in patients with idiopathic retroperitoneal fibrosis: an open-label randomised controlled trial Vaglio et al. The Lancet, 2011"
+    },
+    "55": {
+      "title": "Does training the pelvic floor with a therapist stop leaking after prostate surgery?",
+      "topic": "Urinary tract",
+      "subfield": "2748",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of pelvic floor muscle training to prevent urinary incontinence in men who have undergone radical prostatectomy.",
+      "trial": "Urinary incontinence in men after formal one-to-one pelvic-floor muscle training following radical prostatectomy or transurethral resection of the prostate (MAPS): two parallel randomised controlled trials Glazener et al. The Lancet, 2011"
+    },
+    "56": {
+      "title": "Does lowering blood pressure with candesartan right after a stroke improve recovery?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the routine practice of improving blood pressure with candesartan immediately after a stroke.",
+      "trial": "The angiotensin-receptor blocker candesartan for treatment of acute stroke (SCAST): a randomised, placebo-controlled, double-blind trial Sandset et al. The Lancet, 2011"
+    },
+    "58": {
+      "title": "Does treating a return of ovarian cancer early, by a blood test, lengthen life?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of CA125 as a tool for determining timing of chemotherapy in women with ovarian cancer who have been in remission.",
+      "trial": "Early versus delayed treatment of relapsed ovarian cancer (MRC OV05 EORTC 55955): a randomised trial Rustin et al. The Lancet, 2010"
+    },
+    "59": {
+      "title": "Does oxygen ease breathlessness at the end of life when blood oxygen is normal?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of palliative oxygen as a way to relieve breathlessness in patients with refractory dyspnea.",
+      "trial": "Effect of palliative oxygen versus room air in relief of breathlessness in patients with refractory dyspnoea: a double-blind, randomised controlled trial Abernethy et al. The Lancet, 2010"
+    },
+    "60": {
+      "title": "Does adding misoprostol to the usual drugs stop bleeding after a birth better?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of misoprostol as an adjunct to uterotonics for the treatment of post-partum hemorrhage.",
+      "trial": "Misoprostol as an adjunct to standard uterotonics for treatment of post-partum haemorrhage: a multicentre, double-blind randomised trial Widmer et al. The Lancet, 2010"
+    },
+    "61": {
+      "title": "Does vitamin A prevent the deaths of mothers in Ghana?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of vitamin A supplementation for reduction of pregnancy-related deaths in African countries.",
+      "trial": "Effect of vitamin A supplementation in women of reproductive age on maternal survival in Ghana (ObaapaVitA): a cluster-randomised, placebo-controlled trial Kirkwood et al. The Lancet, 2010"
+    },
+    "62": {
+      "title": "Is a stent as safe as surgery for a narrowed neck artery that caused symptoms?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of carotid artery stenting in patients with symptomatic carotid artery stenosis over carotid endarterectomy.",
+      "trial": "Carotid artery stenting compared with endarterectomy in patients with symptomatic carotid stenosis (International Carotid Stenting Study): an interim analysis of a randomised controlled trial Ederle et al. The Lancet, 2010"
+    },
+    "63": {
+      "title": "Does an extra MRI before breast cancer surgery prevent a second operation?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of MRI after triple assessment in women with breast cancer.",
+      "trial": "Comparative effectiveness of MRI in breast cancer (COMICE) trial: a randomised controlled trial Turnbill et al. The Lancet, 2010"
+    },
+    "64": {
+      "title": "Does oxytocin through the cord release a placenta that is stuck?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of umbilical vein oxytocin for treatment of retained placenta on hemodynamically stable women.",
+      "trial": "Umbilical vein oxytocin for the treatment of retained placenta (Release Study): a double-blind, randomised controlled trial Weeks et al. The Lancet, 2010"
+    },
+    "65": {
+      "title": "Does cleaning the birth canal with chlorhexidine prevent infections of newborns?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of using chlorhexidine vaginal wipes to reduce neonatal sepsis and vertical acquisition of potentially pathogenic bacteria in neonates.",
+      "trial": "Chlorhexidine maternal vaginal and neonate body wipes in sepsis and vertical transmission of pathogenic bacteria in South Africa: a randomised, controlled trial Cutland et al. The Lancet, 2009"
+    },
+    "66": {
+      "title": "Is a chest X-ray every day better than one when needed for patients on a ventilator?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the routine daily use of chest radiographs in mechanically ventilated patients.",
+      "trial": "Comparison of routine and on-demand prescription of chest radiographs in mechanically ventilated adults: a multicentre, cluster-randomised, two-period crossover study Hejblum et al. The Lancet, 2009"
+    },
+    "68": {
+      "title": "Do thigh-length stockings prevent blood clots after a stroke?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of thigh-length graduated compression stockings to reduce the risk of deep vein thrombosis after stroke.",
+      "trial": "Effectiveness of thigh-length graduated compression stockings to reduce the risk of deep vein thrombosis after stroke (CLOTS trial 1): a multicentre, randomised controlled trial CLOTS Trials Collaboration, Dennis et al. The Lancet, 2009"
+    },
+    "70": {
+      "title": "Does removal of lymph nodes lengthen life with early cancer of the womb?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the guidelines recommending lymphadenectomy to properly stage endometrial cancer.",
+      "trial": "Efficacy of systematic pelvic lymphadenectomy in endometrial cancer (MRC ASTEC trial): a randomised study Kitchener et al. The Lancet, 2009"
+    },
+    "72": {
+      "title": "Do statins save lives in chronic heart failure?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of statins for lowered cardiovascular mortality in patients with chronic heart failure.",
+      "trial": "Effect of rosuvastatin in patients with chronic heart failure (the GISSI-HF trial): a randomised, double-blind, placebo-controlled trial Tavazzi et al. The Lancet, 2008"
+    },
+    "73": {
+      "title": "Does measuring nitric oxide in the breath help to keep asthma under control?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the universal management of asthma based on exhaled nitric oxide.",
+      "trial": "Management of asthma based on exhaled nitric oxide in addition to guideline-based treatment for inner-city adolescents and young adults: a randomised controlled trial Szefler et al. The Lancet, 2008"
+    },
+    "75": {
+      "title": "Does activated charcoal save people who have poisoned themselves?",
+      "topic": "Public health and prevention",
+      "subfield": "2711",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of activated charcoal in cases of self-poisoning in developing countries.",
+      "trial": "Multiple-dose activated charcoal in acute self-poisoning: a randomised controlled trial Eddleston et al. The Lancet, 2008"
+    },
+    "76": {
+      "title": "Do risperidone or haloperidol reduce aggression in people with an intellectual disability?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the administration of risperidone or haloperidol to patients with intellectual disabilities expressing aggressive challenging behavior who did not have any underlying psychiatric illness.",
+      "trial": "Risperidone, haloperidol, and placebo in the treatment of aggressive challenging behaviour in patients with intellectual disability: a randomised controlled trial Tyrer et al. The Lancet, 2008"
+    },
+    "77": {
+      "title": "Does clearing the bowel before a planned bowel operation prevent leaks?",
+      "topic": "Surgery",
+      "subfield": "2746",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of mechanical bowel preparation for elective colorectal surgery.",
+      "trial": "Mechanical bowel preparation for elective colorectal surgery: a multicentre randomised trial Contant et al. The Lancet, 2007"
+    },
+    "78": {
+      "title": "Do spinal manipulation or diclofenac speed up recovery from acute low back pain?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a double reversal of the use of spinal manipulative therapy and diclofenac for treatment of acute lower back pain.",
+      "trial": "Assessment of diclofenac or spinal manipulative therapy, or both, in addition to recommended first-line treatment for acute low back pain: a randomised controlled trial Hancook et al. The Lancet, 2007"
+    },
+    "83": {
+      "title": "Does magnesium sulfate spare people with severe tetanus a ventilator?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of magnesium sulphate for treatment of severe tetanus.",
+      "trial": "Magnesium sulphate for treatment of severe tetanus: a randomized controlled trial Thwaites et al. The Lancet, 2006"
+    },
+    "85": {
+      "title": "Does an inhaled steroid for wheezing toddlers prevent asthma later?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of inhaled fluticasone propionate for secondary prevention of asthma.",
+      "trial": "Secondary prevention of asthma by the use of Inhaled Fluticasone propionate in Wheezy INfants (IFWIN): double-blind, randomized, controlled study Murray et al. The Lancet, 2006"
+    },
+    "86": {
+      "title": "Is nonstop dialysis better than dialysis in sessions when several organs fail?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of continuous venous hemodiafiltration in patients with acute renal failure and multiple-organ dysfunction syndrome.",
+      "trial": "Continuous venovenous hemodiafiltration versus intermittent hemodialysis for acute renal failure in patients with multiple-organ dysfunction syndrome: a multicenter randomized trial Vinsonneau et al. The Lancet, 2006"
+    },
+    "87": {
+      "title": "Does insemination with hormones help couples with unexplained infertility sooner than waiting?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2743",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of intrauterine insemination with controlled ovarian hyper stimulation for conception.",
+      "trial": "Intrauterine insemination with controlled ovarian hyper stimulation versus expectant management for couples with unexplained subfertility and an intermediate prognosis: a randomized clinical trial Steures et al. The Lancet, 2006"
+    },
+    "88": {
+      "title": "Does aminophylline restart a heart that has stopped?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2711",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of aminophylline in bradyasystolic cardiac arrest.",
+      "trial": "Aminophylline in bradyasystolic cardiac arrest: a randomized placebo-controlled trial Abu-Laban et al. The Lancet, 2006"
+    },
+    "89": {
+      "title": "Do iron and folic acid save preschool children where malaria is common?",
+      "topic": "Public health and prevention",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of prophylactic iron and folic acid supplementation for reducing hospital admissions and mortality in preschool children in a high malaria transmission locale.",
+      "trial": "Effects of routine prophylactic supplementation with iron and folic acid on admission to hospital and mortality in preschool children in a high malaria transmission setting: community-based, randomised, placebo-controlled trial Sazawal et al. The Lancet, 2006"
+    },
+    "90": {
+      "title": "Does a second BCG vaccination protect schoolchildren from tuberculosis?",
+      "topic": "Lungs",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the policy of BCG revaccination for incidence of tuberculosis.",
+      "trial": "Effect of BCG revaccination on incidence of tuberculosis in school-aged children in Brazil: the BCG-REVAC cluster-randomized trial Rodrigues et al. The Lancet, 2005"
+    },
+    "91": {
+      "title": "Does a catheter in the lung artery save patients in intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the routine use of PAC for patients in intensive care.",
+      "trial": "Assessment of the clinical effectiveness of pulmonary artery catheters in management of patients in intensive care (PAC-Man): a randomized controlled trial Harvey et al. The Lancet, 2005"
+    },
+    "92": {
+      "title": "Does testing combinations of antibiotics improve the treatment of cystic fibrosis?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the combination antibiotic susceptibility testing to treat exacerbations of cystic fibrosis.",
+      "trial": "Combination antibiotic susceptibility testing to treat exacerbations of cystic fibrosis associated with multiresistant bacteria: a randomized, double-blind, controlled clinical trial Aaron et al. The Lancet, 2005"
+    },
+    "93": {
+      "title": "Do antibiotic drops cure an infected pink eye in children faster?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of chloramphenicol for treatment of acute infective conjunctivitis.",
+      "trial": "Chloramphenicol treatment for acute infective conjunctivitis in children in primary care: a randomized double-blind placebo-controlled trial Rose et al. The Lancet, 2005"
+    },
+    "94": {
+      "title": "Does a stent graft lengthen the life of people too frail for open aneurysm surgery?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of EVAR in patients unfit for open repair of abdominal aortic aneurysms.",
+      "trial": "Endovascular aneurysm repair and outcome in patients unfit for open repair of abdominal aortic aneurysm (EVAR trial 2): randomized controlled trial EVAR Trial participants, Greenhalgh et al. The Lancet, 2005"
+    },
+    "96": {
+      "title": "Do medical emergency teams prevent cardiac arrests and deaths in hospital?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of METs.",
+      "trial": "Introduction of the medical emergency team (MET) system: a cluster-randomized controlled trial Hillman et al. The Lancet, 2005"
+    },
+    "97": {
+      "title": "Do vitamin D and calcium prevent a second fracture in older people?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of vitamin D supplementation for prevention of fractures.",
+      "trial": "Oral vitamin D3 and calcium for secondary prevention of low-trauma fractures in elderly people (Randomized Evaluation of Calcium Or vitamin D, RECORD): a randomized placebo-controlled trial Grant et al. The Lancet, 2005"
+    },
+    "99": {
+      "title": "Does an early feeding tube through the skin help people who cannot swallow after a stroke?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "does not support early initiation of PEG feeding",
+      "finding": "Overall, the data does not support early initiation of PEG feeding in dysphagic stroke patients.",
+      "trial": "Effect of timing and method of enteral tube feeding for dysphagic stroke patients (FOOD): a multicenter randomized controlled trial Dennis et al. The Lancet, 2005"
+    },
+    "101": {
+      "title": "Does early surgery help people with a bleeding stroke?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the practice of routine early surgery in patients with spontaneous supratentorial intracerebral hematomas.",
+      "trial": "Early surgery versus initial conservative treatment in patients with spontaneous supratentorial intracerebral hematomas in the International Surgical Trial in Intracerebral Hemorrhage (STICH): a randomized trial Mendelow et al. The Lancet, 2005"
+    },
+    "103": {
+      "title": "Do steroids by drip save people with a head injury?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of intravenous corticosteroids on patients with clinically significant head injuries.",
+      "trial": "Effect of intravenous corticosteroids on death within 14 days in 10 008 adults with clinically significant head injury (MRC CRASH trial): randomized placebo-controlled trial Roberts et al. The Lancet, 2004"
+    },
+    "104": {
+      "title": "Does suction before the shoulders are born protect babies from meconium?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of suctioning practices for incidence of MAS.",
+      "trial": "Oropharyngeal and nasopharyngeal suctioning of meconium-stained neonates before delivery of their shoulders: multicenter, randomized controlled trial Vain et al. The Lancet, 2004"
+    },
+    "106": {
+      "title": "Do steroid tablets from the parents shorten wheezing in young children with a cold?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of short course patient-initiated oral prednisolone for viral wheeze in young children.",
+      "trial": "Efficacy of a short course of parent-initiated oral prednisolone for viral wheeze in children aged 1–5 years: randomized controlled trial Oommen et al. The Lancet, 2003"
+    },
+    "107": {
+      "title": "Does treating a slow lymphoma at once, before symptoms, lengthen life?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the policy of immediate systemic treatment of asymptomatic advanced-stage non-Hodgkin lymphoma.",
+      "trial": "Long-term effect of a watch and wait policy versus immediate systemic treatment for asymptomatic advanced-stage non-Hodgkin lymphoma: a randomised controlled trial Ardeshna KM, Et al. The Lancet, 2003"
+    },
+    "108": {
+      "title": "Does the pneumococcal vaccine protect toddlers who keep getting ear infections?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of recommendation of PCV7 for children with recurrent AOM.",
+      "trial": "Effect of conjugate pneumococcal vaccine followed by polysaccharide pneumococcal vaccine on recurrent acute otitis media: a randomized study Veenhoven et al. The Lancet, 2003"
+    },
+    "109": {
+      "title": "Does cutting scar tissue in the belly relieve chronic abdominal pain?",
+      "topic": "Digestion and liver",
+      "subfield": "2715",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of laparoscopic adhesiolysis for patients with chronic abdominal pain.",
+      "trial": "Laparoscopic adhesiolysis in patients with chronic abdominal pain: a blinded randomized controlled multi-center trial Swank et al. The Lancet, 2003"
+    },
+    "111": {
+      "title": "Does a heart rate recording of the baby on arrival improve low-risk births?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This study does not support the routine use of cardiotocography as a screening test to detect fetal abnormalities, and as such is a reversal.",
+      "trial": "Admission cardiotocography: a randomized controlled trial Impey et al. The Lancet, 2003"
+    },
+    "112": {
+      "title": "Is palliative chemotherapy without breaks better for advanced bowel cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of continuous palliative chemotherapy for advanced colorectal cancer.",
+      "trial": "Comparison of intermittent and continuous palliative chemotherapy for advanced colorectal cancer: a multicenter randomized trial Maughan et al. The Lancet, 2003"
+    },
+    "113": {
+      "title": "Is chemotherapy into the liver artery better for bowel cancer that has spread there?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of IHA for patients with colorectal cancer liver metastases.",
+      "trial": "Intrahepatic arterial versus intravenous fluorouracil and folinic acid for colorectal cancer liver metastases: a multicentre randomised trial Kerr et al. The Lancet, 2003"
+    },
+    "115": {
+      "title": "Does tight control of blood sugar help critically ill children?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of tight glycemic control in critically ill children.",
+      "trial": "Tight Glycemic Control in Critically Ill Children Agus et al. New England Journal of Medicine, 2017"
+    },
+    "116": {
+      "title": "Does treating a mildly underactive thyroid in pregnancy make children smarter?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the treatment of subclinical hypothyroidism or hypothyroxinemia during pregnancy in women with either subclinical hypothyroidism or hypothyroxinemia and an ultrasonographically verified singleton pregnancy between 8 to 20 weeks of gestation.",
+      "trial": "Treatment of Subclinical Hypothyroidism or Hypothyroxinemia in Pregnancy Casey et al. New England Journal of Medicine, 2017"
+    },
+    "117": {
+      "title": "Does pregabalin ease the pain of sciatica?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on pregabalin use for acute and chronic sciatica in patients who visited a trial clinician as an outpatient in New South Wales, Australia.",
+      "trial": "Trial of Pregabalin for Acute and Chronic Sciatica Mathieson et al. New England Journal of Medicine, 2017"
+    },
+    "118": {
+      "title": "Does levosimendan save lives after heart surgery?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of Levosimendan for hemodynamic support after cardiac surgery in patients in whom perioperative hemodynamic support was recommended after cardiac surgery.",
+      "trial": "Levosimendan for Hemodynamic Support after Cardiac Surgery Landoni et al. New England Journal of Medicine, 2017"
+    },
+    "121": {
+      "title": "Do older people feel better when a mildly underactive thyroid is treated?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of thyroid hormone therapy with levothyroxine for older adults with subclinical hypothyroidism.",
+      "trial": "Thyroid Hormone Therapy for Older Adults with Subclinical Hypothyroidism Stott et al. New England Journal of Medicine, 2017"
+    },
+    "122": {
+      "title": "Is bypass surgery on a beating heart better than with a heart-lung machine?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of off-pump coronary-artery bypass.",
+      "trial": "Five-Year Outcomes after On-Pump and Off-Pump Coronary-Artery Bypass Shroyer e. al. New England Journal of Medicine, 2017"
+    },
+    "123": {
+      "title": "Is bivalirudin alone better than heparin in a heart attack?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of bivalirudin monotherapy in myocardial infarction in patients admitted to the hospital with a diagnosis of STEMI (ST-segment elevation myocardial infarction) or Non-STEMI, prior treatment with ticagrelor, prasugrelor, or cangrelor and that were scheduled for PCI.",
+      "trial": "Bivalirudin versus Heparin Monotherapy in Myocardial Infarction Erlinge et al. New England Journal of Medicine, 2017"
+    },
+    "124": {
+      "title": "Does oxygen help in a heart attack when blood oxygen is normal?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of oxygen therapy in patients with suspected acute MI who were 30 years of age or older, had symptoms suggestive of myocardial infarction (less than 6 hours), an oxygen saturation of 90% or higher, and either electrocardiographic changes indicating ischemia or elevated cardiac troponin T or I levels on admission.",
+      "trial": "Oxygen Therapy in Suspected Acute Myocardial Infarction Hofmann et al. New England Journal of Medicine, 2017"
+    },
+    "125": {
+      "title": "Does adding bevacizumab to lomustine lengthen life when a glioblastoma grows back?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of bevacizumab in combination with lomustine in patients with progressive glioblastoma.",
+      "trial": "Lomustine and Bevacizumab in Progressive Glioblastoma Wick et al. New England Journal of Medicine, 2017"
+    },
+    "126": {
+      "title": "Does dissolving a deep leg clot through a catheter prevent lasting damage?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on pharmacomechanical catheter-directed thrombolysis for deep-vein thrombosis in patients with symptomatic proximal deep-vein thrombosis involving the femoral, common femoral, or iliac vein (with or without other involved ipsilateral veins).",
+      "trial": "Pharmacomechanical Catheter-Directed Thrombolysis for Deep-Vein Thrombosis Vedentham et al. New England Journal of Medicine, 2017"
+    },
+    "127": {
+      "title": "Does coaching on a safe birth checklist save mothers and babies in India?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This trial is a reversal of a coaching-based WHO safe childbirth checklist program in India.",
+      "trial": "Outcomes of a Coaching-Based WHO Safe Childbirth Checklist Program in India Semrau et al. New England Journal of Medicine, 2017"
+    },
+    "128": {
+      "title": "Is it better to open all narrowed heart arteries at once in shock after a heart attack?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of immediate multivessel PCI in patients with acute myocardial infarction and cardiogenic shock.",
+      "trial": "PCI Strategies in Patients with Acute Myocardial Infarction and Cardiogenic Shock Thiele et al. New England Journal of Medicine, 2017"
+    },
+    "131": {
+      "title": "Does dexamethasone save people with HIV and cryptococcal meningitis?",
+      "topic": "Infections",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of adjunctive dexamethasone in HIV-associated cryptococcal meningitis.",
+      "trial": "Adjunctive Dexamethasone in HIV-Associated Cryptococcal Meningitis Beardsley et al. New England Journal of Medicine, 2016"
+    },
+    "132": {
+      "title": "Does a pessary prevent early birth in women with a short cervix?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on a cervical pessary to prevent preterm singleton birth of women 16 years or older with a cervical length of 25 mm or less.",
+      "trial": "A Randomized Trial of a Cervical Pessary to Prevent Preterm Singleton Birth Nicolaides et al. New England Journal of Medicine, 2016"
+    },
+    "133": {
+      "title": "Does early feeding by drip help critically ill children?",
+      "topic": "Intensive care",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on early parenteral nutrition in critically ill children needing to stay in the pediatric ICU for 24 hours or more.",
+      "trial": "Early versus Late Parenteral Nutrition in Critically Ill Children Fivez et al. New England Journal of Medicine, 2016"
+    },
+    "134": {
+      "title": "Do longer courses of antibiotics relieve symptoms blamed on Lyme disease?",
+      "topic": "Public health and prevention",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of longer-term antibiotic treatment for symptoms attributed to Lyme disease.",
+      "trial": "Randomized Trial of Longer-Term Therapy for Symptoms Attributed to Lyme Disease Berende et al. New England Journal of Medicine, 2016"
+    },
+    "137": {
+      "title": "Do amiodarone or lidocaine save more people whose heart stops outside a hospital?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of administering amiodarone and lidocaine in out-of-hospital cardiac arrest patients.",
+      "trial": "Amiodarone, Lidocaine, or Placebo in Out-of-Hospital Cardiac Arrest Kudenchuk et at. New England Journal of Medicine, 2016"
+    },
+    "138": {
+      "title": "Does a statin before heart surgery prevent an irregular heartbeat?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of perioperative statin therapy with rosuvastatin for preventing atrial fibrillation or perioperative myocardial damage in cardiac surgery.",
+      "trial": "Perioperative Rosuvastatin in Cardiac Surgery Zheng et al. New England Journal of Medicine, 2016"
+    },
+    "139": {
+      "title": "Is it better to restore the heart’s rhythm than to slow it after heart surgery?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the rhythm control strategies for atrial fibrillation after cardiac surgery in patients in which atrial fibrillation persisted for more than 60 minutes or had recurrent episodes of atrial fibrillation while hospitalized.",
+      "trial": "Rate Control versus Rhythm Control for Atrial Fibrillation after Cardiac Surgery Gillinov et al. New England Journal of Medicine, 2016"
+    },
+    "140": {
+      "title": "Does repairing a moderately leaky mitral valve during bypass surgery improve the outcome?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the addition of mitral-valve repair in patients with moderate ischemic mitral regurgitation undergoing CABG.",
+      "trial": "Two-Year Outcomes of Surgical Treatment of Moderate Ischemic Mitral Regurgitation Michler et al. New England Journal of Medicine, 2016"
+    },
+    "141": {
+      "title": "Does a weight loss program before fertility treatment lead to more healthy births?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2743",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of a lifestyle intervention preceding infertility treatment in obese infertile women.",
+      "trial": "Randomized Trial of a Lifestyle Program in Obese Infertile Women Mutsaerts et al. New England Journal of Medicine, 2016"
+    },
+    "142": {
+      "title": "Does starting dialysis early save people in intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on early initiation strategy for renal replacement therapy in the intensive care unit.",
+      "trial": "Initiation Strategies for Renal-Replacement Therapy in the Intensive Care Unit Gaudry et al. New England Journal of Medicine, 2016"
+    },
+    "143": {
+      "title": "Do fresh embryos lead to more births than frozen ones in polycystic ovary syndrome?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2743",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on fresh embryo transfer in infertile women with the polycystic ovary syndrome.",
+      "trial": "Fresh versus Frozen Embryos for Infertility in the Polycystic Ovary Syndrome Chen et al. New England Journal of Medicine, 2016"
+    },
+    "144": {
+      "title": "Does a breathing mask for sleep apnea prevent heart attacks and strokes?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of CPAP for prevention of cardiovascular events in obstructive sleep apnea.",
+      "trial": "CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea McEvoy et al. New England Journal of Medicine, 2016"
+    },
+    "145": {
+      "title": "Does oxygen at home help people with COPD whose blood oxygen is only somewhat low?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This was a reversal of the prescription of long-term supplemental oxygen to patients with stable COPD with moderate desaturation.",
+      "trial": "A Randomized Trial of Long-Term Oxygen for COPD with Moderate Desaturation The Long-Term Oxygen Treatment Trial Research Group et al. New England Journal of Medicine, 2016"
+    },
+    "147": {
+      "title": "Are two chest arteries better than one for a heart bypass?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of bilateral internal-thoracic-artery grafting.",
+      "trial": "Randomized Trial of Bilateral versus Single Internal-Thoracic-Artery Grafts Taggart et al. New England Journal of Medicine, 2016"
+    },
+    "148": {
+      "title": "Does keeping peanuts away from babies prevent peanut allergy?",
+      "topic": "Allergy and immunology",
+      "subfield": "2723",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of peanut avoidance in infants at risk for peanut allergy.",
+      "trial": "Randomized Trial of Peanut Consumption in Infants at Risk for Peanut Allergy Du Toit et al. New England Journal of Medicine, 2015"
+    },
+    "149": {
+      "title": "Does early goal-directed therapy save more people in septic shock?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of early, goal-directed resuscitation for septic shock.",
+      "trial": "Trial of Early, Goal-Directed Resuscitation for Septic Shock Mouncey et al. New England Journal of Medicine, 2015"
+    },
+    "151": {
+      "title": "Does pentoxifylline save people with alcoholic hepatitis?",
+      "topic": "Digestion and liver",
+      "subfield": "2721",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of pentoxifylline for alcoholic hepatitis.",
+      "trial": "Prednisolone or Pentoxifylline for Alcoholic Hepatitis Thursz et al. New England Journal of Medicine, 2015"
+    },
+    "152": {
+      "title": "Do extra burn lines cure lasting atrial fibrillation better?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of linear ablation or ablation of complex fractionated electrograms in addition to pulmonary-vein isolation among patients with persistent atrial fibrillation.",
+      "trial": "Approaches to Catheter Ablation for Persistent Atrial Fibrillation Verma et al. New England Journal of Medicine, 2015"
+    },
+    "153": {
+      "title": "Does cooling save children whose heart stopped outside a hospital?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of therapeutic hypothermia after out-of-hospital cardiac arrest in children.",
+      "trial": "Therapeutic Hypothermia after Out-of-Hospital Cardiac Arrest in Children Moler et al. New England Journal of Medicine, 2015"
+    },
+    "154": {
+      "title": "Does adding an ECG of the baby during labor make births safer?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of intrapartum fetal ECG ST-segment analysis used as an adjunct to conventional intrapartum electronic fetal heart rate monitoring.",
+      "trial": "A Randomized Trial of Intrapartum Fetal ECG ST-Segment Analysis Belfort et al. New England Journal of Medicine, 2015"
+    },
+    "155": {
+      "title": "Does a CT scan find cancer missed by other tests after an unexplained blood clot?",
+      "topic": "Public health and prevention",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of routine screening with CT of the abdomen and pelvis for occult cancer in unprovoked venous thromboembolism.",
+      "trial": "Screening for Occult Cancer in Unprovoked Venous Thromboembolism Carrier et al. New England Journal of Medicine, 2015"
+    },
+    "157": {
+      "title": "Does benznidazole slow heart damage that Chagas disease has already caused?",
+      "topic": "Infections",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of trypanocidal therapy with benznidazole in patients with established Chagas’ cardiomyopathy.",
+      "trial": "Randomized Trial of Benznidazole for Chronic Chagas’ Cardiomyopathy Morillo et al. New England Journal of Medicine, 2015"
+    },
+    "158": {
+      "title": "Do stents prevent heart attacks and deaths in stable heart disease?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of an initial strategy of PCI plus medical therapy in patients with stable ischemic heart disease.",
+      "trial": "Effect of PCI on Long-Term Survival in Patients with Stable Ischemic Heart Disease Sedlis et al. New England Journal of Medicine, 2015"
+    },
+    "159": {
+      "title": "Does paracetamol for fever help people in intensive care with an infection?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of early administration of acetaminophen to treat fever due to probable infection in patients 16 years old or older with a temperature of 38°C, or higher within 12 hours.",
+      "trial": "Acetaminophen for Fever in Critically Ill Patients with Suspected Infection Young et al. New England Journal of Medicine, 2015"
+    },
+    "160": {
+      "title": "Does isosorbide mononitrate help people with a stiff failing heart to be more active?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of giving isosorbide mononitrate to patients with heart failure with preserved ejection fraction of 50% or more.",
+      "trial": "Isosorbide Mononitrate in Heart Failure with Preserved Ejection Fraction Redfield et al. New England Journal of Medicine, 2015"
+    },
+    "161": {
+      "title": "Does cooling the body improve recovery from a severe brain injury?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of therapeutic hypothermia plus standard care to reduce intracranial pressure after a primary, closed traumatic brain injury, an intracranial pressure of more than 20 mmHg for at least 5 minutes, with no obvious reversible cause and an abnormal computer tomographic scan of the brain.",
+      "trial": "Hypothermia for Intracranial Hypertension after Traumatic Brain Injury Andrews et al. New England Journal of Medicine, 2015"
+    },
+    "162": {
+      "title": "Does rinsing an open fracture with high pressure prevent another operation?",
+      "topic": "Surgery",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of high pressure for wound irrigation in the initial management of open fracture wounds requiring operative fixation.",
+      "trial": "A Trial of Wound Irrigation in the Initial Management of Open Fracture Wounds The Flow Investigators. New England Journal of Medicine, 2015"
+    },
+    "163": {
+      "title": "Does a stent in a narrowed kidney artery prevent heart and kidney trouble?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of stenting for atherosclerotic renal-artery stenosis in patients who have atherosclerotic renal-artery stenosis and either systolic hypertension while taking two or more antihypertensive drugs or chronic kidney disease.",
+      "trial": "Stenting and Medical Therapy for Atherosclerotic Renal-Artery Stenosis Cooper et al. New England Journal of Medicine, 2014"
+    },
+    "164": {
+      "title": "Does treating all gold miners with isoniazid bring down tuberculosis in the mines?",
+      "topic": "Public health and prevention",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of mass isoniazid preventative therapy for tuberculosis control in individuals who work in the mining industry.",
+      "trial": "A Trial of Mass Isoniazid Preventive Therapy for Tuberculosis Control Churchyard et al. New England Journal of Medicine, 2014"
+    },
+    "165": {
+      "title": "Does bevacizumab lengthen life with a new glioblastoma?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of administering bevacizumab to newly diagnosed patients with glioblastoma.",
+      "trial": "A Randomized Trial of Bevacizumab for Newly Diagnosed Glioblastoma Gilbert et al. New England Journal of Medicine, 2014"
+    },
+    "167": {
+      "title": "Does replacing albumin save people with severe sepsis?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "Given the lack of survival advantage and increased cost associated with albumin, this is a reversal of albumin replacement in patients with severe sepsis or septic shock.",
+      "trial": "Albumin Replacement in Patients with Severe Sepsis or Septic Shock Caironi et al. New England Journal of Medicine, 2014"
+    },
+    "168": {
+      "title": "Does aspirin around an operation prevent heart attacks?",
+      "topic": "Surgery",
+      "subfield": "2746",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of administering aspirin to patients undergoing noncardiac surgery.",
+      "trial": "Aspirin in Patients Undergoing Noncardiac Surgery Devereaux et al. New England Journal of Medicine, 2014"
+    },
+    "170": {
+      "title": "Does acetylcysteine slow idiopathic pulmonary fibrosis?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This trial is a reversal of NAC treatment of patients with well-defined IPF.",
+      "trial": "Clinical Research Network Randomized Trial of Acetylcysteine in Idiopathic Pulmonary Fibrosis Martinez et al. New England Journal of Medicine, 2014"
+    },
+    "171": {
+      "title": "Do steroid injections in the spine relieve the pain of a narrowed spinal canal?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of administering epidural glucocorticoid injections in patients who have lumbar central spinal stenosis and moderate-to-severe leg pain and disability.",
+      "trial": "A Randomized Trial of Epidural Glucocorticoid Injections for Spinal Stenosis Friedly et al. New England Journal of Medicine, 2014"
+    },
+    "172": {
+      "title": "Does adding niacin to a statin prevent heart attacks and strokes?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of adding niacin-laropiprant to statin-based therapy in high-risk patients (Men and women 50 to 80 years of age were eligible if they had a history of myocardial infarction, cerebrovascular disease, peripheral arterial disease, or diabetes mellitus with evidence of symptomatic coronary disease).",
+      "trial": "Effects of Extended-Release Niacin with Laropiprant in High-Risk Patients The HPS2-THRIVE Collaborative Group. New England Journal of Medicine, 2014"
+    },
+    "175": {
+      "title": "Is a CT scan a better first test than ultrasound for kidney stones?",
+      "topic": "Urinary tract",
+      "subfield": "2741",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of initially using a CT for diagnosing nephrolithiasis versus initially using an ultrasound in patients who presented to the emergency department with suspected nephrolithiasis.",
+      "trial": "Ultrasonography versus Computed Tomography for Suspected Nephrolithiasis Smith-Bindman et al. New England Journal of Medicine, 2014"
+    },
+    "176": {
+      "title": "Does an early taste of gluten protect babies at risk from celiac disease?",
+      "topic": "Digestion and liver",
+      "subfield": "2715",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the early introduction of gluten to children that are at risk of developing celiac disease (newborns who had a familial risk of celiac disease (i.",
+      "trial": "Introduction of Gluten, HLA Status, and the Risk of Celiac Disease in Children Lionetti et al. New England Journal of Medicine, 2014"
+    },
+    "178": {
+      "title": "Does very tight control of blood sugar save lives in type 2 diabetes?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of tight glucose control in patients with type 2 diabetes who are 55 years of age or older, and at least one additional risk factor for cardiovascular disease.",
+      "trial": "Follow-up of Blood-Pressure Lowering and Glucose Control in Type 2 Diabetes Zoungas et al. New England Journal of Medicine, 2014"
+    },
+    "179": {
+      "title": "Does giving blood sooner save people in septic shock?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of frequent transfusions and high hemoglobin targets in patients with septic shock 18 years of age or older who were in the ICU, fulfilled the criteria for septic shock, and had a blood concentration of hemoglobin of 9 g per deciliter or less as measured by means of valid point-of-care testing.",
+      "trial": "Lower versus Higher Hemoglobin Threshold for Transfusion in Septic Shock Holst et al. New England Journal of Medicine, 2014"
+    },
+    "181": {
+      "title": "Is a feeding tube on the first day better in severe pancreatitis?",
+      "topic": "Digestion and liver",
+      "subfield": "2715",
+      "result": "not_replicated",
+      "word": "does not significantly reduce the rate of infections or mortality",
+      "finding": "The DAPSG trial (N=208) found that contrary to most guidelines, early EN does not significantly reduce the rate of infections or mortality.",
+      "trial": "Early versus On-Demand Nasoenteric Tube Feeding in Acute Pancreatitis Bakker et al. New England Journal of Medicine, 2014"
+    },
+    "183": {
+      "title": "Does a ventilator with very fast, tiny breaths save people with lung failure?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of HFOV in treatment of early acute respiratory distress syndrome.",
+      "trial": "High-Frequency Oscillation for Acute Respiratory Distress Syndrome Young et al. New England Journal of Medicine, 2013"
+    },
+    "192": {
+      "title": "Do glutamine or antioxidants save critically ill people?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of administering glutamine or antioxidants to critically ill patients with multi-organ failure to reduce mortality.",
+      "trial": "A Randomized Trial of Glutamine and Antioxidants in Critically Ill Patients Heyland et al. New England Journal of Medicine, 2013"
+    },
+    "193": {
+      "title": "Is surgery better than physical therapy for a torn meniscus with arthritis?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of surgery for a meniscal tear detected on magnetic resonance imaging (MRI) and osteoarthritis in patients 45 year of age or older.",
+      "trial": "Surgery versus Physical Therapy for a Meniscal Tear and Osteoarthritis Katz et al. New England Journal of Medicine, 2013"
+    },
+    "194": {
+      "title": "Does fish oil prevent heart trouble in people at high risk?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of secondary prevention of cardiovascular events by consumption of EPA and DHA in patients with multiple cardiovascular risk factors, clinical evidence of atherosclerotic vascular disease, or any other condition putting the patient at high cardiovascular risk in the opinion of the patient's general practitioner.",
+      "trial": "n–3 Fatty Acids in Patients with Multiple Cardiovascular Risk Factors The Risk and Prevention Study Collaborative Group. New England Journal of Medicine, 2013"
+    },
+    "195": {
+      "title": "Do specialists on night duty improve the outcome of intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of nighttime in-hospital intensivists.",
+      "trial": "A Randomized Trial of Nighttime Physician Staffing in an Intensive Care Unit Kerlin et al. New England Journal of Medicine, 2013"
+    },
+    "196": {
+      "title": "Does inhaled adrenaline shorten the hospital stay of babies with bronchiolitis?",
+      "topic": "Lungs",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of racemic adrenaline in hospitalized infants with acute bronchiolitis not for infants in the emergency room.",
+      "trial": "Racemic Adrenaline and Inhalation Strategies in Acute Bronchiolitis Skjerven et al. New England Journal of Medicine, 2013"
+    },
+    "197": {
+      "title": "Does clopidogrel protect babies with a heart shunt?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the addition of clopidogrel to treatment of infant patients (92 days of age or younger) needing a systemic-to-pulmonary artery shunt operation.",
+      "trial": "Clopidogrel in Infants with Systemic-to-Pulmonary-Artery Shunts Wessel et al. New England Journal of Medicine, 2013"
+    },
+    "198": {
+      "title": "Does lowering blood pressure fast improve recovery from a bleeding stroke?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of rapid blood-pressure lowering in patients with spontaneous acute intracerebral hemorrhage who had elevated systolic blood pressure.",
+      "trial": "Rapid Blood-Pressure Lowering in Patients with Acute Intracerebral Hemorrhage Anderson et al. New England Journal of Medicine, 2013"
+    },
+    "199": {
+      "title": "Does an intensive weight loss program prevent heart disease in type 2 diabetes?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of an intensive weight intervention in patients with type 2 diabetes, for the prevention of cardiovascular morbidity and mortality.",
+      "trial": "Cardiovascular Effects of Intensive Lifestyle Intervention in Type 2 Diabetes The Look AHEAD Research Group. New England Journal of Medicine, 2013"
+    },
+    "200": {
+      "title": "Is a TNF inhibitor better than two more older drugs when methotrexate is not enough for arthritis?",
+      "topic": "Joints and immune system",
+      "subfield": "2745",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the addition on TNF-inhibitors to methotrexate for active rheumatoid arthritis.",
+      "trial": "Therapies for Active Rheumatoid Arthritis after Methotrexate Failure O'Dell et al. New England Journal of Medicine, 2013"
+    },
+    "202": {
+      "title": "Does prasugrel before the catheter examination prevent heart trouble?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of pretreatment with Prasugrel in non-ST-segment elevation acute coronary syndromes.",
+      "trial": "Pretreatment with Prasugrel in Non–ST-Segment Elevation Acute Coronary Syndromes Montalescot et al. New England Journal of Medicine, 2013"
+    },
+    "203": {
+      "title": "Does saxagliptin prevent heart attacks and strokes in type 2 diabetes?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of saxagliptin for improving cardiovascular outcomes in patients with type 2 diabetes.",
+      "trial": "Saxagliptin and Cardiovascular Outcomes in Patients with Type 2 Diabetes Mellitus Scirica et al. New England Journal of Medicine, 2013"
+    },
+    "204": {
+      "title": "Is a planned cesarean section safer for twins?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of planned cesarean delivery for twin pregnancy.",
+      "trial": "A Randomized Trial of Planned Cesarean or Vaginal Delivery for Twin Pregnancy Barrett et al. New England Journal of Medicine, 2013"
+    },
+    "206": {
+      "title": "Is cooling to 33 °C better than 36 °C after a cardiac arrest?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of cooling patients to 33 degrees after cardiac arrest.",
+      "trial": "Targeted Temperature Management at 33°C versus 36°C after Cardiac Arrest Nielsen et al. New England Journal of Medicine, 2013"
+    },
+    "207": {
+      "title": "Does a gene test help to find the right amount of warfarin sooner?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of genotype guided dosing of warfarin.",
+      "trial": "A Pharmacogenetic versus a Clinical Algorithm for Warfarin Dosing Kimmel et al. New England Journal of Medicine, 2013"
+    },
+    "209": {
+      "title": "Is real surgery for a worn meniscus better than sham surgery?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of arthroscopic partial meniscectomy for a degenerative meniscal tear.",
+      "trial": "Arthroscopic Partial Meniscectomy versus Sham Surgery for a Degenerative Meniscal Tear Sihvonen et al. New England Journal of Medicine, 2013"
+    },
+    "210": {
+      "title": "Does pacing the upper heart chambers nonstop prevent atrial fibrillation?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of continuous atrial overdrive pacing of pacemakers in subclinical atrial fibrillation and preventing stroke.",
+      "trial": "Subclinical Atrial Fibrillation and the Risk of Stroke Healey et al. New England Journal of Medicine, 2012"
+    },
+    "212": {
+      "title": "Does thyroid screening in pregnancy make children smarter?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of antenatal thyroid screening in asymptomatic pregnant women.",
+      "trial": "Antenatal Thyroid Screening and Childhood Cognitive Function Lazarus et al. New England Journal of Medicine, 2012"
+    },
+    "216": {
+      "title": "Is warfarin better than aspirin in heart failure with a normal rhythm?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of using warfarin in patients with heart failure who are in sinus rhythm.",
+      "trial": "Warfarin and Aspirin in Patients with Heart Failure and Sinus Rhythm Homma et al. New England Journal of Medicine, 2012"
+    },
+    "217": {
+      "title": "Do prednisone, azathioprine and acetylcysteine together help in pulmonary fibrosis?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the combined three-drug regimen prednisone, azathioprine and N-acetylcysteine for pulmonary fibrosis.",
+      "trial": "Prednisone, Azathioprine, and N-Acetylcysteine for Pulmonary Fibrosis The Idiopathic Pulmonary Fibrosis Clinical Research Network. New England Journal of Medicine, 2012"
+    },
+    "218": {
+      "title": "Does activated protein C save people in septic shock?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of administering DrotAA to patients with systemic infection, systemic inflammation, and shock to reduce mortality.",
+      "trial": "Drotrecogin Alfa (Activated) in Adults with Septic Shock Ranieri et al. New England Journal of Medicine, 2012"
+    },
+    "219": {
+      "title": "Is hydroxyethyl starch better than a salt solution in severe sepsis?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of colloids for treating hypovolemia in severe sepsis.",
+      "trial": "Hydroxyethyl Starch 130 0.42 versus Ringer's Acetate in Severe Sepsis Perner et al. New England Journal of Medicine, 2012"
+    },
+    "220": {
+      "title": "Does fish oil prevent deaths from heart disease in people with high blood sugar?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of n-3 fatty acid consumption to improve cardiovascular outcomes in patients with dysglycemia.",
+      "trial": "n–3 Fatty Acids and Cardiovascular Outcomes in Patients with Dysglycemia The ORIGIN Trial Investigators. New England Journal of Medicine, 2012"
+    },
+    "221": {
+      "title": "Does tight control of blood sugar help children after heart surgery?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of tight glycemic control after pediatric cardiac surgery to improve survival.",
+      "trial": "Tight Glycemic Control versus Standard Care after Pediatric Cardiac Surgery Agus et al. New England Journal of Medicine, 2012"
+    },
+    "226": {
+      "title": "Is filtering out fluid by machine better than drugs in acute heart failure with weak kidneys?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of venovenous ultrafiltration to treat decompensated heart failure with cardiorenal syndrome.",
+      "trial": "Ultrafiltration in Decompensated Heart Failure with Cardiorenal Syndrome Bart et al. New England Journal of Medicine, 2012"
+    },
+    "227": {
+      "title": "Does cinacalcet prevent heart trouble in people on dialysis?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of Cinacalcet on cardiovascular disease in patients undergoing dialysis.",
+      "trial": "Effect of Cinacalcet on Cardiovascular Disease in Patients Undergoing Dialysis The EVOLVE Trial Investigators. New England Journal of Medicine, 2012"
+    },
+    "228": {
+      "title": "Does measuring the pressure in the skull improve care after a brain injury?",
+      "topic": "Brain and nerves",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of intracranial-pressure monitoring in traumatic brain injury.",
+      "trial": "A Trial of Intracranial-Pressure Monitoring in Traumatic Brain Injury Chesnut et al. New England Journal of Medicine, 2012"
+    },
+    "229": {
+      "title": "Do diuretics by constant drip work better than by injection in acute heart failure?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the more resource intensive practice of continuous diuretics in patients with acute decompensated heart failure.",
+      "trial": "Diuretic Strategies in Patients with Acute Decompensated Heart Failure Felker et al. New England Journal of Medicine, 2011"
+    },
+    "230": {
+      "title": "Do long-acting injections of risperidone keep people with schizophrenia out of hospital better than tablets?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of injecting long-acting risperidone to treat patients with unstable schizophrenia.",
+      "trial": "Long-Acting Risperidone and Oral Antipsychotics in Unstable Schizophrenia Rosenheck et al. New England Journal of Medicine, 2011"
+    },
+    "231": {
+      "title": "Do tests and gowns for all carriers stop resistant bacteria in intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of culture-based active surveillance and expanded use of barrier precautions as an intervention to reduce transmission of resistant bacteria in intensive care.",
+      "trial": "Intervention to Reduce Transmission of Resistant Bacteria in Intensive Care Huskins et al. New England Journal of Medicine, 2011"
+    },
+    "233": {
+      "title": "Is training on a treadmill with body support better after a stroke than exercise at home?",
+      "topic": "Brain and nerves",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "LEAPS trial is a reversal of locomotor training, which includes the use of body-weight support in stepping on a treadmill as rehabilitation therapy after stroke as compared to progressive exercise at home managed by a physical therapist.",
+      "trial": "Body-Weight–Supported Treadmill Rehabilitation after Stroke Duncan et al. New England Journal of Medicine, 2011"
+    },
+    "235": {
+      "title": "Does a fast drip of fluid save African children with a severe infection?",
+      "topic": "Intensive care",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of fluid bolus administration in African children with severe infection.",
+      "trial": "Mortality after Fluid Bolus in African Children with Severe Infection Maitland et al. New England Journal of Medicine, 2011"
+    },
+    "237": {
+      "title": "Does nesiritide save people with acute heart failure?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of administering nesiritide in patients with acute decompensated heart failure.",
+      "trial": "Effect of Nesiritide in Patients with Acute Decompensated Heart Failure O’ Connor et al. New England Journal of Medicine, 2011"
+    },
+    "238": {
+      "title": "Does early feeding by drip help critically ill adults?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of early initiation of parenteral nutrition in critically ill adults.",
+      "trial": "Early versus Late Parenteral Nutrition in Critically Ill Adults Casaer et al. New England Journal of Medicine, 2011"
+    },
+    "239": {
+      "title": "Does a brain monitor prevent waking up during an operation better than a gas alarm?",
+      "topic": "Anesthesiology",
+      "subfield": "2703",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of using the BIS Quatro device (Covidien) and BIS protocol to detect intraoperative awareness in a high-risk surgical population.",
+      "trial": "Prevention of Intraoperative Awareness in a High-Risk Surgical Population Avidan et al. New England Journal of Medicine, 2011"
+    },
+    "241": {
+      "title": "Does giving more blood after hip surgery help older people to walk again?",
+      "topic": "Surgery",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of a liberal transfusion strategy in high-risk patients after hip surgery.",
+      "trial": "Liberal or Restrictive Transfusion in High-Risk Patients after Hip Surgery Carson et al. New England Journal of Medicine, 2011"
+    },
+    "244": {
+      "title": "Do two years of grass pollen drops or tablets prevent hay fever a year later?",
+      "topic": "Allergy and immunology",
+      "subfield": "2723",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of sublingual grass pollen immunotherapy for improving seasonal allergy symptoms.",
+      "trial": "Effect of 2 Years of Treatment With Sublingual Grass Pollen Immunotherapy on Nasal Response to Allergen Challenge at 3 Years Among Patients With Moderate to Severe Seasonal Allergic Rhinitis The GRASS Randomized Clinical Trial Scadding et al. JAMA, 2017"
+    },
+    "245": {
+      "title": "Does testosterone improve the memory of older men?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of testosterone treatment for improving cognitive function in older men with low testosterone and age-associated memory impairment.",
+      "trial": "Testosterone Treatment and Cognitive Function in Older Men With Low Testosterone and Age-Associated Memory Impairment Resnick et al. JAMA, 2017"
+    },
+    "247": {
+      "title": "Is a stay in a rehabilitation clinic better than exercise at home after a knee replacement?",
+      "topic": "Bones and joints",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of inpatient rehabilitation in place of monitored home-based programs `for improving mobility in patients with total knee arthroplasties.",
+      "trial": "Effect of Inpatient Rehabilitation vs a Monitored Home-Based Program on Mobility in Patients With Total Knee Arthroplasty The HIHO Randomized Clinical Trial Buhagiar et al. JAMA, 2017"
+    },
+    "248": {
+      "title": "Does professional pest control ease asthma in children?",
+      "topic": "Children",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of integrated pest management interventions for improving asthma symptoms in children and adolescents with asthma.",
+      "trial": "Effect of an Integrated Pest Management Intervention on Asthma Symptoms Among Mouse-Sensitized Children and Adolescents With Asthma A Randomized Clinical Trial Matsui et al. JAMA, 2017"
+    },
+    "249": {
+      "title": "Does dexmedetomidine save people with sepsis on a ventilator?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of dexmedetomidine for sedation of patients requiring mechanical ventilation with sepsis.",
+      "trial": "Effect of Dexmedetomidine on Mortality and Ventilator-Free Days in Patients Requiring Mechanical Ventilation With Sepsis A Randomized Clinical Trial Kawazoe et al. JAMA, 2017"
+    },
+    "250": {
+      "title": "Do repeated steroid injections ease the pain of a worn knee?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of corticoid injections for patients with osteoarthritis of the knee.",
+      "trial": "Effect of Intra-articular Triamcinolone vs Saline on Knee Cartilage Volume and Pain in Patients With Knee Osteoarthritis A Randomized Clinical Trial McAlindon et al. JAMA, 2017"
+    },
+    "251": {
+      "title": "Is a steroid implant in the eye better than tablets for uveitis?",
+      "topic": "Eyes",
+      "subfield": "2731",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of intravitreous fluocinolone acetonide implants for uveitis.",
+      "trial": "Association Between Long-Lasting Intravitreous Fluocinolone Acetonide Implant vs Systemic Anti-inflammatory Therapy and Visual Acuity at 7 Years Among Patients With Intermediate, Posterior, or Panuveitis MUST trial group. JAMA, 2017"
+    },
+    "252": {
+      "title": "Does acupuncture lead to more births in polycystic ovary syndrome?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2743",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of acupuncture for improving live birth rates in women with PCOS.",
+      "trial": "Effect of Acupuncture and Clomiphene in Chinese Women With Polycystic Ovary Syndrome A Randomized Clinical Trial Wu et al. JAMA, 2017"
+    },
+    "253": {
+      "title": "Does deadening nerves with heat ease chronic low back pain?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of radiofrequency denervation to reduce pain in patients with chronic low back pain.",
+      "trial": "Effect of Radiofrequency Denervation on Pain Intensity Among Patients With Chronic Low Back Pain The Mint Randomized Clinical Trials Juch et al. JAMA, 2017"
+    },
+    "255": {
+      "title": "Is suction better than a stent at removing a clot from the brain?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "there was no additional benefit",
+      "finding": "Among patients with ischemic stroke in the anterior circulation undergoing thrombectomy, there was no additional benefit among patients who underwent contact aspiration compared to stent retriever.",
+      "trial": "Effect of Endovascular Contact Aspiration vs Stent Retriever on Revascularization in Patients With Acute Ischemic Stroke and Large Vessel Occlusion The ASTER Randomized Clinical Trial Lapergue et al. JAMA, 2017"
+    },
+    "256": {
+      "title": "Do filters protect the brain when an aortic valve is replaced?",
+      "topic": "Brain and nerves",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of embolic protection devices for protecting against infarction during surgical aortic valve replacement.",
+      "trial": "Effect of Cerebral Embolic Protection Devices on CNS Infarction in Surgical Aortic Valve Replacement A Randomized Clinical Trial Mack et al. JAMA, 2017"
+    },
+    "258": {
+      "title": "Does a blood test to guide treatment improve the outcome of heart failure?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of natriuretic peptide-guided therapy for high-risk patients with HF and reduced ejection fraction.",
+      "trial": "Effect of Natriuretic Peptide–Guided Therapy on Hospitalization or Cardiovascular Mortality in High-Risk Patients With Heart Failure and Reduced Ejection Fraction A Randomized Clinical Trial Felker et al. JAMA, 2017"
+    },
+    "260": {
+      "title": "Does routine oxygen prevent disability after a stroke?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of routine low-dose oxygen supplementation to prevent disability in patients with acute stroke.",
+      "trial": "Effect of Routine Low-Dose Oxygen Supplementation on Death and Disability in Adults With Acute Stroke The Stroke Oxygen Study Randomized Clinical Trial Roffe et al. JAMA, 2017"
+    },
+    "262": {
+      "title": "Does opening the lungs with high pressure save people with lung failure?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of titrated PEEP for patients with ARDS.",
+      "trial": "Effect of Lung Recruitment and Titrated Positive End-Expiratory Pressure (PEEP) vs Low PEEP on Mortality in Patients With Acute Respiratory Distress Syndrome A Randomized Clinical Trial ART Investigators. JAMA, 2017"
+    },
+    "263": {
+      "title": "Does a robot make rectal cancer surgery safer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of robotic-assisted laparoscopic surgery for patients undergoing resection for rectal cancer.",
+      "trial": "Effect of Robotic-Assisted vs Conventional Laparoscopic Surgery on Risk of Conversion to Open Laparotomy Among Patients Undergoing Resection for Rectal Cancer The ROLARR Randomized Clinical Trial Jayne et al. JAMA, 2017"
+    },
+    "264": {
+      "title": "Do opioids ease acute pain in an arm or leg better than ibuprofen with paracetamol?",
+      "topic": "Public health and prevention",
+      "subfield": "2711",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of opioid-based analgesics for acute extremity pain the emergency department.",
+      "trial": "Effect of a Single Dose of Oral Opioid and Nonopioid Analgesics on Acute Extremity Pain in the Emergency Department A Randomized Clinical Trial Chang et al. JAMA, 2017"
+    },
+    "265": {
+      "title": "Does sertraline ease depression in people with chronic kidney disease?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of sertraline for treating depressive symptoms in patients with chronic kidney disease.",
+      "trial": "Effect of Sertraline on Depressive Symptoms in Patients With Chronic Kidney Disease Without Dialysis Dependence The CAST Randomized Clinical Trial Hedayati et al. JAMA, 2017"
+    },
+    "266": {
+      "title": "Do daily checklists save patients in intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of multifaceted quality improvement intervention with daily checklists in ICUs.",
+      "trial": "Effect of a Quality Improvement Intervention With Daily Round Checklists, Goal Setting, and Clinician Prompting on Mortality of Critically Ill Patients A Randomized Clinical Trial CHECKLIST-ICU Investigators. JAMA, 2016"
+    },
+    "267": {
+      "title": "Does radiation added to chemotherapy lengthen life with advanced pancreatic cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of chemoradiotherapy versus chemotherapy alone for patients with locally advanced pancreatic cancer.",
+      "trial": "Effect of Chemoradiotherapy vs Chemotherapy on Survival in Patients With Locally Advanced Pancreatic Cancer Controlled After 4 Months of Gemcitabine With or Without Erlotinib The LAP07 Randomized Clinical Trial Hammel et al. JAMA, 2016"
+    },
+    "268": {
+      "title": "Does escitalopram help people who have both heart failure and depression?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of escitalopram to reduce incidence of death or hospitalization and for reducing depressive symptoms in patients with heart failure and depression.",
+      "trial": "Effect of Escitalopram on All-Cause Mortality and Hospitalization in Patients with Heart Failure and Depression The MOOD-HF Randomized Clinical Trial Angermann et al. JAMA, 2016"
+    },
+    "269": {
+      "title": "Do meetings with palliative care specialists ease the distress of families in intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of palliative care-led meetings for families of patients with chronic critical illness for reducing PTSD severity.",
+      "trial": "Effect of Palliative Care–Led Meetings for Families of Patients With Chronic Critical Illness A Randomized Clinical Trial Carson et al. JAMA, 2017"
+    },
+    "270": {
+      "title": "Do guides and payments help people with HIV who use drugs to control the virus?",
+      "topic": "Infections",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of patient navigation and financial incentives for patients with HIV infections.",
+      "trial": "Effect of Patient Navigation With or Without Financial Incentives on Viral Suppression Among Hospitalized Patients With HIV Infection and Substance Use A Randomized Clinical Trial Metsch et al. JAMA, 2016"
+    },
+    "271": {
+      "title": "Does radiation of the whole brain help when only one to three tumors have spread there?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of WBRT for patients with 1 to 3 brain metastases.",
+      "trial": "Effect of Radiosurgery Alone vs Radiosurgery With Whole Brain Radiation Therapy on Cognitive Function in Patients With 1 to 3 Brain Metastases A Randomized Clinical Trial Brown et al. JAMA, 2016"
+    },
+    "272": {
+      "title": "Do nose sprays with bevacizumab, estriol or tranexamic acid stop nosebleeds in Osler’s disease?",
+      "topic": "Public health and prevention",
+      "subfield": "2733",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of topical intranasal therapy for patients with hereditary hemorrhagic telangiectasia.",
+      "trial": "Effect of Topical Intranasal Therapy on Epistaxis Frequency in Patients With Hereditary Hemorrhagic Telangiectasia A Randomized Clinical Trial Whitehead et al. JAMA, 2017"
+    },
+    "273": {
+      "title": "Do fitness trackers help people keep weight off?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of wearable technology for long-term weight loss.",
+      "trial": "Effect of Wearable Technology Combined With a Lifestyle Intervention on Long-term Weight Loss The IDEA Randomized Clinical Trial Jakicic et al. JAMA, 2017"
+    },
+    "274": {
+      "title": "Do cranberry capsules prevent bacteria in the urine of older women?",
+      "topic": "Urinary tract",
+      "subfield": "2748",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of cranberry capsules for preventing bacteriuria plus pyuria in older women in nursing homes.",
+      "trial": "Effect of Cranberry Capsules on Bacteriuria Plus Pyuria Among Older Women in Nursing Homes A Randomized Clinical Trial Juthani-Mehta et al. JAMA, 2016"
+    },
+    "275": {
+      "title": "Does washing patients with chlorhexidine every day prevent hospital infections?",
+      "topic": "Public health and prevention",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of chlorhexidine bathing for hospitalized patients.",
+      "trial": "Chlorhexidine Bathing and Health Care–Associated Infections A Randomized Clinical Trial Noto et al. JAMA, 2015"
+    },
+    "276": {
+      "title": "Does lorazepam before an operation make it a better experience?",
+      "topic": "Anesthesiology",
+      "subfield": "2703",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of lorazepam for reducing anxiety prior to sedation in patients undergoing general anesthesia.",
+      "trial": "Effect of Sedative Premedication on Patient Experience After General Anesthesia A Randomized Clinical Trial Maurice-Szamburski et al. JAMA, 2015"
+    },
+    "277": {
+      "title": "Is surgery better than a sling for a broken upper arm at the shoulder?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of surgical treatment for proximal humeral fractures in adults.",
+      "trial": "Surgical vs Nonsurgical Treatment of Adults With Displaced Fractures of the Proximal Humerus The PROFHER Randomized Clinical Trial Rangan et al. JAMA, 2015"
+    },
+    "278": {
+      "title": "Does a filter in the main vein prevent another clot in the lung?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the addition of retrievable inferior vena cava filters to anticoagulation therapy for patients with acute venous thromboembolism.",
+      "trial": "Effect of a Retrievable Inferior Vena Cava Filter Plus Anticoagulation vs Anticoagulation Alone on Risk of Recurrent Pulmonary Embolism A Randomized Clinical Trial Mismetti et al. JAMA, 2015"
+    },
+    "279": {
+      "title": "Does an exercise program protect the memory of older people?",
+      "topic": "Public health and prevention",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of physical activity interventions for improving cognitive functioning in sedentary older adults.",
+      "trial": "Effect of a 24-Month Physical Activity Intervention vs Health Education on Cognitive Outcomes in Sedentary Older Adults The LIFE Randomized Trial Sink et al. JAMA, 2015"
+    },
+    "280": {
+      "title": "Do omega-3 fatty acids protect the memory of older people?",
+      "topic": "Public health and prevention",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of omega 3 fatty acids for protecting cognitive functioning.",
+      "trial": "Effect of Omega-3 Fatty Acids, Lutein Zeaxanthin, or Other Nutrient Supplementation on Cognitive Function The AREDS2 Randomized Clinical Trial Chew et al. JAMA, 2015"
+    },
+    "281": {
+      "title": "Does supervised exercise speed up recovery from a broken ankle?",
+      "topic": "Bones and joints",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of rehabilitation after immobilization for ankle fracture.",
+      "trial": "Rehabilitation After Immobilization for Ankle Fracture The EXACT Randomized Clinical Trial Moseley et al. JAMA, 2015"
+    },
+    "282": {
+      "title": "Do muscle relaxants or opioids added to naproxen ease acute low back pain?",
+      "topic": "Bones and joints",
+      "subfield": "2711",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of cyclobenzaprine and oxycodone/acetaminophen for treating acute low back pain in emergency departments in addition to naproxen.",
+      "trial": "Naproxen With Cyclobenzaprine, Oxycodone Acetaminophen, or Placebo for Treating Acute Low Back Pain A Randomized Clinical Trial Friedman et al. JAMA, 2015"
+    },
+    "284": {
+      "title": "Does cooling in the ambulance save more people after a cardiac arrest?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of mild hypothermia for cardiac arrest with or without ventricular fibrillation.",
+      "trial": "Effect of Prehospital Induction of Mild Hypothermia on Survival and Neurological Status Among Adults With Cardiac Arrest A Randomized Clinical Trial Kim et al. JAMA, 2014"
+    },
+    "285": {
+      "title": "Does a machine for chest compressions save more people than hands?",
+      "topic": "Intensive care",
+      "subfield": "2711",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of mechanical CPR in out-of-hospital cardiac arrest.",
+      "trial": "Mechanical Chest Compressions and Simultaneous Defibrillation vs Conventional Cardiopulmonary Resuscitation in Out-of-Hospital Cardiac Arrest The LINC Randomized Trial Rubertsson et al. JAMA, 2014"
+    },
+    "286": {
+      "title": "Does an online test with advice reduce drinking by students?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of web-based screening plus brief interventions for reducing unhealthy alcohol use in university students.",
+      "trial": "Web-Based Alcohol Screening and Brief Intervention for University Students A Randomized Trial Kypri et al. JAMA, 2014"
+    },
+    "287": {
+      "title": "Does an extra PET scan change surgery for bowel cancer in the liver?",
+      "topic": "Cancer",
+      "subfield": "2741",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the addition of PET to CT before liver resection for colorectal adenocarcinomas.",
+      "trial": "Effect of PET Before Liver Resection on Surgical Management for Colorectal Adenocarcinoma Metastases A Randomized Clinical Trial Moulton et al. JAMA, 2014"
+    },
+    "288": {
+      "title": "Is physical therapy better than a sham treatment for a worn hip?",
+      "topic": "Bones and joints",
+      "subfield": "2742",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of physical therapy for reducing pain and improving functionality in patients with hip osteoarthritis.",
+      "trial": "Effect of Physical Therapy on Pain and Function in Patients With Hip Osteoarthritis A Randomized Clinical Trial Bennell et al. JAMA, 2014"
+    },
+    "289": {
+      "title": "Does cutting the bile duct muscle relieve pain after gallbladder removal?",
+      "topic": "Digestion and liver",
+      "subfield": "2715",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of sphincterotomy for abdominal pain after cholecystectomy undergoing ERCP with manometry.",
+      "trial": "Effect of Endoscopic Sphincterotomy for Suspected Sphincter of Oddi Dysfunction on Pain-Related Disability Following Cholecystectomy The EPISOD Randomized Clinical Trial Cotton et al. JAMA, 2014"
+    },
+    "290": {
+      "title": "Do antibiotics after gallbladder removal prevent infections?",
+      "topic": "Digestion and liver",
+      "subfield": "2746",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of antibiotic administration to prevent postoperative infection following a cholecystectomy.",
+      "trial": "Effect of Postoperative Antibiotic Administration on Postoperative Infection Following Cholecystectomy for Acute Calculous Cholecystitis A Randomized Clinical Trial Regimbeau et al. JAMA, 2014"
+    },
+    "291": {
+      "title": "Does hydroxychloroquine relieve the dryness of Sjögren syndrome?",
+      "topic": "Joints and immune system",
+      "subfield": "2745",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of hydroxychloroquine for treating symptoms of primary Sjögren syndrome.",
+      "trial": "Effects of Hydroxychloroquine on Symptomatic Improvement in Primary Sjögren Syndrome The JOQUER Randomized Clinical Trial Gottenberg et al. JAMA, 2014"
+    },
+    "292": {
+      "title": "Does a short talk with a family doctor reduce drug use?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of one-time brief interventions with telephone booster in a primary care setting for drug use intervention.",
+      "trial": "Brief Intervention for Problem Drug Use in Safety-Net Primary Care Settings A Randomized Clinical Trial Roy-Byrne et al. JAMA, 2014"
+    },
+    "294": {
+      "title": "Does acupuncture ease chronic knee pain?",
+      "topic": "Bones and joints",
+      "subfield": "2707",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of acupuncture for treating patients with chronic knee pain.",
+      "trial": "Acupuncture for Chronic Knee Pain A Randomized Clinical Trial Hinman et al. JAMA, 2014"
+    },
+    "295": {
+      "title": "Does screening the heart arteries of people with diabetes by CT prevent heart attacks?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of using CCTA to screen for CAD in patients with diabetes.",
+      "trial": "Effect of Screening for Coronary Artery Disease Using CT Angiography on Mortality and Cardiac Events in High-Risk Patients With Diabetes The FACTOR-64 Randomized Clinical Trial Muhlestein et al. JAMA, 2014"
+    },
+    "297": {
+      "title": "Does aspirin prevent a first heart attack or stroke in older Japanese people at risk?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of low-dose aspirin for primary prevention of cardiovascular events in Japanese patients with atherosclerotic risk factors.",
+      "trial": "Low-Dose Aspirin for Primary Prevention of Cardiovascular Events in Japanese Patients 60 Years or Older With Atherosclerotic Risk Factors A Randomized Clinical Trial Ikeda et al. JAMA, 2014"
+    },
+    "298": {
+      "title": "Does nifedipine after labor has been stopped prevent early birth?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of nifedipine for maintaining tocolysis in threatened preterm labor.",
+      "trial": "Effect of Maintenance Tocolysis With Nifedipine in Threatened Preterm Labor on Perinatal Outcomes A Randomized Controlled Trial Roos et al. JAMA, 2013"
+    },
+    "299": {
+      "title": "Do steroid injections cure tennis elbow in the long run?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of corticosteroid injection and physiotherapy for patients with unilateral lateral epicondylalgia.",
+      "trial": "Effect of Corticosteroid Injection, Physiotherapy, or Both on Clinical Outcomes in Patients With Unilateral Lateral Epicondylalgia A Randomized Controlled Trial Coombes et al. JAMA, 2013"
+    },
+    "300": {
+      "title": "Does an early cut in the windpipe save people on a ventilator?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of early tracheostomy for patients receiving mechanical ventilation.",
+      "trial": "Effect of Early vs Late Tracheostomy Placement on Survival in Patients Receiving Mechanical Ventilation The TracMan Randomized Trial Young et al. JAMA, 2013"
+    },
+    "302": {
+      "title": "Does soy protein keep prostate cancer from coming back?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of soy protein isolate supplementation for preventing recurrence of prostate cancer after radical prostatectomy.",
+      "trial": "Effect of Soy Protein Isolate Supplementation on Biochemical Recurrence of Prostate Cancer After Radical Prostatectomy A Randomized Trial Bosland et al. JAMA, 2013"
+    },
+    "304": {
+      "title": "Do gloves and gowns for every patient stop resistant bacteria in intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of requiring that all health care workers in ICUs wear gloves and gowns for all patient contact and when entering a patient room.",
+      "trial": "Universal Glove and Gown Use and Acquisition of Antibiotic-Resistant Bacteria in the ICU A Randomized Trial Harris et al. JAMA, 2013"
+    },
+    "305": {
+      "title": "Does counseling with a rapid HIV test prevent other infections?",
+      "topic": "Infections",
+      "subfield": "2725",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of implementing risk-reduction counseling compared to receiving information during rapid HIV testing.",
+      "trial": "Effect of Risk-Reduction Counseling With Rapid HIV Testing on Risk of Acquiring Sexually Transmitted Infections The AWARE Randomized Clinical Trial Metsch et al. JAMA, 2013"
+    },
+    "307": {
+      "title": "Does practice with actors make young doctors better at talking about death?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of simulation-based communication training in place of usual education on end-of-life care for internal medicine and nurse practitioner trainees.",
+      "trial": "Effect of Communication Skills Training for Residents and Nurse Practitioners on Quality of Communication With Patients With Serious Illness A Randomized Trial Curtis et al. JAMA, 2013"
+    },
+    "308": {
+      "title": "Does nortriptyline relieve gastroparesis?",
+      "topic": "Digestion and liver",
+      "subfield": "2715",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of nortriptyline for treating symptoms of idiopathic gastroparesis.",
+      "trial": "Effect of Nortriptyline on Symptoms of Idiopathic Gastroparesis The NORIG Randomized Clinical Trial Parkman et al. JAMA, 2013"
+    },
+    "309": {
+      "title": "Does lansoprazole ease asthma in children?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of lansoprazole for improving asthma symptoms in children with poorly controlled asthma.",
+      "trial": "Lansoprazole for Children With Poorly Controlled Asthma A Randomized Controlled Trial Writing Committee for the American Lung Association Asthma Clinical Research Centers. JAMA, 2012"
+    },
+    "310": {
+      "title": "Does amoxicillin relieve acute sinusitis?",
+      "topic": "Public health and prevention",
+      "subfield": "2733",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of amoxicillin for treatment of acute rhinosinusitis.",
+      "trial": "Amoxicillin for Acute Rhinosinusitis A Randomized Controlled Trial Garbutt et al. JAMA, 2012"
+    },
+    "312": {
+      "title": "Does a breathing mask prevent high blood pressure in sleep apnea without sleepiness?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of CPAP for reducing incidence of hypertension and cardiovascular events in nonsleepy patients with OSA.",
+      "trial": "Effect of Continuous Positive Airway Pressure on the Incidence of Hypertension and Cardiovascular Events in Nonsleepy Patients With Obstructive Sleep Apnea A Randomized Controlled Trial Barbe et al. JAMA, 2012"
+    },
+    "313": {
+      "title": "Does milk thistle protect the liver in chronic hepatitis C?",
+      "topic": "Digestion and liver",
+      "subfield": "2721",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of silymarin as a hepatoprotective agent for patients with chronic HCV.",
+      "trial": "Effect of Silymarin (Milk Thistle) on Liver Disease in Patients With Chronic Hepatitis C Unsuccessfully Treated With Interferon Therapy A Randomized Controlled Trial Fried et al. JAMA, 2012"
+    },
+    "314": {
+      "title": "Does asking all women about partner violence improve their lives?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of screening for partner violence in clinical settings for better quality of life in women.",
+      "trial": "Effect of Screening for Partner Violence on Women's Quality of Life A Randomized Controlled Trial Klevens et al. JAMA, 2012"
+    },
+    "315": {
+      "title": "Do multivitamins prevent heart disease in men?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of multivitamins for preventing cardiovascular disease in men.",
+      "trial": "Multivitamins in the Prevention of Cardiovascular Disease in Men The Physicians' Health Study II Randomized Controlled Trial Sesso et al. JAMA, 2012"
+    },
+    "317": {
+      "title": "Does citicoline improve recovery from a brain injury?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of citicoline for improving functional and cognitive status in patients with TBI.",
+      "trial": "Effect of Citicoline on Functional and Cognitive Status Among Patients With Traumatic Brain Injury Citicoline Brain Injury Treatment Trial (COBRIT) Zafonte et al. JAMA, 2012"
+    },
+    "318": {
+      "title": "Does fish oil prevent an irregular heartbeat after heart surgery?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of fish oil for preventing post-operative AF.",
+      "trial": "Fish Oil and Postoperative Atrial Fibrillation The Omega-3 Fatty Acids for Prevention of Post-operative Atrial Fibrillation (OPERA) Randomized Trial Mozaffarian et al. JAMA, 2012"
+    },
+    "319": {
+      "title": "Do biofeedback and electric stimulation add to exercises against leaking after prostate surgery?",
+      "topic": "Urinary tract",
+      "subfield": "2748",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of biofeedback and PFES for postprostectomy incontinence.",
+      "trial": "Behavioral Therapy With or Without Biofeedback and Pelvic Floor Electrical Stimulation for Persistent Postprostatectomy Incontinence A Randomized Controlled Trial Goode et al. JAMA, 2011"
+    },
+    "320": {
+      "title": "Does risperidone relieve lasting PTSD in veterans?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of risperidone for treating military service-related PTSD.",
+      "trial": "Adjunctive Risperidone Treatment for Antidepressant-Resistant Symptoms of Chronic Military Service–Related PTSD A Randomized Trial Krystal et al. JAMA, 2011"
+    },
+    "321": {
+      "title": "Does saw palmetto relieve the symptoms of an enlarged prostate?",
+      "topic": "Urinary tract",
+      "subfield": "2748",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of saw palmetto extract for reducing symptoms of BPH.",
+      "trial": "Effect of Increasing Doses of Saw Palmetto Extract on Lower Urinary Tract Symptoms A Randomized Trial Barry et al. JAMA, 2011"
+    },
+    "322": {
+      "title": "Does vitamin E prevent prostate cancer?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of Vitamin E for reducing risk of prostate cancer.",
+      "trial": "Vitamin E and the Risk of Prostate Cancer The Selenium and Vitamin E Cancer Prevention Trial (SELECT) Klein et al. JAMA, 2011"
+    },
+    "323": {
+      "title": "Do omega-3 fatty acids and antioxidants help people with acute lung injury?",
+      "topic": "Lungs",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of omega-3 fatty acid, γ-linolenic acid, and antioxidant supplementation for improving outcomes in acute lung injury patients.",
+      "trial": "Enteral Omega-3 Fatty Acid, γ-Linolenic Acid, and Antioxidant Supplementation in Acute Lung Injury Rice et al. JAMA, 2011"
+    },
+    "324": {
+      "title": "Do injections of platelet-rich plasma heal a sore Achilles tendon?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of platelet-rich plasma injections for chronic Achilles tendinopathy.",
+      "trial": "Platelet-Rich Plasma Injection for Chronic Achilles Tendinopathy A Randomized Controlled Trial de Vos et al. JAMA, 2010"
+    },
+    "325": {
+      "title": "Does intensive insulin treatment save people in septic shock who take steroids?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of intensive insulin therapy for septic shock.",
+      "trial": "Corticosteroid Treatment and Intensive Insulin Therapy for Septic Shock in Adults: A Randomized Controlled Trial The COIITSS Study Investigators. JAMA, 2010"
+    },
+    "326": {
+      "title": "Does an early cut in the windpipe prevent pneumonia on a ventilator?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of early tracheotomy for preventing pneumonia in mechanically ventilated ICU patients.",
+      "trial": "Early vs Late Tracheotomy for Prevention of Pneumonia in Mechanically Ventilated Adult ICU Patients: A Randomized Controlled Trial Terragni et al. JAMA, 2010"
+    },
+    "328": {
+      "title": "Does glucosamine relieve chronic low back pain with worn joints?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of glucosamine for reducing pain-related disability in patients with chronic LBP and OA.",
+      "trial": "Effect of Glucosamine on Pain-Related Disability in Patients With Chronic Low Back Pain and Degenerative Lumbar Osteoarthritis: A Randomized Controlled Trial Wilkens et al. JAMA, 2010"
+    },
+    "331": {
+      "title": "Does fish oil in pregnancy prevent depression after birth?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of DHA for pregnant women for preventing maternal depression and improving neurodevelopment of young children.",
+      "trial": "Effect of DHA Supplementation During Pregnancy on Maternal Depression and Neurodevelopment of Young Children: A Randomized Controlled Trial Makrides et al. JAMA, 2010"
+    },
+    "332": {
+      "title": "Does the omega-3 fatty acid DHA slow Alzheimer’s disease?",
+      "topic": "Brain and nerves",
+      "subfield": "2728",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of PHA for slowing down cognitive and functional decline in patients with AD.",
+      "trial": "Docosahexaenoic Acid Supplementation and Cognitive Decline in Alzheimer Disease: A Randomized Trial Quinn et al. JAMA, 2010"
+    },
+    "333": {
+      "title": "Do omega-3 fatty acids keep atrial fibrillation from coming back?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of Omego-3 fatty acids for preventing recurrent symptomatic AF.",
+      "trial": "Efficacy and Safety of Prescription Omega-3 Fatty Acids for the Prevention of Recurrent Symptomatic Atrial Fibrillation: A Randomized Controlled Trial Kowey et al. JAMA, 2010"
+    },
+    "334": {
+      "title": "Does lifting weights after breast cancer surgery cause lymphedema?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of avoiding weight lifting for women at risk of breast cancer-related lymphedema.",
+      "trial": "Weight Lifting for Women at Risk for Breast Cancer–Related Lymphedema: A Randomized Trial Schmitz et al. JAMA, 2010"
+    },
+    "335": {
+      "title": "Does selenium prevent prostate cancer?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of selenium and Vitamin E for reducing risk of prostate in men.",
+      "trial": "Effect of Selenium and Vitamin E on Risk of Prostate Cancer and Other Cancers The Selenium and Vitamin E Prevention Trial (SELECT) Lippman et al. JAMA, 2009"
+    },
+    "336": {
+      "title": "Do vitamins E and C prevent cancer in men?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on Vitamin E and C supplementation for preventing prostate and total cancer in men.",
+      "trial": "Vitamins E and C in the Prevention of Prostate and Total Cancer in Men The Physicians' Health Study II Randomized Controlled Trial Gaziano et al. JAMA, 2009"
+    },
+    "337": {
+      "title": "Does screening people with diabetes for silent heart disease prevent heart attacks?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of screening for asymptomatic CAD in patients with type 2 diabetes.",
+      "trial": "Cardiac Outcomes After Screening for Asymptomatic Coronary Artery Disease in Patients With Type 2 Diabetes The DIAD Study: A Randomized Controlled Trial Young et al. JAMA, 2009"
+    },
+    "338": {
+      "title": "Does cutting nerves near the womb relieve chronic pelvic pain?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of LUNA for alleviating chronic pelvic pain.",
+      "trial": "Laparoscopic Uterosacral Nerve Ablation for Alleviating Chronic Pelvic Pain A Randomized Controlled Trial Daniels et al. JAMA, 2009"
+    },
+    "339": {
+      "title": "Does extra oxygen during abdominal surgery prevent infected wounds?",
+      "topic": "Surgery",
+      "subfield": "2746",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on administering high preoperative oxygen fraction for preventing surgical site infections for patients undergoing laparotomy.",
+      "trial": "Effect of High Perioperative Oxygen Fraction on Surgical Site Infection and Pulmonary Complications After Abdominal Surgery The PROXI Randomized Clinical Trial Meyhoff et al. JAMA, 2009"
+    },
+    "340": {
+      "title": "Do N95 respirators protect health workers from flu better than surgical masks?",
+      "topic": "Public health and prevention",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of N95 respirators for preventing influenza among health care workers.",
+      "trial": "Surgical Mask vs N95 Respirator for Preventing Influenza Among Health Care Workers: A Randomized trial Loeb et al. JAMA, 2009"
+    },
+    "343": {
+      "title": "Do public report cards improve the heart care of hospitals?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of public report cards for improving quality of cardiac care in hospitals.",
+      "trial": "Effectiveness of Public Report Cards for Improving the Quality of Cardiac Care The EFFECT Study: A Randomized Trial Tu et al. JAMA, 2009"
+    },
+    "344": {
+      "title": "Does ginkgo prevent the decline of memory in older people?",
+      "topic": "Public health and prevention",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of Gingko biloba for preventing cognitive decline in older adults.",
+      "trial": "Ginkgo biloba for Preventing Cognitive Decline in Older Adults: A Randomized Trial Snitz et al. JAMA, 2009"
+    },
+    "345": {
+      "title": "Does testosterone keep older men mobile and sharp?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of testosterone supplementation on improving functional mobility, cognition, and other parameters in older men.",
+      "trial": "Effect of Testosterone Supplementation on Functional Mobility, Cognition, and Other Parameters in Older Men A Randomized Controlled Trial Emmelot-Vonk et al. JAMA, 2008"
+    },
+    "346": {
+      "title": "Do omega-3 fatty acids keep Crohn’s disease away?",
+      "topic": "Digestion and liver",
+      "subfield": "2715",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of omega=3 fatty acids for the maintenance of remission in Crohn’s Disease.",
+      "trial": "Omega-3 Free Fatty Acids for the Maintenance of Remission in Crohn Disease: The EPIC Randomized Controlled Trials Feagan et al. JAMA, 2008"
+    },
+    "347": {
+      "title": "Is a dialysis catheter in the neck less prone to infection than one in the groin?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of avoiding femoral catheterization for adults requiring renal replacement therapy.",
+      "trial": "Femoral vs Jugular Venous Catheterization and Risk of Nosocomial Events in Adults Requiring Acute Renal Replacement Therapy: A Randomized Controlled Trial Parienti et al. JAMA, 2008"
+    },
+    "348": {
+      "title": "Does St. John’s wort relieve ADHD in children?",
+      "topic": "Public health and prevention",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of H. perforatum for ADHD in children and adolescents.",
+      "trial": "Hypericum perforatum (St John's Wort) for Attention-Deficit Hyperactivity Disorder in Children and Adolescents A Randomized Controlled Trial Weber et al. JAMA, 2008"
+    },
+    "349": {
+      "title": "Do B vitamins prevent heart attacks and strokes in heart disease?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on B vitamin supplementation for preventing major cardiovascular events and all-cause mortality.",
+      "trial": "Mortality and Cardiovascular Events in Patients Treated With Homocysteine-Lowering B Vitamins After Coronary Angiography: A Randomized Controlled Trial Ebbing et al. JAMA, 2008"
+    },
+    "350": {
+      "title": "Does an ultrasound of the whole leg beat a simpler one at finding a dangerous clot?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2741",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of the use of whole-leg ultrasonography over 2-point ultrasonography for diagnosing suspected symptomatic deep vein thrombosis.",
+      "trial": "Serial 2-Point Ultrasonography Plus D-Dimer vs Whole-Leg Color-Coded Doppler Ultrasonography for Diagnosing Suspected Symptomatic Deep Vein Thrombosis A Randomized Controlled Trial Bernardi et al. JAMA, 2008"
+    },
+    "351": {
+      "title": "Do folic acid and B vitamins prevent cancer in women?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of combined folic acid and Vitamin B6 and B12 on reducing cancer risk in women.",
+      "trial": "Effect of Combined Folic Acid, Vitamin B6, and Vitamin B12 on Cancer Risk in Women: A Randomized Trial Zhang et al. JAMA, 2008"
+    },
+    "352": {
+      "title": "Does aspirin prevent a first heart attack in people with type 2 diabetes?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on low-dose aspirin for primary prevention of atherosclerotic events in patients with type 2 diabetes.",
+      "trial": "Low-Dose Aspirin for Primary Prevention of Atherosclerotic Events in Patients With Type 2 Diabetes: A Randomized Controlled Trial Ogawa et al. JAMA, 2008"
+    },
+    "353": {
+      "title": "Do vitamins E and C prevent heart disease in men?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on Vitamins E and C for preventing cardiovascular disease in men.",
+      "trial": "Vitamins E and C in the Prevention of Cardiovascular Disease in Men The Physicians' Health Study II Randomized Controlled Trial Sesso et al. JAMA, 2008"
+    },
+    "354": {
+      "title": "Does ginkgo prevent dementia?",
+      "topic": "Brain and nerves",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of G. biloba for prevention of dementia.",
+      "trial": "Ginkgo biloba for Prevention of Dementia A Randomized Controlled Trial DeKosky et al. JAMA, 2008"
+    },
+    "355": {
+      "title": "Do feeding guidelines save patients in intensive care?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of evidence-based feeding guidelines for reducing hospital discharge mortality in critically ill adults.",
+      "trial": "Effect of Evidence-Based Feeding Guidelines on Mortality of Critically Ill Adults A Cluster Randomized Controlled Trial Doig et al. JAMA, 2008"
+    },
+    "357": {
+      "title": "Is levosimendan better than dobutamine in acute heart failure?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of levosimendan for lowering risk of all-cause mortality in patients with ADHF.",
+      "trial": "Levosimendan vs Dobutamine for Patients With Acute Decompensated Heart Failure The SURVIVE Randomized Trial Mebazaa et al. JAMA, 2007"
+    },
+    "358": {
+      "title": "Does a diet with many vegetables and little fat keep breast cancer from coming back?",
+      "topic": "Public health and prevention",
+      "subfield": "2730",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of diets high in vegetable, fiber, and fruit and low in fat in reducing risk of breast cancer events following treatment.",
+      "trial": "Influence of a Diet Very High in Vegetables, Fruit, and Fiber and Low in Fat on Prognosis Following Treatment for Breast Cancer The Women's Healthy Eating and Living (WHEL) Randomized Trial Pierce et al. JAMA, 2007"
+    },
+    "359": {
+      "title": "Do hip protectors prevent broken hips in nursing homes?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of hip protectors for preventing hip fractures in nursing homes.",
+      "trial": "Efficacy of a Hip Protector to Prevent Hip Fracture in Nursing Home Residents The HIP PRO Randomized Controlled Trial Kiel et al. JAMA, 2007"
+    },
+    "360": {
+      "title": "Do steroid nose sprays relieve acute sinusitis?",
+      "topic": "Public health and prevention",
+      "subfield": "2733",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of topical nasal steroid for treatment of acute maxillary sinusitis.",
+      "trial": "Antibiotics and Topical Nasal Steroid for Treatment of Acute Maxillary Sinusitis A Randomized Controlled Trial Williamson et al. JAMA, 2007"
+    },
+    "361": {
+      "title": "Does a low-fat diet prevent bowel cancer in women after menopause?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of low-fat diet for reducing risk of colorectal cancer in postmenopausal women.",
+      "trial": "Low-Fat Dietary Pattern and Risk of Colorectal Cancer The Women's Health Initiative Randomized Controlled Dietary Modification Trial Beresford et al. JAMA, 2006"
+    },
+    "362": {
+      "title": "Does a low-fat diet prevent heart disease in women after menopause?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of low-fat diets for reducing risk of cardiovascular disease in postmenopausal women.",
+      "trial": "Low-Fat Dietary Pattern and Risk of Cardiovascular Disease The Women's Health Initiative Randomized Controlled Dietary Modification Trial Howard et al. JAMA, 2006"
+    },
+    "363": {
+      "title": "Does policosanol lower cholesterol?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of Policosanol for treating hypercholesterolemia or combined hyperlipidemia.",
+      "trial": "Effect of Policosanol on Lipid Levels Among Patients With Hypercholesterolemia or Combined Hyperlipidemia A Randomized Controlled Trial Berthold et al. JAMA, 2006"
+    },
+    "364": {
+      "title": "Does fluoxetine prevent a relapse of anorexia?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of fluoxetine for preventing relapse in patients with anorexia nervosa.",
+      "trial": "Fluoxetine After Weight Restoration in Anorexia Nervosa A Randomized Controlled Trial Walsh et al. JAMA, 2006"
+    },
+    "366": {
+      "title": "Is zopiclone better than behavioral therapy for the sleep of older adults?",
+      "topic": "Public health and prevention",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of zopiclone for improving insomnia symptoms.",
+      "trial": "Cognitive Behavioral Therapy vs Zopiclone for Treatment of Chronic Primary Insomnia in Older Adults A Randomized Controlled Trial Siversten et al. JAMA, 2006"
+    },
+    "367": {
+      "title": "Does catching debris downstream protect the heart when a blocked artery is opened?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of distal microcirculatory protection during PCI.",
+      "trial": "Distal Microcirculatory Protection During Percutaneous Coronary Intervention in Acute ST-Segment Elevation Myocardial Infarction A Randomized Controlled Trial Stone et al. JAMA, 2005"
+    },
+    "369": {
+      "title": "Do antibiotics shorten a chest infection?",
+      "topic": "Lungs",
+      "subfield": "2740",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal for prescribing antibiotics for acute lower respiratory tract infection.",
+      "trial": "Information Leaflet and Antibiotic Prescribing Strategies for Acute Lower Respiratory Tract Infection A Randomized Controlled Trial Little et al. JAMA, 2005"
+    },
+    "370": {
+      "title": "Does vitamin E prevent heart disease and cancer in women?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of vitamin E for preventing cardiovascular disease and cancer in women.",
+      "trial": "Vitamin E in the Primary Prevention of Cardiovascular Disease and Cancer The Women’s Health Study: A Randomized Controlled Trial Lee et al. JAMA, 2005"
+    },
+    "371": {
+      "title": "Does anesthesia make heroin withdrawal work better?",
+      "topic": "Public health and prevention",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of adding anesthesia to heroin detoxification treatment.",
+      "trial": "Anesthesia-Assisted vs Buprenorphine- or Clonidine-Assisted Heroin Detoxification and Naltrexone Induction A Randomized Trial Collins et al. JAMA, 2005"
+    },
+    "372": {
+      "title": "Does a catheter in the lung artery help to treat severe heart failure?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of PAC for patients with congestive heart failure.",
+      "trial": "Evaluation Study of Congestive Heart Failure and Pulmonary Artery Catheterization Effectiveness The ESCAPE Trial ESCAPE investigators. JAMA, 2005"
+    },
+    "374": {
+      "title": "Does concentrated salt solution in the ambulance improve recovery from a brain injury?",
+      "topic": "Brain and nerves",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of prehospital HTS solutions for treating patients with hypotension and severe traumatic brain injury.",
+      "trial": "Prehospital Hypertonic Saline Resuscitation of Patients With Hypotension and Severe Traumatic Brain Injury A Randomized Controlled Trial Cooper et al. JAMA, 2004"
+    },
+    "375": {
+      "title": "Does inhaled nitric oxide save people with acute lung injury?",
+      "topic": "Lungs",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of low-dose inhaled NO to treat patients with acute lung injury.",
+      "trial": "Low-Dose Inhaled Nitric Oxide in Patients With Acute Lung Injury A Randomized Controlled Trial Taylor et al. JAMA, 2004"
+    },
+    "376": {
+      "title": "Does estrogen after menopause prevent heart disease?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of conjugated equine estrogens for preventing coronary heart disease, stroke, and hip fractures in postmenopausal women with hysterectomies.",
+      "trial": "Effects of Conjugated Equine Estrogen in Postmenopausal Women With Hysterectomy The Women's Health Initiative Randomized Controlled Trial WHI committee. JAMA, 2004"
+    },
+    "377": {
+      "title": "Does estrogen after menopause prevent dementia?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of conjugated equine estrogens for prevention of dementia and mild cognitive impairment in postmenopausal women.",
+      "trial": "Conjugated Equine Estrogens and Incidence of Probable Dementia and Mild Cognitive Impairment in Postmenopausal Women Women's Health Initiative Memory Study Shumaker et al. JAMA, 2004"
+    },
+    "380": {
+      "title": "Do hip protectors prevent broken hips in older people at high risk?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of external hip protectors for preventing fractures in elderly persons in institutional homes.",
+      "trial": "Prevention of Hip Fractures by External Hip Protectors A Randomized Controlled Trial Schoor et al. JAMA, 2003"
+    },
+    "381": {
+      "title": "Does a pacemaker prevent fainting?",
+      "topic": "Heart and blood vessels",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of pacemaker therapy for preventing vasovagal syncope.",
+      "trial": "Pacemaker Therapy for Prevention of Syncope in Patients With Recurrent Severe Vasovagal Syncope Second Vasovagal Pacemaker Study (VPS II): A Randomized Trial Connolly et al. JAMA, 2003"
+    },
+    "382": {
+      "title": "Do estrogen and progestin after menopause prevent dementia?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of estrogen plus progestin for dementia and cognitive impairment prevention in postmenopausal women.",
+      "trial": "Estrogen Plus Progestin and the Incidence of Dementia and Mild Cognitive Impairment in Postmenopausal Women The Women's Health Initiative Memory Study: A Randomized Controlled Trial Shumaker et al. JAMA, 2003"
+    },
+    "384": {
+      "title": "Does an MRI instead of an X-ray improve the outcome of low back pain?",
+      "topic": "Bones and joints",
+      "subfield": "2741",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of MRIs for patients with low back pain.",
+      "trial": "Rapid Magnetic Resonance Imaging vs Radiographs for Patients With Low Back Pain A Randomized Controlled Trial Jarvik et al. JAMA, 2003"
+    },
+    "385": {
+      "title": "Do estrogen and progestin after menopause prevent strokes?",
+      "topic": "Pregnancy and birth",
+      "subfield": "2729",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of estrogen plus progestin for stroke prevention in postmenopausal women.",
+      "trial": "Effect of Estrogen Plus Progestin on Stroke in Postmenopausal Women The Women's Health Initiative: A Randomized Trial Smoller et al. JAMA, 2003"
+    },
+    "388": {
+      "title": "Do vitamin E or beta-carotene prevent cancer in men who smoke?",
+      "topic": "Public health and prevention",
+      "subfield": "2916",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of vitamin E and A supplementation for cancer prevention.",
+      "trial": "Incidence of Cancer and Mortality Following α-Tocopherol and β-Carotene Supplementation A Postintervention Follow-up The ATBC Study Group. JAMA, 2003"
+    },
+    "389": {
+      "title": "Does guggul extract lower cholesterol?",
+      "topic": "Public health and prevention",
+      "subfield": "2705",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of guggulipid for the treatment of hypercholesterolemia.",
+      "trial": "Guggulipid for the Treatment of Hypercholesterolemia A Randomized Controlled Trial Szapary et al. JAMA, 2003"
+    },
+    "391": {
+      "title": "Do magnetic insoles relieve heel pain?",
+      "topic": "Bones and joints",
+      "subfield": "2732",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of magnetic insoles for treatment of plantar heel pain.",
+      "trial": "Effect of Magnetic vs Sham-Magnetic Insoles on Plantar Heel Pain: A Randomized Controlled Trial Winemiller et al. JAMA, 2003"
+    },
+    "392": {
+      "title": "Does methotrexate preserve hearing in autoimmune ear disease?",
+      "topic": "Joints and immune system",
+      "subfield": "2733",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of methotrexate for maintaining hearing improvement in patients with autoimmune inner ear disease.",
+      "trial": "Treatment of Corticosteroid-Responsive Autoimmune Inner Ear Disease With Methotrexate A Randomized Controlled Trial Harris et al. JAMA, 2003"
+    },
+    "393": {
+      "title": "Does fenoldopam protect the kidneys from the contrast used in scans?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of fenoldopam mesylate for preventing contrast-induced nephropathy in patients with chronic renal insufficiency.",
+      "trial": "Fenoldopam Mesylate for the Prevention of Contrast-Induced Nephropathy A Randomized Controlled Trial Stone et al. JAMA, 2003"
+    },
+    "394": {
+      "title": "Does an early catheter in the lung artery save people in shock?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal on the early use of PAC in patients with shock and acute respiratory distress syndrome.",
+      "trial": "Early Use of the Pulmonary Artery Catheter and Outcomes in Patients With Shock and Acute Respiratory Distress Syndrome A Randomized Controlled Trial Richard et al. JAMA, 2003"
+    },
+    "395": {
+      "title": "Does Echinacea shorten colds in children?",
+      "topic": "Children",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of Echinacea for treating URIs in children.",
+      "trial": "Efficacy and Safety of Echinacea in Treating Upper Respiratory Tract Infections in Children A Randomized Controlled Trial Taylor et al. JAMA, 2003"
+    },
+    "396": {
+      "title": "Is a second thyroid hormone better than levothyroxine alone?",
+      "topic": "Hormones and metabolism",
+      "subfield": "2712",
+      "result": "not_replicated",
+      "word": "reversal",
+      "finding": "This is a reversal of treating hypothyroidism with levothyroxine plus liothyronine compared with levothyroxine alone.",
+      "trial": "Combined Levothyroxine Plus Liothyronine Compared With Levothyroxine Alone in Primary Hypothyroidism A Randomized Controlled Trial Clyde et al. JAMA, 2003"
+    }
+  }
+}

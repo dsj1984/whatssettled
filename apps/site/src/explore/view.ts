@@ -206,6 +206,7 @@ export function chipsHtml(
   fields: readonly FieldCount[],
   ring?: string,
   kind?: string,
+  evidence?: string,
 ): string {
   const chips: [string, ExploreState][] = [];
   const field = fields.find((f) => f.id === state.field);
@@ -218,9 +219,10 @@ export function chipsHtml(
     chips.push([name, { ...state, with: state.with.filter((s) => s !== slug), page: 1 }]);
   }
   if (kind) chips.push([kind, { ...state, kind: null, page: 1 }]);
+  if (evidence) chips.push([evidence, { ...state, evidence: null, page: 1 }]);
   if (ring) chips.push([ring, { ...state, ring: null, page: 1 }]);
   // The title already names a single one, and the filters above it can take it off.
-  if (chips.length === 1 && !state.q && !ring && !kind) return '';
+  if (chips.length === 1 && !state.q && !ring && !kind && !evidence) return '';
   const html = chips.map(
     ([name, without]) =>
       `<li><a class="chip" href="${escapeHtml(hrefOf(without))}"><span class="vh">Remove filter: </span>${escapeHtml(name)}<span aria-hidden="true">×</span></a></li>`,
@@ -234,6 +236,7 @@ export function chipsHtml(
       with: [],
       ring: null,
       kind: null,
+      evidence: null,
       page: 1,
     };
     html.push(`<li><a href="${escapeHtml(hrefOf(clear))}">Clear all</a></li>`);

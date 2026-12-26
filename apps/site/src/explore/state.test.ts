@@ -18,6 +18,7 @@ describe('the address of a view', () => {
     [`/browse?field=${NUMBERS}&ring=recent`, { field: NUMBERS, ring: 'recent' }],
     ['/browse/with/a-prize/2', { with: ['a-prize'], page: 2 }],
     [`/browse?field=${NUMBERS}&status=open`, { field: NUMBERS, status: 'open' }],
+    [`/browse?field=${NUMBERS}&evidence=disproved`, { field: NUMBERS, evidence: 'disproved' }],
     ['/browse?with=a-disagreement&with=a-prize', { with: ['a-disagreement', 'a-prize'] }],
     [
       '/search?q=a%20%26%20b&status=open&sort=name&page=2',

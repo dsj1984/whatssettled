@@ -34,6 +34,8 @@ const resultSchema = z.strictObject({
   trials: z.number().int().positive().optional(),
   studies: z.number().int().positive().optional(),
   participants: z.number().int().positive().optional(),
+  /** The study that decided it, for a review that goes by single studies. */
+  trial: z.string().min(1).optional(),
   /** How sure the review is, where it grades that. */
   certainty: z.enum(['high', 'moderate', 'very low']).optional(),
   /** I², the share of the differences between trials that chance does not explain, in percent. */
@@ -112,6 +114,7 @@ export function defineReviewAdapter({ keyPrefix, subfield: usual, ...source }: R
         facts: [
           { name: 'Subject', value: result.topic },
           ...fact('What the review says', result.finding),
+          ...fact('The trial', result.trial),
           ...fact('Average effect', result.effect),
           ...fact('Experiments compared', result.trials),
           ...fact('Studies compared', result.studies),

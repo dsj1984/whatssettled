@@ -79,6 +79,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'mathlib-topics': 'proof-topics',
   'marine-families': 'marine-families',
   orphanet: 'rare-diseases',
+  'particle-measurements': 'measurements',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

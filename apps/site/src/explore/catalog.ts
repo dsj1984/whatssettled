@@ -6,6 +6,7 @@ import {
   type CatalogMeta,
   COLUMNS,
   type Columns,
+  type EvidenceFile,
   type ExactFile,
   exactFile,
   RING_PARTS,
@@ -43,6 +44,8 @@ export interface ExploreResult {
   ring: string | undefined;
   /** The name of the chosen collection. */
   kind: string | undefined;
+  /** The name of the chosen group of /evidence. */
+  evidence: string | undefined;
 }
 
 /** The title of a list and the line below it. */
@@ -232,11 +235,28 @@ export class Catalog {
     };
   }
 
+  /** The problems of a group of /evidence, and what to call them. */
+  async #evidence({ evidence }: ExploreState) {
+    if (!evidence) return null;
+    const groups = await this.#json<EvidenceFile>('evidence.json');
+    const group = Object.hasOwn(groups, evidence) && groups[evidence];
+    if (!group) return null;
+    let row = 0;
+    const rows = new Set(
+      group.rows.map((gap) => {
+        row += gap;
+        return row;
+      }),
+    );
+    return { name: group.name, text: group.text, has: (n: number) => rows.has(n) };
+  }
+
   async explore(state: ExploreState): Promise<ExploreResult> {
     const { total, fields } = this.meta;
-    const [columns, ring, matches] = await Promise.all([
+    const [columns, ring, evidence, matches] = await Promise.all([
       this.#columns(),
       this.#ring(state),
+      this.#evidence(state),
       state.q ? this.search(state.q) : Int32Array.from({ length: total }, (_, i) => i),
     ]);
     const search = state.q ? await searching() : null;
@@ -260,6 +280,7 @@ export class Catalog {
     const shown = candidates.filter((row) => {
       if (((having[row] ?? 0) & wanted) !== wanted) return false;
       if (ring && !ring.has(row)) return false;
+      if (evidence && !evidence.has(row)) return false;
       if (kind > 0 && series[row] !== kind) return false;
       const own = columns.fields.subarray(fieldStart[row], fieldStart[row + 1]);
       if (ring?.area && !own.some((f) => fields[f]?.area === ring.area)) return false;
@@ -295,9 +316,9 @@ export class Catalog {
       words: near?.words ?? [],
       page,
       pages,
-      heading:
-        ring && !state.q ? { name: ring.name, text: ring.text } : headingOf(state, this.meta),
+      heading: (!state.q && (ring ?? evidence)) || headingOf(state, this.meta),
       ring: ring?.chip,
+      evidence: evidence?.name,
       kind: kindName && `${kindName.charAt(0).toUpperCase()}${kindName.slice(1)}`,
       fields: fields.map((f, i) => ({ ...f, count: perField[i] ?? 0 })),
       emptyStatuses: new Set(
