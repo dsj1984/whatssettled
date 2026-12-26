@@ -1,0 +1,16 @@
+{
+  "doi": "10.1063/1.4994619",
+  "published": "2017-11-01",
+  "title": "Invited Review Article: Measurements of the Newtonian constant of gravitation, G",
+  "authors": "Rothleitner and Schlamminger (2017)",
+  "results": {
+    "gravity": {
+      "title": "Do precise measurements of the strength of gravity agree with each other?",
+      "topic": "Constants of nature",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "much larger than the uncertainties assigned to each individual measurement",
+      "finding": "However, the scatter of the data points is much larger than the uncertainties assigned to each individual measurement, yielding a Birge ratio of about five."
+    }
+  }
+}

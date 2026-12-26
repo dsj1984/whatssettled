@@ -1,0 +1,16 @@
+{
+  "doi": "10.1073/pnas.2119944119",
+  "published": "2022-08-01",
+  "title": "Accuracy and reliability of forensic handwriting comparisons",
+  "authors": "Hicklin et al. (2022)",
+  "results": {
+    "handwriting": {
+      "title": "Can experts tell who wrote a text by the handwriting?",
+      "topic": "Handwriting",
+      "subfield": "own:forensic-science",
+      "result": "confirmed",
+      "word": "were reached in 3.1% of the nonmated comparisons",
+      "finding": "Erroneous \"written by\" conclusions (false positives) were reached in 3.1% of the nonmated comparisons, while 1.1% of the mated comparisons yielded erroneous \"not written by\" conclusions (false negatives)."
+    }
+  }
+}

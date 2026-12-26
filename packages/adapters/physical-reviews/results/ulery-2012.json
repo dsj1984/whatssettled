@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0032800",
+  "published": "2012-03-12",
+  "title": "Repeatability and Reproducibility of Decisions by Latent Fingerprint Examiners",
+  "authors": "Ulery et al. (2012)",
+  "results": {
+    "repeat": {
+      "title": "Do fingerprint examiners reach the same decision again?",
+      "topic": "Fingerprints",
+      "subfield": "own:forensic-science",
+      "result": "confirmed",
+      "word": "was 90.0% for mated pairs",
+      "finding": "Repeatability of comparison decisions (individualization, exclusion, inconclusive) was 90.0% for mated pairs, and 85.9% for nonmated pairs."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.chemosphere.2022.133991",
+  "published": "2022-02-12",
+  "title": "Global interlaboratory assessments on PCBs, organochlorine pesticides and brominated flame retardants in various environmental matrices 2017/2019",
+  "authors": "de Boer et al. (2022)",
+  "results": {
+    "pollutants": {
+      "title": "Do laboratories measure old pesticides and flame retardants reliably?",
+      "topic": "Water and air",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "many laboratories still struggle",
+      "finding": "The results showed that many laboratories still struggle to obtain acceptable standard deviations of around 25% for their determinations."
+    }
+  }
+}

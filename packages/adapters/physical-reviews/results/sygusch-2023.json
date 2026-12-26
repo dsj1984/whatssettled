@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.chroma.2023.464526",
+  "published": "2023-11-22",
+  "title": "Reproducibility of inverse gas chromatography under infinite dilution: Results and interpretations of an interlaboratory study",
+  "authors": "Sygusch et al. (2023)",
+  "results": {
+    "surface": {
+      "title": "Do laboratories agree on the surface energy of powders?",
+      "topic": "Materials",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "vary quite significantly",
+      "finding": "The calculated values of the dispersive surface energy vary quite significantly (silica: 22 mJ/m2 - 34 mJ/m2, lactose 37 mJ/m2 - 51 mJ/m2) and so do the ISP values and retention volumes for both materials."
+    }
+  }
+}

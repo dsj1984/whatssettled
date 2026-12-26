@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/soil-9-365-2023",
+  "published": "2023-06-30",
+  "title": "Reproducibility of the wet part of the soil water retention curve: a European interlaboratory comparison",
+  "authors": "Guillaume et al. (2023)",
+  "results": {
+    "soil": {
+      "title": "Do laboratories agree on how much water a soil holds?",
+      "topic": "Water and air",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "due to interlaboratory variability",
+      "finding": "greatest portion of the differences in the measurement of SWRCs was due to interlaboratory variability."
+    }
+  }
+}

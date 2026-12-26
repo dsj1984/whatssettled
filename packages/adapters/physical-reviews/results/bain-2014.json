@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pmed.1001644",
+  "published": "2014-05-06",
+  "title": "Fecal Contamination of Drinking-Water in Low- and Middle-Income Countries: A Systematic Review and Meta-Analysis",
+  "authors": "Bain et al. (2014)",
+  "results": {
+    "improved": {
+      "title": "Is water from protected wells and pipes in poorer countries always free of fecal germs?",
+      "topic": "Drinking water",
+      "subfield": "2312",
+      "result": "not_replicated",
+      "word": "does not ensure water is free of fecal contamination",
+      "finding": "Access to an \"improved source\" provides a measure of sanitary protection but does not ensure water is free of fecal contamination nor is it consistent between source types or settings."
+    }
+  }
+}

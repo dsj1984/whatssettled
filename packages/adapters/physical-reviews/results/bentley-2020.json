@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/gcb.14954",
+  "published": "2020-01-19",
+  "title": "Partial river flow recovery with forest age is rare in the decades following establishment",
+  "authors": "Bentley and Coomes (2020)",
+  "results": {
+    "flow": {
+      "title": "Do new forests reduce the water in rivers?",
+      "topic": "Rivers",
+      "subfield": "2312",
+      "result": "confirmed",
+      "word": "forestation reduces annual river flow",
+      "finding": "Our meta-analysis supports previous findings showing that forestation reduces annual river flow (by 23% after 5 years and 38% after 25 years) with greater reductions in catchments with higher mean annual precipitation, larger increases in forest cover, and which were idle, rather than agricultural land, prior to forestation."
+    },
+    "recovery": {
+      "title": "Do rivers recover as a new forest grows older?",
+      "topic": "Rivers",
+      "subfield": "2312",
+      "result": "not_replicated",
+      "word": "Partial flow recovery with forest age cannot be commonly expected",
+      "finding": "Partial flow recovery with forest age cannot be commonly expected, however, and forestation programmes should take into account that changes to annual river flow are likely to persist for up to five decades."
+    }
+  }
+}

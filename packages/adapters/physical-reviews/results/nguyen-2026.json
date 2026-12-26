@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10450-026-00701-3",
+  "published": "2026-08-28",
+  "title": "A reference low-pressure CO2 adsorption isotherm for zeolite 13X: results of an interlaboratory study",
+  "authors": "Nguyen et al. (2026)",
+  "results": {
+    "zeolite-13x": {
+      "title": "Do laboratories agree on how much carbon dioxide the material zeolite 13X takes up?",
+      "topic": "Carbon capture",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "a consensus reference isotherm",
+      "finding": "From these data, a consensus reference isotherm, along with the 95% uncertainty interval (U k=2 ), were determined and reported."
+    }
+  }
+}

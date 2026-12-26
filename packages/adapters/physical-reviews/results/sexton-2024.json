@@ -1,0 +1,24 @@
+{
+  "doi": "10.1002/acp.4153",
+  "published": "2024-01-01",
+  "title": "The effect of facial ageing on forensic facial image comparison",
+  "authors": "Sexton et al. (2024)",
+  "results": {
+    "faces": {
+      "title": "Are trained examiners better at matching old and new photos of a face?",
+      "topic": "Faces",
+      "subfield": "own:forensic-science",
+      "result": "confirmed",
+      "word": "outperformed controls",
+      "finding": "On the matching task, individual professionals, and teams outperformed controls and made fewer high confidence errors."
+    },
+    "ages": {
+      "title": "Are trained examiners better at guessing a person’s age from a photo?",
+      "topic": "Faces",
+      "subfield": "own:forensic-science",
+      "result": "not_replicated",
+      "word": "there was no advantage for professionals",
+      "finding": "On the age estimation task, there was no advantage for professionals relative to controls."
+    }
+  }
+}

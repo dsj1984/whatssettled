@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/atmos14030424",
+  "published": "2023-02-21",
+  "title": "Interlaboratory Study on Brake Particle Emissions Part II: Particle Number Emissions",
+  "authors": "Mathissen et al. (2023)",
+  "results": {
+    "brakes": {
+      "title": "Do laboratories agree on how many particles car brakes give off?",
+      "topic": "Water and air",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "differed by a factor of 2.5",
+      "finding": "The minimum and maximum SPN emissions for a given brake differed by a factor of 2.5 ± 0.5, comparable to data from exhaust SPN ILS measurements."
+    }
+  }
+}

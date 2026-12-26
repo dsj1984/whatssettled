@@ -1,0 +1,83 @@
+{
+  "by": {
+    "id": "us-pcast",
+    "name": "US President’s Council of Advisors on Science and Technology"
+  },
+  "list": "Forensic Science in Criminal Courts: Ensuring Scientific Validity of Feature-Comparison Methods",
+  "url": "https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_forensic_science_report_final.pdf",
+  "topic": "Forensic science",
+  "decided": "2016",
+  "subfield": "own:forensic-science",
+  "answers": {
+    "simple-dna": {
+      "title": "Is DNA matching reliable when a sample comes from one or two people?",
+      "verdict": "settled",
+      "word": "found to be “repeatable, reproducible, and accurate”",
+      "quote": "each of the steps has been found to be “repeatable, reproducible, and accurate” with levels that have been measured and are “appropriate to the intended application”",
+      "topic": "DNA"
+    },
+    "mixed-dna-by-eye": {
+      "title": "Is it reliable to judge by eye a DNA sample that mixes many people?",
+      "verdict": "not_found",
+      "word": "not been established to be foundationally valid",
+      "quote": "PCAST finds that subjective analysis of complex DNA mixtures has not been established to be foundationally valid and is not a reliable methodology.",
+      "topic": "DNA"
+    },
+    "mixed-dna-by-computer": {
+      "title": "Can computer programs reliably read a DNA sample that mixes many people?",
+      "verdict": "mixed",
+      "word": "some objective methods under limited circumstances",
+      "quote": "PCAST finds that, at present, studies have established the foundational validity of some objective methods under limited circumstances (specifically, a three-person mixture in which the minor contributor constitutes at least 20 percent of the intact DNA in the mixture) but that substantially more evidence is needed to establish foundational validity across broader settings.",
+      "topic": "DNA"
+    },
+    "bitemark-valid": {
+      "title": "Can a bite mark show who bit someone?",
+      "verdict": "not_found",
+      "word": "far from meeting the scientific standards for foundational validity",
+      "quote": "PCAST finds that bitemark analysis is far from meeting the scientific standards for foundational validity.",
+      "topic": "Bite marks"
+    },
+    "fingerprints": {
+      "title": "Can examiners tell who left a fingerprint?",
+      "verdict": "found",
+      "word": "a foundationally valid subjective methodology",
+      "quote": "PCAST finds that latent fingerprint analysis is a foundationally valid subjective methodology—albeit with a false positive rate that is substantial and is likely to be higher than expected by many jurors based on longstanding claims about the infallibility of fingerprint analysis.",
+      "topic": "Fingerprints"
+    },
+    "fingerprint-bias": {
+      "title": "Does seeing a suspect’s fingerprint change what an examiner marks in the print from the scene?",
+      "verdict": "found",
+      "word": "often alter the features that they initially mark",
+      "quote": "Work by FBI scientists has shown that examiners often alter the features that they initially mark in a latent print based on comparison with an apparently matching exemplar.",
+      "topic": "Fingerprints"
+    },
+    "firearms": {
+      "title": "Is there enough evidence that marks on a bullet show which gun fired it?",
+      "verdict": "open",
+      "word": "falls short of the scientific criteria for foundational validity",
+      "quote": "Accordingly, the current evidence still falls short of the scientific criteria for foundational validity.",
+      "topic": "Firearms"
+    },
+    "shoeprints": {
+      "title": "Can small marks in a shoeprint show which shoe made it?",
+      "verdict": "not_found",
+      "word": "not scientifically valid",
+      "quote": "Such associations are unsupported by any meaningful evidence or estimates of their accuracy and thus are not scientifically valid.",
+      "topic": "Shoeprints"
+    },
+    "bullet-lead": {
+      "title": "Can the lead in a bullet be traced to one box of bullets?",
+      "verdict": "not_found",
+      "word": "there is no scientific basis for making such a determination",
+      "quote": "The 2004 NRC report found that there is no scientific basis for making such a determination.",
+      "topic": "Firearms"
+    },
+    "hair": {
+      "title": "Can a microscope show that two hairs came from the same person?",
+      "verdict": "not_found",
+      "word": "the hairs often (1 in 9 times) come from different sources",
+      "quote": "When hair examiners conclude in casework that two hair samples are microscopically indistinguishable, the hairs often (1 in 9 times) come from different sources.",
+      "topic": "Hair"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.ecoleng.2026.108103",
+  "published": "2026-07-21",
+  "title": "The diversity benefits of marine artificial structures: A global meta-analysis with implications for offshore wind farms and nature-inclusive design",
+  "authors": "Richards and Moore (2026)",
+  "results": {
+    "structures": {
+      "title": "Do structures built in the sea make life there more diverse?",
+      "topic": "Structures at sea",
+      "subfield": "2212",
+      "result": "confirmed",
+      "word": "significantly increased diversity",
+      "finding": "MAS significantly increased diversity relative to controls (SMD = 0.899 ± 0.122 SE, P < 0.001), though responses were highly context dependent."
+    },
+    "wind-farms": {
+      "title": "Do wind farms at sea make life there more diverse?",
+      "topic": "Structures at sea",
+      "subfield": "2212",
+      "result": "stated_open",
+      "word": "weaker, non-significant effects",
+      "finding": "The strongest gains were observed for oil and gas platforms, artificial reefs, and coastal infrastructure, while OWFs showed weaker, non-significant effects, although responses were context dependent."
+    }
+  }
+}

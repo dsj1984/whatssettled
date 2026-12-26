@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/pip.3573",
+  "published": "2022-05-05",
+  "title": "Results from an international interlaboratory study on light- and elevated temperature-induced degradation in solar modules",
+  "authors": "Karas et al. (2022)",
+  "results": {
+    "solar": {
+      "title": "Do laboratories agree on how much heat and light wear out a solar panel?",
+      "topic": "Energy",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "within ±1% of maximum power",
+      "finding": "Results across labs indicate the reproducibility of LETID testing is likely within ±1% of maximum power (PMP)."
+    }
+  }
+}

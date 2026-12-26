@@ -62,7 +62,7 @@ describe('the list of fields', () => {
 
   it('leads back up, by way of the area', () => {
     const html = crumbHtml({ ...EVERYTHING, field: 'm/a' }, fields);
-    expect(html).toMatch(/All fields.*Mathematics and computing.*href="\/browse\/field\/m"/);
+    expect(html).toMatch(/All fields.*Mathematics and Computing.*href="\/browse\/field\/m"/);
   });
 
   it('folds a long list and keeps the chosen field in sight', () => {

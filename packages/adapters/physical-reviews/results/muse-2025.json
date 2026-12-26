@@ -1,0 +1,24 @@
+{
+  "doi": "10.13189/cea.2025.130507",
+  "published": "2025-09-01",
+  "title": "Traffic Calming Measures and Crash Reduction: A Systematic Review and Meta-Analysis of Global Evidence",
+  "authors": "Muse et al. (2025)",
+  "results": {
+    "calming": {
+      "title": "Do speed bumps and other traffic calming measures reduce crashes?",
+      "topic": "Traffic calming",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "associated with significant crash reductions",
+      "finding": "In conclusion, traffic calming measures are associated with significant crash reductions, though effectiveness varies by measure type."
+    },
+    "walkers": {
+      "title": "Do speed bumps and other traffic calming measures protect pedestrians?",
+      "topic": "Traffic calming",
+      "subfield": "own:road-safety",
+      "result": "mixed",
+      "word": "inconsistent and insignificant",
+      "finding": "Results for pedestrian crashes were inconsistent and insignificant."
+    }
+  }
+}

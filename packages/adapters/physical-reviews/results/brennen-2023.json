@@ -1,0 +1,24 @@
+{
+  "doi": "10.1177/09637214231173095",
+  "published": "2023-05-19",
+  "title": "Lie Detection: What Works?",
+  "authors": "Brennen and Magnussen (2023)",
+  "results": {
+    "cues": {
+      "title": "Can people spot a lie from how a person behaves?",
+      "topic": "Lies",
+      "subfield": "own:forensic-science",
+      "result": "not_replicated",
+      "word": "barely able to pick up lies on the basis of nonverbal cues",
+      "finding": "Humans are barely able to pick up lies on the basis of nonverbal cues; they do so more successfully with systematic methodologies that analyze verbal cues and with physiological and neuroscientific methods."
+    },
+    "court": {
+      "title": "Is any method of lie detection reliable enough for a court?",
+      "topic": "Lies",
+      "subfield": "own:forensic-science",
+      "result": "not_replicated",
+      "word": "still well below the legal standard",
+      "finding": "However, the rates at which people are able to detect lies are still well below the legal standard of “beyond a reasonable doubt.”"
+    }
+  }
+}

@@ -57,6 +57,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'family-programs': 'family-programs',
   'museum-paintings': 'paintings',
   'bible-places': 'places',
+  minerals: 'minerals',
+  'solar-cells': 'solar-cells',
   miplib: 'plans',
   minlplib: 'plans',
   'scheduling-benchmarks': 'schedules',

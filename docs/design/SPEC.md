@@ -199,6 +199,12 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `impact-craters` | Wikipedia's lists of confirmed and possible impact structures, two pages | Once a week | Pages for craters that may have been made by an impact, positions | Root |
 | `engineering-questions` | The open questions of 180 papers on energy and engineering, in this repository | Copied once | Pages for open questions of power grids, batteries, solar and wind power, machines, buildings, roads and devices for the body, positions | Root |
 | `engineering-answers` | Building tests, nuclear safety issues and prizes of three US agencies, in this repository | Copied once | Pages for engineering questions that were settled or tested, positions | Root |
+| `weather-attribution` | 128 studies of World Weather Attribution, in this repository | Copied once | Pages for heatwaves, floods, droughts, fires and storms that climate change made worse, or did not, positions | Root |
+| `road-safety` | Two US reviews of what prevents crashes, in this repository | Copied once | Pages for traffic laws, programs and road designs, positions | Root |
+| `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
+| `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
+| `physical-reviews` | The conclusions of 62 papers, in this repository | Copied once | Pages for water, carbon removal, building materials, forensic science and how well laboratories agree, positions | Root |
+| `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
 | `computing-reviews` | The findings of 22 papers on AI, robots, forecasting and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |
 | `miplib` | The table of the MIPLIB collection, one page | Once a week | Pages for planning problems, solved or not, positions | Root |
@@ -1892,7 +1898,7 @@ Lists have their own addresses under `/browse` and `/disagreements`. The full se
 
 Header: name, a menu of every field, Disagreements, How it works, Donate, and a search box. Footer: About, API and data, a way to report an error on GitHub or by email, the day of the last check, and the license of the data. The owner asked for a simpler one on 2026-12-25. The code and its license are on About only. What the menu holds is not repeated there. Corrections are linked from How it works, and recent changes from the home page. On a phone the menu holds the other pages too, and the search box is a round button that opens over the header. The box offers problems while the reader types, with the field of each, and offers to look in one field only. `Ctrl` or `⌘` with `K` reaches it from any page.
 
-**Six areas.** With more than 30 fields in use, a flat list no longer helps. Every field belongs to one of six areas: Mathematics and computing, Physical world, Engineering and technology, Life and health, Mind and society, Humanities and history. There were four until 2026-12-26, when an outside review asked for more. Engineering, energy, materials and chemical engineering left the physical world, and history, archaeology, the arts, philosophy and linguistics left mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
+**Six areas.** With more than 30 fields in use, a flat list no longer helps. Every field belongs to one of six areas: Mathematics and Computing, Physical World, Engineering and Technology, Life and Health, Mind and Society, Humanities and History. There were four until 2026-12-26, when an outside review asked for more. Engineering, energy, materials and chemical engineering left the physical world, and history, archaeology, the arts, philosophy and linguistics left mind and society. `apps/site/src/lib/areas.ts` holds which. Names of areas, fields and their parts are in Title Case, with small words such as "and" in lower case, because they stand among questions in sentence case (Dan's question of 2026-12-26). `titleCase` in core sets it for every field, so a new one can be typed in any case. IDs and addresses do not depend on it. An area is a way to group and to color, and has no page of its own.
 
 **Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and four yes-or-no filters combine, and the address holds the choice. The field filter goes one step at a time: the fields, then the parts of the chosen one.
 
@@ -1928,12 +1934,12 @@ Body text is 17 px on 1.6 line height, at most 66 characters wide. Titles in lis
 
 | Area | Color, light and dark | Its text, light and dark | Drawing |
 | --- | --- | --- | --- |
-| Mathematics and computing | `#2f4bd8`, `#8ea2ff` | `#1d2f96`, `#b9c5ff` | Prime numbers on a spiral |
-| Physical world | `#0096a6`, `#35bccb` | `#044e57`, `#9be4ec` | Orbits |
-| Engineering and technology | `#5c6b80`, `#cbd5e1` | `#36414f`, `#dde4ec` | A lattice of beams |
-| Life and health | `#8c1f72`, `#e07cc4` | `#701a5b`, `#f5b8e2` | Two strands |
-| Mind and society | `#c06a00`, `#f0a04b` | `#743600`, `#ffcf9a` | People and their ties |
-| Humanities and history | `#6b3a1f`, `#a9805f` | `#572d16`, `#e3c4ae` | Arches of an aqueduct |
+| Mathematics and Computing | `#2f4bd8`, `#8ea2ff` | `#1d2f96`, `#b9c5ff` | Prime numbers on a spiral |
+| Physical World | `#0096a6`, `#35bccb` | `#044e57`, `#9be4ec` | Orbits |
+| Engineering and Technology | `#5c6b80`, `#cbd5e1` | `#36414f`, `#dde4ec` | A lattice of beams |
+| Life and Health | `#8c1f72`, `#e07cc4` | `#701a5b`, `#f5b8e2` | Two strands |
+| Mind and Society | `#c06a00`, `#f0a04b` | `#743600`, `#ffcf9a` | People and their ties |
+| Humanities and History | `#6b3a1f`, `#a9805f` | `#572d16`, `#e3c4ae` | Arches of an aqueduct |
 
 There is **no green and no red**. A color says which area something belongs to. It never says true or false, and never marks a status. The name of the field is always beside it. The six were compared as readers see them who do not see all colors. "Sources disagree" is bold ink with its own mark.
 

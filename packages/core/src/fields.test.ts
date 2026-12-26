@@ -96,7 +96,7 @@ it('files research on research as a part of the social sciences', () => {
   expect(placeOfCode('own:research-on-research')).toMatchObject({
     field: '33',
     tier: 'empirical',
-    rows: [{ parent_id: null }, { name: 'Research on research' }],
+    rows: [{ parent_id: null }, { name: 'Research on Research' }],
   });
 });
 
@@ -178,4 +178,11 @@ it('has the arts beside philosophy and religion', () => {
     expect(place?.rows.at(-1)?.id).toBe(id);
     expect(OPEN_FIELDS.has(place?.field ?? ''), id).toBe(true);
   }
+});
+
+it('writes every name in Title Case and leaves the IDs alone', () => {
+  expect(placeOfOwnField('forensic-science')?.rows.map(({ id, name }) => [id, name])).toEqual([
+    ['law-and-politics', 'Law and Politics'],
+    ['law-and-politics/forensic-science', 'Forensic Science'],
+  ]);
 });

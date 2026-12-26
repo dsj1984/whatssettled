@@ -1,0 +1,41 @@
+{
+  "by": {
+    "id": "us-nist",
+    "name": "US National Institute of Standards and Technology"
+  },
+  "list": "DNA Mixture Interpretation: A NIST Scientific Foundation Review (NIST IR 8351)",
+  "url": "https://doi.org/10.6028/NIST.IR.8351",
+  "topic": "Forensic science",
+  "decided": "2024",
+  "subfield": "own:forensic-science",
+  "answers": {
+    "one-true-ratio": {
+      "title": "Is there one correct number for how strongly a mixed DNA sample points to a person?",
+      "verdict": "not_found",
+      "word": "no single, true likelihood ratio",
+      "quote": "For any given sample, there is no single, true likelihood ratio.",
+      "topic": "DNA"
+    },
+    "public-tests": {
+      "title": "Can outsiders check how reliable the reading of mixed DNA samples is?",
+      "verdict": "open",
+      "word": "does not have the detail",
+      "quote": "Currently, publicly accessible validation data does not have the detail (including metadata, protocols, conditions, etc.) to enable an external and independent assessment of the degree of reliability of DNA mixture interpretation practices, including the use of probabilistic genotyping software (PGS) systems.",
+      "topic": "DNA"
+    },
+    "dna-transfer": {
+      "title": "Can your DNA end up on something you never touched?",
+      "verdict": "found",
+      "word": "can be transferred from one surface or person to another",
+      "quote": "DNA can be transferred from one surface or person to another, and this can potentially occur multiple times.",
+      "topic": "DNA"
+    },
+    "how-it-got-there": {
+      "title": "Can experts tell how a person’s DNA got to a place?",
+      "verdict": "open",
+      "word": "significant knowledge gaps exist",
+      "quote": "However, significant knowledge gaps exist, including: (1) appropriate TPPR data for casework-like scenarios, and (2) education of and standardized approaches for users on how to apply the LR framework to activity-level questions in a specific case.",
+      "topic": "DNA"
+    }
+  }
+}

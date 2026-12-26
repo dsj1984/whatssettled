@@ -1,5 +1,6 @@
 export * from './actors.ts';
 export * from './animals.ts';
+export * from './answers.ts';
 export * from './best-solutions.ts';
 export * from './csv.ts';
 export * from './define.ts';

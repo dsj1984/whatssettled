@@ -1,0 +1,1125 @@
+{
+  "by": {
+    "id": "us-nhtsa",
+    "name": "US National Highway Traffic Safety Administration"
+  },
+  "list": "Countermeasures That Work, 11th edition, 2023",
+  "url": "https://rosap.ntl.bts.gov/view/dot/72947",
+  "topic": "Road safety",
+  "decided": "2023",
+  "subfield": "own:road-safety",
+  "answers": {
+    "license-suspension": {
+      "title": "Does taking away a drunk driver’s license at once, without waiting for a court, reduce crashes?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Administrative License Revocation or Suspension (ALR/ALS)",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "drinking-age-21": {
+      "title": "Does a drinking age of 21 reduce crashes?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Minimum Drinking Age 21 Laws",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "open-container": {
+      "title": "Do laws against open bottles of alcohol in cars reduce drunk driving?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Open Container Laws",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "lower-bac": {
+      "title": "Does a lower blood alcohol limit for drivers reduce crashes?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Lower BAC Limits",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "high-bac-sanctions": {
+      "title": "Do harsher penalties for very drunk drivers reduce drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "High-BAC Sanctions",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "test-refusal": {
+      "title": "Do penalties for refusing an alcohol test reduce drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "BAC Test Refusal Penalties",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "dwi-law-review": {
+      "title": "Does a review of all its drunk driving laws help a state to reduce drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Alcohol-Impaired-Driving Law Review",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "sobriety-checkpoints": {
+      "title": "Do police checkpoints for alcohol reduce crashes?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Publicized Sobriety Checkpoints",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "saturation-patrols": {
+      "title": "Do many visible police patrols in one place reduce drunk driving?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "High-Visibility Saturation Patrols",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "alcohol-sensors": {
+      "title": "Do handheld alcohol sensors help police find drunk drivers?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Alcohol Measurement Devices",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "integrated-enforcement": {
+      "title": "Does checking for alcohol during all other traffic stops reduce drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Integrated Enforcement",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "vendor-checks": {
+      "title": "Do checks on shops and bars that sell alcohol to minors reduce drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Alcohol Vendor Compliance Checks",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "zero-tolerance": {
+      "title": "Does enforcing a zero alcohol limit for young drivers reduce their drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Zero-Tolerance Law Enforcement",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "ignition-interlocks": {
+      "title": "Do locks that test a driver’s breath before the car starts stop repeat drunk driving?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Alcohol Ignition Interlocks",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "alcohol-treatment": {
+      "title": "Does treatment for alcohol problems reduce repeat drunk driving?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Alcohol Problem Assessment and Treatment",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "brief-intervention": {
+      "title": "Does a short talk with a doctor about drinking reduce drunk driving?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Alcohol Screening and Brief Intervention",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "vehicle-sanctions": {
+      "title": "Does taking away the car or the plates of a drunk driver prevent repeat offenses?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Vehicle and License Plate Sanctions",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "dwi-monitoring": {
+      "title": "Does close monitoring of convicted drunk drivers prevent repeat offenses?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "DWI Offender Monitoring",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "dwi-courts": {
+      "title": "Do special courts for drunk driving prevent repeat offenses?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "DWI Courts",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "plea-limits": {
+      "title": "Do limits on plea deals for drunk drivers reduce drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Limits on Diversion & Plea Agreements",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "alternative-transportation": {
+      "title": "Do rides home from bars reduce drunk driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Alternative Transportation",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "mass-media": {
+      "title": "Do media campaigns against drunk driving reduce it?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Mass-Media Campaigns",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "court-monitoring": {
+      "title": "Do citizens who watch court cases on drunk driving help to reduce it?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Court Monitoring",
+      "topic": "Alcohol and driving",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "beverage-service": {
+      "title": "Does the usual training of bar staff reduce drunk driving crashes?",
+      "verdict": "not_found",
+      "word": "the available evidence does not support the effectiveness",
+      "entry": "Responsible Beverage Service",
+      "topic": "Alcohol and driving"
+    },
+    "dwi-fines": {
+      "title": "Do fines reduce drunk driving?",
+      "verdict": "not_found",
+      "word": "fines appear to have little effect on reducing alcohol-impaired driving",
+      "entry": "Other Sanctions: Fines",
+      "topic": "Alcohol and driving"
+    },
+    "dwi-jail": {
+      "title": "Do mandatory jail sentences reduce drunk driving?",
+      "verdict": "not_found",
+      "word": "The balance of the evidence clearly suggests the ineffectiveness of mandatory jail sentence policies",
+      "entry": "Other Sanctions: Jail",
+      "topic": "Alcohol and driving"
+    },
+    "dwi-community-service": {
+      "title": "Does community service reduce repeat drunk driving?",
+      "verdict": "open",
+      "word": "have not been evaluated",
+      "entry": "Other Sanctions: Community service",
+      "topic": "Alcohol and driving"
+    },
+    "victim-panels": {
+      "title": "Does meeting victims of crashes stop drunk drivers from doing it again?",
+      "verdict": "not_found",
+      "word": "most studies suggest they do not reduce recidivism",
+      "entry": "Other Sanctions: Victim Impact Panels",
+      "topic": "Alcohol and driving"
+    },
+    "designated-drivers": {
+      "title": "Do designated driver programs reduce drunk driving crashes?",
+      "verdict": "open",
+      "word": "insufficient evidence to determine the effectiveness",
+      "entry": "Designated Driver and Programs",
+      "topic": "Alcohol and driving"
+    },
+    "youth-programs": {
+      "title": "Do school programs against drunk driving work?",
+      "verdict": "open",
+      "word": "insufficient evidence to determine the effectiveness of youth programs",
+      "entry": "Youth Programs",
+      "topic": "Alcohol and driving"
+    },
+    "drug-laws": {
+      "title": "Do laws on drugged driving reduce it?",
+      "verdict": "open",
+      "word": "No evaluation evidence",
+      "entry": "Drug-Impaired-Driving Laws",
+      "topic": "Drugs and driving",
+      "details": {
+        "Stars": "1 of 5"
+      }
+    },
+    "drug-enforcement": {
+      "title": "Does police enforcement reduce drugged driving?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Enforcement of Drug-Impaired Driving",
+      "topic": "Drugs and driving",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "medicine-education": {
+      "title": "Does teaching people about their medicines reduce drugged driving?",
+      "verdict": "open",
+      "word": "No evaluation evidence",
+      "entry": "Education Regarding Medications",
+      "topic": "Drugs and driving",
+      "details": {
+        "Stars": "1 of 5"
+      }
+    },
+    "primary-belt-laws": {
+      "title": "Do more people wear a seat belt when police may stop a car for that alone?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Primary Enforcement Seat Belt Use Laws",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "child-seat-laws": {
+      "title": "Do strong child seat laws protect children in cars?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Strong Child Passenger Safety Laws",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "belt-fines": {
+      "title": "Do higher fines make more people wear a seat belt?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Increased Fines for Seat Belt Law Violations",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "belt-campaigns": {
+      "title": "Do short, visible police campaigns make more people wear a seat belt?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Short-Term, High-Visibility Seat Belt Law Enforcement",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "child-seat-campaigns": {
+      "title": "Do short, visible police campaigns make more parents use child seats?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Short-Term, High-Visibility Child Passenger Safety Law Enforcement",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "night-belt-enforcement": {
+      "title": "Does police enforcement at night make more people wear a seat belt?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Nighttime, High-Visibility Seat Belt Law Enforcement",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "sustained-belt-enforcement": {
+      "title": "Does steady enforcement make more people wear a seat belt than short campaigns alone?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Sustained Seat Belt Enforcement",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "belt-outreach": {
+      "title": "Do campaigns that warn of enforcement reach the people who rarely wear a seat belt?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Enforcement-based Communication Strategies for Low-Belt-Use Groups",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "belt-employers": {
+      "title": "Do programs at work make more people wear a seat belt?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Employer-based Programs",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "older-children-belts": {
+      "title": "Do programs for older children make more of them wear a seat belt?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Programs for Older Children",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "booster-programs": {
+      "title": "Do programs for parents make more of them use child and booster seats?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Programs for Increasing Child Restraint and Booster Seat Use",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "seat-inspection": {
+      "title": "Do inspection stations help parents to fit child seats correctly?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Child Restraint Inspection Stations",
+      "topic": "Seat belts and child seats",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "lower-limits": {
+      "title": "Do lower speed limits reduce crashes?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Lower Speed Limits",
+      "topic": "Speed",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "speed-penalties": {
+      "title": "Do higher penalties reduce speeding?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Increasing Penalties",
+      "topic": "Speed",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "speed-cameras": {
+      "title": "Do speed cameras reduce crashes?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Speed Safety Camera Enforcement",
+      "topic": "Speed",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "speed-enforcement": {
+      "title": "Does visible police enforcement reduce speeding?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "High-Visibility Enforcement",
+      "topic": "Speed",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "speed-displays": {
+      "title": "Do signs that show drivers their own speed slow them down?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Dynamic Speed Display/Feedback Signs",
+      "topic": "Speed",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "speed-assistance": {
+      "title": "Do cars that warn about the speed limit reduce speeding?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Intelligent Speed Assistance",
+      "topic": "Speed",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "aggressive-driving-laws": {
+      "title": "Do laws against aggressive driving reduce it?",
+      "verdict": "open",
+      "word": "there is no evidence that aggressive driving laws affect aggressive driving and related crashes",
+      "entry": "Aggressive Driving and Other Laws",
+      "topic": "Speed"
+    },
+    "violator-school": {
+      "title": "Does sending drivers to traffic school instead of punishing them make roads safer?",
+      "verdict": "not_found",
+      "word": "unlikely to be effective for improving safety",
+      "entry": "Diversion and Plea Agreements /Traffic Violator School",
+      "topic": "Speed"
+    },
+    "passenger-limits": {
+      "title": "Does a limit on passengers for new drivers reduce crashes caused by distraction?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "GDL Passenger Limits for Young Drivers",
+      "topic": "Distraction",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "phone-laws": {
+      "title": "Do laws against phones at the wheel reduce crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Cell Phone Laws",
+      "topic": "Distraction",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "phone-enforcement": {
+      "title": "Does visible police enforcement reduce phone use at the wheel?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "High-Visibility Cell Phone Enforcement",
+      "topic": "Distraction",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "phone-employers": {
+      "title": "Do employers’ rules against distraction reduce crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Employer Programs",
+      "topic": "Distraction",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "distraction-campaigns": {
+      "title": "Do campaigns against distracted driving work?",
+      "verdict": "open",
+      "word": "have not been evaluated well",
+      "entry": "Communications on Outreach and Distracted Driving",
+      "topic": "Distraction"
+    },
+    "helmet-laws": {
+      "title": "Do laws that make all motorcyclists wear a helmet save lives?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Universal Motorcycle Helmet Use Laws",
+      "topic": "Motorcycles",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "motorcycle-gdl": {
+      "title": "Do step by step licenses for new motorcyclists reduce crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "GDL for Motorcyclists",
+      "topic": "Motorcycles",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "drunk-motorcyclists": {
+      "title": "Does police enforcement reduce drunk riding of motorcycles?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Alcohol-Impaired Motorcyclists: Detection, Enforcement, and Sanctions",
+      "topic": "Motorcycles",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "rider-training": {
+      "title": "Does training for motorcyclists reduce crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Motorcycle Rider Training",
+      "topic": "Motorcycles",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "rider-visibility": {
+      "title": "Do campaigns make motorcyclists wear bright and protective clothing?",
+      "verdict": "open",
+      "word": "No evaluation evidence",
+      "entry": "Strategies to Increase Rider Conspicuity and Use of Protective Clothing",
+      "topic": "Motorcycles",
+      "details": {
+        "Stars": "1 of 5"
+      }
+    },
+    "helmet-promotion": {
+      "title": "Do campaigns make more motorcyclists wear a helmet where no law does?",
+      "verdict": "not_found",
+      "word": "there is little evidence that these efforts to educate and promote helmet use among motorcyclists in the absence of universal helmet laws are effective",
+      "entry": "Motorcycle Helmet Use Promotion Programs",
+      "topic": "Motorcycles"
+    },
+    "drunk-rider-campaigns": {
+      "title": "Do campaigns against drunk riding of motorcycles work?",
+      "verdict": "open",
+      "word": "There are few evaluations of the effectiveness of any of these campaigns",
+      "entry": "Communication Campaigns Aimed at Alcohol-Impaired Motorcyclists",
+      "topic": "Motorcycles"
+    },
+    "motorcycle-awareness": {
+      "title": "Do campaigns make drivers notice motorcyclists better?",
+      "verdict": "open",
+      "word": "no evaluations of the effectiveness",
+      "entry": "Communication Campaigns to Increase Motorist Awareness of Motorcyclists",
+      "topic": "Motorcycles"
+    },
+    "gdl": {
+      "title": "Do step by step licenses for young drivers reduce crashes?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Graduated Driver Licensing (GDL)",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "learners-permit": {
+      "title": "Does a longer time as a learner reduce crashes among young drivers?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "GDL Learner’s Permit",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "night-limits": {
+      "title": "Does a ban on driving at night reduce crashes among new young drivers?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "GDL Intermediate License Nighttime Restrictions",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "young-passengers": {
+      "title": "Does a ban on young passengers reduce crashes among new young drivers?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "GDL Intermediate License Passenger Restrictions",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "gdl-enforcement": {
+      "title": "Does police enforcement of the rules for new drivers reduce crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Enforcement of GDL",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "parent-programs": {
+      "title": "Do programs for parents make young drivers safer?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Programs to Assist Parents/Guardians of Young Drivers",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "teen-monitoring": {
+      "title": "Do devices that let parents watch how a teenager drives make young drivers safer?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Electronic Technology for Parental/Guardian Monitoring",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "hazard-training": {
+      "title": "Does training to spot hazards reduce crashes among young drivers?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Hazard Perception Training",
+      "topic": "Young drivers",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "supervised-hours": {
+      "title": "Do more required hours of supervised driving reduce fatal crashes among young drivers?",
+      "verdict": "not_found",
+      "word": "no relationship between the number of required supervised driving hours and fatal crash involvement",
+      "entry": "GDL Supervised Hours",
+      "topic": "Young drivers"
+    },
+    "teen-phone-bans": {
+      "title": "Do phone bans for young drivers make them use their phones less?",
+      "verdict": "not_found",
+      "word": "Cell phone restrictions do not seem to reduce young drivers’ phone use",
+      "entry": "GDL Cell Phone Restrictions",
+      "topic": "Young drivers"
+    },
+    "gdl-penalties": {
+      "title": "Does delaying a full license after a violation make young drivers safer?",
+      "verdict": "not_found",
+      "word": "generally found no substantial benefits",
+      "entry": "GDL Intermediate License Violation Penalties",
+      "topic": "Young drivers"
+    },
+    "driver-education": {
+      "title": "Does driver education before the license reduce crashes?",
+      "verdict": "mixed",
+      "word": "the benefits of pre-licensure driver education might be inconclusive",
+      "entry": "Pre-Licensure Driver Education",
+      "topic": "Young drivers"
+    },
+    "second-tier-education": {
+      "title": "Does more driver education after the license reduce crashes?",
+      "verdict": "open",
+      "word": "This countermeasure has not been systematically examined",
+      "entry": "Post-Licensure or Second-Tier Driver Education",
+      "topic": "Young drivers"
+    },
+    "skid-training": {
+      "title": "Do skid control courses make young drivers safer?",
+      "verdict": "not_found",
+      "word": "the available research suggests they are not beneficial",
+      "entry": "Advanced Driver Training Courses",
+      "topic": "Young drivers"
+    },
+    "older-testing": {
+      "title": "Do license tests find older drivers who should drive less?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "License Screening and Testing",
+      "topic": "Older drivers",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "older-referrals": {
+      "title": "Do reports by police, doctors and family find older drivers who are at risk?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Licensing Agency Referrals",
+      "topic": "Older drivers",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "older-restrictions": {
+      "title": "Do limited licenses, such as daytime only, keep older drivers safer?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "License Restrictions",
+      "topic": "Older drivers",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "older-medical": {
+      "title": "Do medical boards that review older drivers reduce crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Medical Review Protocols",
+      "topic": "Older drivers",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "older-renewal": {
+      "title": "Does renewing a license in person with an eye test reduce crashes of older drivers?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "In-Person Renewal and Vision Test",
+      "topic": "Older drivers",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "older-road-courses": {
+      "title": "Do courses with feedback on the road improve the driving of older people?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Formal Courses for Older Drivers (classroom + on-road feedback)",
+      "topic": "Older drivers",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "older-classroom": {
+      "title": "Do classroom courses reduce crashes of older drivers?",
+      "verdict": "not_found",
+      "word": "none of the courses have been shown to reduce crashes",
+      "entry": "Formal Courses for Older Drivers (Classroom Only)",
+      "topic": "Older drivers"
+    },
+    "older-information": {
+      "title": "Does information for older drivers reduce their crashes?",
+      "verdict": "open",
+      "word": "no evaluations of the effects of general communications and education",
+      "entry": "General Communications and Education",
+      "topic": "Older drivers"
+    },
+    "walk-limits": {
+      "title": "Do lower speed limits protect pedestrians?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Lower Speed Limits",
+      "topic": "Pedestrians",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "crossing-enforcement": {
+      "title": "Does police enforcement at crossings protect pedestrians?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "High-Visibility Enforcement at Pedestrian Crossings",
+      "topic": "Pedestrians",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "pedestrian-zones": {
+      "title": "Do safety measures focused on the zones with the most crashes protect pedestrians?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Pedestrian Safety Zones",
+      "topic": "Pedestrians",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "child-walk-training": {
+      "title": "Does training young children to cross the street make them safer?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Elementary-Age Child Pedestrian Training",
+      "topic": "Pedestrians",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "safe-routes-walk": {
+      "title": "Do safe routes to school protect children who walk?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Safe Routes to School",
+      "topic": "Pedestrians",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "walking-buses": {
+      "title": "Do walking school buses, groups led by an adult, make children safer?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Walking School Buses",
+      "topic": "Pedestrians",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "walker-visibility": {
+      "title": "Do reflective clothes and lights protect pedestrians?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Conspicuity Enhancement",
+      "topic": "Pedestrians",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "school-bus-training": {
+      "title": "Does teaching children how to board a school bus prevent injuries?",
+      "verdict": "open",
+      "word": "There are no evaluation studies showing reductions in crashes or injuries",
+      "entry": "Child School Bus Trainings",
+      "topic": "Pedestrians"
+    },
+    "drunk-walker-campaigns": {
+      "title": "Do information campaigns alone prevent crashes with drunk pedestrians?",
+      "verdict": "not_found",
+      "word": "the countermeasure alone is not effective",
+      "entry": "Communications and Outreach Addressing Impaired Pedestrians",
+      "topic": "Pedestrians"
+    },
+    "campus-campaigns": {
+      "title": "Do road safety campaigns at universities work?",
+      "verdict": "open",
+      "word": "insufficient evaluation data available to determine the effectiveness",
+      "entry": "University Educational Campaigns",
+      "topic": "Pedestrians"
+    },
+    "sweeper-patrols": {
+      "title": "Do patrols that take drunk pedestrians home prevent crashes?",
+      "verdict": "open",
+      "word": "insufficient evaluation data available to determine the effectiveness",
+      "entry": "“Sweeper” Patrols of Impaired Pedestrians",
+      "topic": "Pedestrians"
+    },
+    "driver-training-walkers": {
+      "title": "Does training drivers about pedestrians reduce crashes?",
+      "verdict": "not_found",
+      "word": "Driver training alone has not been shown to reduce overall crash rates",
+      "entry": "Driver Training",
+      "topic": "Pedestrians"
+    },
+    "gap-training": {
+      "title": "Does training older pedestrians to judge gaps in traffic prevent crashes?",
+      "verdict": "open",
+      "word": "insufficient evaluation data available to determine the effectiveness",
+      "entry": "Pedestrian Gap Acceptance Training",
+      "topic": "Pedestrians"
+    },
+    "child-supervision": {
+      "title": "Does teaching adults to supervise children near traffic prevent crashes?",
+      "verdict": "open",
+      "word": "This countermeasure has not been systematically examined",
+      "entry": "Child Supervision",
+      "topic": "Pedestrians"
+    },
+    "safety-clubs": {
+      "title": "Do road safety clubs for young children prevent crashes?",
+      "verdict": "not_found",
+      "word": "does not translate into crash and injury reductions",
+      "entry": "Children’s Safety Clubs",
+      "topic": "Pedestrians"
+    },
+    "child-bike-helmets": {
+      "title": "Do bicycle helmet laws for children prevent injuries?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Bicycle Helmet Laws for Children",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "bike-helmets": {
+      "title": "Do bicycle helmet laws for everyone prevent injuries?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Universal Bicycle Helmet Laws",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "bike-lights": {
+      "title": "Do laws that require lights on bicycles prevent crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Active Lighting Laws",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "passing-laws": {
+      "title": "Do laws on how far away cars must pass cyclists prevent crashes?",
+      "verdict": "open",
+      "word": "No evaluation evidence",
+      "entry": "Motorist Passing Bicyclist Laws",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "1 of 5"
+      }
+    },
+    "bike-limits": {
+      "title": "Do lower speed limits protect cyclists?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective in certain situations",
+      "entry": "Lower Speed Limits",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "4 of 5"
+      }
+    },
+    "helmet-education": {
+      "title": "Does education make more cyclists wear a helmet?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Promote Bicycle Helmet Use with Education",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "safe-routes-bike": {
+      "title": "Do safe routes to school protect children who cycle?",
+      "verdict": "likely",
+      "word": "Likely to be effective based on balance of evidence from high-quality evaluations",
+      "entry": "Safe Routes to School",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "3 of 5"
+      }
+    },
+    "child-bike-education": {
+      "title": "Does teaching children to cycle safely prevent crashes?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Bicycle Safety Education for Children",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "bike-clinics": {
+      "title": "Do bike fairs and skills days for children prevent crashes?",
+      "verdict": "open",
+      "word": "No evaluation evidence",
+      "entry": "Cycling Skills Clinics, Bike Fairs, Bike Rodeos",
+      "topic": "Cyclists",
+      "details": {
+        "Stars": "1 of 5"
+      }
+    },
+    "bright-clothing-laws": {
+      "title": "Do laws that make cyclists wear bright clothing prevent crashes?",
+      "verdict": "not_found",
+      "word": "found no evidence of a relationship between the legislation and a change in crashes",
+      "entry": "Rider Conspicuity Laws",
+      "topic": "Cyclists"
+    },
+    "driver-training-cyclists": {
+      "title": "Does training drivers about cyclists reduce crashes?",
+      "verdict": "not_found",
+      "word": "There is no evidence indicating that this countermeasure is effective",
+      "entry": "Driver Training",
+      "topic": "Cyclists"
+    },
+    "adult-bike-education": {
+      "title": "Do cycling courses for adults prevent crashes?",
+      "verdict": "not_found",
+      "word": "This measure is unlikely to be effective in reducing crashes",
+      "entry": "Bicycle Safety Education for Adult Cyclists",
+      "topic": "Cyclists"
+    },
+    "share-the-road": {
+      "title": "Do “Share the Road” signs make drivers pass cyclists more safely?",
+      "verdict": "open",
+      "word": "it is unclear whether these effects would be present in any road context",
+      "entry": "Share the Road Awareness Programs",
+      "topic": "Cyclists"
+    },
+    "night-limits-tired": {
+      "title": "Does a ban on driving at night reduce crashes of tired young drivers?",
+      "verdict": "found",
+      "word": "Demonstrated to be effective by several high-quality evaluations with consistent results",
+      "entry": "Graduated Drivers’ Licensing Intermediate License Nighttime Restrictions",
+      "topic": "Tired drivers",
+      "details": {
+        "Stars": "5 of 5"
+      }
+    },
+    "tired-employers": {
+      "title": "Do programs at work keep tired employees from driving?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "Employer Programs",
+      "topic": "Tired drivers",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "school-start": {
+      "title": "Do later school starts reduce crashes of tired teenagers?",
+      "verdict": "open",
+      "word": "Limited evaluation evidence",
+      "entry": "School Start Times",
+      "topic": "Tired drivers",
+      "details": {
+        "Stars": "2 of 5"
+      }
+    },
+    "tired-campaigns": {
+      "title": "Do campaigns alone keep tired people from driving?",
+      "verdict": "not_found",
+      "word": "communications and outreach by themselves rarely change driving behavior",
+      "entry": "Communications and Outreach on Drowsy Driving",
+      "topic": "Tired drivers"
+    },
+    "sleep-disorders": {
+      "title": "Does information about sleep disorders and medicines reduce crashes of tired drivers?",
+      "verdict": "open",
+      "word": "It is unclear from the limited literature",
+      "entry": "Education Regarding Medical Conditions and Medications",
+      "topic": "Tired drivers"
+    },
+    "tired-laws": {
+      "title": "Do laws against tired driving work?",
+      "verdict": "open",
+      "word": "There is insufficient evaluation data available to determine the effectiveness of the countermeasure",
+      "entry": "General Driver Drowsiness Laws",
+      "topic": "Tired drivers"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/coatings9100678",
+  "published": "2019-10-18",
+  "title": "Interlaboratory Study of Ice Adhesion Using Different Techniques",
+  "authors": "Rønneberg et al. (2019)",
+  "results": {
+    "ice": {
+      "title": "Do different tests agree on how strongly ice sticks to a surface?",
+      "topic": "Materials",
+      "subfield": "own:measurement",
+      "result": "mixed",
+      "word": "comparability in the general trends",
+      "finding": "The results showed comparability in the general trends, surprisingly, with the greatest differences for bare aluminum surfaces at −10 °C."
+    }
+  }
+}

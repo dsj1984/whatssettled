@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1681-7575/acf76d",
+  "published": "2023-09-19",
+  "title": "Quantification of titanium dioxide (TiO2) anatase and rutile polymorphs in binary mixtures by Raman spectroscopy: an interlaboratory comparison",
+  "authors": "Sacco et al. (2023)",
+  "results": {
+    "titanium": {
+      "title": "Can laboratories tell the two forms of titanium dioxide apart with laser light?",
+      "topic": "Materials",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "provide validation of Raman spectroscopy as a reliable method",
+      "finding": "The results of this ILC provide validation of Raman spectroscopy as a reliable method for quantification of TiO2 phases."
+    }
+  }
+}

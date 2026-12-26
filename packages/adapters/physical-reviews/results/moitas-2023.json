@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s12024-023-00733-z",
+  "published": "2023-10-16",
+  "title": "Microbiology and postmortem interval: a systematic review",
+  "authors": "Moitas et al. (2023)",
+  "results": {
+    "microbes": {
+      "title": "Can microbes on a body show how long ago the person died?",
+      "topic": "Time of death",
+      "subfield": "own:forensic-science",
+      "result": "stated_open",
+      "word": "has the potential to be used",
+      "finding": "The human microbiome has the potential to be used for PMI estimation and may present advantages as microbes are present in all seasons, in all habitats, including the most extreme ones, and because microbial communities respond predictably to environmental changes."
+    }
+  }
+}

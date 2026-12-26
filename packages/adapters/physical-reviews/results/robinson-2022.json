@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.scitotenv.2022.158506",
+  "published": "2022-09-02",
+  "title": "Global meta-analysis of soil hydraulic properties on the same soils with differing land use",
+  "authors": "Robinson et al. (2022)",
+  "results": {
+    "formulas": {
+      "title": "Do the usual formulas predict how fast water soaks into the ground under forests and grass?",
+      "topic": "Water in soil",
+      "subfield": "2312",
+      "result": "not_replicated",
+      "word": "increasingly underestimate K in grassland and woodland",
+      "finding": "We found that texture based PTFs predict K reasonably well for cropland giving unbiased results, but increasingly underestimate K in grassland and woodland."
+    }
+  }
+}
