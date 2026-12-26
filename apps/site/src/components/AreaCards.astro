@@ -7,7 +7,6 @@ import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import { sourcesRead } from '../lib/source-health.ts';
 import Ring from './Ring.astro';
-import RingNote from './RingNote.astro';
 import RingParts from './RingParts.astro';
 
 interface Props {
@@ -23,12 +22,12 @@ const overall = overallShare(siteIndex());
 const figures = [
   { href: '/browse', figure: count(activeProblems(siteIndex()).length), words: 'problems' },
   {
-    href: '/settled',
+    href: '/progress',
     figure: `${percentSettled(overall)}%`,
     words: 'settled',
   },
   {
-    href: '/settled#math',
+    href: '/progress#math',
     figure: count(
       new Set(Astro.props.areas.flatMap(({ fields }) => fields.map(({ id }) => id))).size,
     ),
@@ -89,5 +88,4 @@ const cards = Astro.props.areas.map((area) => ({
       ))
     }
   </ul>
-  <p class="areas-note"><RingNote /></p>
 </section>

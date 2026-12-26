@@ -1154,7 +1154,7 @@ body[data-area="all"] {
     margin: 0;
   }
   @media (min-width: 60rem) {
-    .band-links > .dates {
+    .band-links > :last-child {
       margin-left: auto;
     }
   }
@@ -1622,7 +1622,7 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 66rem) * 0.18, 3.5rem);
+      --air: clamp(0rem, (100vh - 63.25rem) * 0.18, 3.5rem);
     }
   }
   .hero {
@@ -1826,14 +1826,6 @@ body[data-area="all"] {
   }
   .figures a:hover span {
     text-decoration-color: currentColor;
-  }
-  .areas-note {
-    max-width: none;
-    margin: 1.25rem 0 0;
-    font-size: 1rem;
-    text-align: center;
-    text-wrap: balance;
-    color: var(--ink-2);
   }
   /* home: the latest changes, one line each where there is room */
   .news-title {
