@@ -18,6 +18,9 @@ const GLYPHS = {
     '<rect x="6.2" y="7.3" width="11.6" height="10.7" rx="2"/><path d="M9.2 5.7v2.6M14.8 5.7v2.6M10.2 11l3.6 3.6M13.8 11l-3.6 3.6"/>',
   calendarSame:
     '<rect x="6.2" y="7.3" width="11.6" height="10.7" rx="2"/><path d="M9.2 5.7v2.6M14.8 5.7v2.6M9.7 13l1.7 1.7 3-3.4"/>',
+  bottle:
+    '<path d="M9 6.2h6M9.8 6.2v2.4M14.2 6.2v2.4M8.2 10.4A1.8 1.8 0 0 1 10 8.6h4a1.8 1.8 0 0 1 1.8 1.8v5.8a1.6 1.6 0 0 1-1.6 1.6H9.8a1.6 1.6 0 0 1-1.6-1.6z"/>',
+  care: '<path d="M10.2 6.8h3.6v3.4h3.4v3.6h-3.4v3.4h-3.6v-3.4H6.8v-3.6h3.4z"/>',
   check: '<path d="M7.2 12.5l3.3 3.3 6.3-7.3" stroke-width="1.9"/>',
   claim:
     '<path d="M8.3 6.8h7.4a2.3 2.3 0 0 1 2.3 2.3v3.6a2.3 2.3 0 0 1-2.3 2.3h-3l-3 2.7V15H8.3A2.3 2.3 0 0 1 6 12.7V9.1a2.3 2.3 0 0 1 2.3-2.3z"/>',
@@ -30,6 +33,11 @@ const GLYPHS = {
   gauge: '<path d="M6 16.3a6.7 6.7 0 1 1 12 0M12 14.8l2.9-4.5"/>',
   hall: '<path d="M6.3 10.1l5-3.3a1.3 1.3 0 0 1 1.4 0l5 3.3zM8 12.5v3M12 12.5v3M16 12.5v3M6.3 17.8h11.4"/>',
   half: '<circle cx="12" cy="12" r="5.6"/><path d="M12 6.4a5.6 5.6 0 0 1 0 11.2z" fill="currentColor"/>',
+  heart: '<path d="M12 17.8l-5-4.9a3.2 3.2 0 0 1 4.5-4.6l.5.5.5-.5a3.2 3.2 0 0 1 4.5 4.6z"/>',
+  heartCheck:
+    '<path d="M12 17.8l-5-4.9a3.2 3.2 0 0 1 4.5-4.6l.5.5.5-.5a3.2 3.2 0 0 1 4.5 4.6z"/><path d="M9.9 12l1.5 1.5 2.7-3"/>',
+  heartHalf:
+    '<path d="M12 17.8l-5-4.9a3.2 3.2 0 0 1 4.5-4.6l.5.5.5-.5a3.2 3.2 0 0 1 4.5 4.6z"/><path d="M12 8.8l.5-.5a3.2 3.2 0 0 1 4.5 4.6l-5 4.9z" fill="currentColor"/>',
   hourglass:
     '<path d="M7.8 6.2h8.4M7.8 17.8h8.4M8.9 6.2c0 3.6 6.2 4.7 6.2 11.6M15.1 6.2c0 3.6-6.2 4.7-6.2 11.6"/>',
   lens: '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M8.9 10.9h4"/>',
@@ -51,6 +59,7 @@ const GLYPHS = {
   pillOff:
     '<path d="M7.6 16.4a3.5 3.5 0 0 1 0-5l3.8-3.8a3.5 3.5 0 0 1 5 5l-3.8 3.8a3.5 3.5 0 0 1-5 0zM6.3 6.3l11.4 11.4"/>',
   prize: '<circle cx="12" cy="9.5" r="3.9"/><path d="M9.7 12.9l-.8 5.4 3.1-1.8 3.1 1.8-.8-5.4"/>',
+  pulse: '<path d="M5.6 12.6h2.8l1.8-4.6 3 8.2 1.9-3.6h3.3"/>',
   scales: '<path d="M12 5.9v12M9 18h6M6.7 8.3h10.6M6.7 8.5l-2.1 5h4.2zM17.3 8.5l-2.1 5h4.2z"/>',
   screen: '<rect x="5.7" y="6.5" width="12.6" height="8.6" rx="2"/><path d="M9.5 18h5"/>',
   shield:
@@ -162,6 +171,12 @@ const ABOUT: Record<string, Glyph> = {
   'approved-and-confirmed': 'pillCheck',
   'approved-early': 'pill',
   'partly-settled': 'half',
+  'can-be-cured': 'heartCheck',
+  'cured-in-some-cases': 'heartHalf',
+  'no-cure-yet': 'heart',
+  'no-medicine-yet': 'bottle',
+  'most-get-better': 'pulse',
+  'can-be-treated': 'care',
   'a-disagreement': 'differ',
   'a-prize': 'prize',
   'an-explanation': 'book',

@@ -18,6 +18,7 @@ import {
   type Run,
   type Source,
   type Statement,
+  type StatementAnswer,
   type StatementFact,
   type StatementTopicInput,
   sha256Hex,
@@ -101,6 +102,8 @@ interface StatementInput {
   facts?: StatementFact[];
   /** For a page about a whole topic. */
   topic?: StatementTopicInput;
+  /** For the page of a disease. */
+  answers?: StatementAnswer[];
 }
 
 /** Writes valid rows for every table from short descriptions. */
@@ -225,6 +228,7 @@ export class DatasetBuilder {
         ? { url: s.lean.file }
         : {
             ...(s.facts ? { facts: s.facts } : {}),
+            ...(s.answers ? { answers: s.answers } : {}),
             ...(s.topic ? { topic: statementTopic.parse(s.topic) } : {}),
           },
       translates_id: null,

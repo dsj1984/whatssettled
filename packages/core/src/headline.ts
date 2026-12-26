@@ -15,7 +15,7 @@ import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 12;
+export const HEADLINE_RULE_VERSION = 13;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {

@@ -9,7 +9,11 @@ export type VerdictKind =
   /** A panel of experts tells people what to do. */
   | 'advice'
   /** An office allows something, or refuses it. */
-  | 'regulator';
+  | 'regulator'
+  /** A health agency says whether a disease can be cured. */
+  | 'cure'
+  /** The lists of regulators name a medicine for a disease, or none. */
+  | 'medicine';
 
 /** By the ID of the source. A source that is not here keeps a list. */
 const KINDS: Readonly<Record<string, VerdictKind>> = {
@@ -29,7 +33,9 @@ const KINDS: Readonly<Record<string, VerdictKind>> = {
   'forensic-methods': 'evidence',
   'health-reviews': 'evidence',
   'job-programs': 'evidence',
+  medlineplus: 'cure',
   'ntp-carcinogens': 'evidence',
+  orphanet: 'medicine',
   'physical-reviews': 'evidence',
   'policy-reviews': 'evidence',
   'research-methods': 'evidence',
@@ -58,4 +64,13 @@ export const VERDICT_WORDS: Readonly<Record<VerdictKind, Readonly<Record<string,
     stated_open: 'too little evidence to say',
   },
   regulator: { confirmed: 'approved', refuted: 'rejected' },
+  cure: {
+    solved_unspecified: 'wiped out',
+    confirmed: 'can be cured',
+    mixed: 'can be cured in some cases',
+    stated_open: 'no cure yet',
+    candidate: 'most people get better',
+    reported: 'can be treated',
+  },
+  medicine: { confirmed: 'a medicine is approved', stated_open: 'no approved medicine found' },
 };

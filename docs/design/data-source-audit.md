@@ -1034,6 +1034,21 @@ Checked 2026-12-25. Several specialties had fewer than ten questions, and urolog
 - **Pathology and forensic medicine have few lists.** Most papers there ask questions only to introduce a section.
 - **The website of the James Lind Alliance.** Its `robots.txt` turns readers away. Its lists are used where the group behind one published it under CC BY.
 
+### Diseases and cures
+
+On 2026-12-26 Dan asked for a page for each common disease and each rare genetic one, with the answers to the same few questions. All checked that day.
+
+**Added:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [MedlinePlus](https://medlineplus.gov/healthtopics.html) health topics, with pages of the CDC and the National Institutes of Health (public domain) | `medlineplus` | 335 diseases: is the cause known, can it be prevented, treated and cured, and was it wiped out? Copied once, one quoted sentence for each answer | For 139 of them we found a treatment and no word on a cure, and the page says so. The medical encyclopedia on the same site is under copyright. Its robots.txt closes `/xml/`, so the topics were read from their pages |
+| [Orphadata](https://www.orphadata.com/) by Orphanet (CC BY 4.0) | `orphanet` | About 4,800 rare genetic diseases, with their genes, how common they are and when they begin. Those above are left out | Subtypes and groups are entries too. Only the kinds that Orphanet calls a disease get a page |
+| [Mondo Disease Ontology](https://mondo.monarchinitiative.org/) (CC BY 4.0) | `orphanet` | The number that GenCC uses too, so that genes and diseases link to each other | It writes a few names of people without a capital |
+| [openFDA](https://open.fda.gov/) labels (CC0) and the [European Medicines Agency](https://www.ema.europa.eu/en/medicines) (reuse with credit) | `orphanet` | Approved uses that name a rare disease: about 140 diseases have one | Of the FDA's medicines only those for rare diseases and the biologics of a few groups are read. A label also names diseases that the medicine is not for. openFDA stops answering when it is asked too fast |
+
+**Not usable:** the NHS site closes its pages on conditions to programs. The National Institute of Neurological Disorders and Stroke and health.nih.gov turn programs away. The FDA's own list of orphan drugs asks for visits at night only, and openFDA has the same approvals. MedlinePlus Genetics seldom says whether a disease can be cured.
+
 ### Gene regulation and genome design
 
 Checked 2026-12-25. Two sources are read every week. The others were copied once, so nothing needs upkeep. The quoted questions follow the rules of "Open questions outside mathematics".

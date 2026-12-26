@@ -77,25 +77,28 @@ const byTitle = new Intl.Collator('en', { numeric: true });
 
 /** A list short enough that everything on it is well known. */
 const WELL_KNOWN = 'solved-conjectures';
+/** One page for each common disease, which readers look for by name. */
+const COMMON_DISEASES = 'medlineplus';
 
-function isWellKnown(index: SiteIndex, problem: Problem): boolean {
+function isOnList(index: SiteIndex, problem: Problem, source: string): boolean {
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   return statements.some((s) =>
-    (index.positionsByStatement.get(s.id) ?? []).some((p) => p.source_id === WELL_KNOWN),
+    (index.positionsByStatement.get(s.id) ?? []).some((p) => p.source_id === source),
   );
 }
 
 /**
  * The order "Suggested": featured problems, then explained ones, then famous conjectures
- * that are settled, then those with a question, then by title. After those come the many
+ * that are settled, then common diseases and those with a question, then by title. After those come the many
  * entries of one list, such as planets, and last the questions that few people know.
  */
 export const activeProblems = perIndex((index): Problem[] => {
   const minor = minorProblems(index.data);
   const interest = (p: Problem) => {
+    if (isOnList(index, p, COMMON_DISEASES)) return 1;
     if (minor.has(p.id)) return -2;
     if (explanationOf(index, p.id)) return 3;
-    if (isWellKnown(index, p)) return 2;
+    if (isOnList(index, p, WELL_KNOWN)) return 2;
     if (questionOf(index, p.id)) return 1;
     return isFoldable(seriesOf(index, p)) ? -1 : 0;
   };

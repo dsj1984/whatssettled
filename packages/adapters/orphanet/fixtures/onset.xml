@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JDBOR>
+<Disorder id=":400071" class="Disorder">
+<Name lang="en">Alexander disease</Name>
+<DisorderAverageAgeOfOnsetAssociationList count="1">
+<DisorderAverageAgeOfOnsetAssociation id=":1831077" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":230" class="AverageAgeOfOnset">
+<Name lang="en">All ages</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+</DisorderAverageAgeOfOnsetAssociationList>
+<DisorderType id=":358" class="DisorderType">
+<Name lang="en">Disease</Name>
+</DisorderType>
+<DisorderTypeOfInheritanceAssociationList count="1">
+<DisorderTypeOfInheritanceAssociation id=":1856058" class="DisorderTypeOfInheritanceAssociation">
+<TypeOfInheritance id=":285" class="TypeOfInheritance">
+<Name lang="en">Autosomal dominant</Name>
+</TypeOfInheritance>
+</DisorderTypeOfInheritanceAssociation>
+</DisorderTypeOfInheritanceAssociationList>
+<OrphaCode>58</OrphaCode>
+<DisorderGroup id=":394" class="DisorderGroup">
+<Name lang="en">Disorder</Name>
+</DisorderGroup>
+<ExpertLinkList count="1">
+<ExpertLink>https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=58</ExpertLink>
+</ExpertLinkList>
+</Disorder>
+<Disorder id=":422085" class="Disorder">
+<Name lang="en">Proximal spinal muscular atrophy</Name>
+<DisorderAverageAgeOfOnsetAssociationList count="1">
+<DisorderAverageAgeOfOnsetAssociation id=":1831559" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":230" class="AverageAgeOfOnset">
+<Name lang="en">All ages</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+</DisorderAverageAgeOfOnsetAssociationList>
+<DisorderType id=":358" class="DisorderType">
+<Name lang="en">Disease</Name>
+</DisorderType>
+<DisorderTypeOfInheritanceAssociationList count="1">
+<DisorderTypeOfInheritanceAssociation id=":1856617" class="DisorderTypeOfInheritanceAssociation">
+<TypeOfInheritance id=":291" class="TypeOfInheritance">
+<Name lang="en">Autosomal recessive</Name>
+</TypeOfInheritance>
+</DisorderTypeOfInheritanceAssociation>
+</DisorderTypeOfInheritanceAssociationList>
+<OrphaCode>70</OrphaCode>
+<DisorderGroup id=":394" class="DisorderGroup">
+<Name lang="en">Disorder</Name>
+</DisorderGroup>
+<ExpertLinkList count="1">
+<ExpertLink>https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=70</ExpertLink>
+</ExpertLinkList>
+</Disorder>
+<Disorder id=":400395" class="Disorder">
+<Name lang="en">Cystinosis</Name>
+<DisorderAverageAgeOfOnsetAssociationList count="4">
+<DisorderAverageAgeOfOnsetAssociation id=":1828821" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":234" class="AverageAgeOfOnset">
+<Name lang="en">Childhood</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+<DisorderAverageAgeOfOnsetAssociation id=":1828815" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":222" class="AverageAgeOfOnset">
+<Name lang="en">Adolescent</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+<DisorderAverageAgeOfOnsetAssociation id=":1831171" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":224" class="AverageAgeOfOnset">
+<Name lang="en">Infancy</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+<DisorderAverageAgeOfOnsetAssociation id=":1828817" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":232" class="AverageAgeOfOnset">
+<Name lang="en">Adult</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+</DisorderAverageAgeOfOnsetAssociationList>
+<DisorderType id=":358" class="DisorderType">
+<Name lang="en">Disease</Name>
+</DisorderType>
+<DisorderTypeOfInheritanceAssociationList count="1">
+<DisorderTypeOfInheritanceAssociation id=":1856063" class="DisorderTypeOfInheritanceAssociation">
+<TypeOfInheritance id=":291" class="TypeOfInheritance">
+<Name lang="en">Autosomal recessive</Name>
+</TypeOfInheritance>
+</DisorderTypeOfInheritanceAssociation>
+</DisorderTypeOfInheritanceAssociationList>
+<OrphaCode>213</OrphaCode>
+<DisorderGroup id=":394" class="DisorderGroup">
+<Name lang="en">Disorder</Name>
+</DisorderGroup>
+<ExpertLinkList count="1">
+<ExpertLink>https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=213</ExpertLink>
+</ExpertLinkList>
+</Disorder>
+<Disorder id=":411510" class="Disorder">
+<Name lang="en">Treacher-Collins syndrome</Name>
+<DisorderAverageAgeOfOnsetAssociationList count="2">
+<DisorderAverageAgeOfOnsetAssociation id=":1831332" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":236" class="AverageAgeOfOnset">
+<Name lang="en">Neonatal</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+<DisorderAverageAgeOfOnsetAssociation id=":1830914" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":228" class="AverageAgeOfOnset">
+<Name lang="en">Antenatal</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+</DisorderAverageAgeOfOnsetAssociationList>
+<DisorderType id=":368" class="DisorderType">
+<Name lang="en">Malformation syndrome</Name>
+</DisorderType>
+<DisorderTypeOfInheritanceAssociationList count="2">
+<DisorderTypeOfInheritanceAssociation id=":1856251" class="DisorderTypeOfInheritanceAssociation">
+<TypeOfInheritance id=":291" class="TypeOfInheritance">
+<Name lang="en">Autosomal recessive</Name>
+</TypeOfInheritance>
+</DisorderTypeOfInheritanceAssociation>
+<DisorderTypeOfInheritanceAssociation id=":1856249" class="DisorderTypeOfInheritanceAssociation">
+<TypeOfInheritance id=":285" class="TypeOfInheritance">
+<Name lang="en">Autosomal dominant</Name>
+</TypeOfInheritance>
+</DisorderTypeOfInheritanceAssociation>
+</DisorderTypeOfInheritanceAssociationList>
+<OrphaCode>861</OrphaCode>
+<DisorderGroup id=":394" class="DisorderGroup">
+<Name lang="en">Disorder</Name>
+</DisorderGroup>
+<ExpertLinkList count="1">
+<ExpertLink>https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=861</ExpertLink>
+</ExpertLinkList>
+</Disorder>
+<Disorder id=":429419" class="Disorder">
+<Name lang="en">Wolfram syndrome</Name>
+<DisorderAverageAgeOfOnsetAssociationList count="3">
+<DisorderAverageAgeOfOnsetAssociation id=":1826101" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":232" class="AverageAgeOfOnset">
+<Name lang="en">Adult</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+<DisorderAverageAgeOfOnsetAssociation id=":1831674" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":234" class="AverageAgeOfOnset">
+<Name lang="en">Childhood</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+<DisorderAverageAgeOfOnsetAssociation id=":1826100" class="DisorderAverageAgeOfOnsetAssociation">
+<AverageAgeOfOnset id=":222" class="AverageAgeOfOnset">
+<Name lang="en">Adolescent</Name>
+</AverageAgeOfOnset>
+</DisorderAverageAgeOfOnsetAssociation>
+</DisorderAverageAgeOfOnsetAssociationList>
+<DisorderType id=":358" class="DisorderType">
+<Name lang="en">Disease</Name>
+</DisorderType>
+<DisorderTypeOfInheritanceAssociationList count="1">
+<DisorderTypeOfInheritanceAssociation id=":1856761" class="DisorderTypeOfInheritanceAssociation">
+<TypeOfInheritance id=":291" class="TypeOfInheritance">
+<Name lang="en">Autosomal recessive</Name>
+</TypeOfInheritance>
+</DisorderTypeOfInheritanceAssociation>
+</DisorderTypeOfInheritanceAssociationList>
+<OrphaCode>3463</OrphaCode>
+<DisorderGroup id=":394" class="DisorderGroup">
+<Name lang="en">Disorder</Name>
+</DisorderGroup>
+<ExpertLinkList count="1">
+<ExpertLink>https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=3463</ExpertLink>
+</ExpertLinkList>
+</Disorder>
+</JDBOR>

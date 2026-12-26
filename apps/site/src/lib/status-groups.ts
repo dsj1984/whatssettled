@@ -206,6 +206,36 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     name: 'Settled in part',
     short: 'Settled in part',
   },
+  {
+    slug: 'can-be-cured',
+    name: 'Can be cured',
+    short: 'Can be cured',
+  },
+  {
+    slug: 'cured-in-some-cases',
+    name: 'Can be cured in some cases',
+    short: 'Cured in some cases',
+  },
+  {
+    slug: 'no-cure-yet',
+    name: 'No cure yet',
+    short: 'No cure yet',
+  },
+  {
+    slug: 'no-medicine-yet',
+    name: 'No approved medicine found',
+    short: 'No approved medicine',
+  },
+  {
+    slug: 'most-get-better',
+    name: 'Most people get better',
+    short: 'Most get better',
+  },
+  {
+    slug: 'can-be-treated',
+    name: 'Can be treated',
+    short: 'Can be treated',
+  },
 ];
 
 /** Statuses that answer a reader in the same way. */
@@ -218,7 +248,7 @@ export interface StatusFamily {
 
 /** What the filters offer first. Each status is in exactly one, and a list still shows the status itself. */
 export const STATUS_FAMILIES: readonly StatusFamily[] = [
-  { slug: 'settled', name: 'Settled', groups: ['settled', 'accepted'] },
+  { slug: 'settled', name: 'Settled', groups: ['settled', 'accepted', 'can-be-cured'] },
   {
     slug: 'held-up',
     name: 'Held up',
@@ -236,7 +266,19 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
       'no-difference',
     ],
   },
-  { slug: 'open', name: 'Open', groups: ['open', 'partly-settled'] },
+  {
+    slug: 'open',
+    name: 'Open',
+    groups: [
+      'open',
+      'partly-settled',
+      'no-cure-yet',
+      'cured-in-some-cases',
+      'no-medicine-yet',
+      'most-get-better',
+      'can-be-treated',
+    ],
+  },
   {
     slug: 'waiting',
     name: 'Waiting for a check',

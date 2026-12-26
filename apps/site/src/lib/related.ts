@@ -1,6 +1,7 @@
 import { type Problem, problemPath } from '@whatssettled/core';
 import { type Connection, connectionsOf, NAMES_ONLY } from './connections.ts';
 import { must, type SiteIndex } from './dataset.ts';
+import { diseasesNamed } from './diseases.ts';
 import { activeProblems, fieldGroups } from './lists.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
@@ -37,6 +38,9 @@ const COMMON_WORD = 250;
 const ALIKE = 0.14;
 /** How much a likeness counts across fields, where the same word often means something else. */
 const OTHER_SCIENCE = 0.5;
+/** The page of a disease comes first on a page that names it. */
+const TO_HUB = 2;
+const FROM_HUB = 0.8;
 const SHARED_WORDS = 2;
 const SAME_WORDS = 'words';
 /** Text can be alike by chance, so it never outranks a star or a gene that both share. */
@@ -48,7 +52,14 @@ const SMALL_SOURCE = 10;
 const BUNDLE = 3;
 
 type Member = { problem: Problem; at: number | undefined };
-type Shares = { why: string; strength: number; members: Member[]; place: Map<Problem, number> };
+type Shares = {
+  why: string;
+  strength: number;
+  members: Member[];
+  place: Map<Problem, number>;
+  /** The page that the others are about. They link to it, and not to each other. */
+  hub?: Problem;
+};
 type Words = Map<string, { weight: number; shown: string }>;
 
 const STOP = new Set(
@@ -243,6 +254,15 @@ function collect(index: SiteIndex) {
     }
   }
 
+  for (const [problem, diseases] of diseasesNamed(index, activeProblems(index))) {
+    for (const { problem: hub, name } of diseases) {
+      const link = { key: `about:${hub.id}`, why: `About ${name}`, strength: FROM_HUB };
+      add(hub, link);
+      add(problem, link);
+      must(shares, link.key).hub = hub;
+    }
+  }
+
   for (const [key, share] of shares) {
     if (share.members.length < 2) {
       shares.delete(key);
@@ -325,7 +345,12 @@ function candidatesFor(index: SiteIndex, problem: Problem): Map<Problem, Candida
   for (const key of connections.get(problem) ?? []) {
     const share = shares.get(key);
     if (!share) continue;
-    const { members, strength, place } = share;
+    const { members, strength, place, hub } = share;
+    if (hub) {
+      if (hub !== problem) add(hub, key, TO_HUB);
+      else for (const { problem: other } of members.slice(1)) add(other, key, FROM_HUB);
+      continue;
+    }
     const here = place.get(problem) ?? 0;
     const isLong = members.length > LONG;
     // Something that fewer share says more.

@@ -33,9 +33,27 @@ const SETTLED = [
   ['solved_unspecified', 'E22', 'Settled'],
 ] as const;
 
+/** Whether a disease can be cured, and whether a medicine for it is approved. */
+const OF_DISEASE: Readonly<
+  Partial<Record<VerdictKind, Readonly<Record<string, readonly [Headline['rule'], string]>>>>
+> = {
+  cure: {
+    solved_unspecified: ['E34', 'Wiped out, according to'],
+    confirmed: ['E35', 'Can be cured, according to'],
+    mixed: ['E36', 'Can be cured in some cases, according to'],
+    stated_open: ['E37', 'No cure yet, according to'],
+    candidate: ['E40', 'Most people get better, according to'],
+    reported: ['E41', 'Can be treated, according to'],
+  },
+  medicine: {
+    confirmed: ['E38', 'A medicine for it is approved, according to'],
+    stated_open: ['E39', 'We found no approved medicine for it on the list of'],
+  },
+};
+
 /** What a yes and a no are called where they rest on more than a list. */
 const OF_KIND: Readonly<
-  Record<VerdictKind, Readonly<Record<string, readonly [Headline['rule'], string]>>>
+  Partial<Record<VerdictKind, Readonly<Record<string, readonly [Headline['rule'], string]>>>>
 > = {
   evidence: { confirmed: ['E26', 'Supported by the evidence, according to'] },
   advice: {
@@ -55,6 +73,11 @@ function kindBehind(listed: readonly Listed[], value: string): VerdictKind | nul
 function namesFor(listed: readonly Listed[], value: string): string[] {
   return [...new Set(listed.filter((each) => each.value === value).map(({ name }) => name))].sort();
 }
+
+const differsFrom =
+  (one: Listed) =>
+  ({ value }: Listed): boolean =>
+    value !== one.value;
 
 /** Longer words of a source would make the sentence hard to read. */
 const LONGEST_QUOTE = 60;
@@ -105,6 +128,14 @@ export function listedHeadline({
     best_claim: null,
   });
 
+  const [first] = listed;
+  const ofDisease = first?.kind ? OF_DISEASE[first.kind]?.[first.value] : undefined;
+  if (first && ofDisease && kindBehind(listed, first.value) && !listed.some(differsFrom(first))) {
+    const [rule, says] = ofDisease;
+    const more = rule === 'E41' ? ' We found no statement about a cure.' : '';
+    return headline(rule, `${says} ${listNames(by(first.value))}.${more}`);
+  }
+
   for (const [value, rule, then] of APPROVALS) {
     if (by(value).length > 0) {
       return headline(rule, `Approved early. ${then}, according to ${listNames(by(value))}.`);
@@ -144,7 +175,7 @@ export function listedHeadline({
   const [doubt] = doubts;
   const answer = said.includes('confirmed') ? 'confirmed' : doubt;
   const kind = answer ? kindBehind(listed, answer) : null;
-  const ofKind = kind && answer ? OF_KIND[kind][answer] : undefined;
+  const ofKind = kind && answer ? OF_KIND[kind]?.[answer] : undefined;
   if (answer && ofKind) return headline(ofKind[0], `${ofKind[1]} ${listNames(by(answer))}.`);
   if (said.includes('confirmed')) {
     return headline('E8', `Listed as confirmed by ${listNames(by('confirmed'))}.`);

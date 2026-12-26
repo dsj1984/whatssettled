@@ -184,6 +184,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     const [area = '', part] = text('folder').split('/');
     return [part ? `${area}/${part}` : area, area];
   },
+  // The kind of disease, the narrowest first. Without one, by how it runs in families.
+  'rare-diseases': ({ text }) => [...text('kinds').split('\n'), text('inheritance')],
   'marine-families': ({ text }) => [text('order'), text('class'), text('phylum')],
 };
 

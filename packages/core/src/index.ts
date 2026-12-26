@@ -20,6 +20,7 @@ export * from './parts-by-title.ts';
 export * from './positions.ts';
 export * from './records.ts';
 export * from './security-headline.ts';
+export * from './statement-answers.ts';
 export * from './statement-claims.ts';
 export * from './statement-facts.ts';
 export * from './statement-topic.ts';
