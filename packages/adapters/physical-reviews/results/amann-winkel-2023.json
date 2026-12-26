@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-023-36091-1",
+  "published": "2023-01-27",
+  "title": "Liquid-liquid phase separation in supercooled water from ultrafast heating of low-density amorphous ice",
+  "authors": "Amann-Winkel et al. (2023)",
+  "results": {
+    "two-waters": {
+      "title": "Can very cold water split into two different liquids?",
+      "topic": "Water and ice",
+      "subfield": "own:soft-matter",
+      "result": "candidate",
+      "word": "we observe a LLPT",
+      "finding": "Consistent with our predictions, we observe a LLPT occurring on a time scale < 100 ns and widely separated from ice formation, which begins at times >1 μs."
+    }
+  }
+}

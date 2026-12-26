@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3130018907",
+    "name": "Daggumati and Revesz"
+  },
+  "list": "A method of identifying allographs in undeciphered scripts and its application to the Indus Valley Script",
+  "url": "https://doi.org/10.1057/s41599-021-00713-0",
+  "topic": "Writing systems",
+  "decided": "2021",
+  "subfield": "own:writing-systems",
+  "answers": {
+    "indus-direction": {
+      "title": "Was the Indus script written in more than one direction?",
+      "verdict": "argued",
+      "word": "multi-directional",
+      "quote": "this paper shows that the Indus Valley Script was multi-directional",
+      "details": {
+        "What the paper says": "Yes. Mirrored signs often only show which way a line runs.",
+        "Authors": "Daggumati and Revesz"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3156256817",
+    "name": "Popović and others"
+  },
+  "list": "Artificial intelligence based writer identification generates new evidence for the unknown scribes of the Dead Sea Scrolls exemplified by the Great Isaiah Scroll (1QIsaa)",
+  "url": "https://doi.org/10.1371/journal.pone.0249769",
+  "topic": "Manuscripts",
+  "decided": "2021",
+  "subfield": "own:manuscripts",
+  "answers": {
+    "isaiah-scribes": {
+      "title": "Did two scribes copy the Great Isaiah Scroll?",
+      "verdict": "argued",
+      "word": "two main scribes",
+      "quote": "Demonstrating that two main scribes, each showing different writing patterns, were responsible for the Great Isaiah Scroll",
+      "details": {
+        "What the paper says": "Yes. The handwriting changes about halfway through the scroll.",
+        "Authors": "Popović and others"
+      }
+    }
+  }
+}

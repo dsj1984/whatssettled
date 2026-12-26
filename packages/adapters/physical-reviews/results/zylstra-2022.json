@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41586-021-04281-w",
+  "published": "2022-01-26",
+  "title": "Burning plasma achieved in inertial fusion",
+  "authors": "Zylstra et al. (2022)",
+  "results": {
+    "burning": {
+      "title": "Has a fusion plasma ever heated itself more than its makers did?",
+      "topic": "Fusion plasma",
+      "subfield": "own:plasma",
+      "result": "confirmed",
+      "word": "fusion self-heating in excess of the mechanical work",
+      "finding": "These experiments show fusion self-heating in excess of the mechanical work injected into the implosions, satisfying several burning-plasma metrics3,8."
+    }
+  }
+}

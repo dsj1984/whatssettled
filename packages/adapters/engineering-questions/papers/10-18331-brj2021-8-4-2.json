@@ -1,0 +1,19 @@
+{
+  "doi": "10.18331/brj2021.8.4.2",
+  "title": "A review on the effects of ethanol/gasoline fuel blends on NOX emissions in spark-ignition engines",
+  "authors": "Iodice and others",
+  "year": "2021",
+  "published": "2021-12-01",
+  "license": "CC-BY-4.0",
+  "topic": "Biofuels",
+  "subfield": "2103",
+  "questions": {
+    "1": "Does ethanol in gasoline raise or lower nitrogen oxides?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although it is widely agreed that ethanol can reduce CO and HC exhaust emissions, the literature on ethanol and NOX emissions is far from conclusive; hence there is a need for an in-depth, updated review of ethanol/gasoline blends in SI engines and the relative production of NOX emissions.",
+      "word": "far from conclusive"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/en14134034",
+  "published": "2021-07-04",
+  "title": "Ethanol/Gasoline Blends as Alternative Fuel in Last Generation Spark-Ignition Engines: A Review on CO and HC Engine Out Emissions",
+  "authors": "Iodice et al. (2021)",
+  "results": {
+    "ethanol": {
+      "title": "Does ethanol in gasoline cut carbon monoxide from modern engines?",
+      "topic": "Biofuels",
+      "subfield": "2103",
+      "result": "confirmed",
+      "word": "can really decrease the CO and HC exhaust emissions",
+      "finding": "Most of these experimental investigations conclude that the addition of ethanol with gasoline fuel mixtures can really decrease the CO and HC exhaust emissions of last generation spark-ignition engines in several operating conditions."
+    }
+  }
+}

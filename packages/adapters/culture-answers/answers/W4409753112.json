@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4409753112",
+    "name": "Maniatis and others"
+  },
+  "list": "New scientific evidence for the history and occupants of Tomb I (“Tomb of Persephone”) in the Great Tumulus at Vergina",
+  "url": "https://doi.org/10.1016/j.jas.2025.106234",
+  "topic": "Classics",
+  "decided": "2025",
+  "subfield": "1205",
+  "answers": {
+    "vergina-tomb-one": {
+      "title": "Is Philip II of Macedon buried in Tomb I at Vergina?",
+      "verdict": "argued",
+      "word": "died in the period 388-356 calBC",
+      "quote": "The male occupant was most likely an important Macedonian royal of the Argead/Temenid house who died in the period 388-356 calBC",
+      "details": {
+        "What the paper says": "No. The man in the tomb died between 388 and 356 BC, before Philip did.",
+        "Authors": "Maniatis and others"
+      }
+    }
+  }
+}

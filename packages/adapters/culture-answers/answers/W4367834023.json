@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4367834023",
+    "name": "Castellotti and others"
+  },
+  "list": "Psychophysiological and behavioral responses to descriptive labels in modern art museums",
+  "url": "https://doi.org/10.1371/journal.pone.0284149",
+  "topic": "Museums",
+  "decided": "2023",
+  "subfield": "own:museums",
+  "answers": {
+    "detailed-labels": {
+      "title": "Do detailed labels change how people look at modern art?",
+      "verdict": "found",
+      "word": "spend more time inspecting artworks",
+      "quote": "We found that, after detailed descriptions, observers spend more time inspecting artworks",
+      "details": {
+        "What the paper says": "Yes. People look longer, and find the art less complex and more exciting.",
+        "Authors": "Castellotti and others"
+      }
+    }
+  }
+}

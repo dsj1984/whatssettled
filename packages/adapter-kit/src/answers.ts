@@ -56,8 +56,12 @@ const fieldsSchema = z.object({
   word: z.string(),
 });
 
-/** A test found what was asked, in part, probably, or not at all. A ruling or a prize settles it. */
+/**
+ * A test found what was asked, in part, probably, or not at all. A ruling or a prize settles it.
+ * Where a field judges texts and finds, one paper often only argues for an answer.
+ */
 const VERDICTS = {
+  argued: 'argued',
   found: 'confirmed',
   likely: 'candidate',
   mixed: 'mixed',

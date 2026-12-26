@@ -1,0 +1,16 @@
+{
+  "doi": "10.1051/0004-6361/202555580",
+  "published": "2025-08-27",
+  "title": "Insufficient evidence for DMS and DMDS in the atmosphere of K2-18 b",
+  "authors": "Luque et al. (2025)",
+  "results": {
+    "k2-18b": {
+      "title": "Has a gas made by sea life on Earth been found on the planet K2-18 b?",
+      "topic": "Planets of other stars",
+      "subfield": "own:life-beyond-earth",
+      "result": "not_replicated",
+      "word": "no statistical significance",
+      "finding": "Our results confirm that there is no statistical significance for DMS or DMDS in K2-18 b’s atmosphere."
+    }
+  }
+}

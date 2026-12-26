@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4408321183",
+    "name": "Wolf and others"
+  },
+  "list": "On the Authenticity of Two Presumed Paleolithic Female Figurines from the Art Market",
+  "url": "https://doi.org/10.3390/heritage8030104",
+  "topic": "Doubtful finds",
+  "decided": "2025",
+  "subfield": "own:doubtful-finds",
+  "answers": {
+    "ivory-figurines": {
+      "title": "Were the two mammoth ivory figurines sold in Zurich in 2022 from the Ice Age?",
+      "verdict": "settled",
+      "word": "clearly demonstrated that the specimens were forgeries",
+      "quote": "clearly demonstrated that the specimens were forgeries",
+      "details": {
+        "What the paper says": "No. They are forgeries.",
+        "Authors": "Wolf and others"
+      }
+    }
+  }
+}

@@ -389,6 +389,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/culture-answers:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/culture-lists:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -858,6 +864,12 @@ importers:
         version: 4.6.7
 
   packages/adapters/isabelle-afp:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
+  packages/adapters/isidore-manuscripts:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -1630,6 +1642,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/uk-wrecks:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/uniprot:
     dependencies:

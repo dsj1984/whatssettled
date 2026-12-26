@@ -11,7 +11,7 @@ const pageOf = (entry: Entry): PageInput => {
 };
 
 /** Whether each value that both give is about the same. */
-function isLikely(a: Entry, b: Entry): boolean {
+export function isLikely(a: Entry, b: Entry): boolean {
   const theirs = pageOf(b).agrees;
   return Object.entries(pageOf(a).agrees).every(([name, value]) => {
     const other = theirs[name];
@@ -34,7 +34,7 @@ function isSameMeasurement(a: Entry, b: Entry): boolean {
   });
 }
 
-const add = <T>(map: Map<string, T[]>, key: string, value: T) => {
+export const add = <T>(map: Map<string, T[]>, key: string, value: T) => {
   const list = map.get(key);
   if (list) list.push(value);
   else map.set(key, [value]);

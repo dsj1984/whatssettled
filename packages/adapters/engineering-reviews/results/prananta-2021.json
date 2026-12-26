@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/en14102803",
+  "published": "2021-05-13",
+  "title": "Assessment of Indonesia’s Future Renewable Energy Plan: A Meta-Analysis of Biofuel Energy Return on Investment (EROI)",
+  "authors": "Prananta et al. (2021)",
+  "results": {
+    "energy-return": {
+      "title": "Do biofuels in Indonesia give more energy than it takes to make them?",
+      "topic": "Biofuels",
+      "subfield": "2103",
+      "result": "confirmed",
+      "word": "provide a positive energy return",
+      "finding": "This shows that if only energy inputs and outputs are considered, biofuels provide a positive energy return."
+    }
+  }
+}

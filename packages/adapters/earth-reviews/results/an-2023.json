@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-023-43894-9",
+  "published": "2023-12-08",
+  "title": "Inner core static tilt inferred from intradecadal oscillation in the Earth’s rotation",
+  "authors": "An et al. (2023)",
+  "results": {
+    "inner-core": {
+      "title": "Does the Earth's inner core wobble?",
+      "topic": "The core of the Earth",
+      "subfield": "1908",
+      "result": "confirmed",
+      "word": "we confirm",
+      "finding": "Here, we confirm an approximate 8.5 yr signal in polar motion is the inner core wobble (ICW), and find that the ICW is also contained in the length-of-day variations of the Earth's rotation."
+    }
+  }
+}

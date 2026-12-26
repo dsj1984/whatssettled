@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41586-023-05987-9",
+  "published": "2023-06-14",
+  "title": "Detection of phosphates originating from Enceladus’s ocean",
+  "authors": "Postberg et al. (2023)",
+  "results": {
+    "phosphates": {
+      "title": "Is there phosphorus in the ice that Saturn's moon Enceladus sprays into space?",
+      "topic": "Icy moons",
+      "subfield": "own:life-beyond-earth",
+      "result": "confirmed",
+      "word": "show the presence of sodium phosphates",
+      "finding": "Here we present Cassini's Cosmic Dust Analyzer mass spectra of ice grains emitted by Enceladus that show the presence of sodium phosphates."
+    }
+  }
+}

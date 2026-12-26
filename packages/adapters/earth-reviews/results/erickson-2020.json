@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-019-13985-7",
+  "published": "2020-01-21",
+  "title": "Precise radiometric age establishes Yarrabubba, Western Australia, as Earth’s oldest recognised meteorite impact structure",
+  "authors": "Erickson et al. (2020)",
+  "results": {
+    "yarrabubba": {
+      "title": "Is Yarrabubba in Australia the oldest impact crater known?",
+      "topic": "Impact craters",
+      "subfield": "own:impact-craters",
+      "result": "confirmed",
+      "word": "oldest recognised meteorite impact structure",
+      "finding": "This result establishes Yarrabubba as the oldest recognised meteorite impact structure on Earth, extending the terrestrial cratering record back >200 million years."
+    }
+  }
+}

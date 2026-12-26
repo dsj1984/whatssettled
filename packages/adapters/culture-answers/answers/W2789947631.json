@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2789947631",
+    "name": "Michalopoulou and others"
+  },
+  "list": "A small bronze statue from the Archaeological Museum of Thessaloniki; exploring its authenticity",
+  "url": "https://doi.org/10.1080/20548923.2018.1441696",
+  "topic": "Doubtful finds",
+  "decided": "2017",
+  "subfield": "own:doubtful-finds",
+  "answers": {
+    "thessaloniki-bronze": {
+      "title": "Is the seized bronze statue in the museum of Thessaloniki ancient?",
+      "verdict": "argued",
+      "word": "consistent with those commonly found on ancient bronze statues",
+      "quote": "The visual examination reveals technical features that are consistent with those commonly found on ancient bronze statues",
+      "details": {
+        "What the paper says": "Its technique and corrosion fit an ancient statue.",
+        "Authors": "Michalopoulou and others"
+      }
+    }
+  }
+}

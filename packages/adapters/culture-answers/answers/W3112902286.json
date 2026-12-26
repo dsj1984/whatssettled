@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3112902286",
+    "name": "Rijavec"
+  },
+  "list": "Plastics in Heritage Collections: Poly(vinyl chloride) Degradation and Characterization",
+  "url": "https://doi.org/10.17344/acsi.2020.6479",
+  "topic": "Conservation",
+  "decided": "2020",
+  "subfield": "own:heritage",
+  "answers": {
+    "pvc-acid": {
+      "title": "Do PVC objects in museums give off acid fumes at normal room conditions?",
+      "verdict": "not_found",
+      "word": "no indication that HCl is emitted",
+      "quote": "there is currently no indication that HCl is emitted at usual indoor conditions",
+      "details": {
+        "What the paper says": "There is no sign that they give off hydrogen chloride.",
+        "Authors": "Rijavec"
+      }
+    }
+  }
+}

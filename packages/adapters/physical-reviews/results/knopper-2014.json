@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpubh.2014.00063",
+  "published": "2014-06-19",
+  "title": "Wind Turbines and Human Health",
+  "authors": "Knopper et al. (2014)",
+  "results": {
+    "wind-turbines": {
+      "title": "Is low-frequency sound from wind turbines likely to harm health?",
+      "topic": "Noise and health",
+      "subfield": "3102",
+      "result": "not_replicated",
+      "word": "not likely to affect human health",
+      "finding": "The available scientific evidence suggests that EMF, shadow flicker, low-frequency noise, and infrasound from wind turbines are not likely to affect human health; some studies have found that audible noise from wind turbines can be annoying to some."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "by": {
+    "id": "noaa-tsunamis",
+    "name": "The US Tsunami Warning Centers"
+  },
+  "list": "Tsunami frequently asked questions",
+  "url": "https://www.tsunami.gov/?page=tsunamiFAQ",
+  "topic": "Tsunamis",
+  "decided": null,
+  "subfield": "own:tsunamis",
+  "answers": {
+    "tidal-wave": {
+      "title": "Do the tides cause tsunamis?",
+      "verdict": "not_found",
+      "word": "it is incorrect to call a tsunami a tidal wave"
+    },
+    "predict": {
+      "title": "Can anyone predict when and where the next tsunami will strike?",
+      "verdict": "not_found",
+      "word": "scientists cannot predict when and where the next tsunami will strike"
+    },
+    "weather": {
+      "title": "Can the weather cause a tsunami?",
+      "verdict": "found",
+      "word": "Air pressure disturbances often associated with fast moving weather systems, like squall lines, can generate tsunamis"
+    },
+    "one-wave": {
+      "title": "Is a tsunami a single wave?",
+      "verdict": "not_found",
+      "word": "A tsunami is a series of waves, not just one"
+    },
+    "breaking-wave": {
+      "title": "Does a tsunami usually arrive as a towering, breaking wave?",
+      "verdict": "not_found",
+      "word": "Tsunamis rarely become great towering breaking waves"
+    },
+    "deep-water": {
+      "title": "Do tsunamis move faster where the sea is deeper?",
+      "verdict": "found",
+      "word": "The deeper the water; the faster the tsunami"
+    },
+    "whole-depth": {
+      "title": "Does a tsunami move the sea all the way down to the bottom?",
+      "verdict": "found",
+      "word": "tsunamis move through the entire water column, from the ocean surface to the ocean floor"
+    },
+    "landslides": {
+      "title": "Can a landslide cause a tsunami?",
+      "verdict": "found",
+      "word": "Tsunamis can be generated when a landslide enters the water"
+    }
+  }
+}

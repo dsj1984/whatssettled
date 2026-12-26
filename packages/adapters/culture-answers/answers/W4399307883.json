@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4399307883",
+    "name": "Fisher"
+  },
+  "list": "Codex Augiensis is a Copy of the Greek Text of Codex Boernerianus",
+  "url": "https://doi.org/10.1017/s0028688523000371",
+  "topic": "Manuscripts",
+  "decided": "2024",
+  "subfield": "own:manuscripts",
+  "answers": {
+    "codex-augiensis": {
+      "title": "Was Codex Augiensis copied from Codex Boernerianus?",
+      "verdict": "settled",
+      "word": "proves that the latter was copied from the former",
+      "quote": "the way in which corrections in Codex Boernerianus are handled in Codex Augiensis proves that the latter was copied from the former",
+      "details": {
+        "What the paper says": "Yes, its Greek text. The way it handles corrections gives this away.",
+        "Authors": "Fisher"
+      }
+    }
+  }
+}

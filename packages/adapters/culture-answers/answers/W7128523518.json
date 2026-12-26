@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7128523518",
+    "name": "Simpson and Garvie-Lok"
+  },
+  "list": "Lead exposure in the Roman Empire: a review of the written, material, and bioarchaeological evidence",
+  "url": "https://doi.org/10.1017/s1047759426100646",
+  "topic": "Classics",
+  "decided": "2025",
+  "subfield": "1205",
+  "answers": {
+    "roman-lead-wine": {
+      "title": "Did sweetened wine give the Romans most of their lead?",
+      "verdict": "argued",
+      "word": "challenges some of the persistent modern notions",
+      "quote": "challenges some of the persistent modern notions that sapa and adulterated wine were key sources of lead exposure during this time",
+      "details": {
+        "What the paper says": "Probably not. The written and material evidence together speak against it.",
+        "Authors": "Simpson and Garvie-Lok"
+      }
+    }
+  }
+}

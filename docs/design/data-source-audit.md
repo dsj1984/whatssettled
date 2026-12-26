@@ -1116,6 +1116,20 @@ Checked 2026-12-26. Electrical, mechanical, biomedical and control engineering h
 
 **Open questions for the thin branches.** On 2026-12-26, 78 questions from 78 more papers went into `engineering-questions`, which now holds 284: robots and control 17, machines and metals 15, electronics, networks and power 15, batteries and heat storage 8, signals 6, wave power, wrecks and tidal lagoons 4, architecture 4, and a few on vehicles, travel, solar cells, chips and devices for the body. The sentences come from the abstracts of 5,522 papers that OpenAlex marks CC BY. Each license was then checked at Crossref or at the copy that carries it. Left out: papers that only say they discuss open problems, papers that go on to answer the question, and four whose license was in doubt. Architecture stays thin, because its papers rarely call anything open.
 
+### Physical and engineering subjects that fell just short
+
+Checked 2026-12-26. A subject counts as well covered with five open problems, five settled ones and two independent sources (SPEC 6.5). Forty subjects in the physical world and in engineering fell short, most by one of the three. Papers were searched one subject at a time in OpenAlex, and each license was checked in Crossref.
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| Papers, mostly reviews and tests by many laboratories | `physical-reviews`, `earth-reviews`, `engineering-reviews`, `environment-reviews` | CC BY | About a hundred findings on waves, fluids, plasma, measurement, sound, vacuum, landslides, floods, buildings, fuels and more |
+| [Tsunami questions](https://www.tsunami.gov/?page=tsunamiFAQ), US Tsunami Warning Centers | `earth-answers` | Work of the US government | 8 answers |
+| 5 papers that name a gap in knowledge | `engineering-questions`, `chemistry-questions` | CC BY | Open questions on algal fuel, wood and heat in buildings, and chemical analysis |
+
+**Problems we already had were filed too narrowly.** Twelve rules in `parts-by-title.ts` add a second subject by the words of a title, such as tsunamis for a problem that sat only under oceanography.
+
+**Subjects without a good open source:** chemical health and safety, filtration, process chemistry, bioengineering, computational mechanics, radiation, media technology and general energy. Their papers either promise results or repeat advice, and few say that a question is open.
+
 ### Computing, AI, robotics and applied mathematics
 
 Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.
@@ -1299,7 +1313,7 @@ Checked 2026-12-25. Few works in these fields list their open questions, and man
 
 | Source | Adapter | Terms | What it gives | Trap |
 | --- | --- | --- | --- | --- |
-| 115 papers under CC BY, found through [Europe PMC](https://europepmc.org) and [OpenAlex](https://openalex.org) | `humanities-questions` | CC BY 3.0 or 4.0, named in each file and checked in the paper or at [Crossref](https://www.crossref.org) | 119 questions: philosophy 28, music 25, religion 15, art 11, development 11, accounting 9, geography 7, literature 7, history of science 4, culture 2 | Nearly all questions are in our words, with the sentence of the paper beside them |
+| 133 papers under CC BY, found through [Europe PMC](https://europepmc.org) and [OpenAlex](https://openalex.org) | `humanities-questions` | CC BY 3.0 or 4.0, named in each file and checked in the paper or at [Crossref](https://www.crossref.org) | 137 questions: philosophy 28, music 25, religion 15, art 11, development 11, accounting 9, geography 7, literature 7, museums 6, dates 6, history of science 5, culture 2, and five on other subjects | Nearly all questions are in our words, with the sentence of the paper beside them |
 | Wikipedia's lists of [lost films](https://en.wikipedia.org/wiki/List_of_lost_films), its four lists of lost silent films from 1910 to 1929, and its list of [rediscovered films](https://en.wikipedia.org/wiki/List_of_rediscovered_films) (facts only) | `lost-films` | CC BY-SA 4.0, so only names, years, directors and links are stored | 972 films with an article of their own: 684 lost, 288 found | Without the lists of silent films, most films of the 1920s would seem found. A year stands beside several rows. "Found" can mean a few minutes of film, and the page says so |
 | Wikipedia's [list of anonymous masters](https://en.wikipedia.org/wiki/List_of_anonymous_masters) (facts only) | `anonymous-masters` | The same | 178 artists known only by their work | Its last part is on artists whose names are known by now, and is not read |
 | Wikipedia's [list of phantom islands](https://en.wikipedia.org/wiki/List_of_phantom_islands) (facts only) | `phantom-islands` | The same | 74 reported islands that are not there | It mixes in myths, real land under a wrong name and land that may have sunk since. Those are left out by name in `index.ts` |
@@ -1377,7 +1391,27 @@ Checked 2026-12-26. An outside review found that a few large lists made up most 
 - **The Epigraphic Database Falsae**, on forged Latin inscriptions. It did not answer.
 - **Missing aircraft.** One long list of the same question, like the missing ships.
 
-**Still without a source:** conservation, museums, ethics and settled questions of philosophy.
+### Second sources for history, museums and conservation
+
+Checked 2026-12-26. Fifteen subjects of the humanities and history fell short of the rule for coverage (SPEC 6.5). Most had one large list and no second source. No large open list exists for them, so these answers come from single papers.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| 72 papers under CC BY, found through [OpenAlex](https://openalex.org) and [Europe PMC](https://europepmc.org) | `culture-answers` | CC BY, checked at [Crossref](https://www.crossref.org), Europe PMC or the journal | 72 answers: museums 9, conservation 9, Roman roads 8, writing systems 7, lost ships 7, historical events 7, film 7, classics 6, doubtful finds 6, manuscripts 6 | The questions and answers are in our words, with a sentence of the paper beside them |
+| 18 more papers under CC BY | `humanities-questions` | The same | 18 open questions on museums, dates and seven other subjects | As in the section on the humanities above |
+| Wrecks of the [UK Hydrographic Office](https://emodnet.ec.europa.eu/en/extensive-wreck-data-set-now-available-emodnet), through EMODnet | `uk-wrecks` | Open Government Licence v3.0 | 542 named ships that divers or a camera saw, of about 67,000 records | The answer is that the records say so. Names marked as possible or probable, parts of ships and records without a year are left out |
+| [Early manuscripts of Isidore's Etymologiae](https://zenodo.org/records/19500206), version 2.3.7, by Evina Steinova | `isidore-manuscripts` | CC BY 4.0 | 507 dates | The whole span of the catalog, with the scholar or book it comes from. The page says "argued", because it is one catalog's date. Dates with a question mark or two choices are left out |
+
+**What counts as an answer.** A wreck or a grave that was identified, a language that was read, or something that was measured counts as settled. Where a paper reads the evidence one way and others may not, the page says "argued", which is neither open nor settled. Tests of materials and studies of visitors are confirmed or not found, and only for what was tested: "Can nanoparticles strengthen decaying Novelda stone?" and not "Do nanoparticles strengthen stone?"
+
+**Filed under more subjects.** Who wrote a text is now also under authorship, and whether an old object is real is also under doubtful finds. The rules are in `parts-by-title.ts`.
+
+**Looked at and not used:**
+
+- **Settled questions of philosophy and ethics.** No open source records any. Philosophers do not close questions by a paper, and experiments on moral judgment show what people think, not what is right. Both subjects stay short of the rule.
+- **The "Most Wanted" list of lost films of the British Film Institute.** Its page is gone.
+- **The ship histories of the US Navy.** They could not be reached.
+- **The year each script entered Unicode.** When a standard added a script is a fact about the standard. Nobody ever had to settle it, and it says nothing about how old the script is or whether it can be read.
 
 ## Key solved problems of any age
 

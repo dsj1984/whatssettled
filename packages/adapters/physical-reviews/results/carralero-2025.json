@@ -1,0 +1,16 @@
+{
+  "doi": "10.1103/physrevresearch.7.l022009",
+  "published": "2025-04-08",
+  "title": "First experimental observation of zonal flows in the optimized stellarator Wendelstein 7-X",
+  "authors": "Carralero et al. (2025)",
+  "results": {
+    "zonal": {
+      "title": "Do bands of flowing plasma form in a large stellarator?",
+      "topic": "Fusion plasma",
+      "subfield": "own:plasma",
+      "result": "confirmed",
+      "word": "first direct measurement of ZF in a large stellarator",
+      "finding": "These results represent the first direct measurement of ZF in a large stellarator suitable for the validation of models in reactor-relevant conditions."
+    }
+  }
+}

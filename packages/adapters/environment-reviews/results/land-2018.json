@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s13750-017-0114-y",
+  "published": "2018-01-22",
+  "title": "What is the effect of phasing out long-chain per- and polyfluoroalkyl substances on the concentrations of perfluoroalkyl acids and their precursors in the environment? A systematic review",
+  "authors": "Land et al. (2018)",
+  "results": {
+    "pfos": {
+      "title": "Did the amounts of PFOS and PFOA in people fall after they were phased out?",
+      "topic": "Chemicals that last",
+      "subfield": "2304",
+      "result": "confirmed",
+      "word": "consistent statistically significant declines",
+      "finding": "Conclusions For electrochemically derived PFASs, including PFOS and PFOA, most human studies in North America and Europe show consistent statistically significant declines."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2160146719",
+    "name": "Smith and Henderson"
+  },
+  "list": "Edit Blindness: The relationship between attention and global change blindness in dynamic scenes.",
+  "url": "https://doi.org/10.16910/jemr.2.2.6",
+  "topic": "Film",
+  "decided": "2008",
+  "subfield": "own:film",
+  "answers": {
+    "unseen-cuts": {
+      "title": "Do viewers miss some of the cuts in a film?",
+      "verdict": "settled",
+      "word": "A quarter of edits joining two viewpoints of the same scene were undetected",
+      "quote": "A quarter of edits joining two viewpoints of the same scene were undetected",
+      "details": {
+        "What the paper says": "Yes. When a cut only changed the viewpoint, viewers missed about one in four.",
+        "Authors": "Smith and Henderson"
+      }
+    }
+  }
+}

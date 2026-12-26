@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7213366310",
+    "name": "Pažout and others"
+  },
+  "list": "Network science reveals the structure and lasting impact of the Roman road system",
+  "url": "https://doi.org/10.1038/s41467-026-75453-3",
+  "topic": "Roman roads",
+  "decided": "2026",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "straightness": {
+      "title": "Were Roman roads straighter than modern roads?",
+      "verdict": "settled",
+      "word": "less so than modern roads",
+      "quote": "We show that Roman roads tend to be straight where topography allows but less so than modern roads",
+      "details": {
+        "What the paper says": "No. They ran straight where the land allowed it, but less so than modern roads.",
+        "Authors": "Pažout and others"
+      }
+    }
+  }
+}
