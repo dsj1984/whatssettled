@@ -25,5 +25,5 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-26',
   },
   attribution: 'LiverTox, National Institute of Diabetes and Digestive and Kidney Diseases',
-  stores: ['category', 'name', 'published', 'title'],
+  stores: ['category', 'group', 'name', 'published', 'title', 'use'],
 });

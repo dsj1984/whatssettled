@@ -12,6 +12,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'nasa-exoplanets': 'planets',
   'exoplanet-eu': 'planets',
   'particle-data-group': 'particles',
+  'particle-measurements': 'measurements',
   gencc: 'genes',
   'mammal-diversity': 'species',
   itis: 'species',
@@ -87,7 +88,9 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'music-manuscripts': 'music-manuscripts',
   'looted-art': 'looted-art',
   'spoliation-panel': 'looted-art',
-  'particle-measurements': 'measurements',
+  'fda-dilirank': 'liver-harm',
+  livertox: 'liver-harm',
+  'esa-delistings': 'recoveries',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

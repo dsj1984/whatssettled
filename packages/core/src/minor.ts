@@ -38,6 +38,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'environment-reviews',
   'epa-iris',
   'epa-lead',
+  'esa-delistings',
   'eu-health-claims',
   'exact-numbers',
   'family-programs',

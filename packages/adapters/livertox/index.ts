@@ -7,12 +7,20 @@ const drugSchema = z.strictObject({
   name: z.string().min(1),
   /** The likelihood score. `[HD]` stands for harm from high amounts only. */
   category: z.string().min(1),
+  /** The part of medicine and what it is for, such as "Antimicrobial" and "Antifungal". */
+  group: z.string(),
+  use: z.string(),
 });
 const listSchema = z.strictObject({
   published: z.iso.date(),
   drugs: z.record(z.string(), drugSchema),
 });
-const fieldsSchema = drugSchema.omit({ title: true }).extend({ published: z.iso.date() });
+const fieldsSchema = drugSchema.omit({ title: true }).extend({
+  published: z.iso.date(),
+  // Records of the first version do not have these.
+  group: z.string().default(''),
+  use: z.string().default(''),
+});
 
 const CATEGORIES = {
   A: 'confirmed',
@@ -43,7 +51,7 @@ const listOf = (item: RawItem) => listSchema.parse(JSON.parse(item.body));
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const { published, drugs } = listOf(item);
