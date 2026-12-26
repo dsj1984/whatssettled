@@ -8,6 +8,18 @@ export function normalizeAlias(text: string): string {
     .trim();
 }
 
+const SMALL_WORDS = new Set('a an and as at by for from in into of on or the to with'.split(' '));
+
+/**
+ * The case of every name of a field or a part of one, such as "Law and Politics". They come
+ * from several lists, each with a case of its own, so it is set here for all.
+ */
+export function titleCase(name: string): string {
+  return name.replace(/[\p{L}\p{N}’']+/gu, (word, at: number) =>
+    at > 0 && SMALL_WORDS.has(word) ? word : word.charAt(0).toUpperCase() + word.slice(1),
+  );
+}
+
 export function slugify(text: string): string {
   const slug = text
     .normalize('NFKD')

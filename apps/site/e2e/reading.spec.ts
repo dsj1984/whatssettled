@@ -83,7 +83,7 @@ test('the menu leads to every field, and the page takes the color of its area', 
   await page.goto(PAGES.about);
   const menu = page.locator('#menu');
   await menu.locator('summary').click();
-  await expect(menu.getByText('Mind and society')).toBeVisible();
+  await expect(menu.getByText('Mind and Society')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(menu).not.toHaveAttribute('open');
   await page.keyboard.press('Enter');

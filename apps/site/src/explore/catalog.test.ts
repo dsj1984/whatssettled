@@ -247,7 +247,7 @@ describe('the parts of a ring', () => {
 
   it('are named after their place', async () => {
     const { heading, ring } = await view({ ring: 'open.math' });
-    expect([heading.name, ring]).toEqual(Array(2).fill('Mathematics and computing: Not settled'));
+    expect([heading.name, ring]).toEqual(Array(2).fill('Mathematics and Computing: Not settled'));
     const inField = await view({ ring: 'open', field: 'mathematics' });
     expect([inField.heading.name, inField.ring]).toEqual([
       'Mathematics: Not settled',
