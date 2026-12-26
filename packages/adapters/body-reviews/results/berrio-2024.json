@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41398-024-02742-0",
+  "published": "2024-01-19",
+  "title": "Reliability of sucrose preference testing following short or no food and water deprivation—a Systematic Review and Meta-Analysis of rat models of chronic unpredictable stress",
+  "authors": "Berrío et al. (2024)",
+  "results": {
+    "sucrose": {
+      "title": "Do stressed rats drink less of a sweet drink?",
+      "topic": "Stress",
+      "subfield": "2802",
+      "result": "confirmed",
+      "word": "decrease in sweet consumption in stressed rats",
+      "finding": "We found a decrease in sweet consumption in stressed rats, compared to controls, that was halved when a non-caloric sweetener was used and significantly reduced when sucrose consumption was corrected for body weight.",
+      "studies": 132
+    }
+  }
+}

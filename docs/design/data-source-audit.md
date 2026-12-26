@@ -595,6 +595,21 @@ A fourth outside review found that lists of species make up most of ecology, and
 - **Moderate certainty that something does not work.** The headline would say "medium confidence" and not in which direction, so such results are left out.
 - **396 medical practices that were reversed** (Herrera-Perez and others, 2019) are a source of their own, `medical-reversals`.
 
+### Life and health, to cover more subjects, 2026-12-26
+
+27 subjects of life and health fell short of the rule in [SPEC 6.5](SPEC.md). For 14 of them the pages were there already and only had to be filed under a second subject, by `parts-by-title.ts` or by an `also` in the names of a source.
+
+**Added, all CC BY and copied once:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| 24 reviews, found through OpenAlex | `body-reviews` | 27 questions on aging, anatomy, exercise, behavior and the growing brain | No treatments and no risks of illness. Those belong to `health-reviews`, where only high certainty is an answer. A pooled result that is statistically clear counts here. A pooled result of no difference was left out, because it does not show that there is none |
+| 19 more reviews | `life-reviews` | 19 questions on garden crops, food, useful microbes and fishing | The rules on sea turtles rest on records of one country's boats, and not on a pool of studies |
+| One more review | `health-reviews` | Skin cancer after a kidney transplant, with high certainty | |
+| Three papers with a box of open questions | `biology-questions` | 17 questions on the hypothalamus, the autonomic nerves and useful microbes | |
+
+**Not used:** the results of trials at [ClinicalTrials.gov](https://clinicaltrials.gov/robots.txt), which an outside reviewer proposed the same day. Its `robots.txt` still keeps programs out of `/api/`. And a p-value below 0.05 for the main outcome says neither in which direction the result points nor whether the treatment helps, so a page about it would settle nothing.
+
 ### Society and humanities, from the third review of 2026-12-26
 
 A third outside review asked for more on society and the humanities, above all from sources that record answers. All were checked on 2026-12-26.
@@ -1416,6 +1431,18 @@ Checked 2026-12-26. Fifteen subjects of the humanities and history fell short of
 - **The "Most Wanted" list of lost films of the British Film Institute.** Its page is gone.
 - **The ship histories of the US Navy.** They could not be reached.
 - **The year each script entered Unicode.** When a standard added a script is a fact about the standard. Nobody ever had to settle it, and it says nothing about how old the script is or whether it can be read.
+
+### Wars, World Bank projects and UK competition cases
+
+Checked 2026-12-26, from a list of sources that another reviewer gave. None of these is a scientific result. The pages say that an office decided or rated something, and by which word.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [UCDP Conflict Termination Dataset](https://ucdp.uu.se/downloads/), version 4-2024 (Kreutz 2010) | `armed-conflicts` | CC BY 4.0 | 568 periods of war since 1946, 61 of them still fought in 2024 | One page for each period of fighting. 52 periods that end without a stated outcome are left out. "Low activity" is worded as fading, not as peace, and the page names the next period of the same conflict |
+| [IEG project ratings](https://financesone.worldbank.org/ieg-world-bank-project-performance-ratings/DS00053) of the World Bank | `world-bank-projects` | CC BY 4.0 | 563 of 12,747 projects | Only projects whose name states one of eleven subjects, such as tourism or floods. Old names that were cut short are left out. The latest rating counts. A rating does not show an effect, and every page says so |
+| [Cases of the UK Competition and Markets Authority](https://www.gov.uk/cma-cases), through the search of GOV.UK | `uk-competition-cases` | Open Government Licence 3.0 | About 1,410 mergers and 100 consumer cases | A merger that was cleared, cleared on terms or blocked is settled. One that was given up, sent on or not covered by the law gets no page. The question about a consumer case never says that the company broke the law |
+
+**Looked at and not used:** the [appeal decisions of the Planning Inspectorate](https://acp.planninginspectorate.gov.uk). Each of the roughly 25,000 decides whether one address may build something. Without names and addresses, which we would leave out, a page would say nothing to a reader.
 
 ## Key solved problems of any age
 

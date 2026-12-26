@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/foods11081135",
+  "published": "2022-04-14",
+  "title": "Investigating the Effect of Consumers’ Knowledge on Their Acceptance of Functional Foods: A Systematic Review and Meta-Analysis",
+  "authors": "Baker et al. (2022)",
+  "results": {
+    "functional": {
+      "title": "Do people who know more about foods with added health benefits accept them more?",
+      "topic": "Food choices",
+      "subfield": "1106",
+      "result": "confirmed",
+      "word": "a small positive relationship exists",
+      "finding": "Results from the meta-analysis generated a summary effect size (r = 0.14, 95% CI [0.05; 0.23]), measured by the correlation coefficient r, which indicates a small positive relationship exists between consumers' level of knowledge and their acceptance of functional foods."
+    }
+  }
+}

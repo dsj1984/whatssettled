@@ -7,9 +7,9 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'life-review',
   // Each result names its own.
   subfield: null,
-  guards: { minRecords: 120, maxChangePct: 10, maxGonePct: 5 },
+  guards: { minRecords: 140, maxChangePct: 20, maxGonePct: 5 },
 });

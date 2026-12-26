@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fphys.2026.1815013",
+  "published": "2026-10-28",
+  "title": "Temporal dynamics of the repeated bout effect on exercise-induced muscle damage: a systematic review and three-level meta-analysis",
+  "authors": "Yu et al. (2026)",
+  "results": {
+    "repeated": {
+      "title": "Do muscles get less sore when they do the same hard exercise a second time?",
+      "topic": "Muscles",
+      "subfield": "2737",
+      "result": "confirmed",
+      "word": "significantly protected",
+      "finding": "RBE [the repeated bout effect] significantly protected MVC [muscle strength] (overall g = 1.18, 95% CI: 0.91-1.45) and reduced DOMS [soreness] (g = -1.37, 95% CI: -1.70 to -1.05) and CK (g = -0.91, 95% CI: -1.33 to -0.50).",
+      "studies": 35
+    }
+  }
+}

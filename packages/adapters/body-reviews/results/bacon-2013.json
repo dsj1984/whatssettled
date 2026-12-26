@@ -1,0 +1,18 @@
+{
+  "doi": "10.1371/journal.pone.0073182",
+  "published": "2013-09-16",
+  "title": "VO2max Trainability and High Intensity Interval Training in Humans: A Meta-Analysis",
+  "authors": "Bacon et al. (2013)",
+  "results": {
+    "intervals": {
+      "title": "Does interval training raise the most oxygen a body can use?",
+      "topic": "Exercise and the body",
+      "subfield": "2737",
+      "result": "confirmed",
+      "word": "An increase in VO2max",
+      "finding": "An increase in VO2max of 0.51 L · min(-1) (95% CI: 0.43 to 0.60 L · min(-1)) was observed.",
+      "studies": 37,
+      "participants": 334
+    }
+  }
+}

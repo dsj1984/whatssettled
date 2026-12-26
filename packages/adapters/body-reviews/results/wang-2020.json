@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41398-020-0856-0",
+  "published": "2020-06-01",
+  "title": "Systematic review and meta-analysis: effects of maternal separation on anxiety-like behavior in rodents",
+  "authors": "Wang et al. (2020)",
+  "results": {
+    "separation": {
+      "title": "Do rats that were separated from their mother as pups become more fearful?",
+      "topic": "Stress early in life",
+      "subfield": "2802",
+      "result": "confirmed",
+      "word": "associated with increased defensive behavior in rats",
+      "finding": "MS [maternal separation] was associated with increased defensive behavior in rats (EPM: Hedge's g = -0.48, p = 0.02; OFT: Hedge's g = -0.33, p = 0.05), effect sizes that are consistent with the anxiogenic effect of early adversity reported in humans."
+    }
+  }
+}

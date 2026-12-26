@@ -95,6 +95,9 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'fda-dilirank': 'liver-harm',
   livertox: 'liver-harm',
   'esa-delistings': 'recoveries',
+  'armed-conflicts': 'wars',
+  'world-bank-projects': 'bank-projects',
+  'uk-competition-cases': 'competition-cases',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

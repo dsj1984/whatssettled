@@ -64,6 +64,18 @@ it.each([
     'Which salt makes a sodium-ion battery last?',
     ['electrical-engineering/energy-storage'],
   ],
+  ['1103', 'Do seabirds follow fishing boats?', ['zoology/fisheries', 'zoology/birds']],
+  [
+    '2802',
+    'Does stress early in life harm the memory of rats and mice?',
+    ['neuroscience/developmental-neuroscience'],
+  ],
+  [
+    '2738',
+    'Does music therapy help people with depression?',
+    ['medicine/complementary-and-alternative-medicine'],
+  ],
+  ['2406', 'Why does the liver recover from some viruses?', ['medicine/hepatology']],
   ['3107', 'Raman effect', ['chemistry/spectroscopy']],
   [
     'own:measurement',
@@ -92,6 +104,9 @@ it('adds nothing where the word means something else, or the page has another ti
   // Ethics argues, and this was an experiment.
   expect(addedTo('3205', 'Emotion and moral judgment')).toEqual([]);
   expect(addedTo('1603', 'What makes a fuel cell age?')).toEqual([]);
+  // A fruit bat is no fruit, and a liver fluke is a worm.
+  expect(addedTo('2303', 'Where do fruit bats sleep?')).toEqual(['zoology/species']);
+  expect(addedTo('2725', 'How do liver flukes spread?')).toEqual([]);
   expect(addedTo('own:manuscripts', 'Did the Essenes grant privileges to Austria?')).toEqual([]);
   expect(addedTo('own:manuscripts', 'Did Clement write of a secret Gospel of Mark?')).toEqual([]);
 });

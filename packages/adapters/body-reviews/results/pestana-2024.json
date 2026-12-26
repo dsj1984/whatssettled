@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.neubiorev.2024.105789",
+  "published": "2024-07-14",
+  "title": "The impact of estrous cycle on anxiety-like behaviour during unlearned fear tests in female rats and mice: A systematic review and meta-analysis",
+  "authors": "Pestana et al. (2024)",
+  "results": {
+    "estrous": {
+      "title": "Do female rats and mice get more anxious when their ovarian hormones are low?",
+      "topic": "Hormones and behavior",
+      "subfield": "2802",
+      "result": "confirmed",
+      "word": "anxiety-like behaviour was higher during metestrus/diestrus (lower ovarian hormones)",
+      "finding": "In both rats and mice, anxiety-like behaviour was higher during metestrus/diestrus (lower ovarian hormones) than proestrus (higher ovarian hormones) (g = 0.44 in rats, g = 0.43 in mice).",
+      "studies": 124
+    }
+  }
+}
