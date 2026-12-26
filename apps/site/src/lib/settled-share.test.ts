@@ -8,6 +8,7 @@ import {
   fieldShares,
   overallShare,
   percentSettled,
+  plainShare,
   ringFile,
 } from './settled-share.ts';
 import { states } from './testing.ts';
@@ -213,4 +214,12 @@ it('counts every problem at most once in the overall share', () => {
   expect(total).toBeGreaterThan(Math.max(...areaShares(states).map((area) => area.total)));
   expect(settled).toBeGreaterThan(0);
   expect(settled).toBeLessThan(total);
+});
+
+it('also gives the share with every problem counted on its own', () => {
+  const plain = plainShare(states);
+  expect(plain.total).toBe(activeProblems(states).length);
+  // A group is settled only when all its entries are, so grouping can only lose settled ones.
+  expect(plain.settled).toBeGreaterThanOrEqual(overallShare(states).settled);
+  expect(plain.settled).toBeLessThan(plain.total);
 });
