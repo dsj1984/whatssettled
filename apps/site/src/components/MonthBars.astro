@@ -6,10 +6,12 @@ interface Props {
   months: readonly MonthCount[];
   /** What the bars count, such as "Checked answers". */
   label: string;
-  /** What the dark part of each bar is, where the bars have two parts. */
+  /** What the dark part of each bar is, where the bars have more than one. */
   partLabel?: string;
+  /** What the part above it is, where the bars have three. */
+  middleLabel?: string;
 }
-const { months, label, partLabel } = Astro.props;
+const { months, label, partLabel, middleLabel } = Astro.props;
 
 const HEIGHT = 120;
 const TOP = 20;
@@ -19,7 +21,7 @@ const step = 100 / Math.max(1, months.length);
 const percent = (n: number) => `${n.toFixed(2)}%`;
 const height = (n: number) => (HEIGHT * n) / tallest;
 const says = (each: MonthCount) =>
-  `${monthName(each.month)}: ${count(each.count)}${partLabel ? `, ${count(each.part ?? 0)} ${partLabel}` : ''}`;
+  `${monthName(each.month)}: ${count(each.count)}${partLabel ? `, ${count(each.part ?? 0)} ${partLabel}` : ''}${middleLabel ? `, ${count(each.middle ?? 0)} ${middleLabel}` : ''}`;
 const short = (month: string) => monthName(month).slice(0, 3);
 /** The first month and each January also name the year. */
 const yearAt = (month: string, i: number) => i === 0 || month.endsWith('-01');
@@ -33,6 +35,7 @@ const yearAt = (month: string, i: number) => i === 0 || month.endsWith('-01');
   {
     months.map((each, i) => {
       const dark = partLabel ? (each.part ?? 0) : each.count;
+      const middlePart = middleLabel ? (each.middle ?? 0) : 0;
       const x = percent(i * step + step * 0.1);
       const width = percent(step * 0.8);
       const middle = percent((i + 0.5) * step);
@@ -43,12 +46,15 @@ const yearAt = (month: string, i: number) => i === 0 || month.endsWith('-01');
           {each.count > dark && (
             <rect class="rest" x={x} width={width} y={(BASE - height(each.count)).toFixed(1)} height={height(each.count - dark).toFixed(1)} />
           )}
+          {middlePart > 0 && (
+            <rect class="middle-part" x={x} width={width} y={(BASE - height(dark + middlePart)).toFixed(1)} height={height(middlePart).toFixed(1)} />
+          )}
           {dark > 0 && (
             <rect x={x} width={width} y={(BASE - height(dark)).toFixed(1)} height={height(dark).toFixed(1)} />
           )}
           {each.count > 0 && (
             <text class="n" x={middle} y={(BASE - height(each.count) - 6).toFixed(1)} text-anchor="middle">
-              {each.count}
+              {count(each.count)}
             </text>
           )}
           <text class:list={['month', { odd: i % 3 !== 0 }]} x={middle} y={BASE + 18} text-anchor="middle">{short(each.month)}</text>

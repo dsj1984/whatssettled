@@ -55,11 +55,11 @@ it('gives no direction to a solved problem of Erdős', () => {
   expect(new Set(values)).toEqual(new Set(['solved_unspecified']));
 });
 
-it('counts a claim that nobody else has checked, and takes no status from it', () => {
-  const claims = records.filter(({ native_id }) => native_id.endsWith(':unchecked'));
+it('counts a claim that settles nothing, and takes no status from it', () => {
+  const claims = records.filter(({ native_id }) => /:(?:unchecked|claim)$/.test(native_id));
   expect(claims.length).toBeGreaterThan(0);
   for (const { native_id, fields } of claims) {
-    expect(Object.keys(fields)).toEqual(['claimed_on', 'group']);
+    expect(Object.keys(fields)).toEqual(['checked', 'claimed_on', 'group', 'release']);
     const facts = factsOf(native_id);
     expect(facts.page).toBeNull();
     expect([...facts.statements, ...facts.positions, ...facts.refs]).toEqual([]);
