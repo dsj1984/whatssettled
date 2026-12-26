@@ -37,7 +37,7 @@ export type ExactFile = Record<string, number[]>;
 /** The part of a ring that each problem belongs to. */
 export interface RingFile {
   /**
-   * One digit for each problem of the catalog: 0 for not settled, 1 for settled earlier, 2 for
+   * One digit for each problem of the catalog: 0 for not settled, 1 for previously settled, 2 for
    * settled in the longer period, and 3 for the shorter one too.
    */
   codes: string;

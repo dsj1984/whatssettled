@@ -14,7 +14,7 @@ import { headlineOf, leadStatements } from './status.ts';
 import { familyOf } from './status-groups.ts';
 import { statusOfRule } from './status-kinds.ts';
 
-/** Settled earlier, recently settled, or not settled. */
+/** Previously settled, recently settled, or not settled. */
 type Part = 'done' | 'fresh' | 'rest';
 
 /** How many of the problems on this site have a clear answer, in an area or a field. */
@@ -371,13 +371,11 @@ function shareOf(
     });
   const days = period.text.includes('days') ? '90' : '';
   const parts = [
-    ['done', settled.length - fresh.length, 'settled earlier', `earlier${days}`],
+    ['done', settled.length - fresh.length, 'previously settled', `earlier${days}`],
     ['fresh', fresh.length, 'recently settled', `recent${days}`],
     ['rest', entries.length - settled.length, 'not settled', 'open'],
   ] as const;
   const percents = percentsOf(share);
-  const { settled: done, fresh: recent, total } = share;
-  const sizes = { done: done - recent, fresh: recent, rest: total - done };
   return {
     href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
     settledHref: to('settled'),
@@ -386,7 +384,7 @@ function shareOf(
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({
       part,
-      text: `${sizes[part] > 0 && percents[part] === 0 ? 'under 1' : percents[part]}% ${words}`,
+      text: `${percents[part]}% ${words}`,
       count: n,
       href: n > 0 ? to(slug) : null,
     })),

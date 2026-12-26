@@ -68,6 +68,8 @@ test('filters combine, share an address, and come off again', async ({ page }) =
   await filters.getByRole('link', { name: 'Disputed or mixed' }).click();
   await expect(page).toHaveURL('/browse?field=mathematics/number-theory&group=disputed');
   await expect(status).not.toHaveText(before ?? '');
+  // It says "Loading…" in between.
+  await expect(status).toHaveText(/^[\d,]+ problems?$/);
   const both = (await status.textContent()) ?? '';
 
   await page.reload();
@@ -424,7 +426,7 @@ test('a ring, its parts and its key open the problems they count', async ({ page
   if (!ring) throw new Error('The ring has no settled part');
   await page.mouse.click(ring.x + ring.width * 0.92, ring.y + ring.height / 2);
   await expect(page).toHaveURL(/ring=earlier$/);
-  await expect(page.locator('#explore-title')).toHaveText(/: Settled earlier$/);
+  await expect(page.locator('#explore-title')).toHaveText(/: Previously settled$/);
   await page.goBack();
   const open = panel.getByRole('link', { name: /not settled/ });
   const counted = /, (\d+) problem/.exec((await open.textContent()) ?? '')?.[1];

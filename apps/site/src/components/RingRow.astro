@@ -8,11 +8,11 @@ interface Props {
 /** The key in one line, such as "39% settled, 3% recently". Without news, the first half alone. */
 const rows = Astro.props.shares.map((share) => {
   const fresh = share.parts.find(({ part }) => part === 'fresh');
-  // Groups can round a few entries down to nothing.
+  // Few entries can round down to nothing.
   const recent = fresh?.href &&
     !fresh.text.startsWith('0%') && {
       href: fresh.href,
-      text: fresh.text.replace('recently settled', 'recently').replace('under 1%', '<1%'),
+      text: fresh.text.replace('recently settled', 'recently'),
     };
   return { ...share, recent };
 });
