@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/molecules29030641",
+  "published": "2024-01-30",
+  "title": "The Iodine/Iodide/Starch Supramolecular Complex",
+  "authors": "Pesek et al. (2024)",
+  "results": {
+    "iodine-starch": {
+      "title": "Does iodine sit inside the starch helix when it turns blue?",
+      "topic": "Starch",
+      "subfield": "1606",
+      "result": "confirmed",
+      "word": "the hydrophobic interior of the amylose helix is the location where iodine binds",
+      "finding": "The intensity of the color suggests a clear charge-transfer nature of the band at ~600 nm, and there is consensus regarding the fact that the hydrophobic interior of the amylose helix is the location where iodine binds."
+    },
+    "iodide-needed": {
+      "title": "Does starch need iodide as well as iodine to turn blue?",
+      "topic": "Starch",
+      "subfield": "1606",
+      "result": "confirmed",
+      "word": "iodide ions are also required in this process",
+      "finding": "It is now generally accepted that iodide ions are also required in this process."
+    }
+  }
+}

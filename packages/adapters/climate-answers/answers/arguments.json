@@ -1,0 +1,477 @@
+{
+  "by": {
+    "id": "skeptical-science",
+    "name": "Skeptical Science"
+  },
+  "list": "Global warming and climate change myths",
+  "url": "https://skepticalscience.com/argument.php",
+  "topic": "Climate change",
+  "decided": null,
+  "subfield": "own:climate-change",
+  "answers": {
+    "sun": {
+      "title": "Is the Sun causing the warming of recent decades?",
+      "verdict": "not_found",
+      "word": "sun and climate have been going in opposite directions",
+      "entry": "It's the sun",
+      "url": "https://skepticalscience.com/solar-activity-sunspots-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "cooling": {
+      "title": "Is the Earth cooling again?",
+      "verdict": "not_found",
+      "word": "global warming is still happening",
+      "entry": "It's cooling",
+      "url": "https://skepticalscience.com/global-cooling.htm",
+      "subfield": "own:climate-change"
+    },
+    "thermometers-in-cities": {
+      "title": "Is the measured warming a fault of thermometers in cities?",
+      "verdict": "not_found",
+      "word": "The warming trend is the same in rural and urban areas",
+      "entry": "Temp record is unreliable",
+      "url": "https://skepticalscience.com/surface-temperature-measurements.htm",
+      "subfield": "own:climate-change"
+    },
+    "since-1998": {
+      "title": "Did global warming stop in 1998?",
+      "verdict": "not_found",
+      "word": "has continued warming since 1998",
+      "entry": "It hasn't warmed since 1998",
+      "url": "https://skepticalscience.com/global-warming-stopped-in-1998.htm",
+      "subfield": "own:climate-change"
+    },
+    "antarctic-land-ice": {
+      "title": "Is Antarctica gaining land ice?",
+      "verdict": "not_found",
+      "word": "losing land ice at an accelerating rate",
+      "entry": "Antarctica is gaining ice",
+      "url": "https://skepticalscience.com/antarctica-gaining-ice.htm",
+      "subfield": "own:climate-change"
+    },
+    "ice-age-papers": {
+      "title": "Did most climate papers of the 1970s predict an ice age?",
+      "verdict": "not_found",
+      "word": "predicted warming",
+      "entry": "Ice age predicted in the 70s",
+      "url": "https://skepticalscience.com/ice-age-predictions-in-1970s.htm",
+      "subfield": "own:climate-change"
+    },
+    "carbon-dioxide-ice-ages": {
+      "title": "Did carbon dioxide make the warming after past ice ages stronger?",
+      "verdict": "found",
+      "word": "it did amplify the warming",
+      "entry": "CO2 lags temperature",
+      "url": "https://skepticalscience.com/co2-lags-temperature.htm",
+      "subfield": "own:climate-change"
+    },
+    "glaciers": {
+      "title": "Are most glaciers growing?",
+      "verdict": "not_found",
+      "word": "Most glaciers are retreating",
+      "entry": "Glaciers are growing",
+      "url": "https://skepticalscience.com/himalayan-glaciers-growing.htm",
+      "subfield": "own:climate-change"
+    },
+    "cosmic-rays": {
+      "title": "Do cosmic rays explain recent warming?",
+      "verdict": "not_found",
+      "word": "have had little impact on recent global warming",
+      "entry": "It's cosmic rays",
+      "url": "https://skepticalscience.com/cosmic-rays-and-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "year-1934": {
+      "title": "Was 1934 the hottest year on record worldwide?",
+      "verdict": "not_found",
+      "word": "not globally",
+      "entry": "1934 - hottest year on record",
+      "url": "https://skepticalscience.com/1934-hottest-year-on-record.htm",
+      "subfield": "own:climate-change"
+    },
+    "sea-level": {
+      "title": "Has the sea been rising steadily over the past century?",
+      "verdict": "found",
+      "word": "steadily rising sea levels over the past century",
+      "entry": "Sea level rise is exaggerated",
+      "url": "https://skepticalscience.com/sea-level-rise.htm",
+      "subfield": "own:climate-change"
+    },
+    "medieval-warmth": {
+      "title": "Was the world warmer in the Middle Ages than now?",
+      "verdict": "not_found",
+      "word": "higher than global temperature in medieval times",
+      "entry": "Medieval Warm Period was warmer",
+      "url": "https://skepticalscience.com/medieval-warm-period.htm",
+      "subfield": "own:climate-change"
+    },
+    "mars": {
+      "title": "Is Mars warming as a whole?",
+      "verdict": "not_found",
+      "word": "Mars is not warming globally",
+      "entry": "Mars is warming",
+      "url": "https://skepticalscience.com/global-warming-on-mars.htm",
+      "subfield": "own:solar-system"
+    },
+    "carbon-dioxide-effect": {
+      "title": "Has the warming effect of extra carbon dioxide been measured?",
+      "verdict": "found",
+      "word": "has been observed by many different measurements",
+      "entry": "Increasing CO2 has little to no effect",
+      "url": "https://skepticalscience.com/empirical-evidence-for-co2-enhanced-greenhouse-effect.htm",
+      "subfield": "own:climate-change"
+    },
+    "oceans-cooling": {
+      "title": "Are the oceans cooling?",
+      "verdict": "not_found",
+      "word": "consistent warming",
+      "entry": "Oceans are cooling",
+      "url": "https://skepticalscience.com/cooling-oceans.htm",
+      "subfield": "own:climate-change"
+    },
+    "greenland": {
+      "title": "Is Greenland gaining ice?",
+      "verdict": "not_found",
+      "word": "Greenland on the whole is losing ice",
+      "entry": "Greenland is gaining ice",
+      "url": "https://skepticalscience.com/greenland-cooling-gaining-ice.htm",
+      "subfield": "own:climate-change"
+    },
+    "jupiter": {
+      "title": "Is Jupiter warming along with the Earth?",
+      "verdict": "not_found",
+      "word": "Mars and Jupiter are not warming",
+      "entry": "Other planets are warming",
+      "url": "https://skepticalscience.com/global-warming-other-planets-solar-system.htm",
+      "subfield": "own:solar-system"
+    },
+    "little-ice-age": {
+      "title": "Is the world only recovering from the Little Ice Age?",
+      "verdict": "not_found",
+      "word": "are not currently causing global warming",
+      "entry": "We're coming out of the Little Ice Age",
+      "url": "https://skepticalscience.com/coming-out-of-little-ice-age.htm",
+      "subfield": "own:climate-change"
+    },
+    "mid-century-cooling": {
+      "title": "Did particles in the air cool the world in the middle of the 20th century?",
+      "verdict": "found",
+      "word": "Mid-century cooling involved aerosols",
+      "entry": "It cooled mid-century",
+      "url": "https://skepticalscience.com/global-cooling-mid-20th-century.htm",
+      "subfield": "own:climate-change"
+    },
+    "aerosols": {
+      "title": "Do particles in the air hide part of global warming?",
+      "verdict": "found",
+      "word": "Aerosols have been masking global warming",
+      "entry": "It's aerosols",
+      "url": "https://skepticalscience.com/aerosols-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "natural-cycle": {
+      "title": "Does any natural cycle fit the pattern of the observed warming?",
+      "verdict": "not_found",
+      "word": "No known natural forcing fits the fingerprints",
+      "entry": "It's a natural cycle",
+      "url": "https://skepticalscience.com/global-warming-natural-cycle.htm",
+      "subfield": "own:climate-change"
+    },
+    "el-nino": {
+      "title": "Does El Niño explain the long-term warming?",
+      "verdict": "not_found",
+      "word": "has no trend",
+      "entry": "It's El Niño",
+      "url": "https://skepticalscience.com/el-nino-southern-oscillation.htm",
+      "subfield": "own:climate-change"
+    },
+    "pacific-oscillation": {
+      "title": "Does the slow swing of the Pacific Ocean explain global warming?",
+      "verdict": "not_found",
+      "word": "The PDO shows no trend",
+      "entry": "It's Pacific Decadal Oscillation",
+      "url": "https://skepticalscience.com/Pacific-Decadal-Oscillation.htm",
+      "subfield": "own:climate-change"
+    },
+    "second-law": {
+      "title": "Does the greenhouse effect break the second law of thermodynamics?",
+      "verdict": "not_found",
+      "word": "is consistent with the greenhouse effect",
+      "entry": "2nd law of thermodynamics contradicts greenhouse theory",
+      "url": "https://skepticalscience.com/Second-law-of-thermodynamics-greenhouse-theory.htm",
+      "subfield": "own:atmosphere"
+    },
+    "greenhouse-effect": {
+      "title": "Is the greenhouse effect real?",
+      "verdict": "found",
+      "word": "confirmed by observations",
+      "entry": "Greenhouse effect has been falsified",
+      "url": "https://skepticalscience.com/does-greenhouse-effect-exist.htm",
+      "subfield": "own:atmosphere"
+    },
+    "volcanoes": {
+      "title": "Do volcanoes emit more carbon dioxide than people?",
+      "verdict": "not_found",
+      "word": "Humans emit 100 times more CO2 than volcanoes",
+      "entry": "Volcanoes emit more CO2 than humans",
+      "url": "https://skepticalscience.com/volcanoes-and-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "saturated": {
+      "title": "Is the warming effect of carbon dioxide already used up?",
+      "verdict": "not_found",
+      "word": "rising CO2 is trapping more heat",
+      "entry": "CO2 effect is saturated",
+      "url": "https://skepticalscience.com/saturated-co2-effect.htm",
+      "subfield": "own:atmosphere"
+    },
+    "methane": {
+      "title": "Is methane the main cause of global warming?",
+      "verdict": "not_found",
+      "word": "Methane plays a minor role",
+      "entry": "It's methane",
+      "url": "https://skepticalscience.com/methane-and-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "measurements": {
+      "title": "Do stations around the world agree that carbon dioxide is rising?",
+      "verdict": "found",
+      "word": "all reporting the same trend",
+      "entry": "CO2 measurements are suspect",
+      "url": "https://skepticalscience.com/co2-measurements-uncertainty.htm",
+      "subfield": "own:atmosphere"
+    },
+    "humidity": {
+      "title": "Is the air becoming more humid as the world warms?",
+      "verdict": "found",
+      "word": "indicate humidity is rising",
+      "entry": "Humidity is falling",
+      "url": "https://skepticalscience.com/humidity-global-warming.htm",
+      "subfield": "own:atmosphere"
+    },
+    "flowers": {
+      "title": "Do flowers in Britain open earlier than they used to?",
+      "verdict": "found",
+      "word": "are flowering earlier now",
+      "entry": "Springs aren't advancing",
+      "url": "https://skepticalscience.com/advancing-spring-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "land-use": {
+      "title": "Is the changing use of land the main cause of climate change?",
+      "verdict": "not_found",
+      "word": "Land use plays a minor role",
+      "entry": "It's land use",
+      "url": "https://skepticalscience.com/land-use-and-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "from-the-ocean": {
+      "title": "Does the extra carbon dioxide in the air come from the ocean?",
+      "verdict": "not_found",
+      "word": "The ocean is absorbing massive amounts of CO2",
+      "entry": "CO2 is coming from the ocean",
+      "url": "https://skepticalscience.com/co2-coming-from-ocean.htm",
+      "subfield": "own:climate-change"
+    },
+    "arctic-1940": {
+      "title": "Was the Arctic warmer in 1940 than today?",
+      "verdict": "not_found",
+      "word": "are warmer today than in 1940",
+      "entry": "Arctic was warmer in 1940",
+      "url": "https://skepticalscience.com/arctic-was-warmer-in-1940.htm",
+      "subfield": "own:climate-change"
+    },
+    "sea-level-slowing": {
+      "title": "Is the rise of the sea slowing down?",
+      "verdict": "not_found",
+      "word": "sea level rise has been increasing since 1880",
+      "entry": "Sea level rise is decelerating",
+      "url": "https://skepticalscience.com/decelerating-sea-level-rise.htm",
+      "subfield": "own:climate-change"
+    },
+    "station-sites": {
+      "title": "Do badly placed weather stations create the warming trend?",
+      "verdict": "not_found",
+      "word": "good and bad sites show the same trend",
+      "entry": "It's microsite influences",
+      "url": "https://skepticalscience.com/microsite-influences-on-global-temperature.htm",
+      "subfield": "own:climate-change"
+    },
+    "dropped-stations": {
+      "title": "Did closing weather stations make the world look warmer than it is?",
+      "verdict": "not_found",
+      "word": "the temperature would actually be slightly higher",
+      "entry": "Dropped stations introduce warming bias",
+      "url": "https://skepticalscience.com/Dropped-stations-introduce-warming-bias.htm",
+      "subfield": "own:climate-change"
+    },
+    "antarctic-sea-ice": {
+      "title": "Did more Antarctic sea ice make up for the loss in the Arctic?",
+      "verdict": "not_found",
+      "word": "three times greater than Antarctic sea ice gain",
+      "entry": "Arctic sea ice loss is matched by Antarctic sea ice gain",
+      "url": "https://skepticalscience.com/arctic-antarctic-sea-ice.htm",
+      "subfield": "own:climate-change"
+    },
+    "quiet-volcanoes": {
+      "title": "Did a quiet time for volcanoes cause recent warming?",
+      "verdict": "not_found",
+      "word": "Volcanoes have had no warming effect",
+      "entry": "A drop in volcanic activity caused warming",
+      "url": "https://skepticalscience.com/coming-out-of-ice-age-volcanoes.htm",
+      "subfield": "own:climate-change"
+    },
+    "ozone": {
+      "title": "Is ozone the main cause of global warming?",
+      "verdict": "not_found",
+      "word": "Ozone has only a small effect",
+      "entry": "It's ozone",
+      "url": "https://skepticalscience.com/ozone-layer-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "tuvalu": {
+      "title": "Is the sea rising around Tuvalu?",
+      "verdict": "found",
+      "word": "Tuvalu sea level is rising",
+      "entry": "Tuvalu sea level isn't rising",
+      "url": "https://skepticalscience.com/Tuvalu-sea-level-rise.htm",
+      "subfield": "own:climate-change"
+    },
+    "breathing": {
+      "title": "Does our breathing add carbon dioxide to the air in the long run?",
+      "verdict": "not_found",
+      "word": "the same CO2 that was there to begin with",
+      "entry": "Breathing contributes to CO2 buildup",
+      "url": "https://skepticalscience.com/breathing-co2-carbon-dioxide.htm",
+      "subfield": "own:climate-change"
+    },
+    "solar-minimum": {
+      "title": "Would a long quiet spell of the Sun bring an ice age?",
+      "verdict": "not_found",
+      "word": "no more than a 0.3°C cooling effect",
+      "entry": "A grand solar minimum could trigger another ice age",
+      "url": "https://skepticalscience.com/grand-solar-minimum-mini-ice-age.htm",
+      "subfield": "own:climate-change"
+    },
+    "isotopes": {
+      "title": "Do isotopes show that people cause the rise of carbon dioxide?",
+      "verdict": "found",
+      "word": "confirmed by multiple isotopic analyses",
+      "entry": "CO2 emissions do not correlate with CO2 concentration",
+      "url": "https://skepticalscience.com/CO2-emissions-correlation-with-CO2-concentration.htm",
+      "subfield": "own:atmosphere"
+    },
+    "earlier-warming": {
+      "title": "Did the world warm just as fast before 1940 as since 1970?",
+      "verdict": "not_found",
+      "word": "is greater than warming from both 1860 to 1880 and 1910 to 1940",
+      "entry": "It warmed just as fast in 1860-1880 and 1910-1940",
+      "url": "https://skepticalscience.com/global-warming-1860-1880-and-1910-1940.htm",
+      "subfield": "own:climate-change"
+    },
+    "waste-heat": {
+      "title": "Does the waste heat of machines explain global warming?",
+      "verdict": "not_found",
+      "word": "100 times more heat to the climate than waste heat",
+      "entry": "It's waste heat",
+      "url": "https://skepticalscience.com/waste-heat-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "cloud-experiment": {
+      "title": "Did the CLOUD experiment at CERN show that cosmic rays cause global warming?",
+      "verdict": "not_found",
+      "word": "only tested one-third of one out of four requirements",
+      "entry": "CERN CLOUD experiment proved cosmic rays are causing global warming",
+      "url": "https://skepticalscience.com/cern-cloud-proves-cosmic-rays-causing-global-warming.htm",
+      "subfield": "own:atmosphere"
+    },
+    "mauna-loa": {
+      "title": "Does the Mauna Loa volcano spoil the record of carbon dioxide?",
+      "verdict": "not_found",
+      "word": "confirmed by satellites",
+      "entry": "Mauna Loa is a volcano",
+      "url": "https://skepticalscience.com/mauna-loa-volcano-co2-measurements.htm",
+      "subfield": "own:atmosphere"
+    },
+    "runaway": {
+      "title": "Does positive feedback mean that warming will run away?",
+      "verdict": "not_found",
+      "word": "Positive feedback won't lead to runaway warming",
+      "entry": "Positive feedback means runaway warming",
+      "url": "https://skepticalscience.com/positive-feedback-runaway-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "ordovician": {
+      "title": "Was the Sun dimmer when an ice age came with high carbon dioxide?",
+      "verdict": "found",
+      "word": "The sun was much cooler during the Ordovician",
+      "entry": "CO2 was higher in the late Ordovician",
+      "url": "https://skepticalscience.com/CO2-was-higher-in-late-Ordovician.htm",
+      "subfield": "own:climate-change"
+    },
+    "internal-variability": {
+      "title": "Can the climate's own ups and downs explain the warming of the past century?",
+      "verdict": "not_found",
+      "word": "it cannot account for the global warming over the past century",
+      "entry": "It's internal variability",
+      "url": "https://skepticalscience.com/internal-variability.htm",
+      "subfield": "own:climate-change"
+    },
+    "cfcs": {
+      "title": "Are the gases of old refrigerators the main cause of global warming?",
+      "verdict": "not_found",
+      "word": "CFCs contribute at a small level",
+      "entry": "It's CFCs",
+      "url": "https://skepticalscience.com/CFCs-global-warming.htm",
+      "subfield": "own:climate-change"
+    },
+    "arctic-past": {
+      "title": "Has Arctic sea ice been this small before in the past few thousand years?",
+      "verdict": "not_found",
+      "word": "the lowest in the past several thousand years",
+      "entry": "Arctic sea ice extent was lower in the past",
+      "url": "https://skepticalscience.com/past-Arctic-sea-ice-extent.htm",
+      "subfield": "own:climate-change"
+    },
+    "satellites": {
+      "title": "Do the signals of satellites heat the climate?",
+      "verdict": "not_found",
+      "word": "extremely small and irrelevant",
+      "entry": "It's satellite microwave transmissions",
+      "url": "https://skepticalscience.com/satellite-microwave-transmissions.htm",
+      "subfield": "own:climate-change"
+    },
+    "sea-level-2010": {
+      "title": "Did floods on land make the sea fall for a while in 2010?",
+      "verdict": "found",
+      "word": "due to intense land flooding caused by a strong La Nina",
+      "entry": "Sea level fell in 2010",
+      "url": "https://skepticalscience.com/sea-level-fall-2010.htm",
+      "subfield": "own:climate-change"
+    },
+    "heat-from-below": {
+      "title": "Does heat from inside the Earth warm the climate?",
+      "verdict": "not_found",
+      "word": "too small to even be worth considering",
+      "entry": "Underground temperatures control climate",
+      "url": "https://skepticalscience.com/underground-temperatures-control-climate.htm",
+      "subfield": "own:climate-change"
+    },
+    "arctic-1940s": {
+      "title": "Did the Arctic lose as much sea ice in the 1940s as today?",
+      "verdict": "not_found",
+      "word": "far greater than any decline earlier in the 20th Century",
+      "entry": "Arctic sea ice loss in the 1940s was similar to today's",
+      "url": "https://skepticalscience.com/Arctic-sea-ice-loss-1940s.htm",
+      "subfield": "own:climate-change"
+    },
+    "solar-panels-trees": {
+      "title": "Does clearing trees for solar panels cancel their benefit for the climate?",
+      "verdict": "not_found",
+      "word": "204–231 times more carbon dioxide per year than an acre of forest",
+      "entry": "Clearing trees for solar panels negates any climate change benefits",
+      "url": "https://skepticalscience.com/is-clearing-trees-for-solar-panels-negating-climate-change-benefits.htm",
+      "subfield": "2105"
+    }
+  }
+}

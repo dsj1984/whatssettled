@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0240792",
+  "published": "2020-10-16",
+  "title": "Bioaccumulation and biomagnification of microplastics in marine organisms: A review and meta-analysis of current data",
+  "authors": "Miller et al. (2020)",
+  "results": {
+    "microplastics": {
+      "title": "Do microplastics build up along the ocean food chain?",
+      "topic": "Microplastics",
+      "subfield": "2310",
+      "result": "not_replicated",
+      "word": "no clear sign of MP biomagnification",
+      "finding": "Combined, these findings indicate that, although bioaccumulation of MPs occurs within trophic levels, no clear sign of MP biomagnification in situ was observed at the higher trophic levels."
+    }
+  }
+}

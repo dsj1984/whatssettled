@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/soil-5-15-2019",
+  "published": "2019-01-15",
+  "title": "Global meta-analysis of the relationship between soil organic matter and crop yields",
+  "authors": "Oldfield et al. (2019)",
+  "results": {
+    "soil-carbon": {
+      "title": "Do wheat and corn yield more on soils rich in carbon?",
+      "topic": "Soil carbon",
+      "subfield": "1111",
+      "result": "confirmed",
+      "word": "on average greater with higher concentrations of SOC",
+      "finding": "We found that yields of these two crops are on average greater with higher concentrations of SOC (soil organic carbon)."
+    }
+  }
+}

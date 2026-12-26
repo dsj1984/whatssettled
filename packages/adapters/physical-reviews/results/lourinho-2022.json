@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/biomedicines10102565",
+  "published": "2022-10-13",
+  "title": "Mechanical Properties of Polymethyl Methacrylate as Denture Base Material: Heat-Polymerized vs. 3D-Printed-Systematic Review and Meta-Analysis of In Vitro Studies",
+  "authors": "Lourinho et al. (2022)",
+  "results": {
+    "d-printing": {
+      "title": "Is 3D-printed denture resin as hard as resin cured by heat?",
+      "topic": "3D printing",
+      "subfield": "2507",
+      "result": "not_replicated",
+      "word": "lower values of flexural strength and hardness",
+      "finding": "The 3D printing resin presented lower values of flexural strength and hardness compared with the heat-cured resin."
+    }
+  }
+}

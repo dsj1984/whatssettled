@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-024-52348-1",
+  "published": "2024-01-29",
+  "title": "Anomalous intralayer growth of epitaxial Si on Ag(111)",
+  "authors": "Wang et al. (2024)",
+  "results": {
+    "silicene": {
+      "title": "Do silicon layers on silver have the freely moving electrons of graphene?",
+      "topic": "Two-dimensional materials",
+      "subfield": "2504",
+      "result": "not_replicated",
+      "word": "turned out to result from the strong coupling between Si and Ag atoms",
+      "finding": "The deposition on Ag(111) and (110) led to a long-standing controversy as linearly dispersing bands at the Fermi level were first reported as being Dirac cones, but turned out to result from the strong coupling between Si and Ag atoms."
+    }
+  }
+}

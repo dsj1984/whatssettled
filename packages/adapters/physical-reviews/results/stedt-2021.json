@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.algal.2021.102573",
+  "published": "2021-11-26",
+  "title": "Cultivation in wastewater increases growth and nitrogen content of seaweeds: A meta-analysis",
+  "authors": "Stedt et al. (2021)",
+  "results": {
+    "wastewater": {
+      "title": "Does seaweed grow better in wastewater?",
+      "topic": "Wastewater",
+      "subfield": "1502",
+      "result": "confirmed",
+      "word": "increases both growth and nitrogen content",
+      "finding": "We show, by using standardized and quantitative methods, that cultivation in wastewaters increases both growth and nitrogen content (often used as an approximation for protein) of seaweeds."
+    }
+  }
+}

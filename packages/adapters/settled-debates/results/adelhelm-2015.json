@@ -1,0 +1,16 @@
+{
+  "doi": "10.3762/bjnano.6.105",
+  "published": "2015-04-23",
+  "title": "From lithium to sodium: cell chemistry of room temperature sodium-air and sodium-sulfur batteries",
+  "authors": "Adelhelm et al. (2015)",
+  "results": {
+    "sodium-trisulfide": {
+      "title": "Is solid sodium trisulfide a compound of its own?",
+      "topic": "Sodium batteries",
+      "subfield": "2505",
+      "result": "not_replicated",
+      "word": "it turned out to be a eutectic mixture",
+      "finding": "It is worth noting that also Na2S3 has been reported as stable phase, however, it turned out to be a eutectic mixture of the stable polysulfides Na2S2 and Na2S4."
+    }
+  }
+}

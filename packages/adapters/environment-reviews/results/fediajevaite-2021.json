@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.7382",
+  "published": "2021-03-18",
+  "title": "Meta‐analysis shows that environmental DNA outperforms traditional surveys, but warrants better reporting standards",
+  "authors": "Fediajevaitė et al. (2021)",
+  "results": {
+    "finding-species": {
+      "title": "Does DNA in water find more species than traditional surveys?",
+      "topic": "Finding species",
+      "subfield": "own:ecosystems",
+      "result": "confirmed",
+      "word": "detect more species than traditional methods",
+      "finding": "Results show that eDNA methods are cheaper, more sensitive, and detect more species than traditional methods."
+    }
+  }
+}

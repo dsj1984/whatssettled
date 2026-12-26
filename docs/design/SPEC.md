@@ -203,18 +203,21 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `astronomy-questions` | The open questions of 336 papers in astronomy, in this repository | Copied once | Pages for open questions of the universe, galaxies, stars, planets and life beyond Earth, positions | Root |
 | `biology-questions` | The open questions of 299 review articles in biology, in this repository | Copied once | Pages for open questions of cells, plants, animals, microbes and the brain, positions | Root |
 | `earth-questions` | The open questions of 76 papers on the Earth, farming and the environment, in this repository | Copied once | Pages for open questions of soil, seas, weather, rivers, forests, crops and livestock, positions | Root |
-| `environment-reviews` | The conclusions of 51 reviews of studies, in this repository | Copied once | Pages for what works in farming, soil, forests, rivers and seas, positions | Root |
+| `environment-reviews` | The conclusions of 104 reviews of studies, in this repository | Copied once | Pages for what works in farming, soil, forests, rivers and seas, positions | Root |
 | `us-faults` | The named faults of the US Geological Survey's database, in this repository | Copied once | Pages for faults that moved in the past 1.6 million years, or may have, positions | Root |
 | `tsunamis` | NOAA's Global Historical Tsunami Database, in this repository | Copied once | Pages for tsunamis, real, doubtful or mistaken, positions | Root |
 | `impact-craters` | Wikipedia's lists of confirmed and possible impact structures, two pages | Once a week | Pages for craters that may have been made by an impact, positions | Root |
 | `engineering-questions` | The open questions of 180 papers on energy and engineering, in this repository | Copied once | Pages for open questions of power grids, batteries, solar and wind power, machines, buildings, roads and devices for the body, positions | Root |
-| `engineering-answers` | Building tests, nuclear safety issues and prizes of three US agencies, in this repository | Copied once | Pages for engineering questions that were settled or tested, positions | Root |
+| `engineering-answers` | Building tests, nuclear safety issues, prizes and greener chemistry of four US agencies, in this repository | Copied once | Pages for engineering questions that were settled or tested, positions | Root |
 | `weather-attribution` | 128 studies of World Weather Attribution, in this repository | Copied once | Pages for heatwaves, floods, droughts, fires and storms that climate change made worse, or did not, positions | Root |
 | `road-safety` | Two US reviews of what prevents crashes, in this repository | Copied once | Pages for traffic laws, programs and road designs, positions | Root |
 | `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
 | `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
+| `physical-reviews` | The conclusions of 98 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
+| `chemical-accidents` | 58 closed investigations of the US Chemical Safety Board, in this repository | Copied once | Pages for what caused fires, explosions and toxic leaks, positions | Root |
+| `climate-answers` | 58 answers of Skeptical Science, in this repository | Copied once | Pages for old claims about the climate, positions | Root |
+| `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
-| `physical-reviews` | The conclusions of 62 papers, in this repository | Copied once | Pages for water, carbon removal, building materials, forensic science and how well laboratories agree, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
 | `computing-reviews` | The findings of 22 papers on AI, robots, forecasting and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |

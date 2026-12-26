@@ -17,7 +17,14 @@ const resultSchema = z.strictObject({
     .regex(/^(?:\d{4}|own:[a-z-]+)$/)
     .optional(),
   /** How the audit's rules read the finding. A probable effect is rated, and not confirmed. */
-  result: z.enum(['confirmed', 'mixed', 'not_replicated', 'stated_open', 'assessed_medium']),
+  result: z.enum([
+    'confirmed',
+    'candidate',
+    'mixed',
+    'not_replicated',
+    'stated_open',
+    'assessed_medium',
+  ]),
   /** The words of the finding that decide it. */
   word: z.string().min(1),
   /** The sentence of the review. Square brackets are ours. */

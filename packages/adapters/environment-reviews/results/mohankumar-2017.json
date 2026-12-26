@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10705-017-9893-3",
+  "published": "2017-11-22",
+  "title": "Evaluating the potential of dietary crude protein manipulation in reducing ammonia emissions from cattle and pig manure: A meta-analysis",
+  "authors": "Mohankumar et al. (2017)",
+  "results": {
+    "livestock": {
+      "title": "Does feed with less protein cut the ammonia from manure?",
+      "topic": "Livestock",
+      "subfield": "1103",
+      "result": "confirmed",
+      "word": "Statistically significant relationships exist",
+      "finding": "Statistically significant relationships exist between CP reduction, NH 3 emissions and total ammoniacal nitrogen content in manure for both pigs and cattle, with cattle revealing higher NH 3 reductions and a clearer trend in relationships."
+    }
+  }
+}

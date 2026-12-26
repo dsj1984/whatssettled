@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-022-32671-9",
+  "published": "2022-08-20",
+  "title": "Global systematic review with meta-analysis shows that warming effects on terrestrial plant biomass allocation are influenced by precipitation and mycorrhizal association",
+  "authors": "Zhou et al. (2022)",
+  "results": {
+    "plant-growth": {
+      "title": "Do plants put more into their roots as the climate warms?",
+      "topic": "Plant growth",
+      "subfield": "own:climate-change",
+      "result": "confirmed",
+      "word": "significantly increases biomass allocation to roots",
+      "finding": "The meta-analysis shows that average warming of 2.50 °C (median = 2 °C) significantly increases biomass allocation to roots with a mean increase of 8.1% in R/S."
+    }
+  }
+}

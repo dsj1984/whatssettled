@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/toxics14010028",
+  "published": "2025-12-26",
+  "title": "Differential Toxicity of Ionic Silver and Silver Nanoparticles: A Meta-Analysis of Ecotoxicological Studies",
+  "authors": "Karaman et al. (2025)",
+  "results": {
+    "silver": {
+      "title": "Is dissolved silver more toxic than silver nanoparticles?",
+      "topic": "Silver",
+      "subfield": "own:chemical-hazards",
+      "result": "confirmed",
+      "word": "exhibits higher toxicity than AgNPs in most cases",
+      "finding": "The findings demonstrate that AgNO3 exhibits higher toxicity than AgNPs in most cases, and this effect is particularly pronounced in various organisms."
+    }
+  }
+}

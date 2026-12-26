@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-022-32953-2",
+  "published": "2022-09-08",
+  "title": "Meta-analysis reveals weak but pervasive plasticity in insect thermal limits",
+  "authors": "Weaving et al. (2022)",
+  "results": {
+    "insects-and-heat": {
+      "title": "Can insects adjust quickly enough to benefit in extreme heat?",
+      "topic": "Insects and heat",
+      "subfield": "own:climate-change",
+      "result": "not_replicated",
+      "word": "likely of limited benefit to insects",
+      "finding": "Overall, we show critical thermal limit plasticity is likely of limited benefit to insects during extreme climatic events, yet we need more studies in under-represented taxa and geographic regions."
+    }
+  }
+}

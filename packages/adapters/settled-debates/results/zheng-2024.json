@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.chemrev.4c00087",
+  "published": "2024-09-17",
+  "title": "Benzenoid Aromatics from Renewable Resources",
+  "authors": "Zheng et al. (2024)",
+  "results": {
+    "methanol-to-ethylene": {
+      "title": "Does ethylene from methanol form mainly by way of ring-shaped molecules in the catalyst?",
+      "topic": "Methanol",
+      "subfield": "1503",
+      "result": "confirmed",
+      "word": "the major route is via alkylation of methylated benzenes",
+      "finding": "It is now clear from the work of Haw, Nicholas, and co-workers as well as from Bjørgen and co-workers that the major route is via alkylation of methylated benzenes, forming ethylbenzenes which may undergo a retro Friedel–Crafts alkylation to form ethylene."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/srep21571",
+  "published": "2016-02-24",
+  "title": "The Lungfish Transcriptome: A Glimpse into Molecular Evolution Events at the Transition from Water to Land",
+  "authors": "Biscotti et al. (2016)",
+  "results": {
+    "lungfish": {
+      "title": "Has it been settled which living fish is the closest relative of land animals?",
+      "topic": "Origin of land animals",
+      "subfield": "own:evolution",
+      "result": "confirmed",
+      "word": "was settled when a large coelacanth gene dataset became available in 2013",
+      "finding": "The long-debated question of which living fish species is most closely related to the common ancestor of all tetrapods was settled when a large coelacanth gene dataset became available in 2013."
+    }
+  }
+}

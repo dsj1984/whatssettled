@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/md19090514",
+  "published": "2021-09-10",
+  "title": "Marine Pyrrole Alkaloids",
+  "authors": "Seipp et al. (2021)",
+  "results": {
+    "marineosin": {
+      "title": "Was the first published structure of marineosin A wrong at one place?",
+      "topic": "Natural products",
+      "subfield": "1605",
+      "result": "confirmed",
+      "word": "resulting in the structure 85b",
+      "finding": "It was however not until 2019, that the Harran group solved the puzzle by a total synthesis and concomitant reassignment of C7-(R) in 85a to C7-(S) resulting in the structure 85b for (+)-marineosin A."
+    }
+  }
+}

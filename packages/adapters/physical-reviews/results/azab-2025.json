@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-025-14288-2",
+  "published": "2025-08-09",
+  "title": "Systematic review and meta analysis of mechanical properties of 3D printed denture bases compared to milled and conventional materials",
+  "authors": "Azab et al. (2025)",
+  "results": {
+    "denture-materials": {
+      "title": "Are 3D-printed denture bases as strong as conventional ones?",
+      "topic": "Denture materials",
+      "subfield": "2507",
+      "result": "not_replicated",
+      "word": "Conventional bases outperformed 3D-printed ones",
+      "finding": "Conventional bases outperformed 3D-printed ones in most mechanical properties."
+    }
+  }
+}

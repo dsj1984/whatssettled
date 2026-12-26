@@ -61,10 +61,18 @@ it('gives the year in which a prize was won, not the date of the list', () => {
   });
 });
 
+it('says that a greener way to make something works', () => {
+  expect(factsOf('us-epa-soy-glue')).toMatchObject({
+    page: { subfields: ['2507'] },
+    positions: [{ value: 'confirmed', asserted_at: '2007' }],
+  });
+});
+
 it('asks nothing twice, and takes the word of a finding from the finding', () => {
   expect(new Set(records.map(({ title }) => title)).size).toBe(records.length);
   for (const { native_id, fields } of records) {
     expect(placeOfCode(String(fields.subfield)), native_id).toBeTruthy();
-    if (fields.agency_id === 'us-gsa') expect(fields.quote, native_id).toContain(fields.word);
+    if (['us-gsa', 'us-epa'].includes(String(fields.agency_id)))
+      expect(fields.quote, native_id).toContain(fields.word);
   }
 });

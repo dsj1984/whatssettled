@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/toxics11110882",
+  "published": "2023-10-27",
+  "title": "Genotoxicity Evaluation of Titanium Dioxide Nanoparticles In Vivo and In Vitro: A Meta-Analysis",
+  "authors": "Cao et al. (2023)",
+  "results": {
+    "nanoparticles": {
+      "title": "Can titanium dioxide nanoparticles damage DNA in tests?",
+      "topic": "Nanoparticles",
+      "subfield": "own:chemical-hazards",
+      "result": "confirmed",
+      "word": "could induce genotoxicity",
+      "finding": "TiO 2 NPs could induce genotoxicity, including DNA damage, chromosomal damage, and in vitro gene mutations."
+    }
+  }
+}

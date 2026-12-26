@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/conphys/cow009",
+  "published": "2016-03-23",
+  "title": "Are global warming and ocean acidification conspiring against marine ectotherms? A meta-analysis of the respiratory effects of elevated temperature, high CO 2 and their interaction",
+  "authors": "Lefevre (2016)",
+  "results": {
+    "fish-and-the-sea": {
+      "title": "Do warmth and acid water together squeeze the breath of sea animals in one common way?",
+      "topic": "Fish and the sea",
+      "subfield": "own:climate-change",
+      "result": "not_replicated",
+      "word": "not in accordance with the idea of a single unifying principle",
+      "finding": "Overall, this meta-analysis reveals heterogeneity in the responses to elevated temperature and CO2 that is not in accordance with the idea of a single unifying principle and which cannot be ignored in attempts to model and predict the impacts of global warming and ocean acidification on marine ectotherms."
+    }
+  }
+}

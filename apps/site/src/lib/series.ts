@@ -72,6 +72,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'salesman-tours': 'tours',
   knotinfo: 'knots',
   'exact-numbers': 'exact-numbers',
+  'chemical-accidents': 'accidents',
   'solid-reactions': 'solid-reactions',
 };
 

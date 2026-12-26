@@ -1,0 +1,16 @@
+{
+  "doi": "10.1107/s2052520626004026",
+  "published": "2026-06-01",
+  "title": "Silicon allotropes by large-volume high-pressure techniques: crystal growth mechanisms, phase diagrams and hexagonal nanostructured Si-6H by in situ X-ray diffraction and computational methods",
+  "authors": "Courac et al. (2026)",
+  "results": {
+    "boron-nitride-b6n": {
+      "title": "Is the structure first proposed for boron nitride B6N right?",
+      "topic": "High pressure",
+      "subfield": "2505",
+      "result": "not_replicated",
+      "word": "the proposed crystal structure was refuted",
+      "finding": "The data was reproduced, and at the same time, the proposed crystal structure was refuted, but not resolved."
+    }
+  }
+}

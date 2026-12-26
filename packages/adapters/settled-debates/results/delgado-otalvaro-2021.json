@@ -1,0 +1,16 @@
+{
+  "doi": "10.1039/d1ra03452a",
+  "published": "2021-07-13",
+  "title": "Kinetics of the direct DME synthesis from CO2 rich syngas under variation of the CZA-to-γ-Al2O3 ratio of a mixed catalyst bed",
+  "authors": "Delgado Otalvaro et al. (2021)",
+  "results": {
+    "methanol-carbon-source": {
+      "title": "Does the source of the carbon in methanol depend on the conditions in the reactor?",
+      "topic": "Methanol",
+      "subfield": "1503",
+      "result": "confirmed",
+      "word": "the main carbon source for methanol formation from CO2 rich feeds depends on the reaction conditions",
+      "finding": "It was shown by means of space-resolved experiments that the main carbon source for methanol formation from CO2 rich feeds depends on the reaction conditions, in particular on the temperature."
+    }
+  }
+}

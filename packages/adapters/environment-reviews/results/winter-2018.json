@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/1365-2664.13124",
+  "published": "2018-03-04",
+  "title": "Effects of vegetation management intensity on biodiversity and ecosystem services in vineyards: A meta‐analysis",
+  "authors": "Winter et al. (2018)",
+  "results": {
+    "vineyards": {
+      "title": "Does letting plants grow between vines lower the yield of grapes?",
+      "topic": "Vineyards",
+      "subfield": "1108",
+      "result": "not_replicated",
+      "word": "no trade-off between grape yield and quality",
+      "finding": "We found no trade-off between grape yield and quality vs. biodiversity or other ES."
+    }
+  }
+}
