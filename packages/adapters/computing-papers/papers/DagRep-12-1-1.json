@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.12.1.1",
+  "title": "Mobility Data Science",
+  "authors": "Mokbel and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Data about movement",
+  "subfield": "own:databases",
+  "questions": {
+    "2": "Databases of movement: which is the golden ratio between offline (archive) and online (stream) processing?"
+  }
+}

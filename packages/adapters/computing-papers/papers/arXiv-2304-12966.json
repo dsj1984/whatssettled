@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2304.12966",
+  "title": "Towards Theoretical Understanding of Inverse Reinforcement Learning",
+  "authors": "Metelli and others",
+  "published": "2023-04-25",
+  "license": "CC-BY-4.0",
+  "topic": "Learning goals by watching",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Learning goals by watching others: how can the difficulty of one given problem be measured when no reward is known?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Clearly, a currently open question, in all settings in which reward is missing, including reward-free exploration (Jin et al., 2020) and IRL, is how to define a problem-dependent quantity in replacement of the suboptimality gaps.",
+      "word": "open question"
+    }
+  }
+}

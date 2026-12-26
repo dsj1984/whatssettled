@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.3390/e28060596",
+  "title": "Algorithmic Compression via Pretrained Neural Networks",
+  "authors": "Genewein and others",
+  "published": "2026-05-27",
+  "license": "CC-BY-4.0",
+  "topic": "Prediction and compression",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Do optimal prompting schemes always exist for universal prediction?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The question of whether effective optimal prompting schemes always exist for universal prediction (Solomonoff induction) is an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

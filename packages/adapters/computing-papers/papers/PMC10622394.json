@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.1007/s40818-023-00162-9",
+  "title": "Anomalous Dissipation and Lack of Selection in the Obukhov-Corrsin Theory of Scalar Turbulence",
+  "authors": "Colombo and others",
+  "published": "2023-11-02",
+  "license": "CC-BY-4.0",
+  "topic": "Mixing by turbulence",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "Can a velocity field in Cα, for arbitrary α<1, rule out selection under vanishing viscosity for any non-constant initial data?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The existence of a divergence-free velocity field in Cα, for arbitrary α<1, disproving the possibility of selection under vanishing viscosity for any non-constant initial data is an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

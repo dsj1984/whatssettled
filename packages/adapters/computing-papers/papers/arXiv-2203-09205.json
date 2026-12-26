@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2203.09205",
+  "title": "SoK: Differential Privacy on Graph-Structured Data",
+  "authors": "Mueller and others",
+  "published": "2022-03-17",
+  "license": "CC-BY-4.0",
+  "topic": "Privacy in networks of people",
+  "subfield": "own:security",
+  "questions": {
+    "a": "Private data: how can a made-up network stand in for a real one without giving anyone in it away?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "D IFFERENTIAL P RIVACY ON G RAPH -S TRUCTURED DATA - M ARCH 18, 2022 5.5 Synthetic Graph Generation One final graph learning context that still remains an open challenge is private synthetic graph generation.",
+      "word": "remains an open challenge"
+    }
+  }
+}

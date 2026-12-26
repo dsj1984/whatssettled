@@ -1,0 +1,14 @@
+{
+  "year": "2021",
+  "doi": "10.4230/DagRep.10.4.37",
+  "title": "Interactive Visualization for Fostering Trust in AI",
+  "authors": "Oelke and others",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open research questions",
+  "topic": "Pictures that explain AI",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "0": "Building AI with people: do more confident decisions lead to better models?"
+  }
+}

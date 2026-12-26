@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2602.06971",
+  "title": "Formal Methods in Robot Policy Learning and Verification: A Survey on Current Techniques and Future Directions",
+  "authors": "Manganaris and others",
+  "published": "2026-01-09",
+  "license": "CC-BY-4.0",
+  "topic": "Robots that keep to rules",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Robots that learn by trial and error: how can they satisfy complex rules about what must happen when?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Addressing these challenges remains an open and compelling direction for future work.",
+      "word": "remains an open and compelling direction"
+    }
+  }
+}

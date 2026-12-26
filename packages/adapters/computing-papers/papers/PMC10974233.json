@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.3390/s24061865",
+  "title": "OPTILOD: Optimal Beacon Placement for High-Accuracy Indoor Localization of Drones",
+  "authors": "Famili and others",
+  "published": "2024-03-14",
+  "license": "CC-BY-4.0",
+  "topic": "Drones indoors",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Where should beacons be placed to locate a moving drone indoors?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "However, the optimal placement for multiple target locations, a target trace, a target area, and a mobile target trajectory in a defined area all remain open problems.",
+      "word": "remain open problems"
+    }
+  }
+}

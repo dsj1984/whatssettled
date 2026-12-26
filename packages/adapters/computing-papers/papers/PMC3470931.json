@@ -1,0 +1,19 @@
+{
+  "year": "2011",
+  "doi": "10.1002/sim.4172",
+  "title": "Multivariate meta-analysis: potential and promise",
+  "authors": "Jackson and others",
+  "published": "2011-01-26",
+  "license": "CC-BY-2.5",
+  "topic": "Combining studies",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Combining studies with several outcomes: how many studies are needed as the number of outcomes grows?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Jackson provides guidelines concerning how many studies are required in the univariate setting but it remains an open question as to how many studies are needed as the dimension of the meta-analysis increases.",
+      "word": "remains an open question"
+    }
+  }
+}

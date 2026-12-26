@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2307.15217",
+  "title": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
+  "authors": "Casper and others",
+  "published": "2023-07-27",
+  "license": "CC-BY-4.0",
+  "topic": "Training AI with human feedback",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "a": "Which type of human feedback works best for teaching an AI what people want?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Specifically, it is unclear what type of feedback (or combination thereof) is optimal for learning human goals, precisely how biases harm the quality of feedback, and how to best select and train human evaluators.",
+      "word": "is unclear"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "year": "2021",
+  "doi": "10.3390/e23010120",
+  "title": "The Broadcast Approach in Communication Networks",
+  "authors": "Tajer and others",
+  "published": "2021-01-18",
+  "license": "CC-BY-4.0",
+  "topic": "Sending to many receivers",
+  "subfield": "msc:94",
+  "questions": {
+    "a": "What power distribution is optimal when broadcasting with incremental redundancy?",
+    "b": "How can data best be broadcast over channels with several antennas at both ends (MIMO)?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "However, in broadcasting incremental redundancy HARQ, only sub-optimal power distributions were used and finding the broadcasting optimal power distribution is still an open problem.",
+      "word": "an open problem"
+    },
+    "b": {
+      "quote": "Broadcasting over MIMO channels is still an open problem, and only sub-optimal achievable schemes are known.",
+      "word": "an open problem"
+    }
+  }
+}

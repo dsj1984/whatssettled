@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2412.12836",
+  "title": "A Survey on Recommendation Unlearning: Fundamentals, Taxonomy, Evaluation, and Open Questions",
+  "authors": "Li and others",
+  "published": "2024-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Making recommenders forget",
+  "subfield": "own:databases",
+  "questions": {
+    "a": "How does making a recommender system forget data affect how fully it forgets and how useful it stays?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Understanding the effect of unlearning techniques on both completeness and utility remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

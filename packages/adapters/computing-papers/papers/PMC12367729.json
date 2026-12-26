@@ -1,0 +1,14 @@
+{
+  "year": "2025",
+  "doi": "10.3389/frai.2025.1628943",
+  "title": "Spectral momentum integration: hybrid optimization of frequency and time domain gradients",
+  "authors": "Huang and others",
+  "published": "2025-08-07",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Training neural networks",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Training neural networks: under what conditions does frequency filtering preserve gradient unbiasedness?"
+  }
+}

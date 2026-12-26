@@ -1,0 +1,25 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2505.15351",
+  "title": "Phasebook: A Survey of Selected Open Problems in Phase Retrieval",
+  "authors": "Allain and others",
+  "published": "2025-05-21",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Rebuilding a signal without its phase",
+  "subfield": "msc:94",
+  "questions": {
+    "a": "Pictures from scattered light: can we justify the obtained reconstruction by providing (pixel-wise) confidence intervals?",
+    "b": "Rebuilding a signal without its phase: can the performance of SC be theoretically justified?",
+    "c": "Rebuilding a signal without its phase: can WDD be derived for arbitrary (reasonable) scanning patterns and which object assumptions are necessary?",
+    "d": "Rebuilding a signal without its phase: do uniqueness results hold for spiral-like sampling sets Ω [⊂ R²]?",
+    "e": "Rebuilding a signal without its phase: what exactly determines when a given sampling set Ω is sufficiently informative to allow for recovery of f up to a global phase from [its magnitudes alone]?",
+    "f": "Rebuilding a signal without its phase: how can a good first guess be found efficiently?"
+  },
+  "quotes": {
+    "f": {
+      "quote": "However, how to obtain a sufficiently good initial guess efficiently remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

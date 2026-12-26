@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.1093/pnasnexus/pgag131",
+  "title": "Turing complete Navier-Stokes steady states via cosymplectic geometry",
+  "authors": "Dyhr and others",
+  "published": "2026-04-17",
+  "license": "CC-BY-4.0",
+  "topic": "Fluids that compute",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "Can steady Navier–Stokes flows be Turing complete without altering the underlying metric, for instance for the round metric in the three-sphere?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "It remains as an open problem whether this can be done without altering the underlying metric, for instance, for the round metric in the three-sphere, for which the Navier–Stokes equations have a clear physical interpretation.",
+      "word": "remains as an open problem"
+    }
+  }
+}

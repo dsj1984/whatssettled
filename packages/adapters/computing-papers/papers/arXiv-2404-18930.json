@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2404.18930",
+  "title": "Hallucination of Multimodal Large Language Models: A Survey",
+  "authors": "Bai and others",
+  "published": "2024-04-29",
+  "license": "CC-BY-4.0",
+  "topic": "AI that reasons about pictures",
+  "subfield": "own:computer-vision",
+  "questions": {
+    "a": "AI that describes pictures: why do rewritten captions in its training make it invent less?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Despite the performance improvement, the question of why rewritten captions can reduce hallucination remains an open problem.",
+      "word": "remains an open problem"
+    }
+  }
+}

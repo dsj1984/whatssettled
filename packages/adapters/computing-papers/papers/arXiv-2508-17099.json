@@ -1,0 +1,34 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2508.17099",
+  "title": "Challenges in Statistics: A Dozen Challenges in Causality and Causal Inference",
+  "authors": "Cinelli and others",
+  "published": "2025-08-23",
+  "license": "CC-BY-4.0",
+  "topic": "Cause and effect",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "How can causes be found from data gathered in several different settings?",
+    "b": "How can finding causes and measuring their effects be combined across different populations?",
+    "c": "Cause and effect in linear models: can the effect of an intervention be worked out from a known causal graph in polynomial time?",
+    "d": "How well do experiments with simulated people predict what happens in realistic settings?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Although frameworks for causal discovery across multiple contexts [e.g., Mooij et al., 2020], could be adapted to learn this knowledge from data, how to do this effectively is still an open question.",
+      "word": "an open question"
+    },
+    "b": {
+      "quote": "Another open question is how to combine causal discovery and causal effect estimation across populations.",
+      "word": "open question"
+    },
+    "c": {
+      "quote": "For instance, when the causal graph is known, the identification of interventional queries can be solved in polynomial time in nonparametric models; however, at the time of writing, whether such an algorithm exists for linear models remains an open question.",
+      "word": "remains an open question"
+    },
+    "d": {
+      "quote": "At the same time, the performance of synthetic experiments in more realistic settings is an important open question; see Gui and Toubia [2023], Anthis et al. [2025].",
+      "word": "an important open question"
+    }
+  }
+}

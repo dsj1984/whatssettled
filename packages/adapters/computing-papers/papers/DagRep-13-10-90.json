@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.10.90",
+  "title": "Network Attack Detection and Defense - AI-Powered Threats and Responses",
+  "authors": "Dietrich and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "AI against network attacks",
+  "subfield": "own:security",
+  "questions": {
+    "8": "How big is the threat by attack transferability for the countermeasure of performing a majority vote of multiple similar models?",
+    "9": "Detecting network attacks: is there evidence that some models are more robust against attacks than others?",
+    "10": "How can the remaining uncertainty about robustness against unforeseen weaknesses adequately be communicated to the stakeholders?"
+  }
+}

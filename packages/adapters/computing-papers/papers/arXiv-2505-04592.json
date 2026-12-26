@@ -1,0 +1,21 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2505.04592",
+  "title": "AI Governance to Avoid Extinction: The Strategic Landscape and Actionable Research Questions",
+  "authors": "Barnett and Scher",
+  "published": "2025-05-07",
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Governing powerful AI",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "a": "Governing AI: what are the trends in compute requirements for frontier AI systems?",
+    "b": "Governing AI: how can governments monitor compute they know about, especially to ensure it isn’t being used to violate a Halt?",
+    "c": "Governing AI: what mechanisms are available to reduce racing between nations?",
+    "d": "Governing AI: how can AI developers implement strong security for algorithmic secrets?",
+    "e": "Governing AI: how do we stop cascading failures in AI systems?",
+    "f": "Governing AI: what can an AI project do if they catch the AIs scheming or “red-handed”?",
+    "g": "Governing AI: what does the offense-defense balance look like for AI security?",
+    "h": "Governing AI: does blocking compute access lead to an increase in algorithmic progress?"
+  }
+}

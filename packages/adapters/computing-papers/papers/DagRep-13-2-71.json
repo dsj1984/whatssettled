@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.13.2.71",
+  "title": "Agents on the Web",
+  "authors": "Boissier and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Agents on the web",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "3": "Groups of AI agents: should the treatment of norms be data-driven or model-driven?",
+    "4": "Groups of AI agents: what are the tradeoffs between tacit and explicit norms?",
+    "5": "How can [AI] agents incorporate Theory of Mind reasoning, involving beliefs, desires, and intentions (BDI) and other folk psychological notions?",
+    "6": "Groups of AI agents: how can learning and reasoning about norms be performed at the subsymbolic level?"
+  }
+}

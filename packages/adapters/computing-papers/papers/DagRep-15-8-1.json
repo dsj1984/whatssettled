@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.8.1",
+  "title": "Software Performance Engineering",
+  "authors": "Ding and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Speed of software",
+  "subfield": "own:systems",
+  "questions": {
+    "5": "Speed of software: how to estimate what future performance requirements will be?",
+    "6": "Making software fast: how to balance human productivity and machine performance?"
+  }
+}

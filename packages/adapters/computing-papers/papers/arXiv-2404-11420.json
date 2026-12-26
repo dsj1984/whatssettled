@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2404.11420",
+  "title": "Quantum Cloud Computing: A Review, Open Problems, and Future Directions",
+  "authors": "Nguyen and others",
+  "published": "2024-04-17",
+  "license": "CC-BY-4.0",
+  "topic": "Quantum computers in the cloud",
+  "subfield": "own:systems",
+  "questions": {
+    "a": "How can one quantum computer run several tasks at the same time efficiently?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "In addition, parallel quantum processing of multiple quantum tasks simultaneously on a single quantum computer is still an open problem without an efficient solution devised.",
+      "word": "an open problem"
+    }
+  }
+}

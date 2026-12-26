@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.3389/fdata.2023.1239705",
+  "title": "Multi-list interfaces for recommender systems: survey and future directions",
+  "authors": "Loepp",
+  "published": "2023-08-10",
+  "license": "CC-BY-4.0",
+  "topic": "Recommendations",
+  "subfield": "own:databases",
+  "questions": {
+    "a": "Recommendations shown in rows: which types are preferred by which users, how many rows do they want to explore, and how many items per row are enough?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Open questions include: which types of carousels are preferred by which users, how many carousels do they want to explore, and how many items per carousel ensure a good decision.",
+      "word": "Open questions"
+    }
+  }
+}

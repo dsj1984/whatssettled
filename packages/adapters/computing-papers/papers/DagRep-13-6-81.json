@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.6.81",
+  "title": "Inclusive Data Visualization",
+  "authors": "Lee and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Charts for everyone",
+  "subfield": "1704",
+  "questions": {
+    "0": "What is a “grammar of graphics” but for multimodal representations [of data]?",
+    "1": "Charts that can be heard or felt: how do we understand the crossmodal perceptual trade-offs necessary to support effective sensemaking?"
+  }
+}

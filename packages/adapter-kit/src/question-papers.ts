@@ -50,6 +50,14 @@ function idOf(name: string): string {
   return id;
 }
 
+/** The classes of mathematics have no number at OpenAlex, and all of them are formal. */
+function tierOf(subfield: string) {
+  if (subfield.startsWith('msc:')) return 'formal';
+  const place = placeOfCode(subfield);
+  if (!place) throw new Error(`There is no subfield ${subfield}`);
+  return place.tier;
+}
+
 export interface QuestionPapers extends Pick<Adapter, 'guards' | 'parserVersion'> {
   readonly manifest: SourceManifest;
   /** What the keys of its pages start with. */
@@ -84,15 +92,13 @@ export function defineQuestionPapers({ keyPrefix, ...source }: QuestionPapers) {
     emit(record) {
       const { authors, doi, paper, published, quote, subfield, topic, word, year } =
         fieldsSchema.parse(record.fields);
-      const place = placeOfCode(subfield);
-      if (!place) throw new Error(`There is no subfield ${subfield}`);
       return listedFacts({
         key: `${keyPrefix}:${record.native_id}`,
         title: record.title ?? '',
         label: 'The question',
         question: null,
         subfield,
-        tier: place.tier,
+        tier: tierOf(subfield),
         value: 'stated_open',
         word,
         url: record.url,

@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.3389/frobt.2021.721317",
+  "title": "Evaluation of Socially-Aware Robot Navigation",
+  "authors": "Gao and Huang",
+  "published": "2022-01-12",
+  "license": "CC-BY-4.0",
+  "topic": "Robots among people",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "How can the sociability of a moving robot best be measured?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "All in all, how best to measure sociability remains unresolved, as opposed to the consensus on metrics for evaluating navigation performance and trajectory similarity.",
+      "word": "remains unresolved"
+    }
+  }
+}

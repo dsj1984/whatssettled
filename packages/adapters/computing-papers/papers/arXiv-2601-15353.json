@@ -1,0 +1,26 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2601.15353",
+  "title": "Reinforcement Learning in the Real World: A Survey of Statistical Challenges and Future Directions",
+  "authors": "Gazi and others",
+  "published": "2026-01-21",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Learning by trial and error in real life",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Learning by trial and error: how can knowledge of what causes what speed it up without too much bias?",
+    "b": "Learning by trial and error across many people: how should the gain be weighed against results that can be repeated?",
+    "c": "What are realistic constraints on [a reinforcement learning] algorithm that leads to improved statistical power for after-study inference based on the resulting data?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "An important open question is how to construct algorithms that leverage inductive biases from the causal DAG to efficiently learn, yet optimally trade off bias and variance.",
+      "word": "open question"
+    },
+    "b": {
+      "quote": "A final open question we note is the need to investigate how reward maximization should be effectively balanced with replicability (discussed under Misspecification in Section 4.1) in the practical deployment of pooling RL algorithms.",
+      "word": "open question"
+    }
+  }
+}

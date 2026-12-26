@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.7.166",
+  "title": "Software Architecture and Machine Learning",
+  "authors": "Lewis and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Software architecture and AI",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "2": "Can generative AI tools be used to improve the design and architecture of systems?",
+    "3": "Could generative AI tools be used to generate design patterns and tactics, which could then be used to guide the development process?"
+  }
+}

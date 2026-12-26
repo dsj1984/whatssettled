@@ -1,0 +1,15 @@
+{
+  "year": "2021",
+  "doi": "10.4230/DagRep.10.4.1",
+  "title": "Beyond Adaptation: Understanding Distributional Changes",
+  "authors": "Krempl and others",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open research questions",
+  "topic": "Data that changes over time",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "1": "Machine learning on data that changes: is there a possibility of locating a break-even point when adapting [a] model versus retraining makes sense?",
+    "0": "Machine learning: how to reliably capture concept drift when model rebuilt is expensive?"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.11.45",
+  "title": "Dynamic Graph Algorithms",
+  "authors": "Bernstein and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Algorithms for graphs that change",
+  "subfield": "msc:68",
+  "questions": {
+    "1": "Are there deterministic or randomized algorithms that work against adaptive adversaries for the dynamic low-stretch spanning tree problem?",
+    "2": "Is there a deterministic algorithm, or a randomized one against an adaptive adversary, for maintaining [a maximal matching] in o(n) update time in general graphs?"
+  }
+}

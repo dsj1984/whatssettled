@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.3389/frobt.2026.1751222",
+  "title": "Operationalising reproducibility in soft robotics",
+  "authors": "Howard",
+  "published": "2026-02-10",
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Soft robots",
+  "subfield": "own:robotics",
+  "questions": {
+    "0": "Soft robots that others can rebuild: to what extent can techniques originally developed for other fields adequately cover the needs of soft robotics?"
+  }
+}

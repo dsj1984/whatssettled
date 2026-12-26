@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2203.01387",
+  "title": "A Survey on Offline Reinforcement Learning: Taxonomy, Review, and Open Problems",
+  "authors": "Prudencio and others",
+  "published": "2022-03-02",
+  "license": "CC-BY-4.0",
+  "topic": "Learning from recorded behavior",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Learning to act from recordings: how can diverse data without labels be used simply and well?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Leveraging diverse unlabeled data in a simple yet effective manner is still an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

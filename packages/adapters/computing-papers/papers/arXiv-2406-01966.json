@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2406.01966",
+  "title": "Creativity, Generative AI, and Software Development: A Research Agenda",
+  "authors": "Jackson and others",
+  "published": "2024-06-04",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Creativity in software work",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "a": "Developing software with AI: how does GenAI enhance or amplify an individual’s creativity?",
+    "b": "Developing software with AI: what does GenAI do to an individual’s creativity when GenAI is pushed to extremes or overused?",
+    "c": "Developing software: which creative processes become obsolete due to GenAI?"
+  }
+}

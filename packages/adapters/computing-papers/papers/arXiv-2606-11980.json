@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2606.11980",
+  "title": "Somewhere Over the Desktop: A Research Agenda for Ubiquitous Analytics",
+  "authors": "Elmqvist and others",
+  "published": "2026-06-10",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Charts in the real world",
+  "subfield": "1704",
+  "questions": {
+    "a": "Charts placed in the real world: how do we measure distributed analytical cognition in the field rather than in the lab?",
+    "b": "Charts placed in the real world: can we rank spatial input channels for expressiveness and effectiveness, and how do we measure analysts’ interactive literacy for spatial media?",
+    "c": "Charts placed in the real world: how do spatial and volumetric visual encodings compare to established 2D conventions for perceptual accuracy and task completion time?",
+    "d": "Charts placed in the real world: when should data be embedded in its physical referent, and when does embedding hinder rather than help understanding?",
+    "e": "Charts placed in the real world: what are the spatial equivalents of the standard visualization interaction idioms: pan, zoom, filter, details-on-demand?",
+    "f": "Charts placed in the real world: what would a declarative visualization grammar for spatial computing look like: the spatial Vega-Lite?",
+    "g": "Charts placed in the real world: how do we measure graphical perception for spatial encodings under real-world conditions rather than controlled laboratory settings?",
+    "h": "Charts placed in the real world: how do collaborators negotiate what data is visible, to whom, and at what level of detail in a shared environment?",
+    "i": "Analyzing data with AI: how do we evaluate whether an AI cognitive partner actually improves analytical outcomes, rather than merely increasing the analyst’s confidence?"
+  }
+}

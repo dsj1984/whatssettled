@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagMan.12.1.110",
+  "title": "Reframing Technical Debt",
+  "authors": "Avgeriou and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "challenges",
+  "topic": "Technical debt",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "1": "How is team velocity affected by Technical Debt?"
+  }
+}

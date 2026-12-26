@@ -1,0 +1,19 @@
+{
+  "year": "2019",
+  "doi": "10.3389/fnbot.2019.00028",
+  "title": "Neuromorphic Stereo Vision: A Survey of Bio-Inspired Sensors and Algorithms",
+  "authors": "Steffen and others",
+  "published": "2019-05-28",
+  "license": "CC-BY-4.0",
+  "topic": "Cameras that work like eyes",
+  "subfield": "own:computer-vision",
+  "questions": {
+    "a": "How can spatial redundancies in vision with event cameras be reduced effectively?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Furthermore, the problem of spatial redundancies and how they can be effectively reduced remains unsolved.",
+      "word": "remains unsolved"
+    }
+  }
+}

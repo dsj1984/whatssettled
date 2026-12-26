@@ -1,0 +1,14 @@
+{
+  "year": "2017",
+  "doi": "10.4230/DagRep.7.2.64",
+  "title": "Applications of Topology to the Analysis of 1-Dimensional Objects",
+  "authors": "Burton and others",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Drawings of graphs",
+  "subfield": "msc:68",
+  "questions": {
+    "1": "What is the complexity of deciding whether a given 4-regular planar multigraph admits a Lombardi drawing?"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "year": "2021",
+  "doi": "10.1186/s12874-021-01341-7",
+  "title": "Bayesian Hodges-Lehmann tests for statistical equivalence in the two-sample setting: Power analysis, type I error rates and equivalence boundary selection in biomedical research",
+  "authors": "Kelter",
+  "published": "2021-08-17",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Tests of equivalence",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "1": "How robust are the different Bayesian approaches to equivalence testing concerning the prior modeling?",
+    "2": "Bayesian tests of equivalence: how should the equivalence region be chosen?"
+  }
+}

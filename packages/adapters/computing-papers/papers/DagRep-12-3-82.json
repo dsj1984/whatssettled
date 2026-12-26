@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.12.3.82",
+  "title": "Database Indexing and Query Processing",
+  "authors": "Borovica-Gajic and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Speed of databases",
+  "subfield": "own:databases",
+  "questions": {
+    "0": "Is the “Plan of Least Resistance” (POLR) approach for robust query processing practical for commercial [database] systems?"
+  }
+}

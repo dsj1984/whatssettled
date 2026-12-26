@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2412.05563",
+  "title": "A Survey on Uncertainty Quantification of Large Language Models: Taxonomy, Open Research Challenges, and Future Directions",
+  "authors": "Shorinwa and others",
+  "published": "2024-12-07",
+  "license": "CC-BY-4.0",
+  "topic": "Language models that know what they do not know",
+  "subfield": "own:ai-language",
+  "questions": {
+    "a": "Which inner signals of a language model show how sure it is?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Identifying the specific intermediate activations and features of an LLM that are relevant for uncertainty quantification remains an open research challenge.",
+      "word": "remains an open research challenge"
+    }
+  }
+}

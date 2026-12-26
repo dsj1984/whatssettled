@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2412.02136",
+  "title": "Graph Learning for Planning: The Story Thus Far and Open Challenges",
+  "authors": "Chen and others",
+  "published": "2024-12-03",
+  "license": "CC-BY-4.0",
+  "topic": "Learning to plan",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Learning to plan: which goals of training suit which kinds of planning problem?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Theoretical and empirical results on optimisation criteria that are well suited for specific planning domain characteristics are still unknown.",
+      "word": "still unknown"
+    }
+  }
+}

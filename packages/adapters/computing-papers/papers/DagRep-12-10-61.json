@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.10.61",
+  "title": "Foundations for a New Perspective of Understanding Programming",
+  "authors": "Endres and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "How people read programs",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "1": "Reading programs: what does it mean to be a good code reader?",
+    "2": "How fast does the average developer read code?",
+    "4": "Is there a trade off between code readability, and code conciseness or code quality?",
+    "5": "How do developer demographic factors correlate with or impact code readability?",
+    "6": "Reading programs: how is readability impacted when comments and documentation are in a programmer’s native language?",
+    "8": "Reading programs: how does anticipated readability impact comprehension (e.g., self-efficacy)?"
+  }
+}

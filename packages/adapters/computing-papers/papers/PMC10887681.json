@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.3390/e26020108",
+  "title": "Emergence and Causality in Complex Systems: A Survey of Causal Emergence and Related Quantitative Studies",
+  "authors": "Yuan and others",
+  "published": "2024-01-24",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Emergence",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "0": "Causes found by machine learning in complex systems: are the machine learning results ontological or epistemological?",
+    "1": "Complex systems: when does causal emergence occur?"
+  }
+}

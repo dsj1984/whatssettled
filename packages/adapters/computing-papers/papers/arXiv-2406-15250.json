@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2406.15250",
+  "title": "Open Problem: Order Optimal Regret Bounds for Kernel-Based Reinforcement Learning",
+  "authors": "Vakili",
+  "published": "2024-06-21",
+  "license": "CC-BY-4.0",
+  "word": "open problem",
+  "topic": "Learning by trial and error",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Learning by trial and error: is it possible to design order-optimal or, at the very least, no-regret learning algorithms under reasonable assumptions on an MDP with a kernel-based structure?"
+  }
+}

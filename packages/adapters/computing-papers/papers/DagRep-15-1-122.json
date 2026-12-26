@@ -1,0 +1,14 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.15.1.122",
+  "title": "Online Privacy: Transparency, Advertising, and Dark Patterns",
+  "authors": "Acar and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Online tracking",
+  "subfield": "own:security",
+  "questions": {
+    "1": "Online advertising: do existing regulations provide sufficient protection against novel types of tracking and profiling?"
+  }
+}

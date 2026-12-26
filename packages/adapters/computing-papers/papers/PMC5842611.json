@@ -1,0 +1,19 @@
+{
+  "year": "2018",
+  "doi": "10.1186/s12874-018-0483-0",
+  "title": "Dealing with missing standard deviation and mean values in meta-analysis of continuous outcomes: a systematic review",
+  "authors": "Weir and others",
+  "published": "2018-03-07",
+  "license": "CC-BY-4.0",
+  "topic": "Combining studies",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Combining studies of outcomes with a highly skewed distribution: is the mean treatment effect the most appropriate basis?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "For continuous outcomes which have a highly skewed distribution, it remains an open question whether basing a meta-analysis on the mean treatment effect is the most appropriate approach.",
+      "word": "remains an open question"
+    }
+  }
+}

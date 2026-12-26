@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.3390/e28020235",
+  "title": "A Survey of Lattice-Based Physical-Layer Security for Wireless Systems with &lt;i&gt;p&lt;/i&gt;-Modular Lattice Constructions",
+  "authors": "Khodaiemehr and others",
+  "published": "2026-02-18",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Codes for wireless secrecy",
+  "subfield": "msc:94",
+  "questions": {
+    "b": "Wireless security: how to choose p-modular lattices that maximize secrecy gain under multi-antenna constraints and imperfect CSI?"
+  }
+}

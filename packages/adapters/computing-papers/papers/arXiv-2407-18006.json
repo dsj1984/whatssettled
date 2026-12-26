@@ -1,0 +1,39 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2407.18006",
+  "title": "The Existential Theory of the Reals as a Complexity Class: A Compendium",
+  "authors": "Schaefer and others",
+  "published": "2024-07-25",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Problems about real numbers",
+  "subfield": "own:theory",
+  "questions": {
+    "a": "Does ∀R = ∃R imply that the real hierarchy collapses?",
+    "b": "Are there oracles relative to which NP = ∃R ≠ PSPACE or NP ⊊ ∃R?",
+    "c": "Is it ∃R-complete to test whether a partial straight-line embedding of a graph can be extended to a straight-line embedding of the full [graph]?",
+    "d": "The art gallery problem: does the problem lie in ∃R for semialgebraic art galleries, even in R2 ?",
+    "e": "Packing shapes into a container: does the problem remain ∃R-hard if the pieces are restricted to a fixed number of shapes (one, for example)?",
+    "f": "How hard is the packing problem if the pieces to be packed are unit disks?",
+    "g": "Unit disk graphs: does the problem [of recognizing them] remain hard for graphs of bounded degree?",
+    "h": "Disk graphs: does the problem [of recognizing them] remain ∃R-complete for balls in d-dimensional space?",
+    "i": "What is the complexity of recognizing visibility graphs of polygons without holes?",
+    "j": "How hard is it to determine the (non-planar) slope number of a graph?",
+    "k": "Rectilinear crossing number: does the problem [of computing it] remain ∃R-complete for graphs of bounded degree?",
+    "l": "How hard is Lombardi drawability if no rotation system is given?",
+    "m": "Is the Euclidean dimension ∃R-complete for every fixed d?",
+    "n": "Is realizability of unit linkages ∃R-complete in arbitrary dimension?",
+    "o": "Rank of a tensor: does the problem [of computing it] remain hard for fixed k?",
+    "p": "Is the eigenvalue problem ∃R-complete for symmetric tensors (with eigenvalues in Q[d])?",
+    "q": "Non-negative matrix factorization: is the problem already hard for some fixed k, say four?",
+    "r": "Is it NP-complete to test whether a graph with rotation system has a good (topological) drawing?",
+    "s": "Are RAC1 - and RAC2 drawability ∃R-hard?",
+    "t": "How hard is it to tell whether a set of points given by polynomials is closed?"
+  },
+  "quotes": {
+    "t": {
+      "quote": "Some problems remain intriguingly open, such as the complexity of deciding whether a semialgebraic set is closed.",
+      "word": "remain intriguingly open"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2403.17090",
+  "title": "Free Sets in Planar Graphs: History and Applications",
+  "authors": "Dujmović and Morin",
+  "published": "2024-03-25",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Free sets in planar graphs",
+  "subfield": "msc:05",
+  "questions": {
+    "a": "Drawing networks without crossings: what is the largest value α such that every n-vertex planar graph has a free set of size [Ω(n^α)]?",
+    "b": "Drawing networks without crossings: does every n-vertex planar graph of treewidth 4 contain a free set of size Ω(n)?"
+  }
+}

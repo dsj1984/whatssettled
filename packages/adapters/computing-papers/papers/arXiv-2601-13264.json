@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2601.13264",
+  "title": "Unlearning in LLMs: Methods, Evaluation, and Open Challenges",
+  "authors": "Lizzo and Heck",
+  "published": "2026-01-19",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Making language models forget",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "a": "Language models: should forgetting be defined as empirical inability to reproduce training data, or as a formal guarantee?"
+  }
+}

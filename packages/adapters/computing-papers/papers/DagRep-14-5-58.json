@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.5.58",
+  "title": "Evaluation Perspectives of Recommender Systems: Driving Research and Education",
+  "authors": "Bauer and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Fair recommendations",
+  "subfield": "own:databases",
+  "questions": {
+    "1": "How does unequal exposure affect user satisfaction and engagement with recommender systems?",
+    "2": "Recommender systems: how can exposure fairness be maintained over time as user preferences and content availability change?",
+    "3": "Recommender systems: how does discrimination affect user trust and platform credibility?"
+  }
+}

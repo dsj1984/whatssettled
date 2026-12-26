@@ -1,0 +1,14 @@
+{
+  "year": "2023",
+  "doi": "10.3389/frai.2023.804682",
+  "title": "Learning to play against any mixture of opponents",
+  "authors": "Smith and others",
+  "published": "2023-07-20",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Learning to play",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "0": "Can policy distillation be used to compress a Q-Mixing based policy, while preserving performance?"
+  }
+}

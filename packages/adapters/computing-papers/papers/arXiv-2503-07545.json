@@ -1,0 +1,25 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2503.07545",
+  "title": "Queueing, Predictions, and LLMs: Challenges and Open Problems",
+  "authors": "Mitzenmacher and Shahout",
+  "published": "2025-03-10",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Queues and predictions",
+  "subfield": "own:systems",
+  "questions": {
+    "a": "Queues: are there natural models of predictions and the resulting prediction errors in queueing that are realistic across a range of problems, and/or particularly worthy of future study?",
+    "b": "Queues: can we model systems where predictions are monitored and possibly ignored if they appear sufficiently incorrect?",
+    "c": "Queues with predicted waiting times: could more complex scheduling algorithms, going beyond rank-based algorithms, yield better performance bounds?",
+    "d": "Queues: can we design and analyze scheduling policies that choose when to use predictions based on the current load, or otherwise respond dynamically in choosing when to use predictions?",
+    "e": "Queues with several servers: can we develop fluid limit models to analyze the power of two choices when using (more than 1-bit) predictions?",
+    "f": "Serving large language models: how should we rank requests given the split between prefill and decode stages?",
+    "g": "Serving large language models: how should GPU resources be orchestrated across pooled and dedicated organizations?",
+    "h": "Serving large language models: can we systematically estimate a number of lower-capacity GPUs, each with limited memory and throughput, required to match or exceed the performance of a single high-end GPU?",
+    "i": "Serving large language models: what theoretical guarantees can scheduling algorithms offer for API-augmented requests?",
+    "j": "Serving large language models: can queueing models give insight into optimizing the tradeoffs between accuracy of results and the time spent in the system for LLM systems?",
+    "k": "Serving several language models: how can we design scheduling algorithms for multi-LLM systems, both in the setting of independent, parallel, and in the setting of processing sequential, interdependent tasks?",
+    "l": "AI that reasons: how can pre-run predictions of reasoning complexity (depth) be used to inform scheduling decisions, and how should we mitigate prediction errors?"
+  }
+}

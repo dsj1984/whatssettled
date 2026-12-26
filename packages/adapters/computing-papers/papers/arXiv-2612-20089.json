@@ -1,0 +1,23 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2612.20089",
+  "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+  "authors": "Lin and others",
+  "published": "2026-12-12",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "AI that reasons about pictures",
+  "subfield": "own:computer-vision",
+  "questions": {
+    "a": "AI that reasons about pictures: which spatial relationships should the model represent in continuous states, and how can we test whether those states influence its answer?",
+    "b": "AI that watches video: what should a streaming system retain before it knows which events a future question will concern?",
+    "c": "AI that reasons about pictures: across which tasks and budgets does a model that chooses when to look again, reason further, or stop outperform a well-tuned fixed policy?",
+    "d": "Does rebuilding a picture help an AI to tie its words to what it sees?"
+  },
+  "quotes": {
+    "d": {
+      "quote": "Whether reconstruction improves visual grounding remains open.",
+      "word": "remains open"
+    }
+  }
+}

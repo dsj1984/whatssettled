@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.14.10.76",
+  "title": "Machine Learning Augmented Algorithms for Combinatorial Optimization Problems",
+  "authors": "Ajwani and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Learning to optimize",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "2": "Can we develop foundation models that capture the underlying structural properties of different combinatorial optimization tasks?",
+    "1": "Optimization with predictions: under what conditions are point predictions sufficient for 2-stage problems and more generally, for nonlinear optimization problems?",
+    "3": "Learning to optimize: what level of expressivity is required for a [graph neural network] to act as an effective proxy solver or for learning-to-prune?"
+  }
+}

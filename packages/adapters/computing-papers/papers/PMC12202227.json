@@ -1,0 +1,19 @@
+{
+  "year": "2025",
+  "doi": "10.3389/frobt.2025.1607978",
+  "title": "Towards applied swarm robotics: current limitations and enablers",
+  "authors": "Kegeleirs and Birattari",
+  "published": "2025-06-13",
+  "license": "CC-BY-4.0",
+  "topic": "Robot swarms",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Can artificial evolution generate behaviors for more capable, sophisticated robot swarms?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "In particular, it is unclear whether artificial evolution could effectively generate behaviors for more capable, sophisticated swarms.",
+      "word": "is unclear"
+    }
+  }
+}

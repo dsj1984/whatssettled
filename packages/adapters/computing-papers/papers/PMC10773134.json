@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.1186/s12874-023-02132-y",
+  "title": "Re-expressing coefficients from regression models for inclusion in a meta-analysis",
+  "authors": "Linakis and others",
+  "published": "2024-01-08",
+  "license": "CC-BY-4.0",
+  "topic": "Combining studies",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "How should log-transformed and absolute exposure results best be combined in one analysis?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "How best to synthesize the results of the log-transformed and absolute exposure evidence streams remains an open question and may depend on the scientific discipline, scale of the outcome, and other considerations.",
+      "word": "remains an open question"
+    }
+  }
+}

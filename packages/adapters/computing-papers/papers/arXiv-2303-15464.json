@@ -1,0 +1,22 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2303.15464",
+  "title": "Mathematical Challenges in Deep Learning",
+  "authors": "Nia and others",
+  "published": "2023-03-24",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Mathematics of deep learning",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Training neural networks: is utilizing momentum really necessary for training and is there a way to achieve stability and acceleration without them?",
+    "b": "Neural networks: can we provide theoretical guarantees for the test performance [of a network on data like those it learned from] that could guide model selection and data collection?",
+    "c": "How can the most compact neural network be found once the effective number of its parameters is known?"
+  },
+  "quotes": {
+    "c": {
+      "quote": "A proper algorithm to find a more compact model given the effective number of parameters is still an open research question.",
+      "word": "an open research question"
+    }
+  }
+}

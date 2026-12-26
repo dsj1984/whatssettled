@@ -1,0 +1,29 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2605.25343",
+  "title": "Toward Native Multimodal Modeling: A Roadmap",
+  "authors": "An and others",
+  "published": "2026-05-25",
+  "license": "CC-BY-4.0",
+  "topic": "One model for words, pictures and sound",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "How should an AI that handles words, pictures and sound at once divide the work among its expert parts?",
+    "b": "Can one goal of training serve both understanding and making pictures without loss on either side?",
+    "c": "How can rewards that can be checked be used to train an AI that makes images, sound and video?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Yet, modality-aware routing, expert specialization across vision/audio/video, and the interplay between sparsity and cross-modal attention remain poorly understood.",
+      "word": "remain poorly understood"
+    },
+    "b": {
+      "quote": "A central open question is whether a single probabilistic objective, a unified tokenization scheme, or a continuous latent grammar can support both fronts without quality regression on either side.",
+      "word": "central open question"
+    },
+    "c": {
+      "quote": "RLHF and RLVR for text are well established, but extending verifiable rewards to image, audio, video generation, and interleaved interaction traces remains open.",
+      "word": "remains open"
+    }
+  }
+}

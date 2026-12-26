@@ -1,0 +1,14 @@
+{
+  "year": "2021",
+  "doi": "10.4230/DagRep.11.4.1",
+  "title": "Computational Geometry",
+  "authors": "Cheng and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "String graphs",
+  "subfield": "msc:05",
+  "questions": {
+    "0": "Do K_{t,t}-free string graphs have bounded twin-width?"
+  }
+}

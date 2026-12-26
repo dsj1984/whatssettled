@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagMan.10.1.1",
+  "title": "Current and Future Challenges in Knowledge Representation and Reasoning",
+  "authors": "Delgrande and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Knowledge and reasoning",
+  "subfield": "own:theory",
+  "questions": {
+    "4": "Reasoning by machines: what impact does continual learning have on the entailments of a knowledge base?",
+    "6": "How does a [computer] system generalise from low-level observations to high-level structured knowledge?"
+  }
+}

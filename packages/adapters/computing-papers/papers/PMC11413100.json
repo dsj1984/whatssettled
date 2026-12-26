@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.1007/s00220-024-05065-9",
+  "title": "Non-uniqueness of Admissible Solutions for the 2D Euler Equation with L p  Vortex Data",
+  "authors": "Mengual",
+  "published": "2024-08-20",
+  "license": "CC-BY-4.0",
+  "topic": "Ideal fluids in two dimensions",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "Are vorticities of the two-dimensional Euler equation non-unique in Lt∞(L1∩Lp)?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The question of non-uniqueness of vorticities in Lt∞(L1∩Lp) remains open.",
+      "word": "remains open"
+    }
+  }
+}

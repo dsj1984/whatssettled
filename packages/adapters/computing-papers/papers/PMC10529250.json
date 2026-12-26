@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.3390/e25091283",
+  "title": "Systems of Precision: Coherent Probabilities on Pre-Dynkin Systems and Coherent Previsions on Linear Subspaces",
+  "authors": "Derr and Williamson",
+  "published": "2023-08-31",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Imprecise probability",
+  "subfield": "msc:60",
+  "questions": {
+    "0": "Imprecise probability: how does the preference ordering change the set structure of precision for the corresponding beliefs?",
+    "3": "Why is there no clear analogy between pre-Dynkin systems and linear subspaces?"
+  }
+}

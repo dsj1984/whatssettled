@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.14.11.16",
+  "title": "Reframing Technical Debt",
+  "authors": "Avgeriou and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Technical debt",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "0": "Technical debt in software: how can [its] value be managed in an informed and conscious manner to meet business goals while still avoiding prohibitively high-interest payments in the future?",
+    "8": "What is the interplay between Indicators of Technical Debt and Metrics of Technical Debt [in software]?",
+    "10": "How to adequately capture the balance between Technical Debt repayment and the development of new features [in software], especially regarding quality, risks, and costs?"
+  }
+}

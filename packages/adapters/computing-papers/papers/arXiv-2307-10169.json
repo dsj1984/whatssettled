@@ -1,0 +1,29 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2307.10169",
+  "title": "Challenges and Applications of Large Language Models",
+  "authors": "Kaddour and others",
+  "published": "2023-07-19",
+  "license": "CC-BY-4.0",
+  "topic": "Language models",
+  "subfield": "own:ai-language",
+  "questions": {
+    "a": "Which tasks will language models get worse at as they grow?",
+    "b": "How can language models handle texts much longer than any they were trained on?",
+    "c": "How can language models be made to give the same answer however a request is worded?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Since scaling laws were typically constructed in the context of pre-training and thereby decoupled from downstream tasks, it remains an open question of how to predict inverse scaling properties.",
+      "word": "remains an open question"
+    },
+    "b": {
+      "quote": "While positional encoding schemes such as relative positional encodings or, more recently, ALiBi have made progress in building more generalizable ways for injecting positional information into Transformers, the challenge of generalizing to sequences much longer than seen during training remains largely unsolved.",
+      "word": "remains largely unsolved"
+    },
+    "c": {
+      "quote": "Developing LLMs that are robust to the prompt’s style and format remains unsolved, leaving practitioners to design prompts ad-hoc rather than systematically.",
+      "word": "remains unsolved"
+    }
+  }
+}

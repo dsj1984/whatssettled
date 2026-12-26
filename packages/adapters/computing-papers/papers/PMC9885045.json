@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.3389/frobt.2022.1009488",
+  "title": "Robot tool use: A survey",
+  "authors": "Qin and others",
+  "published": "2023-01-16",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Robots that use tools",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "How can a robot learn the relations between tool-manipulanda contact poses and effects in transferable tool use?",
+    "b": "How can an integrative system for improvisatory tool use handle a wide range of tasks?",
+    "c": "How can a robot perform deductive tool use?",
+    "d": "How can a robot learn the dynamics in causal tool use?"
+  }
+}

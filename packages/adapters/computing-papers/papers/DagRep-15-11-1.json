@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.11.1",
+  "title": "Bayesian Optimisation",
+  "authors": "Branke and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Bayesian optimization",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "1": "Bayesian optimization: how should the types of points acquired depend on the remaining budget?",
+    "3": "Bayesian optimization: rather than using a fixed acquisition function, could a generative model learn to represent and sample from the acquisition landscape itself?",
+    "5": "Bayesian optimization: how do we combine information from LLMs with traditional probabilistic models (e.g., Gaussian processes or other surrogates)?"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.1.49",
+  "title": "Representation, Provenance, and Explanations in Database Theory and Logic",
+  "authors": "Barcelo and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Theory of databases",
+  "subfield": "own:databases",
+  "questions": {
+    "0": "Databases: what [are] the notions equivalent to semirings for datalog with negation?"
+  }
+}

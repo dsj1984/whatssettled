@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.3389/frai.2026.1794271",
+  "title": "Techniques for mitigating overfitting in machine learning: a comprehensive review, taxonomy, and practical guide",
+  "authors": "Sheppert",
+  "published": "2026-03-24",
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Overfitting",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "0": "Machine learning: what implicit biases of optimization and architecture select generalizing solutions?",
+    "1": "Double descent in machine learning: how do label noise and data regimes shift the interpolation peak?",
+    "2": "Machine learning: can we predict or detect the interpolation threshold during training?"
+  }
+}

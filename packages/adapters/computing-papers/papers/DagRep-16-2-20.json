@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.16.2.20",
+  "title": "Connected Space: Challenges and Opportunities in Satellite Computing and Networking",
+  "authors": "Mohan and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Satellite networks",
+  "subfield": "1705",
+  "questions": {
+    "0": "Satellite clusters for computing: what is the minimal reference design, and how should a cluster boundary be defined and managed?",
+    "1": "Satellite networks: where in the path should a service identifier bind to a topological or geographical locator and how should routing scale to constellations of thousands of moving nodes?",
+    "2": "Satellite networks: how should a cluster-based public key infrastructure cross-certify between operators, and how should trust work when round-trip times reach interplanetary scales?",
+    "3": "Computing on satellites: under what precise conditions does processing in orbit beat sending data to the ground, and which workloads justify it?",
+    "4": "Satellite networks: what new mechanisms and metrics capture the failure modes and the opportunities that are unique to satellite systems?"
+  }
+}

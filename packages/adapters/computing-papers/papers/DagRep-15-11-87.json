@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.11.87",
+  "title": "Security and Privacy of Large Language Models",
+  "authors": "Günnemann and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Security of language models",
+  "subfield": "own:security",
+  "elsewhere": {
+    "7": "own:ai-in-society",
+    "8": "own:ai-in-society"
+  },
+  "questions": {
+    "4": "How can the capabilities and limitations of AI systems be systematically characterized and certified?",
+    "5": "To what extent can LLMs influence, persuade, or manipulate users, intentionally or unintentionally?",
+    "6": "What new privacy threats arise from training, fine-tuning, and interacting with LLMs?",
+    "7": "How may the widespread deployment of LLMs affect the functioning of society, including economic structures, legal systems, academic peer review, and democratic processes?",
+    "8": "How does the growing concentration of cutting-edge LLMs and AI infrastructure within a small number of large technology companies affect research, innovation, and societal power dynamics?"
+  }
+}

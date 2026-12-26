@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.15.1.1",
+  "title": "Grand Challenges for Research on Privacy Documents",
+  "authors": "Schaub and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Privacy policies",
+  "subfield": "own:security",
+  "questions": {
+    "7": "How can privacy risks be identified and communicated in a way that benefits users and other stakeholders and fosters reliable trust?",
+    "18": "Privacy policies: how can transparency about risks and perceived consequences be achieved without unnecessarily scaring users?",
+    "22": "How effective is a risk-based approach to privacy communication compared to traditional approaches?"
+  }
+}

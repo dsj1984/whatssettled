@@ -1,0 +1,31 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2311.13714",
+  "title": "Learning Safe Control for Multi-Robot Systems: Methods, Verification, and Open Challenges",
+  "authors": "Garg and others",
+  "published": "2023-11-22",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Teams of robots that stay safe",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Teams of robots: if a system is only analyzed pairwise for collision avoidance, how does the verification method account for conflicts between more than two agents?",
+    "b": "Teams of robots: how does the way a proof of safety is split into parts affect how cautious the robots become?",
+    "c": "Teams of robots: can control and proofs of safety scale while robots join, leave and lose contact?",
+    "d": "How can it be guaranteed that a safety filter for robots always has a permitted move left?"
+  },
+  "quotes": {
+    "b": {
+      "quote": "An important open question in compositional verification is understanding how the choice of decomposition affects the conservatism (or even feasibility) of the resulting control strategy.",
+      "word": "important open question"
+    },
+    "c": {
+      "quote": "Designing control synthesis and verification tools that are both scalable and robust to time-varying topology as well as communication-related issues remains an open problem, as many existing methods either ignore communication effects or rely on domain-specific information.",
+      "word": "remains an open problem"
+    },
+    "d": {
+      "quote": "Guaranteeing the feasibility of the CBF-QP is an open problem [53, 229, 230], although it is likely that future work will address these issues.",
+      "word": "an open problem"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.3390/e25030428",
+  "title": "Network Coding Approaches for Distributed Computation over Lossy Wireless Networks",
+  "authors": "Fan and others",
+  "published": "2023-02-27",
+  "license": "CC-BY-4.0",
+  "topic": "Computing over wireless networks",
+  "subfield": "1705",
+  "questions": {
+    "b": "How can coded distributed computation be kept numerically stable?"
+  },
+  "quotes": {
+    "b": {
+      "quote": "How to guarantee numerical stability in coded distributed computation is still an open problem and requires further study.",
+      "word": "an open problem"
+    }
+  }
+}

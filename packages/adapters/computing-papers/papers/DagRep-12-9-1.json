@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.9.1",
+  "title": "Challenges and Opportunities of Democracy in the Digital Society",
+  "authors": "Bernstein and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Democracy and computers",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "4": "How can we study the influence of the digital world on the analog world and vice versa?",
+    "6": "To what extent should civic technologies aim to influence and change the way governance processes take place in order to be classified as democratic technologies (or technologies for democracy)?"
+  }
+}

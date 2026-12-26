@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.12.3.15",
+  "title": "Computational Models of Human-Automated Vehicle Interaction",
+  "authors": "Janssen and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Drivers of automated vehicles",
+  "subfield": "1709",
+  "questions": {
+    "6": "Models of drivers: how can models be made that are scalable to other domains and that are not overtrained on specific instances?"
+  }
+}

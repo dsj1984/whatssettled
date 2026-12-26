@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2411.14155",
+  "title": "Grand Challenges in the Verification of Autonomous Systems",
+  "authors": "Leahy and others",
+  "published": "2024-11-21",
+  "license": "CC-BY-4.0",
+  "topic": "Proving that machines behave",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "How can the behavior of an autonomous system be verified when parts of it use opaque AI?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "A further factor is the increasing use of often quite opaque AI technologies within the autonomous system, and verifying behaviour and decisions in such cases remains an unsolved problem.",
+      "word": "remains an unsolved problem"
+    }
+  }
+}

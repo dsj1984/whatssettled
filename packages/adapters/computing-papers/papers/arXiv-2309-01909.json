@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2309.01909",
+  "title": "A Survey on Physics Informed Reinforcement Learning: Review and Open Problems",
+  "authors": "Banerjee and others",
+  "published": "2023-09-05",
+  "license": "CC-BY-4.0",
+  "topic": "Learning with the laws of physics",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "How can machines learn descriptions of the world that make physical sense?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Also learning physically relevant representation is still an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

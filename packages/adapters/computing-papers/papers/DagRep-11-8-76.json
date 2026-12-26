@@ -1,0 +1,16 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.11.8.76",
+  "title": "Conversational Agent as Trustworthy Autonomous System (Trust-CA)",
+  "authors": "Law and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Trust in chatbots",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "5": "Chatbots: how is trust [in them] established and maintained?",
+    "12": "Chatbots: to what extent is longer-term interaction needed from the perspective of the user?",
+    "15": "Chatbots: how to define, conceptualize and measure trust [in them]?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2402.05070",
+  "title": "A Roadmap to Pluralistic Alignment",
+  "authors": "Sorensen and others",
+  "published": "2024-02-07",
+  "license": "CC-BY-4.0",
+  "topic": "AI for people with different values",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "a": "How can AI models be made to serve people whose values differ?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "However, aligning models to serve pluralistic human values remains an open research question.",
+      "word": "remains an open research question"
+    }
+  }
+}

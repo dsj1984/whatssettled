@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.3389/frai.2024.1346684",
+  "title": "Personalized bundle recommendation using preference elicitation and the Choquet integral",
+  "authors": "Robbi and others",
+  "published": "2024-02-14",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Recommendations",
+  "subfield": "own:databases",
+  "questions": {
+    "0": "Does a recommender system using the Choquet integral recommend more environmentally friendly product bundles in practice?"
+  }
+}

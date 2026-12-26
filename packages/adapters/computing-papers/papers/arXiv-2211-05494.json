@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2211.05494",
+  "title": "Two conjectures on the Stokes complex in three dimensions on Freudenthal meshes",
+  "authors": "Farrell and others",
+  "published": "2022-11-10",
+  "license": "CC-BY-4.0",
+  "topic": "Computing how fluids flow",
+  "subfield": "msc:65",
+  "questions": {
+    "a": "Computing how fluids flow: does the Stokes complex in three dimensions have a local basis on general meshes?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The existence of a local basis is known in three dimensions for Alfeld splits [17] and Worsey–Farin splits [21], but remains an open question for general meshes, and in particular for the Freudenthal meshes considered here.",
+      "word": "remains an open question"
+    }
+  }
+}

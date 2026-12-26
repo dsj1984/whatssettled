@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.3389/frobt.2021.720231",
+  "title": "Formulating and Deploying Strength Amplification Controllers for Lower-Body Walking Exoskeletons",
+  "authors": "Thomas and others",
+  "published": "2021-09-27",
+  "license": "CC-BY-4.0",
+  "topic": "Robots worn by people",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Exoskeletons: how can easy-to-tune amplification controllers be assigned to a task in which the contact forces keep changing?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The assignment of intuitive and easy-to-tune amplification controllers to such a task—which would concern an ever-changing subspace of the end effector contact force space—is an open problem.",
+      "word": "open problem"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2010",
+  "doi": "10.1002/sim.4088",
+  "title": "Sequential methods for random-effects meta-analysis",
+  "authors": "Higgins and others",
+  "published": "2010-12-28",
+  "license": "CC-BY-2.5",
+  "topic": "Combining studies",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Should sequential methods be used to update combined analyses that are unconnected with the original researchers?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Whether sequential methods have a role for updating of meta-analyses that are unconnected with primary researchers (such as those in Cochrane reviews) remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

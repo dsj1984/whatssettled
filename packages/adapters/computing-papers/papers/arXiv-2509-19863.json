@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2509.19863",
+  "title": "On Brezis-Nirenberg problems: open questions and new results in dimension six",
+  "authors": "Li and others",
+  "published": "2025-09-24",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "The Brezis–Nirenberg equation",
+  "subfield": "msc:35",
+  "questions": {
+    "a": "The Brezis–Nirenberg equation: when N = 4, λ ∈ σ(−∆), are there sign-changing solutions for every λ > 0?",
+    "b": "The Brezis–Nirenberg equation: in a general bounded domain, are there infinitely many [sign-changing] solutions when N ≤ 6?"
+  }
+}
