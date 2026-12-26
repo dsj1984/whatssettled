@@ -50,7 +50,10 @@ const bodySchema = z.array(diseaseSchema);
 /** Diseases with a page of their own by MedlinePlus, which says whether they can be cured. */
 const COMMON = 'packages/adapters/medlineplus/results/diseases.json';
 const commonSchema = z.object({
-  diseases: z.record(z.string(), z.object({ orphanet: z.array(z.string()).default([]) })),
+  diseases: z.record(
+    z.string(),
+    z.object({ mondo: z.string().nullable(), orphanet: z.array(z.string()) }),
+  ),
 });
 
 const AGENCIES = { FDA: 'US Food and Drug Administration', EMA: 'European Medicines Agency' };
@@ -166,8 +169,12 @@ export const adapter = defineAdapter({
     const common = commonSchema.parse(
       JSON.parse(await readFile(path.join(repoRoot, COMMON), 'utf8')),
     );
-    const covered = new Set(Object.values(common.diseases).flatMap(({ orphanet }) => orphanet));
-    const diseases = all.filter(({ code }) => !covered.has(code));
+    const covered = new Set(
+      Object.values(common.diseases).flatMap(({ orphanet, mondo }) => [...orphanet, mondo]),
+    );
+    const diseases = all.filter(
+      ({ code, mondo }) => !covered.has(code) && !(mondo && covered.has(mondo)),
+    );
     const medicines = medicinesFor(diseases, await approvedUses(http));
     // Only the part of the lists that these pages need, which is 1% of it.
     const body = diseases.map((disease) => ({
