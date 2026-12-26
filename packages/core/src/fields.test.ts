@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { OPEN_FIELDS, placeOfCode, placeOfOwnField, placeOfSubfield } from './fields.ts';
-import { isMedicalSubject } from './medical.ts';
+import { followsMedicalRules, isMedicalSubject } from './medical.ts';
 
 it('files a part that OpenAlex lacks under the field that it belongs to', () => {
   const place = placeOfOwnField('security');
@@ -103,13 +103,11 @@ it('files research on research as a part of the social sciences', () => {
 it('files small fields about care as parts of a larger one, which keep the rules for medicine', () => {
   const parts = {
     '2910': 'medicine/nursing',
-    '3004': 'medicine/drugs',
     '3404': 'agriculture-and-biology/veterinary-medicine',
     '3500': 'medicine/dentistry',
     '3616': 'medicine/health-professions',
     '2713': 'public-health/epidemiology',
     '2739': 'public-health/population-health',
-    '2307': 'public-health/chemical-hazards',
     '2916': 'public-health/nutrition',
     '3306': 'public-health/social-care',
   };
@@ -122,15 +120,38 @@ it('files small fields about care as parts of a larger one, which keep the rules
   }
 });
 
+it('has fields that readers look for, and keeps the rules for medicine in those about health', () => {
+  const lists = {
+    '1307': 'cell-biology/cells',
+    '2307': 'pharmacology/chemical-hazards',
+    '2738': 'mental-health/psychiatry',
+    '3004': 'pharmacology/drugs',
+    '3005': 'pharmacology/toxicology',
+    '3203': 'mental-health/clinical-psychology',
+  };
+  for (const [subfield, id] of Object.entries(lists)) {
+    const place = placeOfSubfield(subfield);
+    expect(place?.rows.at(-1)?.id).toBe(id);
+    const follows = place?.rows.some((row) => followsMedicalRules(row.openalex_id));
+    expect(follows, id).toBe(true);
+    expect(OPEN_FIELDS.has(place?.field ?? ''), id).toBe(true);
+  }
+});
+
 it('has an open field for every one of our own that a subfield leads to', () => {
   const expected = {
     '1105': 'ecology',
-    '1902': 'climate',
+    '1902': 'weather',
     '2303': 'ecology',
     '2306': 'climate',
     '3304': 'education',
     '3308': 'law-and-politics',
-    '1800': 'psychology',
+    '1800': 'decision-sciences',
+    '1803': 'decision-sciences',
+    '2309': 'conservation',
+    '2312': 'hydrology',
+    '3312': 'sociology',
+    '3313': 'transportation',
     '1804': 'statistics',
   };
   for (const [subfield, field] of Object.entries(expected)) {
@@ -144,20 +165,21 @@ it('has an open field for every one of our own that a subfield leads to', () => 
 it('has a place for the subjects of the third outside review', () => {
   const places = {
     'automated-reasoning': 'computer-science',
-    birds: 'ecology',
-    crime: 'law-and-politics',
-    'extreme-weather': 'climate',
+    birds: 'zoology',
+    crime: 'criminology',
+    earthquakes: 'natural-hazards',
+    'extreme-weather': 'weather',
     families: 'social-sciences',
-    'forensic-science': 'law-and-politics',
+    'forensic-science': 'criminology',
     housing: 'social-sciences',
-    jobs: 'economics',
-    'marine-life': 'ecology',
+    jobs: 'labor',
+    'marine-life': 'zoology',
     measurement: 'physics',
     meteorites: 'earth-science',
     minerals: 'earth-science',
     poverty: 'economics',
     reading: 'education',
-    'road-safety': 'engineering',
+    'road-safety': 'transportation',
   };
   for (const [part, field] of Object.entries(places)) {
     const place = placeOfCode(`own:${part}`);
@@ -170,7 +192,7 @@ it('has the arts beside philosophy and religion', () => {
   for (const [subfield, id] of [
     ['1208', 'arts/literature'],
     ['1210', 'arts/music'],
-    ['1213', 'arts/visual-arts'],
+    ['1213', 'art-history'],
     ['1211', 'arts-and-humanities/philosophy'],
   ] as const) {
     const place = placeOfSubfield(subfield);
@@ -182,7 +204,7 @@ it('has the arts beside philosophy and religion', () => {
 
 it('writes every name in Title Case and leaves the IDs alone', () => {
   expect(placeOfOwnField('forensic-science')?.rows.map(({ id, name }) => [id, name])).toEqual([
-    ['law-and-politics', 'Law and Politics'],
-    ['law-and-politics/forensic-science', 'Forensic Science'],
+    ['criminology', 'Crime and Forensic Science'],
+    ['criminology/forensic-science', 'Forensic Science'],
   ]);
 });

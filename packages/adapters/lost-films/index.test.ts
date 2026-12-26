@@ -42,7 +42,7 @@ it('asks for a copy of a lost film', () => {
     page: {
       key: 'lost-film:red-hot-rhythm-1929',
       title: 'Is there a copy of the film “Red Hot Rhythm” (1929)?',
-      subfields: ['1213'],
+      subfields: ['own:film'],
     },
     statements: [
       {
