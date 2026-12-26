@@ -644,6 +644,7 @@ A third outside review asked for sources that record answers in medicine, health
 
 - **[CIViC](https://civicdb.org) (CC0), adapter `civic`.** About 200 questions on what a change in a gene means for a cancer: whether it helps to cause it, helps to diagnose it, or makes a drug work. The scale of the American cancer and pathology societies gives the verdict: Tier I is supported, Tier II has some evidence. Entries that the editors flagged are left out. Many entries hold only under conditions, so the page quotes their sentence.
 - **[WoRMS through GBIF](https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527) (CC BY 4.0), adapter `marine-names`.** GBIF holds 409,434 accepted marine species, 4,094 doubtful ones and 305,092 other names. Only two parts get a page: names that WoRMS doubts, and animals that WoRMS and ITIS do not agree on. Copied once. Two names are taken for one animal only when both lists have the same name with the same author and year. A replaced or misspelled name is no dispute. Birds and mammals have lists of their own.
+- **All marine families, adapter `marine-families`, added on 2026-12-26.** The [terms of the register](https://www.marinespecies.org/about.php) do not let anyone pass on all of it without written agreement. So each of the 7,296 families has a page with a count of its species and only the names in doubt.
 - **How to read GBIF:** its search hangs when a page starts beyond about 10,000 results, so ask group by group. The register's own archive is marked as restricted to GBIF.
 - **ClinGen's gene validity file:** not used. `robots.txt` of its site closes it to programs. GenCC already gives us the same verdicts: of 2,406 definitive or refuted links, 9 were missing on 2026-12-26, and most of those were new that month.
 
@@ -689,6 +690,7 @@ The first three share a parser, `defineProofLibrary`, and were copied once, beca
 **Not used:**
 
 - **The rest of the libraries.** On that day Mathlib had 196,105 theorems and lemmas, `set.mm` had 48,756 proofs, and the Archive had about 325,000 lemmas, 8,317 of them called a theorem and given a name.
+- **All of Mathlib, by topic, added on 2026-12-26 as `mathlib-topics`.** 5,904 files on mathematics have at least five results, and each has a page that lists them, 187,831 in all. Files about the proof assistant itself are left out. The rest of `set.mm` and of the Archive stays out: `set.mm` mostly proves the same basics again.
 - **SV-COMP 2025.** The results are CC BY 4.0. The reason above still holds: the authors of a task state the right answer before any tool runs, so the 28,990 correct answers say how good the tools are.
 
 ## Settled questions outside mathematics
