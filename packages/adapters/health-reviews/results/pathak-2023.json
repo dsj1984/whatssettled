@@ -1,0 +1,17 @@
+{
+  "doi": "10.2471/blt.22.288977",
+  "published": "2023-03-31",
+  "title": "Effects of kangaroo mother care on maternal and paternal health: systematic review and meta-analysis",
+  "authors": "Pathak et al. (2023)",
+  "results": {
+    "maternal-depression": {
+      "title": "Does kangaroo care reduce symptoms of depression in mothers?",
+      "topic": "Newborn care",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "There was high-certainty evidence that kangaroo mother care substantially reduced the risk of moderate-to-severe postpartum maternal depressive symptoms compared with no kangaroo mother care (RR: 0.76; 95% confidence interval, CI: 0.59 to 0.96).",
+      "certainty": "high"
+    }
+  }
+}

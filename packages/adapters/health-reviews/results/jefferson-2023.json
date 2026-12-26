@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd006207.pub6",
+  "published": "2023-01-30",
+  "title": "Physical interventions to interrupt or reduce the spread of respiratory viruses",
+  "authors": "Jefferson et al. (2023)",
+  "results": {
+    "hand-hygiene": {
+      "title": "Does hand hygiene reduce acute respiratory infections?",
+      "topic": "Infections",
+      "subfield": "2725",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "Comparing hand hygiene interventions with controls (i.e. no intervention), there was a 14% relative reduction in the number of people with ARIs in the hand hygiene group (RR 0.86, 95% CI 0.81 to 0.90; 9 trials, 52,105 participants; moderate-certainty evidence), suggesting a probable benefit.",
+      "certainty": "moderate"
+    }
+  }
+}

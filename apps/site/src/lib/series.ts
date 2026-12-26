@@ -59,6 +59,13 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'bible-places': 'places',
   minerals: 'minerals',
   'solar-cells': 'solar-cells',
+  'epa-iris': 'carcinogens',
+  'ntp-carcinogens': 'carcinogens',
+  'eu-health-claims': 'health-claims',
+  'ema-decisions': 'eu-drugs',
+  'clingen-variants': 'variants',
+  'bird-lists': 'birds',
+  'marine-species': 'marine-species',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

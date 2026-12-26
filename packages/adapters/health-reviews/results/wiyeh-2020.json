@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12889-020-8384-7",
+  "published": "2020-03-12",
+  "title": "Effectiveness of the female condom in preventing HIV and sexually transmitted infections: a systematic review and meta-analysis",
+  "authors": "Wiyeh et al. (2020)",
+  "results": {
+    "female-condom": {
+      "title": "Do female and male condoms offered together prevent more gonorrhea and chlamydia than male condoms alone?",
+      "topic": "Sexual health",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "However, the use of FC1 plus male condoms is superior to male condoms alone in reducing the acquisition of gonorrhoea (2 trials, n = 790, RR 0.59, 95%CI 0.41-0.86; high-certainty evidence) and chlamydia (2 trials, n = 790, RR 0.67, 95%CI 0.47-0.94; high-certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

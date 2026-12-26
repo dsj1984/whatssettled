@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12916-022-02328-x",
+  "published": "2022-04-22",
+  "title": "Dietary fibre in hypertension and cardiovascular disease management: systematic review and meta-analyses",
+  "authors": "Reynolds et al. (2022)",
+  "results": {
+    "blood-pressure": {
+      "title": "Does eating more fiber lower high blood pressure?",
+      "topic": "Diet",
+      "subfield": "2916",
+      "result": "confirmed",
+      "word": "High certainty evidence",
+      "finding": "High certainty evidence from trials of adults with hypertension indicates increasing fibre intakes reduces systolic (MD 4.3 mmHg (95% CI 2.2 to 5.8)) and diastolic blood pressure (MD 3.1 mmHg (95% CI 1.7 to 4.4)).",
+      "certainty": "high"
+    }
+  }
+}

@@ -1,0 +1,3513 @@
+{
+  "export": "2025-04",
+  "substances": {
+    "208-96-8": {
+      "title": "Can acenaphthylene cause cancer in people?",
+      "name": "Acenaphthylene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=443",
+      "updated": "1991-01-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "30560-19-1": {
+      "title": "Can acephate cause cancer in people?",
+      "name": "Acephate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=354",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "75-07-0": {
+      "title": "Can acetaldehyde cause cancer in people?",
+      "name": "Acetaldehyde",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=290",
+      "updated": "1988-06-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "67-64-1": {
+      "title": "Can acetone cause cancer in people?",
+      "name": "Acetone",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=128",
+      "updated": "2003-07-31",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "75-05-8": {
+      "title": "Can acetonitrile cause cancer in people?",
+      "name": "Acetonitrile",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=205",
+      "updated": "1999-03-03",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "98-86-2": {
+      "title": "Can acetophenone cause cancer in people?",
+      "name": "Acetophenone",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=321",
+      "updated": "1991-02-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "75-36-5": {
+      "title": "Can acetyl chloride cause cancer in people?",
+      "name": "Acetyl chloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=518",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "107-02-8": {
+      "title": "Can acrolein cause cancer in people?",
+      "name": "Acrolein",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=364",
+      "updated": "2003-06-03",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "79-06-1": {
+      "title": "Can acrylamide cause cancer in people?",
+      "name": "Acrylamide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=286",
+      "updated": "2010-03-22",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Combined",
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "107-13-1": {
+      "title": "Can acrylonitrile cause cancer in people?",
+      "name": "Acrylonitrile",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=206",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B1 (Probable human carcinogen - based on limited evidence of carcinogenicity in humans)"
+        }
+      ]
+    },
+    "111-69-3": {
+      "title": "Can adiponitrile cause cancer in people?",
+      "name": "Adiponitrile",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=515",
+      "updated": "1991-02-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "116-06-3": {
+      "title": "Can aldicarb cause cancer in people?",
+      "name": "Aldicarb",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=3",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "309-00-2": {
+      "title": "Can aldrin cause cancer in people?",
+      "name": "Aldrin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=130",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "107-05-1": {
+      "title": "Can allyl chloride cause cancer in people?",
+      "name": "Allyl chloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=387",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "504-24-5": {
+      "title": "Can 4-aminopyridine cause cancer in people?",
+      "name": "4-Aminopyridine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=440",
+      "updated": "1989-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "631-61-8": {
+      "title": "Can ammonium acetate cause cancer in people?",
+      "name": "Ammonium acetate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=517",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "16325-47-6": {
+      "title": "Can ammonium methacrylate cause cancer in people?",
+      "name": "Ammonium methacrylate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=516",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "62-53-3": {
+      "title": "Can aniline cause cancer in people?",
+      "name": "Aniline",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=350",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "120-12-7": {
+      "title": "Can anthracene cause cancer in people?",
+      "name": "Anthracene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=434",
+      "updated": "1991-01-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "74115-24-5": {
+      "title": "Can clofentezine (Apollo) cause cancer in people?",
+      "name": "Apollo",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=8",
+      "updated": "1991-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "140-57-8": {
+      "title": "Can Aramite cause cancer in people?",
+      "name": "Aramite",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=473",
+      "updated": "1991-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "7440-38-2": {
+      "title": "Can inorganic arsenic cause cancer in people?",
+      "name": "Arsenic, Inorganic",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=278",
+      "updated": "2025-01-13",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "1332-21-4": {
+      "title": "Can asbestos cause cancer in people?",
+      "name": "Asbestos",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=371",
+      "updated": "1988-09-26",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "A (Human carcinogen)"
+        }
+      ]
+    },
+    "76578-14-8": {
+      "title": "Can quizalofop-ethyl (Assure) cause cancer in people?",
+      "name": "Assure",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=335",
+      "updated": "1991-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "103-33-3": {
+      "title": "Can azobenzene cause cancer in people?",
+      "name": "Azobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=351",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "7440-39-3": {
+      "title": "Can barium cause cancer in people?",
+      "name": "Barium and Compounds",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=10",
+      "updated": "1998-03-30",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": "Inhalation",
+          "rating": "Carcinogenic potential cannot be determined"
+        },
+        {
+          "route": "Oral",
+          "rating": "Not likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "25057-89-0": {
+      "title": "Can bentazon cause cancer in people?",
+      "name": "Bentazon (Basagran)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=134",
+      "updated": "1998-03-02",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Not likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "56-55-3": {
+      "title": "Can benz[a]anthracene cause cancer in people?",
+      "name": "Benz[a]anthracene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=454",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "71-43-2": {
+      "title": "Can benzene cause cancer in people?",
+      "name": "Benzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=276",
+      "updated": "2000-01-09",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Known/likely human carcinogen"
+        }
+      ]
+    },
+    "92-87-5": {
+      "title": "Can benzidine cause cancer in people?",
+      "name": "Benzidine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=135",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "A (Human carcinogen)"
+        }
+      ]
+    },
+    "50-32-8": {
+      "title": "Can benzo[a]pyrene cause cancer in people?",
+      "name": "Benzo[a]pyrene (BaP)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=136",
+      "updated": "2017-01-19",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Combined",
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "205-99-2": {
+      "title": "Can benzo[b]fluoranthene cause cancer in people?",
+      "name": "Benzo[b]fluoranthene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=453",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "191-24-2": {
+      "title": "Can benzo[g,h,i]perylene cause cancer in people?",
+      "name": "Benzo[g,h,i]perylene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=461",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "207-08-9": {
+      "title": "Can benzo[k]fluoranthene cause cancer in people?",
+      "name": "Benzo[k]fluoranthene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=452",
+      "updated": "1990-11-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "65-85-0": {
+      "title": "Can benzoic acid cause cancer in people?",
+      "name": "Benzoic acid",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=355",
+      "updated": "1989-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "98-07-7": {
+      "title": "Can benzotrichloride cause cancer in people?",
+      "name": "Benzotrichloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=388",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "100-44-7": {
+      "title": "Can benzyl chloride cause cancer in people?",
+      "name": "Benzyl chloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=393",
+      "updated": "1989-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "7440-41-7": {
+      "title": "Can beryllium cause cancer in people?",
+      "name": "Beryllium and compounds",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=12",
+      "updated": "1998-04-03",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": "Oral",
+          "rating": "Carcinogenic potential cannot be determined"
+        },
+        {
+          "route": "Inhalation",
+          "rating": "Known/likely human carcinogen"
+        }
+      ]
+    },
+    "92-52-4": {
+      "title": "Can biphenyl cause cancer in people?",
+      "name": "Biphenyl",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=13",
+      "updated": "2013-08-27",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Suggestive evidence of carcinogenic potential"
+        }
+      ]
+    },
+    "111-91-1": {
+      "title": "Can bis(2-chloroethoxy)methane cause cancer in people?",
+      "name": "Bis(2-chloroethoxy)methane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=522",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "111-44-4": {
+      "title": "Can bis(chloroethyl)ether cause cancer in people?",
+      "name": "Bis(chloroethyl)ether (BCEE)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=137",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "542-88-1": {
+      "title": "Can bis(chloromethyl)ether cause cancer in people?",
+      "name": "Bis(chloromethyl)ether (BCME)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=375",
+      "updated": "1988-09-26",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "A (Human carcinogen)"
+        }
+      ]
+    },
+    "7440-42-8": {
+      "title": "Can boron cause cancer in people?",
+      "name": "Boron and Compounds",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=410",
+      "updated": "2004-08-05",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": "Oral",
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "15541-45-4": {
+      "title": "Can bromate cause cancer in people?",
+      "name": "Bromate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1002",
+      "updated": "2001-06-06",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": "Oral",
+          "rating": "Known/likely human carcinogen"
+        },
+        {
+          "route": "Inhalation",
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "ceramic-fibers": {
+      "title": "Can fine ceramic fibers cause cancer in people?",
+      "name": "Refractory ceramic fibers",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=647",
+      "updated": "1992-09-01",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "108-86-1": {
+      "title": "Can bromobenzene cause cancer in people?",
+      "name": "Bromobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1020",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "74-97-5": {
+      "title": "Can bromochloromethane cause cancer in people?",
+      "name": "Bromochloromethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=532",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "75-27-4": {
+      "title": "Can bromodichloromethane cause cancer in people?",
+      "name": "Bromodichloromethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=213",
+      "updated": "1993-02-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "101-55-3": {
+      "title": "Can p-bromodiphenyl ether cause cancer in people?",
+      "name": "p-Bromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=490",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "75-25-2": {
+      "title": "Can bromoform cause cancer in people?",
+      "name": "Bromoform",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=214",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "74-83-9": {
+      "title": "Can bromomethane cause cancer in people?",
+      "name": "Bromomethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=15",
+      "updated": "1989-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "75-62-7": {
+      "title": "Can bromotrichloromethane cause cancer in people?",
+      "name": "Bromotrichloromethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=533",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "106-99-0": {
+      "title": "Can 1,3-butadiene cause cancer in people?",
+      "name": "1,3-Butadiene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=139",
+      "updated": "2002-11-05",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "85-68-7": {
+      "title": "Can butyl benzyl phthalate cause cancer in people?",
+      "name": "Butyl benzyl phthalate (BBP)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=293",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "507-20-0": {
+      "title": "Can t-butylchloride cause cancer in people?",
+      "name": "t-Butylchloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=417",
+      "updated": "1990-04-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "75-60-5": {
+      "title": "Can cacodylic acid cause cancer in people?",
+      "name": "Cacodylic acid",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=587",
+      "updated": "1992-11-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "7440-43-9": {
+      "title": "Can cadmium cause cancer in people?",
+      "name": "Cadmium",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=141",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B1 (Probable human carcinogen - based on limited evidence of carcinogenicity in humans)"
+        }
+      ]
+    },
+    "56-23-5": {
+      "title": "Can carbon tetrachloride cause cancer in people?",
+      "name": "Carbon tetrachloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=20",
+      "updated": "2010-03-31",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "1306-38-3": {
+      "title": "Can cerium compounds cause cancer in people?",
+      "name": "Cerium Oxide and Cerium Compounds",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1018",
+      "updated": "2009-09-29",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "302-17-0": {
+      "title": "Can chloral hydrate cause cancer in people?",
+      "name": "Chloral hydrate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=304",
+      "updated": "2000-09-15",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": "Oral",
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "12789-03-6": {
+      "title": "Can chlordane cause cancer in people?",
+      "name": "Chlordane (Technical)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=142",
+      "updated": "1998-02-07",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Known/likely human carcinogen"
+        }
+      ]
+    },
+    "143-50-0": {
+      "title": "Can chlordecone cause cancer in people?",
+      "name": "Chlordecone (Kepone)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1017",
+      "updated": "2009-09-22",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "10049-04-4": {
+      "title": "Can chlorine dioxide cause cancer in people?",
+      "name": "Chlorine dioxide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=496",
+      "updated": "2000-10-12",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "7758-19-2": {
+      "title": "Can chlorite cause cancer in people?",
+      "name": "Chlorite (sodium salt)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=648",
+      "updated": "2000-10-12",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "108-90-7": {
+      "title": "Can chlorobenzene cause cancer in people?",
+      "name": "Chlorobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=399",
+      "updated": "1990-11-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "78-86-4": {
+      "title": "Can 2-chlorobutane cause cancer in people?",
+      "name": "2-Chlorobutane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=416",
+      "updated": "1990-04-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "109-69-3": {
+      "title": "Can 1-chlorobutane cause cancer in people?",
+      "name": "1-Chlorobutane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=415",
+      "updated": "1990-04-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "41851-50-7": {
+      "title": "Can chlorocyclopentadiene cause cancer in people?",
+      "name": "Chlorocyclopentadiene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=430",
+      "updated": "1990-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "67-66-3": {
+      "title": "Can chloroform cause cancer in people?",
+      "name": "Chloroform",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=25",
+      "updated": "2001-10-19",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        },
+        {
+          "route": null,
+          "rating": "Not likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "107-30-2": {
+      "title": "Can chloromethyl methyl ether cause cancer in people?",
+      "name": "Chloromethyl methyl ether (CMME)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=245",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "A (Human carcinogen)"
+        }
+      ]
+    },
+    "123-09-1": {
+      "title": "Can p-chlorophenyl methyl sulfide cause cancer in people?",
+      "name": "p-Chlorophenyl methyl sulfide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=623",
+      "updated": "1993-02-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "98-57-7": {
+      "title": "Can p-chlorophenyl methyl sulfone cause cancer in people?",
+      "name": "p-Chlorophenyl methyl sulfone",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=624",
+      "updated": "1993-02-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "934-73-6": {
+      "title": "Can p-chlorophenyl methyl sulfoxide cause cancer in people?",
+      "name": "p-Chlorophenyl methyl sulfoxide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=625",
+      "updated": "1993-02-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "126-99-8": {
+      "title": "Can chloroprene cause cancer in people?",
+      "name": "Chloroprene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1021",
+      "updated": "2010-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "16065-83-1": {
+      "title": "Can insoluble chromium(III) salts cause cancer in people?",
+      "name": "Chromium(III), insoluble salts",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=28",
+      "updated": "1998-09-03",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "18540-29-9": {
+      "title": "Can hexavalent chromium cause cancer in people?",
+      "name": "Chromium(VI)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=144",
+      "updated": "2024-08-01",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Oral",
+          "rating": "Likely to be carcinogenic to humans"
+        },
+        {
+          "route": "Inhalation",
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "218-01-9": {
+      "title": "Can chrysene cause cancer in people?",
+      "name": "Chrysene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=455",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "7440-50-8": {
+      "title": "Can copper cause cancer in people?",
+      "name": "Copper",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=368",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "8001-58-9": {
+      "title": "Can creosote cause cancer in people?",
+      "name": "Creosote",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=360",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B1 (Probable human carcinogen - based on limited evidence of carcinogenicity in humans)"
+        }
+      ]
+    },
+    "123-73-9": {
+      "title": "Can crotonaldehyde cause cancer in people?",
+      "name": "Crotonaldehyde",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=464",
+      "updated": "1991-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "98-82-8": {
+      "title": "Can cumene cause cancer in people?",
+      "name": "Cumene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=306",
+      "updated": "1997-08-01",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "57-12-5": {
+      "title": "Can free cyanide cause cancer in people?",
+      "name": "Cyanide, free",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=31",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "110-82-7": {
+      "title": "Can cyclohexane cause cancer in people?",
+      "name": "Cyclohexane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1005",
+      "updated": "2003-09-11",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "1163-19-5": {
+      "title": "Can 2,2',3,3',4,4',5,5',6,6'-decabromodiphenyl ether cause cancer in people?",
+      "name": "2,2',3,3',4,4',5,5',6,6'-Decabromodiphenyl ether (BDE-209)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=35",
+      "updated": "2008-06-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Suggestive evidence of carcinogenic potential"
+        }
+      ]
+    },
+    "117-81-7": {
+      "title": "Can di(2-ethylhexyl) phthalate cause cancer in people?",
+      "name": "Di (2-ethylhexyl)phthalate (DEHP)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=14",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "103-23-1": {
+      "title": "Can di(2-ethylhexyl)adipate cause cancer in people?",
+      "name": "Di(2-ethylhexyl)adipate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=420",
+      "updated": "1991-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "53-70-3": {
+      "title": "Can dibenz[a,h]anthracene cause cancer in people?",
+      "name": "Dibenz[a,h]anthracene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=456",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "132-64-9": {
+      "title": "Can dibenzofuran cause cancer in people?",
+      "name": "Dibenzofuran",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=429",
+      "updated": "1990-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "124-48-1": {
+      "title": "Can dibromochloromethane cause cancer in people?",
+      "name": "Dibromochloromethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=222",
+      "updated": "1992-01-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "594-18-3": {
+      "title": "Can dibromodichloromethane cause cancer in people?",
+      "name": "Dibromodichloromethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=535",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "2050-47-7": {
+      "title": "Can p,p'-dibromodiphenyl ether cause cancer in people?",
+      "name": "p,p'-Dibromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=491",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "106-93-4": {
+      "title": "Can 1,2-dibromoethane cause cancer in people?",
+      "name": "1,2-Dibromoethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=361",
+      "updated": "2004-07-29",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "84-74-2": {
+      "title": "Can dibutyl phthalate cause cancer in people?",
+      "name": "Dibutyl phthalate (DBP)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=38",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "79-43-6": {
+      "title": "Can dichloroacetic acid cause cancer in people?",
+      "name": "Dichloroacetic acid",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=654",
+      "updated": "2003-09-11",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "95-50-1": {
+      "title": "Can 1,2-dichlorobenzene cause cancer in people?",
+      "name": "1,2-Dichlorobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=408",
+      "updated": "1990-11-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "541-73-1": {
+      "title": "Can 1,3-dichlorobenzene cause cancer in people?",
+      "name": "1,3-Dichlorobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=447",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "91-94-1": {
+      "title": "Can 3,3'-dichlorobenzidine cause cancer in people?",
+      "name": "3,3'-Dichlorobenzidine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=504",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "72-54-8": {
+      "title": "Can p,p'-dichlorodiphenyl dichloroethane cause cancer in people?",
+      "name": "p,p'-Dichlorodiphenyl dichloroethane (DDD)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=347",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "72-55-9": {
+      "title": "Can p,p'-dichlorodiphenyldichloroethylene cause cancer in people?",
+      "name": "p,p'-Dichlorodiphenyldichloroethylene (DDE)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=328",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "50-29-3": {
+      "title": "Can DDT cause cancer in people?",
+      "name": "p,p'-Dichlorodiphenyltrichloroethane (DDT)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=147",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "107-06-2": {
+      "title": "Can 1,2-dichloroethane cause cancer in people?",
+      "name": "1,2-Dichloroethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=149",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "75-34-3": {
+      "title": "Can 1,1-dichloroethane cause cancer in people?",
+      "name": "1,1-Dichloroethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=409",
+      "updated": "1990-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "156-59-2": {
+      "title": "Can cis-1,2-dichloroethylene cause cancer in people?",
+      "name": "cis-1,2-Dichloroethylene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=418",
+      "updated": "2010-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "156-60-5": {
+      "title": "Can trans-1,2-dichloroethylene cause cancer in people?",
+      "name": "trans-1,2-Dichloroethylene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=314",
+      "updated": "2010-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "75-35-4": {
+      "title": "Can 1,1-dichloroethylene cause cancer in people?",
+      "name": "1,1-Dichloroethylene (1,1-DCE)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=39",
+      "updated": "2002-08-13",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": "Inhalation",
+          "rating": "Suggestive evidence of carcinogenicity, but not sufficient to assess human carcinogenic potential"
+        },
+        {
+          "route": "Oral",
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "75-09-2": {
+      "title": "Can dichloromethane cause cancer in people?",
+      "name": "Dichloromethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=70",
+      "updated": "2011-11-18",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Combined",
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "542-75-6": {
+      "title": "Can 1,3-dichloropropene cause cancer in people?",
+      "name": "1,3-Dichloropropene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=224",
+      "updated": "2000-05-25",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Known/likely human carcinogen"
+        }
+      ]
+    },
+    "62-73-7": {
+      "title": "Can dichlorvos cause cancer in people?",
+      "name": "Dichlorvos",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=151",
+      "updated": "1989-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "60-57-1": {
+      "title": "Can dieldrin cause cancer in people?",
+      "name": "Dieldrin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=225",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "84-66-2": {
+      "title": "Can diethyl phthalate cause cancer in people?",
+      "name": "Diethyl phthalate (DEP)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=226",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "311-45-5": {
+      "title": "Can diethyl-p-nitrophenylphosphate cause cancer in people?",
+      "name": "Diethyl-p-nitrophenylphosphate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=613",
+      "updated": "1992-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "693-21-0": {
+      "title": "Can diethylene glycol dinitrate cause cancer in people?",
+      "name": "Diethylene glycol dinitrate (DEGDN)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=643",
+      "updated": "1993-02-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "1445-75-6": {
+      "title": "Can diisopropyl methylphosphonate cause cancer in people?",
+      "name": "Diisopropyl methylphosphonate (DIMP)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=310",
+      "updated": "1989-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "55290-64-7": {
+      "title": "Can dimethipin cause cancer in people?",
+      "name": "Dimethipin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=43",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "131-11-3": {
+      "title": "Can dimethyl phthalate cause cancer in people?",
+      "name": "Dimethyl phthalate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=353",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "77-78-1": {
+      "title": "Can dimethyl sulfate cause cancer in people?",
+      "name": "Dimethyl sulfate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=365",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "99-65-0": {
+      "title": "Can m-dinitrobenzene cause cancer in people?",
+      "name": "m-Dinitrobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=318",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "528-29-0": {
+      "title": "Can o-dinitrobenzene cause cancer in people?",
+      "name": "o-Dinitrobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=633",
+      "updated": "1992-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "Various": {
+      "title": "Can vanadium cause cancer in people?",
+      "name": "Vanadium and Compounds (Oral)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1521",
+      "updated": null,
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "88-85-7": {
+      "title": "Can dinoseb cause cancer in people?",
+      "name": "Dinoseb",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=47",
+      "updated": "1989-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "123-91-1": {
+      "title": "Can 1,4-dioxane cause cancer in people?",
+      "name": "1,4-Dioxane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=326",
+      "updated": "2013-09-20",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "122-66-7": {
+      "title": "Can 1,2-diphenylhydrazine cause cancer in people?",
+      "name": "1,2-Diphenylhydrazine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=49",
+      "updated": "1987-01-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "505-29-3": {
+      "title": "Can 1,4-dithiane cause cancer in people?",
+      "name": "1,4-Dithiane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=531",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "72-20-8": {
+      "title": "Can endrin cause cancer in people?",
+      "name": "Endrin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=363",
+      "updated": "1989-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "106-89-8": {
+      "title": "Can epichlorohydrin cause cancer in people?",
+      "name": "Epichlorohydrin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=50",
+      "updated": "1988-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "637-92-3": {
+      "title": "Can ethyl tertiary butyl ether cause cancer in people?",
+      "name": "Ethyl Tertiary Butyl Ether (ETBE)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1034",
+      "updated": "2021-08-13",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Inhalation",
+          "rating": "Suggestive evidence of carcinogenic potential"
+        }
+      ]
+    },
+    "100-41-4": {
+      "title": "Can ethylbenzene cause cancer in people?",
+      "name": "Ethylbenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=51",
+      "updated": "1988-09-17",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "107-15-3": {
+      "title": "Can ethylene diamine cause cancer in people?",
+      "name": "Ethylene diamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=528",
+      "updated": "1992-11-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "111-76-2": {
+      "title": "Can 2-butoxyethanol cause cancer in people?",
+      "name": "Ethylene glycol monobutyl ether (EGBE) (2-Butoxyethanol)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=500",
+      "updated": "2010-03-31",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Not likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "75-21-8": {
+      "title": "Can ethylene oxide cause cancer in people?",
+      "name": "Ethylene oxide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1025",
+      "updated": "2016-12-16",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Inhalation",
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "206-44-0": {
+      "title": "Can fluoranthene cause cancer in people?",
+      "name": "Fluoranthene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=444",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "86-73-7": {
+      "title": "Can fluorene cause cancer in people?",
+      "name": "Fluorene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=435",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "133-07-3": {
+      "title": "Can folpet cause cancer in people?",
+      "name": "Folpet",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=242",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "72178-02-0": {
+      "title": "Can fomesafen cause cancer in people?",
+      "name": "Fomesafen",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=348",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "50-00-0": {
+      "title": "Can formaldehyde cause cancer in people?",
+      "name": "Formaldehyde",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=419",
+      "updated": "2024-08-19",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Inhalation",
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "39148-24-8": {
+      "title": "Can fosetyl-al cause cancer in people?",
+      "name": "Fosetyl-al",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=159",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "60568-05-0": {
+      "title": "Can furmecyclox cause cancer in people?",
+      "name": "Furmecyclox",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=362",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "765-34-4": {
+      "title": "Can glycidaldehyde cause cancer in people?",
+      "name": "Glycidaldehyde",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=315",
+      "updated": "1991-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "1071-83-6": {
+      "title": "Can glyphosate cause cancer in people?",
+      "name": "Glyphosate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=57",
+      "updated": "1989-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "76-44-8": {
+      "title": "Can heptachlor cause cancer in people?",
+      "name": "Heptachlor",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=243",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "1024-57-3": {
+      "title": "Can heptachlor epoxide cause cancer in people?",
+      "name": "Heptachlor epoxide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=160",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "142-82-5": {
+      "title": "Can n-heptane cause cancer in people?",
+      "name": "n-Heptane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=607",
+      "updated": "1993-01-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "36483-60-0": {
+      "title": "Can hexabromodiphenyl ether cause cancer in people?",
+      "name": "Hexabromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=494",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "68631-49-2": {
+      "title": "Can 2,2',4,4',5,5'-hexabromodiphenyl ether cause cancer in people?",
+      "name": "2,2',4,4',5,5'-Hexabromodiphenyl ether (BDE-153)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1009",
+      "updated": "2008-06-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "118-74-1": {
+      "title": "Can hexachlorobenzene cause cancer in people?",
+      "name": "Hexachlorobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=374",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "87-68-3": {
+      "title": "Can hexachlorobutadiene cause cancer in people?",
+      "name": "Hexachlorobutadiene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=58",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "319-84-6": {
+      "title": "Can alpha-hexachlorocyclohexane cause cancer in people?",
+      "name": "alpha-Hexachlorocyclohexane (alpha-HCH)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=162",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "319-85-7": {
+      "title": "Can beta-hexachlorocyclohexane cause cancer in people?",
+      "name": "beta-Hexachlorocyclohexane (beta-HCH)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=244",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "319-86-8": {
+      "title": "Can delta-hexachlorocyclohexane cause cancer in people?",
+      "name": "delta-Hexachlorocyclohexane (delta-HCH)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=163",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "6108-10-7": {
+      "title": "Can epsilon-hexachlorocyclohexane cause cancer in people?",
+      "name": "epsilon-Hexachlorocyclohexane (epsilon-HC)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=164",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "608-73-1": {
+      "title": "Can technical hexachlorocyclohexane cause cancer in people?",
+      "name": "technical Hexachlorocyclohexane (t-HCH)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=165",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "77-47-4": {
+      "title": "Can hexachlorocyclopentadiene cause cancer in people?",
+      "name": "Hexachlorocyclopentadiene (HCCPD)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=59",
+      "updated": "2001-07-05",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Not likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "57653-85-7": {
+      "title": "Can hexachlorodibenzo-p-dioxin cause cancer in people?",
+      "name": "Hexachlorodibenzo-p-dioxin (HxCDD), mixture of 1,2,3,6,7,8-HxCDD and 1,2,3,7,8,9-HxCDD",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=166",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "67-72-1": {
+      "title": "Can hexachloroethane cause cancer in people?",
+      "name": "Hexachloroethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=167",
+      "updated": "2011-09-23",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "121-82-4": {
+      "title": "Can hexahydro-1,3,5-trinitro-1,3,5-triazine cause cancer in people?",
+      "name": "Hexahydro-1,3,5-trinitro-1,3,5-triazine (RDX)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=313",
+      "updated": "2018-08-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Suggestive evidence of carcinogenic potential"
+        }
+      ]
+    },
+    "110-54-3": {
+      "title": "Can n-hexane cause cancer in people?",
+      "name": "n-Hexane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=486",
+      "updated": "2005-12-23",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "591-78-6": {
+      "title": "Can 2-hexanone cause cancer in people?",
+      "name": "2-Hexanone",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1019",
+      "updated": "2009-09-25",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "302-01-2": {
+      "title": "Can hydrazine cause cancer in people?",
+      "name": "Hydrazine/Hydrazine sulfate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=352",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "7783-06-4": {
+      "title": "Can hydrogen sulfide cause cancer in people?",
+      "name": "Hydrogen sulfide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=61",
+      "updated": "2003-07-28",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "193-39-5": {
+      "title": "Can indeno[1,2,3-cd]pyrene cause cancer in people?",
+      "name": "Indeno[1,2,3-cd]pyrene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=457",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "78-59-1": {
+      "title": "Can isophorone cause cancer in people?",
+      "name": "Isophorone",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=63",
+      "updated": "1992-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "1832-54-8": {
+      "title": "Can isopropyl methyl phosphonic acid cause cancer in people?",
+      "name": "Isopropyl methyl phosphonic acid (IMPA)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=530",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "82558-50-7": {
+      "title": "Can isoxaben cause cancer in people?",
+      "name": "Isoxaben",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=339",
+      "updated": "1991-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "7439-92-1": {
+      "title": "Can lead cause cancer in people?",
+      "name": "Lead and compounds (inorganic)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=277",
+      "updated": "1988-09-26",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "1318-09-8": {
+      "title": "Can Libby amphibole asbestos cause cancer in people?",
+      "name": "Libby Amphibole Asbestos",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1026",
+      "updated": "2014-12-08",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Inhalation",
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "330-55-2": {
+      "title": "Can linuron cause cancer in people?",
+      "name": "Linuron",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=170",
+      "updated": "1989-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "7439-96-5": {
+      "title": "Can manganese cause cancer in people?",
+      "name": "Manganese",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=373",
+      "updated": "1988-09-26",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "7487-94-7": {
+      "title": "Can mercuric chloride cause cancer in people?",
+      "name": "Mercuric chloride (HgCl2)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=692",
+      "updated": "1995-05-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "7439-97-6": {
+      "title": "Can elemental mercury cause cancer in people?",
+      "name": "Mercury, elemental",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=370",
+      "updated": "1995-05-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "950-37-8": {
+      "title": "Can methidathion cause cancer in people?",
+      "name": "Methidathion",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=341",
+      "updated": "1989-05-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "72-43-5": {
+      "title": "Can methoxychlor cause cancer in people?",
+      "name": "Methoxychlor",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=369",
+      "updated": "1988-09-07",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "96-33-3": {
+      "title": "Can methyl acrylate cause cancer in people?",
+      "name": "Methyl acrylate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=441",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "74-87-3": {
+      "title": "Can methyl chloride cause cancer in people?",
+      "name": "Methyl chloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1003",
+      "updated": "2001-07-17",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "78-93-3": {
+      "title": "Can methyl ethyl ketone cause cancer in people?",
+      "name": "Methyl ethyl ketone (MEK)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=71",
+      "updated": "2003-09-26",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "108-10-1": {
+      "title": "Can methyl isobutyl ketone cause cancer in people?",
+      "name": "Methyl isobutyl ketone (MIBK)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=173",
+      "updated": "2003-04-25",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "80-62-6": {
+      "title": "Can methyl methacrylate cause cancer in people?",
+      "name": "Methyl methacrylate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1000",
+      "updated": "1998-03-02",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Not likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "101-68-8": {
+      "title": "Can methylene diphenyl diisocyanate cause cancer in people?",
+      "name": "Methylene Diphenyl Diisocyanate (monomeric MDI) and polymeric MDI (PMDI)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=529",
+      "updated": "1998-02-07",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "101-61-1": {
+      "title": "Can 4,4'-methylene bis(N,N'-dimethyl)aniline cause cancer in people?",
+      "name": "4,4'-Methylene bis(N,N'-dimethyl)aniline",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=386",
+      "updated": "1989-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "22967-92-6": {
+      "title": "Can methylmercury cause cancer in people?",
+      "name": "Methylmercury (MeHg)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=73",
+      "updated": "1995-05-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "91-57-6": {
+      "title": "Can 2-methylnaphthalene cause cancer in people?",
+      "name": "2-Methylnaphthalene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1006",
+      "updated": "2003-12-22",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "108-39-4": {
+      "title": "Can 3-methylphenol cause cancer in people?",
+      "name": "3-Methylphenol",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=301",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "106-44-5": {
+      "title": "Can 4-methylphenol cause cancer in people?",
+      "name": "4-Methylphenol",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=302",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "95-48-7": {
+      "title": "Can 2-methylphenol cause cancer in people?",
+      "name": "2-Methylphenol",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=300",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "51218-45-2": {
+      "title": "Can metolachlor cause cancer in people?",
+      "name": "Metolachlor",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=74",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "21087-64-9": {
+      "title": "Can metribuzin cause cancer in people?",
+      "name": "Metribuzin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=75",
+      "updated": "1993-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "10599-90-3": {
+      "title": "Can monochloramine cause cancer in people?",
+      "name": "Monochloramine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=644",
+      "updated": "1993-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "91-20-3": {
+      "title": "Can naphthalene cause cancer in people?",
+      "name": "Naphthalene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=436",
+      "updated": "1998-09-17",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "13463-39-3": {
+      "title": "Can nickel carbonyl cause cancer in people?",
+      "name": "Nickel carbonyl",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=274",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "12035-72-2": {
+      "title": "Can nickel subsulfide cause cancer in people?",
+      "name": "Nickel subsulfide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=273",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "A (Human carcinogen)"
+        }
+      ]
+    },
+    "98-95-3": {
+      "title": "Can nitrobenzene cause cancer in people?",
+      "name": "Nitrobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=79",
+      "updated": "2009-02-06",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Combined",
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "556-88-7": {
+      "title": "Can nitroguanidine cause cancer in people?",
+      "name": "Nitroguanidine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=402",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "10595-95-6": {
+      "title": "Can N-nitroso-N-methylethylamine cause cancer in people?",
+      "name": "N-Nitroso-N-methylethylamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=179",
+      "updated": "1988-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "924-16-3": {
+      "title": "Can N-nitroso-di-n-butylamine cause cancer in people?",
+      "name": "N-Nitroso-di-n-butylamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=37",
+      "updated": "1987-01-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "621-64-7": {
+      "title": "Can N-nitrosodi-N-propylamine cause cancer in people?",
+      "name": "N-Nitrosodi-N-propylamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=177",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "1116-54-7": {
+      "title": "Can N-nitrosodiethanolamine cause cancer in people?",
+      "name": "N-Nitrosodiethanolamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=252",
+      "updated": "1987-09-30",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "55-18-5": {
+      "title": "Can N-nitrosodiethylamine cause cancer in people?",
+      "name": "N-Nitrosodiethylamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=42",
+      "updated": "1987-01-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "62-75-9": {
+      "title": "Can N-nitrosodimethylamine cause cancer in people?",
+      "name": "N-Nitrosodimethylamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=45",
+      "updated": "1987-01-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "86-30-6": {
+      "title": "Can N-nitrosodiphenylamine cause cancer in people?",
+      "name": "N-Nitrosodiphenylamine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=178",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "930-55-2": {
+      "title": "Can N-nitrosopyrrolidine cause cancer in people?",
+      "name": "N-Nitrosopyrrolidine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=81",
+      "updated": "1987-01-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "63936-56-1": {
+      "title": "Can nonabromodiphenyl ether cause cancer in people?",
+      "name": "Nonabromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=495",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "32536-52-0": {
+      "title": "Can octabromodiphenyl ether cause cancer in people?",
+      "name": "Octabromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=180",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "2691-41-0": {
+      "title": "Can octahydro-1,3,5,7-tetranitro-1,3,5,7-tetrazocine cause cancer in people?",
+      "name": "Octahydro-1,3,5,7-tetranitro-1,3,5,7-tetrazocine (HMX)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=311",
+      "updated": "1989-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "19044-88-3": {
+      "title": "Can oryzalin cause cancer in people?",
+      "name": "Oryzalin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=83",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "1910-42-5": {
+      "title": "Can paraquat cause cancer in people?",
+      "name": "Paraquat",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=183",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "56-38-2": {
+      "title": "Can parathion cause cancer in people?",
+      "name": "Parathion",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=327",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "32534-81-9": {
+      "title": "Can pentabromodiphenyl ether cause cancer in people?",
+      "name": "Pentabromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=184",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "60348-60-9": {
+      "title": "Can 2,2',4,4',5-pentabromodiphenyl ether cause cancer in people?",
+      "name": "2,2',4,4',5-Pentabromodiphenyl ether (BDE-99)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1008",
+      "updated": "2008-06-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "608-93-5": {
+      "title": "Can pentachlorobenzene cause cancer in people?",
+      "name": "Pentachlorobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=85",
+      "updated": "1992-11-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "25329-35-5": {
+      "title": "Can pentachlorocyclopentadiene cause cancer in people?",
+      "name": "Pentachlorocyclopentadiene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=431",
+      "updated": "1990-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "87-86-5": {
+      "title": "Can pentachlorophenol cause cancer in people?",
+      "name": "Pentachlorophenol",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=86",
+      "updated": "2010-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "7790-98-9": {
+      "title": "Can perchlorate cause cancer in people?",
+      "name": "Perchlorate (ClO4) and Perchlorate Salts",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1007",
+      "updated": "2005-02-18",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Not likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "375-22-4": {
+      "title": "Can perfluorobutanoic acid cause cancer in people?",
+      "name": "Perfluorobutanoic Acid (PFBA)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=701",
+      "updated": "2022-12-22",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Oral",
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "307-24-4": {
+      "title": "Can perfluorohexanoic acid cause cancer in people?",
+      "name": "Perfluorohexanoic Acid (PFHxA)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=704",
+      "updated": "2023-04-10",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Combined",
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "85-01-8": {
+      "title": "Can phenanthrene cause cancer in people?",
+      "name": "Phenanthrene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=459",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "108-95-2": {
+      "title": "Can phenol cause cancer in people?",
+      "name": "Phenol",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=88",
+      "updated": "2002-09-30",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "75-44-5": {
+      "title": "Can phosgene cause cancer in people?",
+      "name": "Phosgene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=487",
+      "updated": "2006-01-31",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "7803-51-2": {
+      "title": "Can phosphine cause cancer in people?",
+      "name": "Phosphine",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=90",
+      "updated": "1992-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "1336-36-3": {
+      "title": "Can polychlorinated biphenyls cause cancer in people?",
+      "name": "Polychlorinated Biphenyls (PCBs)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=294",
+      "updated": "1996-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "67747-09-5": {
+      "title": "Can prochloraz cause cancer in people?",
+      "name": "Prochloraz",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=378",
+      "updated": "1989-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "123-38-6": {
+      "title": "Can propionaldehyde cause cancer in people?",
+      "name": "Propionaldehyde",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1011",
+      "updated": "2008-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "75-56-9": {
+      "title": "Can propylene oxide cause cancer in people?",
+      "name": "Propylene oxide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=403",
+      "updated": "1990-10-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "129-00-0": {
+      "title": "Can pyrene cause cancer in people?",
+      "name": "Pyrene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=445",
+      "updated": "1990-09-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "91-22-5": {
+      "title": "Can quinoline cause cancer in people?",
+      "name": "Quinoline",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1004",
+      "updated": "2001-09-27",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Known/likely human carcinogen"
+        }
+      ]
+    },
+    "7783-00-8": {
+      "title": "Can selenious acid cause cancer in people?",
+      "name": "Selenious acid",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=97",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "7782-49-2": {
+      "title": "Can selenium cause cancer in people?",
+      "name": "Selenium and Compounds",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=472",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "7446-34-6": {
+      "title": "Can selenium sulfide cause cancer in people?",
+      "name": "Selenium sulfide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=458",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "7440-22-4": {
+      "title": "Can silver cause cancer in people?",
+      "name": "Silver",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=99",
+      "updated": "1989-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "40088-47-9": {
+      "title": "Can tetrabromodiphenyl ether cause cancer in people?",
+      "name": "Tetrabromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=493",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "5436-43-1": {
+      "title": "Can 2,2',4,4'-tetrabromodiphenyl ether cause cancer in people?",
+      "name": "2,2',4,4'-Tetrabromodiphenyl ether (BDE-47)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1010",
+      "updated": "2008-06-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "695-77-2": {
+      "title": "Can tetrachlorocyclopentadiene cause cancer in people?",
+      "name": "Tetrachlorocyclopentadiene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=432",
+      "updated": "1990-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "630-20-6": {
+      "title": "Can 1,1,1,2-tetrachloroethane cause cancer in people?",
+      "name": "1,1,1,2-Tetrachloroethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=265",
+      "updated": "1989-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "79-34-5": {
+      "title": "Can 1,1,2,2-tetrachloroethane cause cancer in people?",
+      "name": "1,1,2,2-Tetrachloroethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=193",
+      "updated": "2010-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "127-18-4": {
+      "title": "Can tetrachloroethylene cause cancer in people?",
+      "name": "Tetrachloroethylene (Perchloroethylene)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=106",
+      "updated": "2012-02-10",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "109-99-9": {
+      "title": "Can tetrahydrofuran cause cancer in people?",
+      "name": "Tetrahydrofuran",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1023",
+      "updated": "2012-02-21",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Suggestive evidence of carcinogenic potential"
+        }
+      ]
+    },
+    "563-68-8": {
+      "title": "Can thallium acetate cause cancer in people?",
+      "name": "Thallium acetate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=111",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "6533-73-9": {
+      "title": "Can thallium carbonate cause cancer in people?",
+      "name": "Thallium carbonate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=112",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "7791-12-0": {
+      "title": "Can thallium chloride cause cancer in people?",
+      "name": "Thallium chloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=113",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "10102-45-1": {
+      "title": "Can thallium nitrate cause cancer in people?",
+      "name": "Thallium nitrate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=114",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "1314-32-5": {
+      "title": "Can thallium oxide cause cancer in people?",
+      "name": "Thallium oxide",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=110",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "12039-52-0": {
+      "title": "Can thallium selenite cause cancer in people?",
+      "name": "Thallium selenite",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=115",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "7446-18-6": {
+      "title": "Can thallium(I) sulfate cause cancer in people?",
+      "name": "Thallium(I) sulfate",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=116",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "108-88-3": {
+      "title": "Can toluene cause cancer in people?",
+      "name": "Toluene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=118",
+      "updated": "2005-09-23",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "8001-35-2": {
+      "title": "Can toxaphene cause cancer in people?",
+      "name": "Toxaphene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=346",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "594-15-0": {
+      "title": "Can tribromochloromethane cause cancer in people?",
+      "name": "Tribromochloromethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=534",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "49690-94-0": {
+      "title": "Can tribromodiphenyl ether cause cancer in people?",
+      "name": "Tribromodiphenyl ether",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=492",
+      "updated": "1990-08-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "56-35-9": {
+      "title": "Can tributyltin oxide cause cancer in people?",
+      "name": "Tributyltin oxide (TBTO)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=349",
+      "updated": "1997-09-01",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Carcinogenic potential cannot be determined"
+        }
+      ]
+    },
+    "76-03-9": {
+      "title": "Can trichloroacetic acid cause cancer in people?",
+      "name": "Trichloroacetic acid",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=655",
+      "updated": "2011-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Suggestive evidence of carcinogenic potential"
+        }
+      ]
+    },
+    "120-82-1": {
+      "title": "Can 1,2,4-trichlorobenzene cause cancer in people?",
+      "name": "1,2,4-Trichlorobenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=119",
+      "updated": "1989-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "77323-84-3": {
+      "title": "Can trichlorocyclopentadiene cause cancer in people?",
+      "name": "Trichlorocyclopentadiene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=433",
+      "updated": "1990-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "71-55-6": {
+      "title": "Can 1,1,1-trichloroethane cause cancer in people?",
+      "name": "1,1,1-Trichloroethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=197",
+      "updated": "2007-09-28",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "79-00-5": {
+      "title": "Can 1,1,2-trichloroethane cause cancer in people?",
+      "name": "1,1,2-Trichloroethane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=198",
+      "updated": "1987-03-31",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "79-01-6": {
+      "title": "Can trichloroethylene cause cancer in people?",
+      "name": "Trichloroethylene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=199",
+      "updated": "2011-09-28",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Combined",
+          "rating": "Carcinogenic to humans"
+        }
+      ]
+    },
+    "88-06-2": {
+      "title": "Can 2,4,6-trichlorophenol cause cancer in people?",
+      "name": "2,4,6-Trichlorophenol",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=122",
+      "updated": "1990-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)"
+        }
+      ]
+    },
+    "93-72-1": {
+      "title": "Can 2,4,5-TP cause cancer in people?",
+      "name": "2(2,4,5-Trichlorophenoxy) propionic acid (2,4,5-TP)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=323",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "96-18-4": {
+      "title": "Can 1,2,3-trichloropropane cause cancer in people?",
+      "name": "1,2,3-Trichloropropane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=200",
+      "updated": "2009-09-30",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Likely to be carcinogenic to humans"
+        }
+      ]
+    },
+    "1582-09-8": {
+      "title": "Can trifluralin cause cancer in people?",
+      "name": "Trifluralin",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=268",
+      "updated": "1988-08-22",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "526-73-8": {
+      "title": "Can 1,2,3-trimethylbenzene cause cancer in people?",
+      "name": "1,2,3-Trimethylbenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1039",
+      "updated": "2016-09-09",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "108-67-8": {
+      "title": "Can 1,3,5-trimethylbenzene cause cancer in people?",
+      "name": "1,3,5-Trimethylbenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1038",
+      "updated": "2016-09-09",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "95-63-6": {
+      "title": "Can 1,2,4-trimethylbenzene cause cancer in people?",
+      "name": "1,2,4-Trimethylbenzene",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1037",
+      "updated": "2016-09-09",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "540-84-1": {
+      "title": "Can 2,2,4-trimethylpentane cause cancer in people?",
+      "name": "2,2,4-Trimethylpentane",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=614",
+      "updated": "2007-07-31",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": "Oral",
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "118-96-7": {
+      "title": "Can 2,4,6-trinitrotoluene cause cancer in people?",
+      "name": "2,4,6-Trinitrotoluene (TNT)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=269",
+      "updated": "1989-06-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "C (Possible human carcinogen)"
+        }
+      ]
+    },
+    "57-13-6": {
+      "title": "Can urea cause cancer in people?",
+      "name": "Urea",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1022",
+      "updated": "2011-07-13",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "75-01-4": {
+      "title": "Can vinyl chloride cause cancer in people?",
+      "name": "Vinyl chloride",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1001",
+      "updated": "2000-08-07",
+      "guideline": 1996,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Known/likely human carcinogen"
+        }
+      ]
+    },
+    "7723-14-0": {
+      "title": "Can white phosphorus cause cancer in people?",
+      "name": "White phosphorus",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=460",
+      "updated": "1990-12-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "1330-20-7": {
+      "title": "Can xylenes cause cancer in people?",
+      "name": "Xylenes",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=270",
+      "updated": "2003-02-21",
+      "guideline": 1999,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Data are inadequate for an assessment of human carcinogenic potential"
+        }
+      ]
+    },
+    "7440-66-6": {
+      "title": "Can zinc cause cancer in people?",
+      "name": "Zinc and Compounds",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=426",
+      "updated": "2005-08-03",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Inadequate information to assess carcinogenic potential"
+        }
+      ]
+    },
+    "71-36-3": {
+      "title": "Can n-butanol cause cancer in people?",
+      "name": "n-Butanol",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=140",
+      "updated": "1991-03-01",
+      "guideline": 1986,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "D (Not classifiable as to human carcinogenicity)"
+        }
+      ]
+    },
+    "75-65-0": {
+      "title": "Can tert-butyl alcohol cause cancer in people?",
+      "name": "tert-Butyl Alcohol (tBA)",
+      "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=1036",
+      "updated": "2021-08-13",
+      "guideline": 2005,
+      "ratings": [
+        {
+          "route": null,
+          "rating": "Suggestive evidence of carcinogenic potential"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0089257",
+  "published": "2014-03-12",
+  "title": "Preventive home visits for mortality, morbidity, and institutionalization in older adults: a systematic review and meta-analysis",
+  "authors": "Mayo-Wilson et al. (2014)",
+  "results": {
+    "home-visits": {
+      "title": "Do preventive home visits reduce falls among older adults?",
+      "topic": "Older people",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "high quality evidence",
+      "finding": "There was high quality evidence for number of people who fell, which is consistent with no effect or a small effect (odds ratio = 0.86 [0.73 to 1.01]), but there was no evidence that these interventions increased independent living.",
+      "certainty": "high"
+    }
+  }
+}

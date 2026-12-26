@@ -16,8 +16,8 @@ const resultSchema = z.strictObject({
     .string()
     .regex(/^(?:\d{4}|own:[a-z-]+)$/)
     .optional(),
-  /** How the audit's rules read the finding. */
-  result: z.enum(['confirmed', 'mixed', 'not_replicated', 'stated_open']),
+  /** How the audit's rules read the finding. A probable effect is rated, and not confirmed. */
+  result: z.enum(['confirmed', 'mixed', 'not_replicated', 'stated_open', 'assessed_medium']),
   /** The words of the finding that decide it. */
   word: z.string().min(1),
   /** The sentence of the review. Square brackets are ours. */
@@ -28,7 +28,7 @@ const resultSchema = z.strictObject({
   studies: z.number().int().positive().optional(),
   participants: z.number().int().positive().optional(),
   /** How sure the review is, where it grades that. */
-  certainty: z.enum(['high', 'very low']).optional(),
+  certainty: z.enum(['high', 'moderate', 'very low']).optional(),
   /** I², the share of the differences between trials that chance does not explain, in percent. */
   spread: z.number().int().min(0).max(100).optional(),
 });

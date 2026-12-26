@@ -1,0 +1,3565 @@
+[
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6211", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6211",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6211", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_13_5", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "<em>Lactobacillus rhamnosus</em> GG (LGG)",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Lactobacillus GG helps to maintain defence against intestinal pathogens",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_28", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_29", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2010-01028",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2167.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "748962", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0379:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "PO Box 30   Valio",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              { "value": "FINLAND", "valueIdentifier": "hcApplicantCountry", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6268", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6268",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6268", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_B", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Calcium and vitamin D",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Calcium and vitamin D are needed for normal growth and development of bone in children",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim can be used only for food which is at least a source of calcium and vitamin D as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-116",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/828.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "746843", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32009R0983:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "Claygate House Claygate  Surrey",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              {
+                "value": "UNITED KINGDOM",
+                "valueIdentifier": "hcApplicantCountry",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6386", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6386",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6386", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "274", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "402", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Iodine", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Iodine contributes to normal energy-yielding metabolism",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is at least a source of iodine as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation (EC) No 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "contribution to normal energy-yielding metabolism",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(10):1800",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1800.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2009;7(9):1214",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1214.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6328", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6328",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6328", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "830", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Arabinoxylan produced from wheat endosperm",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Consumption of arabinoxylan as part of a meal contributes to a reduction of the blood glucose rise after that meal",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which contains at least 8 g of arabinoxylan (AX)-rich fibre produced from wheat endosperm (at least 60 % AX by weight) per 100 g of available carbohydrates in a quantified portion as part of the meal. In order to bear the claim information shall be given to the consumer that the beneficial effect is obtained by consuming the arabinoxylan (AX)-rich fibre produced from wheat endosperm as part of the meal.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "reduction of post-prandial glycaemic responses",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2011;9(6):2205",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2205.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6329", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6329",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6329", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "819", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Barley grain fibre",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Barley grain fibre contributes to an increase in faecal bulk",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is high in that fibre as referred to in the claim HIGH FIBRE as listed in the Annex to Regulation (EC) No 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "increase in faecal bulk",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2011;9(6):2249",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2249.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6277", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6277",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6277", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_A", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Lycopene-whey complex",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Lycopene-whey complex prevents oxidative damage of plasma lipoproteins, which reduces the build up of arterial plaques and reduces the risk of heart disease, stroke and other clinical complications of atherosclerosis",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_28", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_29", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-703",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1179.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "747689", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32010R0384:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "Babraham Research Campus Babraham  Cambridge",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              {
+                "value": "UNITED KINGDOM",
+                "valueIdentifier": "hcApplicantCountry",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6228", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6228",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6228", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_B", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Docosahexaenoic acid (DHA)",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Docosahexaenoic acid (DHA) intake contributes to the normal visual development of infants up to 12 months of age.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "Information shall be given to the consumer that the beneficial effect is obtained with a daily intake of 100 mg of DHA. When the claim is used on follow-on formula, the food shall contain at least 0,3 % of the total fatty acids as DHA.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-688",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1003.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-689",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1004.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-211",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/941.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "748255", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32011R0440:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": " 3 rue Joseph Monier-BP 325   Rueil-Malmaison Cedex",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              { "value": "FRANCE", "valueIdentifier": "hcApplicantCountry", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6283", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6283",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6283", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_B", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Immunofortis®, a mixture of short-chain galacto-oligosaccharides and long-chain fructo-oligosaccharides",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Immunofortis® to naturally strengthen your babys immune system",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_28", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_32", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-106",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1430.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "748065", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32010R1162:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "WTC Schiphol Airport Tower E, Schiphol Boulevard 105 Schiphol Airport",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              {
+                "value": "NETHERLANDS",
+                "valueIdentifier": "hcApplicantCountry",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6341", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6341",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6341", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "234", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Calcium", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Calcium contributes to normal energy-yielding metabolism",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is at least a source of calcium as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation (EC) No 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "energy-yielding metabolism",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2009;7(9):1210",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1210.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6229", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6229",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6229", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_B", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Lipil®, containing docosahexaenoic acid (DHA) and arachidonic acid (ARA) from single cell oils",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Lipil® contributes to optimal brain development of infants and young children",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_28", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_39", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-690",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1001.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "748255", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32011R0440:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": " 3 rue Joseph Monier-BP 325   Rueil-Malmaison Cedex",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              { "value": "FRANCE", "valueIdentifier": "hcApplicantCountry", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6289", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6289",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6289", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_B", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "I omega kids®/Pufan 3 kids® containing docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA)",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Provide serenity and room for a beneficial development of the child",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_28", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_31", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-092 Q-2008-097",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/831.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "746843", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32009R0983:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "Vlaschaard 2   Eede (Sluis)",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              {
+                "value": "NETHERLANDS",
+                "valueIdentifier": "hcApplicantCountry",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6239", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6239",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6239", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_13_5", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Glucose", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Glucose is metabolised within body's normal energy metabolism",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_165", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_166", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2012-00266",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2694.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "751635", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:JOL_2015_003_R_0003",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "KG. Hafenstrasse 77   Krefeld",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              { "value": "GERMANY", "valueIdentifier": "hcApplicantCountry", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6301", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6301",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6301", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_B", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Efalex® products, containing eicosapentaenoic acid (EPA), the n-6 PUFA gamma-linolenic acid (GLA) and Arachidonic Acid (ARA)",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Efalex® may help maintain concentration.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_28", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_29", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-317",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/897.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "747031", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32009R1024:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "14 The Moles Business Park Leatherhead  Surrey",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              {
+                "value": "UNITED KINGDOM",
+                "valueIdentifier": "hcApplicantCountry",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6358", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6358",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6358", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "266", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "1729", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Copper", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Copper contributes to normal energy-yielding metabolism",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is at least a source of copper as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation (EC) No 1924/2006",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "Contribution to normal energy-yielding metabolism",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2009;7(9):1211",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1211.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2011;9(4):2079",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2079.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6254", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6254",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6254", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_13_5", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Ethanol-water extract of <em>Caralluma fimbriata</em> (Slimaluma®)",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Slimaluma® helps to reduce body weight",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_28", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_29", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2010-00029",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1602.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "748159", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32011R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "301 Kam On Building 176A Queen's Road  Central",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              {
+                "value": "HONG KONG",
+                "valueIdentifier": "hcApplicantCountry",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6262", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6262",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6262", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_A", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Plant sterols: Sterols extracted from plants, free or esterified with food grade fatty acids.",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Plant sterols have been shown to lower/reduce blood cholesterol. High cholesterol is a risk factor in the development of coronary heart disease.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "Information to the consumer that the beneficial effect is obtained with a daily intake of 1,5-3 g plant sterols. Reference to the magnitude of the effect may only be made for foods within the following categories: yellow fat spreads, dairy products, mayonnaise and salad dressings. When referring to the magnitude of the effect, the range \"7 % to 10 %\" for foods that provide a daily intake of 1,5-2,4 g plant sterols or the range \"10 % to 12,5 %\" for foods that provide a daily intake of 2,5-3 g plant sterols and the duration to obtain the effect \"in 2 to 3 weeks\" must be communicated to the consumer.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2009-530 and Q-2009-718",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/EFSA/efsa_locale-1178620753812_1211902768432.htm",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2011-01241",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2693.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2008-085",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/781.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "746843", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32009R0983:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_AMENDMENT",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749159", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32010R0376:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_AMENDMENT",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "750685", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2014.182.01.0027.01.ENG",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "no",
+            "valueIdentifier": "hcProtectDataGrantedForClaim",
+            "childrenValues": []
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": "8 rue Christophe Colomb   Paris",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              { "value": "FRANCE", "valueIdentifier": "hcApplicantCountry", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6375", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6375",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6375", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "91", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Folate", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Folate contributes to the normal function of the immune system",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is at least a source of folate as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation (EC) No 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "function of the immune system",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2009;7(9):1213",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1213.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6609", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6609",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6609", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "1445", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Anthocyanins", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Contains naturally occurring antioxidants, which may help to protect against the damage caused by free radicals, as part of a healthy lifestyle.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "Protection of DNA, proteins and lipids from oxidative damage",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(2):1489",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1489.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6501", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6501",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6501", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "130", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "131", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "149", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Vitamin C", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Vitamin C contributes to normal collagen formation for the normal function of blood vessels",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is at least a source of vitamin C as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation (EC) No 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "collagen formation",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2009;7(9):1226",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1226.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6449", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6449",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6449", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "681", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Resistant starch",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Replacing digestible starches with resistant starch in a meal contributes to a reduction in the blood glucose rise after that meal.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food in which digestible starch has been replaced by resistant starch so that the final content of resistant starch is at least 14 % of total starch.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "reduction of post-prandial glycaemic responses",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2011;9(4):2024",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2024.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6617", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6617",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6617", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "1941", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Antioxidants from pomegranate juice",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "(Antioxidants from) pomegranate - plays an important antioxidative function - protect cells against oxidative damages - strengthen the immune system - strengthen the body's defences",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "Protection of DNA, proteins and lipids from oxidative damage",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(2):1489",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1489.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6509", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6509",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6509", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "140", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Vitamin C", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Vitamin C contributes to normal psychological function",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is at least a source of vitamin C as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation (EC) No 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "contribution to normal psychological functions",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(10):1815",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1815.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6461", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6461",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6461", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "281", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Selenium", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          { "value": "HCCS_AUTHORISED", "valueIdentifier": "hcClaimStatus", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Selenium contributes to the maintenance of normal hair",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          {
+            "value": "The claim may be used only for food which is at least a source of selenium as referred to in the claim SOURCE OF [NAME OF VITAMIN/S] AND/OR [NAME OF MINERAL/S] as listed in the Annex to Regulation (EC) No 1924/2006.",
+            "valueIdentifier": "hcCondOfUse",
+            "childrenValues": []
+          },
+          {
+            "value": "maintenance of normal hair",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(10):1727",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/1727.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "749652", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32012R0432:EN:NOT",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6589", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6589",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6589", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "2925", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Alpha-cyclodextrin\r\n(a soluble dietary fiber)",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "-Helps to control/reduce body fat mass; -helps to control blood fat levels and body fat storage",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "Maintenance or achievement of a normal body weight",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(2):1479",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/scdocs/doc/1479.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6667", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6667",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6667", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "197", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "B-caroten", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "The antioxidant action of beta-caroten helps to neutralize free radicals and counteracts cellular ageing.\r\nBeta-caroten is involved in body tissue protection from UV rays damage.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "protection of the skin from UV-induced (including photo-oxidative) damage",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2011;9(4):2021",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2021.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6740", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6740",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6740", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "4228", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Bifidobacterium animalis ssp. lactis Bf-6/Bif-6/CB111",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "supports the natural beneficial gut flora ; contributes to healthy intestinal microflora ; contributes to healthy digestive system",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "decreasing potentially pathogenic gastro-intestinal microorganisms",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(10):1767",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/scdocs/doc/1767.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6687", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6687",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6687", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "19", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Beta Carotene", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Antioxidant vitamins and minerals act against age-accelerating free radicals.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "protection of DNA, proteins and lipids from oxidative damage",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2011;9(4):2021",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/efsajournal/doc/2021.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6816", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6816",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6816", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "451", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Branched-chain amino acids (BCAA) \r\n\r\nL-leucine\r\nL-valine\r\nL-isoleucine",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Improvement of muscle recovery after exercise\r\nImprovement of muscle protein synthesis",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "growth or maintenance of muscle mass",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(10):1790",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/scdocs/doc/1790.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6705", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6705",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6705", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "1453", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Beta-alanine", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Beta-alanine supplementation improves exercise performance.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "increase in physical performance during short-term high-intensity exercise",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2010;8(10):1729",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/scdocs/doc/1729.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-6654", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-6654",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-6654", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "3142", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Astaxanthin", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Astaxanthin favourably influence on condition of cartilage.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_132", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "maintenance of joints, tendons, and connective tissue",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2009;7(9):1253",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/scdocs/doc/1253.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-7918", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-7918",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-7918", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "280", "valueIdentifier": "hcEntryId", "childrenValues": [] },
+          { "value": "HCLBT_13_1", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          { "value": "Selenium", "valueIdentifier": "hcNutSubFoodCat", "childrenValues": [] },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "Selenium is necessary for normal cardiovascular function.",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_130", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          {
+            "value": "function of the heart and blood vessels",
+            "valueIdentifier": "hcHealthRelationship",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "2009;7(9):1220",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://www.efsa.europa.eu/en/scdocs/doc/1220.pdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              { "value": "   ", "valueIdentifier": "hcApplicantAddress", "childrenValues": [] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "value": null,
+    "valueIdentifier": "policyItemObject",
+    "childrenValues": [
+      { "value": "POL-HC-8501", "valueIdentifier": "policyItemCode", "childrenValues": [] },
+      { "value": "PUBLISHED", "valueIdentifier": "policyItemStatus", "childrenValues": [] },
+      {
+        "value": "nut_auth-pol-hc-8501",
+        "valueIdentifier": "policyItemComputedID",
+        "childrenValues": []
+      },
+      {
+        "value": null,
+        "valueIdentifier": "authorisationType",
+        "childrenValues": [
+          { "value": "nut", "valueIdentifier": "domainCode", "childrenValues": [] },
+          { "value": "nut_auth", "valueIdentifier": "authorisationTypeCode", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcCharacteristicWrapper",
+        "childrenValues": [
+          { "value": "POL-HC-8501", "valueIdentifier": "hcClaimId", "childrenValues": [] },
+          { "value": "HCLBT_14_1_B", "valueIdentifier": "hcClaimType", "childrenValues": [] },
+          {
+            "value": "Nutrimune® (a pasteurised cow's skim milk fermented with Lactobacillus paracasei CBA L74)",
+            "valueIdentifier": "hcNutSubFoodCat",
+            "childrenValues": []
+          },
+          {
+            "value": "HCCS_NON_AUTHORISED",
+            "valueIdentifier": "hcClaimStatus",
+            "childrenValues": []
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "&lsquo;Nutrimune&reg;&rsquo; supports the immune defence in the gastrointestinal and upper respiratory tract of young children",
+            "valueIdentifier": "hcClaim",
+            "childrenValues": []
+          },
+          { "value": "HC_RR_26", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] },
+          { "value": "HC_RR_32", "valueIdentifier": "hcReasonsForNonAuth", "childrenValues": [] }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcEfsaOpinionReferenceWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcEfsaOpinionReferenceMap",
+            "childrenValues": [
+              {
+                "value": "Q-2016-00008",
+                "valueIdentifier": "hcEfsaQuestionNbr",
+                "childrenValues": []
+              },
+              {
+                "value": "http://onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4679/epdf",
+                "valueIdentifier": "hcEfsaQuestionUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcLegislationsWrapper",
+        "childrenValues": [
+          {
+            "value": null,
+            "valueIdentifier": "hcLegislationsComplex",
+            "childrenValues": [
+              {
+                "value": "HCPT_ADDITION",
+                "valueIdentifier": "hcLegalActPubType",
+                "childrenValues": []
+              },
+              { "value": "754429", "valueIdentifier": "hcLegislation", "childrenValues": [] },
+              {
+                "value": "https://eur-lex.europa.eu/eli/reg/2019/651/oj",
+                "valueIdentifier": "hcEurLexUrl",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": null,
+        "valueIdentifier": "hcProtectDataGrantedForClaimWrapper",
+        "childrenValues": [
+          {
+            "value": "no",
+            "valueIdentifier": "hcProtectDataGrantedForClaim",
+            "childrenValues": []
+          },
+          {
+            "value": null,
+            "valueIdentifier": "hcRestrictUseForTheBenefitWrapper",
+            "childrenValues": [
+              {
+                "value": ".   Nieuwe Dukenburgseweg",
+                "valueIdentifier": "hcApplicantAddress",
+                "childrenValues": []
+              },
+              {
+                "value": "NETHERLANDS",
+                "valueIdentifier": "hcApplicantCountry",
+                "childrenValues": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

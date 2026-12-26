@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s41999-025-01229-5",
+  "published": "2025-05-25",
+  "title": "Effectiveness and safety of chronic diuretic use in older adults: an umbrella review of recently published systematic reviews and meta-analyses of randomized-controlled trials",
+  "authors": "van Poelgeest et al. (2025)",
+  "results": {
+    "finerenone": {
+      "title": "Does finerenone reduce deaths from heart disease in people with chronic kidney disease or type 2 diabetes?",
+      "topic": "Kidneys",
+      "subfield": "2727",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Of our 33 meta-analyses, 11 provided convincing, high-quality evidence: finerenone reduced the risk of cardiovascular (CV) mortality and end-stage kidney disease in individuals with chronic kidney disease (CKD) and/or type 2 diabetes (T2D).",
+      "certainty": "high"
+    }
+  }
+}

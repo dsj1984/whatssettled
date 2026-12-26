@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd014678.pub2",
+  "published": "2024-01-24",
+  "title": "Non-vitamin-K-antagonist oral anticoagulants (NOACs) after acute myocardial infarction: a network meta-analysis",
+  "authors": "Al Said et al. (2024)",
+  "results": {
+    "rivaroxaban": {
+      "title": "Does rivaroxaban reduce deaths after a heart attack?",
+      "topic": "Heart",
+      "subfield": "2705",
+      "result": "confirmed",
+      "word": "high certainty",
+      "finding": "The available evidence suggests that rivaroxaban compared with placebo reduces the rate of all-cause mortality (risk ratio (RR) 0.82, 95% confidence interval (CI) 0.69 to 0.98; number needed to treat for an additional beneficial outcome (NNTB) 250; 3 studies, 21,870 participants; high certainty) and probably reduces cardiovascular mortality.",
+      "certainty": "high"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd014624.pub2",
+  "published": "2025-06-26",
+  "title": "Brexanolone, zuranolone and related neurosteroid GABAA receptor positive allosteric modulators for postnatal depression",
+  "authors": "Wilson et al. (2025)",
+  "results": {
+    "zuranolone": {
+      "title": "Does zuranolone relieve depression after childbirth?",
+      "topic": "Mental health",
+      "subfield": "2738",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "This review provides moderate-certainty evidence that zuranolone probably improves depression response and remission but also increases maternal adverse events compared to placebo.",
+      "certainty": "moderate"
+    }
+  }
+}

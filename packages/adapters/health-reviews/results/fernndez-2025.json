@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41433-025-03625-4",
+  "published": "2025-02-01",
+  "title": "Visual and patient-reported outcomes of an enhanced versus monofocal intraocular lenses in cataract surgery: a systematic review and meta-analysis",
+  "authors": "Fernández et al. (2025)",
+  "results": {
+    "distance-vision": {
+      "title": "Do enhanced lenses give sharper corrected distance vision after cataract surgery than standard lenses?",
+      "topic": "Eyes",
+      "subfield": "2731",
+      "result": "not_replicated",
+      "word": "high-certainty evidence",
+      "finding": "Out of 31 studies (8 randomized clinical trials, 23 case series), high-certainty evidence indicated no significant difference in CDVA between enhanced and conventional IOLs.",
+      "certainty": "high"
+    }
+  }
+}

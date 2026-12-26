@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0307837",
+  "published": "2024-08-28",
+  "title": "Population-based screening strategies for biliary atresia in the newborn: A systematic review and meta-analysis",
+  "authors": "Gopal et al. (2024)",
+  "results": {
+    "biliary-atresia": {
+      "title": "Does measuring bilirubin right after birth detect biliary atresia?",
+      "topic": "Newborn screening",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "High certainty evidence",
+      "finding": "High certainty evidence suggests that DB/CB assessed after birth had a summary sensitivity of 100% (95% CI 100,100) and specificity of 98.8% (98.8,98.9) (5 studies, 662141 participants).",
+      "certainty": "high"
+    }
+  }
+}

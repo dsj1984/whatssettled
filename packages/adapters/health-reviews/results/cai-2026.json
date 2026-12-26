@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fphys.2026.1778052",
+  "published": "2026-03-04",
+  "title": "Effects of high intensity interval training (HIIT) on cardiopulmonary fitness and physical function in middle-aged and elderly women: a systematic review and meta-analysis",
+  "authors": "Cai et al. (2026)",
+  "results": {
+    "vo2max": {
+      "title": "Does interval training improve the heart and lung fitness of middle-aged and older women?",
+      "topic": "Exercise",
+      "subfield": "2732",
+      "result": "confirmed",
+      "word": "high certainty of evidence",
+      "finding": "Meta-analysis showed that HIIT significantly improved VO 2max compared with control interventions (SMD = 1.20, 95% CI 0.86-1.54, I 2 = 31%), with high certainty of evidence.",
+      "certainty": "high"
+    }
+  }
+}

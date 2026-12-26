@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nu10020221",
+  "published": "2018-02-16",
+  "title": "The Effect of Whey Protein Supplementation on the Temporal Recovery of Muscle Function Following Resistance Training: A Systematic Review and Meta-Analysis",
+  "authors": "Davies et al. (2018)",
+  "results": {
+    "whey": {
+      "title": "Does whey protein speed up muscle recovery after resistance training?",
+      "topic": "Sports nutrition",
+      "subfield": "2916",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Whilst only half of the individual studies reported beneficial effects for WP, the high-quality evidence taken from the 13 RCTs was meta-analysed, yielding overall positive small to medium effects for WP from < 24 to 96 h (ES range = 0.4 to 0.7), for the temporal restoration of contractile function compared to the control treatment.",
+      "certainty": "high"
+    }
+  }
+}

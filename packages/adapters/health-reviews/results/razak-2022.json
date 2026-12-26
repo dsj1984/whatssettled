@@ -1,0 +1,17 @@
+{
+  "doi": "10.1515/jpm-2022-0131",
+  "published": "2022-10-31",
+  "title": "Interventions for reducing late-onset sepsis in neonates: an umbrella review",
+  "authors": "Razak et al. (2022)",
+  "results": {
+    "lock-therapy": {
+      "title": "Does filling catheters with antibiotics prevent bloodstream infections in newborns?",
+      "topic": "Newborn care",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "High-quality evidence",
+      "finding": "High-quality evidence showed a reduction in any or culture-proven LOS using antibiotic lock therapy for neonates with central venous catheters (CVC).",
+      "certainty": "high"
+    }
+  }
+}

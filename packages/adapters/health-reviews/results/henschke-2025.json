@@ -1,0 +1,35 @@
+{
+  "doi": "10.1002/14651858.cd015363.pub2",
+  "published": "2025-11-24",
+  "title": "Effects of human papillomavirus (HPV) vaccination programmes on community rates of HPV-related disease and harms from vaccination",
+  "authors": "Henschke et al. (2025)",
+  "results": {
+    "cervical-cancer": {
+      "title": "Do HPV vaccination programs reduce cervical cancer?",
+      "topic": "Vaccines",
+      "subfield": "2725",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "There was moderate-certainty evidence from 20 studies that HPV vaccination reduces the incidence of cervical cancer.",
+      "certainty": "moderate"
+    },
+    "warts": {
+      "title": "Do HPV vaccination programs reduce anogenital warts?",
+      "topic": "Vaccines",
+      "subfield": "2725",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "There was moderate-certainty evidence from 47 studies that HPV vaccination reduces the incidence of anogenital warts.",
+      "certainty": "moderate"
+    },
+    "precancer": {
+      "title": "Do HPV vaccination programs reduce severe precancer of the cervix?",
+      "topic": "Vaccines",
+      "subfield": "2725",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "There was moderate-certainty evidence from 23 studies that HPV vaccination reduces the incidence of cervical intraepithelial neoplasia grade 3 or higher (CIN3+), including 12 cohort studies.",
+      "certainty": "moderate"
+    }
+  }
+}

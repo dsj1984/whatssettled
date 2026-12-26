@@ -1,0 +1,17 @@
+{
+  "doi": "10.1136/bmjopen-2014-004934",
+  "published": "2014-04-30",
+  "title": "Immediate fluid management of children with severe febrile illness and signs of impaired circulation in low-income settings: a contextualised systematic review",
+  "authors": "Opiyo et al. (2014)",
+  "results": {
+    "fluid-bolus": {
+      "title": "Does a rapid infusion of fluid raise the risk of death in children with severe fever where care is scarce?",
+      "topic": "Emergency care",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "high quality evidence",
+      "finding": "Overall, bolus fluids increased 48 h mortality compared to maintenance fluids with an additional 3 deaths per 100 children treated (RR 1.45, 95% CI 1.13 to 1.86, 3141 participants, high quality evidence).",
+      "certainty": "high"
+    }
+  }
+}

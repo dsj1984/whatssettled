@@ -1,0 +1,224 @@
+{
+  "report": "Global Assessment Report on Biodiversity and Ecosystem Services, summary for policymakers",
+  "published": "2019-11-25",
+  "url": "https://doi.org/10.5281/zenodo.3553579",
+  "statements": {
+    "million-species": {
+      "title": "Are about one million species threatened with extinction?",
+      "topic": "Species",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "Of an estimated 8 million animal and plant species (75 per cent of which are insects), around 1 million are threatened with extinction."
+    },
+    "quarter-threatened": {
+      "title": "Is about a quarter of well-studied species threatened with extinction?",
+      "topic": "Species",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "The proportion of species currently threatened with extinction according to the International Union for the Conservation of Nature’s Red List criteria averages around 25 per cent across the many terrestrial, freshwater and marine vertebrate, invertebrate and plant groups that have been studied in sufficient detail to support a robust overall estimate."
+    },
+    "insects-threatened": {
+      "title": "Is a tenth of insect species threatened with extinction?",
+      "topic": "Species",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "The proportion of insect species threatened with extinction is a key uncertainty, but available evidence supports a tentative estimate of 10 per cent."
+    },
+    "insect-decline": {
+      "title": "Are insects declining all over the world?",
+      "topic": "Species",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "Local declines of insect populations such as wild bees and butterflies have often been reported, and insect abundance has declined very rapidly in some places even without large-scale land-use change, but the global extent of such declines is not known."
+    },
+    "extinction-recent": {
+      "title": "Did most of today's extinction risk arise in the past 40 years?",
+      "topic": "Species",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "In the best-studied taxonomic groups, most of the total extinction risk to species is estimated to have arisen in the past 40 years."
+    },
+    "breeds": {
+      "title": "Has a tenth of the breeds of farmed mammals died out?",
+      "topic": "Species",
+      "subfield": "1103",
+      "grade": "Well established",
+      "finding": "Ten per cent of domesticated breeds of mammals were recorded as extinct, as well as some 3.5 per cent of domesticated breeds of birds."
+    },
+    "abundance": {
+      "title": "Have wild species on land lost a fifth of their original numbers?",
+      "topic": "Species",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "Naturally occurring species in local terrestrial ecosystems worldwide are estimated to have lost at least 20 per cent of their original abundance on average, with hotspots of endemic species tending to have lost even more."
+    },
+    "chytrid": {
+      "title": "Does one invasive fungus threaten nearly 400 species of amphibians?",
+      "topic": "Invasive species",
+      "subfield": "2303",
+      "grade": "Well established",
+      "finding": "Invasive alien species can have devastating effects on mainland assemblages as well: for example, a single invasive pathogen species, Batrachochytrium dendrobatidis, is a threat to nearly 400 amphibian species worldwide and has already caused a number of extinctions."
+    },
+    "islands-invaders": {
+      "title": "Are native species on islands hit hardest by invasive species?",
+      "topic": "Invasive species",
+      "subfield": "2303",
+      "grade": "Well established",
+      "finding": "The effects of invasive alien species are often particularly severe for the native species and assemblages on islands and in other settings with high proportions of endemic species."
+    },
+    "travel-invaders": {
+      "title": "Has growing travel and trade spread more invasive species?",
+      "topic": "Invasive species",
+      "subfield": "2303",
+      "grade": "Well established",
+      "finding": "The rise in airborne and seaborne transportation of both goods and people, including a threefold increase in travel from developed and developing countries in particular, has increased pollution and significantly increased the presence of invasive alien species."
+    },
+    "large-animals": {
+      "title": "Has the loss of large animals changed whole ecosystems?",
+      "topic": "Ecosystems",
+      "subfield": "2303",
+      "grade": "Well established",
+      "finding": "The decline and disappearance of large herbivores and predators has dramatically affected the structure, fire regimes, seed dispersal, land surface albedo and nutrient availability within many ecosystems."
+    },
+    "ecosystem-extent": {
+      "title": "Have natural ecosystems shrunk by almost half?",
+      "topic": "Ecosystems",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "Global indicators of ecosystem extent and condition have shown a decrease by an average of 47 per cent of their estimated natural baselines, with many continuing to decline by at least 4 per cent per decade."
+    },
+    "ocean-pressure": {
+      "title": "Is only 3 percent of the ocean free from human pressure?",
+      "topic": "Oceans",
+      "subfield": "1910",
+      "grade": "Established but incomplete",
+      "finding": "Only 3 per cent of the ocean was described as free from human pressure in 2014."
+    },
+    "seagrass": {
+      "title": "Did seagrass meadows shrink by a tenth each decade from 1970 to 2000?",
+      "topic": "Oceans",
+      "subfield": "1910",
+      "grade": "Established but incomplete",
+      "finding": "Seagrass meadows decreased in extent by over 10 per cent per decade from 1970 to 2000."
+    },
+    "coral-cover": {
+      "title": "Has living coral on reefs nearly halved in 150 years?",
+      "topic": "Oceans",
+      "subfield": "1910",
+      "grade": "Well established",
+      "finding": "Live coral cover on reefs has nearly halved in the past 150 years, the decline dramatically accelerating over the past two or three decades due to increased water temperature and ocean acidification interacting with and further exacerbating other drivers of loss."
+    },
+    "coral-warming": {
+      "title": "Would 2°C of warming destroy nearly all coral reefs?",
+      "topic": "Oceans",
+      "subfield": "1910",
+      "grade": "Well established",
+      "finding": "Coral reefs are projected to undergo more frequent extreme warming events, with less recovery time in between, declining by a further 70–90 per cent at global warming of 1.5°C, and by more than 99 per cent at warming of 2°C, causing massive bleaching episodes with high coral mortality rates."
+    },
+    "overfishing": {
+      "title": "Is a third of marine fish stocks overfished?",
+      "topic": "Oceans",
+      "subfield": "1104",
+      "grade": "Well established",
+      "finding": "An increasing proportion of marine fish stocks are overfished (33 per cent in 2015), including stocks of economically important species, while 60 per cent are maximally sustainably fished and only 7 per cent are underfished."
+    },
+    "illegal-fishing": {
+      "title": "Is up to a third of the world's catch illegal, unreported or unregulated?",
+      "topic": "Oceans",
+      "subfield": "1104",
+      "grade": "Established but incomplete",
+      "finding": "In 2011, illegal, unreported or unregulated fishing represented up to one third of the world’s reported catch."
+    },
+    "fish-mature-early": {
+      "title": "Has heavy fishing made fish mature at a younger age?",
+      "topic": "Evolution",
+      "subfield": "1105",
+      "grade": "Established but incomplete",
+      "finding": "Commercial fish populations have evolved to mature earlier under intensive harvesting, which sometimes can be minimized by mandating changes in fishing gear or fish size limits."
+    },
+    "resistance": {
+      "title": "Can crop rotation and refuges slow the evolution of resistant pests?",
+      "topic": "Evolution",
+      "subfield": "1105",
+      "grade": "Well established",
+      "finding": "Insects, weeds and pathogens evolve resistance to insecticides, herbicides and other control agents, yet management strategies such as refuges, crop rotation, and crop diversity can dramatically slow that undesirable evolution."
+    },
+    "fish-poleward": {
+      "title": "Will warming push fish toward the poles?",
+      "topic": "Climate",
+      "subfield": "1910",
+      "grade": "Well established",
+      "finding": "For marine systems, impacts are expected to be geographically variable, with many fish populations projected to move poleward due to ocean warming, meaning that local species extinctions are expected in the tropics."
+    },
+    "main-driver": {
+      "title": "Is the use of land the main cause of nature's decline on land?",
+      "topic": "Causes",
+      "subfield": "2303",
+      "grade": "Well established",
+      "finding": "Globally, land-use change is the direct driver with the largest relative impact on terrestrial and freshwater ecosystems, while direct exploitation of fish and seafood has the largest relative impact in the oceans."
+    },
+    "climate-mammals": {
+      "title": "Has climate change already harmed almost half of threatened land mammals?",
+      "topic": "Climate",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "Almost half (47 per cent) of threatened terrestrial mammals, excluding bats, and one quarter (23 per cent) of threatened birds may have already been negatively affected by climate change in at least part of their distribution (birds in North America and Europe suggest effects of climate change in their population trends since the 1980s)."
+    },
+    "climate-cope": {
+      "title": "Can many species keep up with the pace of climate change?",
+      "topic": "Climate",
+      "subfield": "2303",
+      "grade": "Well established",
+      "finding": "Many species are unable to cope locally with the rapid pace of climate change, through either evolutionary or behavioural processes, and that their continued existence will also depend on the extent to which they are able to disperse, to track suitable climatic conditions, and to preserve their capacity to evolve."
+    },
+    "climate-ranges": {
+      "title": "Will climate change shrink the ranges of more species than it expands?",
+      "topic": "Climate",
+      "subfield": "2303",
+      "grade": "Established but incomplete",
+      "finding": "Climate change is projected to greatly increase the number of species under threat, with fewer species expanding their ranges or experiencing more suitable climatic conditions than the number of species experiencing range contraction or less suitable conditions."
+    },
+    "marine-protected": {
+      "title": "Do marine protected areas work when they are managed well?",
+      "topic": "Conservation",
+      "subfield": "2309",
+      "grade": "Established but incomplete",
+      "finding": "Marine protected areas have demonstrated success in both biodiversity conservation and improved local quality of life when managed effectively and can be further expanded through larger or more interconnected protected areas or new protected areas in currently underrepresented regions and key biodiversity areas."
+    },
+    "community-conservation": {
+      "title": "Can local communities prevent habitat loss as well as protected areas do?",
+      "topic": "Conservation",
+      "subfield": "2309",
+      "grade": "Established but incomplete",
+      "finding": "Community-based conservation institutions and local governance regimes have often been effective, at times even more effective than formally established protected areas, in preventing habitat loss."
+    },
+    "indigenous-lands": {
+      "title": "Does nature decline more slowly on indigenous lands?",
+      "topic": "Conservation",
+      "subfield": "2309",
+      "grade": "Established but incomplete",
+      "finding": "Although nature on indigenous lands is declining less rapidly than elsewhere, biodiversity and the knowledge associated with its management are still deteriorating."
+    },
+    "climate-protected": {
+      "title": "Do most protected areas take climate change into account?",
+      "topic": "Conservation",
+      "subfield": "2309",
+      "grade": "Established but incomplete",
+      "finding": "There are currently few protected areas whose objectives and management take climate change into account."
+    },
+    "infectious": {
+      "title": "Is nature the origin of most infectious diseases?",
+      "topic": "People",
+      "subfield": "2303",
+      "grade": "Well established",
+      "finding": "Nature is the origin of most infectious diseases (negative impact), but also the source of medicines and antibiotics for treatment (positive contribution)."
+    },
+    "subsidies": {
+      "title": "Do harmful subsidies for the use of nature persist around the world?",
+      "topic": "People",
+      "subfield": "2308",
+      "grade": "Well established",
+      "finding": "Around the globe, subsidies with harmful effects on nature have persisted."
+    }
+  }
+}

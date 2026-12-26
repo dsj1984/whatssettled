@@ -1,0 +1,14 @@
+{
+  "name": "@whatssettled/adapter-epa-iris",
+  "version": "0.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "dependencies": {
+    "@whatssettled/adapter-kit": "workspace:*",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd013790.pub2",
+  "published": "2022-01-06",
+  "title": "Heated tobacco products for smoking cessation and reducing smoking prevalence",
+  "authors": "Tattan-Birch et al. (2022)",
+  "results": {
+    "toxins": {
+      "title": "Do people who use heated tobacco take in fewer toxins than people who smoke cigarettes?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "There was moderate-certainty evidence that heated tobacco users have lower exposure to toxicants/carcinogens than cigarette smokers and very low- to moderate-certainty evidence of higher exposure than those attempting abstinence from all tobacco.",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015249.pub2",
+  "published": "2023-02-24",
+  "title": "Surgical interventions for Ménière's disease",
+  "authors": "Lee et al. (2023)",
+  "results": {
+    "menieres-surgery": {
+      "title": "Does surgery relieve Ménière's disease?",
+      "topic": "Balance and hearing",
+      "subfield": "2733",
+      "result": "stated_open",
+      "word": "very low-certainty",
+      "finding": "We identified evidence for only two of our five proposed comparisons, and we assessed all the evidence as low- or very low-certainty.",
+      "certainty": "very low"
+    }
+  }
+}

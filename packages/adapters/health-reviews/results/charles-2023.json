@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fimmu.2023.1193835",
+  "published": "2023-08-16",
+  "title": "The effectiveness of shockwave therapy on patellar tendinopathy, Achilles tendinopathy, and plantar fasciitis: a systematic review and meta-analysis",
+  "authors": "Charles et al. (2023)",
+  "results": {
+    "heel-pain": {
+      "title": "Does shockwave therapy relieve plantar fasciitis?",
+      "topic": "Tendons",
+      "subfield": "2732",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "However, high-quality evidence suggests ESWT has a large effect on pain and function for PF.",
+      "certainty": "high"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.joca.2023.11.011",
+  "published": "2023-11-28",
+  "title": "How effective are exercises delivered digitally (requiring internet), amongst patients with hip or knee osteoarthritis? A systematic review and meta-analysis",
+  "authors": "Fan et al. (2023)",
+  "results": {
+    "digital-exercise": {
+      "title": "Does exercise taught online improve quality of life in people with knee osteoarthritis?",
+      "topic": "Joints",
+      "subfield": "3612",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Digitally delivered exercise was superior to education only for pain and physical function, with high-quality evidence for quality-of-life outcomes in the long-term (standardized mean difference -0.35, 95% confidence interval -0.59 to -0.12, P = 0.003) in people with knee OA.",
+      "certainty": "high"
+    }
+  }
+}

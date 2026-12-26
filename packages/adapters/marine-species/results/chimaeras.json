@@ -1,0 +1,543 @@
+{
+  "105824": {
+    "name": "Chimaera monstrosa",
+    "kind": "ghost shark",
+    "authority": "Linnaeus, 1758",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105825": {
+    "name": "Hydrolagus affinis",
+    "kind": "ghost shark",
+    "authority": "(de Brito Capello, 1868)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105826": {
+    "name": "Hydrolagus mirabilis",
+    "kind": "ghost shark",
+    "authority": "(Collett, 1904)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105827": {
+    "name": "Hydrolagus pallidus",
+    "kind": "ghost shark",
+    "authority": "Hardy & Stehmann, 1990",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105829": {
+    "name": "Harriotta raleighana",
+    "kind": "ghost shark",
+    "authority": "Goode & Bean, 1895",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "105830": {
+    "name": "Rhinochimaera atlantica",
+    "kind": "ghost shark",
+    "authority": "Holt & Byrne, 1909",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "217437": {
+    "name": "Hydrolagus africanus",
+    "kind": "ghost shark",
+    "authority": "(Gilchrist, 1922)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221460": {
+    "name": "Callorhinchus capensis",
+    "kind": "ghost shark",
+    "authority": "Duméril, 1865",
+    "family": "Callorhinchidae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221461": {
+    "name": "Neoharriotta pinnata",
+    "kind": "ghost shark",
+    "authority": "(Schnakenbeck, 1931)",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221462": {
+    "name": "Neoharriotta pumila",
+    "kind": "ghost shark",
+    "authority": "Didier & Stehmann, 1996",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "221463": {
+    "name": "Rhinochimaera africana",
+    "kind": "ghost shark",
+    "authority": "Compagno, Stehmann & Ebert, 1990",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271396": {
+    "name": "Chimaera cubana",
+    "kind": "ghost shark",
+    "authority": "Howell Rivero, 1936",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271397": {
+    "name": "Chimaera jordani",
+    "kind": "ghost shark",
+    "authority": "Tanaka, 1905",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271398": {
+    "name": "Chimaera lignaria",
+    "kind": "ghost shark",
+    "authority": "Didier, 2002",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271399": {
+    "name": "Chimaera owstoni",
+    "kind": "ghost shark",
+    "authority": "Tanaka, 1905",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271400": {
+    "name": "Chimaera panthera",
+    "kind": "ghost shark",
+    "authority": "Didier, 1998",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271401": {
+    "name": "Chimaera phantasma",
+    "kind": "ghost shark",
+    "authority": "Jordan & Snyder, 1900",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "271402": {
+    "name": "Hydrolagus alberti",
+    "kind": "ghost shark",
+    "authority": "Bigelow & Schroeder, 1951",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271403": {
+    "name": "Hydrolagus alphus",
+    "kind": "ghost shark",
+    "authority": "Quaranta, Didier, Long & Ebert, 2006",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2017-08-18"
+  },
+  "271404": {
+    "name": "Hydrolagus barbouri",
+    "kind": "ghost shark",
+    "authority": "(Garman, 1908)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271405": {
+    "name": "Hydrolagus bemisi",
+    "kind": "ghost shark",
+    "authority": "Didier, 2002",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271406": {
+    "name": "Hydrolagus colliei",
+    "kind": "ghost shark",
+    "authority": "(Lay & Bennett, 1839)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271407": {
+    "name": "Hydrolagus deani",
+    "kind": "ghost shark",
+    "authority": "(Smith & Radcliffe, 1912)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271408": {
+    "name": "Hydrolagus eidolon",
+    "kind": "ghost shark",
+    "authority": "(Jordan & Hubbs, 1925)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271410": {
+    "name": "Hydrolagus lusitanicus",
+    "kind": "ghost shark",
+    "authority": "Moura, Figueiredo, Bordalo-Machado, Almeida & Gordo, 2005",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271411": {
+    "name": "Hydrolagus macrophthalmus",
+    "kind": "ghost shark",
+    "authority": "de Buen, 1959",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271412": {
+    "name": "Hydrolagus matallanasi",
+    "kind": "ghost shark",
+    "authority": "Soto & Vooren, 2004",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271413": {
+    "name": "Hydrolagus mccoskeri",
+    "kind": "ghost shark",
+    "authority": "Barnett, Didier, Long & Ebert, 2006",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271414": {
+    "name": "Hydrolagus mitsukurii",
+    "kind": "ghost shark",
+    "authority": "(Jordan & Snyder, 1904)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2022-03-08"
+  },
+  "271415": {
+    "name": "Hydrolagus novaezealandiae",
+    "kind": "ghost shark",
+    "authority": "(Fowler, 1911)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271417": {
+    "name": "Hydrolagus purpurescens",
+    "kind": "ghost shark",
+    "authority": "(Gilbert, 1905)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271418": {
+    "name": "Hydrolagus trolli",
+    "kind": "ghost shark",
+    "authority": "Didier & Séret, 2002",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "271420": {
+    "name": "Rhinochimaera pacifica",
+    "kind": "ghost shark",
+    "authority": "(Mitsukuri, 1895)",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "276731": {
+    "name": "Neoharriotta carri",
+    "kind": "ghost shark",
+    "authority": "Bullis & Carpenter, 1966",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278468": {
+    "name": "Callorhinchus callorynchus",
+    "kind": "ghost shark",
+    "authority": "(Linnaeus, 1758)",
+    "family": "Callorhinchidae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2008-01-15"
+  },
+  "278469": {
+    "name": "Callorhinchus milii",
+    "kind": "ghost shark",
+    "authority": "Bory de Saint-Vincent, 1823",
+    "family": "Callorhinchidae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2020-09-24"
+  },
+  "298552": {
+    "name": "Chimaera ogilbyi",
+    "kind": "ghost shark",
+    "authority": "Waite, 1898",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2022-06-02"
+  },
+  "298560": {
+    "name": "Hydrolagus tsengi",
+    "kind": "ghost shark",
+    "authority": "(Fang & Wang, 1932)",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "taxon inquirendum",
+    "reason": "synonym of Chimaera ogilbyi or valid",
+    "updated": "2026-09-12"
+  },
+  "398335": {
+    "name": "Chimaera argiloba",
+    "kind": "ghost shark",
+    "authority": "Last, White & Pogonoski, 2008",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398336": {
+    "name": "Chimaera fulva",
+    "kind": "ghost shark",
+    "authority": "Didier, Last & White, 2008",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398337": {
+    "name": "Chimaera macrospina",
+    "kind": "ghost shark",
+    "authority": "Didier, Last & White, 2008",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398338": {
+    "name": "Chimaera obscura",
+    "kind": "ghost shark",
+    "authority": "Didier, Last & White, 2008",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398339": {
+    "name": "Hydrolagus homonycteris",
+    "kind": "ghost shark",
+    "authority": "Didier, 2008",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "398340": {
+    "name": "Hydrolagus marmoratus",
+    "kind": "ghost shark",
+    "authority": "Didier, 2008",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2009-06-10"
+  },
+  "474893": {
+    "name": "Hydrolagus melanophasma",
+    "kind": "ghost shark",
+    "authority": "James, Ebert, Long & Didier, 2009",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2010-05-06"
+  },
+  "712405": {
+    "name": "Chimaera bahamaensis",
+    "kind": "ghost shark",
+    "authority": "Kemper, Ebert, Didier & Compagno, 2010",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712406": {
+    "name": "Chimaera notafricana",
+    "kind": "ghost shark",
+    "authority": "Kemper, Ebert, Compagno & Didier, 2010",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "712407": {
+    "name": "Chimaera opalescens",
+    "kind": "ghost shark",
+    "authority": "Luchetti, Iglésias & Sellos, 2011",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2012-12-21"
+  },
+  "835215": {
+    "name": "Chimaera carophila",
+    "kind": "ghost shark",
+    "authority": "Kemper, Ebert, Naylor & Didier, 2014",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "835216": {
+    "name": "Chimaera orientalis",
+    "kind": "ghost shark",
+    "authority": "Angulo, López, Bussing & Murase, 2014",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2019-10-28"
+  },
+  "1042808": {
+    "name": "Chimaera didierae",
+    "kind": "ghost shark",
+    "authority": "Clerkin, Ebert & Kemper, 2017",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042810": {
+    "name": "Chimaera buccanigella",
+    "kind": "ghost shark",
+    "authority": "Clerkin, Ebert & Kemper, 2017",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1042811": {
+    "name": "Chimaera willwatchi",
+    "kind": "ghost shark",
+    "authority": "Clerkin, Ebert & Kemper, 2017",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2017-10-31"
+  },
+  "1385276": {
+    "name": "Hydrolagus erithacus",
+    "kind": "ghost shark",
+    "authority": "Walovich, Ebert & Kemper, 2017",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2019-10-29"
+  },
+  "1498350": {
+    "name": "Chimaera compacta",
+    "kind": "ghost shark",
+    "authority": "Iglésias, Kemper & Naylor, 2021",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2021-04-01"
+  },
+  "1605255": {
+    "name": "Harriotta chaetirhamphus",
+    "kind": "ghost shark",
+    "authority": "(Tanaka, 1909)",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2023-01-10"
+  },
+  "1804815": {
+    "name": "Harriotta avia",
+    "kind": "ghost shark",
+    "authority": "Finucci, Didier, Ebert, Green & Kemper, 2024",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2025-03-21"
+  },
+  "1804816": {
+    "name": "Chimaera stellata",
+    "kind": "ghost shark",
+    "authority": "Teramura, Senou & Hirase, 2024",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2026-04-16"
+  },
+  "1804817": {
+    "name": "Chimaera supapae",
+    "kind": "ghost shark",
+    "authority": "Ebert, Krajangdara, Fahmi & Kemper, 2024",
+    "family": "Chimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2025-03-21"
+  },
+  "1896312": {
+    "name": "Rhinochimaera costaricana",
+    "kind": "ghost shark",
+    "authority": "Vidaurre-Quesada, Salas-Jimenez, Carvajal-Rodriguez, Lara-Quesada, Santos, Araripe & Angulo, 2026",
+    "family": "Rhinochimaeridae",
+    "order": "Chimaeriformes",
+    "status": "accepted",
+    "updated": "2026-11-02"
+  }
+}

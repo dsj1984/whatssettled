@@ -43,6 +43,8 @@ export interface HttpClient {
 
 export interface HttpClientOptions {
   readonly minIntervalMs: number;
+  /** How long one answer may take, in milliseconds. A minute when not given. */
+  readonly timeoutMs?: number | undefined;
   /** Other hosts that a redirect may lead to. */
   readonly alsoHosts?: readonly string[];
   readonly fetch?: typeof fetch;
@@ -67,7 +69,7 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
       return await doFetch(url, {
         headers: { 'user-agent': USER_AGENT, accept: 'application/json, */*;q=0.5', ...headers },
         redirect: 'follow',
-        signal: AbortSignal.timeout(TIMEOUT_MS),
+        signal: AbortSignal.timeout(options.timeoutMs ?? TIMEOUT_MS),
       });
     } finally {
       nextAllowed = now() + options.minIntervalMs;

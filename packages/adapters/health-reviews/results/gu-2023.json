@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fphar.2023.1102792",
+  "published": "2023-03-13",
+  "title": "Comparative efficacy of 5 sodium-glucose cotransporter protein-2 (SGLT-2) inhibitor and 4 glucagon-like peptide-1 (GLP-1) receptor agonist drugs in non-alcoholic fatty liver disease: A GRADE-assessed systematic review and network meta-analysis of randomized controlled trials",
+  "authors": "Gu et al. (2023)",
+  "results": {
+    "fatty-liver": {
+      "title": "Does semaglutide improve liver tests in people with fatty liver disease?",
+      "topic": "Liver",
+      "subfield": "2721",
+      "result": "confirmed",
+      "word": "high certainty evidence",
+      "finding": "Based on high certainty evidence, in patients with NAFLD (or comorbid with type 2 diabetes), semaglutide could lower alanine aminotransferase as well as aspartate aminotransferase, γ-glutamyl transferase, controlled attenuation parameter, liver stiffness measurement, body weight, systolic blood pressure, triglycerides, high-density lipoprotein-cholesterol, glycosylated hemoglobin.",
+      "certainty": "high"
+    }
+  }
+}

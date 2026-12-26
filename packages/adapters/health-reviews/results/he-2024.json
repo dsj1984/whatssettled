@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fimmu.2024.1342810",
+  "published": "2024-02-23",
+  "title": "Janus kinase inhibitors in atopic dermatitis: an umbrella review of meta-analyses",
+  "authors": "He et al. (2024)",
+  "results": {
+    "eczema": {
+      "title": "Do JAK inhibitors clear eczema faster?",
+      "topic": "Skin",
+      "subfield": "2708",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Eleven MAs integrated the results of JKIs and reported that JKIs provide faster onset of IGA response (RR=2.83, 95% CI [2.25, 3.56], high-quality evidence).",
+      "certainty": "high"
+    }
+  }
+}

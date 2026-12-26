@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/rmv.70203",
+  "published": "2026-09-01",
+  "title": "Efficacy and Effectiveness of the Recombinant Zoster Vaccine Against Herpes Zoster, Herpes Zoster Ophthalmicus, Postherpetic Neuralgia and Dementia: A Systematic Review and Meta-Analysis",
+  "authors": "Heen et al. (2026)",
+  "results": {
+    "shingles": {
+      "title": "Does the recombinant shingles vaccine prevent shingles in adults aged 50 or older?",
+      "topic": "Vaccines",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high certainty of evidence",
+      "finding": "RZV provides very high protection against HZ in immunocompetent adults ≥ 50 years in RCTs, with approximately 95% efficacy and high certainty of evidence (CoE) according to GRADE.",
+      "certainty": "high"
+    }
+  }
+}
