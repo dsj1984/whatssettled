@@ -5,7 +5,7 @@ import { manifest } from './manifest.ts';
 const recommendationSchema = z.strictObject({
   /** What the recommendation answers, as a question in our words. */
   title: z.string().endsWith('?'),
-  subfield: z.string().regex(/^\d{4}$/),
+  subfield: z.string().regex(/^(?:\d{4}|own:[a-z-]+)$/),
   strength: z.string().min(1),
   /** The sentence of the guideline. */
   text: z.string().min(1),

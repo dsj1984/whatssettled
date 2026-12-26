@@ -7,7 +7,7 @@
     "processed-insomnia": {
       "title": "Do people who eat more ultra-processed food have more insomnia?",
       "topic": "Sleep",
-      "subfield": "2728",
+      "subfield": "own:sleep",
       "result": "candidate",
       "word": "an increased risk of insomnia",
       "finding": "Analysis of data from seven studies showed a significant positive association between higher intake of UPFs and an increased risk of insomnia (OR = 1.53; 95% CI: 1.20, 1.95; I2 = 62.3%; p = 0.014)."

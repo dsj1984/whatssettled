@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'fda-dilirank',
-  name: 'FDA ranking of drugs that harm the liver',
+  name: 'FDA DILIrank',
   homeUrl:
     'https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset',
   role: 'reference',
