@@ -805,7 +805,7 @@ Checked 2026-12-25. Three open collections were searched by script, and Claude r
 | Papers on arXiv under CC BY 4.0, found through [DataCite](https://api.datacite.org), about 200 read | CC BY 4.0 | AI, how models work inside, robotics, control, statistics and software |
 | Journal papers in the [open bucket](https://registry.opendata.aws/ncbi-pmc/) of PubMed Central, about 34,000 searched | CC BY 2.5 or 4.0 | Robots and people, statistical methods, fluids, codes and signals |
 
-Together 253 papers give 657 questions.
+Together 252 papers give 653 questions.
 
 **New parts:** "Robotics", "Databases and search" and "Software engineering" under computer science, and "Machine learning", "Language and speech" and "Computer vision" under artificial intelligence. Questions for proof are filed by class of the Mathematics Subject Classification, such as 76 for fluids and 93 for control.
 

@@ -183,7 +183,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `biology-questions` | The open questions of 299 review articles in biology, in this repository | Copied once | Pages for open questions of cells, plants, animals, microbes and the brain, positions | Root |
 | `engineering-questions` | The open questions of 180 papers on energy and engineering, in this repository | Copied once | Pages for open questions of power grids, batteries, solar and wind power, machines, buildings, roads and devices for the body, positions | Root |
 | `engineering-answers` | Building tests, nuclear safety issues and prizes of three US agencies, in this repository | Copied once | Pages for engineering questions that were settled or tested, positions | Root |
-| `computing-papers` | The open questions of 253 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
+| `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
 | `rediscovered-species` | One table of Scheffers et al. (2011), in this repository | Copied once | Pages for amphibians, birds and mammals that were lost and found again, positions | Root |
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |
 | `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |
