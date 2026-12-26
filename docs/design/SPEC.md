@@ -2143,8 +2143,8 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 - **Title:** the owner chose this wording on 2026-12-26, in place of a question. The links to it say "See how AI is speeding up answers".
 - **Purpose:** show what AI has helped answer so far, and who checked it. The owner chose this page on 2026-12-26 in place of `/waits`, which showed how long answers took and was hard to connect with the rest of the site. `/waits` leads here.
-- **Way in:** one line below the cards of the home page, and a link on `/settled`.
-- **What leads:** the claims, because the checked answers alone hide the scale (the owner, 2026-12-26). Then how many a computer has checked, and how many somebody other than the authors has. The three stay apart, and the home page line uses the same numbers.
+- **Way in:** the main numbers and a link at the top of `/settled`. The home page has neither (the owner, 2026-12-26).
+- **What leads:** the claims, because the checked answers alone hide the scale (the owner, 2026-12-26). Then how many a computer has checked, and how many somebody other than the authors has. The three stay apart, and `/settled` uses the same numbers.
 - **A claim:** an open question that AI is said to have helped answer in full, one entry of `vibemathed`. Disputed and withdrawn ones, partial results and variants do not count. The list has one entry for each problem, so nothing counts twice, and it takes in the bulk release of OpenAI: on 2026-12-26 its entries covered 376 of that release's 381 topics.
 - **Papers are not answers:** the 722 papers of that release were on 372 topics. The page gives papers, topics and the questions they claim to answer in full, each by its name.
 - **Left to Solve** counts apart: most of what agents solved there is small conjectures about number sequences. Its problems of Erdős are left out, because the first list has them.

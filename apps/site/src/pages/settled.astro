@@ -6,12 +6,14 @@ import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
 import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
+import { aiAnswers } from '../lib/ai-answers.ts';
 import { coverage, LEAST_OF_EACH } from '../lib/coverage.ts';
 import { allShares, LEAST_PROBLEMS, whatARingIs } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 const { period, areas, tooFew } = allShares(siteIndex());
 const covered = coverage(siteIndex());
+const { claims } = aiAnswers(siteIndex());
 ---
 <Page
   section="settled"
@@ -21,9 +23,19 @@ const covered = coverage(siteIndex());
   <div class="band full">
     <h1>How much is settled?</h1>
     <p class="ask">{whatARingIs(period)}</p>
+    <p class="evidence">
+      {/* Without a single unchecked claim, the list was last read before we saved the claims. */}
+      {claims.unchecked > 0 && (
+        <>
+          In mathematics, AI has claimed answers to {count(claims.count)} open questions. A computer
+          has checked the proof for {count(claims.byComputer)}, and somebody other than the authors
+          has checked {count(claims.byOthers)}.{' '}
+        </>
+      )}
+      <a href="/ai">See how AI is speeding up answers</a>
+    </p>
     <div class="band-links">
       <p><RingNote /></p>
-      <p><a href="/ai">See how AI is speeding up answers</a></p>
       <DateLine asOf={siteIndex().asOf} />
     </div>
   </div>
