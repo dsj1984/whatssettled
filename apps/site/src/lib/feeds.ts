@@ -53,6 +53,7 @@ ${sciences.map((science) => `    <category term="${escapeHtml(science)}"/>\n`).j
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>${self}</id>
   <title>${escapeHtml(`What’s Settled: recent changes, ${name}`)}</title>
+  <subtitle>New answers, checks and papers. Our own corrections are not in this list.</subtitle>
   <link rel="self" type="application/atom+xml" href="${self}"/>
   <link rel="alternate" type="text/html" href="${SITE_ORIGIN}${page}"/>
   <updated>${items[0]?.iso ?? index.asOf}</updated>

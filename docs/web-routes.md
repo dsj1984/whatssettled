@@ -25,7 +25,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/changes` | Statuses that moved because of news, newest first |
 | `/changes/{area}` | The same for one of the six areas: `math`, `physical`, `engineering`, `life`, `society` or `humanities` |
 | `/changes/feed/{what}.xml` | The same as an Atom feed: `all`, an area, or a whole field such as `medicine` |
-| `/changes/ours` | Statuses that changed only because of our own work |
+| `/changes/ours` | Corrections and updates: statuses that changed without news, in three parts by reason |
 | `/how-it-works` | Methods, marks and headline rules |
 | `/how-it-works/corrections` | Every correction, newest first |
 | `/sources` | What we read, whether each source is up to date, when it was last checked, and under which license |

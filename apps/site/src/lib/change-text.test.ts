@@ -66,6 +66,8 @@ describe('what happened', () => {
       statement_id: statement.id,
       observed_at,
       value,
+      asserted_at: null,
+      source_record_version_id: null,
     });
     const say = (value: string) =>
       whatHappened(
