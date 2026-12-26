@@ -1,0 +1,20 @@
+{
+  "year": "2022",
+  "doi": "10.3389/fenvs.2021.802245",
+  "title": "Roadmap for Long-Term Macroplastic Monitoring in Rivers",
+  "authors": "van Emmerik et al.",
+  "published": "2022-02-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Plastic in rivers",
+  "subfield": "2310",
+  "questions": {
+    "0": "What are the emissions of macroplastic from rivers into the ocean?",
+    "1": "Where are macroplastic accumulation zones in rivers?",
+    "2": "What are the sources of riverine macroplastic?",
+    "3": "What are the most abundant macroplastic polymers and items [in rivers]?",
+    "4": "How is macroplastic distributed over the river compartments?",
+    "5": "What are the long-term trends of riverine macroplastic transport?",
+    "6": "What is the role of floods on macroplastic transport in rivers?"
+  }
+}

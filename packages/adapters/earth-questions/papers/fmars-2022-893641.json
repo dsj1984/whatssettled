@@ -1,0 +1,16 @@
+{
+  "year": "2022",
+  "doi": "10.3389/fmars.2022.893641",
+  "title": "Microplastics: Global occurrence, impact, characteristics and sorting",
+  "authors": "Prabhu et al.",
+  "published": "2022-09-27",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Microplastics",
+  "subfield": "2310",
+  "questions": {
+    "0": "How severe is [microplastic] pollution in diverse habitats right now, and how does it correlate with known contaminants in aquatic environments?",
+    "1": "To what degree do environmental variables and the properties of various plastic materials influence [microplastic] behavior and bioaccessibility in terrestrial and freshwater environments?",
+    "2": "Microplastics: do possible consequences result primarily from particle physical impacts, chemical toxicity, or a combined effect, and does this differ with polymer and species?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0165815",
+  "published": "2016-11-11",
+  "title": "The Impact of Tree Diversity on Different Aspects of Insect Herbivory along a Global Temperature Gradient - A Meta-Analysis",
+  "authors": "Kambach et al. (2016)",
+  "results": {
+    "herbivory": {
+      "title": "Do forests of many tree species suffer less from insects?",
+      "topic": "Forest pests",
+      "subfield": "1107",
+      "result": "not_replicated",
+      "word": "no overall effect",
+      "finding": "There was no overall effect of tree diversity on the pooled effect sizes of insect herbivore damage, abundance and incidence rate."
+    }
+  }
+}

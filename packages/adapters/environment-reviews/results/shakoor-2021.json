@@ -1,0 +1,26 @@
+{
+  "doi": "10.1016/j.jenvman.2021.112170",
+  "published": "2021-02-16",
+  "title": "Nitrous oxide emission from agricultural soils: Application of animal manure or biochar? A global meta-analysis",
+  "authors": "Shakoor et al. (2021)",
+  "results": {
+    "manure": {
+      "title": "Does spreading animal manure raise nitrous oxide from farm soil?",
+      "topic": "Farming and climate",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "enhanced N2O emissions by 17.7%",
+      "finding": "The results of this meta-analysis study show that the application of animal manure enhanced N2O emissions by 17.7%, whereas, biochar amendment significantly mitigated N2O emissions by 19.7%.",
+      "effect": "+17.7%"
+    },
+    "biochar": {
+      "title": "Does adding biochar cut nitrous oxide from farm soil?",
+      "topic": "Farming and climate",
+      "subfield": "2306",
+      "result": "confirmed",
+      "word": "significantly mitigated N2O emissions",
+      "finding": "The results of this meta-analysis study show that the application of animal manure enhanced N2O emissions by 17.7%, whereas, biochar amendment significantly mitigated N2O emissions by 19.7%.",
+      "effect": "−19.7%"
+    }
+  }
+}

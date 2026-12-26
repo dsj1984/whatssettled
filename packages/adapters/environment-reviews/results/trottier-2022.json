@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0273089",
+  "published": "2022-08-18",
+  "title": "The impacts of hydropower on freshwater macroinvertebrate richness: A global meta-analysis",
+  "authors": "Trottier et al. (2022)",
+  "results": {
+    "richness": {
+      "title": "Do hydropower dams leave rivers with fewer kinds of small animals?",
+      "topic": "Rivers and dams",
+      "subfield": "1104",
+      "result": "confirmed",
+      "word": "significantly lower than in unimpacted",
+      "finding": "Hydropower, dams and reservoirs did significantly impact (P = 0.04) macroinvertebrate richness in a clear, directional and statistically significant way, where macroinvertebrate richness in hydropower, dams and reservoirs impacted environments were significantly lower than in unimpacted environments.",
+      "studies": 24
+    }
+  }
+}

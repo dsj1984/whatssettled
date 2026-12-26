@@ -1,0 +1,17 @@
+{
+  "doi": "10.3168/jds.2023-24059",
+  "published": "2023-12-14",
+  "title": "Effects of heat stress on feed intake, milk yield, milk composition, and feed efficiency in dairy cows: A meta-analysis",
+  "authors": "Chen et al. (2023)",
+  "results": {
+    "milk": {
+      "title": "Does heat stress cut the milk of dairy cows?",
+      "topic": "Livestock in a changing climate",
+      "subfield": "1103",
+      "result": "confirmed",
+      "word": "heat stress decreased",
+      "finding": "Results showed that heat stress decreased [feed intake, milk] and milk protein concentration, but did not alter milk fat concentration or feed efficiency.",
+      "studies": 31
+    }
+  }
+}

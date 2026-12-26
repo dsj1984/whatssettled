@@ -1,0 +1,28 @@
+{
+  "year": "2026",
+  "doi": "10.1111/gcb.70975",
+  "title": "Adaptation and Response in Drylands: A Dryland Research Agenda and Campaign Strategy",
+  "authors": "Feldman et al.",
+  "published": "2026-07-15",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Drylands",
+  "subfield": "2303",
+  "elsewhere": {
+    "2": "2306",
+    "4": "1111",
+    "5": "2306",
+    "6": "1111",
+    "7": "2306"
+  },
+  "questions": {
+    "0": "How do dryland ecosystems process heterogeneous, highly dynamic moisture pulses?",
+    "1": "How does the timing and duration of lack of rainfall impact dryland function, structure, composition, and water availability?",
+    "2": "How are drought intensity, severity, and duration changing in drylands?",
+    "3": "What are the drivers of biodiversity (functional, phylogenetic, taxonomic) in drylands, and how are these changing?",
+    "4": "How do soil communities and physiochemical characteristics drive and respond to climate variability and ecosystem change?",
+    "5": "What is the contribution of drylands to the mean, trend, and particularly the interannual variability of terrestrial carbon dynamics?",
+    "6": "How large are the carbon stocks and fluxes in drylands, how do they vary at sub-annual to decadal timescales, and what is their response through space and time to drivers of global change?",
+    "7": "How will climate variability and water limitations hinder carbon sequestration efforts?"
+  }
+}

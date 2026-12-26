@@ -1,0 +1,25 @@
+{
+  "doi": "10.1038/s41467-019-12457-2",
+  "published": "2019-10-04",
+  "title": "Meta-analysis of randomised controlled trials testing behavioural interventions to promote household action on climate change",
+  "authors": "Nisa et al. (2019)",
+  "results": {
+    "households": {
+      "title": "Do nudges and information get households to act on climate change?",
+      "topic": "Climate action at home",
+      "subfield": "2306",
+      "result": "mixed",
+      "word": "to a very small degree",
+      "finding": "Here we show that behavioural interventions promote climate change mitigation to a very small degree while the intervention lasts (d = -0.093 95% CI -0.160, -0.055), with no evidence of sustained positive effects once the intervention ends.",
+      "effect": "d = −0.093"
+    },
+    "lasting": {
+      "title": "Do households keep acting on climate change after a campaign ends?",
+      "topic": "Climate action at home",
+      "subfield": "2306",
+      "result": "not_replicated",
+      "word": "no evidence of sustained positive effects",
+      "finding": "Here we show that behavioural interventions promote climate change mitigation to a very small degree while the intervention lasts (d = -0.093 95% CI -0.160, -0.055), with no evidence of sustained positive effects once the intervention ends."
+    }
+  }
+}

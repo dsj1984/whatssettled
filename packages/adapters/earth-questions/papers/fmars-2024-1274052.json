@@ -1,0 +1,21 @@
+{
+  "year": "2024",
+  "doi": "10.3389/fmars.2024.1274052",
+  "title": "A framework for studying the effects of offshore wind energy development on birds and bats in the Eastern United States",
+  "authors": "Williams et al.",
+  "published": "2024-05-03",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Birds and bats at offshore wind farms",
+  "subfield": "2309",
+  "questions": {
+    "0": "How do bat exposure levels compare between offshore and onshore wind energy projects and what factors contribute to these differences?",
+    "1": "Are marine birds displaced from wind farms?",
+    "2": "Are foraging and local behaviors of marine birds affected by wind farms and to what degree?",
+    "3": "What are the effects of marine bird displacement on individual fitness [near offshore wind farms]?",
+    "4": "Does lighting at offshore wind farms cause nocturnal attraction and/or disorientation in marine birds or avian migrants?",
+    "5": "Do changes in the underwater community around turbine foundations affect the long-term distribution, abundance, or diet of marine birds?",
+    "6": "Do changes in oceanographic conditions in proximity to offshore wind farms affect marine bird distributions?",
+    "7": "How comparable are bat collision fatality rates and spatiotemporal patterns of fatalities at offshore and onshore wind farms?"
+  }
+}

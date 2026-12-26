@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.1017/cft.2023.8",
+  "title": "Human–coastal coupled systems: Ten questions",
+  "authors": "McNamara et al.",
+  "published": "2023-03-13",
+  "license": "CC-BY-4.0",
+  "word": "questions",
+  "topic": "People and coastlines",
+  "subfield": "1904",
+  "questions": {
+    "0": "What emergent dynamics have resulted from strong coupling between human activities and physical processes at the coastline?",
+    "1": "How unique are coastal examples of disaster dynamics beyond the particulars of coastal settings, or do their dynamics translate across other systems?",
+    "2": "What is necessary to dynamically influence the coastal system on long timescales, when the future fate of the system is forced by sea level?",
+    "3": "What does instability in human–coastal coupled systems look like, and how do we know when the system is unstable?",
+    "4": "What are the dynamical differences between current human practices along coastlines and how humans interacted with coastlines in the distant past?",
+    "5": "How do technological changes impact human–coastal coupled systems?"
+  }
+}

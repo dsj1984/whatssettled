@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/plants10061052",
+  "published": "2021-05-24",
+  "title": "Climate Change, Crop Yields, and Grain Quality of C3 Cereals: A Meta-Analysis of [CO2], Temperature, and Drought Effects",
+  "authors": "Ben Mariem et al. (2021)",
+  "results": {
+    "co2": {
+      "title": "Does more carbon dioxide in the air make cereal grain less nutritious?",
+      "topic": "Crops in a changing climate",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "negatively affects nutritional traits",
+      "finding": "Elevated [CO2] stimulates grain production (through larger grain numbers) and starch accumulation but negatively affects nutritional traits such as protein and mineral content."
+    }
+  }
+}

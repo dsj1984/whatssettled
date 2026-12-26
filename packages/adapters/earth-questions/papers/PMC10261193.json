@@ -1,0 +1,24 @@
+{
+  "year": "2023",
+  "doi": "10.1007/s42773-023-00232-y",
+  "title": "Biochar application to temperate grasslands: challenges and opportunities for delivering multiple ecosystem services",
+  "authors": "Brown et al.",
+  "published": "2023-06-12",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Biochar on grassland",
+  "subfield": "1111",
+  "elsewhere": {
+    "5": "own:veterinary-medicine"
+  },
+  "questions": {
+    "0": "What is the best method for field-scale application [of biochar to grassland]?",
+    "1": "When is the best time to incorporate biochar into grasslands, i.e., at reseed (one large loading) or annually (repeated lower loading rates)?",
+    "2": "What is the optimal size of biochar (i.e., chunks/ pellets/ dust) and how does this affect application technology and agroecosystem function?",
+    "3": "Can we add biochar to the subsoil (e.g. during deep tillage)?",
+    "4": "How spatially variable is the soil’s response to biochar addition?",
+    "5": "How would biochar-loaded soil affect the ruminant gut microbiome?",
+    "6": "What are the health impacts to grassland farmers handling and spreading biochar?",
+    "7": "Is on-farm biochar production better than off-site production at a large industrial plant?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year": "2024",
+  "doi": "10.1007/s10712-024-09863-7",
+  "title": "Extreme Events Contributing to Tipping Elements and Tipping Points",
+  "authors": "Romanou et al.",
+  "published": "2024-11-16",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Extreme events and tipping points",
+  "subfield": "2306",
+  "questions": {
+    "0": "Do some extremes such as cold events (e.g. due to natural variability or volcanic eruptions) increase the resilience to tipping?",
+    "1": "How realistic are [Earth system models] in capturing the most extreme events and their full impact, and its recovery time, resilience, and reversibility?",
+    "2": "What are the carbon implications of the most severe extreme events when all cascading effects and recovery timescales are fully considered?",
+    "3": "What is the potential for socioeconomic tipping in response to severe extreme events, and what are the most important triggering mechanisms?"
+  }
+}

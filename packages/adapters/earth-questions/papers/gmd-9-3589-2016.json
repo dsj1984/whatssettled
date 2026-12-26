@@ -1,0 +1,17 @@
+{
+  "year": "2016",
+  "doi": "10.5194/gmd-9-3589-2016",
+  "title": "GMMIP (v1.0) contribution to CMIP6: Global Monsoons Model Inter-comparison Project",
+  "authors": "Zhou et al.",
+  "published": "2016-10-10",
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Monsoons",
+  "subfield": "1902",
+  "questions": {
+    "0": "To what extent can internal feedback processes in the climate system drive the interannual variations of global monsoon precipitation?",
+    "1": "What are the relative contributions of internal processes and external forcing that are driving the historical evolution of monsoons over the late 19th through early 21st centuries?",
+    "2": "To what extent and how does atmosphere–ocean interaction contribute to the interannual variability and reproducibility of monsoons?",
+    "3": "What is the effect of the orography of the Himalaya–Tibetan Plateau on the development and maintenance of the Asian monsoon?"
+  }
+}

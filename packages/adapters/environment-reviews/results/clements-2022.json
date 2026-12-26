@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pbio.3001511",
+  "published": "2022-02-03",
+  "title": "Meta-analysis reveals an extreme “decline effect” in the impacts of ocean acidification on fish behavior",
+  "authors": "Clements et al. (2022)",
+  "results": {
+    "behavior": {
+      "title": "Does ocean acidification directly change how fish behave?",
+      "topic": "Oceans in a changing climate",
+      "subfield": "1910",
+      "result": "not_replicated",
+      "word": "negligible direct impact",
+      "finding": "We contend that ocean acidification has a negligible direct impact on fish behavior, and we advocate for improved approaches to minimize the potential for a decline effect in future avenues of research.",
+      "studies": 91
+    }
+  }
+}

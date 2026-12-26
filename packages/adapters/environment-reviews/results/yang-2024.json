@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/ele.14387",
+  "published": "2024-02-21",
+  "title": "Species sensitivities to artificial light at night: A phylogenetically controlled multilevel meta-analysis on melatonin suppression",
+  "authors": "Yang et al. (2024)",
+  "results": {
+    "melatonin": {
+      "title": "Does artificial light at night lower melatonin in wild animals?",
+      "topic": "Light pollution",
+      "subfield": "2310",
+      "result": "confirmed",
+      "word": "36% average decrease",
+      "finding": "We show a 36% average decrease in melatonin secretion in response to [artificial light at night] across a diverse range of species.",
+      "effect": "−36%"
+    }
+  }
+}

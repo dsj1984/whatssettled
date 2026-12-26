@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.scitotenv.2023.161403",
+  "published": "2023-01-05",
+  "title": "Global meta-analysis reveals differential effects of microplastics on soil ecosystem",
+  "authors": "Wan et al. (2023)",
+  "results": {
+    "fauna": {
+      "title": "Do microplastics harm the animals that live in soil?",
+      "topic": "Plastic pollution",
+      "subfield": "2310",
+      "result": "confirmed",
+      "word": "negative effects on soil fauna",
+      "finding": "We further discussed that soil [microplastics] exerted negative effects on soil fauna, including survival, growth, and reproduction, and that the concentration of MPs, rather than the type, was the biggest driving factor causing the toxicity of MPs affecting soil animals.",
+      "studies": 114
+    }
+  }
+}

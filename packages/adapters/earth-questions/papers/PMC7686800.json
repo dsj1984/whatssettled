@@ -1,0 +1,17 @@
+{
+  "year": "2020",
+  "doi": "10.3389/fgene.2020.584718",
+  "title": "History and Domestication of Saccharomyces cerevisiae in Bread Baking",
+  "authors": "Lahue et al.",
+  "published": "2020-11-11",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Bread yeast",
+  "subfield": "1106",
+  "questions": {
+    "0": "Yeast: why are interspecies hybrids repeatedly found in beer and wine, but not bread?",
+    "1": "What is the genetic diversity and biogeography of S. cerevisiae strains used in sourdough starters in the home?",
+    "2": "Are there molecular signatures of selection in baking strains [of yeast]?",
+    "3": "Do signatures of domestication differ between fermented breads from different cultures?"
+  }
+}

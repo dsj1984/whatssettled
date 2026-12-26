@@ -1,0 +1,19 @@
+{
+  "year": "2014",
+  "doi": "10.3389/feart.2014.00004",
+  "title": "Great challenges in volcanology: how does the volcano factory work?",
+  "authors": "Acocella",
+  "published": "2014-04-21",
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "How volcanoes work",
+  "subfield": "1907",
+  "questions": {
+    "0": "How may these significant amounts of magma from super-volcanoes and Large Igneous Provinces be efficiently stored in the crust?",
+    "1": "Volcanoes: which conditions must be met to have inflation of a reservoir, or magma propagation outside it?",
+    "2": "Volcanoes: why should we expect to have accumulation of magma close to the surface, rather than any eruption?",
+    "3": "Volcanic resurgence: may resurgence be commonly explained by shallow intrusions, or is this a process more typically occurring within deeper magma reservoirs?",
+    "4": "Why is a volcano experiencing unrest?",
+    "5": "What happens during and after [volcanic] unrest, and why?"
+  }
+}

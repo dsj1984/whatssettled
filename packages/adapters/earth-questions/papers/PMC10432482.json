@@ -1,0 +1,20 @@
+{
+  "year": "2023",
+  "doi": "10.1038/s41396-023-01467-0",
+  "title": "Nitrification and beyond: metabolic versatility of ammonia oxidising archaea",
+  "authors": "Wright and Lehtovirta-Morley",
+  "published": "2023-07-14",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Microbes that oxidise ammonia",
+  "subfield": "1111",
+  "elsewhere": {
+    "0": "1906"
+  },
+  "questions": {
+    "0": "What are the consequences of inhibition of, and co-oxidation by, [ammonia monooxygenase] for biogeochemical cycling of nitrogen and other elements?",
+    "1": "How important are the cyanate and urea metabolism in the adaptation of [ammonia-oxidising archaea] to the environment?",
+    "2": "Are [ammonia-oxidising archaea] as metabolically inflexible as often thought?",
+    "3": "Do [ammonia-oxidising archaea] use different strategies to grow and persist, and how important is dormancy in underpinning their cosmopolitanism?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.7717/peerj.12861",
+  "published": "2022-02-01",
+  "title": "Arbuscular mycorrhizal fungi increase crop yields by improving biomass under rainfed condition: a meta-analysis",
+  "authors": "Wu et al. (2022)",
+  "results": {
+    "yield": {
+      "title": "Do root fungi added to rain-fed fields raise crop yields?",
+      "topic": "Helpful microbes",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "increased 23.0% crop yields",
+      "finding": "AMF inoculation increased 23.0% crop yields based on 13 popular crops under rainfed condition.",
+      "effect": "+23.0%"
+    }
+  }
+}

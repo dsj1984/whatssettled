@@ -98,6 +98,16 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'cell-genes': ({ text }) => [text('needed')],
   // The kind of animal, and the decade when it was last seen.
   'lost-species': ({ text }) => [`${text('kind')}, ${text('last_seen').slice(0, 3)}`, text('kind')],
+  faults: ({ text }) => [
+    `${before(text('places'), '\n')}, ${text('sense')}`,
+    before(text('places'), '\n'),
+  ],
+  // Half a century of one country, then the country.
+  tsunamis: ({ text }) => [
+    `${text('country')}, ${Math.floor(Number(text('year')) / 50)}`,
+    text('country'),
+  ],
+  craters: ({ text }) => [text('country')],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
 };
 

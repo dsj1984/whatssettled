@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.animal.2024.101180",
+  "published": "2024-05-08",
+  "title": "A meta-analysis of probiotic interventions to mitigate ruminal methane emissions in cattle: implications for sustainable livestock farming",
+  "authors": "Ncho et al. (2024)",
+  "results": {
+    "methane": {
+      "title": "Do probiotics cut the methane of cattle?",
+      "topic": "Methane from livestock",
+      "subfield": "1103",
+      "result": "not_replicated",
+      "word": "did not detect significant differences",
+      "finding": "Overall pooled standardized mean differences (SMDs) with their confidence intervals (CIs) did not detect significant differences in methane emission (SMD = -0.04; 95% CI = -0.18-0.11; P = 0.632), methane yield (SMD = -0.08; 95% CI = -0.24-0.07; P = 0.291), and methane intensity (SMD = -0.22; 95% CI = -0.50-0.07; P = 0.129) between cattle supplemented with probiotics and the control group.",
+      "effect": "SMD = −0.04"
+    }
+  }
+}

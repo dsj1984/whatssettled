@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.agee.2024.109412",
+  "published": "2025-04-01",
+  "title": "Highly diverse flower strips promote natural enemies more in annual field crops: A review and meta-analysis",
+  "authors": "Jachowicz and Sigsgaard (2025)",
+  "results": {
+    "enemies": {
+      "title": "Do flower strips bring more pest-eating insects to crop fields?",
+      "topic": "Natural pest control",
+      "subfield": "1109",
+      "result": "mixed",
+      "word": "no significant effect",
+      "finding": "Overall, results found that flower strips showed no significant effect on natural enemy abundance, however when examining flower strips with more than two sown species, the effect was significant, corresponding to a 51 %, ±13.7 SE, (p=0.001)."
+    },
+    "pests": {
+      "title": "Do flower strips along crop fields keep pests down?",
+      "topic": "Natural pest control",
+      "subfield": "1109",
+      "result": "mixed",
+      "word": "more variable",
+      "finding": "The effect of flower strips on pest populations was more variable and did not show a significant trend."
+    }
+  }
+}

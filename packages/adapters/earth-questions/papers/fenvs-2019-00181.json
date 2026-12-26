@@ -1,0 +1,16 @@
+{
+  "year": "2019",
+  "doi": "10.3389/fenvs.2019.00181",
+  "title": "LINX I and II: Lessons Learned and Emerging Questions",
+  "authors": "Wymore et al.",
+  "published": "2019-11-15",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Nitrogen in streams",
+  "subfield": "2312",
+  "questions": {
+    "0": "Streams: how does variability in [dissolved organic matter] composition influence N processing?",
+    "1": "Streams: what portion of NH4+ uptake is accounted for by anammox, which removes [dissolved inorganic nitrogen] with no N2O production?",
+    "2": "How do concentrations and fluxes of nitrogen respond to increased runoff from watersheds?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/insects14100787",
+  "published": "2023-09-26",
+  "title": "Meta-Analysis of Herbicide Non-Target Effects on Pest Natural Enemies",
+  "authors": "Zilnik et al. (2023)",
+  "results": {
+    "enemies": {
+      "title": "Do weed killers harm the insects and mites that eat pests?",
+      "topic": "Pesticides and wildlife",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "increased natural enemy mortality",
+      "finding": "Herbicides increased natural enemy mortality and decreased longevity, reproduction, and predation.",
+      "studies": 78
+    }
+  }
+}

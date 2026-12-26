@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.agwat.2018.02.001",
+  "published": "2018-04-01",
+  "title": "Impacts of plastic film mulching on crop yields, soil water, nitrate, and organic carbon in Northwestern China: A meta-analysis",
+  "authors": "Ma et al. (2018)",
+  "results": {
+    "yield": {
+      "title": "Does plastic film on the ground raise grain yields in dry northwestern China?",
+      "topic": "Water for crops",
+      "subfield": "1102",
+      "result": "confirmed",
+      "word": "significantly increased grain yields by 43.1%",
+      "finding": "[Plastic film mulching] significantly increased grain yields by 43.1%, with greatest effect in spring maize (79.4%).",
+      "effect": "+43.1%"
+    }
+  }
+}

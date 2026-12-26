@@ -1,0 +1,38 @@
+{
+  "year": "2018",
+  "doi": "10.1111/wre.12304",
+  "title": "Reviewing research priorities in weed ecology, evolution and management: a horizon scan",
+  "authors": "Neve et al.",
+  "published": "2018-03-28",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Weeds",
+  "subfield": "1102",
+  "elsewhere": {
+    "6": "1111",
+    "9": "2303",
+    "10": "2303",
+    "13": "2303",
+    "14": "2303",
+    "16": "2303"
+  },
+  "questions": {
+    "0": "What is the role of epigenetics in weed plasticity and adaptation in agroecosystems?",
+    "1": "How important is weed functional diversity in maintaining ecosystem function and reducing crop yield loss from weed competition?",
+    "2": "What is hampering the adoption of integrated weed management strategies?",
+    "3": "How do we increase productivity and species diversity in the arable land at the same time?",
+    "4": "Can we predict which species will become more weedy/invasive with global warming?",
+    "5": "What is the role of plasticity vs genetic variation (neutral/adaptive) in aiding/hindering adaptation and survival of weedy species?",
+    "6": "What role does the soil microbiome play in regulating weed populations and their response to management?",
+    "7": "How can farming systems be designed for greater resilience to weeds?",
+    "8": "Can more heterogeneous cropping and weed management landscapes slow evolution of herbicide resistance?",
+    "9": "Beyond the enemy release hypothesis, what is the role of biotic interactions in facilitating or hindering invasion rates?",
+    "10": "Will ecosystems experiencing disruption due to climate change be more invasible?",
+    "11": "What ecosystem services arise from weeds in and near agricultural fields?",
+    "12": "How will climate change impact the distribution and competitive ability of weeds?",
+    "13": "Are there a set of functional traits that can predict the ecological impact of invasive plants?",
+    "14": "Does adaptation of invasive species in their introduced range reflect directional selection in the new range?",
+    "15": "Will weeds evolve resistance to non-chemical control methods just as fast as to herbicides?",
+    "16": "What is the importance of post-invasion evolution to invasion success?"
+  }
+}
