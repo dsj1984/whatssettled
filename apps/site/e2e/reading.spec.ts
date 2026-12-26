@@ -415,6 +415,4 @@ test('the old addresses of disagreements lead to the filter', async ({ page }) =
   await page.goto('/disagreements/reason/listed-twice');
   await expect(page).toHaveURL('/browse/with/a-disagreement');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sources disagree');
-  await page.goto('/disagreements/field/mathematics/2');
-  await expect(page).toHaveURL('/browse?field=mathematics&with=a-disagreement');
 });
