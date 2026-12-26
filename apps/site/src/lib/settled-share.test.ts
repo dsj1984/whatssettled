@@ -2,7 +2,14 @@ import { expect, it } from 'vitest';
 import { buildStates } from '../fixtures/states.ts';
 import { indexDataset } from './dataset.ts';
 import { activeProblems, familyGroups } from './lists.ts';
-import { allShares, areaShares, fieldShares, percentSettled, ringFile } from './settled-share.ts';
+import {
+  allShares,
+  areaShares,
+  fieldShares,
+  overallShare,
+  percentSettled,
+  ringFile,
+} from './settled-share.ts';
 import { states } from './testing.ts';
 
 const DAY = '2026-12-24T00:00:00Z';
@@ -199,4 +206,13 @@ it('never rounds up to everything or down to nothing', () => {
   expect(percentSettled({ settled: 1, total: 1000 })).toBe(1);
   expect(percentSettled({ settled: 0, total: 9 })).toBe(0);
   expect(percentSettled({ settled: 9, total: 9 })).toBe(100);
+});
+
+it('counts every problem at most once in the overall share', () => {
+  const { settled, total, isAdjusted } = overallShare(states);
+  expect(total).toBeLessThan(activeProblems(states).length);
+  expect(total).toBeGreaterThan(Math.max(...areaShares(states).map((area) => area.total)));
+  expect(settled).toBeGreaterThan(0);
+  expect(settled).toBeLessThan(total);
+  expect(isAdjusted).toBe(true);
 });
