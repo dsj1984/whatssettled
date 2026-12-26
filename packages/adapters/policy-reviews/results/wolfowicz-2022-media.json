@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/cl2.1244",
+  "published": "2022-06-08",
+  "title": "What are the effects of different elements of media on radicalization outcomes? A systematic review",
+  "authors": "Wolfowicz et al. (2022)",
+  "results": {
+    "television": {
+      "title": "Does watching television make people more extreme?",
+      "topic": "Radicalisation",
+      "subfield": "own:crime",
+      "result": "not_replicated",
+      "word": "have no effect",
+      "finding": "risk factors such as television usage have no effect",
+      "effect": "r = 0.01"
+    },
+    "online": {
+      "title": "Do people who see radical content online hold more extreme views?",
+      "topic": "Radicalisation",
+      "subfield": "own:crime",
+      "result": "confirmed",
+      "word": "small but potentially meaningful relationships",
+      "finding": "forms of exposure to radical content online demonstrate small but potentially meaningful relationships",
+      "effect": "r = 0.24"
+    }
+  }
+}

@@ -112,6 +112,10 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   // By the century of the report.
   islands: ({ text }) => [text('year').slice(0, -2)],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
+  'crime-programs': ({ text }) => [text('subject')],
+  'job-programs': ({ text }) => [`${text('subject')}, ${text('outcome')}`, text('subject')],
+  'family-programs': ({ text }) => [text('subject')],
+  paintings: ({ text }) => [`${text('museum')}, ${text('culture')}`, text('museum')],
 };
 
 /** Each source record as it is now. A position keeps the version it was read from. */

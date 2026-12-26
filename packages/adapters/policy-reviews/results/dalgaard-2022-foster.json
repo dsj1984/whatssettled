@@ -1,0 +1,24 @@
+{
+  "doi": "10.1002/cl2.1209",
+  "published": "2022-01-05",
+  "title": "Parenting interventions to support parent/child attachment and psychosocial adjustment in foster and adoptive parents and children",
+  "authors": "Dalgaard et al. (2022)",
+  "results": {
+    "stress": {
+      "title": "Do parenting courses based on attachment help foster children and their parents?",
+      "topic": "Foster care",
+      "subfield": "3312",
+      "result": "confirmed",
+      "word": "increase positive parent/child interactional behaviours",
+      "finding": "Parenting interventions based on attachment theory increase positive parent/child interactional behaviours, decrease parenting stress, and increase the overall psychosocial adjustment of children in foster and adoptive families postintervention"
+    },
+    "security": {
+      "title": "Do parenting courses make the attachment of foster children more secure?",
+      "topic": "Foster care",
+      "subfield": "3312",
+      "result": "stated_open",
+      "word": "inconclusive",
+      "finding": "evidence regarding the effects of attachment-based parenting interventions on attachment security and disorganised attachment in foster and adopted children was inconclusive"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1377",
+  "published": "2024-01-03",
+  "title": "A mixed methods systematic review on the effects of arts interventions for children and young people at-risk of offending, or who have offended on behavioural, psychosocial, cognitive and offending outcomes",
+  "authors": "Mansfield et al. (2024)",
+  "results": {
+    "arts": {
+      "title": "Do arts programs keep young people from crime?",
+      "topic": "Young people",
+      "subfield": "own:crime",
+      "result": "stated_open",
+      "word": "insufficient evidence",
+      "finding": "We found insufficient evidence from quantitative studies to support or refute the effectiveness of arts interventions for CYP [children and young people] at-risk of or who have offended for any outcome",
+      "certainty": "very low"
+    }
+  }
+}
