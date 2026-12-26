@@ -70,11 +70,12 @@ const fieldsSchema = z.object({
   decided_on: z.iso.date().nullable(),
   /** The year of the approval or the refusal, which never changes. */
   year: z.string().regex(/^\d{4}$/),
-  /** The year in which a medicine that was turned down got its approval after all. */
+  /** The year of an approval after a refusal. Records from before 2026-12-26 do not have it. */
   approved_later: z
     .string()
     .regex(/^\d{4}$/)
-    .nullable(),
+    .nullable()
+    .default(null),
   group: z.enum(['cancer', 'infection', 'other']),
 });
 
