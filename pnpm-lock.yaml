@@ -1208,6 +1208,12 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/solid-reactions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/solved-conjectures:
     dependencies:
       '@whatssettled/adapter-kit':

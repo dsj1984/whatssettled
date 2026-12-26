@@ -213,6 +213,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `road-safety` | Two US reviews of what prevents crashes, in this repository | Copied once | Pages for traffic laws, programs and road designs, positions | Root |
 | `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
 | `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
+| `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `physical-reviews` | The conclusions of 62 papers, in this repository | Copied once | Pages for water, carbon removal, building materials, forensic science and how well laboratories agree, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
@@ -1634,7 +1635,7 @@ Since 2026-12-25 UniProt adds "Does the human protein X exist?". Evidence at pro
 
 Since 2026-12-25 the settled part of these registries has pages too: a gene link that a single group calls definitive or strong, and the 5,860 mammals that nobody doubts. The rule for all fields is under "Settled entries" below.
 
-**Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
+**Phase 6.** In: predicted materials later made in a laboratory, and records confirmed by a test center. Out: reaction recipes and anything that explains how to make a hazardous substance. Whether two common solids react at one temperature is a result and not a recipe, so it is in (2026-12-26). Risk: chemistry has no registry of repeat attempts that we could find, so pure chemistry may stay thin.
 
 As built on 2026-12-24:
 
@@ -1642,7 +1643,7 @@ As built on 2026-12-24:
 - **Chemistry and materials passed the entry gate** except conditions 3 and 4, which the owner put off. The golden set is in `packages/pipeline/src/resolve/golden-materials.test.ts`. A paper of chemistry or materials that OpenAlex also files under a medical subject is held back with the health papers.
 - **Energy and engineering are open** since 2026-12-25, with questions that NASA, the US Department of Energy and published research agendas list as open. The [audit](data-source-audit.md#energy-and-engineering) names the lists. No page is matched by its wording, so condition 2 asks for no golden set of their own. Conditions 3 and 4 follow later, as in other fields. A paper of engineering that OpenAlex also files under a medical subject belongs to medicine.
 - **Chemical engineering is open** since 2026-12-25, with 60 questions on catalysts, membranes and other ways to make and separate chemicals. The [audit](data-source-audit.md#chemistry-by-branch) names the papers. Conditions 2 to 4 are as for energy. It was the last field that waited to open.
-- **Solar cells wait.** The best confirmed efficiency of each type of solar cell would add 28 pages to energy, and its terms are with the owner.
+- **Solar cells use published tables.** The live file of the US laboratory asks its users to indemnify it, and the owner decided on 2026-12-26 not to use it. `solar-cells` reads two tables under CC BY.
 - **Any other prediction is known by its database entry or by the paper that tried it**, never by its formula, because one formula can have several structures.
 - **Failing once is not proof.** A material that did not form is `not_replicated`, and the page shows the words of the paper. It says nothing about other ways to make it.
 - **A withdrawn structure gets a page because a database holds it and marks it.** That is not a page for every retracted paper, which phase 1 rules out.

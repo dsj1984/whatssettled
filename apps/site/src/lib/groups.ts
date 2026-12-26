@@ -118,6 +118,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     before(text('code'), '.'),
   ],
   'solar-cells': ({ text }) => [text('topic')],
+  // By the first of the two solids.
+  'solid-reactions': ({ text }) => [text('topic')],
   // The effect, such as "maintenance of normal bones", then the food.
   'health-claims': ({ text }) => [text('effect').toLowerCase(), text('food').toLowerCase()],
   'eu-drugs': ({ text }) => [text('year')],
