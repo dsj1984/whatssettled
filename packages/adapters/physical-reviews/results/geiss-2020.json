@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.foodcont.2020.107550",
+  "published": "2020-08-12",
+  "title": "Particle size analysis of pristine food-grade titanium dioxide and E 171 in confectionery products: Interlaboratory testing of a single-particle inductively coupled plasma mass spectrometry screening method and confirmation with transmission electron microscopy",
+  "authors": "Geiss et al. (2020)",
+  "results": {
+    "titanium-dioxide": {
+      "title": "Can single-particle mass spectrometry show that a food additive contains titanium dioxide nanoparticles?",
+      "topic": "Counting particles",
+      "subfield": "1602",
+      "result": "confirmed",
+      "word": "in many cases provides sufficient evidence",
+      "finding": "Single particle ICP-MS is a powerful screening technique, which in many cases provides sufficient evidence to confirm the need to label a food product as containing (engineered) titanium dioxide nanomaterial according to the current EU regulatory requirements."
+    }
+  }
+}

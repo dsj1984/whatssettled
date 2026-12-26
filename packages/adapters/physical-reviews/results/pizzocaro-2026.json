@@ -1,0 +1,16 @@
+{
+  "doi": "10.1103/l4bh-ryxs",
+  "published": "2026-09-01",
+  "title": "International optical clock comparison using the European optical fiber network",
+  "authors": "Pizzocaro et al. (2026)",
+  "results": {
+    "clocks": {
+      "title": "Do two optical clocks built in different countries keep the same time?",
+      "topic": "Clocks",
+      "subfield": "3105",
+      "result": "confirmed",
+      "word": "demonstrated agreement",
+      "finding": "Among the results, the Yb + 171 (E 3) clocks at NPL and PTB demonstrated agreement within an uncertainty of 7.7 × 10 − 18, marking the first international verification of two independently developed optical clocks below one part in 10 17."
+    }
+  }
+}

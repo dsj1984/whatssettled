@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41526-021-00167-3",
+  "published": "2021-10-08",
+  "title": "Critical heat flux enhancement in microgravity conditions coupling microstructured surfaces and electrostatic field",
+  "authors": "Garivalis et al. (2021)",
+  "results": {
+    "weightless-boiling": {
+      "title": "Can a rough surface and an electric field keep water-like liquids boiling well without gravity?",
+      "topic": "Boiling",
+      "subfield": "own:fluids",
+      "result": "confirmed",
+      "word": "even higher than the value measured on Earth",
+      "finding": "They enhance the critical heat flux in microgravity conditions up to 257 kW/m2, which is even higher than the value measured on Earth on a plain surface (i.e., 168 kW/m2)."
+    }
+  }
+}

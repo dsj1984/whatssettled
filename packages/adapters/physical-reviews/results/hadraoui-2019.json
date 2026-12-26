@@ -1,0 +1,16 @@
+{
+  "doi": "10.1051/0004-6361/201935018",
+  "published": "2019-09-20",
+  "title": "Distributed glycine in comet 67P/Churyumov-Gerasimenko",
+  "authors": "Hadraoui et al. (2019)",
+  "results": {
+    "glycine": {
+      "title": "Does the glycine around comet 67P come from ice on its dust?",
+      "topic": "Comets",
+      "subfield": "own:life-beyond-earth",
+      "result": "candidate",
+      "word": "agree well with the observed distribution",
+      "finding": "The few hundred ppb of glycine embedded in water ice on dust particles (nominally 170 ppb by mass) agree well with the observed distribution."
+    }
+  }
+}

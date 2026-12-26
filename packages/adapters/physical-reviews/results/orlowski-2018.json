@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/hess-22-3619-2018",
+  "published": "2018-07-06",
+  "title": "Inter-laboratory comparison of cryogenic water extraction systems for stable isotope analysis of soil water",
+  "authors": "Orlowski et al. (2018)",
+  "results": {
+    "soil-water": {
+      "title": "Do laboratories agree on the isotopes in water that they draw from soil?",
+      "topic": "Isotopes in water",
+      "subfield": "1602",
+      "result": "not_replicated",
+      "word": "not comparable across laboratories",
+      "finding": "Our results question the usefulness of cryogenic extraction as a standard for water extraction since results are not comparable across laboratories."
+    }
+  }
+}

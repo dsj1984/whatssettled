@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-019-56390-2",
+  "published": "2019-12-27",
+  "title": "Thermal and efficiency droop in InGaN/GaN light-emitting diodes: decoupling multiphysics effects using temperature-dependent RF measurements",
+  "authors": "Rashidi et al. (2019)",
+  "results": {
+    "droop": {
+      "title": "Do colliding electrons make LEDs less efficient at high power?",
+      "topic": "LEDs",
+      "subfield": "own:semiconductors",
+      "result": "candidate",
+      "word": "consistent with indirect Auger",
+      "finding": "Determination of the inherent recombination rates in the quantum well confirms efficiency droop at high current densities is caused by a combination of strong non-radiative recombination (with temperature dependence consistent with indirect Auger) and saturation of the radiative rate."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-024-49399-3",
+  "published": "2024-06-19",
+  "title": "Direct bandgap quantum wells in hexagonal Silicon Germanium",
+  "authors": "Peeters et al. (2024)",
+  "results": {
+    "silicon-germanium": {
+      "title": "Can silicon mixed with germanium be made to give off light at room temperature?",
+      "topic": "Light from silicon",
+      "subfield": "own:semiconductors",
+      "result": "confirmed",
+      "word": "light emission up to room temperature",
+      "finding": "Photoluminescence experiments on hex-Ge/Si0.2Ge0.8 quantum wells demonstrate quantum confinement in the hex-Ge segment with type-I band alignment, showing light emission up to room temperature."
+    }
+  }
+}

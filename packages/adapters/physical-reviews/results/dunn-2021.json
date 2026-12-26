@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fmars.2021.673565",
+  "published": "2021-07-26",
+  "title": "Slower Ship Speed in the Bahamas Due to COVID-19 Produces a Dramatic Reduction in Ocean Sound Levels",
+  "authors": "Dunn et al. (2021)",
+  "results": {
+    "ships": {
+      "title": "Was the sea near the Bahamas quieter when ships slowed down?",
+      "topic": "Noise in the sea",
+      "subfield": "3102",
+      "result": "confirmed",
+      "word": "SPL decreased during the pandemic by 3.98 dB",
+      "finding": "After differences in seasonal changes in wind speed were accounted for, SPL decreased during the pandemic by 3.98 dB (37%)."
+    }
+  }
+}

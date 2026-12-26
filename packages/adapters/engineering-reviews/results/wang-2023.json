@@ -1,0 +1,16 @@
+{
+  "doi": "10.1126/sciadv.adg7541",
+  "published": "2023-04-07",
+  "title": "Metasurface-based realization of photonic time crystals",
+  "authors": "Wang et al. (2023)",
+  "results": {
+    "time-crystal": {
+      "title": "Can a material that changes in time make waves grow stronger?",
+      "topic": "Light",
+      "subfield": "own:semiconductors",
+      "result": "confirmed",
+      "word": "experimentally confirmed",
+      "finding": "On the basis of a microwave metasurface design, we experimentally confirmed the exponential wave amplification inside a momentum bandgap and the possibility to probe bandgap physics by external (free-space) excitations."
+    }
+  }
+}

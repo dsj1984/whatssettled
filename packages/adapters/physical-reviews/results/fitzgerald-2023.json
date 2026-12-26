@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1741-4326/acee14",
+  "published": "2023-10-12",
+  "title": "Stability analysis of alpha driven toroidal Alfvén eigenmodes observed in JET deuterium-tritium internal transport barrier plasmas",
+  "authors": "Fitzgerald et al. (2023)",
+  "results": {
+    "waves": {
+      "title": "Can the helium nuclei made by fusion stir up waves in the plasma?",
+      "topic": "Fusion plasma",
+      "subfield": "own:plasma",
+      "result": "candidate",
+      "word": "destabilized by alpha particles",
+      "finding": "These calculations strongly support the conclusion that the observed mode is a TAE, and that this mode was destabilized by alpha particles."
+    }
+  }
+}

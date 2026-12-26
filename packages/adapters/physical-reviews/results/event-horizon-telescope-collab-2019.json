@@ -1,0 +1,16 @@
+{
+  "doi": "10.3847/2041-8213/ab0ec7",
+  "published": "2019-04-10",
+  "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+  "authors": "Event Horizon Telescope Collaboration et al. (2019)",
+  "results": {
+    "m87": {
+      "title": "Does the picture of the galaxy M87 show the shadow of a giant black hole?",
+      "topic": "Giant black holes",
+      "subfield": "own:galaxies",
+      "result": "confirmed",
+      "word": "powerful evidence for the presence of supermassive black holes",
+      "finding": "Our radio-wave observations thus provide powerful evidence for the presence of supermassive black holes in centers of galaxies and as the central engines of active galactic nuclei."
+    }
+  }
+}

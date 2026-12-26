@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/ncomms15633",
+  "published": "2017-05-31",
+  "title": "Pairwise frictional profile between particles determines discontinuous shear thickening transition in non-colloidal suspensions",
+  "authors": "Comtet et al. (2017)",
+  "results": {
+    "thickening": {
+      "title": "Does friction between grains make a dense suspension suddenly turn stiff when stirred?",
+      "topic": "Thick suspensions",
+      "subfield": "own:soft-matter",
+      "result": "confirmed",
+      "word": "long needed demonstration of the role of frictional forces",
+      "finding": "Our experiments bridge nano and macroscales and provide long needed demonstration of the role of frictional forces in discontinuous shear thickening."
+    }
+  }
+}

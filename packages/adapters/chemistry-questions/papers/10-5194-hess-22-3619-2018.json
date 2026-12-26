@@ -1,0 +1,17 @@
+{
+  "doi": "10.5194/hess-22-3619-2018",
+  "title": "Inter-laboratory comparison of cryogenic water extraction systems for stable isotope analysis of soil water",
+  "authors": "Orlowski and others",
+  "year": "2018",
+  "published": "2018-07-06",
+  "license": "CC-BY-4.0",
+  "topic": "Isotopes in water",
+  "subfield": "1602",
+  "questions": {
+    "1": {
+      "title": "Why do laboratories find different isotopes in water from the same soil?",
+      "quote": "While the types of cryogenic extraction lab construction varied from manifold systems to single chambers, no clear trends between system construction, applied extraction conditions, and extraction results were found.",
+      "word": "no clear trends"
+    }
+  }
+}

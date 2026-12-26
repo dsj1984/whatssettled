@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.envpol.2023.121152",
+  "published": "2023-01-30",
+  "title": "Decreasing arsenic in rice: Interactions of soil sulfate amendment and water management",
+  "authors": "Fang et al. (2023)",
+  "results": {
+    "arsenic": {
+      "title": "Does sulfate in the soil keep arsenic out of rice?",
+      "topic": "Metals in food",
+      "subfield": "2304",
+      "result": "candidate",
+      "word": "decreased grain iAs by 44%",
+      "finding": "We show that soil sulfate amendment (+200 mg S/kg soil) decreased grain iAs by 44% without clearly increasing grain DMA under intermittent flooding from booting stage to maturation."
+    }
+  }
+}

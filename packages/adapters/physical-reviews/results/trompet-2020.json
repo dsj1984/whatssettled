@@ -1,0 +1,16 @@
+{
+  "doi": "10.1051/0004-6361/202039932",
+  "published": "2020-12-24",
+  "title": "Phosphine in Venus’ atmosphere: Detection attempts and upper limits above the cloud top assessed from the SOIR/VEx spectra",
+  "authors": "Trompet et al. (2020)",
+  "results": {
+    "venus": {
+      "title": "Does infrared light show phosphine above the clouds of Venus?",
+      "topic": "Planets of the Sun",
+      "subfield": "own:life-beyond-earth",
+      "result": "not_replicated",
+      "word": "no detection",
+      "finding": "We report no detection of PH3."
+    }
+  }
+}

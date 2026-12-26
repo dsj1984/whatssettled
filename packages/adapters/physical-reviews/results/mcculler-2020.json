@@ -1,0 +1,16 @@
+{
+  "doi": "10.1103/physrevlett.124.171102",
+  "published": "2020-04-28",
+  "title": "Frequency-Dependent Squeezing for Advanced LIGO",
+  "authors": "McCuller et al. (2020)",
+  "results": {
+    "squeezing": {
+      "title": "Can squeezed light be turned to suit both high and low notes of gravitational waves?",
+      "topic": "Gravitational wave detectors",
+      "subfield": "3105",
+      "result": "confirmed",
+      "word": "a low-loss filter cavity can achieve the squeezed quadrature rotation",
+      "finding": "A novel control scheme is developed for this frequency-dependent squeezed vacuum source, and the results presented here demonstrate that a low-loss filter cavity can achieve the squeezed quadrature rotation necessary for the next planned upgrade to Advanced LIGO, known as \"A+.\""
+    }
+  }
+}

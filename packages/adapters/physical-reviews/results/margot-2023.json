@@ -1,0 +1,16 @@
+{
+  "doi": "10.3847/1538-3881/acfda4",
+  "published": "2023-10-20",
+  "title": "A Search for Technosignatures Around 11,680 Stars with the Green Bank Telescope at 1.15–1.73 GHz",
+  "authors": "Margot et al. (2023)",
+  "results": {
+    "green-bank": {
+      "title": "Did a radio search of 11,680 stars find a signal from aliens?",
+      "topic": "Signals from space",
+      "subfield": "own:life-beyond-earth",
+      "result": "not_replicated",
+      "word": "confirmed to be of anthropogenic nature",
+      "finding": "All detections were either automatically rejected or visually inspected and confirmed to be of anthropogenic nature."
+    }
+  }
+}

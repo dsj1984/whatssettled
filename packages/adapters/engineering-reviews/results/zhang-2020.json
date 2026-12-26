@@ -1,0 +1,16 @@
+{
+  "doi": "10.1155/2020/2604012",
+  "published": "2020-01-03",
+  "title": "Fuel Economy in Truck Platooning: A Literature Overview and Directions for Future Research",
+  "authors": "Zhang et al. (2020)",
+  "results": {
+    "platoon": {
+      "title": "Do trucks that follow each other closely under computer control save fuel?",
+      "topic": "Trucks",
+      "subfield": "2207",
+      "result": "confirmed",
+      "word": "can significantly improve fuel economy",
+      "finding": "Several studies have proved that traveling in platoons can significantly improve fuel economy due to the reduced aerodynamic drag."
+    }
+  }
+}

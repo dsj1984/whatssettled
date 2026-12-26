@@ -61,6 +61,14 @@ it.each([
     'Which salt makes a sodium-ion battery last?',
     ['electrical-engineering/energy-storage'],
   ],
+  ['3107', 'Raman effect', ['chemistry/spectroscopy']],
+  ['1606', 'Dissipative structures', ['physics/statistical-and-nonlinear-physics']],
+  ['3103', 'Origin of merging black holes', ['astronomy/gravitational-waves']],
+  [
+    '1910',
+    'Is there more ambient marine noise than there was?',
+    ['physics/acoustics-and-ultrasonics'],
+  ],
 ])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
   expect(addedTo(code, title)).toEqual(ids);
 });

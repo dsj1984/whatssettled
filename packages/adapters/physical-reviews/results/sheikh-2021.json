@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41550-021-01508-8",
+  "published": "2021-10-25",
+  "title": "Analysis of the Breakthrough Listen signal of interest blc1 with a technosignature verification framework",
+  "authors": "Sheikh et al. (2021)",
+  "results": {
+    "blc1": {
+      "title": "Was the radio signal BLC1 from the direction of Proxima Centauri sent by aliens?",
+      "topic": "Signals from space",
+      "subfield": "own:life-beyond-earth",
+      "result": "not_replicated",
+      "word": "not an extraterrestrial technosignature",
+      "finding": "Using this procedure, we find that blc1 is not an extraterrestrial technosignature, but rather an electronically drifting intermodulation product of local, time-varying interferers aligned with the observing cadence."
+    }
+  }
+}

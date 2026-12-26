@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.physletb.2016.08.038",
+  "published": "2016-08-29",
+  "title": "Evidence against solar influence on nuclear decay constants",
+  "authors": "Pommé et al. (2016)",
+  "results": {
+    "sun": {
+      "title": "Does the distance to the Sun change how fast radioactive atoms decay?",
+      "topic": "Radioactive decay",
+      "subfield": "3108",
+      "result": "not_replicated",
+      "word": "could not be observed",
+      "finding": "Oscillations in phase with Earth's orbital distance to the Sun could not be observed within a 10-6 to 10-5 range of precision."
+    }
+  }
+}

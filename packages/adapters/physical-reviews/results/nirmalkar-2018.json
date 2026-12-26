@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.langmuir.8b01163",
+  "published": "2018-09-04",
+  "title": "On the Existence and Stability of Bulk Nanobubbles",
+  "authors": "Nirmalkar et al. (2018)",
+  "results": {
+    "nanobubbles": {
+      "title": "Can bubbles too small to see last for months in water?",
+      "topic": "Bubbles",
+      "subfield": "own:fluids",
+      "result": "confirmed",
+      "word": "stable over periods of many months",
+      "finding": "The bulk nanobubble suspensions were stable over periods of many months during which time the mean diameter remained unchanged, suggesting the absence of significant bubble coalescence, bubble breakage, or Ostwald ripening effects."
+    }
+  }
+}

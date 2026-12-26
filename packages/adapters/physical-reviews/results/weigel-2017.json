@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s00216-017-0427-2",
+  "published": "2017-06-20",
+  "title": "Results of an interlaboratory method performance study for the size determination and quantification of silver nanoparticles in chicken meat by single-particle inductively coupled plasma mass spectrometry (sp-ICP-MS)",
+  "authors": "Weigel et al. (2017)",
+  "results": {
+    "silver": {
+      "title": "Do laboratories agree on the number of silver nanoparticles in a sample?",
+      "topic": "Counting particles",
+      "subfield": "1602",
+      "result": "not_replicated",
+      "word": "significantly less precise",
+      "finding": "Determination of the particle number concentration was significantly less precise, with repeatability standard deviations of 7 and 18% and reproducibility standard deviations of 70 and 90%."
+    }
+  }
+}

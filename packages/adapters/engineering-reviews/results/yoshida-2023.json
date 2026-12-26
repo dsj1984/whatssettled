@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41586-023-06488-5",
+  "published": "2023-09-27",
+  "title": "Electrically driven organic laser using integrated OLED pumping",
+  "authors": "Yoshida et al. (2023)",
+  "results": {
+    "organic-laser": {
+      "title": "Can a laser made of organic material run on electricity?",
+      "topic": "Lasers",
+      "subfield": "own:semiconductors",
+      "result": "confirmed",
+      "word": "very effective way of realizing an electrically driven organic semiconductor laser",
+      "finding": "Our results provide an organic electronic device that has not been previously demonstrated, and show that indirect electrical pumping by an OLED is a very effective way of realizing an electrically driven organic semiconductor laser."
+    }
+  }
+}

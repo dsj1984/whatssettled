@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41560-024-01634-3",
+  "published": "2024-09-18",
+  "title": "Benchmarking the reproducibility of all-solid-state battery cell performance",
+  "authors": "Puls et al. (2024)",
+  "results": {
+    "solid-state": {
+      "title": "Do laboratories get the same results from the same solid-state battery?",
+      "topic": "Batteries",
+      "subfield": "1603",
+      "result": "not_replicated",
+      "word": "large variability",
+      "finding": "The results show large variability in assembly and electrochemical performance, including differences in processing pressures, pressing durations and In-to-Li ratios."
+    }
+  }
+}

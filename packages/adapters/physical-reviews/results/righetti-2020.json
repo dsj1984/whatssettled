@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.jafc.0c04498",
+  "published": "2020-09-01",
+  "title": "Travelling Wave Ion Mobility-Derived Collision Cross Section for Mycotoxins: Investigating Interlaboratory and Interplatform Reproducibility",
+  "authors": "Righetti et al. (2020)",
+  "results": {
+    "mycotoxins": {
+      "title": "Do laboratories agree on the size of the ions of mold toxins?",
+      "topic": "Ion mobility",
+      "subfield": "1602",
+      "result": "confirmed",
+      "word": "demonstrated the reproducibility",
+      "finding": "Here, we demonstrated the reproducibility of CCS measurements for mycotoxins in an interlaboratory study (average RSD 0.14% ± 0.079) and across different traveling wave IM-MS (TWIMS) systems commercially available (ΔCCS% < 2)."
+    }
+  }
+}

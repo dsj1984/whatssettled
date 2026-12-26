@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/medicina60010011",
+  "published": "2023-12-20",
+  "title": "Accuracy Comparison between Robot-Assisted Dental Implant Placement and Static/Dynamic Computer-Assisted Implant Surgery: A Systematic Review and Meta-Analysis of In Vitro Studies",
+  "authors": "Jain et al. (2023)",
+  "results": {
+    "implants": {
+      "title": "Do robots place dental implants more exactly than other computer-guided methods in tests on models?",
+      "topic": "Robots in medicine",
+      "subfield": "2207",
+      "result": "confirmed",
+      "word": "permits higher accuracy",
+      "finding": "Within the limitations of this review, it can be concluded that robot-assisted implant placement in resin models permits higher accuracy compared to DCAIS and SCAIS systems."
+    }
+  }
+}
