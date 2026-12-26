@@ -331,7 +331,7 @@ export const WITH_GROUPS = [
   {
     slug: 'a-disagreement',
     name: 'Sources disagree',
-    note: 'At least two sources differ',
+    note: 'At least two sources differ. Each page says how, and why',
   },
   {
     slug: 'a-prize',

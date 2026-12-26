@@ -161,7 +161,6 @@ These are in `apps/site/src/components/`.
 | `Picks` | A row of links to choose from |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
 | `DateLine` | When a page was last checked. On a problem page, the source that was checked longest ago counts. On a list, the last run of the site does |
-| `DisagreementList` | Any list of disagreements |
 | `WaitList` | Lines from the year a question was asked to the year it was answered |
 | `WaitBars` | How many waits lasted each number of years |
 | `MonthBars` | How many answers came in each month, with a dark part where two are compared |

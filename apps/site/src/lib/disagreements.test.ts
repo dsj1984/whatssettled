@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { byProblem, foldStaleCopies, listDisagreements } from './disagreements.ts';
-import { lookalikes } from './not-disagreements.ts';
+import { listDisagreements } from './disagreements.ts';
 import { pageOf, states } from './testing.ts';
 import { richToText } from './text.ts';
 
@@ -86,54 +85,5 @@ describe('the disagreement list', () => {
     const pending = find('P905', 'review_pending');
     expect(richToText(pending?.left ?? [])).toMatch(/ says open, with a claim noted\.$/);
     expect(richToText(pending?.right ?? [])).toBe('Formal Conjectures says proved.');
-  });
-
-  it('folds a large batch of stale copies and leaves the rest', () => {
-    const { shown, groups } = foldStaleCopies(states, all);
-    expect(groups).toEqual([{ sourceId: 'left-to-solve', sourceName: 'Left to Solve', count: 56 }]);
-    expect(shown.length + 56).toBe(all.length);
-    expect(foldStaleCopies(states, all.slice(0, 7)).groups).toEqual([]);
-  });
-});
-
-it('drops a hand-written lookalike once the data stops supporting it', () => {
-  expect(lookalikes(states)).toHaveLength(2);
-  const id = states.data.statement_versions.find((v) => v.lean_name?.endsWith('strongBSD'));
-  const status = new Map(states.status);
-  const old = status.get(id?.statement_id ?? '');
-  if (!old) throw new Error('The sample lost its strong BSD statement');
-  status.set(old.statement_id, { ...old, headline_rule: 'H6' });
-  expect(lookalikes({ ...states, status })).toHaveLength(1);
-});
-
-describe('the list by problem', () => {
-  const list = byProblem(states, all);
-
-  it('has each problem once, with all its reasons', () => {
-    expect(new Set(list.map((entry) => entry.id)).size).toBe(list.length);
-    expect(list.flatMap((entry) => entry.reasons)).toHaveLength(all.length);
-    expect(list.some((entry) => entry.reasons.length > 1)).toBe(true);
-  });
-
-  it('lets fields take turns after the featured problems', () => {
-    const [first, second] = [...new Set(all.map((d) => d.problemId))].filter(
-      (id) => states.problems.get(id)?.featured_rank === null,
-    );
-    const other = all.find((d) => ![first, second].includes(d.problemId));
-    if (!first || !second || !other) throw new Error('The fixtures have too few');
-    const problem = states.problems.get(other.problemId);
-    if (!problem) throw new Error('The problem is missing');
-    const field = (field_id: string, problem_id: string) => ({ problem_id, field_id });
-    const index = {
-      ...states,
-      problems: new Map(states.problems).set(problem.id, { ...problem, featured_rank: null }),
-      fieldsByProblem: new Map([
-        [first, [field('a', first)]],
-        [second, [field('a/b', second)]],
-        [problem.id, [field('c', problem.id)]],
-      ]),
-    };
-    const rows = [first, second, problem.id].flatMap((id) => all.filter((d) => d.problemId === id));
-    expect(byProblem(index, rows).map((entry) => entry.id)).toEqual([first, problem.id, second]);
   });
 });

@@ -11,7 +11,7 @@ const { notes } = Astro.props;
 {
   notes.length > 0 && (
     <Section title="Where sources disagree" id="differ">
-      <a slot="head" href="/disagreements">See all disagreements</a>
+      <a slot="head" href="/browse/with/a-disagreement">More problems where sources disagree</a>
       <div class="differs">{notes.map((note) => (
         <div class="differ">
           <h3><span aria-hidden="true">≠</span>{note.title}</h3>
