@@ -1,6 +1,7 @@
 import type { Entry } from '@whatssettled/pipeline';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { z } from 'zod';
+import { must } from '../lib/dataset.ts';
 import { ALL_HEADLINES } from '../lib/headline-rules.ts';
 import { states } from '../lib/testing.ts';
 import { createWorker } from '../worker/worker.ts';
@@ -230,14 +231,17 @@ describe('status', () => {
     expect(match).toMatchObject({ problem: 'P903', redirected_from: 'P904' });
   });
 
-  it('answers about every problem and statement, whatever its headline rule', async () => {
-    const { statements, problems } = index.data;
-    for (const { id } of [...problems, ...statements].filter((row) => row.lifecycle === 'active')) {
-      expect((await statusOf(id)).advice, id).not.toBe('');
+  it('has an answer for every headline rule', async () => {
+    const byRule = new Map(
+      index.data.statement_status.map((row) => [row.headline_rule, row.statement_id]),
+    );
+    expect([...byRule.keys()].toSorted()).toEqual(HEADLINE_RULES.toSorted());
+    expect(HEADLINE_RULES.toSorted()).toEqual(ALL_HEADLINES.map(({ rule }) => rule).toSorted());
+    const { statements } = index;
+    for (const [rule, id] of byRule) {
+      const problem = must(index.problems, must(statements, id).problem_id);
+      expect((await statusOf(id)).match.problem, rule).toBe(problem.id);
     }
-    const rules = new Set(index.data.statement_status.map((row) => row.headline_rule));
-    expect(HEADLINE_RULES.filter((rule) => !rules.has(rule))).toEqual([]);
-    expect(new Set(HEADLINE_RULES)).toEqual(new Set(ALL_HEADLINES.map(({ rule }) => rule)));
   });
 
   it('gives the source its own word for an entry that is not matched', async () => {

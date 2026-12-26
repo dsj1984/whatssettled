@@ -79,6 +79,10 @@ const { claims } = aiAnswers(siteIndex());
     id="coverage"
     note={`We cover a subject well when it has at least ${LEAST_OF_EACH} open problems, ${LEAST_OF_EACH} settled ones and two independent sources. ${count(covered.whole.all)} of our ${count(covered.whole.subjects)} subjects do.`}
   >
+    <p class="dim">
+      Open means what the filter <a href="/browse?group=open">Open</a> shows. A claim that waits for a
+      check is neither open nor settled, and neither is a question on which sources differ.
+    </p>
     <table class="stack" role="table">
       <caption class="vh">Subjects in each domain, and how many of them have enough of each</caption>
       <thead role="rowgroup">

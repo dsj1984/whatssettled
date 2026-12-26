@@ -1,4 +1,5 @@
 import {
+  alsoByTitle,
   type IdLedger,
   MINOR_SOURCES,
   narrowedByTitle,
@@ -112,9 +113,10 @@ export function pagesOfLists(
     // A page keeps its number when a source with another name for the thing takes it over.
     const keys = [opener, ...group].flatMap((entry) => pageKey(entry.facts.page?.key ?? ''));
     const key = keys.find((each) => ledger.find(each) !== null) ?? pageKey(page.key);
-    const places = page.subfields
+    const named = page.subfields
       .flatMap(placesOfCode)
       .map((place) => narrowedByTitle(place, page.title));
+    const places = [...named, ...alsoByTitle(named, page.title)];
     const [{ tier, field } = { tier: null, field: '' }] = places;
     const wrong = [
       ...places.map((place) => place.tier),

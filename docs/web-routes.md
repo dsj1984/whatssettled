@@ -25,7 +25,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/changes` | Statuses that moved because of news, newest first |
 | `/changes/{area}` | The same for one of the six areas: `math`, `physical`, `engineering`, `life`, `society` or `humanities` |
 | `/changes/feed/{what}.xml` | The same as an Atom feed: `all`, an area, or a whole field such as `medicine` |
-| `/changes/ours` | Statuses that changed only because of our own work |
+| `/changes/ours` | Corrections and updates: statuses that changed without news, in three parts by reason |
 | `/sources` | What we read, whether each source is up to date, when it was last checked, and under which license |
 | `/api` | How to use the data from a program, and every headline rule in full |
 | `/about` | What "settled" means, how we count it, where records come from, who runs the site. `/how-it-works` and its sections lead here |
@@ -37,8 +37,14 @@ reason with no entries has no page. A status always has one. A field includes th
 fields below it.
 
 A list has at most 50 pages as files. Combined filters, sorting and later pages use a
-query, and need JavaScript: `/browse?field=…&group=…&status=…&with=…&ring=…&sort=…&page=…`. `/search`
+query: `/browse?field=…&group=…&status=…&with=…&ring=…&sort=…&page=…`. `/search`
 takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
+
+The Worker answers `/browse` with a query (`apps/site/src/filled-lists`). The parts of a
+ring, a collection and a group of `/evidence` arrive with the first 10 pages of their own list. A
+query with a single filter leads to the page of that filter. Every other query arrives without a list,
+and needs JavaScript to load it. It never shows all problems as if they were the answer.
+
 `kind` is one of the kinds in `explore/series.ts`, such as `detections`, which searches fold.
 `ring` is a part of a ring, such as `recent`, or `recent.math` for an area. The parts are in
 `RING_PARTS` in `apps/site/src/explore/files.ts`.

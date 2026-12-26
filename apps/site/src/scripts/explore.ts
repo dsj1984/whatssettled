@@ -1,17 +1,6 @@
 import type { Catalog } from '../explore/catalog.ts';
 import { type ExploreState, hrefOf, parseState, SORTS } from '../explore/state.ts';
-import {
-  chipsHtml,
-  count,
-  crumbHtml,
-  familyFacets,
-  fieldFacets,
-  pagerHtml,
-  resultsFor,
-  rowHtml,
-  statusFacets,
-  withFacets,
-} from '../explore/view.ts';
+import { resultsFor } from '../explore/view.ts';
 
 // Turns the lists into one place to search and filter. The page arrives with its
 // list in place, so nothing loads until the reader asks for something else.
@@ -80,24 +69,24 @@ async function show(url: URL): Promise<void> {
       all = await open();
       result = await all.explore(state);
     }
-    const rings = await all.rings(state, settled.id);
+    const [rings, { draw }] = await Promise.all([
+      all.rings(state, settled.id),
+      import('../explore/draw.ts'),
+    ]);
     // A newer question replaced this one.
     if (turn !== newest) return;
     state = { ...state, page: result.page };
-    const { name, text } = result.heading;
-    title.textContent = name;
+    const { text, html } = draw(state, result);
+    title.textContent = text['explore-title'];
     settled.replaceChildren(...rings);
-    note.textContent = text;
-    note.hidden = !text;
-    document.title = `${name} | What’s Settled`;
-    status.textContent =
-      result.isNear || (result.total === 0 && state.q)
-        ? `No problem matches “${state.q}”${result.isNear ? '' : ' with these filters'}. That does not mean it is open or unknown.`
-        : `${count(result.total)} ${result.total === 1 ? 'problem' : 'problems'}`;
-    chips.innerHTML = chipsHtml(state, result.fields, result.ring, result.kind, result.evidence);
+    note.textContent = text['explore-note'];
+    note.hidden = !note.textContent;
+    document.title = `${title.textContent} | What’s Settled`;
+    status.textContent = text['explore-count'];
+    chips.innerHTML = html['explore-chips'];
     const search = state.q ? await import('../explore/searching.ts') : null;
     if (turn !== newest) return;
-    rows.innerHTML = result.rows.map(rowHtml).join('');
+    rows.innerHTML = html['explore-rows'];
     // From the last one, so that a line put in does not move the places of the others.
     for (const { after, slug, total } of result.folds.toReversed()) {
       rows.children[after]?.insertAdjacentHTML(
@@ -110,19 +99,18 @@ async function show(url: URL): Promise<void> {
     near.hidden = !result.isNear || result.total === 0;
     words.innerHTML = search?.wordsHtml(result.words) ?? '';
     element('explore-try').hidden = result.words.length === 0;
-    const pages = pagerHtml(result.page, result.pages, (page) => hrefOf({ ...state, page }));
-    pager.innerHTML = pages && `<nav aria-label="Pages">${pages}</nav>`;
+    pager.innerHTML = html['explore-pages'];
     empty.hidden = result.total > 0 || state.q !== '';
     const area = result.fields.find((f) => f.id === state.field)?.area;
     if (area) document.body.dataset.area = area;
     else delete document.body.dataset.area;
-    crumb.innerHTML = crumbHtml(state, result.fields);
-    families.innerHTML = familyFacets(state, result.emptyStatuses);
+    crumb.innerHTML = html['explore-crumb'];
+    families.innerHTML = html['facet-group'];
     showChosen();
-    element('facet-status').innerHTML = statusFacets(state, result.emptyStatuses);
-    element('facet-with').innerHTML = withFacets(state);
+    element('facet-status').innerHTML = html['facet-status'];
+    element('facet-with').innerHTML = html['facet-with'];
     const more = root.querySelector<HTMLDetailsElement>('.more')?.open ?? false;
-    element('facet-field').innerHTML = fieldFacets(state, result.fields);
+    element('facet-field').innerHTML = html['facet-field'];
     const again = root.querySelector<HTMLDetailsElement>('.more');
     if (again) again.open = more;
     sort.value = state.sort;
@@ -205,8 +193,9 @@ title.tabIndex = -1;
 showChosen();
 sort.closest('label')?.removeAttribute('hidden');
 input.value = new URLSearchParams(location.search).get('q') ?? '';
-// The file of a list already shows what a plain address asks for.
-if (location.search) {
+// The file of a list already shows what a plain address asks for, and the Worker fills in
+// some lists with a query. See worker/lists.ts.
+if (location.search && root.dataset.filled === undefined) {
   // It holds another list than the address asks for, so do not show that one meanwhile.
   root.dataset.waiting = '';
   if (input.value) title.textContent = resultsFor(input.value);

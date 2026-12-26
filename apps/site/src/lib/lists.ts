@@ -16,7 +16,7 @@ import { must, type SiteIndex } from './dataset.ts';
 import { authorsOf, buildFinding } from './finding.ts';
 import { isGoodForAi } from './good-for-ai.ts';
 import { isListed } from './listed.ts';
-import { isMovement } from './movement.ts';
+import { isMovement, type OwnReason, ownReason } from './movement.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { disagreementNote, rowState } from './row-state.ts';
@@ -422,6 +422,7 @@ export function topChanges(index: SiteIndex, most: number): ChangeItem[] {
 }
 
 export interface OwnUpdate {
+  reason: OwnReason;
   date: string;
   iso: string;
   /** What the status said before. */
@@ -443,7 +444,7 @@ export function ownUpdates(index: SiteIndex): OwnUpdate[] {
     .toSorted(newestFirst)
     .filter((change) => !isMovement(index, change));
   const groups = Map.groupBy(own, (change) =>
-    JSON.stringify([change.at.slice(0, 10), change.before_text]),
+    JSON.stringify([ownReason(index, change), change.at.slice(0, 10), change.before_text]),
   );
   return [...groups.values()]
     .flatMap((changes): OwnUpdate[] => {
@@ -452,6 +453,7 @@ export function ownUpdates(index: SiteIndex): OwnUpdate[] {
       if (!first) return [];
       return [
         {
+          reason: ownReason(index, first),
           date: formatDate(first.at),
           iso: first.at.slice(0, 10),
           before: first.before_text,

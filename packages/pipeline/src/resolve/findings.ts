@@ -1,4 +1,5 @@
 import {
+  alsoByTitle,
   compareText,
   isDimensionValue,
   isMedicalSubject,
@@ -142,6 +143,8 @@ export function pagesOfFindings(
       continue;
     }
     const label = entry.facts.actors[0]?.name ?? '';
+    const title = entry.record.title ?? '';
+    const narrowed = narrowedByTitle(place, title);
     pages.set(key, {
       key,
       title: entry.record.title || label,
@@ -150,7 +153,7 @@ export function pagesOfFindings(
         { alias: label, kind: 'name' },
         ...(doi === null ? [] : [{ alias: doi, kind: 'external_id' } as const]),
       ],
-      places: [narrowedByTitle(place, entry.record.title ?? '')],
+      places: [narrowed, ...alsoByTitle([narrowed], title)],
       wording: described,
     });
   }

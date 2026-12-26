@@ -3,13 +3,14 @@ import { secureHeaders } from 'hono/secure-headers';
 import { type ApiBindings, api } from '../api/app.ts';
 import { type DownloadBindings, downloads } from '../api/downloads.ts';
 import { mcp } from '../api/mcp.ts';
+import { filledLists } from '../filled-lists/serve.ts';
 import type { RenderProblem } from '../problem-pages/render.ts';
 import { type PageBindings, problemPages } from '../problem-pages/serve.ts';
 import { oldAssets } from './old-assets.ts';
 
 type Bindings = ApiBindings & DownloadBindings & PageBindings;
 
-/** Answers every request that matches no file. `main.ts` gives it the renderer that Astro built. */
+/** Answers every request that matches no file, and `/browse`. `main.ts` gives it the renderer that Astro built. */
 export function createWorker(render: RenderProblem) {
   const app = new Hono<{ Bindings: Bindings }>();
 
@@ -27,6 +28,7 @@ export function createWorker(render: RenderProblem) {
   app.route('/', mcp);
   app.route('/', downloads);
   app.route('/', oldAssets);
+  app.route('/', filledLists);
   app.route('/', problemPages(render));
 
   app.notFound(async (c) => {
