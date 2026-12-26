@@ -7,15 +7,14 @@ import { DONATE_URL } from '../lib/links.ts';
 <Page section="donate" title="Donate | What’s Settled" description="How to support What’s Settled, and what donations pay for.">
   <div class="band">
     <h1>Donate</h1>
-    <p class="ask">What’s Settled is free to read and reuse. Donations help pay to run it.</p>
-  </div>
-  <section class="prose">
-    <p><a class="btn" href={DONATE_URL}>Donate with Stripe</a></p>
-    <p>
-      You choose the amount on Stripe’s page. Stripe handles the payment, so your card number never
-      reaches this site.
+    <p class="ask">What’s Settled is free to read and reuse.</p>
+    <p class="give">
+      <a class="btn main" href={DONATE_URL} target="_blank" rel="noopener" aria-describedby="terms">Donate with Stripe</a>
     </p>
-  </section>
+    <p class="fine dim" id="terms">
+      Opens in a new page, where you choose the amount. Donations are non-refundable.
+    </p>
+  </div>
   <Section title="What it pays for" prose>
     <ul>
       <li>Writing plain-language explanations, which costs about $0.15 each in AI use</li>
@@ -24,14 +23,14 @@ import { DONATE_URL } from '../lib/links.ts';
   </Section>
   <Section title="What it does not change" prose>
     <p>
-      A donation has no effect on what a page says, which problems are listed or how a claim is
-      described. Those follow the <a href="/about#headlines">same rules</a> for everyone.
+      What a page says, which problems are listed and how a claim is described. Those follow the
+      <a href="/about#headlines">same rules</a> for everyone.
     </p>
   </Section>
   <Section title="Who receives it" prose>
     <p>
-      Donations go to the business behind this site, not to a charity. They are not tax-deductible.
-      For questions or a refund, write to <ContactEmail />.
+      The business behind this site, not a charity, so donations are not tax-deductible. Questions:
+      <ContactEmail />
     </p>
   </Section>
 </Page>

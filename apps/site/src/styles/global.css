@@ -768,6 +768,23 @@ body[data-area="all"] {
   .btn:hover {
     border-color: var(--ink-2);
   }
+  /* The one thing that a page asks for. */
+  .btn.main {
+    height: 3.75rem;
+    padding-inline: 2.25rem;
+    border-color: var(--ink);
+    background: var(--ink);
+    box-shadow: 0 18px 40px -20px var(--shade);
+    font-size: 1.25rem;
+    color: var(--paper);
+  }
+  .btn.main:hover {
+    border-color: var(--link);
+    background: var(--link);
+  }
+  .give {
+    margin: 1.75rem 0 0.875rem;
+  }
 
   /* status marks: shape carries the meaning, never color */
   .mk {
