@@ -85,6 +85,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'marine-families': 'marine-families',
   orphanet: 'rare-diseases',
   psplib: 'projects',
+  'termination-competition': 'stopping',
   qaplib: 'layouts',
   'scheduling-theory': 'schedule-rules',
   'music-manuscripts': 'music-manuscripts',

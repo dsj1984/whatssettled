@@ -11,7 +11,7 @@ export const manifest = defineManifest({
   minIntervalMs: 0,
   staleAfterHours: 1500,
   upstream: null,
-  tiers: ['computational', 'empirical', 'formal'],
+  tiers: ['computational', 'empirical', 'formal', 'security'],
   // Questions in finished papers, copied once. Nothing here needs to be kept up.
   file: { dir: 'packages/adapters/computing-papers/papers', extensions: ['.json'] },
   license: {

@@ -566,9 +566,13 @@ function addViews(b: DatasetBuilder): void {
     ['that one source dates', ['first', 'argued', '1450 BC to 1400 BC']],
     ['with a view and no dates', ['first', 'argued', 'trade and not conquest']],
   ];
+  const questions: [name: string, ...View[]][] = [
+    ['about ciphers that a paper asks', ['zoo', 'stated_open', 'an open problem']],
+  ];
   const pages = [
     ...schemes.map((entry) => ['cryptography', 'a scheme', entry] as const),
     ...periods.map((entry) => ['archeology', 'a period', entry] as const),
+    ...questions.map((entry) => ['cryptography', 'a question', entry] as const),
   ];
   pages.forEach(([field, kind, [name, ...views]], i) => {
     const id = 1100 + i;
@@ -695,6 +699,34 @@ function addTopic(b: DatasetBuilder): void {
     value: 'partly_settled',
     word: '40 species accepted, 3 names in doubt',
     url: `${EXAMPLE}/list-one/1400`,
+  });
+
+  // The same, where a proof would settle each entry.
+  b.problem({
+    id: 'P1401',
+    title: 'Example: do the programs of an example collection always stop?',
+    fields: ['mathematics/number-theory'],
+    statements: [
+      {
+        id: 'S1401',
+        label: 'The question',
+        finding: null,
+        topic: {
+          title: 'The answer for each program',
+          lists: [
+            { name: 'Always stop: 1', entries: [{ name: 'countdown' }] },
+            { name: 'No answer: 1', entries: [{ name: 'collatz' }] },
+          ],
+        },
+      },
+    ],
+  });
+  b.position({
+    statement: 'S1401',
+    source: 'list-one',
+    value: 'partly_settled',
+    word: '1 of 2 answered with a checked proof',
+    url: `${EXAMPLE}/list-one/1401`,
   });
 }
 

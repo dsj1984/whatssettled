@@ -8,6 +8,7 @@ export const formal = {
     'proved',
     'disproved',
     'solved_unspecified',
+    'partly_settled',
     'independent',
     'prize_undecided',
     'prize_awarded',

@@ -263,6 +263,9 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `psplib` | Four files of PSPLIB | Once a week | Pages for sets of ten project schedules, positions | Root |
 | `qaplib` | The table of QAPLIB, in this repository | Copied once | Pages for cheapest layouts, positions | Root |
 | `steinlib` | The tables of SteinLib, in this repository | Copied once | Pages for sets of cheapest networks, positions | Root |
+| `termination-competition` | The results of 2025, from Zenodo, in this repository | Copied once | Pages for collections of rewriting systems, with the answer for each system listed on them, positions | Root |
+| `network-verification` | The results of VNN-COMP 2026, counted in this repository | Copied once | Pages for sets of checks on neural networks, positions | Root |
+| `hol-light` | Six named theorems on Fourier series, in this repository | Copied once | Pages for theorems, positions | Root |
 | `scheduling-theory` | The tables of Osnabrück University, in this repository | Copied once | Pages for which schedules a computer can always plan quickly, positions | Root |
 | `rust-verification` | One page of the Verify Rust Standard Library effort | Once a week | Pages for parts of Rust's library, proved safe or not, positions | Root |
 | `verified-programs` | 78 entries of the Archive of Formal Proofs and one page of seL4, in this repository | Copied once | Pages for programs proved correct, positions | Root |
@@ -455,6 +458,7 @@ Then take the first matching rule, using the claim with the highest level:
 | H8 | Level 2 | A proof is claimed. No check is on record yet. |
 | H9 | Level 1 | A proof is claimed, but it is not public. |
 | H16 | No live claim, a position of `proved`, `disproved`, `solved_unspecified` or `independent`, and no source that differs | Settled, according to {source}. |
+| H18 | `partly_settled`, on a page about a whole collection | Settled in part, according to {source}. |
 | H10 | The same, and another source differs | Listed as settled by {source}. We hold no proof record. |
 | H11 | No live claim, a past claim was withdrawn or refuted | Open. An earlier claim was {withdrawn or refuted}. |
 | H15 | An automatic reader found a paper or a post that says the statement is settled, see 4.12 | Open. (A paper or a post) says this is settled. We know of no check of it. |
@@ -1540,6 +1544,7 @@ The `security` tier is about schemes that keep data safe. No source can show tha
 | K5 | Agencies give different advice | Agencies differ. {Each advice, and who gives it} |
 | K6 | Agencies give the same advice | Approved by {agencies}. |
 | K7 | `flaws_reported` | No confirmed serious attack on the design is listed. Smaller or unconfirmed flaws are reported by {source}. |
+| K9 | `stated_open`, for a question about ciphers in general | Listed as open by {source}. We have not checked whether it still is. |
 | K8 | Otherwise | No attack is listed. That does not show that it is safe. |
 
 K1 to K3 add the names of sources that do not list an attack. K1 to K4 add the advice of agencies.

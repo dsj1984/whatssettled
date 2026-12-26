@@ -67,6 +67,10 @@ describe('security headlines', () => {
       ],
     ],
     ['K8: No attack is listed. That does not show that it is safe.', [['Zoo', 'no_attack_listed']]],
+    [
+      'K9: Listed as open by Olympiad. We have not checked whether it still is.',
+      [['Olympiad', 'stated_open']],
+    ],
   ])('%s', (expected, positions) => {
     expect(headline(...positions)).toBe(expected);
   });

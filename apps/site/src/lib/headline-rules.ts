@@ -47,6 +47,11 @@ export const HEADLINE_TABLE = [
     when: 'A source says so, and no source that we read says otherwise. We have no claim on file',
   },
   {
+    rule: 'H18',
+    say: 'Settled in part, according to (source).',
+    when: 'The page is about a whole collection, and a part of it has no checked answer yet',
+  },
+  {
     rule: 'H10',
     say: 'Listed as settled by (source). We hold no proof record.',
     when: 'A source says so, another one differs, and we have no claim on file',
@@ -161,6 +166,11 @@ export const SECURITY_HEADLINE_TABLE = [
     rule: 'K8',
     say: 'No attack is listed. That does not show that it is safe.',
     when: 'Nothing found',
+  },
+  {
+    rule: 'K9',
+    say: 'Listed as open by (source). We have not checked whether it still is.',
+    when: 'A paper asks it about ciphers in general',
   },
 ] as const;
 

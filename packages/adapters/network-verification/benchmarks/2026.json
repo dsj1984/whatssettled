@@ -1,0 +1,177 @@
+[
+  {
+    "id": "acasxu-2023",
+    "title": "Do the networks that warn pilots of a collision keep to their safety rules?",
+    "about": "Ten safety rules were checked on 45 small networks of the collision warning system ACAS Xu.",
+    "subfield": "own:ai-safety",
+    "holds": 139,
+    "fails": 47,
+    "undecided": 0
+  },
+  {
+    "id": "cersyve",
+    "title": "Do learned safety certificates for controllers hold in every state?",
+    "about": "A small network says from which states a controller stays safe. For nine control tasks, the certificate was checked over the whole range of states, once before and once after more training.",
+    "subfield": "own:ai-safety",
+    "holds": 6,
+    "fails": 6,
+    "undecided": 0
+  },
+  {
+    "id": "cgan2026",
+    "title": "Does an AI that draws the car ahead put it at the distance it was told?",
+    "about": "One network draws camera pictures of a car at a given distance, and a second one reads the distance back. They should agree over a small range of inputs.",
+    "subfield": "1707",
+    "holds": 9,
+    "fails": 12,
+    "undecided": 0
+  },
+  {
+    "id": "challenging-certified-training-2026",
+    "title": "Can image networks that were trained to resist tampering still be fooled?",
+    "about": "The networks were trained so that tiny changes to a picture should not change what they see in it.",
+    "subfield": "1707",
+    "holds": 27,
+    "fails": 12,
+    "undecided": 21,
+    "note": "The cases were picked because they are hard to prove."
+  },
+  {
+    "id": "cifar100-2024",
+    "title": "Can tiny changes to a picture fool two networks that know 100 kinds of things?",
+    "about": "For each picture, a proof covers every possible change of a small size at once.",
+    "subfield": "1707",
+    "holds": 127,
+    "fails": 33,
+    "undecided": 40,
+    "note": "Pictures that a quick proof could settle were left out first."
+  },
+  {
+    "id": "tinyimagenet-2024",
+    "title": "Can tiny changes to a picture fool a network that knows 200 kinds of things?",
+    "about": "For each picture, a proof covers every possible change of a small size at once.",
+    "subfield": "1707",
+    "holds": 139,
+    "fails": 39,
+    "undecided": 22,
+    "note": "Pictures that a quick proof could settle were left out first."
+  },
+  {
+    "id": "collins-rul-cnn-2022",
+    "title": "Do networks that predict the wear of aircraft parts give steady answers?",
+    "about": "Three networks read the sensors of a part and predict how long it will last. A small change in the readings should not change the answer much, and more wear should never mean a longer life.",
+    "subfield": "own:machine-learning",
+    "holds": 45,
+    "fails": 17,
+    "undecided": 0
+  },
+  {
+    "id": "cora-2024",
+    "title": "Can small changes to a picture fool nine simple image networks?",
+    "about": "One design was trained in three ways on three sets of pictures, two of them of digits. For each picture, a proof covers every possible change of a small size at once.",
+    "subfield": "1707",
+    "holds": 26,
+    "fails": 127,
+    "undecided": 27
+  },
+  {
+    "id": "dist-shift-2023",
+    "title": "Do slanted digits fool a network that reads handwriting?",
+    "about": "A second network slants the digits the way people do, and the first one should still read them.",
+    "subfield": "1707",
+    "holds": 64,
+    "fails": 8,
+    "undecided": 0
+  },
+  {
+    "id": "linearizenn-2024",
+    "title": "Does a network that steers a taxiing plane stay close to its simple model?",
+    "about": "The network steers by camera. A few straight-line formulas stand in for it, and its answers should stay within a margin of theirs.",
+    "subfield": "own:ai-safety",
+    "holds": 59,
+    "fails": 1,
+    "undecided": 0
+  },
+  {
+    "id": "lsnc-relu",
+    "title": "Does a network that flies a drone always bring it back to balance?",
+    "about": "The network controls a simulated drone that moves in two dimensions. The proof covers whole ranges of starting positions and speeds.",
+    "subfield": "own:robotics",
+    "holds": 68,
+    "fails": 12,
+    "undecided": 0
+  },
+  {
+    "id": "metaroom-2023",
+    "title": "Do tiny camera movements fool networks that recognize objects in a room?",
+    "about": "The camera moves or turns by a tiny amount, and the networks should still name the object.",
+    "subfield": "1707",
+    "holds": 93,
+    "fails": 6,
+    "undecided": 1
+  },
+  {
+    "id": "ml4acopf-2024",
+    "title": "Do networks that plan the flow of a power grid keep within its limits?",
+    "about": "The networks guess the cheapest way to run the grid. The limits are on lines, generators and voltage, and the demand for power may vary a little.",
+    "subfield": "own:machine-learning",
+    "holds": 62,
+    "fails": 6,
+    "undecided": 1
+  },
+  {
+    "id": "nn4sys",
+    "title": "Do networks inside databases and video players stay within their error limits?",
+    "about": "The networks guess where a record is stored, how many records a search will find, and how good a video the connection can carry.",
+    "subfield": "own:machine-learning",
+    "holds": 194,
+    "fails": 0,
+    "undecided": 0
+  },
+  {
+    "id": "safenlp-2024",
+    "title": "Do reworded questions slip past networks that guard a chatbot?",
+    "about": "One network should notice when somebody asks whether they talk to a robot, and the other when they ask for medical advice. Each case covers the ways to reword one question.",
+    "subfield": "own:ai-language",
+    "holds": 418,
+    "fails": 662,
+    "undecided": 0
+  },
+  {
+    "id": "traffic-signs-recognition-2023",
+    "title": "Can small changes to a picture fool networks that read traffic signs?",
+    "about": "Three compact networks were tested on German road signs, with five sizes of change.",
+    "subfield": "1707",
+    "holds": 0,
+    "fails": 36,
+    "undecided": 9
+  },
+  {
+    "id": "vggnet16-2022",
+    "title": "Can small changes to a picture fool the image network VGG-16?",
+    "about": "The network has 138 million parameters. The changes go from a single dot to all dots of a picture.",
+    "subfield": "1707",
+    "holds": 18,
+    "fails": 0,
+    "undecided": 0
+  },
+  {
+    "id": "vit-2023",
+    "title": "Can tiny changes to a picture fool two small vision transformers?",
+    "about": "For each picture, a proof covers every possible change of a small size at once.",
+    "subfield": "1707",
+    "holds": 200,
+    "fails": 0,
+    "undecided": 0,
+    "note": "Pictures that a quick attack could change, or that a quick proof could settle, were left out first."
+  },
+  {
+    "id": "yolo-2023",
+    "title": "Can small changes to a picture make a network miss an object in it?",
+    "about": "A small version of the object detector YOLO should still find the object, with the right name.",
+    "subfield": "1707",
+    "holds": 66,
+    "fails": 0,
+    "undecided": 6
+  }
+]

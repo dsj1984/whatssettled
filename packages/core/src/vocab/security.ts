@@ -13,6 +13,8 @@ export const security = {
     'approved_with_limits',
     'being_retired',
     'not_approved',
+    // What a paper asks about ciphers in general.
+    'stated_open',
   ],
   effects: [],
 } as const;

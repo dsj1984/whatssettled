@@ -70,6 +70,7 @@ export const SERIES = [
   { slug: 'dated-manuscripts', name: 'dates of old manuscripts' },
   { slug: 'liver-harm', name: 'drugs that may harm the liver' },
   { slug: 'recoveries', name: 'species that left the endangered list' },
+  { slug: 'stopping', name: 'collections of programs that may never stop' },
   { slug: 'measurements', name: 'particle measurements that do not agree' },
   { slug: 'wars', name: 'wars and how they ended' },
   { slug: 'bank-projects', name: 'World Bank projects' },

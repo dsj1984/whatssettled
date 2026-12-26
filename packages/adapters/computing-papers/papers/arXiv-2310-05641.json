@@ -1,0 +1,29 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2310.05641",
+  "title": "Mathematical problems and solutions of the Ninth International Olympiad in Cryptography NSUCRYPTO",
+  "authors": "Idrisova et al.",
+  "published": "2023-10-09",
+  "license": "CC-BY-4.0",
+  "topic": "Problems of the Olympiad in Cryptography",
+  "subfield": "own:cryptography",
+  "questions": {
+    "a": "Is the Chaum–Pedersen problem, which some digital signatures rest on, as hard as known variants of the discrete logarithm?",
+    "b": "How many ways are there to scramble blocks of n bits so that each bit of the result depends on every bit of the block?",
+    "c": "Can ordinary ciphers take the place of the locks in Shamir's three-pass protocol, and keep a message secret without a shared key?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Unfortunately, there were no any advances on solving this problem among participants, so, this conjecture is still open.",
+      "word": "still open"
+    },
+    "b": {
+      "quote": "So, in this paper, we consider several open problems on three-pass protocols, public and private keys pairs, modifications of discrete logarithm problem, cryptographic permutations and quantum circuits.",
+      "word": "open problems"
+    },
+    "c": {
+      "quote": "So, in this paper, we consider several open problems on three-pass protocols, public and private keys pairs, modifications of discrete logarithm problem, cryptographic permutations and quantum circuits.",
+      "word": "open problems"
+    }
+  }
+}
