@@ -71,3 +71,8 @@
 /browse/field/arts-and-humanities/music/* /browse/field/arts/music 301
 /browse/field/arts-and-humanities/visual-arts-and-performing-arts /browse/field/arts/visual-arts 301
 /browse/field/arts-and-humanities/visual-arts-and-performing-arts/* /browse/field/arts/visual-arts 301
+# The page of disagreements became a filter on 2026-12-26.
+/disagreements /browse/with/a-disagreement 301
+/disagreements/field/:field /browse?field=:field&with=a-disagreement 301
+/disagreements/field/:field/* /browse?field=:field&with=a-disagreement 301
+/disagreements/* /browse/with/a-disagreement 301

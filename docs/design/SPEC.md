@@ -1929,7 +1929,6 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 /                         Home
 /search?q=                Search results, with the same filters as /browse
 /p/{id}-{slug}            Problem page, all levels of detail on one page
-/disagreements            Where registries disagree
 /browse                   Every problem, with filters
 /how-it-works             Methodology and trust
 /how-it-works/corrections Every correction, newest first
@@ -1939,7 +1938,7 @@ R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 /donate                   What donations pay for, and a link to pay on Stripe
 ```
 
-Lists have their own addresses under `/browse` and `/disagreements`. The full set is in [web-routes.md](../web-routes.md).
+Lists have their own addresses under `/browse`. The full set is in [web-routes.md](../web-routes.md).
 
 Header: name, a menu of every field, Disagreements, How it works, Donate, and a search box. Footer: About, API and data, a way to report an error on GitHub or by email, the day of the last check, and the license of the data. The owner asked for a simpler one on 2026-12-25. The code and its license are on About only. What the menu holds is not repeated there. Corrections are linked from How it works, and recent changes from the home page. On a phone the menu holds the other pages too, and the search box is a round button that opens over the header. The box offers problems while the reader types, with the field of each, and offers to look in one field only. `Ctrl` or `⌘` with `K` reaches it from any page.
 
@@ -2024,7 +2023,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?", search box, four large figures (problems, share settled, fields and sources, each a link), one card for each of the six areas, three in a row on a desktop, a link to how we count, then a divider in the colors of the areas and six recent changes with a link to the rest. Disagreements are in the menu and long waits are linked from `/settled`, so neither is here.
+- **Order:** the question "What do we really know?", search box, four large figures (problems, share settled, fields and sources, each a link), one card for each of the six areas, three in a row on a desktop, a link to how we count, then a divider in the colors of the areas and six recent changes with a link to the rest. Disagreements are a filter and long waits are linked from `/settled`, so neither is here.
 - **Area card:** the ring with its key, and every field of the area. The owner asked for a shorter page on 2026-12-24 and picked cards that join ring and fields. On 2026-12-25 they picked wide ones, two in a row, with the fields beside the ring. Nothing new goes on it unless something leaves.
 - **Top and note:** the owner asked on 2026-12-25 for a lower top part without examples under the search box, and for a short line under the cards. On 2026-12-26 they asked to celebrate the total, picked large figures above the cards, and took out the line under the question. The share settled counts every problem once and in the same way as the rings (`overallShare` in `lib/settled-share.ts`). The cards and the figures fit a window of 1711 x 1179; recent changes may need scrolling. The number of sources is the one the Sources page opens with. What the bars show, the period that "recently" means, how we count and that this is not medical advice are on `/settled` and How it works, and medical pages carry their own caution.
 - **Recent changes** have their own page, `/changes`, with the latest 50. The home page shows six, one per problem (`topChanges` in `lib/lists.ts`). Each area with news in the last 30 days has one before any area has two. Within that, those that took a problem out of "Open" come first, then the newest. A mark on each row says how well it is checked by now, so that a proof checked by a computer and a claim in a new paper do not look alike: "Claimed, not checked" for the second, although the problem still counts as open. `/changes/{area}` has the changes of one area, and `/changes/feed/` an Atom feed for everything, each area and each whole field (`lib/feeds.ts`). A title links to the top of the problem's page, never to a part of it. Each row says who did what (`lib/change-text.ts`), such as "Jason Fang and Jason Bell claimed a counterexample in a new arXiv paper", and never whether they are right. The kind of answer is named only where the title of the paper names it. Both hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
@@ -2079,15 +2078,12 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 **Responsive:** one column under 760 px. "Claimed and checked" stacks above "Still open". The provenance table turns into labeled blocks. Nothing scrolls sideways except Lean code, inside its own box.
 
-#### Disagreements ([mockup](mockups/disagreements.html))
+#### Disagreements
 
-- **Purpose:** the headline feature. Something to cite, and useful to the sources themselves.
-- **Each entry:** one problem with every reason that its sources differ, each with the part it is about, the type in plain words and what each side says with links. The date is the day we first saw it, and says so, because the sources may have differed for years.
-- **Order:** featured problems, then the whole fields in turns, so that no single list fills the first pages.
-- **Filters:** field with a count, type and source, as links to static pages, so they work without JavaScript. The number of problems is shown, with a link to search them under `/browse/with/a-disagreement`.
-- **Groups:** stale copies are collapsed to one line per source with a count and a download.
-- **Empty:** "No open disagreements of this type."
-- Also shows two cases that look like disagreements and are not, because that is where readers go wrong.
+- **No page of their own** since 2026-12-26. The owner wanted them on the pages of the problems and as a filter, not in the menu. The old addresses lead to the filter.
+- **On a problem page:** each reason that its sources differ, with the part it is about and what each side says with links.
+- **As a list:** the filter "Sources disagree", `/browse/with/a-disagreement`. It combines with fields and statuses, and each row says why the sources differ.
+- **Why sources differ** is explained once, on How it works. Each reason has a type in the API.
 
 #### Browse ([mockup](mockups/browse.html))
 
