@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574631",
+  "published": "2022-05-23",
+  "title": "[Re] Weakly-Supervised Semantic Segmentation via Transformer Explainability",
+  "authors": "Athanasiadis et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can a method show what an image program looks at, also when others test it?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "identical to those reported",
+      "finding": "Our results are up to first decimal place identical to those reported in [the paper] thus supporting the authors’ claim of having implemented a relatively sufficient ViT interpretability method."
+    }
+  }
+}

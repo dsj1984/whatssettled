@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12877-023-04432-w",
+  "published": "2023-11-06",
+  "title": "The effect of anesthetic depth on postoperative delirium in older adults: a systematic review and meta-analysis",
+  "authors": "Wang et al. (2023)",
+  "results": {
+    "deep-anesthesia": {
+      "title": "Does deep anesthesia lead to more deaths in older people after surgery?",
+      "topic": "Anesthesia",
+      "subfield": "2703",
+      "result": "not_replicated",
+      "word": "no significant was found in mortality",
+      "finding": "And no significant was found in mortality (OR, 1.12; 95% CI, 0.93-1.35, P = 0.23, I2 = 0%, high certainty) and cognitive function (OR, 1.13; 95% CI, 0.67-1.91, P = 0.64, I2 = 13%, high certainty) 3 months or more after surgery between deep anesthesia and light anesthesia.",
+      "certainty": "high"
+    }
+  }
+}

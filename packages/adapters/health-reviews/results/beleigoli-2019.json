@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/jmir.9609",
+  "published": "2019-01-08",
+  "title": "Web-Based Digital Health Interventions for Weight Loss and Lifestyle Habit Changes in Overweight and Obese Adults: Systematic Review and Meta-Analysis",
+  "authors": "Beleigoli et al. (2019)",
+  "results": {
+    "web-weight": {
+      "title": "Does a weight loss program on the web work as well as one in person?",
+      "topic": "Weight loss",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "were not different between Web-based and offline interventions",
+      "finding": "Weight (MD -0.77 kg, 95% CI -2.16 to 0.62; 1497 participants; moderate certainty evidence) and BMI (MD -0.12 kg/m2; 95% CI -0.64 to 0.41; 1244 participants; moderate certainty evidence) changes were not different between Web-based and offline interventions.",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpls.2019.00457",
+  "published": "2019-04-16",
+  "title": "Impact of Arbuscular Mycorrhizal Fungi on Photosynthesis, Water Status, and Gas Exchange of Plants Under Salt Stress-A Meta-Analysis",
+  "authors": "Chandrasekaran et al. (2019)",
+  "results": {
+    "fungi-salt": {
+      "title": "Do root fungi help plants cope with salty soil?",
+      "topic": "Root fungi",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "AMF inoculation more effectively alleviated salt stress",
+      "finding": "In terms of C3 and C4 plant photosynthetic pathways, the effect size of C4 was lower than C3 plants indicating that AMF inoculation more effectively alleviated salt stress in C3 compared to C4 plants."
+    }
+  }
+}

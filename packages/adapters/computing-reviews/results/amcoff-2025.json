@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11113-025-09983-x",
+  "published": "2025-11-25",
+  "title": "Navigating Demographic Uncertainty: Evaluating the Accuracy of Population Projections in Sweden’s Major Municipalities",
+  "authors": "Amcoff et al. (2025)",
+  "results": {
+    "sweden": {
+      "title": "Do Swedish cities foresee how many people will move in and out?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "not_replicated",
+      "word": "consistently underestimated",
+      "finding": "Births and deaths tend to be overestimated, whereas in- and out-migration are consistently underestimated."
+    }
+  }
+}

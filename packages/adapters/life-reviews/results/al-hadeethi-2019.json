@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.5210",
+  "published": "2019-06-22",
+  "title": "Assessment of grain quality in terms of functional group response to elevated [CO2], water, and nitrogen using a meta-analysis: Grain protein, zinc, and iron under future climate",
+  "authors": "Al-Hadeethi et al. (2019)",
+  "results": {
+    "co2-grain": {
+      "title": "Does more carbon dioxide lower the protein, zinc and iron in grain?",
+      "topic": "Plants and climate",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "had decreased protein, Zn, and Fe concentrations",
+      "finding": "Each crop, except soybean, had decreased protein, Zn, and Fe concentrations when grown at e[CO2] concentration (≥550 μmol/mol) compared to ambient [CO2] (a[CO2]) concentration (≤380 μmol/mol)."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/brv.12630",
+  "published": "2020-07-02",
+  "title": "Sublethal effects of contaminants on marine habitat-forming species: a review and meta-analysis",
+  "authors": "Mayer-Pinto et al. (2020)",
+  "results": {
+    "metals-seagrass": {
+      "title": "Do metals harm kelp, corals and salt marsh plants?",
+      "topic": "Pollution and wildlife",
+      "subfield": "own:marine-life",
+      "result": "confirmed",
+      "word": "Metals were the most widely harmful type of contaminant",
+      "finding": "Metals were the most widely harmful type of contaminant, significantly decreasing photosynthetic efficiency of kelps, leaf area of saltmarsh plants, growth of fucoids, corals and saltmarsh plants and the filtration rates of bivalves."
+    }
+  }
+}

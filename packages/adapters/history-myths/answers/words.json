@@ -1,0 +1,317 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "List of common false etymologies of English words",
+  "url": "https://en.wikipedia.org/wiki/List_of_common_false_etymologies_of_English_words",
+  "topic": "Origins of words",
+  "decided": null,
+  "subfield": "1203",
+  "answers": {
+    "crap": {
+      "title": "Does the word crap come from Thomas Crapper?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It is older than the English plumber."
+      }
+    },
+    "gringo": {
+      "title": "Does the word gringo come from “Green, go home”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It is older than the war in which people are said to have shouted it."
+      }
+    },
+    "brat": {
+      "title": "Is military brat an acronym?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It is the ordinary word brat, which means a child."
+      }
+    },
+    "coma": {
+      "title": "Is coma an acronym?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from the Greek word for deep sleep."
+      }
+    },
+    "news": {
+      "title": "Does news stand for north, east, west and south?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. Its old spellings do not fit."
+      }
+    },
+    "posh": {
+      "title": "Does posh stand for “port out, starboard home”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. That story about ship cabins is not true."
+      }
+    },
+    "rap": {
+      "title": "Does rap stand for “rhythm and poetry”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The word is old, and meant to strike or to speak sharply."
+      }
+    },
+    "swag": {
+      "title": "Is swag an acronym?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It was slang of the early 19th century for a thief’s loot."
+      }
+    },
+    "tip": {
+      "title": "Does tip stand for “to insure promptness”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The word is from the 17th century, and its origin is not certain."
+      }
+    },
+    "brass-monkey": {
+      "title": "Does “brass monkey weather” come from cannonballs on ships?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. Cannonballs were not stored that way."
+      }
+    },
+    "rule-of-thumb": {
+      "title": "Does “rule of thumb” come from a law on beating wives?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. No such law is known."
+      }
+    },
+    "whole-nine-yards": {
+      "title": "Where does “the whole nine yards” come from?",
+      "verdict": "open",
+      "word": "origin unknown",
+      "details": {
+        "What is known": "Nearly every explanation that people give is easily proven false."
+      }
+    },
+    "four-twenty": {
+      "title": "Does 420 come from a police code for marijuana?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. Students in San Rafael, California, started it in 1971."
+      }
+    },
+    "adamant": {
+      "title": "Does adamant come from the Latin word for loving?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from a Greek word for something that cannot be broken."
+      }
+    },
+    "bombast": {
+      "title": "Is bombast named after Paracelsus, whose family name was Bombast?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No."
+      }
+    },
+    "buck": {
+      "title": "Did “buck” for a dollar start in the slave trade?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It is probably short for buckskin."
+      }
+    },
+    "butterfly": {
+      "title": "Was the butterfly once called a flutterby?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The word was made from butter and fly in Old English."
+      }
+    },
+    "crowbar": {
+      "title": "Is the crowbar named after the workers who used it?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. Its forked end looks like the foot of a crow."
+      }
+    },
+    "easter-ishtar": {
+      "title": "Is Easter named after the goddess Ishtar?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The two words are not related."
+      }
+    },
+    "emoji": {
+      "title": "Does emoji come from emoticon?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It is Japanese for picture and character."
+      }
+    },
+    "male-female": {
+      "title": "Was the word female made from male?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The two have different origins."
+      }
+    },
+    "fluorescent-lamp": {
+      "title": "Is the fluorescent lamp named after an inventor called Flores?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. He never existed."
+      }
+    },
+    "handicap": {
+      "title": "Does handicap come from beggars with cap in hand?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from an old game of trading goods."
+      }
+    },
+    "helicopter": {
+      "title": "Is helicopter made of “heli” and “copter”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It is made of the Greek words for spiral and wing."
+      }
+    },
+    "hiccough": {
+      "title": "Is a hiccup a kind of cough?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The word copies the sound, and the spelling hiccough is a mistake."
+      }
+    },
+    "history": {
+      "title": "Does history come from “his story”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from a Greek word for inquiry."
+      }
+    },
+    "innocent": {
+      "title": "Does innocent mean “not knowing”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from the Latin for doing no harm."
+      }
+    },
+    "isle-island": {
+      "title": "Is isle short for island?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The two words are not related."
+      }
+    },
+    "marmalade": {
+      "title": "Is marmalade named after Mary, Queen of Scots?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from the Portuguese word for quince jam."
+      }
+    },
+    "nasty": {
+      "title": "Does nasty come from the cartoonist Thomas Nast?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The word is much older."
+      }
+    },
+    "nonce": {
+      "title": "Was nonce made from “number used once”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It is a word of Middle English."
+      }
+    },
+    "pumpernickel": {
+      "title": "Did a Frenchman with a horse named Nicole give pumpernickel its name?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No."
+      }
+    },
+    "sincere": {
+      "title": "Does sincere come from “without wax”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from a Latin word for genuine."
+      }
+    },
+    "snob": {
+      "title": "Does snob come from the Latin for “without nobility”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No."
+      }
+    },
+    "till-until": {
+      "title": "Is till short for until?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. Till is the older word."
+      }
+    },
+    "welsh-rabbit": {
+      "title": "Was Welsh rabbit first called Welsh rarebit?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. Rabbit is the original name."
+      }
+    },
+    "wi-fi": {
+      "title": "Does Wi-Fi stand for “wireless fidelity”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. The name plays on the word hi-fi."
+      }
+    },
+    "woman": {
+      "title": "Does woman come from “womb”?",
+      "verdict": "settled",
+      "word": "false etymologies",
+      "details": {
+        "The answer": "No. It comes from the Old English for female human."
+      }
+    }
+  }
+}

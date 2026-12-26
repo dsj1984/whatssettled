@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.pmatsci.2022.101038",
+  "title": "The Portevin-Le Chatelier effect in nickel-base superalloys: Origins, consequences and comparison to strain ageing in other alloy systems",
+  "authors": "Rowlands and others",
+  "year": "2022",
+  "published": "2022-11-04",
+  "license": "CC-BY-4.0",
+  "topic": "Metals",
+  "subfield": "2210",
+  "questions": {
+    "1": "Do nickel superalloys deform in jerks for the same reason as steel?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it remains an open question as to whether the classical mechanism can be extended to Face-Centred Cubic (FCC) alloys, including nickel-based superalloys, as often implicitly assumed.",
+      "word": "open question"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/eap.2489",
+  "published": "2021-12-08",
+  "title": "Meta-analysis of salt marsh vegetation impacts and recovery: a synthesis following the Deepwater Horizon oil spill",
+  "authors": "Zengel et al. (2021)",
+  "results": {
+    "marsh-oil": {
+      "title": "Did the Deepwater Horizon oil spill damage salt marsh plants?",
+      "topic": "Pollution and wildlife",
+      "subfield": "2309",
+      "result": "confirmed",
+      "word": "All plant metrics indicated impacts from oiling",
+      "finding": "All plant metrics indicated impacts from oiling, with 20-100% maximum reductions depending on oiling level and marsh zone."
+    }
+  }
+}

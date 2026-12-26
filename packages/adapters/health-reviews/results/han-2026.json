@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fgene.2026.1774582",
+  "published": "2026-03-19",
+  "title": "Causal risk and protective factors for rheumatoid arthritis: a comprehensive mendelian randomization systematic review and meta-analysis",
+  "authors": "Han et al. (2026)",
+  "results": {
+    "smoking-arthritis": {
+      "title": "Does smoking raise the risk of rheumatoid arthritis?",
+      "topic": "Causes of disease",
+      "subfield": "2713",
+      "result": "confirmed",
+      "word": "significant risk factors with high-quality evidence",
+      "finding": "The primary analysis identified smoking behavior (OR = 1.39, 95% CI 1.30-1.49) and hypothyroidism (OR = 1.55, 1.34-1.81) as significant risk factors with high-quality evidence.",
+      "certainty": "high"
+    }
+  }
+}

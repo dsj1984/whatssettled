@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/hsc.13866",
+  "published": "2022-06-18",
+  "title": "Service redesign interventions to reduce waiting time for paediatric rehabilitation and therapy services: A systematic review of the literature",
+  "authors": "Harding et al. (2022)",
+  "results": {
+    "child-waiting": {
+      "title": "Can children's therapy services cut their waiting times?",
+      "topic": "Waiting times",
+      "subfield": "3612",
+      "result": "assessed_medium",
+      "word": "can be applied in paediatric rehabilitation",
+      "finding": "There is moderate-certainty evidence that service redesign strategies similar to those used in adult populations can be applied in paediatric rehabilitation and therapy settings to reduce waiting time.",
+      "certainty": "moderate"
+    }
+  }
+}

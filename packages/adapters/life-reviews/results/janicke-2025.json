@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/evlett/qraf038",
+  "published": "2025-10-22",
+  "title": "Sexual selection and speciation: a meta-analysis of comparative studies",
+  "authors": "Janicke et al. (2025)",
+  "results": {
+    "sexual-selection-species": {
+      "title": "Does competition for mates help form new species?",
+      "topic": "Evolution",
+      "subfield": "1105",
+      "result": "confirmed",
+      "word": "supporting the hypothesis that sexual selection contributes to speciation",
+      "finding": "Our results reveal a modest but consistent positive association (global effect size: r = 0.201; 95% confidence interval: 0.035-0.366), supporting the hypothesis that sexual selection contributes to speciation."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/info9110273",
+  "published": "2018-11-06",
+  "title": "The Impact of Code Smells on Software Bugs: A Systematic Literature Review",
+  "authors": "Cairo et al. (2018)",
+  "results": {
+    "bugs": {
+      "title": "Do signs of bad design in code go with more bugs?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "confirmed",
+      "word": "more influential in the occurrence of bugs",
+      "finding": "Based on evidence of 16 studies covered in this SLR, we conclude that 24 code smells are more influential in the occurrence of bugs relative to the remaining smells analyzed.",
+      "studies": 16
+    }
+  }
+}

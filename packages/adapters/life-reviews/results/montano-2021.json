@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani11030793",
+  "published": "2021-03-12",
+  "title": "The Use of Platelet-Rich Plasma for Treatment of Tenodesmic Lesions in Horses: A Systematic Review and Meta-Analysis of Clinical and Experimental Data",
+  "authors": "Montano et al. (2021)",
+  "results": {
+    "prp-horses": {
+      "title": "Does platelet-rich plasma heal the tendons of horses better?",
+      "topic": "Horse health",
+      "subfield": "3404",
+      "result": "not_replicated",
+      "word": "no significant differences in the outcomes between PRP and control groups",
+      "finding": "Results showed no significant differences in the outcomes between PRP and control groups."
+    }
+  }
+}

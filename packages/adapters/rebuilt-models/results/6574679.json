@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574679",
+  "published": "2022-05-23",
+  "title": "[Re] Reproducibility Study: Comparing Rewinding and Fine-tuning in Neural Network Pruning",
+  "authors": "Mikler (2022)",
+  "results": {
+    "result": {
+      "title": "Does going back to an earlier training speed help to shrink a network?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "reproduce the exact results",
+      "finding": "We were able to reproduce the exact results reported by the authors in all originally reported scenarios."
+    }
+  }
+}

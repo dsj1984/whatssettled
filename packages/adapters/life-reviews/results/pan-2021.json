@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani11113254",
+  "published": "2021-11-14",
+  "title": "Efficacy and Safety of Dexmedetomidine Premedication in Balanced Anesthesia: A Systematic Review and Meta-Analysis in Dogs",
+  "authors": "Pan et al. (2021)",
+  "results": {
+    "dexmedetomidine-dogs": {
+      "title": "Does dexmedetomidine calm dogs and ease pain before surgery?",
+      "topic": "Anesthesia of animals",
+      "subfield": "3404",
+      "result": "confirmed",
+      "word": "provides satisfactory sedative and analgesic effects",
+      "finding": "In summary, dexmedetomidine provides satisfactory sedative and analgesic effects, and its safety is proved despite its significant hemodynamic effects as part of balanced anesthesia of dogs."
+    }
+  }
+}

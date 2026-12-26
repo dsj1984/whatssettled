@@ -58,6 +58,8 @@ const OF_KIND: Readonly<
   evidence: { confirmed: ['E26', 'Supported by the evidence, according to'] },
   advice: {
     confirmed: ['E28', 'Recommended by'],
+    candidate: ['E42', 'Weakly recommended by'],
+    disputed: ['E43', 'Weakly advised against by'],
     not_replicated: ['E29', 'Advised against by'],
   },
   regulator: { confirmed: ['E30', 'Approved by'], refuted: ['E31', 'Rejected by'] },
@@ -202,7 +204,10 @@ export function listedHeadline({
   });
   if (ratings.length > 0) return headline('E18', `Stated ${ratings.join(', and ')}.`);
 
-  if (by('candidate').length > 0 && kindBehind(listed, 'candidate') === 'evidence') {
+  const candidateKind = kindBehind(listed, 'candidate');
+  const weakYes = candidateKind ? OF_KIND[candidateKind]?.candidate : undefined;
+  if (weakYes) return headline(weakYes[0], `${weakYes[1]} ${listNames(by('candidate'))}.`);
+  if (candidateKind === 'evidence') {
     const text = `Some evidence supports it, according to ${listNames(by('candidate'))}. That is not enough to be sure.`;
     return { rule: 'E27', text, best_claim: null };
   }

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1155/2012/419824",
+  "published": "2012-11-08",
+  "title": "Forecast Accuracy and Uncertainty of Australian Bureau of Statistics State and Territory Population Projections",
+  "authors": "Wilson (2012)",
+  "results": {
+    "australia": {
+      "title": "Do Australia’s official population forecasts beat a straight line?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "candidate",
+      "word": "just outperformed extrapolation",
+      "finding": "The paper also compares ABS projections of total population against simple linear extrapolation, finding that, overall, ABS projections just outperformed extrapolation."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.nanoen.2025.110749",
+  "title": "Interfacial lithium-ion transportation in solid-state batteries: Challenges and prospects",
+  "authors": "Liu and others",
+  "year": "2025",
+  "published": "2025-02-07",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "What makes solid-state batteries fail where their layers meet?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the mechanisms behind battery failure, especially interface polarization, are not fully understood and require further investigation.",
+      "word": "not fully understood"
+    }
+  }
+}

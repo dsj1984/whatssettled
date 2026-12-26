@@ -1,0 +1,16 @@
+{
+  "doi": "10.67728/eci.2026.002",
+  "published": "2026-08-24",
+  "title": "Deep Learning vs. Traditional Machine Learning for Software Defect Prediction: A Meta-Analysis",
+  "authors": "Gan et al. (2026)",
+  "results": {
+    "defects": {
+      "title": "Does deep learning predict faulty code better than older methods?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "mixed",
+      "word": "supports a conditional",
+      "finding": "The evidence therefore supports a conditional, not universal, DL advantage whose practical value depends on architecture, validation protocol, data distri-bution, tuning quality, and deployment cost."
+    }
+  }
+}

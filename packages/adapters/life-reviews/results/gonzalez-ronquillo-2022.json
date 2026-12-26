@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani12172269",
+  "published": "2022-09-01",
+  "title": "Effect of the Inclusion of Bacillus spp. in Growing-Finishing Pigs' Diets: A Meta-Analysis",
+  "authors": "Gonzalez-Ronquillo et al. (2022)",
+  "results": {
+    "bacillus-pigs": {
+      "title": "Do Bacillus probiotics help fattening pigs turn feed into weight?",
+      "topic": "Pig feed",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "can decrease the F:G ratio",
+      "finding": "Overall, the inclusion of Bacillus spp. (median 486 mg/d) in growing−finishing pigs can increase ADG and can decrease the F:G ratio."
+    }
+  }
+}

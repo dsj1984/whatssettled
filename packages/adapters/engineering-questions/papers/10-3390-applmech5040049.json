@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/applmech5040049",
+  "title": "In Silico Benchmarking of Fatigue Life Estimation Models for Passive SMD Solder Joints Under Thermal Cycling",
+  "authors": "Bakonyi and others",
+  "year": "2024",
+  "published": "2024-11-25",
+  "license": "CC-BY-4.0",
+  "topic": "Electronic circuits",
+  "subfield": "2208",
+  "questions": {
+    "1": "How much does simplifying a solder joint's shape distort its predicted lifetime?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The effect of the simplification of the solder geometry on the predicted lifetime is an open question.",
+      "word": "open question"
+    }
+  }
+}

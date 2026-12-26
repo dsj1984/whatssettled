@@ -1,0 +1,157 @@
+{
+  "guideline": "Management of Tinnitus",
+  "published": "2024",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tinnitus/VADOD-CPG-Tinnitus-Provider-Summary-2024_Final_508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Do questionnaires show whether tinnitus treatment works?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest using validated subjective outcome measures (e.g., Tinnitus Functional Index, Tinnitus Handicap Inventory) to monitor the effectiveness of tinnitus management."
+    },
+    "2": {
+      "title": "Do loudness tests show whether tinnitus treatment works?",
+      "subfield": "2733",
+      "strength": "Weak against",
+      "text": "We suggest against psychoacoustic measures (e.g., minimum masking level, loudness matching) to monitor the effectiveness of tinnitus management."
+    },
+    "3": {
+      "title": "Does counseling reduce the burden of tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest educational counseling to reduce the functional impact of tinnitus."
+    },
+    "4": {
+      "title": "Do websites and apps help people manage tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of web-based or app-based self-management for tinnitus."
+    },
+    "5": {
+      "title": "Do computer games help people manage tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of computer-based games, training programs, or both for tinnitus self-care."
+    },
+    "6": {
+      "title": "Do hearing aids help with tinnitus in people with hearing loss?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest hearing aids for tinnitus management in adults with hearing loss."
+    },
+    "7": {
+      "title": "Do CROS hearing aids help with tinnitus in people deaf in one ear?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against contralateral routing of signal/sound (CROS) hearing aids for tinnitus management in adults with single-sided deafness."
+    },
+    "8": {
+      "title": "Do cochlear implants help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest cochlear implantation for tinnitus management in adults who meet candidacy requirements."
+    },
+    "9": {
+      "title": "Do bone conduction implants help with tinnitus in people deaf in one ear?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against implantable bone conduction devices (BCD) for tinnitus management in adults with single-sided deafness."
+    },
+    "10": {
+      "title": "Are cochlear implants the best device for tinnitus in people deaf in one ear?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest cochlear implants over implantable bone conduction devices (BCD) or contralateral routing of signal/sound (CROS) hearing aids for tinnitus management in adults with single-sided deafness who meet candidacy requirements."
+    },
+    "11": {
+      "title": "Does attention training by ear reduce the distress of tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against auditory cognitive training (e.g., frequency discrimination training, auditory attention training) for the reduction of tinnitus distress and functional impact."
+    },
+    "12": {
+      "title": "Does listening to sound help people live with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest the therapeutic use of sound for tinnitus self-care."
+    },
+    "13": {
+      "title": "Does specially altered music reduce tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against sound therapy with altered music (e.g., notched music therapy, spectrally altered music) to reduce the impact of tinnitus."
+    },
+    "14": {
+      "title": "Does cognitive behavioral therapy help with bothersome tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest cognitive behavioral therapy (CBT) by a trained provider for adults with bothersome tinnitus."
+    },
+    "15": {
+      "title": "Do mindfulness and acceptance therapies help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following psychological interventions by a trained provider for adults with bothersome tinnitus (unranked).; Acceptance and Commitment Therapy (ACT); Mindfulness-based therapies; Mindfulness-Based Stress Reduction (MBSR)"
+    },
+    "16": {
+      "title": "Does sound together with cognitive behavioral therapy help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest sound therapy combined with cognitive behavioral therapy (CBT) for tinnitus management by a multidisciplinary team."
+    },
+    "17": {
+      "title": "Does background sound with education by an audiologist help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest sound enrichment with ongoing directed tinnitus education by an audiologist."
+    },
+    "18": {
+      "title": "Does magnetic brain stimulation help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against repetitive transcranial magnetic stimulation (rTMS) for tinnitus management."
+    },
+    "19": {
+      "title": "Does electric nerve stimulation help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against transcutaneous electric nerve stimulation (TENS) for tinnitus management."
+    },
+    "20": {
+      "title": "Does weak direct current to the brain help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against transcranial direct current stimulation (tDCS) for tinnitus management."
+    },
+    "21": {
+      "title": "Does laser therapy help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak against",
+      "text": "We suggest against low-level laser therapy for tinnitus management."
+    },
+    "22": {
+      "title": "Does treating the jaw or neck as well help some people with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak for",
+      "text": "We suggest a multidisciplinary approach for the assessment and treatment of patients with bothersome tinnitus and temporomandibular disorder (TMD), cervical spine dysfunction, or both to reduce the functional impact of tinnitus."
+    },
+    "23": {
+      "title": "Does acupuncture help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against acupuncture for tinnitus management."
+    },
+    "24": {
+      "title": "Do ginkgo or other supplements help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak against",
+      "text": "We suggest against the use of ginkgo biloba, dietary or herbal supplements, or nutraceuticals for tinnitus management."
+    },
+    "25": {
+      "title": "Do antidepressants, steroids or betahistine help with tinnitus?",
+      "subfield": "2733",
+      "strength": "Weak against",
+      "text": "We suggest against the use of anticonvulsants, antidepressants, antiemetics, antithrombotics, betahistine, intratympanic corticosteroid injections, or n-methyl d-aspartic acid (NMDA) receptor antagonists for tinnitus management."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cre2.70460",
+  "published": "2026-10-01",
+  "title": "Robotic Computer-Assisted Dental Implant Surgery Versus Free-Hand and Guided Techniques: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+  "authors": "Ainoosah et al. (2026)",
+  "results": {
+    "robot-implants": {
+      "title": "Do robots place dental implants more exactly than a dentist's free hand?",
+      "topic": "Dental implants",
+      "subfield": "3504",
+      "result": "assessed_medium",
+      "word": "significantly improved positional trueness",
+      "finding": "Moderate-certainty evidence demonstrated significantly improved positional trueness with r-CAIS over FHIS across all deviation parameters, with the largest effect observed for angular deviation (MD = -4.56°; 95% CI -6.25 to -2.86).",
+      "certainty": "moderate"
+    }
+  }
+}

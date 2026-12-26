@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani10040657",
+  "published": "2020-04-10",
+  "title": "A Meta-Analysis of the Effects of Slow-Release Urea Supplementation on the Performance of Beef Cattle",
+  "authors": "Salami et al. (2020)",
+  "results": {
+    "slow-urea": {
+      "title": "Does slow-release urea help beef cattle gain weight?",
+      "topic": "Cattle feed",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "improved the overall LWG",
+      "finding": "Dietary inclusion of SRU improved the overall LWG (+92 g/d/head) and FE (+12 g LWG/kg DMI/head) of beef cattle."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574629",
+  "published": "2022-05-23",
+  "title": "[Re] Does Self-Supervision Always Improve Few-Shot Learning?",
+  "authors": "Ashok and Aekula (2022)",
+  "results": {
+    "result": {
+      "title": "Does practice without labels help a computer learn from only a few examples?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "verify the claim that SSL regularizes",
+      "finding": "On the ResNet-18 architecture and a high input resolution that the paper uses throughout, our results on 6 datasets overall verify the claim that SSL regularizes few-shot learners and provides higher gains with difficult tasks."
+    }
+  }
+}

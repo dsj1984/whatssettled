@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fnins.2022.854219",
+  "published": "2022-04-22",
+  "title": "Transcranial Magnetic Stimulation for Improving Dysphagia After Stroke: A Meta-Analysis of Randomized Controlled Trials",
+  "authors": "Xie et al. (2022)",
+  "results": {
+    "magnet-swallow": {
+      "title": "Does magnetic stimulation of the brain help people swallow after a stroke?",
+      "topic": "Swallowing",
+      "subfield": "3616",
+      "result": "assessed_medium",
+      "word": "rTMS significantly improved overall swallowing function",
+      "finding": "Meta-analysis showed that rTMS significantly improved overall swallowing function (standardized mean difference [SMD]-0.76, 95% confidence interval (CI)-1.07 to-0.46, p n = 206; moderate-quality evidence), Penetration Aspiration Scale (PAS) (mean difference [MD]-1.03, 95% CI-1.51 to-0.55, p n = 161; low-quality evidence) and Barthel index scale (BI) (MD 23.86, 95% CI 12.73 to 34.99, p n = 136; moderate-quality evidence).",
+      "certainty": "moderate"
+    }
+  }
+}

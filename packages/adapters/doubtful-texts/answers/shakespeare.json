@@ -1,0 +1,301 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Plays once given to Shakespeare",
+  "url": "https://en.wikipedia.org/wiki/Shakespeare_apocrypha",
+  "topic": "Doubtful plays",
+  "decided": null,
+  "subfield": "1208",
+  "answers": {
+    "birth-of-merlin": {
+      "title": "Did Shakespeare help to write The Birth of Merlin?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Birth_of_Merlin",
+      "details": {
+        "The answer": "No. It was written in 1622, six years after his death."
+      }
+    },
+    "sir-john-oldcastle": {
+      "title": "Did Shakespeare write Sir John Oldcastle?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Sir_John_Oldcastle",
+      "details": {
+        "The answer": "No. A theater owner’s diary names four other authors."
+      }
+    },
+    "yorkshire-tragedy": {
+      "title": "Did Shakespeare write A Yorkshire Tragedy?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/A_Yorkshire_Tragedy",
+      "details": {
+        "The answer": "No, most scholars say. Its style points to Thomas Middleton."
+      }
+    },
+    "pericles": {
+      "title": "Did Shakespeare write all of Pericles?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Pericles,_Prince_of_Tyre",
+      "details": {
+        "The answer": "No. George Wilkins wrote about the first half, most scholars say."
+      }
+    },
+    "two-noble-kinsmen": {
+      "title": "Did Shakespeare help to write The Two Noble Kinsmen?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Two_Noble_Kinsmen",
+      "details": {
+        "The answer": "Yes, together with John Fletcher."
+      }
+    },
+    "edward-iii-play": {
+      "title": "Did Shakespeare write Edward III?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Edward_III_(play)",
+      "details": {
+        "The answer": "In part, most scholars say."
+      }
+    },
+    "edward-iii-coauthor": {
+      "title": "Who wrote Edward III together with Shakespeare?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Edward_III_(play)",
+      "details": {
+        "What is known": "Thomas Kyd is named most often, and Marlowe too."
+      }
+    },
+    "london-prodigal": {
+      "title": "Did Shakespeare write The London Prodigal?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_London_Prodigal",
+      "details": {
+        "The answer": "No, although it was printed under his name in 1605."
+      }
+    },
+    "london-prodigal-who": {
+      "title": "Who wrote The London Prodigal?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/The_London_Prodigal",
+      "details": {
+        "What is known": "Nobody knows."
+      }
+    },
+    "second-maidens-tragedy": {
+      "title": "Did Shakespeare write The Second Maiden’s Tragedy?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Second_Maiden's_Tragedy",
+      "details": {
+        "The answer": "No. Scholars give it to Thomas Middleton."
+      }
+    },
+    "mucedorus": {
+      "title": "Did Shakespeare write Mucedorus?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Mucedorus",
+      "details": {
+        "The answer": "No, most scholars say. He may have added a few scenes."
+      }
+    },
+    "merry-devil": {
+      "title": "Did Shakespeare write The Merry Devil of Edmonton?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Merry_Devil_of_Edmonton",
+      "details": {
+        "The answer": "No. Its style is not like his."
+      }
+    },
+    "fair-em": {
+      "title": "Who wrote the play Fair Em?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Fair_Em",
+      "details": {
+        "What is known": "It was bound with Shakespeare’s name. Robert Wilson is proposed."
+      }
+    },
+    "locrine": {
+      "title": "Who wrote the play Locrine?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Locrine",
+      "details": {
+        "What is known": "Its title page says “W. S.” George Peele and Robert Greene are proposed."
+      }
+    },
+    "thomas-lord-cromwell": {
+      "title": "Did Shakespeare write Thomas Lord Cromwell?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Lord_Cromwell",
+      "details": {
+        "The answer": "No, nearly all scholars say."
+      }
+    },
+    "puritan-play": {
+      "title": "Did Shakespeare write The Puritan?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Puritan",
+      "details": {
+        "The answer": "No. It is now given to Thomas Middleton."
+      }
+    },
+    "arden-faversham": {
+      "title": "Did Shakespeare help to write Arden of Faversham?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Arden_of_Faversham",
+      "details": {
+        "What is known": "Some studies of style say so, and others name Thomas Kyd."
+      }
+    },
+    "edmund-ironside": {
+      "title": "Who wrote the play Edmund Ironside?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Edmund_Ironside_(play)",
+      "details": {
+        "What is known": "Few scholars believe that it was Shakespeare."
+      }
+    },
+    "sir-thomas-more": {
+      "title": "Is part of the manuscript of Sir Thomas More in Shakespeare’s hand?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Sir_Thomas_More_(play)",
+      "details": {
+        "The answer": "Yes, most scholars say. It would be the only scene in his handwriting."
+      }
+    },
+    "thomas-woodstock": {
+      "title": "Who wrote the play Thomas of Woodstock?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Thomas_of_Woodstock_(play)",
+      "details": {
+        "What is known": "Samuel Rowley is proposed."
+      }
+    },
+    "spanish-tragedy": {
+      "title": "Did Shakespeare write the later scenes of The Spanish Tragedy?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/The_Spanish_Tragedy",
+      "details": {
+        "What is known": "Studies of spelling and style say so. Not everybody agrees."
+      }
+    },
+    "loves-labours-won": {
+      "title": "Was Love’s Labour’s Won a lost play of Shakespeare?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Love's_Labour's_Won",
+      "details": {
+        "What is known": "It may be lost, or another name for a play that we have."
+      }
+    },
+    "cardenio-double-falsehood": {
+      "title": "Does Double Falsehood contain Shakespeare’s lost play Cardenio?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Double_Falsehood",
+      "details": {
+        "What is known": "Many scholars now think so, at least in part."
+      }
+    },
+    "ur-hamlet": {
+      "title": "Who wrote the first Hamlet, now lost?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Ur-Hamlet",
+      "details": {
+        "What is known": "Thomas Kyd is named most often, and Shakespeare too."
+      }
+    },
+    "funeral-elegy": {
+      "title": "Did Shakespeare write A Funeral Elegy?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/A_Funeral_Elegy",
+      "details": {
+        "The answer": "No. It was given to him in 1995, and in 2002 to John Ford."
+      }
+    },
+    "shall-i-die": {
+      "title": "Did Shakespeare write the poem “Shall I Die”?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Shakespeare_apocrypha",
+      "details": {
+        "What is known": "One manuscript says so. Most scholars doubt it."
+      }
+    },
+    "lovers-complaint": {
+      "title": "Did Shakespeare write A Lover’s Complaint?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/A_Lover's_Complaint",
+      "details": {
+        "What is known": "It was printed with his sonnets. Some give it to John Davies."
+      }
+    },
+    "passionate-pilgrim": {
+      "title": "Did Shakespeare write all of The Passionate Pilgrim?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Passionate_Pilgrim",
+      "details": {
+        "The answer": "No. Only five of its twenty poems are surely his."
+      }
+    },
+    "henry-vi-marlowe": {
+      "title": "Did Shakespeare write Henry VI, Part 1 alone?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Henry_VI,_Part_1",
+      "details": {
+        "The answer": "No, most scholars say. How it was shared is disputed."
+      }
+    },
+    "titus-peele": {
+      "title": "Did Shakespeare write Titus Andronicus alone?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Titus_Andronicus",
+      "details": {
+        "The answer": "No. George Peele wrote the first act, most scholars say."
+      }
+    },
+    "henry-viii-fletcher": {
+      "title": "Did Shakespeare write Henry VIII alone?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Henry_VIII_(play)",
+      "details": {
+        "The answer": "No. He wrote it with John Fletcher."
+      }
+    },
+    "timon-middleton": {
+      "title": "Did Shakespeare write Timon of Athens alone?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Timon_of_Athens",
+      "details": {
+        "The answer": "No. Thomas Middleton wrote a part, most scholars say."
+      }
+    }
+  }
+}

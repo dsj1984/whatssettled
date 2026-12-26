@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s00520-024-08766-y",
+  "published": "2024-08-17",
+  "title": "Effects of resistance training on quality of life, fatigue, physical function, and muscular strength during chemotherapy treatment: a systematic review and meta-analysis",
+  "authors": "Metcalfe et al. (2024)",
+  "results": {
+    "strength-chemo": {
+      "title": "Can people get stronger with training during chemotherapy?",
+      "topic": "Exercise and cancer",
+      "subfield": "3612",
+      "result": "assessed_medium",
+      "word": "resistance training during chemotherapy significantly improved lower-body strength",
+      "finding": "The pooled results of seven RCTs showed that resistance training during chemotherapy significantly improved lower-body strength (n = 555, SMD 0.33, 95% CI 0.12 to 0.53, moderate-quality evidence, I2 = 23%) compared to control.",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1155/2021/6624799",
+  "published": "2021-03-08",
+  "title": "Association between Coalmine Dust and Mortality Risk of Lung Cancer: A Meta-Analysis",
+  "authors": "Li et al. (2021)",
+  "results": {
+    "coal-dust": {
+      "title": "Do coal miners die of lung cancer more often?",
+      "topic": "Hazards at work",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "provides high-quality evidence that exposure to occupational dust",
+      "finding": "This systematic review and meta-analysis provides high-quality evidence that exposure to occupational dust might increase the mortality risk of lung cancer, especially for Asian populations in China.",
+      "certainty": "high"
+    }
+  }
+}

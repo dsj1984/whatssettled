@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/39076",
+  "published": "2023-02-09",
+  "title": "Effectiveness of Telerehabilitation Interventions for Self-management of Tinnitus: Systematic Review",
+  "authors": "Demoen et al. (2023)",
+  "results": {
+    "tinnitus-online": {
+      "title": "Does online therapy ease tinnitus?",
+      "topic": "Tinnitus",
+      "subfield": "3616",
+      "result": "assessed_medium",
+      "word": "telerehabilitation interventions effectively reduce tinnitus",
+      "finding": "Overall, there is low to moderate quality evidence that telerehabilitation interventions effectively reduce tinnitus severity and distress.",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "guideline": "Management of Posttraumatic Stress Disorder and Acute Stress Disorder",
+  "published": "2023",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/ptsd/VA-DOD-CPG-PTSD-Provider-Summary.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does a short questionnaire find people with PTSD?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "When screening for PTSD, we suggest using the Primary Care PTSD Screen for DSM-5."
+    },
+    "2": {
+      "title": "Do structured interviews confirm PTSD?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For confirmation of the diagnosis of PTSD, we suggest using a validated structured clinician-administered interview, such as the Clinician-Administered PTSD Scale or PTSD Symptom Scale - Interview Version."
+    },
+    "4": {
+      "title": "Can treatment soon after a trauma prevent PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For the prevention of PTSD among individuals who have been exposed to trauma, there is insufficient evidence to recommend for or against psychotherapy or pharmacotherapy in the immediate post-trauma period."
+    },
+    "5": {
+      "title": "Does trauma-focused therapy prevent PTSD in people with acute stress disorder?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For the prevention of PTSD among patients diagnosed with acute stress disorder, we suggest trauma-focused cognitive behavioral psychotherapy."
+    },
+    "6": {
+      "title": "Can any medicine prevent PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For the prevention of PTSD among patients diagnosed with acute stress reaction/acute stress disorder, there is insufficient evidence to recommend for or against any pharmacotherapy."
+    },
+    "7": {
+      "title": "Is psychotherapy better than medicine for PTSD?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend individual psychotherapies, listed in Recommendation 8, over pharmacologic interventions for the treatment of PTSD."
+    },
+    "8": {
+      "title": "Do exposure therapy, EMDR and cognitive processing therapy help with PTSD?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend the individual, manualized trauma-focused psychotherapies for the treatment of PTSD: Cognitive Processing Therapy, Eye Movement Desensitization and Reprocessing, or Prolonged Exposure."
+    },
+    "9": {
+      "title": "Do writing therapy and present-centered therapy help with PTSD?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest the following individual, manualized psychotherapies for the treatment of PTSD: Ehlers’ Cognitive Therapy for PTSD, Present-Centered Therapy, or Written Exposure Therapy."
+    },
+    "10": {
+      "title": "Do tapping, narrative or other less tested therapies help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following individual psychotherapies for the treatment of PTSD: Accelerated Resolution Therapy, Adaptive Disclosure, Acceptance and Commitment Therapy, Brief Eclectic Psychotherapy, Dialectical Behavior Therapy, Emotional Freedom Techniques, Impact on Killing, Interpersonal Psychotherapy, Narrative Exposure Therapy, Prolonged Exposure in Primary Care, psychodynamic therapy, psychoeducation, Reconsolidation of Traumatic Memories, Seeking Safety, Stress Inoculation Training, Skills Training in Affective and Interpersonal Regulation, Skills Training in Affective and Interpersonal Regulation in Primary Care, supportive counseling, Thought Field Therapy, Trauma-Informed Guilt Reduction, or Trauma Management Therapy."
+    },
+    "11": {
+      "title": "Do parts of a PTSD therapy work as well as the whole?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend using individual components of manualized psychotherapy protocols over, or in addition to, the full therapy protocol for the treatment of PTSD."
+    },
+    "12": {
+      "title": "Is one kind of group therapy better for PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any specific manualized group therapy for the treatment of PTSD."
+    },
+    "13": {
+      "title": "Does group therapy add to the main treatment of PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend using group therapy as an adjunct for the primary treatment of PTSD."
+    },
+    "14": {
+      "title": "Does couples therapy help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following couples therapies for the treatment of PTSD: Behavioral Family Therapy, Structured Approach Therapy, or Cognitive Behavioral Conjoint Therapy."
+    },
+    "15": {
+      "title": "Do sertraline, paroxetine or venlafaxine help with PTSD?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend paroxetine, sertraline, or venlafaxine for the treatment of PTSD."
+    },
+    "16": {
+      "title": "Do other antidepressants and sleeping pills help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against amitriptyline, bupropion, buspirone, citalopram, desvenlafaxine, duloxetine, escitalopram, eszopiclone, fluoxetine, imipramine, mirtazapine, lamotrigine, nefazodone, olanzapine, phenelzine, pregabalin, rivastigmine, topiramate, or quetiapine for the treatment of PTSD."
+    },
+    "17": {
+      "title": "Do psilocybin, LSD or ayahuasca help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against psilocybin, ayahuasca, dimethyltryptamine, ibogaine, or lysergic acid diethylamide for the treatment of PTSD."
+    },
+    "18": {
+      "title": "Do ketamine, prazosin or risperidone help with PTSD?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against divalproex, guanfacine, ketamine, prazosin, risperidone, tiagabine, or vortioxetine for the treatment of PTSD."
+    },
+    "19": {
+      "title": "Do benzodiazepines help with PTSD?",
+      "subfield": "2738",
+      "strength": "Strong against",
+      "text": "We recommend against benzodiazepines for the treatment of PTSD."
+    },
+    "20": {
+      "title": "Does cannabis help with PTSD?",
+      "subfield": "2738",
+      "strength": "Strong against",
+      "text": "We recommend against cannabis or cannabis derivatives for the treatment of PTSD."
+    },
+    "22": {
+      "title": "Do antipsychotics added to other medicines help with PTSD?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against aripiprazole, asenapine, brexpiprazole, cariprazine, iloperidone, lumateperone, lurasidone, olanzapine, paliperidone, quetiapine, risperidone, or ziprasidone for augmentation of medications for the treatment of PTSD."
+    },
+    "23": {
+      "title": "Does therapy with MDMA help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against 3,4-methylenedioxymethamphetamine assisted psychotherapy for the treatment of PTSD."
+    },
+    "24": {
+      "title": "Do nerve blocks, neurofeedback or oxygen under pressure help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following somatic therapies for the treatment of PTSD: capnometry-assisted respiratory therapy, hyperbaric oxygen therapy, neurofeedback, NightWare©, repetitive transcranial magnetic stimulation, stellate ganglion block, or transcranial direct current stimulation."
+    },
+    "25": {
+      "title": "Does electroconvulsive therapy help with PTSD?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against electroconvulsive therapy or vagus nerve stimulation for treatment of PTSD."
+    },
+    "26": {
+      "title": "Does mindfulness training help with PTSD?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest Mindfulness-Based Stress Reduction® for the treatment of PTSD."
+    },
+    "27": {
+      "title": "Do acupuncture, yoga or hypnosis help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following mind-body interventions for the treatment of PTSD: acupuncture, Cognitively Based Compassion Training Veteran version, creative arts therapies (e.g., music, art, dance), guided imagery, hypnosis or self-hypnosis, Loving Kindness Meditation, Mantram Repetition Program, Mindfulness-Based Cognitive Therapy, other mindfulness trainings (e.g., integrative exercise, Mindfulness-Based Exposure Therapy, brief mindfulness training), relaxation training, somatic experiencing, tai chi or qigong, Transcendental Meditation®, and yoga."
+    },
+    "28": {
+      "title": "Do dogs, horses or time in nature help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following interventions for the treatment of PTSD: recreational therapy, aerobic or non-aerobic exercise, animal-assisted therapy (e.g., canine, equine), and nature experiences (e.g., fishing, sailing)."
+    },
+    "29": {
+      "title": "Does therapy by video work for PTSD?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend secure video teleconferencing to deliver treatments in Recommendation 8 and Recommendation 9 when that therapy has been validated for use with video teleconferencing or when other options are unavailable."
+    },
+    "30": {
+      "title": "Do apps help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against mobile apps or other self-help-based interventions for the treatment of PTSD."
+    },
+    "31": {
+      "title": "Does guided online therapy help with PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against facilitated internet-based cognitive behavioral therapy for the treatment of PTSD."
+    },
+    "32": {
+      "title": "Does prazosin help with nightmares from PTSD?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest prazosin for the treatment of nightmares associated with PTSD."
+    },
+    "33": {
+      "title": "Does rehearsing a new ending help with nightmares from PTSD?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following treatments for nightmares associated with PTSD: Imagery Rehearsal Therapy, Exposure Relaxation and Rescripting Therapy, Imaging Rescripting and Reprocessing Therapy, or NightWare."
+    }
+  }
+}

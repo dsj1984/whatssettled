@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/1365-2745.13269",
+  "published": "2019-11-01",
+  "title": "Towards a predictive framework for biocrust mediation of plant performance: A meta‐analysis",
+  "authors": "Havrilla et al. (2019)",
+  "results": {
+    "crust-moss": {
+      "title": "Do crusts of moss on dry soil help plants grow?",
+      "topic": "Dry lands",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "dominated biocrusts facilitated",
+      "finding": "Moss‐dominated biocrusts facilitated, while lichen‐dominated biocrusts inhibited overall plant performance."
+    },
+    "crust-lichen": {
+      "title": "Do crusts of lichen on dry soil hold plants back?",
+      "topic": "Dry lands",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "dominated biocrusts inhibited overall plant performance",
+      "finding": "Moss‐dominated biocrusts facilitated, while lichen‐dominated biocrusts inhibited overall plant performance."
+    }
+  }
+}

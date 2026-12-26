@@ -1,0 +1,235 @@
+{
+  "guideline": "Diagnosis and Treatment of Low Back Pain",
+  "published": "2022",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGProviderSummaryFinal508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does an exam for warning signs reveal serious causes of back pain?",
+      "subfield": "2732",
+      "strength": "Strong for",
+      "text": "For patients with low back pain, we recommend the history and physical examination include evaluation for progressive or otherwise serious neurologic deficits and other red flags (e.g., signs, symptoms, history) associated with serious underlying pathology (e.g., malignancy, fracture, infection)."
+    },
+    "3": {
+      "title": "Do routine scans help with new back pain?",
+      "subfield": "2732",
+      "strength": "Strong against",
+      "text": "For patients with acute low back pain, without focal neurologic deficits or other red flags (e.g., signs, symptoms, history), we recommend against routinely obtaining imaging studies or performing invasive diagnostic tests."
+    },
+    "4": {
+      "title": "Do questionnaires about worries and mood help plan back pain treatment?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "For patients with low back pain, we suggest assessing psychosocial factors and using predictive screening instruments (e.g., STarT Back and The Orebro Musculoskeletal Pain Screening Questionnaire) to inform treatment planning."
+    },
+    "5": {
+      "title": "Can hand tests show which joint or nerve causes back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, with or without radicular symptoms, there is insufficient evidence to recommend for or against specific physical exam maneuvers to assist in the diagnosis of facet or sacroiliac joint pain, or a lumbar/lumbo-sacral radiculopathy."
+    },
+    "6": {
+      "title": "Does learning how pain works help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against pain neuroscience education, clinician-directed education with patient-led goal setting, or back school."
+    },
+    "7": {
+      "title": "Do apps help people manage back pain themselves?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For the self-management of low back pain, there is insufficient evidence to recommend for or against technology-based modalities."
+    },
+    "8": {
+      "title": "Does cognitive behavioral therapy help with chronic back pain?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "For patients with chronic low back pain, we suggest cognitive behavioral therapy."
+    },
+    "9": {
+      "title": "Do guided exercise programs help with back pain?",
+      "subfield": "3612",
+      "strength": "Weak for",
+      "text": "For patients with low back pain, we suggest a structured clinician-directed exercise program (e.g., aerobic, aquatic, mechanical diagnosis and therapy, mobility, motor control, Pilates, strengthening exercises, structured walking program, tai chi)."
+    },
+    "10": {
+      "title": "Does spinal manipulation help with chronic back pain?",
+      "subfield": "3603",
+      "strength": "Weak for",
+      "text": "For patients with chronic low back pain, we suggest spinal mobilization/manipulation."
+    },
+    "11": {
+      "title": "Does spinal manipulation help with new back pain?",
+      "subfield": "3603",
+      "strength": "Neither for nor against",
+      "text": "For patients with acute low back pain, there is insufficient evidence to recommend for or against spinal mobilization/manipulation."
+    },
+    "12": {
+      "title": "Does mindfulness help with chronic back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with chronic low back pain, there is insufficient evidence to recommend for or against mindfulness-based stress reduction."
+    },
+    "13": {
+      "title": "Do lumbar support belts help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against lumbar supports."
+    },
+    "14": {
+      "title": "Does traction of the spine help with back pain?",
+      "subfield": "3612",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, with or without radicular symptoms, there is insufficient evidence to recommend for or against mechanical lumbar traction."
+    },
+    "15": {
+      "title": "Does pressure on points of the ear help with chronic back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with chronic low back pain, there is insufficient evidence to recommend for or against auricular acupressure."
+    },
+    "16": {
+      "title": "Does yoga or qigong help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against yoga or qi gong."
+    },
+    "17": {
+      "title": "Do cupping, laser, ultrasound or nerve stimulation help with back pain?",
+      "subfield": "3612",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against cupping, laser therapy, transcutaneous electrical nerve stimulation, and ultrasound."
+    },
+    "18": {
+      "title": "Does duloxetine help with chronic back pain?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For patients with chronic low back pain, we suggest duloxetine."
+    },
+    "19": {
+      "title": "Do anti-inflammatory drugs help with back pain?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For patients with low back pain, we suggest nonsteroidal anti-inflammatory drugs."
+    },
+    "20": {
+      "title": "Do gabapentin or pregabalin help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, with or without radicular symptoms, there is insufficient evidence to recommend for or against gabapentin or pregabalin."
+    },
+    "21": {
+      "title": "Do tricyclic antidepressants help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against tricyclic antidepressants."
+    },
+    "22": {
+      "title": "Do creams and patches help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against topical preparations."
+    },
+    "23": {
+      "title": "Do muscle relaxants help with new back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with acute low back pain, there is insufficient evidence to recommend for or against a non-benzodiazepine muscle relaxant for short-term use."
+    },
+    "24": {
+      "title": "Do muscle relaxants help with chronic back pain?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For patients with chronic low back pain, we suggest against offering a non-benzodiazepine muscle relaxant."
+    },
+    "25": {
+      "title": "Does acetaminophen help with back pain?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For patients with low back pain, we suggest against acetaminophen."
+    },
+    "26": {
+      "title": "Do antibody drugs help with back pain?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For patients with low back pain, we suggest against monoclonal antibodies."
+    },
+    "27": {
+      "title": "Do opioids help with chronic back pain?",
+      "subfield": "2703",
+      "strength": "Weak against",
+      "text": "For patients with chronic low back pain, we suggest against opioids. For patients who are already using long-term opioids, see the VA/DoD CPG for the Use of Opioids in the Management of Chronic Pain."
+    },
+    "28": {
+      "title": "Do steroid pills or shots into the muscle help with back pain?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For patients with low back pain, with or without radicular symptoms, we suggest against systemic corticosteroids (oral or intramuscular injection)."
+    },
+    "29": {
+      "title": "Do benzodiazepines help with back pain?",
+      "subfield": "2732",
+      "strength": "Strong against",
+      "text": "For patients with low back pain, we recommend against benzodiazepines."
+    },
+    "30": {
+      "title": "Do diets, turmeric or cannabis help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against any specific diet or nutritional, herbal, or homeopathic supplements (e.g., anti-inflammatory diet, turmeric, vitamin D), cannabis, or cannabinoids."
+    },
+    "31": {
+      "title": "Does burning small nerves ease chronic back pain?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "For patients with chronic low back pain, we suggest lumbar medial branch and/or sacral lateral branch radiofrequency ablation."
+    },
+    "32": {
+      "title": "Do injections into the sacroiliac joint help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against sacroiliac joint injections."
+    },
+    "33": {
+      "title": "Do steroid injections into the facet joints help with back pain?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For patients with low back pain, we suggest against the injection of corticosteroids for intra-articular facet joint injections and therapeutic medial branch blocks with steroid."
+    },
+    "34": {
+      "title": "Does acupuncture help with chronic back pain?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For patients with chronic low back pain, we suggest acupuncture."
+    },
+    "35": {
+      "title": "Does acupuncture help with new back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with acute low back pain, there is insufficient evidence to recommend for or against acupuncture."
+    },
+    "36": {
+      "title": "Do stem cells or platelet-rich plasma help with back pain?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, there is insufficient evidence to recommend for or against ortho-biologics (e.g., platelet-rich plasma, stem cells)."
+    },
+    "37": {
+      "title": "Do epidural steroid injections help with back pain that runs down the leg?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with low back pain, with radicular symptoms, there is insufficient evidence to recommend for or against epidural steroid injections."
+    },
+    "38": {
+      "title": "Does spinal cord stimulation help with back pain?",
+      "subfield": "2703",
+      "strength": "Weak against",
+      "text": "For patients with low back pain, we suggest against spinal cord stimulation."
+    },
+    "39": {
+      "title": "Do programs that join physical and mental care help with chronic back pain?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "For patients with chronic low back pain, we suggest a multidisciplinary or interdisciplinary program. These programs should include at least one physical component and at least one other component of the biopsychosocial model (psychological, social, and/or occupational) used in an explicitly coordinated manner."
+    }
+  }
+}

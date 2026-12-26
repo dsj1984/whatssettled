@@ -1,0 +1,16 @@
+{
+  "doi": "10.7759/cureus.62465",
+  "published": "2024-06-16",
+  "title": "Effects of Exercise Training on Heart Rate Variability in Healthy Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+  "authors": "Amekran and El Hangouche (2024)",
+  "results": {
+    "exercise-hrv": {
+      "title": "Does exercise make the heart beat adapt better?",
+      "topic": "Fitness",
+      "subfield": "2737",
+      "result": "candidate",
+      "word": "exercise training improved the standard deviation",
+      "finding": "The analysis showed that exercise training improved the standard deviation of normal-to-normal intervals (SDNN) (SMD: 0.58 (0.16, 1.00); p = 0.007), the root mean square of successive differences in heart period series (RMSSD) (SMD: 0.84 (0.36, 1.31); p = 0.0005), and the absolute power of high-frequency band (HF) (SMD: 0.89 (0.27, 1.51); p = 0.005) parameters compared to the control group."
+    }
+  }
+}

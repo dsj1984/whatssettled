@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/healthcare14131852",
+  "published": "2026-06-25",
+  "title": "Pilates Method as a Biopsychosocial Intervention in the Modern Workplace: A Systematic Review of Physical, Mental, and Occupational Benefits",
+  "authors": "Trigonis et al. (2026)",
+  "results": {
+    "pilates-work": {
+      "title": "Does Pilates ease the back and neck pain of workers?",
+      "topic": "Back pain at work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "Pilates may reduce pain intensity and disability in workers",
+      "finding": "The evidence indicates that Pilates may reduce pain intensity and disability in workers with chronic low back or neck pain, with moderate certainty based on randomized controlled trials.",
+      "certainty": "moderate"
+    }
+  }
+}

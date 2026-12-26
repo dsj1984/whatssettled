@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/insects13030271",
+  "published": "2022-03-10",
+  "title": "Meta-Analysis of the Relative Abundance of Nuisance and Vector Mosquitoes in Urban and Blue-Green Spaces",
+  "authors": "Rhodes et al. (2022)",
+  "results": {
+    "mosquitoes-parks": {
+      "title": "Do parks and ponds in cities have more mosquitoes than built-up areas?",
+      "topic": "Mosquitoes",
+      "subfield": "1109",
+      "result": "not_replicated",
+      "word": "no significant difference in mean abundance of all mosquito taxa",
+      "finding": "We found no significant difference in mean abundance of all mosquito taxa in three genera (Aedes, Culex, Anopheles) when comparing blue-green spaces and non-greened urban spaces."
+    }
+  }
+}

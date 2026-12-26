@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/ani15142062",
+  "published": "2025-07-12",
+  "title": "Dietary Hemp (Cannabis sativa L.) Products Enhance Egg Yolk Omega-3 Fatty Acids and Color Without Compromising Laying-Hen Performance: A Meta-Analysis",
+  "authors": "Sopian et al. (2025)",
+  "results": {
+    "hemp-hens": {
+      "title": "Does hemp in feed change how many eggs hens lay?",
+      "topic": "Poultry feed",
+      "subfield": "3402",
+      "result": "not_replicated",
+      "word": "no significant effect on hen-day production",
+      "finding": "The results showed that hemp supplementation had no significant effect on hen-day production, egg mass, feed conversion ratio, or feed intake."
+    },
+    "hemp-omega": {
+      "title": "Does hemp in feed raise the omega-3 fats in eggs?",
+      "topic": "Poultry feed",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "can enrich yolk pigmentation and n-3 PUFA content in eggs",
+      "finding": "In conclusion, hemp products can enrich yolk pigmentation and n-3 PUFA content in eggs, supporting the production of functional, value-added eggs without compromising the laying-hen performance."
+    }
+  }
+}

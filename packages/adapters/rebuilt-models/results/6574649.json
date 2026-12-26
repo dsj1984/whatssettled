@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574649",
+  "published": "2022-05-23",
+  "title": "[Re] A Cluster-based Approach for Improving Isotropy in Contextual Embedding Space",
+  "authors": "Džubur (2022)",
+  "results": {
+    "result": {
+      "title": "Does spreading out word meanings more evenly make a language program better?",
+      "topic": "Artificial intelligence",
+      "result": "mixed",
+      "word": "better than the global method in some and worse in other tasks",
+      "finding": "However, when it comes to semantic tasks, we found that the cluster-based method performs better than the global method in some and worse in other tasks, or that the improvements are within margin of error."
+    }
+  }
+}

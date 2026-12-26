@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.ijpara.2021.02.006",
+  "published": "2021-04-24",
+  "title": "The influence of liver fluke infection on production in sheep and cattle: a meta-analysis",
+  "authors": "Hayward et al. (2021)",
+  "results": {
+    "liver-fluke-weight": {
+      "title": "Does liver fluke slow the weight gain of sheep and cattle?",
+      "topic": "Parasites of livestock",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "statistically-supported negative effects of fluke infection on daily weight gain",
+      "finding": "There were statistically-supported negative effects of fluke infection on daily weight gain, live weight and carcass weight (9%, 6% and 0.6% reductions, respectively), but not on total weight gain or milk production."
+    },
+    "liver-fluke-milk": {
+      "title": "Does liver fluke lower the milk yield of cattle?",
+      "topic": "Parasites of livestock",
+      "subfield": "3402",
+      "result": "not_replicated",
+      "word": "but not on total weight gain or milk production",
+      "finding": "There were statistically-supported negative effects of fluke infection on daily weight gain, live weight and carcass weight (9%, 6% and 0.6% reductions, respectively), but not on total weight gain or milk production."
+    }
+  }
+}

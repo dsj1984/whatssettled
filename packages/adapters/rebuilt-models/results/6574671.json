@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574671",
+  "published": "2022-05-23",
+  "title": "[Re] Thompson Sampling for Bandits with Clustered Arms",
+  "authors": "De Luisa (2022)",
+  "results": {
+    "result": {
+      "title": "Do choices by trial and error get better when similar options are grouped?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "confirms the advantage provided by clustering",
+      "finding": "With this in mind, our reproduction confirms the advantage provided by clustering over the assumption of independent arms, as well as the newly proposed algorithms outperforming the referenced benchmarks."
+    }
+  }
+}

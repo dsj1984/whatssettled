@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10664-017-9535-z",
+  "published": "2017-08-07",
+  "title": "On the diffuseness and the impact on maintainability of code smells: a large scale empirical investigation",
+  "authors": "Palomba et al. (2017)",
+  "results": {
+    "smells": {
+      "title": "Does badly designed code change and fail more often?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "confirmed",
+      "word": "higher change- and fault-proneness",
+      "finding": "The results show that smells characterized by long and/or complex code (e.g., Complex Class ) are highly diffused, and that smelly classes have a higher change- and fault-proneness than smell-free classes."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rsos.201059",
+  "published": "2021-05-05",
+  "title": "Quantifying the cost of decision fatigue: suboptimal risk decisions in finance",
+  "authors": "Baer and Schnall (2021)",
+  "results": {
+    "loans": {
+      "title": "Do bank staff approve fewer loans in the middle of the day?",
+      "topic": "Decisions",
+      "subfield": "1803",
+      "result": "confirmed",
+      "word": "decreased during midday",
+      "finding": "Using 26 501 credit loan applications evaluated by credit officers of a major bank, we show that in this real-life financial risk-taking context credit loan approvals across the course of a day decreased during midday compared with early or later in the workday, reflecting a preference for the default option."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41467-023-40231-y",
+  "published": "2023-07-25",
+  "title": "Global meta-analysis shows reduced quality of food crops under inadequate animal pollination",
+  "authors": "Gazzea et al. (2023)",
+  "results": {
+    "pollination-quality": {
+      "title": "Do animal pollinators improve the quality of fruits and vegetables?",
+      "topic": "Pollination",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "pollinators strongly improve several commercially important attributes",
+      "finding": "In fruits and vegetables, pollinators strongly improve several commercially important attributes related to appearance and shelf life, whereas they have smaller effects on nutritional value."
+    },
+    "pollination-nuts": {
+      "title": "Do animal pollinators improve the quality of nuts, spices and coffee?",
+      "topic": "Pollination",
+      "subfield": "1110",
+      "result": "not_replicated",
+      "word": "Pollination does not increase quality in stimulant crops, nuts, and spices",
+      "finding": "Pollination does not increase quality in stimulant crops, nuts, and spices."
+    }
+  }
+}

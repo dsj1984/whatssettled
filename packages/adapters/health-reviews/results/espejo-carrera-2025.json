@@ -1,0 +1,17 @@
+{
+  "doi": "10.4317/medoral.27118",
+  "published": "2025-07-01",
+  "title": "Periodontitis as a risk factor for colorectal cancer: systematic review and meta-analysis",
+  "authors": "Espejo-Carrera et al. (2025)",
+  "results": {
+    "colon-men": {
+      "title": "Do men with gum disease get colorectal cancer more often?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "assessed_medium",
+      "word": "it is a risk factor for CRC in men",
+      "finding": "However, the analysis of subgroups by gender showed that it is a risk factor for CRC in men, with moderate certainty of evidence.",
+      "certainty": "moderate"
+    }
+  }
+}

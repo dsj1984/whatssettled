@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/idh.70154",
+  "published": "2026-09-04",
+  "title": "Dental Plaque Scores After 2 or 3 Minutes Toothbrushing: A Systematic Review and Meta-Analysis",
+  "authors": "Toonen et al. (2026)",
+  "results": {
+    "two-minutes": {
+      "title": "Is brushing your teeth for two minutes about as good as three?",
+      "topic": "Tooth brushing",
+      "subfield": "3504",
+      "result": "assessed_medium",
+      "word": "a very small to no difference in plaque removal",
+      "finding": "Based on the descriptive and meta-analyses as found in single brushing experiments there is, with moderate certainty, a very small to no difference in plaque removal, as measured in dental plaque reduction scores in favour of 3 min brushing rather than 2 min.",
+      "certainty": "moderate"
+    }
+  }
+}

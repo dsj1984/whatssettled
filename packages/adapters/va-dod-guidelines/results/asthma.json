@@ -1,0 +1,103 @@
+{
+  "guideline": "Primary Care Management of Asthma",
+  "published": "2025",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/asthma/Asthma-CPG_2025-Provider-Summary_922025.pdf",
+  "recommendations": {
+    "3": {
+      "title": "Does a written action plan help people control asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest offering a written asthma action plan to improve asthma control and asthma-related quality of life."
+    },
+    "4": {
+      "title": "Do apps and other technology help people control asthma?",
+      "subfield": "2740",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering any particular patient-oriented technology to augment usual care for asthma."
+    },
+    "5": {
+      "title": "Do inhaled steroids control asthma?",
+      "subfield": "2740",
+      "strength": "Strong for",
+      "text": "We recommend inhaled corticosteroids (ICS) for asthma control."
+    },
+    "6": {
+      "title": "Does one inhaler for control and relief work for asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "For patients (ages 12 and over) with asthma, we suggest inhaled corticosteroids combined with a rapid-onset long-acting beta agonist (e.g., formoterol), for control and relief of asthma."
+    },
+    "9": {
+      "title": "Does adding a muscarinic drug help when inhalers do not control asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "For patients with asthma (ages 12 and over) not controlled by medium or high dose inhaled corticosteroids and long-acting beta agonists, we suggest adding a long-acting muscarinic antagonist (LAMA)."
+    },
+    "10": {
+      "title": "Does an inhaler before exercise prevent narrowing of the airways?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "In patients with exercise-induced bronchoconstriction, we suggest pre-exertional short-acting beta agonists."
+    },
+    "12": {
+      "title": "Does treating acid reflux improve asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest offering the treatment of gastroesophageal reflux disease in patients with gastroesophageal reflux disease and asthma for improving asthma control and lung function."
+    },
+    "13": {
+      "title": "Does losing weight improve asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest weight loss in adults with asthma and obesity to improve asthma control."
+    },
+    "14": {
+      "title": "Do indoor air filters improve asthma?",
+      "subfield": "2740",
+      "strength": "Weak against",
+      "text": "We suggest against the use of indoor air filtration devices such as high efficiency particulate air and nitric oxide filters, for asthma control."
+    },
+    "15": {
+      "title": "Does care by several specialists improve asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest a multidisciplinary treatment approach to improve asthma-related quality of life, asthma control, and treatment adherence."
+    },
+    "16": {
+      "title": "Does regular exercise improve asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest patients with asthma participate in regular exercise to improve quality of life and asthma control."
+    },
+    "17": {
+      "title": "Does cognitive behavioral therapy improve asthma?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest offering cognitive behavioral therapy as a means of improving asthma-related quality of life and self-reported asthma control for adult patients with asthma."
+    },
+    "18": {
+      "title": "Do routine breathing tests help people with stable asthma?",
+      "subfield": "2740",
+      "strength": "Weak against",
+      "text": "We suggest against utilizing spirometry for routine monitoring of patients with stable asthma."
+    },
+    "19": {
+      "title": "Does measuring nitric oxide in the breath help control asthma?",
+      "subfield": "2740",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against routine use of fractional exhaled nitric oxide in monitoring patients in primary care settings to improve asthma-related clinical outcomes."
+    },
+    "20": {
+      "title": "Is asthma care by video as good as in person?",
+      "subfield": "2740",
+      "strength": "Neither for nor against",
+      "text": "For patients with asthma, there is insufficient evidence to recommend for or against offering telemedicine as an alternative to in-person treatment."
+    },
+    "21": {
+      "title": "Do reminders in electronic records improve asthma care?",
+      "subfield": "2740",
+      "strength": "Weak for",
+      "text": "We suggest leveraging electronic health record capabilities, such as trackers and reminders, in the care of patients with asthma."
+    }
+  }
+}

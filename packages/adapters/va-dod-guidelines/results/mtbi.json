@@ -1,0 +1,103 @@
+{
+  "guideline": "Management and Rehabilitation of Post-Acute Mild Traumatic Brain Injury",
+  "published": "2021",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/mtbi/VADODmTBICPGProviderSummaryFinal508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Is primary care the right place to treat most lasting symptoms of a concussion?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "We suggest a primary care (as opposed to specialty care), symptom-focused approach in the evaluation and management of the majority of patients with symptoms attributed to mild traumatic brain injury."
+    },
+    "2": {
+      "title": "Do special treatment programs help with lasting symptoms of a concussion?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against specialized treatment programs to improve morbidity, function, and return to work in patients with persistent symptoms attributed to mild traumatic brain injury."
+    },
+    "5": {
+      "title": "Do computer tests help diagnose a concussion?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against using computerized post-concussive screening batteriesa for routine diagnosis and care of patients with symptoms attributed to mild traumatic brain injury."
+    },
+    "6": {
+      "title": "Does full memory and thinking testing help in the first month after a concussion?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against performing comprehensive neuropsychological/cognitive testing during the first 30 days following mild traumatic brain injury."
+    },
+    "7": {
+      "title": "Do concussions raise the risk of dementia later in life?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "When counseling patients about the long-term effects of mild traumatic brain injury, there is insufficient evidence to state that single or repeated mild traumatic brain injury increases their risk of future neurocognitive decline."
+    },
+    "8": {
+      "title": "Is it known who will lose mental abilities years after a concussion?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "When counseling patients about the long-term effects of mild traumatic brain injury, there is insufficient evidence to state that demographic, injury-related clinical, and management factors increase the risk of future neurocognitive decline in patients with symptoms attributed to single or repeated mild traumatic brain injury."
+    },
+    "9": {
+      "title": "Does the cause of a concussion change how it is best treated?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against adjusting outcome prognosis and treatment strategy based on mechanism of injury."
+    },
+    "10": {
+      "title": "Does guided training help with memory problems after a concussion?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest that patients with symptoms attributed to mild traumatic brain injury who present with memory, attention, or executive function problems despite appropriate management of other contributing factors (e.g., sleep, pain, behavioral health, headache, disequilibrium) should be referred for a short trial of clinician-directed cognitive rehabilitation services."
+    },
+    "11": {
+      "title": "Do computer programs used alone restore thinking after a concussion?",
+      "subfield": "2742",
+      "strength": "Weak against",
+      "text": "We suggest against the use of self-administered computer training programs for the cognitive rehabilitation of patients with symptoms attributed to mTBI."
+    },
+    "13": {
+      "title": "Does balance training help with dizziness after a concussion?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest that patients with persistent symptoms of dizziness and imbalance attributed to mild traumatic brain injury be offered a trial of specific vestibular rehabilitation and proprioceptive therapeutic exercise."
+    },
+    "14": {
+      "title": "Is there a treatment that helps with vision problems after a concussion?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to suggest for or against the use of any particular modality for the treatment of visual symptoms attributed to mild traumatic brain injury such as diplopia, accommodation or convergence deficits, visual tracking deficits and/or photophobia."
+    },
+    "15": {
+      "title": "Is there a treatment that helps with ringing ears after a concussion?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is no evidence to suggest for or against the use of any particular modality for the treatment of tinnitus attributed to mild traumatic brain injury."
+    },
+    "16": {
+      "title": "Is there a treatment for symptoms brought on by exercise after a concussion?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against treatments for exertion-induced symptoms/symptom clusters attributed to mild traumatic brain injury."
+    },
+    "17": {
+      "title": "Do acupuncture, massage or meditation help after a concussion?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of any of the following interventions for the treatment of patients with symptoms attributed to mild traumatic brain injury: a. Acupuncture b. Tai chi c. Meditation d. Mindfulness e. Yoga f. Massage g. Chiropractic therapy h. Cranial electrotherapy stimulation (CES) i. Sensory deprivation tanks."
+    },
+    "18": {
+      "title": "Does oxygen under pressure help with symptoms of a concussion?",
+      "subfield": "2728",
+      "strength": "Strong against",
+      "text": "We recommend against the use of hyperbaric oxygen therapy for the treatment of patients with symptoms attributed to mild traumatic brain injury."
+    },
+    "19": {
+      "title": "Does magnetic brain stimulation help with symptoms of a concussion?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "We suggest against the use of repetitive transcranial magnetic stimulation for the treatment of patients with symptoms attributed to mild traumatic brain injury."
+    }
+  }
+}

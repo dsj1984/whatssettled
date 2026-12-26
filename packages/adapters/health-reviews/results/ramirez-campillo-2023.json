@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s40798-023-00568-6",
+  "published": "2023-04-10",
+  "title": "Plyometric-Jump Training Effects on Physical Fitness and Sport-Specific Performance According to Maturity: A Systematic Review with Meta-analysis",
+  "authors": "Ramirez-Campillo et al. (2023)",
+  "results": {
+    "jump-training": {
+      "title": "Does jump training make young athletes faster and stronger?",
+      "topic": "Sports training",
+      "subfield": "2732",
+      "result": "candidate",
+      "word": "PJT resulted in improved maximal dynamic strength",
+      "finding": "Compared to control participants, PJT resulted in improved maximal dynamic strength, linear sprint speed, horizontal jump performance, reactive strength index, and sport-specific performance (i.e., soccer ball kicking and dribbling velocity)."
+    }
+  }
+}

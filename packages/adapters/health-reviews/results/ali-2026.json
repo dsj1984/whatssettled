@@ -1,0 +1,17 @@
+{
+  "doi": "10.7759/cureus.102204",
+  "published": "2026-01-24",
+  "title": "Comparative Efficacy and Safety of Vasopressors and Inotropes in Acute Myocardial Infarction-Related Cardiogenic Shock: A Systematic Review and Network Meta Analysis of Randomized and Observational Studies",
+  "authors": "Ali et al. (2026)",
+  "results": {
+    "milrinone": {
+      "title": "Does milrinone save more lives than dobutamine after a heart attack?",
+      "topic": "Heart attack",
+      "subfield": "2703",
+      "result": "not_replicated",
+      "word": "were equivalent in terms of in-hospital mortality",
+      "finding": "Milrinone and dobutamine were equivalent in terms of in-hospital mortality (odds ratio (OR) = 0.90, 95% confidence interval (CI) 0.69-1.19; high certainty).",
+      "certainty": "high"
+    }
+  }
+}

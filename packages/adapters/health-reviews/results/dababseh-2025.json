@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.jdent.2025.105613",
+  "published": "2025-02-08",
+  "title": "Adjunctive use of hyaluronic acid in non-surgical periodontal therapy: A systematic review and meta-analysis",
+  "authors": "Dababseh et al. (2025)",
+  "results": {
+    "hyaluronic-gums": {
+      "title": "Does hyaluronic acid help gums heal after deep cleaning?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "candidate",
+      "word": "HA adjunctive therapy showed improvements in PD reduction",
+      "finding": "Based on the included studies, HA adjunctive therapy showed improvements in PD reduction (WMD of -0.46, 95 % Confidence Interval CI:0.89 to -0.04, P = 0.04), CAL gain (WMD of -0.35, 95 % CI:0.61 to -0.09, P = 0.01), and BoP reduction (WMD of -0.38, 95 % CI:0.78 to 0.01, P = 0.06)."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani10091650",
+  "published": "2020-09-14",
+  "title": "A Systematic Review and Meta-Analysis of Serum Adiponectin Measurements in the Framework of Dog Obesity",
+  "authors": "Muñoz-Prieto et al. (2020)",
+  "results": {
+    "obese-dogs-adiponectin": {
+      "title": "Do obese dogs have less of the hormone adiponectin?",
+      "topic": "Dog health",
+      "subfield": "3404",
+      "result": "confirmed",
+      "word": "significantly lower compared with normal weight dogs",
+      "finding": "The concentrations of total adiponectin in dogs with obesity were significantly lower compared with normal weight dogs."
+    }
+  }
+}

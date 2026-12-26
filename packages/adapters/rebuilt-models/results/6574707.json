@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574707",
+  "published": "2022-05-23",
+  "title": "[Re] Transparent Object Tracking Benchmark",
+  "authors": "Trojer (2022)",
+  "results": {
+    "result": {
+      "title": "Is TransATOM the best at following see-through objects in a video?",
+      "topic": "Artificial intelligence",
+      "result": "mixed",
+      "word": "refuted the claim",
+      "finding": "However, we refuted the claim that TransATOM well handles all challenges for robust target localization."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "doi": "10.1086/651235",
+  "published": "2010-10-01",
+  "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+  "authors": "Scheibehenne et al. (2010)",
+  "results": {
+    "options": {
+      "title": "Do people choose worse when they have too many options?",
+      "topic": "Decisions",
+      "subfield": "1803",
+      "result": "mixed",
+      "word": "virtually zero but considerable variance",
+      "finding": "In a meta-analysis of 63 conditions from 50 published and unpublished experiments (N = 5,036), we found a mean effect size of virtually zero but considerable variance between studies.",
+      "trials": 50,
+      "participants": 5036
+    }
+  }
+}

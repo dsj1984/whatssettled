@@ -570,6 +570,28 @@ The owner asked for education on the same day, once it had a field of its own.
 
 **Not usable:** the [Teaching and Learning Toolkit](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit) of the Education Endowment Foundation turns away programs.
 
+### Life and health, from the fourth review of 2026-12-26
+
+A fourth outside review found that lists of species make up most of ecology, and links between genes and diseases most of medicine. So nothing of that kind was added here. These sources were chosen because they weigh evidence and say where an answer stands.
+
+**Added, each copied once:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| 120 reviews under CC BY, found through Europe PMC | `life-reviews` | 125 questions on farm animals, pets, plants, insects, birds, seas and what helps nature recover | Reviews here seldom grade their certainty. A pooled result that is statistically clear counts as an answer, as in `environment-reviews` |
+| 149 more reviews under CC BY | `health-reviews` | 150 more questions on teeth, nursing, rehabilitation, sport, sleep, work and poisons | Most do not grade their certainty. Those give "some evidence" at most, and never a no |
+| [Guidelines of the Departments of Veterans Affairs and Defense](https://www.healthquality.va.gov/) (public domain) | `va-dod-guidelines` | 727 recommendations from 28 guidelines. "Strong" ones settle a question, "weak" ones do not, and "neither for nor against" means too little evidence | The tables are in PDF files. Recommendations whose text did not come out whole were left out, and one that the file rates in two ways |
+| [LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK547852/) (free of copyright) | `livertox` | How likely a drug or herb is to harm the liver, for 1,070 of them | Copied are the ones that the FDA rates too and those with a known or likely harm. The rest would be hundreds of near-identical pages with one source |
+| [DILIrank 2.0](https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) of the FDA (public domain) | `fda-dilirank` | The same question for 958 drugs, on the pages of LiverTox | "Less concern" is about how bad the harm is, and not about whether it is real. Six drugs that one list calls harmless and the other a possible cause have no page, because no headline of ours would be fair to both |
+
+**Not used:**
+
+- **[DIISE](https://diise.islandconservation.org/)**, the database of animals removed from islands. No commercial use and no passing on.
+- **CPIC**, on genes and drugs. Its site reserves its content, and more links to genes would not help.
+- **CDC.** Its site refuses programs.
+- **Moderate certainty that something does not work.** The headline would say "medium confidence" and not in which direction, so such results are left out.
+- **396 medical practices that were reversed** (Herrera-Perez and others, 2019) are a source of their own, `medical-reversals`.
+
 ### Society and humanities, from the third review of 2026-12-26
 
 A third outside review asked for more on society and the humanities, above all from sources that record answers. All were checked on 2026-12-26.
@@ -647,6 +669,39 @@ A third outside review asked for sources that record answers in medicine, health
 - **All marine families, adapter `marine-families`, added on 2026-12-26.** The [terms of the register](https://www.marinespecies.org/about.php) do not let anyone pass on all of it without written agreement. So each of the 7,296 families has a page with a count of its species and only the names in doubt.
 - **How to read GBIF:** its search hangs when a page starts beyond about 10,000 results, so ask group by group. The register's own archive is marked as restricted to GBIF.
 - **ClinGen's gene validity file:** not used. `robots.txt` of its site closes it to programs. GenCC already gives us the same verdicts: of 2,406 definitive or refuted links, 9 were missing on 2026-12-26, and most of those were new that month.
+
+### Planning, software and forecasts, from the fourth review of 2026-12-26
+
+Checked 2026-12-26. The review asked for decision science, software verification, data and search, computing in science, and forecasting. Sources that record answers came first.
+
+| Source | Terms | What it gives |
+| --- | --- | --- |
+| [PSPLIB](https://www.om-db.wi.tum.de/psplib/) | No license stated. Facts only | 2,040 projects in 204 sets of ten. A set is settled when the best plan of all ten is known |
+| [QAPLIB](https://coral.ise.lehigh.edu/data-sets/qaplib/) | No license stated. Facts only | 134 layouts, 102 of them with a proof that nothing is cheaper |
+| [SteinLib](http://steinlib.zib.de/) | No license stated. Facts only | 1,194 networks in 43 sets |
+| [Complexity results for scheduling](http://www2.informatik.uni-osnabrueck.de/knust/class/) | No license stated. Facts only | 373 kinds of schedules: 110 with a fast method, 133 without, 130 open |
+| [Verify Rust Standard Library](https://model-checking.github.io/verify-rust-std/) | Apache 2.0 or MIT | 31 parts of the library, about ten of them proved |
+| [Archive of Formal Proofs](https://www.isa-afp.org/) | BSD or LGPL, by entry | 78 well-known methods and programs with a checked proof |
+| [seL4](https://docs.sel4.systems/projects/sel4/verified-configurations.html) | Facts only | What is proved of an operating system kernel, and what is not yet |
+| [Long Bets](https://longbets.org/bets/) | No terms stated. Facts only: who bet, the years and who won. The questions are ours | 48 bets, read once a month, so an answer comes by itself |
+| [ReScience C](https://rescience.github.io/) | CC BY 4.0 | 58 papers that built or ran a computer model again |
+| 70 papers under CC BY, found through [OpenAlex](https://openalex.org) | CC BY | 74 findings, added to `computing-reviews` |
+
+**Traps:**
+
+- **The three old tables do not change.** QAPLIB, SteinLib and the scheduling tables are copied, and an open entry says "Listed as open by", because newer papers may have solved it.
+- **An open bet is not a forecast of ours.** Bets on sport, shares and elections are left out.
+- **"Proved correct" covers the method and the stated property,** and not each program that uses the method.
+- **The scheduling tables are served without encryption,** so the record links the page of the department, and the table is a second link.
+
+**Looked at and not used:**
+
+- **RobinX** (sports timetables) answers with an error for its robots.txt, which we read as a no.
+- **CVRPLIB** (delivery routes) is for research use only.
+- **SV-COMP and the hardware checking contest** test the tools. The answers are known in advance.
+- **QPLIB** overlaps with MINLPLib. **SNDlib** shows its results only through a program in the page.
+- **Metaculus and Manifold** do not allow their questions to be copied into another collection without permission.
+- **The other papers of ReScience C,** about 150, are not read yet. They can be added to `rebuilt-models` in the same form.
 
 ### Mathematics and computing, from the third review of 2026-12-26
 
@@ -1041,6 +1096,8 @@ Checked 2026-12-26. Electrical, mechanical, biomedical and control engineering h
 - **[ITS knowledge site](https://www.itskrs.its.dot.gov) of the US Department of Transportation, and the reports of the US pipeline and energy regulators.** They turn robots away.
 - **The search service behind the reports of the safety board.** Only the public report files were read.
 
+**Open questions for the thin branches.** On 2026-12-26, 78 questions from 78 more papers went into `engineering-questions`, which now holds 284: robots and control 17, machines and metals 15, electronics, networks and power 15, batteries and heat storage 8, signals 6, wave power, wrecks and tidal lagoons 4, architecture 4, and a few on vehicles, travel, solar cells, chips and devices for the body. The sentences come from the abstracts of 5,522 papers that OpenAlex marks CC BY. Each license was then checked at Crossref or at the copy that carries it. Left out: papers that only say they discuss open problems, papers that go on to answer the question, and four whose license was in doubt. Architecture stays thin, because its papers rarely call anything open.
+
 ### Computing, AI, robotics and applied mathematics
 
 Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.
@@ -1275,6 +1332,34 @@ A link between two things is asked as a link where the wording allows it, becaus
 - **AidGrade.** Behind a check for robots.
 
 **Still thin:** open questions on housing and international relations. Few papers on them name any.
+
+### Provenance, manuscripts and disputed history
+
+Checked 2026-12-26. An outside review found that a few large lists made up most of history and the arts. These sources ask other things, and most of them record answers as well as open questions. All were copied or written once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| Wikipedia's [list of claims for art that the Nazis looted](https://en.wikipedia.org/wiki/List_of_claims_for_restitution_for_Nazi-looted_art) and its articles on [objects that countries ask for](https://en.wikipedia.org/wiki/Art_repatriation) (facts only) | `looted-art` | CC BY-SA 4.0, so only names, years and links are stored | 171 claims and 40 disputes over objects | A return, a payment and a refusal all settle a claim. Rows that give no result are left out. Court cases that moved in 2025 and 2026 were checked in the news, and two that still change every few months are left out |
+| [Spoliation Advisory Panel](https://www.gov.uk/government/groups/spoliation-advisory-panel) of the UK | `spoliation-panel` | Open Government Licence | 21 claims against British museums | The answer is the advice of the panel, from the summary of each report |
+| [RISM](https://rism.info), the international catalog of musical sources, its [monthly export](https://rism.digital/exports/) | `music-manuscripts` | CC BY 3.0 | 468 manuscripts whose composer is wrong, with the right one, and 173 whose composer is doubtful | Only 22 well-known composers. rism.online turns programs away, so it is linked and never read. Bach and others set the same words more than once, so each question names the manuscript and not the work |
+| Wikipedia's lists of common misconceptions about [history](https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_history) and about [arts and culture](https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture), with the part on words (facts only) | `history-myths` | CC BY-SA 4.0, facts only | 165 old beliefs and what historians say | The questions and the answers are in our words |
+| Wikipedia's articles on unidentified people, unexplained deaths, lost ships and planes and the origins of peoples (facts only) | `historical-mysteries` | The same | 129 questions, 48 of them answered | Ordinary crimes of recent decades are left out. A mystery that `open-questions` or `history-lists` has gets no second page |
+| Wikipedia's articles on verses that modern Bibles leave out, letters and books under a famous name, disputed documents and plays once given to Shakespeare (facts only) | `doubtful-texts` | The same | 131 questions, 86 of them answered | "Most scholars" counts as an answer only where the article says that nearly all of the field agrees, or names the reason |
+| Wikipedia's [list of priority disputes](https://en.wikipedia.org/wiki/List_of_scientific_priority_disputes) and its articles on hoaxes in science (facts only) | `science-history` | The same | 79 questions, 48 of them answered | A priority dispute is settled when documents show who was first |
+
+**Looked at and not used:**
+
+- **[Explaining Human Culture](https://hraf.yale.edu/ehc/)**, tested ideas about human societies. The best source for anthropology, but for teaching only.
+- **France's list of recovered art (Rose Valland, MNR).** It is not among the open data of the ministry of culture.
+- **Open Restitution Africa.** Its files are non-commercial.
+- **The Dutch Restitutions Committee and the Lost Plays Database.** Both turn automated readers away.
+- **Regesta Imperii**, on real and forged charters of the Middle Ages. Its robots.txt closes it to us.
+- **The Database of Religious History.** CC BY, but its robots.txt closes the interface that holds the answers.
+- **Medieval Manuscripts in Dutch Collections.** CC0, but only 13 of 11,749 entries have a doubtful author.
+- **The Epigraphic Database Falsae**, on forged Latin inscriptions. It did not answer.
+- **Missing aircraft.** One long list of the same question, like the missing ships.
+
+**Still without a source:** conservation, museums, ethics and settled questions of philosophy.
 
 ## Key solved problems of any age
 

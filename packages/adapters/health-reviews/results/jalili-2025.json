@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/nu17111937",
+  "published": "2025-06-05",
+  "title": "The Association of Food Insecurity and Risk of Mortality: A Systematic Review and Meta-Analysis of Large-Scale Cohorts",
+  "authors": "Jalili et al. (2025)",
+  "results": {
+    "hunger-death": {
+      "title": "Do people without enough food die earlier?",
+      "topic": "Hunger",
+      "subfield": "2739",
+      "result": "candidate",
+      "word": "a significant association between FI and increased risk of mortality",
+      "finding": "Findings from 19 studies demonstrated a significant association between FI and increased risk of mortality (HR = 1.23; 95% CI: 1.16, 1.30; I2 = 83.1%; p I2 = 0.0%; p I2 = 83.2%; p = 0.001; n = 10) and severe (HR = 1.52; 95% CI: 1.25, 1.86; I2 = 94.9%; p I2 = 82.0%; p I2 = 42.8%)"
+    }
+  }
+}

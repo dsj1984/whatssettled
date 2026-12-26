@@ -1,0 +1,19 @@
+{
+  "doi": "10.23919/acc50511.2021.9483151",
+  "title": "Data-Driven Scenario Optimization for Automated Controller Tuning With Probabilistic Performance Guarantees",
+  "authors": "Paulson and Mesbah",
+  "year": "2020",
+  "published": "2020-11-25",
+  "license": "CC-BY-4.0",
+  "topic": "Control theory",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can controllers for complex, uncertain systems be designed and verified step by step?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Systematic design and verification of advanced control strategies for complex systems under uncertainty largely remains an open problem.",
+      "word": "open problem"
+    }
+  }
+}

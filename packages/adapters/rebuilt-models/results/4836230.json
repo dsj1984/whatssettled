@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.4836230",
+  "published": "2021-05-28",
+  "title": "[Re] Speedup Graph Processing by Graph Ordering",
+  "authors": "Lécuyer et al. (2021)",
+  "results": {
+    "result": {
+      "title": "Do programs run faster on a network when its points are put in a better order?",
+      "topic": "Computing",
+      "result": "confirmed",
+      "word": "We confirm that Gorder leads to the fastest execution",
+      "finding": "We confirm that Gorder leads to the fastest execution in most cases due to cache-miss reductions."
+    }
+  }
+}

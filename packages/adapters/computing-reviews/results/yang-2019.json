@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/info10080260",
+  "published": "2019-08-16",
+  "title": "Impact of Information Sharing and Forecast Combination on Fast-Moving-Consumer-Goods Demand Forecast Accuracy",
+  "authors": "Yang and Zhang (2019)",
+  "results": {
+    "combine": {
+      "title": "Is it safer to combine several forecasts than to trust one?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "confirmed",
+      "word": "less risky",
+      "finding": "In other words, it is shown that combining forecasts is less risky than “betting” on any component model."
+    }
+  }
+}

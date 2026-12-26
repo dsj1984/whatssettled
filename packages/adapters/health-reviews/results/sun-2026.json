@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fmed.2026.1791470",
+  "published": "2026-05-26",
+  "title": "Impact of death education programs on nurses' and nursing students' mortality perceptions and end-of-life coping competencies: a decade-long systematic review and meta-analysis",
+  "authors": "Sun et al. (2026)",
+  "results": {
+    "death-education": {
+      "title": "Does teaching nurses about death improve their care of dying people?",
+      "topic": "Nursing care",
+      "subfield": "2911",
+      "result": "assessed_medium",
+      "word": "Death education significantly improved end-of-life care competence",
+      "finding": "Death education significantly improved end-of-life care competence (SMD = 1.05, 95% CI: 0.76-1.34, p 2 = 54%, moderate certainty).",
+      "certainty": "moderate"
+    }
+  }
+}

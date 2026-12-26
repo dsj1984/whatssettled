@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.10092",
+  "published": "2023-05-24",
+  "title": "Drought is threatening plant growth and soil nutrients of grassland ecosystems: A meta-analysis",
+  "authors": "Liu et al. (2023)",
+  "results": {
+    "drought-grassland": {
+      "title": "Does drought reduce the growth of grasslands?",
+      "topic": "Plants and climate",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "drought greatly reduced aboveground biomass",
+      "finding": "According to the results, drought greatly reduced aboveground biomass (AGB), aboveground net primary production (ANPP), height, belowground biomass (BGB), belowground net primary production (BNPP), microbial biomass nitrogen (MBN), microbial biomass carbon (MBC) and soil respiration (SR), and increased dissolved organic carbon (DOC), total nitrogen (TN), total phosphorus (TP), nitrate nitrogen (NO3--N), and the ratio of microbial biomass carbon and nitrogen (MBC/MBN)."
+    }
+  }
+}

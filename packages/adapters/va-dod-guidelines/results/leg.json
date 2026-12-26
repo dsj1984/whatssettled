@@ -1,0 +1,127 @@
+{
+  "guideline": "Rehabilitation of Individuals with Lower Limb Amputation",
+  "published": "2025",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/amp/LLA-CPG_2024-Provider-Summary_final_20250110.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Is one way of amputating a leg better than another?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend one surgical amputation procedure over another."
+    },
+    "2": {
+      "title": "Does fixing a prosthetic leg to the bone help people use it?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "For patients with transfemoral amputation who meet eligibility criteria, we suggest osseointegration as an option to improve prosthesis use."
+    },
+    "3": {
+      "title": "Does rerouting cut nerves prevent phantom limb pain after a leg amputation?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against targeted muscle reinnervation or other peripheral nerve surgical management for phantom limb pain."
+    },
+    "4": {
+      "title": "Does a nerve catheter reduce pain after an amputation?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest intraoperative placement of a perineural catheter for the post-operative delivery of local anesthetic to reduce pain following amputation surgery."
+    },
+    "5": {
+      "title": "Does a rigid dressing help the leg heal after an amputation below the knee?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "Post-transtibial amputation, we suggest application of a rigid or semi-rigid residual limb dressing to promote healing and early prosthesis use as soon as feasible."
+    },
+    "6": {
+      "title": "Is a rehabilitation hospital the better place to recover from a leg amputation?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest providing post-operative amputation care in an inpatient rehabilitation facility (IRF) over other settings (e.g., skilled nursing facility (SNF) or home care)."
+    },
+    "7": {
+      "title": "Does mental health care help people after losing a leg?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest assessment and treatment to improve behavioral health and psychosocial functioning."
+    },
+    "8": {
+      "title": "Does support from others with an amputation help people after losing a leg?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest peer support by a trained peer as a component of rehabilitation to improve psychosocial function."
+    },
+    "9": {
+      "title": "Does testing memory and thinking help plan rehabilitation after losing a leg?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest cognitive assessment to inform rehabilitation goals and prosthetic candidacy."
+    },
+    "10": {
+      "title": "Does patient education help during rehabilitation after losing a leg?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest the care team provides patient education throughout amputation rehabilitation."
+    },
+    "11": {
+      "title": "Does mirror therapy ease phantom pain in a lost leg?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest mirror therapy, alone or in combination with other therapies, to improve pain, function and quality of life for individuals with phantom limb pain."
+    },
+    "12": {
+      "title": "Does exercise and gait training help people walk after losing a leg?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest an individualized and skilled rehabilitation program with exercise and gait training to improve functional status, walking ability, and quality of life."
+    },
+    "17": {
+      "title": "Are microprocessor knees better than mechanical ones for people with a prosthetic leg?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "For prosthetic ambulators, we suggest prescribing microprocessor knee units over non-microprocessor knee units for reducing falls, optimizing functional mobility and improving patient satisfaction."
+    },
+    "18": {
+      "title": "Is one energy-storing prosthetic foot better than another?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "For prosthetic ambulators, there is insufficient evidence to prescribe any specific energy storing and return (ESAR) or microprocessor foot and ankle component over another."
+    },
+    "19": {
+      "title": "Are energy-storing prosthetic feet better than simple cushioned ones?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "For prosthetic ambulators, we suggest energy storing and return (ESAR) or microprocessor-controlled foot and ankle components over solid ankle cushioned heel (SACH) feet to improve ambulation and patient satisfaction."
+    },
+    "21": {
+      "title": "Does nerve stimulation or nerve ablation ease phantom limb pain?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against neurostimulation (e.g., peripheral nerve stimulation, or spinal cord stimulation) or neuroablation (e.g., cryoneurolysis, radio frequency ablation) interventions for the management of phantom limb pain or residual limb pain."
+    },
+    "22": {
+      "title": "Does numbing through a nerve catheter ease severe phantom limb pain?",
+      "subfield": "2742",
+      "strength": "Weak for",
+      "text": "We suggest perineural catheter delivered anesthetic for the treatment of chronic severe phantom limb pain with functional impairment."
+    },
+    "23": {
+      "title": "Does any medicine ease phantom limb pain in the leg?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any systemic pharmacologic intervention for the management of phantom limb pain."
+    },
+    "24": {
+      "title": "Does botulinum toxin help prosthesis users who sweat too much?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "For prosthesis users with hyperhidrosis, there is insufficient evidence to recommend for or against Botulinum toxin treatment to reduce sweat production, improve prosthetic function, reduce pain, and improve quality of life."
+    },
+    "25": {
+      "title": "Can a second amputation be prevented after losing a leg?",
+      "subfield": "2742",
+      "strength": "Neither for nor against",
+      "text": "There was insufficient evidence to recommend for or against strategies to prevent re-amputation of the ipsilateral limb or amputation of the contralateral limb."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574703",
+  "published": "2022-05-23",
+  "title": "[Re] Learning to count everything",
+  "authors": "Kljun et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can one program learn to count things of any kind in a photo?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "outperforms the baselines",
+      "finding": "However, the differences are within standard error and our results support the claim that the model outperforms the baselines."
+    }
+  }
+}

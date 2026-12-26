@@ -81,6 +81,12 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'mathlib-topics': 'proof-topics',
   'marine-families': 'marine-families',
   orphanet: 'rare-diseases',
+  psplib: 'projects',
+  qaplib: 'layouts',
+  'scheduling-theory': 'schedule-rules',
+  'music-manuscripts': 'music-manuscripts',
+  'looted-art': 'looted-art',
+  'spoliation-panel': 'looted-art',
   'particle-measurements': 'measurements',
 };
 

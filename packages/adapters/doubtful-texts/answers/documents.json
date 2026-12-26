@@ -1,0 +1,283 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Disputed documents and finds",
+  "url": "https://en.wikipedia.org/wiki/Category:Forgery_controversies",
+  "topic": "Disputed documents",
+  "decided": null,
+  "subfield": "own:manuscripts",
+  "answers": {
+    "isidorian-decretals": {
+      "title": "Are the letters of early popes in the Pseudo-Isidore collection real?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Pseudo-Isidorian_Decretals",
+      "details": {
+        "The answer": "No. They were forged in the ninth century."
+      }
+    },
+    "pseudo-isidore-who": {
+      "title": "Who was the forger called Pseudo-Isidore?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Pseudo-Isidore",
+      "details": {
+        "What is known": "Clerics of northern France made the forgeries. Their names are not known."
+      }
+    },
+    "privilegium-maius": {
+      "title": "Did Julius Caesar and Nero grant privileges to Austria?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Privilegium_Maius",
+      "details": {
+        "The answer": "No. Duke Rudolf IV had the letters forged around 1358."
+      }
+    },
+    "vinland-map": {
+      "title": "Did somebody draw the Vinland Map before Columbus?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Vinland_Map",
+      "details": {
+        "The answer": "No. Yale found modern ink all over it in 2021."
+      }
+    },
+    "anne-frank-diary": {
+      "title": "Did Anne Frank write her diary?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl",
+      "details": {
+        "The answer": "Yes. The Dutch state forensic laboratory confirmed the handwriting, paper and ink in 1986."
+      }
+    },
+    "howard-hughes-autobiography": {
+      "title": "Did Howard Hughes tell his life to Clifford Irving?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Clifford_Irving",
+      "details": {
+        "The answer": "No. Irving confessed in 1972."
+      }
+    },
+    "james-ossuary": {
+      "title": "Is the inscription that names Jesus on the James Ossuary ancient?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/James_Ossuary",
+      "details": {
+        "What is known": "The box is. A court in Israel could not prove in 2012 that the words were forged."
+      }
+    },
+    "jehoash-inscription": {
+      "title": "Is the Jehoash Inscription ancient?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Jehoash_Inscription",
+      "details": {
+        "What is known": "Many scholars call it a forgery. A court could not decide it."
+      }
+    },
+    "mar-saba-letter": {
+      "title": "Did Clement of Alexandria write of a secret Gospel of Mark?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Secret_Gospel_of_Mark",
+      "details": {
+        "What is known": "Only photographs of the letter are left. Scholars are split on whether it is forged."
+      }
+    },
+    "turin-shroud-age": {
+      "title": "Is the Shroud of Turin as old as Jesus?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin",
+      "details": {
+        "The answer": "No. Three laboratories dated the linen to the years 1260 to 1390."
+      }
+    },
+    "turin-shroud-how": {
+      "title": "How was the image on the Shroud of Turin made?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+      "details": {
+        "What is known": "Many ways have been tried, and none is accepted by all."
+      }
+    },
+    "igor-tale": {
+      "title": "Is The Tale of Igor’s Campaign a poem of the 12th century?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/The_Tale_of_Igor's_Campaign",
+      "details": {
+        "The answer": "Yes, most scholars say. Its old grammar was not known when it was found."
+      }
+    },
+    "kensington-runestone": {
+      "title": "Did Vikings carve the Kensington Runestone in Minnesota?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Kensington_Runestone",
+      "details": {
+        "The answer": "No. Scholars of runes date it to the 19th century."
+      }
+    },
+    "bat-creek": {
+      "title": "Is the Bat Creek Stone an old Hebrew inscription in America?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Bat_Creek_Stone",
+      "details": {
+        "The answer": "No. It copies a drawing in a book of 1870."
+      }
+    },
+    "praeneste-fibula": {
+      "title": "Is the inscription on the Praeneste brooch real?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Praeneste_fibula",
+      "details": {
+        "The answer": "Yes. Tests of 2011 confirmed that it is of the seventh century BC."
+      }
+    },
+    "maya-codex-mexico": {
+      "title": "Is the Maya Codex of Mexico real?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Maya_Codex_of_Mexico",
+      "details": {
+        "The answer": "Yes. Tests announced in 2018 date it to the years 1021 to 1154."
+      }
+    },
+    "glozel": {
+      "title": "Are the clay tablets of Glozel ancient?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Glozel_artifacts",
+      "details": {
+        "What is known": "Some finds are old and others are not. Many archaeologists call the tablets forged."
+      }
+    },
+    "casket-letters": {
+      "title": "Did Mary, Queen of Scots, write the Casket Letters?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Casket_letters",
+      "details": {
+        "What is known": "The originals are lost. Many historians think that they were forged in part."
+      }
+    },
+    "nebra-disc-age": {
+      "title": "Is the Nebra sky disc of the early Bronze Age?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Nebra_sky_disc",
+      "details": {
+        "The answer": "Yes, most specialists say. Two archaeologists argued in 2020 for the Iron Age."
+      }
+    },
+    "ram-khamhaeng": {
+      "title": "Is the Ram Khamhaeng Inscription of Thailand of the 13th century?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Ram_Khamhaeng_Inscription",
+      "details": {
+        "What is known": "Some scholars say that it was made in the 19th century."
+      }
+    },
+    "bible-museum-fragments": {
+      "title": "Are the Dead Sea Scroll fragments of the Museum of the Bible real?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_the_Bible",
+      "details": {
+        "The answer": "No. All 16 are modern forgeries, tests showed in 2020."
+      }
+    },
+    "shapira-scroll": {
+      "title": "Was the Shapira Scroll a forgery?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Shapira_Scroll",
+      "details": {
+        "What is known": "It was called one in 1883 and is lost. Some scholars now defend it."
+      }
+    },
+    "dead-sea-scrolls-who": {
+      "title": "Did the Essenes write the Dead Sea Scrolls?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+      "details": {
+        "What is known": "Most scholars think so. Others point to Jerusalem."
+      }
+    },
+    "cangrande-letter": {
+      "title": "Did Dante write the letter to Cangrande?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Epistle_to_Cangrande",
+      "details": {
+        "What is known": "It explains how to read the Divine Comedy. Scholars disagree."
+      }
+    },
+    "artemidorus-papyrus": {
+      "title": "Is the Artemidorus Papyrus ancient?",
+      "verdict": "open",
+      "word": "disputed",
+      "subfield": "1205",
+      "details": {
+        "What is known": "Luciano Canfora calls it a forgery of the 19th century. Others say that it is real."
+      }
+    },
+    "sisson-documents": {
+      "title": "Did the Sisson Documents prove that Lenin was a German agent?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Sisson_Documents",
+      "details": {
+        "The answer": "No. George Kennan showed in 1956 that they are forged."
+      }
+    },
+    "horn-papers": {
+      "title": "Are the Horn Papers on early Pennsylvania real?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Horn_Papers",
+      "details": {
+        "The answer": "No. Historians showed in 1947 that they were made up."
+      }
+    },
+    "cottingley": {
+      "title": "Do the Cottingley photographs show fairies?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Cottingley_Fairies",
+      "details": {
+        "The answer": "No. The cousins said in 1983 that they were paper cutouts."
+      }
+    },
+    "falling-soldier": {
+      "title": "Does Robert Capa’s “The Falling Soldier” show a real death?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/The_Falling_Soldier",
+      "details": {
+        "What is known": "Research puts it at another place than was said, and many think that it was staged."
+      }
+    },
+    "zeno-map": {
+      "title": "Did the Zeno brothers of Venice reach America before Columbus?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Zeno_map",
+      "details": {
+        "The answer": "No, most historians say. The map and the letters were made up."
+      }
+    }
+  }
+}

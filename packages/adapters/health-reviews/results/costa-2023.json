@@ -1,0 +1,17 @@
+{
+  "doi": "10.1177/11786329231161482",
+  "published": "2023-03-22",
+  "title": "Effectiveness of Exercise-Based Cardiac Rehabilitation for Heart Transplant Recipients: A Systematic Review and Meta-Analysis",
+  "authors": "Costa et al. (2023)",
+  "results": {
+    "heart-transplant": {
+      "title": "Does exercise help people after a heart transplant?",
+      "topic": "Cardiac rehabilitation",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "EBCR has a significant benefit on functional capacity",
+      "finding": "We found moderate quality evidence suggesting EBCR has a significant benefit on functional capacity improvement HTx recipients at the short-term.",
+      "certainty": "moderate"
+    }
+  }
+}

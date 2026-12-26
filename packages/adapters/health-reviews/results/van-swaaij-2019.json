@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/idh.12402",
+  "published": "2019-08-01",
+  "title": "Does chlorhexidine mouthwash, with an anti-discoloration system, reduce tooth surface discoloration without losing its efficacy? A systematic review and meta-analysis",
+  "authors": "Van Swaaij et al. (2019)",
+  "results": {
+    "stains": {
+      "title": "Can an additive keep chlorhexidine mouthwash from staining teeth?",
+      "topic": "Mouthwash",
+      "subfield": "3504",
+      "result": "assessed_medium",
+      "word": "reduces tooth surface discoloration",
+      "finding": "There is moderate quality evidence from non-brushing studies that the addition of an ADS to CHX-MW reduces tooth surface discoloration and does not appear to affect its properties with respect to gingival inflammation and plaque scores.",
+      "certainty": "moderate"
+    }
+  }
+}

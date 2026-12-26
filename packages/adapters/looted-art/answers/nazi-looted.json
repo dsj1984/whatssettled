@@ -1,0 +1,1497 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Claims for the return of art looted by the Nazis",
+  "url": "https://en.wikipedia.org/wiki/List_of_claims_for_restitution_for_Nazi-looted_art",
+  "topic": "Looted art",
+  "decided": null,
+  "subfield": "own:provenance",
+  "answers": {
+    "semmel-van-gogh-head": {
+      "title": "Should the painting “Head of a Man”, once given to Van Gogh go back to the heirs of Richard Semmel?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2014",
+      "details": {
+        "The answer": "Yes. The National Gallery of Victoria agreed to return it."
+      }
+    },
+    "vitta-macchiaioli": {
+      "title": "Should five Italian paintings in New Zealand go back to the heirs of Cino Vitta?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "1999",
+      "details": {
+        "The answer": "By an agreement of 1999, three stayed in the museum and two were sold."
+      }
+    },
+    "reichsmann-derain": {
+      "title": "Should a still life by Derain and a landscape by Vlaminck in Zagreb go back to the heirs of Dane Reichsmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2023",
+      "details": {
+        "The answer": "Yes. It went back in 2023."
+      }
+    },
+    "deutsch-nolde-garden": {
+      "title": "Should “Flower Garden (Utenwarf)” by Emil Nolde go back to the heirs of Otto Nathan Deutsch?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2009",
+      "details": {
+        "The answer": "The Moderna Museet in Stockholm and the heirs settled in 2009, after six years."
+      }
+    },
+    "steiner-schiele-houses": {
+      "title": "Should “Houses by the Sea” by Egon Schiele go back to the heirs of Jenny Steiner?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2012",
+      "details": {
+        "The answer": "The Leopold Museum and the heirs settled."
+      }
+    },
+    "eisler-alt-trees": {
+      "title": "Should the drawing “Trees” by Rudolf von Alt go back to the heirs of Valerie Eisler?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1953",
+      "details": {
+        "The answer": "Yes. It went back in 1953."
+      }
+    },
+    "munk-klimt-ria": {
+      "title": "Should “Portrait of Ria Munk III” by Gustav Klimt go back to the heirs of Aranka Munk?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2009",
+      "details": {
+        "The answer": "Yes. It went back in 2009."
+      }
+    },
+    "morgenstern-schiele-trees": {
+      "title": "Should “Four Trees” by Egon Schiele go back to the heirs of Josef Morgenstern?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2020",
+      "details": {
+        "The answer": "Yes. Austria’s advisory board recommended it in 2020."
+      }
+    },
+    "eidinger-porcelain": {
+      "title": "Should porcelain in the Museum of Applied Arts in Vienna go back to the heirs of Nathan Eidinger?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2014",
+      "details": {
+        "The answer": "Yes. Austria’s advisory board recommended it in 2014."
+      }
+    },
+    "kellner-berger": {
+      "title": "Should a gouache by Philippe Berger in the Albertina go back to the heirs of Maximilian and Käthe Kellner?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2014",
+      "details": {
+        "The answer": "Yes. Austria’s advisory board recommended it in 2014."
+      }
+    },
+    "mannaberg-menzel": {
+      "title": "Should a drawing by Adolph Menzel in the Albertina go back to the heirs of Leopoldine Mannaberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2014",
+      "details": {
+        "The answer": "Yes. Austria’s advisory board recommended it in 2014."
+      }
+    },
+    "paechter-menzel-armour": {
+      "title": "Should “Standing Suits of Armour” by Adolph Menzel go back to the heirs of Adele Pächter?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2014",
+      "details": {
+        "The answer": "Yes. It went back in 2014."
+      }
+    },
+    "julius-nolde-meadow": {
+      "title": "Should “May Meadow” by Emil Nolde go back to the heirs of Otto Siegfried Julius?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2015",
+      "details": {
+        "The answer": "Yes. It went back in 2015."
+      }
+    },
+    "loewenthal-ury-seamstress": {
+      "title": "Should “The Seamstress” by Lesser Ury go back to the heirs of Fritz Loewenthal?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1999",
+      "details": {
+        "The answer": "Yes. It went back in 1999."
+      }
+    },
+    "reichmann-romako-dog": {
+      "title": "Should “Lying Dog” by Anton Romako go back to the heirs of Armin Reichmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2012",
+      "details": {
+        "The answer": "Yes. Austria’s advisory board recommended it in 2012."
+      }
+    },
+    "bondi-schiele-wally": {
+      "title": "Should “Portrait of Wally” by Egon Schiele go back to the heirs of Lea Bondi Jaray?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2010",
+      "details": {
+        "The answer": "The Leopold Museum paid $19 million and kept it, after more than ten years in court."
+      }
+    },
+    "mayer-corinth-flowers": {
+      "title": "Should “Flowers” by Lovis Corinth in Brussels go back to the heirs of Gustav and Emma Mayer?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2022",
+      "details": {
+        "The answer": "Yes. It went back in 2022."
+      }
+    },
+    "grawi-marc-foxes": {
+      "title": "Should “The Foxes” by Franz Marc go back to the heirs of Kurt Grawi?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2021",
+      "details": {
+        "The answer": "Yes. Düsseldorf decided so in 2021."
+      }
+    },
+    "lewin-leibl-peasant": {
+      "title": "Should “Peasant Girl Without a Hat” by Wilhelm Leibl go back to the heirs of Alexander Lewin?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2009",
+      "details": {
+        "The answer": "Yes. It went back in 2009."
+      }
+    },
+    "hess-kirchner-street": {
+      "title": "Should “Berlin Street Scene” by Ernst Ludwig Kirchner go back to the heirs of Alfred Hess?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2006",
+      "details": {
+        "The answer": "Yes. It went back in 2006."
+      }
+    },
+    "benjamin-liebermann-portrait": {
+      "title": "Should “Portrait of Felix Benjamin” by Max Liebermann go back to the heirs of Felix Benjamin?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2023",
+      "details": {
+        "The answer": "Yes. It went back in 2023."
+      }
+    },
+    "stern-schadow-children": {
+      "title": "Should “The Artist’s Children” by Wilhelm von Schadow go back to the heirs of Max Stern?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2023",
+      "details": {
+        "The answer": "The city of Düsseldorf and the heirs settled."
+      }
+    },
+    "silberberg-marees-hat": {
+      "title": "Should “Self-Portrait with a Yellow Hat” by Hans von Marées go back to the heirs of Max Silberberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1999",
+      "details": {
+        "The answer": "Yes. Berlin returned it in 1999, and then bought it back."
+      }
+    },
+    "glaser-dix-john": {
+      "title": "Should “Portrait of Max John” by Otto Dix go back to the heirs of Fritz Glaser?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The museum in Freiburg and the heirs came to an agreement."
+      }
+    },
+    "flechtheim-kokoschka-durieux": {
+      "title": "Should “Tilla Durieux” by Oskar Kokoschka go back to the heirs of Alfred Flechtheim?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2013",
+      "details": {
+        "The answer": "Yes. Cologne agreed to it in 2013."
+      }
+    },
+    "ruedenberg-schmidt-rottluff": {
+      "title": "Should “Marsh Landscape with Red Windmill” by Karl Schmidt-Rottluff go back to the heirs of Max Rüdenberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2017",
+      "details": {
+        "The answer": "Yes. It went back in 2017."
+      }
+    },
+    "flechtheim-seehaus-lighthouse": {
+      "title": "Should “Lighthouse with Rotating Beam” by Paul Adolf Seehaus go back to the heirs of Alfred Flechtheim?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2012",
+      "details": {
+        "The answer": "The museum in Bonn and the heirs settled."
+      }
+    },
+    "lowenstein-waldmueller-wine": {
+      "title": "Should “Preparing the Celebration of the Wine Harvest” by Ferdinand Georg Waldmüller go back to the heirs of Irma and Oscar Löwenstein?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "lowenstein-waldmueller-beggar": {
+      "title": "Should “The Good-Natured Child” by Ferdinand Georg Waldmüller go back to the heirs of Irma and Oscar Löwenstein?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "lowenstein-waldmueller-grandparents": {
+      "title": "Should “The Grandparents’ Visit” by Ferdinand Georg Waldmüller go back to the heirs of Irma and Oscar Löwenstein?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "glanville-kalckreuth": {
+      "title": "Should a triptych by Leopold von Kalckreuth in Munich go back to the heirs of Marietta Glanville?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2000",
+      "details": {
+        "The answer": "Yes. It went back in 2000."
+      }
+    },
+    "oppenheimer-rubens-marchesa": {
+      "title": "Should “Marchesa Imperiale with Her Daughter” by Rubens go back to the heirs of Jakob and Rosa Oppenheimer?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. A settlement of 1954 was found, and the claim made in 2000 was withdrawn."
+      }
+    },
+    "rieger-schiele-nude": {
+      "title": "Should “Crouching Female Nude” by Egon Schiele go back to the heirs of Heinrich Rieger?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2021",
+      "details": {
+        "The answer": "Yes. It went back in 2021."
+      }
+    },
+    "littmann-adrion-procession": {
+      "title": "Should “The Procession” by Lucien Adrion go back to the heirs of Ismar Littmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2003",
+      "details": {
+        "The answer": "Yes. It went back in 2003."
+      }
+    },
+    "mendelssohn-picasso-soler": {
+      "title": "Should “Madame Soler” by Pablo Picasso go back to the heirs of Paul von Mendelssohn-Bartholdy?",
+      "verdict": "open",
+      "word": "not decided",
+      "details": {
+        "What is known": "The heirs and Bavaria disagree about whether it was sold because of the Nazis."
+      }
+    },
+    "mahler-munch-beach": {
+      "title": "Should “Summer Night on the Beach” by Edvard Munch go back to the heirs of Alma Mahler-Werfel?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2006",
+      "details": {
+        "The answer": "Yes. It went back in 2006."
+      }
+    },
+    "emden-bellotto-zwinger": {
+      "title": "Should “The Zwinger Moat in Dresden” by Bernardo Bellotto go back to the heirs of Max Emden?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2019",
+      "details": {
+        "The answer": "Yes. It went back in 2019."
+      }
+    },
+    "schmidl-olivier-leaves": {
+      "title": "Should “Shriveled Leaves” by Friedrich Olivier go back to the heirs of Marianne Schmidl?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "It stays in the National Gallery of Art in Washington, by an agreement with the heirs."
+      }
+    },
+    "schmidl-schnorr-branch": {
+      "title": "Should “A Branch with Shriveled Leaves” by Julius Schnorr von Carolsfeld go back to the heirs of Marianne Schmidl?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back as part of an agreement about two drawings."
+      }
+    },
+    "goudstikker-bega-portrait": {
+      "title": "Should a self-portrait by Cornelis Bega in Hamburg go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2006",
+      "details": {
+        "The answer": "Yes. It went back in 2006."
+      }
+    },
+    "freund-blechen-faun": {
+      "title": "Should “Sleeping Faun” by Carl Blechen go back to the heirs of Julius Freund?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "ollendorff-corinth-lilies": {
+      "title": "Should “Woman with Lilies in a Greenhouse” by Lovis Corinth go back to the heirs of Otto Ollendorff?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1998",
+      "details": {
+        "The answer": "Yes. It went back in 1998."
+      }
+    },
+    "littmann-corinth-charlotte": {
+      "title": "Should “Portrait of Charlotte Corinth” by Lovis Corinth go back to the heirs of Ismar Littmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2001",
+      "details": {
+        "The answer": "Yes. It went back in 2001."
+      }
+    },
+    "glaser-corinth-campagna": {
+      "title": "Should “Roman Landscape” by Lovis Corinth go back to the heirs of Curt Glaser?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2007",
+      "details": {
+        "The answer": "Yes. It went back in 2007."
+      }
+    },
+    "bendel-spitzweg-wizard": {
+      "title": "Should “The Wizard” by Carl Spitzweg go back to the heirs of Leo Bendel?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2019",
+      "details": {
+        "The answer": "Yes. Its owner first refused, and returned it in 2019."
+      }
+    },
+    "ephrussi-springer-luebeck": {
+      "title": "Should a view of the market in Lübeck by Cornelis Springer go back to the heirs of Victor Ephrussi?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2004",
+      "details": {
+        "The answer": "Yes. It went back in 2004."
+      }
+    },
+    "goudstikker-teniers-rural": {
+      "title": "Should a country scene by David Teniers in Cologne go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2005",
+      "details": {
+        "The answer": "Yes. It went back in 2005."
+      }
+    },
+    "strauss-thoma-garda": {
+      "title": "Should “Sunset on Lake Garda” by Hans Thoma go back to the heirs of Ottmar Strauss?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2004",
+      "details": {
+        "The answer": "Yes. It went back in 2004."
+      }
+    },
+    "gentili-tiepolo-rinaldo": {
+      "title": "Should “Rinaldo’s Farewell to Armida” by Giambattista Tiepolo go back to the heirs of Federico Gentili di Giuseppe?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1999",
+      "details": {
+        "The answer": "Yes. It went back in 1999."
+      }
+    },
+    "goudstikker-tiepolo-beard": {
+      "title": "Should “Portrait of a Bearded Man” by Lorenzo Tiepolo go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2006",
+      "details": {
+        "The answer": "Yes. It went back in 2006."
+      }
+    },
+    "fuld-tintoretto-cross": {
+      "title": "Should “The Carrying of the Cross” by Tintoretto go back to the heirs of Lucie Mayer-Fuld?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The two sides settled, and it is now in the collection of Düsseldorf."
+      }
+    },
+    "goudstikker-troost-family": {
+      "title": "Should a family portrait by Cornelis Troost in Wiesbaden go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2007",
+      "details": {
+        "The answer": "Yes. It went back in 2007."
+      }
+    },
+    "goudstikker-troyon-cows": {
+      "title": "Should “Cows on the Plain” by Constant Troyon go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2005",
+      "details": {
+        "The answer": "Yes. It went back in 2005."
+      }
+    },
+    "stern-winterhalter-sabine": {
+      "title": "Should “Girl from the Sabine Mountains” by Franz Xaver Winterhalter go back to the heirs of Max Stern?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2007",
+      "details": {
+        "The answer": "Yes. It went back in 2007."
+      }
+    },
+    "goldschmidt-wouwerman-riding": {
+      "title": "Should “The Riding School” by Philips Wouwerman go back to the heirs of Arthur Goldschmidt?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "rosenberg-matisse-seated": {
+      "title": "Should “Seated Woman” by Henri Matisse, found in the Gurlitt hoard go back to the heirs of Paul Rosenberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2015",
+      "details": {
+        "The answer": "Yes. It went back in 2015."
+      }
+    },
+    "dorville-forain-profile": {
+      "title": "Should “Portrait of a Woman in Profile” by Jean-Louis Forain, found in the Gurlitt hoard go back to the heirs of Armand Dorville?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2020",
+      "details": {
+        "The answer": "Yes. It went back in 2020."
+      }
+    },
+    "heilbronn-pissarro-seine": {
+      "title": "Should “The Seine Seen from the Pont Neuf” by Camille Pissarro, found in the Gurlitt hoard go back to the heirs of Max Heilbronn?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "cohen-menzel-church": {
+      "title": "Should “Interior of a Gothic Church” by Adolph Menzel, found in the Gurlitt hoard go back to the heirs of Elsa Helene Cohen?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2017",
+      "details": {
+        "The answer": "Yes. It went back in 2017."
+      }
+    },
+    "eissler-waldmueller-ischl": {
+      "title": "Should “The Strubb Torrent near Ischl” by Ferdinand Georg Waldmüller go back to the heirs of Hermann Eissler?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2017",
+      "details": {
+        "The answer": "Yes. It went back in 2017."
+      }
+    },
+    "mandel-couture-woman": {
+      "title": "Should “Portrait of a Seated Young Woman” by Thomas Couture, found in the Gurlitt hoard go back to the heirs of Georges Mandel?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2019",
+      "details": {
+        "The answer": "Yes. It went back in 2019."
+      }
+    },
+    "stern-vernet-aimee": {
+      "title": "Should “Aimée, a Young Egyptian Woman” by Émile Vernet-Lecomte go back to the heirs of Max Stern?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2006",
+      "details": {
+        "The answer": "Yes. It went back in 2006."
+      }
+    },
+    "lindon-vuillard-salon": {
+      "title": "Should “The Salon of Madame Aron” by Édouard Vuillard go back to the heirs of Alfred Lindon?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2003",
+      "details": {
+        "The answer": "Yes. It went back in 2003."
+      }
+    },
+    "lewenstein-kandinsky-houses": {
+      "title": "Should “Painting with Houses” by Wassily Kandinsky go back to the heirs of Emanuel Lewenstein?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2021",
+      "details": {
+        "The answer": "Yes. The city of Amsterdam agreed to it in 2021."
+      }
+    },
+    "stettiner-koninck-beard": {
+      "title": "Should “Old Man with Beard” by Salomon Koninck go back to the heirs of Oscar Stettiner?",
+      "verdict": "settled",
+      "word": "not returned",
+      "decided": "2015",
+      "details": {
+        "The answer": "No. The Dutch Restitutions Committee advised against it in 2015."
+      }
+    },
+    "semmel-bleker-deer": {
+      "title": "Should “Dune Landscape with Deer Hunt” by Gerrit Claesz Bleker go back to the heirs of Richard Semmel?",
+      "verdict": "settled",
+      "word": "not returned",
+      "decided": "2013",
+      "details": {
+        "The answer": "No. The Dutch committee rejected the claim in 2013."
+      }
+    },
+    "semmel-strozzi-samaritan": {
+      "title": "Should “Christ and the Samaritan Woman at the Well” by Bernardo Strozzi go back to the heirs of Richard Semmel?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2021",
+      "details": {
+        "The answer": "The Dutch committee said no in 2013. In 2021 the museum paid the heirs €200,000 and kept it."
+      }
+    },
+    "hamburger-bol-bouwens": {
+      "title": "Should “Portrait of Pieter Bouwens” by Ferdinand Bol go back to the heirs of Gustaaf Hamburger?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2015",
+      "details": {
+        "The answer": "Yes. It went back in 2015."
+      }
+    },
+    "lierens-de-heem-banquet": {
+      "title": "Should “Banquet Still Life” by Jan Davidsz. de Heem go back to the heirs of Jacob Lierens?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2019",
+      "details": {
+        "The answer": "Yes. It went back in 2019."
+      }
+    },
+    "lierens-hals-company": {
+      "title": "Should “A Merry Company” by Dirck Hals and Dirck van Delen go back to the heirs of Jacob Lierens?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "goudstikker-ruysdael-ferry": {
+      "title": "Should “River Landscape with Ferry” by Salomon van Ruysdael go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2006",
+      "details": {
+        "The answer": "Yes. It went back in 2006."
+      }
+    },
+    "goudstikker-helst-deathbed": {
+      "title": "Should “Little Boy on His Deathbed” by Bartholomeus van der Helst go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "hamburger-goyen-ruin": {
+      "title": "Should “River Landscape near a Ruin” by Jan van Goyen go back to the heirs of Gustaaf Hamburger?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2014",
+      "details": {
+        "The answer": "Yes. It went back in 2014."
+      }
+    },
+    "larsen-orley-calvary": {
+      "title": "Should “Christ on the Road to Calvary” from the studio of Bernard van Orley go back to the heirs of Hans Ludwig Larsen?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2014",
+      "details": {
+        "The answer": "Yes. It went back in 2014."
+      }
+    },
+    "oppenheimer-bordone-man": {
+      "title": "Should “Portrait of a Man” by Paris Bordone go back to the heirs of Jakob and Rosa Oppenheimer?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2008",
+      "details": {
+        "The answer": "Yes. The Dutch Restitutions Committee advised it in 2008."
+      }
+    },
+    "oppenheimer-pot-company": {
+      "title": "Should “Merry Company at a Table” by Hendrik Pot go back to the heirs of Jakob and Rosa Oppenheimer?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2008",
+      "details": {
+        "The answer": "Yes. The Dutch Restitutions Committee advised it in 2008."
+      }
+    },
+    "mautner-platzer-cana": {
+      "title": "Should “The Marriage Feast at Cana” by Johann Georg Platzer go back to the heirs of Alfred and Fanny Mautner?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2020",
+      "details": {
+        "The answer": "Yes. The Dutch Restitutions Committee advised it in 2020."
+      }
+    },
+    "hedeman-cuyp-shepherdess": {
+      "title": "Should “Shepherdess with Child in a Landscape” by Jacob Gerritsz. Cuyp go back to the heirs of Jacques Hedeman?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The museum in Dordrecht kept it and paid the heirs."
+      }
+    },
+    "may-wieringa-man": {
+      "title": "Should “Portrait of a Man” by H. W. Wieringa go back to the heirs of Robert May?",
+      "verdict": "settled",
+      "word": "not returned",
+      "decided": "2008",
+      "details": {
+        "The answer": "No. The Dutch authorities refused the claim in 2008."
+      }
+    },
+    "pannwitz-rembrandt": {
+      "title": "Should six paintings, one by Rembrandt, traded for an exit visa go back to the heirs of Catalina von Pannwitz?",
+      "verdict": "open",
+      "word": "not decided",
+      "details": {
+        "What is known": "The heirs asked the Dutch authorities for them."
+      }
+    },
+    "cassirer-pissarro-rue": {
+      "title": "Should “Rue Saint-Honoré, Effect of Rain” by Camille Pissarro go back to the heirs of Lilly Cassirer?",
+      "verdict": "open",
+      "word": "not decided",
+      "details": {
+        "What is known": "Courts let the Thyssen-Bornemisza Museum in Madrid keep it. In 2025 the US Supreme Court had the case looked at again, under a new law of California."
+      }
+    },
+    "weill-masson-metamorphosis": {
+      "title": "Should “Metamorphosis” by André Masson go back to the heirs of Pierre David-Weill?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The Reina Sofía museum in Madrid and the heirs came to an agreement."
+      }
+    },
+    "meyer-pissarro-shepherdess": {
+      "title": "Should “Shepherdess Bringing in Sheep” by Camille Pissarro go back to the heirs of Raoul Meyer?",
+      "verdict": "settled",
+      "word": "not returned",
+      "decided": "2021",
+      "details": {
+        "The answer": "No. His daughter gave up her claim in 2021, and it stayed with the University of Oklahoma."
+      }
+    },
+    "meirowsky-van-gogh-wheat": {
+      "title": "Should “Wheatstacks” by Vincent van Gogh go back to the heirs of Max Meirowsky?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2021",
+      "details": {
+        "The answer": "The owner and two families agreed to sell it, and it brought $35 million in 2021."
+      }
+    },
+    "fischer-kirchner-taunus": {
+      "title": "Should “Taunus Road” by Ernst Ludwig Kirchner go back to the heirs of Max Fischer?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2020",
+      "details": {
+        "The answer": "Yes. It went back in 2020."
+      }
+    },
+    "eisenmann-cranach-resurrection": {
+      "title": "Should “The Resurrection” by Lucas Cranach the Elder go back to the heirs of Margarete Eisenmann?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2021",
+      "details": {
+        "The answer": "The later owners and the heirs came to an agreement."
+      }
+    },
+    "gutmann-degas-smokestacks": {
+      "title": "Should “Landscape with Smokestacks” by Edgar Degas go back to the heirs of Friedrich and Louise Gutmann?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "1998",
+      "details": {
+        "The answer": "The owner and the heirs settled."
+      }
+    },
+    "goudstikker-cranach-adam-eve": {
+      "title": "Should “Adam and Eve” by Lucas Cranach the Elder go back to the heirs of Jacques Goudstikker?",
+      "verdict": "open",
+      "word": "not decided",
+      "details": {
+        "What is known": "A US court let the Norton Simon Museum keep the pair in 2018. A new suit was filed in 2026, under a new law of California."
+      }
+    },
+    "chorin-ruysdael-beverwijk": {
+      "title": "Should “View of Beverwijk” by Salomon van Ruysdael go back to the heirs of Ferenc Chorin?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2021",
+      "details": {
+        "The answer": "Yes. It went back in 2021."
+      }
+    },
+    "fischer-kirchner-sand-hills": {
+      "title": "Should “Sand Hills” by Ernst Ludwig Kirchner go back to the heirs of Max Fischer?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2015",
+      "details": {
+        "The answer": "Yes. It went back in 2015."
+      }
+    },
+    "gentili-giaquinto-magi": {
+      "title": "Should “Adoration of the Magi” by Corrado Giaquinto go back to the heirs of Federico Gentili di Giuseppe?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2000",
+      "details": {
+        "The answer": "The Museum of Fine Arts in Boston and the heirs came to an agreement."
+      }
+    },
+    "gentili-mochi-bust": {
+      "title": "Should “Bust of a Youth” by Francesco Mochi go back to the heirs of Federico Gentili di Giuseppe?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2000",
+      "details": {
+        "The answer": "The Art Institute of Chicago and the heirs settled."
+      }
+    },
+    "rosenberg-matisse-odalisque": {
+      "title": "Should “Odalisque” by Henri Matisse in Seattle go back to the heirs of Paul Rosenberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "parlagi-monet-shore": {
+      "title": "Should the pastel “Seashore” by Claude Monet go back to the heirs of Adalbert Parlagi?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2024",
+      "details": {
+        "The answer": "Yes. It went back in 2024."
+      }
+    },
+    "de-weerth-monet-wheat": {
+      "title": "Should “Wheat Field at Vétheuil” by Claude Monet go back to the heirs of Gerda DeWeerth?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. After a long court battle, it stayed with the buyer."
+      }
+    },
+    "stettiner-modigliani-cane": {
+      "title": "Should “Seated Man with a Cane” by Amedeo Modigliani go back to the heirs of Oscar Stettiner?",
+      "verdict": "open",
+      "word": "not decided",
+      "details": {
+        "What is known": "A New York judge ordered its return in 2026. The holder said that he would appeal."
+      }
+    },
+    "mendelssohn-picasso-horse": {
+      "title": "Should “Boy Leading a Horse” by Pablo Picasso go back to the heirs of Paul von Mendelssohn-Bartholdy?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2009",
+      "details": {
+        "The answer": "The Museum of Modern Art settled with the heirs and kept it."
+      }
+    },
+    "leffmann-picasso-actor": {
+      "title": "Should “The Actor” by Pablo Picasso go back to the heirs of Paul Leffmann?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. US courts dismissed the claim, and the Metropolitan Museum kept it."
+      }
+    },
+    "landsberg-picasso-white": {
+      "title": "Should “Woman in White” by Pablo Picasso go back to the heirs of Carlota Landsberg?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2005",
+      "details": {
+        "The answer": "The owner paid the heir and kept it."
+      }
+    },
+    "mendelssohn-picasso-soto": {
+      "title": "Should “Portrait of Ángel Fernández de Soto” by Pablo Picasso go back to the heirs of Paul von Mendelssohn-Bartholdy?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The Andrew Lloyd Webber foundation and the heirs settled."
+      }
+    },
+    "mendelssohn-picasso-head": {
+      "title": "Should “Head of a Woman” by Pablo Picasso in Washington go back to the heirs of Paul von Mendelssohn-Bartholdy?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2020",
+      "details": {
+        "The answer": "Yes. It went back in 2020."
+      }
+    },
+    "schlesinger-picasso-portrait": {
+      "title": "Should “Still Life with a Portrait” by Pablo Picasso go back to the heirs of Ernst Schlesinger?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The Phillips Collection and the heirs settled, on secret terms."
+      }
+    },
+    "feldmann-rembrandt-peter": {
+      "title": "Should the drawing “The Liberation of Saint Peter”, attributed to Rembrandt go back to the heirs of Arthur Feldmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2004",
+      "details": {
+        "The answer": "Yes. It went back in 2004."
+      }
+    },
+    "feldmann-neeffs-church": {
+      "title": "Should “Interior of a Church” from the school of Pieter Neeffs go back to the heirs of Arthur Feldmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2007",
+      "details": {
+        "The answer": "Yes. It went back in 2007."
+      }
+    },
+    "gutmann-renoir-pear": {
+      "title": "Should “The Pear Tree” by Pierre-Auguste Renoir go back to the heirs of Fritz Gutmann?",
+      "verdict": "open",
+      "word": "not decided",
+      "details": {
+        "What is known": "It was sold in New York in 1969, and nobody knows where it is."
+      }
+    },
+    "semmel-renoir-cagnes": {
+      "title": "Should “Landscape near Cagnes” by Pierre-Auguste Renoir go back to the heirs of Richard Semmel?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The owners agreed to pay the heirs before it was sold."
+      }
+    },
+    "oppenheimer-rubens-eternity": {
+      "title": "Should “Allegory of Eternity” by Rubens go back to the heirs of Jakob and Rosa Oppenheimer?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2004",
+      "details": {
+        "The answer": "The San Diego Museum of Art paid the heirs and kept it."
+      }
+    },
+    "gruenbaum-schiele-dead-city": {
+      "title": "Should “Dead City III” by Egon Schiele go back to the heirs of Fritz Grünbaum?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. A US court let it go back to the Leopold Museum in Vienna."
+      }
+    },
+    "gruenbaum-schiele-pinafore": {
+      "title": "Should “Woman in a Black Pinafore” and “Woman Hiding Her Face” by Egon Schiele go back to the heirs of Fritz Grünbaum?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. A New York court ordered it."
+      }
+    },
+    "aram-le-sueur-tamar": {
+      "title": "Should “The Rape of Tamar”, attributed to Eustache Le Sueur go back to the heirs of Siegfried Aram?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. The Metropolitan Museum refused, and since 2020 it names him as a former owner."
+      }
+    },
+    "westfeld-neer-interior": {
+      "title": "Should “Portrait of a Man and Woman in an Interior” by Eglon van der Neer go back to the heirs of Walter Westfeld?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2011",
+      "details": {
+        "The answer": "The Museum of Fine Arts in Boston and the heirs settled."
+      }
+    },
+    "seligmann-boucher-lovers": {
+      "title": "Should “The Young Lovers” by François Boucher go back to the heirs of André Jean Seligmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2004",
+      "details": {
+        "The answer": "Yes. It went back in 2004."
+      }
+    },
+    "menzel-chagall-ladder": {
+      "title": "Should “Jacob’s Ladder” by Marc Chagall go back to the heirs of Erna Menzel?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. New York courts decided for its first owner."
+      }
+    },
+    "weinmann-courbet-bridge": {
+      "title": "Should “The Great Bridge” by Gustave Courbet go back to the heirs of Josephine Weinmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2001",
+      "details": {
+        "The answer": "Yes. It went back in 2001."
+      }
+    },
+    "priester-corneille-albon": {
+      "title": "Should “Portrait of Jean d’Albon” by Corneille de Lyon go back to the heirs of Julius Priester?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2004",
+      "details": {
+        "The answer": "Yes. It went back in 2004."
+      }
+    },
+    "kann-matisse-brook": {
+      "title": "Should “Brook with Aloes” by Henri Matisse go back to the heirs of Alphonse Kann?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2002",
+      "details": {
+        "The answer": "The Menil Collection paid the heirs and kept it."
+      }
+    },
+    "nathan-gauguin-tahiti": {
+      "title": "Should “Street Scene in Tahiti” by Paul Gauguin go back to the heirs of Martha Nathan?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. The Toledo Museum of Art went to court and kept it."
+      }
+    },
+    "nathan-van-gogh-diggers": {
+      "title": "Should “The Diggers” by Vincent van Gogh go back to the heirs of Martha Nathan?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. A US court said that the claim came too late, and the Detroit Institute of Arts kept it."
+      }
+    },
+    "grosz-model": {
+      "title": "Should “Self-Portrait with Model” by George Grosz go back to the heirs of George Grosz?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. US courts said that the claim came too late, and the Museum of Modern Art kept it."
+      }
+    },
+    "helphen-monet-asnieres": {
+      "title": "Should “The Seine at Asnières” by Claude Monet go back to the heirs of Madame F. Helphen?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. The Detroit Institute of Arts returned it."
+      }
+    },
+    "mauthner-van-gogh-remy": {
+      "title": "Should “View of the Asylum and Chapel at Saint-Rémy” by Vincent van Gogh go back to the heirs of Margarete Mauthner?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. US courts said that the claim came too late, and Elizabeth Taylor kept it."
+      }
+    },
+    "lewenstein-metzinger-fan": {
+      "title": "Should “Woman with a Fan” by Jean Metzinger go back to the heirs of Hedwig Lewenstein?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2026",
+      "details": {
+        "The answer": "Yes. The Art Institute of Chicago agreed to it in 2026."
+      }
+    },
+    "kann-braque-guitar": {
+      "title": "Should “Man with a Guitar” by Georges Braque go back to the heirs of Alphonse Kann?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The Centre Pompidou settled with the heirs and kept it."
+      }
+    },
+    "flavian-pissarro-dieppe": {
+      "title": "Should “The Duquesne Basin at Dieppe” by Camille Pissarro go back to the heirs of Salomon Flavian?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2026",
+      "details": {
+        "The answer": "Yes. A French court ordered it in 2026."
+      }
+    },
+    "philippson-ceulen-blue": {
+      "title": "Should “Woman in Blue” by Cornelis Janssens van Ceulen go back to the heirs of Gabrielle Philippson?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2026",
+      "details": {
+        "The answer": "The museum in Tarbes and the heirs settled."
+      }
+    },
+    "rosenberg-braque-table": {
+      "title": "Should “Table with Tobacco Pouch” by Georges Braque go back to the heirs of Paul Rosenberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "altmann-canaletto-salute": {
+      "title": "Should “View of the Church of the Salute” by Canaletto go back to the heirs of Bernhard Altmann?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "Strasbourg paid the heirs 2.5 million euros."
+      }
+    },
+    "cender-chagall-father": {
+      "title": "Should “The Father” by Marc Chagall go back to the heirs of David Cender?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2022",
+      "details": {
+        "The answer": "Yes. It went back in 2022."
+      }
+    },
+    "kann-gleizes-landscape": {
+      "title": "Should “Landscape” by Albert Gleizes go back to the heirs of Alphonse Kann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1997",
+      "details": {
+        "The answer": "Yes. It went back in 1997."
+      }
+    },
+    "kann-granet-poussin": {
+      "title": "Should “The Death of Poussin” by François Marius Granet go back to the heirs of Alphonse Kann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1998",
+      "details": {
+        "The answer": "Yes. It went back in 1998."
+      }
+    },
+    "schloss-hals-tegularius": {
+      "title": "Should “Portrait of the Pastor Adrianus Tegularius” by Frans Hals go back to the heirs of Adolphe Schloss?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2001",
+      "details": {
+        "The answer": "Yes. It went back in 2001."
+      }
+    },
+    "gruenwald-klimt-fulfillment": {
+      "title": "Should “Fulfillment” by Gustav Klimt go back to the heirs of Karl Grünwald?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1999",
+      "details": {
+        "The answer": "Yes. A French court ordered it in 1999."
+      }
+    },
+    "rosenberg-leger-red-green": {
+      "title": "Should “Woman in Red and Green” by Fernand Léger go back to the heirs of Léonce Rosenberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2003",
+      "details": {
+        "The answer": "Yes. It went back in 2003."
+      }
+    },
+    "stiasny-klimt-roses": {
+      "title": "Should “Rosebushes under the Trees” by Gustav Klimt go back to the heirs of Nora Stiasny?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "benzion-lhermitte-gleaners": {
+      "title": "Should “The Gleaners” by Léon Lhermitte go back to the heirs of Moïse Lévi de Benzion?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1996",
+      "details": {
+        "The answer": "Yes. It went back in 1996."
+      }
+    },
+    "fuld-matisse-pink-wall": {
+      "title": "Should “The Pink Wall” by Henri Matisse go back to the heirs of Harry Fuld?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "rosenberg-monet-lilies": {
+      "title": "Should “Water Lilies, 1904” by Claude Monet go back to the heirs of Paul Rosenberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1999",
+      "details": {
+        "The answer": "Yes. It went back in 1999."
+      }
+    },
+    "kann-picasso-head": {
+      "title": "Should “Head of a Woman” by Pablo Picasso, from the Centre Pompidou go back to the heirs of Alphonse Kann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2003",
+      "details": {
+        "The answer": "Yes. It went back in 2003."
+      }
+    },
+    "gruenwald-schiele-sunflowers": {
+      "title": "Should “Wilted Sunflowers” by Egon Schiele go back to the heirs of Karl Grünwald?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "gentili-strozzi-family": {
+      "title": "Should “The Holy Family” by Bernardo Strozzi go back to the heirs of Federico Gentili di Giuseppe?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1999",
+      "details": {
+        "The answer": "Yes. A French court ordered it in 1999."
+      }
+    },
+    "gimpel-derain-chapelle": {
+      "title": "Should “The Chapel at Crécy” by André Derain go back to the heirs of René Gimpel?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2020",
+      "details": {
+        "The answer": "Yes. It went back in 2020."
+      }
+    },
+    "bauer-pissarro-peas": {
+      "title": "Should “The Pea Harvest” by Camille Pissarro go back to the heirs of Simon Bauer?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. French courts ordered it."
+      }
+    },
+    "goudstikker-cuyp-gentleman": {
+      "title": "Should “Portrait of a Gentleman” by Jacob Gerritsz. Cuyp go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2003",
+      "details": {
+        "The answer": "Yes. It went back in 2003."
+      }
+    },
+    "goudstikker-keyser-resurrection": {
+      "title": "Should “The Resurrection of Christ” by Thomas de Keyser go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2006",
+      "details": {
+        "The answer": "The two sides agreed on a payment."
+      }
+    },
+    "goudstikker-lundens-milkmaid": {
+      "title": "Should “A Hunter Courting a Milkmaid” by Gerrit Lundens go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2006",
+      "details": {
+        "The answer": "The two sides agreed on a payment."
+      }
+    },
+    "kainer-monet-monceau": {
+      "title": "Should “In the Parc Monceau” by Claude Monet go back to the heirs of Ludwig Kainer?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The sellers and the heirs came to an agreement."
+      }
+    },
+    "vida-munkacsy-road": {
+      "title": "Should “Dusty Road” by Mihály Munkácsy go back to the heirs of Jenő Vida?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2002",
+      "details": {
+        "The answer": "Yes. It went back in 2002."
+      }
+    },
+    "mannheimer-campion": {
+      "title": "Should the Campion Hall Triptych go back to the heirs of Fritz Mannheimer?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "goudstikker-degas-dancers": {
+      "title": "Should “Four Nude Dancers Resting” by Edgar Degas go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2005",
+      "details": {
+        "The answer": "Yes, in 2005. The heirs then lent it to the Israel Museum."
+      }
+    },
+    "fuld-klee-veil": {
+      "title": "Should “Veil Dance” by Paul Klee go back to the heirs of Harry Fuld?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "silberberg-pissarro-montmartre": {
+      "title": "Should “Boulevard Montmartre, Spring” by Camille Pissarro go back to the heirs of Max Silberberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "unger-sellaio-madonna": {
+      "title": "Should “Madonna and Child with the Young Saint John” by Jacopo del Sellaio go back to the heirs of Gustav Arens?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "details": {
+        "The answer": "The Cerruti Foundation in Turin and the heirs settled."
+      }
+    },
+    "gutmann-botticelli-cap": {
+      "title": "Should “Portrait of a Young Man in a Red Cap” by Botticelli go back to the heirs of Fritz Gutmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1997",
+      "details": {
+        "The answer": "Yes. It went back in 1997."
+      }
+    },
+    "gentili-romanino-cross": {
+      "title": "Should “Christ Carrying the Cross” by Romanino go back to the heirs of Federico Gentili di Giuseppe?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2012",
+      "details": {
+        "The answer": "Yes. A US court ordered it in 2012."
+      }
+    },
+    "lissitzky-klee-city": {
+      "title": "Should “Flying City” by Paul Klee go back to the heirs of Sophie Lissitzky-Küppers?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2001",
+      "details": {
+        "The answer": "Yes. It went back in 2001."
+      }
+    },
+    "hirsch-sisley-spring": {
+      "title": "Should “Spring Sun, the Loing” by Alfred Sisley go back to the heirs of Louis Hirsch?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2004",
+      "details": {
+        "The answer": "Yes. It went back in 2004."
+      }
+    },
+    "waldes-kupka": {
+      "title": "Should an abstract composition by František Kupka in Prague go back to the heirs of Jindřich Waldes?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "1996",
+      "details": {
+        "The answer": "Yes. It went back in 1996."
+      }
+    },
+    "schloss-rembrandt-fur": {
+      "title": "Should “Jew in a Fur Hat” from the school of Rembrandt go back to the heirs of Adolphe Schloss?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2002",
+      "details": {
+        "The answer": "Yes. It went back in 2002."
+      }
+    },
+    "freund-signac-boat": {
+      "title": "Should “Boat on the Seine” by Paul Signac go back to the heirs of Emil Freund?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2008",
+      "details": {
+        "The answer": "Yes. It went back in 2008."
+      }
+    },
+    "emden-monet-poppies": {
+      "title": "Should “Poppy Field near Vétheuil” by Claude Monet go back to the heirs of Max Emden?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. The Bührle Foundation in Zurich rejected the claim."
+      }
+    },
+    "littmann-dix-tamer": {
+      "title": "Should “Dompteuse” by Otto Dix, found in the Gurlitt hoard go back to the heirs of Ismar Littmann?",
+      "verdict": "settled",
+      "word": "returned",
+      "decided": "2021",
+      "details": {
+        "The answer": "Yes. The museum in Bern agreed to it in 2021."
+      }
+    },
+    "bernheim-bonnard-venus": {
+      "title": "Should “The Venus of Cyrene” by Pierre Bonnard go back to the heirs of the Bernheim-Jeune family?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "1998",
+      "details": {
+        "The answer": "The museum in Basel settled and kept it."
+      }
+    },
+    "silberberg-hodler-thun": {
+      "title": "Should “Lake Thun with the Stockhorn Range” by Ferdinand Hodler go back to the heirs of Max Silberberg?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2023",
+      "details": {
+        "The answer": "The owner and the heirs came to an agreement."
+      }
+    },
+    "jaffe-constable-dedham": {
+      "title": "Should “Dedham from Langham” by John Constable go back to the heirs of John and Anna Jaffé?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "lissitzky-kandinsky-improvisation": {
+      "title": "Should “Improvisation No. 10” by Wassily Kandinsky go back to the heirs of Sophie Lissitzky-Küppers?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2002",
+      "details": {
+        "The answer": "The Beyeler Foundation settled with the heirs and kept it."
+      }
+    },
+    "silberberg-liebermann-sewing": {
+      "title": "Should “Sewing School” by Max Liebermann go back to the heirs of Max Silberberg?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. It went back."
+      }
+    },
+    "silberberg-manet-sultana": {
+      "title": "Should “La Sultane” by Édouard Manet go back to the heirs of Max Silberberg?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. The Bührle Foundation in Zurich refused."
+      }
+    },
+    "goldschmidt-lautrec-knitting": {
+      "title": "Should “The First Knitting” by Henri de Toulouse-Lautrec go back to the heirs of Jakob Goldschmidt?",
+      "verdict": "settled",
+      "word": "returned",
+      "details": {
+        "The answer": "Yes. Switzerland’s highest court ordered it, after 12 years in court."
+      }
+    },
+    "goudstikker-goyen-huts": {
+      "title": "Should “Huts on a Canal” by Jan van Goyen go back to the heirs of Jacques Goudstikker?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. Poland refused."
+      }
+    },
+    "gutnajer-grebber-singing": {
+      "title": "Should “A Boy in Profile, Singing” by Pieter de Grebber go back to the heirs of Abe Gutnajer?",
+      "verdict": "settled",
+      "word": "settled by agreement",
+      "decided": "2008",
+      "details": {
+        "The answer": "The owner and the heirs made a deal in 2008."
+      }
+    },
+    "hatvany-greco-sinai": {
+      "title": "Should “Mount Sinai” by El Greco go back to the heirs of Ferenc Hatvany?",
+      "verdict": "settled",
+      "word": "not returned",
+      "details": {
+        "The answer": "No. The claim was rejected."
+      }
+    }
+  }
+}

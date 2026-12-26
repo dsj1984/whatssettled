@@ -1,0 +1,345 @@
+{
+  "instance_set": "j120",
+  "meta": {
+    "last_opt_metadata_raw": "",
+    "lb_info": "This file contains the upper bounds (UB) and lower bounds (LB) for the 120-job problems contained in j120.sm.tgz.\n\nThe upper bounds are as given in the file j120hrs.sm.\n\nInstances where LB = UB holds (i.e., where the optimal makespan has been verified as LB = UB) are marked with an \"*\"."
+  },
+  "summary": {
+    "total_instances": 600,
+    "num_proven_optimal": 90,
+    "num_unproven": 510,
+    "is_fully_optimal_set": false
+  },
+  "solutions": [
+    {
+      "parameter": 1,
+      "instance": 1,
+      "upper_bound": 105,
+      "upper_bound_date": "Tue Jan 30 16:52:23 2001",
+      "upper_bound_author": "V. Valls, M. Quintanilla, F. Ballestin",
+      "lower_bound": 104,
+      "lower_bound_author": "A. Schutt, T. Feydy, P. J. Stuckey, and",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 1,
+      "instance": 2,
+      "upper_bound": 109,
+      "upper_bound_date": "Thu Jun 9 11:12:36 2005",
+      "upper_bound_author": "P. Laborie",
+      "lower_bound": 109,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 109,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 3,
+      "upper_bound": 125,
+      "upper_bound_date": "Fri Jun 5 04:00:17 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 125,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 125,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 4,
+      "upper_bound": 97,
+      "upper_bound_date": "Mon Jun 22 12:04:23 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 97,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": 97,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 5,
+      "upper_bound": 112,
+      "upper_bound_date": "Mon Jun 22 12:04:31 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 112,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 112,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 6,
+      "upper_bound": 84,
+      "upper_bound_date": "Fri Jun 5 04:00:39 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 84,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": 84,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 7,
+      "upper_bound": 117,
+      "upper_bound_date": "Mon Jun 22 12:04:38 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 117,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 117,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 8,
+      "upper_bound": 109,
+      "upper_bound_date": "Fri Jun 5 04:00:53 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 109,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 109,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 9,
+      "upper_bound": 112,
+      "upper_bound_date": "Fri Jun 5 04:01:01 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 112,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 112,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 1,
+      "instance": 10,
+      "upper_bound": 108,
+      "upper_bound_date": "Fri Oct 30 04:00:13 1998",
+      "upper_bound_author": "J. Alcaraz and C. Maroto",
+      "lower_bound": 108,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 108,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 1,
+      "upper_bound": 87,
+      "upper_bound_date": "Sun Apr 11 12:00:09 1999",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 87,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 87,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 2,
+      "upper_bound": 75,
+      "upper_bound_date": "Fri Sep 18 04:03:38 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 75,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 75,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 3,
+      "upper_bound": 92,
+      "upper_bound_date": "Thu Apr 8 12:00:08 1999",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 92,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 92,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 4,
+      "upper_bound": 95,
+      "upper_bound_date": "Fri Jun 5 04:01:30 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 95,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 95,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 5,
+      "upper_bound": 103,
+      "upper_bound_date": "Mon Jun 22 12:06:21 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 103,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 103,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 6,
+      "upper_bound": 92,
+      "upper_bound_date": "Fri Jun 5 04:01:44 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 92,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 92,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 7,
+      "upper_bound": 90,
+      "upper_bound_date": "Fri Jun 5 04:01:51 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 90,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": 90,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 8,
+      "upper_bound": 83,
+      "upper_bound_date": "Fri Jun 5 04:01:58 1998",
+      "upper_bound_author": "K. Nonobe and T. Ibaraki",
+      "lower_bound": 83,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 83,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 9,
+      "upper_bound": 94,
+      "upper_bound_date": "Wed Sep 17 13:35:05 2008",
+      "upper_bound_author": "A. Horbach",
+      "lower_bound": 94,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 94,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 2,
+      "instance": 10,
+      "upper_bound": 96,
+      "upper_bound_date": "Thu Mar 10 21:53:16 2005",
+      "upper_bound_author": "D. Debels and M. Vanhoucke",
+      "lower_bound": 96,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": 96,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 6,
+      "instance": 1,
+      "upper_bound": 142,
+      "upper_bound_date": "[2026-12-21 16:29:08]",
+      "upper_bound_author": "Z. Yao, M. Vanhoucke, J. Coelho, T. Servranckx",
+      "lower_bound": 132,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 2,
+      "upper_bound": 133,
+      "upper_bound_date": "[2026-12-23 11:28:29]",
+      "upper_bound_author": "Z. Yao, M. Vanhoucke, J. Coelho, T. Servranckx",
+      "lower_bound": 125,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 3,
+      "upper_bound": 135,
+      "upper_bound_date": "Tue Apr 9 15:41:05 2002",
+      "upper_bound_author": "V. Valls, M. Quintanilla, F. Ballestin",
+      "lower_bound": 135,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": 135,
+      "is_proven_optimal": true
+    },
+    {
+      "parameter": 6,
+      "instance": 4,
+      "upper_bound": 153,
+      "upper_bound_date": "Mon Feb 25 17:51:00 2019",
+      "upper_bound_author": "Philippe Laborie",
+      "lower_bound": 151,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 5,
+      "upper_bound": 125,
+      "upper_bound_date": "Wed Jun 27 22:35:04 2007",
+      "upper_bound_author": "D. Sun, S. Zhou",
+      "lower_bound": 115,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 6,
+      "upper_bound": 152,
+      "upper_bound_date": "[2026-12-21 16:29:08]",
+      "upper_bound_author": "Z. Yao, M. Vanhoucke, J. Coelho, T. Servranckx",
+      "lower_bound": 140,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 7,
+      "upper_bound": 165,
+      "upper_bound_date": "[2026-12-23 11:28:29]",
+      "upper_bound_author": "Z. Yao, M. Vanhoucke, J. Coelho, T. Servranckx",
+      "lower_bound": 154,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 8,
+      "upper_bound": 147,
+      "upper_bound_date": "Wed Jan 24 20:50:05 2007",
+      "upper_bound_author": "M. R.Ranjbar , F. Kianfar",
+      "lower_bound": 140,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 9,
+      "upper_bound": 157,
+      "upper_bound_date": "[2026-12-21 16:29:08]",
+      "upper_bound_author": "Z. Yao, M. Vanhoucke, J. Coelho, T. Servranckx",
+      "lower_bound": 145,
+      "lower_bound_author": "Schutt, Feydy, Stuckey, Wallace",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    },
+    {
+      "parameter": 6,
+      "instance": 10,
+      "upper_bound": 168,
+      "upper_bound_date": "[2026-12-21 16:29:08]",
+      "upper_bound_author": "Z. Yao, M. Vanhoucke, J. Coelho, T. Servranckx",
+      "lower_bound": 156,
+      "lower_bound_author": "Brucker & Knust",
+      "optimal_makespan": null,
+      "is_proven_optimal": false
+    }
+  ]
+}

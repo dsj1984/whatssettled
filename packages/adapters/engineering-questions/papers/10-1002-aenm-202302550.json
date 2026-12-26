@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/aenm.202302550",
+  "title": "Ion Mobility in Crystalline Battery Materials",
+  "authors": "Sotoudeh and others",
+  "year": "2023",
+  "published": "2023-11-30",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "What decides how fast ions move through battery crystals?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, in spite of the seeming simplicity of the migration process in crystalline materials, the factors governing mobility in these materials are still debated.",
+      "word": "still debated"
+    }
+  }
+}

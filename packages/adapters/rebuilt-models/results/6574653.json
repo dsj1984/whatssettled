@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574653",
+  "published": "2022-05-23",
+  "title": "[Re] Reproduction Study of Variational Fair Clustering",
+  "authors": "Eijkelboom et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can data be sorted into groups fairly without losing much quality?",
+      "topic": "Fairness of computers",
+      "result": "confirmed",
+      "word": "three of the four claims",
+      "finding": "We found that that three of the four claims made by Ziko et al. are supported, and that one claim is partially supported."
+    }
+  }
+}

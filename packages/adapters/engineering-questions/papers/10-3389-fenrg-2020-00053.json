@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fenrg.2020.00053",
+  "title": "Multi-Criteria Economic Analysis of a Pumped Thermal Electricity Storage (PTES) With Thermal Integration",
+  "authors": "Frate and others",
+  "year": "2020",
+  "published": "2020-04-21",
+  "license": "CC-BY-4.0",
+  "topic": "Energy storage",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "Which technology is best for storing electricity for several hours?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In case of several hours of storage duration, there is no consensus on which technology is the most suited.",
+      "word": "no consensus"
+    }
+  }
+}

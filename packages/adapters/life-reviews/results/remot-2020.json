@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rsos.200548",
+  "published": "2020-11-11",
+  "title": "No sex differences in adult telomere length across vertebrates: a meta-analysis",
+  "authors": "Remot et al. (2020)",
+  "results": {
+    "telomere-sex": {
+      "title": "Do male and female animals differ in the length of their telomeres?",
+      "topic": "Aging of animals",
+      "subfield": "1103",
+      "result": "not_replicated",
+      "word": "no support for consistent sex differences in TL",
+      "finding": "We found no support for consistent sex differences in TL between males and females among mammal, bird, fish and reptile species."
+    }
+  }
+}

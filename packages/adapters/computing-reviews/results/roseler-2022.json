@@ -1,0 +1,33 @@
+{
+  "doi": "10.31234/osf.io/wf2tn",
+  "published": "2022-03-09",
+  "title": "Hanging the Anchor Off a New Ship: A Meta-Analysis of Anchoring Effects",
+  "authors": "Röseler and Schütz (2022)",
+  "results": {
+    "anchors": {
+      "title": "Does a first number that people see pull their estimates toward it?",
+      "topic": "Decisions",
+      "subfield": "1803",
+      "result": "confirmed",
+      "word": "large but also heterogeneous anchoring effects",
+      "finding": "We found large but also heterogeneous anchoring effects, g = 0.689, 95% CI [0.589, 0.789], σ² = 0.21, Ntotal = 17,708, k = 393.",
+      "participants": 17708
+    },
+    "random-anchors": {
+      "title": "Does a number pull estimates when people know that it is random?",
+      "topic": "Decisions",
+      "subfield": "1803",
+      "result": "not_replicated",
+      "word": "did not have effects",
+      "finding": "Anchors communicated as randomly determined did not have effects, and some effects reversed when visual response scales were used."
+    },
+    "anchor-pay": {
+      "title": "Does paying people to be right protect them from the pull of a first number?",
+      "topic": "Decisions",
+      "subfield": "1803",
+      "result": "not_replicated",
+      "word": "incentives did not affect",
+      "finding": "For many previously contradictory results, we found null effects (e.g., incentives did not affect the magnitude of anchoring effects)."
+    }
+  }
+}

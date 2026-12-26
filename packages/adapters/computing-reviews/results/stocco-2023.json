@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10664-023-10306-x",
+  "published": "2023-05-02",
+  "title": "Model vs system level testing of autonomous driving systems: a replication and extension study",
+  "authors": "Stocco et al. (2023)",
+  "results": {
+    "driving": {
+      "title": "Do tests of a driving program alone find the failures that tests of the whole car find?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "mixed",
+      "word": "in line with those experienced at the system level",
+      "finding": "On the other hand, model-level testing failures are in line with those experienced at the system level, both in simulated and physical environments, when considering the pre-failure site, similar-looking images, and accurate labels."
+    }
+  }
+}

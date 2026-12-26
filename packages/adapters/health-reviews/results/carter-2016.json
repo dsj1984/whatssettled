@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12913-016-1571-7",
+  "published": "2016-07-30",
+  "title": "The impact of primary care reform on health system performance in Canada: a systematic review",
+  "authors": "Carter et al. (2016)",
+  "results": {
+    "team-care": {
+      "title": "Do primary care teams lower emergency visits in Canada?",
+      "topic": "Organization of care",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "led to reductions in emergency department use",
+      "finding": "We found moderate quality evidence that team-based models of care led to reductions in emergency department use, but the evidence was mixed for hospital admissions.",
+      "certainty": "moderate"
+    }
+  }
+}

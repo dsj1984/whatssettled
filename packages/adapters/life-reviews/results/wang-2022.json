@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s40104-021-00662-3",
+  "published": "2022-02-08",
+  "title": "A systematic review and meta-analysis of dietary fat effects on reproductive performance of sows and growth performance of piglets",
+  "authors": "Wang et al. (2022)",
+  "results": {
+    "sow-fat": {
+      "title": "Does extra fat in the feed keep nursing sows from losing weight?",
+      "topic": "Pig feed",
+      "subfield": "3402",
+      "result": "not_replicated",
+      "word": "no significant effect on sow body weight loss",
+      "finding": "Fat supplementation had no significant effect on sow body weight loss (P = 0.67) or backfat thickness changes (P = 0.66), but sows fed diets with added fat had increased milk fat concentration (P = 0.03) and shorter wean to estrus intervals (WEI, P = 0.01)."
+    }
+  }
+}

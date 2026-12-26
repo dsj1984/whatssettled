@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s00784-024-05687-2",
+  "published": "2024-05-10",
+  "title": "Association between periodontitis and dental caries: a systematic review and meta-analysis",
+  "authors": "Li et al. (2024)",
+  "results": {
+    "gums-decay": {
+      "title": "Do people with gum disease have more tooth decay?",
+      "topic": "Tooth decay",
+      "subfield": "3500",
+      "result": "candidate",
+      "word": "the prevalence of caries was increased by PD",
+      "finding": "In terms of caries risk in PD patients, the prevalence of caries was increased by PD (OR = 1.57, 95%CI:1.20-2.07), both in crown (OR = 1.03, 95%CI:1.01-1.05) and root caries (OR = 2.10, 95%CI:1.03-4.29)."
+    }
+  }
+}

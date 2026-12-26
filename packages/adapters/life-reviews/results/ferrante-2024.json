@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpls.2023.1282553",
+  "published": "2024-01-15",
+  "title": "Meta-analysis of plant growth-promoting rhizobacteria interaction with host plants: implications for drought stress response gene expression",
+  "authors": "Ferrante et al. (2024)",
+  "results": {
+    "rhizobacteria-genes": {
+      "title": "Do helpful root bacteria switch on the drought genes of plants?",
+      "topic": "Soil bacteria",
+      "subfield": "1110",
+      "result": "not_replicated",
+      "word": "may not significantly influence the expression of drought stress",
+      "finding": "This study argues that the presence of PGPR may not significantly influence the expression of drought stress response-related crop genes."
+    }
+  }
+}

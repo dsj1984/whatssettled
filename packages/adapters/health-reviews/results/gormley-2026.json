@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/prd.70088",
+  "published": "2026-08-31",
+  "title": "Dentifrice formulations for the treatment of dentin hypersensitivity: A systematic review and network meta-analysis",
+  "authors": "Gormley et al. (2026)",
+  "results": {
+    "sensitive-teeth": {
+      "title": "Does toothpaste with stannous fluoride ease sensitive teeth?",
+      "topic": "Sensitive teeth",
+      "subfield": "3504",
+      "result": "confirmed",
+      "word": "high confidence rating",
+      "finding": "In consolidating findings across different outcome measurements we found stannous fluoride and arginine-based dentifrices consistently demonstrated the most clinically meaningful reductions in DH symptoms compared with a benchmark fluoride dentifrice across evaporative cold (Stannous Schiff MD -0.85 (95% CI -1.08; -0.62), high confidence rating; Arginine MD -0.78 (95% CI -1.02, -0.54), low confidence rating) and tactile (Stannous Yeaple MD 14.87 (95% CI 10.24, 19.50), moderate confidence rating; Arginine MD 9.78 (95% CI 4.69, 14.86), low confidence rating) outcomes.",
+      "certainty": "high"
+    }
+  }
+}

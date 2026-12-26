@@ -1,0 +1,17 @@
+{
+  "doi": "10.7759/cureus.116702",
+  "published": "2026-09-22",
+  "title": "Less Invasive Surfactant Administration Compared With Intubation-Surfactant-Extubation (INSURE), Nebulised Surfactant, and Continuous Positive Airway Pressure (CPAP) Alone in Preterm Infants With Respiratory Distress Syndrome: A Systematic Review",
+  "authors": "Abdelgadir et al. (2026)",
+  "results": {
+    "thin-catheter": {
+      "title": "Can surfactant through a thin tube keep preterm babies off a ventilator?",
+      "topic": "Newborns",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "high certainty",
+      "finding": "Compared with CPAP alone, MIST halved intubation within 72 hours (36.5% compared with 72.1%; risk ratio: 0.50, 95% CI: 0.40-0.64; high certainty) and reduced pneumothorax.",
+      "certainty": "high"
+    }
+  }
+}

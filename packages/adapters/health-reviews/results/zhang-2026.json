@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fmed.2026.1947268",
+  "published": "2026-11-09",
+  "title": "Efficacy and safety of subsequent pharmacological therapies for previously treated adults with primary immune thrombocytopenia: a network meta-analysis and certainty-of-evidence assessment",
+  "authors": "Zhang et al. (2026)",
+  "results": {
+    "fostamatinib": {
+      "title": "Does fostamatinib prevent bleeding in immune thrombocytopenia?",
+      "topic": "Blood diseases",
+      "subfield": "2720",
+      "result": "confirmed",
+      "word": "Fostamatinib was associated with a lower incidence",
+      "finding": "Fostamatinib was associated with a lower incidence of any reported bleeding event (RR 0.24, 95% CI 0.07 to 0.79; high-certainty evidence). rhTPO reduced rescue therapy use (RR 0.18, 95% CI 0.07 to 0.46; high-certainty evidence), followed by hetrombopag and eltrombopag.",
+      "certainty": "high"
+    }
+  }
+}

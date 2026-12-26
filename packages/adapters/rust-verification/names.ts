@@ -1,0 +1,37 @@
+/**
+ * Our question for each challenge, by its number. A new challenge gets a question from its own
+ * title, so nothing has to be added here.
+ */
+export const QUESTIONS: Readonly<Record<number, string>> = {
+  1: 'Is it proved safe to reinterpret raw memory in Rust’s core library?',
+  2: 'Are Rust’s built-in operations on raw pointers proved safe?',
+  3: 'Is Rust’s arithmetic on raw pointers proved safe?',
+  4: 'Are the nodes of Rust’s sorted map (BTreeMap) proved safe?',
+  5: 'Is Rust’s linked list proved safe?',
+  6: 'Are Rust’s pointers that are never empty (NonNull) proved safe?',
+  7: 'Are Rust’s atomic types, which threads share, proved safe?',
+  8: 'Is Rust’s sorting of short lists proved safe?',
+  9: 'Is Rust’s type for spans of time (Duration) proved safe?',
+  10: 'Is Rust’s text type (String) proved safe?',
+  11: 'Are the operations on Rust’s number types proved safe?',
+  12: 'Are Rust’s numbers that are never zero (NonZero) proved safe?',
+  13: 'Are Rust’s strings for C programs (CStr) proved safe?',
+  14: 'Are Rust’s conversions between basic types proved safe?',
+  15: 'Do Rust’s operations on many numbers at once (SIMD) do what they should?',
+  16: 'Are Rust’s iterators proved safe?',
+  17: 'Are the operations on Rust’s slices proved safe?',
+  18: 'Is it proved safe to step through a slice in Rust?',
+  19: 'Is the memory behind Rust’s growing lists (RawVec) proved safe?',
+  20: 'Is Rust’s search for a character in a text proved safe?',
+  21: 'Is Rust’s search for a word in a text proved safe?',
+  22: 'Is it proved safe to step through a text in Rust?',
+  23: 'Are Rust’s growing lists (Vec) proved safe, in the first half of their functions?',
+  24: 'Are Rust’s growing lists (Vec) proved safe, in the second half of their functions?',
+  25: 'Are Rust’s lists with two ends (VecDeque) proved safe?',
+  26: 'Are Rust’s shared pointers for one thread (Rc) proved safe?',
+  27: 'Are Rust’s shared pointers for many threads (Arc) proved safe?',
+  28: 'Is Rust’s conversion of fractions to decimal text proved safe?',
+  29: 'Are Rust’s pointers that own their memory (Box) proved safe?',
+  30: 'Are Rust’s logarithms of whole numbers proved safe and correct?',
+  31: 'Is Rust’s priority queue (BinaryHeap) proved safe?',
+};

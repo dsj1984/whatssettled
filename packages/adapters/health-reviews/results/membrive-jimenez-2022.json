@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/healthcare10050954",
+  "published": "2022-05-21",
+  "title": "Relation between Burnout and Sleep Problems in Nurses: A Systematic Review with Meta-Analysis",
+  "authors": "Membrive-Jiménez et al. (2022)",
+  "results": {
+    "burnout-sleep": {
+      "title": "Do nurses with burnout sleep worse?",
+      "topic": "Burnout",
+      "subfield": "2911",
+      "result": "candidate",
+      "word": "the higher the level of burnout in nurses, the greater the presence of sleep disorders",
+      "finding": "The effect size of the correlation between burnout and sleep disorders was r = 0.39 (95% CI 0.29−0.48) with p < 0.001, indicating that the higher the level of burnout in nurses, the greater the presence of sleep disorders."
+    }
+  }
+}

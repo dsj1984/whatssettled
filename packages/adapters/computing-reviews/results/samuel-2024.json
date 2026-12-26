@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/gigascience/giad113",
+  "published": "2024-01-02",
+  "title": "Computational reproducibility of Jupyter notebooks from biomedical publications",
+  "authors": "Samuel and Mietchen (2024)",
+  "results": {
+    "notebooks": {
+      "title": "Do the computer notebooks behind medical papers still run?",
+      "topic": "Computing in science",
+      "subfield": "own:computational-science",
+      "result": "not_replicated",
+      "word": "ran through without any errors",
+      "finding": "For 10,388 of these, all declared dependencies could be installed successfully, and we reran them to assess reproducibility. Of these, 1,203 notebooks ran through without any errors, including 879 that produced results identical to those reported in the original notebook and 324 for which our results differed from the originally reported ones."
+    }
+  }
+}

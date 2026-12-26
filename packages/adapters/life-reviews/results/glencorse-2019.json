@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani9110957",
+  "published": "2019-11-12",
+  "title": "Impact of Non-Confinement Accommodation on Farrowing Performance: A Systematic Review and Meta-Analysis of Farrowing Crates Versus Pens",
+  "authors": "Glencorse et al. (2019)",
+  "results": {
+    "farrowing-pens": {
+      "title": "Do more piglets die in free farrowing pens than in crates?",
+      "topic": "Animal welfare",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "14% increase in the relative risk of piglet mortality in farrowing pens",
+      "finding": "There was a 14% increase in the relative risk of piglet mortality in farrowing pens when they were compared with crates (p = 0.0015)."
+    }
+  }
+}

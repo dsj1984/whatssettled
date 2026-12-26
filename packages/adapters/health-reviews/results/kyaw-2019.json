@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/12959",
+  "published": "2019-01-22",
+  "title": "Virtual Reality for Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration",
+  "authors": "Kyaw et al. (2019)",
+  "results": {
+    "vr-staff": {
+      "title": "Does virtual reality teach health workers better than other training?",
+      "topic": "Training of health workers",
+      "subfield": "2911",
+      "result": "assessed_medium",
+      "word": "moderate certainty evidence",
+      "finding": "Meta-analysis of 8 studies found that VR slightly improves postintervention knowledge scores when compared with traditional learning (standardized mean difference [SMD]=0.44; 95% CI 0.18-0.69; I2=49%; 603 participants; moderate certainty evidence) or other types of digital education such as online or offline digital education (SMD=0.43; 95% CI 0.07-0.79; I2=78%; 608 participants [8 studies]; low certainty evidence).",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/e26020102",
+  "title": "Semantic Communication: A Survey of Its Theoretical Development",
+  "authors": "Xin and others",
+  "year": "2024",
+  "published": "2024-01-24",
+  "license": "CC-BY-4.0",
+  "topic": "Wireless networks",
+  "subfield": "2208",
+  "questions": {
+    "1": "What are the limits of sending meaning instead of exact bits?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In particular, finding the fundamental limits of semantic communication, exploring the capabilities of semantic-aware networks, or utilizing theoretical guidance for deep learning in semantic communication are very important yet still unresolved issues.",
+      "word": "unresolved issues"
+    }
+  }
+}

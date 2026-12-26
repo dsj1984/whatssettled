@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.8518",
+  "published": "2022-01-24",
+  "title": "A meta-analysis of the effects of climate change on the mutualism between plants and arbuscular mycorrhizal fungi",
+  "authors": "Duarte and Maherali (2022)",
+  "results": {
+    "co2-fungi": {
+      "title": "Does more carbon dioxide change how much plants gain from root fungi?",
+      "topic": "Root fungi",
+      "subfield": "1110",
+      "result": "not_replicated",
+      "word": "did not affect mycorrhizal growth response in wild or domesticated plants",
+      "finding": "By contrast, increased CO2 concentration, either from subambient to ambient or ambient to super ambient levels, did not affect mycorrhizal growth response in wild or domesticated plants."
+    }
+  }
+}

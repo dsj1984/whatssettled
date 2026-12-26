@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/widm.1512",
+  "published": "2023-08-03",
+  "title": "Filter bubbles in recommender systems: Fact or fallacy—A systematic review",
+  "authors": "Areeb et al. (2023)",
+  "results": {
+    "bubbles": {
+      "title": "Do recommendation systems trap people in filter bubbles?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "confirmed",
+      "word": "reveals evidence of filter bubbles",
+      "finding": "Notably, our review reveals evidence of filter bubbles in RSs, highlighting several biases that contribute to their existence."
+    }
+  }
+}

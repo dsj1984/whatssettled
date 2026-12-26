@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/cdoe.13009",
+  "published": "2024-10-14",
+  "title": "A Systematic Review of Dental Antibiotic Stewardship Interventions",
+  "authors": "Teoh et al. (2024)",
+  "results": {
+    "antibiotic-feedback": {
+      "title": "Do dentists prescribe fewer antibiotics when they get feedback on it?",
+      "topic": "Antibiotics",
+      "subfield": "3500",
+      "result": "confirmed",
+      "word": "There was high-certainty evidence that audit and personalised feedback",
+      "finding": "There was high-certainty evidence that audit and personalised feedback with individualised behaviour change messages can be effective.",
+      "certainty": "high"
+    }
+  }
+}

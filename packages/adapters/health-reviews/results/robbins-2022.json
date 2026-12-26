@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12903-022-02490-x",
+  "published": "2022-11-03",
+  "title": "Does the addition of cone-beam CT to panoral imaging reduce inferior dental nerve injuries resulting from third molar surgery? A systematic review",
+  "authors": "Robbins et al. (2022)",
+  "results": {
+    "3d-xray": {
+      "title": "Can a dentist skip the 3D X-ray before pulling most wisdom teeth?",
+      "topic": "Wisdom teeth",
+      "subfield": "3504",
+      "result": "assessed_medium",
+      "word": "does not routinely translate to reduced incidence of nerve injury",
+      "finding": "The seven RCTs included in this systematic review offered moderate quality evidence that CBCT does not routinely translate to reduced incidence of nerve injury in MTM removal.",
+      "certainty": "moderate"
+    }
+  }
+}

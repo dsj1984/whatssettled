@@ -1,0 +1,17 @@
+{
+  "doi": "10.21203/rs.3.rs-100123/v1",
+  "published": "2020-11-04",
+  "title": "Efficacy and Safety of Methylnaltrexone for the Treatment of Opioid-Induced Constipation: A Meta-analysis of Randomized Controlled Trials",
+  "authors": "Zhang et al. (2020)",
+  "results": {
+    "methylnaltrexone": {
+      "title": "Does methylnaltrexone relieve constipation from opioids?",
+      "topic": "Side effects",
+      "subfield": "3004",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "Compared with placebo, methylnaltrexone significantly increased RFBM within 4 hours after the first dose (8 trials; 1,833 participants; RR 3.74, 95% CI 3.02-4.62; I2 = 0%; high-certainty evidence), RFBM within 24 hours after the first dose (2 trials; 614 participants; RR 1.98, 95% CI 1.52-2.58; I2 = 9%; moderate-certainty evidence), and RFBM ≥3 times per week (3 trials; 1,396 participants; RR 1.33, 95% CI 1.17-1.52; I2 = 0%; moderate-certainty evidence) and decreased need to take rescue laxatives (3 trials; 807 participants; RR 0.73, 95% CI 0.63-0.85; I2 = 0%; moderate-certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

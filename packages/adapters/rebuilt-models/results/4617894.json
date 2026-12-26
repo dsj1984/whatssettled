@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.4617894",
+  "published": "2021-03-18",
+  "title": "[Re] Drivers of evapotranspiration from boreal wildfires",
+  "authors": "Bond-Lamberty (2021)",
+  "results": {
+    "result": {
+      "title": "Do the sums of a study on forest fires come out the same with software ten years newer?",
+      "topic": "Nature",
+      "result": "confirmed",
+      "word": "largely identical",
+      "finding": "Model outputs were largely identical, aside from minor formatting changes, except for one–out of 12 total– regression in which the median residual value changed very slightly (in the sixth decimal place)."
+    }
+  }
+}

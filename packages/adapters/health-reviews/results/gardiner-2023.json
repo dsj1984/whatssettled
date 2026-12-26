@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.smrv.2023.101764",
+  "published": "2023-02-06",
+  "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+  "authors": "Gardiner et al. (2023)",
+  "results": {
+    "caffeine-sleep": {
+      "title": "Does caffeine shorten sleep?",
+      "topic": "Sleep",
+      "subfield": "own:sleep",
+      "result": "candidate",
+      "word": "Caffeine consumption reduced total sleep time by 45 min",
+      "finding": "Caffeine consumption reduced total sleep time by 45 min and sleep efficiency by 7%, with an increase in sleep onset latency of 9 min and wake after sleep onset of 12 min."
+    }
+  }
+}

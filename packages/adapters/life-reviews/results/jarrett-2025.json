@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41559-025-02687-7",
+  "published": "2025-05-07",
+  "title": "Meta-analysis reveals that phenotypic plasticity and divergent selection promote reproductive isolation during incipient speciation",
+  "authors": "Jarrett et al. (2025)",
+  "results": {
+    "divergent-selection": {
+      "title": "Do populations stop interbreeding faster when they adapt to different conditions?",
+      "topic": "Evolution",
+      "subfield": "1105",
+      "result": "confirmed",
+      "word": "populations subject to divergent selection evolved stronger reproductive isolation",
+      "finding": "Here, using a meta-analysis of 34 experimental speciation studies on arthropods, yeast and vertebrates, we show that populations subject to divergent selection evolved stronger reproductive isolation compared with populations that evolved in similar environments, consistent with ecological speciation theory."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574695",
+  "published": "2022-05-23",
+  "title": "[Re] Solving Phase Retrieval With a Learned Reference",
+  "authors": "Rucks et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can a learned reference image recover a picture from light strength alone?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "able to reproduce the results of Hyder",
+      "finding": "In general, we are able to reproduce the results of Hyder et al."
+    }
+  }
+}

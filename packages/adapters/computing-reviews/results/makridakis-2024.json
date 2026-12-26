@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.ijforecast.2024.11.002",
+  "published": "2024-11-29",
+  "title": "The M6 forecasting competition: Bridging the gap between forecasting and investment decisions",
+  "authors": "Makridakis et al. (2024)",
+  "results": {
+    "market": {
+      "title": "Can forecasters keep beating the stock market?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "not_replicated",
+      "word": "great difficulty",
+      "finding": "Our findings highlight the challenges that participants faced when attempting to accurately forecast the relative performance of assets, the great difficulty associated with trying to consistently outperform the market, the limited connection between submitted forecasts and investment decisions, the value added by information exchange and the “wisdom of crowds”, and the value of utilizing risk models when attempting to connect prediction and investing decisions."
+    }
+  }
+}

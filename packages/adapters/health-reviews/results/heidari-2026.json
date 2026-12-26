@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.identj.2026.109536",
+  "published": "2026-04-28",
+  "title": "Effect of Micro-Osteoperforations on Orthodontic Tooth Movement: A Systematic Review and Meta-Analysis",
+  "authors": "Heidari et al. (2026)",
+  "results": {
+    "micro-holes": {
+      "title": "Do tiny holes in the jawbone make braces work faster?",
+      "topic": "Braces",
+      "subfield": "3505",
+      "result": "assessed_medium",
+      "word": "associated with accelerated tooth movement",
+      "finding": "Moderate-certainty of evidence suggests that a protocol-driven approach-specifically, repeating a trio of shallow buccal perforations every 4 weeks is associated with accelerated tooth movement.",
+      "certainty": "moderate"
+    }
+  }
+}

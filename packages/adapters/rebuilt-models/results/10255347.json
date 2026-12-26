@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.10255347",
+  "published": "2023-11-16",
+  "title": "[~Re]Simulating socioeconomic-based affirmative action",
+  "authors": "Allard et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Does the same model of college admissions give the same results when it is built again?",
+      "topic": "People and markets",
+      "result": "mixed",
+      "word": "diverge slightly",
+      "finding": "In a nutshell, while we have been able to replicate the main trends observed in the original paper, the original results and the replicated results diverge slightly, at least partly due to unspecified or inconsistent parameters."
+    }
+  }
+}

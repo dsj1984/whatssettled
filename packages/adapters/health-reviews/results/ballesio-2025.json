@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/jsr.70099",
+  "published": "2025-06-05",
+  "title": "Effects of Experimental Sleep Deprivation on Peripheral Inflammation: An Updated Meta-Analysis of Human Studies",
+  "authors": "Ballesio et al. (2025)",
+  "results": {
+    "short-sleep-inflammation": {
+      "title": "Do several short nights raise inflammation in the body?",
+      "topic": "Sleep",
+      "subfield": "2728",
+      "result": "candidate",
+      "word": "were associated with a significant increase of interleukin-6",
+      "finding": "Compared to normal sleep, multiple nights of experimental partial sleep deprivation (sleep duration reduced to ~4.30 h for 3+ nights) were associated with a significant increase of interleukin-6 [IL-6, k = 5, d = 0.42, [95% CI = 0.11 to 0.73], p < 0.01] and C-reactive protein [CRP, k = 5, d = 0.76, [95% CI = 0.09 to 1.43], p = 0.03] in blood."
+    }
+  }
+}

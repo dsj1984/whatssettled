@@ -1,0 +1,16 @@
+{
+  "doi": "10.1109/tse.2022.3228739",
+  "published": "2022-12-14",
+  "title": "Agile Effort Estimation: Have We Solved the Problem Yet? Insights From a Replication Study",
+  "authors": "Tawosi et al. (2022)",
+  "results": {
+    "effort": {
+      "title": "Can deep learning estimate the effort of software tasks better than simple guesses?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "not_replicated",
+      "word": "in only very few cases",
+      "finding": "The results of our replication show that Deep-SE outperforms the Median baseline estimator and TF/IDF-SVM in only very few cases with statistical significance (8/42 and 9/32 cases, respectively), thus confounding previous findings on the efficacy of Deep-SE."
+    }
+  }
+}

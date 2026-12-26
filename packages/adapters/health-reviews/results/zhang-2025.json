@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12912-025-03981-2",
+  "published": "2025-10-31",
+  "title": "Effectiveness of nurse-led mHealth interventions on symptom outcomes in adult patients with cancer: a systematic review and meta-analysis",
+  "authors": "Zhang et al. (2025)",
+  "results": {
+    "nurse-app-depression": {
+      "title": "Do health apps run by nurses ease depression in people with cancer?",
+      "topic": "Nursing care",
+      "subfield": "2911",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "Pooled results from high-certainty evidence revealed that nurse-led mHealth interventions significantly improved depression (SMD = − 0.42, 95% CI [− 0.57, − 0.27], p < 0.001).",
+      "certainty": "high"
+    }
+  }
+}

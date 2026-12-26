@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10664-026-10950-z",
+  "published": "2026-10-09",
+  "title": "Vibe Coding: An experiment with test-driven development",
+  "authors": "Mock and Russo (2026)",
+  "results": {
+    "agents": {
+      "title": "Do AI agents write better organized tests than people working with AI?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "not_replicated",
+      "word": "collaborative workflows produce higher-quality",
+      "finding": "In contrast, collaborative workflows produce higher-quality, better-organized test suites."
+    }
+  }
+}

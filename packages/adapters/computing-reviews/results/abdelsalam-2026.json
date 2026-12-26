@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10664-025-10721-2",
+  "published": "2026-03-14",
+  "title": "The Effect of Comments on Program Comprehension: An Eye-tracking Study",
+  "authors": "Abdelsalam et al. (2026)",
+  "results": {
+    "comments": {
+      "title": "Do comments make code easier to understand?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "mixed",
+      "word": "varies significantly",
+      "finding": "Our findings reveal that the effect of comments on supporting program comprehension varies significantly across code snippets, ranging from a 30% decrease to a 34% increase in performance."
+    }
+  }
+}

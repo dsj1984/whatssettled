@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.7957",
+  "published": "2021-07-28",
+  "title": "Drought has negative consequences on aphid fitness and plant vigor: Insights from a meta-analysis",
+  "authors": "Leybourne et al. (2021)",
+  "results": {
+    "aphid-drought": {
+      "title": "Does drought make life harder for aphids?",
+      "topic": "Plants and insects",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "indicating the negative effect of drought on aphids is potentially universal",
+      "finding": "Subgroup analysis detected no difference in relation to aphid biology, geographical region, or the aphid-plant combination, indicating the negative effect of drought on aphids is potentially universal."
+    }
+  }
+}

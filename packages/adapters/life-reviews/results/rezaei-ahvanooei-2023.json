@@ -1,0 +1,16 @@
+{
+  "doi": "10.3168/jds.2023-23441",
+  "published": "2023-09-13",
+  "title": "Effects of monensin supplementation on rumen fermentation, methane emissions, nitrogen balance, and metabolic responses of dairy cows: A systematic review and dose-response meta-analysis",
+  "authors": "Rezaei Ahvanooei et al. (2023)",
+  "results": {
+    "monensin-methane": {
+      "title": "Does monensin in feed lower the methane that cattle release?",
+      "topic": "Methane from cattle",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "inversely related to methane emissions",
+      "finding": "The results showed that the administration of monensin at a dosage of 19 to 26 mg/kg was inversely related to methane emissions and that the administration of monensin at a dosage of 18 to 50 mg/kg resulted in a significant decrease in dry matter intake."
+    }
+  }
+}

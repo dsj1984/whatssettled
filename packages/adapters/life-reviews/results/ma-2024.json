@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fvets.2024.1357640",
+  "published": "2024-04-10",
+  "title": "Effects of oral calcium on reproduction and postpartum health in cattle: a meta-analysis and quality assessment",
+  "authors": "Ma et al. (2024)",
+  "results": {
+    "calcium-cows": {
+      "title": "Does calcium by mouth after calving prevent low blood calcium in dairy cows?",
+      "topic": "Cattle health",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "could significantly reduce the incidence of hypocalcemia",
+      "finding": "Meta-analysis showed that oral Ca could significantly reduce the incidence of hypocalcemia (clinical hypocalcemia: relative risk (RR) = 0.67, 95% confidence interval (CI) = [0.52, 0.87]; subclinical hypocalcemia: RR = 0.81, CI = [0.72, 0.91]), and incidence of retained placenta (RR = 0.77, CI = [0.62, 0.95]), improved blood Ca concentrations: mean difference (MD) = 0.08; 95% CI = [0.04, 0.11]."
+    }
+  }
+}

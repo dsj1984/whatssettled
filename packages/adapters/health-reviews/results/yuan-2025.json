@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fneur.2025.1691344",
+  "published": "2025-11-07",
+  "title": "Effectiveness of VR-based cognitive training and games on cognitive rehabilitation in patients with MCI: a systematic review and meta-analysis",
+  "authors": "Yuan et al. (2025)",
+  "results": {
+    "vr-thinking": {
+      "title": "Does virtual reality training help thinking skills?",
+      "topic": "Virtual reality",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "VR cognitive training is supported by moderate-certainty evidence",
+      "finding": "A stratified analysis by intervention type showed that VR cognitive training is supported by moderate-certainty evidence, while evidence for VR games is of low certainty.",
+      "certainty": "moderate"
+    }
+  }
+}

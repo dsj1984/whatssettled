@@ -1,0 +1,327 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Unexplained deaths and killings",
+  "url": "https://en.wikipedia.org/wiki/List_of_unsolved_deaths",
+  "topic": "Deaths",
+  "decided": null,
+  "subfield": "own:historical-events",
+  "answers": {
+    "tutankhamun-death": {
+      "title": "What did Tutankhamun die of?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Tutankhamun",
+      "details": {
+        "What is known": "He had malaria and a broken leg. Scholars disagree about which mattered."
+      }
+    },
+    "cleopatra-death": {
+      "title": "How did Cleopatra die?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Cleopatra",
+      "details": {
+        "What is known": "By a snake, a poisoned pin or an ointment, and ancient writers did not know either."
+      }
+    },
+    "germanicus-death": {
+      "title": "Was Germanicus poisoned?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Germanicus",
+      "details": {
+        "What is known": "He thought so when he died in the year 19. An illness is possible too."
+      }
+    },
+    "william-rufus": {
+      "title": "Was King William Rufus murdered?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/William_II_of_England",
+      "details": {
+        "What is known": "An arrow killed him on a hunt in 1100, by accident or on purpose."
+      }
+    },
+    "edward-ii": {
+      "title": "Was King Edward II murdered in 1327?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Edward_II",
+      "details": {
+        "What is known": "Most historians think so. A letter says that he escaped to Italy."
+      }
+    },
+    "amy-robsart": {
+      "title": "How did Amy Robsart die?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Amy_Robsart",
+      "details": {
+        "What is known": "She was found at the foot of a staircase in 1560. It was called an accident."
+      }
+    },
+    "napoleon-death": {
+      "title": "Was Napoleon poisoned with arsenic?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Napoleon",
+      "details": {
+        "The answer": "Most specialists say no. The autopsy points to stomach cancer, and he had just as much arsenic in his hair as a boy."
+      }
+    },
+    "mozart-death": {
+      "title": "What did Mozart die of?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Wolfgang_Amadeus_Mozart",
+      "subfield": "1210",
+      "details": {
+        "What is known": "More than a hundred causes have been proposed. That Salieri poisoned him is a legend."
+      }
+    },
+    "beethoven-deaf": {
+      "title": "Why did Beethoven go deaf?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+      "subfield": "1210",
+      "details": {
+        "What is known": "DNA from his hair, read in 2023, did not explain it."
+      }
+    },
+    "tchaikovsky-death": {
+      "title": "Did Tchaikovsky die of cholera?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Pyotr_Ilyich_Tchaikovsky",
+      "subfield": "1210",
+      "details": {
+        "What is known": "That was the finding in 1893. Some think that he took his own life."
+      }
+    },
+    "poe-death": {
+      "title": "What did Edgar Allan Poe die of?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe",
+      "subfield": "1208",
+      "details": {
+        "What is known": "He was found confused in the street in 1849, in clothes that were not his."
+      }
+    },
+    "marlowe-death": {
+      "title": "Why was Christopher Marlowe killed in 1593?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Marlowe",
+      "subfield": "1208",
+      "details": {
+        "What is known": "The inquest names a quarrel over a bill. Many suspect politics."
+      }
+    },
+    "caravaggio-death": {
+      "title": "What did Caravaggio die of?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Caravaggio",
+      "subfield": "1213",
+      "details": {
+        "What is known": "Infected wounds, lead, malaria and murder have been proposed."
+      }
+    },
+    "van-gogh-death": {
+      "title": "Did Vincent van Gogh shoot himself?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh",
+      "subfield": "1213",
+      "details": {
+        "What is known": "Most scholars think so. Two biographers argued in 2011 that boys shot him."
+      }
+    },
+    "tycho-death": {
+      "title": "Was Tycho Brahe poisoned with mercury?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+      "subfield": "1207",
+      "details": {
+        "The answer": "No. Tests of his remains in 2012 found too little mercury to kill him."
+      }
+    },
+    "zachary-taylor": {
+      "title": "Was President Zachary Taylor poisoned?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Zachary_Taylor",
+      "details": {
+        "The answer": "No. His remains were tested in 1991, and held far too little arsenic."
+      }
+    },
+    "meriwether-lewis": {
+      "title": "Was Meriwether Lewis murdered?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Meriwether_Lewis",
+      "details": {
+        "What is known": "He died of gunshots in 1809. Most historians think that he shot himself."
+      }
+    },
+    "franklin-expedition": {
+      "title": "Where did the ships of the Franklin expedition sink?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Franklin's_lost_expedition",
+      "details": {
+        "The answer": "Off King William Island in the Canadian Arctic. They were found in 2014 and 2016."
+      }
+    },
+    "mayerling": {
+      "title": "What happened at Mayerling in 1889?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Mayerling_incident",
+      "details": {
+        "The answer": "Crown Prince Rudolf shot Mary Vetsera and then himself. Her farewell letters were found in 2015."
+      }
+    },
+    "lizzie-borden": {
+      "title": "Who killed the parents of Lizzie Borden?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Lizzie_Borden",
+      "details": {
+        "What is known": "She was tried and acquitted in 1893. Nobody else was charged."
+      }
+    },
+    "rasputin-death": {
+      "title": "How was Rasputin killed?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Grigori_Rasputin",
+      "details": {
+        "What is known": "He was shot three times. The rest of the famous story is doubtful, and so is a British hand in it."
+      }
+    },
+    "kirov-murder": {
+      "title": "Did Stalin order the murder of Sergei Kirov?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Sergei_Kirov",
+      "details": {
+        "What is known": "Historians disagree."
+      }
+    },
+    "reichstag-fire": {
+      "title": "Who set fire to the Reichstag in 1933?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Reichstag_fire",
+      "details": {
+        "What is known": "Marinus van der Lubbe was caught there. Whether he acted alone is disputed."
+      }
+    },
+    "hammarskjold": {
+      "title": "Why did the plane of Dag Hammarskjöld crash in 1961?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/1961_Ndola_Transair_Sweden_DC-6_crash",
+      "details": {
+        "What is known": "A review for the United Nations finds an attack plausible."
+      }
+    },
+    "sikorski": {
+      "title": "Why did the plane of General Sikorski crash in 1943?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/1943_B-24_crash_in_Gibraltar",
+      "details": {
+        "What is known": "An accident was the finding. Its cause was never established."
+      }
+    },
+    "trotsky-killer": {
+      "title": "Who sent the man who killed Leon Trotsky?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Leon_Trotsky",
+      "details": {
+        "The answer": "Stalin’s secret police. Ramón Mercader was its agent."
+      }
+    },
+    "katyn": {
+      "title": "Who shot the Polish officers at Katyn?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Katyn_massacre",
+      "details": {
+        "The answer": "The Soviet secret police did, in 1940. Moscow admitted it in 1990."
+      }
+    },
+    "tay-bridge": {
+      "title": "Why did the Tay Bridge fall in 1879?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Tay_Bridge_disaster",
+      "details": {
+        "The answer": "It was badly designed, built and kept, the inquiry found, and wind brought it down."
+      }
+    },
+    "uss-maine": {
+      "title": "What blew up the battleship Maine in 1898?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/USS_Maine_(1890)",
+      "details": {
+        "What is known": "A mine was the finding then. A fire in a coal bunker is now thought more likely."
+      }
+    },
+    "hindenburg": {
+      "title": "What set the airship Hindenburg on fire?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+      "details": {
+        "What is known": "Leaking hydrogen burned. What lit it is disputed."
+      }
+    },
+    "dyatlov": {
+      "title": "What killed the hikers at the Dyatlov Pass?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident",
+      "details": {
+        "What is known": "Russian prosecutors named an avalanche in 2020, and not everybody agrees."
+      }
+    },
+    "somerton-man": {
+      "title": "Who was the Somerton Man?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+      "details": {
+        "What is known": "A DNA study of 2022 names Carl Webb. The police have not confirmed it."
+      }
+    },
+    "villisca": {
+      "title": "Who committed the Villisca axe murders of 1912?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Villisca_axe_murders",
+      "details": {
+        "What is known": "One man was tried twice and acquitted."
+      }
+    },
+    "hinterkaifeck": {
+      "title": "Who killed the family at Hinterkaifeck in 1922?",
+      "verdict": "open",
+      "word": "unsolved",
+      "url": "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+      "details": {
+        "What is known": "More than a hundred people were questioned. Nobody was charged."
+      }
+    }
+  }
+}

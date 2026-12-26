@@ -1,0 +1,16 @@
+{
+  "doi": "10.7554/elife.37385",
+  "published": "2018-11-13",
+  "title": "Meta-analysis challenges a textbook example of status signalling and demonstrates publication bias",
+  "authors": "Sánchez-Tójar et al. (2018)",
+  "results": {
+    "sparrow-bibs": {
+      "title": "Does a large black bib show that a male house sparrow is dominant?",
+      "topic": "Animal signals",
+      "subfield": "own:birds",
+      "result": "not_replicated",
+      "word": "the overall effect size (i.e. meta-analytic mean) was small and uncertain",
+      "finding": "Contrary to previous studies, the overall effect size (i.e. meta-analytic mean) was small and uncertain."
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "guideline": "Prevention and Management of Pressure Injuries",
+  "published": "2026",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Provider-Summary_Final_20261020.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Do risk scores predict who gets pressure sores?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest the use of a validated risk assessment tool to predict the risk of pressure injuries."
+    },
+    "2": {
+      "title": "Does measuring moisture under the skin reveal pressure sores early?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest the use of sub-epidermal moisture measurement to identify patients at risk for pressure injuries and/or early diagnosis of pressure injuries."
+    },
+    "3": {
+      "title": "Do heat cameras reveal pressure sores early?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest thermography for risk assessment and/or early diagnosis of pressure injuries."
+    },
+    "4": {
+      "title": "Does training of staff help find pressure sores?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest educating the healthcare team to enhance pressure injury identification and classification."
+    },
+    "5": {
+      "title": "Do blood tests predict who gets pressure sores?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of serum biomarkers in assessing the risk of pressure injuries."
+    },
+    "6": {
+      "title": "Do prevention programs lower the number of pressure sores?",
+      "subfield": "2922",
+      "strength": "Strong for",
+      "text": "We recommend implementation of patient centered pressure injury prevention programs to reduce pressure injury incidence."
+    },
+    "7": {
+      "title": "Does early movement in intensive care prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest early mobilization for decreasing the incidence of pressure injuries in the intensive care unit."
+    },
+    "8": {
+      "title": "Does teaching the family help prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "For patients at risk of pressure injury, we suggest family/caregiver pressure injury prevention education."
+    },
+    "9": {
+      "title": "Do air mattresses prevent pressure sores better than foam ones?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "For patients at high risk of pressure injuries in hospital and residential care settings, we suggest the use of reactive air surfaces and alternating pressure (active) air surfaces compared to foam surfaces for the prevention of pressure injuries."
+    },
+    "10": {
+      "title": "Do foam dressings prevent pressure sores on the lower back?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "In patients at risk for pressure injuries, we suggest the use of foam dressings for the prevention of sacral pressure injuries, based on patient characteristics and preferences."
+    },
+    "11": {
+      "title": "Do washable or disposable underpads prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of disposable underpads and/or reusable underpads for the prevention of pressure injuries."
+    },
+    "12": {
+      "title": "Do devices that lift the heel prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest the use of heel offloading devices in addition to standard care for the prevention of heel pressure injuries."
+    },
+    "13": {
+      "title": "Do reminders to turn patients prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of turning and repositioning reminder systems for the prevention of pressure injuries."
+    },
+    "14": {
+      "title": "How often do patients need to be turned to prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against a specific time frequency or specific positioning of head of bed tilt to prevent pressure injuries."
+    },
+    "15": {
+      "title": "Do pressure sensor mats prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of continuous body pressure mapping for reducing the incidence and prevalence of pressure injuries."
+    },
+    "16": {
+      "title": "Does lying face down prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Weak against",
+      "text": "We suggest against the routine use of prone positioning techniques for prevention of pressure injuries."
+    },
+    "17": {
+      "title": "What best prevents sores under masks and breathing tubes?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "For the prevention and treatment of medical-device-related facial pressure injuries, there is insufficient evidence to favor one of these interventions over the other: bandage endotracheal tube fixation compared to a rigid endotracheal tube holder,; skin barrier film or fatty acid solution,; under-the-nose face mask, or; microfoam surgical tape."
+    },
+    "18": {
+      "title": "Does quitting smoking help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest smoking cessation for reduction of wound pressure injury size and wound improvement in healing. (See VA/DOD Tobacco Use Treatment Clinical Practice Guideline for more information)"
+    },
+    "19": {
+      "title": "Do nutrition drinks help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest the use of oral nutritional supplements that combine energy (calories), protein, and micronutrients for pressure injury improvement."
+    },
+    "20": {
+      "title": "Does a diet rich in protein help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against high protein diets or any other modified diet compared to standard diet, for improving pressure injury healing and incidence."
+    },
+    "21": {
+      "title": "Do zinc, vitamin C or arginine supplements help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "For the improvement of pressure injuries, there is insufficient evidence to recommend for or against supplementation with: fortified combination of amino acids, arginine, zinc, and antioxidants,; arginine supplements,; vitamin C supplements, or; zinc sulfate supplements."
+    },
+    "22": {
+      "title": "Does one kind of mattress help pressure sores heal better than another?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of one support surface over another for the management of pressure injuries including: reactive air surfaces,; foam surfaces,; gel surfaces, or; alternating pressure surfaces."
+    },
+    "23": {
+      "title": "Does vacuum therapy help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest Negative Pressure Wound Therapy (NPWT) for the promotion of wound healing of a pressure injury, depending upon patient characteristics and preferences."
+    },
+    "24": {
+      "title": "Does electrical stimulation help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "We suggest electrical stimulation (e-Stim) for the promotion of wound healing of pressure injuries."
+    },
+    "25": {
+      "title": "Do heat cameras show whether a pressure sore is healing?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against thermography to assess delay in pressure injury healing."
+    },
+    "26": {
+      "title": "Is one kind of surgery for pressure sores better than another?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "For pressure injury management, we found no evidence to recommend for or against the effectiveness of any particular surgical procedure."
+    },
+    "27": {
+      "title": "Does platelet-rich plasma help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Weak for",
+      "text": "For select patients, we suggest offering platelet-rich plasma (PRP) for promotion of healing of pressure injuries."
+    },
+    "28": {
+      "title": "Do growth factors and other biologic products help pressure sores heal?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "For the promotion of healing of pressure injuries, there is insufficient evidence to support the use of any particular biologics, specifically; Activated Macrophage Suspension (AMS); Extracellular Matrix Graft (OASIS); Fibroblast-Derived Dermal Placement; Fibroblast-Derived Growth Factor Granulo Macrophage Colony Stimulating; Growth Factor Nerve Growth Factor; Protease Modulating Matrix; Recombinant Platelet-Derived Growth Factor; Sequential Fibroblast Growth Factor and Granulo Macrophage Colony Stimulating Growth Factor; Transforming Growth Factor."
+    },
+    "29": {
+      "title": "Do apps and phone calls help prevent pressure sores?",
+      "subfield": "2922",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the following interventions for risk identification, prevention, and management of pressure injuries: mobile applications; home video conference telemonitoring; automated phone counseling."
+    }
+  }
+}

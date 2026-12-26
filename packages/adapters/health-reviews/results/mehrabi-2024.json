@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12879-024-09303-2",
+  "published": "2024-04-19",
+  "title": "Comparison of safety and effectiveness of antiretroviral therapy regimens among pregnant women living with HIV at preconception or during pregnancy: a systematic review and network meta-analysis of randomized trials",
+  "authors": "Mehrabi et al. (2024)",
+  "results": {
+    "hiv-birth": {
+      "title": "Do HIV drugs in pregnancy protect the child from infection?",
+      "topic": "HIV",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high-certainty",
+      "finding": "Compared to placebo, zidovudine (ZDV)/lamivudine (3TC) and ZDV monotherapy likely reduce mother-to-child transmission (odds ratio (OR): 0.13; 95% CI: 0.05 to 0.31, high-certainty; and OR: 0.50; 95% CI: 0.33 to 0.74, moderate-certainty).",
+      "certainty": "high"
+    }
+  }
+}

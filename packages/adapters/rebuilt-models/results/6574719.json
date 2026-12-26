@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574719",
+  "published": "2022-05-23",
+  "title": "[Re] Lifting 2D StyleGAN for 3D-Aware Face Generation",
+  "authors": "Yılmaz et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can a generator of flat face images learn to show faces from the side?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "validates the claims",
+      "finding": "Although our experimental results are not identical with the original paper, they are consistent and validates the claims made by the original work."
+    }
+  }
+}

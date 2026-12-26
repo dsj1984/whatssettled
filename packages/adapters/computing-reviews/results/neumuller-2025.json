@@ -1,0 +1,16 @@
+{
+  "doi": "10.1145/3756681.3756968",
+  "published": "2025-06-17",
+  "title": "Providing Information About Implemented Algorithms Improves Program Comprehension: A Controlled Experiment",
+  "authors": "Neumüller et al. (2025)",
+  "results": {
+    "labels": {
+      "title": "Does naming the algorithm help people understand code?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "confirmed",
+      "word": "significantly improves program comprehension",
+      "finding": "Annotating source code with algorithm labels significantly improves program comprehension (p=0.040), with a median improvement of 6 points (~23%), but does not affect completion times (p=0.991)."
+    }
+  }
+}

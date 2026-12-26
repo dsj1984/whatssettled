@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.14440",
+  "published": "2024-05-01",
+  "title": "Does spatial variation in insect herbivory match variations in plant quality? A meta-analysis",
+  "authors": "Zvereva et al. (2024)",
+  "results": {
+    "leaf-defenses": {
+      "title": "Do insects eat less from plants with more defensive chemicals in the wild?",
+      "topic": "Plants and insects",
+      "subfield": "1110",
+      "result": "not_replicated",
+      "word": "We found no overall correlation between herbivory",
+      "finding": "We found no overall correlation between herbivory and either concentrations of plant secondary metabolites or values of physical leaf traits."
+    }
+  }
+}

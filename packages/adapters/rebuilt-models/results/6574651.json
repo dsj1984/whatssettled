@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574651",
+  "published": "2022-05-23",
+  "title": "[Re] Reproduction and Extension of \"Queens are Powerful too: Mitigating Gender Bias in Dialogue Generation\"",
+  "authors": "Eaton and Naghavi (2022)",
+  "results": {
+    "result": {
+      "title": "Can training make a chat program less biased about men and women?",
+      "topic": "Fairness of computers",
+      "result": "confirmed",
+      "word": "can effectively control the amount of gender bias",
+      "finding": "However, our findings and the trend similarities between our results and those obtained by Dinan et al. demonstrate that bias controlled training or combining all three bias mitigation techniques can effectively control the amount of gender bias present in the model generated responses, supporting Dinan et al.’s claims."
+    }
+  }
+}

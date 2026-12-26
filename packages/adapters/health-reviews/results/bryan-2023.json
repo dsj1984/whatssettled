@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/occmed/kqad138",
+  "published": "2023-12-01",
+  "title": "Loneliness in the workplace: a mixed-method systematic review and meta-analysis",
+  "authors": "Bryan et al. (2023)",
+  "results": {
+    "lonely-work": {
+      "title": "Do lonely workers do their job less well?",
+      "topic": "Loneliness",
+      "subfield": "2739",
+      "result": "candidate",
+      "word": "workplace loneliness was associated with lower job performance",
+      "finding": "Pooled results indicate that workplace loneliness was associated with lower job performance (r = -0.35, 95% CI -0.49, -0.21), reduced job satisfaction (r = -0.34, 95% CI -0.44, -0.24), worse worker-manager relationship (r = -0.31, 95% CI -0.38, -0.24) and elevated burnout (r = 0.39, 95% CI 0.25, 0.51)."
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "guideline": "Management of Chronic Multisymptom Illness",
+  "published": "2021",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MR/cmi/VADODCMICPGProviderSummaryFinal508.pdf",
+  "recommendations": {
+    "2": {
+      "title": "Does mifepristone help with Gulf War illness and similar chronic conditions?",
+      "subfield": "2724",
+      "strength": "Strong against",
+      "text": "We recommend against offering mifepristone for patients with CMI."
+    },
+    "3": {
+      "title": "Does cognitive behavioral therapy help with fibromyalgia, irritable bowel or chronic fatigue?",
+      "subfield": "2724",
+      "strength": "Weak for",
+      "text": "We suggest offering cognitive behavioral therapy for CMI and symptoms consistent with fibromyalgia, irritable bowel syndrome, or myalgic encephalomyelitis/chronic fatigue syndrome."
+    },
+    "4": {
+      "title": "Does mindfulness help with fibromyalgia, irritable bowel or chronic fatigue?",
+      "subfield": "2724",
+      "strength": "Weak for",
+      "text": "We suggest offering mindfulness-based therapies for patients with CMI and symptoms consistent with fibromyalgia, irritable bowel syndrome, or myalgic encephalomyelitis/chronic fatigue syndrome."
+    },
+    "5": {
+      "title": "Does biofeedback help with fibromyalgia, irritable bowel or chronic fatigue?",
+      "subfield": "2724",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of biofeedback modalities in patients with CMI and symptoms consistent with fibromyalgia, irritable bowel syndrome, or myalgic encephalomyelitis/chronic fatigue syndrome."
+    },
+    "6": {
+      "title": "Does manual therapy help with fibromyalgia, irritable bowel or chronic fatigue?",
+      "subfield": "3603",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of manual musculoskeletal therapies for patients with CMI and symptoms consistent with fibromyalgia, irritable bowel syndrome, or myalgic encephalomyelitis/chronic fatigue syndrome."
+    },
+    "7": {
+      "title": "Does therapy about emotions help with fibromyalgia or irritable bowel?",
+      "subfield": "2724",
+      "strength": "Weak for",
+      "text": "We suggest considering an emotion-focused therapy for patients with CMI and symptoms consistent with fibromyalgia or irritable bowel syndrome."
+    },
+    "8": {
+      "title": "Does relaxation help with fibromyalgia or irritable bowel?",
+      "subfield": "2724",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering relaxation therapy for patients with CMI and symptoms consistent with fibromyalgia or irritable bowel syndrome."
+    },
+    "9": {
+      "title": "Does hypnosis help with fibromyalgia or irritable bowel?",
+      "subfield": "2724",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of guided imagery and hypnosis modalities in patients with CMI and symptoms consistent with fibromyalgia or irritable bowel syndrome."
+    },
+    "10": {
+      "title": "Do amitriptyline or mirtazapine help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering a trial of mirtazapine, selective serotonin reuptake inhibitors, or amitriptyline for the treatment of pain and improved functional status in patients with CMI and symptoms consistent with fibromyalgia."
+    },
+    "11": {
+      "title": "Do SNRI antidepressants help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Weak for",
+      "text": "We suggest offering a trial of serotonin-norepinephrine reuptake inhibitors for the treatment of pain and improved functional status in patients with CMI and symptoms consistent with fibromyalgia."
+    },
+    "12": {
+      "title": "Does pregabalin help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Weak for",
+      "text": "We suggest offering pregabalin for the treatment of pain in patients with CMI and symptoms consistent with fibromyalgia."
+    },
+    "13": {
+      "title": "Do anti-inflammatory drugs help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Weak against",
+      "text": "We suggest against offering nonsteroidal anti-inflammatory drugs for the treatment of chronic pain related to CMI and symptoms consistent with fibromyalgia."
+    },
+    "14": {
+      "title": "Do yoga or tai chi help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Weak for",
+      "text": "We suggest offering yoga or tai chi for patients with CMI and symptoms consistent with fibromyalgia."
+    },
+    "15": {
+      "title": "Does acupuncture help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Weak for",
+      "text": "We suggest offering manual acupuncture as part of the management of patients with CMI and symptoms consistent with fibromyalgia."
+    },
+    "16": {
+      "title": "Does deep tissue massage help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of deep tissue massage modalities in patients with CMI and symptoms consistent with fibromyalgia."
+    },
+    "17": {
+      "title": "Does exercise help with fibromyalgia?",
+      "subfield": "2745",
+      "strength": "Weak for",
+      "text": "We suggest offering physical exercise for patients with CMI and symptoms consistent with fibromyalgia."
+    },
+    "18": {
+      "title": "Do tricyclic antidepressants help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering tricyclic antidepressants for the management of gastrointestinal symptoms for patients with CMI and symptoms consistent with irritable bowel syndrome."
+    },
+    "19": {
+      "title": "Do antispasmodics help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of antispasmodics for gastrointestinal symptoms for patients with CMI and symptoms consistent with irritable bowel syndrome."
+    },
+    "20": {
+      "title": "Do linaclotide and plecanatide help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Weak for",
+      "text": "We suggest offering linaclotide and plecanatide for patients with CMI and symptoms consistent with irritable bowel syndrome with constipation who do not respond to a trial of osmotic laxatives."
+    },
+    "21": {
+      "title": "Does lubiprostone help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering lubiprostone for patients with CMI and symptoms consistent with irritable bowel syndrome with constipation who do not respond to a trial of osmotic laxatives."
+    },
+    "22": {
+      "title": "Does eluxadoline help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering eluxadoline for patients with CMI and symptoms consistent with irritable bowel syndrome with diarrhea."
+    },
+    "23": {
+      "title": "Does rifaximin help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Weak for",
+      "text": "We suggest offering a 14-day course of rifaximin for gastrointestinal symptoms for patients with CMI and symptoms consistent with irritable bowel syndrome without constipation."
+    },
+    "24": {
+      "title": "Do fiber supplements help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering soluble fiber supplements for gastrointestinal symptoms for patients with CMI and symptoms consistent with irritable bowel syndrome."
+    },
+    "25": {
+      "title": "Does alosetron help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering alosetron for gastrointestinal symptoms for patients with CMI and symptoms consistent with irritable bowel syndrome."
+    },
+    "26": {
+      "title": "Do SSRI antidepressants help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering selective serotonin reuptake inhibitors for the management of gastrointestinal symptoms for patients with CMI and symptoms consistent with irritable bowel syndrome."
+    },
+    "27": {
+      "title": "Does psychodynamic therapy help with irritable bowel syndrome?",
+      "subfield": "2715",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering psychodynamic therapies for patients with CMI and symptoms consistent with irritable bowel syndrome."
+    },
+    "28": {
+      "title": "Does duloxetine help with chronic fatigue syndrome?",
+      "subfield": "2724",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against offering duloxetine for patients with CMI and symptoms consistent with myalgic encephalomyelitis/chronic fatigue syndrome."
+    },
+    "29": {
+      "title": "Do stimulants help with chronic fatigue syndrome?",
+      "subfield": "2724",
+      "strength": "Strong against",
+      "text": "We recommend against offering stimulants for treatment of fatigue in patients with CMI and symptoms consistent with myalgic encephalomyelitis/chronic fatigue syndrome."
+    }
+  }
+}

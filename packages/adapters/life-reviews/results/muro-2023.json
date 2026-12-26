@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani13132156",
+  "published": "2023-06-30",
+  "title": "A Systematic Review and Meta-Analysis of Creep Feeding Effects on Piglet Pre- and Post-Weaning Performance",
+  "authors": "Muro et al. (2023)",
+  "results": {
+    "creep-feeding": {
+      "title": "Does feeding piglets solid food before weaning make them heavier?",
+      "topic": "Pig feed",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "Creep feeding increased the average piglet body weight",
+      "finding": "Creep feeding increased the average piglet body weight (creep = 7.23 ± 0.30, no creep = 6.96 ± 0.31; p = 0.03) and litter weight (creep = 81.2 ± 4.18, no creep = 76.4 ± 4.22)."
+    }
+  }
+}

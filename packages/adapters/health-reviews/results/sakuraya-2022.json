@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fmed.2022.960135",
+  "published": "2022-08-29",
+  "title": "Insertion site of central venous catheter among hospitalized adult patients: A systematic review and network meta-analysis",
+  "authors": "Sakuraya et al. (2022)",
+  "results": {
+    "catheter-place": {
+      "title": "Is a central line under the collarbone infected less often than one in the neck?",
+      "topic": "Catheters",
+      "subfield": "2703",
+      "result": "assessed_medium",
+      "word": "subclavian insertion decreased the complication risk",
+      "finding": "For clinically important infectious complication, subclavian insertion decreased the complication risk, compared with internal jugular [risk ratio (RR), 0.30; 95% confidence interval (CI), 0.11-0.81; moderate certainty], and femoral insertion increased than subclavian insertion (RR 2.56; 95% CI, 1.02-6.44; moderate certainty).",
+      "certainty": "moderate"
+    }
+  }
+}

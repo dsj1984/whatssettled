@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.10257800",
+  "published": "2023-12-04",
+  "title": "[Re] Inter-areal Balanced Amplification Enhances Signal Propagation in a Large-Scale Circuit Model of the Primate Cortex",
+  "authors": "Lima et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Does a rebuilt model of the monkey brain still pass signals on without losing them?",
+      "topic": "Models of the brain",
+      "result": "confirmed",
+      "word": "successfully reproduced the nature of results",
+      "finding": "However, even considering that some key information to reproduce the model was missing (see Section 3.4) the main qualitative features of the original results (amplification and selective access to high-order ventral stream regions) are reproduced, we consider that, even in the synchronous regime, we have successfully reproduced the nature of results in the original paper."
+    }
+  }
+}

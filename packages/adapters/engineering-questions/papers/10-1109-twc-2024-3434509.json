@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/twc.2024.3434509",
+  "title": "A New Spatial Block-Correlation Model for Fluid Antenna Systems",
+  "authors": "Ramirez‐Espinosa and others",
+  "year": "2024",
+  "published": "2024-08-05",
+  "license": "CC-BY-4.0",
+  "topic": "Antennas",
+  "subfield": "2208",
+  "questions": {
+    "1": "How much can antennas that change position add to a 6G network?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the true potential of FAS is still unknown due to the extremely high spatial correlation of the wireless channel between very close-by antenna positions.",
+      "word": "still unknown"
+    }
+  }
+}

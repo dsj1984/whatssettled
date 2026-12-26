@@ -1,0 +1,19 @@
+{
+  "doi": "10.20535/1970.65(1).2023.283444",
+  "title": "Vertical Motion of Miniature Walking Robots. State of the Problem Review",
+  "authors": "Platov and Pavlovskyi",
+  "year": "2023",
+  "published": "2023-06-30",
+  "license": "CC-BY-4.0",
+  "topic": "Walking robots",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can small six-legged robots climb walls by friction alone?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the long history of development and significant progress in this area, thanks to which many design solutions and modernizations are already known, the problem of vertical movement of small hexapod robots due to friction forces still remains unsolved.",
+      "word": "remains unsolved"
+    }
+  }
+}

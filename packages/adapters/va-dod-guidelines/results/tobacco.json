@@ -1,0 +1,187 @@
+{
+  "guideline": "Tobacco Use Treatment",
+  "published": "2026",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Provider-Summary_final_20260109.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does motivational interviewing bring smokers into treatment?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest using motivational interviewing to increase engagement in treatment for tobacco and nicotine use."
+    },
+    "2": {
+      "title": "Do medicines help people quit smoking?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend the use of FDA-approved pharmacotherapies (e.g., bupropion sustained release, nicotine replacement therapy [NRT], and varenicline) for increasing abstinence from combustible tobacco."
+    },
+    "3": {
+      "title": "Is a patch with gum better than one nicotine product for quitting smoking?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients using nicotine replacement therapy (NRT), we recommend combination therapy (e.g., patch and short-acting NRT) over single NRT products for increasing abstinence from combustible tobacco."
+    },
+    "4": {
+      "title": "Is varenicline the best single medicine for quitting smoking?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients receiving a single medication, we recommend varenicline over other monotherapies (e.g., bupropion sustained release; single-agent nicotine replacement therapy [NRT]) for increasing abstinence from combustible tobacco."
+    },
+    "7": {
+      "title": "Do varenicline or nicotine products help people quit vaping?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest using varenicline or nicotine replacement therapy (NRT) for increasing abstinence from electronic nicotine delivery systems (ENDS)."
+    },
+    "8": {
+      "title": "Do nicotine products help people quit smokeless tobacco?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest using nicotine replacement therapy (NRT) for increasing abstinence from smokeless tobacco."
+    },
+    "9": {
+      "title": "Does varenicline help people quit smokeless tobacco?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend using varenicline for increasing abstinence from smokeless tobacco."
+    },
+    "10": {
+      "title": "Does varenicline before surgery help people quit smoking?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest varenicline be started prior to surgery to assist patients in quitting tobacco use."
+    },
+    "11": {
+      "title": "Do nicotine products help people quit smoking around the time of surgery?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of nicotine replacement therapy (NRT) or bupropion for tobacco cessation in the perioperative period."
+    },
+    "12": {
+      "title": "Do e-cigarettes help people quit tobacco and nicotine?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against electronic nicotine delivery systems (ENDS) products for improving abstinence from tobacco and nicotine products. (ENDS is classified as a tobacco product and is not FDA approved for any use)"
+    },
+    "13": {
+      "title": "Is intensive counseling better for quitting tobacco?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend more intensive behavioral counseling (at least four encounters) as compared to less intensive counseling to increase abstinence from tobacco and nicotine products."
+    },
+    "14": {
+      "title": "Do text messages help people quit tobacco?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest using text messaging (SMS) programs to increase abstinence from tobacco and nicotine products."
+    },
+    "15": {
+      "title": "Is any counseling better than cognitive behavioral therapy for quitting tobacco?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend any specific behavioral counseling intervention over standard cognitive behavior therapy for tobacco cessation."
+    },
+    "16": {
+      "title": "Do diet and exercise added to counseling help people quit tobacco?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against adding lifestyle interventions (e.g., diet, exercise) to behavioral counseling for tobacco cessation."
+    },
+    "17": {
+      "title": "Do smartphone apps help people quit tobacco?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend either for or against smartphone apps for increasing abstinence from tobacco and nicotine products."
+    },
+    "18": {
+      "title": "Does treating again at once help after a relapse to tobacco?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "If patients return to tobacco use, we suggest immediate repeat treatment with pharmacotherapy and counseling."
+    },
+    "19": {
+      "title": "Do nicotine products help smokers who are not ready to quit?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "In patients not ready to quit (e.g., in the next 30 days), we suggest nicotine replacement therapy (NRT) to increase quit attempts."
+    },
+    "20": {
+      "title": "Does varenicline help smokers who are not ready to quit?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "In patients not ready to quit (e.g., in the next 30 days), we suggest varenicline to increase quit attempts and abstinence from tobacco and nicotine products."
+    },
+    "21": {
+      "title": "Do free samples of medicines bring smokers into treatment?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend either for or against medication sampling for increasing treatment engagement."
+    },
+    "22": {
+      "title": "Do medicines help people with a mental illness quit smoking?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "In patients with stable mental health conditions, we suggest treating tobacco use with pharmacotherapy."
+    },
+    "23": {
+      "title": "Is varenicline the best medicine for smokers with a mental illness?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "In patients with stable mental health conditions, we recommend varenicline over single agent nicotine replacement therapy (NRT) or bupropion sustained release to improve continuous abstinence."
+    },
+    "24": {
+      "title": "Does adapted counseling help smokers with a serious mental illness?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest counseling be adapted to address both tobacco use and co-occurring serious mental illness (e.g., bipolar disorder, schizophrenia, other psychotic disorders)."
+    },
+    "25": {
+      "title": "Does treating smoking and alcohol addiction together help?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "In patients being treated for alcohol use disorder/substance use disorder, we suggest concurrently treating tobacco use with behavioral counseling and pharmacotherapy."
+    },
+    "26": {
+      "title": "Does treating smoking and depression together help?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against counseling that combines treatment for tobacco use and depression or post-traumatic stress disorder compared to standard tobacco cessation counseling."
+    },
+    "27": {
+      "title": "Do bupropion or nicotine products help pregnant women quit smoking?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the effectiveness of bupropion or nicotine replacement therapy for tobacco cessation during pregnancy."
+    },
+    "28": {
+      "title": "Do acupuncture or hypnosis help people quit tobacco?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "As a standalone therapy, we suggest against acupuncture, mindfulness, or hypnotherapy for abstinence from tobacco and nicotine products."
+    },
+    "29": {
+      "title": "Does brain stimulation help people quit tobacco?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend either for or against repetitive transcranial magnetic stimulation, transcranial direct current stimulation, and intermittent theta burst stimulation for abstinence from tobacco and nicotine products, reduced use, or cravings."
+    },
+    "30": {
+      "title": "Does reaching out to smokers bring them into treatment?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend using proactive outreach to increase engagement in treatment for tobacco and nicotine use."
+    },
+    "31": {
+      "title": "Do rewards help people quit tobacco?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest the use of contingency management or incentives in combination with behavioral counseling and pharmacotherapy for treating tobacco and nicotine use."
+    },
+    "32": {
+      "title": "Does treating every smoker who does not refuse bring more into treatment?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend either for or against the use of an opt-out approach to increase engagement in treatment for tobacco and nicotine use."
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "by": {
+    "id": "uk-spoliation-panel",
+    "name": "Spoliation Advisory Panel"
+  },
+  "list": "Reports of the Spoliation Advisory Panel",
+  "url": "https://www.gov.uk/government/groups/spoliation-advisory-panel",
+  "topic": "Looted art",
+  "decided": null,
+  "subfield": "own:provenance",
+  "answers": {
+    "renoir-cagnes": {
+      "title": "Should “The Coast at Cagnes” by Renoir, in Bristol, go back to the Margraf company?",
+      "verdict": "settled",
+      "word": "claim rejected",
+      "decided": "2015",
+      "url": "https://www.gov.uk/government/publications/report-by-the-spoliation-advisory-panel-in-respect-of-an-oil-painting-by-pierre-auguste-renoir-the-coast-at-cagnes",
+      "details": {
+        "The answer": "No. The panel called the claim weak. The sale paid a debt from before Nazi rule."
+      }
+    },
+    "burrell-still-life": {
+      "title": "Should a still life once given to Chardin, in Glasgow, go back to the owners who lost it in 1936?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2004",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-a-painting-now-in-the-possession-of-glasgow-city-council",
+      "details": {
+        "The answer": "Yes. It was taken from an auction house in 1936."
+      }
+    },
+    "ashmolean-young-girl": {
+      "title": "Should “Portrait of a Young Girl in a Bow Window”, in Oxford, go back to the heirs of Jakob Goldschmidt?",
+      "verdict": "settled",
+      "word": "claim rejected",
+      "decided": "2006",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-ashmolean-museum-in-oxford",
+      "details": {
+        "The answer": "No. The panel found that the museum has no moral duty to return it."
+      }
+    },
+    "beneventan-missal": {
+      "title": "Should the Beneventan Missal, in the British Library, go back to the cathedral of Benevento?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2010",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-a-renewed-claim-by-the-metropolitan-chapter-of-benevento-for-the-return-of-the-beneventan-missal",
+      "details": {
+        "The answer": "Yes. It was most likely taken in the chaos after the bombing of 1943. The panel first said so in 2005, but the law did not allow it then."
+      }
+    },
+    "feldmann-british-museum": {
+      "title": "Should four drawings of Arthur Feldmann, in the British Museum, go back to the heirs of Arthur Feldmann?",
+      "verdict": "settled",
+      "word": "payment advised",
+      "decided": "2006",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-british-museum",
+      "details": {
+        "The answer": "No, but the family should be paid. The law keeps them in the museum. The panel advised a payment of £175,000."
+      }
+    },
+    "constable-brighton": {
+      "title": "Should “Beaching a Boat, Brighton” by Constable, in the Tate, go back to the heirs of Baron Hatvany?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2015",
+      "url": "https://www.gov.uk/government/publications/supplementary-report-of-the-spoliation-advisory-panel-in-respect-of-an-oil-painting-by-john-constable-beaching-a-boat-brighton",
+      "details": {
+        "The answer": "Yes. It was looted in Hungary in 1944 or later. The panel looked again at new papers in 2015 and stayed with its advice."
+      }
+    },
+    "glaser-courtauld": {
+      "title": "Should eight drawings of Curt Glaser, in the Courtauld, go back to the heirs of Curt Glaser?",
+      "verdict": "settled",
+      "word": "claim rejected",
+      "decided": "2009",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-drawings-in-the-possession-of-the-samuel-courtauld-trust",
+      "details": {
+        "The answer": "No. The panel found the claim too weak. It asked the museum to show their history beside them."
+      }
+    },
+    "griffier-hampton-court": {
+      "title": "Should “View of Hampton Court Palace” by Jan Griffier, in the Tate, go back to the family that sold it to survive?",
+      "verdict": "settled",
+      "word": "payment advised",
+      "decided": "2001",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-griffier-painting-in-the-tate-gallery",
+      "details": {
+        "The answer": "No, but the family should be paid. The panel advised a payment of £125,000 and an account beside the picture."
+      }
+    },
+    "budge-meissen": {
+      "title": "Should three Meissen figures, in the Victoria and Albert Museum, go back to the heirs of Emma Budge?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2014",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-3-meissen-figures",
+      "details": {
+        "The answer": "Yes. Her family never got the money from the sale."
+      }
+    },
+    "silberberg-ivory": {
+      "title": "Should a Gothic ivory of a chess game, in Oxford, go back to the heirs of Max Silberberg?",
+      "verdict": "settled",
+      "word": "claim rejected",
+      "decided": "2016",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-a-gothic-relief-in-ivory-now-in-the-possession-of-the-ashmolean-museum-oxford",
+      "details": {
+        "The answer": "No. The panel found that it was neither a forced sale nor sold too cheaply."
+      }
+    },
+    "biccherna-panel": {
+      "title": "Should the Biccherna Panel, in the British Library, go back to the owners of a Munich gallery?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2014",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-a-painted-wooden-tablet-the-biccherna-panel",
+      "details": {
+        "The answer": "Yes. The gallery had to sell it in 1936 to pay an extortionate tax."
+      }
+    },
+    "budge-salt": {
+      "title": "Should a silver-gilt Renaissance salt, in Oxford, go back to the heirs of Emma Budge?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2014",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-a-salt",
+      "details": {
+        "The answer": "Yes. The museum agreed."
+      }
+    },
+    "budge-tapestry": {
+      "title": "Should a piece of tapestry, in the Burrell Collection, go back to the heirs of Emma Budge?",
+      "verdict": "settled",
+      "word": "payment advised",
+      "decided": "2014",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-a-tapestry-fragment-in-the-burrell-collection-glasgow-city-council",
+      "details": {
+        "The answer": "No, but the family should be paid. The gift of the collection does not allow a return. The panel advised a payment of its market value."
+      }
+    },
+    "gutmann-rubens-coronation": {
+      "title": "Should “The Coronation of the Virgin” by Rubens, in the Courtauld, go back to the heirs of Herbert Gutmann?",
+      "verdict": "settled",
+      "word": "claim rejected",
+      "decided": "2010",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-an-oil-sketch-by-sir-peter-paul-rubens-the-coronation-of-the-virgin-now-in-the-possession-of-the",
+      "details": {
+        "The answer": "No. He sold it in 1934 to pay debts of his business, and got a fair price."
+      }
+    },
+    "budge-nymphenburg": {
+      "title": "Should four Nymphenburg figures, in Bedford, go back to the heirs of Emma Budge?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2014",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-four-nymphenburg-figures-in-the-possession-of-the-cecil-higgins-art-gallery-hc-775",
+      "details": {
+        "The answer": "Yes. Her family never got the money from the sale."
+      }
+    },
+    "clocks-british-museum": {
+      "title": "Should fourteen clocks and watches, in the British Museum, go back to the owner who sold them in 1939?",
+      "verdict": "settled",
+      "word": "claim rejected",
+      "decided": "2012",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-fourteen-clocks-and-watches-now-in-the-possession-of-the-british-museum-london",
+      "details": {
+        "The answer": "No. It was a forced sale, but at the mild end, and the prices were fair."
+      }
+    },
+    "hartveld-gibbs-aeneas": {
+      "title": "Should “Aeneas and His Family Fleeing Burning Troy” by Henry Gibbs, in the Tate, go back to the heirs of Samuel Hartveld?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2025",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-the-painting-aeneas-and-his-family-fleeing-burning-troy-by-henry-gibbs",
+      "details": {
+        "The answer": "Yes. It was looted from his gallery in Antwerp. The Tate did not contest the claim."
+      }
+    },
+    "bing-courbet-ronde": {
+      "title": "Should “La Ronde Enfantine” by Courbet, in Cambridge, go back to the heirs of Robert Bing?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2023",
+      "url": "https://www.gov.uk/government/publications/report-of-the-spoliation-advisory-panel-in-respect-of-the-painting-la-ronde-enfantine-by-gustave-courbet-in-the-possession-of-the-fitzwilliam-museum",
+      "details": {
+        "The answer": "Yes. It was taken from his flat in Paris in 1941."
+      }
+    },
+    "koenigs-rubens": {
+      "title": "Should three paintings by Rubens, in the Courtauld, go back to the heirs of Franz Koenigs?",
+      "verdict": "settled",
+      "word": "claim rejected",
+      "decided": "2024",
+      "url": "https://www.gov.uk/government/publications/second-report-of-the-spoliation-advisory-panel-in-respect-of-three-paintings-by-rubens-now-in-the-possession-of-the-courtauld-institute-of-art-london",
+      "details": {
+        "The answer": "No. The panel said no in 2007, and again in 2024 to him and to the owners of a bank."
+      }
+    },
+    "rothberger-fitzwilliam": {
+      "title": "Should a piece of porcelain, in the Fitzwilliam Museum, go back to the heirs of Heinrich Rothberger?",
+      "verdict": "settled",
+      "word": "should go back",
+      "decided": "2008",
+      "url": "https://www.gov.uk/government/publications/spoliation-advisory-panel-report-porcelain-at-the-british-museum-and-the-fitzwilliam-museum",
+      "details": {
+        "The answer": "Yes. The Gestapo took it from him in Vienna in 1938."
+      }
+    },
+    "rothberger-british-museum": {
+      "title": "Should a piece of porcelain, in the British Museum, go back to the heirs of Heinrich Rothberger?",
+      "verdict": "settled",
+      "word": "payment advised",
+      "decided": "2008",
+      "url": "https://www.gov.uk/government/publications/spoliation-advisory-panel-report-porcelain-at-the-british-museum-and-the-fitzwilliam-museum",
+      "details": {
+        "The answer": "No, but the family should be paid. The law keeps it in the museum. The panel advised a payment of £18,000."
+      }
+    }
+  }
+}

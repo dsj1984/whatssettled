@@ -1,0 +1,17 @@
+{
+  "doi": "10.1177/22925503251336253",
+  "published": "2025-05-20",
+  "title": "The Use of Negative Pressure Wound Therapy for Breast Surgeries: A Systematic Review and Meta-Analysis",
+  "authors": "Levit et al. (2025)",
+  "results": {
+    "vacuum-breast": {
+      "title": "Do vacuum dressings keep breast surgery wounds from opening?",
+      "topic": "Wound care",
+      "subfield": "2746",
+      "result": "confirmed",
+      "word": "High certainty of evidence indicates decreased risk of wound dehiscence",
+      "finding": "High certainty of evidence indicates decreased risk of wound dehiscence among NPWT patients in RCTs for all NPWT application sites (donor: 0.40; 95%CI 0.21, 0.79; breast: 0.59; 95%CI 0.41, 0.84) and observational trials where NPWT was placed on donor sites (0.64; 95%CI 0.42, 0.98).",
+      "certainty": "high"
+    }
+  }
+}

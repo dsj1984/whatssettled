@@ -1,0 +1,16 @@
+{
+  "doi": "10.7717/peerj-cs.111",
+  "published": "2017-05-01",
+  "title": "Gender differences and bias in open source: pull request acceptance of women versus men",
+  "authors": "Terrell et al. (2017)",
+  "results": {
+    "accepted": {
+      "title": "Are women’s changes to open source software accepted as often as men’s?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "mixed",
+      "word": "men’s acceptance rates are higher",
+      "finding": "However, for contributors who are outsiders to a project and their gender is identifiable, men’s acceptance rates are higher."
+    }
+  }
+}

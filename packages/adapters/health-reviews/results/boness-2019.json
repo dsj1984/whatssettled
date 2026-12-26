@@ -1,0 +1,17 @@
+{
+  "doi": "10.31234/osf.io/kd8ut",
+  "published": "2019-10-25",
+  "title": "An Evaluation of Cognitive Behavioral Therapy for Insomnia: A Systematic Review and Application of Tolin’s Criteria for Empirically Supported Treatments",
+  "authors": "Boness et al. (2019)",
+  "results": {
+    "cbt-insomnia": {
+      "title": "Does cognitive behavioral therapy help people with insomnia sleep?",
+      "topic": "Insomnia",
+      "subfield": "own:sleep",
+      "result": "confirmed",
+      "word": "We found high-quality evidence that CBT-I",
+      "finding": "We found high-quality evidence that CBT-I produces clinically and statistically significant effects on insomnia and other sleep-related outcomes.",
+      "certainty": "high"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fdmed.2026.1895336",
+  "published": "2026-10-14",
+  "title": "Sensory-based non-pharmacological interventions for reducing dental anxiety and improving behavioural cooperation in paediatric patients: a systematic review with GRADE assessment",
+  "authors": "Mukherjee et al. (2026)",
+  "results": {
+    "distraction": {
+      "title": "Do virtual reality and other distractions calm children at the dentist?",
+      "topic": "Fear of the dentist",
+      "subfield": "3500",
+      "result": "assessed_medium",
+      "word": "Sensory-based interventions show promising benefit for dental anxiety",
+      "finding": "Sensory-based interventions show promising benefit for dental anxiety and behavioural cooperation in paediatric dental care, with the strongest (moderate-certainty) evidence for SADE and audiovisual distraction/VR, and low-to-moderate-certainty evidence for music therapy.",
+      "certainty": "moderate"
+    }
+  }
+}
